@@ -1,36 +1,36 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  56587: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      IOS15_TIER_MODEL_IDLE_END_MS: () => AO,
-      MODELS_MODULE_RETRY_DELAYS_MS: () => sO,
-      pageModelPool: () => eO
+  56806: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      IOS15_TIER_MODEL_IDLE_END_MS: () => cU,
+      MODELS_MODULE_RETRY_DELAYS_MS: () => SU,
+      pageModelPool: () => oU
     });
-    var TO = MO(3338),
-      SO = MO(43905),
-      HO = MO(3330),
-      IO = MO(43866),
-      uO = MO(5733),
-      kO = MO(5887),
-      aO = MO(5891),
-      QO = MO(3099),
-      LO = MO(6846),
-      gO = MO(6857),
-      zO = MO(957),
-      EO = MO(3096),
-      PO = MO(41589),
-      xO = MO(41598);
-    const XO = 16 * MO(41160).d;
-    class pO {
+    var nU = eU(3470),
+      FU = eU(44256),
+      OU = eU(3467),
+      pU = eU(44215),
+      KU = eU(5924),
+      TU = eU(6090),
+      wU = eU(6094),
+      qU = eU(3220),
+      uU = eU(7007),
+      AU = eU(7017),
+      lU = eU(1028),
+      JU = eU(3214),
+      WU = eU(41998),
+      aU = eU(42001);
+    const zU = 16 * eU(41587).g;
+    class fU {
       constructor() {
         this.stats = null, this.wasmMemoriesBefore = -1, this.launches = 0, this.builds = 0, this.buildMs = 0, this.postedAt = 0
       }
-      launched(OO) {
-        this.stats = null, this.wasmMemoriesBefore = OO, this.launches++
+      launched(UU) {
+        this.stats = null, this.wasmMemoriesBefore = UU, this.launches++
       }
-      posted(OO) {
-        this.stats = OO
+      posted(UU) {
+        this.stats = UU
       }
       jobSent() {
         this.postedAt = performance.now()
@@ -38,32 +38,32 @@ export const modules = {
       jobBuilt() {
         this.builds++, this.buildMs += performance.now() - this.postedAt
       }
-      xL(OO, DO) {
+      Hu(UU, jU) {
         const {
-          stats: MO,
-          wasmMemoriesBefore: TO,
-          launches: SO,
-          builds: HO,
-          buildMs: IO
+          stats: eU,
+          wasmMemoriesBefore: nU,
+          launches: FU,
+          builds: OU,
+          buildMs: pU
         } = this;
-        return null === MO ? null : {
-          slot: OO,
-          live: DO,
-          wasmMemoriesBefore: TO,
-          launches: SO,
-          builds: HO,
-          buildMs: IO,
-          stats: MO
+        return null === eU ? null : {
+          slot: UU,
+          live: jU,
+          wasmMemoriesBefore: nU,
+          launches: FU,
+          builds: OU,
+          buildMs: pU,
+          stats: eU
         }
       }
     }
-    var wO = MO(41164),
-      CO = MO(44023);
-    class ZO {
-      constructor(OO) {
-        var DO;
-        this.opts = OO, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1, this.idleEndMs = void 0, this.idleTimer = null, this.idleEnded = !1, this.idleEndMs = null !== (DO = OO.idleEndMs) && void 0 !== DO ? DO : null;
-        for (let MO = 0; MO < Math.max(1, OO.count); MO++) this.slots.push({
+    var tU = eU(41593),
+      HU = eU(44360);
+    class DU {
+      constructor(UU) {
+        var jU;
+        this.opts = UU, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1, this.idleEndMs = void 0, this.idleTimer = null, this.idleEnded = !1, this.idleEndMs = null !== (jU = UU.idleEndMs) && void 0 !== jU ? jU : null;
+        for (let eU = 0; eU < Math.max(1, UU.count); eU++) this.slots.push({
           worker: null,
           starting: !1,
           timer: null,
@@ -73,7 +73,7 @@ export const modules = {
           startedAt: void 0,
           gaveUp: !1,
           retry: null,
-          memory: new pO
+          memory: new fU
         });
         this.pump()
       }
@@ -81,15 +81,15 @@ export const modules = {
         return this.slots.length
       }
       get pending() {
-        return this.queue.length + this.slots.filter((OO => null !== OO.job)).length
+        return this.queue.length + this.slots.filter((UU => null !== UU.job)).length
       }
-      build(OO, DO) {
-        return null !== this.stopped ? Promise.resolve((0, xO.u)(OO, this.stopped)) : new Promise((MO => {
+      build(UU, jU) {
+        return null !== this.stopped ? Promise.resolve((0, aU.p)(UU, this.stopped)) : new Promise((eU => {
           this.queue.push({
-            word: OO,
-            glb: DO,
+            word: UU,
+            glb: jU,
             attempts: 0,
-            resolve: MO
+            resolve: eU
           }), this.pump()
         }))
       }
@@ -100,9 +100,9 @@ export const modules = {
         this.resting = !1, this.pump()
       }
       memoryReport() {
-        return this.slots.flatMap(((OO, DO) => {
-          var MO;
-          return null !== (MO = OO.memory.xL(DO, null !== OO.worker)) && void 0 !== MO ? MO : []
+        return this.slots.flatMap(((UU, jU) => {
+          var eU;
+          return null !== (eU = UU.memory.Hu(jU, null !== UU.worker)) && void 0 !== eU ? eU : []
         }))
       }
       dispose() {
@@ -110,228 +110,228 @@ export const modules = {
       }
       pump() {
         this.followIdle();
-        const OO = (this.resting || this.idleEnded) && 0 === this.queue.length;
-        for (const DO of this.slots) {
+        const UU = (this.resting || this.idleEnded) && 0 === this.queue.length;
+        for (const jU of this.slots) {
           if (null !== this.stopped) return;
-          if (DO.gaveUp || DO.starting) continue;
-          if (null === DO.worker) {
-            OO || null !== DO.retry || this.start(DO);
+          if (jU.gaveUp || jU.starting) continue;
+          if (null === jU.worker) {
+            UU || null !== jU.retry || this.start(jU);
             continue
           }
-          if (OO) {
-            null === DO.job && this.end(DO);
+          if (UU) {
+            null === jU.job && this.end(jU);
             continue
           }
-          const MO = null === DO.job ? this.queue.shift() : void 0;
-          void 0 !== MO && this.run(DO, DO.worker, MO)
+          const eU = null === jU.job ? this.queue.shift() : void 0;
+          void 0 !== eU && this.run(jU, jU.worker, eU)
         }
       }
       followIdle() {
         const {
-          idleEndMs: OO
+          idleEndMs: UU
         } = this;
-        null !== OO && null === this.stopped && (this.pending > 0 ? (this.clearIdleTimer(), this.idleEnded = !1) : this.idleEnded || null !== this.idleTimer || (this.idleTimer = setTimeout((() => {
+        null !== UU && null === this.stopped && (this.pending > 0 ? (this.clearIdleTimer(), this.idleEnded = !1) : this.idleEnded || null !== this.idleTimer || (this.idleTimer = setTimeout((() => {
           this.idleTimer = null, this.idleEnded = !0, this.pump()
-        }), OO)))
+        }), UU)))
       }
       clearIdleTimer() {
         null !== this.idleTimer && (clearTimeout(this.idleTimer), this.idleTimer = null)
       }
-      start(OO) {
-        if (OO.losses >= 6) return OO.gaveUp = !0, void(this.slots.every((OO => OO.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
-        OO.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((DO => {
-          let [MO, TO] = DO;
-          null === this.stopped && this.launch(OO, MO, TO)
-        }), (OO => {
-          this.fail(OO)
+      start(UU) {
+        if (UU.losses >= 6) return UU.gaveUp = !0, void(this.slots.every((UU => UU.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
+        UU.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((jU => {
+          let [eU, nU] = jU;
+          null === this.stopped && this.launch(UU, eU, nU)
+        }), (UU => {
+          this.fail(UU)
         }))
       }
-      launch(OO, DO, MO) {
-        var TO, SO, HO, IO;
-        let uO;
-        const kO = null !== (TO = null === (SO = (HO = this.opts).wasmMemoriesBefore) || void 0 === SO ? void 0 : SO.call(HO)) && void 0 !== TO ? TO : -1;
+      launch(UU, jU, eU) {
+        var nU, FU, OU, pU;
+        let KU;
+        const TU = null !== (nU = null === (FU = (OU = this.opts).wasmMemoriesBefore) || void 0 === FU ? void 0 : FU.call(OU)) && void 0 !== nU ? nU : -1;
         try {
-          uO = DO()
-        } catch (aO) {
-          return void this.lose(OO, `a model worker could not be created (${String(aO)})`)
+          KU = jU()
+        } catch (wU) {
+          return void this.lose(UU, `a model worker could not be created (${String(wU)})`)
         }
-        OO.worker = uO, OO.memory.launched(kO), OO.timer = new CO.l(3e4, (DO => {
-          OO.timer = null, this.lose(OO, `a model worker did not start: ${(0,CO.m)(DO)}`)
-        }), void 0, this.opts.visibility), uO.onmessage = DO => {
+        UU.worker = KU, UU.memory.launched(TU), UU.timer = new HU.h(3e4, (jU => {
+          UU.timer = null, this.lose(UU, `a model worker did not start: ${(0,HU.i)(jU)}`)
+        }), void 0, this.opts.visibility), KU.onmessage = jU => {
           let {
-            data: MO
-          } = DO;
-          this.answered(OO, MO)
-        }, uO.onerror = DO => {
-          this.lose(OO, OO.starting ? `a model worker failed to start: ${DO.message}` : `a model worker failed: ${DO.message}`)
-        }, uO.postMessage({
+            data: eU
+          } = jU;
+          this.answered(UU, eU)
+        }, KU.onerror = jU => {
+          this.lose(UU, UU.starting ? `a model worker failed to start: ${jU.message}` : `a model worker failed: ${jU.message}`)
+        }, KU.postMessage({
           type: "start",
-          module: MO,
-          reserveBytes: null !== (IO = this.opts.reserveBytes) && void 0 !== IO ? IO : 0
+          module: eU,
+          reserveBytes: null !== (pU = this.opts.reserveBytes) && void 0 !== pU ? pU : 0
         })
       }
-      end(OO) {
-        const DO = OO.worker;
-        null !== DO && (DO.onmessage = null, DO.onerror = null, DO.terminate()), OO.worker = null, OO.startedAt = void 0
+      end(UU) {
+        const jU = UU.worker;
+        null !== jU && (jU.onmessage = null, jU.onerror = null, jU.terminate()), UU.worker = null, UU.startedAt = void 0
       }
-      clearTimer(OO) {
-        var DO;
-        null === (DO = OO.timer) || void 0 === DO || DO.cancel(), OO.timer = null, null !== OO.retry && (clearTimeout(OO.retry), OO.retry = null)
+      clearTimer(UU) {
+        var jU;
+        null === (jU = UU.timer) || void 0 === jU || jU.cancel(), UU.timer = null, null !== UU.retry && (clearTimeout(UU.retry), UU.retry = null)
       }
-      answered(OO, DO) {
-        if ("lost" === DO.type) return void this.lose(OO, DO.reason);
-        if ("memory" === DO.type) return void OO.memory.posted(DO.stats);
-        if (OO.starting) return "started" !== DO.type ? void this.lose(OO, `a model worker answered ${DO.type} before it started`) : (this.clearTimer(OO), OO.starting = !1, OO.startedAt = performance.now(), void this.pump());
-        const MO = OO.job;
-        null !== MO && "started" !== DO.type && DO.seq === OO.seq && ("trapped" !== DO.type ? (OO.job = null, OO.memory.jobBuilt(), OO.losses = 0, this.jobLosses = 0, MO.resolve(new Uint8Array(DO.record)), this.pump()) : this.lose(OO, DO.trap))
+      answered(UU, jU) {
+        if ("lost" === jU.type) return void this.lose(UU, jU.reason);
+        if ("memory" === jU.type) return void UU.memory.posted(jU.stats);
+        if (UU.starting) return "started" !== jU.type ? void this.lose(UU, `a model worker answered ${jU.type} before it started`) : (this.clearTimer(UU), UU.starting = !1, UU.startedAt = performance.now(), void this.pump());
+        const eU = UU.job;
+        null !== eU && "started" !== jU.type && jU.seq === UU.seq && ("trapped" !== jU.type ? (UU.job = null, UU.memory.jobBuilt(), UU.losses = 0, this.jobLosses = 0, eU.resolve(new Uint8Array(jU.record)), this.pump()) : this.lose(UU, jU.trap))
       }
-      run(OO, DO, MO) {
-        const TO = this.nextSeq++;
-        OO.seq = TO, OO.job = MO, MO.attempts++;
-        const SO = MO.glb.slice();
-        OO.memory.jobSent(), DO.postMessage({
+      run(UU, jU, eU) {
+        const nU = this.nextSeq++;
+        UU.seq = nU, UU.job = eU, eU.attempts++;
+        const FU = eU.glb.slice();
+        UU.memory.jobSent(), jU.postMessage({
           type: "job",
-          seq: TO,
-          word: MO.word,
-          glb: SO.buffer
-        }, [SO.buffer])
+          seq: nU,
+          word: eU.word,
+          glb: FU.buffer
+        }, [FU.buffer])
       }
-      lose(OO, DO) {
-        this.clearTimer(OO), void 0 !== OO.startedAt && performance.now() - OO.startedAt >= 6e4 && (OO.losses = 0), this.end(OO), OO.starting = !1;
-        const MO = OO.job;
-        OO.job = null, null === MO && (OO.losses++, this.backOff(OO)), this.opts.onWorkerLost(DO), null !== MO && (MO.attempts < 2 ? this.queue.unshift(MO) : MO.resolve((0, xO.s)(MO.word, DO)), 0 === (MO.word & PO.b) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
+      lose(UU, jU) {
+        this.clearTimer(UU), void 0 !== UU.startedAt && performance.now() - UU.startedAt >= 6e4 && (UU.losses = 0), this.end(UU), UU.starting = !1;
+        const eU = UU.job;
+        UU.job = null, null === eU && (UU.losses++, this.backOff(UU)), this.opts.onWorkerLost(jU), null !== eU && (eU.attempts < 2 ? this.queue.unshift(eU) : eU.resolve((0, aU.n)(eU.word, jU)), 0 === (eU.word & WU.c) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
       }
-      backOff(OO) {
-        if (null === this.idleEndMs || OO.losses >= 6) return;
-        const DO = Math.min(1e3 * 2 ** (OO.losses - 1), 8e3);
-        OO.retry = setTimeout((() => {
-          OO.retry = null, this.pump()
-        }), DO)
+      backOff(UU) {
+        if (null === this.idleEndMs || UU.losses >= 6) return;
+        const jU = Math.min(1e3 * 2 ** (UU.losses - 1), 8e3);
+        UU.retry = setTimeout((() => {
+          UU.retry = null, this.pump()
+        }), jU)
       }
-      fail(OO) {
+      fail(UU) {
         if (null !== this.stopped) return;
-        this.stopped = null === OO ? "the model workers stopped" : `the model workers could not start: ${(0,wO.l)(OO)}`;
-        const DO = this.stopped;
+        this.stopped = null === UU ? "the model workers stopped" : `the model workers could not start: ${(0,tU.i)(UU)}`;
+        const jU = this.stopped;
         this.clearIdleTimer();
-        const MO = OO => {
-          OO.resolve((0, xO.u)(OO.word, DO))
+        const eU = UU => {
+          UU.resolve((0, aU.p)(UU.word, jU))
         };
-        for (const SO of this.slots) {
-          var TO;
-          this.clearTimer(SO), null === (TO = SO.worker) || void 0 === TO || TO.terminate(), SO.worker = null, null !== SO.job && MO(SO.job), SO.job = null
+        for (const FU of this.slots) {
+          var nU;
+          this.clearTimer(FU), null === (nU = FU.worker) || void 0 === nU || nU.terminate(), FU.worker = null, null !== FU.job && eU(FU.job), FU.job = null
         }
-        this.queue.splice(0).forEach(MO), null !== OO && this.opts.onUnavailable(OO)
+        this.queue.splice(0).forEach(eU), null !== UU && this.opts.onUnavailable(UU)
       }
     }
-    var KO = MO(43880),
-      UO = MO(56572);
-    const sO = [...TO.o, 5e3, 15e3, 3e4],
-      AO = 15e3;
-    let RO = null;
-    const jO = new Set;
+    var RU = eU(44224),
+      LU = eU(56794);
+    const SU = [...nU.j, 5e3, 15e3, 3e4],
+      cU = 15e3;
+    let NU = null;
+    const XU = new Set;
 
-    function eO(OO) {
-      return jO.add(OO), RO ??= function() {
-        let OO = "fix" === (0, gO.q)() || (0, gO.g)() || (0, LO.l)() || (0, aO.h)() || (0, QO.k)() ? 1 : (DO = navigator.hardwareConcurrency, PO = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, DO > 2 && !(0, EO.w)(PO) ? 2 : 1);
-        var DO, PO;
-        (0, KO.d)(), (0, KO.e)();
-        const xO = new ZO({
-          module: (0, SO.k)(IO.c, {
-            delays: sO,
-            onRetry: (OO, DO) => {
-              RO === xO && yO((MO => {
-                MO.onModuleRetry(OO, DO)
+    function oU(UU) {
+      return XU.add(UU), NU ??= function() {
+        let UU = "fix" === (0, AU.m)() || (0, AU.f)() || (0, uU.m)() || (0, wU.h)() || (0, qU.k)() ? 1 : (jU = navigator.hardwareConcurrency, WU = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, jU > 2 && !(0, JU.r)(WU) ? 2 : 1);
+        var jU, WU;
+        (0, RU.e)(), (0, RU.g)();
+        const aU = new DU({
+          module: (0, FU.j)(pU.d, {
+            delays: SU,
+            onRetry: (UU, jU) => {
+              NU === aU && EU((eU => {
+                eU.onModuleRetry(UU, jU)
               }))
             }
           }),
           loadWorker: async () => {
-            const [OO] = await Promise.all([MO.e(63).then((() => MO(67285))), (0, zO.j)()]);
-            return OO.createModelWorker
+            const [UU] = await Promise.all([eU.e(63).then((() => eU(67321))), (0, lU.o)()]);
+            return UU.createModelWorker
           },
-          count: OO,
-          idleEndMs: (0, uO.k)() ? AO : null,
-          reserveBytes: (0, kO.g)() ? XO : 0,
-          wasmMemoriesBefore: () => ((0, HO.L)() ? 1 : 0) + (0, UO.g)(),
-          onUnavailable: OO => {
-            if (RO === xO) {
-              RO = null;
-              const DO = function(OO) {
-                return OO instanceof TO.e ? [IO.c.url().href] : void 0
-              }(OO);
-              yO((MO => {
-                MO.onUnavailable(OO, DO)
+          count: UU,
+          idleEndMs: (0, KU.m)() ? cU : null,
+          reserveBytes: (0, TU.i)() ? zU : 0,
+          wasmMemoriesBefore: () => ((0, OU.R)() ? 1 : 0) + (0, LU.d)(),
+          onUnavailable: UU => {
+            if (NU === aU) {
+              NU = null;
+              const jU = function(UU) {
+                return UU instanceof nU.d ? [pU.d.url().href] : void 0
+              }(UU);
+              EU((eU => {
+                eU.onUnavailable(UU, jU)
               }))
             }
           },
-          onWorkerLost: OO => {
-            RO === xO && yO((DO => {
-              DO.onWorkerLost(OO)
+          onWorkerLost: UU => {
+            NU === aU && EU((jU => {
+              jU.onWorkerLost(UU)
             }))
           }
         });
-        return xO
+        return aU
       }(), {
-        pool: RO,
+        pool: NU,
         unlisten: () => {
-          jO.delete(OO)
+          XU.delete(UU)
         }
       }
     }
 
-    function yO(OO) {
-      for (const MO of [...jO]) try {
-        OO(MO)
-      } catch (DO) {
-        console.error("[pageModelPool] a listener threw", DO)
+    function EU(UU) {
+      for (const eU of [...XU]) try {
+        UU(eU)
+      } catch (jU) {
+        console.error("[pageModelPool] a listener threw", jU)
       }
     }
   },
-  56572: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      g: () => SO
+  56794: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU,
+      d: () => FU
     });
-    let TO = 0;
+    let nU = 0;
 
-    function SO() {
-      return TO
+    function FU() {
+      return nU
     }
 
-    function HO(OO) {
-      TO++;
-      let DO = !1;
-      const MO = OO.terminate.bind(OO);
-      return OO.terminate = () => {
-        DO || (DO = !0, TO--), MO()
-      }, OO
+    function OU(UU) {
+      nU++;
+      let jU = !1;
+      const eU = UU.terminate.bind(UU);
+      return UU.terminate = () => {
+        jU || (jU = !0, nU--), eU()
+      }, UU
     }
   },
-  44023: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => TO,
-      l: () => uO,
-      m: () => IO
+  44360: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => FU,
+      g: () => nU,
+      h: () => KU,
+      i: () => pU
     });
-    const TO = 12e4,
-      SO = 3e4,
-      HO = {
+    const nU = 12e4,
+      FU = 3e4,
+      OU = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: OO => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", OO), () => {
-          document.removeEventListener("visibilitychange", OO)
+        listen: UU => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", UU), () => {
+          document.removeEventListener("visibilitychange", UU)
         })
       };
 
-    function IO(OO) {
-      return `it sent no start within ${Math.round(OO)} ms`
+    function pU(UU) {
+      return `it sent no start within ${Math.round(UU)} ms`
     }
-    class uO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : HO;
-        this.timeoutMs = OO, this.onTimeout = DO, this.now = MO, this.visibility = TO, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = TO.listen((() => {
+    class KU {
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OU;
+        this.timeoutMs = UU, this.onTimeout = jU, this.now = eU, this.visibility = nU, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = nU.listen((() => {
           this.onVisibility()
-        })), TO.hidden() || this.next()
+        })), nU.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -340,32 +340,32 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const OO = this.step;
-        return null === OO ? 0 : Math.min(this.now() - OO.at, OO.ms)
+        const UU = this.step;
+        return null === UU ? 0 : Math.min(this.now() - UU.at, UU.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const OO = this.timeoutMs - this.counted;
-        if (OO <= 0) return void this.arm(1e3, (() => {
+        const UU = this.timeoutMs - this.counted;
+        if (UU <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const DO = Math.min(OO, 5e3);
+        const jU = Math.min(UU, 5e3);
         this.step = {
           at: this.now(),
-          ms: DO
-        }, this.arm(DO, (() => {
+          ms: jU
+        }, this.arm(jU, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(OO, DO) {
+      arm(UU, jU) {
         this.timer = setTimeout((() => {
-          this.timer = null, DO()
-        }), OO)
+          this.timer = null, jU()
+        }), UU)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

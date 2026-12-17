@@ -1,92 +1,92 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  38500: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      h: () => gO,
-      i: () => LO
+  38899: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => qU,
+      e: () => AU,
+      h: () => uU
     });
-    var TO = MO(4412);
+    var nU = eU(4538);
 
-    function SO(OO) {
-      return Number.isInteger(OO) && OO > 0 && OO <= TO.n
+    function FU(UU) {
+      return Number.isInteger(UU) && UU > 0 && UU <= nU.x
     }
 
-    function HO(OO, DO, MO, HO) {
-      const kO = (0, TO.lb)(DO);
-      return void 0 === DO.reward || HO && SO(DO.reward) || kO.push(`reward must be an integer 1-${TO.n}, in a set with a reward`), (0, TO.gb)(OO) || kO.push(`id must match ${TO.f} and not be a prototype key`), DO.progress && (Object.hasOwn(MO, DO.progress.counter) || kO.push(`progress counter "${DO.progress.counter}" is not declared`), (0, TO.jb)(DO.progress.target, TO.B) || kO.push(`progress target must be an integer ${TO.B}-${TO.m}`)), void 0 === DO.xp || Number.isInteger(DO.xp) && DO.xp > 0 && DO.xp <= TO.r || kO.push(`xp must be an integer 1-${TO.r}`), void 0 === DO.category || TO.c.includes(DO.category) || kO.push(`category must be one of ${TO.c.join(", ")}`), void 0 !== DO.addedAt && Number.isNaN(Date.parse(DO.addedAt)) && kO.push("addedAt must be an ISO date"), uO(DO.retiresAt) || kO.push(IO), kO.map((DO => `${OO}: ${DO}`))
+    function OU(UU, jU, eU, OU) {
+      const TU = (0, nU.yb)(jU);
+      return void 0 === jU.reward || OU && FU(jU.reward) || TU.push(`reward must be an integer 1-${nU.x}, in a set with a reward`), (0, nU.ub)(UU) || TU.push(`id must match ${nU.l} and not be a prototype key`), jU.progress && (Object.hasOwn(eU, jU.progress.counter) || TU.push(`progress counter "${jU.progress.counter}" is not declared`), (0, nU.wb)(jU.progress.target, nU.I) || TU.push(`progress target must be an integer ${nU.I}-${nU.u}`)), void 0 === jU.xp || Number.isInteger(jU.xp) && jU.xp > 0 && jU.xp <= nU.B || TU.push(`xp must be an integer 1-${nU.B}`), void 0 === jU.category || nU.d.includes(jU.category) || TU.push(`category must be one of ${nU.d.join(", ")}`), void 0 !== jU.addedAt && Number.isNaN(Date.parse(jU.addedAt)) && TU.push("addedAt must be an ISO date"), KU(jU.retiresAt) || TU.push(pU), TU.map((jU => `${UU}: ${jU}`))
     }
-    const IO = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const pU = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function uO(OO) {
-      return void 0 === OO || /(Z|[+-]\d\d:\d\d)$/.test(OO) && !Number.isNaN(Date.parse(OO))
+    function KU(UU) {
+      return void 0 === UU || /(Z|[+-]\d\d:\d\d)$/.test(UU) && !Number.isNaN(Date.parse(UU))
     }
 
-    function kO(OO, DO) {
-      return void 0 === DO || void 0 !== OO.retiresAt && Date.parse(OO.retiresAt) <= Date.parse(DO) ? OO : {
-        ...OO,
-        retiresAt: DO
+    function TU(UU, jU) {
+      return void 0 === jU || void 0 !== UU.retiresAt && Date.parse(UU.retiresAt) <= Date.parse(jU) ? UU : {
+        ...UU,
+        retiresAt: jU
       }
     }
-    const aO = function(OO) {
-        var DO, MO, aO, QO, LO;
-        const gO = null !== (DO = OO.counters) && void 0 !== DO ? DO : {},
-          zO = function(OO) {
-            const DO = [],
-              MO = OO.scope === TO.ab;
-            (0, TO.gb)(OO.scope) || DO.push(`scope must match ${TO.f} and not be a prototype key`), MO !== (OO.games === TO.v) ? DO.push(`games is "${TO.v}" exactly for the ${TO.ab} set`) : 0 === OO.games.length && DO.push("games must list at least one analytics id"), Number.isNaN(Date.parse(OO.launchedAt)) && DO.push("launchedAt must be an ISO date"), uO(OO.retiresAt) || DO.push(IO), void 0 === OO.killsPerVictim || Number.isInteger(OO.killsPerVictim) && OO.killsPerVictim > 0 || DO.push("killsPerVictim must be a positive integer");
+    const wU = function(UU) {
+        var jU, eU, wU, qU, uU;
+        const AU = null !== (jU = UU.counters) && void 0 !== jU ? jU : {},
+          lU = function(UU) {
+            const jU = [],
+              eU = UU.scope === nU.nb;
+            (0, nU.ub)(UU.scope) || jU.push(`scope must match ${nU.l} and not be a prototype key`), eU !== (UU.games === nU.D) ? jU.push(`games is "${nU.D}" exactly for the ${nU.nb} set`) : 0 === UU.games.length && jU.push("games must list at least one analytics id"), Number.isNaN(Date.parse(UU.launchedAt)) && jU.push("launchedAt must be an ISO date"), KU(UU.retiresAt) || jU.push(pU), void 0 === UU.killsPerVictim || Number.isInteger(UU.killsPerVictim) && UU.killsPerVictim > 0 || jU.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: SO = null
-            } = OO;
-            null === SO || Number.isInteger(SO) && SO > 0 || DO.push("seedVersion must be a positive integer");
-            for (const HO in OO.counters) {
-              (0, TO.gb)(HO) || DO.push(`counter ${HO} must match ${TO.f} and not be a prototype key`);
+              seedVersion: FU = null
+            } = UU;
+            null === FU || Number.isInteger(FU) && FU > 0 || jU.push("seedVersion must be a positive integer");
+            for (const OU in UU.counters) {
+              (0, nU.ub)(OU) || jU.push(`counter ${OU} must match ${nU.l} and not be a prototype key`);
               const {
-                kind: SO = "sum",
-                mirrorsStat: IO,
-                mirrorsMatch: uO,
-                maxPerMinute: kO,
-                counts: aO,
-                skipsCreative: QO,
-                showsMaxPerMinute: LO
-              } = OO.counters[HO];
-              QO && !MO && DO.push(`counter ${HO}: only the ${TO.ab} set's counters skip creative (achievementsPlugin)`), "derived" !== SO || MO && TO.z.includes(HO) || DO.push(`counter ${HO}: only the ${TO.ab} set has derived counters, named ${TO.z.join(", ")}`), void 0 === IO || !MO && "derived" !== SO && 0 !== IO.length || DO.push(`counter ${HO}: only a game set's stored counters mirror a stat`), void 0 === uO || !MO && "sum" === SO && "won" === uO === ("matchResults" === aO) || DO.push(`counter ${HO}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === kO ? MO && "sum" === SO : "sum" !== SO || !(Number.isInteger(kO) && kO > 0)) && DO.push(`counter ${HO}: the ${TO.ab} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), LO && void 0 === kO && DO.push(`counter ${HO}: only a counter with a maxPerMinute shows it`), void 0 !== aO && "sum" !== SO && DO.push(`counter ${HO}: only a "sum" counter counts events`)
+                kind: FU = "sum",
+                mirrorsStat: pU,
+                mirrorsMatch: KU,
+                maxPerMinute: TU,
+                counts: wU,
+                skipsCreative: qU,
+                showsMaxPerMinute: uU
+              } = UU.counters[OU];
+              qU && !eU && jU.push(`counter ${OU}: only the ${nU.nb} set's counters skip creative (achievementsPlugin)`), "derived" !== FU || eU && nU.E.includes(OU) || jU.push(`counter ${OU}: only the ${nU.nb} set has derived counters, named ${nU.E.join(", ")}`), void 0 === pU || !eU && "derived" !== FU && 0 !== pU.length || jU.push(`counter ${OU}: only a game set's stored counters mirror a stat`), void 0 === KU || !eU && "sum" === FU && "won" === KU === ("matchResults" === wU) || jU.push(`counter ${OU}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === TU ? eU && "sum" === FU : "sum" !== FU || !(Number.isInteger(TU) && TU > 0)) && jU.push(`counter ${OU}: the ${nU.nb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), uU && void 0 === TU && jU.push(`counter ${OU}: only a counter with a maxPerMinute shows it`), void 0 !== wU && "sum" !== FU && jU.push(`counter ${OU}: only a "sum" counter counts events`)
             }
-            return DO
-          }(OO),
-          EO = null !== (MO = OO.reward) && void 0 !== MO ? MO : null,
-          PO = EO && function(OO, DO) {
-            return !DO && TO.q.includes(OO.currency) && TO.e.every((DO => {
-              var MO;
-              return SO(null === (MO = OO.byDifficulty) || void 0 === MO ? void 0 : MO[DO])
+            return jU
+          }(UU),
+          JU = null !== (eU = UU.reward) && void 0 !== eU ? eU : null,
+          WU = JU && function(UU, jU) {
+            return !jU && nU.z.includes(UU.currency) && nU.h.every((jU => {
+              var eU;
+              return FU(null === (eU = UU.byDifficulty) || void 0 === eU ? void 0 : eU[jU])
             }))
-          }(EO, OO.scope === TO.ab) ? EO : null;
-        null !== EO && null === PO && zO.push(`reward: only a game set pays one, in a known currency, an integer 1-${TO.n} for each difficulty`);
-        const xO = uO(OO.retiresAt) ? OO.retiresAt : void 0,
-          XO = {};
-        for (const TO in OO.achievements) {
-          const DO = HO(TO, OO.achievements[TO], gO, null !== EO);
-          0 === DO.length && (XO[TO] = kO(OO.achievements[TO], xO)), zO.push(...DO)
+          }(JU, UU.scope === nU.nb) ? JU : null;
+        null !== JU && null === WU && lU.push(`reward: only a game set pays one, in a known currency, an integer 1-${nU.x} for each difficulty`);
+        const aU = KU(UU.retiresAt) ? UU.retiresAt : void 0,
+          zU = {};
+        for (const nU in UU.achievements) {
+          const jU = OU(nU, UU.achievements[nU], AU, null !== JU);
+          0 === jU.length && (zU[nU] = TU(UU.achievements[nU], aU)), lU.push(...jU)
         }
-        if (zO.length > 0) {
-          const DO = `Invalid achievement set "${OO.scope}":\n${zO.join("\n")}`;
-          0, console.error(DO)
+        if (lU.length > 0) {
+          const jU = `Invalid achievement set "${UU.scope}":\n${lU.join("\n")}`;
+          0, console.error(jU)
         }
         return {
-          scope: OO.scope,
-          games: OO.games,
-          earnIn: null !== (aO = OO.earnIn) && void 0 !== aO ? aO : "publicLobbies",
-          seedVersion: null !== (QO = OO.seedVersion) && void 0 !== QO ? QO : null,
-          killsPerVictim: null !== (LO = OO.killsPerVictim) && void 0 !== LO ? LO : 3,
-          reward: PO,
-          launchedAt: OO.launchedAt,
-          counters: gO,
-          achievements: XO
+          scope: UU.scope,
+          games: UU.games,
+          earnIn: null !== (wU = UU.earnIn) && void 0 !== wU ? wU : "publicLobbies",
+          seedVersion: null !== (qU = UU.seedVersion) && void 0 !== qU ? qU : null,
+          killsPerVictim: null !== (uU = UU.killsPerVictim) && void 0 !== uU ? uU : 3,
+          reward: WU,
+          launchedAt: UU.launchedAt,
+          counters: AU,
+          achievements: zU
         }
       }({
-        scope: TO.ab,
-        games: TO.v,
+        scope: nU.nb,
+        games: nU.D,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,128 +683,128 @@ export const modules = {
           }
         }
       }),
-      QO = [{
-        set: aO
+      qU = [{
+        set: wU
       }],
-      LO = QO.map((OO => {
+      uU = qU.map((UU => {
         let {
-          set: DO
-        } = OO;
-        return DO.scope
+          set: jU
+        } = UU;
+        return jU.scope
       }));
 
-    function gO(OO, DO) {
-      var MO;
-      let TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const SO = null === (MO = QO.find((DO => DO.set.scope === OO))) || void 0 === MO ? void 0 : MO.set;
-      return void 0 !== SO && Object.hasOwn("achievement" === TO ? SO.achievements : SO.counters, DO)
+    function AU(UU, jU) {
+      var eU;
+      let nU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const FU = null === (eU = qU.find((jU => jU.set.scope === UU))) || void 0 === eU ? void 0 : eU.set;
+      return void 0 !== FU && Object.hasOwn("achievement" === nU ? FU.achievements : FU.counters, jU)
     }
   },
-  38509: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      h: () => IO,
-      i: () => kO,
-      l: () => HO
+  38905: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => KU,
+      f: () => pU,
+      j: () => TU,
+      k: () => OU
     });
-    var TO = MO(2061),
-      SO = MO(4412);
+    var nU = eU(2113),
+      FU = eU(4538);
 
-    function HO(OO) {
-      return null !== function(OO) {
-        return (0, TO.e)(OO)
-      }(OO)
+    function OU(UU) {
+      return null !== function(UU) {
+        return (0, nU.f)(UU)
+      }(UU)
     }
 
-    function IO(OO, DO) {
-      return HO(DO) ? (0, SO.Y)(OO) : 0
+    function pU(UU, jU) {
+      return OU(jU) ? (0, FU.gb)(UU) : 0
     }
 
-    function uO(OO, DO, MO) {
-      return null !== DO || IO(OO, MO) > 0
+    function KU(UU, jU, eU) {
+      return null !== jU || pU(UU, eU) > 0
     }
 
-    function kO(OO) {
-      let DO = null;
+    function TU(UU) {
+      let jU = null;
       for (const {
-          startsAtMs: MO,
-          endsAtMs: SO
+          startsAtMs: eU,
+          endsAtMs: FU
         }
-        of TO.o)
-        for (const TO of [MO, SO]) TO > OO && (null === DO || TO < DO) && (DO = TO);
-      return DO
+        of nU.o)
+        for (const nU of [eU, FU]) nU > UU && (null === jU || nU < jU) && (jU = nU);
+      return jU
     }
   },
-  38497: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      d: () => kO
+  38894: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU,
+      h: () => TU
     });
-    var TO = MO(4406),
-      SO = MO(4412),
-      HO = MO(38500),
-      IO = MO(38509);
-    class uO {
-      constructor(OO) {
-        this.sets = OO, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const DO = OO.filter((OO => OO.games === SO.v));
-        if (1 !== DO.length) throw new Error(`Expected one global achievement set, got ${DO.length}`);
-        this.globalSet = DO[0];
-        for (const MO of OO) this.add(MO);
-        for (const MO of this.setsByGame.values()) MO.sort(((OO, DO) => OO.games.length - DO.games.length))
+    var nU = eU(4534),
+      FU = eU(4538),
+      OU = eU(38899),
+      pU = eU(38905);
+    class KU {
+      constructor(UU) {
+        this.sets = UU, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const jU = UU.filter((UU => UU.games === FU.D));
+        if (1 !== jU.length) throw new Error(`Expected one global achievement set, got ${jU.length}`);
+        this.globalSet = jU[0];
+        for (const eU of UU) this.add(eU);
+        for (const eU of this.setsByGame.values()) eU.sort(((UU, jU) => UU.games.length - jU.games.length))
       }
-      add(OO) {
-        if (this.setByScope.has(OO.scope) || (0, TO.j)(OO.scope)) throw new Error(`Achievement set scope ${OO.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(OO.scope, OO), OO.games !== SO.v)
-          for (const MO of OO.games) {
-            var DO;
-            const TO = null !== (DO = this.setsByGame.get(MO)) && void 0 !== DO ? DO : [];
-            TO.push(OO), this.setsByGame.set(MO, TO)
+      add(UU) {
+        if (this.setByScope.has(UU.scope) || (0, nU.g)(UU.scope)) throw new Error(`Achievement set scope ${UU.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(UU.scope, UU), UU.games !== FU.D)
+          for (const eU of UU.games) {
+            var jU;
+            const nU = null !== (jU = this.setsByGame.get(eU)) && void 0 !== jU ? jU : [];
+            nU.push(UU), this.setsByGame.set(eU, nU)
           }
       }
-      getAchievementSet(OO) {
-        var DO;
-        return null !== (DO = this.setByScope.get(OO)) && void 0 !== DO ? DO : null
+      getAchievementSet(UU) {
+        var jU;
+        return null !== (jU = this.setByScope.get(UU)) && void 0 !== jU ? jU : null
       }
-      getAchievementSetsForGame(OO) {
-        var DO;
-        return null !== (DO = this.setsByGame.get(OO)) && void 0 !== DO ? DO : []
+      getAchievementSetsForGame(UU) {
+        var jU;
+        return null !== (jU = this.setsByGame.get(UU)) && void 0 !== jU ? jU : []
       }
-      getModeKey(OO) {
-        var DO, MO;
-        return null !== (DO = null === (MO = this.getAchievementSetsForGame(OO)[0]) || void 0 === MO ? void 0 : MO.scope) && void 0 !== DO ? DO : OO
+      getModeKey(UU) {
+        var jU, eU;
+        return null !== (jU = null === (eU = this.getAchievementSetsForGame(UU)[0]) || void 0 === eU ? void 0 : eU.scope) && void 0 !== jU ? jU : UU
       }
-      getDefinition(OO) {
-        const DO = (0, TO.m)(OO),
-          MO = DO && this.getAchievementSet(DO.scope);
-        return MO && Object.hasOwn(MO.achievements, DO.name) ? MO.achievements[DO.name] : null
+      getDefinition(UU) {
+        const jU = (0, nU.h)(UU),
+          eU = jU && this.getAchievementSet(jU.scope);
+        return eU && Object.hasOwn(eU.achievements, jU.name) ? eU.achievements[jU.name] : null
       }
-      getReward(OO) {
-        const DO = (0, TO.m)(OO),
-          MO = DO && this.getAchievementSet(DO.scope);
-        return MO ? (0, SO.S)(MO, DO.name) : null
+      getReward(UU) {
+        const jU = (0, nU.h)(UU),
+          eU = jU && this.getAchievementSet(jU.scope);
+        return eU ? (0, FU.bb)(eU, jU.name) : null
       }
-      givesClaimAt(OO, DO) {
-        const MO = this.getDefinition(OO);
-        return null !== MO && (0, IO.d)(MO, this.getReward(OO), DO)
+      givesClaimAt(UU, jU) {
+        const eU = this.getDefinition(UU);
+        return null !== eU && (0, pU.d)(eU, this.getReward(UU), jU)
       }
-      isClaimableIn(OO, DO) {
-        var MO;
-        if (null === this.getReward(OO)) return !0;
-        const SO = null === (MO = (0, TO.m)(OO)) || void 0 === MO ? void 0 : MO.scope;
-        return void 0 !== SO && DO.includes(SO)
+      isClaimableIn(UU, jU) {
+        var eU;
+        if (null === this.getReward(UU)) return !0;
+        const FU = null === (eU = (0, nU.h)(UU)) || void 0 === eU ? void 0 : eU.scope;
+        return void 0 !== FU && jU.includes(FU)
       }
-      getKnownKeys(OO) {
-        return OO.filter((OO => null !== this.getDefinition(OO)))
+      getKnownKeys(UU) {
+        return UU.filter((UU => null !== this.getDefinition(UU)))
       }
     }
-    const kO = new uO(HO.e.map((OO => {
+    const TU = new KU(OU.c.map((UU => {
       let {
-        set: DO
-      } = OO;
-      return DO
-    })).sort(((OO, DO) => Number(DO.games === SO.v) - Number(OO.games === SO.v) || (OO.scope < DO.scope ? -1 : OO.scope > DO.scope ? 1 : 0))))
+        set: jU
+      } = UU;
+      return jU
+    })).sort(((UU, jU) => Number(jU.games === FU.D) - Number(UU.games === FU.D) || (UU.scope < jU.scope ? -1 : UU.scope > jU.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

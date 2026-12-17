@@ -1,394 +1,394 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  41761: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      e: () => IO,
-      h: () => SO
+  42150: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU,
+      d: () => pU,
+      f: () => FU
     });
-    const TO = 1024,
-      SO = 16,
-      HO = 36e4;
-    class IO {
-      constructor(OO) {
-        this.boneCount = OO, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scale = new Float64Array(3 * OO).fill(1), this.touched = new Uint8Array(OO)
+    const nU = 1024,
+      FU = 16,
+      OU = 36e4;
+    class pU {
+      constructor(UU) {
+        this.boneCount = UU, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scale = new Float64Array(3 * UU).fill(1), this.touched = new Uint8Array(UU)
       }
       clampToLimits() {
-        for (let OO = 0; OO < this.boneCount; OO++)
-          if (0 !== this.touched[OO])
-            for (let DO = 3 * OO; DO < 3 * OO + 3; DO++) {
-              const OO = this.rotation[DO],
-                MO = this.position[DO],
-                IO = this.scale[DO];
-              OO >= -36e4 && OO <= HO || (this.rotation[DO] = kO(OO, HO)), MO >= -1024 && MO <= TO || (this.position[DO] = kO(MO, TO)), IO >= -SO && IO <= SO || (this.scale[DO] = kO(IO, SO, 1))
+        for (let UU = 0; UU < this.boneCount; UU++)
+          if (0 !== this.touched[UU])
+            for (let jU = 3 * UU; jU < 3 * UU + 3; jU++) {
+              const UU = this.rotation[jU],
+                eU = this.position[jU],
+                pU = this.scale[jU];
+              UU >= -36e4 && UU <= OU || (this.rotation[jU] = TU(UU, OU)), eU >= -1024 && eU <= nU || (this.position[jU] = TU(eU, nU)), pU >= -FU && pU <= FU || (this.scale[jU] = TU(pU, FU, 1))
             }
       }
       reset() {
-        for (let OO = 0; OO < this.boneCount; OO++)
-          if (0 !== this.touched[OO]) {
-            this.touched[OO] = 0;
-            for (let DO = 3 * OO; DO < 3 * OO + 3; DO++) this.rotation[DO] = 0, this.position[DO] = 0, this.scale[DO] = 1
+        for (let UU = 0; UU < this.boneCount; UU++)
+          if (0 !== this.touched[UU]) {
+            this.touched[UU] = 0;
+            for (let jU = 3 * UU; jU < 3 * UU + 3; jU++) this.rotation[jU] = 0, this.position[jU] = 0, this.scale[jU] = 1
           }
       }
     }
-    class uO {
-      constructor(OO) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scaleDelta = new Float64Array(3 * OO), this.boneWeight = new Float64Array(OO), this.touched = new Uint8Array(OO), this.overrides = new Uint8Array(OO), this.touchedBones = new Int32Array(OO)
+    class KU {
+      constructor(UU) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scaleDelta = new Float64Array(3 * UU), this.boneWeight = new Float64Array(UU), this.touched = new Uint8Array(UU), this.overrides = new Uint8Array(UU), this.touchedBones = new Int32Array(UU)
       }
-      touch(OO, DO, MO) {
-        0 === this.touched[OO] && (this.touched[OO] = 1, this.touchedBones[this.touchedCount++] = OO), this.boneWeight[OO] += DO, MO && (this.overrides[OO] = 1)
+      touch(UU, jU, eU) {
+        0 === this.touched[UU] && (this.touched[UU] = 1, this.touchedBones[this.touchedCount++] = UU), this.boneWeight[UU] += jU, eU && (this.overrides[UU] = 1)
       }
-      applyTo(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let SO = 0; SO < this.touchedCount; SO++) {
-          const HO = this.touchedBones[SO],
-            IO = this.boneWeight[HO];
-          if (MO || 1 === this.overrides[HO]) {
-            const MO = DO * Math.min(1, IO);
-            for (let DO = 3 * HO; DO < 3 * HO + 3; DO++) OO.rotation[DO] += (this.rotation[DO] / IO - OO.rotation[DO]) * MO, OO.position[DO] += (this.position[DO] / IO - OO.position[DO]) * MO, OO.scale[DO] += (1 + this.scaleDelta[DO] / IO - OO.scale[DO]) * MO
+      applyTo(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let FU = 0; FU < this.touchedCount; FU++) {
+          const OU = this.touchedBones[FU],
+            pU = this.boneWeight[OU];
+          if (eU || 1 === this.overrides[OU]) {
+            const eU = jU * Math.min(1, pU);
+            for (let jU = 3 * OU; jU < 3 * OU + 3; jU++) UU.rotation[jU] += (this.rotation[jU] / pU - UU.rotation[jU]) * eU, UU.position[jU] += (this.position[jU] / pU - UU.position[jU]) * eU, UU.scale[jU] += (1 + this.scaleDelta[jU] / pU - UU.scale[jU]) * eU
           } else {
-            const MO = TO && IO > 1 ? DO / IO : DO;
-            for (let DO = 3 * HO; DO < 3 * HO + 3; DO++) OO.rotation[DO] += this.rotation[DO] * MO, OO.position[DO] += this.position[DO] * MO, OO.scale[DO] *= 1 + this.scaleDelta[DO] * MO
+            const eU = nU && pU > 1 ? jU / pU : jU;
+            for (let jU = 3 * OU; jU < 3 * OU + 3; jU++) UU.rotation[jU] += this.rotation[jU] * eU, UU.position[jU] += this.position[jU] * eU, UU.scale[jU] *= 1 + this.scaleDelta[jU] * eU
           }
-          OO.touched[HO] = 1
+          UU.touched[OU] = 1
         }
       }
       clear() {
-        for (let OO = 0; OO < this.touchedCount; OO++) {
-          const DO = this.touchedBones[OO];
-          this.touched[DO] = 0, this.overrides[DO] = 0, this.boneWeight[DO] = 0;
-          for (let OO = 3 * DO; OO < 3 * DO + 3; OO++) this.rotation[OO] = 0, this.position[OO] = 0, this.scaleDelta[OO] = 0
+        for (let UU = 0; UU < this.touchedCount; UU++) {
+          const jU = this.touchedBones[UU];
+          this.touched[jU] = 0, this.overrides[jU] = 0, this.boneWeight[jU] = 0;
+          for (let UU = 3 * jU; UU < 3 * jU + 3; UU++) this.rotation[UU] = 0, this.position[UU] = 0, this.scaleDelta[UU] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function kO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(OO) ? MO : Math.min(DO, Math.max(-DO, OO))
+    function TU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(UU) ? eU : Math.min(jU, Math.max(-jU, UU))
     }
   },
-  41754: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO,
-      g: () => uO
+  42146: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => TU,
+      f: () => KU
     });
-    var TO = MO(41766),
-      SO = MO(390),
-      HO = MO(2555),
-      IO = MO(41761);
+    var nU = eU(42159),
+      FU = eU(474),
+      OU = eU(2641),
+      pU = eU(42150);
 
-    function uO(OO) {
-      if ("uT" in OO) return AO.createAnimationScript(OO);
-      return new QO(OO).createAnimationScript()
+    function KU(UU) {
+      if ("un" in UU) return cU.createAnimationScript(UU);
+      return new qU(UU).createAnimationScript()
     }
 
-    function kO(OO, DO, MO, SO) {
-      const HO = OO.uT <= 0 ? 1 : DO + MO * Math.max(0, SO) / OO.uT;
-      return OO.kT === TO.g.LoopOnLastFrame ? HO % 1 : OO.kT === TO.g.NoLoop && HO >= 1 ? null : Math.min(1, HO)
+    function TU(UU, jU, eU, FU) {
+      const OU = UU.un <= 0 ? 1 : jU + eU * Math.max(0, FU) / UU.un;
+      return UU.Jn === nU.j.LoopOnLastFrame ? OU % 1 : UU.Jn === nU.j.NoLoop && OU >= 1 ? null : Math.min(1, OU)
     }
-    class aO {
-      createAnimationScript(OO) {
+    class wU {
+      createAnimationScript(UU) {
         const {
-          uT: DO,
-          loop: MO,
-          aT: TO
-        } = OO;
+          un: jU,
+          loop: eU,
+          Wn: nU
+        } = UU;
         return {
-          uT: Math.round(DO),
-          kT: this.createLoopMode(null !== MO && void 0 !== MO && MO),
-          aT: this.createNodeSkeletonAnimationScript(null !== TO && void 0 !== TO ? TO : null)
+          un: Math.round(jU),
+          Jn: this.createLoopMode(null !== eU && void 0 !== eU && eU),
+          Wn: this.createNodeSkeletonAnimationScript(null !== nU && void 0 !== nU ? nU : null)
         }
       }
-      createLoopMode(OO) {
-        switch (OO) {
+      createLoopMode(UU) {
+        switch (UU) {
           case !1:
-            return TO.g.NoLoop;
+            return nU.j.NoLoop;
           case !0:
-            return TO.g.LoopOnLastFrame;
+            return nU.j.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return TO.g.HoldOnLastFrame
+            return nU.j.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${OO}`)
+        throw new Error(`Invalid loop mode schema: ${UU}`)
       }
-      createNodeSkeletonAnimationScript(OO) {
-        if (null === OO) return null;
-        const DO = {};
-        for (const MO in OO) {
-          const TO = OO[MO];
-          DO[MO] = this.createNodeAnimationScript(TO)
+      createNodeSkeletonAnimationScript(UU) {
+        if (null === UU) return null;
+        const jU = {};
+        for (const eU in UU) {
+          const nU = UU[eU];
+          jU[eU] = this.createNodeAnimationScript(nU)
         }
-        return DO
+        return jU
       }
-      createNodeAnimationScript(OO) {
+      createNodeAnimationScript(UU) {
         const {
-          timeline: DO
-        } = OO, MO = DO.filter((OO => Number.isFinite(OO.timeFraction)));
-        return MO.sort(((OO, DO) => OO.timeFraction - DO.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(MO, "rotation", zO),
-          position: this.createTimelineFromKeyframes(MO, "position", PO),
-          scale: this.createTimelineFromKeyframes(MO, "scale", PO, XO)
+          timeline: jU
+        } = UU, eU = jU.filter((UU => Number.isFinite(UU.timeFraction)));
+        return eU.sort(((UU, jU) => UU.timeFraction - jU.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(eU, "rotation", lU),
+          position: this.createTimelineFromKeyframes(eU, "position", WU),
+          scale: this.createTimelineFromKeyframes(eU, "scale", WU, zU)
         }
       }
-      createTimelineFromKeyframes(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OO => OO;
-        const SO = [];
-        for (const aO of OO) {
-          const OO = aO[DO];
-          if (OO) {
-            const DO = this.createAnimationFrameWithoutPrecomputes(aO.timeFraction, OO, TO);
-            LO(DO) && SO.push(DO)
+      createTimelineFromKeyframes(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU;
+        const FU = [];
+        for (const wU of UU) {
+          const UU = wU[jU];
+          if (UU) {
+            const jU = this.createAnimationFrameWithoutPrecomputes(wU.timeFraction, UU, nU);
+            uU(jU) && FU.push(jU)
           }
         }
-        const HO = [];
-        for (let aO = 0; aO < SO.length; aO++) {
-          var IO, uO, kO;
-          const OO = SO[aO],
-            DO = null !== (IO = SO[aO - 1]) && void 0 !== IO ? IO : OO,
-            TO = null !== (uO = SO[aO + 1]) && void 0 !== uO ? uO : OO,
-            QO = null !== (kO = SO[aO + 2]) && void 0 !== kO ? kO : TO;
-          HO.push({
-            ...OO,
-            ...MO(DO.post, DO.timeFraction, OO.post, OO.timeFraction, TO.pre, TO.timeFraction, QO.pre, QO.timeFraction)
+        const OU = [];
+        for (let wU = 0; wU < FU.length; wU++) {
+          var pU, KU, TU;
+          const UU = FU[wU],
+            jU = null !== (pU = FU[wU - 1]) && void 0 !== pU ? pU : UU,
+            nU = null !== (KU = FU[wU + 1]) && void 0 !== KU ? KU : UU,
+            qU = null !== (TU = FU[wU + 2]) && void 0 !== TU ? TU : nU;
+          OU.push({
+            ...UU,
+            ...eU(jU.post, jU.timeFraction, UU.post, UU.timeFraction, nU.pre, nU.timeFraction, qU.pre, qU.timeFraction)
           })
         }
-        return HO
+        return OU
       }
-      createAnimationFrameWithoutPrecomputes(OO, DO, MO) {
-        let TO, SO, HO = null;
-        var IO;
-        if ("object" === typeof DO && "point" in DO) HO = null !== (IO = DO.zT) && void 0 !== IO ? IO : null, TO = DO.point, SO = DO.point;
-        else if ("object" === typeof DO && "pre" in DO) {
-          var uO;
-          HO = null !== (uO = DO.zT) && void 0 !== uO ? uO : null, TO = DO.pre, SO = DO.post
-        } else TO = DO, SO = DO;
+      createAnimationFrameWithoutPrecomputes(UU, jU, eU) {
+        let nU, FU, OU = null;
+        var pU;
+        if ("object" === typeof jU && "point" in jU) OU = null !== (pU = jU.tn) && void 0 !== pU ? pU : null, nU = jU.point, FU = jU.point;
+        else if ("object" === typeof jU && "pre" in jU) {
+          var KU;
+          OU = null !== (KU = jU.tn) && void 0 !== KU ? KU : null, nU = jU.pre, FU = jU.post
+        } else nU = jU, FU = jU;
         return {
-          timeFraction: OO,
-          zT: this.createLerpMode(HO),
-          pre: MO(TO),
-          post: MO(SO)
+          timeFraction: UU,
+          tn: this.createLerpMode(OU),
+          pre: eU(nU),
+          post: eU(FU)
         }
       }
-      createLerpMode(OO) {
-        return null === OO ? TO.f.Linear : aO.LERP_MODE_SCHEMA_MAPPING[OO]
+      createLerpMode(UU) {
+        return null === UU ? nU.h.Linear : wU.LERP_MODE_SCHEMA_MAPPING[UU]
       }
     }
-    aO.LERP_MODE_SCHEMA_MAPPING = {
-      linear: TO.f.Linear,
-      "catmull-rom-spline": TO.f.CatmullRomSpline
+    wU.LERP_MODE_SCHEMA_MAPPING = {
+      linear: nU.h.Linear,
+      "catmull-rom-spline": nU.h.CatmullRomSpline
     };
-    class QO {
-      constructor(OO) {
-        this.animationSchema = OO
+    class qU {
+      constructor(UU) {
+        this.animationSchema = UU
       }
       createAnimationScript() {
         const {
-          animation_length: OO,
-          loop: DO,
-          bones: MO
+          animation_length: UU,
+          loop: jU,
+          bones: eU
         } = this.animationSchema;
         return {
-          uT: Math.round(1e3 * OO),
-          kT: this.createLoopMode(null !== DO && void 0 !== DO && DO),
-          aT: this.createNodeSkeletonAnimationScript(null !== MO && void 0 !== MO ? MO : null)
+          un: Math.round(1e3 * UU),
+          Jn: this.createLoopMode(null !== jU && void 0 !== jU && jU),
+          Wn: this.createNodeSkeletonAnimationScript(null !== eU && void 0 !== eU ? eU : null)
         }
       }
-      createLoopMode(OO) {
-        switch (OO) {
+      createLoopMode(UU) {
+        switch (UU) {
           case !1:
-            return TO.g.NoLoop;
+            return nU.j.NoLoop;
           case !0:
-            return TO.g.LoopOnLastFrame;
+            return nU.j.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return TO.g.HoldOnLastFrame
+            return nU.j.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${OO}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${UU}`)
       }
-      createNodeSkeletonAnimationScript(OO) {
-        if (null === OO) return null;
-        const DO = {};
-        for (const MO in OO) {
-          const TO = OO[MO];
-          DO[MO] = this.createNodeAnimationScript(TO)
+      createNodeSkeletonAnimationScript(UU) {
+        if (null === UU) return null;
+        const jU = {};
+        for (const eU in UU) {
+          const nU = UU[eU];
+          jU[eU] = this.createNodeAnimationScript(nU)
         }
-        return DO
+        return jU
       }
-      createNodeAnimationScript(OO) {
+      createNodeAnimationScript(UU) {
         const {
-          rotation: DO,
-          position: MO,
-          scale: TO
-        } = OO;
+          rotation: jU,
+          position: eU,
+          scale: nU
+        } = UU;
         return {
-          rotation: this.createAnimationTimeline(null !== DO && void 0 !== DO ? DO : null, wO, zO, !0),
-          position: this.createAnimationTimeline(null !== MO && void 0 !== MO ? MO : null, ZO, PO, !1),
-          scale: this.createAnimationTimeline(null !== TO && void 0 !== TO ? TO : null, xO, PO, !1)
+          rotation: this.createAnimationTimeline(null !== jU && void 0 !== jU ? jU : null, tU, lU, !0),
+          position: this.createAnimationTimeline(null !== eU && void 0 !== eU ? eU : null, DU, WU, !1),
+          scale: this.createAnimationTimeline(null !== nU && void 0 !== nU ? nU : null, aU, WU, !1)
         }
       }
-      createAnimationTimeline(OO, DO, MO, TO) {
-        if (null === OO) return [];
-        (Array.isArray(OO) || "number" === typeof OO) && (OO = {
-          "0.0": OO
+      createAnimationTimeline(UU, jU, eU, nU) {
+        if (null === UU) return [];
+        (Array.isArray(UU) || "number" === typeof UU) && (UU = {
+          "0.0": UU
         });
-        const SO = Object.entries(OO).map((OO => {
-          let [MO, TO] = OO;
-          const SO = Number(MO) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(SO, TO, DO)
-        })).filter(LO);
-        SO.sort(((OO, DO) => OO.timeFraction - DO.timeFraction)), TO && function(OO) {
-          for (let DO = 1; DO < OO.length; DO++) {
-            const MO = OO[DO - 1].post,
-              TO = OO[DO],
-              SO = KO(TO.pre),
-              HO = KO(TO.post),
-              IO = sO(MO, TO.pre);
-            sO(MO, SO) < IO && (OO[DO] = {
-              ...TO,
-              pre: SO,
-              post: HO
+        const FU = Object.entries(UU).map((UU => {
+          let [eU, nU] = UU;
+          const FU = Number(eU) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(FU, nU, jU)
+        })).filter(uU);
+        FU.sort(((UU, jU) => UU.timeFraction - jU.timeFraction)), nU && function(UU) {
+          for (let jU = 1; jU < UU.length; jU++) {
+            const eU = UU[jU - 1].post,
+              nU = UU[jU],
+              FU = RU(nU.pre),
+              OU = RU(nU.post),
+              pU = SU(eU, nU.pre);
+            SU(eU, FU) < pU && (UU[jU] = {
+              ...nU,
+              pre: FU,
+              post: OU
             })
           }
-        }(SO);
-        const HO = [];
-        for (let aO = 0; aO < SO.length; aO++) {
-          var IO, uO, kO;
-          const OO = SO[aO],
-            DO = null !== (IO = SO[aO - 1]) && void 0 !== IO ? IO : OO,
-            TO = null !== (uO = SO[aO + 1]) && void 0 !== uO ? uO : OO,
-            QO = null !== (kO = SO[aO + 2]) && void 0 !== kO ? kO : TO;
-          HO.push({
-            ...OO,
-            ...MO(DO.post, DO.timeFraction, OO.post, OO.timeFraction, TO.pre, TO.timeFraction, QO.pre, QO.timeFraction)
+        }(FU);
+        const OU = [];
+        for (let wU = 0; wU < FU.length; wU++) {
+          var pU, KU, TU;
+          const UU = FU[wU],
+            jU = null !== (pU = FU[wU - 1]) && void 0 !== pU ? pU : UU,
+            nU = null !== (KU = FU[wU + 1]) && void 0 !== KU ? KU : UU,
+            qU = null !== (TU = FU[wU + 2]) && void 0 !== TU ? TU : nU;
+          OU.push({
+            ...UU,
+            ...eU(jU.post, jU.timeFraction, UU.post, UU.timeFraction, nU.pre, nU.timeFraction, qU.pre, qU.timeFraction)
           })
         }
-        return HO
+        return OU
       }
-      createAnimationFrameWithoutPrecomputes(OO, DO, MO) {
-        let TO, SO, HO = null;
-        if ("object" === typeof DO && "post" in DO) {
-          var IO;
-          HO = null !== (IO = DO.lerp_mode) && void 0 !== IO ? IO : null, SO = MO(DO.post), TO = void 0 !== DO.pre ? MO(DO.pre) : SO
+      createAnimationFrameWithoutPrecomputes(UU, jU, eU) {
+        let nU, FU, OU = null;
+        if ("object" === typeof jU && "post" in jU) {
+          var pU;
+          OU = null !== (pU = jU.lerp_mode) && void 0 !== pU ? pU : null, FU = eU(jU.post), nU = void 0 !== jU.pre ? eU(jU.pre) : FU
         } else {
-          const OO = MO(DO);
-          SO = OO, TO = OO
+          const UU = eU(jU);
+          FU = UU, nU = UU
         }
         return {
-          timeFraction: OO,
-          zT: this.createLerpMode(HO),
-          pre: TO,
-          post: SO
+          timeFraction: UU,
+          tn: this.createLerpMode(OU),
+          pre: nU,
+          post: FU
         }
       }
-      createLerpMode(OO) {
-        return null === OO ? TO.f.Linear : QO.LERP_MODE_SCHEMA_MAPPING[OO]
+      createLerpMode(UU) {
+        return null === UU ? nU.h.Linear : qU.LERP_MODE_SCHEMA_MAPPING[UU]
       }
     }
 
-    function LO(OO) {
-      return Number.isFinite(OO.timeFraction) && gO(OO.pre) && gO(OO.post)
+    function uU(UU) {
+      return Number.isFinite(UU.timeFraction) && AU(UU.pre) && AU(UU.post)
     }
 
-    function gO(OO) {
-      return Number.isFinite(OO[0]) && Number.isFinite(OO[1]) && Number.isFinite(OO[2])
+    function AU(UU) {
+      return Number.isFinite(UU[0]) && Number.isFinite(UU[1]) && Number.isFinite(UU[2])
     }
 
-    function zO(OO, DO, MO, TO, SO, HO, IO, uO) {
-      const kO = HO - DO,
-        aO = HO - TO,
-        QO = uO - TO,
-        LO = [null, null, null];
-      for (let gO = 0; gO < LO.length; gO++) LO[gO] = EO(OO[gO], MO[gO], SO[gO], IO[gO], kO, QO);
+    function lU(UU, jU, eU, nU, FU, OU, pU, KU) {
+      const TU = OU - jU,
+        wU = OU - nU,
+        qU = KU - nU,
+        uU = [null, null, null];
+      for (let AU = 0; AU < uU.length; AU++) uU[AU] = JU(UU[AU], eU[AU], FU[AU], pU[AU], TU, qU);
       return {
-        ET: aO,
-        PT: LO
+        Hn: wU,
+        Dn: uU
       }
     }
 
-    function EO(OO, DO, MO, TO, HO, IO) {
+    function JU(UU, jU, eU, nU, OU, pU) {
       return {
-        XT: SO.e.computeShortestRotation(OO, MO) / HO,
-        pT: SO.e.computeShortestRotation(DO, TO) / IO,
-        delta: SO.e.computeShortestRotation(DO, MO)
+        Ln: FU.e.computeShortestRotation(UU, eU) / OU,
+        Sn: FU.e.computeShortestRotation(jU, nU) / pU,
+        delta: FU.e.computeShortestRotation(jU, eU)
       }
     }
 
-    function PO(OO, DO, MO, TO, SO, HO, IO, uO) {
-      const kO = HO - DO,
-        aO = HO - TO,
-        QO = uO - TO,
-        LO = [null, null, null];
-      for (let gO = 0; gO < LO.length; gO++) LO[gO] = {
-        XT: (SO[gO] - OO[gO]) / kO,
-        pT: (IO[gO] - MO[gO]) / QO,
-        delta: SO[gO] - MO[gO]
+    function WU(UU, jU, eU, nU, FU, OU, pU, KU) {
+      const TU = OU - jU,
+        wU = OU - nU,
+        qU = KU - nU,
+        uU = [null, null, null];
+      for (let AU = 0; AU < uU.length; AU++) uU[AU] = {
+        Ln: (FU[AU] - UU[AU]) / TU,
+        Sn: (pU[AU] - eU[AU]) / qU,
+        delta: FU[AU] - eU[AU]
       };
       return {
-        ET: aO,
-        PT: LO
+        Hn: wU,
+        Dn: uU
       }
     }
 
-    function xO(OO) {
-      return XO("number" === typeof OO ? [OO, OO, OO] : OO)
+    function aU(UU) {
+      return zU("number" === typeof UU ? [UU, UU, UU] : UU)
     }
 
-    function XO(OO) {
-      return [pO(OO[0]), pO(OO[1]), pO(OO[2])]
+    function zU(UU) {
+      return [fU(UU[0]), fU(UU[1]), fU(UU[2])]
     }
 
-    function pO(OO) {
-      return Number.isFinite(OO) ? Math.min(IO.h, Math.max(-IO.h, OO)) : OO
+    function fU(UU) {
+      return Number.isFinite(UU) ? Math.min(pU.f, Math.max(-pU.f, UU)) : UU
     }
 
-    function wO(OO) {
-      const [DO, MO, TO] = OO, IO = -(0, HO.j)(DO), uO = -(0, HO.j)(MO), kO = (0, HO.j)(TO), aO = SO.e.quaternionFromEulerZYX(IO, uO, kO);
-      return SO.e.eulerYXZFromQuaternion(aO)
+    function tU(UU) {
+      const [jU, eU, nU] = UU, pU = -(0, OU.g)(jU), KU = -(0, OU.g)(eU), TU = (0, OU.g)(nU), wU = FU.e.quaternionFromEulerZYX(pU, KU, TU);
+      return FU.e.eulerYXZFromQuaternion(wU)
     }
-    QO.LERP_MODE_SCHEMA_MAPPING = {
-      linear: TO.f.Linear,
-      catmullrom: TO.f.CatmullRomSpline
+    qU.LERP_MODE_SCHEMA_MAPPING = {
+      linear: nU.h.Linear,
+      catmullrom: nU.h.CatmullRomSpline
     };
-    const CO = 1 / 16;
+    const HU = 1 / 16;
 
-    function ZO(OO) {
-      return [-OO[0] * CO, OO[1] * CO, OO[2] * CO]
+    function DU(UU) {
+      return [-UU[0] * HU, UU[1] * HU, UU[2] * HU]
     }
 
-    function KO(OO) {
-      const [DO, MO, TO] = OO;
-      return [DO >= 0 ? Math.PI - DO : -Math.PI - DO, UO(MO + Math.PI), UO(TO + Math.PI)]
+    function RU(UU) {
+      const [jU, eU, nU] = UU;
+      return [jU >= 0 ? Math.PI - jU : -Math.PI - jU, LU(eU + Math.PI), LU(nU + Math.PI)]
     }
 
-    function UO(OO) {
-      return SO.e.mod(OO + Math.PI, 2 * Math.PI) - Math.PI
+    function LU(UU) {
+      return FU.e.mod(UU + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function sO(OO, DO) {
-      return Math.abs(SO.e.computeShortestRotation(OO[0], DO[0])) + Math.abs(SO.e.computeShortestRotation(OO[1], DO[1])) + Math.abs(SO.e.computeShortestRotation(OO[2], DO[2]))
+    function SU(UU, jU) {
+      return Math.abs(FU.e.computeShortestRotation(UU[0], jU[0])) + Math.abs(FU.e.computeShortestRotation(UU[1], jU[1])) + Math.abs(FU.e.computeShortestRotation(UU[2], jU[2]))
     }
-    const AO = new aO
+    const cU = new wU
   },
-  41766: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      d: () => HO,
-      f: () => TO,
-      g: () => SO
+  42159: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => pU,
+      e: () => OU,
+      h: () => nU,
+      j: () => FU
     });
-    let TO = function(OO) {
-        return OO[OO.Linear = 0] = "Linear", OO[OO.CatmullRomSpline = 1] = "CatmullRomSpline", OO
+    let nU = function(UU) {
+        return UU[UU.Linear = 0] = "Linear", UU[UU.CatmullRomSpline = 1] = "CatmullRomSpline", UU
       }({}),
-      SO = function(OO) {
-        return OO[OO.NoLoop = 0] = "NoLoop", OO[OO.LoopOnLastFrame = 1] = "LoopOnLastFrame", OO[OO.HoldOnLastFrame = 2] = "HoldOnLastFrame", OO
+      FU = function(UU) {
+        return UU[UU.NoLoop = 0] = "NoLoop", UU[UU.LoopOnLastFrame = 1] = "LoopOnLastFrame", UU[UU.HoldOnLastFrame = 2] = "HoldOnLastFrame", UU
       }({}),
-      HO = function(OO) {
-        return OO[OO.Movement = 0] = "Movement", OO[OO.Action = 1] = "Action", OO[OO.Emote = 2] = "Emote", OO[OO.Custom = 3] = "Custom", OO
+      OU = function(UU) {
+        return UU[UU.Movement = 0] = "Movement", UU[UU.Action = 1] = "Action", UU[UU.Emote = 2] = "Emote", UU[UU.Custom = 3] = "Custom", UU
       }({}),
-      IO = function(OO) {
-        return OO[OO.Start = 0] = "Start", OO[OO.Stop = 1] = "Stop", OO
+      pU = function(UU) {
+        return UU[UU.Start = 0] = "Start", UU[UU.Stop = 1] = "Stop", UU
       }({})
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

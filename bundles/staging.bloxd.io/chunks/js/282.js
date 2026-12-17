@@ -1,587 +1,587 @@
 export const id = 282;
 export const ids = [281, 282];
 export const modules = {
-  38828: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO
+  39260: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => TU
     });
-    var TO = MO(5307),
-      SO = MO(1489),
-      HO = MO(5342),
-      IO = MO(1940),
-      uO = MO(1386);
+    var nU = eU(5479),
+      FU = eU(1527),
+      OU = eU(5520),
+      pU = eU(1979),
+      KU = eU(1435);
 
-    function kO(OO) {
+    function TU(UU) {
       let {
-        text: DO,
-        shareLabel: MO
-      } = OO;
+        text: jU,
+        shareLabel: eU
+      } = UU;
       const {
-        t: kO
-      } = (0, SO.E)(), [aO, QO] = (0, HO.k)(), LO = void 0 !== MO && (0, HO.e)();
-      return (0, uO.jsxs)("div", {
+        t: TU
+      } = (0, FU.P)(), [wU, qU] = (0, OU.h)(), uU = void 0 !== eU && (0, OU.c)();
+      return (0, KU.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, uO.jsx)("div", {
+        children: [(0, KU.jsx)("div", {
           className: "CopyTextRowText",
-          children: DO
-        }), (0, uO.jsx)(IO.f, {
+          children: jU
+        }), (0, KU.jsx)(pU.f, {
           className: "CopyTextRowButton",
           onClick: () => {
-            LO ? (0, HO.i)(DO, {
+            uU ? (0, OU.d)(jU, {
               useShareSheet: !0,
-              onOutcome: OO => {
-                "copied" === OO && QO()
+              onOutcome: UU => {
+                "copied" === UU && qU()
               }
-            }) : ((0, TO.l)(DO).catch((OO => {
-              console.error("Failed to copy text:", OO)
-            })), QO())
+            }) : ((0, nU.i)(jU).catch((UU => {
+              console.error("Failed to copy text:", UU)
+            })), qU())
           },
-          disabled: aO,
-          children: aO ? kO("general:copied") : LO ? MO : kO("general:copy")
+          disabled: wU,
+          children: wU ? TU("general:copied") : uU ? eU : TU("general:copy")
         })]
       })
     }
   },
-  39209: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      DevPhoneTestOverlay: () => xO
+  39649: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      DevPhoneTestOverlay: () => aU
     });
-    var TO = MO(63),
-      SO = MO(38591),
-      HO = MO(815),
-      IO = MO(348),
-      uO = MO(38828),
-      kO = MO(6029),
-      aO = MO(1609),
-      QO = MO(6053),
-      LO = MO(6055),
-      gO = MO(1386);
-    const zO = "DevPhoneTest";
+    var nU = eU(70),
+      FU = eU(38996),
+      OU = eU(891),
+      pU = eU(417),
+      KU = eU(39260),
+      TU = eU(6209),
+      wU = eU(1666),
+      qU = eU(6231),
+      uU = eU(6239),
+      AU = eU(1435);
+    const lU = "DevPhoneTest";
 
-    function EO() {
-      const [OO, DO] = (0, TO.useState)((() => {
-        if ((0, LO.l)(window.location.hostname, (0, QO.r)())) return window.location.href;
-        const OO = (0, QO.v)();
-        return null !== OO ? (0, LO.t)(window.location.href, OO) : void 0
+    function JU() {
+      const [UU, jU] = (0, nU.useState)((() => {
+        if ((0, uU.l)(window.location.hostname, (0, qU.p)())) return window.location.href;
+        const UU = (0, qU.s)();
+        return null !== UU ? (0, uU.u)(window.location.href, UU) : void 0
       }));
-      return (0, TO.useEffect)((() => {
-        if (void 0 !== OO) return;
-        let MO = !0;
+      return (0, nU.useEffect)((() => {
+        if (void 0 !== UU) return;
+        let eU = !0;
         return async function() {
-          if ((0, HO.n)(IO.e.localDomain)) return IO.e.localDomain;
+          if ((0, OU.o)(pU.b.localDomain)) return pU.b.localDomain;
           try {
-            const OO = await fetch(HO.d, {
+            const UU = await fetch(OU.e, {
                 cache: "no-store"
               }),
               {
-                addresses: DO
-              } = await OO.json();
-            return Array.isArray(DO) && "string" === typeof DO[0] ? DO[0] : null
-          } catch (OO) {
-            return console.warn("The dev server gave no LAN address for the phone link", OO), null
+                addresses: jU
+              } = await UU.json();
+            return Array.isArray(jU) && "string" === typeof jU[0] ? jU[0] : null
+          } catch (UU) {
+            return console.warn("The dev server gave no LAN address for the phone link", UU), null
           }
-        }().then((OO => {
-          MO && DO((0, LO.n)(window.location.href, OO, (0, QO.r)()))
+        }().then((UU => {
+          eU && jU((0, uU.n)(window.location.href, UU, (0, qU.p)()))
         })), () => {
-          MO = !1
+          eU = !1
         }
-      }), [OO]), OO
+      }), [UU]), UU
     }
 
-    function PO(OO) {
+    function WU(UU) {
       let {
-        text: DO
-      } = OO;
+        text: jU
+      } = UU;
       const {
-        data: MO,
-        size: HO
-      } = (0, TO.useMemo)((() => (0, SO.encode)(DO, {
+        data: eU,
+        size: OU
+      } = (0, nU.useMemo)((() => (0, FU.encode)(jU, {
         ecc: "M",
         border: 4
-      })), [DO]), IO = MO.flatMap(((OO, DO) => OO.map(((OO, MO) => OO ? `M${MO} ${DO}h1v1h-1z` : "")))).join("");
-      return (0, gO.jsxs)("svg", {
+      })), [jU]), pU = eU.flatMap(((UU, jU) => UU.map(((UU, eU) => UU ? `M${eU} ${jU}h1v1h-1z` : "")))).join("");
+      return (0, AU.jsxs)("svg", {
         className: "DevPhoneTestQr",
-        viewBox: `0 0 ${HO} ${HO}`,
+        viewBox: `0 0 ${OU} ${OU}`,
         shapeRendering: "crispEdges",
         role: "img",
-        "aria-label": DO,
-        children: [(0, gO.jsx)("rect", {
-          width: HO,
-          height: HO,
+        "aria-label": jU,
+        children: [(0, AU.jsx)("rect", {
+          width: OU,
+          height: OU,
           fill: "white"
-        }), (0, gO.jsx)("path", {
-          d: IO,
+        }), (0, AU.jsx)("path", {
+          d: pU,
           fill: "black"
         })]
       })
     }
 
-    function xO(OO) {
+    function aU(UU) {
       let {
-        onDismiss: DO
-      } = OO;
-      const MO = EO(),
-        SO = (0, TO.useRef)({
+        onDismiss: jU
+      } = UU;
+      const eU = JU(),
+        FU = (0, nU.useRef)({
           run: 0,
           at: -1 / 0
         });
-      (0, kO.c)("skipped"), (0, TO.useEffect)((() => ((0, aO.s)(zO, {
+      (0, TU.g)("skipped"), (0, nU.useEffect)((() => ((0, wU.B)(lU, {
         overridesPause: !0
       }), () => {
-        (0, aO.p)(zO)
+        (0, wU.z)(lU)
       })), []);
-      return (0, gO.jsxs)("div", {
+      return (0, AU.jsxs)("div", {
         className: "DevPhoneTestOverlay",
-        children: [(0, gO.jsxs)("h1", {
+        children: [(0, AU.jsxs)("h1", {
           className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, gO.jsx)("span", {
+          children: ["Test on your ", (0, AU.jsx)("span", {
             onClick: () => {
-              const OO = performance.now();
-              SO.current = {
-                run: (0, LO.h)(SO.current.run, SO.current.at, OO),
-                at: OO
-              }, SO.current.run >= LO.b && ((0, QO.d)(), DO())
+              const UU = performance.now();
+              FU.current = {
+                run: (0, uU.k)(FU.current.run, FU.current.at, UU),
+                at: UU
+              }, FU.current.run >= uU.d && ((0, qU.d)(), jU())
             },
             children: "p"
           }), "hone"]
-        }), null === MO && (0, gO.jsx)("p", {
+        }), null === eU && (0, AU.jsx)("p", {
           className: "DevPhoneTestBody",
           children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== MO && void 0 !== MO && (0, gO.jsxs)(gO.Fragment, {
-          children: [(0, gO.jsx)("p", {
+        }), null !== eU && void 0 !== eU && (0, AU.jsxs)(AU.Fragment, {
+          children: [(0, AU.jsx)("p", {
             className: "DevPhoneTestBody",
             children: "Scan to open this page."
-          }), (0, gO.jsx)(PO, {
-            text: MO
-          }), (0, gO.jsx)(uO.b, {
-            text: MO,
+          }), (0, AU.jsx)(WU, {
+            text: eU
+          }), (0, AU.jsx)(KU.b, {
+            text: eU,
             shareLabel: "Send to phone"
           })]
         })]
       })
     }
   },
-  38591: (OO, DO, MO) => {
-    MO.d(DO, {
-      encode: () => NO
+  38996: (UU, jU, eU) => {
+    eU.d(jU, {
+      encode: () => IU
     });
-    var TO = (OO => (OO[OO.Border = -1] = "Border", OO[OO.Data = 0] = "Data", OO[OO.Function = 1] = "Function", OO[OO.Position = 2] = "Position", OO[OO.Timing = 3] = "Timing", OO[OO.Alignment = 4] = "Alignment", OO))(TO || {});
-    const SO = [1, 0],
-      HO = [2, 3],
-      IO = [3, 2],
-      uO = {
+    var nU = (UU => (UU[UU.Border = -1] = "Border", UU[UU.Data = 0] = "Data", UU[UU.Function = 1] = "Function", UU[UU.Position = 2] = "Position", UU[UU.Timing = 3] = "Timing", UU[UU.Alignment = 4] = "Alignment", UU))(nU || {});
+    const FU = [1, 0],
+      OU = [2, 3],
+      pU = [3, 2],
+      KU = {
         L: [0, 1],
-        M: SO,
-        Q: HO,
-        H: IO
+        M: FU,
+        Q: OU,
+        H: pU
       },
-      kO = /^\d*$/,
-      aO = /^[A-Z0-9 $%*+./:-]*$/,
-      QO = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      LO = 1,
-      gO = 40,
-      zO = [
+      TU = /^\d*$/,
+      wU = /^[A-Z0-9 $%*+./:-]*$/,
+      qU = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      uU = 1,
+      AU = 40,
+      lU = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      EO = [
+      JU = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class PO {
-      constructor(OO, DO, MO, TO) {
-        if (this.version = OO, this.ecc = DO, OO < LO || OO > gO) throw new RangeError("Version value out of range");
-        if (TO < -1 || TO > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * OO + 17;
-        const SO = Array.from({
+    class WU {
+      constructor(UU, jU, eU, nU) {
+        if (this.version = UU, this.ecc = jU, UU < uU || UU > AU) throw new RangeError("Version value out of range");
+        if (nU < -1 || nU > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * UU + 17;
+        const FU = Array.from({
           length: this.size
         }).fill(!1);
-        for (let IO = 0; IO < this.size; IO++) this.modules.push(SO.slice()), this.types.push(SO.map((() => 0)));
+        for (let pU = 0; pU < this.size; pU++) this.modules.push(FU.slice()), this.types.push(FU.map((() => 0)));
         this.drawFunctionPatterns();
-        const HO = this.addEccAndInterleave(MO);
-        if (this.drawCodewords(HO), -1 === TO) {
-          let OO = 1e9;
-          for (let DO = 0; DO < 8; DO++) {
-            this.applyMask(DO), this.drawFormatBits(DO);
-            const MO = this.getPenaltyScore();
-            MO < OO && (TO = DO, OO = MO), this.applyMask(DO)
+        const OU = this.addEccAndInterleave(eU);
+        if (this.drawCodewords(OU), -1 === nU) {
+          let UU = 1e9;
+          for (let jU = 0; jU < 8; jU++) {
+            this.applyMask(jU), this.drawFormatBits(jU);
+            const eU = this.getPenaltyScore();
+            eU < UU && (nU = jU, UU = eU), this.applyMask(jU)
           }
         }
-        this.mask = TO, this.applyMask(TO), this.drawFormatBits(TO)
+        this.mask = nU, this.applyMask(nU), this.drawFormatBits(nU)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(OO, DO) {
-        return OO >= 0 && OO < this.size && DO >= 0 && DO < this.size && this.modules[DO][OO]
+      getModule(UU, jU) {
+        return UU >= 0 && UU < this.size && jU >= 0 && jU < this.size && this.modules[jU][UU]
       }
       drawFunctionPatterns() {
-        for (let MO = 0; MO < this.size; MO++) this.setFunctionModule(6, MO, MO % 2 === 0, TO.Timing), this.setFunctionModule(MO, 6, MO % 2 === 0, TO.Timing);
+        for (let eU = 0; eU < this.size; eU++) this.setFunctionModule(6, eU, eU % 2 === 0, nU.Timing), this.setFunctionModule(eU, 6, eU % 2 === 0, nU.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const OO = this.getAlignmentPatternPositions(),
-          DO = OO.length;
-        for (let MO = 0; MO < DO; MO++)
-          for (let TO = 0; TO < DO; TO++) 0 === MO && 0 === TO || 0 === MO && TO === DO - 1 || MO === DO - 1 && 0 === TO || this.drawAlignmentPattern(OO[MO], OO[TO]);
+        const UU = this.getAlignmentPatternPositions(),
+          jU = UU.length;
+        for (let eU = 0; eU < jU; eU++)
+          for (let nU = 0; nU < jU; nU++) 0 === eU && 0 === nU || 0 === eU && nU === jU - 1 || eU === jU - 1 && 0 === nU || this.drawAlignmentPattern(UU[eU], UU[nU]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(OO) {
-        const DO = this.ecc[1] << 3 | OO;
-        let MO = DO;
-        for (let SO = 0; SO < 10; SO++) MO = MO << 1 ^ 1335 * (MO >>> 9);
-        const TO = 21522 ^ (DO << 10 | MO);
-        for (let SO = 0; SO <= 5; SO++) this.setFunctionModule(8, SO, XO(TO, SO));
-        this.setFunctionModule(8, 7, XO(TO, 6)), this.setFunctionModule(8, 8, XO(TO, 7)), this.setFunctionModule(7, 8, XO(TO, 8));
-        for (let SO = 9; SO < 15; SO++) this.setFunctionModule(14 - SO, 8, XO(TO, SO));
-        for (let SO = 0; SO < 8; SO++) this.setFunctionModule(this.size - 1 - SO, 8, XO(TO, SO));
-        for (let SO = 8; SO < 15; SO++) this.setFunctionModule(8, this.size - 15 + SO, XO(TO, SO));
+      drawFormatBits(UU) {
+        const jU = this.ecc[1] << 3 | UU;
+        let eU = jU;
+        for (let FU = 0; FU < 10; FU++) eU = eU << 1 ^ 1335 * (eU >>> 9);
+        const nU = 21522 ^ (jU << 10 | eU);
+        for (let FU = 0; FU <= 5; FU++) this.setFunctionModule(8, FU, zU(nU, FU));
+        this.setFunctionModule(8, 7, zU(nU, 6)), this.setFunctionModule(8, 8, zU(nU, 7)), this.setFunctionModule(7, 8, zU(nU, 8));
+        for (let FU = 9; FU < 15; FU++) this.setFunctionModule(14 - FU, 8, zU(nU, FU));
+        for (let FU = 0; FU < 8; FU++) this.setFunctionModule(this.size - 1 - FU, 8, zU(nU, FU));
+        for (let FU = 8; FU < 15; FU++) this.setFunctionModule(8, this.size - 15 + FU, zU(nU, FU));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let OO = this.version;
-        for (let MO = 0; MO < 12; MO++) OO = OO << 1 ^ 7973 * (OO >>> 11);
-        const DO = this.version << 12 | OO;
-        for (let MO = 0; MO < 18; MO++) {
-          const OO = XO(DO, MO),
-            TO = this.size - 11 + MO % 3,
-            SO = Math.floor(MO / 3);
-          this.setFunctionModule(TO, SO, OO), this.setFunctionModule(SO, TO, OO)
+        let UU = this.version;
+        for (let eU = 0; eU < 12; eU++) UU = UU << 1 ^ 7973 * (UU >>> 11);
+        const jU = this.version << 12 | UU;
+        for (let eU = 0; eU < 18; eU++) {
+          const UU = zU(jU, eU),
+            nU = this.size - 11 + eU % 3,
+            FU = Math.floor(eU / 3);
+          this.setFunctionModule(nU, FU, UU), this.setFunctionModule(FU, nU, UU)
         }
       }
-      drawFinderPattern(OO, DO) {
-        for (let MO = -4; MO <= 4; MO++)
-          for (let SO = -4; SO <= 4; SO++) {
-            const HO = Math.max(Math.abs(SO), Math.abs(MO)),
-              IO = OO + SO,
-              uO = DO + MO;
-            IO >= 0 && IO < this.size && uO >= 0 && uO < this.size && this.setFunctionModule(IO, uO, 2 !== HO && 4 !== HO, TO.Position)
+      drawFinderPattern(UU, jU) {
+        for (let eU = -4; eU <= 4; eU++)
+          for (let FU = -4; FU <= 4; FU++) {
+            const OU = Math.max(Math.abs(FU), Math.abs(eU)),
+              pU = UU + FU,
+              KU = jU + eU;
+            pU >= 0 && pU < this.size && KU >= 0 && KU < this.size && this.setFunctionModule(pU, KU, 2 !== OU && 4 !== OU, nU.Position)
           }
       }
-      drawAlignmentPattern(OO, DO) {
-        for (let MO = -2; MO <= 2; MO++)
-          for (let SO = -2; SO <= 2; SO++) this.setFunctionModule(OO + SO, DO + MO, 1 !== Math.max(Math.abs(SO), Math.abs(MO)), TO.Alignment)
+      drawAlignmentPattern(UU, jU) {
+        for (let eU = -2; eU <= 2; eU++)
+          for (let FU = -2; FU <= 2; FU++) this.setFunctionModule(UU + FU, jU + eU, 1 !== Math.max(Math.abs(FU), Math.abs(eU)), nU.Alignment)
       }
-      setFunctionModule(OO, DO, MO) {
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : TO.Function;
-        this.modules[DO][OO] = MO, this.types[DO][OO] = SO
+      setFunctionModule(UU, jU, eU) {
+        let FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nU.Function;
+        this.modules[jU][UU] = eU, this.types[jU][UU] = FU
       }
-      addEccAndInterleave(OO) {
-        const DO = this.version,
-          MO = this.ecc;
-        if (OO.length !== YO(DO, MO)) throw new RangeError("Invalid argument");
-        const TO = EO[MO[0]][DO],
-          SO = zO[MO[0]][DO],
-          HO = Math.floor(iO(DO) / 8),
-          IO = TO - HO % TO,
-          uO = Math.floor(HO / TO),
-          kO = [],
-          aO = function(OO) {
-            if (OO < 1 || OO > 255) throw new RangeError("Degree out of range");
-            const DO = [];
-            for (let TO = 0; TO < OO - 1; TO++) DO.push(0);
-            DO.push(1);
-            let MO = 1;
-            for (let TO = 0; TO < OO; TO++) {
-              for (let OO = 0; OO < DO.length; OO++) DO[OO] = fO(DO[OO], MO), OO + 1 < DO.length && (DO[OO] ^= DO[OO + 1]);
-              MO = fO(MO, 2)
+      addEccAndInterleave(UU) {
+        const jU = this.version,
+          eU = this.ecc;
+        if (UU.length !== ZU(jU, eU)) throw new RangeError("Invalid argument");
+        const nU = JU[eU[0]][jU],
+          FU = lU[eU[0]][jU],
+          OU = Math.floor(BU(jU) / 8),
+          pU = nU - OU % nU,
+          KU = Math.floor(OU / nU),
+          TU = [],
+          wU = function(UU) {
+            if (UU < 1 || UU > 255) throw new RangeError("Degree out of range");
+            const jU = [];
+            for (let nU = 0; nU < UU - 1; nU++) jU.push(0);
+            jU.push(1);
+            let eU = 1;
+            for (let nU = 0; nU < UU; nU++) {
+              for (let UU = 0; UU < jU.length; UU++) jU[UU] = YU(jU[UU], eU), UU + 1 < jU.length && (jU[UU] ^= jU[UU + 1]);
+              eU = YU(eU, 2)
             }
-            return DO
-          }(SO);
-        for (let LO = 0, gO = 0; LO < TO; LO++) {
-          const DO = OO.slice(gO, gO + uO - SO + (LO < IO ? 0 : 1));
-          gO += DO.length;
-          const MO = WO(DO, aO);
-          LO < IO && DO.push(0), kO.push(DO.concat(MO))
+            return jU
+          }(FU);
+        for (let uU = 0, AU = 0; uU < nU; uU++) {
+          const jU = UU.slice(AU, AU + KU - FU + (uU < pU ? 0 : 1));
+          AU += jU.length;
+          const eU = rU(jU, wU);
+          uU < pU && jU.push(0), TU.push(jU.concat(eU))
         }
-        const QO = [];
-        for (let LO = 0; LO < kO[0].length; LO++) kO.forEach(((OO, DO) => {
-          (LO !== uO - SO || DO >= IO) && QO.push(OO[LO])
+        const qU = [];
+        for (let uU = 0; uU < TU[0].length; uU++) TU.forEach(((UU, jU) => {
+          (uU !== KU - FU || jU >= pU) && qU.push(UU[uU])
         }));
-        return QO
+        return qU
       }
-      drawCodewords(OO) {
-        if (OO.length !== Math.floor(iO(this.version) / 8)) throw new RangeError("Invalid argument");
-        let DO = 0;
-        for (let MO = this.size - 1; MO >= 1; MO -= 2) {
-          6 === MO && (MO = 5);
-          for (let TO = 0; TO < this.size; TO++)
-            for (let SO = 0; SO < 2; SO++) {
-              const HO = MO - SO,
-                IO = 0 === (MO + 1 & 2) ? this.size - 1 - TO : TO;
-              !this.types[IO][HO] && DO < 8 * OO.length && (this.modules[IO][HO] = XO(OO[DO >>> 3], 7 - (7 & DO)), DO++)
+      drawCodewords(UU) {
+        if (UU.length !== Math.floor(BU(this.version) / 8)) throw new RangeError("Invalid argument");
+        let jU = 0;
+        for (let eU = this.size - 1; eU >= 1; eU -= 2) {
+          6 === eU && (eU = 5);
+          for (let nU = 0; nU < this.size; nU++)
+            for (let FU = 0; FU < 2; FU++) {
+              const OU = eU - FU,
+                pU = 0 === (eU + 1 & 2) ? this.size - 1 - nU : nU;
+              !this.types[pU][OU] && jU < 8 * UU.length && (this.modules[pU][OU] = zU(UU[jU >>> 3], 7 - (7 & jU)), jU++)
             }
         }
       }
-      applyMask(OO) {
-        if (OO < 0 || OO > 7) throw new RangeError("Mask value out of range");
-        for (let DO = 0; DO < this.size; DO++)
-          for (let MO = 0; MO < this.size; MO++) {
-            let TO;
-            switch (OO) {
+      applyMask(UU) {
+        if (UU < 0 || UU > 7) throw new RangeError("Mask value out of range");
+        for (let jU = 0; jU < this.size; jU++)
+          for (let eU = 0; eU < this.size; eU++) {
+            let nU;
+            switch (UU) {
               case 0:
-                TO = (MO + DO) % 2 === 0;
+                nU = (eU + jU) % 2 === 0;
                 break;
               case 1:
-                TO = DO % 2 === 0;
+                nU = jU % 2 === 0;
                 break;
               case 2:
-                TO = MO % 3 === 0;
+                nU = eU % 3 === 0;
                 break;
               case 3:
-                TO = (MO + DO) % 3 === 0;
+                nU = (eU + jU) % 3 === 0;
                 break;
               case 4:
-                TO = (Math.floor(MO / 3) + Math.floor(DO / 2)) % 2 === 0;
+                nU = (Math.floor(eU / 3) + Math.floor(jU / 2)) % 2 === 0;
                 break;
               case 5:
-                TO = MO * DO % 2 + MO * DO % 3 === 0;
+                nU = eU * jU % 2 + eU * jU % 3 === 0;
                 break;
               case 6:
-                TO = (MO * DO % 2 + MO * DO % 3) % 2 === 0;
+                nU = (eU * jU % 2 + eU * jU % 3) % 2 === 0;
                 break;
               case 7:
-                TO = ((MO + DO) % 2 + MO * DO % 3) % 2 === 0;
+                nU = ((eU + jU) % 2 + eU * jU % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[DO][MO] && TO && (this.modules[DO][MO] = !this.modules[DO][MO])
+            }!this.types[jU][eU] && nU && (this.modules[jU][eU] = !this.modules[jU][eU])
           }
       }
       getPenaltyScore() {
-        let OO = 0;
-        for (let TO = 0; TO < this.size; TO++) {
-          let DO = !1,
-            MO = 0;
-          const SO = [0, 0, 0, 0, 0, 0, 0];
-          for (let HO = 0; HO < this.size; HO++) this.modules[TO][HO] === DO ? (MO++, 5 === MO ? OO += 3 : MO > 5 && OO++) : (this.finderPenaltyAddHistory(MO, SO), DO || (OO += 40 * this.finderPenaltyCountPatterns(SO)), DO = this.modules[TO][HO], MO = 1);
-          OO += 40 * this.finderPenaltyTerminateAndCount(DO, MO, SO)
+        let UU = 0;
+        for (let nU = 0; nU < this.size; nU++) {
+          let jU = !1,
+            eU = 0;
+          const FU = [0, 0, 0, 0, 0, 0, 0];
+          for (let OU = 0; OU < this.size; OU++) this.modules[nU][OU] === jU ? (eU++, 5 === eU ? UU += 3 : eU > 5 && UU++) : (this.finderPenaltyAddHistory(eU, FU), jU || (UU += 40 * this.finderPenaltyCountPatterns(FU)), jU = this.modules[nU][OU], eU = 1);
+          UU += 40 * this.finderPenaltyTerminateAndCount(jU, eU, FU)
         }
-        for (let TO = 0; TO < this.size; TO++) {
-          let DO = !1,
-            MO = 0;
-          const SO = [0, 0, 0, 0, 0, 0, 0];
-          for (let HO = 0; HO < this.size; HO++) this.modules[HO][TO] === DO ? (MO++, 5 === MO ? OO += 3 : MO > 5 && OO++) : (this.finderPenaltyAddHistory(MO, SO), DO || (OO += 40 * this.finderPenaltyCountPatterns(SO)), DO = this.modules[HO][TO], MO = 1);
-          OO += 40 * this.finderPenaltyTerminateAndCount(DO, MO, SO)
+        for (let nU = 0; nU < this.size; nU++) {
+          let jU = !1,
+            eU = 0;
+          const FU = [0, 0, 0, 0, 0, 0, 0];
+          for (let OU = 0; OU < this.size; OU++) this.modules[OU][nU] === jU ? (eU++, 5 === eU ? UU += 3 : eU > 5 && UU++) : (this.finderPenaltyAddHistory(eU, FU), jU || (UU += 40 * this.finderPenaltyCountPatterns(FU)), jU = this.modules[OU][nU], eU = 1);
+          UU += 40 * this.finderPenaltyTerminateAndCount(jU, eU, FU)
         }
-        for (let TO = 0; TO < this.size - 1; TO++)
-          for (let DO = 0; DO < this.size - 1; DO++) {
-            const MO = this.modules[TO][DO];
-            MO === this.modules[TO][DO + 1] && MO === this.modules[TO + 1][DO] && MO === this.modules[TO + 1][DO + 1] && (OO += 3)
+        for (let nU = 0; nU < this.size - 1; nU++)
+          for (let jU = 0; jU < this.size - 1; jU++) {
+            const eU = this.modules[nU][jU];
+            eU === this.modules[nU][jU + 1] && eU === this.modules[nU + 1][jU] && eU === this.modules[nU + 1][jU + 1] && (UU += 3)
           }
-        let DO = 0;
-        for (const TO of this.modules) DO = TO.reduce(((OO, DO) => OO + (DO ? 1 : 0)), DO);
-        const MO = this.size * this.size;
-        return OO += 10 * (Math.ceil(Math.abs(20 * DO - 10 * MO) / MO) - 1), OO
+        let jU = 0;
+        for (const nU of this.modules) jU = nU.reduce(((UU, jU) => UU + (jU ? 1 : 0)), jU);
+        const eU = this.size * this.size;
+        return UU += 10 * (Math.ceil(Math.abs(20 * jU - 10 * eU) / eU) - 1), UU
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const OO = Math.floor(this.version / 7) + 2,
-            DO = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * OO - 2)),
-            MO = [6];
-          for (let TO = this.size - 7; MO.length < OO; TO -= DO) MO.splice(1, 0, TO);
-          return MO
+          const UU = Math.floor(this.version / 7) + 2,
+            jU = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * UU - 2)),
+            eU = [6];
+          for (let nU = this.size - 7; eU.length < UU; nU -= jU) eU.splice(1, 0, nU);
+          return eU
         }
       }
-      finderPenaltyCountPatterns(OO) {
-        const DO = OO[1],
-          MO = DO > 0 && OO[2] === DO && OO[3] === 3 * DO && OO[4] === DO && OO[5] === DO;
-        return (MO && OO[0] >= 4 * DO && OO[6] >= DO ? 1 : 0) + (MO && OO[6] >= 4 * DO && OO[0] >= DO ? 1 : 0)
+      finderPenaltyCountPatterns(UU) {
+        const jU = UU[1],
+          eU = jU > 0 && UU[2] === jU && UU[3] === 3 * jU && UU[4] === jU && UU[5] === jU;
+        return (eU && UU[0] >= 4 * jU && UU[6] >= jU ? 1 : 0) + (eU && UU[6] >= 4 * jU && UU[0] >= jU ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(OO, DO, MO) {
-        return OO && (this.finderPenaltyAddHistory(DO, MO), DO = 0), DO += this.size, this.finderPenaltyAddHistory(DO, MO), this.finderPenaltyCountPatterns(MO)
+      finderPenaltyTerminateAndCount(UU, jU, eU) {
+        return UU && (this.finderPenaltyAddHistory(jU, eU), jU = 0), jU += this.size, this.finderPenaltyAddHistory(jU, eU), this.finderPenaltyCountPatterns(eU)
       }
-      finderPenaltyAddHistory(OO, DO) {
-        0 === DO[0] && (OO += this.size), DO.pop(), DO.unshift(OO)
+      finderPenaltyAddHistory(UU, jU) {
+        0 === jU[0] && (UU += this.size), jU.pop(), jU.unshift(UU)
       }
     }
 
-    function xO(OO, DO, MO) {
-      if (DO < 0 || DO > 31 || OO >>> DO !== 0) throw new RangeError("Value out of range");
-      for (let TO = DO - 1; TO >= 0; TO--) MO.push(OO >>> TO & 1)
+    function aU(UU, jU, eU) {
+      if (jU < 0 || jU > 31 || UU >>> jU !== 0) throw new RangeError("Value out of range");
+      for (let nU = jU - 1; nU >= 0; nU--) eU.push(UU >>> nU & 1)
     }
 
-    function XO(OO, DO) {
-      return 0 !== (OO >>> DO & 1)
+    function zU(UU, jU) {
+      return 0 !== (UU >>> jU & 1)
     }
-    class pO {
-      constructor(OO, DO, MO) {
-        if (this.mode = OO, this.numChars = DO, this.bitData = MO, DO < 0) throw new RangeError("Invalid argument");
-        this.bitData = MO.slice()
+    class fU {
+      constructor(UU, jU, eU) {
+        if (this.mode = UU, this.numChars = jU, this.bitData = eU, jU < 0) throw new RangeError("Invalid argument");
+        this.bitData = eU.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const wO = [1, 10, 12, 14],
-      CO = [2, 9, 11, 13],
-      ZO = [4, 8, 16, 16];
+    const tU = [1, 10, 12, 14],
+      HU = [2, 9, 11, 13],
+      DU = [4, 8, 16, 16];
 
-    function KO(OO, DO) {
-      return OO[Math.floor((DO + 7) / 17) + 1]
+    function RU(UU, jU) {
+      return UU[Math.floor((jU + 7) / 17) + 1]
     }
 
-    function UO(OO) {
-      const DO = [];
-      for (const MO of OO) xO(MO, 8, DO);
-      return new pO(ZO, OO.length, DO)
+    function LU(UU) {
+      const jU = [];
+      for (const eU of UU) aU(eU, 8, jU);
+      return new fU(DU, UU.length, jU)
     }
 
-    function sO(OO) {
-      if (!RO(OO)) throw new RangeError("String contains non-numeric characters");
-      const DO = [];
-      for (let MO = 0; MO < OO.length;) {
-        const TO = Math.min(OO.length - MO, 3);
-        xO(Number.parseInt(OO.substring(MO, MO + TO), 10), 3 * TO + 1, DO), MO += TO
+    function SU(UU) {
+      if (!NU(UU)) throw new RangeError("String contains non-numeric characters");
+      const jU = [];
+      for (let eU = 0; eU < UU.length;) {
+        const nU = Math.min(UU.length - eU, 3);
+        aU(Number.parseInt(UU.substring(eU, eU + nU), 10), 3 * nU + 1, jU), eU += nU
       }
-      return new pO(wO, OO.length, DO)
+      return new fU(tU, UU.length, jU)
     }
 
-    function AO(OO) {
-      if (!jO(OO)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const DO = [];
-      let MO;
-      for (MO = 0; MO + 2 <= OO.length; MO += 2) {
-        let TO = 45 * QO.indexOf(OO.charAt(MO));
-        TO += QO.indexOf(OO.charAt(MO + 1)), xO(TO, 11, DO)
+    function cU(UU) {
+      if (!XU(UU)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const jU = [];
+      let eU;
+      for (eU = 0; eU + 2 <= UU.length; eU += 2) {
+        let nU = 45 * qU.indexOf(UU.charAt(eU));
+        nU += qU.indexOf(UU.charAt(eU + 1)), aU(nU, 11, jU)
       }
-      return MO < OO.length && xO(QO.indexOf(OO.charAt(MO)), 6, DO), new pO(CO, OO.length, DO)
+      return eU < UU.length && aU(qU.indexOf(UU.charAt(eU)), 6, jU), new fU(HU, UU.length, jU)
     }
 
-    function RO(OO) {
-      return kO.test(OO)
+    function NU(UU) {
+      return TU.test(UU)
     }
 
-    function jO(OO) {
-      return aO.test(OO)
+    function XU(UU) {
+      return wU.test(UU)
     }
 
-    function eO(OO, DO) {
-      let MO = 0;
-      for (const TO of OO) {
-        const OO = KO(TO.mode, DO);
-        if (TO.numChars >= 1 << OO) return Number.POSITIVE_INFINITY;
-        MO += 4 + OO + TO.bitData.length
+    function oU(UU, jU) {
+      let eU = 0;
+      for (const nU of UU) {
+        const UU = RU(nU.mode, jU);
+        if (nU.numChars >= 1 << UU) return Number.POSITIVE_INFINITY;
+        eU += 4 + UU + nU.bitData.length
       }
-      return MO
+      return eU
     }
 
-    function yO(OO) {
-      OO = encodeURI(OO);
-      const DO = [];
-      for (let MO = 0; MO < OO.length; MO++) "%" !== OO.charAt(MO) ? DO.push(OO.charCodeAt(MO)) : (DO.push(Number.parseInt(OO.substring(MO + 1, MO + 3), 16)), MO += 2);
-      return DO
+    function EU(UU) {
+      UU = encodeURI(UU);
+      const jU = [];
+      for (let eU = 0; eU < UU.length; eU++) "%" !== UU.charAt(eU) ? jU.push(UU.charCodeAt(eU)) : (jU.push(Number.parseInt(UU.substring(eU + 1, eU + 3), 16)), eU += 2);
+      return jU
     }
 
-    function iO(OO) {
-      if (OO < LO || OO > gO) throw new RangeError("Version number out of range");
-      let DO = (16 * OO + 128) * OO + 64;
-      if (OO >= 2) {
-        const MO = Math.floor(OO / 7) + 2;
-        DO -= (25 * MO - 10) * MO - 55, OO >= 7 && (DO -= 36)
+    function BU(UU) {
+      if (UU < uU || UU > AU) throw new RangeError("Version number out of range");
+      let jU = (16 * UU + 128) * UU + 64;
+      if (UU >= 2) {
+        const eU = Math.floor(UU / 7) + 2;
+        jU -= (25 * eU - 10) * eU - 55, UU >= 7 && (jU -= 36)
       }
-      return DO
+      return jU
     }
 
-    function YO(OO, DO) {
-      return Math.floor(iO(OO) / 8) - zO[DO[0]][OO] * EO[DO[0]][OO]
+    function ZU(UU, jU) {
+      return Math.floor(BU(UU) / 8) - lU[jU[0]][UU] * JU[jU[0]][UU]
     }
 
-    function WO(OO, DO) {
-      const MO = DO.map((OO => 0));
-      for (const TO of OO) {
-        const OO = TO ^ MO.shift();
-        MO.push(0), DO.forEach(((DO, TO) => MO[TO] ^= fO(DO, OO)))
+    function rU(UU, jU) {
+      const eU = jU.map((UU => 0));
+      for (const nU of UU) {
+        const UU = nU ^ eU.shift();
+        eU.push(0), jU.forEach(((jU, nU) => eU[nU] ^= YU(jU, UU)))
       }
-      return MO
+      return eU
     }
 
-    function fO(OO, DO) {
-      if (OO >>> 8 !== 0 || DO >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let MO = 0;
-      for (let TO = 7; TO >= 0; TO--) MO = MO << 1 ^ 285 * (MO >>> 7), MO ^= (DO >>> TO & 1) * OO;
-      return MO
+    function YU(UU, jU) {
+      if (UU >>> 8 !== 0 || jU >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let eU = 0;
+      for (let nU = 7; nU >= 0; nU--) eU = eU << 1 ^ 285 * (eU >>> 7), eU ^= (jU >>> nU & 1) * UU;
+      return eU
     }
 
-    function NO(OO, DO) {
+    function IU(UU, jU) {
       const {
-        ecc: MO = "L",
-        boostEcc: kO = !1,
-        minVersion: aO = 1,
-        maxVersion: QO = 40,
-        maskPattern: zO = -1,
-        border: EO = 1
-      } = DO || {}, XO = "string" === typeof OO ? "" === (pO = OO) ? [] : RO(pO) ? [sO(pO)] : jO(pO) ? [AO(pO)] : [UO(yO(pO))] : Array.isArray(OO) ? [UO(OO)] : void 0;
-      var pO;
-      if (!XO) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof OO);
-      const wO = function(OO, DO) {
-          let MO, TO, uO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            aO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            QO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(LO <= uO && uO <= kO && kO <= gO) || aO < -1 || aO > 7) throw new RangeError("Invalid value");
-          for (MO = uO;; MO++) {
-            const SO = 8 * YO(MO, DO),
-              HO = eO(OO, MO);
-            if (HO <= SO) {
-              TO = HO;
+        ecc: eU = "L",
+        boostEcc: TU = !1,
+        minVersion: wU = 1,
+        maxVersion: qU = 40,
+        maskPattern: lU = -1,
+        border: JU = 1
+      } = jU || {}, zU = "string" === typeof UU ? "" === (fU = UU) ? [] : NU(fU) ? [SU(fU)] : XU(fU) ? [cU(fU)] : [LU(EU(fU))] : Array.isArray(UU) ? [LU(UU)] : void 0;
+      var fU;
+      if (!zU) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof UU);
+      const tU = function(UU, jU) {
+          let eU, nU, KU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            TU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            wU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            qU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(uU <= KU && KU <= TU && TU <= AU) || wU < -1 || wU > 7) throw new RangeError("Invalid value");
+          for (eU = KU;; eU++) {
+            const FU = 8 * ZU(eU, jU),
+              OU = oU(UU, eU);
+            if (OU <= FU) {
+              nU = OU;
               break
             }
-            if (MO >= kO) throw new RangeError("Data too long")
+            if (eU >= TU) throw new RangeError("Data too long")
           }
-          for (const LO of [SO, HO, IO]) QO && TO <= 8 * YO(MO, LO) && (DO = LO);
-          const zO = [];
-          for (const SO of OO) {
-            xO(SO.mode[0], 4, zO), xO(SO.numChars, KO(SO.mode, MO), zO);
-            for (const OO of SO.getData()) zO.push(OO)
+          for (const uU of [FU, OU, pU]) qU && nU <= 8 * ZU(eU, uU) && (jU = uU);
+          const lU = [];
+          for (const FU of UU) {
+            aU(FU.mode[0], 4, lU), aU(FU.numChars, RU(FU.mode, eU), lU);
+            for (const UU of FU.getData()) lU.push(UU)
           }
-          const EO = 8 * YO(MO, DO);
-          xO(0, Math.min(4, EO - zO.length), zO), xO(0, (8 - zO.length % 8) % 8, zO);
-          for (let SO = 236; zO.length < EO; SO ^= 253) xO(SO, 8, zO);
-          const XO = Array.from({
-            length: Math.ceil(zO.length / 8)
+          const JU = 8 * ZU(eU, jU);
+          aU(0, Math.min(4, JU - lU.length), lU), aU(0, (8 - lU.length % 8) % 8, lU);
+          for (let FU = 236; lU.length < JU; FU ^= 253) aU(FU, 8, lU);
+          const zU = Array.from({
+            length: Math.ceil(lU.length / 8)
           }, (() => 0));
-          return zO.forEach(((OO, DO) => XO[DO >>> 3] |= OO << 7 - (7 & DO))), new PO(MO, DO, XO, aO)
-        }(XO, uO[MO], aO, QO, zO, kO),
-        CO = function(OO) {
-          let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!DO) return OO;
+          return lU.forEach(((UU, jU) => zU[jU >>> 3] |= UU << 7 - (7 & jU))), new WU(eU, jU, zU, wU)
+        }(zU, KU[eU], wU, qU, lU, TU),
+        HU = function(UU) {
+          let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!jU) return UU;
           const {
-            size: MO
-          } = OO, SO = MO + 2 * DO;
-          OO.size = SO, OO.data.forEach((OO => {
-            for (let MO = 0; MO < DO; MO++) OO.unshift(!1), OO.push(!1)
+            size: eU
+          } = UU, FU = eU + 2 * jU;
+          UU.size = FU, UU.data.forEach((UU => {
+            for (let eU = 0; eU < jU; eU++) UU.unshift(!1), UU.push(!1)
           }));
-          for (let TO = 0; TO < DO; TO++) OO.data.unshift(Array.from({
-            length: SO
-          }, (OO => !1))), OO.data.push(Array.from({
-            length: SO
-          }, (OO => !1)));
-          const HO = TO.Border;
-          OO.types.forEach((OO => {
-            for (let MO = 0; MO < DO; MO++) OO.unshift(HO), OO.push(HO)
+          for (let nU = 0; nU < jU; nU++) UU.data.unshift(Array.from({
+            length: FU
+          }, (UU => !1))), UU.data.push(Array.from({
+            length: FU
+          }, (UU => !1)));
+          const OU = nU.Border;
+          UU.types.forEach((UU => {
+            for (let eU = 0; eU < jU; eU++) UU.unshift(OU), UU.push(OU)
           }));
-          for (let TO = 0; TO < DO; TO++) OO.types.unshift(Array.from({
-            length: SO
-          }, (OO => HO))), OO.types.push(Array.from({
-            length: SO
-          }, (OO => HO)));
-          return OO
+          for (let nU = 0; nU < jU; nU++) UU.types.unshift(Array.from({
+            length: FU
+          }, (UU => OU))), UU.types.push(Array.from({
+            length: FU
+          }, (UU => OU)));
+          return UU
         }({
-          version: wO.version,
-          maskPattern: wO.mask,
-          size: wO.size,
-          data: wO.modules,
-          types: wO.types
-        }, EO);
-      return DO?.invert && (CO.data = CO.data.map((OO => OO.map((OO => !OO))))), DO?.onEncoded?.(CO), CO
+          version: tU.version,
+          maskPattern: tU.mask,
+          size: tU.size,
+          data: tU.modules,
+          types: tU.types
+        }, JU);
+      return jU?.invert && (HU.data = HU.data.map((UU => UU.map((UU => !UU))))), jU?.onEncoded?.(HU), HU
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,684 +1,684 @@
 export const id = 152;
 export const ids = [152];
 export const modules = {
-  39203: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO,
-      h: () => XO,
-      l: () => kO,
-      n: () => QO,
-      q: () => gO,
-      t: () => PO
+  39640: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => aU,
+      f: () => zU,
+      g: () => TU,
+      i: () => qU,
+      l: () => AU,
+      o: () => WU
     });
-    var TO = MO(63),
-      SO = MO(1615),
-      HO = MO(13);
-    let IO = !1;
-    const uO = new SO.e;
+    var nU = eU(70),
+      FU = eU(1670),
+      OU = eU(15);
+    let pU = !1;
+    const KU = new FU.e;
 
-    function kO() {
-      const [OO, DO] = (0, TO.useState)(IO);
-      return (0, TO.useEffect)((() => (DO(IO), uO.add(DO))), []), OO
+    function TU() {
+      const [UU, jU] = (0, nU.useState)(pU);
+      return (0, nU.useEffect)((() => (jU(pU), KU.add(jU))), []), UU
     }
-    const aO = 800;
+    const wU = 800;
 
-    function QO(OO) {
-      return wO(OO + aO)
+    function qU(UU) {
+      return tU(UU + wU)
     }
-    const LO = 600;
+    const uU = 600;
 
-    function gO(OO) {
-      return wO(OO + LO)
+    function AU(UU) {
+      return tU(UU + uU)
     }
-    let zO = 0,
-      EO = 0;
+    let lU = 0,
+      JU = 0;
 
-    function PO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return pO(zO + 1, EO), () => {
-          pO(zO - 1, EO)
+    function WU(UU) {
+      (0, nU.useEffect)((() => {
+        if (UU) return fU(lU + 1, JU), () => {
+          fU(lU - 1, JU)
         }
-      }), [OO])
+      }), [UU])
     }
 
-    function xO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return HO.e.set({
+    function aU(UU) {
+      (0, nU.useEffect)((() => {
+        if (UU) return OU.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          HO.e.set({
+          OU.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [OO])
+      }), [UU])
     }
 
-    function XO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return pO(zO, EO + 1), () => {
-          pO(zO, EO - 1)
+    function zU(UU) {
+      (0, nU.useEffect)((() => {
+        if (UU) return fU(lU, JU + 1), () => {
+          fU(lU, JU - 1)
         }
-      }), [OO])
+      }), [UU])
     }
 
-    function pO(OO, DO) {
-      zO = OO, EO = DO, HO.e.set({
-        isUiHiddenByPostMatch: OO > 0
+    function fU(UU, jU) {
+      lU = UU, JU = jU, OU.e.set({
+        isUiHiddenByPostMatch: UU > 0
       });
-      const MO = OO + DO > 0;
-      MO !== IO && (IO = MO, uO.forEach((OO => {
-        OO(MO)
+      const eU = UU + jU > 0;
+      eU !== pU && (pU = eU, KU.forEach((UU => {
+        UU(eU)
       })))
     }
 
-    function wO(OO) {
-      const [DO, MO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        const DO = OO - performance.now();
-        if (DO <= 0) return void MO(OO);
-        const TO = window.setTimeout((() => {
-          MO(OO)
-        }), DO);
+    function tU(UU) {
+      const [jU, eU] = (0, nU.useState)(null);
+      return (0, nU.useEffect)((() => {
+        const jU = UU - performance.now();
+        if (jU <= 0) return void eU(UU);
+        const nU = window.setTimeout((() => {
+          eU(UU)
+        }), jU);
         return () => {
-          window.clearTimeout(TO)
+          window.clearTimeout(nU)
         }
-      }), [OO]), DO === OO || performance.now() >= OO
+      }), [UU]), jU === UU || performance.now() >= UU
     }
   },
-  39184: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO
+  39621: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU
     });
-    var TO = MO(39190);
+    var nU = eU(39628);
 
-    function SO() {
-      return (0, TO.e)("Leave current game and play recording?")
+    function FU() {
+      return (0, nU.h)("Leave current game and play recording?")
     }
   },
-  39197: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      g: () => uO,
-      i: () => IO
+  39637: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      d: () => KU,
+      e: () => pU
     });
-    var TO = MO(1804),
-      SO = MO(12899);
-    const HO = "Failed to load recording";
+    var nU = eU(1853),
+      FU = eU(13204);
+    const OU = "Failed to load recording";
 
-    function IO(OO, DO, MO) {
-      var HO;
-      console.error(DO), TO.NotificationProvider.showAlertPopup({
-        title: OO,
-        subtitle: null !== (HO = (0, SO.p)(DO)) && void 0 !== HO ? HO : MO,
+    function pU(UU, jU, eU) {
+      var OU;
+      console.error(jU), nU.NotificationProvider.showAlertPopup({
+        title: UU,
+        subtitle: null !== (OU = (0, FU.h)(jU)) && void 0 !== OU ? OU : eU,
         confirmText: "OK"
       })
     }
 
-    function uO(OO) {
-      IO(HO, OO, SO.e.cantOpen.text)
+    function KU(UU) {
+      pU(OU, UU, FU.c.cantOpen.text)
     }
   },
-  39173: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => gO,
-      e: () => LO,
-      g: () => zO
+  39606: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU,
+      g: () => uU,
+      k: () => lU
     });
-    var TO = MO(63),
-      SO = MO(2601),
-      HO = MO(39177),
-      IO = MO(390);
-    const uO = "Someone";
-    class kO {
-      constructor(OO, DO) {
-        this.found = OO, this.scope = DO, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = OO.me, this.myTeam = null === OO.me ? void 0 : OO.teams.get(OO.me), this.subject = OO.ownRecording || "me" === DO ? OO.me : null
+    var nU = eU(70),
+      FU = eU(2690),
+      OU = eU(39615),
+      pU = eU(474);
+    const KU = "Someone";
+    class TU {
+      constructor(UU, jU) {
+        this.found = UU, this.scope = jU, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = UU.me, this.myTeam = null === UU.me ? void 0 : UU.teams.get(UU.me), this.subject = UU.ownRecording || "me" === jU ? UU.me : null
       }
-      shows(OO) {
+      shows(UU) {
         const {
-          me: DO,
-          myTeam: MO
-        } = this, TO = "me" === this.scope;
-        switch (OO.kind) {
+          me: jU,
+          myTeam: eU
+        } = this, nU = "me" === this.scope;
+        switch (UU.kind) {
           case "kill":
-            return !TO || OO.killer === DO || OO.victim === DO;
+            return !nU || UU.killer === jU || UU.victim === jU;
           case "death":
-            return !TO || OO.victim === DO;
+            return !nU || UU.victim === jU;
           case "bed":
-            return !TO || OO.breaker === DO || OO.team === MO;
+            return !nU || UU.breaker === jU || UU.team === eU;
           case "feed":
-            return !TO || OO.actor === DO || OO.targetId === DO;
+            return !nU || UU.actor === jU || UU.targetId === jU;
           case "armour":
-            return !TO && !this.found.ownRecording || OO.player === DO;
+            return !nU && !this.found.ownRecording || UU.player === jU;
           case "upgrade":
-            return !TO && !this.found.ownRecording || OO.team === MO
+            return !nU && !this.found.ownRecording || UU.team === eU
         }
       }
-      marker(OO) {
+      marker(UU) {
         const {
-          subject: DO
-        } = this, MO = null === DO ? void 0 : this.myTeam;
-        switch (OO.kind) {
+          subject: jU
+        } = this, eU = null === jU ? void 0 : this.myTeam;
+        switch (UU.kind) {
           case "kill": {
-            const MO = OO.streak > 0 ? ` \xb7 ${OO.streak} kill streak` : "",
-              TO = `${OO.finalKill?"Final kill: ":""}${this.name(OO.killer)} eliminated ${this.name(OO.victim,"you")}${MO}`;
-            if (OO.victim === DO) return {
-              fL: OO.fL,
+            const eU = UU.streak > 0 ? ` \xb7 ${UU.streak} kill streak` : "",
+              nU = `${UU.finalKill?"Final kill: ":""}${this.name(UU.killer)} eliminated ${this.name(UU.victim,"you")}${eU}`;
+            if (UU.victim === jU) return {
+              yu: UU.yu,
               icon: "skull",
               tone: "bad",
-              label: TO
+              label: nU
             };
-            const SO = OO.finalKill ? "star" : OO.streak > 0 ? "fire" : "swords";
+            const FU = UU.finalKill ? "star" : UU.streak > 0 ? "fire" : "swords";
             return {
-              fL: OO.fL,
-              icon: SO,
-              tone: OO.killer === DO ? "good" : "neutral",
-              label: TO
+              yu: UU.yu,
+              icon: FU,
+              tone: UU.killer === jU ? "good" : "neutral",
+              label: nU
             }
           }
           case "death":
             return {
-              fL: OO.fL, icon: "skull", tone: OO.victim === DO ? "bad" : "neutral", label: `${this.name(OO.victim)} died`
+              yu: UU.yu, icon: "skull", tone: UU.victim === jU ? "bad" : "neutral", label: `${this.name(UU.victim)} died`
             };
           case "bed": {
-            var TO;
-            const SO = null === OO.breaker ? null !== (TO = OO.breakerName) && void 0 !== TO ? TO : "Something" : this.name(OO.breaker),
-              HO = OO.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,IO.N)(OO.team)} bed`,
-              uO = OO.team === MO ? "bad" : OO.breaker === DO && null !== DO ? "good" : "neutral";
+            var nU;
+            const FU = null === UU.breaker ? null !== (nU = UU.breakerName) && void 0 !== nU ? nU : "Something" : this.name(UU.breaker),
+              OU = UU.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,pU.K)(UU.team)} bed`,
+              KU = UU.team === eU ? "bad" : UU.breaker === jU && null !== jU ? "good" : "neutral";
             return {
-              fL: OO.fL,
+              yu: UU.yu,
               icon: "hammer",
-              tone: uO,
-              label: `${SO} broke ${HO}`
+              tone: KU,
+              label: `${FU} broke ${OU}`
             }
           }
           case "feed": {
-            const DO = null === OO.targetId ? OO.targetName : this.name(OO.targetId, "you"),
-              MO = null === DO ? "" : ` \u2192 ${DO}`,
-              TO = "" === OO.withItem ? "" : ` (${OO.withItem})`;
+            const jU = null === UU.targetId ? UU.targetName : this.name(UU.targetId, "you"),
+              eU = null === jU ? "" : ` \u2192 ${jU}`,
+              nU = "" === UU.withItem ? "" : ` (${UU.withItem})`;
             return {
-              fL: OO.fL,
+              yu: UU.yu,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(OO.actor)}${MO}${TO}`
+              label: `${this.name(UU.actor)}${eU}${nU}`
             }
           }
           case "armour":
             return {
-              fL: OO.fL, icon: "shield", tone: OO.player === DO ? "good" : "neutral", label: `${this.name(OO.player)} got ${OO.material} armour`
+              yu: UU.yu, icon: "shield", tone: UU.player === jU ? "good" : "neutral", label: `${this.name(UU.player)} got ${UU.material} armour`
             };
           case "upgrade": {
-            const DO = OO.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,IO.N)(OO.team)} team`;
+            const jU = UU.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,pU.K)(UU.team)} team`;
             return {
-              fL: OO.fL,
+              yu: UU.yu,
               icon: "angles-up",
-              tone: OO.team === MO ? "good" : "neutral",
-              label: `${DO} upgraded armour to ${OO.tier}`
+              tone: UU.team === eU ? "good" : "neutral",
+              label: `${jU} upgraded armour to ${UU.tier}`
             }
           }
         }
       }
-      name(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return OO === this.me && this.found.ownRecording ? DO : this.found.names.get(OO) || uO
+      name(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return UU === this.me && this.found.ownRecording ? jU : this.found.names.get(UU) || KU
       }
     }
-    var aO = MO(1615);
-    const QO = new class {
-      constructor(OO, DO, MO) {
-        this.scan = OO, this.replayId = DO, this.playbackMark = MO, this.listeners = new aO.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var wU = eU(1670);
+    const qU = new class {
+      constructor(UU, jU, eU) {
+        this.scan = UU, this.replayId = jU, this.playbackMark = eU, this.listeners = new wU.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(OO, DO) {
-        var MO, TO;
-        const SO = ++this.opens;
-        this.opening.add(SO), this.crop = null;
-        const HO = this.startScan(OO, SO);
+      async open(UU, jU) {
+        var eU, nU;
+        const FU = ++this.opens;
+        this.opening.add(FU), this.crop = null;
+        const OU = this.startScan(UU, FU);
         try {
-          await DO()
-        } catch (aO) {
-          var IO;
-          throw this.opening.delete(SO), null === (IO = this.scanning.get(SO)) || void 0 === IO || IO.abort(), this.showSettled(), aO
+          await jU()
+        } catch (wU) {
+          var pU;
+          throw this.opening.delete(FU), null === (pU = this.scanning.get(FU)) || void 0 === pU || pU.abort(), this.showSettled(), wU
         }
-        this.opening.delete(SO);
-        const uO = this.replayId(),
-          kO = this.playbackMark();
-        null !== uO && SO > (null !== (MO = null === (TO = this.settled) || void 0 === TO ? void 0 : TO.open) && void 0 !== MO ? MO : this.shownOpen) && (this.settled = {
-          open: SO,
-          replayId: uO,
-          scan: HO,
-          openedMark: kO
+        this.opening.delete(FU);
+        const KU = this.replayId(),
+          TU = this.playbackMark();
+        null !== KU && FU > (null !== (eU = null === (nU = this.settled) || void 0 === nU ? void 0 : nU.open) && void 0 !== eU ? eU : this.shownOpen) && (this.settled = {
+          open: FU,
+          replayId: KU,
+          scan: OU,
+          openedMark: TU
         }), this.showSettled()
       }
-      noteCrop(OO, DO, MO) {
-        var TO;
-        const SO = (null === (TO = this.shown) || void 0 === TO ? void 0 : TO.replayId) === OO ? this.shown : null;
-        this.crop = SO && {
-          fromId: OO,
-          scan: SO.scan,
-          crops: [...SO.crops, {
-            start: DO,
-            end: MO
+      noteCrop(UU, jU, eU) {
+        var nU;
+        const FU = (null === (nU = this.shown) || void 0 === nU ? void 0 : nU.replayId) === UU ? this.shown : null;
+        this.crop = FU && {
+          fromId: UU,
+          scan: FU.scan,
+          crops: [...FU.crops, {
+            start: jU,
+            end: eU
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(OO) {
+      noteReplayId(UU) {
         const {
-          crop: DO
+          crop: jU
         } = this;
-        null !== DO && null !== OO && OO !== DO.fromId && (this.crop = null, this.show(OO, DO.scan, DO.crops, null))
+        null !== jU && null !== UU && UU !== jU.fromId && (this.crop = null, this.show(UU, jU.scan, jU.crops, null))
       }
-      momentsFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.moments : null
+      momentsFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.moments : null
       }
-      scopeFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.scan.scope : null
+      scopeFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.scan.scope : null
       }
-      openedMarkFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.openedMark : null
+      openedMarkFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.openedMark : null
       }
-      chooseScope(OO, DO) {
-        var MO;
-        (null === (MO = this.shown) || void 0 === MO ? void 0 : MO.replayId) === OO && (this.shown.scan.scope = DO, this.changed())
+      chooseScope(UU, jU) {
+        var eU;
+        (null === (eU = this.shown) || void 0 === eU ? void 0 : eU.replayId) === UU && (this.shown.scan.scope = jU, this.changed())
       }
-      subscribe(OO) {
-        return this.listeners.add(OO)
+      subscribe(UU) {
+        return this.listeners.add(UU)
       }
-      startScan(OO, DO) {
-        const MO = {
+      startScan(UU, jU) {
+        const eU = {
             found: null,
             scope: null
           },
-          TO = new AbortController;
-        return this.scanning.set(DO, TO), this.scan(OO, TO.signal).then((OO => {
-          var DO;
-          MO.found = OO, (null === (DO = this.shown) || void 0 === DO ? void 0 : DO.scan) === MO && this.show(this.shown.replayId, MO, this.shown.crops, this.shown.openedMark)
-        }), (OO => {
-          console.error(OO)
+          nU = new AbortController;
+        return this.scanning.set(jU, nU), this.scan(UU, nU.signal).then((UU => {
+          var jU;
+          eU.found = UU, (null === (jU = this.shown) || void 0 === jU ? void 0 : jU.scan) === eU && this.show(this.shown.replayId, eU, this.shown.crops, this.shown.openedMark)
+        }), (UU => {
+          console.error(UU)
         })).finally((() => {
-          this.scanning.delete(DO)
-        })), MO
+          this.scanning.delete(jU)
+        })), eU
       }
       showSettled() {
         const {
-          settled: OO
+          settled: UU
         } = this;
-        if (null !== OO && ![...this.opening].some((DO => DO > OO.open)) && (this.settled = null, this.replayId() === OO.replayId)) {
-          for (const [DO, MO] of this.scanning) DO < OO.open && MO.abort();
-          this.shownOpen = OO.open, this.show(OO.replayId, OO.scan, [], OO.openedMark)
+        if (null !== UU && ![...this.opening].some((jU => jU > UU.open)) && (this.settled = null, this.replayId() === UU.replayId)) {
+          for (const [jU, eU] of this.scanning) jU < UU.open && eU.abort();
+          this.shownOpen = UU.open, this.show(UU.replayId, UU.scan, [], UU.openedMark)
         }
       }
-      show(OO, DO, MO, TO) {
-        const SO = DO.found && MO.reduce(((OO, DO) => function(OO, DO, MO) {
-          const TO = OO.moments.filter((OO => OO.fL >= DO && OO.fL <= MO)).map((OO => ({
-            ...OO,
-            fL: OO.fL - DO
+      show(UU, jU, eU, nU) {
+        const FU = jU.found && eU.reduce(((UU, jU) => function(UU, jU, eU) {
+          const nU = UU.moments.filter((UU => UU.yu >= jU && UU.yu <= eU)).map((UU => ({
+            ...UU,
+            yu: UU.yu - jU
           })));
           return {
-            ...OO,
-            moments: TO
+            ...UU,
+            moments: nU
           }
-        }(OO, DO.start, DO.end)), DO.found);
+        }(UU, jU.start, jU.end)), jU.found);
         this.shown = {
-          replayId: OO,
-          scan: DO,
-          crops: MO,
-          moments: SO,
-          openedMark: TO
+          replayId: UU,
+          scan: jU,
+          crops: eU,
+          moments: FU,
+          openedMark: nU
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((OO => {
-          OO()
+        this.listeners.forEach((UU => {
+          UU()
         }))
       }
-    }((async function(OO, DO) {
-      var TO;
-      if (OO.byteLength > (null !== (TO = (0, HO.c)().maxBytes) && void 0 !== TO ? TO : 1 / 0)) return null;
-      const SO = OO.slice(),
-        IO = await MO.e(311).then((() => MO(45753)));
-      if (DO.aborted) return null;
-      const uO = new IO.default;
-      return new Promise(((OO, MO) => {
-        DO.addEventListener("abort", (() => {
-          uO.terminate(), OO(null)
-        })), uO.onmessage = DO => {
-          uO.terminate(), OO(DO.data)
-        }, uO.onerror = OO => {
-          uO.terminate(), MO(new Error(`Reading the replay's moments failed: ${OO.message}`))
-        }, uO.postMessage(SO, [SO.buffer])
+    }((async function(UU, jU) {
+      var nU;
+      if (UU.byteLength > (null !== (nU = (0, OU.d)().maxBytes) && void 0 !== nU ? nU : 1 / 0)) return null;
+      const FU = UU.slice(),
+        pU = await eU.e(311).then((() => eU(46047)));
+      if (jU.aborted) return null;
+      const KU = new pU.default;
+      return new Promise(((UU, eU) => {
+        jU.addEventListener("abort", (() => {
+          KU.terminate(), UU(null)
+        })), KU.onmessage = jU => {
+          KU.terminate(), UU(jU.data)
+        }, KU.onerror = UU => {
+          KU.terminate(), eU(new Error(`Reading the replay's moments failed: ${UU.message}`))
+        }, KU.postMessage(FU, [FU.buffer])
       }))
     }), (() => {
-      var OO, DO;
-      return null !== (OO = null === (DO = SO.gameBridge.latest("replay")) || void 0 === DO ? void 0 : DO.id) && void 0 !== OO ? OO : null
+      var UU, jU;
+      return null !== (UU = null === (jU = FU.gameBridge.latest("replay")) || void 0 === jU ? void 0 : jU.id) && void 0 !== UU ? UU : null
     }), (() => {
-      var OO, DO;
-      return null !== (OO = null === (DO = SO.gameBridge.latest("replayEdits")) || void 0 === DO ? void 0 : DO.playbackMark) && void 0 !== OO ? OO : null
+      var UU, jU;
+      return null !== (UU = null === (jU = FU.gameBridge.latest("replayEdits")) || void 0 === jU ? void 0 : jU.playbackMark) && void 0 !== UU ? UU : null
     }));
 
-    function LO(OO, DO) {
-      return QO.open(OO, (() => (0, HO.c)().open(OO, DO)))
+    function uU(UU, jU) {
+      return qU.open(UU, (() => (0, OU.d)().open(UU, jU)))
     }
 
-    function gO(OO, DO, MO) {
-      QO.noteCrop(OO, DO, MO)
+    function AU(UU, jU, eU) {
+      qU.noteCrop(UU, jU, eU)
     }
 
-    function zO(OO) {
-      const [, DO] = (0, TO.useReducer)((OO => OO + 1), 0);
-      (0, TO.useEffect)((() => (DO(), QO.subscribe(DO))), []), (0, TO.useEffect)((() => {
-        QO.noteReplayId(OO)
-      }), [OO]);
-      const MO = QO.momentsFor(OO),
-        SO = QO.openedMarkFor(OO),
-        HO = QO.scopeFor(OO),
-        IO = null === MO || null === MO.me ? "all" : null !== HO && void 0 !== HO ? HO : MO.ownRecording ? "me" : "all",
-        aO = (0, TO.useMemo)((() => null === MO ? [] : function(OO, DO) {
-          const MO = new kO(OO, null === OO.me ? "all" : DO);
-          return OO.moments.filter((OO => MO.shows(OO))).map((OO => MO.marker(OO)))
-        }(MO, IO)), [MO, IO]),
-        LO = (0, TO.useCallback)((DO => {
-          null !== OO && QO.chooseScope(OO, DO)
-        }), [OO]);
-      return (0, TO.useMemo)((() => {
-        if (null === MO || 0 === MO.moments.length) return null;
-        const OO = null === MO.me ? null : MO.ownRecording ? "Me" : MO.names.get(MO.me) || uO,
-          DO = MO.ownRecording ? null : SO;
+    function lU(UU) {
+      const [, jU] = (0, nU.useReducer)((UU => UU + 1), 0);
+      (0, nU.useEffect)((() => (jU(), qU.subscribe(jU))), []), (0, nU.useEffect)((() => {
+        qU.noteReplayId(UU)
+      }), [UU]);
+      const eU = qU.momentsFor(UU),
+        FU = qU.openedMarkFor(UU),
+        OU = qU.scopeFor(UU),
+        pU = null === eU || null === eU.me ? "all" : null !== OU && void 0 !== OU ? OU : eU.ownRecording ? "me" : "all",
+        wU = (0, nU.useMemo)((() => null === eU ? [] : function(UU, jU) {
+          const eU = new TU(UU, null === UU.me ? "all" : jU);
+          return UU.moments.filter((UU => eU.shows(UU))).map((UU => eU.marker(UU)))
+        }(eU, pU)), [eU, pU]),
+        uU = (0, nU.useCallback)((jU => {
+          null !== UU && qU.chooseScope(UU, jU)
+        }), [UU]);
+      return (0, nU.useMemo)((() => {
+        if (null === eU || 0 === eU.moments.length) return null;
+        const UU = null === eU.me ? null : eU.ownRecording ? "Me" : eU.names.get(eU.me) || KU,
+          jU = eU.ownRecording ? null : FU;
         return {
-          markers: aO,
-          followed: OO,
-          scope: IO,
-          onScopeChange: LO,
-          gameMark: DO
+          markers: wU,
+          followed: UU,
+          scope: pU,
+          onScopeChange: uU,
+          gameMark: jU
         }
-      }), [MO, aO, LO, SO, IO])
+      }), [eU, wU, uU, FU, pU])
     }
   },
-  39166: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO
+  39597: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU
     });
-    var TO = MO(2654),
-      SO = MO(6610);
+    var nU = eU(2742),
+      FU = eU(6778);
 
-    function HO() {
-      const OO = (0, SO.k)(),
-        DO = (0, TO.e)("replay", (OO => null !== OO));
-      return OO || DO
+    function OU() {
+      const UU = (0, FU.j)(),
+        jU = (0, nU.h)("replay", (UU => null !== UU));
+      return UU || jU
     }
   },
-  39171: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      g: () => PO,
-      k: () => xO
+  39601: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => JU,
+      d: () => WU,
+      h: () => aU
     });
-    var TO = MO(2601),
-      SO = MO(2627),
-      HO = MO(12892),
-      IO = MO(12899),
-      uO = MO(6610),
-      kO = MO(39173),
-      aO = MO(39184),
-      QO = MO(39193),
-      LO = MO(2146);
-    let gO = !1;
-    const zO = new Set;
+    var nU = eU(2690),
+      FU = eU(2719),
+      OU = eU(13196),
+      pU = eU(13204),
+      KU = eU(6778),
+      TU = eU(39606),
+      wU = eU(39621),
+      qU = eU(39633),
+      uU = eU(2228);
+    let AU = !1;
+    const lU = new Set;
 
-    function EO(OO) {
-      return zO.has(OO)
+    function JU(UU) {
+      return lU.has(UU)
     }
-    async function PO(OO) {
-      await wO(await (0, HO.b)(OO))
+    async function WU(UU) {
+      await tU(await (0, OU.e)(UU))
     }
-    async function xO(OO, DO) {
-      if (!gO && XO(OO)) {
-        gO = !0;
+    async function aU(UU, jU) {
+      if (!AU && zU(UU)) {
+        AU = !0;
         try {
-          if (!await (0, aO.c)() || !XO(OO)) return;
-          const TO = await (0, HO.b)(OO).catch((DO => {
-            var MO;
-            DO instanceof Error && DO.message === IO.e.matchNotKept.text && (zO.add(OO), (null === (MO = SO.c.values.matchReplay) || void 0 === MO ? void 0 : MO.key) === OO && SO.c.apply({
+          if (!await (0, wU.b)() || !zU(UU)) return;
+          const nU = await (0, OU.e)(UU).catch((jU => {
+            var eU;
+            jU instanceof Error && jU.message === pU.c.matchNotKept.text && (lU.add(UU), (null === (eU = FU.e.values.matchReplay) || void 0 === eU ? void 0 : eU.key) === UU && FU.e.apply({
               matchReplay: null
             }));
-            throw DO
+            throw jU
           }));
-          if (!XO(OO)) return;
-          (0, LO.i)();
+          if (!zU(UU)) return;
+          (0, uU.h)();
           const {
-            pathname: uO,
-            search: kO
+            pathname: KU,
+            search: TU
           } = window.location;
-          uO.startsWith("/play/") && (0, QO.g)(uO + kO);
+          KU.startsWith("/play/") && (0, qU.k)(KU + TU);
           try {
-            await wO({
-              bytes: TO.bytes,
+            await tU({
+              bytes: nU.bytes,
               source: {
-                ...TO.source,
-                followEntityId: DO
+                ...nU.source,
+                followEntityId: jU
               }
             })
-          } catch (MO) {
-            throw pO() && (0, QO.g)("/"), MO
+          } catch (eU) {
+            throw fU() && (0, qU.k)("/"), eU
           }
         } finally {
-          gO = !1
+          AU = !1
         }
       }
     }
 
-    function XO(OO) {
-      var DO;
-      return (null === (DO = SO.c.values.matchReplay) || void 0 === DO ? void 0 : DO.key) === OO && pO() && !(0, uO.h)()
+    function zU(UU) {
+      var jU;
+      return (null === (jU = FU.e.values.matchReplay) || void 0 === jU ? void 0 : jU.key) === UU && fU() && !(0, KU.e)()
     }
 
-    function pO() {
+    function fU() {
       const {
-        websocketUrl: OO,
-        replay: DO
-      } = TO.gameBridge.latest("connectedGame");
-      return null !== OO && !DO
+        websocketUrl: UU,
+        replay: jU
+      } = nU.gameBridge.latest("connectedGame");
+      return null !== UU && !jU
     }
-    async function wO(OO) {
-      (0, uO.j)(!0), await (0, kO.e)(OO.bytes, OO.source), TO.gameBridge.send("setReplayPlaying", !0)
+    async function tU(UU) {
+      (0, KU.g)(!0), await (0, TU.g)(UU.bytes, UU.source), nU.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  7848: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO
+  8109: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1844),
-      IO = MO(1951),
-      uO = MO(5102),
-      kO = MO(761),
-      aO = MO(5038),
-      QO = MO(6510),
-      LO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1899),
+      pU = eU(1985),
+      KU = eU(5281),
+      TU = eU(858),
+      wU = eU(5236),
+      qU = eU(6697),
+      uU = eU(1435);
 
-    function gO(OO) {
+    function AU(UU) {
       let {
-        game: DO
-      } = OO;
-      const MO = (0, kO.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        TO = (0, aO.f)(DO, MO),
-        gO = (0, uO.h)(TO),
-        zO = void 0 !== gO.blurhash;
-      return (0, LO.jsxs)("div", {
+        game: jU
+      } = UU;
+      const eU = (0, TU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        nU = (0, wU.e)(jU, eU),
+        AU = (0, KU.i)(nU),
+        lU = void 0 !== AU.blurhash;
+      return (0, uU.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [gO.isLoading && !zO && (0, LO.jsx)(IO.c, {
+        children: [AU.isLoading && !lU && (0, uU.jsx)(pU.e, {
           loaderType: "Secondary"
-        }), !gO.failed && (null !== gO.src || zO) && (0, LO.jsx)("div", {
-          className: SO()("SchematicImage", QO.i, {
-            SchematicImageFadeIn: gO.fadeIn && !zO
+        }), !AU.failed && (null !== AU.src || lU) && (0, uU.jsx)("div", {
+          className: FU()("SchematicImage", qU.i, {
+            SchematicImageFadeIn: AU.fadeIn && !lU
           }),
-          style: (0, QO.e)(gO),
-          children: (0, LO.jsx)(QO.d, {
-            image: gO
+          style: (0, qU.f)(AU),
+          children: (0, uU.jsx)(qU.c, {
+            image: AU
           })
-        }), gO.failed && (0, LO.jsx)("div", {
+        }), AU.failed && (0, uU.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, LO.jsx)(HO.b, {
+          children: (0, uU.jsx)(OU.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38945: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  39368: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU
     });
-    var TO = MO(6977),
-      SO = MO(6963);
+    var nU = eU(7148),
+      FU = eU(7132);
 
-    function HO(OO) {
+    function OU(UU) {
       let {
-        children: DO,
-        showing: MO,
-        globallyUniqueKey: HO,
-        alwaysMountChildren: IO = !1,
-        doGameplayStartStopOnShow: uO = !0,
-        keepsMovement: kO = !1
-      } = OO;
-      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
+        children: jU,
+        showing: eU,
+        globallyUniqueKey: OU,
+        alwaysMountChildren: pU = !1,
+        doGameplayStartStopOnShow: KU = !0,
+        keepsMovement: TU = !1
+      } = UU;
+      return (0, FU.c)(!0, eU, OU, TU), (0, nU.b)(KU, eU), eU || pU ? jU : null
     }
   },
-  12892: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => PO,
-      c: () => EO,
-      f: () => zO,
-      i: () => gO
+  13196: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => WU,
+      f: () => JU,
+      j: () => lU,
+      k: () => AU
     });
-    const TO = {
+    const nU = {
       reason: "matchNotKept"
     };
-    const SO = "replays/m/",
-      HO = "A-Za-z0-9_",
-      IO = new RegExp(`^${SO.replace(/\//g,"\\/")}\\d{8}\\/[${HO}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var uO = MO(662),
-      kO = MO(1989),
-      aO = MO(102),
-      QO = MO(1415),
-      LO = MO(12899);
+    const FU = "replays/m/",
+      OU = "A-Za-z0-9_",
+      pU = new RegExp(`^${FU.replace(/\//g,"\\/")}\\d{8}\\/[${OU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var KU = eU(769),
+      TU = eU(2020),
+      wU = eU(123),
+      qU = eU(1475),
+      uU = eU(13204);
 
-    function gO() {
-      const OO = aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM);
-      return null === OO ? null : (aO.currentUrl.removeSearchParam(aO.MATCH_REPLAY_PARAM), function(OO) {
-        return "string" === typeof OO && IO.test(OO)
-      }(OO) ? OO : null)
+    function AU() {
+      const UU = wU.currentUrl.getSearchParam(wU.MATCH_REPLAY_PARAM);
+      return null === UU ? null : (wU.currentUrl.removeSearchParam(wU.MATCH_REPLAY_PARAM), function(UU) {
+        return "string" === typeof UU && pU.test(UU)
+      }(UU) ? UU : null)
     }
 
-    function zO() {
-      return aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM)
+    function lU() {
+      return wU.currentUrl.getSearchParam(wU.MATCH_REPLAY_PARAM)
     }
 
-    function EO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zO();
-      if (null === DO) return OO;
-      const MO = new URL(OO, window.location.origin);
-      return MO.searchParams.set(aO.MATCH_REPLAY_PARAM, DO), MO.pathname + MO.search + MO.hash
+    function JU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lU();
+      if (null === jU) return UU;
+      const eU = new URL(UU, window.location.origin);
+      return eU.searchParams.set(wU.MATCH_REPLAY_PARAM, jU), eU.pathname + eU.search + eU.hash
     }
-    async function PO(OO) {
-      (0, LO.l)(LO.e.matchDownloading);
+    async function WU(UU) {
+      (0, uU.f)(uU.c.matchDownloading);
       try {
         return {
-          bytes: await kO.d.getMatchReplay(await QO.userContextManager.getCurrentUserContext(), OO),
+          bytes: await TU.e.getMatchReplay(await qU.userContextManager.getCurrentUserContext(), UU),
           source: {
-            fileName: OO.slice(OO.lastIndexOf("/") + 1)
+            fileName: UU.slice(UU.lastIndexOf("/") + 1)
           }
         }
-      } catch (MO) {
-        const OO = MO instanceof uO.b && 435 === MO.httpCode && ("object" === typeof(DO = MO.responseBody) && null !== DO && DO.reason === TO.reason) ? LO.e.matchNotKept : LO.e.matchDownloadFailed;
-        throw new Error(OO.text, {
-          cause: MO
+      } catch (eU) {
+        const UU = eU instanceof KU.e && 435 === eU.httpCode && ("object" === typeof(jU = eU.responseBody) && null !== jU && jU.reason === nU.reason) ? uU.c.matchNotKept : uU.c.matchDownloadFailed;
+        throw new Error(UU.text, {
+          cause: eU
         })
       } finally {
-        (0, LO.h)(LO.e.matchDownloading)
+        (0, uU.e)(uU.c.matchDownloading)
       }
-      var DO
+      var jU
     }
   },
-  12731: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO
+  13052: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => TU
     });
-    var TO = MO(13),
-      SO = MO(2969),
-      HO = MO(1804),
-      IO = MO(1856),
-      uO = MO(6666);
-    const kO = async () => {
-      if ((0, IO.m)()) {
-        if (!0 !== await HO.NotificationProvider.showPromptPopup({
+    var nU = eU(15),
+      FU = eU(3087),
+      OU = eU(1853),
+      pU = eU(1908),
+      KU = eU(6840);
+    const TU = async () => {
+      if ((0, pU.m)()) {
+        if (!0 !== await OU.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== TO.e.get("gameState")) return
+          }).getResult() || "inGame" !== nU.e.get("gameState")) return
       }
-      const OO = await (0, uO.c)();
-      "stay" !== OO && "inGame" === TO.e.get("gameState") && ("save" === OO && (0, uO.j)(), (0, SO.f)())
+      const UU = await (0, KU.d)();
+      "stay" !== UU && "inGame" === nU.e.get("gameState") && ("save" === UU && (0, KU.g)(), (0, FU.f)())
     }
   },
-  39193: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      e: () => HO,
-      g: () => SO
+  39633: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU,
+      i: () => OU,
+      k: () => FU
     });
-    let TO = "/";
+    let nU = "/";
 
-    function SO(OO) {
-      TO = OO
+    function FU(UU) {
+      nU = UU
     }
 
-    function HO() {
-      return TO
+    function OU() {
+      return nU
     }
-    let IO = !1;
-    async function uO(OO, DO) {
-      if (!IO) {
-        IO = !0;
+    let pU = !1;
+    async function KU(UU, jU) {
+      if (!pU) {
+        pU = !0;
         try {
           const [{
-            reloadBloxd: TO
+            reloadBloxd: nU
           }, {
-            NotificationProvider: SO
-          }] = await Promise.all([Promise.resolve().then((() => MO(2341))), Promise.resolve().then((() => MO(1804)))]);
-          if (!OO || !0 === await SO.showPromptPopup({
+            NotificationProvider: FU
+          }] = await Promise.all([Promise.resolve().then((() => eU(2427))), Promise.resolve().then((() => eU(1853)))]);
+          if (!UU || !0 === await FU.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void TO(DO)
-        } catch (TO) {
-          console.error("Leaving the replay failed", TO)
+            }).getResult()) return void nU(jU)
+        } catch (nU) {
+          console.error("Leaving the replay failed", nU)
         }
-        IO = !1
+        pU = !1
       }
     }
   },
-  39190: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      e: () => IO
+  39628: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      h: () => pU
     });
-    var TO = MO(2601),
-      SO = MO(1804);
-    async function HO(OO) {
-      return !0 === await SO.NotificationProvider.showPromptPopup({
-        title: OO,
+    var nU = eU(2690),
+      FU = eU(1853);
+    async function OU(UU) {
+      return !0 === await FU.NotificationProvider.showPromptPopup({
+        title: UU,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function IO(OO) {
-      return null === TO.gameBridge.latest("connectedGame").websocketUrl || HO(OO)
+    async function pU(UU) {
+      return null === nU.gameBridge.latest("connectedGame").websocketUrl || OU(UU)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

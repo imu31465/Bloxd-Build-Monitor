@@ -1,81 +1,81 @@
 export const id = 373;
 export const ids = [373];
 export const modules = {
-  55642: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => sO
+  55902: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => SU
     });
-    var TO = MO(63),
-      SO = MO(7660),
-      HO = MO(2236),
-      IO = MO(1348),
-      uO = MO.n(IO),
-      kO = MO(1940),
-      aO = MO(1489),
-      QO = MO(7641),
-      LO = MO(7694),
-      gO = MO(7651),
-      zO = MO(7658),
-      EO = MO(1386);
+    var nU = eU(70),
+      FU = eU(7900),
+      OU = eU(2351),
+      pU = eU(1406),
+      KU = eU.n(pU),
+      TU = eU(1979),
+      wU = eU(1527),
+      qU = eU(7881),
+      uU = eU(7924),
+      AU = eU(7893),
+      lU = eU(7898),
+      JU = eU(1435);
 
-    function PO(OO) {
-      return OO.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function WU(UU) {
+      return UU.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
 
-    function xO(OO) {
-      const DO = [];
-      for (const HO of OO.split("\n")) {
-        const OO = HO.match(/^([ \t]*)([*-]|\d+\.)[ \t]+(.+)$/);
-        OO && DO.push({
-          indent: OO[1].replace(/\t/g, "  ").length,
-          marker: OO[2],
-          content: OO[3]
+    function aU(UU) {
+      const jU = [];
+      for (const OU of UU.split("\n")) {
+        const UU = OU.match(/^([ \t]*)([*-]|\d+\.)[ \t]+(.+)$/);
+        UU && jU.push({
+          indent: UU[1].replace(/\t/g, "  ").length,
+          marker: UU[2],
+          content: UU[3]
         })
       }
-      let MO = "";
-      const TO = [],
-        SO = "-" !== DO[0].marker ? "ol" : "ul";
+      let eU = "";
+      const nU = [],
+        FU = "-" !== jU[0].marker ? "ol" : "ul";
       for (const {
-          indent: HO,
-          content: IO
+          indent: OU,
+          content: pU
         }
-        of DO) {
-        for (; TO.length > 0 && HO < TO[TO.length - 1];) MO += `</${SO}></li>`, TO.pop();
-        (0 === TO.length || HO > TO[TO.length - 1]) && (TO.length > 0 && (MO = MO.replace(/<\/li>$/, "")), MO += `<${SO} class="DocsList">`, TO.push(HO)), MO += `<li class="DocsListItem">${IO}</li>`
+        of jU) {
+        for (; nU.length > 0 && OU < nU[nU.length - 1];) eU += `</${FU}></li>`, nU.pop();
+        (0 === nU.length || OU > nU[nU.length - 1]) && (nU.length > 0 && (eU = eU.replace(/<\/li>$/, "")), eU += `<${FU} class="DocsList">`, nU.push(OU)), eU += `<li class="DocsListItem">${pU}</li>`
       }
-      for (; TO.length > 0;) MO += `</${SO}>`, TO.pop(), TO.length > 0 && (MO += "</li>");
-      return MO
+      for (; nU.length > 0;) eU += `</${FU}>`, nU.pop(), nU.length > 0 && (eU += "</li>");
+      return eU
     }
-    QO.e.registerLanguage("javascript", gO.c), QO.e.registerLanguage("typescript", zO.e);
+    qU.e.registerLanguage("javascript", AU.d), qU.e.registerLanguage("typescript", lU.d);
 
-    function XO(OO, DO) {
-      const MO = PO(OO).replace(/"/g, "&quot;");
-      return `<button type="button" class="DocsCopyButton ${DO}" title="${MO}" aria-label="${MO}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    function zU(UU, jU) {
+      const eU = WU(UU).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${jU}" title="${eU}" aria-label="${eU}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
 
-    function pO(OO, DO) {
-      const MO = [],
-        TO = OO.toLowerCase(),
-        SO = DO.toLowerCase();
-      let HO = 0;
-      for (; HO < OO.length;) {
-        const IO = TO.indexOf(SO, HO);
-        if (-1 === IO) {
-          MO.push(OO.slice(HO));
+    function fU(UU, jU) {
+      const eU = [],
+        nU = UU.toLowerCase(),
+        FU = jU.toLowerCase();
+      let OU = 0;
+      for (; OU < UU.length;) {
+        const pU = nU.indexOf(FU, OU);
+        if (-1 === pU) {
+          eU.push(UU.slice(OU));
           break
         }
-        IO > HO && MO.push(OO.slice(HO, IO)), MO.push((0, EO.jsx)("mark", {
+        pU > OU && eU.push(UU.slice(OU, pU)), eU.push((0, JU.jsx)("mark", {
           className: "DocsHighlight",
-          children: OO.slice(IO, IO + DO.length)
-        }, IO)), HO = IO + DO.length
+          children: UU.slice(pU, pU + jU.length)
+        }, pU)), OU = pU + jU.length
       }
-      return MO
+      return eU
     }
-    var wO = MO(1844),
-      CO = MO(1812),
-      ZO = MO(38687),
-      KO = MO(38696);
-    const UO = {
+    var tU = eU(1899),
+      HU = eU(1863),
+      DU = eU(39120),
+      RU = eU(39122);
+    const LU = {
         clientOptions: {
           tabStep: "docsClientOptionsTab",
           tabText: "codeEditor:tutorialClientOptionsTab",
@@ -95,328 +95,328 @@ export const modules = {
           pageText: "codeEditor:tutorialCallbacks"
         }
       },
-      sO = (0, TO.memo)((function(OO) {
-        var DO, MO, IO, gO, zO, sO, AO;
+      SU = (0, nU.memo)((function(UU) {
+        var jU, eU, pU, AU, lU, SU, cU;
         let {
-          popOutDocs: RO,
-          hideDocs: jO,
-          tutorialEnabled: eO
-        } = OO;
-        const [yO, iO] = (0, TO.useState)(SO.c[0].id), YO = (0, TO.useRef)(null), WO = (0, TO.useRef)(null), [fO, NO] = (0, TO.useState)(""), [lO, dO] = (0, TO.useState)(0), [qO, hO] = (0, TO.useState)(null), [rO, cO] = (0, TO.useState)(!1), [JO, BO] = (0, TO.useState)(160), mO = (0, TO.useRef)(!1), FO = (0, TO.useRef)(null), tO = (0, ZO.j)("docsOverview"), [oO, vO] = (0, TO.useState)(0), VO = Object.values(UO).some((OO => (null === OO || void 0 === OO ? void 0 : OO.tabStep) === tO));
-        (0, TO.useEffect)((() => {
-          VO && fO.length > 0 && (NO(""), vO((OO => OO + 1)))
-        }), [VO, fO]);
-        const bO = fO.length > 0,
-          GO = (0, TO.useMemo)((() => function(OO) {
-            if (!OO) return [];
-            const DO = OO.toLowerCase(),
-              MO = [];
-            for (const TO of SO.c) {
-              const OO = TO.content.toLowerCase();
-              let SO = 0,
-                HO = -1,
-                IO = 0,
-                uO = OO.indexOf(DO, IO);
-              for (; - 1 !== uO;) - 1 === HO && (HO = uO), SO++, IO = uO + DO.length, uO = OO.indexOf(DO, IO);
-              if (0 === SO) continue;
-              const kO = Math.max(0, HO - 40),
-                aO = Math.min(TO.content.length, HO + DO.length + 40),
-                QO = (kO > 0 ? "..." : "") + TO.content.slice(kO, aO).replace(/\n/g, " ") + (aO < TO.content.length ? "..." : "");
-              MO.push({
-                doc: TO,
-                matchCount: SO,
-                snippet: QO
+          popOutDocs: NU,
+          hideDocs: XU,
+          tutorialEnabled: oU
+        } = UU;
+        const [EU, BU] = (0, nU.useState)(FU.b[0].id), ZU = (0, nU.useRef)(null), rU = (0, nU.useRef)(null), [YU, IU] = (0, nU.useState)(""), [GU, hU] = (0, nU.useState)(0), [VU, yU] = (0, nU.useState)(null), [iU, gU] = (0, nU.useState)(!1), [QU, CU] = (0, nU.useState)(160), mU = (0, nU.useRef)(!1), kU = (0, nU.useRef)(null), sU = (0, DU.k)("docsOverview"), [bU, MU] = (0, nU.useState)(0), xU = Object.values(LU).some((UU => (null === UU || void 0 === UU ? void 0 : UU.tabStep) === sU));
+        (0, nU.useEffect)((() => {
+          xU && YU.length > 0 && (IU(""), MU((UU => UU + 1)))
+        }), [xU, YU]);
+        const vU = YU.length > 0,
+          PU = (0, nU.useMemo)((() => function(UU) {
+            if (!UU) return [];
+            const jU = UU.toLowerCase(),
+              eU = [];
+            for (const nU of FU.b) {
+              const UU = nU.content.toLowerCase();
+              let FU = 0,
+                OU = -1,
+                pU = 0,
+                KU = UU.indexOf(jU, pU);
+              for (; - 1 !== KU;) - 1 === OU && (OU = KU), FU++, pU = KU + jU.length, KU = UU.indexOf(jU, pU);
+              if (0 === FU) continue;
+              const TU = Math.max(0, OU - 40),
+                wU = Math.min(nU.content.length, OU + jU.length + 40),
+                qU = (TU > 0 ? "..." : "") + nU.content.slice(TU, wU).replace(/\n/g, " ") + (wU < nU.content.length ? "..." : "");
+              eU.push({
+                doc: nU,
+                matchCount: FU,
+                snippet: qU
               })
             }
-            return MO.sort(((OO, DO) => DO.matchCount - OO.matchCount)), MO
-          }(fO)), [fO]),
-          nO = bO ? null !== (DO = null !== (MO = null === (IO = GO.find((OO => OO.doc.id === yO))) || void 0 === IO ? void 0 : IO.doc) && void 0 !== MO ? MO : null === (gO = GO[0]) || void 0 === gO ? void 0 : gO.doc) && void 0 !== DO ? DO : null : null !== (zO = SO.c.find((OO => OO.id === yO))) && void 0 !== zO ? zO : SO.c[0],
+            return eU.sort(((UU, jU) => jU.matchCount - UU.matchCount)), eU
+          }(YU)), [YU]),
+          dU = vU ? null !== (jU = null !== (eU = null === (pU = PU.find((UU => UU.doc.id === EU))) || void 0 === pU ? void 0 : pU.doc) && void 0 !== eU ? eU : null === (AU = PU[0]) || void 0 === AU ? void 0 : AU.doc) && void 0 !== jU ? jU : null : null !== (lU = FU.b.find((UU => UU.id === EU))) && void 0 !== lU ? lU : FU.b[0],
           {
-            t: OD
-          } = (0, aO.E)(),
-          DD = OD("codeEditor:copySnippet"),
-          MD = (0, TO.useMemo)((() => nO ? function(OO, DO, MO, TO) {
-            let SO = DO;
-            SO = SO.replace(/\r\n/g, "\n");
-            const HO = [];
-            SO = SO.replace(/```(\w*)\n([\s\S]*?)```/g, ((OO, DO, TO) => {
-              const SO = HO.length;
-              let IO = PO(TO);
+            t: Uj
+          } = (0, wU.P)(),
+          jj = Uj("codeEditor:copySnippet"),
+          ej = (0, nU.useMemo)((() => dU ? function(UU, jU, eU, nU) {
+            let FU = jU;
+            FU = FU.replace(/\r\n/g, "\n");
+            const OU = [];
+            FU = FU.replace(/```(\w*)\n([\s\S]*?)```/g, ((UU, jU, nU) => {
+              const FU = OU.length;
+              let pU = WU(nU);
               try {
-                IO = QO.e.highlight(TO.trimEnd(), {
-                  language: DO
+                pU = qU.e.highlight(nU.trimEnd(), {
+                  language: jU
                 }).value
-              } catch (uO) {
-                console.warn("Could not highlight documentation code block", uO)
+              } catch (KU) {
+                console.warn("Could not highlight documentation code block", KU)
               }
-              return HO.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${DO}"><code>${IO}</code></pre>${XO(MO,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${SO}\0`
-            })), SO = SO.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((DO, TO, SO) => {
-              const IO = HO.length,
-                uO = 2 === TO.length ? SO.replace(/^ (.*) $/, "$1") : SO;
-              let kO = PO(uO);
+              return OU.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${jU}"><code>${pU}</code></pre>${zU(eU,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${FU}\0`
+            })), FU = FU.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((jU, nU, FU) => {
+              const pU = OU.length,
+                KU = 2 === nU.length ? FU.replace(/^ (.*) $/, "$1") : FU;
+              let TU = WU(KU);
               try {
-                "apiReference" !== OO && "callbacks" !== OO || (kO = QO.e.highlight(uO.trimEnd().replaceAll("\\|", "|"), {
+                "apiReference" !== UU && "callbacks" !== UU || (TU = qU.e.highlight(KU.trimEnd().replaceAll("\\|", "|"), {
                   language: "typescript"
                 }).value)
-              } catch (aO) {
-                console.warn("Could not highlight documentation snippet", aO)
+              } catch (wU) {
+                console.warn("Could not highlight documentation snippet", wU)
               }
-              return HO.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${kO}</code>${XO(MO,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${IO}\0`
-            })), SO = PO(SO), SO = SO.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), SO = SO.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), SO = SO.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), SO = SO.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), SO = SO.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), SO = SO.replace(new RegExp(LO.d.source, "gm"), ((OO, DO, MO) => `<img class="DocsImage" src="${MO}" alt="${DO.replace(/"/g,"&quot;")}" loading="lazy">`)), SO = SO.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((OO, DO, MO) => MO.startsWith("#") ? `<a class="DocsAnchor" data-id="${MO}">${DO}</a>` : `<a href="${MO}" target="_blank" rel="noopener noreferrer">${DO}</a>`)), SO = SO.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((OO, DO, MO, TO) => `<table class="DocsTable"><thead><tr>${DO.split("|").slice(1,-1).map((OO=>`<th>${OO.trim()}</th>`)).join("")}</tr></thead><tbody>${TO.trim().split("\n").map((OO=>`<tr>${OO.split("|").slice(1,-1).map((OO=>`<td>${OO.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), SO = SO.replace(/(?:^[ \t]*(?:[*-]|\d+\.)[ \t]+.+(?:\n|$))+/gm, xO), SO = SO.replace(/\n{2,}/g, "\n<br/>\n");
-            for (let IO = 0; IO < HO.length; IO++) SO = SO.replace(`\0PLACEHOLDER_${IO}\0`, HO[IO]);
-            if (TO) {
-              const OO = PO(TO).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-                DO = new RegExp(OO, "gi");
-              SO = SO.replace(/([^<>]+)(?=<|$)/g, (OO => OO.replace(DO, (OO => `<mark class="DocsHighlight">${OO}</mark>`))))
+              return OU.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${TU}</code>${zU(eU,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${pU}\0`
+            })), FU = WU(FU), FU = FU.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), FU = FU.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), FU = FU.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), FU = FU.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), FU = FU.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), FU = FU.replace(new RegExp(uU.c.source, "gm"), ((UU, jU, eU) => `<img class="DocsImage" src="${eU}" alt="${jU.replace(/"/g,"&quot;")}" loading="lazy">`)), FU = FU.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((UU, jU, eU) => eU.startsWith("#") ? `<a class="DocsAnchor" data-id="${eU}">${jU}</a>` : `<a href="${eU}" target="_blank" rel="noopener noreferrer">${jU}</a>`)), FU = FU.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((UU, jU, eU, nU) => `<table class="DocsTable"><thead><tr>${jU.split("|").slice(1,-1).map((UU=>`<th>${UU.trim()}</th>`)).join("")}</tr></thead><tbody>${nU.trim().split("\n").map((UU=>`<tr>${UU.split("|").slice(1,-1).map((UU=>`<td>${UU.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), FU = FU.replace(/(?:^[ \t]*(?:[*-]|\d+\.)[ \t]+.+(?:\n|$))+/gm, aU), FU = FU.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let pU = 0; pU < OU.length; pU++) FU = FU.replace(`\0PLACEHOLDER_${pU}\0`, OU[pU]);
+            if (nU) {
+              const UU = WU(nU).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                jU = new RegExp(UU, "gi");
+              FU = FU.replace(/([^<>]+)(?=<|$)/g, (UU => UU.replace(jU, (UU => `<mark class="DocsHighlight">${UU}</mark>`))))
             }
-            return SO
-          }(nO.id, nO.content, DD, bO ? fO : void 0) : ""), [nO, DD, bO, fO]);
-        (0, TO.useEffect)((() => {
-          const OO = WO.current;
-          if (!OO) return;
-          const DO = OO => {
-            var DO, MO, TO, SO, HO;
-            const IO = null === (DO = (MO = OO.target).closest) || void 0 === DO ? void 0 : DO.call(MO, ".DocsCopyButton");
-            if (!IO) return;
-            OO.preventDefault(), OO.stopPropagation();
-            const uO = null !== (TO = null === (SO = IO.parentElement) || void 0 === SO || null === (HO = SO.querySelector("code")) || void 0 === HO ? void 0 : HO.textContent) && void 0 !== TO ? TO : "";
-            navigator.clipboard.writeText(uO.trimEnd()).then((() => {
-              IO.classList.add("Copied"), setTimeout((() => {
-                IO.classList.remove("Copied")
+            return FU
+          }(dU.id, dU.content, jj, vU ? YU : void 0) : ""), [dU, jj, vU, YU]);
+        (0, nU.useEffect)((() => {
+          const UU = rU.current;
+          if (!UU) return;
+          const jU = UU => {
+            var jU, eU, nU, FU, OU;
+            const pU = null === (jU = (eU = UU.target).closest) || void 0 === jU ? void 0 : jU.call(eU, ".DocsCopyButton");
+            if (!pU) return;
+            UU.preventDefault(), UU.stopPropagation();
+            const KU = null !== (nU = null === (FU = pU.parentElement) || void 0 === FU || null === (OU = FU.querySelector("code")) || void 0 === OU ? void 0 : OU.textContent) && void 0 !== nU ? nU : "";
+            navigator.clipboard.writeText(KU.trimEnd()).then((() => {
+              pU.classList.add("Copied"), setTimeout((() => {
+                pU.classList.remove("Copied")
               }), 1500)
-            })).catch((OO => {
-              console.warn("Could not copy documentation code", OO)
+            })).catch((UU => {
+              console.warn("Could not copy documentation code", UU)
             }))
           };
-          return OO.addEventListener("click", DO, !0), () => {
-            OO.removeEventListener("click", DO, !0)
+          return UU.addEventListener("click", jU, !0), () => {
+            UU.removeEventListener("click", jU, !0)
           }
         }), []);
-        const [TD, SD] = (0, TO.useState)(0);
-        (0, TO.useEffect)((() => {
-          if (!bO || !WO.current) return void SD(0);
-          const OO = WO.current.querySelectorAll(".DocsHighlight").length;
-          SD(OO)
-        }), [bO, MD]), (0, TO.useEffect)((() => {
-          if (null === qO || !WO.current) return;
-          hO(null);
-          const OO = WO.current.querySelectorAll(".DocsHighlight");
-          if (0 === OO.length) return;
-          const DO = Math.min(qO, OO.length - 1);
-          dO(DO), OO.forEach((OO => {
-            OO.classList.remove("DocsHighlightActive")
-          })), OO[DO].classList.add("DocsHighlightActive"), OO[DO].scrollIntoView({
+        const [nj, Fj] = (0, nU.useState)(0);
+        (0, nU.useEffect)((() => {
+          if (!vU || !rU.current) return void Fj(0);
+          const UU = rU.current.querySelectorAll(".DocsHighlight").length;
+          Fj(UU)
+        }), [vU, ej]), (0, nU.useEffect)((() => {
+          if (null === VU || !rU.current) return;
+          yU(null);
+          const UU = rU.current.querySelectorAll(".DocsHighlight");
+          if (0 === UU.length) return;
+          const jU = Math.min(VU, UU.length - 1);
+          hU(jU), UU.forEach((UU => {
+            UU.classList.remove("DocsHighlightActive")
+          })), UU[jU].classList.add("DocsHighlightActive"), UU[jU].scrollIntoView({
             block: "center",
             behavior: "smooth"
           })
-        }), [qO, MD]);
-        const HD = (0, TO.useCallback)((OO => {
-            if (!WO.current) return;
-            const DO = WO.current.querySelectorAll(".DocsHighlight");
-            if (0 === DO.length) return;
-            const MO = (lO + OO + DO.length) % DO.length;
-            dO(MO), hO(MO)
-          }), [lO]),
-          ID = (0, TO.useCallback)((OO => {
-            var DO;
-            const MO = null === (DO = UO[OO]) || void 0 === DO ? void 0 : DO.tabStep;
-            MO && MO === tO && (0, KO.e)(MO), OO !== yO ? (cO(!0), iO(OO), dO(0), WO.current && (WO.current.scrollTop = 0), bO && hO(0)) : cO(!rO)
-          }), [bO, yO, rO, tO]),
-          uD = (0, TO.useCallback)((OO => {
-            var DO;
-            const MO = Array.from((null === (DO = WO.current) || void 0 === DO ? void 0 : DO.querySelectorAll(".DocsH2, .DocsH3")) || []).find((DO => {
-              var MO;
-              return null === (MO = DO.textContent) || void 0 === MO ? void 0 : MO.includes(OO)
+        }), [VU, ej]);
+        const Oj = (0, nU.useCallback)((UU => {
+            if (!rU.current) return;
+            const jU = rU.current.querySelectorAll(".DocsHighlight");
+            if (0 === jU.length) return;
+            const eU = (GU + UU + jU.length) % jU.length;
+            hU(eU), yU(eU)
+          }), [GU]),
+          pj = (0, nU.useCallback)((UU => {
+            var jU;
+            const eU = null === (jU = LU[UU]) || void 0 === jU ? void 0 : jU.tabStep;
+            eU && eU === sU && (0, RU.c)(eU), UU !== EU ? (gU(!0), BU(UU), hU(0), rU.current && (rU.current.scrollTop = 0), vU && yU(0)) : gU(!iU)
+          }), [vU, EU, iU, sU]),
+          Kj = (0, nU.useCallback)((UU => {
+            var jU;
+            const eU = Array.from((null === (jU = rU.current) || void 0 === jU ? void 0 : jU.querySelectorAll(".DocsH2, .DocsH3")) || []).find((jU => {
+              var eU;
+              return null === (eU = jU.textContent) || void 0 === eU ? void 0 : eU.includes(UU)
             }));
-            MO && MO.scrollIntoView({
+            eU && eU.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
-          }), [WO]),
-          kD = (0, TO.useCallback)((OO => {
-            var DO, MO;
-            const TO = null !== (DO = null === (MO = YO.current) || void 0 === MO ? void 0 : MO.clientWidth) && void 0 !== DO ? DO : window.innerWidth,
-              SO = Math.max(120, TO - 200);
-            return Math.min(Math.max(OO, 120), SO)
+          }), [rU]),
+          Tj = (0, nU.useCallback)((UU => {
+            var jU, eU;
+            const nU = null !== (jU = null === (eU = ZU.current) || void 0 === eU ? void 0 : eU.clientWidth) && void 0 !== jU ? jU : window.innerWidth,
+              FU = Math.max(120, nU - 200);
+            return Math.min(Math.max(UU, 120), FU)
           }), []),
-          aD = (0, TO.useCallback)((() => {
-            var OO;
-            mO.current && (mO.current = !1, null === (OO = YO.current) || void 0 === OO || OO.classList.remove("DocsSidebarResizing"))
+          wj = (0, nU.useCallback)((() => {
+            var UU;
+            mU.current && (mU.current = !1, null === (UU = ZU.current) || void 0 === UU || UU.classList.remove("DocsSidebarResizing"))
           }), []),
-          QD = (0, TO.useCallback)((OO => {
-            var DO;
-            OO.preventDefault(), mO.current = !0, null === (DO = YO.current) || void 0 === DO || DO.classList.add("DocsSidebarResizing")
+          qj = (0, nU.useCallback)((UU => {
+            var jU;
+            UU.preventDefault(), mU.current = !0, null === (jU = ZU.current) || void 0 === jU || jU.classList.add("DocsSidebarResizing")
           }), []);
-        (0, TO.useEffect)((() => {
-          const OO = YO.current,
-            DO = OO => {
-              if (!mO.current || !YO.current) return;
-              const DO = YO.current.getBoundingClientRect().left;
-              BO(kD(OO.clientX - DO))
+        (0, nU.useEffect)((() => {
+          const UU = ZU.current,
+            jU = UU => {
+              if (!mU.current || !ZU.current) return;
+              const jU = ZU.current.getBoundingClientRect().left;
+              CU(Tj(UU.clientX - jU))
             };
-          return window.addEventListener("mousemove", DO), window.addEventListener("mouseup", aD), () => {
-            window.removeEventListener("mousemove", DO), window.removeEventListener("mouseup", aD), null === OO || void 0 === OO || OO.classList.remove("DocsSidebarResizing")
+          return window.addEventListener("mousemove", jU), window.addEventListener("mouseup", wj), () => {
+            window.removeEventListener("mousemove", jU), window.removeEventListener("mouseup", wj), null === UU || void 0 === UU || UU.classList.remove("DocsSidebarResizing")
           }
-        }), [kD, aD]);
-        const LD = (0, TO.useCallback)((OO => {
-          if (OO) {
-            const [DO, MO] = OO.slice(1).split("-");
-            MO && (FO.current = {
-              docId: DO,
-              subsection: MO
-            }), DO && ID(DO)
+        }), [Tj, wj]);
+        const uj = (0, nU.useCallback)((UU => {
+          if (UU) {
+            const [jU, eU] = UU.slice(1).split("-");
+            eU && (kU.current = {
+              docId: jU,
+              subsection: eU
+            }), jU && pj(jU)
           }
-        }), [ID]);
-        (0, TO.useEffect)((() => {
-          const OO = FO.current;
-          OO && yO === OO.docId && (setTimeout((() => {
-            uD(OO.subsection)
-          }), 0), FO.current = null)
-        })), (0, TO.useEffect)((() => {
-          if (!WO.current) return;
-          WO.current.querySelectorAll("a.DocsAnchor").forEach((OO => {
-            OO.addEventListener("click", (DO => {
-              DO.preventDefault(), LD(OO.dataset.id)
+        }), [pj]);
+        (0, nU.useEffect)((() => {
+          const UU = kU.current;
+          UU && EU === UU.docId && (setTimeout((() => {
+            Kj(UU.subsection)
+          }), 0), kU.current = null)
+        })), (0, nU.useEffect)((() => {
+          if (!rU.current) return;
+          rU.current.querySelectorAll("a.DocsAnchor").forEach((UU => {
+            UU.addEventListener("click", (jU => {
+              jU.preventDefault(), uj(UU.dataset.id)
             }))
           }))
-        }), [yO, LD]);
-        const gD = Object.values(UO).find((OO => (null === OO || void 0 === OO ? void 0 : OO.pageStep) === tO));
-        return (0, EO.jsx)(ZO.i, {
+        }), [EU, uj]);
+        const Aj = Object.values(LU).find((UU => (null === UU || void 0 === UU ? void 0 : UU.pageStep) === sU));
+        return (0, JU.jsx)(DU.j, {
           tutorial: "docsOverview",
-          step: null !== (sO = null === gD || void 0 === gD ? void 0 : gD.pageStep) && void 0 !== sO ? sO : "docsPanel",
-          text: OD(null !== (AO = null === gD || void 0 === gD ? void 0 : gD.pageText) && void 0 !== AO ? AO : "codeEditor:tutorialDocsPanel"),
-          enabled: eO,
+          step: null !== (SU = null === Aj || void 0 === Aj ? void 0 : Aj.pageStep) && void 0 !== SU ? SU : "docsPanel",
+          text: Uj(null !== (cU = null === Aj || void 0 === Aj ? void 0 : Aj.pageText) && void 0 !== cU ? cU : "codeEditor:tutorialDocsPanel"),
+          enabled: oU,
           placement: "left",
-          onPrevious: gD ? void 0 : jO,
-          children: (0, EO.jsxs)("div", {
+          onPrevious: Aj ? void 0 : XU,
+          children: (0, JU.jsxs)("div", {
             className: "DocsPanel",
-            ref: YO,
-            children: [(0, EO.jsx)("div", {
+            ref: ZU,
+            children: [(0, JU.jsx)("div", {
               className: "DocsPanelHeader",
               "data-panel-drag": !0,
-              children: (0, EO.jsx)("span", {
+              children: (0, JU.jsx)("span", {
                 className: "DocsPanelTitle",
-                children: OD("general:docs")
+                children: Uj("general:docs")
               })
-            }), (0, EO.jsxs)("div", {
+            }), (0, JU.jsxs)("div", {
               className: "DocsPanelBody",
-              children: [(0, EO.jsxs)("div", {
+              children: [(0, JU.jsxs)("div", {
                 className: "DocsSidebar",
                 style: {
-                  width: JO,
-                  minWidth: JO,
-                  maxWidth: JO
+                  width: QU,
+                  minWidth: QU,
+                  maxWidth: QU
                 },
-                children: [(0, EO.jsx)(HO.b, {
+                children: [(0, JU.jsx)(OU.c, {
                   className: "DocsSearch",
                   placeholderText: "\ud83d\udd0e Search docs...",
-                  onValueChange: OO => {
-                    NO(OO), dO(0), hO(0)
+                  onValueChange: UU => {
+                    IU(UU), hU(0), yU(0)
                   }
-                }, oO), (0, EO.jsx)("div", {
+                }, bU), (0, JU.jsx)("div", {
                   className: "DocsNavList",
-                  children: bO ? GO.map((OO => (0, EO.jsxs)("div", {
-                    className: uO()("DocsNavItem", "SearchResult", {
-                      Active: OO.doc.id === (null === nO || void 0 === nO ? void 0 : nO.id)
+                  children: vU ? PU.map((UU => (0, JU.jsxs)("div", {
+                    className: KU()("DocsNavItem", "SearchResult", {
+                      Active: UU.doc.id === (null === dU || void 0 === dU ? void 0 : dU.id)
                     }),
                     "data-pad-focusable": !0,
                     onClick: () => {
-                      ID(OO.doc.id)
+                      pj(UU.doc.id)
                     },
-                    children: [(0, EO.jsxs)("div", {
+                    children: [(0, JU.jsxs)("div", {
                       className: "SearchResultTitle",
-                      children: [OO.doc.title, (0, EO.jsx)("span", {
+                      children: [UU.doc.title, (0, JU.jsx)("span", {
                         className: "SearchResultCount",
-                        children: OO.matchCount
+                        children: UU.matchCount
                       })]
-                    }), (0, EO.jsx)("div", {
+                    }), (0, JU.jsx)("div", {
                       className: "SearchResultSnippet",
-                      children: pO(OO.snippet, fO)
+                      children: fU(UU.snippet, YU)
                     })]
-                  }, OO.doc.id))) : SO.c.map((OO => {
-                    const DO = (0, EO.jsxs)("div", {
-                        className: uO()("DocsNavItem", {
-                          Active: OO.id === (null === nO || void 0 === nO ? void 0 : nO.id)
+                  }, UU.doc.id))) : FU.b.map((UU => {
+                    const jU = (0, JU.jsxs)("div", {
+                        className: KU()("DocsNavItem", {
+                          Active: UU.id === (null === dU || void 0 === dU ? void 0 : dU.id)
                         }),
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          ID(OO.id)
+                          pj(UU.id)
                         },
-                        children: [(0, EO.jsx)("span", {
+                        children: [(0, JU.jsx)("span", {
                           className: "DocsNavItemTitle",
-                          children: OO.title
-                        }), OO.subsections && OO.id === (null === nO || void 0 === nO ? void 0 : nO.id) && rO && (0, EO.jsx)("span", {
+                          children: UU.title
+                        }), UU.subsections && UU.id === (null === dU || void 0 === dU ? void 0 : dU.id) && iU && (0, JU.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, EO.jsx)(wO.b, {
+                          children: (0, JU.jsx)(tU.c, {
                             name: "angle-down"
                           })
-                        }), OO.subsections && (OO.id !== (null === nO || void 0 === nO ? void 0 : nO.id) || !rO) && (0, EO.jsx)("span", {
+                        }), UU.subsections && (UU.id !== (null === dU || void 0 === dU ? void 0 : dU.id) || !iU) && (0, JU.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, EO.jsx)(wO.b, {
+                          children: (0, JU.jsx)(tU.c, {
                             name: "angle-up"
                           })
                         })]
                       }),
-                      MO = UO[OO.id];
-                    return (0, EO.jsxs)(TO.Fragment, {
-                      children: [MO && (0, EO.jsx)(ZO.i, {
+                      eU = LU[UU.id];
+                    return (0, JU.jsxs)(nU.Fragment, {
+                      children: [eU && (0, JU.jsx)(DU.j, {
                         tutorial: "docsOverview",
-                        step: MO.tabStep,
-                        text: OD(MO.tabText),
-                        enabled: eO,
+                        step: eU.tabStep,
+                        text: Uj(eU.tabText),
+                        enabled: oU,
                         placement: "left",
                         waitForClick: !0,
-                        children: DO
-                      }), !MO && DO, rO && OO.subsections && OO.id === (null === nO || void 0 === nO ? void 0 : nO.id) && OO.subsections.map((OO => (0, EO.jsx)("div", {
+                        children: jU
+                      }), !eU && jU, iU && UU.subsections && UU.id === (null === dU || void 0 === dU ? void 0 : dU.id) && UU.subsections.map((UU => (0, JU.jsx)("div", {
                         className: "DocsNavItem DocsSubsection",
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          uD(OO)
+                          Kj(UU)
                         },
-                        children: OO
-                      }, OO)))]
-                    }, OO.id)
+                        children: UU
+                      }, UU)))]
+                    }, UU.id)
                   }))
-                }), (0, EO.jsx)("div", {
+                }), (0, JU.jsx)("div", {
                   className: "DocsSidebarButtonContainer",
-                  children: (0, EO.jsx)(CO.d, {
-                    tooltipInner: OD("codeEditor:popOutDocsTooltip"),
+                  children: (0, JU.jsx)(HU.f, {
+                    tooltipInner: Uj("codeEditor:popOutDocsTooltip"),
                     placement: "top",
-                    children: (0, EO.jsx)(kO.f, {
+                    children: (0, JU.jsx)(TU.f, {
                       className: "DocsSidebarButton",
-                      onClick: RO,
-                      children: OD("codeEditor:popOutDocs")
+                      onClick: NU,
+                      children: Uj("codeEditor:popOutDocs")
                     })
                   })
                 })]
-              }), (0, EO.jsx)("div", {
+              }), (0, JU.jsx)("div", {
                 className: "DocsSidebarResizeHandle",
-                onMouseDown: QD
-              }), (0, EO.jsxs)("div", {
+                onMouseDown: qj
+              }), (0, JU.jsxs)("div", {
                 className: "DocsContentWrapper",
-                children: [bO && TD > 0 && (0, EO.jsxs)("div", {
+                children: [vU && nj > 0 && (0, JU.jsxs)("div", {
                   className: "DocsMatchNav",
-                  children: [(0, EO.jsxs)("span", {
+                  children: [(0, JU.jsxs)("span", {
                     className: "DocsMatchNavLabel",
-                    children: [lO + 1, " / ", TD]
-                  }), (0, EO.jsx)("button", {
+                    children: [GU + 1, " / ", nj]
+                  }), (0, JU.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      HD(-1)
+                      Oj(-1)
                     },
                     children: "\u25b2"
-                  }), (0, EO.jsx)("button", {
+                  }), (0, JU.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      HD(1)
+                      Oj(1)
                     },
                     children: "\u25bc"
                   })]
-                }), (0, EO.jsx)("div", {
+                }), (0, JU.jsx)("div", {
                   className: "DocsContent",
-                  ref: WO,
+                  ref: rU,
                   dangerouslySetInnerHTML: {
-                    __html: MD
+                    __html: ej
                   }
                 })]
               })]
@@ -427,4 +427,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

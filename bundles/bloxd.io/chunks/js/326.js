@@ -1,68 +1,68 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  41738: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      PartyStripFigures: () => CO
+  42129: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      PartyStripFigures: () => HU
     });
-    var TO = MO(63),
-      SO = MO(7195),
-      HO = MO(39046),
-      IO = MO(41745),
-      uO = MO(41771),
-      kO = MO(7172),
-      aO = MO(41194),
-      QO = MO(41204),
-      LO = MO(7188);
+    var nU = eU(70),
+      FU = eU(7361),
+      OU = eU(39472),
+      pU = eU(42137),
+      KU = eU(42168),
+      TU = eU(7344),
+      wU = eU(41626),
+      qU = eU(41639),
+      uU = eU(7355);
 
-    function gO(OO) {
-      return (0, aO.d)(OO)
+    function AU(UU) {
+      return (0, wU.d)(UU)
     }
-    class zO {
-      constructor(OO, DO, MO) {
-        this.container = OO, this.onDone = MO, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.fL = () => {
+    class lU {
+      constructor(UU, jU, eU) {
+        this.container = UU, this.onDone = eU, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.yu = () => {
           this.frame++;
-          let OO = !1,
-            DO = 0;
-          if (this.keys.forEach(((MO, TO) => {
-              var SO;
-              if (void 0 !== LO.h.current().still(MO)) return;
-              DO++;
-              const HO = function(OO, DO, MO) {
-                const TO = OO.getBoundingClientRect(),
-                  SO = TO.left + DO * TO.width / MO,
-                  HO = TO.left + (DO + 1) * TO.width / MO,
-                  IO = (SO + HO) / 2;
-                let uO = null;
-                for (const PO of OO.querySelectorAll("canvas")) {
-                  const OO = PO.getBoundingClientRect();
-                  "hidden" === PO.style.visibility || 0 === OO.width || IO < OO.left || IO >= OO.right || (null === uO || Math.abs(OO.left + OO.width / 2 - IO) < Math.abs(uO.rect.left + uO.rect.width / 2 - IO)) && (uO = {
-                    canvas: PO,
-                    rect: OO
+          let UU = !1,
+            jU = 0;
+          if (this.keys.forEach(((eU, nU) => {
+              var FU;
+              if (void 0 !== uU.e.current().still(eU)) return;
+              jU++;
+              const OU = function(UU, jU, eU) {
+                const nU = UU.getBoundingClientRect(),
+                  FU = nU.left + jU * nU.width / eU,
+                  OU = nU.left + (jU + 1) * nU.width / eU,
+                  pU = (FU + OU) / 2;
+                let KU = null;
+                for (const WU of UU.querySelectorAll("canvas")) {
+                  const UU = WU.getBoundingClientRect();
+                  "hidden" === WU.style.visibility || 0 === UU.width || pU < UU.left || pU >= UU.right || (null === KU || Math.abs(UU.left + UU.width / 2 - pU) < Math.abs(KU.rect.left + KU.rect.width / 2 - pU)) && (KU = {
+                    canvas: WU,
+                    rect: UU
                   })
                 }
-                if (null === uO) return null;
+                if (null === KU) return null;
                 const {
-                  canvas: kO,
-                  rect: aO
-                } = uO, QO = kO.width / aO.width, LO = Math.max(aO.top, TO.top), gO = Math.min(aO.bottom, TO.bottom), zO = Math.round((Math.max(aO.left, SO) - aO.left) * QO), EO = Math.round((LO - aO.top) * QO);
+                  canvas: TU,
+                  rect: wU
+                } = KU, qU = TU.width / wU.width, uU = Math.max(wU.top, nU.top), AU = Math.min(wU.bottom, nU.bottom), lU = Math.round((Math.max(wU.left, FU) - wU.left) * qU), JU = Math.round((uU - wU.top) * qU);
                 return {
-                  canvas: kO,
-                  x: zO,
-                  y: EO,
-                  width: Math.round((Math.min(aO.right, HO) - aO.left) * QO) - zO,
-                  height: Math.round((gO - aO.top) * QO) - EO
+                  canvas: TU,
+                  x: lU,
+                  y: JU,
+                  width: Math.round((Math.min(wU.right, OU) - wU.left) * qU) - lU,
+                  height: Math.round((AU - wU.top) * qU) - JU
                 }
-              }(this.container, TO, this.keys.length);
-              if (null === HO) return void this.shownSince.delete(TO);
-              const IO = null !== (SO = this.shownSince.get(TO)) && void 0 !== SO ? SO : this.frame;
-              if (this.shownSince.set(TO, IO), OO || this.frame - IO < 20) return;
-              OO = !0;
-              const uO = (0, QO.g)(HO);
-              null !== uO ? (LO.h.keep(MO, uO), DO--) : this.shownSince.set(TO, this.frame)
-            })), 0 === DO) return this.stop(), void this.onDone();
-          this.cancelFrame = gO(this.fL)
-        }, this.keys = (0, LO.e)(DO), this.endAfter(6e4), this.cancelFrame = gO(this.fL)
+              }(this.container, nU, this.keys.length);
+              if (null === OU) return void this.shownSince.delete(nU);
+              const pU = null !== (FU = this.shownSince.get(nU)) && void 0 !== FU ? FU : this.frame;
+              if (this.shownSince.set(nU, pU), UU || this.frame - pU < 20) return;
+              UU = !0;
+              const KU = (0, qU.i)(OU);
+              null !== KU ? (uU.e.keep(eU, KU), jU--) : this.shownSince.set(nU, this.frame)
+            })), 0 === jU) return this.stop(), void this.onDone();
+          this.cancelFrame = AU(this.yu)
+        }, this.keys = (0, uU.d)(jU), this.endAfter(6e4), this.cancelFrame = AU(this.yu)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,212 +70,212 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(OO) {
+      endAfter(UU) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), OO))
+        }), UU))
       }
     }
-    var EO = MO(4513),
-      PO = MO(3271),
-      xO = MO(390),
-      XO = MO(4887);
+    var JU = eU(4660),
+      WU = eU(3373),
+      aU = eU(474),
+      zU = eU(5053);
 
-    function pO(OO, DO) {
-      const [MO, SO] = (0, TO.useState)(new Map), HO = (0, TO.useRef)(OO);
-      HO.current = OO;
-      const IO = JSON.stringify(OO.map((OO => OO.name)));
-      return (0, TO.useEffect)((() => {
-        const OO = HO.current.map((OO => OO.name)).filter((OO => "" !== OO));
-        if (!DO || 0 === OO.length) return;
-        const MO = new Set,
-          TO = (OO, DO) => {
-            const TO = setTimeout((() => {
-              MO.delete(TO), DO()
-            }), OO);
-            MO.add(TO)
+    function fU(UU, jU) {
+      const [eU, FU] = (0, nU.useState)(new Map), OU = (0, nU.useRef)(UU);
+      OU.current = UU;
+      const pU = JSON.stringify(UU.map((UU => UU.name)));
+      return (0, nU.useEffect)((() => {
+        const UU = OU.current.map((UU => UU.name)).filter((UU => "" !== UU));
+        if (!jU || 0 === UU.length) return;
+        const eU = new Set,
+          nU = (UU, jU) => {
+            const nU = setTimeout((() => {
+              eU.delete(nU), jU()
+            }), UU);
+            eU.add(nU)
           },
-          IO = OO => {
-            TO(2e4 + 2e4 * Math.random(), (() => {
-              const DO = HO.current.find((DO => DO.name === OO));
-              if (void 0 === DO) return;
-              if (document.hidden) return void IO(OO);
-              const MO = (0, xO.kc)(function(OO) {
-                const DO = (0, EO.j)(OO.cosmetics.emote);
-                return DO.length > 0 ? DO : PO.f
-              }(DO));
-              SO((DO => new Map(DO).set(OO, MO))), TO((0, XO.c)(MO) + 250, (() => {
-                SO((DO => {
-                  const MO = new Map(DO);
-                  return MO.delete(OO), MO
-                })), IO(OO)
+          pU = UU => {
+            nU(2e4 + 2e4 * Math.random(), (() => {
+              const jU = OU.current.find((jU => jU.name === UU));
+              if (void 0 === jU) return;
+              if (document.hidden) return void pU(UU);
+              const eU = (0, aU.$b)(function(UU) {
+                const jU = (0, JU.l)(UU.cosmetics.emote);
+                return jU.length > 0 ? jU : WU.d
+              }(jU));
+              FU((jU => new Map(jU).set(UU, eU))), nU((0, zU.d)(eU) + 250, (() => {
+                FU((jU => {
+                  const eU = new Map(jU);
+                  return eU.delete(UU), eU
+                })), pU(UU)
               }))
             }))
           };
-        for (const DO of OO) IO(DO);
+        for (const jU of UU) pU(jU);
         return () => {
-          for (const OO of MO) clearTimeout(OO);
-          SO(new Map)
+          for (const UU of eU) clearTimeout(UU);
+          FU(new Map)
         }
-      }), [DO, IO]), (0, TO.useMemo)((() => {
-        if (0 !== MO.size) return OO.map((OO => {
-          var DO;
-          return null !== (DO = MO.get(OO.name)) && void 0 !== DO ? DO : null
+      }), [jU, pU]), (0, nU.useMemo)((() => {
+        if (0 !== eU.size) return UU.map((UU => {
+          var jU;
+          return null !== (jU = eU.get(UU.name)) && void 0 !== jU ? jU : null
         }))
-      }), [OO, MO])
+      }), [UU, eU])
     }
-    var wO = MO(1386);
-    const CO = (0, TO.memo)((function(OO) {
+    var tU = eU(1435);
+    const HU = (0, nU.memo)((function(UU) {
       let {
-        people: DO,
-        onShown: MO,
-        onStills: aO
-      } = OO;
-      const QO = (0, TO.useRef)(null),
-        LO = (0, TO.useRef)(MO);
-      LO.current = MO;
-      const gO = (0, TO.useRef)(!1),
-        EO = (0, TO.useRef)(null),
-        PO = DO.map((OO => Object.entries((0, SO.j)(OO.cosmetics)))),
-        xO = JSON.stringify(PO),
-        XO = (0, TO.useMemo)((() => {
-          const OO = PO.map(((OO, DO) => ({
-            cosmetics: OO,
-            size: 0 === DO ? kO.f : kO.j,
-            lK: null,
-            animation: IO.g,
-            lift: kO.c
+        people: jU,
+        onShown: eU,
+        onStills: wU
+      } = UU;
+      const qU = (0, nU.useRef)(null),
+        uU = (0, nU.useRef)(eU);
+      uU.current = eU;
+      const AU = (0, nU.useRef)(!1),
+        JU = (0, nU.useRef)(null),
+        WU = jU.map((UU => Object.entries((0, FU.l)(UU.cosmetics)))),
+        aU = JSON.stringify(WU),
+        zU = (0, nU.useMemo)((() => {
+          const UU = WU.map(((UU, jU) => ({
+            cosmetics: UU,
+            size: 0 === jU ? TU.c : TU.f,
+            yN: null,
+            animation: pU.g,
+            lift: TU.b
           })));
           return {
-            figures: OO,
-            shown: OO.map((() => !0)),
+            figures: UU,
+            shown: UU.map((() => !0)),
             onDrawn: () => {
-              var OO, DO;
-              gO.current = !0, null === (OO = EO.current) || void 0 === OO || OO.drawn(), null === (DO = LO.current) || void 0 === DO || DO.call(LO, !0)
+              var UU, jU;
+              AU.current = !0, null === (UU = JU.current) || void 0 === UU || UU.drawn(), null === (jU = uU.current) || void 0 === jU || jU.call(uU, !0)
             }
           }
-        }), [xO]),
-        CO = void 0 !== aO,
-        ZO = pO(DO, !CO),
-        KO = (0, TO.useMemo)((() => void 0 === ZO ? XO : {
-          ...XO,
-          emotes: ZO
-        }), [XO, ZO]);
-      return (0, uO.b)(QO, HO.h, KO), (0, TO.useEffect)((() => {
-        var OO;
-        gO.current = !1, null === (OO = LO.current) || void 0 === OO || OO.call(LO, !1)
-      }), [XO]), (0, TO.useEffect)((() => {
-        if (!CO) return;
-        const OO = new zO(QO.current, DO, aO);
-        return gO.current && OO.drawn(), EO.current = OO, () => {
-          OO.stop(), EO.current = null
+        }), [aU]),
+        HU = void 0 !== wU,
+        DU = fU(jU, !HU),
+        RU = (0, nU.useMemo)((() => void 0 === DU ? zU : {
+          ...zU,
+          emotes: DU
+        }), [zU, DU]);
+      return (0, KU.e)(qU, OU.d, RU), (0, nU.useEffect)((() => {
+        var UU;
+        AU.current = !1, null === (UU = uU.current) || void 0 === UU || UU.call(uU, !1)
+      }), [zU]), (0, nU.useEffect)((() => {
+        if (!HU) return;
+        const UU = new lU(qU.current, jU, wU);
+        return AU.current && UU.drawn(), JU.current = UU, () => {
+          UU.stop(), JU.current = null
         }
-      }), [CO, xO]), (0, wO.jsx)("div", {
+      }), [HU, aU]), (0, tU.jsx)("div", {
         className: "PartyStripFigures",
-        ref: QO
+        ref: qU
       })
     }))
   },
-  41771: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  42168: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU
     });
-    var TO = MO(63),
-      SO = MO(5591);
+    var nU = eU(70),
+      FU = eU(5792);
 
-    function HO(OO, DO, MO) {
-      const HO = (0, TO.useRef)(null),
+    function OU(UU, jU, eU) {
+      const OU = (0, nU.useRef)(null),
         {
-          width: IO,
-          height: uO
-        } = (0, SO.b)(OO);
-      (0, TO.useEffect)((() => {
-        const MO = DO(OO.current);
-        return HO.current = MO, () => {
-          MO.close(), HO.current = null
+          width: pU,
+          height: KU
+        } = (0, FU.e)(UU);
+      (0, nU.useEffect)((() => {
+        const eU = jU(UU.current);
+        return OU.current = eU, () => {
+          eU.close(), OU.current = null
         }
-      }), [OO, DO]), (0, TO.useEffect)((() => {
-        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
-      }), [IO, uO]), (0, TO.useEffect)((() => {
-        HO.current.show(MO)
-      }), [MO])
+      }), [UU, jU]), (0, nU.useEffect)((() => {
+        pU <= 0 || KU <= 0 || OU.current.resize(pU, KU)
+      }), [pU, KU]), (0, nU.useEffect)((() => {
+        OU.current.show(eU)
+      }), [eU])
     }
   },
-  41745: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      e: () => LO,
-      g: () => kO
+  42137: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU,
+      e: () => uU,
+      g: () => TU
     });
-    var TO = MO(41754),
-      SO = MO(41749);
+    var nU = eU(42146),
+      FU = eU(42143);
 
-    function HO(OO, DO) {
-      let [MO, TO, SO] = OO;
-      return [0, .5, 1].map((OO => ({
-        timeFraction: OO,
+    function OU(UU, jU) {
+      let [eU, nU, FU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
         rotation: {
-          zT: "catmull-rom-spline",
-          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
+          tn: "catmull-rom-spline",
+          point: [eU, nU, FU + (.5 === UU ? jU : 0)]
         }
       })))
     }
 
-    function IO(OO, DO, MO) {
+    function pU(UU, jU, eU) {
       return {
-        uT: 3200,
+        un: 3200,
         loop: !0,
-        aT: {
+        Wn: {
           Root: {
-            timeline: [0, .5, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
               position: {
-                zT: "catmull-rom-spline",
-                point: [0, .5 === OO ? .18 : 0, 0]
+                tn: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
               rotation: {
-                zT: "catmull-rom-spline",
-                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
+                tn: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: HO(OO, MO)
+            timeline: OU(UU, eU)
           },
           ArmRightMesh: {
-            timeline: HO(DO, -MO)
+            timeline: OU(jU, -eU)
           }
         }
       }
     }
-    const uO = IO([0, 0, 0], [0, 0, 0], .07),
-      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
-      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
-      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
+    const KU = pU([0, 0, 0], [0, 0, 0], .07),
+      TU = (0, FU.c)((0, nU.f)(KU), "mobIdle"),
+      wU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      qU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      uU = (0, FU.c)((0, nU.f)(wU), "gunReady"),
+      AU = (0, FU.c)((0, nU.f)(qU), "gunAimed")
   },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
+  42143: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      g: () => OU
     });
-    const TO = new WeakMap;
+    const nU = new WeakMap;
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function FU(UU, jU) {
+      return nU.set(UU, jU), UU
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
+    function OU(UU) {
+      var jU;
+      return null !== (jU = nU.get(UU)) && void 0 !== jU ? jU : null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

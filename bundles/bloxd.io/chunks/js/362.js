@@ -1,80 +1,80 @@
 export const id = 362;
 export const ids = [362];
 export const modules = {
-  45565: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO,
-      i: () => TO,
-      l: () => aO,
-      m: () => SO,
-      n: () => IO,
-      q: () => uO,
-      t: () => kO
+  45863: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => uU,
+      e: () => nU,
+      i: () => wU,
+      l: () => FU,
+      o: () => pU,
+      s: () => KU,
+      u: () => TU
     });
-    const TO = 1.001,
-      SO = .501,
-      HO = .025,
-      IO = .75,
-      uO = .375,
-      kO = 1 - (1 - IO) / (1 - uO);
-    const aO = .08,
-      QO = 4;
+    const nU = 1.001,
+      FU = .501,
+      OU = .025,
+      pU = .75,
+      KU = .375,
+      TU = 1 - (1 - pU) / (1 - KU);
+    const wU = .08,
+      qU = 4;
 
-    function LO() {
-      const OO = SO,
-        DO = HO,
-        MO = OO - DO / 2,
-        TO = (2 * OO - 2 * DO) / (2 * QO - 1),
-        IO = [];
-      for (const SO of [-MO, MO])
-        for (const HO of [-MO, MO])
-          for (let MO = 0; MO < QO; MO++) {
-            const uO = -OO + DO + TO * (2 * MO + .5);
-            IO.push([TO, DO, DO, uO, SO, HO]), IO.push([DO, TO, DO, SO, uO, HO]), IO.push([DO, DO, TO, SO, HO, uO])
+    function uU() {
+      const UU = FU,
+        jU = OU,
+        eU = UU - jU / 2,
+        nU = (2 * UU - 2 * jU) / (2 * qU - 1),
+        pU = [];
+      for (const FU of [-eU, eU])
+        for (const OU of [-eU, eU])
+          for (let eU = 0; eU < qU; eU++) {
+            const KU = -UU + jU + nU * (2 * eU + .5);
+            pU.push([nU, jU, jU, KU, FU, OU]), pU.push([jU, nU, jU, FU, KU, OU]), pU.push([jU, jU, nU, FU, OU, KU])
           }
-      for (const SO of [-MO, MO])
-        for (const OO of [-MO, MO])
-          for (const TO of [-MO, MO]) IO.push([DO, DO, DO, SO, OO, TO]);
-      return IO
+      for (const FU of [-eU, eU])
+        for (const UU of [-eU, eU])
+          for (const nU of [-eU, eU]) pU.push([jU, jU, jU, FU, UU, nU]);
+      return pU
     }
   },
-  45603: (OO, DO, MO) => {
-    MO.d(DO, {
-      D: () => UO,
-      E: () => ZO,
-      F: () => CO,
-      J: () => gO,
-      K: () => PO,
-      O: () => XO,
-      Q: () => SO,
-      c: () => QO,
-      e: () => kO,
-      h: () => wO,
-      l: () => aO,
-      o: () => uO,
-      q: () => IO,
-      s: () => HO,
-      v: () => zO,
-      z: () => KO
+  45903: (UU, jU, eU) => {
+    eU.d(jU, {
+      C: () => LU,
+      D: () => DU,
+      G: () => HU,
+      J: () => AU,
+      L: () => WU,
+      P: () => zU,
+      R: () => FU,
+      b: () => qU,
+      c: () => TU,
+      f: () => tU,
+      j: () => wU,
+      l: () => KU,
+      p: () => pU,
+      t: () => OU,
+      x: () => lU,
+      y: () => RU
     });
-    var TO = MO(9671);
+    var nU = eU(10025);
 
-    function SO(OO) {
-      return Math.floor(OO).toLocaleString("en-US")
+    function FU(UU) {
+      return Math.floor(UU).toLocaleString("en-US")
     }
-    const HO = 2e3,
-      IO = .005,
-      uO = .001,
-      kO = 2,
-      aO = "Fluid Tank",
-      QO = "Coolant Mixer",
-      LO = 144;
+    const OU = 2e3,
+      pU = .005,
+      KU = .001,
+      TU = 2,
+      wU = "Fluid Tank",
+      qU = "Coolant Mixer",
+      uU = 144;
 
-    function gO(OO) {
-      const DO = OO.split("|")[0];
-      return (0, TO.l)(DO) ? DO === TO.d ? "cryo" : "water" : null
+    function AU(UU) {
+      const jU = UU.split("|")[0];
+      return (0, nU.l)(jU) ? jU === nU.d ? "cryo" : "water" : null
     }
-    const zO = [
+    const lU = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -82,43 +82,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      EO = 63;
+      JU = 63;
 
-    function PO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const MO = DO ? function(OO, DO, MO) {
-        const TO = zO.findIndex((TO => {
-          let [SO, HO, IO] = TO;
-          return SO === OO && HO === DO && IO === MO
+    function WU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const eU = jU ? function(UU, jU, eU) {
+        const nU = lU.findIndex((nU => {
+          let [FU, OU, pU] = nU;
+          return FU === UU && OU === jU && pU === eU
         }));
-        return TO < 0 ? 0 : 1 << TO
-      }(DO[0], DO[1], DO[2]) : 0;
-      return "maker" === OO ? {
-        kind: OO,
-        faces: MO
-      } : "user" === OO ? {
-        kind: OO,
-        faces: EO & ~MO
+        return nU < 0 ? 0 : 1 << nU
+      }(jU[0], jU[1], jU[2]) : 0;
+      return "maker" === UU ? {
+        kind: UU,
+        faces: eU
+      } : "user" === UU ? {
+        kind: UU,
+        faces: JU & ~eU
       } : {
-        kind: OO,
-        faces: EO
+        kind: UU,
+        faces: JU
       }
     }
 
-    function xO(OO) {
-      return "pipe" === OO || "tank" === OO || "maker" === OO
+    function aU(UU) {
+      return "pipe" === UU || "tank" === UU || "maker" === UU
     }
 
-    function XO(OO, DO, MO) {
-      return 0 !== (OO.faces & 1 << MO) && 0 !== (DO.faces & 1 << (1 ^ MO)) && (xO(OO.kind) || xO(DO.kind))
+    function zU(UU, jU, eU) {
+      return 0 !== (UU.faces & 1 << eU) && 0 !== (jU.faces & 1 << (1 ^ eU)) && (aU(UU.kind) || aU(jU.kind))
     }
-    const pO = (OO, DO, MO, TO) => ({
-        input: OO,
-        inputAmount: TO,
-        output: DO,
-        outputAmount: MO
+    const fU = (UU, jU, eU, nU) => ({
+        input: UU,
+        inputAmount: nU,
+        output: jU,
+        outputAmount: eU
       }),
-      wO = {
+      tU = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -137,7 +137,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [pO("Uranium Grit", "Uranium Pellet", 1, 12), pO("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [fU("Uranium Grit", "Uranium Pellet", 1, 12), fU("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -158,35 +158,35 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [pO("Biomass", "", 0, 1)],
+          recipes: [fU("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: LO,
+          cryoMade: uU,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function CO(OO, DO) {
-      return 1e3 * (null !== DO && void 0 !== DO ? DO : 0) / OO.opMs
+    function HU(UU, jU) {
+      return 1e3 * (null !== jU && void 0 !== jU ? jU : 0) / UU.opMs
     }
 
-    function ZO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const MO = CO(wO["Coolant Mixer"], LO) * DO;
-      return OO <= 0 ? 0 : Math.ceil(OO / MO - 1e-9)
+    function DU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const eU = HU(tU["Coolant Mixer"], uU) * jU;
+      return UU <= 0 ? 0 : Math.ceil(UU / eU - 1e-9)
     }
-    const KO = "baf2Water",
-      UO = "baf2WaterRequest"
+    const RU = "baf2Water",
+      LU = "baf2WaterRequest"
   },
-  45589: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => qO,
-      h: () => hO
+  45894: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => VU,
+      h: () => yU
     });
-    var TO = MO(9579),
-      SO = MO(9611);
-    const HO = [
+    var nU = eU(9945),
+      FU = eU(9975);
+    const OU = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -194,45 +194,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var IO = MO(9626),
-      uO = MO(45436),
-      kO = MO(9620);
-    const aO = {
+    var pU = eU(9993),
+      KU = eU(45735),
+      TU = eU(9986);
+    const wU = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function QO(OO) {
-      let [DO, MO] = OO;
-      return [-MO, DO]
+    function qU(UU) {
+      let [jU, eU] = UU;
+      return [-eU, jU]
     }
 
-    function LO(OO, DO) {
-      return OO[0] === DO[0] && OO[1] === DO[1]
+    function uU(UU, jU) {
+      return UU[0] === jU[0] && UU[1] === jU[1]
     }
 
-    function gO(OO, DO) {
-      return OO[0] * DO[0] + OO[1] * DO[1] === 0
+    function AU(UU, jU) {
+      return UU[0] * jU[0] + UU[1] * jU[1] === 0
     }
-    const zO = [
+    const lU = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var EO = MO(9661);
+    var JU = eU(10016);
 
-    function PO(OO, DO, MO, TO, SO) {
-      return DO < EO.l || DO >= EO.l + EO.m || Math.floor(OO / EO.s) === Math.floor(TO / EO.s) && Math.floor(MO / EO.s) === Math.floor(SO / EO.s)
+    function WU(UU, jU, eU, nU, FU) {
+      return jU < JU.k || jU >= JU.k + JU.o || Math.floor(UU / JU.s) === Math.floor(nU / JU.s) && Math.floor(eU / JU.s) === Math.floor(FU / JU.s)
     }
-    const xO = "Splitter",
-      XO = "Sorting Gate",
-      pO = new Set(EO.F),
-      wO = new Set([...EO.F, "Belt Loader", "Fast Loader", XO]),
-      CO = new Set(EO.p),
-      ZO = [
+    const aU = "Splitter",
+      zU = "Sorting Gate",
+      fU = new Set(JU.F),
+      tU = new Set([...JU.F, "Belt Loader", "Fast Loader", zU]),
+      HU = new Set(JU.r),
+      DU = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -241,242 +241,242 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function KO(OO) {
-      var DO, MO;
-      return null !== (DO = null === (MO = TO.j[OO]) || void 0 === MO ? void 0 : MO.meta.rootName) && void 0 !== DO ? DO : ""
+    function RU(UU) {
+      var jU, eU;
+      return null !== (jU = null === (eU = nU.j[UU]) || void 0 === eU ? void 0 : eU.meta.rootName) && void 0 !== jU ? jU : ""
     }
 
-    function UO(OO) {
-      return KO(OO) === EO.f && (0, EO.P)(TO.j[OO].name)
+    function LU(UU) {
+      return RU(UU) === JU.f && (0, JU.S)(nU.j[UU].name)
     }
-    var sO = MO(9617),
-      AO = MO(9639);
-    const RO = [
+    var SU = eU(9983),
+      cU = eU(10007);
+    const NU = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function jO(OO) {
-      var DO, MO;
-      const SO = null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.meta;
-      return (null === SO || void 0 === SO ? void 0 : SO.rootName) !== AO.n ? null : {
-        rot: null !== (MO = SO.rot) && void 0 !== MO ? MO : 1,
-        half: (0, AO.f)(SO.rootName, SO.metaStr)
+    function XU(UU) {
+      var jU, eU;
+      const FU = null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.meta;
+      return (null === FU || void 0 === FU ? void 0 : FU.rootName) !== cU.o ? null : {
+        rot: null !== (eU = FU.rot) && void 0 !== eU ? eU : 1,
+        half: (0, cU.h)(FU.rootName, FU.metaStr)
       }
     }
 
-    function eO(OO, DO, MO, TO) {
-      return jO(OO(DO, MO, TO))
+    function oU(UU, jU, eU, nU) {
+      return XU(UU(jU, eU, nU))
     }
 
-    function yO(OO, DO) {
-      return null !== DO ? (0, AO.e)(AO.n, OO, DO) : 1 === OO ? AO.n : `${AO.n}|meta|rot${OO}`
+    function EU(UU, jU) {
+      return null !== jU ? (0, cU.d)(cU.o, UU, jU) : 1 === UU ? cU.o : `${cU.o}|meta|rot${UU}`
     }
 
-    function iO(OO, DO, MO, TO, SO) {
+    function BU(UU, jU, eU, nU, FU) {
       let {
-        rot: HO,
-        half: IO
-      } = SO;
-      const [uO, kO] = (0, AO.j)(HO, IO), aO = eO(OO, DO + uO, MO, TO + kO);
-      return null !== aO && aO.rot === HO && aO.half === AO.q[IO]
+        rot: OU,
+        half: pU
+      } = FU;
+      const [KU, TU] = (0, cU.n)(OU, pU), wU = oU(UU, jU + KU, eU, nU + TU);
+      return null !== wU && wU.rot === OU && wU.half === cU.s[pU]
     }
-    var YO = MO(9698);
-    var WO = MO(45597),
-      fO = MO(6126);
+    var ZU = eU(10055);
+    var rU = eU(45899),
+      YU = eU(6329);
 
-    function NO(OO) {
-      const DO = TO.j[OO];
-      if (void 0 === DO || 0 === OO) return null;
+    function IU(UU) {
+      const jU = nU.j[UU];
+      if (void 0 === jU || 0 === UU) return null;
       const {
-        rootName: MO,
-        rot: SO,
-        open: HO,
-        metaStr: IO
-      } = DO.meta;
-      return "door" !== TO.j[MO].model || MO.startsWith("_") || null === SO || null === HO ? null : {
-        root: MO,
-        rot: SO,
-        open: HO,
-        hingeRight: (0, fO.j)(IO)
+        rootName: eU,
+        rot: FU,
+        open: OU,
+        metaStr: pU
+      } = jU.meta;
+      return "door" !== nU.j[eU].model || eU.startsWith("_") || null === FU || null === OU ? null : {
+        root: eU,
+        rot: FU,
+        open: OU,
+        hingeRight: (0, YU.g)(pU)
       }
     }
 
-    function lO(OO) {
+    function GU(UU) {
       let {
-        root: DO,
-        rot: MO,
-        open: SO,
-        hingeRight: HO
-      } = OO;
-      return HO ? (0, TO.k)((0, fO.q)(DO, MO, SO)) : 1 !== MO || SO ? (0, TO.k)(`${DO}|meta|rot${MO}|${SO?"open":"closed"}`) : (0, TO.k)(DO)
+        root: jU,
+        rot: eU,
+        open: FU,
+        hingeRight: OU
+      } = UU;
+      return OU ? (0, nU.m)((0, YU.k)(jU, eU, FU)) : 1 !== eU || FU ? (0, nU.m)(`${jU}|meta|rot${eU}|${FU?"open":"closed"}`) : (0, nU.m)(jU)
     }
-    const dO = [new class {
+    const hU = [new class {
       constructor() {
-        this.reshapeOffsets = zO
+        this.reshapeOffsets = lU
       }
-      handles(OO) {
-        var DO;
-        return "Stairs" === (null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.model)
+      handles(UU) {
+        var jU;
+        return "Stairs" === (null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.model)
       }
-      affects(OO) {
-        return this.handles(OO)
+      affects(UU) {
+        return this.handles(UU)
       }
-      shape(OO, DO, MO, SO, HO) {
-        const IO = this.stairsOf(HO),
-          uO = this.cornerAt(OO, DO, MO, SO, IO),
-          aO = IO.half === kO.e.top ? "top" : "bot";
-        return (0, TO.k)(`${TO.j[HO].meta.rootName}|meta|rot${IO.rot}|${aO}${null===uO?"":`|${uO}`}`)
+      shape(UU, jU, eU, FU, OU) {
+        const pU = this.stairsOf(OU),
+          KU = this.cornerAt(UU, jU, eU, FU, pU),
+          wU = pU.half === TU.e.top ? "top" : "bot";
+        return (0, nU.m)(`${nU.j[OU].meta.rootName}|meta|rot${pU.rot}|${wU}${null===KU?"":`|${KU}`}`)
       }
-      stairsOf(OO) {
+      stairsOf(UU) {
         const {
-          rot: DO,
-          halfblockPlacement: MO
-        } = TO.j[OO].meta;
+          rot: jU,
+          halfblockPlacement: eU
+        } = nU.j[UU].meta;
         return {
-          rot: DO,
-          half: MO
+          rot: jU,
+          half: eU
         }
       }
-      stairsAt(OO, DO, MO, TO) {
-        const SO = OO(DO, MO, TO);
-        return this.handles(SO) ? this.stairsOf(SO) : null
+      stairsAt(UU, jU, eU, nU) {
+        const FU = UU(jU, eU, nU);
+        return this.handles(FU) ? this.stairsOf(FU) : null
       }
-      cornerAt(OO, DO, MO, TO, SO) {
+      cornerAt(UU, jU, eU, nU, FU) {
         let {
-          rot: HO,
-          half: IO
-        } = SO;
-        const uO = aO[HO],
-          kO = SO => {
-            let [uO, kO] = SO;
-            const aO = this.stairsAt(OO, DO + uO, MO, TO + kO);
-            return null !== aO && aO.rot === HO && aO.half === IO
+          rot: OU,
+          half: pU
+        } = FU;
+        const KU = wU[OU],
+          TU = FU => {
+            let [KU, TU] = FU;
+            const wU = this.stairsAt(UU, jU + KU, eU, nU + TU);
+            return null !== wU && wU.rot === OU && wU.half === pU
           },
-          zO = this.stairsAt(OO, DO + uO[0], MO, TO + uO[1]);
-        if (null !== zO && zO.half === IO) {
-          const OO = aO[zO.rot];
-          if (gO(uO, OO) && !kO([-OO[0], -OO[1]])) return LO(OO, QO(uO)) ? "outerLeft" : "outerRight"
+          lU = this.stairsAt(UU, jU + KU[0], eU, nU + KU[1]);
+        if (null !== lU && lU.half === pU) {
+          const UU = wU[lU.rot];
+          if (AU(KU, UU) && !TU([-UU[0], -UU[1]])) return uU(UU, qU(KU)) ? "outerLeft" : "outerRight"
         }
-        const EO = this.stairsAt(OO, DO - uO[0], MO, TO - uO[1]);
-        if (null !== EO && EO.half === IO) {
-          const OO = aO[EO.rot];
-          if (gO(uO, OO) && !kO(OO)) return LO(OO, QO(uO)) ? "innerLeft" : "innerRight"
+        const JU = this.stairsAt(UU, jU - KU[0], eU, nU - KU[1]);
+        if (null !== JU && JU.half === pU) {
+          const UU = wU[JU.rot];
+          if (AU(KU, UU) && !TU(UU)) return uU(UU, qU(KU)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = HO, this.rootIds = new Set(SO.h.map((OO => (0, TO.k)(OO))))
+        this.reshapeOffsets = OU, this.rootIds = new Set(FU.g.map((UU => (0, nU.m)(UU))))
       }
-      handles(OO) {
-        var DO;
-        const MO = null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.meta;
-        return void 0 !== MO && this.rootIds.has(MO.rootId)
+      handles(UU) {
+        var jU;
+        const eU = null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.meta;
+        return void 0 !== eU && this.rootIds.has(eU.rootId)
       }
-      affects(OO) {
-        return this.handles(OO)
+      affects(UU) {
+        return this.handles(UU)
       }
-      placedBy(OO) {
-        return TO.j[OO].meta.rootName === SO.q ? null : SO.q
+      placedBy(UU) {
+        return nU.j[UU].meta.rootName === FU.k ? null : FU.k
       }
-      shape(OO, DO, MO, HO, IO) {
+      shape(UU, jU, eU, OU, pU) {
         const {
-          rootId: uO,
-          rootName: kO,
-          rot: aO
-        } = TO.j[IO].meta;
-        let QO = 0;
-        return SO.y[aO].forEach(((SO, IO) => {
-          var kO;
-          let [LO, gO, zO] = SO;
-          const EO = null === (kO = TO.j[OO(DO + LO, MO + gO, HO + zO)]) || void 0 === kO ? void 0 : kO.meta;
-          (null === EO || void 0 === EO ? void 0 : EO.rootId) === uO && EO.rot === aO && (QO |= 1 << IO)
-        })), (0, TO.k)((0, SO.f)(kO, aO, QO))
+          rootId: KU,
+          rootName: TU,
+          rot: wU
+        } = nU.j[pU].meta;
+        let qU = 0;
+        return FU.q[wU].forEach(((FU, pU) => {
+          var TU;
+          let [uU, AU, lU] = FU;
+          const JU = null === (TU = nU.j[UU(jU + uU, eU + AU, OU + lU)]) || void 0 === TU ? void 0 : TU.meta;
+          (null === JU || void 0 === JU ? void 0 : JU.rootId) === KU && JU.rot === wU && (qU |= 1 << pU)
+        })), (0, nU.m)((0, FU.c)(TU, wU, qU))
       }
-    }, ...IO.b.map((OO => new uO.d(OO))), new class {
+    }, ...pU.e.map((UU => new KU.d(UU))), new class {
       constructor() {
-        this.reshapeOffsets = ZO
+        this.reshapeOffsets = DU
       }
-      handles(OO) {
-        const DO = KO(OO);
-        return pO.has(DO) || DO === EO.f
+      handles(UU) {
+        const jU = RU(UU);
+        return fU.has(jU) || jU === JU.f
       }
-      affects(OO) {
-        const DO = KO(OO);
-        return wO.has(DO) || CO.has(DO) || DO === xO || DO === EO.f || void 0 !== EO.b[DO]
+      affects(UU) {
+        const jU = RU(UU);
+        return tU.has(jU) || HU.has(jU) || jU === aU || jU === JU.f || void 0 !== JU.c[jU]
       }
-      shape(OO, DO, MO, SO, HO, IO) {
+      shape(UU, jU, eU, FU, OU, pU) {
         const {
-          rootName: uO,
-          rot: kO
-        } = TO.j[HO].meta;
-        return uO === EO.f ? IO ? HO : function(OO, DO, MO, SO, HO) {
-          const [IO, uO] = EO.c[HO - 1];
-          for (let kO = 1; kO <= EO.D; kO++) {
-            const [aO, QO] = [DO - IO * kO, SO - uO * kO], LO = OO(aO, MO, QO);
-            if (KO(LO) === EO.f && TO.j[LO].meta.rot === HO && PO(DO, MO, SO, aO, QO)) return (0, TO.k)((0, EO.V)(HO, !UO(LO)))
+          rootName: KU,
+          rot: TU
+        } = nU.j[OU].meta;
+        return KU === JU.f ? pU ? OU : function(UU, jU, eU, FU, OU) {
+          const [pU, KU] = JU.d[OU - 1];
+          for (let TU = 1; TU <= JU.B; TU++) {
+            const [wU, qU] = [jU - pU * TU, FU - KU * TU], uU = UU(wU, eU, qU);
+            if (RU(uU) === JU.f && nU.j[uU].meta.rot === OU && WU(jU, eU, FU, wU, qU)) return (0, nU.m)((0, JU.Z)(OU, !LU(uU)))
           }
-          return (0, TO.k)((0, EO.V)(HO, !1))
-        }(OO, DO, MO, SO, kO) : (0, TO.k)((0, EO.G)(uO, kO, function(OO, DO, MO, SO, HO) {
-          const [IO, uO] = EO.c[HO - 1], kO = (HO, IO) => function(OO, DO, MO) {
-            var SO;
-            const HO = null === (SO = TO.j[OO]) || void 0 === SO ? void 0 : SO.meta;
-            if (!HO) return !1;
-            const IO = HO.rootName,
-              uO = wO.has(IO) || UO(OO);
-            if (!uO && !CO.has(IO) && IO !== xO) return !1;
-            const [kO, aO] = EO.c[HO.rot - 1];
-            if (uO && kO === -DO && aO === -MO) return !0;
-            if (CO.has(IO)) return kO === DO && aO === MO;
-            const QO = TO.j[OO].name;
-            return (IO === xO ? (0, EO.R)(QO, kO, aO) : IO === XO ? [(0, EO.J)(QO, kO, aO)] : []).some((OO => {
-              let [TO, SO] = OO;
-              return TO === -DO && SO === -MO
+          return (0, nU.m)((0, JU.Z)(OU, !1))
+        }(UU, jU, eU, FU, TU) : (0, nU.m)((0, JU.I)(KU, TU, function(UU, jU, eU, FU, OU) {
+          const [pU, KU] = JU.d[OU - 1], TU = (OU, pU) => function(UU, jU, eU) {
+            var FU;
+            const OU = null === (FU = nU.j[UU]) || void 0 === FU ? void 0 : FU.meta;
+            if (!OU) return !1;
+            const pU = OU.rootName,
+              KU = tU.has(pU) || LU(UU);
+            if (!KU && !HU.has(pU) && pU !== aU) return !1;
+            const [TU, wU] = JU.d[OU.rot - 1];
+            if (KU && TU === -jU && wU === -eU) return !0;
+            if (HU.has(pU)) return TU === jU && wU === eU;
+            const qU = nU.j[UU].name;
+            return (pU === aU ? (0, JU.V)(qU, TU, wU) : pU === zU ? [(0, JU.M)(qU, TU, wU)] : []).some((UU => {
+              let [nU, FU] = UU;
+              return nU === -jU && FU === -eU
             }))
-          }(OO(DO + HO, MO, SO + IO), HO, IO), aO = OO(DO - IO, MO, SO - uO), QO = KO(aO) === xO && TO.j[aO].meta.rot === HO, LO = 1 === EO.b[KO(OO(DO, MO - 1, SO))] || -1 === EO.b[KO(OO(DO, MO + 1, SO))];
-          if (LO || QO || kO(-IO, -uO)) return null;
-          const gO = kO(-uO, IO),
-            zO = kO(uO, -IO);
-          if (gO === zO) return null;
-          return gO ? "turnLeft" : "turnRight"
-        }(OO, DO, MO, SO, kO)))
+          }(UU(jU + OU, eU, FU + pU), OU, pU), wU = UU(jU - pU, eU, FU - KU), qU = RU(wU) === aU && nU.j[wU].meta.rot === OU, uU = 1 === JU.c[RU(UU(jU, eU - 1, FU))] || -1 === JU.c[RU(UU(jU, eU + 1, FU))];
+          if (uU || qU || TU(-pU, -KU)) return null;
+          const AU = TU(-KU, pU),
+            lU = TU(KU, -pU);
+          if (AU === lU) return null;
+          return AU ? "turnLeft" : "turnRight"
+        }(UU, jU, eU, FU, TU)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = RO, this.rootId = (0, TO.k)(AO.n)
+        this.reshapeOffsets = NU, this.rootId = (0, nU.m)(cU.o)
       }
-      handles(OO) {
-        var DO;
-        return (null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.meta.rootId) === this.rootId
+      handles(UU) {
+        var jU;
+        return (null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.meta.rootId) === this.rootId
       }
-      affects(OO) {
-        return this.handles(OO)
+      affects(UU) {
+        return this.handles(UU)
       }
-      shape(OO, DO, MO, SO, HO, IO, uO) {
-        const kO = jO(HO);
-        return IO ? (0, TO.k)(yO(kO.rot, this.reshapedHalf(OO, DO, MO, SO, kO))) : (0, TO.k)(yO(kO.rot, uO ? null : this.placedHalf(OO, DO, MO, SO, kO.rot)))
+      shape(UU, jU, eU, FU, OU, pU, KU) {
+        const TU = XU(OU);
+        return pU ? (0, nU.m)(EU(TU.rot, this.reshapedHalf(UU, jU, eU, FU, TU))) : (0, nU.m)(EU(TU.rot, KU ? null : this.placedHalf(UU, jU, eU, FU, TU.rot)))
       }
-      placedHalf(OO, DO, MO, TO, SO) {
-        const [HO, IO] = sO.e[SO];
-        for (const [uO, kO] of [
+      placedHalf(UU, jU, eU, nU, FU) {
+        const [OU, pU] = SU.d[FU];
+        for (const [KU, TU] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const aO = DO + kO * HO,
-            QO = TO + kO * IO,
-            LO = eO(OO, aO, MO, QO);
-          if (null !== LO && LO.rot === SO && (null === LO.half || !iO(OO, aO, MO, QO, LO))) return uO
+          const wU = jU + TU * OU,
+            qU = nU + TU * pU,
+            uU = oU(UU, wU, eU, qU);
+          if (null !== uU && uU.rot === FU && (null === uU.half || !BU(UU, wU, eU, qU, uU))) return KU
         }
         return null
       }
-      reshapedHalf(OO, DO, MO, TO, SO) {
-        if (null !== SO.half && iO(OO, DO, MO, TO, SO)) return SO.half;
-        for (const HO of ["right", "left"]) {
-          const [IO, uO] = (0, AO.j)(SO.rot, HO), kO = eO(OO, DO + IO, MO, TO + uO);
-          if (null !== kO && kO.rot === SO.rot && kO.half === AO.q[HO]) return HO
+      reshapedHalf(UU, jU, eU, nU, FU) {
+        if (null !== FU.half && BU(UU, jU, eU, nU, FU)) return FU.half;
+        for (const OU of ["right", "left"]) {
+          const [pU, KU] = (0, cU.n)(FU.rot, OU), TU = oU(UU, jU + pU, eU, nU + KU);
+          if (null !== TU && TU.rot === FU.rot && TU.half === cU.s[OU]) return OU
         }
         return null
       }
@@ -484,88 +484,88 @@ export const modules = {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(OO) {
-        var DO;
-        const MO = null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.meta;
-        return void 0 !== MO && (0, YO.c)(MO.rootName, TO.j)
+      handles(UU) {
+        var jU;
+        const eU = null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.meta;
+        return void 0 !== eU && (0, ZU.e)(eU.rootName, nU.j)
       }
       affects() {
         return !1
       }
-      shape(OO, DO, MO, SO, HO, IO, uO) {
-        if (IO) return HO;
+      shape(UU, jU, eU, FU, OU, pU, KU) {
+        if (pU) return OU;
         const {
-          rootId: kO,
-          rootName: aO
-        } = TO.j[HO].meta;
-        return uO ? (0, TO.k)((0, YO.f)(aO)) : kO
+          rootId: TU,
+          rootName: wU
+        } = nU.j[OU].meta;
+        return KU ? (0, nU.m)((0, ZU.g)(wU)) : TU
       }
-    }, new WO.e, new class {
+    }, new rU.e, new class {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(OO) {
-        return null !== NO(OO)
+      handles(UU) {
+        return null !== IU(UU)
       }
       affects() {
         return !1
       }
-      shape(OO, DO, MO, TO, SO, HO, IO) {
-        const uO = NO(SO);
-        if (HO || null === uO) return SO;
-        const [kO, aO] = sO.e[uO.rot], QO = NO(OO(DO + kO, MO, TO + aO)), LO = !IO && null !== QO && QO.root === uO.root && QO.rot === uO.rot && !QO.hingeRight;
-        return lO({
-          ...uO,
-          hingeRight: LO
+      shape(UU, jU, eU, nU, FU, OU, pU) {
+        const KU = IU(FU);
+        if (OU || null === KU) return FU;
+        const [TU, wU] = SU.d[KU.rot], qU = IU(UU(jU + TU, eU, nU + wU)), uU = !pU && null !== qU && qU.root === KU.root && qU.rot === KU.rot && !qU.hingeRight;
+        return GU({
+          ...KU,
+          hingeRight: uU
         })
       }
     }];
 
-    function qO(OO, DO, MO, TO, SO) {
-      let HO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        IO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const uO of dO)
-        if (uO.handles(SO)) return uO.shape(OO, DO, MO, TO, SO, HO, IO);
-      return SO
+    function VU(UU, jU, eU, nU, FU) {
+      let OU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        pU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const KU of hU)
+        if (KU.handles(FU)) return KU.shape(UU, jU, eU, nU, FU, OU, pU);
+      return FU
     }
 
-    function hO(OO) {
-      for (const TO of dO) {
-        var DO, MO;
-        if (TO.handles(OO)) return null !== (DO = null === (MO = TO.placedBy) || void 0 === MO ? void 0 : MO.call(TO, OO)) && void 0 !== DO ? DO : null
+    function yU(UU) {
+      for (const nU of hU) {
+        var jU, eU;
+        if (nU.handles(UU)) return null !== (jU = null === (eU = nU.placedBy) || void 0 === eU ? void 0 : eU.call(nU, UU)) && void 0 !== jU ? jU : null
       }
       return null
     }
   },
-  45597: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => AO,
-      h: () => CO,
-      l: () => wO
+  45899: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => cU,
+      g: () => HU,
+      j: () => tU
     });
-    var TO = MO(9579),
-      SO = MO(9601),
-      HO = MO(9671),
-      IO = MO(45603),
-      uO = MO(9661);
-    const kO = (0, IO.K)("pipe"),
-      aO = (0, IO.K)("tank"),
-      QO = (0, IO.K)("port"),
-      LO = "Reactor Port";
+    var nU = eU(9945),
+      FU = eU(9967),
+      OU = eU(10025),
+      pU = eU(45903),
+      KU = eU(10016);
+    const TU = (0, pU.L)("pipe"),
+      wU = (0, pU.L)("tank"),
+      qU = (0, pU.L)("port"),
+      uU = "Reactor Port";
 
-    function gO(OO, DO, MO) {
-      const TO = new Set([HO.g, HO.d, LO, ...DO, ...MO, ...OO ? [IO.l] : []]);
+    function AU(UU, jU, eU) {
+      const nU = new Set([OU.e, OU.d, uU, ...jU, ...eU, ...UU ? [pU.j] : []]);
       return {
-        makers: new Set(DO),
-        roots: TO
+        makers: new Set(jU),
+        roots: nU
       }
     }
-    const zO = {
-        water: gO(!0, ["Condenser"], ["Centrifuge", "Synthesizer", IO.c]),
-        cryo: gO(!1, [IO.c], [])
+    const lU = {
+        water: AU(!0, ["Condenser"], ["Centrifuge", "Synthesizer", pU.b]),
+        cryo: AU(!1, [pU.b], [])
       },
-      EO = new Set([...zO.water.roots, ...zO.cryo.roots]),
-      PO = {
+      JU = new Set([...lU.water.roots, ...lU.cryo.roots]),
+      WU = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -573,127 +573,127 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      xO = SO.e.map((OO => PO[OO])),
-      XO = xO.map((OO => {
-        let [DO, MO, TO] = OO;
-        return IO.v.findIndex((OO => {
-          let [SO, HO, IO] = OO;
-          return SO === DO && HO === MO && IO === TO
+      aU = FU.d.map((UU => WU[UU])),
+      zU = aU.map((UU => {
+        let [jU, eU, nU] = UU;
+        return pU.x.findIndex((UU => {
+          let [FU, OU, pU] = UU;
+          return FU === jU && OU === eU && pU === nU
         }))
       }));
 
-    function pO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const MO = TO.j[OO],
-        SO = null === MO || void 0 === MO ? void 0 : MO.meta.rootName,
-        gO = zO[DO];
-      if (!SO || !gO.roots.has(SO)) return null;
-      if ((0, HO.l)(SO)) return (0, IO.J)(MO.name) === DO ? kO : null;
-      if (SO === IO.l) return aO;
-      if (SO === LO) return MO.name.endsWith("|Water") ? QO : null;
-      const [EO, PO] = uO.c[(MO.meta.rot || 1) - 1];
-      return (0, IO.K)(gO.makers.has(SO) ? "maker" : "user", [-EO, 0, -PO])
+    function fU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const eU = nU.j[UU],
+        FU = null === eU || void 0 === eU ? void 0 : eU.meta.rootName,
+        AU = lU[jU];
+      if (!FU || !AU.roots.has(FU)) return null;
+      if ((0, OU.l)(FU)) return (0, pU.J)(eU.name) === jU ? TU : null;
+      if (FU === pU.j) return wU;
+      if (FU === uU) return eU.name.endsWith("|Water") ? qU : null;
+      const [JU, WU] = KU.d[(eU.meta.rot || 1) - 1];
+      return (0, pU.L)(AU.makers.has(FU) ? "maker" : "user", [-JU, 0, -WU])
     }
 
-    function wO(OO, DO, MO, SO) {
-      let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function tU(UU, jU, eU, FU) {
+      let OU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: uO
-      } = zO[HO];
-      return xO.some(((aO, QO) => {
-        var LO, gO;
-        let [zO, EO, PO] = aO;
-        const xO = OO(DO + zO, MO + EO, SO + PO),
-          wO = pO(xO, HO);
-        return null !== wO && uO.has(null !== (LO = null === (gO = TO.j[xO]) || void 0 === gO ? void 0 : gO.meta.rootName) && void 0 !== LO ? LO : "") && !(0, IO.O)(kO, wO, XO[QO])
+        makers: KU
+      } = lU[OU];
+      return aU.some(((wU, qU) => {
+        var uU, AU;
+        let [lU, JU, WU] = wU;
+        const aU = UU(jU + lU, eU + JU, FU + WU),
+          tU = fU(aU, OU);
+        return null !== tU && KU.has(null !== (uU = null === (AU = nU.j[aU]) || void 0 === AU ? void 0 : AU.meta.rootName) && void 0 !== uU ? uU : "") && !(0, pU.P)(TU, tU, zU[qU])
       }))
     }
 
-    function CO(OO) {
-      const DO = TO.j[OO];
-      return DO ? (0, IO.J)(DO.name) : null
+    function HU(UU) {
+      const jU = nU.j[UU];
+      return jU ? (0, pU.J)(jU.name) : null
     }
-    let ZO = null;
+    let DU = null;
 
-    function KO(OO) {
-      if (!ZO) {
-        ZO = new Map;
-        for (const OO of ["water", "cryo"])
-          for (let DO = 0; DO < 64; DO++)
-            for (const MO of [!1, !0]) ZO.set((0, HO.m)(OO, DO, MO), {
-              bL: OO,
-              mask: DO,
-              full: MO
+    function RU(UU) {
+      if (!DU) {
+        DU = new Map;
+        for (const UU of ["water", "cryo"])
+          for (let jU = 0; jU < 64; jU++)
+            for (const eU of [!1, !0]) DU.set((0, OU.m)(UU, jU, eU), {
+              FA: UU,
+              mask: jU,
+              full: eU
             })
       }
-      return ZO.get(OO)
+      return DU.get(UU)
     }
-    const UO = new Map(Array.from({
-      length: HO.h + 1
-    }, ((OO, DO) => [(0, HO.o)(DO), DO])));
+    const LU = new Map(Array.from({
+      length: OU.h + 1
+    }, ((UU, jU) => [(0, OU.o)(jU), jU])));
 
-    function sO(OO, DO, MO, SO, HO, IO) {
-      return xO.some(((uO, kO) => {
-        var aO, QO, LO;
-        let [gO, zO, EO] = uO;
-        if (0 === (IO >> kO & 1)) return !1;
-        const PO = null !== (aO = null === (QO = TO.j[OO(DO + gO, MO + zO, SO + EO)]) || void 0 === QO ? void 0 : QO.name) && void 0 !== aO ? aO : "",
-          xO = KO(PO);
-        return xO ? xO.bL === HO && xO.full : (null !== (LO = function(OO) {
-          var DO;
-          return null !== (DO = UO.get(OO)) && void 0 !== DO ? DO : null
-        }(PO)) && void 0 !== LO ? LO : 0) > 0
+    function SU(UU, jU, eU, FU, OU, pU) {
+      return aU.some(((KU, TU) => {
+        var wU, qU, uU;
+        let [AU, lU, JU] = KU;
+        if (0 === (pU >> TU & 1)) return !1;
+        const WU = null !== (wU = null === (qU = nU.j[UU(jU + AU, eU + lU, FU + JU)]) || void 0 === qU ? void 0 : qU.name) && void 0 !== wU ? wU : "",
+          aU = RU(WU);
+        return aU ? aU.FA === OU && aU.full : (null !== (uU = function(UU) {
+          var jU;
+          return null !== (jU = LU.get(UU)) && void 0 !== jU ? jU : null
+        }(WU)) && void 0 !== uU ? uU : 0) > 0
       }))
     }
-    class AO {
+    class cU {
       constructor() {
-        this.reshapeOffsets = xO
+        this.reshapeOffsets = aU
       }
-      handles(OO) {
-        return null !== CO(OO)
+      handles(UU) {
+        return null !== HU(UU)
       }
-      affects(OO) {
-        var DO, MO;
-        return EO.has(null !== (DO = null === (MO = TO.j[OO]) || void 0 === MO ? void 0 : MO.meta.rootName) && void 0 !== DO ? DO : "")
+      affects(UU) {
+        var jU, eU;
+        return JU.has(null !== (jU = null === (eU = nU.j[UU]) || void 0 === eU ? void 0 : eU.meta.rootName) && void 0 !== jU ? jU : "")
       }
-      placedBy(OO) {
-        var DO;
-        return (null === (DO = TO.j[OO]) || void 0 === DO ? void 0 : DO.meta.rootName) === HO.d ? HO.g : null
+      placedBy(UU) {
+        var jU;
+        return (null === (jU = nU.j[UU]) || void 0 === jU ? void 0 : jU.meta.rootName) === OU.d ? OU.e : null
       }
-      shape(OO, DO, MO, SO, uO, aO) {
-        var QO, LO, gO;
-        const zO = null !== (QO = null === (LO = TO.j[uO]) || void 0 === LO ? void 0 : LO.name) && void 0 !== QO ? QO : "",
-          EO = aO || zO !== HO.g ? null !== (gO = (0, IO.J)(zO)) && void 0 !== gO ? gO : "water" : function(OO, DO, MO, TO) {
-            return xO.some(((SO, HO) => {
-              let [uO, aO, QO] = SO;
-              const LO = pO(OO(DO + uO, MO + aO, TO + QO), "cryo");
-              return null !== LO && "port" !== LO.kind && (0, IO.O)(kO, LO, XO[HO])
+      shape(UU, jU, eU, FU, KU, wU) {
+        var qU, uU, AU;
+        const lU = null !== (qU = null === (uU = nU.j[KU]) || void 0 === uU ? void 0 : uU.name) && void 0 !== qU ? qU : "",
+          JU = wU || lU !== OU.e ? null !== (AU = (0, pU.J)(lU)) && void 0 !== AU ? AU : "water" : function(UU, jU, eU, nU) {
+            return aU.some(((FU, OU) => {
+              let [KU, wU, qU] = FU;
+              const uU = fU(UU(jU + KU, eU + wU, nU + qU), "cryo");
+              return null !== uU && "port" !== uU.kind && (0, pU.P)(TU, uU, zU[OU])
             })) ? "cryo" : "water"
-          }(OO, DO, MO, SO),
-          PO = function(OO, DO, MO, TO) {
-            let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              HO = 0;
-            return xO.forEach(((uO, aO) => {
-              let [QO, LO, gO] = uO;
-              const zO = pO(OO(DO + QO, MO + LO, TO + gO), SO);
-              zO && (0, IO.O)(kO, zO, XO[aO]) && (HO |= 1 << aO)
-            })), HO
-          }(OO, DO, MO, SO, EO),
-          wO = aO ? function(OO) {
-            var DO;
-            return !0 === (null === (DO = KO(OO)) || void 0 === DO ? void 0 : DO.full)
-          }(zO) : sO(OO, DO, MO, SO, EO, PO);
-        return (0, TO.k)((0, HO.m)(EO, PO, wO))
+          }(UU, jU, eU, FU),
+          WU = function(UU, jU, eU, nU) {
+            let FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              OU = 0;
+            return aU.forEach(((KU, wU) => {
+              let [qU, uU, AU] = KU;
+              const lU = fU(UU(jU + qU, eU + uU, nU + AU), FU);
+              lU && (0, pU.P)(TU, lU, zU[wU]) && (OU |= 1 << wU)
+            })), OU
+          }(UU, jU, eU, FU, JU),
+          tU = wU ? function(UU) {
+            var jU;
+            return !0 === (null === (jU = RU(UU)) || void 0 === jU ? void 0 : jU.full)
+          }(lU) : SU(UU, jU, eU, FU, JU, WU);
+        return (0, nU.m)((0, OU.m)(JU, WU, tU))
       }
     }
   },
-  45376: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      e: () => HO
+  45689: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => nU,
+      f: () => OU
     });
-    const TO = ["Chest", "Loot Chest", "Moonstone Chest"],
-      SO = [{
+    const nU = ["Chest", "Loot Chest", "Moonstone Chest"],
+      FU = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -713,10 +713,10 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function HO(OO) {
-      return SO.find((DO => DO.exactMatch ? OO === DO.name : OO.includes(DO.name)))
+    function OU(UU) {
+      return FU.find((jU => jU.exactMatch ? UU === jU.name : UU.includes(jU.name)))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

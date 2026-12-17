@@ -1,335 +1,335 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  44725: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      openMobLineupPreview: () => mO,
-      openMobPreview: () => BO,
-      openPetPreview: () => FO
+  45066: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      openMobLineupPreview: () => mU,
+      openMobPreview: () => CU,
+      openPetPreview: () => kU
     });
-    var TO = MO(43017),
-      SO = MO(43310),
-      HO = MO(44728),
-      IO = MO(43621),
-      uO = MO(43627),
-      kO = MO(43497),
-      aO = MO(44733),
-      QO = MO(45634),
-      LO = MO(45637),
-      gO = MO(41766),
-      zO = MO(44742),
-      EO = MO(44756),
-      PO = MO(44772),
-      xO = MO(44777),
-      XO = MO(44944),
-      pO = MO(44788),
-      wO = MO(3320),
-      CO = MO(45646),
-      ZO = MO(3269);
-    const KO = new Map;
+    var nU = eU(43370),
+      FU = eU(43657),
+      OU = eU(45072),
+      pU = eU(43960),
+      KU = eU(43966),
+      TU = eU(43845),
+      wU = eU(45085),
+      qU = eU(45933),
+      uU = eU(45941),
+      AU = eU(42159),
+      lU = eU(45088),
+      JU = eU(45101),
+      WU = eU(45117),
+      aU = eU(45122),
+      zU = eU(45256),
+      fU = eU(45137),
+      tU = eU(3454),
+      HU = eU(45943),
+      DU = eU(3368);
+    const RU = new Map;
 
-    function UO(OO, DO) {
-      const MO = function(OO) {
-        return OO.flatMap((OO => {
-          var DO;
-          let [MO, TO] = OO;
-          const SO = void 0 === TO || null === (DO = (0, ZO.e)(MO, TO)) || void 0 === DO ? void 0 : DO.attachments;
-          return null !== SO && void 0 !== SO ? SO : []
+    function LU(UU, jU) {
+      const eU = function(UU) {
+        return UU.flatMap((UU => {
+          var jU;
+          let [eU, nU] = UU;
+          const FU = void 0 === nU || null === (jU = (0, DU.l)(eU, nU)) || void 0 === jU ? void 0 : jU.attachments;
+          return null !== FU && void 0 !== FU ? FU : []
         }))
-      }(DO).map((DO => function(OO, DO) {
+      }(jU).map((jU => function(UU, jU) {
         const {
-          modelGlb: MO,
-          texture: TO
-        } = DO, SO = (0, XO.g)(DO), HO = `${(0,pO.i)(MO,TO)}|${SO.keepTransforms}`;
-        let IO = KO.get(HO);
-        return IO || (IO = (0, CO.h)(OO, MO, TO, SO).then(CO.l, (OO => {
-          throw KO.delete(HO), OO
-        })), KO.set(HO, IO)), IO
-      }(OO, DO).then((OO => ({
-        attachment: DO,
-        nodes: OO
-      })), (OO => (console.error(`Mob preview: could not load ${DO.modelGlb}`, OO), null)))));
-      return Promise.all(MO).then((OO => OO.filter((OO => null !== OO))))
+          modelGlb: eU,
+          texture: nU
+        } = jU, FU = (0, zU.g)(jU), OU = `${(0,fU.j)(eU,nU)}|${FU.keepTransforms}`;
+        let pU = RU.get(OU);
+        return pU || (pU = (0, HU.h)(UU, eU, nU, FU).then(HU.i, (UU => {
+          throw RU.delete(OU), UU
+        })), RU.set(OU, pU)), pU
+      }(UU, jU).then((UU => ({
+        attachment: jU,
+        nodes: UU
+      })), (UU => (console.error(`Mob preview: could not load ${jU.modelGlb}`, UU), null)))));
+      return Promise.all(eU).then((UU => UU.filter((UU => null !== UU))))
     }
-    var sO = MO(7180),
-      AO = MO(45238),
-      RO = MO(45190),
-      jO = MO(45244),
-      eO = MO(45171);
-    MO(45655), MO(43692), MO(45663);
-    const yO = Math.PI - Math.PI / 16,
-      iO = 6,
-      YO = Math.PI / 4;
-    let WO = null;
-    const fO = {},
-      NO = new Map;
+    var SU = eU(7348),
+      cU = eU(45584),
+      NU = eU(45536),
+      XU = eU(45588),
+      oU = eU(45516);
+    eU(45951), eU(44035), eU(45953);
+    const EU = Math.PI - Math.PI / 16,
+      BU = 6,
+      ZU = Math.PI / 4;
+    let rU = null;
+    const YU = {},
+      IU = new Map;
 
-    function lO() {
-      if (null !== WO) return WO;
-      const OO = document.createElement("canvas");
-      OO.classList.add("MobPreviewCanvas");
-      const DO = new TO.d(OO, !0, {
+    function GU() {
+      if (null !== rU) return rU;
+      const UU = document.createElement("canvas");
+      UU.classList.add("MobPreviewCanvas");
+      const jU = new nU.b(UU, !0, {
         preserveDrawingBuffer: !0
       });
-      DO.YF = (0, wO.f)().YL.engine.YF;
-      const MO = new SO.e(DO);
-      MO.clearColor = new IO.e(0, 0, 0, 0), MO.ambientColor = new IO.d(1, 1, 1);
-      const aO = new HO.d("lg", Math.PI / 2, Math.PI / 2, 1, uO.k.Zero(), MO),
-        QO = new kO.c("light", new uO.k(-.1, 1, -.3), MO);
-      return QO.diffuse = new IO.d(1, 1, 1), QO.specular = new IO.d(1, 1, 1), QO.groundColor = new IO.d(.5, .5, .5), MO.onBeforeCameraRenderObservable.add((() => {
-        const OO = (0, wO.f)();
-        OO.WL && OO.YL.jF.flushWithoutCulling()
-      })), WO = {
-        engine: DO,
-        TO: MO,
-        canvas: OO,
-        camera: aO
-      }, WO
+      jU.Kx = (0, tU.h)().hu.engine.Kx;
+      const eU = new FU.c(jU);
+      eU.clearColor = new pU.e(0, 0, 0, 0), eU.ambientColor = new pU.c(1, 1, 1);
+      const wU = new OU.b("jl", Math.PI / 2, Math.PI / 2, 1, KU.h.Zero(), eU),
+        qU = new TU.b("light", new KU.h(-.1, 1, -.3), eU);
+      return qU.diffuse = new pU.c(1, 1, 1), qU.specular = new pU.c(1, 1, 1), qU.groundColor = new pU.c(.5, .5, .5), eU.onBeforeCameraRenderObservable.add((() => {
+        const UU = (0, tU.h)();
+        UU.Vu && UU.hu.YM.flushWithoutCulling()
+      })), rU = {
+        engine: jU,
+        OF: eU,
+        canvas: UU,
+        camera: wU
+      }, rU
     }
 
-    function dO(OO) {
-      return fO[OO] ??= (0, xO.l)(OO, lO().TO, !0).catch((DO => {
-        throw delete fO[OO], DO
-      })), fO[OO]
+    function hU(UU) {
+      return YU[UU] ??= (0, aU.k)(UU, GU().OF, !0).catch((jU => {
+        throw delete YU[UU], jU
+      })), YU[UU]
     }
 
-    function qO(OO) {
-      let DO = NO.get(OO);
-      return DO || (DO = jO.o[OO].loadModel(lO().TO, !1).then((OO => (OO.eZ(!1), OO)), (DO => {
-        throw NO.delete(OO), DO
-      })), NO.set(OO, DO)), DO
+    function VU(UU) {
+      let jU = IU.get(UU);
+      return jU || (jU = XU.p[UU].loadModel(GU().OF, !1).then((UU => (UU.iL(!1), UU)), (jU => {
+        throw IU.delete(UU), jU
+      })), IU.set(UU, jU)), jU
     }
 
-    function hO(OO) {
-      var DO, MO, TO;
+    function yU(UU) {
+      var jU, eU, nU;
       let {
-        mobType: SO,
-        variation: HO,
-        animation: IO
-      } = OO, kO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, XO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ZO = arguments.length > 3 ? arguments[3] : void 0;
-      const KO = null !== (DO = null === kO || void 0 === kO ? void 0 : kO.size) && void 0 !== DO ? DO : 1,
-        iO = null !== (MO = null === kO || void 0 === kO ? void 0 : kO.cosmetics) && void 0 !== MO ? MO : [],
-        YO = null !== (TO = null === kO || void 0 === kO ? void 0 : kO.lK) && void 0 !== TO ? TO : null;
-      let WO = !1,
-        fO = null,
-        NO = null;
+        mobType: FU,
+        variation: OU,
+        animation: pU
+      } = UU, TU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, zU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, DU = arguments.length > 3 ? arguments[3] : void 0;
+      const RU = null !== (jU = null === TU || void 0 === TU ? void 0 : TU.size) && void 0 !== jU ? jU : 1,
+        BU = null !== (eU = null === TU || void 0 === TU ? void 0 : TU.cosmetics) && void 0 !== eU ? eU : [],
+        ZU = null !== (nU = null === TU || void 0 === TU ? void 0 : TU.yN) && void 0 !== nU ? nU : null;
+      let rU = !1,
+        YU = null,
+        IU = null;
       const {
-        engine: hO,
-        TO: rO
-      } = lO(), cO = rO.onBeforeRenderObservable.add((() => {
-        var OO;
-        null === (OO = NO) || void 0 === OO || OO.render(hO.getDeltaTime())
-      })), JO = null === YO ? null : qO(YO).catch((OO => (console.error(`Mob preview: could not load ${YO}`, OO), null)));
-      return Promise.all([dO(SO), JO, UO(lO().TO, iO)]).then((OO => {
-        var DO, MO, TO, UO;
-        let [dO, qO, hO] = OO;
-        if (WO) return;
-        const rO = (0, wO.f)().YL.jF,
+        engine: yU,
+        OF: iU
+      } = GU(), gU = iU.onBeforeRenderObservable.add((() => {
+        var UU;
+        null === (UU = IU) || void 0 === UU || UU.render(yU.getDeltaTime())
+      })), QU = null === ZU ? null : VU(ZU).catch((UU => (console.error(`Mob preview: could not load ${ZU}`, UU), null)));
+      return Promise.all([hU(FU), QU, LU(GU().OF, BU)]).then((UU => {
+        var jU, eU, nU, LU;
+        let [hU, VU, yU] = UU;
+        if (rU) return;
+        const iU = (0, tU.h)().hu.YM,
           {
-            hitBoxDimensions: cO
-          } = (0, QO.e)(SO),
-          JO = sO.e / Math.max(cO.height, cO.width);
-        if (fO = (0, xO.f)(SO, JO * KO, !0, !0), rO.setPosition(fO, XO, -cO.height * JO / 2 + (null !== (DO = null === kO || void 0 === kO ? void 0 : kO.lift) && void 0 !== DO ? DO : 0) * sO.f, 0), rO.setRotationEulerY(fO, yO), dO.meshApi instanceof RO.b && iO.length > 0) {
-          for (const [OO, DO] of iO) dO.meshApi.updatePlayerCosmetic(null, fO, OO, DO, !0);
-          ! function(OO, DO) {
-            const MO = (0, wO.f)().YL.jF;
+            hitBoxDimensions: gU
+          } = (0, qU.b)(FU),
+          QU = SU.b / Math.max(gU.height, gU.width);
+        if (YU = (0, aU.d)(FU, QU * RU, !0, !0), iU.setPosition(YU, zU, -gU.height * QU / 2 + (null !== (jU = null === TU || void 0 === TU ? void 0 : TU.lift) && void 0 !== jU ? jU : 0) * SU.c, 0), iU.setRotationEulerY(YU, EU), hU.meshApi instanceof NU.e && BU.length > 0) {
+          for (const [UU, jU] of BU) hU.meshApi.updatePlayerCosmetic(null, YU, UU, jU, !0);
+          ! function(UU, jU) {
+            const eU = (0, tU.h)().hu.YM;
             for (const {
-                attachment: HO,
-                nodes: IO
+                attachment: OU,
+                nodes: pU
               }
-              of OO) {
-              const OO = IO.get(HO.modelNode);
-              if (!OO) {
-                console.error(`Mob preview: attachment node ${HO.modelNode} not found in ${HO.modelGlb}`);
+              of UU) {
+              const UU = pU.get(OU.modelNode);
+              if (!UU) {
+                console.error(`Mob preview: attachment node ${OU.modelNode} not found in ${OU.modelGlb}`);
                 continue
               }
-              let uO = null;
+              let KU = null;
               try {
-                uO = (0, pO.d)(OO, `${OO.name}Worn`), (0, CO.r)(uO, HO, MO, DO)
-              } catch (SO) {
-                var TO;
-                console.error(`Mob preview: could not wear ${HO.modelNode} of ${HO.modelGlb}`, SO), null === (TO = uO) || void 0 === TO || TO.dispose()
+                KU = (0, fU.d)(UU, `${UU.name}Worn`), (0, HU.m)(KU, OU, eU, jU)
+              } catch (FU) {
+                var nU;
+                console.error(`Mob preview: could not wear ${OU.modelNode} of ${OU.modelGlb}`, FU), null === (nU = KU) || void 0 === nU || nU.dispose()
               }
             }
-          }(hO, fO)
-        } else dO.meshApi.updateVariation(fO, SO, null !== HO && void 0 !== HO ? HO : "default");
-        null !== YO && null !== qO && function(OO, DO, MO, TO) {
-          var SO;
-          const HO = jO.o[OO],
-            IO = (0, EO.m)();
-          (0, EO.h)(HO, null === (SO = (0, AO.e)(MO).meshMetadata.heldItemPositionParams) || void 0 === SO ? void 0 : SO.itemOffset, IO);
-          const kO = eO.d * IO.yL.y,
-            QO = IO.usesQuaternion ? IO.quaternion : uO.g.FromEulerVector(IO.rotation),
-            LO = new aO.d(`${DO.name}Hand`, lO().TO);
-          LO.position.lF((0, PO.c)(IO.position, QO, kO, HO.heldModelOffsetY())), LO.rotationQuaternion = QO, LO.yL.set(IO.yL.x, kO, IO.yL.z), DO.clone(`${DO.name}Held`, LO).eZ(!0);
-          const gO = (0, wO.f)().YL.jF;
-          gO.attachTransformNode(LO, TO, gO.getNamedNode(TO, "ArmRightMesh"))
-        }(YO, qO, SO, fO), rO.set(fO, "aOpacity", 1);
-        const BO = null !== (MO = (0, AO.e)(SO).meshMetadata.lifeformTypeForModelOverride) && void 0 !== MO ? MO : SO;
-        NO = new zO.e, NO.thinInstMgr = rO, NO.kF = fO, NO.dF = rO.fW(fO, 0), NO.modelLifeformType = BO, NO.nodeNameAliases = null !== (TO = null === (UO = (0, LO.c)(BO)) || void 0 === UO ? void 0 : UO.nodeNameAliases) && void 0 !== TO ? TO : null, NO.startAnimation(IO, gO.d.Movement), null === ZO || void 0 === ZO || ZO()
-      })).catch((OO => {
-        console.error(`Mob preview: could not load ${SO}`, OO)
+          }(yU, YU)
+        } else hU.meshApi.updateVariation(YU, FU, null !== OU && void 0 !== OU ? OU : "default");
+        null !== ZU && null !== VU && function(UU, jU, eU, nU) {
+          var FU;
+          const OU = XU.p[UU],
+            pU = (0, JU.m)();
+          (0, JU.h)(OU, null === (FU = (0, cU.e)(eU).meshMetadata.heldItemPositionParams) || void 0 === FU ? void 0 : FU.itemOffset, pU);
+          const TU = oU.b * pU.Iu.y,
+            qU = pU.usesQuaternion ? pU.quaternion : KU.e.FromEulerVector(pU.rotation),
+            uU = new wU.b(`${jU.name}Hand`, GU().OF);
+          uU.position.Ix((0, WU.d)(pU.position, qU, TU, OU.heldModelOffsetY())), uU.rotationQuaternion = qU, uU.Iu.set(pU.Iu.x, TU, pU.Iu.z), jU.clone(`${jU.name}Held`, uU).iL(!0);
+          const AU = (0, tU.h)().hu.YM;
+          AU.attachTransformNode(uU, nU, AU.getNamedNode(nU, "ArmRightMesh"))
+        }(ZU, VU, FU, YU), iU.set(YU, "aOpacity", 1);
+        const CU = null !== (eU = (0, cU.e)(FU).meshMetadata.lifeformTypeForModelOverride) && void 0 !== eU ? eU : FU;
+        IU = new lU.d, IU.thinInstMgr = iU, IU.rM = YU, IU.Cx = iU.sG(YU, 0), IU.modelLifeformType = CU, IU.nodeNameAliases = null !== (nU = null === (LU = (0, uU.d)(CU)) || void 0 === LU ? void 0 : LU.nodeNameAliases) && void 0 !== nU ? nU : null, IU.startAnimation(pU, AU.e.Movement), null === DU || void 0 === DU || DU()
+      })).catch((UU => {
+        console.error(`Mob preview: could not load ${FU}`, UU)
       })), () => {
-        WO = !0, rO.onBeforeRenderObservable.remove(cO), null !== fO && (0, wO.f)().YL.jF.delete(fO)
+        rU = !0, iU.onBeforeRenderObservable.remove(gU), null !== YU && (0, tU.h)().hu.YM.delete(YU)
       }
     }
 
-    function rO(OO) {
+    function iU(UU) {
       let {
-        mobType: DO,
-        variation: MO,
-        metaInfo: TO,
-        tamed: SO
-      } = OO, HO = !1, IO = null, uO = 0;
-      const kO = (0, wO.f)(),
-        aO = kO.YL.jF,
-        QO = OO => {
-          uO += YO * (OO / 1e3) % (2 * Math.PI), aO.setRotationEulerY(IO, uO)
+        mobType: jU,
+        variation: eU,
+        metaInfo: nU,
+        tamed: FU
+      } = UU, OU = !1, pU = null, KU = 0;
+      const TU = (0, tU.h)(),
+        wU = TU.hu.YM,
+        qU = UU => {
+          KU += ZU * (UU / 1e3) % (2 * Math.PI), wU.setRotationEulerY(pU, KU)
         };
-      return dO(DO).then((OO => {
-        if (HO) return;
-        IO = (0, xO.f)(DO, iO, !0, !0), aO.setPosition(IO, 0, -iO, 0), OO.meshApi.updateVariation(IO, DO, MO);
-        const uO = {
-          wool: "Sheared" !== TO,
-          saddle: "Saddled" === TO,
-          antlers: "Antlers" === TO,
-          collar: SO
+      return hU(jU).then((UU => {
+        if (OU) return;
+        pU = (0, aU.d)(jU, BU, !0, !0), wU.setPosition(pU, 0, -BU, 0), UU.meshApi.updateVariation(pU, jU, eU);
+        const KU = {
+          wool: "Sheared" !== nU,
+          saddle: "Saddled" === nU,
+          antlers: "Antlers" === nU,
+          collar: FU
         };
-        for (const [DO, MO] of Object.entries(uO)) aO.hasGroup(IO, DO) && OO.meshApi.setMeshGroupVisibility(IO, DO, MO);
-        aO.set(IO, "aOpacity", 1), kO.on("renderTickBegin", QO)
-      })).catch((OO => {
-        console.error(`Pet preview: could not load ${DO}`, OO)
+        for (const [jU, eU] of Object.entries(KU)) wU.hasGroup(pU, jU) && UU.meshApi.setMeshGroupVisibility(pU, jU, eU);
+        wU.set(pU, "aOpacity", 1), TU.on("renderTickBegin", qU)
+      })).catch((UU => {
+        console.error(`Pet preview: could not load ${jU}`, UU)
       })), () => {
-        HO = !0, kO.off("renderTickBegin", QO), null !== IO && aO.delete(IO)
+        OU = !0, TU.off("renderTickBegin", qU), null !== pU && wU.delete(pU)
       }
     }
-    class cO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
-        this.place = DO, this.remove = null;
+    class gU {
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = jU, this.remove = null;
         const {
-          engine: TO,
-          TO: SO,
-          canvas: HO,
-          camera: IO
-        } = lO();
-        OO.appendChild(HO), IO.fov = MO, IO.radius = sO.f / (2 * Math.tan(MO / 2)), TO.resize(), TO.runRenderLoop((() => {
-          SO.render()
+          engine: nU,
+          OF: FU,
+          canvas: OU,
+          camera: pU
+        } = GU();
+        UU.appendChild(OU), pU.fov = eU, pU.radius = SU.c / (2 * Math.tan(eU / 2)), nU.resize(), nU.runRenderLoop((() => {
+          FU.render()
         }))
       }
-      show(OO) {
-        var DO;
-        null === (DO = this.remove) || void 0 === DO || DO.call(this), this.remove = this.place(OO)
+      show(UU) {
+        var jU;
+        null === (jU = this.remove) || void 0 === jU || jU.call(this), this.remove = this.place(UU)
       }
-      resize(OO, DO) {
+      resize(UU, jU) {
         const {
-          engine: MO,
-          canvas: TO
-        } = lO();
-        TO.width = OO, TO.height = DO, MO.resize()
+          engine: eU,
+          canvas: nU
+        } = GU();
+        nU.width = UU, nU.height = jU, eU.resize()
       }
       close() {
-        var OO;
-        lO().engine.stopRenderLoop(), null === (OO = this.remove) || void 0 === OO || OO.call(this), this.remove = null
+        var UU;
+        GU().engine.stopRenderLoop(), null === (UU = this.remove) || void 0 === UU || UU.call(this), this.remove = null
       }
     }
-    class JO {
-      constructor(OO) {
+    class QU {
+      constructor(UU) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new cO(OO, (() => () => {}), .3)
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new gU(UU, (() => () => {}), .3)
       }
-      show(OO) {
-        OO.figures !== this.view.figures && this.preload(OO.figures), this.view = OO, this.place()
+      show(UU) {
+        UU.figures !== this.view.figures && this.preload(UU.figures), this.view = UU, this.place()
       }
-      resize(OO, DO) {
-        this.preview.resize(OO, DO), this.aspect = OO / DO, this.place()
+      resize(UU, jU) {
+        this.preview.resize(UU, jU), this.aspect = UU / jU, this.place()
       }
       close() {
         this.preview.close();
-        for (const OO of this.placed) null === OO || void 0 === OO || OO.remove();
+        for (const UU of this.placed) null === UU || void 0 === UU || UU.remove();
         this.placed = [], this.drawnView = null
       }
-      preload(OO) {
-        const DO = () => {};
-        dO("NPC").catch(DO);
+      preload(UU) {
+        const jU = () => {};
+        hU("NPC").catch(jU);
         for (const {
-            lK: MO,
-            cosmetics: TO
+            yN: eU,
+            cosmetics: nU
           }
-          of OO) null !== MO && qO(MO).catch(DO), UO(lO().TO, TO).catch(DO)
+          of UU) null !== eU && VU(eU).catch(jU), LU(GU().OF, nU).catch(jU)
       }
       place() {
         const {
-          figures: OO,
-          shown: DO
-        } = this.view, MO = OO.map(((MO, TO) => {
-          var SO;
-          const HO = null !== (SO = this.placed[TO]) && void 0 !== SO ? SO : null;
-          if (!DO[TO]) return null === HO || void 0 === HO || HO.remove(), null;
-          const IO = (uO = (TO + .5) / OO.length, kO = this.aspect, (.5 - uO) * sO.f * kO);
-          var uO, kO;
-          if (null !== HO && HO.figure === MO && HO.x === IO) return HO;
-          null === HO || void 0 === HO || HO.remove();
-          const aO = {
-            figure: MO,
-            x: IO,
+          figures: UU,
+          shown: jU
+        } = this.view, eU = UU.map(((eU, nU) => {
+          var FU;
+          const OU = null !== (FU = this.placed[nU]) && void 0 !== FU ? FU : null;
+          if (!jU[nU]) return null === OU || void 0 === OU || OU.remove(), null;
+          const pU = (KU = (nU + .5) / UU.length, TU = this.aspect, (.5 - KU) * SU.c * TU);
+          var KU, TU;
+          if (null !== OU && OU.figure === eU && OU.x === pU) return OU;
+          null === OU || void 0 === OU || OU.remove();
+          const wU = {
+            figure: eU,
+            x: pU,
             placed: !1,
             remove: () => {}
           };
-          return aO.remove = function(OO, DO, MO) {
-            return hO({
+          return wU.remove = function(UU, jU, eU) {
+            return yU({
               mobType: "NPC",
               variation: null,
-              animation: OO.animation
-            }, OO, DO, MO)
-          }(MO, IO, (() => {
-            aO.placed = !0, this.checkDrawn()
-          })), aO
+              animation: UU.animation
+            }, UU, jU, eU)
+          }(eU, pU, (() => {
+            wU.placed = !0, this.checkDrawn()
+          })), wU
         }));
-        for (const TO of this.placed.slice(OO.length)) null === TO || void 0 === TO || TO.remove();
-        this.placed = MO, this.checkDrawn()
+        for (const nU of this.placed.slice(UU.length)) null === nU || void 0 === nU || nU.remove();
+        this.placed = eU, this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: OO
+          view: UU
         } = this;
-        this.placed.every(((DO, MO) => !OO.shown[MO] || !0 === (null === DO || void 0 === DO ? void 0 : DO.placed))) && this.drawnView !== OO && (this.drawnView = OO, lO().TO.onAfterRenderObservable.addOnce((() => {
-          var DO;
-          this.view === OO && this.drawnView === OO && (null === (DO = OO.onDrawn) || void 0 === DO || DO.call(OO))
+        this.placed.every(((jU, eU) => !UU.shown[eU] || !0 === (null === jU || void 0 === jU ? void 0 : jU.placed))) && this.drawnView !== UU && (this.drawnView = UU, GU().OF.onAfterRenderObservable.addOnce((() => {
+          var jU;
+          this.view === UU && this.drawnView === UU && (null === (jU = UU.onDrawn) || void 0 === jU || jU.call(UU))
         })))
       }
     }
 
-    function BO(OO) {
-      return new cO(OO, hO)
+    function CU(UU) {
+      return new gU(UU, yU)
     }
 
-    function mO(OO) {
-      return new JO(OO)
+    function mU(UU) {
+      return new QU(UU)
     }
 
-    function FO(OO) {
-      return new cO(OO, rO)
+    function kU(UU) {
+      return new gU(UU, iU)
     }
   },
-  9569: (OO, DO, MO) => {
-    function TO(OO) {
-      let DO = HO[OO];
-      const MO = OO.split(" ");
-      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
-        const OO = MO.join(" "),
-          TO = SO[OO];
-        TO && (DO = TO)
+  9933: (UU, jU, eU) => {
+    function nU(UU) {
+      let jU = OU[UU];
+      const eU = UU.split(" ");
+      if (eU.splice(eU.length - 2, 2), eU.length > 0) {
+        const UU = eU.join(" "),
+          nU = FU[UU];
+        nU && (jU = nU)
       }
-      return DO
+      return jU
     }
-    MO.d(DO, {
-      d: () => HO,
-      f: () => TO
+    eU.d(jU, {
+      d: () => OU,
+      e: () => nU
     });
-    const SO = {
+    const FU = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -347,7 +347,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      HO = {
+      OU = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -357,4 +357,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

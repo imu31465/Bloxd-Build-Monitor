@@ -1,78 +1,111 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  38480: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO
+  38882: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => wU
     });
-    var TO = MO(1489),
-      SO = MO(1844),
-      HO = MO(5293),
-      IO = MO(5512),
-      uO = MO(5438),
-      kO = MO(1386);
+    var nU = eU(1527),
+      FU = eU(1899),
+      OU = eU(5462),
+      pU = eU(5716),
+      KU = eU(5611),
+      TU = eU(1435);
 
-    function aO(OO) {
+    function wU(UU) {
       let {
-        children: DO
-      } = OO;
+        children: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, TO.E)();
-      return (0, kO.jsxs)(IO.b, {
+        t: eU
+      } = (0, nU.P)();
+      return (0, TU.jsxs)(pU.b, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, kO.jsx)(uO.d, {
-          label: (0, kO.jsxs)(kO.Fragment, {
-            children: [(0, kO.jsx)(SO.b, {
+        children: [(0, TU.jsx)(KU.g, {
+          label: (0, TU.jsxs)(TU.Fragment, {
+            children: [(0, TU.jsx)(FU.c, {
               name: "user-group"
-            }), " ", MO("socialBar:party")]
+            }), " ", eU("socialBar:party")]
           })
-        }), (0, kO.jsx)(HO.d, {}), DO]
+        }), (0, TU.jsx)(OU.c, {}), jU]
       })
     }
   },
-  38469: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO
+  38922: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => TU,
+      d: () => wU,
+      f: () => qU
     });
-    var TO = MO(63),
-      SO = MO(13),
-      HO = MO(1489),
-      IO = MO(4951),
-      uO = MO(4464),
-      kO = MO(1386);
+    var nU = eU(2083),
+      FU = eU(460),
+      OU = eU(1414);
+    const pU = 60;
+    let KU = !1;
 
-    function aO(OO) {
-      var DO, MO;
+    function TU(UU) {
+      if (!(0, nU.g)(window.location.pathname)) return void UU();
+      let jU = 0;
+      const eU = () => {
+        jU++, (0, nU.g)(window.location.pathname) && jU < pU ? requestAnimationFrame(eU) : ((0, nU.g)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(UU))
+      };
+      requestAnimationFrame(eU)
+    }
+
+    function wU(UU, jU) {
       let {
-        page: TO
-      } = OO;
+        forPage: eU
+      } = jU;
+      KU = eU, OU.d.closePage(FU.q.COSMETIC_SHOP), TU(UU)
+    }
+
+    function qU() {
+      const UU = KU;
+      return KU = !1, UU
+    }
+  },
+  38871: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => wU
+    });
+    var nU = eU(70),
+      FU = eU(15),
+      OU = eU(1527),
+      pU = eU(5122),
+      KU = eU(4599),
+      TU = eU(1435);
+
+    function wU(UU) {
+      var jU, eU;
+      let {
+        page: nU
+      } = UU;
       const {
-        t: IO
-      } = (0, HO.E)(), {
-        gameState: aO
-      } = (0, SO.n)(["gameState"]), LO = null === (DO = (0, uO.n)()) || void 0 === DO || null === (MO = DO.pageTitles) || void 0 === MO ? void 0 : MO[TO];
-      return void 0 === LO || "inGame" === aO ? null : (0, kO.jsx)(QO, {
-        text: IO(LO)
+        t: pU
+      } = (0, OU.P)(), {
+        gameState: wU
+      } = (0, FU.p)(["gameState"]), uU = null === (jU = (0, KU.n)()) || void 0 === jU || null === (eU = jU.pageTitles) || void 0 === eU ? void 0 : eU[nU];
+      return void 0 === uU || "inGame" === wU ? null : (0, TU.jsx)(qU, {
+        text: pU(uU)
       })
     }
 
-    function QO(OO) {
+    function qU(UU) {
       let {
-        text: DO
-      } = OO;
-      const MO = (0, TO.useRef)(null);
-      return (0, IO.b)(MO, {
+        text: jU
+      } = UU;
+      const eU = (0, nU.useRef)(null);
+      return (0, pU.d)(eU, {
         minScale: .7,
         tooLong: "hide"
-      }), (0, kO.jsx)("h1", {
-        ref: MO,
+      }), (0, TU.jsx)("h1", {
+        ref: eU,
         className: "HomeDesignPageTitle",
-        children: DO
+        children: jU
       })
     }
   },
-  38475: () => {}
+  38877: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

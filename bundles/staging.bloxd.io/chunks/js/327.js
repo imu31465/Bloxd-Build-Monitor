@@ -1,171 +1,171 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  55463: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      PostMatchWinners: () => zO
+  55736: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      PostMatchWinners: () => lU
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(39046),
-      uO = MO(41745),
-      kO = MO(41771),
-      aO = MO(2654),
-      QO = MO(42068),
-      LO = MO(42071),
-      gO = MO(1386);
-    const zO = (0, TO.memo)((function(OO) {
-      var DO, MO;
+    var nU = eU(70),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(39472),
+      KU = eU(42137),
+      TU = eU(42168),
+      wU = eU(2742),
+      qU = eU(42446),
+      uU = eU(42452),
+      AU = eU(1435);
+    const lU = (0, nU.memo)((function(UU) {
+      var jU, eU;
       let {
-        view: SO
-      } = OO;
-      const zO = (0, aO.i)("players"),
-        EO = (0, TO.useRef)(null),
-        PO = SO.winners.slice(0, (0, QO.k)(SO)),
-        xO = SO.winners.length - PO.length,
-        XO = (0, TO.useMemo)((() => PO.map((OO => ({
-          cosmetics: (0, QO.c)(OO, zO.byId),
+        view: FU
+      } = UU;
+      const lU = (0, wU.j)("players"),
+        JU = (0, nU.useRef)(null),
+        WU = FU.winners.slice(0, (0, qU.s)(FU)),
+        aU = FU.winners.length - WU.length,
+        zU = (0, nU.useMemo)((() => WU.map((UU => ({
+          cosmetics: (0, qU.c)(UU, lU.byId),
           size: 1.15,
-          lK: null,
-          animation: uO.g
-        })))), [SO.xL]),
-        pO = (0, TO.useMemo)((() => ({
-          figures: XO,
-          shown: XO.map((() => !0))
-        })), [XO]);
-      return (0, kO.b)(EO, IO.h, pO), (0, gO.jsxs)("div", {
+          yN: null,
+          animation: KU.g
+        })))), [FU.Hu]),
+        fU = (0, nU.useMemo)((() => ({
+          figures: zU,
+          shown: zU.map((() => !0))
+        })), [zU]);
+      return (0, TU.e)(JU, pU.d, fU), (0, AU.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": PO.length,
-          "--teamColour": null !== (DO = null === (MO = PO[0]) || void 0 === MO ? void 0 : MO.colour) && void 0 !== DO ? DO : void 0
+          "--figures": WU.length,
+          "--teamColour": null !== (jU = null === (eU = WU[0]) || void 0 === eU ? void 0 : eU.colour) && void 0 !== jU ? jU : void 0
         },
-        children: [(0, gO.jsx)("div", {
+        children: [(0, AU.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, gO.jsx)("div", {
+          children: (0, AU.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: EO
+            ref: JU
           })
-        }), (0, gO.jsx)("div", {
+        }), (0, AU.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: PO.map((OO => (0, gO.jsxs)("div", {
-            className: HO()("PostMatchWinnersName", {
-              IsLocal: OO.isLocal
+          children: WU.map((UU => (0, AU.jsxs)("div", {
+            className: OU()("PostMatchWinnersName", {
+              IsLocal: UU.isLocal
             }),
-            children: [(0, gO.jsx)("span", {
+            children: [(0, AU.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: OO.name
-            }), (0, gO.jsx)(LO.c, {
-              row: OO
+              children: UU.name
+            }), (0, AU.jsx)(uU.c, {
+              row: UU
             })]
-          }, OO.index)))
-        }), xO > 0 && (0, gO.jsxs)("div", {
+          }, UU.index)))
+        }), aU > 0 && (0, AU.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", xO]
+          children: ["+", aU]
         })]
       })
     }))
   },
-  41771: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  42168: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU
     });
-    var TO = MO(63),
-      SO = MO(5591);
+    var nU = eU(70),
+      FU = eU(5792);
 
-    function HO(OO, DO, MO) {
-      const HO = (0, TO.useRef)(null),
+    function OU(UU, jU, eU) {
+      const OU = (0, nU.useRef)(null),
         {
-          width: IO,
-          height: uO
-        } = (0, SO.b)(OO);
-      (0, TO.useEffect)((() => {
-        const MO = DO(OO.current);
-        return HO.current = MO, () => {
-          MO.close(), HO.current = null
+          width: pU,
+          height: KU
+        } = (0, FU.e)(UU);
+      (0, nU.useEffect)((() => {
+        const eU = jU(UU.current);
+        return OU.current = eU, () => {
+          eU.close(), OU.current = null
         }
-      }), [OO, DO]), (0, TO.useEffect)((() => {
-        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
-      }), [IO, uO]), (0, TO.useEffect)((() => {
-        HO.current.show(MO)
-      }), [MO])
+      }), [UU, jU]), (0, nU.useEffect)((() => {
+        pU <= 0 || KU <= 0 || OU.current.resize(pU, KU)
+      }), [pU, KU]), (0, nU.useEffect)((() => {
+        OU.current.show(eU)
+      }), [eU])
     }
   },
-  41745: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      e: () => LO,
-      g: () => kO
+  42137: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU,
+      e: () => uU,
+      g: () => TU
     });
-    var TO = MO(41754),
-      SO = MO(41749);
+    var nU = eU(42146),
+      FU = eU(42143);
 
-    function HO(OO, DO) {
-      let [MO, TO, SO] = OO;
-      return [0, .5, 1].map((OO => ({
-        timeFraction: OO,
+    function OU(UU, jU) {
+      let [eU, nU, FU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
         rotation: {
-          zT: "catmull-rom-spline",
-          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
+          tn: "catmull-rom-spline",
+          point: [eU, nU, FU + (.5 === UU ? jU : 0)]
         }
       })))
     }
 
-    function IO(OO, DO, MO) {
+    function pU(UU, jU, eU) {
       return {
-        uT: 3200,
+        un: 3200,
         loop: !0,
-        aT: {
+        Wn: {
           Root: {
-            timeline: [0, .5, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
               position: {
-                zT: "catmull-rom-spline",
-                point: [0, .5 === OO ? .18 : 0, 0]
+                tn: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
               rotation: {
-                zT: "catmull-rom-spline",
-                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
+                tn: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: HO(OO, MO)
+            timeline: OU(UU, eU)
           },
           ArmRightMesh: {
-            timeline: HO(DO, -MO)
+            timeline: OU(jU, -eU)
           }
         }
       }
     }
-    const uO = IO([0, 0, 0], [0, 0, 0], .07),
-      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
-      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
-      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
+    const KU = pU([0, 0, 0], [0, 0, 0], .07),
+      TU = (0, FU.c)((0, nU.f)(KU), "mobIdle"),
+      wU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      qU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      uU = (0, FU.c)((0, nU.f)(wU), "gunReady"),
+      AU = (0, FU.c)((0, nU.f)(qU), "gunAimed")
   },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
+  42143: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      g: () => OU
     });
-    const TO = new WeakMap;
+    const nU = new WeakMap;
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function FU(UU, jU) {
+      return nU.set(UU, jU), UU
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
+    function OU(UU) {
+      var jU;
+      return null !== (jU = nU.get(UU)) && void 0 !== jU ? jU : null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

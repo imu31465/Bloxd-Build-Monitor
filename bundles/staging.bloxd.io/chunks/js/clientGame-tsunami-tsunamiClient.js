@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  67180: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => uO
+  67195: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => KU
     });
-    var TO = MO(39017);
-    const SO = 1e3 / 3;
+    var nU = eU(39448);
+    const FU = 1e3 / 3;
 
-    function HO(OO, DO, MO) {
-      if ("parenthetical-seconds" === DO) return ` (${OO}s)`;
-      const TO = `${Math.floor(OO/60)}:${(OO%60).toString().padStart(2,"0")}`;
-      return MO ? `${MO}${TO}` : TO
+    function OU(UU, jU, eU) {
+      if ("parenthetical-seconds" === jU) return ` (${UU}s)`;
+      const nU = `${Math.floor(UU/60)}:${(UU%60).toString().padStart(2,"0")}`;
+      return eU ? `${eU}${nU}` : nU
     }
 
-    function IO(OO, DO, MO, SO, HO) {
-      var IO;
-      const uO = {
-        ...SO.baseNametag
+    function pU(UU, jU, eU, FU, OU) {
+      var pU;
+      const KU = {
+        ...FU.baseNametag
       };
-      uO.content = [...null !== (IO = SO.baseNametag.content) && void 0 !== IO ? IO : [], {
+      KU.content = [...null !== (pU = FU.baseNametag.content) && void 0 !== pU ? pU : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,TO.b)(HO)}`
-      }], OO.setOtherEntitySetting(DO, MO, "nameTagInfo", uO)
+        str: `: ${(0,nU.e)(OU)}`
+      }], UU.setOtherEntitySetting(jU, eU, "nameTagInfo", KU)
     }
-    const uO = function(OO, DO, MO, TO) {
-      let uO, {
-        localPlayerId: kO
-      } = TO;
-      const aO = new Map,
-        QO = new Map;
-      let LO = 0,
-        gO = 0;
+    const KU = function(UU, jU, eU, nU) {
+      let KU, {
+        localPlayerId: TU
+      } = nU;
+      const wU = new Map,
+        qU = new Map;
+      let uU = 0,
+        AU = 0;
       return {
-        onCreate: OO => {
-          uO = OO
+        onCreate: UU => {
+          KU = UU
         },
-        fL: OO => {
-          const DO = Date.now();
-          for (const [TO, SO] of aO) {
-            const OO = Math.floor((DO - SO.startTime) / 1e3),
-              IO = Math.max(0, SO.remainingSeconds - OO);
-            if (IO === SO.lastRenderedSecond) continue;
-            SO.lastRenderedSecond = IO;
-            const QO = {
-                str: HO(IO, SO.format, SO.prefix),
-                style: SO.style
+        yu: UU => {
+          const jU = Date.now();
+          for (const [nU, FU] of wU) {
+            const UU = Math.floor((jU - FU.startTime) / 1e3),
+              pU = Math.max(0, FU.remainingSeconds - UU);
+            if (pU === FU.lastRenderedSecond) continue;
+            FU.lastRenderedSecond = pU;
+            const qU = {
+                str: OU(pU, FU.format, FU.prefix),
+                style: FU.style
               },
-              LO = {
-                ...SO.baseNametag
+              uU = {
+                ...FU.baseNametag
               };
-            var MO;
-            if ("content" === SO.location) LO.content = [...null !== (MO = SO.baseNametag.content) && void 0 !== MO ? MO : [], QO];
-            else LO.subtitle = [QO];
-            uO.setOtherEntitySetting(kO, TO, "nameTagInfo", LO), IO <= 0 && aO.delete(TO)
+            var eU;
+            if ("content" === FU.location) uU.content = [...null !== (eU = FU.baseNametag.content) && void 0 !== eU ? eU : [], qU];
+            else uU.subtitle = [qU];
+            KU.setOtherEntitySetting(TU, nU, "nameTagInfo", uU), pU <= 0 && wU.delete(nU)
           }
-          if (QO.size > 0 && DO - LO >= SO) {
-            LO = DO, gO = (gO + 1) % 3;
-            let OO = 0;
-            for (const [MO, TO] of QO) {
-              if (OO++ % 3 !== gO) continue;
-              const SO = Math.floor((DO - TO.startTime) / 1e3);
-              if (SO === TO.lastRenderedSecond) continue;
-              TO.lastRenderedSecond = SO;
-              const HO = TO.accumulatedIncome + TO.incomePerSecond * BigInt(SO);
-              IO(uO, kO, MO, TO, HO)
+          if (qU.size > 0 && jU - uU >= FU) {
+            uU = jU, AU = (AU + 1) % 3;
+            let UU = 0;
+            for (const [eU, nU] of qU) {
+              if (UU++ % 3 !== AU) continue;
+              const FU = Math.floor((jU - nU.startTime) / 1e3);
+              if (FU === nU.lastRenderedSecond) continue;
+              nU.lastRenderedSecond = FU;
+              const OU = nU.accumulatedIncome + nU.incomePerSecond * BigInt(FU);
+              pU(KU, TU, eU, nU, OU)
             }
           }
         },
-        onReceivedMessageFromServer: (OO, DO) => {
-          if ("startCountdown" === OO) aO.set(DO.eId, {
-            baseNametag: DO.baseNametag,
-            remainingSeconds: DO.remainingSeconds,
+        onReceivedMessageFromServer: (UU, jU) => {
+          if ("startCountdown" === UU) wU.set(jU.eId, {
+            baseNametag: jU.baseNametag,
+            remainingSeconds: jU.remainingSeconds,
             startTime: Date.now(),
-            format: DO.format,
-            location: DO.location,
-            prefix: DO.prefix,
-            style: DO.style,
+            format: jU.format,
+            location: jU.location,
+            prefix: jU.prefix,
+            style: jU.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === OO) aO.delete(DO.eId);
-          else if ("startIncomeTicking" === OO) {
-            const OO = {
-              baseNametag: DO.baseNametag,
-              accumulatedIncome: BigInt(DO.accumulatedIncome),
-              incomePerSecond: BigInt(DO.incomePerSecond),
+          else if ("stopCountdown" === UU) wU.delete(jU.eId);
+          else if ("startIncomeTicking" === UU) {
+            const UU = {
+              baseNametag: jU.baseNametag,
+              accumulatedIncome: BigInt(jU.accumulatedIncome),
+              incomePerSecond: BigInt(jU.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            QO.set(DO.eId, OO), IO(uO, kO, DO.eId, OO, OO.accumulatedIncome)
-          } else "stopIncomeTicking" === OO && QO.delete(DO.eId) && uO.setOtherEntitySetting(kO, DO.eId, "nameTagInfo", {
+            qU.set(jU.eId, UU), pU(KU, TU, jU.eId, UU, UU.accumulatedIncome)
+          } else "stopIncomeTicking" === UU && qU.delete(jU.eId) && KU.setOtherEntitySetting(TU, jU.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (OO, DO, MO, TO, SO, HO) => {
-          if (HO && "Mesh" === uO.getEntityType(HO)) {
-            const DO = uO.getEntityName(HO);
-            "Upgrades" === DO ? uO.openShop(OO, !1, "Upgrades") : "Items" === DO ? uO.openShop(OO, !1, "Items") : "Prestige" === DO ? uO.openShop(OO, !1, "Prestige") : "Collections" === DO ? uO.openShop(OO, !1, "Collections") : "Base Skins" === DO ? uO.openShop(OO, !1, "Base Skins") : "Gauntlet" === DO ? uO.openShop(OO, !1, "Gauntlet") : "Diamond Shop" === DO && uO.openShop(OO, !1, "Diamond Shop")
+        onPlayerAltAction: (UU, jU, eU, nU, FU, OU) => {
+          if (OU && "Mesh" === KU.getEntityType(OU)) {
+            const jU = KU.getEntityName(OU);
+            "Upgrades" === jU ? KU.openShop(UU, !1, "Upgrades") : "Items" === jU ? KU.openShop(UU, !1, "Items") : "Prestige" === jU ? KU.openShop(UU, !1, "Prestige") : "Collections" === jU ? KU.openShop(UU, !1, "Collections") : "Base Skins" === jU ? KU.openShop(UU, !1, "Base Skins") : "Gauntlet" === jU ? KU.openShop(UU, !1, "Gauntlet") : "Diamond Shop" === jU && KU.openShop(UU, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  39017: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => IO
+  39448: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU,
+      g: () => pU
     });
-    const TO = [{
+    const nU = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function SO(OO) {
-      let DO, MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof OO) {
-        if (!Number.isFinite(OO)) return "0";
-        if (Math.abs(OO) < 100) {
-          const DO = OO < 0 ? "-" : "",
-            MO = Math.abs(OO);
-          return MO >= 10 ? `${DO}${MO.toFixed(1).replace(/\.0$/,"")}` : `${DO}${MO.toFixed(2).replace(/\.?0+$/,"")}`
+    function FU(UU) {
+      let jU, eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof UU) {
+        if (!Number.isFinite(UU)) return "0";
+        if (Math.abs(UU) < 100) {
+          const jU = UU < 0 ? "-" : "",
+            eU = Math.abs(UU);
+          return eU >= 10 ? `${jU}${eU.toFixed(1).replace(/\.0$/,"")}` : `${jU}${eU.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        DO = BigInt(Math.floor(OO))
-      } else DO = OO;
-      const SO = DO < 0n ? -DO : DO,
-        HO = DO < 0n ? "-" : "",
-        IO = SO.toString();
-      if (IO.length <= MO) return `${HO}${IO}`;
-      const uO = 3 * Math.floor((IO.length - 1) / 3);
-      if (uO < 3) return `${HO}${IO}`;
-      if (uO > 3 * TO.length) {
-        const OO = IO[0],
-          DO = IO.slice(1, 3).replace(/0+$/, "");
-        return `${HO}${DO?`${OO}.${DO}`:OO}e${IO.length-1}`
+        jU = BigInt(Math.floor(UU))
+      } else jU = UU;
+      const FU = jU < 0n ? -jU : jU,
+        OU = jU < 0n ? "-" : "",
+        pU = FU.toString();
+      if (pU.length <= eU) return `${OU}${pU}`;
+      const KU = 3 * Math.floor((pU.length - 1) / 3);
+      if (KU < 3) return `${OU}${pU}`;
+      if (KU > 3 * nU.length) {
+        const UU = pU[0],
+          jU = pU.slice(1, 3).replace(/0+$/, "");
+        return `${OU}${jU?`${UU}.${jU}`:UU}e${pU.length-1}`
       }
       const {
-        threshold: kO,
-        suffix: aO
-      } = TO[TO.length - uO / 3], QO = SO / kO, LO = Number(1000n * (SO % kO) / kO), gO = Number(QO) + LO / 1e3;
-      let zO;
-      return zO = gO >= 100 ? Math.floor(gO).toString() : gO >= 10 ? gO.toFixed(1).replace(/\.0$/, "") : gO.toFixed(2).replace(/\.?0+$/, ""), `${HO}${zO}${aO}`
+        threshold: TU,
+        suffix: wU
+      } = nU[nU.length - KU / 3], qU = FU / TU, uU = Number(1000n * (FU % TU) / TU), AU = Number(qU) + uU / 1e3;
+      let lU;
+      return lU = AU >= 100 ? Math.floor(AU).toString() : AU >= 10 ? AU.toFixed(1).replace(/\.0$/, "") : AU.toFixed(2).replace(/\.?0+$/, ""), `${OU}${lU}${wU}`
     }
-    const HO = TO.map((OO => {
+    const OU = nU.map((UU => {
       let {
-        threshold: DO,
-        suffix: MO
-      } = OO;
+        threshold: jU,
+        suffix: eU
+      } = UU;
       return {
-        threshold: Number(DO),
-        suffix: MO
+        threshold: Number(jU),
+        suffix: eU
       }
-    })).filter((OO => {
+    })).filter((UU => {
       let {
-        threshold: DO
-      } = OO;
-      return Number.isFinite(DO)
+        threshold: jU
+      } = UU;
+      return Number.isFinite(jU)
     }));
 
-    function IO(OO) {
-      const DO = Math.abs(OO),
-        MO = OO < 0 ? "-" : "";
+    function pU(UU) {
+      const jU = Math.abs(UU),
+        eU = UU < 0 ? "-" : "";
       for (const {
-          threshold: TO,
-          suffix: SO
+          threshold: nU,
+          suffix: FU
         }
-        of HO)
-        if (DO >= TO) {
-          const OO = DO / TO;
-          if (OO >= 1e3) return `${MO}${DO.toExponential(2).replace("e+","e")}`;
-          let HO;
-          return HO = OO >= 100 ? Math.floor(OO).toString() : OO >= 10 ? OO.toFixed(1).replace(/\.0$/, "") : OO.toFixed(2).replace(/\.?0+$/, ""), `${MO}${HO}${SO}`
-        } return `${MO}${DO}`
+        of OU)
+        if (jU >= nU) {
+          const UU = jU / nU;
+          if (UU >= 1e3) return `${eU}${jU.toExponential(2).replace("e+","e")}`;
+          let OU;
+          return OU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${eU}${OU}${FU}`
+        } return `${eU}${jU}`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,749 +1,749 @@
 export const id = 406;
 export const ids = [406];
 export const modules = {
-  66399: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  66340: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => OU
     });
-    var TO = MO(43336),
-      SO = MO(66401);
-    class HO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
-        this.maxDepth = MO, this.JMO = [], this._maxBlockCapacity = DO || 64, this._selectionContent = new TO.e(1024), this._creationFunc = OO
+    var nU = eU(43691),
+      FU = eU(66347);
+    class OU {
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
+        this.maxDepth = eU, this.UnU = [], this._maxBlockCapacity = jU || 64, this._selectionContent = new nU.c(1024), this._creationFunc = UU
       }
-      update(OO, DO, MO) {
-        SO.c._CreateBlocks(OO, DO, MO, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
+      update(UU, jU, eU) {
+        FU.b._CreateBlocks(UU, jU, eU, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
       }
-      KMO(OO) {
-        for (let DO = 0; DO < this.blocks.length; DO++) {
-          this.blocks[DO].addEntry(OO)
+      YeU(UU) {
+        for (let jU = 0; jU < this.blocks.length; jU++) {
+          this.blocks[jU].addEntry(UU)
         }
       }
-      VMO(OO) {
-        for (let DO = 0; DO < this.blocks.length; DO++) {
-          this.blocks[DO].removeEntry(OO)
+      TnU(UU) {
+        for (let jU = 0; jU < this.blocks.length; jU++) {
+          this.blocks[jU].removeEntry(UU)
         }
       }
-      select(OO, DO) {
+      select(UU, jU) {
         this._selectionContent.reset();
-        for (let MO = 0; MO < this.blocks.length; MO++) {
-          this.blocks[MO].select(OO, this._selectionContent, DO)
+        for (let eU = 0; eU < this.blocks.length; eU++) {
+          this.blocks[eU].select(UU, this._selectionContent, jU)
         }
-        return DO ? this._selectionContent.concat(this.JMO) : this._selectionContent.concatWithNoDuplicate(this.JMO), this._selectionContent
+        return jU ? this._selectionContent.concat(this.UnU) : this._selectionContent.concatWithNoDuplicate(this.UnU), this._selectionContent
       }
-      intersects(OO, DO, MO) {
+      intersects(UU, jU, eU) {
         this._selectionContent.reset();
-        for (let TO = 0; TO < this.blocks.length; TO++) {
-          this.blocks[TO].intersects(OO, DO, this._selectionContent, MO)
+        for (let nU = 0; nU < this.blocks.length; nU++) {
+          this.blocks[nU].intersects(UU, jU, this._selectionContent, eU)
         }
-        return MO ? this._selectionContent.concat(this.JMO) : this._selectionContent.concatWithNoDuplicate(this.JMO), this._selectionContent
+        return eU ? this._selectionContent.concat(this.UnU) : this._selectionContent.concatWithNoDuplicate(this.UnU), this._selectionContent
       }
-      intersectsRay(OO) {
+      intersectsRay(UU) {
         this._selectionContent.reset();
-        for (let DO = 0; DO < this.blocks.length; DO++) {
-          this.blocks[DO].intersectsRay(OO, this._selectionContent)
+        for (let jU = 0; jU < this.blocks.length; jU++) {
+          this.blocks[jU].intersectsRay(UU, this._selectionContent)
         }
-        return this._selectionContent.concatWithNoDuplicate(this.JMO), this._selectionContent
+        return this._selectionContent.concatWithNoDuplicate(this.UnU), this._selectionContent
       }
     }
-    HO.CreationFuncForMeshes = (OO, DO) => {
-      const MO = OO.YG();
-      !OO.isBlocked && MO.boundingBox.intersectsMinMax(DO.gMO, DO.LMO) && DO.entries.push(OO)
-    }, HO.CreationFuncForSubMeshes = (OO, DO) => {
-      OO.YG().boundingBox.intersectsMinMax(DO.gMO, DO.LMO) && DO.entries.push(OO)
+    OU.CreationFuncForMeshes = (UU, jU) => {
+      const eU = UU.e_();
+      !UU.isBlocked && eU.boundingBox.intersectsMinMax(jU.LeU, jU.ReU) && jU.entries.push(UU)
+    }, OU.CreationFuncForSubMeshes = (UU, jU) => {
+      UU.e_().boundingBox.intersectsMinMax(jU.LeU, jU.ReU) && jU.entries.push(UU)
     }
   },
-  66401: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO
+  66347: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU
     });
-    var TO = MO(43183),
-      SO = MO(43556);
-    class HO {
-      constructor(OO, DO, MO, TO, SO, HO) {
-        this.entries = [], this.BMO = new Array, this._capacity = MO, this._depth = TO, this._maxDepth = SO, this._creationFunc = HO, this._minPoint = OO, this._maxPoint = DO, this.BMO.push(OO.clone()), this.BMO.push(DO.clone()), this.BMO.push(OO.clone()), this.BMO[2].x = DO.x, this.BMO.push(OO.clone()), this.BMO[3].y = DO.y, this.BMO.push(OO.clone()), this.BMO[4].z = DO.z, this.BMO.push(DO.clone()), this.BMO[5].z = OO.z, this.BMO.push(DO.clone()), this.BMO[6].x = OO.x, this.BMO.push(DO.clone()), this.BMO[7].y = OO.y
+    var nU = eU(43547),
+      FU = eU(43890);
+    class OU {
+      constructor(UU, jU, eU, nU, FU, OU) {
+        this.entries = [], this.jnU = new Array, this._capacity = eU, this._depth = nU, this._maxDepth = FU, this._creationFunc = OU, this._minPoint = UU, this._maxPoint = jU, this.jnU.push(UU.clone()), this.jnU.push(jU.clone()), this.jnU.push(UU.clone()), this.jnU[2].x = jU.x, this.jnU.push(UU.clone()), this.jnU[3].y = jU.y, this.jnU.push(UU.clone()), this.jnU[4].z = jU.z, this.jnU.push(jU.clone()), this.jnU[5].z = UU.z, this.jnU.push(jU.clone()), this.jnU[6].x = UU.x, this.jnU.push(jU.clone()), this.jnU[7].y = UU.y
       }
       get capacity() {
         return this._capacity
       }
-      get gMO() {
+      get LeU() {
         return this._minPoint
       }
-      get LMO() {
+      get ReU() {
         return this._maxPoint
       }
-      addEntry(OO) {
+      addEntry(UU) {
         if (this.blocks)
-          for (let DO = 0; DO < this.blocks.length; DO++) {
-            this.blocks[DO].addEntry(OO)
-          } else this._creationFunc(OO, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
+          for (let jU = 0; jU < this.blocks.length; jU++) {
+            this.blocks[jU].addEntry(UU)
+          } else this._creationFunc(UU, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
       }
-      removeEntry(OO) {
+      removeEntry(UU) {
         if (this.blocks) {
-          for (let DO = 0; DO < this.blocks.length; DO++) {
-            this.blocks[DO].removeEntry(OO)
+          for (let jU = 0; jU < this.blocks.length; jU++) {
+            this.blocks[jU].removeEntry(UU)
           }
           return
         }
-        const DO = this.entries.indexOf(OO);
-        DO > -1 && this.entries.splice(DO, 1)
+        const jU = this.entries.indexOf(UU);
+        jU > -1 && this.entries.splice(jU, 1)
       }
-      addEntries(OO) {
-        for (let DO = 0; DO < OO.length; DO++) {
-          const MO = OO[DO];
-          this.addEntry(MO)
+      addEntries(UU) {
+        for (let jU = 0; jU < UU.length; jU++) {
+          const eU = UU[jU];
+          this.addEntry(eU)
         }
       }
-      select(OO, DO, MO) {
-        if (SO.c.IsInFrustum(this.BMO, OO)) {
+      select(UU, jU, eU) {
+        if (FU.d.IsInFrustum(this.jnU, UU)) {
           if (this.blocks) {
-            for (let TO = 0; TO < this.blocks.length; TO++) {
-              this.blocks[TO].select(OO, DO, MO)
+            for (let nU = 0; nU < this.blocks.length; nU++) {
+              this.blocks[nU].select(UU, jU, eU)
             }
             return
           }
-          MO ? DO.concat(this.entries) : DO.concatWithNoDuplicate(this.entries)
+          eU ? jU.concat(this.entries) : jU.concatWithNoDuplicate(this.entries)
         }
       }
-      intersects(OO, DO, MO, TO) {
-        if (SO.c.IntersectsSphere(this._minPoint, this._maxPoint, OO, DO)) {
+      intersects(UU, jU, eU, nU) {
+        if (FU.d.IntersectsSphere(this._minPoint, this._maxPoint, UU, jU)) {
           if (this.blocks) {
-            for (let SO = 0; SO < this.blocks.length; SO++) {
-              this.blocks[SO].intersects(OO, DO, MO, TO)
+            for (let FU = 0; FU < this.blocks.length; FU++) {
+              this.blocks[FU].intersects(UU, jU, eU, nU)
             }
             return
           }
-          TO ? MO.concat(this.entries) : MO.concatWithNoDuplicate(this.entries)
+          nU ? eU.concat(this.entries) : eU.concatWithNoDuplicate(this.entries)
         }
       }
-      intersectsRay(OO, DO) {
-        if (OO.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
+      intersectsRay(UU, jU) {
+        if (UU.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
           if (this.blocks) {
-            for (let MO = 0; MO < this.blocks.length; MO++) {
-              this.blocks[MO].intersectsRay(OO, DO)
+            for (let eU = 0; eU < this.blocks.length; eU++) {
+              this.blocks[eU].intersectsRay(UU, jU)
             }
             return
           }
-          DO.concatWithNoDuplicate(this.entries)
+          jU.concatWithNoDuplicate(this.entries)
         }
       }
       createInnerBlocks() {
-        HO._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
+        OU._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
       }
-      static _CreateBlocks(OO, DO, MO, SO, IO, uO, kO, aO) {
-        kO.blocks = new Array;
-        const QO = new TO.p((DO.x - OO.x) / 2, (DO.y - OO.y) / 2, (DO.z - OO.z) / 2);
-        for (let TO = 0; TO < 2; TO++)
-          for (let DO = 0; DO < 2; DO++)
-            for (let LO = 0; LO < 2; LO++) {
-              const gO = OO.add(QO.multiplyByFloats(TO, DO, LO)),
-                zO = OO.add(QO.multiplyByFloats(TO + 1, DO + 1, LO + 1)),
-                EO = new HO(gO, zO, SO, IO + 1, uO, aO);
-              EO.addEntries(MO), kO.blocks.push(EO)
+      static _CreateBlocks(UU, jU, eU, FU, pU, KU, TU, wU) {
+        TU.blocks = new Array;
+        const qU = new nU.s((jU.x - UU.x) / 2, (jU.y - UU.y) / 2, (jU.z - UU.z) / 2);
+        for (let nU = 0; nU < 2; nU++)
+          for (let jU = 0; jU < 2; jU++)
+            for (let uU = 0; uU < 2; uU++) {
+              const AU = UU.add(qU.multiplyByFloats(nU, jU, uU)),
+                lU = UU.add(qU.multiplyByFloats(nU + 1, jU + 1, uU + 1)),
+                JU = new OU(AU, lU, FU, pU + 1, KU, wU);
+              JU.addEntries(eU), TU.blocks.push(JU)
             }
       }
     }
   },
-  66409: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => QO
+  66353: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => qU
     });
-    var TO = MO(43316),
-      SO = MO(43183),
-      HO = MO(43673),
-      IO = MO(66353),
-      uO = MO(43398),
-      kO = MO(43032),
-      aO = MO(66399);
-    class QO {
-      constructor(OO) {
-        this.name = uO.d.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new IO.x(SO.p.Zero(), new SO.p(1, 1, 1)), (OO = OO || kO.b.LastCreatedScene) && (this.TO = OO, this.TO.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.TO.getActiveSubMeshCandidates = OO => this.getActiveSubMeshCandidates(OO), this.TO.getCollidingSubMeshCandidates = (OO, DO) => this.getCollidingSubMeshCandidates(OO, DO), this.TO.getIntersectingSubMeshCandidates = (OO, DO) => this.getIntersectingSubMeshCandidates(OO, DO))
+    var nU = eU(43666),
+      FU = eU(43547),
+      OU = eU(44017),
+      pU = eU(66302),
+      KU = eU(43760),
+      TU = eU(43383),
+      wU = eU(66340);
+    class qU {
+      constructor(UU) {
+        this.name = KU.b.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new pU.B(FU.s.Zero(), new FU.s(1, 1, 1)), (UU = UU || TU.b.LastCreatedScene) && (this.OF = UU, this.OF.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.OF.getActiveSubMeshCandidates = UU => this.getActiveSubMeshCandidates(UU), this.OF.getCollidingSubMeshCandidates = (UU, jU) => this.getCollidingSubMeshCandidates(UU, jU), this.OF.getIntersectingSubMeshCandidates = (UU, jU) => this.getIntersectingSubMeshCandidates(UU, jU))
       }
       register() {
-        this.TO.onMeshRemovedObservable.add((OO => {
-          const DO = this.TO.selectionOctree;
-          if (void 0 !== DO && null !== DO) {
-            const MO = DO.JMO.indexOf(OO); - 1 !== MO && DO.JMO.splice(MO, 1)
+        this.OF.onMeshRemovedObservable.add((UU => {
+          const jU = this.OF.selectionOctree;
+          if (void 0 !== jU && null !== jU) {
+            const eU = jU.UnU.indexOf(UU); - 1 !== eU && jU.UnU.splice(eU, 1)
           }
-        })), this.TO.onMeshImportedObservable.add((OO => {
-          const DO = this.TO.selectionOctree;
-          void 0 !== DO && null !== DO && DO.KMO(OO)
+        })), this.OF.onMeshImportedObservable.add((UU => {
+          const jU = this.OF.selectionOctree;
+          void 0 !== jU && null !== jU && jU.YeU(UU)
         }))
       }
       getActiveMeshCandidates() {
-        return this.TO.DTO?.select(this.TO.frustumPlanes) || this.TO._getDefaultMeshCandidates()
+        return this.OF.lnU?.select(this.OF.frustumPlanes) || this.OF._getDefaultMeshCandidates()
       }
-      getActiveSubMeshCandidates(OO) {
-        if (OO._submeshesOctree && OO.useOctreeForRenderingSelection) {
-          return OO._submeshesOctree.select(this.TO.frustumPlanes)
+      getActiveSubMeshCandidates(UU) {
+        if (UU._submeshesOctree && UU.useOctreeForRenderingSelection) {
+          return UU._submeshesOctree.select(this.OF.frustumPlanes)
         }
-        return this.TO._getDefaultSubMeshCandidates(OO)
+        return this.OF._getDefaultSubMeshCandidates(UU)
       }
-      getIntersectingSubMeshCandidates(OO, DO) {
-        if (OO._submeshesOctree && OO.useOctreeForPicking) {
-          IO.x.TransformToRef(DO, OO.getWorldMatrix(), this._tempRay);
-          return OO._submeshesOctree.intersectsRay(this._tempRay)
+      getIntersectingSubMeshCandidates(UU, jU) {
+        if (UU._submeshesOctree && UU.useOctreeForPicking) {
+          pU.B.TransformToRef(jU, UU.getWorldMatrix(), this._tempRay);
+          return UU._submeshesOctree.intersectsRay(this._tempRay)
         }
-        return this.TO._getDefaultSubMeshCandidates(OO)
+        return this.OF._getDefaultSubMeshCandidates(UU)
       }
-      getCollidingSubMeshCandidates(OO, DO) {
-        if (OO._submeshesOctree && OO.useOctreeForCollisions) {
-          const MO = DO._velocityWorldLength + Math.max(DO._radius.x, DO._radius.y, DO._radius.z);
-          return OO._submeshesOctree.intersects(DO._basePointWorld, MO)
+      getCollidingSubMeshCandidates(UU, jU) {
+        if (UU._submeshesOctree && UU.useOctreeForCollisions) {
+          const eU = jU._velocityWorldLength + Math.max(jU._radius.x, jU._radius.y, jU._radius.z);
+          return UU._submeshesOctree.intersects(jU._basePointWorld, eU)
         }
-        return this.TO._getDefaultSubMeshCandidates(OO)
+        return this.OF._getDefaultSubMeshCandidates(UU)
       }
       rebuild() {}
       dispose() {}
     }
-    let LO = !1;
-    LO || (LO = !0, TO.f.prototype.createOrUpdateSelectionOctree = function() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
-        MO = this._getComponent(uO.d.NAME_OCTREE);
-      MO || (MO = new QO(this), this.Yq(MO)), this.DTO || (this.DTO = new aO.b(aO.b.CreationFuncForMeshes, OO, DO));
-      const TO = this.getWorldExtends();
-      return this.DTO.update(TO.min, TO.max, this.meshes), this.DTO
-    }, Object.defineProperty(TO.f.prototype, "selectionOctree", {
+    let uU = !1;
+    uU || (uU = !0, nU.f.prototype.createOrUpdateSelectionOctree = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
+        eU = this._getComponent(KU.b.NAME_OCTREE);
+      eU || (eU = new qU(this), this.Py(eU)), this.lnU || (this.lnU = new wU.d(wU.d.CreationFuncForMeshes, UU, jU));
+      const nU = this.getWorldExtends();
+      return this.lnU.update(nU.min, nU.max, this.meshes), this.lnU
+    }, Object.defineProperty(nU.f.prototype, "selectionOctree", {
       get: function() {
-        return this.DTO
+        return this.lnU
       },
       enumerable: !0,
       configurable: !0
-    }), HO.d.prototype.createOrUpdateSubmeshesOctree = function() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const MO = this.iG();
-      let TO = MO._getComponent(uO.d.NAME_OCTREE);
-      TO || (TO = new QO(MO), MO.Yq(TO)), this._submeshesOctree || (this._submeshesOctree = new aO.b(aO.b.CreationFuncForSubMeshes, OO, DO)), this.computeWorldMatrix(!0);
-      const SO = this.YG().boundingBox;
-      return this._submeshesOctree.update(SO.minimumWorld, SO.maximumWorld, this.IU), this._submeshesOctree
+    }), OU.e.prototype.createOrUpdateSubmeshesOctree = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const eU = this.j_();
+      let nU = eU._getComponent(KU.b.NAME_OCTREE);
+      nU || (nU = new qU(eU), eU.Py(nU)), this._submeshesOctree || (this._submeshesOctree = new wU.d(wU.d.CreationFuncForSubMeshes, UU, jU)), this.computeWorldMatrix(!0);
+      const FU = this.e_().boundingBox;
+      return this._submeshesOctree.update(FU.minimumWorld, FU.maximumWorld, this.FX), this._submeshesOctree
     })
   },
-  66353: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => yO,
-      d: () => PO,
-      h: () => EO,
-      j: () => zO,
-      l: () => jO,
-      m: () => RO,
-      q: () => UO,
-      t: () => AO,
-      w: () => sO,
-      x: () => LO
+  66302: (UU, jU, eU) => {
+    eU.d(jU, {
+      B: () => uU,
+      e: () => EU,
+      f: () => WU,
+      j: () => JU,
+      k: () => lU,
+      o: () => XU,
+      s: () => NU,
+      t: () => LU,
+      v: () => cU,
+      z: () => SU
     });
-    var TO = MO(43192),
-      SO = MO(43183),
-      HO = MO(43198),
-      IO = MO(43547),
-      uO = MO(43351),
-      kO = MO(43032),
-      aO = MO(43418);
-    const QO = {
+    var nU = eU(43551),
+      FU = eU(43547),
+      OU = eU(43560),
+      pU = eU(43883),
+      KU = eU(43721),
+      TU = eU(43383),
+      wU = eU(43777);
+    const qU = {
       internalPickerForMesh: void 0
     };
-    class LO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
-          SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : TO.b;
-        this.origin = OO, this.direction = DO, this.length = MO, this.epsilon = SO
+    class uU {
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
+          FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nU.d;
+        this.origin = UU, this.direction = jU, this.length = eU, this.epsilon = FU
       }
       clone() {
-        return new LO(this.origin.clone(), this.direction.clone(), this.length)
+        return new uU(this.origin.clone(), this.direction.clone(), this.length)
       }
-      intersectsBoxMinMax(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const TO = LO._TmpVector3[0].EMO(OO.x - MO, OO.y - MO, OO.z - MO),
-          SO = LO._TmpVector3[1].EMO(DO.x + MO, DO.y + MO, DO.z + MO);
-        let HO, IO, uO, kO, aO = 0,
-          QO = Number.MAX_VALUE;
+      intersectsBoxMinMax(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const nU = uU._TmpVector3[0].ceU(UU.x - eU, UU.y - eU, UU.z - eU),
+          FU = uU._TmpVector3[1].ceU(jU.x + eU, jU.y + eU, jU.z + eU);
+        let OU, pU, KU, TU, wU = 0,
+          qU = Number.MAX_VALUE;
         if (Math.abs(this.direction.x) < 1e-7) {
-          if (this.origin.x < TO.x || this.origin.x > SO.x) return !1
-        } else if (HO = 1 / this.direction.x, IO = (TO.x - this.origin.x) * HO, uO = (SO.x - this.origin.x) * HO, uO === -1 / 0 && (uO = 1 / 0), IO > uO && (kO = IO, IO = uO, uO = kO), aO = Math.max(IO, aO), QO = Math.min(uO, QO), aO > QO) return !1;
+          if (this.origin.x < nU.x || this.origin.x > FU.x) return !1
+        } else if (OU = 1 / this.direction.x, pU = (nU.x - this.origin.x) * OU, KU = (FU.x - this.origin.x) * OU, KU === -1 / 0 && (KU = 1 / 0), pU > KU && (TU = pU, pU = KU, KU = TU), wU = Math.max(pU, wU), qU = Math.min(KU, qU), wU > qU) return !1;
         if (Math.abs(this.direction.y) < 1e-7) {
-          if (this.origin.y < TO.y || this.origin.y > SO.y) return !1
-        } else if (HO = 1 / this.direction.y, IO = (TO.y - this.origin.y) * HO, uO = (SO.y - this.origin.y) * HO, uO === -1 / 0 && (uO = 1 / 0), IO > uO && (kO = IO, IO = uO, uO = kO), aO = Math.max(IO, aO), QO = Math.min(uO, QO), aO > QO) return !1;
+          if (this.origin.y < nU.y || this.origin.y > FU.y) return !1
+        } else if (OU = 1 / this.direction.y, pU = (nU.y - this.origin.y) * OU, KU = (FU.y - this.origin.y) * OU, KU === -1 / 0 && (KU = 1 / 0), pU > KU && (TU = pU, pU = KU, KU = TU), wU = Math.max(pU, wU), qU = Math.min(KU, qU), wU > qU) return !1;
         if (Math.abs(this.direction.z) < 1e-7) {
-          if (this.origin.z < TO.z || this.origin.z > SO.z) return !1
-        } else if (HO = 1 / this.direction.z, IO = (TO.z - this.origin.z) * HO, uO = (SO.z - this.origin.z) * HO, uO === -1 / 0 && (uO = 1 / 0), IO > uO && (kO = IO, IO = uO, uO = kO), aO = Math.max(IO, aO), QO = Math.min(uO, QO), aO > QO) return !1;
+          if (this.origin.z < nU.z || this.origin.z > FU.z) return !1
+        } else if (OU = 1 / this.direction.z, pU = (nU.z - this.origin.z) * OU, KU = (FU.z - this.origin.z) * OU, KU === -1 / 0 && (KU = 1 / 0), pU > KU && (TU = pU, pU = KU, KU = TU), wU = Math.max(pU, wU), qU = Math.min(KU, qU), wU > qU) return !1;
         return !0
       }
-      intersectsBox(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.intersectsBoxMinMax(OO.minimum, OO.maximum, DO)
+      intersectsBox(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.intersectsBoxMinMax(UU.minimum, UU.maximum, jU)
       }
-      intersectsSphere(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const MO = OO.center.x - this.origin.x,
-          TO = OO.center.y - this.origin.y,
-          SO = OO.center.z - this.origin.z,
-          HO = MO * MO + TO * TO + SO * SO,
-          IO = OO.radius + DO,
-          uO = IO * IO;
-        if (HO <= uO) return !0;
-        const kO = MO * this.direction.x + TO * this.direction.y + SO * this.direction.z;
-        if (kO < 0) return !1;
-        return HO - kO * kO <= uO
+      intersectsSphere(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const eU = UU.center.x - this.origin.x,
+          nU = UU.center.y - this.origin.y,
+          FU = UU.center.z - this.origin.z,
+          OU = eU * eU + nU * nU + FU * FU,
+          pU = UU.radius + jU,
+          KU = pU * pU;
+        if (OU <= KU) return !0;
+        const TU = eU * this.direction.x + nU * this.direction.y + FU * this.direction.z;
+        if (TU < 0) return !1;
+        return OU - TU * TU <= KU
       }
-      intersectsTriangle(OO, DO, MO) {
-        const TO = LO._TmpVector3[0],
-          HO = LO._TmpVector3[1],
-          uO = LO._TmpVector3[2],
-          kO = LO._TmpVector3[3],
-          aO = LO._TmpVector3[4];
-        DO.subtractToRef(OO, TO), MO.subtractToRef(OO, HO), SO.p.CrossToRef(this.direction, HO, uO);
-        const QO = SO.p.Dot(TO, uO);
-        if (0 === QO) return null;
-        const gO = 1 / QO;
-        this.origin.subtractToRef(OO, kO);
-        const zO = SO.p.Dot(kO, uO) * gO;
-        if (zO < -this.epsilon || zO > 1 + this.epsilon) return null;
-        SO.p.CrossToRef(kO, TO, aO);
-        const EO = SO.p.Dot(this.direction, aO) * gO;
-        if (EO < -this.epsilon || zO + EO > 1 + this.epsilon) return null;
-        const PO = SO.p.Dot(HO, aO) * gO;
-        return PO > this.length || PO < 0 ? null : new IO.d(1 - zO - EO, zO, PO)
+      intersectsTriangle(UU, jU, eU) {
+        const nU = uU._TmpVector3[0],
+          OU = uU._TmpVector3[1],
+          KU = uU._TmpVector3[2],
+          TU = uU._TmpVector3[3],
+          wU = uU._TmpVector3[4];
+        jU.subtractToRef(UU, nU), eU.subtractToRef(UU, OU), FU.s.CrossToRef(this.direction, OU, KU);
+        const qU = FU.s.Dot(nU, KU);
+        if (0 === qU) return null;
+        const AU = 1 / qU;
+        this.origin.subtractToRef(UU, TU);
+        const lU = FU.s.Dot(TU, KU) * AU;
+        if (lU < -this.epsilon || lU > 1 + this.epsilon) return null;
+        FU.s.CrossToRef(TU, nU, wU);
+        const JU = FU.s.Dot(this.direction, wU) * AU;
+        if (JU < -this.epsilon || lU + JU > 1 + this.epsilon) return null;
+        const WU = FU.s.Dot(OU, wU) * AU;
+        return WU > this.length || WU < 0 ? null : new pU.b(1 - lU - JU, lU, WU)
       }
-      intersectsPlane(OO) {
-        let DO;
-        const MO = SO.p.Dot(OO.normal, this.direction);
-        if (Math.abs(MO) < 9.99999997475243e-7) return null;
+      intersectsPlane(UU) {
+        let jU;
+        const eU = FU.s.Dot(UU.normal, this.direction);
+        if (Math.abs(eU) < 9.99999997475243e-7) return null;
         {
-          const TO = SO.p.Dot(OO.normal, this.origin);
-          return DO = (-OO.d - TO) / MO, DO < 0 ? DO < -9.99999997475243e-7 ? null : 0 : DO
+          const nU = FU.s.Dot(UU.normal, this.origin);
+          return jU = (-UU.d - nU) / eU, jU < 0 ? jU < -9.99999997475243e-7 ? null : 0 : jU
         }
       }
-      intersectsAxis(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        switch (OO) {
+      intersectsAxis(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        switch (UU) {
           case "y": {
-            const OO = (this.origin.y - DO) / this.direction.y;
-            return OO > 0 ? null : new SO.p(this.origin.x + this.direction.x * -OO, DO, this.origin.z + this.direction.z * -OO)
+            const UU = (this.origin.y - jU) / this.direction.y;
+            return UU > 0 ? null : new FU.s(this.origin.x + this.direction.x * -UU, jU, this.origin.z + this.direction.z * -UU)
           }
           case "x": {
-            const OO = (this.origin.x - DO) / this.direction.x;
-            return OO > 0 ? null : new SO.p(DO, this.origin.y + this.direction.y * -OO, this.origin.z + this.direction.z * -OO)
+            const UU = (this.origin.x - jU) / this.direction.x;
+            return UU > 0 ? null : new FU.s(jU, this.origin.y + this.direction.y * -UU, this.origin.z + this.direction.z * -UU)
           }
           case "z": {
-            const OO = (this.origin.z - DO) / this.direction.z;
-            return OO > 0 ? null : new SO.p(this.origin.x + this.direction.x * -OO, this.origin.y + this.direction.y * -OO, DO)
+            const UU = (this.origin.z - jU) / this.direction.z;
+            return UU > 0 ? null : new FU.s(this.origin.x + this.direction.x * -UU, this.origin.y + this.direction.y * -UU, jU)
           }
           default:
             return null
         }
       }
-      ZTO(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          HO = arguments.length > 4 ? arguments[4] : void 0,
-          IO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const uO = SO.i.Matrix[0];
-        return OO.getWorldMatrix().invertToRef(uO), this._tmpRay ? LO.TransformToRef(this, uO, this._tmpRay) : this._tmpRay = LO.Transform(this, uO), OO.intersects(this._tmpRay, DO, MO, TO, HO, IO)
+      ZnU(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          OU = arguments.length > 4 ? arguments[4] : void 0,
+          pU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const KU = FU.n.Matrix[0];
+        return UU.getWorldMatrix().invertToRef(KU), this._tmpRay ? uU.TransformToRef(this, KU, this._tmpRay) : this._tmpRay = uU.Transform(this, KU), UU.intersects(this._tmpRay, jU, eU, nU, OU, pU)
       }
-      intersectsMeshes(OO, DO, MO) {
-        MO ? MO.length = 0 : MO = [];
-        for (let TO = 0; TO < OO.length; TO++) {
-          const SO = this.ZTO(OO[TO], DO);
-          SO.hit && MO.push(SO)
+      intersectsMeshes(UU, jU, eU) {
+        eU ? eU.length = 0 : eU = [];
+        for (let nU = 0; nU < UU.length; nU++) {
+          const FU = this.ZnU(UU[nU], jU);
+          FU.hit && eU.push(FU)
         }
-        return MO.sort(this._comparePickingInfo), MO
+        return eU.sort(this._comparePickingInfo), eU
       }
-      _comparePickingInfo(OO, DO) {
-        return OO.distance < DO.distance ? -1 : OO.distance > DO.distance ? 1 : 0
+      _comparePickingInfo(UU, jU) {
+        return UU.distance < jU.distance ? -1 : UU.distance > jU.distance ? 1 : 0
       }
-      intersectionSegment(OO, DO, MO) {
-        const TO = this.origin,
-          HO = SO.i.rK[0],
-          IO = SO.i.rK[1],
-          uO = SO.i.rK[2],
-          kO = SO.i.rK[3];
-        DO.subtractToRef(OO, HO), this.direction.scaleToRef(LO._Rayl, uO), TO.addToRef(uO, IO), OO.subtractToRef(TO, kO);
-        const aO = SO.p.Dot(HO, HO),
-          QO = SO.p.Dot(HO, uO),
-          gO = SO.p.Dot(uO, uO),
-          zO = SO.p.Dot(HO, kO),
-          EO = SO.p.Dot(uO, kO),
-          PO = aO * gO - QO * QO;
-        let xO, XO, pO = PO,
-          wO = PO;
-        PO < LO._Smallnum ? (xO = 0, pO = 1, XO = EO, wO = gO) : (xO = QO * EO - gO * zO, XO = aO * EO - QO * zO, xO < 0 ? (xO = 0, XO = EO, wO = gO) : xO > pO && (xO = pO, XO = EO + QO, wO = gO)), XO < 0 ? (XO = 0, -zO < 0 ? xO = 0 : -zO > aO ? xO = pO : (xO = -zO, pO = aO)) : XO > wO && (XO = wO, -zO + QO < 0 ? xO = 0 : -zO + QO > aO ? xO = pO : (xO = -zO + QO, pO = aO));
-        const CO = Math.abs(xO) < LO._Smallnum ? 0 : xO / pO,
-          ZO = Math.abs(XO) < LO._Smallnum ? 0 : XO / wO,
-          KO = SO.i.rK[4];
-        uO.scaleToRef(ZO, KO);
-        const UO = SO.i.rK[5];
-        HO.scaleToRef(CO, UO), UO.addInPlace(kO);
-        const sO = SO.i.rK[6];
-        UO.subtractToRef(KO, sO);
-        return ZO > 0 && ZO <= this.length && sO.lengthSquared() < MO * MO ? UO.length() : -1
+      intersectionSegment(UU, jU, eU) {
+        const nU = this.origin,
+          OU = FU.n.mN[0],
+          pU = FU.n.mN[1],
+          KU = FU.n.mN[2],
+          TU = FU.n.mN[3];
+        jU.subtractToRef(UU, OU), this.direction.scaleToRef(uU._Rayl, KU), nU.addToRef(KU, pU), UU.subtractToRef(nU, TU);
+        const wU = FU.s.Dot(OU, OU),
+          qU = FU.s.Dot(OU, KU),
+          AU = FU.s.Dot(KU, KU),
+          lU = FU.s.Dot(OU, TU),
+          JU = FU.s.Dot(KU, TU),
+          WU = wU * AU - qU * qU;
+        let aU, zU, fU = WU,
+          tU = WU;
+        WU < uU._Smallnum ? (aU = 0, fU = 1, zU = JU, tU = AU) : (aU = qU * JU - AU * lU, zU = wU * JU - qU * lU, aU < 0 ? (aU = 0, zU = JU, tU = AU) : aU > fU && (aU = fU, zU = JU + qU, tU = AU)), zU < 0 ? (zU = 0, -lU < 0 ? aU = 0 : -lU > wU ? aU = fU : (aU = -lU, fU = wU)) : zU > tU && (zU = tU, -lU + qU < 0 ? aU = 0 : -lU + qU > wU ? aU = fU : (aU = -lU + qU, fU = wU));
+        const HU = Math.abs(aU) < uU._Smallnum ? 0 : aU / fU,
+          DU = Math.abs(zU) < uU._Smallnum ? 0 : zU / tU,
+          RU = FU.n.mN[4];
+        KU.scaleToRef(DU, RU);
+        const LU = FU.n.mN[5];
+        OU.scaleToRef(HU, LU), LU.addInPlace(TU);
+        const SU = FU.n.mN[6];
+        LU.subtractToRef(RU, SU);
+        return DU > 0 && DU <= this.length && SU.lengthSquared() < eU * eU ? LU.length() : -1
       }
-      update(OO, DO, MO, TO, HO, IO, uO) {
+      update(UU, jU, eU, nU, OU, pU, KU) {
         if (arguments.length > 7 && void 0 !== arguments[7] && arguments[7]) {
-          LO._RayDistant || (LO._RayDistant = LO.Zero()), LO._RayDistant.unprojectRayToRef(OO, DO, MO, TO, SO.d.IdentityReadOnly, IO, uO);
-          const kO = SO.i.Matrix[0];
-          HO.invertToRef(kO), LO.TransformToRef(LO._RayDistant, kO, this)
-        } else this.unprojectRayToRef(OO, DO, MO, TO, HO, IO, uO);
+          uU._RayDistant || (uU._RayDistant = uU.Zero()), uU._RayDistant.unprojectRayToRef(UU, jU, eU, nU, FU.e.IdentityReadOnly, pU, KU);
+          const TU = FU.n.Matrix[0];
+          OU.invertToRef(TU), uU.TransformToRef(uU._RayDistant, TU, this)
+        } else this.unprojectRayToRef(UU, jU, eU, nU, OU, pU, KU);
         return this
       }
       static Zero() {
-        return new LO(SO.p.Zero(), SO.p.Zero())
+        return new uU(FU.s.Zero(), FU.s.Zero())
       }
-      static CreateNew(OO, DO, MO, TO, SO, HO, IO) {
-        return LO.Zero().update(OO, DO, MO, TO, SO, HO, IO)
+      static CreateNew(UU, jU, eU, nU, FU, OU, pU) {
+        return uU.Zero().update(UU, jU, eU, nU, FU, OU, pU)
       }
-      static CreateNewFromTo(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : SO.d.IdentityReadOnly;
-        const TO = new LO(new SO.p(0, 0, 0), new SO.p(0, 0, 0));
-        return LO.CreateFromToToRef(OO, DO, TO, MO)
+      static CreateNewFromTo(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FU.e.IdentityReadOnly;
+        const nU = new uU(new FU.s(0, 0, 0), new FU.s(0, 0, 0));
+        return uU.CreateFromToToRef(UU, jU, nU, eU)
       }
-      static CreateFromToToRef(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : SO.d.IdentityReadOnly;
-        MO.origin.lF(OO);
-        const HO = DO.subtractToRef(OO, MO.direction),
-          IO = Math.sqrt(HO.x * HO.x + HO.y * HO.y + HO.z * HO.z);
-        return MO.length = IO, MO.direction.normalize(), LO.TransformToRef(MO, TO, MO)
+      static CreateFromToToRef(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FU.e.IdentityReadOnly;
+        eU.origin.Ix(UU);
+        const OU = jU.subtractToRef(UU, eU.direction),
+          pU = Math.sqrt(OU.x * OU.x + OU.y * OU.y + OU.z * OU.z);
+        return eU.length = pU, eU.direction.normalize(), uU.TransformToRef(eU, nU, eU)
       }
-      static Transform(OO, DO) {
-        const MO = new LO(new SO.p(0, 0, 0), new SO.p(0, 0, 0));
-        return LO.TransformToRef(OO, DO, MO), MO
+      static Transform(UU, jU) {
+        const eU = new uU(new FU.s(0, 0, 0), new FU.s(0, 0, 0));
+        return uU.TransformToRef(UU, jU, eU), eU
       }
-      static TransformToRef(OO, DO, MO) {
-        SO.p.TransformCoordinatesToRef(OO.origin, DO, MO.origin), SO.p.TransformNormalToRef(OO.direction, DO, MO.direction), MO.length = OO.length, MO.epsilon = OO.epsilon;
-        const TO = MO.direction,
-          HO = TO.length();
-        if (0 !== HO && 1 !== HO) {
-          const OO = 1 / HO;
-          TO.x *= OO, TO.y *= OO, TO.z *= OO, MO.length *= HO
+      static TransformToRef(UU, jU, eU) {
+        FU.s.TransformCoordinatesToRef(UU.origin, jU, eU.origin), FU.s.TransformNormalToRef(UU.direction, jU, eU.direction), eU.length = UU.length, eU.epsilon = UU.epsilon;
+        const nU = eU.direction,
+          OU = nU.length();
+        if (0 !== OU && 1 !== OU) {
+          const UU = 1 / OU;
+          nU.x *= UU, nU.y *= UU, nU.z *= UU, eU.length *= OU
         }
-        return MO
+        return eU
       }
-      unprojectRayToRef(OO, DO, MO, TO, HO, IO, uO) {
-        const aO = SO.i.Matrix[0];
-        HO.multiplyToRef(IO, aO), aO.multiplyToRef(uO, aO), aO.invert();
-        const QO = kO.b.LastCreatedEngine,
-          LO = SO.i.rK[0];
-        LO.x = OO / MO * 2 - 1, LO.y = -(DO / TO * 2 - 1), LO.z = QO?.YF ? 1 : QO?.isNDCHalfZRange ? 0 : -1;
-        const gO = SO.i.rK[1].EMO(LO.x, LO.y, 1 - 1e-8),
-          zO = SO.i.rK[2],
-          EO = SO.i.rK[3];
-        SO.p.TransformCoordinatesToRef(LO, aO, zO), SO.p.TransformCoordinatesToRef(gO, aO, EO), this.origin.lF(zO), EO.subtractToRef(zO, this.direction), this.direction.normalize()
+      unprojectRayToRef(UU, jU, eU, nU, OU, pU, KU) {
+        const wU = FU.n.Matrix[0];
+        OU.multiplyToRef(pU, wU), wU.multiplyToRef(KU, wU), wU.invert();
+        const qU = TU.b.LastCreatedEngine,
+          uU = FU.n.mN[0];
+        uU.x = UU / eU * 2 - 1, uU.y = -(jU / nU * 2 - 1), uU.z = qU?.Kx ? 1 : qU?.isNDCHalfZRange ? 0 : -1;
+        const AU = FU.n.mN[1].ceU(uU.x, uU.y, 1 - 1e-8),
+          lU = FU.n.mN[2],
+          JU = FU.n.mN[3];
+        FU.s.TransformCoordinatesToRef(uU, wU, lU), FU.s.TransformCoordinatesToRef(AU, wU, JU), this.origin.Ix(lU), JU.subtractToRef(lU, this.direction), this.direction.normalize()
       }
     }
 
-    function gO(OO, DO, MO, TO, SO) {
-      let HO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const IO = LO.Zero();
-      return zO(OO, DO, MO, TO, IO, SO, HO), IO
+    function AU(UU, jU, eU, nU, FU) {
+      let OU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const pU = uU.Zero();
+      return lU(UU, jU, eU, nU, pU, FU, OU), pU
     }
 
-    function zO(OO, DO, MO, TO, HO, IO) {
-      let uO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        kO = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      const aO = OO.Dp();
-      if (!IO && !(IO = OO.activeCamera) && !(IO = OO.cameraToUseForPointers)) return OO;
-      const QO = IO.viewport,
-        LO = aO.getRenderHeight(),
+    function lU(UU, jU, eU, nU, OU, pU) {
+      let KU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        TU = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      const wU = UU.ZH();
+      if (!pU && !(pU = UU.activeCamera) && !(pU = UU.cameraToUseForPointers)) return UU;
+      const qU = pU.viewport,
+        uU = wU.getRenderHeight(),
         {
-          x: gO,
-          y: zO,
-          width: EO,
-          height: PO
-        } = QO.toGlobal(aO.getRenderWidth(), LO),
-        xO = 1 / aO.getHardwareScalingLevel();
-      return DO = DO * xO - gO, MO = MO * xO - (LO - zO - PO), HO.update(DO, MO, EO, PO, TO || SO.d.IdentityReadOnly, uO ? SO.d.IdentityReadOnly : IO.getViewMatrix(), IO.getProjectionMatrix(), kO), OO
+          x: AU,
+          y: lU,
+          width: JU,
+          height: WU
+        } = qU.toGlobal(wU.getRenderWidth(), uU),
+        aU = 1 / wU.getHardwareScalingLevel();
+      return jU = jU * aU - AU, eU = eU * aU - (uU - lU - WU), OU.update(jU, eU, JU, WU, nU || FU.e.IdentityReadOnly, KU ? FU.e.IdentityReadOnly : pU.getViewMatrix(), pU.getProjectionMatrix(), TU), UU
     }
 
-    function EO(OO, DO, MO, TO) {
-      const SO = LO.Zero();
-      return PO(OO, DO, MO, SO, TO), SO
+    function JU(UU, jU, eU, nU) {
+      const FU = uU.Zero();
+      return WU(UU, jU, eU, FU, nU), FU
     }
 
-    function PO(OO, DO, MO, TO, HO) {
-      if (!uO.d) return OO;
-      const IO = OO.Dp();
-      if (!HO && !(HO = OO.activeCamera) && !(HO = OO.cameraToUseForPointers)) throw new Error("Active camera not set");
-      const kO = HO.viewport,
-        aO = IO.getRenderHeight(),
+    function WU(UU, jU, eU, nU, OU) {
+      if (!KU.c) return UU;
+      const pU = UU.ZH();
+      if (!OU && !(OU = UU.activeCamera) && !(OU = UU.cameraToUseForPointers)) throw new Error("Active camera not set");
+      const TU = OU.viewport,
+        wU = pU.getRenderHeight(),
         {
-          x: QO,
-          y: LO,
-          width: gO,
-          height: zO
-        } = kO.toGlobal(IO.getRenderWidth(), aO),
-        EO = SO.d.Identity(),
-        PO = 1 / IO.getHardwareScalingLevel();
-      return DO = DO * PO - QO, MO = MO * PO - (aO - LO - zO), TO.update(DO, MO, gO, zO, EO, EO, HO.getProjectionMatrix()), OO
+          x: qU,
+          y: uU,
+          width: AU,
+          height: lU
+        } = TU.toGlobal(pU.getRenderWidth(), wU),
+        JU = FU.e.Identity(),
+        WU = 1 / pU.getHardwareScalingLevel();
+      return jU = jU * WU - qU, eU = eU * WU - (wU - uU - lU), nU.update(jU, eU, AU, lU, JU, JU, OU.getProjectionMatrix()), UU
     }
 
-    function xO(OO, DO, MO, TO, SO, HO, IO, uO) {
-      return XO(OO, MO, TO, DO(TO, MO.enableDistantPicking), SO, HO, IO, uO)
+    function aU(UU, jU, eU, nU, FU, OU, pU, KU) {
+      return zU(UU, eU, nU, jU(nU, eU.enableDistantPicking), FU, OU, pU, KU)
     }
 
-    function XO(OO, DO, MO, TO, SO, HO, IO, uO) {
-      const kO = DO.intersects(TO, SO, IO, HO, MO, uO);
-      return kO && kO.hit ? !SO && null != OO && kO.distance >= OO.distance ? null : kO : null
+    function zU(UU, jU, eU, nU, FU, OU, pU, KU) {
+      const TU = jU.intersects(nU, FU, pU, OU, eU, KU);
+      return TU && TU.hit ? !FU && null != UU && TU.distance >= UU.distance ? null : TU : null
     }
 
-    function pO(OO, DO) {
-      return "InstancedLinesMesh" === OO || "LinesMesh" === OO ? DO.intersectionThreshold : 0
+    function fU(UU, jU) {
+      return "InstancedLinesMesh" === UU || "LinesMesh" === UU ? jU.intersectionThreshold : 0
     }
 
-    function wO(OO) {
-      const DO = OO.getClassName();
-      if ("GreasedLineMesh" === DO) return {
+    function tU(UU) {
+      const jU = UU.getClassName();
+      if ("GreasedLineMesh" === jU) return {
         rawBoundingInfo: null,
         intersectionThreshold: 0
       };
-      const MO = OO.rawBoundingInfo;
+      const eU = UU.rawBoundingInfo;
       return {
-        rawBoundingInfo: MO,
-        intersectionThreshold: MO ? pO(DO, OO) : 0
+        rawBoundingInfo: eU,
+        intersectionThreshold: eU ? fU(jU, UU) : 0
       }
     }
 
-    function CO(OO, DO, MO, TO, SO) {
-      const HO = OO(MO, DO.enableDistantPicking);
-      return HO.intersectsSphere(TO.STO, SO) && HO.intersectsBox(TO.boundingBox, SO) ? HO : null
+    function HU(UU, jU, eU, nU, FU) {
+      const OU = UU(eU, jU.enableDistantPicking);
+      return OU.intersectsSphere(nU.anU, FU) && OU.intersectsBox(nU.boundingBox, FU) ? OU : null
     }
 
-    function ZO(OO, DO, MO, TO, HO, IO) {
-      let kO = null;
-      const aO = !!(OO.activeCameras && OO.activeCameras.length > 1 && OO.cameraToUseForPointers !== OO.activeCamera),
-        LO = OO.cameraToUseForPointers || OO.activeCamera,
-        gO = QO.internalPickerForMesh || xO,
-        zO = gO === xO;
-      for (let uO = 0; uO < OO.meshes.length; uO++) {
-        const QO = OO.meshes[uO];
-        if (MO) {
-          if (!MO(QO, -1)) continue
-        } else if (!QO.isEnabled() || !QO.isVisible || !QO.dW) continue;
-        const EO = aO && QO.isWorldMatrixCameraDependent(),
-          PO = QO.computeWorldMatrix(EO, LO);
-        if (QO.hasThinInstances && QO.bTO) {
-          const OO = gO(kO, DO, QO, PO, !0, !0, IO);
-          if (OO) {
-            if (HO) return OO;
+    function DU(UU, jU, eU, nU, OU, pU) {
+      let TU = null;
+      const wU = !!(UU.activeCameras && UU.activeCameras.length > 1 && UU.cameraToUseForPointers !== UU.activeCamera),
+        uU = UU.cameraToUseForPointers || UU.activeCamera,
+        AU = qU.internalPickerForMesh || aU,
+        lU = AU === aU;
+      for (let KU = 0; KU < UU.meshes.length; KU++) {
+        const qU = UU.meshes[KU];
+        if (eU) {
+          if (!eU(qU, -1)) continue
+        } else if (!qU.isEnabled() || !qU.isVisible || !qU.xG) continue;
+        const JU = wU && qU.isWorldMatrixCameraDependent(),
+          WU = qU.computeWorldMatrix(JU, uU);
+        if (qU.hasThinInstances && qU.OFU) {
+          const UU = AU(TU, jU, qU, WU, !0, !0, pU);
+          if (UU) {
+            if (OU) return UU;
             const {
-              rawBoundingInfo: uO,
-              intersectionThreshold: aO
-            } = wO(QO), LO = QO._thinInstanceDataStorage.matrixData;
-            if (LO) {
-              const OO = SO.i.Matrix[0],
-                EO = SO.i.Matrix[1],
-                xO = Math.min(QO.OSO, LO.length >> 4);
-              for (let pO = 0; pO < xO; pO++) {
-                if (MO && !MO(QO, pO)) continue;
-                SO.d.FromArrayToRef(LO, pO << 4, OO), OO.multiplyToRef(PO, EO);
-                const xO = zO && uO ? CO(DO, QO, EO, uO, aO) : null;
-                if (zO && uO && !xO) continue;
-                const wO = zO && xO ? XO(kO, QO, EO, xO, TO, HO, IO, !0) : gO(kO, DO, QO, EO, TO, HO, IO, !0);
-                if (wO && (kO = wO, kO.thinInstanceIndex = pO, TO)) return kO
+              rawBoundingInfo: KU,
+              intersectionThreshold: wU
+            } = tU(qU), uU = qU._thinInstanceDataStorage.matrixData;
+            if (uU) {
+              const UU = FU.n.Matrix[0],
+                JU = FU.n.Matrix[1],
+                aU = Math.min(qU.KFU, uU.length >> 4);
+              for (let fU = 0; fU < aU; fU++) {
+                if (eU && !eU(qU, fU)) continue;
+                FU.e.FromArrayToRef(uU, fU << 4, UU), UU.multiplyToRef(WU, JU);
+                const aU = lU && KU ? HU(jU, qU, JU, KU, wU) : null;
+                if (lU && KU && !aU) continue;
+                const tU = lU && aU ? zU(TU, qU, JU, aU, nU, OU, pU, !0) : AU(TU, jU, qU, JU, nU, OU, pU, !0);
+                if (tU && (TU = tU, TU.thinInstanceIndex = fU, nU)) return TU
               }
             }
           }
         } else {
-          const OO = gO(kO, DO, QO, PO, TO, HO, IO);
-          if (OO && (kO = OO, TO)) return kO
+          const UU = AU(TU, jU, qU, WU, nU, OU, pU);
+          if (UU && (TU = UU, nU)) return TU
         }
       }
-      return kO || new uO.d
+      return TU || new KU.c
     }
 
-    function KO(OO, DO, MO, TO) {
-      if (!uO.d) return null;
-      const HO = [],
-        IO = !!(OO.activeCameras && OO.activeCameras.length > 1 && OO.cameraToUseForPointers !== OO.activeCamera),
-        kO = OO.cameraToUseForPointers || OO.activeCamera,
-        aO = QO.internalPickerForMesh || xO,
-        LO = aO === xO;
-      for (let uO = 0; uO < OO.meshes.length; uO++) {
-        const QO = OO.meshes[uO];
-        if (MO) {
-          if (!MO(QO, -1)) continue
-        } else if (!QO.isEnabled() || !QO.isVisible || !QO.dW) continue;
-        const gO = IO && QO.isWorldMatrixCameraDependent(),
-          zO = QO.computeWorldMatrix(gO, kO);
-        if (QO.hasThinInstances && QO.bTO) {
-          if (aO(null, DO, QO, zO, !0, !0, TO)) {
+    function RU(UU, jU, eU, nU) {
+      if (!KU.c) return null;
+      const OU = [],
+        pU = !!(UU.activeCameras && UU.activeCameras.length > 1 && UU.cameraToUseForPointers !== UU.activeCamera),
+        TU = UU.cameraToUseForPointers || UU.activeCamera,
+        wU = qU.internalPickerForMesh || aU,
+        uU = wU === aU;
+      for (let KU = 0; KU < UU.meshes.length; KU++) {
+        const qU = UU.meshes[KU];
+        if (eU) {
+          if (!eU(qU, -1)) continue
+        } else if (!qU.isEnabled() || !qU.isVisible || !qU.xG) continue;
+        const AU = pU && qU.isWorldMatrixCameraDependent(),
+          lU = qU.computeWorldMatrix(AU, TU);
+        if (qU.hasThinInstances && qU.OFU) {
+          if (wU(null, jU, qU, lU, !0, !0, nU)) {
             const {
-              rawBoundingInfo: OO,
-              intersectionThreshold: IO
-            } = wO(QO), uO = QO._thinInstanceDataStorage.matrixData;
-            if (uO) {
-              const kO = SO.i.Matrix[0],
-                gO = SO.i.Matrix[1],
-                EO = Math.min(QO.OSO, uO.length >> 4);
-              for (let PO = 0; PO < EO; PO++) {
-                if (MO && !MO(QO, PO)) continue;
-                SO.d.FromArrayToRef(uO, PO << 4, kO), kO.multiplyToRef(zO, gO);
-                const EO = LO && OO ? CO(DO, QO, gO, OO, IO) : null;
-                if (LO && OO && !EO) continue;
-                const xO = LO && EO ? XO(null, QO, gO, EO, !1, !1, TO, !0) : aO(null, DO, QO, gO, !1, !1, TO, !0);
-                xO && (xO.thinInstanceIndex = PO, HO.push(xO))
+              rawBoundingInfo: UU,
+              intersectionThreshold: pU
+            } = tU(qU), KU = qU._thinInstanceDataStorage.matrixData;
+            if (KU) {
+              const TU = FU.n.Matrix[0],
+                AU = FU.n.Matrix[1],
+                JU = Math.min(qU.KFU, KU.length >> 4);
+              for (let WU = 0; WU < JU; WU++) {
+                if (eU && !eU(qU, WU)) continue;
+                FU.e.FromArrayToRef(KU, WU << 4, TU), TU.multiplyToRef(lU, AU);
+                const JU = uU && UU ? HU(jU, qU, AU, UU, pU) : null;
+                if (uU && UU && !JU) continue;
+                const aU = uU && JU ? zU(null, qU, AU, JU, !1, !1, nU, !0) : wU(null, jU, qU, AU, !1, !1, nU, !0);
+                aU && (aU.thinInstanceIndex = WU, OU.push(aU))
               }
             }
           }
         } else {
-          const OO = aO(null, DO, QO, zO, !1, !1, TO);
-          OO && HO.push(OO)
+          const UU = wU(null, jU, qU, lU, !1, !1, nU);
+          UU && OU.push(UU)
         }
       }
-      return HO
+      return OU
     }
 
-    function UO(OO, DO, MO, TO, HO, IO) {
-      if (!uO.d) return null;
-      const kO = ZO(OO, (TO => (OO._tempPickingRay || (OO._tempPickingRay = LO.Zero()), zO(OO, DO, MO, TO, OO._tempPickingRay, IO || null), OO._tempPickingRay)), TO, HO, !0);
-      return kO && (kO.ray = gO(OO, DO, MO, SO.d.Identity(), IO || null)), kO
+    function LU(UU, jU, eU, nU, OU, pU) {
+      if (!KU.c) return null;
+      const TU = DU(UU, (nU => (UU._tempPickingRay || (UU._tempPickingRay = uU.Zero()), lU(UU, jU, eU, nU, UU._tempPickingRay, pU || null), UU._tempPickingRay)), nU, OU, !0);
+      return TU && (TU.ray = AU(UU, jU, eU, FU.e.Identity(), pU || null)), TU
     }
 
-    function sO(OO, DO, MO, TO, HO, IO, uO) {
-      const kO = ZO(OO, ((TO, SO) => (OO._tempPickingRay || (OO._tempPickingRay = LO.Zero()), zO(OO, DO, MO, TO, OO._tempPickingRay, IO || null, !1, SO), OO._tempPickingRay)), TO, HO, !1, uO);
-      return kO && (kO.ray = gO(OO, DO, MO, SO.d.Identity(), IO || null)), kO
+    function SU(UU, jU, eU, nU, OU, pU, KU) {
+      const TU = DU(UU, ((nU, FU) => (UU._tempPickingRay || (UU._tempPickingRay = uU.Zero()), lU(UU, jU, eU, nU, UU._tempPickingRay, pU || null, !1, FU), UU._tempPickingRay)), nU, OU, !1, KU);
+      return TU && (TU.ray = AU(UU, jU, eU, FU.e.Identity(), pU || null)), TU
     }
 
-    function AO(OO, DO, MO, TO, HO) {
-      const IO = ZO(OO, (MO => (OO._pickWithRayInverseMatrix || (OO._pickWithRayInverseMatrix = SO.d.Identity()), MO.invertToRef(OO._pickWithRayInverseMatrix), OO._cachedRayForTransform || (OO._cachedRayForTransform = LO.Zero()), LO.TransformToRef(DO, OO._pickWithRayInverseMatrix, OO._cachedRayForTransform), OO._cachedRayForTransform)), MO, TO, !1, HO);
-      return IO && (IO.ray = DO), IO
+    function cU(UU, jU, eU, nU, OU) {
+      const pU = DU(UU, (eU => (UU._pickWithRayInverseMatrix || (UU._pickWithRayInverseMatrix = FU.e.Identity()), eU.invertToRef(UU._pickWithRayInverseMatrix), UU._cachedRayForTransform || (UU._cachedRayForTransform = uU.Zero()), uU.TransformToRef(jU, UU._pickWithRayInverseMatrix, UU._cachedRayForTransform), UU._cachedRayForTransform)), eU, nU, !1, OU);
+      return pU && (pU.ray = jU), pU
     }
 
-    function RO(OO, DO, MO, TO, SO, HO) {
-      return KO(OO, (TO => gO(OO, DO, MO, TO, SO || null)), TO, HO)
+    function NU(UU, jU, eU, nU, FU, OU) {
+      return RU(UU, (nU => AU(UU, jU, eU, nU, FU || null)), nU, OU)
     }
 
-    function jO(OO, DO, MO, TO) {
-      return KO(OO, (MO => (OO._pickWithRayInverseMatrix || (OO._pickWithRayInverseMatrix = SO.d.Identity()), MO.invertToRef(OO._pickWithRayInverseMatrix), OO._cachedRayForTransform || (OO._cachedRayForTransform = LO.Zero()), LO.TransformToRef(DO, OO._pickWithRayInverseMatrix, OO._cachedRayForTransform), OO._cachedRayForTransform)), MO, TO)
+    function XU(UU, jU, eU, nU) {
+      return RU(UU, (eU => (UU._pickWithRayInverseMatrix || (UU._pickWithRayInverseMatrix = FU.e.Identity()), eU.invertToRef(UU._pickWithRayInverseMatrix), UU._cachedRayForTransform || (UU._cachedRayForTransform = uU.Zero()), uU.TransformToRef(jU, UU._pickWithRayInverseMatrix, UU._cachedRayForTransform), UU._cachedRayForTransform)), eU, nU)
     }
 
-    function eO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
-        TO = arguments.length > 3 ? arguments[3] : void 0,
-        HO = arguments.length > 4 ? arguments[4] : void 0;
-      TO || (TO = OO.getWorldMatrix()), DO.length = MO, HO ? DO.origin.lF(HO) : DO.origin.lF(OO.position);
-      const IO = SO.i.rK[2];
-      IO.set(0, 0, OO._scene.useRightHandedSystem ? -1 : 1);
-      const uO = SO.i.rK[3];
-      return SO.p.TransformNormalToRef(IO, TO, uO), SO.p.NormalizeToRef(uO, DO.direction), DO
+    function oU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
+        nU = arguments.length > 3 ? arguments[3] : void 0,
+        OU = arguments.length > 4 ? arguments[4] : void 0;
+      nU || (nU = UU.getWorldMatrix()), jU.length = eU, OU ? jU.origin.Ix(OU) : jU.origin.Ix(UU.position);
+      const pU = FU.n.mN[2];
+      pU.set(0, 0, UU._scene.useRightHandedSystem ? -1 : 1);
+      const KU = FU.n.mN[3];
+      return FU.s.TransformNormalToRef(pU, nU, KU), FU.s.NormalizeToRef(KU, jU.direction), jU
     }
 
-    function yO(OO, DO) {
-      DO && (DO.prototype.getForwardRay = function() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
-          DO = arguments.length > 1 ? arguments[1] : void 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        return eO(this, new LO(SO.p.Zero(), SO.p.Zero(), OO), OO, DO, MO)
-      }, DO.prototype.getForwardRayToRef = function(OO) {
-        return eO(this, OO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
-      }), OO && (aO.c._IsPickingAvailable = !0, OO.prototype.createPickingRay = function(OO, DO, MO, TO) {
-        return gO(this, OO, DO, MO, TO, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
+    function EU(UU, jU) {
+      jU && (jU.prototype.getForwardRay = function() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
+          jU = arguments.length > 1 ? arguments[1] : void 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        return oU(this, new uU(FU.s.Zero(), FU.s.Zero(), UU), UU, jU, eU)
+      }, jU.prototype.getForwardRayToRef = function(UU) {
+        return oU(this, UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
+      }), UU && (wU.d._IsPickingAvailable = !0, UU.prototype.createPickingRay = function(UU, jU, eU, nU) {
+        return AU(this, UU, jU, eU, nU, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
       })
     }
-    LO._TmpVector3 = (0, HO.b)(6, SO.p.Zero), LO._RayDistant = LO.Zero(), LO._Smallnum = 1e-8, LO._Rayl = 1e9
+    uU._TmpVector3 = (0, OU.b)(6, FU.s.Zero), uU._RayDistant = uU.Zero(), uU._Smallnum = 1e-8, uU._Rayl = 1e9
   },
-  66348: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO.x
+  66294: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU.B
     });
-    var TO = MO(43316),
-      SO = MO(43461),
-      HO = MO(66353);
-    let IO = !1;
-    IO || (IO = !0, (0, HO.b)(TO.f, SO.b), TO.f.prototype.createPickingRayToRef = function(OO, DO, MO, TO, SO) {
-      let IO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        uO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, HO.j)(this, OO, DO, MO, TO, SO, IO, uO)
-    }, TO.f.prototype.createPickingRayInCameraSpace = function(OO, DO, MO) {
-      return (0, HO.h)(this, OO, DO, MO)
-    }, TO.f.prototype.createPickingRayInCameraSpaceToRef = function(OO, DO, MO, TO) {
-      return (0, HO.d)(this, OO, DO, MO, TO)
-    }, TO.f.prototype.pickWithBoundingInfo = function(OO, DO, MO, TO, SO) {
-      return (0, HO.q)(this, OO, DO, MO, TO, SO)
-    }, TO.f.prototype.bg = function(OO, DO, MO, TO, SO, IO) {
-      let uO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, HO.w)(this, OO, DO, MO, TO, SO, IO, uO)
-    }, TO.f.prototype.pickWithRay = function(OO, DO, MO, TO) {
-      return (0, HO.t)(this, OO, DO, MO, TO)
-    }, TO.f.prototype.multiPick = function(OO, DO, MO, TO, SO) {
-      return (0, HO.m)(this, OO, DO, MO, TO, SO)
-    }, TO.f.prototype.multiPickWithRay = function(OO, DO, MO) {
-      return (0, HO.l)(this, OO, DO, MO)
+    var nU = eU(43666),
+      FU = eU(43805),
+      OU = eU(66302);
+    let pU = !1;
+    pU || (pU = !0, (0, OU.e)(nU.f, FU.c), nU.f.prototype.createPickingRayToRef = function(UU, jU, eU, nU, FU) {
+      let pU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        KU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, OU.k)(this, UU, jU, eU, nU, FU, pU, KU)
+    }, nU.f.prototype.createPickingRayInCameraSpace = function(UU, jU, eU) {
+      return (0, OU.j)(this, UU, jU, eU)
+    }, nU.f.prototype.createPickingRayInCameraSpaceToRef = function(UU, jU, eU, nU) {
+      return (0, OU.f)(this, UU, jU, eU, nU)
+    }, nU.f.prototype.pickWithBoundingInfo = function(UU, jU, eU, nU, FU) {
+      return (0, OU.t)(this, UU, jU, eU, nU, FU)
+    }, nU.f.prototype.Jl = function(UU, jU, eU, nU, FU, pU) {
+      let KU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, OU.z)(this, UU, jU, eU, nU, FU, pU, KU)
+    }, nU.f.prototype.pickWithRay = function(UU, jU, eU, nU) {
+      return (0, OU.v)(this, UU, jU, eU, nU)
+    }, nU.f.prototype.multiPick = function(UU, jU, eU, nU, FU) {
+      return (0, OU.s)(this, UU, jU, eU, nU, FU)
+    }, nU.f.prototype.multiPickWithRay = function(UU, jU, eU) {
+      return (0, OU.o)(this, UU, jU, eU)
     })
   },
-  66397: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO
+  66333: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU
     });
-    class TO {}
-    TO.AUTOSAMPLERSUFFIX = "Sampler", TO.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", TO.ALPHA_DISABLE = 0, TO.ALPHA_ADD = 1, TO.ALPHA_COMBINE = 2, TO.ALPHA_SUBTRACT = 3, TO.ALPHA_MULTIPLY = 4, TO.ALPHA_MAXIMIZED = 5, TO.ALPHA_ONEONE = 6, TO.ALPHA_PREMULTIPLIED = 7, TO.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, TO.ALPHA_INTERPOLATE = 9, TO.ALPHA_SCREENMODE = 10, TO.ALPHA_ONEONE_ONEONE = 11, TO.ALPHA_ALPHATOCOLOR = 12, TO.ALPHA_REVERSEONEMINUS = 13, TO.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, TO.ALPHA_ONEONE_ONEZERO = 15, TO.ALPHA_EXCLUSION = 16, TO.ALPHA_LAYER_ACCUMULATE = 17, TO.ALPHA_MIN = 18, TO.ALPHA_MAX = 19, TO.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, TO.ALPHA_REPLACE_COLOR = 21, TO.ALPHA_EQUATION_ADD = 0, TO.ALPHA_EQUATION_SUBSTRACT = 1, TO.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, TO.ALPHA_EQUATION_MAX = 3, TO.ALPHA_EQUATION_MIN = 4, TO.ALPHA_EQUATION_DARKEN = 5, TO.DELAYLOADSTATE_NONE = 0, TO.DELAYLOADSTATE_LOADED = 1, TO.DELAYLOADSTATE_LOADING = 2, TO.DELAYLOADSTATE_NOTLOADED = 4, TO.NEVER = 512, TO.ALWAYS = 519, TO.LESS = 513, TO.EQUAL = 514, TO.LEQUAL = 515, TO.GREATER = 516, TO.GEQUAL = 518, TO.NOTEQUAL = 517, TO.KEEP = 7680, TO.ZERO = 0, TO.REPLACE = 7681, TO.INCR = 7682, TO.DECR = 7683, TO.INVERT = 5386, TO.INCR_WRAP = 34055, TO.DECR_WRAP = 34056, TO.TEXTURE_CLAMP_ADDRESSMODE = 0, TO.TEXTURE_WRAP_ADDRESSMODE = 1, TO.TEXTURE_MIRROR_ADDRESSMODE = 2, TO.TEXTURE_REPETITION_NONE = 0, TO.TEXTURE_REPETITION_NOISE_BLEND = 1, TO.TEXTURE_REPETITION_HEX_TILING = 2, TO.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, TO.TEXTURE_REPETITION_VORONOI_BOMBING = 4, TO.TEXTURE_CREATIONFLAG_STORAGE = 1, TO.TEXTUREFORMAT_ALPHA = 0, TO.TEXTUREFORMAT_LUMINANCE = 1, TO.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, TO.TEXTUREFORMAT_RGB = 4, TO.TEXTUREFORMAT_RGBA = 5, TO.TEXTUREFORMAT_RED = 6, TO.TEXTUREFORMAT_R = 6, TO.TEXTUREFORMAT_R16_UNORM = 33322, TO.TEXTUREFORMAT_RG16_UNORM = 33324, TO.TEXTUREFORMAT_RGB16_UNORM = 32852, TO.TEXTUREFORMAT_RGBA16_UNORM = 32859, TO.TEXTUREFORMAT_R16_SNORM = 36760, TO.TEXTUREFORMAT_RG16_SNORM = 36761, TO.TEXTUREFORMAT_RGB16_SNORM = 36762, TO.TEXTUREFORMAT_RGBA16_SNORM = 36763, TO.TEXTUREFORMAT_RG = 7, TO.TEXTUREFORMAT_RED_INTEGER = 8, TO.TEXTUREFORMAT_R_INTEGER = 8, TO.TEXTUREFORMAT_RG_INTEGER = 9, TO.TEXTUREFORMAT_RGB_INTEGER = 10, TO.TEXTUREFORMAT_RGBA_INTEGER = 11, TO.TEXTUREFORMAT_BGRA = 12, TO.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, TO.TEXTUREFORMAT_DEPTH32_FLOAT = 14, TO.TEXTUREFORMAT_DEPTH16 = 15, TO.TEXTUREFORMAT_DEPTH24 = 16, TO.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, TO.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, TO.TEXTUREFORMAT_STENCIL8 = 19, TO.TEXTUREFORMAT_UNDEFINED = 4294967295, TO.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, TO.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, TO.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, TO.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, TO.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, TO.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, TO.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, TO.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, TO.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, TO.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, TO.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, TO.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, TO.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, TO.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, TO.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, TO.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, TO.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, TO.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, TO.TEXTURETYPE_UNSIGNED_BYTE = 0, TO.TEXTURETYPE_UNSIGNED_INT = 0, TO.TEXTURETYPE_FLOAT = 1, TO.TEXTURETYPE_HALF_FLOAT = 2, TO.TEXTURETYPE_BYTE = 3, TO.TEXTURETYPE_SHORT = 4, TO.TEXTURETYPE_UNSIGNED_SHORT = 5, TO.TEXTURETYPE_INT = 6, TO.TEXTURETYPE_UNSIGNED_INTEGER = 7, TO.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, TO.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, TO.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, TO.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, TO.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, TO.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, TO.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, TO.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, TO.TEXTURETYPE_UNDEFINED = 16, TO.TEXTURE_2D = 3553, TO.TEXTURE_2D_ARRAY = 35866, TO.TEXTURE_CUBE_MAP = 34067, TO.TEXTURE_CUBE_MAP_ARRAY = 3735928559, TO.TEXTURE_3D = 32879, TO.TEXTURE_NEAREST_SAMPLINGMODE = 1, TO.TEXTURE_NEAREST_NEAREST = 1, TO.TEXTURE_BILINEAR_SAMPLINGMODE = 2, TO.TEXTURE_LINEAR_LINEAR = 2, TO.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, TO.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, TO.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, TO.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, TO.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, TO.TEXTURE_NEAREST_LINEAR = 7, TO.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, TO.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, TO.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, TO.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, TO.TEXTURE_LINEAR_NEAREST = 12, TO.TEXTURE_EXPLICIT_MODE = 0, TO.TEXTURE_SPHERICAL_MODE = 1, TO.TEXTURE_PLANAR_MODE = 2, TO.TEXTURE_CUBIC_MODE = 3, TO.TEXTURE_PROJECTION_MODE = 4, TO.TEXTURE_SKYBOX_MODE = 5, TO.TEXTURE_INVCUBIC_MODE = 6, TO.TEXTURE_EQUIRECTANGULAR_MODE = 7, TO.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, TO.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, TO.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, TO.TEXTURE_FILTERING_QUALITY_HIGH = 64, TO.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, TO.TEXTURE_FILTERING_QUALITY_LOW = 8, TO.SCALEMODE_FLOOR = 1, TO.SCALEMODE_NEAREST = 2, TO.SCALEMODE_CEILING = 3, TO.MATERIAL_TextureDirtyFlag = 1, TO.MATERIAL_LightDirtyFlag = 2, TO.MATERIAL_FresnelDirtyFlag = 4, TO.MATERIAL_AttributesDirtyFlag = 8, TO.MATERIAL_MiscDirtyFlag = 16, TO.MATERIAL_PrePassDirtyFlag = 32, TO.MATERIAL_ImageProcessingDirtyFlag = 64, TO.MATERIAL_AllDirtyFlag = 127, TO.MATERIAL_TriangleFillMode = 0, TO.MATERIAL_WireFrameFillMode = 1, TO.MATERIAL_PointFillMode = 2, TO.MATERIAL_PointListDrawMode = 3, TO.MATERIAL_LineListDrawMode = 4, TO.MATERIAL_LineLoopDrawMode = 5, TO.MATERIAL_LineStripDrawMode = 6, TO.MATERIAL_TriangleStripDrawMode = 7, TO.MATERIAL_TriangleFanDrawMode = 8, TO.MATERIAL_ClockWiseSideOrientation = 0, TO.MATERIAL_CounterClockWiseSideOrientation = 1, TO.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, TO.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, TO.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, TO.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, TO.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, TO.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, TO.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, TO.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, TO.ACTION_NothingTrigger = 0, TO.ACTION_OnPickTrigger = 1, TO.ACTION_OnLeftPickTrigger = 2, TO.ACTION_OnRightPickTrigger = 3, TO.ACTION_OnCenterPickTrigger = 4, TO.ACTION_OnPickDownTrigger = 5, TO.ACTION_OnDoublePickTrigger = 6, TO.ACTION_OnPickUpTrigger = 7, TO.ACTION_OnPickOutTrigger = 16, TO.ACTION_OnLongPressTrigger = 8, TO.ACTION_OnPointerOverTrigger = 9, TO.ACTION_OnPointerOutTrigger = 10, TO.ACTION_OnEveryFrameTrigger = 11, TO.ACTION_OnIntersectionEnterTrigger = 12, TO.ACTION_OnIntersectionExitTrigger = 13, TO.ACTION_OnKeyDownTrigger = 14, TO.ACTION_OnKeyUpTrigger = 15, TO.PARTICLES_BILLBOARDMODE_Y = 2, TO.PARTICLES_BILLBOARDMODE_ALL = 7, TO.PARTICLES_BILLBOARDMODE_STRETCHED = 8, TO.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, TO.MESHES_CULLINGSTRATEGY_STANDARD = 0, TO.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, TO.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, TO.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, TO.SCENELOADER_NO_LOGGING = 0, TO.SCENELOADER_MINIMAL_LOGGING = 1, TO.SCENELOADER_SUMMARY_LOGGING = 2, TO.SCENELOADER_DETAILED_LOGGING = 3, TO.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, TO.PREPASS_POSITION_TEXTURE_TYPE = 1, TO.PREPASS_VELOCITY_TEXTURE_TYPE = 2, TO.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, TO.PREPASS_COLOR_TEXTURE_TYPE = 4, TO.PREPASS_DEPTH_TEXTURE_TYPE = 5, TO.PREPASS_NORMAL_TEXTURE_TYPE = 6, TO.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, TO.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, TO.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, TO.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, TO.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, TO.PREPASS_ALBEDO_TEXTURE_TYPE = 12, TO.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, TO.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, TO.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, TO.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, TO.BUFFER_CREATIONFLAG_READ = 1, TO.BUFFER_CREATIONFLAG_WRITE = 2, TO.BUFFER_CREATIONFLAG_READWRITE = 3, TO.BUFFER_CREATIONFLAG_UNIFORM = 4, TO.BUFFER_CREATIONFLAG_VERTEX = 8, TO.BUFFER_CREATIONFLAG_INDEX = 16, TO.BUFFER_CREATIONFLAG_STORAGE = 32, TO.BUFFER_CREATIONFLAG_INDIRECT = 64, TO.RENDERPASS_MAIN = 0, TO.INPUT_ALT_KEY = 18, TO.INPUT_CTRL_KEY = 17, TO.INPUT_META_KEY1 = 91, TO.INPUT_META_KEY2 = 92, TO.INPUT_META_KEY3 = 93, TO.INPUT_SHIFT_KEY = 16, TO.SNAPSHOTRENDERING_STANDARD = 0, TO.SNAPSHOTRENDERING_FAST = 1, TO.PERSPECTIVE_CAMERA = 0, TO.ORTHOGRAPHIC_CAMERA = 1, TO.FOVMODE_VERTICAL_FIXED = 0, TO.FOVMODE_HORIZONTAL_FIXED = 1, TO.RIG_MODE_NONE = 0, TO.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, TO.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, TO.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, TO.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, TO.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, TO.RIG_MODE_VR = 20, TO.RIG_MODE_CUSTOM = 22, TO.MAX_SUPPORTED_UV_SETS = 6, TO.GL_ALPHA_EQUATION_ADD = 32774, TO.GL_ALPHA_EQUATION_MIN = 32775, TO.GL_ALPHA_EQUATION_MAX = 32776, TO.GL_ALPHA_EQUATION_SUBTRACT = 32778, TO.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, TO.GL_ALPHA_FUNCTION_SRC = 768, TO.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, TO.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, TO.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, TO.GL_ALPHA_FUNCTION_DST_ALPHA = 772, TO.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, TO.GL_ALPHA_FUNCTION_DST_COLOR = 774, TO.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, TO.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, TO.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, TO.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, TO.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, TO.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, TO.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, TO.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, TO.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, TO.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, TO.SnippetUrl = "https://snippet.babylonjs.com", TO.FOGMODE_NONE = 0, TO.FOGMODE_EXP = 1, TO.FOGMODE_EXP2 = 2, TO.FOGMODE_LINEAR = 3, TO.BYTE = 5120, TO.UNSIGNED_BYTE = 5121, TO.SHORT = 5122, TO.UNSIGNED_SHORT = 5123, TO.INT = 5124, TO.UNSIGNED_INT = 5125, TO.FLOAT = 5126, TO.HALF_FLOAT = 5131, TO.PositionKind = "position", TO.NormalKind = "normal", TO.TangentKind = "tangent", TO.UVKind = "uv", TO.UV2Kind = "uv2", TO.UV3Kind = "uv3", TO.UV4Kind = "uv4", TO.UV5Kind = "uv5", TO.UV6Kind = "uv6", TO.ColorKind = "color", TO.ColorInstanceKind = "instanceColor", TO.MatricesIndicesKind = "matricesIndices", TO.MatricesWeightsKind = "matricesWeights", TO.MatricesIndicesExtraKind = "matricesIndicesExtra", TO.MatricesWeightsExtraKind = "matricesWeightsExtra", TO.ANIMATIONTYPE_FLOAT = 0, TO.ANIMATIONTYPE_VECTOR3 = 1, TO.ANIMATIONTYPE_QUATERNION = 2, TO.ANIMATIONTYPE_MATRIX = 3, TO.ANIMATIONTYPE_COLOR3 = 4, TO.ANIMATIONTYPE_COLOR4 = 7, TO.ANIMATIONTYPE_VECTOR2 = 5, TO.ANIMATIONTYPE_SIZE = 6, TO.ShadowMinZ = 0, TO.ShadowMaxZ = 1e4, TO.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, TO.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+    class nU {}
+    nU.AUTOSAMPLERSUFFIX = "Sampler", nU.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", nU.ALPHA_DISABLE = 0, nU.ALPHA_ADD = 1, nU.ALPHA_COMBINE = 2, nU.ALPHA_SUBTRACT = 3, nU.ALPHA_MULTIPLY = 4, nU.ALPHA_MAXIMIZED = 5, nU.ALPHA_ONEONE = 6, nU.ALPHA_PREMULTIPLIED = 7, nU.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, nU.ALPHA_INTERPOLATE = 9, nU.ALPHA_SCREENMODE = 10, nU.ALPHA_ONEONE_ONEONE = 11, nU.ALPHA_ALPHATOCOLOR = 12, nU.ALPHA_REVERSEONEMINUS = 13, nU.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, nU.ALPHA_ONEONE_ONEZERO = 15, nU.ALPHA_EXCLUSION = 16, nU.ALPHA_LAYER_ACCUMULATE = 17, nU.ALPHA_MIN = 18, nU.ALPHA_MAX = 19, nU.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, nU.ALPHA_REPLACE_COLOR = 21, nU.ALPHA_EQUATION_ADD = 0, nU.ALPHA_EQUATION_SUBSTRACT = 1, nU.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, nU.ALPHA_EQUATION_MAX = 3, nU.ALPHA_EQUATION_MIN = 4, nU.ALPHA_EQUATION_DARKEN = 5, nU.DELAYLOADSTATE_NONE = 0, nU.DELAYLOADSTATE_LOADED = 1, nU.DELAYLOADSTATE_LOADING = 2, nU.DELAYLOADSTATE_NOTLOADED = 4, nU.NEVER = 512, nU.ALWAYS = 519, nU.LESS = 513, nU.EQUAL = 514, nU.LEQUAL = 515, nU.GREATER = 516, nU.GEQUAL = 518, nU.NOTEQUAL = 517, nU.KEEP = 7680, nU.ZERO = 0, nU.REPLACE = 7681, nU.INCR = 7682, nU.DECR = 7683, nU.INVERT = 5386, nU.INCR_WRAP = 34055, nU.DECR_WRAP = 34056, nU.TEXTURE_CLAMP_ADDRESSMODE = 0, nU.TEXTURE_WRAP_ADDRESSMODE = 1, nU.TEXTURE_MIRROR_ADDRESSMODE = 2, nU.TEXTURE_REPETITION_NONE = 0, nU.TEXTURE_REPETITION_NOISE_BLEND = 1, nU.TEXTURE_REPETITION_HEX_TILING = 2, nU.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, nU.TEXTURE_REPETITION_VORONOI_BOMBING = 4, nU.TEXTURE_CREATIONFLAG_STORAGE = 1, nU.TEXTUREFORMAT_ALPHA = 0, nU.TEXTUREFORMAT_LUMINANCE = 1, nU.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, nU.TEXTUREFORMAT_RGB = 4, nU.TEXTUREFORMAT_RGBA = 5, nU.TEXTUREFORMAT_RED = 6, nU.TEXTUREFORMAT_R = 6, nU.TEXTUREFORMAT_R16_UNORM = 33322, nU.TEXTUREFORMAT_RG16_UNORM = 33324, nU.TEXTUREFORMAT_RGB16_UNORM = 32852, nU.TEXTUREFORMAT_RGBA16_UNORM = 32859, nU.TEXTUREFORMAT_R16_SNORM = 36760, nU.TEXTUREFORMAT_RG16_SNORM = 36761, nU.TEXTUREFORMAT_RGB16_SNORM = 36762, nU.TEXTUREFORMAT_RGBA16_SNORM = 36763, nU.TEXTUREFORMAT_RG = 7, nU.TEXTUREFORMAT_RED_INTEGER = 8, nU.TEXTUREFORMAT_R_INTEGER = 8, nU.TEXTUREFORMAT_RG_INTEGER = 9, nU.TEXTUREFORMAT_RGB_INTEGER = 10, nU.TEXTUREFORMAT_RGBA_INTEGER = 11, nU.TEXTUREFORMAT_BGRA = 12, nU.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, nU.TEXTUREFORMAT_DEPTH32_FLOAT = 14, nU.TEXTUREFORMAT_DEPTH16 = 15, nU.TEXTUREFORMAT_DEPTH24 = 16, nU.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, nU.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, nU.TEXTUREFORMAT_STENCIL8 = 19, nU.TEXTUREFORMAT_UNDEFINED = 4294967295, nU.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, nU.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, nU.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, nU.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, nU.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, nU.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, nU.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, nU.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, nU.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, nU.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, nU.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, nU.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, nU.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, nU.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, nU.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, nU.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, nU.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, nU.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, nU.TEXTURETYPE_UNSIGNED_BYTE = 0, nU.TEXTURETYPE_UNSIGNED_INT = 0, nU.TEXTURETYPE_FLOAT = 1, nU.TEXTURETYPE_HALF_FLOAT = 2, nU.TEXTURETYPE_BYTE = 3, nU.TEXTURETYPE_SHORT = 4, nU.TEXTURETYPE_UNSIGNED_SHORT = 5, nU.TEXTURETYPE_INT = 6, nU.TEXTURETYPE_UNSIGNED_INTEGER = 7, nU.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, nU.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, nU.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, nU.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, nU.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, nU.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, nU.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, nU.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, nU.TEXTURETYPE_UNDEFINED = 16, nU.TEXTURE_2D = 3553, nU.TEXTURE_2D_ARRAY = 35866, nU.TEXTURE_CUBE_MAP = 34067, nU.TEXTURE_CUBE_MAP_ARRAY = 3735928559, nU.TEXTURE_3D = 32879, nU.TEXTURE_NEAREST_SAMPLINGMODE = 1, nU.TEXTURE_NEAREST_NEAREST = 1, nU.TEXTURE_BILINEAR_SAMPLINGMODE = 2, nU.TEXTURE_LINEAR_LINEAR = 2, nU.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, nU.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, nU.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, nU.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, nU.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, nU.TEXTURE_NEAREST_LINEAR = 7, nU.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, nU.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, nU.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, nU.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, nU.TEXTURE_LINEAR_NEAREST = 12, nU.TEXTURE_EXPLICIT_MODE = 0, nU.TEXTURE_SPHERICAL_MODE = 1, nU.TEXTURE_PLANAR_MODE = 2, nU.TEXTURE_CUBIC_MODE = 3, nU.TEXTURE_PROJECTION_MODE = 4, nU.TEXTURE_SKYBOX_MODE = 5, nU.TEXTURE_INVCUBIC_MODE = 6, nU.TEXTURE_EQUIRECTANGULAR_MODE = 7, nU.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, nU.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, nU.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, nU.TEXTURE_FILTERING_QUALITY_HIGH = 64, nU.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, nU.TEXTURE_FILTERING_QUALITY_LOW = 8, nU.SCALEMODE_FLOOR = 1, nU.SCALEMODE_NEAREST = 2, nU.SCALEMODE_CEILING = 3, nU.MATERIAL_TextureDirtyFlag = 1, nU.MATERIAL_LightDirtyFlag = 2, nU.MATERIAL_FresnelDirtyFlag = 4, nU.MATERIAL_AttributesDirtyFlag = 8, nU.MATERIAL_MiscDirtyFlag = 16, nU.MATERIAL_PrePassDirtyFlag = 32, nU.MATERIAL_ImageProcessingDirtyFlag = 64, nU.MATERIAL_AllDirtyFlag = 127, nU.MATERIAL_TriangleFillMode = 0, nU.MATERIAL_WireFrameFillMode = 1, nU.MATERIAL_PointFillMode = 2, nU.MATERIAL_PointListDrawMode = 3, nU.MATERIAL_LineListDrawMode = 4, nU.MATERIAL_LineLoopDrawMode = 5, nU.MATERIAL_LineStripDrawMode = 6, nU.MATERIAL_TriangleStripDrawMode = 7, nU.MATERIAL_TriangleFanDrawMode = 8, nU.MATERIAL_ClockWiseSideOrientation = 0, nU.MATERIAL_CounterClockWiseSideOrientation = 1, nU.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, nU.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, nU.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, nU.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, nU.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, nU.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, nU.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, nU.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, nU.ACTION_NothingTrigger = 0, nU.ACTION_OnPickTrigger = 1, nU.ACTION_OnLeftPickTrigger = 2, nU.ACTION_OnRightPickTrigger = 3, nU.ACTION_OnCenterPickTrigger = 4, nU.ACTION_OnPickDownTrigger = 5, nU.ACTION_OnDoublePickTrigger = 6, nU.ACTION_OnPickUpTrigger = 7, nU.ACTION_OnPickOutTrigger = 16, nU.ACTION_OnLongPressTrigger = 8, nU.ACTION_OnPointerOverTrigger = 9, nU.ACTION_OnPointerOutTrigger = 10, nU.ACTION_OnEveryFrameTrigger = 11, nU.ACTION_OnIntersectionEnterTrigger = 12, nU.ACTION_OnIntersectionExitTrigger = 13, nU.ACTION_OnKeyDownTrigger = 14, nU.ACTION_OnKeyUpTrigger = 15, nU.PARTICLES_BILLBOARDMODE_Y = 2, nU.PARTICLES_BILLBOARDMODE_ALL = 7, nU.PARTICLES_BILLBOARDMODE_STRETCHED = 8, nU.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, nU.MESHES_CULLINGSTRATEGY_STANDARD = 0, nU.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, nU.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, nU.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, nU.SCENELOADER_NO_LOGGING = 0, nU.SCENELOADER_MINIMAL_LOGGING = 1, nU.SCENELOADER_SUMMARY_LOGGING = 2, nU.SCENELOADER_DETAILED_LOGGING = 3, nU.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, nU.PREPASS_POSITION_TEXTURE_TYPE = 1, nU.PREPASS_VELOCITY_TEXTURE_TYPE = 2, nU.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, nU.PREPASS_COLOR_TEXTURE_TYPE = 4, nU.PREPASS_DEPTH_TEXTURE_TYPE = 5, nU.PREPASS_NORMAL_TEXTURE_TYPE = 6, nU.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, nU.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, nU.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, nU.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, nU.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, nU.PREPASS_ALBEDO_TEXTURE_TYPE = 12, nU.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, nU.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, nU.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, nU.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, nU.BUFFER_CREATIONFLAG_READ = 1, nU.BUFFER_CREATIONFLAG_WRITE = 2, nU.BUFFER_CREATIONFLAG_READWRITE = 3, nU.BUFFER_CREATIONFLAG_UNIFORM = 4, nU.BUFFER_CREATIONFLAG_VERTEX = 8, nU.BUFFER_CREATIONFLAG_INDEX = 16, nU.BUFFER_CREATIONFLAG_STORAGE = 32, nU.BUFFER_CREATIONFLAG_INDIRECT = 64, nU.RENDERPASS_MAIN = 0, nU.INPUT_ALT_KEY = 18, nU.INPUT_CTRL_KEY = 17, nU.INPUT_META_KEY1 = 91, nU.INPUT_META_KEY2 = 92, nU.INPUT_META_KEY3 = 93, nU.INPUT_SHIFT_KEY = 16, nU.SNAPSHOTRENDERING_STANDARD = 0, nU.SNAPSHOTRENDERING_FAST = 1, nU.PERSPECTIVE_CAMERA = 0, nU.ORTHOGRAPHIC_CAMERA = 1, nU.FOVMODE_VERTICAL_FIXED = 0, nU.FOVMODE_HORIZONTAL_FIXED = 1, nU.RIG_MODE_NONE = 0, nU.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, nU.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, nU.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, nU.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, nU.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, nU.RIG_MODE_VR = 20, nU.RIG_MODE_CUSTOM = 22, nU.MAX_SUPPORTED_UV_SETS = 6, nU.GL_ALPHA_EQUATION_ADD = 32774, nU.GL_ALPHA_EQUATION_MIN = 32775, nU.GL_ALPHA_EQUATION_MAX = 32776, nU.GL_ALPHA_EQUATION_SUBTRACT = 32778, nU.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, nU.GL_ALPHA_FUNCTION_SRC = 768, nU.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, nU.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, nU.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, nU.GL_ALPHA_FUNCTION_DST_ALPHA = 772, nU.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, nU.GL_ALPHA_FUNCTION_DST_COLOR = 774, nU.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, nU.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, nU.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, nU.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, nU.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, nU.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, nU.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, nU.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, nU.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, nU.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, nU.SnippetUrl = "https://snippet.babylonjs.com", nU.FOGMODE_NONE = 0, nU.FOGMODE_EXP = 1, nU.FOGMODE_EXP2 = 2, nU.FOGMODE_LINEAR = 3, nU.BYTE = 5120, nU.UNSIGNED_BYTE = 5121, nU.SHORT = 5122, nU.UNSIGNED_SHORT = 5123, nU.INT = 5124, nU.UNSIGNED_INT = 5125, nU.FLOAT = 5126, nU.HALF_FLOAT = 5131, nU.PositionKind = "position", nU.NormalKind = "normal", nU.TangentKind = "tangent", nU.UVKind = "uv", nU.UV2Kind = "uv2", nU.UV3Kind = "uv3", nU.UV4Kind = "uv4", nU.UV5Kind = "uv5", nU.UV6Kind = "uv6", nU.ColorKind = "color", nU.ColorInstanceKind = "instanceColor", nU.MatricesIndicesKind = "matricesIndices", nU.MatricesWeightsKind = "matricesWeights", nU.MatricesIndicesExtraKind = "matricesIndicesExtra", nU.MatricesWeightsExtraKind = "matricesWeightsExtra", nU.ANIMATIONTYPE_FLOAT = 0, nU.ANIMATIONTYPE_VECTOR3 = 1, nU.ANIMATIONTYPE_QUATERNION = 2, nU.ANIMATIONTYPE_MATRIX = 3, nU.ANIMATIONTYPE_COLOR3 = 4, nU.ANIMATIONTYPE_COLOR4 = 7, nU.ANIMATIONTYPE_VECTOR2 = 5, nU.ANIMATIONTYPE_SIZE = 6, nU.ShadowMinZ = 0, nU.ShadowMaxZ = 1e4, nU.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, nU.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
   },
-  66355: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => LO
+  66304: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => uU
     });
-    var TO = MO(43223),
-      SO = MO(43227),
-      HO = MO(43183),
-      IO = MO(43505),
-      uO = MO(43477);
-    let kO = (() => {
-      var OO;
-      let DO, MO, kO, aO, QO = IO.e,
-        LO = [];
-      return OO = class extends QO {
+    var nU = eU(43581),
+      FU = eU(43589),
+      OU = eU(43547),
+      pU = eU(43851),
+      KU = eU(43817);
+    let TU = (() => {
+      var UU;
+      let jU, eU, TU, wU, qU = pU.b,
+        uU = [];
+      return UU = class extends qU {
         constructor() {
-          super(...arguments), this._position = (0, TO.m)(this, LO), this._needProjectionMatrixCompute = !0, this._viewMatrix = HO.d.Identity(), this._projectionMatrix = HO.d.Identity()
+          super(...arguments), this._position = (0, nU.l)(this, uU), this._needProjectionMatrixCompute = !0, this._viewMatrix = OU.e.Identity(), this._projectionMatrix = OU.e.Identity()
         }
-        _setPosition(OO) {
-          this._position = OO
+        _setPosition(UU) {
+          this._position = UU
         }
         get position() {
           return this._position
         }
-        set position(OO) {
-          this._setPosition(OO)
+        set position(UU) {
+          this._setPosition(UU)
         }
-        _setDirection(OO) {
-          this._direction = OO
+        _setDirection(UU) {
+          this._direction = UU
         }
         get direction() {
           return this._direction
         }
-        set direction(OO) {
-          this._setDirection(OO)
+        set direction(UU) {
+          this._setDirection(UU)
         }
         get shadowMinZ() {
           return this._shadowMinZ
         }
-        set shadowMinZ(OO) {
-          this._shadowMinZ = OO, this.forceProjectionMatrixCompute()
+        set shadowMinZ(UU) {
+          this._shadowMinZ = UU, this.forceProjectionMatrixCompute()
         }
         get shadowMaxZ() {
           return this._shadowMaxZ
         }
-        set shadowMaxZ(OO) {
-          this._shadowMaxZ = OO, this.forceProjectionMatrixCompute()
+        set shadowMaxZ(UU) {
+          this._shadowMaxZ = UU, this.forceProjectionMatrixCompute()
         }
         computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = HO.p.Zero()), HO.p.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = HO.p.Zero()), HO.p.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = OU.s.Zero()), OU.s.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = OU.s.Zero()), OU.s.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
         }
         getDepthScale() {
           return 50
         }
-        getShadowDirection(OO) {
+        getShadowDirection(UU) {
           return this.transformedDirection ? this.transformedDirection : this.direction
         }
         getAbsolutePosition() {
           return this.transformedPosition ? this.transformedPosition : this.position
         }
-        setDirectionToTarget(OO) {
-          return this.direction = HO.p.Normalize(OO.subtract(this.position)), this.direction
+        setDirectionToTarget(UU) {
+          return this.direction = OU.s.Normalize(UU.subtract(this.position)), this.direction
         }
         getRotation() {
           this.direction.normalize();
-          const OO = HO.p.Cross(this.direction, uO.e.Y),
-            DO = HO.p.Cross(OO, this.direction);
-          return HO.p.RotationFromAxis(OO, DO, this.direction)
+          const UU = OU.s.Cross(this.direction, KU.d.Y),
+            jU = OU.s.Cross(UU, this.direction);
+          return OU.s.RotationFromAxis(UU, jU, this.direction)
         }
         needCube() {
           return !1
@@ -755,465 +755,465 @@ export const modules = {
           this._needProjectionMatrixCompute = !0
         }
         _initCache() {
-          super._initCache(), this._cache.position = HO.p.Zero()
+          super._initCache(), this._cache.position = OU.s.Zero()
         }
         _isSynchronized() {
           return !!this._cache.position.equals(this.position)
         }
-        computeWorldMatrix(OO) {
-          return !OO && this.isSynchronized() ? (this._currentRenderId = this.iG().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.lF(this.position), this._worldMatrix || (this._worldMatrix = HO.d.Identity()), HO.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        computeWorldMatrix(UU) {
+          return !UU && this.isSynchronized() ? (this._currentRenderId = this.j_().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.Ix(this.position), this._worldMatrix || (this._worldMatrix = OU.e.Identity()), OU.e.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
         }
-        getDepthMinZ(OO) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : OO?.minZ || 0
+        getDepthMinZ(UU) {
+          return void 0 !== this.shadowMinZ ? this.shadowMinZ : UU?.minZ || 0
         }
-        getDepthMaxZ(OO) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : OO?.maxZ || 1e4
+        getDepthMaxZ(UU) {
+          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : UU?.maxZ || 1e4
         }
-        setShadowProjectionMatrix(OO, DO, MO) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(DO, MO, OO) : this._setDefaultShadowProjectionMatrix(OO, DO, MO), this
+        setShadowProjectionMatrix(UU, jU, eU) {
+          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(jU, eU, UU) : this._setDefaultShadowProjectionMatrix(UU, jU, eU), this
         }
         _syncParentEnabledState() {
           super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
         }
-        getViewMatrix(OO) {
-          const DO = HO.i.rK[0];
-          let MO = this.position;
-          this.computeTransformedInformation() && (MO = this.transformedPosition), HO.p.NormalizeToRef(this.getShadowDirection(OO), DO), 1 === Math.abs(HO.p.Dot(DO, HO.p.Up())) && (DO.z = 1e-13);
-          const TO = HO.i.rK[1];
-          return MO.addToRef(DO, TO), HO.d.LookAtLHToRef(MO, TO, HO.p.Up(), this._viewMatrix), this._viewMatrix
+        getViewMatrix(UU) {
+          const jU = OU.n.mN[0];
+          let eU = this.position;
+          this.computeTransformedInformation() && (eU = this.transformedPosition), OU.s.NormalizeToRef(this.getShadowDirection(UU), jU), 1 === Math.abs(OU.s.Dot(jU, OU.s.Up())) && (jU.z = 1e-13);
+          const nU = OU.n.mN[1];
+          return eU.addToRef(jU, nU), OU.e.LookAtLHToRef(eU, nU, OU.s.Up(), this._viewMatrix), this._viewMatrix
         }
-        getProjectionMatrix(OO, DO) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, OO ?? this._viewMatrix, DO ?? []), this._projectionMatrix
+        getProjectionMatrix(UU, jU) {
+          return this.setShadowProjectionMatrix(this._projectionMatrix, UU ?? this._viewMatrix, jU ?? []), this._projectionMatrix
         }
       }, (() => {
-        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(QO[Symbol.metadata] ?? null) : void 0;
-        DO = [(0, SO.I)()], MO = [(0, SO.I)()], kO = [(0, SO.J)()], aO = [(0, SO.J)()], (0, TO.j)(OO, null, DO, {
+        const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(qU[Symbol.metadata] ?? null) : void 0;
+        jU = [(0, FU.I)()], eU = [(0, FU.I)()], TU = [(0, FU.L)()], wU = [(0, FU.L)()], (0, nU.i)(UU, null, jU, {
           kind: "getter",
           name: "position",
           static: !1,
           private: !1,
           access: {
-            has: OO => "position" in OO,
-            get: OO => OO.position
+            has: UU => "position" in UU,
+            get: UU => UU.position
           },
-          metadata: HO
-        }, null, LO), (0, TO.j)(OO, null, MO, {
+          metadata: OU
+        }, null, uU), (0, nU.i)(UU, null, eU, {
           kind: "getter",
           name: "direction",
           static: !1,
           private: !1,
           access: {
-            has: OO => "direction" in OO,
-            get: OO => OO.direction
+            has: UU => "direction" in UU,
+            get: UU => UU.direction
           },
-          metadata: HO
-        }, null, LO), (0, TO.j)(OO, null, kO, {
+          metadata: OU
+        }, null, uU), (0, nU.i)(UU, null, TU, {
           kind: "getter",
           name: "shadowMinZ",
           static: !1,
           private: !1,
           access: {
-            has: OO => "shadowMinZ" in OO,
-            get: OO => OO.shadowMinZ
+            has: UU => "shadowMinZ" in UU,
+            get: UU => UU.shadowMinZ
           },
-          metadata: HO
-        }, null, LO), (0, TO.j)(OO, null, aO, {
+          metadata: OU
+        }, null, uU), (0, nU.i)(UU, null, wU, {
           kind: "getter",
           name: "shadowMaxZ",
           static: !1,
           private: !1,
           access: {
-            has: OO => "shadowMaxZ" in OO,
-            get: OO => OO.shadowMaxZ
+            has: UU => "shadowMaxZ" in UU,
+            get: UU => UU.shadowMaxZ
           },
-          metadata: HO
-        }, null, LO), HO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: OU
+        }, null, uU), OU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: HO
+          value: OU
         })
-      })(), OO
+      })(), UU
     })();
-    var aO = MO(43467),
-      QO = MO(43214);
-    let LO = (() => {
-        var OO;
-        let DO, MO, uO, aO, QO, LO, gO, zO, EO = kO,
-          PO = [],
-          xO = [],
-          XO = [],
-          pO = [],
-          wO = [],
-          CO = [],
-          ZO = [],
-          KO = [],
-          UO = [],
-          sO = [],
-          AO = [],
-          RO = [],
-          jO = [];
-        return OO = class extends EO {
+    var wU = eU(43807),
+      qU = eU(43576);
+    let uU = (() => {
+        var UU;
+        let jU, eU, KU, wU, qU, uU, AU, lU, JU = TU,
+          WU = [],
+          aU = [],
+          zU = [],
+          fU = [],
+          tU = [],
+          HU = [],
+          DU = [],
+          RU = [],
+          LU = [],
+          SU = [],
+          cU = [],
+          NU = [],
+          XU = [];
+        return UU = class extends JU {
           get shadowFrustumSize() {
             return this._shadowFrustumSize
           }
-          set shadowFrustumSize(OO) {
-            this._shadowFrustumSize = OO, this.forceProjectionMatrixCompute()
+          set shadowFrustumSize(UU) {
+            this._shadowFrustumSize = UU, this.forceProjectionMatrixCompute()
           }
           get shadowOrthoScale() {
             return this._shadowOrthoScale
           }
-          set shadowOrthoScale(OO) {
-            this._shadowOrthoScale = OO, this.forceProjectionMatrixCompute()
+          set shadowOrthoScale(UU) {
+            this._shadowOrthoScale = UU, this.forceProjectionMatrixCompute()
           }
           get orthoLeft() {
             return this._orthoLeft
           }
-          set orthoLeft(OO) {
-            this._orthoLeft = OO
+          set orthoLeft(UU) {
+            this._orthoLeft = UU
           }
           get orthoRight() {
             return this._orthoRight
           }
-          set orthoRight(OO) {
-            this._orthoRight = OO
+          set orthoRight(UU) {
+            this._orthoRight = UU
           }
           get orthoTop() {
             return this._orthoTop
           }
-          set orthoTop(OO) {
-            this._orthoTop = OO
+          set orthoTop(UU) {
+            this._orthoTop = UU
           }
           get orthoBottom() {
             return this._orthoBottom
           }
-          set orthoBottom(OO) {
-            this._orthoBottom = OO
+          set orthoBottom(UU) {
+            this._orthoBottom = UU
           }
-          constructor(OO, DO, MO, SO) {
-            super(OO, MO, SO), this._shadowFrustumSize = ((0, TO.m)(this, PO), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, TO.m)(this, xO, !0), this.autoCalcShadowZBounds = ((0, TO.m)(this, XO), (0, TO.m)(this, pO, !1)), this._orthoLeft = ((0, TO.m)(this, wO), (0, TO.m)(this, CO, Number.MAX_VALUE)), this._orthoRight = ((0, TO.m)(this, ZO), (0, TO.m)(this, KO, Number.MIN_VALUE)), this._orthoTop = ((0, TO.m)(this, UO), (0, TO.m)(this, sO, Number.MIN_VALUE)), this._orthoBottom = ((0, TO.m)(this, AO), (0, TO.m)(this, RO, Number.MAX_VALUE)), (0, TO.m)(this, jO), this.position = DO.scale(-1), this.direction = DO
+          constructor(UU, jU, eU, FU) {
+            super(UU, eU, FU), this._shadowFrustumSize = ((0, nU.l)(this, WU), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, nU.l)(this, aU, !0), this.autoCalcShadowZBounds = ((0, nU.l)(this, zU), (0, nU.l)(this, fU, !1)), this._orthoLeft = ((0, nU.l)(this, tU), (0, nU.l)(this, HU, Number.MAX_VALUE)), this._orthoRight = ((0, nU.l)(this, DU), (0, nU.l)(this, RU, Number.MIN_VALUE)), this._orthoTop = ((0, nU.l)(this, LU), (0, nU.l)(this, SU, Number.MIN_VALUE)), this._orthoBottom = ((0, nU.l)(this, cU), (0, nU.l)(this, NU, Number.MAX_VALUE)), (0, nU.l)(this, XU), this.position = jU.scale(-1), this.direction = jU
           }
           getClassName() {
             return "DirectionalLight"
           }
           getTypeID() {
-            return IO.e.LIGHTTYPEID_DIRECTIONALLIGHT
+            return pU.b.LIGHTTYPEID_DIRECTIONALLIGHT
           }
-          _setDefaultShadowProjectionMatrix(OO, DO, MO) {
-            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(OO) : this._setDefaultAutoExtendShadowProjectionMatrix(OO, DO, MO)
+          _setDefaultShadowProjectionMatrix(UU, jU, eU) {
+            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(UU) : this._setDefaultAutoExtendShadowProjectionMatrix(UU, jU, eU)
           }
-          _setDefaultFixedFrustumShadowProjectionMatrix(OO) {
-            const DO = this.iG().activeCamera;
-            HO.d.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : DO ? DO.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : DO ? DO.maxZ : 1e4, OO, this.iG().Dp().isNDCHalfZRange)
+          _setDefaultFixedFrustumShadowProjectionMatrix(UU) {
+            const jU = this.j_().activeCamera;
+            OU.e.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : jU ? jU.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : jU ? jU.maxZ : 1e4, UU, this.j_().ZH().isNDCHalfZRange)
           }
-          _setDefaultAutoExtendShadowProjectionMatrix(OO, DO, MO) {
-            const TO = this.iG().activeCamera;
+          _setDefaultAutoExtendShadowProjectionMatrix(UU, jU, eU) {
+            const nU = this.j_().activeCamera;
             if (this.autoUpdateExtends || this._orthoLeft === Number.MAX_VALUE) {
-              const OO = HO.p.Zero();
+              const UU = OU.s.Zero();
               this._orthoLeft = Number.MAX_VALUE, this._orthoRight = -Number.MAX_VALUE, this._orthoTop = -Number.MAX_VALUE, this._orthoBottom = Number.MAX_VALUE;
-              let TO = Number.MAX_VALUE,
-                SO = -Number.MAX_VALUE;
-              for (let IO = 0; IO < MO.length; IO++) {
-                const uO = MO[IO];
-                if (!uO) continue;
-                const kO = uO.YG().boundingBox;
-                for (let MO = 0; MO < kO.vectorsWorld.length; MO++) HO.p.TransformCoordinatesToRef(kO.vectorsWorld[MO], DO, OO), OO.x < this._orthoLeft && (this._orthoLeft = OO.x), OO.y < this._orthoBottom && (this._orthoBottom = OO.y), OO.x > this._orthoRight && (this._orthoRight = OO.x), OO.y > this._orthoTop && (this._orthoTop = OO.y), this.autoCalcShadowZBounds && (OO.z < TO && (TO = OO.z), OO.z > SO && (SO = OO.z))
+              let nU = Number.MAX_VALUE,
+                FU = -Number.MAX_VALUE;
+              for (let pU = 0; pU < eU.length; pU++) {
+                const KU = eU[pU];
+                if (!KU) continue;
+                const TU = KU.e_().boundingBox;
+                for (let eU = 0; eU < TU.vectorsWorld.length; eU++) OU.s.TransformCoordinatesToRef(TU.vectorsWorld[eU], jU, UU), UU.x < this._orthoLeft && (this._orthoLeft = UU.x), UU.y < this._orthoBottom && (this._orthoBottom = UU.y), UU.x > this._orthoRight && (this._orthoRight = UU.x), UU.y > this._orthoTop && (this._orthoTop = UU.y), this.autoCalcShadowZBounds && (UU.z < nU && (nU = UU.z), UU.z > FU && (FU = UU.z))
               }
-              this.autoCalcShadowZBounds && (this._shadowMinZ = TO, this._shadowMaxZ = SO)
+              this.autoCalcShadowZBounds && (this._shadowMinZ = nU, this._shadowMaxZ = FU)
             }
-            const SO = this._orthoRight - this._orthoLeft,
-              IO = this._orthoTop - this._orthoBottom,
-              uO = void 0 !== this.shadowMinZ ? this.shadowMinZ : TO?.minZ || 0,
-              kO = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : TO?.maxZ || 1e4,
-              aO = this.iG().Dp().YF;
-            HO.d.OrthoOffCenterLHToRef(this._orthoLeft - SO * this.shadowOrthoScale, this._orthoRight + SO * this.shadowOrthoScale, this._orthoBottom - IO * this.shadowOrthoScale, this._orthoTop + IO * this.shadowOrthoScale, aO ? kO : uO, aO ? uO : kO, OO, this.iG().Dp().isNDCHalfZRange)
+            const FU = this._orthoRight - this._orthoLeft,
+              pU = this._orthoTop - this._orthoBottom,
+              KU = void 0 !== this.shadowMinZ ? this.shadowMinZ : nU?.minZ || 0,
+              TU = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : nU?.maxZ || 1e4,
+              wU = this.j_().ZH().Kx;
+            OU.e.OrthoOffCenterLHToRef(this._orthoLeft - FU * this.shadowOrthoScale, this._orthoRight + FU * this.shadowOrthoScale, this._orthoBottom - pU * this.shadowOrthoScale, this._orthoTop + pU * this.shadowOrthoScale, wU ? TU : KU, wU ? KU : TU, UU, this.j_().ZH().isNDCHalfZRange)
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
           }
-          transferToEffect(OO, DO) {
-            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, DO), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, DO), this)
+          transferToEffect(UU, jU) {
+            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, jU), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, jU), this)
           }
-          transferToNodeMaterialEffect(OO, DO) {
-            return this.computeTransformedInformation() ? (OO.setFloat3(DO, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (OO.setFloat3(DO, this.direction.x, this.direction.y, this.direction.z), this)
+          transferToNodeMaterialEffect(UU, jU) {
+            return this.computeTransformedInformation() ? (UU.setFloat3(jU, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (UU.setFloat3(jU, this.direction.x, this.direction.y, this.direction.z), this)
           }
-          getDepthMinZ(OO) {
-            const DO = this._scene.Dp();
-            return !DO.YF && DO.isNDCHalfZRange ? 0 : 1
+          getDepthMinZ(UU) {
+            const jU = this._scene.ZH();
+            return !jU.Kx && jU.isNDCHalfZRange ? 0 : 1
           }
-          getDepthMaxZ(OO) {
-            const DO = this._scene.Dp();
-            return DO.YF && DO.isNDCHalfZRange ? 0 : 1
+          getDepthMaxZ(UU) {
+            const jU = this._scene.ZH();
+            return jU.Kx && jU.isNDCHalfZRange ? 0 : 1
           }
-          prepareLightSpecificDefines(OO, DO) {
-            OO["DIRLIGHT" + DO] = !0
+          prepareLightSpecificDefines(UU, jU) {
+            UU["DIRLIGHT" + jU] = !0
           }
         }, (() => {
-          const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(EO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, SO.J)()], MO = [(0, SO.J)()], uO = [(0, SO.J)()], aO = [(0, SO.J)()], QO = [(0, SO.J)("orthoLeft")], LO = [(0, SO.J)("orthoRight")], gO = [(0, SO.J)("orthoTop")], zO = [(0, SO.J)("orthoBottom")], (0, TO.j)(OO, null, DO, {
+          const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(JU[Symbol.metadata] ?? null) : void 0;
+          jU = [(0, FU.L)()], eU = [(0, FU.L)()], KU = [(0, FU.L)()], wU = [(0, FU.L)()], qU = [(0, FU.L)("orthoLeft")], uU = [(0, FU.L)("orthoRight")], AU = [(0, FU.L)("orthoTop")], lU = [(0, FU.L)("orthoBottom")], (0, nU.i)(UU, null, jU, {
             kind: "getter",
             name: "shadowFrustumSize",
             static: !1,
             private: !1,
             access: {
-              has: OO => "shadowFrustumSize" in OO,
-              get: OO => OO.shadowFrustumSize
+              has: UU => "shadowFrustumSize" in UU,
+              get: UU => UU.shadowFrustumSize
             },
-            metadata: HO
-          }, null, PO), (0, TO.j)(OO, null, MO, {
+            metadata: OU
+          }, null, WU), (0, nU.i)(UU, null, eU, {
             kind: "getter",
             name: "shadowOrthoScale",
             static: !1,
             private: !1,
             access: {
-              has: OO => "shadowOrthoScale" in OO,
-              get: OO => OO.shadowOrthoScale
+              has: UU => "shadowOrthoScale" in UU,
+              get: UU => UU.shadowOrthoScale
             },
-            metadata: HO
-          }, null, PO), (0, TO.j)(null, null, uO, {
+            metadata: OU
+          }, null, WU), (0, nU.i)(null, null, KU, {
             kind: "field",
             name: "autoUpdateExtends",
             static: !1,
             private: !1,
             access: {
-              has: OO => "autoUpdateExtends" in OO,
-              get: OO => OO.autoUpdateExtends,
-              set: (OO, DO) => {
-                OO.autoUpdateExtends = DO
+              has: UU => "autoUpdateExtends" in UU,
+              get: UU => UU.autoUpdateExtends,
+              set: (UU, jU) => {
+                UU.autoUpdateExtends = jU
               }
             },
-            metadata: HO
-          }, xO, XO), (0, TO.j)(null, null, aO, {
+            metadata: OU
+          }, aU, zU), (0, nU.i)(null, null, wU, {
             kind: "field",
             name: "autoCalcShadowZBounds",
             static: !1,
             private: !1,
             access: {
-              has: OO => "autoCalcShadowZBounds" in OO,
-              get: OO => OO.autoCalcShadowZBounds,
-              set: (OO, DO) => {
-                OO.autoCalcShadowZBounds = DO
+              has: UU => "autoCalcShadowZBounds" in UU,
+              get: UU => UU.autoCalcShadowZBounds,
+              set: (UU, jU) => {
+                UU.autoCalcShadowZBounds = jU
               }
             },
-            metadata: HO
-          }, pO, wO), (0, TO.j)(null, null, QO, {
+            metadata: OU
+          }, fU, tU), (0, nU.i)(null, null, qU, {
             kind: "field",
             name: "_orthoLeft",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_orthoLeft" in OO,
-              get: OO => OO._orthoLeft,
-              set: (OO, DO) => {
-                OO._orthoLeft = DO
+              has: UU => "_orthoLeft" in UU,
+              get: UU => UU._orthoLeft,
+              set: (UU, jU) => {
+                UU._orthoLeft = jU
               }
             },
-            metadata: HO
-          }, CO, ZO), (0, TO.j)(null, null, LO, {
+            metadata: OU
+          }, HU, DU), (0, nU.i)(null, null, uU, {
             kind: "field",
             name: "_orthoRight",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_orthoRight" in OO,
-              get: OO => OO._orthoRight,
-              set: (OO, DO) => {
-                OO._orthoRight = DO
+              has: UU => "_orthoRight" in UU,
+              get: UU => UU._orthoRight,
+              set: (UU, jU) => {
+                UU._orthoRight = jU
               }
             },
-            metadata: HO
-          }, KO, UO), (0, TO.j)(null, null, gO, {
+            metadata: OU
+          }, RU, LU), (0, nU.i)(null, null, AU, {
             kind: "field",
             name: "_orthoTop",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_orthoTop" in OO,
-              get: OO => OO._orthoTop,
-              set: (OO, DO) => {
-                OO._orthoTop = DO
+              has: UU => "_orthoTop" in UU,
+              get: UU => UU._orthoTop,
+              set: (UU, jU) => {
+                UU._orthoTop = jU
               }
             },
-            metadata: HO
-          }, sO, AO), (0, TO.j)(null, null, zO, {
+            metadata: OU
+          }, SU, cU), (0, nU.i)(null, null, lU, {
             kind: "field",
             name: "_orthoBottom",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_orthoBottom" in OO,
-              get: OO => OO._orthoBottom,
-              set: (OO, DO) => {
-                OO._orthoBottom = DO
+              has: UU => "_orthoBottom" in UU,
+              get: UU => UU._orthoBottom,
+              set: (UU, jU) => {
+                UU._orthoBottom = jU
               }
             },
-            metadata: HO
-          }, RO, jO), HO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: OU
+          }, NU, XU), OU && Object.defineProperty(UU, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: HO
+            value: OU
           })
-        })(), OO
+        })(), UU
       })(),
-      gO = !1;
-    gO || (gO = !0, aO.d.AddNodeConstructor("Light_Type_1", ((OO, DO) => () => new LO(OO, HO.p.Zero(), DO))), (0, QO.d)("BABYLON.DirectionalLight", LO))
+      AU = !1;
+    AU || (AU = !0, wU.d.AddNodeConstructor("Light_Type_1", ((UU, jU) => () => new uU(UU, OU.s.Zero(), jU))), (0, qU.d)("BABYLON.DirectionalLight", uU))
   },
-  66386: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO
+  66327: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU
     });
-    var TO = MO(45678);
-    class SO extends TO.g {
-      constructor(OO, DO, MO, SO, HO) {
-        let IO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          uO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          kO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          aO = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          QO = arguments.length > 9 ? arguments[9] : void 0,
-          LO = arguments.length > 10 ? arguments[10] : void 0,
-          gO = arguments.length > 11 ? arguments[11] : void 0,
-          zO = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, HO, !IO, uO, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, QO), this.format = SO, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== aO || (kO = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== aO || (kO = 1), this._texture = this._engine.createRawTexture(OO, DO, MO, SO, IO, uO, kO, null, aO, QO ?? 0, LO ?? !1, zO), this.wrapU = TO.g.CLAMP_ADDRESSMODE, this.wrapV = TO.g.CLAMP_ADDRESSMODE, this._waitingForData = !!gO && !OO)
+    var nU = eU(45966);
+    class FU extends nU.e {
+      constructor(UU, jU, eU, FU, OU) {
+        let pU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          KU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          TU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
+          wU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          qU = arguments.length > 9 ? arguments[9] : void 0,
+          uU = arguments.length > 10 ? arguments[10] : void 0,
+          AU = arguments.length > 11 ? arguments[11] : void 0,
+          lU = arguments.length > 12 ? arguments[12] : void 0;
+        super(null, OU, !pU, KU, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, qU), this.format = FU, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== wU || (TU = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== wU || (TU = 1), this._texture = this._engine.createRawTexture(UU, jU, eU, FU, pU, KU, TU, null, wU, qU ?? 0, uU ?? !1, lU), this.wrapU = nU.e.CLAMP_ADDRESSMODE, this.wrapV = nU.e.CLAMP_ADDRESSMODE, this._waitingForData = !!AU && !UU)
       }
-      update(OO) {
-        this.updateMipLevel(OO, 0)
+      update(UU) {
+        this.updateMipLevel(UU, 0)
       }
-      updateMipLevel(OO, DO) {
-        this._getEngine().updateRawTexture(this._texture, OO, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, DO), this._waitingForData = !1
+      updateMipLevel(UU, jU) {
+        this._getEngine().updateRawTexture(this._texture, UU, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, jU), this._waitingForData = !1
       }
       clone() {
         if (!this._texture) return super.clone();
-        const OO = new SO(null, this.getSize().width, this.getSize().height, this.format, this.iG(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return OO._texture = this._texture, this._texture.incrementReferences(), OO
+        const UU = new FU(null, this.getSize().width, this.getSize().height, this.format, this.j_(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
+        return UU._texture = this._texture, this._texture.incrementReferences(), UU
       }
       isReady() {
         return super.isReady() && !this._waitingForData
       }
-      static CreateLuminanceTexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 1, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceTexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 1, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateLuminanceAlphaTexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 2, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceAlphaTexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 2, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateAlphaTexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 0, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateAlphaTexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 0, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateRGBTexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 4, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      static CreateRGBTexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 4, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
       }
-      static CreateRGBATexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 5, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      static CreateRGBATexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 5, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
       }
-      static CreateRGBAStorageTexture(OO, DO, MO, TO) {
-        return new SO(OO, DO, MO, 5, TO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      static CreateRGBAStorageTexture(UU, jU, eU, nU) {
+        return new FU(UU, jU, eU, 5, nU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
       }
-      static CreateRTexture(OO, DO, MO, HO) {
-        let IO = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          uO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          kO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : TO.g.TRILINEAR_SAMPLINGMODE;
-        return new SO(OO, DO, MO, 6, HO, IO, uO, kO, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
+      static CreateRTexture(UU, jU, eU, OU) {
+        let pU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          KU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          TU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : nU.e.TRILINEAR_SAMPLINGMODE;
+        return new FU(UU, jU, eU, 6, OU, pU, KU, TU, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
       }
-      static CreateRStorageTexture(OO, DO, MO, HO) {
-        let IO = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          uO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          kO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : TO.g.TRILINEAR_SAMPLINGMODE;
-        return new SO(OO, DO, MO, 6, HO, IO, uO, kO, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      static CreateRStorageTexture(UU, jU, eU, OU) {
+        let pU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          KU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          TU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : nU.e.TRILINEAR_SAMPLINGMODE;
+        return new FU(UU, jU, eU, 6, OU, pU, KU, TU, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
       }
     }
   },
-  66412: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO.d
+  66359: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU.e
     });
-    var TO = MO(43673);
-    (0, TO.h)()
+    var nU = eU(44017);
+    (0, nU.h)()
   },
-  66364: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO.e
+  66312: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU.b
     });
-    var TO = MO(43682);
-    (0, TO.h)()
+    var nU = eU(44027);
+    (0, nU.c)()
   },
-  66378: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      e: () => HO,
-      i: () => IO,
-      m: () => uO
+  66325: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU,
+      g: () => OU,
+      h: () => pU,
+      i: () => KU
     });
-    var TO = MO(43256);
-    class SO {
-      constructor(OO, DO, MO) {
-        this.gradient = OO, this.color1 = DO, this.color2 = MO
+    var nU = eU(43614);
+    class FU {
+      constructor(UU, jU, eU) {
+        this.gradient = UU, this.color1 = jU, this.color2 = eU
       }
-      getColorToRef(OO) {
-        this.color2 ? TO.e.LerpToRef(this.color1, this.color2, Math.random(), OO) : OO.lF(this.color1)
+      getColorToRef(UU) {
+        this.color2 ? nU.g.LerpToRef(this.color1, this.color2, Math.random(), UU) : UU.Ix(this.color1)
       }
     }
-    class HO {
-      constructor(OO, DO) {
-        this.gradient = OO, this.color = DO
+    class OU {
+      constructor(UU, jU) {
+        this.gradient = UU, this.color = jU
       }
     }
-    class IO {
-      constructor(OO, DO, MO) {
-        this.gradient = OO, this.factor1 = DO, this.factor2 = MO
+    class pU {
+      constructor(UU, jU, eU) {
+        this.gradient = UU, this.factor1 = jU, this.factor2 = eU
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class uO {
-      static GetCurrentGradient(OO, DO, MO) {
-        if (DO[0].gradient > OO) return void MO(DO[0], DO[0], 1);
-        for (let SO = 0; SO < DO.length - 1; SO++) {
-          const TO = DO[SO],
-            HO = DO[SO + 1];
-          if (OO >= TO.gradient && OO <= HO.gradient) {
-            return void MO(TO, HO, (OO - TO.gradient) / (HO.gradient - TO.gradient))
+    class KU {
+      static GetCurrentGradient(UU, jU, eU) {
+        if (jU[0].gradient > UU) return void eU(jU[0], jU[0], 1);
+        for (let FU = 0; FU < jU.length - 1; FU++) {
+          const nU = jU[FU],
+            OU = jU[FU + 1];
+          if (UU >= nU.gradient && UU <= OU.gradient) {
+            return void eU(nU, OU, (UU - nU.gradient) / (OU.gradient - nU.gradient))
           }
         }
-        const TO = DO.length - 1;
-        MO(DO[TO], DO[TO], 1)
+        const nU = jU.length - 1;
+        eU(jU[nU], jU[nU], 1)
       }
     }
   },
-  66392: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => IO
+  66331: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => pU
     });
-    var TO = MO(43183),
-      SO = MO(43201),
-      HO = MO(43326);
-    class IO {
+    var nU = eU(43547),
+      FU = eU(43562),
+      OU = eU(43681);
+    class pU {
       constructor() {
-        this.direction1 = new TO.p(0, 1, 0), this.direction2 = new TO.p(0, 1, 0), this.minEmitBox = new TO.p(-.5, -.5, -.5), this.maxEmitBox = new TO.p(.5, .5, .5)
+        this.direction1 = new nU.s(0, 1, 0), this.direction2 = new nU.s(0, 1, 0), this.minEmitBox = new nU.s(-.5, -.5, -.5), this.maxEmitBox = new nU.s(.5, .5, .5)
       }
-      startDirectionFunction(OO, DO, MO, HO) {
-        const IO = (0, SO.s)(this.direction1.x, this.direction2.x),
-          uO = (0, SO.s)(this.direction1.y, this.direction2.y),
-          kO = (0, SO.s)(this.direction1.z, this.direction2.z);
-        if (HO) return DO.x = IO, DO.y = uO, void(DO.z = kO);
-        TO.p.TransformNormalFromFloatsToRef(IO, uO, kO, OO, DO)
+      startDirectionFunction(UU, jU, eU, OU) {
+        const pU = (0, FU.u)(this.direction1.x, this.direction2.x),
+          KU = (0, FU.u)(this.direction1.y, this.direction2.y),
+          TU = (0, FU.u)(this.direction1.z, this.direction2.z);
+        if (OU) return jU.x = pU, jU.y = KU, void(jU.z = TU);
+        nU.s.TransformNormalFromFloatsToRef(pU, KU, TU, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, HO) {
-        const IO = (0, SO.s)(this.minEmitBox.x, this.maxEmitBox.x),
-          uO = (0, SO.s)(this.minEmitBox.y, this.maxEmitBox.y),
-          kO = (0, SO.s)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (HO) return DO.x = IO, DO.y = uO, void(DO.z = kO);
-        TO.p.TransformCoordinatesFromFloatsToRef(IO, uO, kO, OO, DO)
+      startPositionFunction(UU, jU, eU, OU) {
+        const pU = (0, FU.u)(this.minEmitBox.x, this.maxEmitBox.x),
+          KU = (0, FU.u)(this.minEmitBox.y, this.maxEmitBox.y),
+          TU = (0, FU.u)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (OU) return jU.x = pU, jU.y = KU, void(jU.z = TU);
+        nU.s.TransformCoordinatesFromFloatsToRef(pU, KU, TU, UU, jU)
       }
       clone() {
-        const OO = new IO;
-        return HO.e.DeepCopy(this, OO), OO
+        const UU = new pU;
+        return OU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2), OO.setVector3("minEmitBox", this.minEmitBox), OO.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(UU) {
+        UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2), UU.setVector3("minEmitBox", this.minEmitBox), UU.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("direction1", 3), OO.addUniform("direction2", 3), OO.addUniform("minEmitBox", 3), OO.addUniform("maxEmitBox", 3)
+      buildUniformLayout(UU) {
+        UU.addUniform("direction1", 3), UU.addUniform("direction2", 3), UU.addUniform("minEmitBox", 3), UU.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -1222,51 +1222,51 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO.minEmitBox = this.minEmitBox.QMO(), OO.maxEmitBox = this.maxEmitBox.QMO(), OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU.minEmitBox = this.minEmitBox.DeU(), UU.maxEmitBox = this.maxEmitBox.DeU(), UU
       }
-      parse(OO) {
-        TO.p.FromArrayToRef(OO.direction1, 0, this.direction1), TO.p.FromArrayToRef(OO.direction2, 0, this.direction2), TO.p.FromArrayToRef(OO.minEmitBox, 0, this.minEmitBox), TO.p.FromArrayToRef(OO.maxEmitBox, 0, this.maxEmitBox)
+      parse(UU) {
+        nU.s.FromArrayToRef(UU.direction1, 0, this.direction1), nU.s.FromArrayToRef(UU.direction2, 0, this.direction2), nU.s.FromArrayToRef(UU.minEmitBox, 0, this.minEmitBox), nU.s.FromArrayToRef(UU.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  66372: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => tD
+  66321: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => sj
     });
-    var TO = MO(66378),
-      SO = MO(43027),
-      HO = MO(43183),
-      IO = MO(43360),
-      uO = MO(66386),
-      kO = MO(43032),
-      aO = MO(43518),
-      QO = MO(43256),
-      LO = MO(66392),
-      gO = MO(43326),
-      zO = MO(43201);
-    class EO {
+    var nU = eU(66325),
+      FU = eU(43381),
+      OU = eU(43547),
+      pU = eU(43723),
+      KU = eU(66327),
+      TU = eU(43383),
+      wU = eU(43862),
+      qU = eU(43614),
+      uU = eU(66331),
+      AU = eU(43681),
+      lU = eU(43562);
+    class JU {
       constructor() {
-        this.direction1 = new HO.p(0, 1, 0), this.direction2 = new HO.p(0, 1, 0)
+        this.direction1 = new OU.s(0, 1, 0), this.direction2 = new OU.s(0, 1, 0)
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(this.direction1.x, this.direction2.x),
-          IO = (0, zO.s)(this.direction1.y, this.direction2.y),
-          uO = (0, zO.s)(this.direction1.z, this.direction2.z);
-        TO ? DO.EMO(SO, IO, uO) : HO.p.TransformNormalFromFloatsToRef(SO, IO, uO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(this.direction1.x, this.direction2.x),
+          pU = (0, lU.u)(this.direction1.y, this.direction2.y),
+          KU = (0, lU.u)(this.direction1.z, this.direction2.z);
+        nU ? jU.ceU(FU, pU, KU) : OU.s.TransformNormalFromFloatsToRef(FU, pU, KU, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        TO ? DO.EMO(0, 0, 0) : HO.p.TransformCoordinatesFromFloatsToRef(0, 0, 0, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        nU ? jU.ceU(0, 0, 0) : OU.s.TransformCoordinatesFromFloatsToRef(0, 0, 0, UU, jU)
       }
       clone() {
-        const OO = new EO;
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new JU;
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2)
+      applyToShader(UU) {
+        UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("direction1", 3), OO.addUniform("direction2", 3)
+      buildUniformLayout(UU) {
+        UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define POINTEMITTER"
@@ -1275,46 +1275,46 @@ export const modules = {
         return "PointParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU
       }
-      parse(OO) {
-        HO.p.FromArrayToRef(OO.direction1, 0, this.direction1), HO.p.FromArrayToRef(OO.direction2, 0, this.direction2)
+      parse(UU) {
+        OU.s.FromArrayToRef(UU.direction1, 0, this.direction1), OU.s.FromArrayToRef(UU.direction2, 0, this.direction2)
       }
     }
-    class PO {
+    class WU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = OO, this.radiusRange = DO, this.directionRandomizer = MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = UU, this.radiusRange = jU, this.directionRandomizer = eU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = MO.position.subtract(OO.getTranslation()).normalize(),
-          IO = (0, zO.s)(0, this.directionRandomizer),
-          uO = (0, zO.s)(0, this.directionRandomizer),
-          kO = (0, zO.s)(0, this.directionRandomizer);
-        SO.x += IO, SO.y += uO, SO.z += kO, SO.normalize(), TO ? DO.lF(SO) : HO.p.TransformNormalFromFloatsToRef(SO.x, SO.y, SO.z, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = eU.position.subtract(UU.getTranslation()).normalize(),
+          pU = (0, lU.u)(0, this.directionRandomizer),
+          KU = (0, lU.u)(0, this.directionRandomizer),
+          TU = (0, lU.u)(0, this.directionRandomizer);
+        FU.x += pU, FU.y += KU, FU.z += TU, FU.normalize(), nU ? jU.Ix(FU) : OU.s.TransformNormalFromFloatsToRef(FU.x, FU.y, FU.z, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        const SO = this.radius - (0, zO.s)(0, this.radius * this.radiusRange),
-          IO = (0, zO.s)(0, 1),
-          uO = (0, zO.s)(0, 2 * Math.PI),
-          kO = Math.acos(2 * IO - 1),
-          aO = SO * Math.cos(uO) * Math.sin(kO),
-          QO = SO * Math.cos(kO),
-          LO = SO * Math.sin(uO) * Math.sin(kO);
-        TO ? DO.EMO(aO, Math.abs(QO), LO) : HO.p.TransformCoordinatesFromFloatsToRef(aO, Math.abs(QO), LO, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        const FU = this.radius - (0, lU.u)(0, this.radius * this.radiusRange),
+          pU = (0, lU.u)(0, 1),
+          KU = (0, lU.u)(0, 2 * Math.PI),
+          TU = Math.acos(2 * pU - 1),
+          wU = FU * Math.cos(KU) * Math.sin(TU),
+          qU = FU * Math.cos(TU),
+          uU = FU * Math.sin(KU) * Math.sin(TU);
+        nU ? jU.ceU(wU, Math.abs(qU), uU) : OU.s.TransformCoordinatesFromFloatsToRef(wU, Math.abs(qU), uU, UU, jU)
       }
       clone() {
-        const OO = new PO(this.radius, this.directionRandomizer);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new WU(this.radius, this.directionRandomizer);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat("radius", this.radius), OO.setFloat("radiusRange", this.radiusRange), OO.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("radiusRange", this.radiusRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 1), OO.addUniform("radiusRange", 1), OO.addUniform("directionRandomizer", 1)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("radiusRange", 1), UU.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define HEMISPHERICEMITTER"
@@ -1323,46 +1323,46 @@ export const modules = {
         return "HemisphericParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.radius = this.radius, OO.radiusRange = this.radiusRange, OO.directionRandomizer = this.directionRandomizer, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this.radius, UU.radiusRange = this.radiusRange, UU.directionRandomizer = this.directionRandomizer, UU
       }
-      parse(OO) {
-        this.radius = OO.radius, this.radiusRange = OO.radiusRange, this.directionRandomizer = OO.directionRandomizer
+      parse(UU) {
+        this.radius = UU.radius, this.radiusRange = UU.radiusRange, this.directionRandomizer = UU.directionRandomizer
       }
     }
-    class xO {
+    class aU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = OO, this.radiusRange = DO, this.directionRandomizer = MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = UU, this.radiusRange = jU, this.directionRandomizer = eU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = MO.position.subtract(OO.getTranslation()).normalize(),
-          IO = (0, zO.s)(0, this.directionRandomizer),
-          uO = (0, zO.s)(0, this.directionRandomizer),
-          kO = (0, zO.s)(0, this.directionRandomizer);
-        SO.x += IO, SO.y += uO, SO.z += kO, SO.normalize(), TO ? DO.lF(SO) : HO.p.TransformNormalFromFloatsToRef(SO.x, SO.y, SO.z, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = eU.position.subtract(UU.getTranslation()).normalize(),
+          pU = (0, lU.u)(0, this.directionRandomizer),
+          KU = (0, lU.u)(0, this.directionRandomizer),
+          TU = (0, lU.u)(0, this.directionRandomizer);
+        FU.x += pU, FU.y += KU, FU.z += TU, FU.normalize(), nU ? jU.Ix(FU) : OU.s.TransformNormalFromFloatsToRef(FU.x, FU.y, FU.z, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        const SO = this.radius - (0, zO.s)(0, this.radius * this.radiusRange),
-          IO = (0, zO.s)(0, 1),
-          uO = (0, zO.s)(0, 2 * Math.PI),
-          kO = Math.acos(2 * IO - 1),
-          aO = SO * Math.cos(uO) * Math.sin(kO),
-          QO = SO * Math.cos(kO),
-          LO = SO * Math.sin(uO) * Math.sin(kO);
-        TO ? DO.EMO(aO, QO, LO) : HO.p.TransformCoordinatesFromFloatsToRef(aO, QO, LO, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        const FU = this.radius - (0, lU.u)(0, this.radius * this.radiusRange),
+          pU = (0, lU.u)(0, 1),
+          KU = (0, lU.u)(0, 2 * Math.PI),
+          TU = Math.acos(2 * pU - 1),
+          wU = FU * Math.cos(KU) * Math.sin(TU),
+          qU = FU * Math.cos(TU),
+          uU = FU * Math.sin(KU) * Math.sin(TU);
+        nU ? jU.ceU(wU, qU, uU) : OU.s.TransformCoordinatesFromFloatsToRef(wU, qU, uU, UU, jU)
       }
       clone() {
-        const OO = new xO(this.radius, this.directionRandomizer);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new aU(this.radius, this.directionRandomizer);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat("radius", this.radius), OO.setFloat("radiusRange", this.radiusRange), OO.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("radiusRange", this.radiusRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 1), OO.addUniform("radiusRange", 1), OO.addUniform("directionRandomizer", 1)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("radiusRange", 1), UU.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER"
@@ -1371,35 +1371,35 @@ export const modules = {
         return "SphereParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.radius = this.radius, OO.radiusRange = this.radiusRange, OO.directionRandomizer = this.directionRandomizer, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this.radius, UU.radiusRange = this.radiusRange, UU.directionRandomizer = this.directionRandomizer, UU
       }
-      parse(OO) {
-        this.radius = OO.radius, this.radiusRange = OO.radiusRange, this.directionRandomizer = OO.directionRandomizer
+      parse(UU) {
+        this.radius = UU.radius, this.radiusRange = UU.radiusRange, this.directionRandomizer = UU.directionRandomizer
       }
     }
-    class XO extends xO {
+    class zU extends aU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new HO.p(0, 1, 0),
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0);
-        super(OO), this.direction1 = DO, this.direction2 = MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new OU.s(0, 1, 0),
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0);
+        super(UU), this.direction1 = jU, this.direction2 = eU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(this.direction1.x, this.direction2.x),
-          IO = (0, zO.s)(this.direction1.y, this.direction2.y),
-          uO = (0, zO.s)(this.direction1.z, this.direction2.z);
-        TO ? DO.EMO(SO, IO, uO) : HO.p.TransformNormalFromFloatsToRef(SO, IO, uO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(this.direction1.x, this.direction2.x),
+          pU = (0, lU.u)(this.direction1.y, this.direction2.y),
+          KU = (0, lU.u)(this.direction1.z, this.direction2.z);
+        nU ? jU.ceU(FU, pU, KU) : OU.s.TransformNormalFromFloatsToRef(FU, pU, KU, UU, jU)
       }
       clone() {
-        const OO = new XO(this.radius, this.direction1, this.direction2);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new zU(this.radius, this.direction1, this.direction2);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat("radius", this.radius), OO.setFloat("radiusRange", this.radiusRange), OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2)
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("radiusRange", this.radiusRange), UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 1), OO.addUniform("radiusRange", 1), OO.addUniform("direction1", 3), OO.addUniform("direction2", 3)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("radiusRange", 1), UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER\n#define DIRECTEDSPHEREEMITTER"
@@ -1408,45 +1408,45 @@ export const modules = {
         return "SphereDirectedParticleEmitter"
       }
       serialize() {
-        const OO = super.serialize();
-        return OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO
+        const UU = super.serialize();
+        return UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU
       }
-      parse(OO) {
-        super.parse(OO), HO.p.FromArrayToRef(OO.direction1, 0, this.direction1), HO.p.FromArrayToRef(OO.direction2, 0, this.direction2)
+      parse(UU) {
+        super.parse(UU), OU.s.FromArrayToRef(UU.direction1, 0, this.direction1), OU.s.FromArrayToRef(UU.direction2, 0, this.direction2)
       }
     }
-    class pO {
+    class fU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = OO, this.height = DO, this.radiusRange = MO, this.directionRandomizer = TO, this._tempVector = HO.p.Zero()
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = UU, this.height = jU, this.radiusRange = eU, this.directionRandomizer = nU, this._tempVector = OU.s.Zero()
       }
-      startDirectionFunction(OO, DO, MO, TO, SO) {
-        MO.position.subtractToRef(OO.getTranslation(), this._tempVector), this._tempVector.normalize(), HO.p.TransformNormalToRef(this._tempVector, SO, this._tempVector);
-        const IO = (0, zO.s)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let uO = Math.atan2(this._tempVector.x, this._tempVector.z);
-        uO += (0, zO.s)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = IO, this._tempVector.x = Math.sin(uO), this._tempVector.z = Math.cos(uO), this._tempVector.normalize(), TO ? DO.lF(this._tempVector) : HO.p.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU, FU) {
+        eU.position.subtractToRef(UU.getTranslation(), this._tempVector), this._tempVector.normalize(), OU.s.TransformNormalToRef(this._tempVector, FU, this._tempVector);
+        const pU = (0, lU.u)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let KU = Math.atan2(this._tempVector.x, this._tempVector.z);
+        KU += (0, lU.u)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = pU, this._tempVector.x = Math.sin(KU), this._tempVector.z = Math.cos(KU), this._tempVector.normalize(), nU ? jU.Ix(this._tempVector) : OU.s.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(-this.height / 2, this.height / 2),
-          IO = (0, zO.s)(0, 2 * Math.PI),
-          uO = (0, zO.s)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          kO = Math.sqrt(uO) * this.radius,
-          aO = kO * Math.cos(IO),
-          QO = kO * Math.sin(IO);
-        TO ? DO.EMO(aO, SO, QO) : HO.p.TransformCoordinatesFromFloatsToRef(aO, SO, QO, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(-this.height / 2, this.height / 2),
+          pU = (0, lU.u)(0, 2 * Math.PI),
+          KU = (0, lU.u)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          TU = Math.sqrt(KU) * this.radius,
+          wU = TU * Math.cos(pU),
+          qU = TU * Math.sin(pU);
+        nU ? jU.ceU(wU, FU, qU) : OU.s.TransformCoordinatesFromFloatsToRef(wU, FU, qU, UU, jU)
       }
       clone() {
-        const OO = new pO(this.radius, this.directionRandomizer);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new fU(this.radius, this.directionRandomizer);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat("radius", this.radius), OO.setFloat("height", this.height), OO.setFloat("radiusRange", this.radiusRange), OO.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 1), OO.addUniform("height", 1), OO.addUniform("radiusRange", 1), OO.addUniform("directionRandomizer", 1)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -1455,37 +1455,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.radius = this.radius, OO.height = this.height, OO.radiusRange = this.radiusRange, OO.directionRandomizer = this.directionRandomizer, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this.radius, UU.height = this.height, UU.radiusRange = this.radiusRange, UU.directionRandomizer = this.directionRandomizer, UU
       }
-      parse(OO) {
-        this.radius = OO.radius, this.height = OO.height, this.radiusRange = OO.radiusRange, this.directionRandomizer = OO.directionRandomizer
+      parse(UU) {
+        this.radius = UU.radius, this.height = UU.height, this.radiusRange = UU.radiusRange, this.directionRandomizer = UU.directionRandomizer
       }
     }
-    class wO extends pO {
+    class tU extends fU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0),
-          SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new HO.p(0, 1, 0);
-        super(OO, DO, MO), this.direction1 = TO, this.direction2 = SO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0),
+          FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new OU.s(0, 1, 0);
+        super(UU, jU, eU), this.direction1 = nU, this.direction2 = FU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(this.direction1.x, this.direction2.x),
-          IO = (0, zO.s)(this.direction1.y, this.direction2.y),
-          uO = (0, zO.s)(this.direction1.z, this.direction2.z);
-        TO ? DO.EMO(SO, IO, uO) : HO.p.TransformNormalFromFloatsToRef(SO, IO, uO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(this.direction1.x, this.direction2.x),
+          pU = (0, lU.u)(this.direction1.y, this.direction2.y),
+          KU = (0, lU.u)(this.direction1.z, this.direction2.z);
+        nU ? jU.ceU(FU, pU, KU) : OU.s.TransformNormalFromFloatsToRef(FU, pU, KU, UU, jU)
       }
       clone() {
-        const OO = new wO(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new tU(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat("radius", this.radius), OO.setFloat("height", this.height), OO.setFloat("radiusRange", this.radiusRange), OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2)
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 1), OO.addUniform("height", 1), OO.addUniform("radiusRange", 1), OO.addUniform("direction1", 3), OO.addUniform("direction2", 3)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -1494,102 +1494,102 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const OO = super.serialize();
-        return OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO
+        const UU = super.serialize();
+        return UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU
       }
-      parse(OO) {
-        super.parse(OO), HO.p.FromArrayToRef(OO.direction1, 0, this.direction1), HO.p.FromArrayToRef(OO.direction2, 0, this.direction2)
+      parse(UU) {
+        super.parse(UU), OU.s.FromArrayToRef(UU.direction1, 0, this.direction1), OU.s.FromArrayToRef(UU.direction2, 0, this.direction2)
       }
     }
-    class CO {
+    class HU {
       get radius() {
         return this._radius
       }
-      set radius(OO) {
-        this._radius = OO, this._buildHeight()
+      set radius(UU) {
+        this._radius = UU, this._buildHeight()
       }
       get angle() {
         return this._angle
       }
-      set angle(OO) {
-        this._angle = OO, this._buildHeight()
+      set angle(UU) {
+        this._angle = UU, this._buildHeight()
       }
       _buildHeight() {
         0 !== this._angle ? this._height = this._radius / Math.tan(this._angle / 2) : this._height = 1
       }
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.directionRandomizer = MO, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = DO, this.radius = OO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.directionRandomizer = eU, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = jU, this.radius = UU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = MO.position.subtract(OO.getTranslation()).normalize(),
-          IO = (0, zO.s)(0, this.directionRandomizer),
-          uO = (0, zO.s)(0, this.directionRandomizer),
-          kO = (0, zO.s)(0, this.directionRandomizer);
-        SO.x += IO, SO.y += uO, SO.z += kO, SO.normalize(), TO ? DO.lF(SO) : HO.p.TransformNormalFromFloatsToRef(SO.x, SO.y, SO.z, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = eU.position.subtract(UU.getTranslation()).normalize(),
+          pU = (0, lU.u)(0, this.directionRandomizer),
+          KU = (0, lU.u)(0, this.directionRandomizer),
+          TU = (0, lU.u)(0, this.directionRandomizer);
+        FU.x += pU, FU.y += KU, FU.z += TU, FU.normalize(), nU ? jU.Ix(FU) : OU.s.TransformNormalFromFloatsToRef(FU.x, FU.y, FU.z, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(0, 2 * Math.PI);
-        let IO;
-        this.emitFromSpawnPointOnly ? IO = 1e-4 : (IO = (0, zO.s)(0, this.heightRange), IO = 1 - IO * IO);
-        let uO = this._radius - (0, zO.s)(0, this._radius * this.radiusRange);
-        uO *= IO;
-        const kO = uO * Math.sin(SO),
-          aO = uO * Math.cos(SO),
-          QO = IO * this._height;
-        if (TO) return DO.x = kO, DO.y = QO, void(DO.z = aO);
-        HO.p.TransformCoordinatesFromFloatsToRef(kO, QO, aO, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(0, 2 * Math.PI);
+        let pU;
+        this.emitFromSpawnPointOnly ? pU = 1e-4 : (pU = (0, lU.u)(0, this.heightRange), pU = 1 - pU * pU);
+        let KU = this._radius - (0, lU.u)(0, this._radius * this.radiusRange);
+        KU *= pU;
+        const TU = KU * Math.sin(FU),
+          wU = KU * Math.cos(FU),
+          qU = pU * this._height;
+        if (nU) return jU.x = TU, jU.y = qU, void(jU.z = wU);
+        OU.s.TransformCoordinatesFromFloatsToRef(TU, qU, wU, UU, jU)
       }
       clone() {
-        const OO = new CO(this._radius, this._angle, this.directionRandomizer);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new HU(this._radius, this._angle, this.directionRandomizer);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setFloat2("radius", this._radius, this.radiusRange), OO.setFloat("coneAngle", this._angle), OO.setFloat2("height", this._height, this.heightRange), OO.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(UU) {
+        UU.setFloat2("radius", this._radius, this.radiusRange), UU.setFloat("coneAngle", this._angle), UU.setFloat2("height", this._height, this.heightRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("radius", 2), OO.addUniform("coneAngle", 1), OO.addUniform("height", 2), OO.addUniform("directionRandomizer", 1)
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 2), UU.addUniform("coneAngle", 1), UU.addUniform("height", 2), UU.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
-        let OO = "#define CONEEMITTER";
-        return this.emitFromSpawnPointOnly && (OO += "\n#define CONEEMITTERSPAWNPOINT"), OO
+        let UU = "#define CONEEMITTER";
+        return this.emitFromSpawnPointOnly && (UU += "\n#define CONEEMITTERSPAWNPOINT"), UU
       }
       getClassName() {
         return "ConeParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.radius = this._radius, OO.angle = this._angle, OO.directionRandomizer = this.directionRandomizer, OO.radiusRange = this.radiusRange, OO.heightRange = this.heightRange, OO.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this._radius, UU.angle = this._angle, UU.directionRandomizer = this.directionRandomizer, UU.radiusRange = this.radiusRange, UU.heightRange = this.heightRange, UU.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, UU
       }
-      parse(OO) {
-        this.radius = OO.radius, this.angle = OO.angle, this.directionRandomizer = OO.directionRandomizer, this.radiusRange = void 0 !== OO.radiusRange ? OO.radiusRange : 1, this.heightRange = void 0 !== OO.heightRange ? OO.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== OO.emitFromSpawnPointOnly && OO.emitFromSpawnPointOnly
+      parse(UU) {
+        this.radius = UU.radius, this.angle = UU.angle, this.directionRandomizer = UU.directionRandomizer, this.radiusRange = void 0 !== UU.radiusRange ? UU.radiusRange : 1, this.heightRange = void 0 !== UU.heightRange ? UU.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== UU.emitFromSpawnPointOnly && UU.emitFromSpawnPointOnly
       }
     }
-    class ZO extends CO {
+    class DU extends HU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0),
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0);
-        super(OO, DO), this.direction1 = MO, this.direction2 = TO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0),
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0);
+        super(UU, jU), this.direction1 = eU, this.direction2 = nU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = (0, zO.s)(this.direction1.x, this.direction2.x),
-          IO = (0, zO.s)(this.direction1.y, this.direction2.y),
-          uO = (0, zO.s)(this.direction1.z, this.direction2.z);
-        TO ? DO.EMO(SO, IO, uO) : HO.p.TransformNormalFromFloatsToRef(SO, IO, uO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = (0, lU.u)(this.direction1.x, this.direction2.x),
+          pU = (0, lU.u)(this.direction1.y, this.direction2.y),
+          KU = (0, lU.u)(this.direction1.z, this.direction2.z);
+        nU ? jU.ceU(FU, pU, KU) : OU.s.TransformNormalFromFloatsToRef(FU, pU, KU, UU, jU)
       }
       clone() {
-        const OO = new ZO(this.radius, this.angle, this.direction1, this.direction2);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new DU(this.radius, this.angle, this.direction1, this.direction2);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        super.applyToShader(OO), OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2)
+      applyToShader(UU) {
+        super.applyToShader(UU), UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(OO) {
-        super.buildUniformLayout(OO), OO.addUniform("direction1", 3), OO.addUniform("direction2", 3)
+      buildUniformLayout(UU) {
+        super.buildUniformLayout(UU), UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CONEEMITTER\n#define DIRECTEDCONEEMITTER"
@@ -1598,55 +1598,55 @@ export const modules = {
         return "ConeDirectedParticleEmitter"
       }
       serialize() {
-        const OO = super.serialize();
-        return OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO
+        const UU = super.serialize();
+        return UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU
       }
-      parse(OO) {
-        super.parse(OO), HO.p.FromArrayToRef(OO.direction1, 0, this.direction1), HO.p.FromArrayToRef(OO.direction2, 0, this.direction2)
+      parse(UU) {
+        super.parse(UU), OU.s.FromArrayToRef(UU.direction1, 0, this.direction1), OU.s.FromArrayToRef(UU.direction2, 0, this.direction2)
       }
     }
-    class KO {
+    class RU {
       get mesh() {
         return this._mesh
       }
-      set mesh(OO) {
-        this._mesh !== OO && (this._mesh = OO, OO ? (this._indices = OO.lTO(), this._positions = OO.getVerticesData(IO.l.PositionKind), this._normals = OO.getVerticesData(IO.l.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
+      set mesh(UU) {
+        this._mesh !== UU && (this._mesh = UU, UU ? (this._indices = UU.knU(), this._positions = UU.getVerticesData(pU.l.PositionKind), this._normals = UU.getVerticesData(pU.l.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
       }
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = HO.p.Zero(), this._mesh = null, this.direction1 = new HO.p(0, 1, 0), this.direction2 = new HO.p(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = OO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = OU.s.Zero(), this._mesh = null, this.direction1 = new OU.s(0, 1, 0), this.direction2 = new OU.s(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = UU
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        if (this.useMeshNormalsForDirection && this._normals) return void HO.p.TransformNormalToRef(this._storedNormal, OO, DO);
-        const SO = (0, zO.s)(this.direction1.x, this.direction2.x),
-          IO = (0, zO.s)(this.direction1.y, this.direction2.y),
-          uO = (0, zO.s)(this.direction1.z, this.direction2.z);
-        TO ? DO.EMO(SO, IO, uO) : HO.p.TransformNormalFromFloatsToRef(SO, IO, uO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        if (this.useMeshNormalsForDirection && this._normals) return void OU.s.TransformNormalToRef(this._storedNormal, UU, jU);
+        const FU = (0, lU.u)(this.direction1.x, this.direction2.x),
+          pU = (0, lU.u)(this.direction1.y, this.direction2.y),
+          KU = (0, lU.u)(this.direction1.z, this.direction2.z);
+        nU ? jU.ceU(FU, pU, KU) : OU.s.TransformNormalFromFloatsToRef(FU, pU, KU, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
+      startPositionFunction(UU, jU, eU, nU) {
         if (!this._indices || !this._positions) return;
-        const SO = 3 * (Math.random() * (this._indices.length / 3) | 0),
-          IO = Math.random(),
-          uO = Math.random() * (1 - IO),
-          kO = 1 - IO - uO,
-          aO = this._indices[SO],
-          QO = this._indices[SO + 1],
-          LO = this._indices[SO + 2],
-          gO = HO.i.rK[0],
-          zO = HO.i.rK[1],
-          EO = HO.i.rK[2],
-          PO = HO.i.rK[3];
-        HO.p.FromArrayToRef(this._positions, 3 * aO, gO), HO.p.FromArrayToRef(this._positions, 3 * QO, zO), HO.p.FromArrayToRef(this._positions, 3 * LO, EO), PO.x = IO * gO.x + uO * zO.x + kO * EO.x, PO.y = IO * gO.y + uO * zO.y + kO * EO.y, PO.z = IO * gO.z + uO * zO.z + kO * EO.z, TO ? DO.EMO(PO.x, PO.y, PO.z) : HO.p.TransformCoordinatesFromFloatsToRef(PO.x, PO.y, PO.z, OO, DO), this.useMeshNormalsForDirection && this._normals && (HO.p.FromArrayToRef(this._normals, 3 * aO, gO), HO.p.FromArrayToRef(this._normals, 3 * QO, zO), HO.p.FromArrayToRef(this._normals, 3 * LO, EO), this._storedNormal.x = IO * gO.x + uO * zO.x + kO * EO.x, this._storedNormal.y = IO * gO.y + uO * zO.y + kO * EO.y, this._storedNormal.z = IO * gO.z + uO * zO.z + kO * EO.z)
+        const FU = 3 * (Math.random() * (this._indices.length / 3) | 0),
+          pU = Math.random(),
+          KU = Math.random() * (1 - pU),
+          TU = 1 - pU - KU,
+          wU = this._indices[FU],
+          qU = this._indices[FU + 1],
+          uU = this._indices[FU + 2],
+          AU = OU.n.mN[0],
+          lU = OU.n.mN[1],
+          JU = OU.n.mN[2],
+          WU = OU.n.mN[3];
+        OU.s.FromArrayToRef(this._positions, 3 * wU, AU), OU.s.FromArrayToRef(this._positions, 3 * qU, lU), OU.s.FromArrayToRef(this._positions, 3 * uU, JU), WU.x = pU * AU.x + KU * lU.x + TU * JU.x, WU.y = pU * AU.y + KU * lU.y + TU * JU.y, WU.z = pU * AU.z + KU * lU.z + TU * JU.z, nU ? jU.ceU(WU.x, WU.y, WU.z) : OU.s.TransformCoordinatesFromFloatsToRef(WU.x, WU.y, WU.z, UU, jU), this.useMeshNormalsForDirection && this._normals && (OU.s.FromArrayToRef(this._normals, 3 * wU, AU), OU.s.FromArrayToRef(this._normals, 3 * qU, lU), OU.s.FromArrayToRef(this._normals, 3 * uU, JU), this._storedNormal.x = pU * AU.x + KU * lU.x + TU * JU.x, this._storedNormal.y = pU * AU.y + KU * lU.y + TU * JU.y, this._storedNormal.z = pU * AU.z + KU * lU.z + TU * JU.z)
       }
       clone() {
-        const OO = new KO(this.mesh);
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new RU(this.mesh);
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {
-        OO.setVector3("direction1", this.direction1), OO.setVector3("direction2", this.direction2)
+      applyToShader(UU) {
+        UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(OO) {
-        OO.addUniform("direction1", 3), OO.addUniform("direction2", 3)
+      buildUniformLayout(UU) {
+        UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return ""
@@ -1655,19 +1655,19 @@ export const modules = {
         return "MeshParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.direction1 = this.direction1.QMO(), OO.direction2 = this.direction2.QMO(), OO.meshId = this.mesh?.id, OO.useMeshNormalsForDirection = this.useMeshNormalsForDirection, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.direction1 = this.direction1.DeU(), UU.direction2 = this.direction2.DeU(), UU.meshId = this.mesh?.id, UU.useMeshNormalsForDirection = this.useMeshNormalsForDirection, UU
       }
-      parse(OO, DO) {
-        HO.p.FromArrayToRef(OO.direction1, 0, this.direction1), HO.p.FromArrayToRef(OO.direction2, 0, this.direction2), OO.meshId && DO && (this.mesh = DO.getLastMeshById(OO.meshId)), this.useMeshNormalsForDirection = OO.useMeshNormalsForDirection
+      parse(UU, jU) {
+        OU.s.FromArrayToRef(UU.direction1, 0, this.direction1), OU.s.FromArrayToRef(UU.direction2, 0, this.direction2), UU.meshId && jU && (this.mesh = jU.getLastMeshById(UU.meshId)), this.useMeshNormalsForDirection = UU.useMeshNormalsForDirection
       }
     }
-    class UO {
+    class LU {
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(OO) {
-        this._targetStopDuration !== OO && (this._targetStopDuration = OO)
+      set targetStopDuration(UU) {
+        this._targetStopDuration !== UU && (this._targetStopDuration = UU)
       }
       get isNodeGenerated() {
         return !1
@@ -1675,62 +1675,62 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(OO) {
-        this._noiseTexture !== OO && (this._noiseTexture = OO, this._reset())
+      set noiseTexture(UU) {
+        this._noiseTexture !== UU && (this._noiseTexture = UU, this._reset())
       }
       get attractors() {
         return this._attractors.slice(0)
       }
-      addAttractor(OO) {
-        this._attractors.push(OO)
+      addAttractor(UU) {
+        this._attractors.push(UU)
       }
-      removeAttractor(OO) {
-        const DO = this._attractors.indexOf(OO); - 1 !== DO && this._attractors.splice(DO, 1)
+      removeAttractor(UU) {
+        const jU = this._attractors.indexOf(UU); - 1 !== jU && this._attractors.splice(jU, 1)
       }
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(OO) {
-        this._animationSheetEnabled !== OO && (this._animationSheetEnabled = OO)
+      set _isAnimationSheetEnabled(UU) {
+        this._animationSheetEnabled !== UU && (this._animationSheetEnabled = UU)
       }
       get isAnimationSheetEnabled() {
         return this._isAnimationSheetEnabled
       }
-      set isAnimationSheetEnabled(OO) {
-        this._isAnimationSheetEnabled != OO && (this._isAnimationSheetEnabled = OO, this._reset())
+      set isAnimationSheetEnabled(UU) {
+        this._isAnimationSheetEnabled != UU && (this._isAnimationSheetEnabled = UU, this._reset())
       }
       get useLogarithmicDepth() {
         return this._useLogarithmicDepth
       }
-      set useLogarithmicDepth(OO) {
-        this._useLogarithmicDepth = OO && this.iG().Dp().getCaps().fragmentDepthSupported
+      set useLogarithmicDepth(UU) {
+        this._useLogarithmicDepth = UU && this.j_().ZH().getCaps().fragmentDepthSupported
       }
-      iG() {
+      j_() {
         return this._scene
       }
       _hasTargetStopDurationDependantGradient() {
         return this._startSizeGradients && this._startSizeGradients.length > 0 || this._emitRateGradients && this._emitRateGradients.length > 0 || this._lifeTimeGradients && this._lifeTimeGradients.length > 0
       }
-      _setEngineBasedOnBlendMode(OO) {
-        switch (OO) {
-          case UO.BLENDMODE_MULTIPLYADD:
+      _setEngineBasedOnBlendMode(UU) {
+        switch (UU) {
+          case LU.BLENDMODE_MULTIPLYADD:
             return;
-          case UO.BLENDMODE_ADD:
-            OO = 1;
+          case LU.BLENDMODE_ADD:
+            UU = 1;
             break;
-          case UO.BLENDMODE_ONEONE:
-            OO = 6;
+          case LU.BLENDMODE_ONEONE:
+            UU = 6;
             break;
-          case UO.BLENDMODE_STANDARD:
-            OO = 2;
+          case LU.BLENDMODE_STANDARD:
+            UU = 2;
             break;
-          case UO.BLENDMODE_MULTIPLY:
-            OO = 4;
+          case LU.BLENDMODE_MULTIPLY:
+            UU = 4;
             break;
-          case UO.BLENDMODE_SUBTRACT:
-            OO = 3
+          case LU.BLENDMODE_SUBTRACT:
+            UU = 3
         }
-        this._engine.setAlphaMode(OO)
+        this._engine.setAlphaMode(UU)
       }
       getDragGradients() {
         return this._dragGradients
@@ -1765,212 +1765,212 @@ export const modules = {
       getEmitRateGradients() {
         return this._emitRateGradients
       }
-      addEmitRateGradient(OO, DO, MO) {
-        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, OO, DO, MO), this
+      addEmitRateGradient(UU, jU, eU) {
+        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, UU, jU, eU), this
       }
-      removeEmitRateGradient(OO) {
-        return this._removeFactorGradient(this._emitRateGradients, OO), this
+      removeEmitRateGradient(UU) {
+        return this._removeFactorGradient(this._emitRateGradients, UU), this
       }
       get direction1() {
-        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : HO.p.Zero()
+        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : OU.s.Zero()
       }
-      set direction1(OO) {
-        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = OO)
+      set direction1(UU) {
+        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = UU)
       }
       get direction2() {
-        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : HO.p.Zero()
+        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : OU.s.Zero()
       }
-      set direction2(OO) {
-        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = OO)
+      set direction2(UU) {
+        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = UU)
       }
       get minEmitBox() {
-        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : HO.p.Zero()
+        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : OU.s.Zero()
       }
-      set minEmitBox(OO) {
-        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = OO)
+      set minEmitBox(UU) {
+        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = UU)
       }
       get maxEmitBox() {
-        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : HO.p.Zero()
+        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : OU.s.Zero()
       }
-      set maxEmitBox(OO) {
-        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = OO)
+      set maxEmitBox(UU) {
+        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = UU)
       }
       get billboardMode() {
         return this._billboardMode
       }
-      set billboardMode(OO) {
-        this._billboardMode !== OO && (this._billboardMode = OO, this._reset())
+      set billboardMode(UU) {
+        this._billboardMode !== UU && (this._billboardMode = UU, this._reset())
       }
       get isBillboardBased() {
         return this._isBillboardBased
       }
-      set isBillboardBased(OO) {
-        this._isBillboardBased !== OO && (this._isBillboardBased = OO, this._reset())
+      set isBillboardBased(UU) {
+        this._isBillboardBased !== UU && (this._isBillboardBased = UU, this._reset())
       }
       get imageProcessingConfiguration() {
         return this._imageProcessingConfiguration
       }
-      set imageProcessingConfiguration(OO) {
-        this._attachImageProcessingConfiguration(OO)
+      set imageProcessingConfiguration(UU) {
+        this._attachImageProcessingConfiguration(UU)
       }
-      _attachImageProcessingConfiguration(OO) {
-        OO !== this._imageProcessingConfiguration && (!OO && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = OO)
+      _attachImageProcessingConfiguration(UU) {
+        UU !== this._imageProcessingConfiguration && (!UU && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = UU)
       }
       _reset() {}
-      _addFactorGradient(OO, DO, MO, SO) {
-        const HO = new TO.i(DO, MO, SO);
-        OO.push(HO), OO.sort(((OO, DO) => OO.gradient < DO.gradient ? -1 : OO.gradient > DO.gradient ? 1 : 0))
+      _addFactorGradient(UU, jU, eU, FU) {
+        const OU = new nU.h(jU, eU, FU);
+        UU.push(OU), UU.sort(((UU, jU) => UU.gradient < jU.gradient ? -1 : UU.gradient > jU.gradient ? 1 : 0))
       }
-      _removeFactorGradient(OO, DO) {
-        if (!OO) return;
-        let MO = 0;
-        for (const TO of OO) {
-          if (TO.gradient === DO) {
-            OO.splice(MO, 1);
+      _removeFactorGradient(UU, jU) {
+        if (!UU) return;
+        let eU = 0;
+        for (const nU of UU) {
+          if (nU.gradient === jU) {
+            UU.splice(eU, 1);
             break
           }
-          MO++
+          eU++
         }
       }
-      _removeGradientAndTexture(OO, DO, MO) {
-        if (!DO) return this;
-        let TO = 0;
-        for (const SO of DO) {
-          if (SO.gradient === OO) {
-            DO.splice(TO, 1);
+      _removeGradientAndTexture(UU, jU, eU) {
+        if (!jU) return this;
+        let nU = 0;
+        for (const FU of jU) {
+          if (FU.gradient === UU) {
+            jU.splice(nU, 1);
             break
           }
-          TO++
+          nU++
         }
-        return MO && MO.dispose(), this
+        return eU && eU.dispose(), this
       }
-      constructor(OO) {
-        this.animations = [], this.renderingGroupId = 0, this.emitter = HO.p.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new HO.p(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = UO.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new HO.m(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new HO.p(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = HO.p.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new QO.e(1, 1, 1, 1), this.color2 = new QO.e(1, 1, 1, 1), this.colorDead = new QO.e(0, 0, 0, 1), this.textureMask = new QO.e(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new aO.e, this.id = OO, this.name = OO
+      constructor(UU) {
+        this.animations = [], this.renderingGroupId = 0, this.emitter = OU.s.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new OU.s(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = LU.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new OU.p(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new OU.s(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = OU.s.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new qU.g(1, 1, 1, 1), this.color2 = new qU.g(1, 1, 1, 1), this.colorDead = new qU.g(0, 0, 0, 1), this.textureMask = new qU.g(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new wU.d, this.id = UU, this.name = UU
       }
-      createPointEmitter(OO, DO) {
-        const MO = function(OO, DO) {
-          const MO = new EO;
-          return MO.direction1 = OO, MO.direction2 = DO, MO
-        }(OO, DO);
-        return this.particleEmitterType = MO, MO
+      createPointEmitter(UU, jU) {
+        const eU = function(UU, jU) {
+          const eU = new JU;
+          return eU.direction1 = UU, eU.direction2 = jU, eU
+        }(UU, jU);
+        return this.particleEmitterType = eU, eU
       }
       createHemisphericEmitter() {
-        const OO = function() {
-          return new PO(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const UU = function() {
+          return new WU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = OO, OO
+        return this.particleEmitterType = UU, UU
       }
       createSphereEmitter() {
-        const OO = function() {
-          return new xO(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const UU = function() {
+          return new aU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = OO, OO
+        return this.particleEmitterType = UU, UU
       }
       createDirectedSphereEmitter() {
-        const OO = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new HO.p(0, 1, 0),
-            MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0);
-          return new XO(OO, DO, MO)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new HO.p(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0));
-        return this.particleEmitterType = OO, OO
+        const UU = function() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new OU.s(0, 1, 0),
+            eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0);
+          return new zU(UU, jU, eU)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new OU.s(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0));
+        return this.particleEmitterType = UU, UU
       }
       createCylinderEmitter() {
-        const OO = function() {
-          return new pO(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0)
+        const UU = function() {
+          return new fU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return this.particleEmitterType = OO, OO
+        return this.particleEmitterType = UU, UU
       }
       createDirectedCylinderEmitter() {
-        const OO = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0),
-            SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new HO.p(0, 1, 0);
-          return new wO(OO, DO, MO, TO, SO)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new HO.p(0, 1, 0));
-        return this.particleEmitterType = OO, OO
+        const UU = function() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0),
+            FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new OU.s(0, 1, 0);
+          return new tU(UU, jU, eU, nU, FU)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new OU.s(0, 1, 0));
+        return this.particleEmitterType = UU, UU
       }
       createConeEmitter() {
-        const OO = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
-          return new CO(OO, DO)
+        const UU = function() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
+          return new HU(UU, jU)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4);
-        return this.particleEmitterType = OO, OO
+        return this.particleEmitterType = UU, UU
       }
       createDirectedConeEmitter() {
-        const OO = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
-            MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0),
-            TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0);
-          return new ZO(OO, DO, MO, TO)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new HO.p(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new HO.p(0, 1, 0));
-        return this.particleEmitterType = OO, OO
+        const UU = function() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
+            eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0),
+            nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0);
+          return new DU(UU, jU, eU, nU)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new OU.s(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new OU.s(0, 1, 0));
+        return this.particleEmitterType = UU, UU
       }
-      createBoxEmitter(OO, DO, MO, TO) {
-        const SO = new LO.c;
-        return this.particleEmitterType = SO, this.direction1 = OO, this.direction2 = DO, this.minEmitBox = MO, this.maxEmitBox = TO, SO
+      createBoxEmitter(UU, jU, eU, nU) {
+        const FU = new uU.c;
+        return this.particleEmitterType = FU, this.direction1 = UU, this.direction2 = jU, this.minEmitBox = eU, this.maxEmitBox = nU, FU
       }
       createMeshEmitter() {
-        const OO = function() {
-          return new KO(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
+        const UU = function() {
+          return new RU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null);
-        return this.particleEmitterType = OO, OO
+        return this.particleEmitterType = UU, UU
       }
     }
-    UO.BLENDMODE_ONEONE = 0, UO.BLENDMODE_STANDARD = 1, UO.BLENDMODE_ADD = 2, UO.BLENDMODE_MULTIPLY = 3, UO.BLENDMODE_MULTIPLYADD = 4, UO.BLENDMODE_SUBTRACT = -1;
-    class sO {
+    LU.BLENDMODE_ONEONE = 0, LU.BLENDMODE_STANDARD = 1, LU.BLENDMODE_ADD = 2, LU.BLENDMODE_MULTIPLY = 3, LU.BLENDMODE_MULTIPLYADD = 4, LU.BLENDMODE_SUBTRACT = -1;
+    class SU {
       constructor() {
-        this.attachedSubEmitters = null, this.currentColor1 = new QO.e(0, 0, 0, 0), this.currentColor2 = new QO.e(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = HO.p.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
+        this.attachedSubEmitters = null, this.currentColor1 = new qU.g(0, 0, 0, 0), this.currentColor2 = new qU.g(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = OU.s.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
       }
       reset() {
         this.currentColorGradient = null, this.currentSizeGradient = null, this.currentAngularSpeedGradient = null, this.currentVelocityGradient = null, this.currentLimitVelocityGradient = null, this.currentDragGradient = null, this.randomCellOffset = void 0, this.randomNoiseCoordinates1 = null, this.randomNoiseCoordinates2 = null
       }
     }
-    class AO {
-      constructor(OO) {
-        this.particleSystem = OO, this.position = HO.p.Zero(), this.direction = HO.p.Zero(), this.color = new QO.e(0, 0, 0, 0), this.colorStep = new QO.e(0, 0, 0, 0), this.initialColor = new QO.e(0, 0, 0, 0), this.colorDead = new QO.e(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new HO.m(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new sO, this.id = AO._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
+    class cU {
+      constructor(UU) {
+        this.particleSystem = UU, this.position = OU.s.Zero(), this.direction = OU.s.Zero(), this.color = new qU.g(0, 0, 0, 0), this.colorStep = new qU.g(0, 0, 0, 0), this.initialColor = new qU.g(0, 0, 0, 0), this.colorDead = new qU.g(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new OU.p(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new SU, this.id = cU._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
       }
       _updateCellInfoFromSystem() {
         this.cellIndex = this.particleSystem.startSpriteCellID
       }
       updateCellIndex() {
-        let OO = this.age,
-          DO = this.particleSystem.spriteCellChangeSpeed;
-        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === DO ? (DO = 1, OO = this._properties.randomCellOffset) : OO += this._properties.randomCellOffset);
-        const MO = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
-        let TO;
-        TO = this._properties.initialSpriteCellLoop ? (0, zO.e)(OO * DO % this.lifeTime / this.lifeTime) : (0, zO.e)(OO * DO / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + TO * MO | 0
+        let UU = this.age,
+          jU = this.particleSystem.spriteCellChangeSpeed;
+        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === jU ? (jU = 1, UU = this._properties.randomCellOffset) : UU += this._properties.randomCellOffset);
+        const eU = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
+        let nU;
+        nU = this._properties.initialSpriteCellLoop ? (0, lU.e)(UU * jU % this.lifeTime / this.lifeTime) : (0, lU.e)(UU * jU / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + nU * eU | 0
       }
-      _inheritParticleInfoToSubEmitter(OO) {
-        if (OO.particleSystem.emitter.position) {
-          const DO = OO.particleSystem.emitter;
-          if (DO.position.lF(this.position), OO.inheritDirection) {
-            const OO = HO.i.rK[0];
-            this.direction.normalizeToRef(OO), DO.setDirection(OO, 0, Math.PI / 2)
+      _inheritParticleInfoToSubEmitter(UU) {
+        if (UU.particleSystem.emitter.position) {
+          const jU = UU.particleSystem.emitter;
+          if (jU.position.Ix(this.position), UU.inheritDirection) {
+            const UU = OU.n.mN[0];
+            this.direction.normalizeToRef(UU), jU.setDirection(UU, 0, Math.PI / 2)
           }
         } else {
-          OO.particleSystem.emitter.lF(this.position)
+          UU.particleSystem.emitter.Ix(this.position)
         }
-        this.direction.scaleToRef(OO.inheritedVelocityAmount / 2, HO.i.rK[0]), OO.particleSystem._inheritedVelocityOffset.lF(HO.i.rK[0])
+        this.direction.scaleToRef(UU.inheritedVelocityAmount / 2, OU.n.mN[0]), UU.particleSystem._inheritedVelocityOffset.Ix(OU.n.mN[0])
       }
       _inheritParticleInfoToSubEmitters() {
         if (this._properties.attachedSubEmitters && this._properties.attachedSubEmitters.length > 0)
-          for (const OO of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(OO)
+          for (const UU of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(UU)
       }
       _reset() {
-        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = AO._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
+        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = cU._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
       }
-      copyTo(OO) {
-        OO.position.lF(this.position), this._properties.initialDirection ? OO._properties.initialDirection ? OO._properties.initialDirection.lF(this._properties.initialDirection) : OO._properties.initialDirection = this._properties.initialDirection.clone() : OO._properties.initialDirection = null, OO.direction.lF(this.direction), this._properties.localPosition && (OO._properties.localPosition ? OO._properties.localPosition.lF(this._properties.localPosition) : OO._properties.localPosition = this._properties.localPosition.clone()), OO.color.lF(this.color), OO.colorStep.lF(this.colorStep), OO.initialColor.lF(this.initialColor), OO.colorDead.lF(this.colorDead), OO.lifeTime = this.lifeTime, OO.age = this.age, OO._properties.randomCellOffset = this._properties.randomCellOffset, OO.size = this.size, OO.scale.lF(this.scale), OO.angle = this.angle, OO.angularSpeed = this.angularSpeed, OO.particleSystem = this.particleSystem, OO.cellIndex = this.cellIndex, OO.id = this.id, OO._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (OO._properties.currentColorGradient = this._properties.currentColorGradient, OO._properties.currentColor1.lF(this._properties.currentColor1), OO._properties.currentColor2.lF(this._properties.currentColor2)), this._properties.currentSizeGradient && (OO._properties.currentSizeGradient = this._properties.currentSizeGradient, OO._properties.currentSize1 = this._properties.currentSize1, OO._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (OO._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, OO._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, OO._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (OO._properties.currentVelocityGradient = this._properties.currentVelocityGradient, OO._properties.currentVelocity1 = this._properties.currentVelocity1, OO._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (OO._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, OO._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, OO._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (OO._properties.currentDragGradient = this._properties.currentDragGradient, OO._properties.currentDrag1 = this._properties.currentDrag1, OO._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (OO._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, OO._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, OO._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (OO.remapData && this.remapData ? OO.remapData.lF(this.remapData) : OO.remapData = new HO.q(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (OO._properties.randomNoiseCoordinates1 && OO._properties.randomNoiseCoordinates2 ? (OO._properties.randomNoiseCoordinates1.lF(this._properties.randomNoiseCoordinates1), OO._properties.randomNoiseCoordinates2.lF(this._properties.randomNoiseCoordinates2)) : (OO._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), OO._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), OO.metadata = this.metadata
+      copyTo(UU) {
+        UU.position.Ix(this.position), this._properties.initialDirection ? UU._properties.initialDirection ? UU._properties.initialDirection.Ix(this._properties.initialDirection) : UU._properties.initialDirection = this._properties.initialDirection.clone() : UU._properties.initialDirection = null, UU.direction.Ix(this.direction), this._properties.localPosition && (UU._properties.localPosition ? UU._properties.localPosition.Ix(this._properties.localPosition) : UU._properties.localPosition = this._properties.localPosition.clone()), UU.color.Ix(this.color), UU.colorStep.Ix(this.colorStep), UU.initialColor.Ix(this.initialColor), UU.colorDead.Ix(this.colorDead), UU.lifeTime = this.lifeTime, UU.age = this.age, UU._properties.randomCellOffset = this._properties.randomCellOffset, UU.size = this.size, UU.scale.Ix(this.scale), UU.angle = this.angle, UU.angularSpeed = this.angularSpeed, UU.particleSystem = this.particleSystem, UU.cellIndex = this.cellIndex, UU.id = this.id, UU._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (UU._properties.currentColorGradient = this._properties.currentColorGradient, UU._properties.currentColor1.Ix(this._properties.currentColor1), UU._properties.currentColor2.Ix(this._properties.currentColor2)), this._properties.currentSizeGradient && (UU._properties.currentSizeGradient = this._properties.currentSizeGradient, UU._properties.currentSize1 = this._properties.currentSize1, UU._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (UU._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, UU._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, UU._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (UU._properties.currentVelocityGradient = this._properties.currentVelocityGradient, UU._properties.currentVelocity1 = this._properties.currentVelocity1, UU._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (UU._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, UU._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, UU._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (UU._properties.currentDragGradient = this._properties.currentDragGradient, UU._properties.currentDrag1 = this._properties.currentDrag1, UU._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (UU._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, UU._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, UU._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (UU.remapData && this.remapData ? UU.remapData.Ix(this.remapData) : UU.remapData = new OU.t(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (UU._properties.randomNoiseCoordinates1 && UU._properties.randomNoiseCoordinates2 ? (UU._properties.randomNoiseCoordinates1.Ix(this._properties.randomNoiseCoordinates1), UU._properties.randomNoiseCoordinates2.Ix(this._properties.randomNoiseCoordinates2)) : (UU._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), UU._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), UU.metadata = this.metadata
       }
     }
-    AO._Count = 0;
-    var RO = MO(44731);
-    class jO {
+    cU._Count = 0;
+    var NU = eU(45079);
+    class XU {
       get currentFrame() {
         return this._currentFrame
       }
@@ -2004,247 +2004,247 @@ export const modules = {
       get isAdditive() {
         return this._host && this._host.isAdditive
       }
-      constructor(OO, DO, MO, TO) {
-        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = DO, this.NL = OO, this._scene = MO, this._host = TO, this._activeTargets = [], DO._runtimeAnimations.push(this), this._animationState = {
+      constructor(UU, jU, eU, nU) {
+        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = jU, this.iu = UU, this._scene = eU, this._host = nU, this._activeTargets = [], jU._runtimeAnimations.push(this), this._animationState = {
             key: 0,
             repeatCount: 0,
-            kT: this._getCorrectLoopMode()
-          }, this._animation.dataType === RO.b.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = HO.d.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
-          const OO = {
+            Jn: this._getCorrectLoopMode()
+          }, this._animation.dataType === NU.e.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = OU.e.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
+          const UU = {
             frame: 0,
             value: this._keys[0].value
           };
-          this._keys.splice(0, 0, OO)
+          this._keys.splice(0, 0, UU)
         }
-        if (this.NL instanceof Array) {
-          let OO = 0;
-          for (const DO of this.NL) this._preparePath(DO, OO), this._getOriginalValues(OO), OO++;
+        if (this.iu instanceof Array) {
+          let UU = 0;
+          for (const jU of this.iu) this._preparePath(jU, UU), this._getOriginalValues(UU), UU++;
           this._targetIsArray = !0
-        } else this._preparePath(this.NL), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
-        const SO = DO.getEvents();
-        if (SO && SO.length > 0)
-          for (const HO of SO) this._events.push(HO._clone());
-        this._enableBlending = OO && OO.animationPropertiesOverride ? OO.animationPropertiesOverride.enableBlending : this._animation.enableBlending
+        } else this._preparePath(this.iu), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
+        const FU = jU.getEvents();
+        if (FU && FU.length > 0)
+          for (const OU of FU) this._events.push(OU._clone());
+        this._enableBlending = UU && UU.animationPropertiesOverride ? UU.animationPropertiesOverride.enableBlending : this._animation.enableBlending
       }
-      _preparePath(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const MO = this._animation.targetPropertyPath;
-        if (MO.length > 1) {
-          let TO = OO;
-          for (let OO = 0; OO < MO.length - 1; OO++) {
-            const DO = MO[OO];
-            if (TO = TO[DO], void 0 === TO) throw new Error(`Invalid property (${DO}) in property path (${MO.join(".")})`)
+      _preparePath(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const eU = this._animation.targetPropertyPath;
+        if (eU.length > 1) {
+          let nU = UU;
+          for (let UU = 0; UU < eU.length - 1; UU++) {
+            const jU = eU[UU];
+            if (nU = nU[jU], void 0 === nU) throw new Error(`Invalid property (${jU}) in property path (${eU.join(".")})`)
           }
-          this._targetPath = MO[MO.length - 1], this._activeTargets[DO] = TO
-        } else this._targetPath = MO[0], this._activeTargets[DO] = OO;
-        if (void 0 === this._activeTargets[DO][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${MO.join(".")})`)
+          this._targetPath = eU[eU.length - 1], this._activeTargets[jU] = nU
+        } else this._targetPath = eU[0], this._activeTargets[jU] = UU;
+        if (void 0 === this._activeTargets[jU][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${eU.join(".")})`)
       }
       get animation() {
         return this._animation
       }
       reset() {
         if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
-          if (this.NL instanceof Array) {
-            let OO = 0;
-            for (const DO of this.NL) void 0 !== this._originalValue[OO] && this._setValue(DO, this._activeTargets[OO], this._originalValue[OO], -1, OO), OO++
-          } else void 0 !== this._originalValue[0] && this._setValue(this.NL, this._directTarget, this._originalValue[0], -1, 0);
+          if (this.iu instanceof Array) {
+            let UU = 0;
+            for (const jU of this.iu) void 0 !== this._originalValue[UU] && this._setValue(jU, this._activeTargets[UU], this._originalValue[UU], -1, UU), UU++
+          } else void 0 !== this._originalValue[0] && this._setValue(this.iu, this._directTarget, this._originalValue[0], -1, 0);
         this._offsetsCache = {}, this._highLimitsCache = {}, this._currentFrame = 0, this._blendingFactor = 0;
-        for (let OO = 0; OO < this._events.length; OO++) this._events[OO].isDone = !1
+        for (let UU = 0; UU < this._events.length; UU++) this._events[UU].isDone = !1
       }
       isStopped() {
         return this._stopped
       }
       dispose() {
-        const OO = this._animation.runtimeAnimations.indexOf(this);
-        OO > -1 && this._animation.runtimeAnimations.splice(OO, 1)
+        const UU = this._animation.runtimeAnimations.indexOf(this);
+        UU > -1 && this._animation.runtimeAnimations.splice(UU, 1)
       }
-      setValue(OO, DO) {
+      setValue(UU, jU) {
         if (this._targetIsArray)
-          for (let MO = 0; MO < this.NL.length; MO++) {
-            const TO = this.NL[MO];
-            this._setValue(TO, this._activeTargets[MO], OO, DO, MO)
-          } else this._setValue(this.NL, this._directTarget, OO, DO, 0)
+          for (let eU = 0; eU < this.iu.length; eU++) {
+            const nU = this.iu[eU];
+            this._setValue(nU, this._activeTargets[eU], UU, jU, eU)
+          } else this._setValue(this.iu, this._directTarget, UU, jU, 0)
       }
       _getOriginalValues() {
-        let OO, DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        const MO = this._activeTargets[DO];
-        if (RO.b.InheritOriginalValueFromActiveAnimations) {
-          const OO = this._scene._activeAnimatables;
-          for (let TO = 0; TO < OO.length; TO++) {
-            const SO = OO[TO]._runtimeAnimations;
-            for (let OO = 0; OO < SO.length; OO++) {
-              const TO = SO[OO];
-              if (TO !== this && TO._targetPath === this._targetPath)
-                for (let OO = 0; OO < TO._activeTargets.length; OO++)
-                  if (TO._activeTargets[OO] === MO && void 0 !== TO._originalValue[OO]) return void(TO._originalValue[OO] && TO._originalValue[OO].clone ? this._originalValue[DO] = TO._originalValue[OO].clone() : this._originalValue[DO] = TO._originalValue[OO])
+        let UU, jU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        const eU = this._activeTargets[jU];
+        if (NU.e.InheritOriginalValueFromActiveAnimations) {
+          const UU = this._scene._activeAnimatables;
+          for (let nU = 0; nU < UU.length; nU++) {
+            const FU = UU[nU]._runtimeAnimations;
+            for (let UU = 0; UU < FU.length; UU++) {
+              const nU = FU[UU];
+              if (nU !== this && nU._targetPath === this._targetPath)
+                for (let UU = 0; UU < nU._activeTargets.length; UU++)
+                  if (nU._activeTargets[UU] === eU && void 0 !== nU._originalValue[UU]) return void(nU._originalValue[UU] && nU._originalValue[UU].clone ? this._originalValue[jU] = nU._originalValue[UU].clone() : this._originalValue[jU] = nU._originalValue[UU])
             }
           }
         }
-        OO = MO.getLocalMatrix && "_matrix" === this._targetPath ? MO.getLocalMatrix() : MO[this._targetPath], OO && OO.clone ? this._originalValue[DO] = OO.clone() : this._originalValue[DO] = OO
+        UU = eU.getLocalMatrix && "_matrix" === this._targetPath ? eU.getLocalMatrix() : eU[this._targetPath], UU && UU.clone ? this._originalValue[jU] = UU.clone() : this._originalValue[jU] = UU
       }
-      _registerTargetForLateAnimationBinding(OO, DO) {
-        const MO = OO.target;
-        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(MO), MO._lateAnimationHolders || (MO._lateAnimationHolders = {}), MO._lateAnimationHolders[OO.targetPath] || (MO._lateAnimationHolders[OO.targetPath] = {
+      _registerTargetForLateAnimationBinding(UU, jU) {
+        const eU = UU.target;
+        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(eU), eU._lateAnimationHolders || (eU._lateAnimationHolders = {}), eU._lateAnimationHolders[UU.targetPath] || (eU._lateAnimationHolders[UU.targetPath] = {
           totalWeight: 0,
           totalAdditiveWeight: 0,
           animations: [],
           additiveAnimations: [],
-          originalValue: DO
-        }), OO.isAdditive ? (MO._lateAnimationHolders[OO.targetPath].additiveAnimations.push(OO), MO._lateAnimationHolders[OO.targetPath].totalAdditiveWeight += OO.weight) : (MO._lateAnimationHolders[OO.targetPath].animations.push(OO), MO._lateAnimationHolders[OO.targetPath].totalWeight += OO.weight)
+          originalValue: jU
+        }), UU.isAdditive ? (eU._lateAnimationHolders[UU.targetPath].additiveAnimations.push(UU), eU._lateAnimationHolders[UU.targetPath].totalAdditiveWeight += UU.weight) : (eU._lateAnimationHolders[UU.targetPath].animations.push(UU), eU._lateAnimationHolders[UU.targetPath].totalWeight += UU.weight)
       }
-      _setValue(OO, DO, MO, TO, SO) {
-        const IO = this._scene._animationWrites,
-          uO = this._scene._animationWriteCount++;
-        let kO = IO[uO];
-        if (kO || (kO = IO[uO] = {
+      _setValue(UU, jU, eU, nU, FU) {
+        const pU = this._scene._animationWrites,
+          KU = this._scene._animationWriteCount++;
+        let TU = pU[KU];
+        if (TU || (TU = pU[KU] = {
             runtimeAnimation: this,
-            target: OO,
-            weight: TO,
+            target: UU,
+            weight: nU,
             additive: !1,
             blendingFactor: 1,
-            Jg: !1
-          }), kO.runtimeAnimation = this, kO.target = OO, kO.weight = TO, kO.additive = this.isAdditive, kO.Jg = !1, this._currentActiveTarget = DO, this._weight = TO, this._enableBlending && this._blendingFactor <= 1) {
+            pl: !1
+          }), TU.runtimeAnimation = this, TU.target = UU, TU.weight = nU, TU.additive = this.isAdditive, TU.pl = !1, this._currentActiveTarget = jU, this._weight = nU, this._enableBlending && this._blendingFactor <= 1) {
           if (!this._originalBlendValue) {
-            const OO = DO[this._targetPath];
-            OO.clone ? this._originalBlendValue = OO.clone() : this._originalBlendValue = OO
+            const UU = jU[this._targetPath];
+            UU.clone ? this._originalBlendValue = UU.clone() : this._originalBlendValue = UU
           }
-          this._originalBlendValue.m ? RO.b.AllowMatrixDecomposeForInterpolation ? this._currentValue ? HO.d.DecomposeLerpToRef(this._originalBlendValue, MO, this._blendingFactor, this._currentValue) : this._currentValue = HO.d.DecomposeLerp(this._originalBlendValue, MO, this._blendingFactor) : this._currentValue ? HO.d.LerpToRef(this._originalBlendValue, MO, this._blendingFactor, this._currentValue) : this._currentValue = HO.d.Lerp(this._originalBlendValue, MO, this._blendingFactor) : this._currentValue = RO.b._UniversalLerp(this._originalBlendValue, MO, this._blendingFactor);
-          const TO = OO && OO.animationPropertiesOverride ? OO.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
-          kO.blendingFactor = this._blendingFactor, this._blendingFactor += TO
-        } else kO.blendingFactor = 1, this._currentValue ? this._currentValue.lF ? this._currentValue.lF(MO) : this._currentValue = MO : this._currentValue = MO?.clone ? MO.clone() : MO; - 1 !== TO ? this._registerTargetForLateAnimationBinding(this, this._originalValue[SO]) : this._animationState.kT === RO.b.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[SO], DO[this._targetPath]) : DO[this._targetPath] = this._originalValue[SO] + this._currentValue : DO[this._targetPath] = this._currentValue, OO.iTO && OO.iTO(this._animation.targetProperty)
+          this._originalBlendValue.m ? NU.e.AllowMatrixDecomposeForInterpolation ? this._currentValue ? OU.e.DecomposeLerpToRef(this._originalBlendValue, eU, this._blendingFactor, this._currentValue) : this._currentValue = OU.e.DecomposeLerp(this._originalBlendValue, eU, this._blendingFactor) : this._currentValue ? OU.e.LerpToRef(this._originalBlendValue, eU, this._blendingFactor, this._currentValue) : this._currentValue = OU.e.Lerp(this._originalBlendValue, eU, this._blendingFactor) : this._currentValue = NU.e._UniversalLerp(this._originalBlendValue, eU, this._blendingFactor);
+          const nU = UU && UU.animationPropertiesOverride ? UU.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
+          TU.blendingFactor = this._blendingFactor, this._blendingFactor += nU
+        } else TU.blendingFactor = 1, this._currentValue ? this._currentValue.Ix ? this._currentValue.Ix(eU) : this._currentValue = eU : this._currentValue = eU?.clone ? eU.clone() : eU; - 1 !== nU ? this._registerTargetForLateAnimationBinding(this, this._originalValue[FU]) : this._animationState.Jn === NU.e.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[FU], jU[this._targetPath]) : jU[this._targetPath] = this._originalValue[FU] + this._currentValue : jU[this._targetPath] = this._currentValue, UU.ynU && UU.ynU(this._animation.targetProperty)
       }
       _getCorrectLoopMode() {
-        if (this.NL && this.NL.animationPropertiesOverride) {
-          return "MorphTarget" === this.NL.getClassName?.() && null == this.NL._animationPropertiesOverride ? this._animation.kT : this.NL.animationPropertiesOverride.kT
+        if (this.iu && this.iu.animationPropertiesOverride) {
+          return "MorphTarget" === this.iu.getClassName?.() && null == this.iu._animationPropertiesOverride ? this._animation.Jn : this.iu.animationPropertiesOverride.Jn
         }
-        return this._animation.kT
+        return this._animation.Jn
       }
-      goToFrame(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        const MO = this._animation.getKeys();
-        OO < MO[0].frame ? OO = MO[0].frame : OO > MO[MO.length - 1].frame && (OO = MO[MO.length - 1].frame);
-        const TO = this._events;
-        if (TO.length)
-          for (let HO = 0; HO < TO.length; HO++) TO[HO].onlyOnce || (TO[HO].isDone = TO[HO].frame < OO);
-        this._currentFrame = OO;
-        const SO = this._animation._interpolate(OO, this._animationState);
-        this.setValue(SO, DO)
+      goToFrame(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        const eU = this._animation.getKeys();
+        UU < eU[0].frame ? UU = eU[0].frame : UU > eU[eU.length - 1].frame && (UU = eU[eU.length - 1].frame);
+        const nU = this._events;
+        if (nU.length)
+          for (let OU = 0; OU < nU.length; OU++) nU[OU].onlyOnce || (nU[OU].isDone = nU[OU].frame < UU);
+        this._currentFrame = UU;
+        const FU = this._animation._interpolate(UU, this._animationState);
+        this.setValue(FU, jU)
       }
-      _prepareForSpeedRatioChange(OO) {
-        const DO = this._previousElapsedTime * (this._animation.framePerSecond * OO) / 1e3;
-        this._absoluteFrameOffset = this._previousAbsoluteFrame - DO
+      _prepareForSpeedRatioChange(UU) {
+        const jU = this._previousElapsedTime * (this._animation.framePerSecond * UU) / 1e3;
+        this._absoluteFrameOffset = this._previousAbsoluteFrame - jU
       }
-      animate(OO, DO, MO, TO, SO) {
-        let HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
-        const IO = this._animation,
-          uO = IO.targetPropertyPath;
-        if (!uO || uO.length < 1) return this._stopped = !0, !1;
-        let kO, aO = !0;
-        const QO = this._events;
-        let LO;
-        if (this._coreRuntimeAnimation) LO = MO - DO, kO = this._coreRuntimeAnimation.currentFrame, this._currentFrame = kO, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
+      animate(UU, jU, eU, nU, FU) {
+        let OU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
+        const pU = this._animation,
+          KU = pU.targetPropertyPath;
+        if (!KU || KU.length < 1) return this._stopped = !0, !1;
+        let TU, wU = !0;
+        const qU = this._events;
+        let uU;
+        if (this._coreRuntimeAnimation) uU = eU - jU, TU = this._coreRuntimeAnimation.currentFrame, this._currentFrame = TU, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
         else {
-          let HO;
-          (DO < this._minFrame || DO > this._maxFrame) && (DO = this._minFrame), (MO < this._minFrame || MO > this._maxFrame) && (MO = this._maxFrame), LO = MO - DO;
-          let uO = OO * (IO.framePerSecond * SO) / 1e3 + this._absoluteFrameOffset,
-            gO = 0,
-            zO = !1;
-          const EO = TO && this._animationState.kT === RO.b.ANIMATIONLOOPMODE_YOYO;
-          if (EO) {
-            const OO = (uO - DO) / LO,
-              MO = Math.sin(OO * Math.PI);
-            uO = Math.abs(MO) * LO + DO;
-            const TO = MO >= 0 ? 1 : -1;
-            this._yoyoDirection !== TO && (zO = !0), this._yoyoDirection = TO
+          let OU;
+          (jU < this._minFrame || jU > this._maxFrame) && (jU = this._minFrame), (eU < this._minFrame || eU > this._maxFrame) && (eU = this._maxFrame), uU = eU - jU;
+          let KU = UU * (pU.framePerSecond * FU) / 1e3 + this._absoluteFrameOffset,
+            AU = 0,
+            lU = !1;
+          const JU = nU && this._animationState.Jn === NU.e.ANIMATIONLOOPMODE_YOYO;
+          if (JU) {
+            const UU = (KU - jU) / uU,
+              eU = Math.sin(UU * Math.PI);
+            KU = Math.abs(eU) * uU + jU;
+            const nU = eU >= 0 ? 1 : -1;
+            this._yoyoDirection !== nU && (lU = !0), this._yoyoDirection = nU
           }
-          if (this._previousElapsedTime = OO, this._previousAbsoluteFrame = uO, !TO && MO >= DO && (uO >= LO && SO > 0 || uO <= 0 && SO < 0)) aO = !1, gO = IO.evaluate(MO);
-          else if (!TO && DO >= MO && (uO <= LO && SO < 0 || uO >= 0 && SO > 0)) aO = !1, gO = IO.evaluate(DO);
-          else if (this._animationState.kT !== RO.b.ANIMATIONLOOPMODE_CYCLE) {
-            const OO = MO.toString() + DO.toString();
-            if (!this._offsetsCache[OO]) {
-              this._animationState.repeatCount = 0, this._animationState.kT = RO.b.ANIMATIONLOOPMODE_CYCLE;
-              const TO = IO._interpolate(DO, this._animationState),
-                SO = IO._interpolate(MO, this._animationState);
-              switch (this._animationState.kT = this._getCorrectLoopMode(), IO.dataType) {
-                case RO.b.ANIMATIONTYPE_FLOAT:
-                  this._offsetsCache[OO] = SO - TO;
+          if (this._previousElapsedTime = UU, this._previousAbsoluteFrame = KU, !nU && eU >= jU && (KU >= uU && FU > 0 || KU <= 0 && FU < 0)) wU = !1, AU = pU.evaluate(eU);
+          else if (!nU && jU >= eU && (KU <= uU && FU < 0 || KU >= 0 && FU > 0)) wU = !1, AU = pU.evaluate(jU);
+          else if (this._animationState.Jn !== NU.e.ANIMATIONLOOPMODE_CYCLE) {
+            const UU = eU.toString() + jU.toString();
+            if (!this._offsetsCache[UU]) {
+              this._animationState.repeatCount = 0, this._animationState.Jn = NU.e.ANIMATIONLOOPMODE_CYCLE;
+              const nU = pU._interpolate(jU, this._animationState),
+                FU = pU._interpolate(eU, this._animationState);
+              switch (this._animationState.Jn = this._getCorrectLoopMode(), pU.dataType) {
+                case NU.e.ANIMATIONTYPE_FLOAT:
+                  this._offsetsCache[UU] = FU - nU;
                   break;
-                case RO.b.ANIMATIONTYPE_QUATERNION:
-                case RO.b.ANIMATIONTYPE_VECTOR3:
-                case RO.b.ANIMATIONTYPE_VECTOR2:
-                case RO.b.ANIMATIONTYPE_SIZE:
-                case RO.b.ANIMATIONTYPE_COLOR3:
-                case RO.b.ANIMATIONTYPE_COLOR4:
-                  this._offsetsCache[OO] = SO.subtract(TO)
+                case NU.e.ANIMATIONTYPE_QUATERNION:
+                case NU.e.ANIMATIONTYPE_VECTOR3:
+                case NU.e.ANIMATIONTYPE_VECTOR2:
+                case NU.e.ANIMATIONTYPE_SIZE:
+                case NU.e.ANIMATIONTYPE_COLOR3:
+                case NU.e.ANIMATIONTYPE_COLOR4:
+                  this._offsetsCache[UU] = FU.subtract(nU)
               }
-              this._highLimitsCache[OO] = SO
+              this._highLimitsCache[UU] = FU
             }
-            gO = this._highLimitsCache[OO], HO = this._offsetsCache[OO]
+            AU = this._highLimitsCache[UU], OU = this._offsetsCache[UU]
           }
-          if (void 0 === HO) switch (IO.dataType) {
-            case RO.b.ANIMATIONTYPE_FLOAT:
-              HO = 0;
+          if (void 0 === OU) switch (pU.dataType) {
+            case NU.e.ANIMATIONTYPE_FLOAT:
+              OU = 0;
               break;
-            case RO.b.ANIMATIONTYPE_QUATERNION:
-              HO = RO.j;
+            case NU.e.ANIMATIONTYPE_QUATERNION:
+              OU = NU.l;
               break;
-            case RO.b.ANIMATIONTYPE_VECTOR3:
-              HO = RO.s;
+            case NU.e.ANIMATIONTYPE_VECTOR3:
+              OU = NU.v;
               break;
-            case RO.b.ANIMATIONTYPE_VECTOR2:
-              HO = RO.o;
+            case NU.e.ANIMATIONTYPE_VECTOR2:
+              OU = NU.r;
               break;
-            case RO.b.ANIMATIONTYPE_SIZE:
-              HO = RO.n;
+            case NU.e.ANIMATIONTYPE_SIZE:
+              OU = NU.o;
               break;
-            case RO.b.ANIMATIONTYPE_COLOR3:
-              HO = RO.f;
+            case NU.e.ANIMATIONTYPE_COLOR3:
+              OU = NU.h;
               break;
-            case RO.b.ANIMATIONTYPE_COLOR4:
-              HO = RO.h
+            case NU.e.ANIMATIONTYPE_COLOR4:
+              OU = NU.k
           }
-          const PO = this._host ? this._host.syncRoot : null;
-          let xO, XO = this._playbackFrames,
-            pO = !1;
-          if (PO) {
-            const OO = PO.toFrame - PO.fromFrame,
-              MO = PO.masterFrame,
-              TO = (MO - PO.fromFrame) / OO;
-            kO = DO + LO * TO;
-            const SO = PO.getAnimations()[0];
-            if (SO && 0 !== OO) {
-              const OO = LO * TO,
-                DO = SO._playbackTo - SO._playbackFrom;
-              if (0 !== DO && SO._playbackFrom <= PO.fromFrame && SO._playbackTo >= PO.toFrame) {
-                XO = LO * Math.round((SO._playbackFrames - (SO._currentFrame - SO._playbackFrom)) / DO) + OO
-              } else pO = (MO - this._playbackSyncMasterFrame) * (SO._playbackFrames - this._playbackSyncMasterPlayed) < 0, XO = OO;
-              pO = pO || SO._playbackJumped, this._playbackSyncMasterPlayed = SO._playbackFrames, this._playbackSyncMasterFrame = MO
+          const WU = this._host ? this._host.syncRoot : null;
+          let aU, zU = this._playbackFrames,
+            fU = !1;
+          if (WU) {
+            const UU = WU.toFrame - WU.fromFrame,
+              eU = WU.masterFrame,
+              nU = (eU - WU.fromFrame) / UU;
+            TU = jU + uU * nU;
+            const FU = WU.getAnimations()[0];
+            if (FU && 0 !== UU) {
+              const UU = uU * nU,
+                jU = FU._playbackTo - FU._playbackFrom;
+              if (0 !== jU && FU._playbackFrom <= WU.fromFrame && FU._playbackTo >= WU.toFrame) {
+                zU = uU * Math.round((FU._playbackFrames - (FU._currentFrame - FU._playbackFrom)) / jU) + UU
+              } else fU = (eU - this._playbackSyncMasterFrame) * (FU._playbackFrames - this._playbackSyncMasterPlayed) < 0, zU = UU;
+              fU = fU || FU._playbackJumped, this._playbackSyncMasterPlayed = FU._playbackFrames, this._playbackSyncMasterFrame = eU
             }
-          } else kO = uO > 0 && DO > MO || uO < 0 && DO < MO ? aO && 0 !== LO ? MO + uO % LO : DO : aO && 0 !== LO ? DO + uO % LO : MO;
-          if (!EO && (SO > 0 && this.currentFrame > kO || SO < 0 && this.currentFrame < kO) || EO && zO) {
+          } else TU = KU > 0 && jU > eU || KU < 0 && jU < eU ? wU && 0 !== uU ? eU + KU % uU : jU : wU && 0 !== uU ? jU + KU % uU : eU;
+          if (!JU && (FU > 0 && this.currentFrame > TU || FU < 0 && this.currentFrame < TU) || JU && lU) {
             this._onLoop();
-            for (let OO = 0; OO < QO.length; OO++) QO[OO].onlyOnce || (QO[OO].isDone = !1);
-            this._animationState.key = SO > 0 ? 0 : IO.getKeys().length - 1
+            for (let UU = 0; UU < qU.length; UU++) qU[UU].onlyOnce || (qU[UU].isDone = !1);
+            this._animationState.key = FU > 0 ? 0 : pU.getKeys().length - 1
           }
-          if (this._currentFrame = kO, this._animationState.repeatCount = 0 === LO ? 0 : uO / LO | 0, this._animationState.highLimitValue = gO, this._animationState.offsetValue = HO, this._playbackFrom = DO, this._playbackTo = MO, this._playbackJumped = pO, this._playbackSyncRoot = PO, PO) xO = XO;
-          else if (aO) xO = EO ? kO === DO && uO === MO ? LO : kO - DO : uO;
+          if (this._currentFrame = TU, this._animationState.repeatCount = 0 === uU ? 0 : KU / uU | 0, this._animationState.highLimitValue = AU, this._animationState.offsetValue = OU, this._playbackFrom = jU, this._playbackTo = eU, this._playbackJumped = fU, this._playbackSyncRoot = WU, WU) aU = zU;
+          else if (wU) aU = JU ? TU === jU && KU === eU ? uU : TU - jU : KU;
           else {
-            const OO = 0 !== LO ? Math.floor(this._playbackFrames / LO) : 0;
-            xO = (kO === MO ? OO + 1 : OO) * LO
+            const UU = 0 !== uU ? Math.floor(this._playbackFrames / uU) : 0;
+            aU = (TU === eU ? UU + 1 : UU) * uU
           }
-          this._playbackFrames = xO, this._playbackProgress = this._animationState.kT === RO.b.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? LO : xO
+          this._playbackFrames = aU, this._playbackProgress = this._animationState.Jn === NU.e.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? uU : aU
         }
-        const gO = IO._interpolate(kO, this._animationState);
-        if (this.setValue(gO, HO), QO.length)
-          for (let zO = 0; zO < QO.length; zO++)
-            if (LO >= 0 && kO >= QO[zO].frame && QO[zO].frame >= DO || LO < 0 && kO <= QO[zO].frame && QO[zO].frame <= DO) {
-              const OO = QO[zO];
-              OO.isDone || (OO.onlyOnce && (QO.splice(zO, 1), zO--), OO.isDone = !0, OO.action(kO))
-            } return aO || (this._stopped = !0), aO
+        const AU = pU._interpolate(TU, this._animationState);
+        if (this.setValue(AU, OU), qU.length)
+          for (let lU = 0; lU < qU.length; lU++)
+            if (uU >= 0 && TU >= qU[lU].frame && qU[lU].frame >= jU || uU < 0 && TU <= qU[lU].frame && qU[lU].frame <= jU) {
+              const UU = qU[lU];
+              UU.isDone || (UU.onlyOnce && (qU.splice(lU, 1), lU--), UU.isDone = !0, UU.action(TU))
+            } return wU || (this._stopped = !0), wU
       }
     }
-    var eO = MO(43093);
-    class yO {
+    var oU = eU(43456);
+    class EU {
       get syncRoot() {
         return this._syncRoot
       }
@@ -2254,412 +2254,412 @@ export const modules = {
       get weight() {
         return this._weight
       }
-      set weight(OO) {
-        this._weight = -1 !== OO ? Math.min(Math.max(OO, 0), 1) : -1
+      set weight(UU) {
+        this._weight = -1 !== UU ? Math.min(Math.max(UU, 0), 1) : -1
       }
       get speedRatio() {
         return this._speedRatio
       }
-      set speedRatio(OO) {
-        for (let DO = 0; DO < this._runtimeAnimations.length; DO++) {
-          this._runtimeAnimations[DO]._prepareForSpeedRatioChange(OO)
+      set speedRatio(UU) {
+        for (let jU = 0; jU < this._runtimeAnimations.length; jU++) {
+          this._runtimeAnimations[jU]._prepareForSpeedRatioChange(UU)
         }
-        this._speedRatio = OO, null !== this._goToFrame && this.goToFrame(this._goToFrame)
+        this._speedRatio = UU, null !== this._goToFrame && this.goToFrame(this._goToFrame)
       }
       get elapsedTime() {
         return null === this._localDelayOffset ? 0 : this._scene._animationTime - this._localDelayOffset
       }
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
-          HO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          uO = arguments.length > 6 ? arguments[6] : void 0,
-          kO = arguments.length > 7 ? arguments[7] : void 0,
-          aO = arguments.length > 8 ? arguments[8] : void 0,
-          QO = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          LO = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
-        this.target = DO, this.fromFrame = MO, this.toFrame = TO, this.loopAnimation = HO, this.onAnimationEnd = uO, this.onAnimationLoop = aO, this.isAdditive = QO, this.playOrder = LO, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.WL = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new SO.b, this.onAnimationLoopObservable = new SO.b, this._scene = OO, kO && this.appendAnimations(DO, kO), this._speedRatio = IO, OO._activeAnimatables.push(this)
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
+          OU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          pU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          KU = arguments.length > 6 ? arguments[6] : void 0,
+          TU = arguments.length > 7 ? arguments[7] : void 0,
+          wU = arguments.length > 8 ? arguments[8] : void 0,
+          qU = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          uU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
+        this.target = jU, this.fromFrame = eU, this.toFrame = nU, this.loopAnimation = OU, this.onAnimationEnd = KU, this.onAnimationLoop = wU, this.isAdditive = qU, this.playOrder = uU, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.Vu = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new FU.e, this.onAnimationLoopObservable = new FU.e, this._scene = UU, TU && this.appendAnimations(jU, TU), this._speedRatio = pU, UU._activeAnimatables.push(this)
       }
-      syncWith(OO) {
-        if (this._syncRoot = OO, OO) {
-          const OO = this._scene._activeAnimatables.indexOf(this);
-          OO > -1 && (this._scene._activeAnimatables.splice(OO, 1), this._scene._activeAnimatables.push(this))
+      syncWith(UU) {
+        if (this._syncRoot = UU, UU) {
+          const UU = this._scene._activeAnimatables.indexOf(this);
+          UU > -1 && (this._scene._activeAnimatables.splice(UU, 1), this._scene._activeAnimatables.push(this))
         }
         return this
       }
       getAnimations() {
         return this._runtimeAnimations
       }
-      appendAnimations(OO, DO) {
-        for (let MO = 0; MO < DO.length; MO++) {
-          const TO = DO[MO],
-            SO = new jO(OO, TO, this._scene, this);
-          SO._onLoop = () => {
+      appendAnimations(UU, jU) {
+        for (let eU = 0; eU < jU.length; eU++) {
+          const nU = jU[eU],
+            FU = new XU(UU, nU, this._scene, this);
+          FU._onLoop = () => {
             this.onAnimationLoopObservable.notifyObservers(this), this.onAnimationLoop && this.onAnimationLoop()
-          }, this._runtimeAnimations.push(SO)
+          }, this._runtimeAnimations.push(FU)
         }
       }
-      getAnimationByTargetProperty(OO) {
-        const DO = this._runtimeAnimations;
-        for (let MO = 0; MO < DO.length; MO++)
-          if (DO[MO].animation.targetProperty === OO) return DO[MO].animation;
+      getAnimationByTargetProperty(UU) {
+        const jU = this._runtimeAnimations;
+        for (let eU = 0; eU < jU.length; eU++)
+          if (jU[eU].animation.targetProperty === UU) return jU[eU].animation;
         return null
       }
-      getRuntimeAnimationByTargetProperty(OO) {
-        const DO = this._runtimeAnimations;
-        for (let MO = 0; MO < DO.length; MO++)
-          if (DO[MO].animation.targetProperty === OO) return DO[MO];
+      getRuntimeAnimationByTargetProperty(UU) {
+        const jU = this._runtimeAnimations;
+        for (let eU = 0; eU < jU.length; eU++)
+          if (jU[eU].animation.targetProperty === UU) return jU[eU];
         return null
       }
       reset() {
-        const OO = this._runtimeAnimations;
-        for (let DO = 0; DO < OO.length; DO++) OO[DO].reset(!0);
+        const UU = this._runtimeAnimations;
+        for (let jU = 0; jU < UU.length; jU++) UU[jU].reset(!0);
         this._localDelayOffset = null, this._pausedDelay = null
       }
-      enableBlending(OO) {
-        const DO = this._runtimeAnimations;
-        for (let MO = 0; MO < DO.length; MO++) DO[MO].animation.enableBlending = !0, DO[MO].animation.blendingSpeed = OO
+      enableBlending(UU) {
+        const jU = this._runtimeAnimations;
+        for (let eU = 0; eU < jU.length; eU++) jU[eU].animation.enableBlending = !0, jU[eU].animation.blendingSpeed = UU
       }
       disableBlending() {
-        const OO = this._runtimeAnimations;
-        for (let DO = 0; DO < OO.length; DO++) OO[DO].animation.enableBlending = !1
+        const UU = this._runtimeAnimations;
+        for (let jU = 0; jU < UU.length; jU++) UU[jU].animation.enableBlending = !1
       }
-      goToFrame(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const MO = this._runtimeAnimations;
-        if (MO[0]) {
-          const DO = MO[0].animation.framePerSecond;
-          this._frameToSyncFromJump = this._frameToSyncFromJump ?? MO[0].currentFrame;
-          const TO = 0 === this.speedRatio ? 0 : (OO - this._frameToSyncFromJump) / DO * 1e3 / this.speedRatio;
-          this._manualJumpDelay = -TO
+      goToFrame(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const eU = this._runtimeAnimations;
+        if (eU[0]) {
+          const jU = eU[0].animation.framePerSecond;
+          this._frameToSyncFromJump = this._frameToSyncFromJump ?? eU[0].currentFrame;
+          const nU = 0 === this.speedRatio ? 0 : (UU - this._frameToSyncFromJump) / jU * 1e3 / this.speedRatio;
+          this._manualJumpDelay = -nU
         }
-        for (let TO = 0; TO < MO.length; TO++) MO[TO].goToFrame(OO, DO ? this._weight : -1);
-        this._goToFrame = OO
+        for (let nU = 0; nU < eU.length; nU++) eU[nU].goToFrame(UU, jU ? this._weight : -1);
+        this._goToFrame = UU
       }
       get paused() {
-        return this.WL
+        return this.Vu
       }
       pause() {
-        this.WL || (this.WL = !0)
+        this.Vu || (this.Vu = !0)
       }
       restart() {
-        this.WL = !1
+        this.Vu = !1
       }
       _raiseOnAnimationEnd() {
         this.onAnimationEnd && this.onAnimationEnd(), this.onAnimationEndObservable.notifyObservers(this)
       }
-      stop(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (OO || DO) {
-          const SO = this._scene._activeAnimatables.indexOf(this);
-          if (SO > -1) {
-            const HO = this._runtimeAnimations;
-            for (let MO = HO.length - 1; MO >= 0; MO--) {
-              const TO = HO[MO];
-              OO && TO.animation.name != OO || (DO && !DO(TO.target) || (TO.dispose(), HO.splice(MO, 1)))
+      stop(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (UU || jU) {
+          const FU = this._scene._activeAnimatables.indexOf(this);
+          if (FU > -1) {
+            const OU = this._runtimeAnimations;
+            for (let eU = OU.length - 1; eU >= 0; eU--) {
+              const nU = OU[eU];
+              UU && nU.animation.name != UU || (jU && !jU(nU.target) || (nU.dispose(), OU.splice(eU, 1)))
             }
-            0 == HO.length && (MO || this._scene._activeAnimatables.splice(SO, 1), TO || this._raiseOnAnimationEnd())
+            0 == OU.length && (eU || this._scene._activeAnimatables.splice(FU, 1), nU || this._raiseOnAnimationEnd())
           }
         } else {
-          const OO = this._scene._activeAnimatables.indexOf(this);
-          if (OO > -1) {
-            MO || this._scene._activeAnimatables.splice(OO, 1);
-            const DO = this._runtimeAnimations;
-            for (let OO = 0; OO < DO.length; OO++) DO[OO].dispose();
-            this._runtimeAnimations.length = 0, TO || this._raiseOnAnimationEnd()
+          const UU = this._scene._activeAnimatables.indexOf(this);
+          if (UU > -1) {
+            eU || this._scene._activeAnimatables.splice(UU, 1);
+            const jU = this._runtimeAnimations;
+            for (let UU = 0; UU < jU.length; UU++) jU[UU].dispose();
+            this._runtimeAnimations.length = 0, nU || this._raiseOnAnimationEnd()
           }
         }
       }
       async waitAsync() {
-        return await new Promise((OO => {
+        return await new Promise((UU => {
           this.onAnimationEndObservable.add((() => {
-            OO(this)
+            UU(this)
           }), void 0, void 0, this, !0)
         }))
       }
-      _animate(OO) {
-        if (this.WL) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = OO), !0;
-        if (null === this._localDelayOffset ? (this._localDelayOffset = OO, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += OO - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !yO.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
+      _animate(UU) {
+        if (this.Vu) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = UU), !0;
+        if (null === this._localDelayOffset ? (this._localDelayOffset = UU, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += UU - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !EU.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
         this._previousWeight = this._weight;
-        let DO = !1;
-        const MO = this._runtimeAnimations;
-        let TO;
-        for (TO = 0; TO < MO.length; TO++) {
-          const SO = MO[TO].animate(OO - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
-          DO = DO || SO
+        let jU = !1;
+        const eU = this._runtimeAnimations;
+        let nU;
+        for (nU = 0; nU < eU.length; nU++) {
+          const FU = eU[nU].animate(UU - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
+          jU = jU || FU
         }
-        if (this.animationStarted = DO, !DO) {
+        if (this.animationStarted = jU, !jU) {
           if (this.disposeOnEnd)
-            for (TO = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(TO, 1), TO = 0; TO < MO.length; TO++) MO[TO].dispose();
+            for (nU = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(nU, 1), nU = 0; nU < eU.length; nU++) eU[nU].dispose();
           this._raiseOnAnimationEnd(), this.disposeOnEnd && (this.onAnimationEnd = null, this.onAnimationLoop = null, this.onAnimationLoopObservable.clear(), this.onAnimationEndObservable.clear())
         }
-        return DO
+        return jU
       }
     }
 
-    function iO(OO) {
-      if (0 === OO.totalWeight && 0 === OO.totalAdditiveWeight) return OO.originalValue;
-      let DO = 1;
-      const MO = HO.i.rK[0],
-        TO = HO.i.rK[1],
-        SO = HO.i.Quaternion[0];
-      let IO = 0;
-      const uO = OO.animations[0],
-        kO = OO.originalValue;
-      let aO, QO = !1;
-      if (OO.totalWeight < 1) aO = 1 - OO.totalWeight, kO.decompose(TO, SO, MO);
+    function BU(UU) {
+      if (0 === UU.totalWeight && 0 === UU.totalAdditiveWeight) return UU.originalValue;
+      let jU = 1;
+      const eU = OU.n.mN[0],
+        nU = OU.n.mN[1],
+        FU = OU.n.Quaternion[0];
+      let pU = 0;
+      const KU = UU.animations[0],
+        TU = UU.originalValue;
+      let wU, qU = !1;
+      if (UU.totalWeight < 1) wU = 1 - UU.totalWeight, TU.decompose(nU, FU, eU);
       else {
-        if (IO = 1, DO = OO.totalWeight, aO = uO.weight / DO, 1 == aO) {
-          if (!OO.totalAdditiveWeight) return uO.currentValue;
-          QO = !0
+        if (pU = 1, jU = UU.totalWeight, wU = KU.weight / jU, 1 == wU) {
+          if (!UU.totalAdditiveWeight) return KU.currentValue;
+          qU = !0
         }
-        uO.currentValue.decompose(TO, SO, MO)
+        KU.currentValue.decompose(nU, FU, eU)
       }
-      if (!QO) {
-        TO.scaleInPlace(aO), MO.scaleInPlace(aO), SO.scaleInPlace(aO);
-        for (let uO = IO; uO < OO.animations.length; uO++) {
-          const IO = OO.animations[uO];
-          if (0 === IO.weight) continue;
-          aO = IO.weight / DO;
-          const kO = HO.i.rK[2],
-            QO = HO.i.rK[3],
-            LO = HO.i.Quaternion[1];
-          IO.currentValue.decompose(QO, LO, kO), QO.scaleAndAddToRef(aO, TO), LO.scaleAndAddToRef(HO.g.Dot(SO, LO) > 0 ? aO : -aO, SO), kO.scaleAndAddToRef(aO, MO)
+      if (!qU) {
+        nU.scaleInPlace(wU), eU.scaleInPlace(wU), FU.scaleInPlace(wU);
+        for (let KU = pU; KU < UU.animations.length; KU++) {
+          const pU = UU.animations[KU];
+          if (0 === pU.weight) continue;
+          wU = pU.weight / jU;
+          const TU = OU.n.mN[2],
+            qU = OU.n.mN[3],
+            uU = OU.n.Quaternion[1];
+          pU.currentValue.decompose(qU, uU, TU), qU.scaleAndAddToRef(wU, nU), uU.scaleAndAddToRef(OU.g.Dot(FU, uU) > 0 ? wU : -wU, FU), TU.scaleAndAddToRef(wU, eU)
         }
-        SO.normalize()
+        FU.normalize()
       }
-      for (let gO = 0; gO < OO.additiveAnimations.length; gO++) {
-        const DO = OO.additiveAnimations[gO];
-        if (0 === DO.weight) continue;
-        const IO = HO.i.rK[2],
-          uO = HO.i.rK[3],
-          kO = HO.i.Quaternion[1];
-        DO.currentValue.decompose(uO, kO, IO), uO.multiplyToRef(TO, uO), HO.p.LerpToRef(TO, uO, DO.weight, TO), SO.multiplyToRef(kO, kO), HO.g.SlerpToRef(SO, kO, DO.weight, SO), IO.scaleAndAddToRef(DO.weight, MO)
+      for (let AU = 0; AU < UU.additiveAnimations.length; AU++) {
+        const jU = UU.additiveAnimations[AU];
+        if (0 === jU.weight) continue;
+        const pU = OU.n.mN[2],
+          KU = OU.n.mN[3],
+          TU = OU.n.Quaternion[1];
+        jU.currentValue.decompose(KU, TU, pU), KU.multiplyToRef(nU, KU), OU.s.LerpToRef(nU, KU, jU.weight, nU), FU.multiplyToRef(TU, TU), OU.g.SlerpToRef(FU, TU, jU.weight, FU), pU.scaleAndAddToRef(jU.weight, eU)
       }
-      const LO = uO ? uO._animationState.workValue : HO.i.Matrix[0].clone();
-      return HO.d.ComposeToRef(TO, SO, MO, LO), LO
+      const uU = KU ? KU._animationState.workValue : OU.n.Matrix[0].clone();
+      return OU.e.ComposeToRef(nU, FU, eU, uU), uU
     }
 
-    function YO(OO, DO) {
-      if (0 === OO.totalWeight && 0 === OO.totalAdditiveWeight) return DO;
-      const MO = OO.animations[0],
-        TO = OO.originalValue;
-      let SO = DO;
-      if (0 === OO.totalWeight && OO.totalAdditiveWeight > 0) SO.lF(TO);
-      else if (1 === OO.animations.length) {
-        if (HO.g.SlerpToRef(TO, MO.currentValue, Math.min(1, OO.totalWeight), SO), 0 === OO.totalAdditiveWeight) return SO
-      } else if (OO.animations.length > 1) {
-        let MO, IO, uO = 1;
-        if (OO.totalWeight < 1) {
-          const DO = 1 - OO.totalWeight;
-          MO = [], IO = [], MO.push(TO), IO.push(DO)
+    function ZU(UU, jU) {
+      if (0 === UU.totalWeight && 0 === UU.totalAdditiveWeight) return jU;
+      const eU = UU.animations[0],
+        nU = UU.originalValue;
+      let FU = jU;
+      if (0 === UU.totalWeight && UU.totalAdditiveWeight > 0) FU.Ix(nU);
+      else if (1 === UU.animations.length) {
+        if (OU.g.SlerpToRef(nU, eU.currentValue, Math.min(1, UU.totalWeight), FU), 0 === UU.totalAdditiveWeight) return FU
+      } else if (UU.animations.length > 1) {
+        let eU, pU, KU = 1;
+        if (UU.totalWeight < 1) {
+          const jU = 1 - UU.totalWeight;
+          eU = [], pU = [], eU.push(nU), pU.push(jU)
         } else {
-          if (2 === OO.animations.length && (HO.g.SlerpToRef(OO.animations[0].currentValue, OO.animations[1].currentValue, OO.animations[1].weight / OO.totalWeight, DO), 0 === OO.totalAdditiveWeight)) return DO;
-          MO = [], IO = [], uO = OO.totalWeight
+          if (2 === UU.animations.length && (OU.g.SlerpToRef(UU.animations[0].currentValue, UU.animations[1].currentValue, UU.animations[1].weight / UU.totalWeight, jU), 0 === UU.totalAdditiveWeight)) return jU;
+          eU = [], pU = [], KU = UU.totalWeight
         }
-        for (let DO = 0; DO < OO.animations.length; DO++) {
-          const TO = OO.animations[DO];
-          MO.push(TO.currentValue), IO.push(TO.weight / uO)
+        for (let jU = 0; jU < UU.animations.length; jU++) {
+          const nU = UU.animations[jU];
+          eU.push(nU.currentValue), pU.push(nU.weight / KU)
         }
-        let kO = 0;
-        for (let OO = 0; OO < MO.length;) OO ? (kO += IO[OO], HO.g.SlerpToRef(SO, MO[OO], IO[OO] / kO, SO), OO++) : (HO.g.SlerpToRef(MO[OO], MO[OO + 1], IO[OO + 1] / (IO[OO] + IO[OO + 1]), DO), SO = DO, kO = IO[OO] + IO[OO + 1], OO += 2)
+        let TU = 0;
+        for (let UU = 0; UU < eU.length;) UU ? (TU += pU[UU], OU.g.SlerpToRef(FU, eU[UU], pU[UU] / TU, FU), UU++) : (OU.g.SlerpToRef(eU[UU], eU[UU + 1], pU[UU + 1] / (pU[UU] + pU[UU + 1]), jU), FU = jU, TU = pU[UU] + pU[UU + 1], UU += 2)
       }
-      for (let IO = 0; IO < OO.additiveAnimations.length; IO++) {
-        const DO = OO.additiveAnimations[IO];
-        0 !== DO.weight && (SO.multiplyToRef(DO.currentValue, HO.i.Quaternion[0]), HO.g.SlerpToRef(SO, HO.i.Quaternion[0], DO.weight, SO))
+      for (let pU = 0; pU < UU.additiveAnimations.length; pU++) {
+        const jU = UU.additiveAnimations[pU];
+        0 !== jU.weight && (FU.multiplyToRef(jU.currentValue, OU.n.Quaternion[0]), OU.g.SlerpToRef(FU, OU.n.Quaternion[0], jU.weight, FU))
       }
-      return SO
+      return FU
     }
 
-    function WO(OO, DO) {
-      DO && (DO.prototype.copyAnimationRange = function(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        0 === this.animations.length && (this.animations.push(new RO.b(this.name, "_matrix", OO.animations[0].framePerSecond, RO.b.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
-        const HO = OO.animations[0].getRange(DO);
-        if (!HO) return !1;
-        const IO = HO.from,
-          uO = HO.to,
-          kO = OO.animations[0].getKeys(),
-          aO = OO.length,
-          QO = OO.getParent(),
-          LO = this.getParent(),
-          gO = TO && QO && aO && this.length && aO !== this.length,
-          zO = gO && LO && QO ? LO.length / QO.length : 1,
-          EO = TO && !LO && SO && (1 !== SO.x || 1 !== SO.y || 1 !== SO.z),
-          PO = this.animations[0].getKeys();
-        let xO, XO, pO;
-        for (let wO = 0, CO = kO.length; wO < CO; wO++) xO = kO[wO], xO.frame >= IO && xO.frame <= uO && (TO ? (pO = xO.value.clone(), gO ? (XO = pO.getTranslation(), pO.setTranslation(XO.scaleInPlace(zO))) : EO && SO ? (XO = pO.getTranslation(), pO.setTranslation(XO.multiplyInPlace(SO))) : pO = xO.value) : pO = xO.value, PO.push({
-          frame: xO.frame + MO,
-          value: pO
+    function rU(UU, jU) {
+      jU && (jU.prototype.copyAnimationRange = function(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        0 === this.animations.length && (this.animations.push(new NU.e(this.name, "_matrix", UU.animations[0].framePerSecond, NU.e.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
+        const OU = UU.animations[0].getRange(jU);
+        if (!OU) return !1;
+        const pU = OU.from,
+          KU = OU.to,
+          TU = UU.animations[0].getKeys(),
+          wU = UU.length,
+          qU = UU.getParent(),
+          uU = this.getParent(),
+          AU = nU && qU && wU && this.length && wU !== this.length,
+          lU = AU && uU && qU ? uU.length / qU.length : 1,
+          JU = nU && !uU && FU && (1 !== FU.x || 1 !== FU.y || 1 !== FU.z),
+          WU = this.animations[0].getKeys();
+        let aU, zU, fU;
+        for (let tU = 0, HU = TU.length; tU < HU; tU++) aU = TU[tU], aU.frame >= pU && aU.frame <= KU && (nU ? (fU = aU.value.clone(), AU ? (zU = fU.getTranslation(), fU.setTranslation(zU.scaleInPlace(lU))) : JU && FU ? (zU = fU.getTranslation(), fU.setTranslation(zU.multiplyInPlace(FU))) : fU = aU.value) : fU = aU.value, WU.push({
+          frame: aU.frame + eU,
+          value: fU
         }));
-        return this.animations[0].createRange(DO, IO + MO, uO + MO), !0
-      }), OO && (OO.prototype._animate = function(OO) {
-        const DO = this._animationWrites,
-          MO = this._animationWriteCount;
-        let TO = 0;
-        for (let HO = this._animationStepWriteCount; HO < MO; HO++) {
-          const OO = DO[HO];
-          OO.Jg && -1 === OO.weight || (OO.Jg = !0, DO[HO] = DO[TO], DO[TO] = OO, TO++)
+        return this.animations[0].createRange(jU, pU + eU, KU + eU), !0
+      }), UU && (UU.prototype._animate = function(UU) {
+        const jU = this._animationWrites,
+          eU = this._animationWriteCount;
+        let nU = 0;
+        for (let OU = this._animationStepWriteCount; OU < eU; OU++) {
+          const UU = jU[OU];
+          UU.pl && -1 === UU.weight || (UU.pl = !0, jU[OU] = jU[nU], jU[nU] = UU, nU++)
         }
-        for (let HO = TO; HO < MO; HO++) {
-          const OO = DO[HO];
-          OO.runtimeAnimation = null, OO.target = null
+        for (let OU = nU; OU < eU; OU++) {
+          const UU = jU[OU];
+          UU.runtimeAnimation = null, UU.target = null
         }
-        if (this._animationWriteCount = TO, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
-        const SO = eO.d.Now;
+        if (this._animationWriteCount = nU, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
+        const FU = oU.c.Now;
         if (!this._animationTimeLast) {
           if (this._pendingData.length > 0) return;
-          this._animationTimeLast = SO
+          this._animationTimeLast = FU
         }
-        this.deltaTime = void 0 !== OO ? OO : this.useConstantAnimationDeltaTime ? 16 : (SO - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = SO;
-        const IO = this._activeAnimatables;
-        if (0 === IO.length) return;
+        this.deltaTime = void 0 !== UU ? UU : this.useConstantAnimationDeltaTime ? 16 : (FU - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = FU;
+        const pU = this._activeAnimatables;
+        if (0 === pU.length) return;
         this._animationTime += this.deltaTime;
-        const uO = this._animationTime;
+        const KU = this._animationTime;
         this._animationStepEvaluated = !0;
-        for (let HO = 0; HO < IO.length; HO++) {
-          const OO = IO[HO];
-          !OO._animate(uO) && OO.disposeOnEnd && HO--
-        }! function(OO) {
-          if (OO._registeredForLateAnimationBindings.length) {
-            for (let DO = 0; DO < OO._registeredForLateAnimationBindings.length; DO++) {
-              const MO = OO._registeredForLateAnimationBindings.data[DO];
-              for (const OO in MO._lateAnimationHolders) {
-                const DO = MO._lateAnimationHolders[OO],
-                  TO = DO.animations[0],
-                  SO = DO.originalValue;
-                if (void 0 === SO || null === SO) continue;
-                const IO = RO.b.AllowMatrixDecomposeForInterpolation && SO.m;
-                let uO = MO[OO];
-                if (IO) uO = iO(DO);
-                else if (void 0 !== SO.w) uO = YO(DO, uO || HO.g.Identity());
+        for (let OU = 0; OU < pU.length; OU++) {
+          const UU = pU[OU];
+          !UU._animate(KU) && UU.disposeOnEnd && OU--
+        }! function(UU) {
+          if (UU._registeredForLateAnimationBindings.length) {
+            for (let jU = 0; jU < UU._registeredForLateAnimationBindings.length; jU++) {
+              const eU = UU._registeredForLateAnimationBindings.data[jU];
+              for (const UU in eU._lateAnimationHolders) {
+                const jU = eU._lateAnimationHolders[UU],
+                  nU = jU.animations[0],
+                  FU = jU.originalValue;
+                if (void 0 === FU || null === FU) continue;
+                const pU = NU.e.AllowMatrixDecomposeForInterpolation && FU.m;
+                let KU = eU[UU];
+                if (pU) KU = BU(jU);
+                else if (void 0 !== FU.w) KU = ZU(jU, KU || OU.g.Identity());
                 else {
-                  let OO = 0,
-                    MO = 1;
-                  const HO = TO && TO._animationState.kT === RO.b.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
-                  if (DO.totalWeight < 1) uO = HO ? SO.clone ? SO.clone() : SO : TO && SO.scale ? SO.scale(1 - DO.totalWeight) : TO ? SO * (1 - DO.totalWeight) : SO.clone ? SO.clone() : SO;
-                  else if (TO) {
-                    MO = DO.totalWeight;
-                    const IO = TO.weight / MO;
-                    uO = 1 !== IO ? TO.currentValue.scale ? TO.currentValue.scale(IO) : TO.currentValue * IO : (DO.animations.length > 1 || DO.additiveAnimations.length > 0) && TO.currentValue.clone ? TO.currentValue.clone() : TO.currentValue, HO && (uO.addToRef ? uO.addToRef(SO, uO) : uO += SO), OO = 1
+                  let UU = 0,
+                    eU = 1;
+                  const OU = nU && nU._animationState.Jn === NU.e.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
+                  if (jU.totalWeight < 1) KU = OU ? FU.clone ? FU.clone() : FU : nU && FU.scale ? FU.scale(1 - jU.totalWeight) : nU ? FU * (1 - jU.totalWeight) : FU.clone ? FU.clone() : FU;
+                  else if (nU) {
+                    eU = jU.totalWeight;
+                    const pU = nU.weight / eU;
+                    KU = 1 !== pU ? nU.currentValue.scale ? nU.currentValue.scale(pU) : nU.currentValue * pU : (jU.animations.length > 1 || jU.additiveAnimations.length > 0) && nU.currentValue.clone ? nU.currentValue.clone() : nU.currentValue, OU && (KU.addToRef ? KU.addToRef(FU, KU) : KU += FU), UU = 1
                   }
-                  for (let TO = OO; TO < DO.animations.length; TO++) {
-                    const OO = DO.animations[TO],
-                      SO = OO.weight / MO;
-                    SO && (OO.currentValue.scaleAndAddToRef ? OO.currentValue.scaleAndAddToRef(SO, uO) : uO += OO.currentValue * SO)
+                  for (let nU = UU; nU < jU.animations.length; nU++) {
+                    const UU = jU.animations[nU],
+                      FU = UU.weight / eU;
+                    FU && (UU.currentValue.scaleAndAddToRef ? UU.currentValue.scaleAndAddToRef(FU, KU) : KU += UU.currentValue * FU)
                   }
-                  for (let TO = 0; TO < DO.additiveAnimations.length; TO++) {
-                    const OO = DO.additiveAnimations[TO],
-                      MO = OO.weight;
-                    MO && (OO.currentValue.scaleAndAddToRef ? OO.currentValue.scaleAndAddToRef(MO, uO) : uO += OO.currentValue * MO)
+                  for (let nU = 0; nU < jU.additiveAnimations.length; nU++) {
+                    const UU = jU.additiveAnimations[nU],
+                      eU = UU.weight;
+                    eU && (UU.currentValue.scaleAndAddToRef ? UU.currentValue.scaleAndAddToRef(eU, KU) : KU += UU.currentValue * eU)
                   }
                 }
-                MO[OO] = uO
+                eU[UU] = KU
               }
-              MO._lateAnimationHolders = {}
+              eU._lateAnimationHolders = {}
             }
-            OO._registeredForLateAnimationBindings.reset()
+            UU._registeredForLateAnimationBindings.reset()
           }
         }(this), this._animationStepWriteCount = this._animationWriteCount
-      }, OO.prototype.sortActiveAnimatables = function() {
-        this._activeAnimatables.sort(((OO, DO) => OO.playOrder - DO.playOrder))
-      }, OO.prototype.beginWeightedAnimation = function(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          SO = arguments.length > 4 ? arguments[4] : void 0,
-          HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          IO = arguments.length > 6 ? arguments[6] : void 0,
-          uO = arguments.length > 7 ? arguments[7] : void 0,
-          kO = arguments.length > 8 ? arguments[8] : void 0,
-          aO = arguments.length > 9 ? arguments[9] : void 0,
-          QO = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        const LO = this.beginAnimation(OO, DO, MO, SO, HO, IO, uO, !1, kO, aO, QO);
-        return LO.weight = TO, LO
-      }, OO.prototype.beginAnimation = function(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          HO = arguments.length > 5 ? arguments[5] : void 0,
-          IO = arguments.length > 6 ? arguments[6] : void 0,
-          uO = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          kO = arguments.length > 8 ? arguments[8] : void 0,
-          aO = arguments.length > 9 ? arguments[9] : void 0,
-          QO = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        if (SO < 0) {
-          const OO = DO;
-          DO = MO, MO = OO, SO = -SO
+      }, UU.prototype.sortActiveAnimatables = function() {
+        this._activeAnimatables.sort(((UU, jU) => UU.playOrder - jU.playOrder))
+      }, UU.prototype.beginWeightedAnimation = function(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          FU = arguments.length > 4 ? arguments[4] : void 0,
+          OU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          pU = arguments.length > 6 ? arguments[6] : void 0,
+          KU = arguments.length > 7 ? arguments[7] : void 0,
+          TU = arguments.length > 8 ? arguments[8] : void 0,
+          wU = arguments.length > 9 ? arguments[9] : void 0,
+          qU = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        const uU = this.beginAnimation(UU, jU, eU, FU, OU, pU, KU, !1, TU, wU, qU);
+        return uU.weight = nU, uU
+      }, UU.prototype.beginAnimation = function(UU, jU, eU, nU) {
+        let FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+          OU = arguments.length > 5 ? arguments[5] : void 0,
+          pU = arguments.length > 6 ? arguments[6] : void 0,
+          KU = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          TU = arguments.length > 8 ? arguments[8] : void 0,
+          wU = arguments.length > 9 ? arguments[9] : void 0,
+          qU = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        if (FU < 0) {
+          const UU = jU;
+          jU = eU, eU = UU, FU = -FU
         }
-        DO > MO && (SO = -SO), uO && this.stopAnimation(OO, void 0, kO), IO || (IO = new yO(this, OO, DO, MO, TO, SO, HO, void 0, aO, QO));
-        const LO = !kO || kO(OO);
-        if (OO.animations && LO && IO.appendAnimations(OO, OO.animations), OO.getAnimatables) {
-          const QO = OO.getAnimatables();
-          for (let OO = 0; OO < QO.length; OO++) this.beginAnimation(QO[OO], DO, MO, TO, SO, HO, IO, uO, kO, aO)
+        jU > eU && (FU = -FU), KU && this.stopAnimation(UU, void 0, TU), pU || (pU = new EU(this, UU, jU, eU, nU, FU, OU, void 0, wU, qU));
+        const uU = !TU || TU(UU);
+        if (UU.animations && uU && pU.appendAnimations(UU, UU.animations), UU.getAnimatables) {
+          const qU = UU.getAnimatables();
+          for (let UU = 0; UU < qU.length; UU++) this.beginAnimation(qU[UU], jU, eU, nU, FU, OU, pU, KU, TU, wU)
         }
-        return IO.reset(), IO
-      }, OO.prototype.beginHierarchyAnimation = function(OO, DO, MO, TO, SO) {
-        let HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          IO = arguments.length > 6 ? arguments[6] : void 0,
-          uO = arguments.length > 7 ? arguments[7] : void 0,
-          kO = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          aO = arguments.length > 9 ? arguments[9] : void 0,
-          QO = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
-        const LO = OO.getDescendants(DO),
-          gO = [];
-        gO.push(this.beginAnimation(OO, MO, TO, SO, HO, IO, uO, kO, aO, void 0, QO));
-        for (const zO of LO) gO.push(this.beginAnimation(zO, MO, TO, SO, HO, IO, uO, kO, aO, void 0, QO));
-        return gO
-      }, OO.prototype.beginDirectAnimation = function(OO, DO, MO, TO, SO) {
-        let HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
-        if (HO < 0) {
-          const OO = MO;
-          MO = TO, TO = OO, HO = -HO
+        return pU.reset(), pU
+      }, UU.prototype.beginHierarchyAnimation = function(UU, jU, eU, nU, FU) {
+        let OU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          pU = arguments.length > 6 ? arguments[6] : void 0,
+          KU = arguments.length > 7 ? arguments[7] : void 0,
+          TU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          wU = arguments.length > 9 ? arguments[9] : void 0,
+          qU = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
+        const uU = UU.getDescendants(jU),
+          AU = [];
+        AU.push(this.beginAnimation(UU, eU, nU, FU, OU, pU, KU, TU, wU, void 0, qU));
+        for (const lU of uU) AU.push(this.beginAnimation(lU, eU, nU, FU, OU, pU, KU, TU, wU, void 0, qU));
+        return AU
+      }, UU.prototype.beginDirectAnimation = function(UU, jU, eU, nU, FU) {
+        let OU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
+        if (OU < 0) {
+          const UU = eU;
+          eU = nU, nU = UU, OU = -OU
         }
-        MO > TO && (HO = -HO);
-        return new yO(this, OO, MO, TO, SO, HO, arguments.length > 6 ? arguments[6] : void 0, DO, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }, OO.prototype.beginDirectHierarchyAnimation = function(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
-        let aO = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
-        const QO = OO.getDescendants(DO),
-          LO = [];
-        LO.push(this.beginDirectAnimation(OO, MO, TO, SO, HO, IO, uO, kO, aO));
-        for (const gO of QO) LO.push(this.beginDirectAnimation(gO, MO, TO, SO, HO, IO, uO, kO, aO));
-        return LO
-      }, OO.prototype.getAnimatableByTarget = function(OO) {
-        for (let DO = 0; DO < this._activeAnimatables.length; DO++)
-          if (this._activeAnimatables[DO].target === OO) return this._activeAnimatables[DO];
+        eU > nU && (OU = -OU);
+        return new EU(this, UU, eU, nU, FU, OU, arguments.length > 6 ? arguments[6] : void 0, jU, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }, UU.prototype.beginDirectHierarchyAnimation = function(UU, jU, eU, nU, FU, OU, pU, KU, TU) {
+        let wU = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
+        const qU = UU.getDescendants(jU),
+          uU = [];
+        uU.push(this.beginDirectAnimation(UU, eU, nU, FU, OU, pU, KU, TU, wU));
+        for (const AU of qU) uU.push(this.beginDirectAnimation(AU, eU, nU, FU, OU, pU, KU, TU, wU));
+        return uU
+      }, UU.prototype.getAnimatableByTarget = function(UU) {
+        for (let jU = 0; jU < this._activeAnimatables.length; jU++)
+          if (this._activeAnimatables[jU].target === UU) return this._activeAnimatables[jU];
         return null
-      }, OO.prototype.getAllAnimatablesByTarget = function(OO) {
-        const DO = [];
-        for (let MO = 0; MO < this._activeAnimatables.length; MO++) this._activeAnimatables[MO].target === OO && DO.push(this._activeAnimatables[MO]);
-        return DO
-      }, OO.prototype.stopAnimation = function(OO, DO, MO) {
-        const TO = this.getAllAnimatablesByTarget(OO);
-        for (const SO of TO) SO.stop(DO, MO)
-      }, OO.prototype.stopAllAnimations = function() {
+      }, UU.prototype.getAllAnimatablesByTarget = function(UU) {
+        const jU = [];
+        for (let eU = 0; eU < this._activeAnimatables.length; eU++) this._activeAnimatables[eU].target === UU && jU.push(this._activeAnimatables[eU]);
+        return jU
+      }, UU.prototype.stopAnimation = function(UU, jU, eU) {
+        const nU = this.getAllAnimatablesByTarget(UU);
+        for (const FU of nU) FU.stop(jU, eU)
+      }, UU.prototype.stopAllAnimations = function() {
         if (this._activeAnimatables) {
-          for (let OO = 0; OO < this._activeAnimatables.length; OO++) this._activeAnimatables[OO].stop(void 0, void 0, !0);
+          for (let UU = 0; UU < this._activeAnimatables.length; UU++) this._activeAnimatables[UU].stop(void 0, void 0, !0);
           this._activeAnimatables.length = 0
         }
-        for (const OO of this.animationGroups) OO.stop()
+        for (const UU of this.animationGroups) UU.stop()
       })
     }
-    yO.ProcessPausedAnimatables = !1;
-    var fO, NO = MO(43198),
-      lO = MO(43467),
-      dO = MO(43074);
-    class qO extends lO.d {
+    EU.ProcessPausedAnimatables = !1;
+    var YU, IU = eU(43560),
+      GU = eU(43807),
+      hU = eU(43429);
+    class VU extends GU.d {
       get _matrix() {
         return this._compose(), this._localMatrix
       }
-      set _matrix(OO) {
-        (OO.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.lF(OO), this._markAsDirtyAndDecompose())
+      set _matrix(UU) {
+        (UU.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.Ix(UU), this._markAsDirtyAndDecompose())
       }
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          uO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        super(OO, DO.iG(), !1), this.name = OO, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = DO, this._localMatrix = TO?.clone() ?? HO.d.Identity(), this._restMatrix = SO ?? this._localMatrix.clone(), this._bindMatrix = IO ?? this._localMatrix.clone(), this._index = uO, this._absoluteMatrix = new HO.d, this._absoluteBindMatrix = new HO.d, this._absoluteInverseBindMatrix = new HO.d, this._finalMatrix = new HO.d, DO.bones.push(this), this.setParent(MO, !1), this._updateAbsoluteBindMatrices()
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          pU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          KU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        super(UU, jU.j_(), !1), this.name = UU, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = jU, this._localMatrix = nU?.clone() ?? OU.e.Identity(), this._restMatrix = FU ?? this._localMatrix.clone(), this._bindMatrix = pU ?? this._localMatrix.clone(), this._index = KU, this._absoluteMatrix = new OU.e, this._absoluteBindMatrix = new OU.e, this._absoluteInverseBindMatrix = new OU.e, this._finalMatrix = new OU.e, jU.bones.push(this), this.setParent(eU, !1), this._updateAbsoluteBindMatrices()
       }
       getClassName() {
         return "Bone"
@@ -2679,16 +2679,16 @@ export const modules = {
       getIndex() {
         return null === this._index ? this.getSkeleton().bones.indexOf(this) : this._index
       }
-      set parent(OO) {
-        this.setParent(OO)
+      set parent(UU) {
+        this.setParent(UU)
       }
-      setParent(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (this.parent !== OO) {
+      setParent(UU) {
+        let jU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (this.parent !== UU) {
           if (this.parent) {
-            const OO = this.parent.children.indexOf(this); - 1 !== OO && this.parent.children.splice(OO, 1)
+            const UU = this.parent.children.indexOf(this); - 1 !== UU && this.parent.children.splice(UU, 1)
           }
-          this._parentNode = OO, this.parent && this.parent.children.push(this), DO && this._updateAbsoluteBindMatrices(), this.iTO()
+          this._parentNode = UU, this.parent && this.parent.children.push(this), jU && this._updateAbsoluteBindMatrices(), this.ynU()
         }
       }
       getLocalMatrix() {
@@ -2706,20 +2706,20 @@ export const modules = {
       getRestPose() {
         return this.getRestMatrix()
       }
-      setRestMatrix(OO) {
-        this._restMatrix.lF(OO)
+      setRestMatrix(UU) {
+        this._restMatrix.Ix(UU)
       }
-      setRestPose(OO) {
-        this.setRestMatrix(OO)
+      setRestPose(UU) {
+        this.setRestMatrix(UU)
       }
       getBindPose() {
         return this.getBindMatrix()
       }
-      setBindMatrix(OO) {
-        this.qTO(OO)
+      setBindMatrix(UU) {
+        this.bnU(UU)
       }
-      setBindPose(OO) {
-        this.setBindMatrix(OO)
+      setBindPose(UU) {
+        this.setBindMatrix(UU)
       }
       getFinalMatrix() {
         return this._finalMatrix
@@ -2729,10 +2729,10 @@ export const modules = {
       }
       returnToRest() {
         if (this._linkedTransformNode) {
-          const OO = HO.i.rK[0],
-            DO = HO.i.Quaternion[0],
-            MO = HO.i.rK[1];
-          this.getRestMatrix().decompose(OO, DO, MO), this._linkedTransformNode.position.lF(MO), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? HO.g.Identity(), this._linkedTransformNode.rotationQuaternion.lF(DO), this._linkedTransformNode.yL.lF(OO)
+          const UU = OU.n.mN[0],
+            jU = OU.n.Quaternion[0],
+            eU = OU.n.mN[1];
+          this.getRestMatrix().decompose(UU, jU, eU), this._linkedTransformNode.position.Ix(eU), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? OU.g.Identity(), this._linkedTransformNode.rotationQuaternion.Ix(jU), this._linkedTransformNode.Iu.Ix(UU)
         } else this._matrix = this._restMatrix
       }
       getAbsoluteInverseBindMatrix() {
@@ -2747,565 +2747,565 @@ export const modules = {
       getAbsoluteTransform() {
         return this.getAbsoluteMatrix()
       }
-      linkTransformNode(OO) {
-        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = OO, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
+      linkTransformNode(UU) {
+        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = UU, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
       }
       getTransformNode() {
         return this._linkedTransformNode
       }
       get position() {
-        return this._decompose(), this.XSO
+        return this._decompose(), this.tFU
       }
-      set position(OO) {
-        this._decompose(), this.XSO.lF(OO), this._markAsDirtyAndCompose()
+      set position(UU) {
+        this._decompose(), this.tFU.Ix(UU), this._markAsDirtyAndCompose()
       }
       get rotation() {
         return this.getRotation()
       }
-      set rotation(OO) {
-        this.setRotation(OO)
+      set rotation(UU) {
+        this.setRotation(UU)
       }
       get rotationQuaternion() {
         return this._decompose(), this._localRotation
       }
-      set rotationQuaternion(OO) {
-        this.setRotationQuaternion(OO)
+      set rotationQuaternion(UU) {
+        this.setRotationQuaternion(UU)
       }
-      get yL() {
+      get Iu() {
         return this.getScale()
       }
-      set yL(OO) {
-        this.setScale(OO)
+      set Iu(UU) {
+        this.setScale(UU)
       }
       get animationPropertiesOverride() {
         return this._skeleton.animationPropertiesOverride
       }
       _decompose() {
-        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = HO.p.Zero(), this._localRotation = HO.g.Zero(), this.XSO = HO.p.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.XSO))
+        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = OU.s.Zero(), this._localRotation = OU.g.Zero(), this.tFU = OU.s.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.tFU))
       }
       _compose() {
-        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, HO.d.ComposeToRef(this._localScaling, this._localRotation, this.XSO, this._localMatrix)) : this._needToCompose = !1)
+        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, OU.e.ComposeToRef(this._localScaling, this._localRotation, this.tFU, this._localMatrix)) : this._needToCompose = !1)
       }
-      qTO(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          MO = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._bindMatrix.lF(OO), DO && this._updateAbsoluteBindMatrices(), MO ? this._matrix = OO : this.iTO()
+      bnU(UU) {
+        let jU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          eU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._bindMatrix.Ix(UU), jU && this._updateAbsoluteBindMatrices(), eU ? this._matrix = UU : this.ynU()
       }
-      _updateAbsoluteBindMatrices(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (OO || (OO = this._bindMatrix), this.parent ? OO.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.lF(OO), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), DO)
-          for (let MO = 0; MO < this.children.length; MO++) this.children[MO]._updateAbsoluteBindMatrices();
+      _updateAbsoluteBindMatrices(UU) {
+        let jU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (UU || (UU = this._bindMatrix), this.parent ? UU.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.Ix(UU), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), jU)
+          for (let eU = 0; eU < this.children.length; eU++) this.children[eU]._updateAbsoluteBindMatrices();
         this._scalingDeterminant = this._absoluteBindMatrix.determinant() < 0 ? -1 : 1
       }
-      iTO() {
+      ynU() {
         return this._currentRenderId++, this._childUpdateId++, this._skeleton._markAsDirty(), this
       }
       _markAsDirtyAndCompose() {
-        this.iTO(), this._needToCompose = !0
+        this.ynU(), this._needToCompose = !0
       }
       _markAsDirtyAndDecompose() {
-        this.iTO(), this._needToDecompose = !0
+        this.ynU(), this._needToDecompose = !0
       }
-      _updatePosition(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0,
-          TO = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const SO = this.getLocalMatrix();
-        if (0 == DO) TO ? (SO.addAtIndex(12, OO.x), SO.addAtIndex(13, OO.y), SO.addAtIndex(14, OO.z)) : SO.setTranslationFromFloats(OO.x, OO.y, OO.z);
+      _updatePosition(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0,
+          nU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const FU = this.getLocalMatrix();
+        if (0 == jU) nU ? (FU.addAtIndex(12, UU.x), FU.addAtIndex(13, UU.y), FU.addAtIndex(14, UU.z)) : FU.setTranslationFromFloats(UU.x, UU.y, UU.z);
         else {
-          const DO = qO._TmpMats[0],
-            IO = qO._TmpVecs[0];
-          this.parent ? (DO.lF(this.parent.getAbsoluteMatrix()), MO && DO.multiplyToRef(MO.getWorldMatrix(), DO)) : HO.d.IdentityToRef(DO), TO && DO.setTranslationFromFloats(0, 0, 0), DO.invert(), HO.p.TransformCoordinatesToRef(OO, DO, IO), TO ? (SO.addAtIndex(12, IO.x), SO.addAtIndex(13, IO.y), SO.addAtIndex(14, IO.z)) : SO.setTranslationFromFloats(IO.x, IO.y, IO.z)
+          const jU = VU._TmpMats[0],
+            pU = VU._TmpVecs[0];
+          this.parent ? (jU.Ix(this.parent.getAbsoluteMatrix()), eU && jU.multiplyToRef(eU.getWorldMatrix(), jU)) : OU.e.IdentityToRef(jU), nU && jU.setTranslationFromFloats(0, 0, 0), jU.invert(), OU.s.TransformCoordinatesToRef(UU, jU, pU), nU ? (FU.addAtIndex(12, pU.x), FU.addAtIndex(13, pU.y), FU.addAtIndex(14, pU.z)) : FU.setTranslationFromFloats(pU.x, pU.y, pU.z)
         }
         this._markAsDirtyAndDecompose()
       }
-      translate(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(OO, DO, MO, !0)
+      translate(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(UU, jU, eU, !0)
       }
-      setPosition(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(OO, DO, MO, !1)
+      setPosition(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(UU, jU, eU, !1)
       }
-      setAbsolutePosition(OO, DO) {
-        this.setPosition(OO, 1, DO)
+      setAbsolutePosition(UU, jU) {
+        this.setPosition(UU, 1, jU)
       }
-      scale(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const SO = this.getLocalMatrix(),
-          IO = qO._TmpMats[0];
-        HO.d.ScalingToRef(OO, DO, MO, IO), IO.multiplyToRef(SO, SO), IO.invert();
-        for (const HO of this.children) {
-          const TO = HO.getLocalMatrix();
-          TO.multiplyToRef(IO, TO), TO.multiplyAtIndex(12, OO), TO.multiplyAtIndex(13, DO), TO.multiplyAtIndex(14, MO), HO._markAsDirtyAndDecompose()
+      scale(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const FU = this.getLocalMatrix(),
+          pU = VU._TmpMats[0];
+        OU.e.ScalingToRef(UU, jU, eU, pU), pU.multiplyToRef(FU, FU), pU.invert();
+        for (const OU of this.children) {
+          const nU = OU.getLocalMatrix();
+          nU.multiplyToRef(pU, nU), nU.multiplyAtIndex(12, UU), nU.multiplyAtIndex(13, jU), nU.multiplyAtIndex(14, eU), OU._markAsDirtyAndDecompose()
         }
-        if (this._markAsDirtyAndDecompose(), TO)
-          for (const HO of this.children) HO.scale(OO, DO, MO, TO)
+        if (this._markAsDirtyAndDecompose(), nU)
+          for (const OU of this.children) OU.scale(UU, jU, eU, nU)
       }
-      setScale(OO) {
-        this._decompose(), this._localScaling.lF(OO), this._markAsDirtyAndCompose()
+      setScale(UU) {
+        this._decompose(), this._localScaling.Ix(UU), this._markAsDirtyAndCompose()
       }
       getScale() {
         return this._decompose(), this._localScaling
       }
-      getScaleToRef(OO) {
-        this._decompose(), OO.lF(this._localScaling)
+      getScaleToRef(UU) {
+        this._decompose(), UU.Ix(this._localScaling)
       }
-      setYawPitchRoll(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          SO = arguments.length > 4 ? arguments[4] : void 0;
-        if (0 === TO) {
-          const IO = qO._TmpQuat;
-          return HO.g.RotationYawPitchRollToRef(OO, DO, MO, IO), void this.setRotationQuaternion(IO, TO, SO)
+      setYawPitchRoll(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          FU = arguments.length > 4 ? arguments[4] : void 0;
+        if (0 === nU) {
+          const pU = VU._TmpQuat;
+          return OU.g.RotationYawPitchRollToRef(UU, jU, eU, pU), void this.setRotationQuaternion(pU, nU, FU)
         }
-        const IO = qO._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(IO, SO)) return;
-        const uO = qO._TmpMats[1];
-        HO.d.RotationYawPitchRollToRef(OO, DO, MO, uO), IO.multiplyToRef(uO, uO), this._rotateWithMatrix(uO, TO, SO)
+        const pU = VU._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(pU, FU)) return;
+        const KU = VU._TmpMats[1];
+        OU.e.RotationYawPitchRollToRef(UU, jU, eU, KU), pU.multiplyToRef(KU, KU), this._rotateWithMatrix(KU, nU, FU)
       }
-      rotate(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          TO = arguments.length > 3 ? arguments[3] : void 0;
-        const SO = qO._TmpMats[0];
-        SO.setTranslationFromFloats(0, 0, 0), HO.d.RotationAxisToRef(OO, DO, SO), this._rotateWithMatrix(SO, MO, TO)
+      rotate(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          nU = arguments.length > 3 ? arguments[3] : void 0;
+        const FU = VU._TmpMats[0];
+        FU.setTranslationFromFloats(0, 0, 0), OU.e.RotationAxisToRef(UU, jU, FU), this._rotateWithMatrix(FU, eU, nU)
       }
-      setAxisAngle(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          TO = arguments.length > 3 ? arguments[3] : void 0;
-        if (0 === MO) {
-          const SO = qO._TmpQuat;
-          return HO.g.RotationAxisToRef(OO, DO, SO), void this.setRotationQuaternion(SO, MO, TO)
+      setAxisAngle(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          nU = arguments.length > 3 ? arguments[3] : void 0;
+        if (0 === eU) {
+          const FU = VU._TmpQuat;
+          return OU.g.RotationAxisToRef(UU, jU, FU), void this.setRotationQuaternion(FU, eU, nU)
         }
-        const SO = qO._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(SO, TO)) return;
-        const IO = qO._TmpMats[1];
-        HO.d.RotationAxisToRef(OO, DO, IO), SO.multiplyToRef(IO, IO), this._rotateWithMatrix(IO, MO, TO)
+        const FU = VU._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(FU, nU)) return;
+        const pU = VU._TmpMats[1];
+        OU.e.RotationAxisToRef(UU, jU, pU), FU.multiplyToRef(pU, pU), this._rotateWithMatrix(pU, eU, nU)
       }
-      setRotation(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        this.setYawPitchRoll(OO.y, OO.x, OO.z, DO, MO)
+      setRotation(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        this.setYawPitchRoll(UU.y, UU.x, UU.z, jU, eU)
       }
-      setRotationQuaternion(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === DO) return this._decompose(), this._localRotation.lF(OO), void this._markAsDirtyAndCompose();
-        const TO = qO._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(TO, MO)) return;
-        const SO = qO._TmpMats[1];
-        HO.d.FromQuaternionToRef(OO, SO), TO.multiplyToRef(SO, SO), this._rotateWithMatrix(SO, DO, MO)
+      setRotationQuaternion(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === jU) return this._decompose(), this._localRotation.Ix(UU), void this._markAsDirtyAndCompose();
+        const nU = VU._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(nU, eU)) return;
+        const FU = VU._TmpMats[1];
+        OU.e.FromQuaternionToRef(UU, FU), nU.multiplyToRef(FU, FU), this._rotateWithMatrix(FU, jU, eU)
       }
-      setRotationMatrix(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === DO) {
-          const TO = qO._TmpQuat;
-          return HO.g.FromRotationMatrixToRef(OO, TO), void this.setRotationQuaternion(TO, DO, MO)
+      setRotationMatrix(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === jU) {
+          const nU = VU._TmpQuat;
+          return OU.g.FromRotationMatrixToRef(UU, nU), void this.setRotationQuaternion(nU, jU, eU)
         }
-        const TO = qO._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(TO, MO)) return;
-        const SO = qO._TmpMats[1];
-        SO.lF(OO), TO.multiplyToRef(OO, SO), this._rotateWithMatrix(SO, DO, MO)
+        const nU = VU._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(nU, eU)) return;
+        const FU = VU._TmpMats[1];
+        FU.Ix(UU), nU.multiplyToRef(UU, FU), this._rotateWithMatrix(FU, jU, eU)
       }
-      _rotateWithMatrix(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        const TO = this.getLocalMatrix(),
-          SO = TO.m[12],
-          HO = TO.m[13],
-          IO = TO.m[14],
-          uO = this.getParent(),
-          kO = qO._TmpMats[3],
-          aO = qO._TmpMats[4];
-        uO && 1 == DO ? (MO ? (kO.lF(MO.getWorldMatrix()), uO.getAbsoluteMatrix().multiplyToRef(kO, kO)) : kO.lF(uO.getAbsoluteMatrix()), aO.lF(kO), aO.invert(), TO.multiplyToRef(kO, TO), TO.multiplyToRef(OO, TO), TO.multiplyToRef(aO, TO)) : 1 == DO && MO ? (kO.lF(MO.getWorldMatrix()), aO.lF(kO), aO.invert(), TO.multiplyToRef(kO, TO), TO.multiplyToRef(OO, TO), TO.multiplyToRef(aO, TO)) : TO.multiplyToRef(OO, TO), TO.setTranslationFromFloats(SO, HO, IO), this._markAsDirtyAndDecompose()
+      _rotateWithMatrix(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        const nU = this.getLocalMatrix(),
+          FU = nU.m[12],
+          OU = nU.m[13],
+          pU = nU.m[14],
+          KU = this.getParent(),
+          TU = VU._TmpMats[3],
+          wU = VU._TmpMats[4];
+        KU && 1 == jU ? (eU ? (TU.Ix(eU.getWorldMatrix()), KU.getAbsoluteMatrix().multiplyToRef(TU, TU)) : TU.Ix(KU.getAbsoluteMatrix()), wU.Ix(TU), wU.invert(), nU.multiplyToRef(TU, nU), nU.multiplyToRef(UU, nU), nU.multiplyToRef(wU, nU)) : 1 == jU && eU ? (TU.Ix(eU.getWorldMatrix()), wU.Ix(TU), wU.invert(), nU.multiplyToRef(TU, nU), nU.multiplyToRef(UU, nU), nU.multiplyToRef(wU, nU)) : nU.multiplyToRef(UU, nU), nU.setTranslationFromFloats(FU, OU, pU), this._markAsDirtyAndDecompose()
       }
-      _getAbsoluteInverseMatrixUnscaledToRef(OO, DO) {
-        const MO = qO._TmpMats[2];
-        return OO.lF(this.getAbsoluteMatrix()), DO ? (OO.multiplyToRef(DO.getWorldMatrix(), OO), HO.d.ScalingToRef(DO.yL.x, DO.yL.y, DO.yL.z, MO)) : HO.d.IdentityToRef(MO), OO.invert(), !isNaN(OO.m[0]) && (MO.multiplyAtIndex(0, this._scalingDeterminant), OO.multiplyToRef(MO, OO), !0)
+      _getAbsoluteInverseMatrixUnscaledToRef(UU, jU) {
+        const eU = VU._TmpMats[2];
+        return UU.Ix(this.getAbsoluteMatrix()), jU ? (UU.multiplyToRef(jU.getWorldMatrix(), UU), OU.e.ScalingToRef(jU.Iu.x, jU.Iu.y, jU.Iu.z, eU)) : OU.e.IdentityToRef(eU), UU.invert(), !isNaN(UU.m[0]) && (eU.multiplyAtIndex(0, this._scalingDeterminant), UU.multiplyToRef(eU, UU), !0)
       }
-      gC() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.p.Zero();
-        return this.getPositionToRef(OO, DO, MO), MO
+      jR() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.s.Zero();
+        return this.getPositionToRef(UU, jU, eU), eU
       }
       getPositionToRef() {
-        let OO = arguments.length > 1 ? arguments[1] : void 0,
-          DO = arguments.length > 2 ? arguments[2] : void 0;
+        let UU = arguments.length > 1 ? arguments[1] : void 0,
+          jU = arguments.length > 2 ? arguments[2] : void 0;
         if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) {
-          const OO = this.getLocalMatrix();
-          DO.x = OO.m[12], DO.y = OO.m[13], DO.z = OO.m[14]
+          const UU = this.getLocalMatrix();
+          jU.x = UU.m[12], jU.y = UU.m[13], jU.z = UU.m[14]
         } else {
-          const MO = qO._TmpMats[0].lF(this.getAbsoluteMatrix());
-          OO && MO.multiplyToRef(OO.getWorldMatrix(), MO), DO.x = MO.m[12], DO.y = MO.m[13], DO.z = MO.m[14]
+          const eU = VU._TmpMats[0].Ix(this.getAbsoluteMatrix());
+          UU && eU.multiplyToRef(UU.getWorldMatrix(), eU), jU.x = eU.m[12], jU.y = eU.m[13], jU.z = eU.m[14]
         }
       }
       getAbsolutePosition() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        const DO = HO.p.Zero();
-        return this.getPositionToRef(1, OO, DO), DO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        const jU = OU.s.Zero();
+        return this.getPositionToRef(1, UU, jU), jU
       }
-      getAbsolutePositionToRef(OO, DO) {
-        this.getPositionToRef(1, OO, DO)
+      getAbsolutePositionToRef(UU, jU) {
+        this.getPositionToRef(1, UU, jU)
       }
       computeAbsoluteMatrices() {
         if (this._compose(), this.parent) this._localMatrix.multiplyToRef(this.parent._absoluteMatrix, this._absoluteMatrix);
         else {
-          this._absoluteMatrix.lF(this._localMatrix);
-          const OO = this._skeleton.getPoseMatrix();
-          OO && this._absoluteMatrix.multiplyToRef(OO, this._absoluteMatrix)
+          this._absoluteMatrix.Ix(this._localMatrix);
+          const UU = this._skeleton.getPoseMatrix();
+          UU && this._absoluteMatrix.multiplyToRef(UU, this._absoluteMatrix)
         }
-        const OO = this.children,
-          DO = OO.length;
-        for (let MO = 0; MO < DO; MO++) OO[MO].computeAbsoluteMatrices()
+        const UU = this.children,
+          jU = UU.length;
+        for (let eU = 0; eU < jU; eU++) UU[eU].computeAbsoluteMatrices()
       }
       computeAbsoluteTransforms() {
         this.computeAbsoluteMatrices()
       }
-      fTO(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.p.Zero();
-        return this.getDirectionToRef(OO, DO, MO), MO
+      QnU(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.s.Zero();
+        return this.getDirectionToRef(UU, jU, eU), eU
       }
-      getDirectionToRef(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        const TO = qO._TmpMats[0].lF(this.getAbsoluteMatrix());
-        DO && TO.multiplyToRef(DO.getWorldMatrix(), TO), HO.p.TransformNormalToRef(OO, TO, MO), MO.normalize()
+      getDirectionToRef(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        const nU = VU._TmpMats[0].Ix(this.getAbsoluteMatrix());
+        jU && nU.multiplyToRef(jU.getWorldMatrix(), nU), OU.s.TransformNormalToRef(UU, nU, eU), eU.normalize()
       }
       getRotation() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.p.Zero();
-        return this.getRotationToRef(OO, DO, MO), MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.s.Zero();
+        return this.getRotationToRef(UU, jU, eU), eU
       }
       getRotationToRef() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        const TO = qO._TmpQuat;
-        this.getRotationQuaternionToRef(OO, DO, TO), TO.toEulerAnglesToRef(MO)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        const nU = VU._TmpQuat;
+        this.getRotationQuaternionToRef(UU, jU, nU), nU.toEulerAnglesToRef(eU)
       }
       getRotationQuaternion() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.g.Identity();
-        return this.getRotationQuaternionToRef(OO, DO, MO), MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.g.Identity();
+        return this.getRotationQuaternionToRef(UU, jU, eU), eU
       }
       getRotationQuaternionToRef() {
-        let OO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          DO = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), DO.lF(this._localRotation);
+        let UU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          jU = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), jU.Ix(this._localRotation);
         else {
-          const MO = qO._TmpMats[0],
-            TO = this.getAbsoluteMatrix();
-          OO ? TO.multiplyToRef(OO.getWorldMatrix(), MO) : MO.lF(TO), MO.multiplyAtIndex(0, this._scalingDeterminant), MO.multiplyAtIndex(1, this._scalingDeterminant), MO.multiplyAtIndex(2, this._scalingDeterminant), MO.decompose(void 0, DO, void 0)
+          const eU = VU._TmpMats[0],
+            nU = this.getAbsoluteMatrix();
+          UU ? nU.multiplyToRef(UU.getWorldMatrix(), eU) : eU.Ix(nU), eU.multiplyAtIndex(0, this._scalingDeterminant), eU.multiplyAtIndex(1, this._scalingDeterminant), eU.multiplyAtIndex(2, this._scalingDeterminant), eU.decompose(void 0, jU, void 0)
         }
       }
       getRotationMatrix() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 ? arguments[1] : void 0;
-        const MO = HO.d.Identity();
-        return this.getRotationMatrixToRef(OO, DO, MO), MO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jU = arguments.length > 1 ? arguments[1] : void 0;
+        const eU = OU.e.Identity();
+        return this.getRotationMatrixToRef(UU, jU, eU), eU
       }
       getRotationMatrixToRef() {
-        let OO = arguments.length > 1 ? arguments[1] : void 0,
-          DO = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(DO);
+        let UU = arguments.length > 1 ? arguments[1] : void 0,
+          jU = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(jU);
         else {
-          const MO = qO._TmpMats[0],
-            TO = this.getAbsoluteMatrix();
-          OO ? TO.multiplyToRef(OO.getWorldMatrix(), MO) : MO.lF(TO), MO.multiplyAtIndex(0, this._scalingDeterminant), MO.multiplyAtIndex(1, this._scalingDeterminant), MO.multiplyAtIndex(2, this._scalingDeterminant), MO.getRotationMatrixToRef(DO)
+          const eU = VU._TmpMats[0],
+            nU = this.getAbsoluteMatrix();
+          UU ? nU.multiplyToRef(UU.getWorldMatrix(), eU) : eU.Ix(nU), eU.multiplyAtIndex(0, this._scalingDeterminant), eU.multiplyAtIndex(1, this._scalingDeterminant), eU.multiplyAtIndex(2, this._scalingDeterminant), eU.getRotationMatrixToRef(jU)
         }
       }
-      getAbsolutePositionFromLocal(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.p.Zero();
-        return this.getAbsolutePositionFromLocalToRef(OO, DO, MO), MO
+      getAbsolutePositionFromLocal(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.s.Zero();
+        return this.getAbsolutePositionFromLocalToRef(UU, jU, eU), eU
       }
-      getAbsolutePositionFromLocalToRef(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        const TO = qO._TmpMats[0].lF(this.getAbsoluteMatrix());
-        DO && TO.multiplyToRef(DO.getWorldMatrix(), TO), HO.p.TransformCoordinatesToRef(OO, TO, MO)
+      getAbsolutePositionFromLocalToRef(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        const nU = VU._TmpMats[0].Ix(this.getAbsoluteMatrix());
+        jU && nU.multiplyToRef(jU.getWorldMatrix(), nU), OU.s.TransformCoordinatesToRef(UU, nU, eU)
       }
-      getLocalPositionFromAbsolute(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const MO = HO.p.Zero();
-        return this.getLocalPositionFromAbsoluteToRef(OO, DO, MO), MO
+      getLocalPositionFromAbsolute(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const eU = OU.s.Zero();
+        return this.getLocalPositionFromAbsoluteToRef(UU, jU, eU), eU
       }
-      getLocalPositionFromAbsoluteToRef(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        const TO = qO._TmpMats[0].lF(this.getAbsoluteMatrix());
-        DO && TO.multiplyToRef(DO.getWorldMatrix(), TO), TO.invert(), HO.p.TransformCoordinatesToRef(OO, TO, MO)
+      getLocalPositionFromAbsoluteToRef(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        const nU = VU._TmpMats[0].Ix(this.getAbsoluteMatrix());
+        jU && nU.multiplyToRef(jU.getWorldMatrix(), nU), nU.invert(), OU.s.TransformCoordinatesToRef(UU, nU, eU)
       }
       setCurrentPoseAsRest() {
         this.setRestMatrix(this.getLocalMatrix())
       }
       dispose() {
         this._linkedTransformNode = null;
-        const OO = this._skeleton.bones.indexOf(this);
-        if (-1 !== OO && this._skeleton.bones.splice(OO, 1), this._parentNode && this._parentNode.children) {
-          const OO = this._parentNode.children,
-            DO = OO.indexOf(this); - 1 !== DO && OO.splice(DO, 1)
+        const UU = this._skeleton.bones.indexOf(this);
+        if (-1 !== UU && this._skeleton.bones.splice(UU, 1), this._parentNode && this._parentNode.children) {
+          const UU = this._parentNode.children,
+            jU = UU.indexOf(this); - 1 !== jU && UU.splice(jU, 1)
         }
         super.dispose()
       }
     }
-    qO._TmpVecs = (0, NO.b)(2, HO.p.Zero), qO._TmpQuat = HO.g.Identity(), qO._TmpMats = (0, NO.b)(5, HO.d.Identity), (fO = qO.prototype).copyAnimationRange ?? (fO.copyAnimationRange = (0, dO.h)("Bone", "copyAnimationRange"));
-    var hO = MO(43316);
-    let rO = !1;
-    var cO = MO(43155),
-      JO = MO(43566),
-      BO = MO(43580),
-      mO = MO(43571),
-      FO = MO(43346);
+    VU._TmpVecs = (0, IU.b)(2, OU.s.Zero), VU._TmpQuat = OU.g.Identity(), VU._TmpMats = (0, IU.b)(5, OU.e.Identity), (YU = VU.prototype).copyAnimationRange ?? (YU.copyAnimationRange = (0, hU.j)("Bone", "copyAnimationRange"));
+    var yU = eU(43666);
+    let iU = !1;
+    var gU = eU(43522),
+      QU = eU(43900),
+      CU = eU(43910),
+      mU = eU(43907),
+      kU = eU(43712);
 
-    function tO(OO, DO) {
-      const MO = (0, zO.s)(0, 1);
-      QO.e.LerpToRef(DO.color1, DO.color2, MO, OO.color)
+    function sU(UU, jU) {
+      const eU = (0, lU.u)(0, 1);
+      qU.g.LerpToRef(jU.color1, jU.color2, eU, UU.color)
     }
 
-    function oO(OO, DO) {
-      DO.colorDead.subtractToRef(OO.color, DO._colorDiff), DO._colorDiff.scaleToRef(1 / OO.lifeTime, OO.colorStep)
+    function bU(UU, jU) {
+      jU.colorDead.subtractToRef(UU.color, jU._colorDiff), jU._colorDiff.scaleToRef(1 / UU.lifeTime, UU.colorStep)
     }
 
-    function vO(OO, DO) {
-      OO._properties.currentColorGradient = DO._colorGradients[0], OO._properties.currentColorGradient.getColorToRef(OO.color), OO._properties.currentColor1.lF(OO.color), DO._colorGradients.length > 1 ? DO._colorGradients[1].getColorToRef(OO._properties.currentColor2) : OO._properties.currentColor2.lF(OO.color)
+    function MU(UU, jU) {
+      UU._properties.currentColorGradient = jU._colorGradients[0], UU._properties.currentColorGradient.getColorToRef(UU.color), UU._properties.currentColor1.Ix(UU.color), jU._colorGradients.length > 1 ? jU._colorGradients[1].getColorToRef(UU._properties.currentColor2) : UU._properties.currentColor2.Ix(UU.color)
     }
 
-    function VO(OO, DO) {
-      const MO = DO._colorGradients;
-      TO.m.GetCurrentGradient(DO._ratio, MO, ((DO, MO, TO) => {
-        DO !== OO._properties.currentColorGradient && (OO._properties.currentColor1.lF(OO._properties.currentColor2), MO.getColorToRef(OO._properties.currentColor2), OO._properties.currentColorGradient = DO), QO.e.LerpToRef(OO._properties.currentColor1, OO._properties.currentColor2, TO, OO.color), OO.color.a < 0 && (OO.color.a = 0)
+    function xU(UU, jU) {
+      const eU = jU._colorGradients;
+      nU.i.GetCurrentGradient(jU._ratio, eU, ((jU, eU, nU) => {
+        jU !== UU._properties.currentColorGradient && (UU._properties.currentColor1.Ix(UU._properties.currentColor2), eU.getColorToRef(UU._properties.currentColor2), UU._properties.currentColorGradient = jU), qU.g.LerpToRef(UU._properties.currentColor1, UU._properties.currentColor2, nU, UU.color), UU.color.a < 0 && (UU.color.a = 0)
       }))
     }
 
-    function bO(OO, DO) {
-      OO.colorStep.scaleToRef(DO._scaledUpdateSpeed, DO._scaledColorStep), OO.color.addInPlace(DO._scaledColorStep), OO.color.a < 0 && (OO.color.a = 0)
+    function vU(UU, jU) {
+      UU.colorStep.scaleToRef(jU._scaledUpdateSpeed, jU._scaledColorStep), UU.color.addInPlace(jU._scaledColorStep), UU.color.a < 0 && (UU.color.a = 0)
     }
 
-    function GO(OO, DO) {
-      TO.m.GetCurrentGradient(DO._ratio, DO._angularSpeedGradients, ((DO, MO, TO) => {
-        DO !== OO._properties.currentAngularSpeedGradient && (OO._properties.currentAngularSpeed1 = OO._properties.currentAngularSpeed2, OO._properties.currentAngularSpeed2 = MO.getFactor(), OO._properties.currentAngularSpeedGradient = DO), OO.angularSpeed = (0, zO.l)(OO._properties.currentAngularSpeed1, OO._properties.currentAngularSpeed2, TO)
+    function PU(UU, jU) {
+      nU.i.GetCurrentGradient(jU._ratio, jU._angularSpeedGradients, ((jU, eU, nU) => {
+        jU !== UU._properties.currentAngularSpeedGradient && (UU._properties.currentAngularSpeed1 = UU._properties.currentAngularSpeed2, UU._properties.currentAngularSpeed2 = eU.getFactor(), UU._properties.currentAngularSpeedGradient = jU), UU.angularSpeed = (0, lU.p)(UU._properties.currentAngularSpeed1, UU._properties.currentAngularSpeed2, nU)
       }))
     }
 
-    function nO(OO, DO) {
-      OO.angle += OO.angularSpeed * DO._scaledUpdateSpeed
+    function dU(UU, jU) {
+      UU.angle += UU.angularSpeed * jU._scaledUpdateSpeed
     }
 
-    function OD(OO, DO) {
-      DO.particleEmitterType.startDirectionFunction(DO._emitterWorldMatrix, OO.direction, OO, DO.isLocal, DO._emitterInverseWorldMatrix)
+    function Uj(UU, jU) {
+      jU.particleEmitterType.startDirectionFunction(jU._emitterWorldMatrix, UU.direction, UU, jU.isLocal, jU._emitterInverseWorldMatrix)
     }
 
-    function DD(OO, DO) {
-      DO.startDirectionFunction(DO._emitterWorldMatrix, OO.direction, OO, DO.isLocal)
+    function jj(UU, jU) {
+      jU.startDirectionFunction(jU._emitterWorldMatrix, UU.direction, UU, jU.isLocal)
     }
 
-    function MD(OO, DO) {
-      OO._properties.currentVelocityGradient = DO._velocityGradients[0], OO._properties.currentVelocity1 = OO._properties.currentVelocityGradient.getFactor(), DO._velocityGradients.length > 1 ? OO._properties.currentVelocity2 = DO._velocityGradients[1].getFactor() : OO._properties.currentVelocity2 = OO._properties.currentVelocity1
+    function ej(UU, jU) {
+      UU._properties.currentVelocityGradient = jU._velocityGradients[0], UU._properties.currentVelocity1 = UU._properties.currentVelocityGradient.getFactor(), jU._velocityGradients.length > 1 ? UU._properties.currentVelocity2 = jU._velocityGradients[1].getFactor() : UU._properties.currentVelocity2 = UU._properties.currentVelocity1
     }
 
-    function TD(OO, DO) {
-      OO._properties.currentLimitVelocityGradient = DO._limitVelocityGradients[0], OO._properties.currentLimitVelocity1 = OO._properties.currentLimitVelocityGradient.getFactor(), DO._limitVelocityGradients.length > 1 ? OO._properties.currentLimitVelocity2 = DO._limitVelocityGradients[1].getFactor() : OO._properties.currentLimitVelocity2 = OO._properties.currentLimitVelocity1
+    function nj(UU, jU) {
+      UU._properties.currentLimitVelocityGradient = jU._limitVelocityGradients[0], UU._properties.currentLimitVelocity1 = UU._properties.currentLimitVelocityGradient.getFactor(), jU._limitVelocityGradients.length > 1 ? UU._properties.currentLimitVelocity2 = jU._limitVelocityGradients[1].getFactor() : UU._properties.currentLimitVelocity2 = UU._properties.currentLimitVelocity1
     }
 
-    function SD(OO, DO) {
-      TO.m.GetCurrentGradient(DO._ratio, DO._velocityGradients, ((DO, MO, TO) => {
-        DO !== OO._properties.currentVelocityGradient && (OO._properties.currentVelocity1 = OO._properties.currentVelocity2, OO._properties.currentVelocity2 = MO.getFactor(), OO._properties.currentVelocityGradient = DO), OO._properties.directionScale *= (0, zO.l)(OO._properties.currentVelocity1, OO._properties.currentVelocity2, TO)
+    function Fj(UU, jU) {
+      nU.i.GetCurrentGradient(jU._ratio, jU._velocityGradients, ((jU, eU, nU) => {
+        jU !== UU._properties.currentVelocityGradient && (UU._properties.currentVelocity1 = UU._properties.currentVelocity2, UU._properties.currentVelocity2 = eU.getFactor(), UU._properties.currentVelocityGradient = jU), UU._properties.directionScale *= (0, lU.p)(UU._properties.currentVelocity1, UU._properties.currentVelocity2, nU)
       }))
     }
 
-    function HD(OO, DO) {
-      TO.m.GetCurrentGradient(DO._ratio, DO._limitVelocityGradients, ((MO, TO, SO) => {
-        MO !== OO._properties.currentLimitVelocityGradient && (OO._properties.currentLimitVelocity1 = OO._properties.currentLimitVelocity2, OO._properties.currentLimitVelocity2 = TO.getFactor(), OO._properties.currentLimitVelocityGradient = MO);
-        const HO = (0, zO.l)(OO._properties.currentLimitVelocity1, OO._properties.currentLimitVelocity2, SO);
-        OO.direction.length() > HO && OO.direction.scaleInPlace(DO.limitVelocityDamping)
+    function Oj(UU, jU) {
+      nU.i.GetCurrentGradient(jU._ratio, jU._limitVelocityGradients, ((eU, nU, FU) => {
+        eU !== UU._properties.currentLimitVelocityGradient && (UU._properties.currentLimitVelocity1 = UU._properties.currentLimitVelocity2, UU._properties.currentLimitVelocity2 = nU.getFactor(), UU._properties.currentLimitVelocityGradient = eU);
+        const OU = (0, lU.p)(UU._properties.currentLimitVelocity1, UU._properties.currentLimitVelocity2, FU);
+        UU.direction.length() > OU && UU.direction.scaleInPlace(jU.limitVelocityDamping)
       }))
     }
 
-    function ID(OO) {
-      OO.direction.scaleToRef(OO._properties.directionScale, OO._properties.scaledDirection)
+    function pj(UU) {
+      UU.direction.scaleToRef(UU._properties.directionScale, UU._properties.scaledDirection)
     }
 
-    function uD(OO, DO) {
-      DO.particleEmitterType.startPositionFunction(DO._emitterWorldMatrix, OO.position, OO, DO.isLocal)
+    function Kj(UU, jU) {
+      jU.particleEmitterType.startPositionFunction(jU._emitterWorldMatrix, UU.position, UU, jU.isLocal)
     }
 
-    function kD(OO, DO) {
-      DO.startPositionFunction(DO._emitterWorldMatrix, OO.position, OO, DO.isLocal)
+    function Tj(UU, jU) {
+      jU.startPositionFunction(jU._emitterWorldMatrix, UU.position, UU, jU.isLocal)
     }
 
-    function aD(OO, DO) {
-      OO._properties.localPosition ? OO._properties.localPosition.lF(OO.position) : OO._properties.localPosition = OO.position.clone(), HO.p.TransformCoordinatesToRef(OO._properties.localPosition, DO._emitterWorldMatrix, OO.position)
+    function wj(UU, jU) {
+      UU._properties.localPosition ? UU._properties.localPosition.Ix(UU.position) : UU._properties.localPosition = UU.position.clone(), OU.s.TransformCoordinatesToRef(UU._properties.localPosition, jU._emitterWorldMatrix, UU.position)
     }
 
-    function QD(OO, DO) {
-      DO.isLocal && OO._properties.localPosition ? (OO._properties.localPosition.addInPlace(OO._properties.scaledDirection), HO.p.TransformCoordinatesToRef(OO._properties.localPosition, DO._emitterWorldMatrix, OO.position)) : OO.position.addInPlace(OO._properties.scaledDirection)
+    function qj(UU, jU) {
+      jU.isLocal && UU._properties.localPosition ? (UU._properties.localPosition.addInPlace(UU._properties.scaledDirection), OU.s.TransformCoordinatesToRef(UU._properties.localPosition, jU._emitterWorldMatrix, UU.position)) : UU.position.addInPlace(UU._properties.scaledDirection)
     }
 
-    function LD(OO, DO) {
-      OO._properties.currentDragGradient = DO._dragGradients[0], OO._properties.currentDrag1 = OO._properties.currentDragGradient.getFactor(), DO._dragGradients.length > 1 ? OO._properties.currentDrag2 = DO._dragGradients[1].getFactor() : OO._properties.currentDrag2 = OO._properties.currentDrag1
+    function uj(UU, jU) {
+      UU._properties.currentDragGradient = jU._dragGradients[0], UU._properties.currentDrag1 = UU._properties.currentDragGradient.getFactor(), jU._dragGradients.length > 1 ? UU._properties.currentDrag2 = jU._dragGradients[1].getFactor() : UU._properties.currentDrag2 = UU._properties.currentDrag1
     }
 
-    function gD(OO, DO) {
-      TO.m.GetCurrentGradient(DO._ratio, DO._dragGradients, ((DO, MO, TO) => {
-        DO !== OO._properties.currentDragGradient && (OO._properties.currentDrag1 = OO._properties.currentDrag2, OO._properties.currentDrag2 = MO.getFactor(), OO._properties.currentDragGradient = DO);
-        const SO = (0, zO.l)(OO._properties.currentDrag1, OO._properties.currentDrag2, TO);
-        OO._properties.scaledDirection.scaleInPlace(1 - SO)
+    function Aj(UU, jU) {
+      nU.i.GetCurrentGradient(jU._ratio, jU._dragGradients, ((jU, eU, nU) => {
+        jU !== UU._properties.currentDragGradient && (UU._properties.currentDrag1 = UU._properties.currentDrag2, UU._properties.currentDrag2 = eU.getFactor(), UU._properties.currentDragGradient = jU);
+        const FU = (0, lU.p)(UU._properties.currentDrag1, UU._properties.currentDrag2, nU);
+        UU._properties.scaledDirection.scaleInPlace(1 - FU)
       }))
     }
 
-    function zD(OO, DO) {
-      OO._properties.randomNoiseCoordinates1 && OO._properties.randomNoiseCoordinates2 ? (OO._properties.randomNoiseCoordinates1.EMO(Math.random(), Math.random(), Math.random()), OO._properties.randomNoiseCoordinates2.EMO(Math.random(), Math.random(), Math.random())) : (OO._properties.randomNoiseCoordinates1 = new HO.p(Math.random(), Math.random(), Math.random()), OO._properties.randomNoiseCoordinates2 = new HO.p(Math.random(), Math.random(), Math.random()))
+    function lj(UU, jU) {
+      UU._properties.randomNoiseCoordinates1 && UU._properties.randomNoiseCoordinates2 ? (UU._properties.randomNoiseCoordinates1.ceU(Math.random(), Math.random(), Math.random()), UU._properties.randomNoiseCoordinates2.ceU(Math.random(), Math.random(), Math.random())) : (UU._properties.randomNoiseCoordinates1 = new OU.s(Math.random(), Math.random(), Math.random()), UU._properties.randomNoiseCoordinates2 = new OU.s(Math.random(), Math.random(), Math.random()))
     }
 
-    function ED(OO, DO) {
-      const MO = DO._noiseTextureData,
-        TO = DO._noiseTextureSize;
-      if (MO && TO && OO._properties.randomNoiseCoordinates1 && OO._properties.randomNoiseCoordinates2) {
-        const SO = DO._fetchR(OO._properties.randomNoiseCoordinates1.x, OO._properties.randomNoiseCoordinates1.y, TO.width, TO.height, MO),
-          IO = DO._fetchR(OO._properties.randomNoiseCoordinates1.z, OO._properties.randomNoiseCoordinates2.x, TO.width, TO.height, MO),
-          uO = DO._fetchR(OO._properties.randomNoiseCoordinates2.y, OO._properties.randomNoiseCoordinates2.z, TO.width, TO.height, MO),
-          kO = HO.i.rK[0],
-          aO = HO.i.rK[1];
-        kO.EMO((2 * SO - 1) * DO.noiseStrength.x, (2 * IO - 1) * DO.noiseStrength.y, (2 * uO - 1) * DO.noiseStrength.z), kO.scaleToRef(DO._tempScaledUpdateSpeed, aO), OO.direction.addInPlace(aO)
+    function Jj(UU, jU) {
+      const eU = jU._noiseTextureData,
+        nU = jU._noiseTextureSize;
+      if (eU && nU && UU._properties.randomNoiseCoordinates1 && UU._properties.randomNoiseCoordinates2) {
+        const FU = jU._fetchR(UU._properties.randomNoiseCoordinates1.x, UU._properties.randomNoiseCoordinates1.y, nU.width, nU.height, eU),
+          pU = jU._fetchR(UU._properties.randomNoiseCoordinates1.z, UU._properties.randomNoiseCoordinates2.x, nU.width, nU.height, eU),
+          KU = jU._fetchR(UU._properties.randomNoiseCoordinates2.y, UU._properties.randomNoiseCoordinates2.z, nU.width, nU.height, eU),
+          TU = OU.n.mN[0],
+          wU = OU.n.mN[1];
+        TU.ceU((2 * FU - 1) * jU.noiseStrength.x, (2 * pU - 1) * jU.noiseStrength.y, (2 * KU - 1) * jU.noiseStrength.z), TU.scaleToRef(jU._tempScaledUpdateSpeed, wU), UU.direction.addInPlace(wU)
       }
     }
 
-    function PD(OO, DO) {
-      DO.gravity.scaleToRef(DO._tempScaledUpdateSpeed, DO._scaledGravity), OO.direction.addInPlace(DO._scaledGravity)
+    function Wj(UU, jU) {
+      jU.gravity.scaleToRef(jU._tempScaledUpdateSpeed, jU._scaledGravity), UU.direction.addInPlace(jU._scaledGravity)
     }
 
-    function xD(OO, DO) {
-      OO.size = (0, zO.s)(DO.minSize, DO.maxSize), OO.scale.EMO((0, zO.s)(DO.minScaleX, DO.maxScaleX), (0, zO.s)(DO.minScaleY, DO.maxScaleY))
+    function aj(UU, jU) {
+      UU.size = (0, lU.u)(jU.minSize, jU.maxSize), UU.scale.ceU((0, lU.u)(jU.minScaleX, jU.maxScaleX), (0, lU.u)(jU.minScaleY, jU.maxScaleY))
     }
 
-    function XD(OO, DO) {
-      OO._properties.currentSizeGradient = DO._sizeGradients[0], OO._properties.currentSize1 = OO._properties.currentSizeGradient.getFactor(), OO.size = OO._properties.currentSize1, DO._sizeGradients.length > 1 ? OO._properties.currentSize2 = DO._sizeGradients[1].getFactor() : OO._properties.currentSize2 = OO._properties.currentSize1, OO.scale.EMO((0, zO.s)(DO.minScaleX, DO.maxScaleX), (0, zO.s)(DO.minScaleY, DO.maxScaleY))
+    function zj(UU, jU) {
+      UU._properties.currentSizeGradient = jU._sizeGradients[0], UU._properties.currentSize1 = UU._properties.currentSizeGradient.getFactor(), UU.size = UU._properties.currentSize1, jU._sizeGradients.length > 1 ? UU._properties.currentSize2 = jU._sizeGradients[1].getFactor() : UU._properties.currentSize2 = UU._properties.currentSize1, UU.scale.ceU((0, lU.u)(jU.minScaleX, jU.maxScaleX), (0, lU.u)(jU.minScaleY, jU.maxScaleY))
     }
 
-    function pD(OO, DO) {
-      const MO = DO._actualFrame / DO.targetStopDuration;
-      TO.m.GetCurrentGradient(MO, DO._startSizeGradients, ((MO, TO, SO) => {
-        MO !== DO._currentStartSizeGradient && (DO._currentStartSize1 = DO._currentStartSize2, DO._currentStartSize2 = TO.getFactor(), DO._currentStartSizeGradient = MO);
-        const HO = (0, zO.l)(DO._currentStartSize1, DO._currentStartSize2, SO);
-        OO.scale.scaleInPlace(HO)
+    function fj(UU, jU) {
+      const eU = jU._actualFrame / jU.targetStopDuration;
+      nU.i.GetCurrentGradient(eU, jU._startSizeGradients, ((eU, nU, FU) => {
+        eU !== jU._currentStartSizeGradient && (jU._currentStartSize1 = jU._currentStartSize2, jU._currentStartSize2 = nU.getFactor(), jU._currentStartSizeGradient = eU);
+        const OU = (0, lU.p)(jU._currentStartSize1, jU._currentStartSize2, FU);
+        UU.scale.scaleInPlace(OU)
       }))
     }
 
-    function wD(OO, DO) {
-      TO.m.GetCurrentGradient(DO._ratio, DO._sizeGradients, ((DO, MO, TO) => {
-        DO !== OO._properties.currentSizeGradient && (OO._properties.currentSize1 = OO._properties.currentSize2, OO._properties.currentSize2 = MO.getFactor(), OO._properties.currentSizeGradient = DO), OO.size = (0, zO.l)(OO._properties.currentSize1, OO._properties.currentSize2, TO)
+    function tj(UU, jU) {
+      nU.i.GetCurrentGradient(jU._ratio, jU._sizeGradients, ((jU, eU, nU) => {
+        jU !== UU._properties.currentSizeGradient && (UU._properties.currentSize1 = UU._properties.currentSize2, UU._properties.currentSize2 = eU.getFactor(), UU._properties.currentSizeGradient = jU), UU.size = (0, lU.p)(UU._properties.currentSize1, UU._properties.currentSize2, nU)
       }))
     }
 
-    function CD(OO, DO) {
-      OO.remapData = new HO.q(0, 1, 0, 1)
+    function Hj(UU, jU) {
+      UU.remapData = new OU.t(0, 1, 0, 1)
     }
 
-    function ZD(OO, DO) {
-      DO._colorRemapGradients && DO._colorRemapGradients.length > 0 && TO.m.GetCurrentGradient(DO._ratio, DO._colorRemapGradients, ((DO, MO, TO) => {
-        const SO = (0, zO.l)(DO.factor1, MO.factor1, TO),
-          HO = (0, zO.l)(DO.factor2, MO.factor2, TO);
-        OO.remapData.x = SO, OO.remapData.y = HO - SO
-      })), DO._alphaRemapGradients && DO._alphaRemapGradients.length > 0 && TO.m.GetCurrentGradient(DO._ratio, DO._alphaRemapGradients, ((DO, MO, TO) => {
-        const SO = (0, zO.l)(DO.factor1, MO.factor1, TO),
-          HO = (0, zO.l)(DO.factor2, MO.factor2, TO);
-        OO.remapData.z = SO, OO.remapData.w = HO - SO
+    function Dj(UU, jU) {
+      jU._colorRemapGradients && jU._colorRemapGradients.length > 0 && nU.i.GetCurrentGradient(jU._ratio, jU._colorRemapGradients, ((jU, eU, nU) => {
+        const FU = (0, lU.p)(jU.factor1, eU.factor1, nU),
+          OU = (0, lU.p)(jU.factor2, eU.factor2, nU);
+        UU.remapData.x = FU, UU.remapData.y = OU - FU
+      })), jU._alphaRemapGradients && jU._alphaRemapGradients.length > 0 && nU.i.GetCurrentGradient(jU._ratio, jU._alphaRemapGradients, ((jU, eU, nU) => {
+        const FU = (0, lU.p)(jU.factor1, eU.factor1, nU),
+          OU = (0, lU.p)(jU.factor2, eU.factor2, nU);
+        UU.remapData.z = FU, UU.remapData.w = OU - FU
       }))
     }
 
-    function KD(OO, DO) {
-      const MO = (0, zO.e)(DO._actualFrame / DO.targetStopDuration);
-      TO.m.GetCurrentGradient(MO, DO._lifeTimeGradients, ((DO, TO) => {
-        const SO = DO,
-          HO = TO,
-          IO = SO.getFactor(),
-          uO = HO.getFactor(),
-          kO = (MO - SO.gradient) / (HO.gradient - SO.gradient);
-        OO.lifeTime = (0, zO.l)(IO, uO, kO)
-      })), DO._emitPower = (0, zO.s)(DO.minEmitPower, DO.maxEmitPower)
+    function Rj(UU, jU) {
+      const eU = (0, lU.e)(jU._actualFrame / jU.targetStopDuration);
+      nU.i.GetCurrentGradient(eU, jU._lifeTimeGradients, ((jU, nU) => {
+        const FU = jU,
+          OU = nU,
+          pU = FU.getFactor(),
+          KU = OU.getFactor(),
+          TU = (eU - FU.gradient) / (OU.gradient - FU.gradient);
+        UU.lifeTime = (0, lU.p)(pU, KU, TU)
+      })), jU._emitPower = (0, lU.u)(jU.minEmitPower, jU.maxEmitPower)
     }
 
-    function UD(OO, DO) {
-      OO.lifeTime = (0, zO.s)(DO.minLifeTime, DO.maxLifeTime), DO._emitPower = (0, zO.s)(DO.minEmitPower, DO.maxEmitPower)
+    function Lj(UU, jU) {
+      UU.lifeTime = (0, lU.u)(jU.minLifeTime, jU.maxLifeTime), jU._emitPower = (0, lU.u)(jU.minEmitPower, jU.maxEmitPower)
     }
 
-    function sD(OO, DO) {
-      0 === DO._emitPower ? (OO._properties.initialDirection ? OO._properties.initialDirection.lF(OO.direction) : OO._properties.initialDirection = OO.direction.clone(), OO.direction.set(0, 0, 0)) : (OO._properties.initialDirection = null, OO.direction.scaleInPlace(DO._emitPower)), OO.direction.addInPlace(DO._inheritedVelocityOffset)
+    function Sj(UU, jU) {
+      0 === jU._emitPower ? (UU._properties.initialDirection ? UU._properties.initialDirection.Ix(UU.direction) : UU._properties.initialDirection = UU.direction.clone(), UU.direction.set(0, 0, 0)) : (UU._properties.initialDirection = null, UU.direction.scaleInPlace(jU._emitPower)), UU.direction.addInPlace(jU._inheritedVelocityOffset)
     }
 
-    function AD(OO, DO) {
-      OO.angularSpeed = (0, zO.s)(DO.minAngularSpeed, DO.maxAngularSpeed), OO.angle = (0, zO.s)(DO.minInitialRotation, DO.maxInitialRotation)
+    function cj(UU, jU) {
+      UU.angularSpeed = (0, lU.u)(jU.minAngularSpeed, jU.maxAngularSpeed), UU.angle = (0, lU.u)(jU.minInitialRotation, jU.maxInitialRotation)
     }
 
-    function RD(OO, DO) {
-      OO._properties.currentAngularSpeedGradient = DO._angularSpeedGradients[0], OO.angularSpeed = OO._properties.currentAngularSpeedGradient.getFactor(), OO._properties.currentAngularSpeed1 = OO.angularSpeed, DO._angularSpeedGradients.length > 1 ? OO._properties.currentAngularSpeed2 = DO._angularSpeedGradients[1].getFactor() : OO._properties.currentAngularSpeed2 = OO._properties.currentAngularSpeed1, OO.angle = (0, zO.s)(DO.minInitialRotation, DO.maxInitialRotation)
+    function Nj(UU, jU) {
+      UU._properties.currentAngularSpeedGradient = jU._angularSpeedGradients[0], UU.angularSpeed = UU._properties.currentAngularSpeedGradient.getFactor(), UU._properties.currentAngularSpeed1 = UU.angularSpeed, jU._angularSpeedGradients.length > 1 ? UU._properties.currentAngularSpeed2 = jU._angularSpeedGradients[1].getFactor() : UU._properties.currentAngularSpeed2 = UU._properties.currentAngularSpeed1, UU.angle = (0, lU.u)(jU.minInitialRotation, jU.maxInitialRotation)
     }
 
-    function jD(OO, DO) {
-      OO._properties.initialStartSpriteCellId = DO.startSpriteCellID, OO._properties.initialEndSpriteCellId = DO.endSpriteCellID, OO._properties.initialSpriteCellLoop = DO.spriteCellLoop
+    function Xj(UU, jU) {
+      UU._properties.initialStartSpriteCellId = jU.startSpriteCellID, UU._properties.initialEndSpriteCellId = jU.endSpriteCellID, UU._properties.initialSpriteCellLoop = jU.spriteCellLoop
     }
 
-    function eD(OO, DO) {
-      OO.previousItem = DO.previousItem, OO.nextItem = DO, DO.previousItem && (DO.previousItem.nextItem = OO), DO.previousItem = OO
+    function oj(UU, jU) {
+      UU.previousItem = jU.previousItem, UU.nextItem = jU, jU.previousItem && (jU.previousItem.nextItem = UU), jU.previousItem = UU
     }
 
-    function yD(OO, DO) {
-      OO.previousItem = DO, OO.nextItem = DO.nextItem, DO.nextItem && (DO.nextItem.previousItem = OO), DO.nextItem = OO
+    function Ej(UU, jU) {
+      UU.previousItem = jU, UU.nextItem = jU.nextItem, jU.nextItem && (jU.nextItem.previousItem = UU), jU.nextItem = UU
     }
 
-    function iD(OO) {
-      OO.previousItem && (OO.previousItem.nextItem = OO.nextItem), OO.nextItem && (OO.nextItem.previousItem = OO.previousItem)
+    function Bj(UU) {
+      UU.previousItem && (UU.previousItem.nextItem = UU.nextItem), UU.nextItem && (UU.nextItem.previousItem = UU.previousItem)
     }
-    var YD = MO(43617);
-    class WD extends UO {
+    var Zj = eU(43955);
+    class rj extends LU {
       get startDirectionFunction() {
         return this._startDirectionFunction
       }
-      set startDirectionFunction(OO) {
-        this._startDirectionFunction !== OO && (this._startDirectionFunction = OO, this._directionCreation.process = OO ? DD : OD)
+      set startDirectionFunction(UU) {
+        this._startDirectionFunction !== UU && (this._startDirectionFunction = UU, this._directionCreation.process = UU ? jj : Uj)
       }
       get startPositionFunction() {
         return this._startPositionFunction
       }
-      set startPositionFunction(OO) {
-        this._startPositionFunction !== OO && (this._startPositionFunction = OO, this._positionCreation.process = OO ? kD : uD)
+      set startPositionFunction(UU) {
+        this._startPositionFunction !== UU && (this._startPositionFunction = UU, this._positionCreation.process = UU ? Tj : Kj)
       }
-      set onDispose(OO) {
-        this._onDisposeObserver && this.mG.remove(this._onDisposeObserver), this._onDisposeObserver = this.mG.add(OO)
+      set onDispose(UU) {
+        this._onDisposeObserver && this.l_.remove(this._onDisposeObserver), this._onDisposeObserver = this.l_.add(UU)
       }
-      get mF() {
+      get Qv() {
         return this._isDisposed
       }
       get useRampGradients() {
         return this._useRampGradients
       }
-      set useRampGradients(OO) {
-        this._useRampGradients !== OO && (this._useRampGradients = OO, this._resetEffect(), OO ? (this._rampCreation = {
-          process: CD,
+      set useRampGradients(UU) {
+        this._useRampGradients !== UU && (this._useRampGradients = UU, this._resetEffect(), UU ? (this._rampCreation = {
+          process: Hj,
           previousItem: null,
           nextItem: null
-        }, yD(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
-          process: ZD,
+        }, Ej(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
+          process: Dj,
           previousItem: null,
           nextItem: null
-        }, yD(this._remapGradientProcessing, this._gravityProcessing))) : (iD(this._rampCreation), iD(this._remapGradientProcessing)))
+        }, Ej(this._remapGradientProcessing, this._gravityProcessing))) : (Bj(this._rampCreation), Bj(this._remapGradientProcessing)))
       }
       get isLocal() {
         return this._isLocal
       }
-      set isLocal(OO) {
-        this._isLocal !== OO && (this._isLocal = OO, OO ? (this._isLocalCreation = {
-          process: aD,
+      set isLocal(UU) {
+        this._isLocal !== UU && (this._isLocal = UU, UU ? (this._isLocalCreation = {
+          process: wj,
           previousItem: null,
           nextItem: null
-        }, yD(this._isLocalCreation, this._positionCreation)) : iD(this._isLocalCreation))
+        }, Ej(this._isLocalCreation, this._positionCreation)) : Bj(this._isLocalCreation))
       }
       get particles() {
         return this._particles
@@ -3316,12 +3316,12 @@ export const modules = {
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(OO) {
-        this._animationSheetEnabled !== OO && (this._animationSheetEnabled = OO, OO ? (this._sheetCreation = {
-          process: jD,
+      set _isAnimationSheetEnabled(UU) {
+        this._animationSheetEnabled !== UU && (this._animationSheetEnabled = UU, UU ? (this._sheetCreation = {
+          process: Xj,
           previousItem: null,
           nextItem: null
-        }, yD(this._sheetCreation, this._colorDeadCreation)) : iD(this._sheetCreation), this._reset())
+        }, Ej(this._sheetCreation, this._colorDeadCreation)) : Bj(this._sheetCreation), this._reset())
       }
       getActiveCount() {
         return this._particles.length
@@ -3333,19 +3333,19 @@ export const modules = {
         return this._stopped && this.isAlive()
       }
       getCustomEffect() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[OO]?.effect ?? this._customWrappers[0].effect
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[UU]?.effect ?? this._customWrappers[0].effect
       }
       _getCustomDrawWrapper() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[OO] ?? this._customWrappers[0]
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[UU] ?? this._customWrappers[0]
       }
-      setCustomEffect(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._customWrappers[DO] = new JO.b(this._engine), this._customWrappers[DO].effect = OO, this._customWrappers[DO].drawContext && (this._customWrappers[DO].drawContext.useInstancing = this._useInstancing)
+      setCustomEffect(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this._customWrappers[jU] = new QU.d(this._engine), this._customWrappers[jU].effect = UU, this._customWrappers[jU].drawContext && (this._customWrappers[jU].drawContext.useInstancing = this._useInstancing)
       }
       get onBeforeDrawParticlesObservable() {
-        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new SO.b), this._onBeforeDrawParticlesObservable
+        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new FU.e), this._onBeforeDrawParticlesObservable
       }
       get vertexShaderName() {
         return "particles"
@@ -3359,231 +3359,231 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(OO) {
-        if (this.noiseTexture !== OO) {
-          if (this._noiseTexture = OO, !OO) return iD(this._noiseCreation), void iD(this._noiseProcessing);
+      set noiseTexture(UU) {
+        if (this.noiseTexture !== UU) {
+          if (this._noiseTexture = UU, !UU) return Bj(this._noiseCreation), void Bj(this._noiseProcessing);
           this._noiseCreation = {
-            process: zD,
+            process: lj,
             previousItem: null,
             nextItem: null
-          }, yD(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
-            process: ED,
+          }, Ej(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
+            process: Jj,
             previousItem: null,
             nextItem: null
-          }, yD(this._noiseProcessing, this._positionProcessing)
+          }, Ej(this._noiseProcessing, this._positionProcessing)
         }
       }
-      constructor(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          IO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          uO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
-          aO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        rO || (rO = !0, WO(hO.f, qO)), (0, cO.c)(), super(OO), this._emitterInverseWorldMatrix = HO.d.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new HO.p, this.mG = new SO.b, this.onStoppedObservable = new SO.b, this.onStartedObservable = new SO.b, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new QO.e(0, 0, 0, 0), this._colorDiff = new QO.e(0, 0, 0, 0), this._scaledGravity = HO.p.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = OO => {}, this.recycleParticle = OO => {
-          const DO = this._particles.pop();
-          DO !== OO && DO.copyTo(OO), DO.metadata = null, this._stockParticles.push(DO)
+      constructor(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          pU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          KU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
+          wU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        iU || (iU = !0, rU(yU.f, VU)), (0, gU.b)(), super(UU), this._emitterInverseWorldMatrix = OU.e.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new OU.s, this.l_ = new FU.e, this.onStoppedObservable = new FU.e, this.onStartedObservable = new FU.e, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new qU.g(0, 0, 0, 0), this._colorDiff = new qU.g(0, 0, 0, 0), this._scaledGravity = OU.s.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = UU => {}, this.recycleParticle = UU => {
+          const jU = this._particles.pop();
+          jU !== UU && jU.copyTo(UU), jU.metadata = null, this._stockParticles.push(jU)
         }, this._createParticle = () => {
-          let OO;
-          return 0 !== this._stockParticles.length ? (OO = this._stockParticles.pop(), OO._reset()) : OO = new AO(this), this._prepareParticle(OO), OO
-        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = DO, this._epsilon = uO, MO && "Scene" !== MO.getClassName() ? (this._engine = MO, this.defaultProjectionMatrix = HO.d.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = MO || kO.b.LastCreatedScene, this._engine = this._scene.Dp(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.kU.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
-          process: UD,
+          let UU;
+          return 0 !== this._stockParticles.length ? (UU = this._stockParticles.pop(), UU._reset()) : UU = new cU(this), this._prepareParticle(UU), UU
+        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = jU, this._epsilon = KU, eU && "Scene" !== eU.getClassName() ? (this._engine = eU, this.defaultProjectionMatrix = OU.e.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = eU || TU.b.LastCreatedScene, this._engine = this._scene.ZH(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.cX.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
+          process: Lj,
           previousItem: null,
           nextItem: null
         }, this._positionCreation = {
-          process: uD,
+          process: Kj,
           previousItem: null,
           nextItem: null
-        }, yD(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
-          process: OD,
+        }, Ej(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
+          process: Uj,
           previousItem: null,
           nextItem: null
-        }, yD(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
-          process: sD,
+        }, Ej(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
+          process: Sj,
           previousItem: null,
           nextItem: null
-        }, yD(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
-          process: xD,
+        }, Ej(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
+          process: aj,
           previousItem: null,
           nextItem: null
-        }, yD(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
-          process: AD,
+        }, Ej(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
+          process: cj,
           previousItem: null,
           nextItem: null
-        }, yD(this._angleCreation, this._sizeCreation), this._colorCreation = {
-          process: tO,
+        }, Ej(this._angleCreation, this._sizeCreation), this._colorCreation = {
+          process: sU,
           previousItem: null,
           nextItem: null
-        }, yD(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
-          process: oO,
+        }, Ej(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
+          process: bU,
           previousItem: null,
           nextItem: null
-        }, yD(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, aO || (this._colorProcessing = {
-          process: bO,
+        }, Ej(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, wU || (this._colorProcessing = {
+          process: vU,
           previousItem: null,
           nextItem: null
         }, this._angularSpeedProcessing = {
-          process: nO,
+          process: dU,
           previousItem: null,
           nextItem: null
-        }, yD(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
-          process: ID,
+        }, Ej(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
+          process: pj,
           previousItem: null,
           nextItem: null
-        }, yD(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
-          process: QD,
+        }, Ej(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
+          process: qj,
           previousItem: null,
           nextItem: null
-        }, yD(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
-          process: PD,
+        }, Ej(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
+          process: Wj,
           previousItem: null,
           nextItem: null
-        }, yD(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = IO, this._attachImageProcessingConfiguration(null), this._customWrappers = {
-          0: new JO.b(this._engine)
-        }, this._customWrappers[0].effect = TO, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new LO.c, this.updateFunction = OO => {
-          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((OO => {
-            this._noiseTextureData = OO
+        }, Ej(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = pU, this._attachImageProcessingConfiguration(null), this._customWrappers = {
+          0: new QU.d(this._engine)
+        }, this._customWrappers[0].effect = nU, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new uU.c, this.updateFunction = UU => {
+          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((UU => {
+            this._noiseTextureData = UU
           })));
-          const DO = OO === this._particles;
-          for (let MO = 0; MO < OO.length; MO++) {
-            const TO = OO[MO];
+          const jU = UU === this._particles;
+          for (let eU = 0; eU < UU.length; eU++) {
+            const nU = UU[eU];
             this._tempScaledUpdateSpeed = this._scaledUpdateSpeed;
-            const SO = TO.age;
-            if (TO.age += this._tempScaledUpdateSpeed, TO.age > TO.lifeTime) {
-              const OO = TO.age - SO,
-                DO = TO.lifeTime - SO;
-              this._tempScaledUpdateSpeed = DO * this._tempScaledUpdateSpeed / OO, TO.age = TO.lifeTime
+            const FU = nU.age;
+            if (nU.age += this._tempScaledUpdateSpeed, nU.age > nU.lifeTime) {
+              const UU = nU.age - FU,
+                jU = nU.lifeTime - FU;
+              this._tempScaledUpdateSpeed = jU * this._tempScaledUpdateSpeed / UU, nU.age = nU.lifeTime
             }
-            this._ratio = TO.age / TO.lifeTime, TO._properties.directionScale = this._tempScaledUpdateSpeed;
-            let HO = this._updateQueueStart;
-            for (; HO;) HO.process(TO, this), HO = HO.nextItem;
-            if (this._isAnimationSheetEnabled && !aO && TO.updateCellIndex(), TO._inheritParticleInfoToSubEmitters(), TO.age >= TO.lifeTime) {
-              if (this._emitFromParticle(TO), TO._properties.attachedSubEmitters) {
-                for (const OO of TO._properties.attachedSubEmitters) OO.particleSystem.disposeOnStop = !0, OO.particleSystem.stop();
-                TO._properties.attachedSubEmitters = null
+            this._ratio = nU.age / nU.lifeTime, nU._properties.directionScale = this._tempScaledUpdateSpeed;
+            let OU = this._updateQueueStart;
+            for (; OU;) OU.process(nU, this), OU = OU.nextItem;
+            if (this._isAnimationSheetEnabled && !wU && nU.updateCellIndex(), nU._inheritParticleInfoToSubEmitters(), nU.age >= nU.lifeTime) {
+              if (this._emitFromParticle(nU), nU._properties.attachedSubEmitters) {
+                for (const UU of nU._properties.attachedSubEmitters) UU.particleSystem.disposeOnStop = !0, UU.particleSystem.stop();
+                nU._properties.attachedSubEmitters = null
               }
-              this.recycleParticle(TO), DO && MO--
+              this.recycleParticle(nU), jU && eU--
             } else;
           }
         }
       }
-      serialize(OO) {
+      serialize(UU) {
         throw new Error("Method not implemented.")
       }
-      clone(OO, DO) {
+      clone(UU, jU) {
         throw new Error("Method not implemented.")
       }
       _syncLifeTimeCreation() {
-        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = KD : this._lifeTimeCreation.process = UD
+        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = Rj : this._lifeTimeCreation.process = Lj
       }
       _syncStartSizeCreation() {
         this._startSizeGradients && this._startSizeGradients[0] && this.targetStopDuration ? this._startSizeCreation || (this._startSizeCreation = {
-          process: pD,
+          process: fj,
           previousItem: null,
           nextItem: null
-        }, yD(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (iD(this._startSizeCreation), this._startSizeCreation = null)
+        }, Ej(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (Bj(this._startSizeCreation), this._startSizeCreation = null)
       }
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(OO) {
-        this.targetStopDuration !== OO && (this._targetStopDuration = OO, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
+      set targetStopDuration(UU) {
+        this.targetStopDuration !== UU && (this._targetStopDuration = UU, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
       }
-      addLifeTimeGradient(OO, DO, MO) {
-        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, OO, DO, MO), this._syncLifeTimeCreation(), this
+      addLifeTimeGradient(UU, jU, eU) {
+        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, UU, jU, eU), this._syncLifeTimeCreation(), this
       }
-      removeLifeTimeGradient(OO) {
-        return this._removeFactorGradient(this._lifeTimeGradients, OO), this._syncLifeTimeCreation(), this
+      removeLifeTimeGradient(UU) {
+        return this._removeFactorGradient(this._lifeTimeGradients, UU), this._syncLifeTimeCreation(), this
       }
-      addSizeGradient(OO, DO, MO) {
-        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = XD, this._sizeGradientProcessing = {
-          process: wD,
+      addSizeGradient(UU, jU, eU) {
+        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = zj, this._sizeGradientProcessing = {
+          process: tj,
           previousItem: null,
           nextItem: null
-        }, eD(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, OO, DO, MO), this
+        }, oj(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, UU, jU, eU), this
       }
-      removeSizeGradient(OO) {
-        return this._removeFactorGradient(this._sizeGradients, OO), 0 === this._sizeGradients?.length && (iD(this._sizeGradientProcessing), this._sizeCreation.process = xD), this
+      removeSizeGradient(UU) {
+        return this._removeFactorGradient(this._sizeGradients, UU), 0 === this._sizeGradients?.length && (Bj(this._sizeGradientProcessing), this._sizeCreation.process = aj), this
       }
-      addColorRemapGradient(OO, DO, MO) {
-        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, OO, DO, MO), this
+      addColorRemapGradient(UU, jU, eU) {
+        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, UU, jU, eU), this
       }
-      removeColorRemapGradient(OO) {
-        return this._removeFactorGradient(this._colorRemapGradients, OO), this
+      removeColorRemapGradient(UU) {
+        return this._removeFactorGradient(this._colorRemapGradients, UU), this
       }
-      addAlphaRemapGradient(OO, DO, MO) {
-        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, OO, DO, MO), this
+      addAlphaRemapGradient(UU, jU, eU) {
+        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, UU, jU, eU), this
       }
-      removeAlphaRemapGradient(OO) {
-        return this._removeFactorGradient(this._alphaRemapGradients, OO), this
+      removeAlphaRemapGradient(UU) {
+        return this._removeFactorGradient(this._alphaRemapGradients, UU), this
       }
-      addAngularSpeedGradient(OO, DO, MO) {
-        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = RD, this._angularSpeedGradientProcessing = {
-          process: GO,
+      addAngularSpeedGradient(UU, jU, eU) {
+        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = Nj, this._angularSpeedGradientProcessing = {
+          process: PU,
           previousItem: null,
           nextItem: null
-        }, eD(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, OO, DO, MO), this
+        }, oj(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, UU, jU, eU), this
       }
-      removeAngularSpeedGradient(OO) {
-        return this._removeFactorGradient(this._angularSpeedGradients, OO), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = AD, iD(this._angularSpeedGradientProcessing)), this
+      removeAngularSpeedGradient(UU) {
+        return this._removeFactorGradient(this._angularSpeedGradients, UU), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = cj, Bj(this._angularSpeedGradientProcessing)), this
       }
-      addVelocityGradient(OO, DO, MO) {
+      addVelocityGradient(UU, jU, eU) {
         return this._velocityGradients || (this._velocityGradients = []), 0 === this._velocityGradients.length && (this._velocityCreation = {
-          process: MD,
+          process: ej,
           previousItem: null,
           nextItem: null
-        }, yD(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
-          process: SD,
+        }, Ej(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
+          process: Fj,
           previousItem: null,
           nextItem: null
-        }, eD(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, OO, DO, MO), this
+        }, oj(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, UU, jU, eU), this
       }
-      removeVelocityGradient(OO) {
-        return this._removeFactorGradient(this._velocityGradients, OO), 0 === this._velocityGradients?.length && (iD(this._velocityCreation), iD(this._velocityGradientProcessing)), this
+      removeVelocityGradient(UU) {
+        return this._removeFactorGradient(this._velocityGradients, UU), 0 === this._velocityGradients?.length && (Bj(this._velocityCreation), Bj(this._velocityGradientProcessing)), this
       }
-      addLimitVelocityGradient(OO, DO, MO) {
+      addLimitVelocityGradient(UU, jU, eU) {
         return this._limitVelocityGradients || (this._limitVelocityGradients = []), 0 === this._limitVelocityGradients.length && (this._limitVelocityCreation = {
-          process: TD,
+          process: nj,
           previousItem: null,
           nextItem: null
-        }, yD(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
-          process: HD,
+        }, Ej(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
+          process: Oj,
           previousItem: null,
           nextItem: null
-        }, yD(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, OO, DO, MO), this
+        }, Ej(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, UU, jU, eU), this
       }
-      removeLimitVelocityGradient(OO) {
-        return this._removeFactorGradient(this._limitVelocityGradients, OO), 0 === this._limitVelocityGradients?.length && (iD(this._limitVelocityCreation), iD(this._limitVelocityGradientProcessing)), this
+      removeLimitVelocityGradient(UU) {
+        return this._removeFactorGradient(this._limitVelocityGradients, UU), 0 === this._limitVelocityGradients?.length && (Bj(this._limitVelocityCreation), Bj(this._limitVelocityGradientProcessing)), this
       }
-      addDragGradient(OO, DO, MO) {
+      addDragGradient(UU, jU, eU) {
         return this._dragGradients || (this._dragGradients = []), 0 === this._dragGradients.length && (this._dragCreation = {
-          process: LD,
+          process: uj,
           previousItem: null,
           nextItem: null
-        }, eD(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
-          process: gD,
+        }, oj(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
+          process: Aj,
           previousItem: null,
           nextItem: null
-        }, eD(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, OO, DO, MO), this
+        }, oj(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, UU, jU, eU), this
       }
-      removeDragGradient(OO) {
-        return this._removeFactorGradient(this._dragGradients, OO), 0 === this._dragGradients?.length && (iD(this._dragCreation), iD(this._dragGradientProcessing)), this
+      removeDragGradient(UU) {
+        return this._removeFactorGradient(this._dragGradients, UU), 0 === this._dragGradients?.length && (Bj(this._dragCreation), Bj(this._dragGradientProcessing)), this
       }
-      addStartSizeGradient(OO, DO, MO) {
-        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, OO, DO, MO), this._syncStartSizeCreation(), this
+      addStartSizeGradient(UU, jU, eU) {
+        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, UU, jU, eU), this._syncStartSizeCreation(), this
       }
-      removeStartSizeGradient(OO) {
-        return this._removeFactorGradient(this._startSizeGradients, OO), this._syncStartSizeCreation(), this
+      removeStartSizeGradient(UU) {
+        return this._removeFactorGradient(this._startSizeGradients, UU), this._syncStartSizeCreation(), this
       }
       _createRampGradientTexture() {
         if (!this._rampGradients || !this._rampGradients.length || this._rampGradientsTexture || !this._scene) return;
-        const OO = new Uint8Array(4 * this._rawTextureWidth),
-          DO = QO.j.Color3[0];
-        for (let MO = 0; MO < this._rawTextureWidth; MO++) {
-          const SO = MO / this._rawTextureWidth;
-          TO.m.GetCurrentGradient(SO, this._rampGradients, ((TO, SO, HO) => {
-            QO.c.LerpToRef(TO.color, SO.color, HO, DO), OO[4 * MO] = 255 * DO.r, OO[4 * MO + 1] = 255 * DO.g, OO[4 * MO + 2] = 255 * DO.b, OO[4 * MO + 3] = 255
+        const UU = new Uint8Array(4 * this._rawTextureWidth),
+          jU = qU.n.Color3[0];
+        for (let eU = 0; eU < this._rawTextureWidth; eU++) {
+          const FU = eU / this._rawTextureWidth;
+          nU.i.GetCurrentGradient(FU, this._rampGradients, ((nU, FU, OU) => {
+            qU.c.LerpToRef(nU.color, FU.color, OU, jU), UU[4 * eU] = 255 * jU.r, UU[4 * eU + 1] = 255 * jU.g, UU[4 * eU + 2] = 255 * jU.b, UU[4 * eU + 3] = 255
           }))
         }
-        this._rampGradientsTexture = uO.d.CreateRGBATexture(OO, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
+        this._rampGradientsTexture = KU.c.CreateRGBATexture(UU, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
       }
       getRampGradients() {
         return this._rampGradients
@@ -3592,43 +3592,43 @@ export const modules = {
         this._syncRampGradientTexture()
       }
       _syncRampGradientTexture() {
-        this._rampGradients && (this._rampGradients.sort(((OO, DO) => OO.gradient < DO.gradient ? -1 : OO.gradient > DO.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
+        this._rampGradients && (this._rampGradients.sort(((UU, jU) => UU.gradient < jU.gradient ? -1 : UU.gradient > jU.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
       }
-      addRampGradient(OO, DO) {
+      addRampGradient(UU, jU) {
         this._rampGradients || (this._rampGradients = []);
-        const MO = new TO.e(OO, DO);
-        return this._rampGradients.push(MO), this._syncRampGradientTexture(), this
+        const eU = new nU.g(UU, jU);
+        return this._rampGradients.push(eU), this._syncRampGradientTexture(), this
       }
-      removeRampGradient(OO) {
-        return this._removeGradientAndTexture(OO, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
+      removeRampGradient(UU) {
+        return this._removeGradientAndTexture(UU, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
       }
-      addColorGradient(OO, DO, MO) {
-        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = vO, this._colorProcessing.process = VO);
-        const SO = new TO.d(OO, DO, MO);
-        return this._colorGradients.push(SO), this._colorGradients.sort(((OO, DO) => OO.gradient < DO.gradient ? -1 : OO.gradient > DO.gradient ? 1 : 0)), this
+      addColorGradient(UU, jU, eU) {
+        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = MU, this._colorProcessing.process = xU);
+        const FU = new nU.e(UU, jU, eU);
+        return this._colorGradients.push(FU), this._colorGradients.sort(((UU, jU) => UU.gradient < jU.gradient ? -1 : UU.gradient > jU.gradient ? 1 : 0)), this
       }
-      removeColorGradient(OO) {
+      removeColorGradient(UU) {
         if (!this._colorGradients) return this;
-        let DO = 0;
-        for (const MO of this._colorGradients) {
-          if (MO.gradient === OO) {
-            this._colorGradients.splice(DO, 1);
+        let jU = 0;
+        for (const eU of this._colorGradients) {
+          if (eU.gradient === UU) {
+            this._colorGradients.splice(jU, 1);
             break
           }
-          DO++
+          jU++
         }
-        return 0 === this._colorGradients.length && (this._colorCreation.process = tO, this._colorProcessing.process = bO), this
+        return 0 === this._colorGradients.length && (this._colorCreation.process = sU, this._colorProcessing.process = vU), this
       }
       resetDrawCache() {
         if (this._drawWrappers) {
-          for (const OO of this._drawWrappers)
-            if (OO)
-              for (const DO of OO) DO?.dispose();
+          for (const UU of this._drawWrappers)
+            if (UU)
+              for (const jU of UU) jU?.dispose();
           this._drawWrappers = []
         }
       }
-      _fetchR(OO, DO, MO, TO, SO) {
-        return SO[4 * (((OO = .5 * Math.abs(OO) + .5) * MO % MO | 0) + ((DO = .5 * Math.abs(DO) + .5) * TO % TO | 0) * MO)] / 255
+      _fetchR(UU, jU, eU, nU, FU) {
+        return FU[4 * (((UU = .5 * Math.abs(UU) + .5) * eU % eU | 0) + ((jU = .5 * Math.abs(jU) + .5) * nU % nU | 0) * eU)] / 255
       }
       _reset() {
         this._resetEffect()
@@ -3638,43 +3638,43 @@ export const modules = {
       }
       _createVertexBuffers() {
         this._vertexBufferSize = this._useInstancing ? 10 : 12, this._isAnimationSheetEnabled && (this._vertexBufferSize += 1), this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexBufferSize += 3), this._useRampGradients && (this._vertexBufferSize += 4);
-        const OO = this._engine,
-          DO = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData = new Float32Array(this._capacity * DO), this._vertexBuffer = new IO.e(OO, this._vertexData, !0, DO);
-        let MO = 0;
-        const TO = this._vertexBuffer.createVertexBuffer(IO.l.PositionKind, MO, 3, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[IO.l.PositionKind] = TO, MO += 3;
-        const SO = this._vertexBuffer.createVertexBuffer(IO.l.ColorKind, MO, 4, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[IO.l.ColorKind] = SO, MO += 4;
-        const HO = this._vertexBuffer.createVertexBuffer("angle", MO, 1, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.angle = HO, MO += 1;
-        const uO = this._vertexBuffer.createVertexBuffer("size", MO, 2, this._vertexBufferSize, this._useInstancing);
-        if (this._vertexBuffers.size = uO, MO += 2, this._isAnimationSheetEnabled) {
-          const OO = this._vertexBuffer.createVertexBuffer("cellIndex", MO, 1, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.cellIndex = OO, MO += 1
+        const UU = this._engine,
+          jU = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData = new Float32Array(this._capacity * jU), this._vertexBuffer = new pU.e(UU, this._vertexData, !0, jU);
+        let eU = 0;
+        const nU = this._vertexBuffer.createVertexBuffer(pU.l.PositionKind, eU, 3, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[pU.l.PositionKind] = nU, eU += 3;
+        const FU = this._vertexBuffer.createVertexBuffer(pU.l.ColorKind, eU, 4, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[pU.l.ColorKind] = FU, eU += 4;
+        const OU = this._vertexBuffer.createVertexBuffer("angle", eU, 1, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.angle = OU, eU += 1;
+        const KU = this._vertexBuffer.createVertexBuffer("size", eU, 2, this._vertexBufferSize, this._useInstancing);
+        if (this._vertexBuffers.size = KU, eU += 2, this._isAnimationSheetEnabled) {
+          const UU = this._vertexBuffer.createVertexBuffer("cellIndex", eU, 1, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.cellIndex = UU, eU += 1
         }
         if (!this._isBillboardBased || 8 === this.billboardMode || 9 === this.billboardMode) {
-          const OO = this._vertexBuffer.createVertexBuffer("direction", MO, 3, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.direction = OO, MO += 3
+          const UU = this._vertexBuffer.createVertexBuffer("direction", eU, 3, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.direction = UU, eU += 3
         }
         if (this._useRampGradients) {
-          const OO = this._vertexBuffer.createVertexBuffer("remapData", MO, 4, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.remapData = OO, MO += 4
+          const UU = this._vertexBuffer.createVertexBuffer("remapData", eU, 4, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.remapData = UU, eU += 4
         }
-        let kO;
+        let TU;
         if (this._useInstancing) {
-          const DO = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
-          this._spriteBuffer = new IO.e(OO, DO, !1, 2), kO = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
-        } else kO = this._vertexBuffer.createVertexBuffer("offset", MO, 2, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.offset = kO, this.resetDrawCache()
+          const jU = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
+          this._spriteBuffer = new pU.e(UU, jU, !1, 2), TU = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
+        } else TU = this._vertexBuffer.createVertexBuffer("offset", eU, 2, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.offset = TU, this.resetDrawCache()
       }
       _createIndexBuffer() {
         if (this._useInstancing) return void(this._linesIndexBufferUseInstancing = this._engine.createIndexBuffer(new Uint32Array([0, 1, 1, 3, 3, 2, 2, 0, 0, 3])));
-        const OO = [],
-          DO = [];
-        let MO = 0;
-        for (let TO = 0; TO < this._capacity; TO++) OO.push(MO), OO.push(MO + 1), OO.push(MO + 2), OO.push(MO), OO.push(MO + 2), OO.push(MO + 3), DO.push(MO, MO + 1, MO + 1, MO + 2, MO + 2, MO + 3, MO + 3, MO, MO, MO + 3), MO += 4;
-        this._indexBuffer = this._engine.createIndexBuffer(OO), this._linesIndexBuffer = this._engine.createIndexBuffer(DO)
+        const UU = [],
+          jU = [];
+        let eU = 0;
+        for (let nU = 0; nU < this._capacity; nU++) UU.push(eU), UU.push(eU + 1), UU.push(eU + 2), UU.push(eU), UU.push(eU + 2), UU.push(eU + 3), jU.push(eU, eU + 1, eU + 1, eU + 2, eU + 2, eU + 3, eU + 3, eU, eU, eU + 3), eU += 4;
+        this._indexBuffer = this._engine.createIndexBuffer(UU), this._linesIndexBuffer = this._engine.createIndexBuffer(jU)
       }
       getCapacity() {
         return this._capacity
@@ -3687,171 +3687,171 @@ export const modules = {
       }
       _preStart() {}
       start() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
         if (!this.targetStopDuration && this._hasTargetStopDurationDependantGradient()) throw "Particle system started with a targetStopDuration dependant gradient (eg. startSizeGradients) but no targetStopDuration set";
-        if (OO) return this.startDelay = OO, void setTimeout((() => {
+        if (UU) return this.startDelay = UU, void setTimeout((() => {
           this.start(0)
-        }), OO);
+        }), UU);
         if (this._started = !0, this._stopped = !1, this._actualFrame = 0, this._preStart(), this._emitRateGradients && (this._emitRateGradients.length > 0 && (this._currentEmitRateGradient = this._emitRateGradients[0], this._currentEmitRate1 = this._currentEmitRateGradient.getFactor(), this._currentEmitRate2 = this._currentEmitRate1), this._emitRateGradients.length > 1 && (this._currentEmitRate2 = this._emitRateGradients[1].getFactor())), this._startSizeGradients && (this._startSizeGradients.length > 0 && (this._currentStartSizeGradient = this._startSizeGradients[0], this._currentStartSize1 = this._currentStartSizeGradient.getFactor(), this._currentStartSize2 = this._currentStartSize1), this._startSizeGradients.length > 1 && (this._currentStartSize2 = this._startSizeGradients[1].getFactor())), this.preWarmCycles) {
           -1 !== this.emitter?.getClassName().indexOf("Mesh") && this.emitter.computeWorldMatrix(!0), this._scene?.updateTransformMatrix();
-          const OO = this.noiseTexture;
-          if (OO && OO.onGeneratedObservable) OO.onGeneratedObservable.addOnce((() => {
+          const UU = this.noiseTexture;
+          if (UU && UU.onGeneratedObservable) UU.onGeneratedObservable.addOnce((() => {
             setTimeout((() => {
-              for (let DO = 0; DO < this.preWarmCycles; DO++) this.animate(!0), OO.render()
+              for (let jU = 0; jU < this.preWarmCycles; jU++) this.animate(!0), UU.render()
             }))
           }));
           else
-            for (let DO = 0; DO < this.preWarmCycles; DO++) this.animate(!0)
+            for (let jU = 0; jU < this.preWarmCycles; jU++) this.animate(!0)
         }
         this.beginAnimationOnStart && this.animations && this.animations.length > 0 && this._scene && this._scene.beginAnimation(this, this.beginAnimationFrom, this.beginAnimationTo, this.beginAnimationLoop), this.onStartedObservable.notifyObservers(this)
       }
       stop() {
-        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(OO))
+        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(UU))
       }
-      _postStop(OO) {}
+      _postStop(UU) {}
       reset() {
         this._stockParticles.length = 0, this._particles.length = 0
       }
-      _appendParticleVertex(OO, DO, MO, TO) {
-        let SO = OO * this._vertexBufferSize;
-        const IO = HO.i.rK[0].lF(this._scene?.floatingOriginOffset || HO.p.ZeroReadOnly);
-        if (this._vertexData[SO++] = DO.position.x + this.worldOffset.x - IO.x, this._vertexData[SO++] = DO.position.y + this.worldOffset.y - IO.y, this._vertexData[SO++] = DO.position.z + this.worldOffset.z - IO.z, this._vertexData[SO++] = DO.color.r, this._vertexData[SO++] = DO.color.g, this._vertexData[SO++] = DO.color.b, this._vertexData[SO++] = DO.color.a, this._vertexData[SO++] = DO.angle, this._vertexData[SO++] = DO.scale.x * DO.size, this._vertexData[SO++] = DO.scale.y * DO.size, this._isAnimationSheetEnabled && (this._vertexData[SO++] = DO.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[SO++] = DO.direction.x, this._vertexData[SO++] = DO.direction.y, this._vertexData[SO++] = DO.direction.z);
-        else if (DO._properties.initialDirection) {
-          let OO = DO._properties.initialDirection;
-          this.isLocal && (HO.p.TransformNormalToRef(OO, this._emitterWorldMatrix, HO.i.rK[0]), OO = HO.i.rK[0]), 0 === OO.x && 0 === OO.z && (OO.x = .001), this._vertexData[SO++] = OO.x, this._vertexData[SO++] = OO.y, this._vertexData[SO++] = OO.z
+      _appendParticleVertex(UU, jU, eU, nU) {
+        let FU = UU * this._vertexBufferSize;
+        const pU = OU.n.mN[0].Ix(this._scene?.floatingOriginOffset || OU.s.ZeroReadOnly);
+        if (this._vertexData[FU++] = jU.position.x + this.worldOffset.x - pU.x, this._vertexData[FU++] = jU.position.y + this.worldOffset.y - pU.y, this._vertexData[FU++] = jU.position.z + this.worldOffset.z - pU.z, this._vertexData[FU++] = jU.color.r, this._vertexData[FU++] = jU.color.g, this._vertexData[FU++] = jU.color.b, this._vertexData[FU++] = jU.color.a, this._vertexData[FU++] = jU.angle, this._vertexData[FU++] = jU.scale.x * jU.size, this._vertexData[FU++] = jU.scale.y * jU.size, this._isAnimationSheetEnabled && (this._vertexData[FU++] = jU.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[FU++] = jU.direction.x, this._vertexData[FU++] = jU.direction.y, this._vertexData[FU++] = jU.direction.z);
+        else if (jU._properties.initialDirection) {
+          let UU = jU._properties.initialDirection;
+          this.isLocal && (OU.s.TransformNormalToRef(UU, this._emitterWorldMatrix, OU.n.mN[0]), UU = OU.n.mN[0]), 0 === UU.x && 0 === UU.z && (UU.x = .001), this._vertexData[FU++] = UU.x, this._vertexData[FU++] = UU.y, this._vertexData[FU++] = UU.z
         } else {
-          let OO = DO.direction;
-          this.isLocal && (HO.p.TransformNormalToRef(OO, this._emitterWorldMatrix, HO.i.rK[0]), OO = HO.i.rK[0]), 0 === OO.x && 0 === OO.z && (OO.x = .001), this._vertexData[SO++] = OO.x, this._vertexData[SO++] = OO.y, this._vertexData[SO++] = OO.z
+          let UU = jU.direction;
+          this.isLocal && (OU.s.TransformNormalToRef(UU, this._emitterWorldMatrix, OU.n.mN[0]), UU = OU.n.mN[0]), 0 === UU.x && 0 === UU.z && (UU.x = .001), this._vertexData[FU++] = UU.x, this._vertexData[FU++] = UU.y, this._vertexData[FU++] = UU.z
         }
-        this._useRampGradients && DO.remapData && (this._vertexData[SO++] = DO.remapData.x, this._vertexData[SO++] = DO.remapData.y, this._vertexData[SO++] = DO.remapData.z, this._vertexData[SO++] = DO.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === MO ? MO = this._epsilon : 1 === MO && (MO = 1 - this._epsilon), 0 === TO ? TO = this._epsilon : 1 === TO && (TO = 1 - this._epsilon)), this._vertexData[SO++] = MO, this._vertexData[SO] = TO)
+        this._useRampGradients && jU.remapData && (this._vertexData[FU++] = jU.remapData.x, this._vertexData[FU++] = jU.remapData.y, this._vertexData[FU++] = jU.remapData.z, this._vertexData[FU++] = jU.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === eU ? eU = this._epsilon : 1 === eU && (eU = 1 - this._epsilon), 0 === nU ? nU = this._epsilon : 1 === nU && (nU = 1 - this._epsilon)), this._vertexData[FU++] = eU, this._vertexData[FU] = nU)
       }
-      _prepareParticle(OO) {}
-      _createNewOnes(OO) {
-        let DO;
-        for (let MO = 0; MO < OO && this._particles.length !== this._capacity; MO++) {
-          DO = this._createParticle(), this._particles.push(DO);
-          let OO = this._createQueueStart;
-          for (; OO;) OO.process(DO, this), OO = OO.nextItem;
-          DO._inheritParticleInfoToSubEmitters()
+      _prepareParticle(UU) {}
+      _createNewOnes(UU) {
+        let jU;
+        for (let eU = 0; eU < UU && this._particles.length !== this._capacity; eU++) {
+          jU = this._createParticle(), this._particles.push(jU);
+          let UU = this._createQueueStart;
+          for (; UU;) UU.process(jU, this), UU = UU.nextItem;
+          jU._inheritParticleInfoToSubEmitters()
         }
       }
-      _update(OO) {
+      _update(UU) {
         if (this._alive = this._particles.length > 0, this.emitter.position) {
-          const OO = this.emitter;
-          this._emitterWorldMatrix = OO.getWorldMatrix()
+          const UU = this.emitter;
+          this._emitterWorldMatrix = UU.getWorldMatrix()
         } else {
-          const OO = this.emitter;
-          this._emitterWorldMatrix = HO.d.Translation(OO.x, OO.y, OO.z)
+          const UU = this.emitter;
+          this._emitterWorldMatrix = OU.e.Translation(UU.x, UU.y, UU.z)
         }
-        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(OO)
+        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(UU)
       }
       static _GetAttributeNamesOrOptions() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const TO = [IO.l.PositionKind, IO.l.ColorKind, "angle", "offset", "size"];
-        return OO && TO.push("cellIndex"), DO || TO.push("direction"), MO && TO.push("remapData"), TO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const nU = [pU.l.PositionKind, pU.l.ColorKind, "angle", "offset", "size"];
+        return UU && nU.push("cellIndex"), jU || nU.push("direction"), eU && nU.push("remapData"), nU
       }
       static _GetEffectCreationOptions() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const TO = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
-        return (0, BO.c)(TO), OO && TO.push("particlesInfos"), DO && TO.push("logarithmicDepthConstant"), MO && (TO.push("vFogInfos"), TO.push("vFogColor")), TO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const nU = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
+        return (0, CU.e)(nU), UU && nU.push("particlesInfos"), jU && nU.push("logarithmicDepthConstant"), eU && (nU.push("vFogInfos"), nU.push("vFogColor")), nU
       }
-      fillDefines(OO, DO) {
-        let MO = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        if (this._scene && ((0, BO.m)(this, this._scene, OO), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && OO.push("#define FOG")), this._isAnimationSheetEnabled && OO.push("#define ANIMATESHEET"), this.useLogarithmicDepth && OO.push("#define LOGARITHMICDEPTH"), DO === UO.BLENDMODE_MULTIPLY && OO.push("#define BLENDMULTIPLYMODE"), this.isLocal && OO.push("#define LOCAL"), this._useRampGradients && OO.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (OO.push("#define BILLBOARD"), this.billboardMode) {
+      fillDefines(UU, jU) {
+        let eU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        if (this._scene && ((0, CU.n)(this, this._scene, UU), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && UU.push("#define FOG")), this._isAnimationSheetEnabled && UU.push("#define ANIMATESHEET"), this.useLogarithmicDepth && UU.push("#define LOGARITHMICDEPTH"), jU === LU.BLENDMODE_MULTIPLY && UU.push("#define BLENDMULTIPLYMODE"), this.isLocal && UU.push("#define LOCAL"), this._useRampGradients && UU.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (UU.push("#define BILLBOARD"), this.billboardMode) {
           case 2:
-            OO.push("#define BILLBOARDY");
+            UU.push("#define BILLBOARDY");
             break;
           case 8:
           case 9:
-            OO.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && OO.push("#define BILLBOARDSTRETCHED_LOCAL");
+            UU.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && UU.push("#define BILLBOARDSTRETCHED_LOCAL");
             break;
           case 7:
-            OO.push("#define BILLBOARDMODE_ALL")
+            UU.push("#define BILLBOARDMODE_ALL")
         }
-        MO && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), OO.push(this._imageProcessingConfigurationDefines.toString()))
+        eU && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), UU.push(this._imageProcessingConfigurationDefines.toString()))
       }
-      fillUniformsAttributesAndSamplerNames(OO, DO, MO) {
-        DO.push(...WD._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), OO.push(...WD._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), MO.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, FO.f)(OO, this._imageProcessingConfigurationDefines), (0, FO.e)(MO, this._imageProcessingConfigurationDefines))
+      fillUniformsAttributesAndSamplerNames(UU, jU, eU) {
+        jU.push(...rj._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), UU.push(...rj._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), eU.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, kU.e)(UU, this._imageProcessingConfigurationDefines), (0, kU.b)(eU, this._imageProcessingConfigurationDefines))
       }
-      _getWrapper(OO) {
-        var DO;
-        const MO = this._getCustomDrawWrapper(OO);
-        if (MO?.effect) return MO;
-        const TO = [];
-        this.fillDefines(TO, OO);
-        const HO = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          IO = YD.d._PrepareStringDefines(HO, TO),
-          uO = IO ? YD.d.GetConfiguration(HO) : void 0;
-        let kO = this._drawWrappers[HO];
-        kO || (kO = this._drawWrappers[HO] = [], 0 === HO || this._renderPassObserver || (this._renderPassObserver = ((DO = this._engine)._onReleaseRenderPassObservable ?? (DO._onReleaseRenderPassObservable = new SO.b)).add((OO => {
-          const DO = this._drawWrappers[OO];
-          if (DO) {
-            for (const OO of DO) OO?.dispose();
-            delete this._drawWrappers[OO]
+      _getWrapper(UU) {
+        var jU;
+        const eU = this._getCustomDrawWrapper(UU);
+        if (eU?.effect) return eU;
+        const nU = [];
+        this.fillDefines(nU, UU);
+        const OU = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          pU = Zj.e._PrepareStringDefines(OU, nU),
+          KU = pU ? Zj.e.GetConfiguration(OU) : void 0;
+        let TU = this._drawWrappers[OU];
+        TU || (TU = this._drawWrappers[OU] = [], 0 === OU || this._renderPassObserver || (this._renderPassObserver = ((jU = this._engine)._onReleaseRenderPassObservable ?? (jU._onReleaseRenderPassObservable = new FU.e)).add((UU => {
+          const jU = this._drawWrappers[UU];
+          if (jU) {
+            for (const UU of jU) UU?.dispose();
+            delete this._drawWrappers[UU]
           }
         }))));
-        let aO = kO[OO];
-        aO || (aO = new JO.b(this._engine), aO.drawContext && (aO.drawContext.useInstancing = this._useInstancing), kO[OO] = aO);
-        const QO = TO.join("\n");
-        if (aO.defines !== QO) {
-          const OO = [],
-            DO = [],
-            MO = [];
-          this.fillUniformsAttributesAndSamplerNames(DO, OO, MO), IO && (DO.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== uO?.defines.PREPASS_LOCAL_POSITION_INDEX && DO.push("inverseEmitterWM", "geometryWorldOffset")), aO.setEffect(this._engine.createEffect("particles", {
-            attributes: OO,
-            uniformsNames: DO,
-            samplers: MO,
-            defines: QO,
+        let wU = TU[UU];
+        wU || (wU = new QU.d(this._engine), wU.drawContext && (wU.drawContext.useInstancing = this._useInstancing), TU[UU] = wU);
+        const qU = nU.join("\n");
+        if (wU.defines !== qU) {
+          const UU = [],
+            jU = [],
+            eU = [];
+          this.fillUniformsAttributesAndSamplerNames(jU, UU, eU), pU && (jU.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== KU?.defines.PREPASS_LOCAL_POSITION_INDEX && jU.push("inverseEmitterWM", "geometryWorldOffset")), wU.setEffect(this._engine.createEffect("particles", {
+            attributes: UU,
+            uniformsNames: jU,
+            samplers: eU,
+            defines: qU,
             shaderLanguage: this._shaderLanguage,
-            multiTarget: IO,
-            indexParameters: IO ? {
-              buffersCount: uO?._mrtCount ?? 0
+            multiTarget: pU,
+            indexParameters: pU ? {
+              buffersCount: KU?._mrtCount ?? 0
             } : void 0
-          }, this._engine), QO)
+          }, this._engine), qU)
         }
-        return aO
+        return wU
       }
-      _bindGeometryRendering(OO) {
-        const DO = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          MO = YD.d.GetConfiguration(DO);
-        if (!MO?._defines) return;
-        OO.setFloat("objectId", 0), OO.setInt("meshBlendTag", 0);
-        const TO = this._scene?.activeCamera;
-        if (OO.setFloat2("cameraInfo", TO?.minZ ?? 0, TO?.maxZ ?? 1), this.isLocal && void 0 !== MO.defines.PREPASS_LOCAL_POSITION_INDEX) {
-          OO.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
-          const DO = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || HO.p.ZeroReadOnly, HO.i.rK[0]);
-          OO.setVector3("geometryWorldOffset", DO)
+      _bindGeometryRendering(UU) {
+        const jU = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          eU = Zj.e.GetConfiguration(jU);
+        if (!eU?._defines) return;
+        UU.setFloat("objectId", 0), UU.setInt("meshBlendTag", 0);
+        const nU = this._scene?.activeCamera;
+        if (UU.setFloat2("cameraInfo", nU?.minZ ?? 0, nU?.maxZ ?? 1), this.isLocal && void 0 !== eU.defines.PREPASS_LOCAL_POSITION_INDEX) {
+          UU.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
+          const jU = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || OU.s.ZeroReadOnly, OU.n.mN[0]);
+          UU.setVector3("geometryWorldOffset", jU)
         }
       }
       animate() {
-        let OO, DO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let UU, jU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._started && !this.paused) {
-          if (!DO && this._scene) {
+          if (!jU && this._scene) {
             if (!this.isReady()) return;
             if (this._currentRenderId === this._scene.getFrameId()) return;
             this._currentRenderId = this._scene.getFrameId()
           }
-          if (this._scaledUpdateSpeed = this.updateSpeed * (DO ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) OO = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
+          if (this._scaledUpdateSpeed = this.updateSpeed * (jU ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) UU = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
           else {
-            const DO = this._calculateEmitRate();
-            OO = DO * this._scaledUpdateSpeed | 0, this._newPartsExcess += DO * this._scaledUpdateSpeed - OO
+            const jU = this._calculateEmitRate();
+            UU = jU * this._scaledUpdateSpeed | 0, this._newPartsExcess += jU * this._scaledUpdateSpeed - UU
           }
-          if (this._newPartsExcess > 1 && (OO += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? OO = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(OO), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !DO) {
-            let OO = 0;
-            for (let DO = 0; DO < this._particles.length; DO++) {
-              const MO = this._particles[DO];
-              this._appendParticleVertices(OO, MO), OO += this._useInstancing ? 1 : 4
+          if (this._newPartsExcess > 1 && (UU += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? UU = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(UU), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !jU) {
+            let UU = 0;
+            for (let jU = 0; jU < this._particles.length; jU++) {
+              const eU = this._particles[jU];
+              this._appendParticleVertices(UU, eU), UU += this._useInstancing ? 1 : 4
             }
             if (this._vertexBuffer)
               if (this._useFixedCapacityForSnapshot) {
-                const OO = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
-                  DO = this._particles.length;
-                DO < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, DO * OO, this._fixedCapacityHighWaterMark * OO), this._fixedCapacityHighWaterMark = DO, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+                const UU = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
+                  jU = this._particles.length;
+                jU < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, jU * UU, this._fixedCapacityHighWaterMark * UU), this._fixedCapacityHighWaterMark = jU, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
               } else this._vertexBuffer.updateDirectly(this._vertexData, 0, this._particles.length)
           }
           0 === this.manualEmitCount && this.disposeOnStop && this.stop()
@@ -3862,151 +3862,151 @@ export const modules = {
       }
       _clearFixedCapacitySnapshotData() {
         if (!this._useFixedCapacityForSnapshot || !this._vertexBuffer || 0 === this._fixedCapacityHighWaterMark) return;
-        const OO = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * OO), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+        const UU = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * UU), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
       }
       _calculateEmitRate() {
-        let OO = this.emitRate;
+        let UU = this.emitRate;
         if (this._emitRateGradients && this._emitRateGradients.length > 0 && this.targetStopDuration) {
-          const DO = this._actualFrame / this.targetStopDuration;
-          TO.m.GetCurrentGradient(DO, this._emitRateGradients, ((DO, MO, TO) => {
-            DO !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = MO.getFactor(), this._currentEmitRateGradient = DO), OO = (0, zO.l)(this._currentEmitRate1, this._currentEmitRate2, TO)
+          const jU = this._actualFrame / this.targetStopDuration;
+          nU.i.GetCurrentGradient(jU, this._emitRateGradients, ((jU, eU, nU) => {
+            jU !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = eU.getFactor(), this._currentEmitRateGradient = jU), UU = (0, lU.p)(this._currentEmitRate1, this._currentEmitRate2, nU)
           }))
         }
-        return OO
+        return UU
       }
-      _appendParticleVertices(OO, DO) {
-        this._appendParticleVertex(OO++, DO, 0, 0), this._useInstancing || (this._appendParticleVertex(OO++, DO, 1, 0), this._appendParticleVertex(OO++, DO, 1, 1), this._appendParticleVertex(OO, DO, 0, 1))
+      _appendParticleVertices(UU, jU) {
+        this._appendParticleVertex(UU++, jU, 0, 0), this._useInstancing || (this._appendParticleVertex(UU++, jU, 1, 0), this._appendParticleVertex(UU++, jU, 1, 1), this._appendParticleVertex(UU, jU, 0, 1))
       }
       rebuild() {
         this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._createIndexBuffer(), this._spriteBuffer?._rebuild(), this._createVertexBuffers(), this.resetDrawCache()
       }
       async _initShaderSourceAsync() {
-        this._engine.isWebGPU && !WD.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([MO.e(402).then((() => MO(68925))), MO.e(397).then((() => MO(68930)))])) : await Promise.all([MO.e(392).then((() => MO(68939))), Promise.all([MO.e(387), MO.e(724)]).then((() => MO(68944)))]), this._shadersLoaded = !0
+        this._engine.isWebGPU && !rj.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([eU.e(402).then((() => eU(69035))), eU.e(397).then((() => eU(69043)))])) : await Promise.all([eU.e(392).then((() => eU(69051))), Promise.all([eU.e(387), eU.e(724)]).then((() => eU(69060)))]), this._shadersLoaded = !0
       }
       isReady() {
         if (!this._shadersLoaded) return !1;
         if (!this.emitter || this._imageProcessingConfiguration && !this._imageProcessingConfiguration.isReady() || !this.particleTexture || !this.particleTexture.isReady()) return !1;
-        if (this.blendMode !== UO.BLENDMODE_MULTIPLYADD) {
+        if (this.blendMode !== LU.BLENDMODE_MULTIPLYADD) {
           if (!this._getWrapper(this.blendMode).effect.isReady()) return !1
         } else {
-          if (!this._getWrapper(UO.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
-          if (!this._getWrapper(UO.BLENDMODE_ADD).effect.isReady()) return !1
+          if (!this._getWrapper(LU.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
+          if (!this._getWrapper(LU.BLENDMODE_ADD).effect.isReady()) return !1
         }
         return !0
       }
-      _render(OO) {
-        const DO = this._getWrapper(OO),
-          MO = DO.effect,
-          TO = this._engine;
-        TO.enableEffect(DO);
-        const SO = this.defaultViewMatrix ?? this._scene.getViewMatrix();
-        MO.setTexture("diffuseSampler", this.particleTexture), MO.setMatrix("view", SO);
-        const IO = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
-        if (MO.setMatrix("projection", IO), this._isAnimationSheetEnabled && this.particleTexture) {
-          const OO = this.particleTexture.getBaseSize();
-          MO.setFloat3("particlesInfos", this.spriteCellWidth / OO.width, this.spriteCellHeight / OO.height, this.spriteCellWidth / OO.width)
+      _render(UU) {
+        const jU = this._getWrapper(UU),
+          eU = jU.effect,
+          nU = this._engine;
+        nU.enableEffect(jU);
+        const FU = this.defaultViewMatrix ?? this._scene.getViewMatrix();
+        eU.setTexture("diffuseSampler", this.particleTexture), eU.setMatrix("view", FU);
+        const pU = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
+        if (eU.setMatrix("projection", pU), this._isAnimationSheetEnabled && this.particleTexture) {
+          const UU = this.particleTexture.getBaseSize();
+          eU.setFloat3("particlesInfos", this.spriteCellWidth / UU.width, this.spriteCellHeight / UU.height, this.spriteCellWidth / UU.width)
         }
-        if (MO.setVector2("translationPivot", this.translationPivot), MO.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
-          const OO = this._scene.activeCamera;
-          MO.setVector3("eyePosition", OO.globalPosition)
+        if (eU.setVector2("translationPivot", this.translationPivot), eU.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
+          const UU = this._scene.activeCamera;
+          eU.setVector3("eyePosition", UU.globalPosition)
         }
-        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), MO.setTexture("rampSampler", this._rampGradientsTexture));
-        const uO = MO.defines;
-        this._scene && ((0, BO.g)(MO, this, this._scene), this.applyFog && (0, mO.i)(this._scene, void 0, MO)), uO.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (SO.invertToRef(HO.i.Matrix[0]), MO.setMatrix("invView", HO.i.Matrix[0])), MO._multiTarget && this._bindGeometryRendering(MO), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? TO.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, MO) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, MO)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? TO.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, MO) : TO.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, MO), this.useLogarithmicDepth && this._scene && (0, mO.r)(uO, MO, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(MO), this._setEngineBasedOnBlendMode(OO), MO._multiTarget && YD.d._BindZeroAlphaDiscard(TO, MO);
-        let kO = !1;
+        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), eU.setTexture("rampSampler", this._rampGradientsTexture));
+        const KU = eU.defines;
+        this._scene && ((0, CU.g)(eU, this, this._scene), this.applyFog && (0, mU.f)(this._scene, void 0, eU)), KU.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (FU.invertToRef(OU.n.Matrix[0]), eU.setMatrix("invView", OU.n.Matrix[0])), eU._multiTarget && this._bindGeometryRendering(eU), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? nU.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, eU) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, eU)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? nU.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, eU) : nU.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, eU), this.useLogarithmicDepth && this._scene && (0, mU.m)(KU, eU, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(eU), this._setEngineBasedOnBlendMode(UU), eU._multiTarget && Zj.e._BindZeroAlphaDiscard(nU, eU);
+        let TU = !1;
         try {
-          YD.d._BindAttachmentsForEffect(TO, MO) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(MO), this._useInstancing ? this._scene?.forceWireframe ? TO.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : TO.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? TO.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : TO.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), kO = !0)
+          Zj.e._BindAttachmentsForEffect(nU, eU) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(eU), this._useInstancing ? this._scene?.forceWireframe ? nU.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : nU.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? nU.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : nU.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), TU = !0)
         } finally {
-          YD.d._RestoreAttachments(TO)
+          Zj.e._RestoreAttachments(nU)
         }
-        return kO ? this._particles.length : 0
+        return TU ? this._particles.length : 0
       }
       render() {
         if (!this.isReady() || !this._particles.length && !this._useFixedCapacityForSnapshot) return 0;
-        const OO = this._engine;
-        let DO;
-        return OO.setState && (OO.setState(!1), this.forceDepthWrite && OO.setDepthWrite(!0)), DO = this.blendMode === UO.BLENDMODE_MULTIPLYADD ? this._render(UO.BLENDMODE_MULTIPLY) + this._render(UO.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), DO
+        const UU = this._engine;
+        let jU;
+        return UU.setState && (UU.setState(!1), this.forceDepthWrite && UU.setDepthWrite(!0)), jU = this.blendMode === LU.BLENDMODE_MULTIPLYADD ? this._render(LU.BLENDMODE_MULTIPLY) + this._render(LU.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), jU
       }
       _onDispose() {}
       dispose() {
-        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), OO && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), OO && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(DO, MO), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
-          const OO = this._scene.kU.indexOf(this);
-          OO > -1 && this._scene.kU.splice(OO, 1), this._scene._activeParticleSystems.dispose()
+        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), UU && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), UU && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(jU, eU), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
+          const UU = this._scene.cX.indexOf(this);
+          UU > -1 && this._scene.cX.splice(UU, 1), this._scene._activeParticleSystems.dispose()
         }
-        this.mG.notifyObservers(this), this.mG.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
+        this.l_.notifyObservers(this), this.l_.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
       }
     }
-    WD.ForceGLSL = !1;
-    var fD, ND = MO(43214);
-    ! function(OO) {
-      OO[OO.ATTACHED = 0] = "ATTACHED", OO[OO.END = 1] = "END"
-    }(fD || (fD = {}));
-    class lD {
-      constructor(OO) {
-        if (this.particleSystem = OO, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !OO.emitter || !OO.emitter.dispose) {
-          const DO = (0, ND.b)("BABYLON.AbstractMesh");
-          OO.emitter = new DO("SubemitterSystemEmitter", OO.iG()), OO._disposeEmitterOnDispose = !0
+    rj.ForceGLSL = !1;
+    var Yj, Ij = eU(43576);
+    ! function(UU) {
+      UU[UU.ATTACHED = 0] = "ATTACHED", UU[UU.END = 1] = "END"
+    }(Yj || (Yj = {}));
+    class Gj {
+      constructor(UU) {
+        if (this.particleSystem = UU, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !UU.emitter || !UU.emitter.dispose) {
+          const jU = (0, Ij.c)("BABYLON.AbstractMesh");
+          UU.emitter = new jU("SubemitterSystemEmitter", UU.j_()), UU._disposeEmitterOnDispose = !0
         }
       }
       clone() {
-        let OO = this.particleSystem.emitter;
-        if (OO) {
-          if (OO instanceof HO.p) OO = OO.clone();
-          else if (-1 !== OO.getClassName().indexOf("Mesh")) {
-            OO = new((0, ND.b)("BABYLON.Mesh"))("", OO.iG()), OO.isVisible = !1
+        let UU = this.particleSystem.emitter;
+        if (UU) {
+          if (UU instanceof OU.s) UU = UU.clone();
+          else if (-1 !== UU.getClassName().indexOf("Mesh")) {
+            UU = new((0, Ij.c)("BABYLON.Mesh"))("", UU.j_()), UU.isVisible = !1
           }
-        } else OO = new HO.p;
-        const DO = new lD(this.particleSystem.clone(this.particleSystem.name, OO));
-        return DO.particleSystem.name += "Clone", DO.type = this.type, DO.inheritDirection = this.inheritDirection, DO.inheritedVelocityAmount = this.inheritedVelocityAmount, DO.particleSystem._disposeEmitterOnDispose = !0, DO.particleSystem.disposeOnStop = !0, DO
+        } else UU = new OU.s;
+        const jU = new Gj(this.particleSystem.clone(this.particleSystem.name, UU));
+        return jU.particleSystem.name += "Clone", jU.type = this.type, jU.inheritDirection = this.inheritDirection, jU.inheritedVelocityAmount = this.inheritedVelocityAmount, jU.particleSystem._disposeEmitterOnDispose = !0, jU.particleSystem.disposeOnStop = !0, jU
       }
       serialize() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = {};
-        return DO.type = this.type, DO.inheritDirection = this.inheritDirection, DO.inheritedVelocityAmount = this.inheritedVelocityAmount, DO.particleSystem = this.particleSystem.serialize(OO), DO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const jU = {};
+        return jU.type = this.type, jU.inheritDirection = this.inheritDirection, jU.inheritedVelocityAmount = this.inheritedVelocityAmount, jU.particleSystem = this.particleSystem.serialize(UU), jU
       }
-      static _ParseParticleSystem(OO, DO, MO) {
-        throw (0, dO.j)("ParseParticle")
+      static _ParseParticleSystem(UU, jU, eU) {
+        throw (0, hU.k)("ParseParticle")
       }
-      static Parse(OO, DO, MO) {
-        const TO = OO.particleSystem,
-          SO = new lD(lD._ParseParticleSystem(TO, DO, MO, !0));
-        return SO.type = OO.type, SO.inheritDirection = OO.inheritDirection, SO.inheritedVelocityAmount = OO.inheritedVelocityAmount, SO.particleSystem._isSubEmitter = !0, SO
+      static Parse(UU, jU, eU) {
+        const nU = UU.particleSystem,
+          FU = new Gj(Gj._ParseParticleSystem(nU, jU, eU, !0));
+        return FU.type = UU.type, FU.inheritDirection = UU.inheritDirection, FU.inheritedVelocityAmount = UU.inheritedVelocityAmount, FU.particleSystem._isSubEmitter = !0, FU
       }
       dispose() {
         this.particleSystem.dispose()
       }
     }
-    var dD = MO(43088),
-      qD = MO(43247);
-    const hD = () => {};
-    class rD {
+    var hj = eU(43443),
+      Vj = eU(43602);
+    const yj = () => {};
+    class ij {
       constructor() {
-        this.particlePositionGenerator = hD, this.particleDestinationGenerator = hD, this.particleDirectionGenerator = hD
+        this.particlePositionGenerator = yj, this.particleDestinationGenerator = yj, this.particleDirectionGenerator = yj
       }
-      startDirectionFunction(OO, DO, MO, TO) {
-        const SO = HO.i.rK[0];
-        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== hD) this.particleDirectionGenerator(-1, MO, SO);
-        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== hD) {
-          this.particleDestinationGenerator(-1, MO, SO);
-          const OO = HO.i.rK[1];
-          SO.subtractToRef(MO.position, OO), OO.scaleToRef(1 / MO.lifeTime, SO)
-        } else SO.set(0, 0, 0);
-        TO ? DO.lF(SO) : HO.p.TransformNormalToRef(SO, OO, DO)
+      startDirectionFunction(UU, jU, eU, nU) {
+        const FU = OU.n.mN[0];
+        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== yj) this.particleDirectionGenerator(-1, eU, FU);
+        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== yj) {
+          this.particleDestinationGenerator(-1, eU, FU);
+          const UU = OU.n.mN[1];
+          FU.subtractToRef(eU.position, UU), UU.scaleToRef(1 / eU.lifeTime, FU)
+        } else FU.set(0, 0, 0);
+        nU ? jU.Ix(FU) : OU.s.TransformNormalToRef(FU, UU, jU)
       }
-      startPositionFunction(OO, DO, MO, TO) {
-        const SO = HO.i.rK[0];
-        this.particlePositionGenerator && this.particlePositionGenerator !== hD ? this.particlePositionGenerator(-1, MO, SO) : SO.set(0, 0, 0), TO ? DO.lF(SO) : HO.p.TransformCoordinatesToRef(SO, OO, DO)
+      startPositionFunction(UU, jU, eU, nU) {
+        const FU = OU.n.mN[0];
+        this.particlePositionGenerator && this.particlePositionGenerator !== yj ? this.particlePositionGenerator(-1, eU, FU) : FU.set(0, 0, 0), nU ? jU.Ix(FU) : OU.s.TransformCoordinatesToRef(FU, UU, jU)
       }
       clone() {
-        const OO = new rD;
-        return gO.e.DeepCopy(this, OO), OO
+        const UU = new ij;
+        return AU.e.DeepCopy(this, UU), UU
       }
-      applyToShader(OO) {}
-      buildUniformLayout(OO) {}
+      applyToShader(UU) {}
+      buildUniformLayout(UU) {}
       getEffectDefines() {
         return "#define CUSTOMEMITTER"
       }
@@ -4014,42 +4014,42 @@ export const modules = {
         return "CustomParticleEmitter"
       }
       serialize() {
-        const OO = {};
-        return OO.type = this.getClassName(), OO.particlePositionGenerator = this.particlePositionGenerator, OO.particleDestinationGenerator = this.particleDestinationGenerator, OO
+        const UU = {};
+        return UU.type = this.getClassName(), UU.particlePositionGenerator = this.particlePositionGenerator, UU.particleDestinationGenerator = this.particleDestinationGenerator, UU
       }
-      parse(OO) {
-        OO.particlePositionGenerator && (this.particlePositionGenerator = OO.particlePositionGenerator), OO.particleDestinationGenerator && (this.particleDestinationGenerator = OO.particleDestinationGenerator)
+      parse(UU) {
+        UU.particlePositionGenerator && (this.particlePositionGenerator = UU.particlePositionGenerator), UU.particleDestinationGenerator && (this.particleDestinationGenerator = UU.particleDestinationGenerator)
       }
     }
-    const cD = HO.p.Zero(),
-      JD = HO.p.Zero(),
-      BD = HO.p.Zero();
-    class mD {
+    const gj = OU.s.Zero(),
+      Qj = OU.s.Zero(),
+      Cj = OU.s.Zero();
+    class mj {
       constructor() {
-        this.strength = 0, this.position = HO.p.Zero()
+        this.strength = 0, this.position = OU.s.Zero()
       }
-      _processParticle(OO, DO) {
-        this.position.subtractToRef(OO.position, cD);
-        const MO = cD.lengthSquared() + 1;
-        cD.normalize().scaleToRef(this.strength / MO, JD), JD.scaleToRef(DO._tempScaledUpdateSpeed, BD), OO.direction.addInPlace(BD)
+      _processParticle(UU, jU) {
+        this.position.subtractToRef(UU.position, gj);
+        const eU = gj.lengthSquared() + 1;
+        gj.normalize().scaleToRef(this.strength / eU, Qj), Qj.scaleToRef(jU._tempScaledUpdateSpeed, Cj), UU.direction.addInPlace(Cj)
       }
       serialize() {
         return {
-          position: this.position.QMO(),
+          position: this.position.DeU(),
           strength: this.strength
         }
       }
     }
-    const FD = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
-    class tD extends WD {
+    const kj = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
+    class sj extends rj {
       constructor() {
-        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = OO => {
+        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = UU => {
           if (!this._subEmitters || 0 === this._subEmitters.length) return;
-          const DO = Math.floor(Math.random() * this._subEmitters.length);
-          for (const MO of this._subEmitters[DO])
-            if (1 === MO.type) {
-              const DO = MO.clone();
-              OO._inheritParticleInfoToSubEmitter(DO), DO.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(DO.particleSystem), DO.particleSystem.start()
+          const jU = Math.floor(Math.random() * this._subEmitters.length);
+          for (const eU of this._subEmitters[jU])
+            if (1 === eU.type) {
+              const jU = eU.clone();
+              UU._inheritParticleInfoToSubEmitter(jU), jU.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(jU.particleSystem), jU.particleSystem.start()
             }
         }
       }
@@ -4062,465 +4062,465 @@ export const modules = {
       get flowMap() {
         return this._flowMap
       }
-      set flowMap(OO) {
-        this._flowMap !== OO && (this._flowMap = OO, this._flowMapUpdate && (iD(this._flowMapUpdate), this._flowMapUpdate = null), OO && (this._flowMapUpdate = {
-          process: OO => {
-            const DO = this.iG()?.getTransformMatrix();
-            this._flowMap._processParticle(OO, this.flowMapStrength * this._tempScaledUpdateSpeed, DO)
+      set flowMap(UU) {
+        this._flowMap !== UU && (this._flowMap = UU, this._flowMapUpdate && (Bj(this._flowMapUpdate), this._flowMapUpdate = null), UU && (this._flowMapUpdate = {
+          process: UU => {
+            const jU = this.j_()?.getTransformMatrix();
+            this._flowMap._processParticle(UU, this.flowMapStrength * this._tempScaledUpdateSpeed, jU)
           },
           previousItem: null,
           nextItem: null
-        }, yD(this._flowMapUpdate, this._directionProcessing)))
+        }, Ej(this._flowMapUpdate, this._directionProcessing)))
       }
-      addAttractor(OO) {
-        super.addAttractor(OO), 1 === this._attractors.length && (this._attractorUpdate = {
-          process: OO => {
-            for (const DO of this._attractors) DO._processParticle(OO, this)
+      addAttractor(UU) {
+        super.addAttractor(UU), 1 === this._attractors.length && (this._attractorUpdate = {
+          process: UU => {
+            for (const jU of this._attractors) jU._processParticle(UU, this)
           },
           previousItem: null,
           nextItem: null
-        }, yD(this._attractorUpdate, this._directionProcessing))
+        }, Ej(this._attractorUpdate, this._directionProcessing))
       }
-      removeAttractor(OO) {
-        super.removeAttractor(OO), 0 === this._attractors.length && this._attractorUpdate && iD(this._attractorUpdate)
+      removeAttractor(UU) {
+        super.removeAttractor(UU), 0 === this._attractors.length && this._attractorUpdate && Bj(this._attractorUpdate)
       }
       start() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
-        this.canStart() && super.start(OO)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        this.canStart() && super.start(UU)
       }
       _prepareSubEmitterInternalArray() {
         if (this._subEmitters = new Array, this.subEmitters)
-          for (const OO of this.subEmitters) OO instanceof tD ? this._subEmitters.push([new lD(OO)]) : OO instanceof lD ? this._subEmitters.push([OO]) : OO instanceof Array && this._subEmitters.push(OO)
+          for (const UU of this.subEmitters) UU instanceof sj ? this._subEmitters.push([new Gj(UU)]) : UU instanceof Gj ? this._subEmitters.push([UU]) : UU instanceof Array && this._subEmitters.push(UU)
       }
       _stopSubEmitters() {
         if (this.activeSubSystems) {
-          for (const OO of this.activeSubSystems) OO.stop(!0);
+          for (const UU of this.activeSubSystems) UU.stop(!0);
           this.activeSubSystems = []
         }
       }
       _removeFromRoot() {
         if (!this._rootParticleSystem) return;
-        const OO = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== OO && this._rootParticleSystem.activeSubSystems.splice(OO, 1), this._rootParticleSystem = null
+        const UU = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== UU && this._rootParticleSystem.activeSubSystems.splice(UU, 1), this._rootParticleSystem = null
       }
       _preStart() {
         this._prepareSubEmitterInternalArray(), this._subEmitters && 0 != this._subEmitters.length && (this.activeSubSystems = [])
       }
-      _postStop(OO) {
-        OO && this._stopSubEmitters()
+      _postStop(UU) {
+        UU && this._stopSubEmitters()
       }
-      _prepareParticle(OO) {
+      _prepareParticle(UU) {
         if (this._subEmitters && this._subEmitters.length > 0) {
-          const DO = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
-          OO._properties.attachedSubEmitters = [];
-          for (const MO of DO)
-            if (0 === MO.type) {
-              const DO = MO.clone();
-              OO._properties.attachedSubEmitters.push(DO), DO.particleSystem.start()
+          const jU = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
+          UU._properties.attachedSubEmitters = [];
+          for (const eU of jU)
+            if (0 === eU.type) {
+              const jU = eU.clone();
+              UU._properties.attachedSubEmitters.push(jU), jU.particleSystem.start()
             }
         }
       }
       _onDispose() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), OO && this.particles)
-          for (const MO of this.particles)
-            if (MO._properties.attachedSubEmitters)
-              for (let OO = MO._properties.attachedSubEmitters.length - 1; OO >= 0; OO -= 1) MO._properties.attachedSubEmitters[OO].dispose();
-        if (DO && this.activeSubSystems)
-          for (let MO = this.activeSubSystems.length - 1; MO >= 0; MO -= 1) this.activeSubSystems[MO].dispose();
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), UU && this.particles)
+          for (const eU of this.particles)
+            if (eU._properties.attachedSubEmitters)
+              for (let UU = eU._properties.attachedSubEmitters.length - 1; UU >= 0; UU -= 1) eU._properties.attachedSubEmitters[UU].dispose();
+        if (jU && this.activeSubSystems)
+          for (let eU = this.activeSubSystems.length - 1; eU >= 0; eU -= 1) this.activeSubSystems[eU].dispose();
         if (this._subEmitters && this._subEmitters.length) {
-          for (let OO = 0; OO < this._subEmitters.length; OO++)
-            for (const DO of this._subEmitters[OO]) DO.dispose();
+          for (let UU = 0; UU < this._subEmitters.length; UU++)
+            for (const jU of this._subEmitters[UU]) jU.dispose();
           this._subEmitters = [], this.subEmitters = []
         }
         this._disposeEmitterOnDispose && this.emitter && this.emitter.dispose && this.emitter.dispose(!0)
       }
-      static _Parse(OO, DO, MO, TO) {
-        let SO;
-        SO = MO instanceof dD.d ? null : MO;
-        const IO = (0, ND.b)("BABYLON.Texture");
-        if (IO && SO)
-          if (OO.texture) DO.particleTexture = IO.Parse(OO.texture, SO, TO);
-          else if (OO.textureName) {
-          const MO = OO.textureSettings;
-          if (DO.particleTexture = new IO(TO + OO.textureName, SO, !1, void 0 === OO.invertY || OO.invertY, MO ? MO.samplingMode : void 0), DO.particleTexture.name = OO.textureName, MO) {
-            const OO = DO.particleTexture;
-            for (const DO of FD) void 0 !== MO[DO] && (OO[DO] = MO[DO])
+      static _Parse(UU, jU, eU, nU) {
+        let FU;
+        FU = eU instanceof hj.b ? null : eU;
+        const pU = (0, Ij.c)("BABYLON.Texture");
+        if (pU && FU)
+          if (UU.texture) jU.particleTexture = pU.Parse(UU.texture, FU, nU);
+          else if (UU.textureName) {
+          const eU = UU.textureSettings;
+          if (jU.particleTexture = new pU(nU + UU.textureName, FU, !1, void 0 === UU.invertY || UU.invertY, eU ? eU.samplingMode : void 0), jU.particleTexture.name = UU.textureName, eU) {
+            const UU = jU.particleTexture;
+            for (const jU of kj) void 0 !== eU[jU] && (UU[jU] = eU[jU])
           }
         }
-        if (OO.emitterId || 0 === OO.emitterId || void 0 !== OO.emitter ? (OO.emitterId || 0 === OO.emitterId) && SO ? (DO.emitter = SO.getLastMeshById(OO.emitterId), DO.emitter || (DO.emitter = HO.p.Zero())) : DO.emitter = HO.p.FromArray(OO.emitter) : DO.emitter = HO.p.Zero(), DO.isLocal = !!OO.isLocal, void 0 !== OO.renderingGroupId && (DO.renderingGroupId = OO.renderingGroupId), void 0 !== OO.isBillboardBased && (DO.isBillboardBased = OO.isBillboardBased), void 0 !== OO.billboardMode && (DO.billboardMode = OO.billboardMode), void 0 !== OO.useLogarithmicDepth && (DO.useLogarithmicDepth = OO.useLogarithmicDepth), OO.animations) {
-          for (let MO = 0; MO < OO.animations.length; MO++) {
-            const TO = OO.animations[MO],
-              SO = (0, ND.b)("BABYLON.Animation");
-            SO && DO.animations.push(SO.Parse(TO))
+        if (UU.emitterId || 0 === UU.emitterId || void 0 !== UU.emitter ? (UU.emitterId || 0 === UU.emitterId) && FU ? (jU.emitter = FU.getLastMeshById(UU.emitterId), jU.emitter || (jU.emitter = OU.s.Zero())) : jU.emitter = OU.s.FromArray(UU.emitter) : jU.emitter = OU.s.Zero(), jU.isLocal = !!UU.isLocal, void 0 !== UU.renderingGroupId && (jU.renderingGroupId = UU.renderingGroupId), void 0 !== UU.isBillboardBased && (jU.isBillboardBased = UU.isBillboardBased), void 0 !== UU.billboardMode && (jU.billboardMode = UU.billboardMode), void 0 !== UU.useLogarithmicDepth && (jU.useLogarithmicDepth = UU.useLogarithmicDepth), UU.animations) {
+          for (let eU = 0; eU < UU.animations.length; eU++) {
+            const nU = UU.animations[eU],
+              FU = (0, Ij.c)("BABYLON.Animation");
+            FU && jU.animations.push(FU.Parse(nU))
           }
-          DO.beginAnimationOnStart = OO.beginAnimationOnStart, DO.beginAnimationFrom = OO.beginAnimationFrom, DO.beginAnimationTo = OO.beginAnimationTo, DO.beginAnimationLoop = OO.beginAnimationLoop
+          jU.beginAnimationOnStart = UU.beginAnimationOnStart, jU.beginAnimationFrom = UU.beginAnimationFrom, jU.beginAnimationTo = UU.beginAnimationTo, jU.beginAnimationLoop = UU.beginAnimationLoop
         }
-        if (OO.autoAnimate && SO && SO.beginAnimation(DO, OO.autoAnimateFrom, OO.autoAnimateTo, OO.autoAnimateLoop, OO.autoAnimateSpeed || 1), DO.startDelay = 0 | OO.startDelay, DO.minAngularSpeed = OO.minAngularSpeed, DO.maxAngularSpeed = OO.maxAngularSpeed, DO.minSize = OO.minSize, DO.maxSize = OO.maxSize, OO.minScaleX && (DO.minScaleX = OO.minScaleX, DO.maxScaleX = OO.maxScaleX, DO.minScaleY = OO.minScaleY, DO.maxScaleY = OO.maxScaleY), void 0 !== OO.preWarmCycles && (DO.preWarmCycles = OO.preWarmCycles, DO.preWarmStepOffset = OO.preWarmStepOffset), void 0 !== OO.minInitialRotation && (DO.minInitialRotation = OO.minInitialRotation, DO.maxInitialRotation = OO.maxInitialRotation), DO.minLifeTime = OO.minLifeTime, DO.maxLifeTime = OO.maxLifeTime, DO.minEmitPower = OO.minEmitPower, DO.maxEmitPower = OO.maxEmitPower, DO.emitRate = OO.emitRate, DO.gravity = HO.p.FromArray(OO.gravity), OO.noiseStrength && (DO.noiseStrength = HO.p.FromArray(OO.noiseStrength)), DO.color1 = QO.e.FromArray(OO.color1), DO.color2 = QO.e.FromArray(OO.color2), DO.colorDead = QO.e.FromArray(OO.colorDead), DO.updateSpeed = OO.updateSpeed, DO.targetStopDuration = OO.targetStopDuration, DO.blendMode = OO.blendMode, OO.colorGradients)
-          for (const HO of OO.colorGradients) DO.addColorGradient(HO.gradient, QO.e.FromArray(HO.color1), HO.color2 ? QO.e.FromArray(HO.color2) : void 0);
-        if (OO.rampGradients) {
-          for (const MO of OO.rampGradients) DO.addRampGradient(MO.gradient, QO.c.FromArray(MO.color));
-          DO.useRampGradients = OO.useRampGradients
+        if (UU.autoAnimate && FU && FU.beginAnimation(jU, UU.autoAnimateFrom, UU.autoAnimateTo, UU.autoAnimateLoop, UU.autoAnimateSpeed || 1), jU.startDelay = 0 | UU.startDelay, jU.minAngularSpeed = UU.minAngularSpeed, jU.maxAngularSpeed = UU.maxAngularSpeed, jU.minSize = UU.minSize, jU.maxSize = UU.maxSize, UU.minScaleX && (jU.minScaleX = UU.minScaleX, jU.maxScaleX = UU.maxScaleX, jU.minScaleY = UU.minScaleY, jU.maxScaleY = UU.maxScaleY), void 0 !== UU.preWarmCycles && (jU.preWarmCycles = UU.preWarmCycles, jU.preWarmStepOffset = UU.preWarmStepOffset), void 0 !== UU.minInitialRotation && (jU.minInitialRotation = UU.minInitialRotation, jU.maxInitialRotation = UU.maxInitialRotation), jU.minLifeTime = UU.minLifeTime, jU.maxLifeTime = UU.maxLifeTime, jU.minEmitPower = UU.minEmitPower, jU.maxEmitPower = UU.maxEmitPower, jU.emitRate = UU.emitRate, jU.gravity = OU.s.FromArray(UU.gravity), UU.noiseStrength && (jU.noiseStrength = OU.s.FromArray(UU.noiseStrength)), jU.color1 = qU.g.FromArray(UU.color1), jU.color2 = qU.g.FromArray(UU.color2), jU.colorDead = qU.g.FromArray(UU.colorDead), jU.updateSpeed = UU.updateSpeed, jU.targetStopDuration = UU.targetStopDuration, jU.blendMode = UU.blendMode, UU.colorGradients)
+          for (const OU of UU.colorGradients) jU.addColorGradient(OU.gradient, qU.g.FromArray(OU.color1), OU.color2 ? qU.g.FromArray(OU.color2) : void 0);
+        if (UU.rampGradients) {
+          for (const eU of UU.rampGradients) jU.addRampGradient(eU.gradient, qU.c.FromArray(eU.color));
+          jU.useRampGradients = UU.useRampGradients
         }
-        if (OO.colorRemapGradients)
-          for (const HO of OO.colorRemapGradients) DO.addColorRemapGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.alphaRemapGradients)
-          for (const HO of OO.alphaRemapGradients) DO.addAlphaRemapGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.sizeGradients)
-          for (const HO of OO.sizeGradients) DO.addSizeGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.angularSpeedGradients)
-          for (const HO of OO.angularSpeedGradients) DO.addAngularSpeedGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.velocityGradients)
-          for (const HO of OO.velocityGradients) DO.addVelocityGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.dragGradients)
-          for (const HO of OO.dragGradients) DO.addDragGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.emitRateGradients)
-          for (const HO of OO.emitRateGradients) DO.addEmitRateGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.startSizeGradients)
-          for (const HO of OO.startSizeGradients) DO.addStartSizeGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.lifeTimeGradients)
-          for (const HO of OO.lifeTimeGradients) DO.addLifeTimeGradient(HO.gradient, void 0 !== HO.factor1 ? HO.factor1 : HO.factor, HO.factor2);
-        if (OO.limitVelocityGradients) {
-          for (const MO of OO.limitVelocityGradients) DO.addLimitVelocityGradient(MO.gradient, void 0 !== MO.factor1 ? MO.factor1 : MO.factor, MO.factor2);
-          DO.limitVelocityDamping = OO.limitVelocityDamping
+        if (UU.colorRemapGradients)
+          for (const OU of UU.colorRemapGradients) jU.addColorRemapGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.alphaRemapGradients)
+          for (const OU of UU.alphaRemapGradients) jU.addAlphaRemapGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.sizeGradients)
+          for (const OU of UU.sizeGradients) jU.addSizeGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.angularSpeedGradients)
+          for (const OU of UU.angularSpeedGradients) jU.addAngularSpeedGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.velocityGradients)
+          for (const OU of UU.velocityGradients) jU.addVelocityGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.dragGradients)
+          for (const OU of UU.dragGradients) jU.addDragGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.emitRateGradients)
+          for (const OU of UU.emitRateGradients) jU.addEmitRateGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.startSizeGradients)
+          for (const OU of UU.startSizeGradients) jU.addStartSizeGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.lifeTimeGradients)
+          for (const OU of UU.lifeTimeGradients) jU.addLifeTimeGradient(OU.gradient, void 0 !== OU.factor1 ? OU.factor1 : OU.factor, OU.factor2);
+        if (UU.limitVelocityGradients) {
+          for (const eU of UU.limitVelocityGradients) jU.addLimitVelocityGradient(eU.gradient, void 0 !== eU.factor1 ? eU.factor1 : eU.factor, eU.factor2);
+          jU.limitVelocityDamping = UU.limitVelocityDamping
         }
-        if (OO.noiseTexture && SO) {
-          const MO = (0, ND.b)("BABYLON.ProceduralTexture");
-          DO.noiseTexture = MO.Parse(OO.noiseTexture, SO, TO)
+        if (UU.noiseTexture && FU) {
+          const eU = (0, Ij.c)("BABYLON.ProceduralTexture");
+          jU.noiseTexture = eU.Parse(UU.noiseTexture, FU, nU)
         }
-        let uO;
-        if (OO.particleEmitterType) {
-          switch (OO.particleEmitterType.type) {
+        let KU;
+        if (UU.particleEmitterType) {
+          switch (UU.particleEmitterType.type) {
             case "SphereParticleEmitter":
-              uO = new xO;
+              KU = new aU;
               break;
             case "SphereDirectedParticleEmitter":
-              uO = new XO;
+              KU = new zU;
               break;
             case "ConeEmitter":
             case "ConeParticleEmitter":
-              uO = new CO;
+              KU = new HU;
               break;
             case "ConeDirectedParticleEmitter":
-              uO = new ZO;
+              KU = new DU;
               break;
             case "CylinderParticleEmitter":
-              uO = new pO;
+              KU = new fU;
               break;
             case "CylinderDirectedParticleEmitter":
-              uO = new wO;
+              KU = new tU;
               break;
             case "HemisphericParticleEmitter":
-              uO = new PO;
+              KU = new WU;
               break;
             case "PointParticleEmitter":
-              uO = new EO;
+              KU = new JU;
               break;
             case "MeshParticleEmitter":
-              uO = new KO;
+              KU = new RU;
               break;
             case "CustomParticleEmitter":
-              uO = new rD;
+              KU = new ij;
               break;
             default:
-              uO = new LO.c
+              KU = new uU.c
           }
-          uO.parse(OO.particleEmitterType, SO)
-        } else uO = new LO.c, uO.parse(OO, SO);
-        DO.particleEmitterType = uO, DO.startSpriteCellID = OO.startSpriteCellID, DO.endSpriteCellID = OO.endSpriteCellID, DO.spriteCellLoop = OO.spriteCellLoop ?? !0, DO.spriteCellWidth = OO.spriteCellWidth, DO.spriteCellHeight = OO.spriteCellHeight, DO.spriteCellChangeSpeed = OO.spriteCellChangeSpeed, DO.spriteRandomStartCell = OO.spriteRandomStartCell, DO.disposeOnStop = OO.disposeOnStop ?? !1, DO.manualEmitCount = OO.manualEmitCount ?? -1
+          KU.parse(UU.particleEmitterType, FU)
+        } else KU = new uU.c, KU.parse(UU, FU);
+        jU.particleEmitterType = KU, jU.startSpriteCellID = UU.startSpriteCellID, jU.endSpriteCellID = UU.endSpriteCellID, jU.spriteCellLoop = UU.spriteCellLoop ?? !0, jU.spriteCellWidth = UU.spriteCellWidth, jU.spriteCellHeight = UU.spriteCellHeight, jU.spriteCellChangeSpeed = UU.spriteCellChangeSpeed, jU.spriteRandomStartCell = UU.spriteRandomStartCell, jU.disposeOnStop = UU.disposeOnStop ?? !1, jU.manualEmitCount = UU.manualEmitCount ?? -1
       }
-      static Parse(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          SO = arguments.length > 4 ? arguments[4] : void 0;
-        const IO = OO.name;
-        let uO, kO, aO = null,
-          LO = null;
-        if (DO instanceof dD.d ? uO = DO : (kO = DO, uO = kO.Dp()), OO.customShader && (0, dO.b)(uO.createEffectForParticles)) {
-          LO = OO.customShader;
-          const DO = LO.shaderOptions.defines.length > 0 ? LO.shaderOptions.defines.join("\n") : "";
-          aO = uO.createEffectForParticles(LO.shaderPath.fragmentElement, LO.shaderOptions.uniforms, LO.shaderOptions.samplers, DO)
+      static Parse(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          FU = arguments.length > 4 ? arguments[4] : void 0;
+        const pU = UU.name;
+        let KU, TU, wU = null,
+          uU = null;
+        if (jU instanceof hj.b ? KU = jU : (TU = jU, KU = TU.ZH()), UU.customShader && (0, hU.d)(KU.createEffectForParticles)) {
+          uU = UU.customShader;
+          const jU = uU.shaderOptions.defines.length > 0 ? uU.shaderOptions.defines.join("\n") : "";
+          wU = KU.createEffectForParticles(uU.shaderPath.fragmentElement, uU.shaderOptions.uniforms, uU.shaderOptions.samplers, jU)
         }
-        const gO = new tD(IO, SO || OO.capacity, DO, aO, OO.isAnimationSheetEnabled);
-        if (gO.customShader = LO, gO._rootUrl = MO, OO.id && (gO.id = OO.id), OO.subEmitters) {
-          gO.subEmitters = [];
-          for (const TO of OO.subEmitters) {
-            const OO = [];
-            for (const SO of TO) OO.push(lD.Parse(SO, DO, MO));
-            gO.subEmitters.push(OO)
+        const AU = new sj(pU, FU || UU.capacity, jU, wU, UU.isAnimationSheetEnabled);
+        if (AU.customShader = uU, AU._rootUrl = eU, UU.id && (AU.id = UU.id), UU.subEmitters) {
+          AU.subEmitters = [];
+          for (const nU of UU.subEmitters) {
+            const UU = [];
+            for (const FU of nU) UU.push(Gj.Parse(FU, jU, eU));
+            AU.subEmitters.push(UU)
           }
         }
-        if (OO.attractors)
-          for (const QO of OO.attractors) {
-            const OO = new mD;
-            OO.position = HO.p.FromArray(QO.position), OO.strength = QO.strength, gO.addAttractor(OO)
+        if (UU.attractors)
+          for (const qU of UU.attractors) {
+            const UU = new mj;
+            UU.position = OU.s.FromArray(qU.position), UU.strength = qU.strength, AU.addAttractor(UU)
           }
-        return tD._Parse(OO, gO, DO, MO), OO.textureMask && (gO.textureMask = QO.e.FromArray(OO.textureMask)), OO.worldOffset && (gO.worldOffset = HO.p.FromArray(OO.worldOffset)), OO.preventAutoStart && (gO.preventAutoStart = OO.preventAutoStart), OO.metadata && (gO.metadata = OO.metadata), TO || gO.preventAutoStart || gO.start(), gO
+        return sj._Parse(UU, AU, jU, eU), UU.textureMask && (AU.textureMask = qU.g.FromArray(UU.textureMask)), UU.worldOffset && (AU.worldOffset = OU.s.FromArray(UU.worldOffset)), UU.preventAutoStart && (AU.preventAutoStart = UU.preventAutoStart), UU.metadata && (AU.metadata = UU.metadata), nU || AU.preventAutoStart || AU.start(), AU
       }
       serialize() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = {};
-        if (tD._Serialize(DO, this, OO), DO.textureMask = this.textureMask.QMO(), DO.customShader = this.customShader, DO.preventAutoStart = this.preventAutoStart, DO.worldOffset = this.worldOffset.QMO(), this.metadata && (DO.metadata = this.metadata), this.subEmitters) {
-          DO.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
-          for (const MO of this._subEmitters) {
-            const TO = [];
-            for (const DO of MO) DO.particleSystem.doNotSerialize || TO.push(DO.serialize(OO));
-            DO.subEmitters.push(TO)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const jU = {};
+        if (sj._Serialize(jU, this, UU), jU.textureMask = this.textureMask.DeU(), jU.customShader = this.customShader, jU.preventAutoStart = this.preventAutoStart, jU.worldOffset = this.worldOffset.DeU(), this.metadata && (jU.metadata = this.metadata), this.subEmitters) {
+          jU.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
+          for (const eU of this._subEmitters) {
+            const nU = [];
+            for (const jU of eU) jU.particleSystem.doNotSerialize || nU.push(jU.serialize(UU));
+            jU.subEmitters.push(nU)
           }
         }
         if (this._attractors && this._attractors.length) {
-          DO.attractors = [];
-          for (const OO of this._attractors) DO.attractors.push(OO.serialize())
+          jU.attractors = [];
+          for (const UU of this._attractors) jU.attractors.push(UU.serialize())
         }
-        return DO
+        return jU
       }
-      static _Serialize(OO, DO, MO) {
-        if (OO.name = DO.name, OO.id = DO.id, OO.capacity = DO.getCapacity(), OO.disposeOnStop = DO.disposeOnStop, OO.manualEmitCount = DO.manualEmitCount, DO.emitter.position) {
-          const MO = DO.emitter;
-          OO.emitterId = MO.id
+      static _Serialize(UU, jU, eU) {
+        if (UU.name = jU.name, UU.id = jU.id, UU.capacity = jU.getCapacity(), UU.disposeOnStop = jU.disposeOnStop, UU.manualEmitCount = jU.manualEmitCount, jU.emitter.position) {
+          const eU = jU.emitter;
+          UU.emitterId = eU.id
         } else {
-          const MO = DO.emitter;
-          OO.emitter = MO.QMO()
+          const eU = jU.emitter;
+          UU.emitter = eU.DeU()
         }
-        if (DO.particleEmitterType && (OO.particleEmitterType = DO.particleEmitterType.serialize()), DO.particleTexture)
-          if (MO) OO.texture = DO.particleTexture.serialize();
+        if (jU.particleEmitterType && (UU.particleEmitterType = jU.particleEmitterType.serialize()), jU.particleTexture)
+          if (eU) UU.texture = jU.particleTexture.serialize();
           else {
-            const MO = DO.particleTexture;
-            OO.textureName = DO.particleTexture.name, OO.invertY = !!MO._invertY;
-            const TO = {};
-            for (const OO of FD) TO[OO] = MO[OO];
-            TO.samplingMode = MO.samplingMode, OO.textureSettings = TO
-          } OO.isLocal = DO.isLocal, qD.d.AppendSerializedAnimations(DO, OO), OO.beginAnimationOnStart = DO.beginAnimationOnStart, OO.beginAnimationFrom = DO.beginAnimationFrom, OO.beginAnimationTo = DO.beginAnimationTo, OO.beginAnimationLoop = DO.beginAnimationLoop, OO.startDelay = DO.startDelay, OO.renderingGroupId = DO.renderingGroupId, OO.isBillboardBased = DO.isBillboardBased, OO.billboardMode = DO.billboardMode, OO.minAngularSpeed = DO.minAngularSpeed, OO.maxAngularSpeed = DO.maxAngularSpeed, OO.minSize = DO.minSize, OO.maxSize = DO.maxSize, OO.minScaleX = DO.minScaleX, OO.maxScaleX = DO.maxScaleX, OO.minScaleY = DO.minScaleY, OO.maxScaleY = DO.maxScaleY, OO.minEmitPower = DO.minEmitPower, OO.maxEmitPower = DO.maxEmitPower, OO.minLifeTime = DO.minLifeTime, OO.maxLifeTime = DO.maxLifeTime, OO.emitRate = DO.emitRate, OO.gravity = DO.gravity.QMO(), OO.noiseStrength = DO.noiseStrength.QMO(), OO.color1 = DO.color1.QMO(), OO.color2 = DO.color2.QMO(), OO.colorDead = DO.colorDead.QMO(), OO.updateSpeed = DO.updateSpeed, OO.targetStopDuration = DO.targetStopDuration, OO.blendMode = DO.blendMode, OO.preWarmCycles = DO.preWarmCycles, OO.preWarmStepOffset = DO.preWarmStepOffset, OO.minInitialRotation = DO.minInitialRotation, OO.maxInitialRotation = DO.maxInitialRotation, OO.startSpriteCellID = DO.startSpriteCellID, OO.spriteCellLoop = DO.spriteCellLoop, OO.endSpriteCellID = DO.endSpriteCellID, OO.spriteCellChangeSpeed = DO.spriteCellChangeSpeed, OO.spriteCellWidth = DO.spriteCellWidth, OO.spriteCellHeight = DO.spriteCellHeight, OO.spriteRandomStartCell = DO.spriteRandomStartCell, OO.isAnimationSheetEnabled = DO.isAnimationSheetEnabled, OO.useLogarithmicDepth = DO.useLogarithmicDepth;
-        const TO = DO.getColorGradients();
-        if (TO) {
-          OO.colorGradients = [];
-          for (const DO of TO) {
-            const MO = {
-              gradient: DO.gradient,
-              color1: DO.color1.QMO()
+            const eU = jU.particleTexture;
+            UU.textureName = jU.particleTexture.name, UU.invertY = !!eU._invertY;
+            const nU = {};
+            for (const UU of kj) nU[UU] = eU[UU];
+            nU.samplingMode = eU.samplingMode, UU.textureSettings = nU
+          } UU.isLocal = jU.isLocal, Vj.b.AppendSerializedAnimations(jU, UU), UU.beginAnimationOnStart = jU.beginAnimationOnStart, UU.beginAnimationFrom = jU.beginAnimationFrom, UU.beginAnimationTo = jU.beginAnimationTo, UU.beginAnimationLoop = jU.beginAnimationLoop, UU.startDelay = jU.startDelay, UU.renderingGroupId = jU.renderingGroupId, UU.isBillboardBased = jU.isBillboardBased, UU.billboardMode = jU.billboardMode, UU.minAngularSpeed = jU.minAngularSpeed, UU.maxAngularSpeed = jU.maxAngularSpeed, UU.minSize = jU.minSize, UU.maxSize = jU.maxSize, UU.minScaleX = jU.minScaleX, UU.maxScaleX = jU.maxScaleX, UU.minScaleY = jU.minScaleY, UU.maxScaleY = jU.maxScaleY, UU.minEmitPower = jU.minEmitPower, UU.maxEmitPower = jU.maxEmitPower, UU.minLifeTime = jU.minLifeTime, UU.maxLifeTime = jU.maxLifeTime, UU.emitRate = jU.emitRate, UU.gravity = jU.gravity.DeU(), UU.noiseStrength = jU.noiseStrength.DeU(), UU.color1 = jU.color1.DeU(), UU.color2 = jU.color2.DeU(), UU.colorDead = jU.colorDead.DeU(), UU.updateSpeed = jU.updateSpeed, UU.targetStopDuration = jU.targetStopDuration, UU.blendMode = jU.blendMode, UU.preWarmCycles = jU.preWarmCycles, UU.preWarmStepOffset = jU.preWarmStepOffset, UU.minInitialRotation = jU.minInitialRotation, UU.maxInitialRotation = jU.maxInitialRotation, UU.startSpriteCellID = jU.startSpriteCellID, UU.spriteCellLoop = jU.spriteCellLoop, UU.endSpriteCellID = jU.endSpriteCellID, UU.spriteCellChangeSpeed = jU.spriteCellChangeSpeed, UU.spriteCellWidth = jU.spriteCellWidth, UU.spriteCellHeight = jU.spriteCellHeight, UU.spriteRandomStartCell = jU.spriteRandomStartCell, UU.isAnimationSheetEnabled = jU.isAnimationSheetEnabled, UU.useLogarithmicDepth = jU.useLogarithmicDepth;
+        const nU = jU.getColorGradients();
+        if (nU) {
+          UU.colorGradients = [];
+          for (const jU of nU) {
+            const eU = {
+              gradient: jU.gradient,
+              color1: jU.color1.DeU()
             };
-            DO.color2 ? MO.color2 = DO.color2.QMO() : MO.color2 = DO.color1.QMO(), OO.colorGradients.push(MO)
+            jU.color2 ? eU.color2 = jU.color2.DeU() : eU.color2 = jU.color1.DeU(), UU.colorGradients.push(eU)
           }
         }
-        const SO = DO.getRampGradients();
-        if (SO) {
-          OO.rampGradients = [];
-          for (const DO of SO) {
-            const MO = {
-              gradient: DO.gradient,
-              color: DO.color.QMO()
+        const FU = jU.getRampGradients();
+        if (FU) {
+          UU.rampGradients = [];
+          for (const jU of FU) {
+            const eU = {
+              gradient: jU.gradient,
+              color: jU.color.DeU()
             };
-            OO.rampGradients.push(MO)
+            UU.rampGradients.push(eU)
           }
-          OO.useRampGradients = DO.useRampGradients
+          UU.useRampGradients = jU.useRampGradients
         }
-        const HO = DO.getColorRemapGradients();
-        if (HO) {
-          OO.colorRemapGradients = [];
-          for (const DO of HO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const OU = jU.getColorRemapGradients();
+        if (OU) {
+          UU.colorRemapGradients = [];
+          for (const jU of OU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.colorRemapGradients.push(MO)
-          }
-        }
-        const IO = DO.getAlphaRemapGradients();
-        if (IO) {
-          OO.alphaRemapGradients = [];
-          for (const DO of IO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
-            };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.alphaRemapGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.colorRemapGradients.push(eU)
           }
         }
-        const uO = DO.getSizeGradients();
-        if (uO) {
-          OO.sizeGradients = [];
-          for (const DO of uO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const pU = jU.getAlphaRemapGradients();
+        if (pU) {
+          UU.alphaRemapGradients = [];
+          for (const jU of pU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.sizeGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.alphaRemapGradients.push(eU)
           }
         }
-        const kO = DO.getAngularSpeedGradients();
-        if (kO) {
-          OO.angularSpeedGradients = [];
-          for (const DO of kO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const KU = jU.getSizeGradients();
+        if (KU) {
+          UU.sizeGradients = [];
+          for (const jU of KU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.angularSpeedGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.sizeGradients.push(eU)
           }
         }
-        const aO = DO.getVelocityGradients();
-        if (aO) {
-          OO.velocityGradients = [];
-          for (const DO of aO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const TU = jU.getAngularSpeedGradients();
+        if (TU) {
+          UU.angularSpeedGradients = [];
+          for (const jU of TU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.velocityGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.angularSpeedGradients.push(eU)
           }
         }
-        const QO = DO.getDragGradients();
-        if (QO) {
-          OO.dragGradients = [];
-          for (const DO of QO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const wU = jU.getVelocityGradients();
+        if (wU) {
+          UU.velocityGradients = [];
+          for (const jU of wU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.dragGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.velocityGradients.push(eU)
           }
         }
-        const LO = DO.getEmitRateGradients();
-        if (LO) {
-          OO.emitRateGradients = [];
-          for (const DO of LO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const qU = jU.getDragGradients();
+        if (qU) {
+          UU.dragGradients = [];
+          for (const jU of qU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.emitRateGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.dragGradients.push(eU)
           }
         }
-        const gO = DO.getStartSizeGradients();
-        if (gO) {
-          OO.startSizeGradients = [];
-          for (const DO of gO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const uU = jU.getEmitRateGradients();
+        if (uU) {
+          UU.emitRateGradients = [];
+          for (const jU of uU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.startSizeGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.emitRateGradients.push(eU)
           }
         }
-        const zO = DO.getLifeTimeGradients();
-        if (zO) {
-          OO.lifeTimeGradients = [];
-          for (const DO of zO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const AU = jU.getStartSizeGradients();
+        if (AU) {
+          UU.startSizeGradients = [];
+          for (const jU of AU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.lifeTimeGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.startSizeGradients.push(eU)
           }
         }
-        const EO = DO.getLimitVelocityGradients();
-        if (EO) {
-          OO.limitVelocityGradients = [];
-          for (const DO of EO) {
-            const MO = {
-              gradient: DO.gradient,
-              factor1: DO.factor1
+        const lU = jU.getLifeTimeGradients();
+        if (lU) {
+          UU.lifeTimeGradients = [];
+          for (const jU of lU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
             };
-            void 0 !== DO.factor2 ? MO.factor2 = DO.factor2 : MO.factor2 = DO.factor1, OO.limitVelocityGradients.push(MO)
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.lifeTimeGradients.push(eU)
           }
-          OO.limitVelocityDamping = DO.limitVelocityDamping
         }
-        DO.noiseTexture && (OO.noiseTexture = DO.noiseTexture.serialize())
+        const JU = jU.getLimitVelocityGradients();
+        if (JU) {
+          UU.limitVelocityGradients = [];
+          for (const jU of JU) {
+            const eU = {
+              gradient: jU.gradient,
+              factor1: jU.factor1
+            };
+            void 0 !== jU.factor2 ? eU.factor2 = jU.factor2 : eU.factor2 = jU.factor1, UU.limitVelocityGradients.push(eU)
+          }
+          UU.limitVelocityDamping = jU.limitVelocityDamping
+        }
+        jU.noiseTexture && (UU.noiseTexture = jU.noiseTexture.serialize())
       }
-      clone(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const TO = {
+      clone(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const nU = {
           ...this._customWrappers
         };
-        let SO = null;
-        const HO = this._engine;
-        if ((0, dO.b)(HO.createEffectForParticles) && null != this.customShader) {
-          SO = this.customShader;
-          const OO = SO.shaderOptions.defines.length > 0 ? SO.shaderOptions.defines.join("\n") : "",
-            DO = HO.createEffectForParticles(SO.shaderPath.fragmentElement, SO.shaderOptions.uniforms, SO.shaderOptions.samplers, OO);
-          TO[0] ? TO[0].effect = DO : this.setCustomEffect(DO, 0)
+        let FU = null;
+        const OU = this._engine;
+        if ((0, hU.d)(OU.createEffectForParticles) && null != this.customShader) {
+          FU = this.customShader;
+          const UU = FU.shaderOptions.defines.length > 0 ? FU.shaderOptions.defines.join("\n") : "",
+            jU = OU.createEffectForParticles(FU.shaderPath.fragmentElement, FU.shaderOptions.uniforms, FU.shaderOptions.samplers, UU);
+          nU[0] ? nU[0].effect = jU : this.setCustomEffect(jU, 0)
         }
-        const IO = this.serialize(MO),
-          uO = !1 === MO && this.particleTexture ? this.particleTexture.clone() : null;
-        uO && (IO.textureName = void 0);
-        const kO = tD.Parse(IO, this._scene || this._engine, this._rootUrl);
-        return kO.name = OO, kO.customShader = SO, kO._customWrappers = TO, uO && (kO.particleTexture = uO), void 0 === DO && (DO = this.emitter), this.noiseTexture && (kO.noiseTexture = this.noiseTexture.clone()), kO.emitter = DO, this.preventAutoStart || kO.start(), kO
+        const pU = this.serialize(eU),
+          KU = !1 === eU && this.particleTexture ? this.particleTexture.clone() : null;
+        KU && (pU.textureName = void 0);
+        const TU = sj.Parse(pU, this._scene || this._engine, this._rootUrl);
+        return TU.name = UU, TU.customShader = FU, TU._customWrappers = nU, KU && (TU.particleTexture = KU), void 0 === jU && (jU = this.emitter), this.noiseTexture && (TU.noiseTexture = this.noiseTexture.clone()), TU.emitter = jU, this.preventAutoStart || TU.start(), TU
       }
     }
-    tD.BILLBOARDMODE_Y = 2, tD.BILLBOARDMODE_ALL = 7, tD.BILLBOARDMODE_STRETCHED = 8, tD.BILLBOARDMODE_STRETCHED_LOCAL = 9;
-    let oD = !1;
-    oD || (oD = !0, lD._ParseParticleSystem = tD.Parse)
+    sj.BILLBOARDMODE_Y = 2, sj.BILLBOARDMODE_ALL = 7, sj.BILLBOARDMODE_STRETCHED = 8, sj.BILLBOARDMODE_STRETCHED_LOCAL = 9;
+    let bj = !1;
+    bj || (bj = !0, Gj._ParseParticleSystem = sj.Parse)
   },
-  66423: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      SkyMaterial: () => wO,
-      _MaxColorValueForRenderTarget: () => pO
+  66365: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      SkyMaterial: () => tU,
+      _MaxColorValueForRenderTarget: () => fU
     });
-    var TO = MO(43223),
-      SO = MO(43227),
-      HO = MO(43247),
-      IO = MO(43627),
-      uO = MO(43526),
-      kO = MO(43592),
-      aO = MO(66397),
-      QO = MO(45701),
-      LO = MO(43310),
-      gO = MO(43214),
-      zO = MO(43610),
-      EO = MO(43599),
-      PO = MO(43580),
-      xO = MO(43571);
-    class XO extends uO.e {
+    var nU = eU(43581),
+      FU = eU(43589),
+      OU = eU(43602),
+      pU = eU(43966),
+      KU = eU(43864),
+      TU = eU(43923),
+      wU = eU(66333),
+      qU = eU(45995),
+      uU = eU(43657),
+      AU = eU(43576),
+      lU = eU(43952),
+      JU = eU(43932),
+      WU = eU(43910),
+      aU = eU(43907);
+    class zU extends KU.d {
       constructor() {
         super(), this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.POINTSIZE = !1, this.FOG = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.DITHER = !1, this.LOGARITHMICDEPTH = !1, this.SKY_RAW_HDR_OUTPUT = !1, this.rebuild()
       }
     }
 
-    function pO(OO) {
-      switch (OO) {
-        case aO.b.TEXTURETYPE_HALF_FLOAT:
+    function fU(UU) {
+      switch (UU) {
+        case wU.b.TEXTURETYPE_HALF_FLOAT:
           return 65504;
-        case aO.b.TEXTURETYPE_FLOAT:
+        case wU.b.TEXTURETYPE_FLOAT:
           return 3e38;
         default:
           return 1
       }
     }
-    let wO = (() => {
-      var OO;
-      let DO, uO, aO, gO, wO, CO, ZO, KO, UO, sO, AO, RO, jO, eO, yO, iO = kO.e,
-        YO = [],
-        WO = [],
-        fO = [],
-        NO = [],
-        lO = [],
-        dO = [],
-        qO = [],
-        hO = [],
-        rO = [],
-        cO = [],
-        JO = [],
-        BO = [],
-        mO = [],
-        FO = [],
-        tO = [],
-        oO = [],
-        vO = [],
-        VO = [],
-        bO = [],
-        GO = [],
-        nO = [],
-        OD = [],
-        DD = [],
-        MD = [],
-        TD = [],
-        SD = [],
-        HD = [],
-        ID = [],
-        uD = [],
-        kD = [];
-      return OO = class extends iO {
-        constructor(OO, DO) {
-          super(OO, DO, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, TO.m)(this, YO, 1), this.turbidity = ((0, TO.m)(this, WO), (0, TO.m)(this, fO, 10)), this.rayleigh = ((0, TO.m)(this, NO), (0, TO.m)(this, lO, 2)), this.mieCoefficient = ((0, TO.m)(this, dO), (0, TO.m)(this, qO, .005)), this.mieDirectionalG = ((0, TO.m)(this, hO), (0, TO.m)(this, rO, .8)), this.distance = ((0, TO.m)(this, cO), (0, TO.m)(this, JO, 500)), this.inclination = ((0, TO.m)(this, BO), (0, TO.m)(this, mO, .49)), this.azimuth = ((0, TO.m)(this, FO), (0, TO.m)(this, tO, .25)), this.sunPosition = ((0, TO.m)(this, oO), (0, TO.m)(this, vO, new IO.k(0, 100, 0))), this.useSunPosition = ((0, TO.m)(this, VO), (0, TO.m)(this, bO, !1)), this.cameraOffset = ((0, TO.m)(this, GO), (0, TO.m)(this, nO, IO.k.Zero())), this.up = ((0, TO.m)(this, OD), (0, TO.m)(this, DD, IO.k.Up())), this.dithering = ((0, TO.m)(this, MD), (0, TO.m)(this, TD, !1)), this.rawHdrOutput = ((0, TO.m)(this, SD), (0, TO.m)(this, HD, !1)), this.cloudiness = ((0, TO.m)(this, ID), (0, TO.m)(this, uD, 0)), this._cameraPosition = ((0, TO.m)(this, kD), IO.k.Zero()), this._skyOrientation = new IO.g
+    let tU = (() => {
+      var UU;
+      let jU, KU, wU, AU, tU, HU, DU, RU, LU, SU, cU, NU, XU, oU, EU, BU = TU.e,
+        ZU = [],
+        rU = [],
+        YU = [],
+        IU = [],
+        GU = [],
+        hU = [],
+        VU = [],
+        yU = [],
+        iU = [],
+        gU = [],
+        QU = [],
+        CU = [],
+        mU = [],
+        kU = [],
+        sU = [],
+        bU = [],
+        MU = [],
+        xU = [],
+        vU = [],
+        PU = [],
+        dU = [],
+        Uj = [],
+        jj = [],
+        ej = [],
+        nj = [],
+        Fj = [],
+        Oj = [],
+        pj = [],
+        Kj = [],
+        Tj = [];
+      return UU = class extends BU {
+        constructor(UU, jU) {
+          super(UU, jU, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, nU.l)(this, ZU, 1), this.turbidity = ((0, nU.l)(this, rU), (0, nU.l)(this, YU, 10)), this.rayleigh = ((0, nU.l)(this, IU), (0, nU.l)(this, GU, 2)), this.mieCoefficient = ((0, nU.l)(this, hU), (0, nU.l)(this, VU, .005)), this.mieDirectionalG = ((0, nU.l)(this, yU), (0, nU.l)(this, iU, .8)), this.distance = ((0, nU.l)(this, gU), (0, nU.l)(this, QU, 500)), this.inclination = ((0, nU.l)(this, CU), (0, nU.l)(this, mU, .49)), this.azimuth = ((0, nU.l)(this, kU), (0, nU.l)(this, sU, .25)), this.sunPosition = ((0, nU.l)(this, bU), (0, nU.l)(this, MU, new pU.h(0, 100, 0))), this.useSunPosition = ((0, nU.l)(this, xU), (0, nU.l)(this, vU, !1)), this.cameraOffset = ((0, nU.l)(this, PU), (0, nU.l)(this, dU, pU.h.Zero())), this.up = ((0, nU.l)(this, Uj), (0, nU.l)(this, jj, pU.h.Up())), this.dithering = ((0, nU.l)(this, ej), (0, nU.l)(this, nj, !1)), this.rawHdrOutput = ((0, nU.l)(this, Fj), (0, nU.l)(this, Oj, !1)), this.cloudiness = ((0, nU.l)(this, pj), (0, nU.l)(this, Kj, 0)), this._cameraPosition = ((0, nU.l)(this, Tj), pU.h.Zero()), this._skyOrientation = new pU.e
         }
         needAlphaBlending() {
           return this.alpha < 1
@@ -4531,287 +4531,287 @@ export const modules = {
         getAlphaTestTexture() {
           return null
         }
-        isReadyForSubMesh(DO, MO) {
-          const TO = MO._drawWrapper;
-          if (this.isFrozen && TO.effect && TO._wasPreviouslyReady) return !0;
-          MO.materialDefines || (MO.materialDefines = new XO);
-          const SO = MO.materialDefines,
-            HO = this.iG();
-          if (this._isReadyForSubMesh(MO)) return !0;
-          if ((0, xO.$)(DO, HO, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, SO, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, xO.S)(DO, SO, !0, !1), SO.IMAGEPROCESSINGPOSTPROCESS !== HO.imageProcessingConfiguration.applyByPostProcess && SO.markAsMiscDirty(), SO.DITHER !== this.dithering && SO.markAsMiscDirty(), SO.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && SO.markAsMiscDirty(), SO.isDirty) {
-            SO.markAsProcessed(), HO.resetCachedMaterial();
-            const DO = new EO.b;
-            SO.FOG && DO.addFallback(1, "FOG"), SO.IMAGEPROCESSINGPOSTPROCESS = HO.imageProcessingConfiguration.applyByPostProcess, SO.DITHER = this.dithering, SO.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
-            const TO = [QO.f.PositionKind];
-            SO.VERTEXCOLOR && TO.push(QO.f.ColorKind);
-            const IO = "sky",
-              uO = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
-            (0, PO.c)(uO);
-            const kO = SO.toString();
-            MO.setEffect(HO.Dp().createEffect(IO, {
-              attributes: TO,
-              uniformsNames: uO,
+        isReadyForSubMesh(jU, eU) {
+          const nU = eU._drawWrapper;
+          if (this.isFrozen && nU.effect && nU._wasPreviouslyReady) return !0;
+          eU.materialDefines || (eU.materialDefines = new zU);
+          const FU = eU.materialDefines,
+            OU = this.j_();
+          if (this._isReadyForSubMesh(eU)) return !0;
+          if ((0, aU.Z)(jU, OU, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, FU, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, aU.O)(jU, FU, !0, !1), FU.IMAGEPROCESSINGPOSTPROCESS !== OU.imageProcessingConfiguration.applyByPostProcess && FU.markAsMiscDirty(), FU.DITHER !== this.dithering && FU.markAsMiscDirty(), FU.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && FU.markAsMiscDirty(), FU.isDirty) {
+            FU.markAsProcessed(), OU.resetCachedMaterial();
+            const jU = new JU.d;
+            FU.FOG && jU.addFallback(1, "FOG"), FU.IMAGEPROCESSINGPOSTPROCESS = OU.imageProcessingConfiguration.applyByPostProcess, FU.DITHER = this.dithering, FU.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
+            const nU = [qU.d.PositionKind];
+            FU.VERTEXCOLOR && nU.push(qU.d.ColorKind);
+            const pU = "sky",
+              KU = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
+            (0, WU.e)(KU);
+            const TU = FU.toString();
+            eU.setEffect(OU.ZH().createEffect(pU, {
+              attributes: nU,
+              uniformsNames: KU,
               uniformBuffersNames: [],
               samplers: [],
-              defines: kO,
-              fallbacks: DO,
+              defines: TU,
+              fallbacks: jU,
               onCompiled: this.onCompiled,
               onError: this.onError,
               shaderLanguage: this._shaderLanguage,
-              extraInitializationsAsync: OO._ShaderLoader.getLoadCallback(this._shaderLanguage)
-            }, HO.Dp()), SO, this._materialContext)
+              extraInitializationsAsync: UU._ShaderLoader.getLoadCallback(this._shaderLanguage)
+            }, OU.ZH()), FU, this._materialContext)
           }
-          return !(!MO.effect || !MO.effect.isReady()) && (SO._renderId = HO.getRenderId(), TO._wasPreviouslyReady = !0, !0)
+          return !(!eU.effect || !eU.effect.isReady()) && (FU._renderId = OU.getRenderId(), nU._wasPreviouslyReady = !0, !0)
         }
-        bindForSubMesh(OO, DO, MO) {
-          const TO = this.iG(),
-            SO = MO.materialDefines;
-          if (!SO) return;
-          const HO = MO.effect;
-          if (!HO) return;
-          this._activeEffect = HO, this.bindOnlyWorldMatrix(OO), this._activeEffect.setMatrix("viewProjection", TO.getTransformMatrix()), this._mustRebind(TO, HO, MO) && ((0, PO.g)(HO, this, TO), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, xO.r)(SO, HO, TO)), TO.fogEnabled && DO.applyFog && TO.fogMode !== LO.e.FOGMODE_NONE && this._activeEffect.setMatrix("view", TO.getViewMatrix()), (0, xO.i)(TO, DO, this._activeEffect, this.rawHdrOutput);
-          const uO = TO.activeCamera;
-          if (uO) {
-            const OO = uO.getWorldMatrix();
-            this._cameraPosition.x = OO.m[12], this._cameraPosition.y = OO.m[13], this._cameraPosition.z = OO.m[14], this._activeEffect.setVector3("cameraPosition", IO.j.rK[0].lF(this._cameraPosition).GMO(TO.floatingOriginOffset))
+        bindForSubMesh(UU, jU, eU) {
+          const nU = this.j_(),
+            FU = eU.materialDefines;
+          if (!FU) return;
+          const OU = eU.effect;
+          if (!OU) return;
+          this._activeEffect = OU, this.bindOnlyWorldMatrix(UU), this._activeEffect.setMatrix("viewProjection", nU.getTransformMatrix()), this._mustRebind(nU, OU, eU) && ((0, WU.g)(OU, this, nU), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, aU.m)(FU, OU, nU)), nU.fogEnabled && jU.applyFog && nU.fogMode !== uU.c.FOGMODE_NONE && this._activeEffect.setMatrix("view", nU.getViewMatrix()), (0, aU.f)(nU, jU, this._activeEffect, this.rawHdrOutput);
+          const KU = nU.activeCamera;
+          if (KU) {
+            const UU = KU.getWorldMatrix();
+            this._cameraPosition.x = UU.m[12], this._cameraPosition.y = UU.m[13], this._cameraPosition.z = UU.m[14], this._activeEffect.setVector3("cameraPosition", pU.f.mN[0].Ix(this._cameraPosition).qnU(nU.floatingOriginOffset))
           }
           if (this._activeEffect.setVector3("cameraOffset", this.cameraOffset), this._activeEffect.setVector3("up", this.up), (this.rawHdrOutput || this.luminance > 0) && this._activeEffect.setFloat("luminance", this.luminance), this._activeEffect.setFloat("turbidity", this.turbidity), this._activeEffect.setFloat("rayleigh", this.rayleigh), this._activeEffect.setFloat("mieCoefficient", this.mieCoefficient), this._activeEffect.setFloat("mieDirectionalG", this.mieDirectionalG), this._activeEffect.setFloat("cloudiness", this.cloudiness), this.rawHdrOutput) {
-            const OO = TO.Dp()._currentRenderTarget;
-            this._activeEffect.setFloat("maxColorValue", pO(OO?.texture?.type))
+            const UU = nU.ZH()._currentRenderTarget;
+            this._activeEffect.setFloat("maxColorValue", fU(UU?.texture?.type))
           }
           if (!this.useSunPosition) {
-            const OO = Math.PI * (this.inclination - .5),
-              DO = 2 * Math.PI * (this.azimuth - .5);
-            this.sunPosition.x = this.distance * Math.cos(DO) * Math.cos(OO), this.sunPosition.y = this.distance * Math.sin(-OO), this.sunPosition.z = this.distance * Math.sin(DO) * Math.cos(OO), IO.g.FromUnitVectorsToRef(IO.k.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
+            const UU = Math.PI * (this.inclination - .5),
+              jU = 2 * Math.PI * (this.azimuth - .5);
+            this.sunPosition.x = this.distance * Math.cos(jU) * Math.cos(UU), this.sunPosition.y = this.distance * Math.sin(-UU), this.sunPosition.z = this.distance * Math.sin(jU) * Math.cos(UU), pU.e.FromUnitVectorsToRef(pU.h.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
           }
-          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(DO, this._activeEffect, MO)
+          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(jU, this._activeEffect, eU)
         }
         getAnimatables() {
           return []
         }
-        dispose(OO) {
-          super.dispose(OO)
+        dispose(UU) {
+          super.dispose(UU)
         }
-        clone(DO) {
-          return HO.d.Clone((() => new OO(DO, this.iG())), this)
+        clone(jU) {
+          return OU.b.Clone((() => new UU(jU, this.j_())), this)
         }
         serialize() {
-          const OO = super.serialize();
-          return OO.customType = "BABYLON.SkyMaterial", OO
+          const UU = super.serialize();
+          return UU.customType = "BABYLON.SkyMaterial", UU
         }
         getClassName() {
           return "SkyMaterial"
         }
-        static Parse(DO, MO, TO) {
-          return HO.d.Parse((() => new OO(DO.name, MO)), DO, MO, TO)
+        static Parse(jU, eU, nU) {
+          return OU.b.Parse((() => new UU(jU.name, eU)), jU, eU, nU)
         }
       }, (() => {
-        const MO = "function" === typeof Symbol && Symbol.metadata ? Object.create(iO[Symbol.metadata] ?? null) : void 0;
-        DO = [(0, SO.J)()], uO = [(0, SO.J)()], aO = [(0, SO.J)()], gO = [(0, SO.J)()], wO = [(0, SO.J)()], CO = [(0, SO.J)()], ZO = [(0, SO.J)()], KO = [(0, SO.J)()], UO = [(0, SO.I)()], sO = [(0, SO.J)()], AO = [(0, SO.I)()], RO = [(0, SO.I)()], jO = [(0, SO.J)()], eO = [(0, SO.J)()], yO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+        const eU = "function" === typeof Symbol && Symbol.metadata ? Object.create(BU[Symbol.metadata] ?? null) : void 0;
+        jU = [(0, FU.L)()], KU = [(0, FU.L)()], wU = [(0, FU.L)()], AU = [(0, FU.L)()], tU = [(0, FU.L)()], HU = [(0, FU.L)()], DU = [(0, FU.L)()], RU = [(0, FU.L)()], LU = [(0, FU.I)()], SU = [(0, FU.L)()], cU = [(0, FU.I)()], NU = [(0, FU.I)()], XU = [(0, FU.L)()], oU = [(0, FU.L)()], EU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
           kind: "field",
           name: "luminance",
           static: !1,
           private: !1,
           access: {
-            has: OO => "luminance" in OO,
-            get: OO => OO.luminance,
-            set: (OO, DO) => {
-              OO.luminance = DO
+            has: UU => "luminance" in UU,
+            get: UU => UU.luminance,
+            set: (UU, jU) => {
+              UU.luminance = jU
             }
           },
-          metadata: MO
-        }, YO, WO), (0, TO.j)(null, null, uO, {
+          metadata: eU
+        }, ZU, rU), (0, nU.i)(null, null, KU, {
           kind: "field",
           name: "turbidity",
           static: !1,
           private: !1,
           access: {
-            has: OO => "turbidity" in OO,
-            get: OO => OO.turbidity,
-            set: (OO, DO) => {
-              OO.turbidity = DO
+            has: UU => "turbidity" in UU,
+            get: UU => UU.turbidity,
+            set: (UU, jU) => {
+              UU.turbidity = jU
             }
           },
-          metadata: MO
-        }, fO, NO), (0, TO.j)(null, null, aO, {
+          metadata: eU
+        }, YU, IU), (0, nU.i)(null, null, wU, {
           kind: "field",
           name: "rayleigh",
           static: !1,
           private: !1,
           access: {
-            has: OO => "rayleigh" in OO,
-            get: OO => OO.rayleigh,
-            set: (OO, DO) => {
-              OO.rayleigh = DO
+            has: UU => "rayleigh" in UU,
+            get: UU => UU.rayleigh,
+            set: (UU, jU) => {
+              UU.rayleigh = jU
             }
           },
-          metadata: MO
-        }, lO, dO), (0, TO.j)(null, null, gO, {
+          metadata: eU
+        }, GU, hU), (0, nU.i)(null, null, AU, {
           kind: "field",
           name: "mieCoefficient",
           static: !1,
           private: !1,
           access: {
-            has: OO => "mieCoefficient" in OO,
-            get: OO => OO.mieCoefficient,
-            set: (OO, DO) => {
-              OO.mieCoefficient = DO
+            has: UU => "mieCoefficient" in UU,
+            get: UU => UU.mieCoefficient,
+            set: (UU, jU) => {
+              UU.mieCoefficient = jU
             }
           },
-          metadata: MO
-        }, qO, hO), (0, TO.j)(null, null, wO, {
+          metadata: eU
+        }, VU, yU), (0, nU.i)(null, null, tU, {
           kind: "field",
           name: "mieDirectionalG",
           static: !1,
           private: !1,
           access: {
-            has: OO => "mieDirectionalG" in OO,
-            get: OO => OO.mieDirectionalG,
-            set: (OO, DO) => {
-              OO.mieDirectionalG = DO
+            has: UU => "mieDirectionalG" in UU,
+            get: UU => UU.mieDirectionalG,
+            set: (UU, jU) => {
+              UU.mieDirectionalG = jU
             }
           },
-          metadata: MO
-        }, rO, cO), (0, TO.j)(null, null, CO, {
+          metadata: eU
+        }, iU, gU), (0, nU.i)(null, null, HU, {
           kind: "field",
           name: "distance",
           static: !1,
           private: !1,
           access: {
-            has: OO => "distance" in OO,
-            get: OO => OO.distance,
-            set: (OO, DO) => {
-              OO.distance = DO
+            has: UU => "distance" in UU,
+            get: UU => UU.distance,
+            set: (UU, jU) => {
+              UU.distance = jU
             }
           },
-          metadata: MO
-        }, JO, BO), (0, TO.j)(null, null, ZO, {
+          metadata: eU
+        }, QU, CU), (0, nU.i)(null, null, DU, {
           kind: "field",
           name: "inclination",
           static: !1,
           private: !1,
           access: {
-            has: OO => "inclination" in OO,
-            get: OO => OO.inclination,
-            set: (OO, DO) => {
-              OO.inclination = DO
+            has: UU => "inclination" in UU,
+            get: UU => UU.inclination,
+            set: (UU, jU) => {
+              UU.inclination = jU
             }
           },
-          metadata: MO
-        }, mO, FO), (0, TO.j)(null, null, KO, {
+          metadata: eU
+        }, mU, kU), (0, nU.i)(null, null, RU, {
           kind: "field",
           name: "azimuth",
           static: !1,
           private: !1,
           access: {
-            has: OO => "azimuth" in OO,
-            get: OO => OO.azimuth,
-            set: (OO, DO) => {
-              OO.azimuth = DO
+            has: UU => "azimuth" in UU,
+            get: UU => UU.azimuth,
+            set: (UU, jU) => {
+              UU.azimuth = jU
             }
           },
-          metadata: MO
-        }, tO, oO), (0, TO.j)(null, null, UO, {
+          metadata: eU
+        }, sU, bU), (0, nU.i)(null, null, LU, {
           kind: "field",
           name: "sunPosition",
           static: !1,
           private: !1,
           access: {
-            has: OO => "sunPosition" in OO,
-            get: OO => OO.sunPosition,
-            set: (OO, DO) => {
-              OO.sunPosition = DO
+            has: UU => "sunPosition" in UU,
+            get: UU => UU.sunPosition,
+            set: (UU, jU) => {
+              UU.sunPosition = jU
             }
           },
-          metadata: MO
-        }, vO, VO), (0, TO.j)(null, null, sO, {
+          metadata: eU
+        }, MU, xU), (0, nU.i)(null, null, SU, {
           kind: "field",
           name: "useSunPosition",
           static: !1,
           private: !1,
           access: {
-            has: OO => "useSunPosition" in OO,
-            get: OO => OO.useSunPosition,
-            set: (OO, DO) => {
-              OO.useSunPosition = DO
+            has: UU => "useSunPosition" in UU,
+            get: UU => UU.useSunPosition,
+            set: (UU, jU) => {
+              UU.useSunPosition = jU
             }
           },
-          metadata: MO
-        }, bO, GO), (0, TO.j)(null, null, AO, {
+          metadata: eU
+        }, vU, PU), (0, nU.i)(null, null, cU, {
           kind: "field",
           name: "cameraOffset",
           static: !1,
           private: !1,
           access: {
-            has: OO => "cameraOffset" in OO,
-            get: OO => OO.cameraOffset,
-            set: (OO, DO) => {
-              OO.cameraOffset = DO
+            has: UU => "cameraOffset" in UU,
+            get: UU => UU.cameraOffset,
+            set: (UU, jU) => {
+              UU.cameraOffset = jU
             }
           },
-          metadata: MO
-        }, nO, OD), (0, TO.j)(null, null, RO, {
+          metadata: eU
+        }, dU, Uj), (0, nU.i)(null, null, NU, {
           kind: "field",
           name: "up",
           static: !1,
           private: !1,
           access: {
-            has: OO => "up" in OO,
-            get: OO => OO.up,
-            set: (OO, DO) => {
-              OO.up = DO
+            has: UU => "up" in UU,
+            get: UU => UU.up,
+            set: (UU, jU) => {
+              UU.up = jU
             }
           },
-          metadata: MO
-        }, DD, MD), (0, TO.j)(null, null, jO, {
+          metadata: eU
+        }, jj, ej), (0, nU.i)(null, null, XU, {
           kind: "field",
           name: "dithering",
           static: !1,
           private: !1,
           access: {
-            has: OO => "dithering" in OO,
-            get: OO => OO.dithering,
-            set: (OO, DO) => {
-              OO.dithering = DO
+            has: UU => "dithering" in UU,
+            get: UU => UU.dithering,
+            set: (UU, jU) => {
+              UU.dithering = jU
             }
           },
-          metadata: MO
-        }, TD, SD), (0, TO.j)(null, null, eO, {
+          metadata: eU
+        }, nj, Fj), (0, nU.i)(null, null, oU, {
           kind: "field",
           name: "rawHdrOutput",
           static: !1,
           private: !1,
           access: {
-            has: OO => "rawHdrOutput" in OO,
-            get: OO => OO.rawHdrOutput,
-            set: (OO, DO) => {
-              OO.rawHdrOutput = DO
+            has: UU => "rawHdrOutput" in UU,
+            get: UU => UU.rawHdrOutput,
+            set: (UU, jU) => {
+              UU.rawHdrOutput = jU
             }
           },
-          metadata: MO
-        }, HD, ID), (0, TO.j)(null, null, yO, {
+          metadata: eU
+        }, Oj, pj), (0, nU.i)(null, null, EU, {
           kind: "field",
           name: "cloudiness",
           static: !1,
           private: !1,
           access: {
-            has: OO => "cloudiness" in OO,
-            get: OO => OO.cloudiness,
-            set: (OO, DO) => {
-              OO.cloudiness = DO
+            has: UU => "cloudiness" in UU,
+            get: UU => UU.cloudiness,
+            set: (UU, jU) => {
+              UU.cloudiness = jU
             }
           },
-          metadata: MO
-        }, uD, kD), MO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: eU
+        }, Kj, Tj), eU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: MO
+          value: eU
         })
-      })(), OO._ShaderLoader = new zO.c((() => [MO.e(393).then((() => MO(68947))), MO.e(388).then((() => MO(68951)))]), (() => [MO.e(403).then((() => MO(68954))), MO.e(398).then((() => MO(68957)))])), OO
+      })(), UU._ShaderLoader = new lU.b((() => [eU.e(393).then((() => eU(69068))), eU.e(388).then((() => eU(69073)))]), (() => [eU.e(403).then((() => eU(69079))), eU.e(398).then((() => eU(69083)))])), UU
     })();
-    (0, gO.d)("BABYLON.SkyMaterial", wO)
+    (0, AU.d)("BABYLON.SkyMaterial", tU)
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

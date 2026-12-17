@@ -1,157 +1,157 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  66316: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      loadGlbAsset: () => RD,
-      loadGlbTree: () => AD
+  66262: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      loadGlbAsset: () => Nj,
+      loadGlbTree: () => cj
     });
-    var TO = MO(43232),
-      SO = MO(761),
-      HO = MO(1510);
+    var nU = eU(43596),
+      FU = eU(858),
+      OU = eU(1545);
 
-    function IO(OO) {
-      return (0, SO.isThroughDiscordProxy)() ? `https://${HO.e.discordDomain}/${OO.href}` : OO.href
+    function pU(UU) {
+      return (0, FU.isThroughDiscordProxy)() ? `https://${OU.e.discordDomain}/${UU.href}` : UU.href
     }
-    const uO = {
-      scriptUrl: IO(new MO.U(MO(66324))),
-      wasmBinaryUrl: IO(new MO.U(MO(66332)))
+    const KU = {
+      scriptUrl: pU(new eU.U(eU(66269))),
+      wasmBinaryUrl: pU(new eU.U(eU(66274)))
     };
-    var kO = MO(3338),
-      aO = MO(41154),
-      QO = MO.n(aO);
+    var TU = eU(3470),
+      wU = eU(41584),
+      qU = eU.n(wU);
 
-    function LO() {
-      return QO()('(()=>{class OO extends Error{}function DO(DO,MO){const TO=DO._malloc(MO);if(0===TO)throw new OO(`Draco: the decoder\'s heap refused ${MO} bytes`);return TO}function MO(MO,TO,SO,HO){let IO=null,uO=null,kO=null;try{IO=new MO.Decoder,uO=new MO.DecoderBuffer,uO.Init(TO,TO.byteLength);let aO=0;const QO=IO.GetEncodedGeometryType(uO);if(QO===MO.TRIANGULAR_MESH){const DO=new MO.Mesh;kO=DO;const TO=IO.DecodeBufferToMesh(uO,DO);if(!TO.ok()||0===DO.ptr)throw new OO(TO.error_msg());aO=3*DO.num_faces()}else{if(QO!==MO.POINT_CLOUD)throw new OO(`Draco: Cannot decode invalid geometry type ${QO}`);{const DO=new MO.PointCloud;kO=DO;const TO=IO.DecodeBufferToPointCloud(uO,DO);if(!TO.ok()||!DO.ptr)throw new OO(TO.error_msg())}}const LO=kO.num_points();if(LO!==HO.vertices||aO!==HO.indices)throw new OO(`Draco: decoded ${LO} vertices and ${aO} indices, the accessors declare ${HO.vertices} and ${HO.indices}`);const gO=function(OO){return{[OO.DT_FLOAT32]:Float32Array,[OO.DT_INT8]:Int8Array,[OO.DT_INT16]:Int16Array,[OO.DT_INT32]:Int32Array,[OO.DT_UINT8]:Uint8Array,[OO.DT_UINT16]:Uint16Array,[OO.DT_UINT32]:Uint32Array}}(MO),zO=[];for(const DO of Object.keys(SO)){const MO=SO[DO],TO=HO.components[DO],uO=IO.GetAttributeByUniqueId(kO,MO);if(!uO||0===uO.ptr)throw new OO(`Draco: no attribute with id ${MO} (${DO})`);const aO=uO.data_type();if(!gO[aO])throw new OO(`Draco: Cannot decode invalid data type ${aO}`);if(uO.num_components()!==TO)throw new OO(`Draco: ${DO} decodes to ${uO.num_components()} components, its accessor declares ${TO}`);zO.push([DO,uO,gO[aO]])}let EO=null;if(QO===MO.TRIANGULAR_MESH){const OO=4*aO,TO=DO(MO,OO);try{IO.GetTrianglesUInt32Array(kO,OO,TO),EO=new Uint32Array(aO),EO.set(new Uint32Array(MO.HEAPF32.buffer,TO,aO))}finally{MO._free(TO)}}const PO=[];for(const[OO,TO,SO]of zO){const HO=TO.num_components(),uO=LO*HO,aO=uO*SO.BYTES_PER_ELEMENT,QO=DO(MO,aO);try{IO.GetAttributeDataArrayForAllPoints(kO,TO,TO.data_type(),aO,QO),PO.push({kind:OO,data:new SO(MO.HEAPF32.buffer,QO,uO).slice(),size:HO,byteOffset:TO.byte_offset(),byteStride:TO.byte_stride(),normalized:TO.normalized()})}finally{MO._free(QO)}}return{indices:EO,attributes:PO,totalVertices:LO}}finally{kO&&MO.destroy(kO),uO&&MO.destroy(uO),IO&&MO.destroy(IO)}}const TO=self;let SO=null;self.onmessage=OO=>{let{data:DO}=OO;if("init"===DO.id){try{importScripts(DO.url),SO=DracoDecoderModule({wasmBinary:DO.wasmBinary}),TO.postMessage({id:"initDone"})}catch(aO){TO.postMessage({id:"initError",message:aO instanceof Error?aO.message:String(aO)})}return}const{seq:HO,data:IO,attributeIds:uO,expected:kO}=DO;SO?SO.then((OO=>{try{const DO=MO(OO,IO,uO,kO),SO=DO.attributes.map((OO=>OO.data.buffer));DO.indices&&SO.push(DO.indices.buffer),TO.postMessage({id:"decoded",seq:HO,...DO},SO)}catch(aO){TO.postMessage({id:"decodeError",seq:HO,message:aO instanceof Error?aO.message:String(aO)})}}),(OO=>{TO.postMessage({id:"decodeError",seq:HO,message:OO instanceof Error?OO.message:String(OO)})})):TO.postMessage({id:"decodeError",seq:HO,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, MO.p + "dracoDecode.worker.d2b914f4.worker.js")
+    function uU() {
+      return qU()('(()=>{class UU extends Error{}function jU(jU,eU){const nU=jU._malloc(eU);if(0===nU)throw new UU(`Draco: the decoder\'s heap refused ${eU} bytes`);return nU}function eU(eU,nU,FU,OU){let pU=null,KU=null,TU=null;try{pU=new eU.Decoder,KU=new eU.DecoderBuffer,KU.Init(nU,nU.byteLength);let wU=0;const qU=pU.GetEncodedGeometryType(KU);if(qU===eU.TRIANGULAR_MESH){const jU=new eU.Mesh;TU=jU;const nU=pU.DecodeBufferToMesh(KU,jU);if(!nU.ok()||0===jU.ptr)throw new UU(nU.error_msg());wU=3*jU.num_faces()}else{if(qU!==eU.POINT_CLOUD)throw new UU(`Draco: Cannot decode invalid geometry type ${qU}`);{const jU=new eU.PointCloud;TU=jU;const nU=pU.DecodeBufferToPointCloud(KU,jU);if(!nU.ok()||!jU.ptr)throw new UU(nU.error_msg())}}const uU=TU.num_points();if(uU!==OU.vertices||wU!==OU.indices)throw new UU(`Draco: decoded ${uU} vertices and ${wU} indices, the accessors declare ${OU.vertices} and ${OU.indices}`);const AU=function(UU){return{[UU.DT_FLOAT32]:Float32Array,[UU.DT_INT8]:Int8Array,[UU.DT_INT16]:Int16Array,[UU.DT_INT32]:Int32Array,[UU.DT_UINT8]:Uint8Array,[UU.DT_UINT16]:Uint16Array,[UU.DT_UINT32]:Uint32Array}}(eU),lU=[];for(const jU of Object.keys(FU)){const eU=FU[jU],nU=OU.components[jU],KU=pU.GetAttributeByUniqueId(TU,eU);if(!KU||0===KU.ptr)throw new UU(`Draco: no attribute with id ${eU} (${jU})`);const wU=KU.data_type();if(!AU[wU])throw new UU(`Draco: Cannot decode invalid data type ${wU}`);if(KU.num_components()!==nU)throw new UU(`Draco: ${jU} decodes to ${KU.num_components()} components, its accessor declares ${nU}`);lU.push([jU,KU,AU[wU]])}let JU=null;if(qU===eU.TRIANGULAR_MESH){const UU=4*wU,nU=jU(eU,UU);try{pU.GetTrianglesUInt32Array(TU,UU,nU),JU=new Uint32Array(wU),JU.set(new Uint32Array(eU.HEAPF32.buffer,nU,wU))}finally{eU._free(nU)}}const WU=[];for(const[UU,nU,FU]of lU){const OU=nU.num_components(),KU=uU*OU,wU=KU*FU.BYTES_PER_ELEMENT,qU=jU(eU,wU);try{pU.GetAttributeDataArrayForAllPoints(TU,nU,nU.data_type(),wU,qU),WU.push({kind:UU,data:new FU(eU.HEAPF32.buffer,qU,KU).slice(),size:OU,byteOffset:nU.byte_offset(),byteStride:nU.byte_stride(),normalized:nU.normalized()})}finally{eU._free(qU)}}return{indices:JU,attributes:WU,totalVertices:uU}}finally{TU&&eU.destroy(TU),KU&&eU.destroy(KU),pU&&eU.destroy(pU)}}const nU=self;let FU=null;self.onmessage=UU=>{let{data:jU}=UU;if("init"===jU.id){try{importScripts(jU.url),FU=DracoDecoderModule({wasmBinary:jU.wasmBinary}),nU.postMessage({id:"initDone"})}catch(wU){nU.postMessage({id:"initError",message:wU instanceof Error?wU.message:String(wU)})}return}const{seq:OU,data:pU,attributeIds:KU,expected:TU}=jU;FU?FU.then((UU=>{try{const jU=eU(UU,pU,KU,TU),FU=jU.attributes.map((UU=>UU.data.buffer));jU.indices&&FU.push(jU.indices.buffer),nU.postMessage({id:"decoded",seq:OU,...jU},FU)}catch(wU){nU.postMessage({id:"decodeError",seq:OU,message:wU instanceof Error?wU.message:String(wU)})}}),(UU=>{nU.postMessage({id:"decodeError",seq:OU,message:UU instanceof Error?UU.message:String(UU)})})):nU.postMessage({id:"decodeError",seq:OU,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, eU.p + "dracoDecode.worker.1ca8b02b.worker.js")
     }
-    var gO = MO(96),
-      zO = MO(6857),
-      EO = MO(957);
-    const PO = 2;
-    const xO = 1e3;
-    let XO = null,
-      pO = null;
-    const wO = [],
-      CO = [];
-    let ZO = 0;
-    const KO = {
+    var AU = eU(113),
+      lU = eU(7017),
+      JU = eU(1028);
+    const WU = 2;
+    const aU = 1e3;
+    let zU = null,
+      fU = null;
+    const tU = [],
+      HU = [];
+    let DU = 0;
+    const RU = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let UO = null;
+    let LU = null;
 
-    function sO() {
-      if (!XO) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function SU() {
+      if (!zU) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
-        scriptUrl: OO,
-        wasmBinaryUrl: DO
-      } = XO;
-      return pO ??= (0, kO.F)(DO), pO.catch((() => {
-        pO = null
-      })), KO.workersStarted++, Promise.all([pO, (0, EO.j)()]).then((DO => {
-        let [MO] = DO;
-        return new Promise(((DO, TO) => {
-          const SO = new LO;
-          SO.onerror = OO => {
-            SO.onmessage = null, SO.onerror = null, SO.terminate(), TO(new Error("Draco: the decode worker failed to start" + (OO.message ? `: ${OO.message}` : " (its script did not load)")))
-          }, SO.onmessage = OO => {
+        scriptUrl: UU,
+        wasmBinaryUrl: jU
+      } = zU;
+      return fU ??= (0, TU.x)(jU), fU.catch((() => {
+        fU = null
+      })), RU.workersStarted++, Promise.all([fU, (0, JU.o)()]).then((jU => {
+        let [eU] = jU;
+        return new Promise(((jU, nU) => {
+          const FU = new uU;
+          FU.onerror = UU => {
+            FU.onmessage = null, FU.onerror = null, FU.terminate(), nU(new Error("Draco: the decode worker failed to start" + (UU.message ? `: ${UU.message}` : " (its script did not load)")))
+          }, FU.onmessage = UU => {
             let {
-              data: MO
-            } = OO;
-            SO.onmessage = null, SO.onerror = null, "initDone" === MO.id ? DO(SO) : (SO.terminate(), TO(new Error(`Draco: ${"initError"===MO.id?MO.message:"the worker did not start"}`)))
+              data: eU
+            } = UU;
+            FU.onmessage = null, FU.onerror = null, "initDone" === eU.id ? jU(FU) : (FU.terminate(), nU(new Error(`Draco: ${"initError"===eU.id?eU.message:"the worker did not start"}`)))
           };
-          const HO = MO.slice().buffer,
-            IO = {
+          const OU = eU.slice().buffer,
+            pU = {
               id: "init",
-              url: OO,
-              wasmBinary: HO
+              url: UU,
+              wasmBinary: OU
             };
-          SO.postMessage(IO, [HO])
+          FU.postMessage(pU, [OU])
         }))
       }))
     }
 
-    function AO(OO) {
-      const DO = wO.indexOf(OO); - 1 !== DO && wO.splice(DO, 1);
-      const MO = CO.shift();
-      MO && jO(MO)
+    function cU(UU) {
+      const jU = tU.indexOf(UU); - 1 !== jU && tU.splice(jU, 1);
+      const eU = HU.shift();
+      eU && XU(eU)
     }
 
-    function RO(OO, DO) {
-      OO.busy = !0, OO.releaseTimer && (clearTimeout(OO.releaseTimer), OO.releaseTimer = null);
-      OO.worker.then((MO => {
-        const TO = ZO++;
-        MO.onmessage = SO => {
+    function NU(UU, jU) {
+      UU.busy = !0, UU.releaseTimer && (clearTimeout(UU.releaseTimer), UU.releaseTimer = null);
+      UU.worker.then((eU => {
+        const nU = DU++;
+        eU.onmessage = FU => {
           let {
-            data: HO
-          } = SO;
-          if (("decoded" === HO.id || "decodeError" === HO.id) && HO.seq === TO) {
-            if (MO.onmessage = null, MO.onerror = null, "decoded" === HO.id) return KO.decodes++, DO.resolve({
-              indices: HO.indices,
-              attributes: HO.attributes,
-              totalVertices: HO.totalVertices
+            data: OU
+          } = FU;
+          if (("decoded" === OU.id || "decodeError" === OU.id) && OU.seq === nU) {
+            if (eU.onmessage = null, eU.onerror = null, "decoded" === OU.id) return RU.decodes++, jU.resolve({
+              indices: OU.indices,
+              attributes: OU.attributes,
+              totalVertices: OU.totalVertices
             }), void(() => {
-              const DO = CO.shift();
-              DO ? RO(OO, DO) : (OO.busy = !1, OO.releaseTimer = setTimeout((() => {
-                const DO = wO.indexOf(OO); - 1 !== DO && wO.splice(DO, 1), OO.worker.then((OO => {
-                  OO.terminate()
+              const jU = HU.shift();
+              jU ? NU(UU, jU) : (UU.busy = !1, UU.releaseTimer = setTimeout((() => {
+                const jU = tU.indexOf(UU); - 1 !== jU && tU.splice(jU, 1), UU.worker.then((UU => {
+                  UU.terminate()
                 }))
-              }), xO))
+              }), aU))
             })();
-            MO.terminate(), DO.reject(new Error(HO.message)), AO(OO)
+            eU.terminate(), jU.reject(new Error(OU.message)), cU(UU)
           }
-        }, MO.onerror = TO => {
-          MO.onmessage = null, MO.onerror = null, MO.terminate(), DO.reject(new Error(`Draco: the decode worker failed: ${TO.message}`)), AO(OO)
+        }, eU.onerror = nU => {
+          eU.onmessage = null, eU.onerror = null, eU.terminate(), jU.reject(new Error(`Draco: the decode worker failed: ${nU.message}`)), cU(UU)
         };
-        const SO = {
+        const FU = {
           id: "decode",
-          seq: TO,
-          data: DO.data,
-          attributeIds: DO.attributeIds,
-          expected: DO.expected
+          seq: nU,
+          data: jU.data,
+          attributeIds: jU.attributeIds,
+          expected: jU.expected
         };
-        MO.postMessage(SO, [DO.data.buffer])
-      }), (MO => {
-        DO.reject(MO instanceof Error ? MO : new Error(String(MO))), AO(OO)
+        eU.postMessage(FU, [jU.data.buffer])
+      }), (eU => {
+        jU.reject(eU instanceof Error ? eU : new Error(String(eU))), cU(UU)
       }))
     }
 
-    function jO(OO) {
-      const DO = wO.find((OO => !OO.busy));
-      if (DO) RO(DO, OO);
+    function XU(UU) {
+      const jU = tU.find((UU => !UU.busy));
+      if (jU) NU(jU, UU);
       else {
-        if (UO ??= (0, zO.g)() ? 1 : function(OO, DO) {
-            const MO = OO ? Math.max(1, Math.min(Math.floor(.5 * OO), 4)) : 1;
-            return DO ? Math.min(MO, PO) : MO
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, gO.isMobile)()), wO.length < UO) {
-          const DO = {
-            worker: sO(),
+        if (LU ??= (0, lU.f)() ? 1 : function(UU, jU) {
+            const eU = UU ? Math.max(1, Math.min(Math.floor(.5 * UU), 4)) : 1;
+            return jU ? Math.min(eU, WU) : eU
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, AU.isMobile)()), tU.length < LU) {
+          const jU = {
+            worker: SU(),
             busy: !0,
             releaseTimer: null
           };
-          return wO.push(DO), KO.mostWorkers = Math.max(KO.mostWorkers, wO.length), void RO(DO, OO)
+          return tU.push(jU), RU.mostWorkers = Math.max(RU.mostWorkers, tU.length), void NU(jU, UU)
         }
-        CO.push(OO)
+        HU.push(UU)
       }
     }
 
-    function eO(OO, DO, MO) {
-      return new Promise(((TO, SO) => {
-        jO({
-          data: new Int8Array(OO.buffer, OO.byteOffset, OO.byteLength).slice(),
-          attributeIds: DO,
-          expected: MO,
-          resolve: TO,
-          reject: SO
+    function oU(UU, jU, eU) {
+      return new Promise(((nU, FU) => {
+        XU({
+          data: new Int8Array(UU.buffer, UU.byteOffset, UU.byteLength).slice(),
+          attributeIds: jU,
+          expected: eU,
+          resolve: nU,
+          reject: FU
         })
       }))
     }
-    var yO = MO(45007),
-      iO = MO(45019),
-      YO = MO(6113),
-      WO = MO(6105);
-    const fO = {
+    var EU = eU(45306),
+      BU = eU(45314),
+      ZU = eU(6306),
+      rU = eU(6300);
+    const YU = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,323 +159,323 @@ export const modules = {
       wrapT: void 0
     };
 
-    function NO(OO) {
-      const DO = (0, WO.f)(OO.byteLength);
-      if (DO) throw new YO.o(DO);
+    function IU(UU) {
+      const jU = (0, rU.i)(UU.byteLength);
+      if (jU) throw new ZU.q(jU);
       const {
-        json: MO,
-        bin: TO
-      } = (0, YO.A)(OO), SO = (0, WO.e)(MO, TO);
-      if (SO) throw new YO.o(SO);
+        json: eU,
+        bin: nU
+      } = (0, ZU.B)(UU), FU = (0, rU.e)(eU, nU);
+      if (FU) throw new ZU.q(FU);
       try {
-        return function(OO, DO) {
-          var MO, TO, SO, HO, IO, uO, kO, aO, QO, LO, gO, zO, EO, PO, xO;
-          const XO = new Map,
-            pO = MO => {
-              let TO = XO.get(MO);
-              if (!TO) {
-                var SO;
-                const HO = OO.bufferViews[MO],
-                  IO = null !== (SO = HO.byteOffset) && void 0 !== SO ? SO : 0;
-                TO = {
-                  index: MO,
-                  bytes: DO.subarray(IO, IO + HO.byteLength),
-                  byteStride: HO.byteStride
-                }, XO.set(MO, TO)
+        return function(UU, jU) {
+          var eU, nU, FU, OU, pU, KU, TU, wU, qU, uU, AU, lU, JU, WU, aU;
+          const zU = new Map,
+            fU = eU => {
+              let nU = zU.get(eU);
+              if (!nU) {
+                var FU;
+                const OU = UU.bufferViews[eU],
+                  pU = null !== (FU = OU.byteOffset) && void 0 !== FU ? FU : 0;
+                nU = {
+                  index: eU,
+                  bytes: jU.subarray(pU, pU + OU.byteLength),
+                  byteStride: OU.byteStride
+                }, zU.set(eU, nU)
               }
-              return TO
+              return nU
             },
-            wO = new Map,
-            CO = DO => {
-              let MO = wO.get(DO);
-              if (!MO) {
-                var TO;
-                const SO = OO.accessors[DO];
-                MO = {
-                  index: DO,
-                  count: SO.count,
-                  type: SO.type,
-                  numComponents: YO.p[SO.type],
-                  componentType: SO.componentType,
-                  normalized: null !== (TO = SO.normalized) && void 0 !== TO && TO,
-                  byteOffset: SO.byteOffset,
-                  bufferView: void 0 === SO.bufferView ? null : pO(SO.bufferView),
-                  min: SO.min,
-                  max: SO.max
-                }, wO.set(DO, MO)
+            tU = new Map,
+            HU = jU => {
+              let eU = tU.get(jU);
+              if (!eU) {
+                var nU;
+                const FU = UU.accessors[jU];
+                eU = {
+                  index: jU,
+                  count: FU.count,
+                  type: FU.type,
+                  numComponents: ZU.r[FU.type],
+                  componentType: FU.componentType,
+                  normalized: null !== (nU = FU.normalized) && void 0 !== nU && nU,
+                  byteOffset: FU.byteOffset,
+                  bufferView: void 0 === FU.bufferView ? null : fU(FU.bufferView),
+                  min: FU.min,
+                  max: FU.max
+                }, tU.set(jU, eU)
               }
-              return MO
+              return eU
             },
-            ZO = null !== (MO = null === (TO = OO.extensionsUsed) || void 0 === TO ? void 0 : TO.includes("KHR_draco_mesh_compression")) && void 0 !== MO && MO,
-            KO = (null !== (SO = OO.meshes) && void 0 !== SO ? SO : []).map(((DO, MO) => {
-              const TO = DO.primitives.map(((DO, MO) => {
-                var TO, SO, HO;
-                const IO = ZO ? null === (TO = DO.extensions) || void 0 === TO ? void 0 : TO.KHR_draco_mesh_compression : void 0;
-                let uO = null;
-                const kO = [];
-                if (IO) {
-                  const MO = {
-                    vertices: OO.accessors[DO.attributes.POSITION].count,
-                    indices: void 0 === DO.indices ? 0 : OO.accessors[DO.indices].count,
+            DU = null !== (eU = null === (nU = UU.extensionsUsed) || void 0 === nU ? void 0 : nU.includes("KHR_draco_mesh_compression")) && void 0 !== eU && eU,
+            RU = (null !== (FU = UU.meshes) && void 0 !== FU ? FU : []).map(((jU, eU) => {
+              const nU = jU.primitives.map(((jU, eU) => {
+                var nU, FU, OU;
+                const pU = DU ? null === (nU = jU.extensions) || void 0 === nU ? void 0 : nU.KHR_draco_mesh_compression : void 0;
+                let KU = null;
+                const TU = [];
+                if (pU) {
+                  const eU = {
+                    vertices: UU.accessors[jU.attributes.POSITION].count,
+                    indices: void 0 === jU.indices ? 0 : UU.accessors[jU.indices].count,
                     components: {}
                   };
-                  uO = {
-                    bufferView: pO(IO.bufferView),
+                  KU = {
+                    bufferView: fU(pU.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: MO
+                    expected: eU
                   };
-                  for (const [TO, SO] of YO.h) {
-                    const HO = IO.attributes[TO];
-                    if (void 0 === HO) continue;
-                    uO.attributeIds[SO] = HO;
-                    const kO = DO.attributes[TO];
-                    var aO;
-                    if (void 0 !== kO) uO.normalized[SO] = null !== (aO = OO.accessors[kO].normalized) && void 0 !== aO && aO, MO.components[SO] = YO.p[OO.accessors[kO].type]
+                  for (const [nU, FU] of ZU.h) {
+                    const OU = pU.attributes[nU];
+                    if (void 0 === OU) continue;
+                    KU.attributeIds[FU] = OU;
+                    const TU = jU.attributes[nU];
+                    var wU;
+                    if (void 0 !== TU) KU.normalized[FU] = null !== (wU = UU.accessors[TU].normalized) && void 0 !== wU && wU, eU.components[FU] = ZU.r[UU.accessors[TU].type]
                   }
                 } else
-                  for (const [OO, QO] of YO.h) {
-                    const MO = DO.attributes[OO];
-                    void 0 !== MO && kO.push({
-                      semantic: OO,
-                      kind: QO,
-                      accessor: CO(MO)
+                  for (const [UU, qU] of ZU.h) {
+                    const eU = jU.attributes[UU];
+                    void 0 !== eU && TU.push({
+                      semantic: UU,
+                      kind: qU,
+                      accessor: HU(eU)
                     })
                   }
                 return {
-                  index: MO,
-                  mode: null !== (SO = DO.mode) && void 0 !== SO ? SO : 4,
-                  attributes: kO,
-                  indices: IO || void 0 === DO.indices ? null : CO(DO.indices),
-                  position: void 0 === DO.attributes.POSITION ? null : CO(DO.attributes.POSITION),
-                  material: null !== (HO = DO.material) && void 0 !== HO ? HO : null,
-                  draco: uO
+                  index: eU,
+                  mode: null !== (FU = jU.mode) && void 0 !== FU ? FU : 4,
+                  attributes: TU,
+                  indices: pU || void 0 === jU.indices ? null : HU(jU.indices),
+                  position: void 0 === jU.attributes.POSITION ? null : HU(jU.attributes.POSITION),
+                  material: null !== (OU = jU.material) && void 0 !== OU ? OU : null,
+                  draco: KU
                 }
               }));
               return {
-                index: MO,
-                name: DO.name,
-                primitives: TO,
-                extras: DO.extras
+                index: eU,
+                name: jU.name,
+                primitives: nU,
+                extras: jU.extras
               }
             })),
-            UO = (null !== (HO = OO.nodes) && void 0 !== HO ? HO : []).map(((OO, DO) => {
-              var MO, TO;
+            LU = (null !== (OU = UU.nodes) && void 0 !== OU ? OU : []).map(((UU, jU) => {
+              var eU, nU;
               return {
-                index: DO,
-                name: OO.name,
-                children: null !== (MO = OO.children) && void 0 !== MO ? MO : [],
-                mesh: null !== (TO = OO.mesh) && void 0 !== TO ? TO : null,
-                translation: OO.translation,
-                rotation: OO.rotation,
-                scale: OO.scale,
-                hasCamera: void 0 !== OO.camera,
-                extras: OO.extras
+                index: jU,
+                name: UU.name,
+                children: null !== (eU = UU.children) && void 0 !== eU ? eU : [],
+                mesh: null !== (nU = UU.mesh) && void 0 !== nU ? nU : null,
+                translation: UU.translation,
+                rotation: UU.rotation,
+                scale: UU.scale,
+                hasCamera: void 0 !== UU.camera,
+                extras: UU.extras
               }
             })),
-            sO = null !== (IO = null === (uO = OO.extensionsUsed) || void 0 === uO ? void 0 : uO.includes("KHR_materials_unlit")) && void 0 !== IO && IO,
-            AO = null !== (kO = null === (aO = OO.extensionsUsed) || void 0 === aO ? void 0 : aO.includes("KHR_texture_transform")) && void 0 !== kO && kO,
-            RO = (null !== (QO = OO.materials) && void 0 !== QO ? QO : []).map(((OO, DO) => {
-              var MO, TO, SO, HO;
-              const IO = OO.pbrMetallicRoughness,
-                uO = null === IO || void 0 === IO ? void 0 : IO.baseColorTexture;
+            SU = null !== (pU = null === (KU = UU.extensionsUsed) || void 0 === KU ? void 0 : KU.includes("KHR_materials_unlit")) && void 0 !== pU && pU,
+            cU = null !== (TU = null === (wU = UU.extensionsUsed) || void 0 === wU ? void 0 : wU.includes("KHR_texture_transform")) && void 0 !== TU && TU,
+            NU = (null !== (qU = UU.materials) && void 0 !== qU ? qU : []).map(((UU, jU) => {
+              var eU, nU, FU, OU;
+              const pU = UU.pbrMetallicRoughness,
+                KU = null === pU || void 0 === pU ? void 0 : pU.baseColorTexture;
               return {
-                index: DO,
-                name: OO.name,
-                extras: OO.extras,
-                unlit: sO && void 0 !== (null === (MO = OO.extensions) || void 0 === MO ? void 0 : MO.KHR_materials_unlit),
-                pbr: IO ? {
-                  baseColorFactor: IO.baseColorFactor,
-                  metallicFactor: IO.metallicFactor,
-                  roughnessFactor: IO.roughnessFactor
+                index: jU,
+                name: UU.name,
+                extras: UU.extras,
+                unlit: SU && void 0 !== (null === (eU = UU.extensions) || void 0 === eU ? void 0 : eU.KHR_materials_unlit),
+                pbr: pU ? {
+                  baseColorFactor: pU.baseColorFactor,
+                  metallicFactor: pU.metallicFactor,
+                  roughnessFactor: pU.roughnessFactor
                 } : null,
-                baseColorTexture: uO ? {
-                  texture: uO.index,
-                  transform: AO && (null === (TO = uO.extensions) || void 0 === TO ? void 0 : TO.KHR_texture_transform) || null
+                baseColorTexture: KU ? {
+                  texture: KU.index,
+                  transform: cU && (null === (nU = KU.extensions) || void 0 === nU ? void 0 : nU.KHR_texture_transform) || null
                 } : null,
-                emissiveFactor: OO.emissiveFactor,
-                alphaMode: null !== (SO = OO.alphaMode) && void 0 !== SO ? SO : "OPAQUE",
-                alphaCutoff: OO.alphaCutoff,
-                doubleSided: null !== (HO = OO.doubleSided) && void 0 !== HO && HO
+                emissiveFactor: UU.emissiveFactor,
+                alphaMode: null !== (FU = UU.alphaMode) && void 0 !== FU ? FU : "OPAQUE",
+                alphaCutoff: UU.alphaCutoff,
+                doubleSided: null !== (OU = UU.doubleSided) && void 0 !== OU && OU
               }
             })),
-            jO = (null !== (LO = OO.textures) && void 0 !== LO ? LO : []).map(((DO, MO) => {
-              var TO, SO;
-              const HO = void 0 === DO.sampler ? fO : {
-                index: DO.sampler,
-                ...null === (TO = OO.samplers) || void 0 === TO ? void 0 : TO[DO.sampler]
+            XU = (null !== (uU = UU.textures) && void 0 !== uU ? uU : []).map(((jU, eU) => {
+              var nU, FU;
+              const OU = void 0 === jU.sampler ? YU : {
+                index: jU.sampler,
+                ...null === (nU = UU.samplers) || void 0 === nU ? void 0 : nU[jU.sampler]
               };
               return {
-                index: MO,
+                index: eU,
                 sampler: {
-                  index: HO.index,
-                  magFilter: HO.magFilter,
-                  minFilter: HO.minFilter,
-                  wrapS: HO.wrapS,
-                  wrapT: HO.wrapT
+                  index: OU.index,
+                  magFilter: OU.magFilter,
+                  minFilter: OU.minFilter,
+                  wrapS: OU.wrapS,
+                  wrapT: OU.wrapT
                 },
-                image: null !== (SO = DO.source) && void 0 !== SO ? SO : -1
+                image: null !== (FU = jU.source) && void 0 !== FU ? FU : -1
               }
             })),
-            eO = (null !== (gO = OO.images) && void 0 !== gO ? gO : []).map(((OO, DO) => ({
-              index: DO,
-              name: OO.name,
-              mimeType: OO.mimeType,
-              bufferView: pO(OO.bufferView)
+            oU = (null !== (AU = UU.images) && void 0 !== AU ? AU : []).map(((UU, jU) => ({
+              index: jU,
+              name: UU.name,
+              mimeType: UU.mimeType,
+              bufferView: fU(UU.bufferView)
             }))),
-            yO = null !== (zO = (0, YO.x)(OO)) && void 0 !== zO ? zO : 0;
+            EU = null !== (lU = (0, ZU.z)(UU)) && void 0 !== lU ? lU : 0;
           return {
-            json: OO,
-            rootNodes: null !== (EO = null === (PO = OO.scenes) || void 0 === PO || null === (xO = PO[yO]) || void 0 === xO ? void 0 : xO.nodes) && void 0 !== EO ? EO : [],
-            nodes: UO,
-            meshes: KO,
-            materials: RO,
-            textures: jO,
-            images: eO
+            json: UU,
+            rootNodes: null !== (JU = null === (WU = UU.scenes) || void 0 === WU || null === (aU = WU[EU]) || void 0 === aU ? void 0 : aU.nodes) && void 0 !== JU ? JU : [],
+            nodes: LU,
+            meshes: RU,
+            materials: NU,
+            textures: XU,
+            images: oU
           }
-        }(MO, TO)
-      } catch (HO) {
-        throw HO instanceof YO.i ? HO : new YO.i(`reading the GLB failed: ${HO instanceof Error?HO.message:String(HO)}`)
+        }(eU, nU)
+      } catch (OU) {
+        throw OU instanceof ZU.k ? OU : new ZU.k(`reading the GLB failed: ${OU instanceof Error?OU.message:String(OU)}`)
       }
     }
-    async function lO(OO, DO) {
-      var MO, TO;
-      const SO = OO.draco;
-      if (!SO) throw new YO.i("not a Draco primitive");
-      let HO;
+    async function GU(UU, jU) {
+      var eU, nU;
+      const FU = UU.draco;
+      if (!FU) throw new ZU.k("not a Draco primitive");
+      let OU;
       try {
-        HO = await DO(SO.bufferView.bytes, SO.attributeIds, SO.expected)
-      } catch (aO) {
-        throw new YO.i(`Draco decoding failed: ${aO instanceof Error?aO.message:String(aO)}`)
+        OU = await jU(FU.bufferView.bytes, FU.attributeIds, FU.expected)
+      } catch (wU) {
+        throw new ZU.k(`Draco decoding failed: ${wU instanceof Error?wU.message:String(wU)}`)
       }
       const {
-        vertices: IO,
-        indices: uO,
-        components: kO
-      } = SO.expected;
-      if (HO.totalVertices !== IO || (null !== (MO = null === (TO = HO.indices) || void 0 === TO ? void 0 : TO.length) && void 0 !== MO ? MO : 0) !== uO || HO.attributes.some((OO => OO.size !== kO[OO.kind] || OO.data.length !== IO * OO.size))) throw new YO.i("Draco decoding gave other counts than the accessors declare");
-      for (const QO of HO.attributes) {
-        const OO = SO.normalized[QO.kind];
-        void 0 !== OO && (QO.normalized = OO)
+        vertices: pU,
+        indices: KU,
+        components: TU
+      } = FU.expected;
+      if (OU.totalVertices !== pU || (null !== (eU = null === (nU = OU.indices) || void 0 === nU ? void 0 : nU.length) && void 0 !== eU ? eU : 0) !== KU || OU.attributes.some((UU => UU.size !== TU[UU.kind] || UU.data.length !== pU * UU.size))) throw new ZU.k("Draco decoding gave other counts than the accessors declare");
+      for (const qU of OU.attributes) {
+        const UU = FU.normalized[qU.kind];
+        void 0 !== UU && (qU.normalized = UU)
       }
-      return HO
+      return OU
     }
-    const dO = new WeakMap;
+    const hU = new WeakMap;
 
-    function qO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = dO.get(OO)) && void 0 !== MO ? MO : DO(OO);
-      return dO.set(OO, TO), TO
-    }
-
-    function hO(OO) {
-      const DO = OO.bufferView,
-        MO = 5125 === OO.componentType ? Uint32Array : Uint16Array,
-        TO = DO.bytes.buffer,
-        SO = DO.bytes.byteOffset + (OO.byteOffset || 0);
-      return SO % MO.BYTES_PER_ELEMENT !== 0 ? new MO(TO.slice(SO, SO + OO.count * MO.BYTES_PER_ELEMENT), 0) : new MO(TO, SO, OO.count)
+    function VU(UU, jU) {
+      var eU;
+      const nU = null !== (eU = hU.get(UU)) && void 0 !== eU ? eU : jU(UU);
+      return hU.set(UU, nU), nU
     }
 
-    function rO(OO, DO) {
-      if (OO.min && OO.max) return [new Float64Array(OO.min), new Float64Array(OO.max)];
-      const MO = DO.find((OO => {
+    function yU(UU) {
+      const jU = UU.bufferView,
+        eU = 5125 === UU.componentType ? Uint32Array : Uint16Array,
+        nU = jU.bytes.buffer,
+        FU = jU.bytes.byteOffset + (UU.byteOffset || 0);
+      return FU % eU.BYTES_PER_ELEMENT !== 0 ? new eU(nU.slice(FU, FU + UU.count * eU.BYTES_PER_ELEMENT), 0) : new eU(nU, FU, UU.count)
+    }
+
+    function iU(UU, jU) {
+      if (UU.min && UU.max) return [new Float64Array(UU.min), new Float64Array(UU.max)];
+      const eU = jU.find((UU => {
           let {
-            kind: DO
-          } = OO;
-          return "position" === DO
+            kind: jU
+          } = UU;
+          return "position" === jU
         })),
-        TO = MO ? (0, iO.i)(MO, OO.count) : new Float32Array(0);
-      return (0, iO.w)(TO.length / 3, ((OO, DO) => TO[3 * OO + DO]))
+        nU = eU ? (0, BU.h)(eU, UU.count) : new Float32Array(0);
+      return (0, BU.w)(nU.length / 3, ((UU, jU) => nU[3 * UU + jU]))
     }
 
-    function cO(OO) {
-      const DO = OO.attributes.map((OO => {
-          var DO, MO;
+    function gU(UU) {
+      const jU = UU.attributes.map((UU => {
+          var jU, eU;
           let {
-            kind: TO,
-            accessor: SO
-          } = OO;
+            kind: nU,
+            accessor: FU
+          } = UU;
           const {
-            bufferView: HO,
-            numComponents: IO
-          } = SO;
-          if (!HO) {
+            bufferView: OU,
+            numComponents: pU
+          } = FU;
+          if (!OU) {
             return {
-              kind: TO,
-              data: qO(SO, (() => new Float32Array(IO * SO.count))),
+              kind: nU,
+              data: VU(FU, (() => new Float32Array(pU * FU.count))),
               offset: 0,
-              stride: 4 * IO,
-              components: IO,
+              stride: 4 * pU,
+              components: pU,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const uO = null !== (DO = HO.byteStride) && void 0 !== DO ? DO : IO * YO.c[SO.componentType];
+          const KU = null !== (jU = OU.byteStride) && void 0 !== jU ? jU : pU * ZU.c[FU.componentType];
           return {
-            kind: TO,
-            data: HO.bytes,
-            offset: null !== (MO = SO.byteOffset) && void 0 !== MO ? MO : 0,
-            stride: uO,
-            components: IO,
-            glType: SO.componentType,
-            isNormalized: SO.normalized
+            kind: nU,
+            data: OU.bytes,
+            offset: null !== (eU = FU.byteOffset) && void 0 !== eU ? eU : 0,
+            stride: KU,
+            components: pU,
+            glType: FU.componentType,
+            isNormalized: FU.normalized
           }
         })),
-        MO = OO.indices,
-        TO = MO && qO(MO, hO),
-        SO = OO.position;
-      return new iO.h(DO, TO, SO.count, ...rO(SO, DO))
+        eU = UU.indices,
+        nU = eU && VU(eU, yU),
+        FU = UU.position;
+      return new BU.d(jU, nU, FU.count, ...iU(FU, jU))
     }
-    const JO = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const QU = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function BO(OO, DO) {
-      const MO = DO.attributes.map((OO => {
+    function CU(UU, jU) {
+      const eU = jU.attributes.map((UU => {
         let {
-          kind: DO,
-          data: MO,
-          size: TO,
-          byteOffset: SO,
-          byteStride: HO,
-          normalized: IO
-        } = OO;
+          kind: jU,
+          data: eU,
+          size: nU,
+          byteOffset: FU,
+          byteStride: OU,
+          normalized: pU
+        } = UU;
         return {
-          kind: DO,
-          data: MO,
-          offset: SO,
-          stride: HO,
-          components: TO,
-          glType: 5120 + JO.indexOf(MO.constructor),
-          isNormalized: IO
+          kind: jU,
+          data: eU,
+          offset: FU,
+          stride: OU,
+          components: nU,
+          glType: 5120 + QU.indexOf(eU.constructor),
+          isNormalized: pU
         }
       }));
-      return new iO.h(MO, DO.indices, DO.totalVertices, ...rO(OO.position, MO))
+      return new BU.d(eU, jU.indices, jU.totalVertices, ...iU(UU.position, eU))
     }
 
-    function mO(OO) {
-      const DO = OO.lastIndexOf("/");
-      return DO < 0 ? OO : OO.substring(DO + 1)
+    function mU(UU) {
+      const jU = UU.lastIndexOf("/");
+      return jU < 0 ? UU : UU.substring(jU + 1)
     }
 
-    function FO(OO) {
-      const DO = OO.lastIndexOf("/");
-      return DO < 0 ? "" : OO.substring(0, DO + 1)
+    function kU(UU) {
+      const jU = UU.lastIndexOf("/");
+      return jU < 0 ? "" : UU.substring(0, jU + 1)
     }
 
-    function tO(OO) {
-      return OO.name || `node${OO.index}`
+    function sU(UU) {
+      return UU.name || `node${UU.index}`
     }
-    const oO = {
+    const bU = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      vO = {
+      MU = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      VO = {
+      xU = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -484,353 +484,353 @@ export const modules = {
         9987: 6
       };
 
-    function bO(OO) {
-      var DO, MO, TO, SO;
-      const HO = null !== (DO = OO.minFilter) && void 0 !== DO ? DO : 9987;
-      return 9729 === (null !== (MO = OO.magFilter) && void 0 !== MO ? MO : 9729) ? null !== (TO = vO[HO]) && void 0 !== TO ? TO : 3 : null !== (SO = VO[HO]) && void 0 !== SO ? SO : 4
+    function vU(UU) {
+      var jU, eU, nU, FU;
+      const OU = null !== (jU = UU.minFilter) && void 0 !== jU ? jU : 9987;
+      return 9729 === (null !== (eU = UU.magFilter) && void 0 !== eU ? eU : 9729) ? null !== (nU = MU[OU]) && void 0 !== nU ? nU : 3 : null !== (FU = xU[OU]) && void 0 !== FU ? FU : 4
     }
-    const GO = {
+    const PU = {
       33071: 0,
       33648: 2
     };
 
-    function nO(OO) {
-      var DO;
-      return null !== (DO = GO[null !== OO && void 0 !== OO ? OO : 10497]) && void 0 !== DO ? DO : 1
+    function dU(UU) {
+      var jU;
+      return null !== (jU = PU[null !== UU && void 0 !== UU ? UU : 10497]) && void 0 !== jU ? jU : 1
     }
 
-    function OD(OO) {
-      return 9728 === OO.minFilter || 9729 === OO.minFilter
+    function Uj(UU) {
+      return 9728 === UU.minFilter || 9729 === UU.minFilter
     }
 
-    function DD(OO) {
-      var DO, MO, TO;
-      const SO = Float64Array.from(null !== (DO = OO.scale) && void 0 !== DO ? DO : [1, 1, 1]);
-      return OO.hasCamera && (SO[0] = -1), {
-        translation: Float64Array.from(null !== (MO = OO.translation) && void 0 !== MO ? MO : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (TO = OO.rotation) && void 0 !== TO ? TO : [0, 0, 0, 1]),
-        scale: SO
+    function jj(UU) {
+      var jU, eU, nU;
+      const FU = Float64Array.from(null !== (jU = UU.scale) && void 0 !== jU ? jU : [1, 1, 1]);
+      return UU.hasCamera && (FU[0] = -1), {
+        translation: Float64Array.from(null !== (eU = UU.translation) && void 0 !== eU ? eU : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (nU = UU.rotation) && void 0 !== nU ? nU : [0, 0, 0, 1]),
+        scale: FU
       }
     }
 
-    function MD(OO, DO) {
+    function ej(UU, jU) {
       let {
-        translation: MO,
-        rotation: TO,
-        scale: SO
-      } = OO;
-      const HO = new Float32Array(16);
-      return (0, yO.b)(SO, 0, TO, 0, MO, 0, HO), DO && (0, yO.i)(HO, DO, 0, HO), HO
+        translation: eU,
+        rotation: nU,
+        scale: FU
+      } = UU;
+      const OU = new Float32Array(16);
+      return (0, EU.e)(FU, 0, nU, 0, eU, 0, OU), jU && (0, EU.m)(OU, jU, 0, OU), OU
     }
-    class TD {
-      constructor(OO, DO, MO, TO) {
-        this.model = OO, this.decode = DO, this.fileInfo = MO, this.uniqueRootUrl = TO, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const SO = new Set,
-          HO = (DO, MO) => {
-            const TO = OO.nodes[DO];
-            if (this.parents.has(TO)) throw new YO.i(`/nodes/${DO}: Invalid recursive node hierarchy`);
-            this.parents.set(TO, MO);
-            const IO = null === TO.mesh ? [] : OO.meshes[TO.mesh].primitives,
-              uO = IO.map((OO => {
-                const DO = IO.length > 1;
+    class nj {
+      constructor(UU, jU, eU, nU) {
+        this.model = UU, this.decode = jU, this.fileInfo = eU, this.uniqueRootUrl = nU, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const FU = new Set,
+          OU = (jU, eU) => {
+            const nU = UU.nodes[jU];
+            if (this.parents.has(nU)) throw new ZU.k(`/nodes/${jU}: Invalid recursive node hierarchy`);
+            this.parents.set(nU, eU);
+            const pU = null === nU.mesh ? [] : UU.meshes[nU.mesh].primitives,
+              KU = pU.map((UU => {
+                const jU = pU.length > 1;
                 return {
-                  name: DO ? `${tO(TO)}_primitive${OO.index}` : tO(TO),
-                  node: TO,
-                  primitive: OO,
-                  part: DO,
+                  name: jU ? `${sU(nU)}_primitive${UU.index}` : sU(nU),
+                  node: nU,
+                  primitive: UU,
+                  part: jU,
                   geometry: null
                 }
               }));
-            this.uses.set(TO, uO);
-            const kO = null !== TO.mesh && SO.has(TO.mesh);
-            SO.add(TO.mesh), this.own.set(TO, kO ? [] : uO);
-            for (const OO of TO.children) HO(OO, TO)
+            this.uses.set(nU, KU);
+            const TU = null !== nU.mesh && FU.has(nU.mesh);
+            FU.add(nU.mesh), this.own.set(nU, TU ? [] : KU);
+            for (const UU of nU.children) OU(UU, nU)
           };
-        for (const IO of OO.rootNodes) HO(IO, null);
-        this.primitives = OO.nodes.flatMap((OO => {
-          var DO;
-          return null !== (DO = this.own.get(OO)) && void 0 !== DO ? DO : []
+        for (const pU of UU.rootNodes) OU(pU, null);
+        this.primitives = UU.nodes.flatMap((UU => {
+          var jU;
+          return null !== (jU = this.own.get(UU)) && void 0 !== jU ? jU : []
         }))
       }
       decodeGeometries() {
-        const OO = new Map;
-        return Promise.all(this.primitives.map((async DO => {
+        const UU = new Map;
+        return Promise.all(this.primitives.map((async jU => {
           const {
-            primitive: MO
-          } = DO, TO = MO.draco;
-          let SO = TO ? OO.get(TO.bufferView.index) : Promise.resolve(cO(MO));
-          SO || (SO = lO(MO, this.decode).then((OO => BO(MO, OO))), OO.set(TO.bufferView.index, SO)), DO.geometry = await SO
+            primitive: eU
+          } = jU, nU = eU.draco;
+          let FU = nU ? UU.get(nU.bufferView.index) : Promise.resolve(gU(eU));
+          FU || (FU = GU(eU, this.decode).then((UU => CU(eU, UU))), UU.set(nU.bufferView.index, FU)), jU.geometry = await FU
         })))
       }
-      parentOf(OO) {
-        var DO;
-        return null !== (DO = this.parents.get(OO)) && void 0 !== DO ? DO : null
+      parentOf(UU) {
+        var jU;
+        return null !== (jU = this.parents.get(UU)) && void 0 !== jU ? jU : null
       }
-      meshesUnder(OO) {
-        const DO = this.model.nodes.filter((OO => this.uses.has(OO)));
-        for (const TO of DO) {
-          const DO = this.uses.get(TO),
-            MO = DO.find((DO => DO.name === OO));
-          if (MO) return 1 === DO.length ? this.subtree(TO) : this.own.get(TO).includes(MO) ? [MO] : []
+      meshesUnder(UU) {
+        const jU = this.model.nodes.filter((UU => this.uses.has(UU)));
+        for (const nU of jU) {
+          const jU = this.uses.get(nU),
+            eU = jU.find((jU => jU.name === UU));
+          if (eU) return 1 === jU.length ? this.subtree(nU) : this.own.get(nU).includes(eU) ? [eU] : []
         }
-        const MO = DO.find((DO => 1 !== this.uses.get(DO).length && tO(DO) === OO));
-        return MO ? this.subtree(MO) : null
+        const eU = jU.find((jU => 1 !== this.uses.get(jU).length && sU(jU) === UU));
+        return eU ? this.subtree(eU) : null
       }
-      subtree(OO) {
-        return [...this.own.get(OO), ...OO.children.flatMap((OO => this.subtree(this.model.nodes[OO])))]
+      subtree(UU) {
+        return [...this.own.get(UU), ...UU.children.flatMap((UU => this.subtree(this.model.nodes[UU])))]
       }
-      worldMatrix(OO, DO, MO) {
-        let TO = MD(DD(DO ? oO : {}), null);
-        const SO = [];
-        for (let IO = OO.part ? OO.node : this.parentOf(OO.node); IO; IO = this.parentOf(IO)) SO.unshift(IO);
-        for (const IO of SO) TO = MD(DD(IO), TO);
-        const HO = DD(OO.part ? {} : OO.node);
-        return void 0 !== MO && HO.scale.fill(MO), MD(HO, TO)
+      worldMatrix(UU, jU, eU) {
+        let nU = ej(jj(jU ? bU : {}), null);
+        const FU = [];
+        for (let pU = UU.part ? UU.node : this.parentOf(UU.node); pU; pU = this.parentOf(pU)) FU.unshift(pU);
+        for (const pU of FU) nU = ej(jj(pU), nU);
+        const OU = jj(UU.part ? {} : UU.node);
+        return void 0 !== eU && OU.scale.fill(eU), ej(OU, nU)
       }
-      floats(OO) {
+      floats(UU) {
         const {
-          vertexAttributes: DO,
-          vertexCount: MO
-        } = OO.geometry;
-        return new Map(DO.map((OO => [OO.kind, (0, iO.i)(OO, MO)])))
+          vertexAttributes: jU,
+          vertexCount: eU
+        } = UU.geometry;
+        return new Map(jU.map((UU => [UU.kind, (0, BU.h)(UU, eU)])))
       }
-      imageUrl(OO) {
-        return function(OO, DO, MO) {
+      imageUrl(UU) {
+        return function(UU, jU, eU) {
           let {
-            name: TO
-          } = DO;
-          return `data:${OO}${TO}#image${MO}`
-        }(this.uniqueRootUrl, this.fileInfo, OO)
+            name: nU
+          } = jU;
+          return `data:${UU}${nU}#image${eU}`
+        }(this.uniqueRootUrl, this.fileInfo, UU)
       }
-      textureDesc(OO, DO) {
-        var MO;
+      textureDesc(UU, jU) {
+        var eU;
         let {
-          texture: TO,
-          transform: SO
-        } = OO;
+          texture: nU,
+          transform: FU
+        } = UU;
         const {
-          sampler: HO,
-          image: IO
-        } = this.model.textures[TO], {
-          bufferView: uO,
-          mimeType: kO,
-          name: aO
-        } = this.model.images[IO], QO = SO && {
-          ...SO.offset ? {
-            uOffset: SO.offset[0],
-            vOffset: SO.offset[1]
+          sampler: OU,
+          image: pU
+        } = this.model.textures[nU], {
+          bufferView: KU,
+          mimeType: TU,
+          name: wU
+        } = this.model.images[pU], qU = FU && {
+          ...FU.offset ? {
+            uOffset: FU.offset[0],
+            vOffset: FU.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...SO.rotation ? {
-            wAng: -SO.rotation
+          ...FU.rotation ? {
+            wAng: -FU.rotation
           } : {},
-          ...SO.scale ? {
-            uScale: SO.scale[0],
-            vScale: SO.scale[1]
+          ...FU.scale ? {
+            uScale: FU.scale[0],
+            vScale: FU.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(IO),
-          noMipmap: OD(HO),
+          url: this.imageUrl(pU),
+          noMipmap: Uj(OU),
           invertY: !1,
-          samplingMode: bO(HO),
+          samplingMode: vU(OU),
           data: {
-            bytes: uO.bytes,
-            mimeType: kO,
-            label: aO,
-            context: `/textures/${TO}`
+            bytes: KU.bytes,
+            mimeType: TU,
+            label: wU,
+            context: `/textures/${nU}`
           },
           sets: {
-            wrapU: nO(HO.wrapS),
-            wrapV: nO(HO.wrapT),
-            ...QO,
-            coordinatesIndex: null !== (MO = null === SO || void 0 === SO ? void 0 : SO.texCoord) && void 0 !== MO ? MO : 0,
-            hasAlpha: DO
+            wrapU: dU(OU.wrapS),
+            wrapV: dU(OU.wrapT),
+            ...qU,
+            coordinatesIndex: null !== (eU = null === FU || void 0 === FU ? void 0 : FU.texCoord) && void 0 !== eU ? eU : 0,
+            hasAlpha: jU
           }
         }
       }
     }
-    async function SD(OO, DO, MO, TO, SO, HO) {
-      let IO = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const uO = function(OO, DO, MO) {
-          return "string" !== typeof DO ? {
+    async function Fj(UU, jU, eU, nU, FU, OU) {
+      let pU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const KU = function(UU, jU, eU) {
+          return "string" !== typeof jU ? {
             url: "",
-            rootUrl: OO,
-            name: MO()
-          } : DO ? DO.startsWith("data:") ? {
-            url: DO,
-            rootUrl: OO,
+            rootUrl: UU,
+            name: eU()
+          } : jU ? jU.startsWith("data:") ? {
+            url: jU,
+            rootUrl: UU,
             name: ""
-          } : OO ? {
-            url: OO + DO,
-            rootUrl: OO,
-            name: DO
+          } : UU ? {
+            url: UU + jU,
+            rootUrl: UU,
+            name: jU
           } : {
-            url: DO,
-            rootUrl: FO(DO),
-            name: mO(DO)
+            url: jU,
+            rootUrl: kU(jU),
+            name: mU(jU)
           } : {
-            url: OO,
-            rootUrl: FO(OO),
-            name: mO(OO)
+            url: UU,
+            rootUrl: kU(UU),
+            name: mU(UU)
           }
-        }(MO, OO, SO),
-        kO = {};
-      DO.addPendingData(kO);
+        }(eU, UU, FU),
+        TU = {};
+      jU.addPendingData(TU);
       try {
-        const MO = NO(await async function(OO, DO) {
-            return "string" !== typeof DO ? DO : OO.url.startsWith("data:") ? (0, YO.t)(OO.url) : await (0, YO.u)(OO.url)
-          }(uO, OO)),
-          kO = new TD(MO, TO, uO, function(OO, DO) {
+        const eU = IU(await async function(UU, jU) {
+            return "string" !== typeof jU ? jU : UU.url.startsWith("data:") ? (0, ZU.v)(UU.url) : await (0, ZU.x)(UU.url)
+          }(KU, UU)),
+          TU = new nj(eU, nU, KU, function(UU, jU) {
             let {
-              rootUrl: MO,
-              name: TO
-            } = OO;
-            return !MO.startsWith("file:") && TO ? MO : `${MO}${DO()}/`
-          }(uO, SO));
-        return await HO(kO), DO.importedMeshesFiles && (DO.loadingPluginName = "Uy", IO && DO.importedMeshesFiles.push(uO.url)), kO
+              rootUrl: eU,
+              name: nU
+            } = UU;
+            return !eU.startsWith("file:") && nU ? eU : `${eU}${jU()}/`
+          }(KU, FU));
+        return await OU(TU), jU.importedMeshesFiles && (jU.loadingPluginName = "FY", pU && jU.importedMeshesFiles.push(KU.url)), TU
       } finally {
-        DO.removePendingData(kO)
+        jU.removePendingData(TU)
       }
     }
-    var HD = MO(45056),
-      ID = MO(44973),
-      uD = MO(45325);
+    var Oj = eU(45367),
+      pj = eU(45287),
+      Kj = eU(45644);
 
-    function kD(OO) {
-      if (null === OO || void 0 === OO || !OO.min || !OO.max) return null;
-      const [DO, MO, TO] = OO.min, [SO, HO, IO] = OO.max, {
-        BoundingInfo: uO,
-        rK: kO
-      } = (0, HD.e)();
-      return new uO(new kO(DO, MO, TO), new kO(SO, HO, IO))
+    function Tj(UU) {
+      if (null === UU || void 0 === UU || !UU.min || !UU.max) return null;
+      const [jU, eU, nU] = UU.min, [FU, OU, pU] = UU.max, {
+        BoundingInfo: KU,
+        mN: TU
+      } = (0, Oj.b)();
+      return new KU(new TU(jU, eU, nU), new TU(FU, OU, pU))
     }
 
-    function aD(OO) {
-      (0, ID.h)(OO) || (OO.geometry && OO.geometry.useBoundingInfoFromGeometry ? OO._updateBoundingInfo() : OO.refreshBoundingInfo(!0, !0))
+    function wj(UU) {
+      (0, pj.e)(UU) || (UU.geometry && UU.geometry.useBoundingInfoFromGeometry ? UU._updateBoundingInfo() : UU.refreshBoundingInfo(!0, !0))
     }
-    class QD {
-      constructor(OO, DO) {
-        this.TO = OO, this.decode = DO, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class qj {
+      constructor(UU, jU) {
+        this.OF = UU, this.decode = jU, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
-      viewBytes(OO) {
-        let DO = this.viewData.get(OO.index);
-        return DO || (DO = this.bufferData.then((() => OO.bytes)), this.viewData.set(OO.index, DO)), DO
+      viewBytes(UU) {
+        let jU = this.viewData.get(UU.index);
+        return jU || (jU = this.bufferData.then((() => UU.bytes)), this.viewData.set(UU.index, jU)), jU
       }
-      viewBuffer(OO) {
-        let DO = this.viewBuffers.get(OO.index);
-        return DO || (DO = this.viewBytes(OO).then((OO => new((0, HD.e)().aL)(this.TO.Dp(), OO, !1))), this.viewBuffers.set(OO.index, DO)), DO
+      viewBuffer(UU) {
+        let jU = this.viewBuffers.get(UU.index);
+        return jU || (jU = this.viewBytes(UU).then((UU => new((0, Oj.b)().lu)(this.OF.ZH(), UU, !1))), this.viewBuffers.set(UU.index, jU)), jU
       }
-      vertexBuffer(OO, DO) {
+      vertexBuffer(UU, jU) {
         const {
-          kind: MO,
-          data: TO
-        } = DO, SO = `${OO.index}:${MO}`;
-        let HO = this.vertexBuffers.get(SO);
-        if (!HO) {
-          const IO = OO.bufferView;
-          HO = IO ? this.viewBuffer(IO).then((OO => this.layoutVertexBuffer(OO, DO))) : Promise.resolve(TO).then((OO => new((0, HD.e)().VertexBuffer)(this.TO.Dp(), OO, MO, !1))), this.vertexBuffers.set(SO, HO)
+          kind: eU,
+          data: nU
+        } = jU, FU = `${UU.index}:${eU}`;
+        let OU = this.vertexBuffers.get(FU);
+        if (!OU) {
+          const pU = UU.bufferView;
+          OU = pU ? this.viewBuffer(pU).then((UU => this.layoutVertexBuffer(UU, jU))) : Promise.resolve(nU).then((UU => new((0, Oj.b)().VertexBuffer)(this.OF.ZH(), UU, eU, !1))), this.vertexBuffers.set(FU, OU)
         }
-        return HO
+        return OU
       }
-      layoutVertexBuffer(OO, DO) {
+      layoutVertexBuffer(UU, jU) {
         let {
-          kind: MO,
-          offset: TO,
-          stride: SO,
-          components: HO,
-          glType: IO,
-          isNormalized: uO
-        } = DO;
-        const kO = this.TO.Dp();
-        return new((0, HD.e)().VertexBuffer)(kO, OO, MO, !1, void 0, SO, void 0, TO, HO, IO, uO, !0, void 0, !0)
+          kind: eU,
+          offset: nU,
+          stride: FU,
+          components: OU,
+          glType: pU,
+          isNormalized: KU
+        } = jU;
+        const TU = this.OF.ZH();
+        return new((0, Oj.b)().VertexBuffer)(TU, UU, eU, !1, void 0, FU, void 0, nU, OU, pU, KU, !0, void 0, !0)
       }
-      load(OO, DO, MO) {
-        const TO = (0, ID.h)(MO),
-          SO = OO => {
-            TO || (MO._delayInfo = MO._delayInfo || [], -1 === MO._delayInfo.indexOf(OO) && MO._delayInfo.push(OO))
+      load(UU, jU, eU) {
+        const nU = (0, pj.e)(eU),
+          FU = UU => {
+            nU || (eU._delayInfo = eU._delayInfo || [], -1 === eU._delayInfo.indexOf(UU) && eU._delayInfo.push(UU))
           },
-          HO = DO.draco;
-        if (HO) {
-          for (const OO in HO.attributeIds) SO(OO);
-          let IO = this.dracoGeometry.get(HO.bufferView.index);
-          return IO || (IO = this.viewBytes(HO.bufferView).then((async () => {
-            let SO;
+          OU = jU.draco;
+        if (OU) {
+          for (const UU in OU.attributeIds) FU(UU);
+          let pU = this.dracoGeometry.get(OU.bufferView.index);
+          return pU || (pU = this.viewBytes(OU.bufferView).then((async () => {
+            let FU;
             try {
-              SO = await lO(DO, this.decode)
-            } catch (kO) {
-              throw new YO.i(`${OO}: ${kO instanceof Error?kO.message:String(kO)}`)
+              FU = await GU(jU, this.decode)
+            } catch (TU) {
+              throw new ZU.k(`${UU}: ${TU instanceof Error?TU.message:String(TU)}`)
             }
-            const HO = BO(DO, SO);
-            if (TO) return HO;
-            const IO = kD(DO.position),
-              uO = new((0, HD.e)().MirroredGeometry)(MO.name, this.TO);
-            IO && (uO._boundingInfo = IO, uO.useBoundingInfoFromGeometry = !0), HO.indexData && uO.setIndices(HO.indexData);
-            for (const OO of HO.vertexAttributes) uO.setVerticesBuffer(this.layoutVertexBuffer(OO.data, OO), HO.vertexCount);
-            return uO.link(HO), uO
-          })), this.dracoGeometry.set(HO.bufferView.index, IO)), IO
+            const OU = CU(jU, FU);
+            if (nU) return OU;
+            const pU = Tj(jU.position),
+              KU = new((0, Oj.b)().MirroredGeometry)(eU.name, this.OF);
+            pU && (KU._boundingInfo = pU, KU.useBoundingInfoFromGeometry = !0), OU.indexData && KU.setIndices(OU.indexData);
+            for (const UU of OU.vertexAttributes) KU.setVerticesBuffer(this.layoutVertexBuffer(UU.data, UU), OU.vertexCount);
+            return KU.link(OU), KU
+          })), this.dracoGeometry.set(OU.bufferView.index, pU)), pU
         }
-        const IO = [],
-          uO = cO(DO);
-        if (TO) return MO.isUnIndexed = !uO.indexData, MO.hasVertexAlpha = (0, uD.e)(DO), Promise.resolve(uO);
-        const kO = new((0, HD.e)().MirroredGeometry)(MO.name, this.TO),
+        const pU = [],
+          KU = gU(jU);
+        if (nU) return eU.isUnIndexed = !KU.indexData, eU.hasVertexAlpha = (0, Kj.g)(jU), Promise.resolve(KU);
+        const TU = new((0, Oj.b)().MirroredGeometry)(eU.name, this.OF),
           {
-            indexData: aO
-          } = uO;
-        aO ? IO.push(this.viewBytes(DO.indices.bufferView).then((() => {
-          kO.setIndices(aO)
-        }))) : MO.isUnIndexed = !0;
-        for (const [QO, {
-            kind: LO,
-            accessor: gO
-          }] of DO.attributes.entries()) SO(LO), IO.push(this.vertexBuffer(gO, uO.vertexAttributes[QO]).then((OO => {
-          if ("position" === OO.getKind()) {
-            const OO = kD(gO);
-            OO && (kO._boundingInfo = OO, kO.useBoundingInfoFromGeometry = !0)
+            indexData: wU
+          } = KU;
+        wU ? pU.push(this.viewBytes(jU.indices.bufferView).then((() => {
+          TU.setIndices(wU)
+        }))) : eU.isUnIndexed = !0;
+        for (const [qU, {
+            kind: uU,
+            accessor: AU
+          }] of jU.attributes.entries()) FU(uU), pU.push(this.vertexBuffer(AU, KU.vertexAttributes[qU]).then((UU => {
+          if ("position" === UU.getKind()) {
+            const UU = Tj(AU);
+            UU && (TU._boundingInfo = UU, TU.useBoundingInfoFromGeometry = !0)
           }
-          kO.setVerticesBuffer(OO, uO.vertexCount)
+          TU.setVerticesBuffer(UU, KU.vertexCount)
         })));
-        return (0, uD.e)(DO) && (MO.hasVertexAlpha = !0), Promise.all(IO).then((() => (kO.link(uO), kO)))
+        return (0, Kj.g)(jU) && (eU.hasVertexAlpha = !0), Promise.all(pU).then((() => (TU.link(KU), TU)))
       }
     }
-    var LD, gD = MO(44915),
-      zD = MO(43627),
-      ED = MO(45228),
-      PD = MO(44813),
-      xD = MO(44894),
-      XD = MO(3320),
-      pD = MO(44870);
+    var uj, Aj = eU(45235),
+      lj = eU(43966),
+      Jj = eU(45571),
+      Wj = eU(45151),
+      aj = eU(45224),
+      zj = eU(3454),
+      fj = eU(45203);
 
-    function wD(OO, DO) {
-      OO.metadata = OO.metadata || {};
-      const MO = OO._internalMetadata = OO._internalMetadata || {},
-        TO = MO.Uy = MO.Uy || {};
-      (TO.pointers = TO.pointers || []).push(DO)
+    function tj(UU, jU) {
+      UU.metadata = UU.metadata || {};
+      const eU = UU._internalMetadata = UU._internalMetadata || {},
+        nU = eU.FY = eU.FY || {};
+      (nU.pointers = nU.pointers || []).push(jU)
     }
 
-    function CD(OO, DO) {
-      if (DO && Object.keys(DO).length > 0) {
-        const MO = OO.metadata = OO.metadata || {};
-        (MO.Uy = MO.Uy || {}).extras = DO
+    function Hj(UU, jU) {
+      if (jU && Object.keys(jU).length > 0) {
+        const eU = UU.metadata = UU.metadata || {};
+        (eU.FY = eU.FY || {}).extras = jU
       }
     }
 
-    function ZD(OO, DO) {
-      DO.position = OO.translation ? zD.k.FromArray(OO.translation) : zD.k.Zero(), DO.rotationQuaternion = OO.rotation ? zD.g.FromArray(OO.rotation) : zD.g.Identity(), DO.yL = OO.scale ? zD.k.FromArray(OO.scale) : zD.k.One()
+    function Dj(UU, jU) {
+      jU.position = UU.translation ? lj.h.FromArray(UU.translation) : lj.h.Zero(), jU.rotationQuaternion = UU.rotation ? lj.e.FromArray(UU.rotation) : lj.e.Identity(), jU.Iu = UU.scale ? lj.h.FromArray(UU.scale) : lj.h.One()
     }
-    class KD {
-      constructor(OO, DO) {
-        if (this.TO = OO, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, DO) {
-          const DO = OO.Dp(),
-            MO = OO.mG.add((() => {
+    class Rj {
+      constructor(UU, jU) {
+        if (this.OF = UU, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, jU) {
+          const jU = UU.ZH(),
+            eU = UU.l_.add((() => {
               this.dispose()
             })),
-            TO = DO.wMO.add((() => {
-              for (const OO of [...this.geometries, ...this.meshes, ...this.textures]) OO._rebuild()
+            nU = jU.BeU.add((() => {
+              for (const UU of [...this.geometries, ...this.meshes, ...this.textures]) UU._rebuild()
             }));
           this.release = () => {
-            OO.mG.remove(MO), DO.wMO.remove(TO)
+            UU.l_.remove(eU), jU.BeU.remove(nU)
           }
         }
       }
@@ -840,252 +840,252 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const OO of this.meshes) this.TO.KMO(OO);
-          for (const OO of this.materials) this.TO.addMaterial(OO);
-          for (const OO of this.geometries) this.TO.addGeometry(OO);
-          for (const OO of this.transformNodes) this.TO.addTransformNode(OO);
-          for (const OO of this.textures) this.TO.addTexture(OO)
+          for (const UU of this.meshes) this.OF.YeU(UU);
+          for (const UU of this.materials) this.OF.addMaterial(UU);
+          for (const UU of this.geometries) this.OF.addGeometry(UU);
+          for (const UU of this.transformNodes) this.OF.addTransformNode(UU);
+          for (const UU of this.textures) this.OF.addTexture(UU)
         }
       }
       dispose() {
-        var OO;
-        for (const DO of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const OO of DO.slice()) OO.dispose();
-          DO.length = 0
+        var UU;
+        for (const jU of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const UU of jU.slice()) UU.dispose();
+          jU.length = 0
         }
-        null === (OO = this.release) || void 0 === OO || OO.call(this), this.release = null
+        null === (UU = this.release) || void 0 === UU || UU.call(this), this.release = null
       }
     }
-    class UD {
-      constructor(OO, DO, MO, TO, SO, HO, IO) {
-        this.asset = OO, this.TO = DO, this.tree = MO, this.geometryData = SO, this.materials = HO, this.lite = IO, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = TO ? MO : null
+    class Lj {
+      constructor(UU, jU, eU, nU, FU, OU, pU) {
+        this.asset = UU, this.OF = jU, this.tree = eU, this.geometryData = FU, this.materials = OU, this.lite = pU, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = nU ? eU : null
       }
-      create(OO) {
-        if (this.lite) return OO();
-        const DO = this.TO;
-        DO._blockEntityCollection = !!this.container;
+      create(UU) {
+        if (this.lite) return UU();
+        const jU = this.OF;
+        jU._blockEntityCollection = !!this.container;
         try {
-          const DO = OO();
-          return this.container && (DO._parentContainer = this.container), DO
+          const jU = UU();
+          return this.container && (jU._parentContainer = this.container), jU
         } finally {
-          DO._blockEntityCollection = !1
+          jU._blockEntityCollection = !1
         }
       }
-      node(OO, DO) {
-        return this.create((() => this.lite ? DO ? (0, ED.e)(this.lite, OO) : (0, ED.m)(this.lite, OO) : DO ? new((0, HD.e)().Mesh)(OO, this.TO) : new((0, HD.e)().TransformNode)(OO, this.TO)))
+      node(UU, jU) {
+        return this.create((() => this.lite ? jU ? (0, Jj.e)(this.lite, UU) : (0, Jj.k)(this.lite, UU) : jU ? new((0, Oj.b)().Mesh)(UU, this.OF) : new((0, Oj.b)().TransformNode)(UU, this.OF)))
       }
       async load() {
-        var OO;
+        var UU;
         this.asset.model.json.nodes && this.createRoot();
-        const DO = this.lite ? null : this.TO,
-          MO = null !== (OO = null === DO || void 0 === DO ? void 0 : DO.blockMaterialDirtyMechanism) && void 0 !== OO && OO;
-        let TO;
-        DO && (DO.blockMaterialDirtyMechanism = !0);
+        const jU = this.lite ? null : this.OF,
+          eU = null !== (UU = null === jU || void 0 === jU ? void 0 : jU.blockMaterialDirtyMechanism) && void 0 !== UU && UU;
+        let nU;
+        jU && (jU.blockMaterialDirtyMechanism = !0);
         try {
-          TO = this.loadScene()
+          nU = this.loadScene()
         } finally {
-          null === DO || void 0 === DO || DO._forceBlockMaterialDirtyMechanism(MO)
+          null === jU || void 0 === jU || jU._forceBlockMaterialDirtyMechanism(eU)
         }
-        await TO;
+        await nU;
         const {
-          root: SO,
-          tree: HO
+          root: FU,
+          tree: OU
         } = this;
-        SO && (SO.eZ(!0), HO.meshes.push(SO), HO.rootNodes.push(SO));
-        for (const uO of this.asset.model.nodes) {
-          const OO = this.nodeObjects.get(uO.index);
-          OO && ["TransformNode", "LiteNode"].includes(OO.getClassName()) && HO.transformNodes.push(OO);
-          for (const DO of null !== (IO = this.nodePrimitives.get(uO.index)) && void 0 !== IO ? IO : []) {
-            var IO;
-            HO.meshes.push(DO);
-            const OO = DO.geometry;
-            OO && !HO.geometries.includes(OO) && HO.geometries.push(OO)
+        FU && (FU.iL(!0), OU.meshes.push(FU), OU.rootNodes.push(FU));
+        for (const KU of this.asset.model.nodes) {
+          const UU = this.nodeObjects.get(KU.index);
+          UU && ["TransformNode", "LiteNode"].includes(UU.getClassName()) && OU.transformNodes.push(UU);
+          for (const jU of null !== (pU = this.nodePrimitives.get(KU.index)) && void 0 !== pU ? pU : []) {
+            var pU;
+            OU.meshes.push(jU);
+            const UU = jU.geometry;
+            UU && !OU.geometries.includes(UU) && OU.geometries.push(UU)
           }
         }
       }
       createRoot() {
-        const OO = this.node("__root__", !0);
-        this.root = OO, OO.eZ(!1), this.TO.useRightHandedSystem || ZD(oO, OO)
+        const UU = this.node("__root__", !0);
+        this.root = UU, UU.iL(!1), this.OF.useRightHandedSystem || Dj(bU, UU)
       }
       loadScene() {
-        const OO = [];
-        for (const DO of this.asset.model.rootNodes) OO.push(this.loadNode(this.asset.model.nodes[DO], (OO => {
-          OO.parent = this.root
+        const UU = [];
+        for (const jU of this.asset.model.rootNodes) UU.push(this.loadNode(this.asset.model.nodes[jU], (UU => {
+          UU.parent = this.root
         })));
-        return OO.push(Promise.resolve()), Promise.all(OO).then((() => {}))
+        return UU.push(Promise.resolve()), Promise.all(UU).then((() => {}))
       }
-      loadNode(OO, DO) {
-        const MO = `/nodes/${OO.index}`,
-          TO = [],
-          SO = SO => {
-            if (wD(SO, MO), ZD(OO, SO), OO.hasCamera && !this.TO.useRightHandedSystem) {
+      loadNode(UU, jU) {
+        const eU = `/nodes/${UU.index}`,
+          nU = [],
+          FU = FU => {
+            if (tj(FU, eU), Dj(UU, FU), UU.hasCamera && !this.OF.useRightHandedSystem) {
               const {
-                yL: OO
-              } = SO;
-              OO.set(-1, OO.y, OO.z)
+                Iu: UU
+              } = FU;
+              UU.set(-1, UU.y, UU.z)
             }
-            for (const DO of OO.children) TO.push(this.loadNode(this.asset.model.nodes[DO], (OO => {
-              OO.parent = SO
+            for (const jU of UU.children) nU.push(this.loadNode(this.asset.model.nodes[jU], (UU => {
+              UU.parent = FU
             })));
-            (MO => {
-              CD(MO, OO.extras), DO(MO)
-            })(SO)
+            (eU => {
+              Hj(eU, UU.extras), jU(eU)
+            })(FU)
           };
-        if (null === OO.mesh) {
-          const DO = this.node(tO(OO), !1);
-          this.nodeObjects.set(OO.index, DO), SO(DO)
+        if (null === UU.mesh) {
+          const jU = this.node(sU(UU), !1);
+          this.nodeObjects.set(UU.index, jU), FU(jU)
         } else {
-          const DO = this.asset.model.meshes[OO.mesh];
-          TO.push(this.loadMesh(`/meshes/${DO.index}`, OO, DO, SO))
+          const jU = this.asset.model.meshes[UU.mesh];
+          nU.push(this.loadMesh(`/meshes/${jU.index}`, UU, jU, FU))
         }
-        return Promise.all(TO).then((() => {
-          for (const MO of null !== (DO = this.nodePrimitives.get(OO.index)) && void 0 !== DO ? DO : []) {
-            var DO;
-            aD(MO)
+        return Promise.all(nU).then((() => {
+          for (const eU of null !== (jU = this.nodePrimitives.get(UU.index)) && void 0 !== jU ? jU : []) {
+            var jU;
+            wj(eU)
           }
-          return this.nodeObjects.get(OO.index)
+          return this.nodeObjects.get(UU.index)
         }))
       }
-      loadMesh(OO, DO, MO, TO) {
-        const SO = [],
-          HO = tO(DO);
-        if (1 === MO.primitives.length) {
-          const TO = MO.primitives[0];
-          SO.push(this.loadPrimitive(`${OO}/primitives/${TO.index}`, HO, TO, (OO => {
-            this.nodeObjects.set(DO.index, OO), this.nodePrimitives.set(DO.index, [OO])
+      loadMesh(UU, jU, eU, nU) {
+        const FU = [],
+          OU = sU(jU);
+        if (1 === eU.primitives.length) {
+          const nU = eU.primitives[0];
+          FU.push(this.loadPrimitive(`${UU}/primitives/${nU.index}`, OU, nU, (UU => {
+            this.nodeObjects.set(jU.index, UU), this.nodePrimitives.set(jU.index, [UU])
           })))
         } else {
-          const TO = this.node(HO, !1);
-          this.nodeObjects.set(DO.index, TO);
-          const IO = [];
-          this.nodePrimitives.set(DO.index, IO);
-          for (const DO of MO.primitives) SO.push(this.loadPrimitive(`${OO}/primitives/${DO.index}`, `${HO}_primitive${DO.index}`, DO, (OO => {
-            OO.parent = TO, IO.push(OO)
+          const nU = this.node(OU, !1);
+          this.nodeObjects.set(jU.index, nU);
+          const pU = [];
+          this.nodePrimitives.set(jU.index, pU);
+          for (const jU of eU.primitives) FU.push(this.loadPrimitive(`${UU}/primitives/${jU.index}`, `${OU}_primitive${jU.index}`, jU, (UU => {
+            UU.parent = nU, pU.push(UU)
           })))
         }
-        const IO = this.nodeObjects.get(DO.index);
-        return TO(IO), Promise.all(SO).then((() => IO))
+        const pU = this.nodeObjects.get(jU.index);
+        return nU(pU), Promise.all(FU).then((() => pU))
       }
-      loadPrimitive(OO, DO, MO, TO) {
-        const SO = [],
-          HO = this.node(DO, !0);
-        if (HO.sideOrientation = this.TO.useRightHandedSystem ? PD.d.CounterClockWiseSideOrientation : PD.d.ClockWiseSideOrientation, SO.push(this.geometryData.load(OO, MO, HO).then((OO => {
-            if ((0, ID.h)(HO)) {
-              var DO, MO;
-              const TO = OO;
-              HO.replaceModel(TO, Int32Array.of(0, null !== (DO = null === (MO = TO.indexData) || void 0 === MO ? void 0 : MO.length) && void 0 !== DO ? DO : TO.vertexCount, 0, TO.vertexCount))
-            } else this.create((() => (OO.applyToMesh(HO), OO)))
+      loadPrimitive(UU, jU, eU, nU) {
+        const FU = [],
+          OU = this.node(jU, !0);
+        if (OU.sideOrientation = this.OF.useRightHandedSystem ? Wj.d.CounterClockWiseSideOrientation : Wj.d.ClockWiseSideOrientation, FU.push(this.geometryData.load(UU, eU, OU).then((UU => {
+            if ((0, pj.e)(OU)) {
+              var jU, eU;
+              const nU = UU;
+              OU.replaceModel(nU, Int32Array.of(0, null !== (jU = null === (eU = nU.indexData) || void 0 === eU ? void 0 : eU.length) && void 0 !== jU ? jU : nU.vertexCount, 0, nU.vertexCount))
+            } else this.create((() => (UU.applyToMesh(OU), UU)))
           }))), this.materials) {
-          const OO = 0 === MO.mode ? PD.d.PointListDrawMode : PD.d.TriangleFillMode,
-            DO = null === MO.material ? null : this.asset.model.materials[MO.material];
-          SO.push(this.loadMaterial(DO, OO, (OO => {
-            HO.material = OO
+          const UU = 0 === eU.mode ? Wj.d.PointListDrawMode : Wj.d.TriangleFillMode,
+            jU = null === eU.material ? null : this.asset.model.materials[eU.material];
+          FU.push(this.loadMaterial(jU, UU, (UU => {
+            OU.material = UU
           })))
         }
-        return wD(HO, OO), TO(HO), Promise.all(SO).then((() => HO))
+        return tj(OU, UU), nU(OU), Promise.all(FU).then((() => OU))
       }
-      loadMaterial(OO, DO, MO) {
-        var TO;
-        const SO = `${null!==(TO=null===OO||void 0===OO?void 0:OO.index)&&void 0!==TO?TO:"default"}:${DO}`;
-        let HO = this.materialData.get(SO);
-        return HO || (HO = this.createMaterial(OO, DO), this.materialData.set(SO, HO)), MO(HO.material), HO.promise
+      loadMaterial(UU, jU, eU) {
+        var nU;
+        const FU = `${null!==(nU=null===UU||void 0===UU?void 0:UU.index)&&void 0!==nU?nU:"default"}:${jU}`;
+        let OU = this.materialData.get(FU);
+        return OU || (OU = this.createMaterial(UU, jU), this.materialData.set(FU, OU)), eU(OU.material), OU.promise
       }
-      createMaterial(OO, DO) {
-        const MO = OO ? OO.name || `material${OO.index}` : "__GLTFLoader._default",
+      createMaterial(UU, jU) {
+        const eU = UU ? UU.name || `material${UU.index}` : "__GLTFLoader._default",
           {
-            style: TO,
-            unlit: SO
+            style: nU,
+            unlit: FU
           } = this.materials;
-        let HO;
-        const IO = this.create((() => {
-          const IO = (0, pD.f)({
-            name: MO,
-            TO: this.TO,
+        let OU;
+        const pU = this.create((() => {
+          const pU = (0, fj.f)({
+            name: eU,
+            OF: this.OF,
             sets: {
-              ...(0, uD.c)(this.asset, OO, TO, SO),
-              fillMode: DO
+              ...(0, Kj.c)(this.asset, UU, nU, FU),
+              fillMode: jU
             },
             unrendered: !0
           });
-          return HO = IO.model, IO.mirror
+          return OU = pU.model, pU.mirror
         }));
-        let uO = Promise.resolve();
-        if (OO) {
-          const DO = `/materials/${OO.index}`,
-            TO = HO.diffuseTexture;
-          if (TO && !TO.mirror) uO = new Promise((OO => setTimeout(OO)));
-          else if (TO) {
-            const SO = TO.mirror;
-            SO._parentContainer = this.container, SO.name = `${MO} (Base Color)`, wD(SO, `${DO}${OO.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(SO), uO = (0, xD.m)(TO)
+        let KU = Promise.resolve();
+        if (UU) {
+          const jU = `/materials/${UU.index}`,
+            nU = OU.diffuseTexture;
+          if (nU && !nU.mirror) KU = new Promise((UU => setTimeout(UU)));
+          else if (nU) {
+            const FU = nU.mirror;
+            FU._parentContainer = this.container, FU.name = `${eU} (Base Color)`, tj(FU, `${jU}${UU.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(FU), KU = (0, aj.p)(nU)
           }
-          CD(IO, OO.extras), wD(IO, DO)
+          Hj(pU, UU.extras), tj(pU, jU)
         }
-        return this.tree.materials.push(IO), {
-          material: IO,
-          promise: uO
+        return this.tree.materials.push(pU), {
+          material: pU,
+          promise: KU
         }
       }
     }
 
-    function sD() {
-      gD.h.dracoDecodes = KO.decodes, gD.h.dracoWorkersStarted = KO.workersStarted, gD.h.dracoMostWorkers = KO.mostWorkers
+    function Sj() {
+      Aj.f.dracoDecodes = RU.decodes, Aj.f.dracoWorkersStarted = RU.workersStarted, Aj.f.dracoMostWorkers = RU.mostWorkers
     }
-    async function AD(OO, DO, MO, SO, HO) {
+    async function cj(UU, jU, eU, FU, OU) {
       try {
-        return await async function(OO, DO, MO, SO, HO, IO) {
-          var uO;
-          let kO;
-          const aO = null === (uO = (0, XD.f)()) || void 0 === uO ? void 0 : uO.YL,
-            QO = null !== aO && void 0 !== aO && aO.yR && DO === aO.iG() ? aO : null,
-            LO = HO && !QO;
-          return await SD(OO, DO, MO, SO, TO.d, (OO => (kO = new KD(DO, LO), new UD(OO, DO, kO, LO, new QD(DO, SO), IO, QO).load())), !HO), kO
-        }(OO, DO, MO, eO, SO, HO)
+        return await async function(UU, jU, eU, FU, OU, pU) {
+          var KU;
+          let TU;
+          const wU = null === (KU = (0, zj.h)()) || void 0 === KU ? void 0 : KU.hu,
+            qU = null !== wU && void 0 !== wU && wU.sE && jU === wU.j_() ? wU : null,
+            uU = OU && !qU;
+          return await Fj(UU, jU, eU, FU, nU.d, (UU => (TU = new Rj(jU, uU), new Lj(UU, jU, TU, uU, new qj(jU, FU), pU, qU).load())), !OU), TU
+        }(UU, jU, eU, oU, FU, OU)
       } finally {
-        sD()
+        Sj()
       }
     }
-    async function RD(OO, DO, MO, SO) {
+    async function Nj(UU, jU, eU, FU) {
       try {
-        return await SD(OO, DO, MO, eO, TO.d, (OO => SO(OO, new QD(DO, eO))))
+        return await Fj(UU, jU, eU, oU, nU.d, (UU => FU(UU, new qj(jU, oU))))
       } finally {
-        sD()
+        Sj()
       }
     }
-    LD = uO, XO || (XO = {
-      scriptUrl: new URL(LD.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(LD.wasmBinaryUrl, location.href).href
+    uj = KU, zU || (zU = {
+      scriptUrl: new URL(uj.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(uj.wasmBinaryUrl, location.href).href
     })
   },
-  41154: OO => {
-    OO.exports = function(OO, DO, MO, TO) {
-      var SO = self || window;
+  41584: UU => {
+    UU.exports = function(UU, jU, eU, nU) {
+      var FU = self || window;
       try {
         try {
-          var HO;
+          var OU;
           try {
-            HO = new SO.Blob([OO])
-          } catch (aO) {
-            (HO = new(SO.BlobBuilder || SO.WebKitBlobBuilder || SO.MozBlobBuilder || SO.MSBlobBuilder)).append(OO), HO = HO.getBlob()
+            OU = new FU.Blob([UU])
+          } catch (wU) {
+            (OU = new(FU.BlobBuilder || FU.WebKitBlobBuilder || FU.MozBlobBuilder || FU.MSBlobBuilder)).append(UU), OU = OU.getBlob()
           }
-          var IO = SO.URL || SO.webkitURL,
-            uO = IO.createObjectURL(HO),
-            kO = new SO[DO](uO, MO);
-          return IO.revokeObjectURL(uO), kO
-        } catch (aO) {
-          return new SO[DO]("data:application/javascript,".concat(encodeURIComponent(OO)), MO)
+          var pU = FU.URL || FU.webkitURL,
+            KU = pU.createObjectURL(OU),
+            TU = new FU[jU](KU, eU);
+          return pU.revokeObjectURL(KU), TU
+        } catch (wU) {
+          return new FU[jU]("data:application/javascript,".concat(encodeURIComponent(UU)), eU)
         }
-      } catch (aO) {
-        if (!TO) throw Error("Inline worker is not supported");
-        return new SO[DO](TO, MO)
+      } catch (wU) {
+        if (!nU) throw Error("Inline worker is not supported");
+        return new FU[jU](nU, eU)
       }
     }
   },
-  66332: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  66269: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   },
-  66324: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  66274: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

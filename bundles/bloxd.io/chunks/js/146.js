@@ -1,255 +1,255 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  9520: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => vO
+  9884: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => MU
     });
-    MO(7846);
-    var TO = MO(63),
-      SO = MO(2014),
-      HO = MO(1489),
-      IO = MO(1951),
-      uO = MO(1410),
-      kO = MO(9523),
-      aO = MO(7836),
-      QO = MO(9533),
-      LO = (MO(9531), MO(9543)),
-      gO = MO(1844),
-      zO = MO(2005),
-      EO = MO(1564),
-      PO = MO(2028),
-      xO = MO(9545),
-      XO = MO(9539),
-      pO = MO(9770),
-      wO = MO(1386);
-    const CO = LO.g - 5;
+    eU(8101);
+    var nU = eU(70),
+      FU = eU(2051),
+      OU = eU(1527),
+      pU = eU(1985),
+      KU = eU(1468),
+      TU = eU(9891),
+      wU = eU(8093),
+      qU = eU(9899),
+      uU = (eU(9894), eU(9913)),
+      AU = eU(1899),
+      lU = eU(2037),
+      JU = eU(1621),
+      WU = eU(2069),
+      aU = eU(9919),
+      zU = eU(9904),
+      fU = eU(10146),
+      tU = eU(1435);
+    const HU = uU.g - 5;
 
-    function ZO(OO) {
+    function DU(UU) {
       let {
-        canEdit: DO
-      } = OO;
+        canEdit: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, HO.E)();
-      return (0, wO.jsxs)(EO.b, {
+        t: eU
+      } = (0, OU.P)();
+      return (0, tU.jsxs)(JU.c, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, wO.jsx)(gO.b, {
+        children: [(0, tU.jsx)(AU.c, {
           name: "gamepad"
-        }), (0, wO.jsx)("p", {
-          children: MO(DO ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), DO && (0, wO.jsxs)(zO.LinkPreserveSearch, {
+        }), (0, tU.jsx)("p", {
+          children: eU(jU ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), jU && (0, tU.jsxs)(lU.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: PO.v.myGames,
-          children: [MO("creatorMonetise:noGamesLink"), (0, wO.jsx)(gO.b, {
+          to: WU.v.myGames,
+          children: [eU("creatorMonetise:noGamesLink"), (0, tU.jsx)(AU.c, {
             name: "arrow-right"
           })]
         })]
       })
     }
 
-    function KO(OO) {
+    function RU(UU) {
       let {
-        game: DO
-      } = OO;
+        game: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, HO.E)(), TO = DO.products.filter((OO => "membership" === OO.kind)).length, SO = DO.products.filter(LO.c).length;
-      return (0, wO.jsx)("li", {
-        children: (0, wO.jsxs)(zO.LinkPreserveSearch, {
+        t: eU
+      } = (0, OU.P)(), nU = jU.products.filter((UU => "membership" === UU.kind)).length, FU = jU.products.filter(uU.d).length;
+      return (0, tU.jsx)("li", {
+        children: (0, tU.jsxs)(lU.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, pO.d)(DO.schematicId),
-          children: [(0, wO.jsxs)("span", {
+          to: (0, fU.h)(jU.schematicId),
+          children: [(0, tU.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, wO.jsx)("span", {
+            children: [(0, tU.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: DO.published ? DO.name : MO("creatorMonetise:gameDraft", {
-                name: DO.name
+              children: jU.published ? jU.name : eU("creatorMonetise:gameDraft", {
+                name: jU.name
               })
-            }), (0, wO.jsxs)("span", {
+            }), (0, tU.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [MO("creatorMonetise:gameCounts", {
-                products: DO.products.length - TO,
-                memberships: TO
-              }), SO > 0 && (0, wO.jsx)("span", {
+              children: [eU("creatorMonetise:gameCounts", {
+                products: jU.products.length - nU,
+                memberships: nU
+              }), FU > 0 && (0, tU.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: MO("creatorMonetise:gameInReview", {
-                  count: SO
+                children: eU("creatorMonetise:gameInReview", {
+                  count: FU
                 })
               })]
             })]
-          }), (0, wO.jsx)(gO.b, {
+          }), (0, tU.jsx)(AU.c, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function UO(OO) {
+    function LU(UU) {
       let {
-        owner: DO,
-        justAccepted: MO,
-        state: TO
-      } = OO;
+        owner: jU,
+        justAccepted: eU,
+        state: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, HO.E)(), uO = null === DO, kO = "loaded" === TO.status ? TO.data : null, QO = null === kO ? 0 : (0, XO.e)(kO);
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("div", {
+        t: FU
+      } = (0, OU.P)(), KU = null === jU, TU = "loaded" === nU.status ? nU.data : null, qU = null === TU ? 0 : (0, zU.d)(TU);
+      return (0, tU.jsxs)(tU.Fragment, {
+        children: [(0, tU.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, wO.jsx)("h1", {
+          children: (0, tU.jsx)("h1", {
             className: "StudioPageTitle",
-            children: null === DO ? SO("creatorMonetise:tab") : (0, aO.i)(SO, DO)
+            children: null === jU ? FU("creatorMonetise:tab") : (0, wU.g)(FU, jU)
           })
-        }), MO && (0, wO.jsxs)("div", {
+        }), eU && (0, tU.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, wO.jsx)(gO.b, {
+          children: [(0, tU.jsx)(AU.c, {
             name: "circle-check"
-          }), SO("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === DO || void 0 === DO ? void 0 : DO.tab) && (0, wO.jsxs)("div", {
+          }), FU("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === jU || void 0 === jU ? void 0 : jU.tab) && (0, tU.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, wO.jsx)(gO.b, {
+          children: [(0, tU.jsx)(AU.c, {
             name: "ban"
-          }), SO("creatorMonetise:offForCreator")]
-        }), "loading" === TO.status && (0, wO.jsx)("div", {
+          }), FU("creatorMonetise:offForCreator")]
+        }), "loading" === nU.status && (0, tU.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, wO.jsx)(IO.c, {})
-        }), "error" === TO.status && (0, wO.jsx)("div", {
+          children: (0, tU.jsx)(pU.e, {})
+        }), "error" === nU.status && (0, tU.jsx)("div", {
           className: "StudioPageMessage",
-          children: SO("creatorMonetise:productsFailed")
-        }), null !== kO && 0 === kO.length && (0, wO.jsx)(ZO, {
-          canEdit: uO
-        }), null !== kO && kO.length > 0 && (0, wO.jsxs)(EO.b, {
+          children: FU("creatorMonetise:productsFailed")
+        }), null !== TU && 0 === TU.length && (0, tU.jsx)(DU, {
+          canEdit: KU
+        }), null !== TU && TU.length > 0 && (0, tU.jsxs)(JU.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, wO.jsxs)("h2", {
+          children: [(0, tU.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, wO.jsx)(gO.b, {
+            children: [(0, tU.jsx)(AU.c, {
               name: "gamepad"
-            }), SO(uO ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), uO && QO >= CO && (0, wO.jsxs)("div", {
+            }), FU(KU ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), KU && qU >= HU && (0, tU.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, wO.jsx)(gO.b, {
+            children: [(0, tU.jsx)(AU.c, {
               name: "hourglass"
-            }), SO("creatorMonetise:reviewCap", {
-              ...xO.e,
-              count: QO
+            }), FU("creatorMonetise:reviewCap", {
+              ...aU.h,
+              count: qU
             })]
-          }), (0, wO.jsx)("ul", {
+          }), (0, tU.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: kO.map((OO => (0, wO.jsx)(KO, {
-              game: OO
-            }, OO.schematicId)))
+            children: TU.map((UU => (0, tU.jsx)(RU, {
+              game: UU
+            }, UU.schematicId)))
           })]
         })]
       })
     }
-    var sO = MO(1348),
-      AO = MO.n(sO);
-    const RO = !1;
-    var jO = MO(1357),
-      eO = MO(2895),
-      yO = MO(4203),
-      iO = MO(3208),
-      YO = MO(1940),
-      WO = MO(1809),
-      fO = MO(7884);
+    var SU = eU(1406),
+      cU = eU.n(SU);
+    const NU = !1;
+    var XU = eU(1414),
+      oU = eU(3025),
+      EU = eU(4297),
+      BU = eU(3321),
+      ZU = eU(1979),
+      rU = eU(1858),
+      YU = eU(8157);
 
-    function NO(OO) {
+    function IU(UU) {
       let {
-        close: DO,
-        onAccepted: MO
-      } = OO;
+        close: jU,
+        onAccepted: eU
+      } = UU;
       const {
-        t: SO
-      } = (0, HO.E)(), {
-        userContext: kO
-      } = (0, uO.d)(), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(0), [EO, PO] = (0, TO.useState)(null), [xO, XO] = (0, TO.useState)(!1), [pO, CO] = (0, TO.useState)(null), ZO = "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) ? QO.agreement.version : null, KO = null !== ZO && ZO === EO, UO = (0, TO.useCallback)((() => {
-        PO(ZO)
-      }), [ZO]), sO = () => {
-        zO((OO => OO + 1))
-      }, AO = "refused" === (null === pO || void 0 === pO ? void 0 : pO.kind) ? "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (QO.agreement.version === pO.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : pO && "creatorMonetise:acceptFailed";
-      (0, TO.useEffect)((() => {
-        let OO = !0;
-        return LO(null), aO.f.load(kO).then((DO => {
-          OO && LO(DO)
+        t: FU
+      } = (0, OU.P)(), {
+        userContext: TU
+      } = (0, KU.b)(), [qU, uU] = (0, nU.useState)(null), [AU, lU] = (0, nU.useState)(0), [JU, WU] = (0, nU.useState)(null), [aU, zU] = (0, nU.useState)(!1), [fU, HU] = (0, nU.useState)(null), DU = "ok" === (null === qU || void 0 === qU ? void 0 : qU.outcome) ? qU.agreement.version : null, RU = null !== DU && DU === JU, LU = (0, nU.useCallback)((() => {
+        WU(DU)
+      }), [DU]), SU = () => {
+        lU((UU => UU + 1))
+      }, cU = "refused" === (null === fU || void 0 === fU ? void 0 : fU.kind) ? "ok" === (null === qU || void 0 === qU ? void 0 : qU.outcome) && (qU.agreement.version === fU.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : fU && "creatorMonetise:acceptFailed";
+      (0, nU.useEffect)((() => {
+        let UU = !0;
+        return uU(null), wU.e.load(TU).then((jU => {
+          UU && uU(jU)
         })).catch((() => {
-          OO && LO({
+          UU && uU({
             outcome: "failed"
           })
         })), () => {
-          OO = !1
+          UU = !1
         }
-      }), [kO, gO]);
-      return (0, wO.jsxs)(WO.g, {
-        close: DO,
+      }), [TU, AU]);
+      return (0, tU.jsxs)(rU.j, {
+        close: jU,
         className: "CreatorAgreementPopup",
         title: "creatorMonetise:agreementTitle",
         padStartsOn: "content",
         confirm: {
-          text: KO ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
-          disabled: !KO || xO,
-          loading: xO,
+          text: RU ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
+          disabled: !RU || aU,
+          loading: aU,
           onClick: () => {
-            "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (XO(!0), CO(null), (0, aO.d)(kO, QO.agreement.version).then((OO => {
-              "accepted" === OO.outcome ? (MO(), DO()) : "refused" === OO.outcome ? (CO({
+            "ok" === (null === qU || void 0 === qU ? void 0 : qU.outcome) && (zU(!0), HU(null), (0, wU.b)(TU, qU.agreement.version).then((UU => {
+              "accepted" === UU.outcome ? (eU(), jU()) : "refused" === UU.outcome ? (HU({
                 kind: "refused",
-                version: QO.agreement.version
-              }), XO(!1), sO()) : (CO({
+                version: qU.agreement.version
+              }), zU(!1), SU()) : (HU({
                 kind: "failed"
-              }), XO(!1)), "failed" !== OO.outcome && aO.h.answered(kO, OO.status)
-            })).catch((OO => {
-              console.error("Failed to accept the creator agreement", OO), CO({
+              }), zU(!1)), "failed" !== UU.outcome && wU.f.answered(TU, UU.status)
+            })).catch((UU => {
+              console.error("Failed to accept the creator agreement", UU), HU({
                 kind: "failed"
-              }), XO(!1)
+              }), zU(!1)
             })))
           }
         },
         cancel: {
           text: "general:cancel",
-          onClick: DO
+          onClick: jU
         },
-        footer: AO && (0, wO.jsx)("div", {
+        footer: cU && (0, tU.jsx)("div", {
           className: "CreatorAgreementError",
-          children: SO(AO)
+          children: FU(cU)
         }),
-        children: ["ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsx)(fO.d, {
+        children: ["ok" === (null === qU || void 0 === qU ? void 0 : qU.outcome) && (0, tU.jsx)(YU.b, {
           className: "CreatorAgreementText",
           padDefaultFocus: !0,
-          onScrolledToEnd: UO,
-          children: QO.agreement.sections.map((OO => {
+          onScrolledToEnd: LU,
+          children: qU.agreement.sections.map((UU => {
             let {
-              title: DO,
-              paragraphs: MO
-            } = OO;
-            return (0, wO.jsxs)("section", {
-              children: [(0, wO.jsx)("h3", {
-                children: DO
-              }), MO.map(((OO, DO) => (0, wO.jsx)("p", {
-                children: OO
-              }, DO)))]
-            }, DO)
+              title: jU,
+              paragraphs: eU
+            } = UU;
+            return (0, tU.jsxs)("section", {
+              children: [(0, tU.jsx)("h3", {
+                children: jU
+              }), eU.map(((UU, jU) => (0, tU.jsx)("p", {
+                children: UU
+              }, jU)))]
+            }, jU)
           }))
-        }), "ok" !== (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)("div", {
+        }), "ok" !== (null === qU || void 0 === qU ? void 0 : qU.outcome) && (0, tU.jsxs)("div", {
           className: "CreatorAgreementText CreatorAgreementTextPending",
-          children: [null === QO && (0, wO.jsx)(IO.c, {}), "refused" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && SO("creatorMonetise:acceptRefused"), "failed" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)(wO.Fragment, {
-            children: [SO("creatorMonetise:agreementFailed"), (0, wO.jsx)(YO.f, {
+          children: [null === qU && (0, tU.jsx)(pU.e, {}), "refused" === (null === qU || void 0 === qU ? void 0 : qU.outcome) && FU("creatorMonetise:acceptRefused"), "failed" === (null === qU || void 0 === qU ? void 0 : qU.outcome) && (0, tU.jsxs)(tU.Fragment, {
+            children: [FU("creatorMonetise:agreementFailed"), (0, tU.jsx)(ZU.f, {
               padDefaultFocus: !0,
-              onClick: sO,
-              children: SO("general:tryAgain")
+              onClick: SU,
+              children: FU("general:tryAgain")
             })]
           })]
         })]
       })
     }
-    const lO = [{
+    const GU = [{
         id: "Products",
-        icon: (0, wO.jsx)("img", {
-          src: iO.b[0],
+        icon: (0, tU.jsx)("img", {
+          src: BU.e[0],
           alt: "",
           draggable: !1
         }),
@@ -257,589 +257,589 @@ export const modules = {
         bodyKey: "creatorMonetise:productsBody"
       }, {
         id: "Memberships",
-        icon: (0, wO.jsx)(yO.f, {}),
+        icon: (0, tU.jsx)(EU.d, {}),
         titleKey: "creatorMonetise:membershipsTitle",
         bodyKey: "creatorMonetise:membershipsBody"
       }],
-      dO = ["accountLogin", "creatorRank"];
+      hU = ["accountLogin", "creatorRank"];
 
-    function qO() {
+    function VU() {
       const {
-        t: OO
-      } = (0, HO.E)(), {
-        userContext: DO
-      } = (0, uO.d)(), MO = DO.isLoggedIn();
-      return (0, wO.jsx)(YO.X, {
+        t: UU
+      } = (0, OU.P)(), {
+        userContext: jU
+      } = (0, KU.b)(), eU = jU.isLoggedIn();
+      return (0, tU.jsx)(ZU.Z, {
         className: "StudioMonetiseFix",
         onClick: () => {
-          MO ? jO.i.openAccountSettings() : (0, eO.f)({
+          eU ? XU.d.openAccountSettings() : (0, oU.h)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: OO(MO ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: UU(eU ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function hO(OO) {
+    function yU(UU) {
       let {
-        status: DO,
-        isOwn: MO
-      } = OO;
+        status: jU,
+        isOwn: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, HO.E)();
-      return (0, wO.jsx)("ul", {
+        t: nU
+      } = (0, OU.P)();
+      return (0, tU.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: dO.map((OO => {
-          const SO = DO.requirements[OO];
-          return (0, wO.jsxs)(EO.b, {
+        children: hU.map((UU => {
+          const FU = jU.requirements[UU];
+          return (0, tU.jsxs)(JU.c, {
             level: 2,
             surface: "card",
             as: "li",
-            className: AO()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: SO
+            className: cU()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: FU
             }),
-            children: [(0, wO.jsx)("span", {
+            children: [(0, tU.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, wO.jsx)(gO.b, {
-                name: SO ? "check" : "xmark"
+              children: (0, tU.jsx)(AU.c, {
+                name: FU ? "check" : "xmark"
               })
-            }), (0, wO.jsxs)("div", {
+            }), (0, tU.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, wO.jsx)("div", {
+              children: [(0, tU.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: TO(`creatorMonetise:${OO}`)
-              }), !SO && (0, wO.jsx)("div", {
+                children: nU(`creatorMonetise:${UU}`)
+              }), !FU && (0, tU.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: TO(`creatorMonetise:${OO}How`)
+                children: nU(`creatorMonetise:${UU}How`)
               })]
-            }), !SO && MO && "accountLogin" === OO && (0, wO.jsx)(qO, {})]
-          }, OO)
+            }), !FU && eU && "accountLogin" === UU && (0, tU.jsx)(VU, {})]
+          }, UU)
         }))
       })
     }
 
-    function rO(OO) {
+    function iU(UU) {
       let {
-        status: DO,
-        isOwn: MO,
-        onAccepted: SO
-      } = OO;
+        status: jU,
+        isOwn: eU,
+        onAccepted: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, HO.E)(), [kO, QO] = (0, TO.useState)(!1), [LO, zO] = (0, TO.useState)(!1), [PO, xO] = (0, TO.useState)(!1), XO = null !== DO.agreement, pO = function(OO) {
-        return 0 === OO ? null : 1 === OO ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(XO ? 0 : dO.filter((OO => !DO.requirements[OO])).length), {
-        userContext: CO
-      } = (0, uO.d)(), ZO = MO && null === pO;
-      (0, TO.useEffect)((() => {
-        if (ZO && RO) return aO.f.prefetch(CO)
-      }), [ZO, CO]);
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsxs)(EO.b, {
+        t: pU
+      } = (0, OU.P)(), [TU, qU] = (0, nU.useState)(!1), [uU, lU] = (0, nU.useState)(!1), [WU, aU] = (0, nU.useState)(!1), zU = null !== jU.agreement, fU = function(UU) {
+        return 0 === UU ? null : 1 === UU ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(zU ? 0 : hU.filter((UU => !jU.requirements[UU])).length), {
+        userContext: HU
+      } = (0, KU.b)(), DU = eU && null === fU;
+      (0, nU.useEffect)((() => {
+        if (DU && NU) return wU.e.prefetch(HU)
+      }), [DU, HU]);
+      return (0, tU.jsxs)(tU.Fragment, {
+        children: [(0, tU.jsxs)(JU.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, wO.jsx)(YO.J, {}), (0, wO.jsxs)("header", {
+          children: [(0, tU.jsx)(ZU.P, {}), (0, tU.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, wO.jsx)("span", {
+            children: [(0, tU.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, wO.jsx)(gO.b, {
+              children: (0, tU.jsx)(AU.c, {
                 name: "sparkle"
               })
-            }), (0, wO.jsx)("h1", {
+            }), (0, tU.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: MO ? IO("creatorMonetise:onboardingTitle") : (0, aO.i)(IO, DO)
+              children: eU ? pU("creatorMonetise:onboardingTitle") : (0, wU.g)(pU, jU)
             })]
-          }), (0, wO.jsx)("ul", {
+          }), (0, tU.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: lO.map((OO => {
+            children: GU.map((UU => {
               let {
-                id: DO,
-                icon: MO,
-                titleKey: TO,
-                bodyKey: SO
-              } = OO;
-              return (0, wO.jsxs)(EO.b, {
+                id: jU,
+                icon: eU,
+                titleKey: nU,
+                bodyKey: FU
+              } = UU;
+              return (0, tU.jsxs)(JU.c, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, wO.jsx)("span", {
+                children: [(0, tU.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: MO
-                }), (0, wO.jsx)("h2", {
+                  children: eU
+                }), (0, tU.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: IO(TO)
-                }), (0, wO.jsx)("p", {
+                  children: pU(nU)
+                }), (0, tU.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: IO(SO)
+                  children: pU(FU)
                 })]
-              }, DO)
+              }, jU)
             }))
-          }), !XO && (0, wO.jsx)(hO, {
-            status: DO,
-            isOwn: MO
-          }), MO && (0, wO.jsxs)("div", {
+          }), !zU && (0, tU.jsx)(yU, {
+            status: jU,
+            isOwn: eU
+          }), eU && (0, tU.jsxs)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: [(0, wO.jsxs)(YO.m, {
+            children: [(0, tU.jsxs)(ZU.o, {
               className: "StudioMonetiseAccept",
-              disabled: !ZO,
-              loading: LO,
+              disabled: !DU,
+              loading: uU,
               onClick: () => {
-                RO ? QO(!0) : (zO(!0), xO(!1), (0, aO.d)(CO, void 0).then((OO => {
-                  "accepted" === OO.outcome && SO(), xO("accepted" !== OO.outcome), zO(!1), "failed" !== OO.outcome && aO.h.answered(CO, OO.status)
-                })).catch((OO => {
-                  console.error("Failed to enable creator monetisation", OO), xO(!0), zO(!1)
+                NU ? qU(!0) : (lU(!0), aU(!1), (0, wU.b)(HU, void 0).then((UU => {
+                  "accepted" === UU.outcome && FU(), aU("accepted" !== UU.outcome), lU(!1), "failed" !== UU.outcome && wU.f.answered(HU, UU.status)
+                })).catch((UU => {
+                  console.error("Failed to enable creator monetisation", UU), aU(!0), lU(!1)
                 })))
               },
-              children: [(0, wO.jsx)(gO.b, {
-                name: ZO ? RO ? "file-lines" : "sparkle" : "lock"
-              }), IO(null !== pO && void 0 !== pO ? pO : RO ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
-            }), PO && (0, wO.jsx)("div", {
+              children: [(0, tU.jsx)(AU.c, {
+                name: DU ? NU ? "file-lines" : "sparkle" : "lock"
+              }), pU(null !== fU && void 0 !== fU ? fU : NU ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
+            }), WU && (0, tU.jsx)("div", {
               className: "StudioMonetiseAcceptError",
-              children: IO("creatorMonetise:enableFailed")
+              children: pU("creatorMonetise:enableFailed")
             })]
           })]
-        }), kO && (0, wO.jsx)(NO, {
+        }), TU && (0, tU.jsx)(IU, {
           close: () => {
-            QO(!1)
+            qU(!1)
           },
-          onAccepted: SO
+          onAccepted: FU
         })]
       })
     }
-    var cO = MO(1804),
-      JO = MO(7753),
-      BO = MO(9398),
-      mO = MO(9777);
+    var gU = eU(1853),
+      QU = eU(7990),
+      CU = eU(9728),
+      mU = eU(10149);
 
-    function FO(OO, DO) {
-      const MO = new Set(OO);
-      for (const TO of DO) MO.add(TO.product.schematicId);
-      return [...MO]
+    function kU(UU, jU) {
+      const eU = new Set(UU);
+      for (const nU of jU) eU.add(nU.product.schematicId);
+      return [...eU]
     }
 
-    function tO(OO) {
+    function sU(UU) {
       let {
         game: {
-          schematicId: DO,
-          items: MO
+          schematicId: jU,
+          items: eU
         },
-        assets: TO,
-        onProduct: SO
-      } = OO;
+        assets: nU,
+        onProduct: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, HO.E)(), [{
-        product: uO,
-        gameName: kO,
-        ownerName: aO
-      }] = MO;
-      return (0, wO.jsxs)("li", {
+        t: pU
+      } = (0, OU.P)(), [{
+        product: KU,
+        gameName: TU,
+        ownerName: wU
+      }] = eU;
+      return (0, tU.jsxs)("li", {
         className: "StudioMonetiseQueueGame",
-        children: [(0, wO.jsxs)(zO.LinkPreserveSearch, {
+        children: [(0, tU.jsxs)(lU.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          to: (0, pO.d)(DO),
-          children: [IO("creatorMonetise:queueOpen", {
-            game: null !== kO && void 0 !== kO ? kO : DO,
-            creator: null !== aO && void 0 !== aO ? aO : uO.ownerDbId
-          }), (0, wO.jsx)(gO.b, {
+          to: (0, fU.h)(jU),
+          children: [pU("creatorMonetise:queueOpen", {
+            game: null !== TU && void 0 !== TU ? TU : jU,
+            creator: null !== wU && void 0 !== wU ? wU : KU.ownerDbId
+          }), (0, tU.jsx)(AU.c, {
             name: "arrow-right"
           })]
-        }), (0, wO.jsx)("ul", {
+        }), (0, tU.jsx)("ul", {
           className: "CreatorProductRows",
-          children: MO.map((OO => (0, wO.jsx)(mO.e, {
-            product: OO.product,
-            assets: TO,
+          children: eU.map((UU => (0, tU.jsx)(mU.e, {
+            product: UU.product,
+            assets: nU,
             isDeveloper: !0,
-            onProduct: SO,
+            onProduct: FU,
             inReviewQueue: !0
-          }, OO.product.sku)))
+          }, UU.product.sku)))
         })]
       })
     }
 
-    function oO(OO) {
+    function bU(UU) {
       let {
         load: {
-          state: DO,
-          loadingMore: MO,
-          loadMore: SO,
-          onProduct: uO
+          state: jU,
+          loadingMore: eU,
+          loadMore: FU,
+          onProduct: KU
         }
-      } = OO;
+      } = UU;
       const {
-        t: kO
-      } = (0, HO.E)(), aO = (0, JO.b)(), QO = "loaded" === DO.status ? DO.data : null, LO = (0, TO.useMemo)((() => null === QO ? [] : function(OO) {
+        t: TU
+      } = (0, OU.P)(), wU = (0, QU.d)(), qU = "loaded" === jU.status ? jU.data : null, uU = (0, nU.useMemo)((() => null === qU ? [] : function(UU) {
         let {
-          items: DO,
-          games: MO
-        } = OO;
-        return MO.flatMap((OO => {
-          const MO = DO.filter((DO => DO.product.schematicId === OO));
-          return 0 === MO.length ? [] : [{
-            schematicId: OO,
-            items: MO
+          items: jU,
+          games: eU
+        } = UU;
+        return eU.flatMap((UU => {
+          const eU = jU.filter((jU => jU.product.schematicId === UU));
+          return 0 === eU.length ? [] : [{
+            schematicId: UU,
+            items: eU
           }]
         }))
-      }(QO)), [QO]);
-      return (0, wO.jsxs)(EO.b, {
+      }(qU)), [qU]);
+      return (0, tU.jsxs)(JU.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseReviewQueue",
-        children: [(0, wO.jsxs)("h2", {
+        children: [(0, tU.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, wO.jsx)(gO.b, {
+          children: [(0, tU.jsx)(AU.c, {
             name: "shield-halved"
-          }), kO("creatorMonetise:queueTitle")]
-        }), (0, wO.jsx)("div", {
+          }), TU("creatorMonetise:queueTitle")]
+        }), (0, tU.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: kO("creatorMonetise:devOnly")
-        }), "loading" === DO.status && (0, wO.jsx)("div", {
+          children: TU("creatorMonetise:devOnly")
+        }), "loading" === jU.status && (0, tU.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, wO.jsx)(IO.c, {})
-        }), "error" === DO.status && (0, wO.jsx)("div", {
+          children: (0, tU.jsx)(pU.e, {})
+        }), "error" === jU.status && (0, tU.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: kO("creatorMonetise:queueFailed")
-        }), null !== QO && 0 === LO.length && (0, wO.jsx)("div", {
+          children: TU("creatorMonetise:queueFailed")
+        }), null !== qU && 0 === uU.length && (0, tU.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: kO("creatorMonetise:queueEmpty")
-        }), LO.length > 0 && (0, wO.jsx)("ul", {
+          children: TU("creatorMonetise:queueEmpty")
+        }), uU.length > 0 && (0, tU.jsx)("ul", {
           className: "StudioMonetiseQueueGames",
-          children: LO.map((OO => (0, wO.jsx)(tO, {
-            game: OO,
-            assets: aO,
-            onProduct: uO
-          }, OO.schematicId)))
-        }), null !== QO && null !== QO.cursor && (0, wO.jsx)(YO.f, {
-          loading: MO,
+          children: uU.map((UU => (0, tU.jsx)(sU, {
+            game: UU,
+            assets: wU,
+            onProduct: KU
+          }, UU.schematicId)))
+        }), null !== qU && null !== qU.cursor && (0, tU.jsx)(ZU.f, {
+          loading: eU,
           onClick: () => {
-            null !== QO.cursor && SO(QO.cursor)
+            null !== qU.cursor && FU(qU.cursor)
           },
-          children: kO("creatorMonetise:queueMore")
+          children: TU("creatorMonetise:queueMore")
         })]
       })
     }
 
-    function vO() {
+    function MU() {
       const {
-        t: OO
-      } = (0, HO.E)(), {
-        dbId: DO
-      } = (0, SO.z)(), {
-        userContext: MO
-      } = (0, uO.d)(), gO = (0, aO.l)(DO, {
+        t: UU
+      } = (0, OU.P)(), {
+        dbId: jU
+      } = (0, FU.A)(), {
+        userContext: eU
+      } = (0, KU.b)(), AU = (0, wU.h)(jU, {
         refresh: !0
-      }), [zO, EO] = (0, TO.useState)(!1), PO = void 0 === DO, xO = "loaded" === gO.kind && ("monetiseManage" === gO.status.tab || "monetiseRevoked" === gO.status.tab && !PO), XO = (0, QO.q)(DO, xO), pO = PO && MO.playerHasRank("developer"), CO = function(OO, DO) {
+      }), [lU, JU] = (0, nU.useState)(!1), WU = void 0 === jU, aU = "loaded" === AU.kind && ("monetiseManage" === AU.status.tab || "monetiseRevoked" === AU.status.tab && !WU), zU = (0, qU.p)(jU, aU), fU = WU && eU.playerHasRank("developer"), HU = function(UU, jU) {
         const {
-          userContext: MO,
-          isUserContextUpdating: SO
-        } = (0, uO.d)(), [HO, IO] = (0, BO.h)((async () => {
-          const OO = await (0, QO.c)(MO, null);
+          userContext: eU,
+          isUserContextUpdating: FU
+        } = (0, KU.b)(), [OU, pU] = (0, CU.h)((async () => {
+          const UU = await (0, qU.e)(eU, null);
           return {
-            ...OO,
-            games: FO([], OO.items)
+            ...UU,
+            games: kU([], UU.items)
           }
-        }), [MO], OO && !SO, "Failed to load the creator product review queue", {
+        }), [eU], UU && !FU, "Failed to load the creator product review queue", {
           keepOnReload: () => !0
-        }), [kO, aO] = (0, TO.useState)(!1);
+        }), [TU, wU] = (0, nU.useState)(!1);
         return {
-          state: HO,
-          loadingMore: kO,
-          loadMore: OO => {
-            aO(!0), (0, QO.c)(MO, OO).then((OO => {
-              IO((DO => ({
-                items: [...DO.items, ...OO.items],
-                cursor: OO.cursor,
-                games: FO(DO.games, OO.items)
+          state: OU,
+          loadingMore: TU,
+          loadMore: UU => {
+            wU(!0), (0, qU.e)(eU, UU).then((UU => {
+              pU((jU => ({
+                items: [...jU.items, ...UU.items],
+                cursor: UU.cursor,
+                games: kU(jU.games, UU.items)
               })))
-            })).catch((OO => {
-              console.error("Failed to load more of the creator product review queue", OO), cO.NotificationProvider.showAlertPopup({
+            })).catch((UU => {
+              console.error("Failed to load more of the creator product review queue", UU), gU.NotificationProvider.showAlertPopup({
                 title: "creatorMonetise:queueFailed"
               })
             })).finally((() => {
-              aO(!1)
+              wU(!1)
             }))
           },
-          onProduct: (0, TO.useCallback)((OO => {
-            IO((DO => {
-              const MO = DO.items.flatMap((DO => DO.product.schematicId !== OO.schematicId || DO.product.sku !== OO.sku ? [DO] : (0, LO.c)(OO) ? [{
-                ...DO,
-                product: OO
+          onProduct: (0, nU.useCallback)((UU => {
+            pU((jU => {
+              const eU = jU.items.flatMap((jU => jU.product.schematicId !== UU.schematicId || jU.product.sku !== UU.sku ? [jU] : (0, uU.d)(UU) ? [{
+                ...jU,
+                product: UU
               }] : []));
               return {
-                ...DO,
-                items: MO
+                ...jU,
+                items: eU
               }
-            })), DO(OO)
-          }), [IO, DO])
+            })), jU(UU)
+          }), [pU, jU])
         }
-      }(pO, XO.onProduct), [ZO, KO] = (0, TO.useState)(!1);
-      if (!ZO && "loaded" === CO.state.status && CO.state.data.games.length > 0 && KO(!0), "loading" === gO.kind || pO && "loading" === CO.state.status) return (0, wO.jsx)("div", {
+      }(fU, zU.onProduct), [DU, RU] = (0, nU.useState)(!1);
+      if (!DU && "loaded" === HU.state.status && HU.state.data.games.length > 0 && RU(!0), "loading" === AU.kind || fU && "loading" === HU.state.status) return (0, tU.jsx)("div", {
         className: "StudioPage",
-        children: (0, wO.jsx)("div", {
+        children: (0, tU.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, wO.jsx)(IO.c, {})
+          children: (0, tU.jsx)(pU.e, {})
         })
       });
-      if ("error" === gO.kind) return (0, wO.jsx)("div", {
+      if ("error" === AU.kind) return (0, tU.jsx)("div", {
         className: "StudioPage",
-        children: (0, wO.jsx)("div", {
+        children: (0, tU.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: OO("creatorMonetise:failedToLoad")
+          children: UU("creatorMonetise:failedToLoad")
         })
       });
       const {
-        status: sO
-      } = gO, AO = (0, wO.jsx)(oO, {
-        load: CO
+        status: SU
+      } = AU, cU = (0, tU.jsx)(bU, {
+        load: HU
       });
-      return (0, wO.jsxs)("div", {
+      return (0, tU.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [pO && ZO && AO, "monetiseOnboarding" === sO.tab && (0, wO.jsx)(rO, {
-          status: sO,
-          isOwn: PO,
+        children: [fU && DU && cU, "monetiseOnboarding" === SU.tab && (0, tU.jsx)(iU, {
+          status: SU,
+          isOwn: WU,
           onAccepted: () => {
-            EO(!0)
+            JU(!0)
           }
-        }), "monetiseRevoked" === sO.tab && PO && (0, wO.jsx)(kO.b, {
-          status: sO
-        }), xO && (0, wO.jsx)(UO, {
-          owner: PO ? null : sO,
-          justAccepted: PO && zO,
-          state: XO.state
-        }), null === sO.tab && !pO && (0, wO.jsx)("div", {
+        }), "monetiseRevoked" === SU.tab && WU && (0, tU.jsx)(TU.c, {
+          status: SU
+        }), aU && (0, tU.jsx)(LU, {
+          owner: WU ? null : SU,
+          justAccepted: WU && lU,
+          state: zU.state
+        }), null === SU.tab && !fU && (0, tU.jsx)("div", {
           className: "StudioPageMessage",
-          children: OO("creatorMonetise:notOpenYet")
-        }), pO && !ZO && AO]
+          children: UU("creatorMonetise:notOpenYet")
+        }), fU && !DU && cU]
       })
     }
   },
-  7836: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      f: () => gO,
-      h: () => aO,
-      i: () => zO,
-      l: () => QO,
-      p: () => LO
+  8093: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => JU,
+      e: () => AU,
+      f: () => wU,
+      g: () => lU,
+      h: () => qU,
+      l: () => uU
     });
-    var TO = MO(63),
-      SO = MO(1989),
-      HO = MO(4750),
-      IO = MO(1410);
-    const uO = {
+    var nU = eU(70),
+      FU = eU(2020),
+      OU = eU(4899),
+      pU = eU(1468);
+    const KU = {
         kind: "loading"
       },
-      kO = "own";
-    const aO = new class {
+      TU = "own";
+    const wU = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(OO) {
-        return this.listeners.add(OO), () => {
-          this.listeners.delete(OO)
+      subscribe(UU) {
+        return this.listeners.add(UU), () => {
+          this.listeners.delete(UU)
         }
       }
-      load(OO, DO, MO) {
-        OO !== this.userContext && (this.userContext = OO, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const TO = this.states.get(DO);
-        if (this.fetching.has(DO) || "loaded" === (null === TO || void 0 === TO ? void 0 : TO.kind) && !MO) return;
-        this.fetching.add(DO), "loaded" !== (null === TO || void 0 === TO ? void 0 : TO.kind) && this.set(DO, uO);
-        const HO = DO === kO ? {} : {
-            dbId: DO
+      load(UU, jU, eU) {
+        UU !== this.userContext && (this.userContext = UU, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const nU = this.states.get(jU);
+        if (this.fetching.has(jU) || "loaded" === (null === nU || void 0 === nU ? void 0 : nU.kind) && !eU) return;
+        this.fetching.add(jU), "loaded" !== (null === nU || void 0 === nU ? void 0 : nU.kind) && this.set(jU, KU);
+        const OU = jU === TU ? {} : {
+            dbId: jU
           },
-          IO = this.generations.get(DO),
-          aO = MO => {
-            var TO;
-            OO === this.userContext && (this.fetching.delete(DO), IO === this.generations.get(DO) && ("loaded" !== MO.kind && "loaded" === (null === (TO = this.states.get(DO)) || void 0 === TO ? void 0 : TO.kind) || this.set(DO, MO)))
+          pU = this.generations.get(jU),
+          wU = eU => {
+            var nU;
+            UU === this.userContext && (this.fetching.delete(jU), pU === this.generations.get(jU) && ("loaded" !== eU.kind && "loaded" === (null === (nU = this.states.get(jU)) || void 0 === nU ? void 0 : nU.kind) || this.set(jU, eU)))
           };
-        SO.d.makeSocialApiRequest("/social/creator-monetisation/status", OO, HO, {
+        FU.e.makeSocialApiRequest("/social/creator-monetisation/status", UU, OU, {
           retries: 2
-        }).then((OO => {
-          aO("ok" === OO.outcome ? {
+        }).then((UU => {
+          wU("ok" === UU.outcome ? {
             kind: "loaded",
-            status: OO.status
+            status: UU.status
           } : {
             kind: "error"
           })
-        })).catch((OO => {
-          console.error("Failed to load creator monetisation status", OO), aO({
+        })).catch((UU => {
+          console.error("Failed to load creator monetisation status", UU), wU({
             kind: "error"
           })
         }))
       }
-      answered(OO, DO) {
-        OO === this.userContext && (this.setAnswer(DO.dbId, DO), this.setAnswer(kO, DO))
+      answered(UU, jU) {
+        UU === this.userContext && (this.setAnswer(jU.dbId, jU), this.setAnswer(TU, jU))
       }
-      setAnswer(OO, DO) {
-        var MO;
-        this.generations.set(OO, (null !== (MO = this.generations.get(OO)) && void 0 !== MO ? MO : 0) + 1), this.set(OO, {
+      setAnswer(UU, jU) {
+        var eU;
+        this.generations.set(UU, (null !== (eU = this.generations.get(UU)) && void 0 !== eU ? eU : 0) + 1), this.set(UU, {
           kind: "loaded",
-          status: DO
+          status: jU
         })
       }
-      set(OO, DO) {
-        this.states = new Map(this.states).set(OO, DO);
-        for (const MO of this.listeners) MO()
+      set(UU, jU) {
+        this.states = new Map(this.states).set(UU, jU);
+        for (const eU of this.listeners) eU()
       }
     };
 
-    function QO(OO) {
-      var DO;
+    function qU(UU) {
+      var jU;
       let {
-        refresh: MO = !1
+        refresh: eU = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: SO,
-        isUserContextUpdating: QO
-      } = (0, IO.d)(), LO = null !== OO && void 0 !== OO ? OO : kO, gO = (0, HO.b)(aO);
-      return (0, TO.useEffect)((() => {
-        QO || aO.load(SO, LO, MO)
-      }), [SO, QO, LO, MO]), null !== (DO = gO.get(LO)) && void 0 !== DO ? DO : uO
+        userContext: FU,
+        isUserContextUpdating: qU
+      } = (0, pU.b)(), uU = null !== UU && void 0 !== UU ? UU : TU, AU = (0, OU.b)(wU);
+      return (0, nU.useEffect)((() => {
+        qU || wU.load(FU, uU, eU)
+      }), [FU, qU, uU, eU]), null !== (jU = AU.get(uU)) && void 0 !== jU ? jU : KU
     }
 
-    function LO(OO, DO) {
-      const MO = QO();
-      return DO || !OO ? DO : "loaded" === MO.kind ? null !== MO.status.tab : null
+    function uU(UU, jU) {
+      const eU = qU();
+      return jU || !UU ? jU : "loaded" === eU.kind ? null !== eU.status.tab : null
     }
-    const gO = new class {
+    const AU = new class {
       constructor() {
         this.prefetched = null
       }
-      prefetch(OO) {
-        const DO = {
-          userContext: OO,
-          response: this.fetch(OO)
+      prefetch(UU) {
+        const jU = {
+          userContext: UU,
+          response: this.fetch(UU)
         };
-        this.prefetched = DO;
-        const MO = () => {
-          this.prefetched === DO && (this.prefetched = null)
+        this.prefetched = jU;
+        const eU = () => {
+          this.prefetched === jU && (this.prefetched = null)
         };
-        return DO.response.then((OO => {
-          "ok" !== OO.outcome && MO()
-        }), MO), MO
+        return jU.response.then((UU => {
+          "ok" !== UU.outcome && eU()
+        }), eU), eU
       }
-      load(OO) {
-        const DO = this.prefetched;
-        return this.prefetched = null, (null === DO || void 0 === DO ? void 0 : DO.userContext) === OO ? DO.response : this.fetch(OO)
+      load(UU) {
+        const jU = this.prefetched;
+        return this.prefetched = null, (null === jU || void 0 === jU ? void 0 : jU.userContext) === UU ? jU.response : this.fetch(UU)
       }
-      fetch(OO) {
-        const DO = SO.d.makeSocialApiRequest("/social/creator-monetisation/agreement", OO, {}, {
+      fetch(UU) {
+        const jU = FU.e.makeSocialApiRequest("/social/creator-monetisation/agreement", UU, {}, {
           retries: 2
         });
-        return DO.catch((OO => {
-          console.error("Failed to load the creator agreement", OO)
-        })), DO
+        return jU.catch((UU => {
+          console.error("Failed to load the creator agreement", UU)
+        })), jU
       }
     };
 
-    function zO(OO, DO) {
-      var MO;
-      return OO("creatorMonetise:creatorTitle", {
-        name: null !== (MO = DO.name) && void 0 !== MO ? MO : DO.dbId
+    function lU(UU, jU) {
+      var eU;
+      return UU("creatorMonetise:creatorTitle", {
+        name: null !== (eU = jU.name) && void 0 !== eU ? eU : jU.dbId
       })
     }
-    async function EO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-monetisation/accept", OO, {
-        agreementVersion: DO
+    async function JU(UU, jU) {
+      return await FU.e.makeSocialApiRequest("/social/creator-monetisation/accept", UU, {
+        agreementVersion: jU
       }, {
         retries: 1
       })
     }
   },
-  9398: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      f: () => HO,
-      h: () => SO
+  9728: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => pU,
+      e: () => OU,
+      h: () => FU
     });
-    var TO = MO(63);
+    var nU = eU(70);
 
-    function SO(OO, DO, MO, SO) {
+    function FU(UU, jU, eU, FU) {
       let {
-        keepOnReload: HO
+        keepOnReload: OU
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [IO, uO] = (0, TO.useState)({
+      const [pU, KU] = (0, nU.useState)({
         status: "loading"
       });
-      (0, TO.useEffect)((() => {
-        if (!MO) return;
-        let DO = !1;
-        return uO((OO => "loaded" === OO.status && !0 === (null === HO || void 0 === HO ? void 0 : HO(OO.data)) ? OO : {
+      (0, nU.useEffect)((() => {
+        if (!eU) return;
+        let jU = !1;
+        return KU((UU => "loaded" === UU.status && !0 === (null === OU || void 0 === OU ? void 0 : OU(UU.data)) ? UU : {
           status: "loading"
-        })), OO().then((OO => {
-          DO || uO({
+        })), UU().then((UU => {
+          jU || KU({
             status: "loaded",
-            data: OO
+            data: UU
           })
-        })).catch((OO => {
-          console.error(SO, OO), DO || uO({
+        })).catch((UU => {
+          console.error(FU, UU), jU || KU({
             status: "error"
           })
         })), () => {
-          DO = !0
+          jU = !0
         }
-      }), [MO, ...DO]);
-      return [IO, (0, TO.useCallback)((OO => {
-        uO((DO => "loaded" === DO.status ? {
+      }), [eU, ...jU]);
+      return [pU, (0, nU.useCallback)((UU => {
+        KU((jU => "loaded" === jU.status ? {
           status: "loaded",
-          data: OO(DO.data)
-        } : DO))
+          data: UU(jU.data)
+        } : jU))
       }), [])]
     }
 
-    function HO(OO, DO, MO, TO) {
-      return SO(OO, DO, MO, TO)[0]
+    function OU(UU, jU, eU, nU) {
+      return FU(UU, jU, eU, nU)[0]
     }
 
-    function IO() {
-      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-      return DO.some((OO => "error" === OO.status)) ? "error" : DO.some((OO => "loading" === OO.status)) ? "loading" : "ready"
+    function pU() {
+      for (var UU = arguments.length, jU = new Array(UU), eU = 0; eU < UU; eU++) jU[eU] = arguments[eU];
+      return jU.some((UU => "error" === UU.status)) ? "error" : jU.some((UU => "loading" === UU.status)) ? "loading" : "ready"
     }
   },
-  7884: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO
+  8157: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => TU
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(7035),
-      uO = MO(1386);
+    var nU = eU(70),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(7195),
+      KU = eU(1435);
 
-    function kO(OO) {
+    function TU(UU) {
       let {
-        children: DO,
-        className: MO,
-        padDefaultFocus: SO = !1,
-        onScrolledToEnd: kO
-      } = OO;
-      const aO = (0, TO.useRef)(null),
+        children: jU,
+        className: eU,
+        padDefaultFocus: FU = !1,
+        onScrolledToEnd: TU
+      } = UU;
+      const wU = (0, nU.useRef)(null),
         {
-          after: QO
-        } = (0, IO.e)(aO, "y");
-      return (0, TO.useEffect)((() => {
-        QO || null === kO || void 0 === kO || kO()
-      }), [QO, kO]), (0, uO.jsx)("div", {
-        ref: aO,
-        className: HO()("ScrollToEndText", MO, {
-          ScrollToEndTextMoreBelow: QO
+          after: qU
+        } = (0, pU.f)(wU, "y");
+      return (0, nU.useEffect)((() => {
+        qU || null === TU || void 0 === TU || TU()
+      }), [qU, TU]), (0, KU.jsx)("div", {
+        ref: wU,
+        className: OU()("ScrollToEndText", eU, {
+          ScrollToEndTextMoreBelow: qU
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        "data-pad-default-focus": SO || void 0,
-        children: DO
+        "data-pad-default-focus": FU || void 0,
+        children: jU
       })
     }
   },
-  7846: () => {}
+  8101: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

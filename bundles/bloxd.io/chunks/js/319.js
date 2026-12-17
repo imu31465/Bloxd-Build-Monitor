@@ -1,54 +1,54 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  41220: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      rasterNametag: () => IO
+  41662: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      rasterNametag: () => pU
     });
-    var TO = MO(41223),
-      SO = MO(41225),
-      HO = MO(41316);
-    async function IO(OO) {
-      var DO;
-      await HO.l.load();
-      const MO = {
-          name: OO.name,
+    var nU = eU(41664),
+      FU = eU(41670),
+      OU = eU(41756);
+    async function pU(UU) {
+      var jU;
+      await OU.l.load();
+      const eU = {
+          name: UU.name,
           info: null,
-          colour: null !== (DO = OO.nameColour) && void 0 !== DO ? DO : "default",
-          ranks: OO.ranks,
+          colour: null !== (jU = UU.nameColour) && void 0 !== jU ? jU : "default",
+          ranks: UU.ranks,
           effects: [],
           health: null,
-          KQ: null,
+          Xq: null,
           hideNameSeed: null,
-          player: !OO.isYou && void 0 === OO.relation
+          player: !UU.isYou && void 0 === UU.relation
         },
-        IO = document.createElement("canvas");
-      IO.getContext("2d", {
+        pU = document.createElement("canvas");
+      pU.getContext("2d", {
         willReadFrequently: !0
       });
-      const [uO, kO] = (0, SO.c)((0, SO.g)(TO.c.Nametag, MO), IO, !0);
-      return 0 === uO || 0 === kO ? null : {
-        src: IO.toDataURL("image/png"),
-        width: uO,
-        height: kO
+      const [KU, TU] = (0, FU.d)((0, FU.e)(nU.c.Nametag, eU), pU, !0);
+      return 0 === KU || 0 === TU ? null : {
+        src: pU.toDataURL("image/png"),
+        width: KU,
+        height: TU
       }
     }
   },
-  41232: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, DO).getContext("2d", MO);
-      const TO = document.createElement("canvas");
-      return TO.width = OO, TO.height = DO, TO.getContext("2d", MO)
+  41676: (UU, jU, eU) => {
+    function nU(UU, jU, eU) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(UU, jU).getContext("2d", eU);
+      const nU = document.createElement("canvas");
+      return nU.width = UU, nU.height = jU, nU.getContext("2d", eU)
     }
 
-    function SO(OO, DO) {
-      return OO.getContext("2d", DO)
+    function FU(UU, jU) {
+      return UU.getContext("2d", jU)
     }
-    MO.d(DO, {
-      b: () => SO,
-      c: () => TO
+    eU.d(jU, {
+      c: () => FU,
+      g: () => nU
     })
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

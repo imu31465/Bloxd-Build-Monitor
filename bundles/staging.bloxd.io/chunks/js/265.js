@@ -1,222 +1,222 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  42227: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => pO,
-      i: () => XO,
-      l: () => PO,
-      m: () => xO
+  42583: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => fU,
+      h: () => zU,
+      l: () => WU,
+      n: () => aU
     });
-    var TO = MO(42234);
-    const SO = "Plugin|SeasonPass|RewardsCredited",
-      HO = 40;
-    const IO = "Plugin|CreatorPurchases";
-    var uO = MO(13275),
-      kO = MO(42236),
-      aO = MO(4418),
-      QO = MO(2601),
-      LO = MO(1779),
-      gO = MO(3372),
-      zO = MO(18);
-    let EO = null;
+    var nU = eU(42588);
+    const FU = "Plugin|SeasonPass|RewardsCredited",
+      OU = 40;
+    const pU = "Plugin|CreatorPurchases";
+    var KU = eU(13552),
+      TU = eU(42592),
+      wU = eU(4542),
+      qU = eU(2690),
+      uU = eU(1827),
+      AU = eU(3502),
+      lU = eU(22);
+    let JU = null;
 
-    function PO(OO) {
-      EO = OO
+    function WU(UU) {
+      JU = UU
     }
 
-    function xO() {
-      const OO = EO;
-      return EO = null, OO
+    function aU() {
+      const UU = JU;
+      return JU = null, UU
     }
 
-    function XO(OO) {
-      return "refetchCode" === OO || OO === TO.e || OO === TO.c || "devDownloadJson" === OO || OO.startsWith("Plugin")
+    function zU(UU) {
+      return "refetchCode" === UU || UU === nU.g || UU === nU.c || "devDownloadJson" === UU || UU.startsWith("Plugin")
     }
 
-    function pO(OO, DO) {
-      if ("refetchCode" !== OO)
-        if (OO !== TO.e)
-          if (OO !== TO.c)
-            if ("Plugin|WorldBuilder|WorldLinked" !== OO)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== OO)
-                if (OO !== kO.h)
-                  if (OO !== SO) {
-                    if (OO === IO) {
-                      if (null === (0, LO.b)().websocketUrl) return;
-                      let TO = !1;
-                      return (0, gO.c)((() => {
-                        TO = !0
-                      })), void Promise.all([MO.e(104), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(176)]).then((() => MO(55871))).then((OO => {
+    function fU(UU, jU) {
+      if ("refetchCode" !== UU)
+        if (UU !== nU.g)
+          if (UU !== nU.c)
+            if ("Plugin|WorldBuilder|WorldLinked" !== UU)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== UU)
+                if (UU !== TU.e)
+                  if (UU !== FU) {
+                    if (UU === pU) {
+                      if (null === (0, uU.d)().websocketUrl) return;
+                      let nU = !1;
+                      return (0, AU.d)((() => {
+                        nU = !0
+                      })), void Promise.all([eU.e(104), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(176)]).then((() => eU(56113))).then((UU => {
                         let {
-                          onCreatorPurchaseGameMessage: MO
-                        } = OO;
-                        TO || MO(DO)
-                      })).catch((MO => {
-                        console.error(`Game message ${OO} failed`, MO);
-                        const SO = DO;
-                        TO || "prompt" !== SO.cpMsg || QO.gameBridge.send("answerCreatorPurchase", {
-                          rI: SO.cpPromptId,
+                          onCreatorPurchaseGameMessage: eU
+                        } = UU;
+                        nU || eU(jU)
+                      })).catch((eU => {
+                        console.error(`Game message ${UU} failed`, eU);
+                        const FU = jU;
+                        nU || "prompt" !== FU.cpMsg || qU.gameBridge.send("answerCreatorPurchase", {
+                          mp: FU.cpPromptId,
                           accepted: !1,
-                          cI: 0
+                          kp: 0
                         })
                       }))
                     }
-                    if (OO !== uO.f) Promise.all([MO.e(158), MO.e(155), MO.e(150)]).then((() => MO(55878))).then((MO => {
+                    if (UU !== KU.k) Promise.all([eU.e(158), eU.e(155), eU.e(150)]).then((() => eU(56118))).then((eU => {
                       let {
-                        runClientGameMessage: TO
-                      } = MO;
-                      TO(OO, DO)
-                    })).catch((DO => {
-                      console.error(`Game message ${OO} failed`, DO)
+                        runClientGameMessage: nU
+                      } = eU;
+                      nU(UU, jU)
+                    })).catch((jU => {
+                      console.error(`Game message ${UU} failed`, jU)
                     }));
                     else {
-                      const TO = (0, uO.b)(DO);
-                      if (null === TO) return;
-                      MO.e(264).then((() => MO(13267))).then((OO => {
+                      const nU = (0, KU.e)(jU);
+                      if (null === nU) return;
+                      eU.e(264).then((() => eU(13548))).then((UU => {
                         let {
-                          openRankBenefitPopup: DO
-                        } = OO;
-                        DO(TO)
-                      })).catch((DO => {
-                        console.error(`Game message ${OO} failed`, DO)
+                          openRankBenefitPopup: jU
+                        } = UU;
+                        jU(nU)
+                      })).catch((jU => {
+                        console.error(`Game message ${UU} failed`, jU)
                       }))
                     }
                   } else {
-                    const TO = function(OO) {
-                      if (!Array.isArray(OO)) return null;
-                      const DO = OO.filter((OO => "string" === typeof(null === OO || void 0 === OO ? void 0 : OO.name) && "number" === typeof(null === OO || void 0 === OO ? void 0 : OO.amount))).slice(0, HO).map((OO => {
+                    const nU = function(UU) {
+                      if (!Array.isArray(UU)) return null;
+                      const jU = UU.filter((UU => "string" === typeof(null === UU || void 0 === UU ? void 0 : UU.name) && "number" === typeof(null === UU || void 0 === UU ? void 0 : UU.amount))).slice(0, OU).map((UU => {
                         let {
-                          name: DO,
-                          amount: MO
-                        } = OO;
+                          name: jU,
+                          amount: eU
+                        } = UU;
                         return {
-                          name: DO,
-                          amount: MO
+                          name: jU,
+                          amount: eU
                         }
                       }));
-                      return DO.length > 0 ? DO : null
-                    }(DO);
-                    if (null === TO) return;
-                    MO.e(374).then((() => MO(55865))).then((OO => {
+                      return jU.length > 0 ? jU : null
+                    }(jU);
+                    if (null === nU) return;
+                    eU.e(374).then((() => eU(56110))).then((UU => {
                       let {
-                        openSeasonPassRewardsCreditedPopup: DO
-                      } = OO;
-                      DO(TO)
-                    })).catch((DO => {
-                      console.error(`Game message ${OO} failed`, DO)
+                        openSeasonPassRewardsCreditedPopup: jU
+                      } = UU;
+                      jU(nU)
+                    })).catch((jU => {
+                      console.error(`Game message ${UU} failed`, jU)
                     }))
                   }
-      else(0, aO.e)() && Promise.all([MO.e(275), MO.e(320), MO.e(302)]).then((() => MO(44265))).then((OO => {
+      else(0, wU.d)() && Promise.all([eU.e(275), eU.e(320), eU.e(302)]).then((() => eU(44560))).then((UU => {
         let {
-          achievementClientState: MO
-        } = OO;
-        MO.applyServerMessage(DO)
-      })).catch((OO => {
-        console.error("Achievements message failed", OO)
+          achievementClientState: eU
+        } = UU;
+        eU.applyServerMessage(jU)
+      })).catch((UU => {
+        console.error("Achievements message failed", UU)
       }));
-      else zO.k.kL("showPetUi", DO);
-      else zO.k.kL("WorldLinkedSchematic", DO);
-      else zO.k.kL("codeBlockRun", DO);
-      else zO.k.kL("worldCodeCallbackActivity", DO);
-      else zO.k.kL("refetchCode")
+      else lU.m.Au("showPetUi", jU);
+      else lU.m.Au("WorldLinkedSchematic", jU);
+      else lU.m.Au("codeBlockRun", jU);
+      else lU.m.Au("worldCodeCallbackActivity", jU);
+      else lU.m.Au("refetchCode")
     }
   },
-  42236: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO,
-      h: () => TO,
-      k: () => uO
+  42592: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU,
+      e: () => nU,
+      h: () => KU
     });
-    const TO = "Plugin|Achievements",
-      SO = 8,
-      HO = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const nU = "Plugin|Achievements",
+      FU = 8,
+      OU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function IO(OO) {
-      return "object" === typeof OO && null !== OO && !Array.isArray(OO)
+    function pU(UU) {
+      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
     }
 
-    function uO(OO) {
-      return IO(OO) && HO.includes(OO.achKind) ? OO : (console.warn("Ignored a malformed achievements message"), null)
+    function KU(UU) {
+      return pU(UU) && OU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  13275: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO,
-      d: () => IO,
-      f: () => TO
+  13552: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => TU,
+      h: () => pU,
+      k: () => nU
     });
-    const TO = "Plugin|RankBenefits|Popup",
-      SO = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      HO = 32,
-      IO = 4e3,
-      uO = 200;
+    const nU = "Plugin|RankBenefits|Popup",
+      FU = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      OU = 32,
+      pU = 4e3,
+      KU = 200;
 
-    function kO(OO) {
-      if ("object" !== typeof OO || null === OO) return null;
+    function TU(UU) {
+      if ("object" !== typeof UU || null === UU) return null;
       const {
-        benefit: DO,
-        titleKey: MO,
-        textKey: TO,
-        params: IO,
-        lapsed: kO,
-        textKeyNoPurchase: aO,
-        details: QO,
-        noteKey: LO,
-        onlyWhereSold: gO,
-        limitLine: zO
-      } = OO;
-      if (EO = DO, !SO.includes(EO) || "string" !== typeof MO || "string" !== typeof TO || "boolean" !== typeof kO) return null;
-      var EO;
-      const PO = {};
-      if ("object" === typeof IO && null !== IO)
-        for (const [SO, HO] of Object.entries(IO)) "string" !== typeof HO && "number" !== typeof HO || (PO[SO] = HO);
-      const xO = Array.isArray(QO) ? QO.filter((OO => "string" === typeof OO)).slice(0, HO) : [];
+        benefit: jU,
+        titleKey: eU,
+        textKey: nU,
+        params: pU,
+        lapsed: TU,
+        textKeyNoPurchase: wU,
+        details: qU,
+        noteKey: uU,
+        onlyWhereSold: AU,
+        limitLine: lU
+      } = UU;
+      if (JU = jU, !FU.includes(JU) || "string" !== typeof eU || "string" !== typeof nU || "boolean" !== typeof TU) return null;
+      var JU;
+      const WU = {};
+      if ("object" === typeof pU && null !== pU)
+        for (const [FU, OU] of Object.entries(pU)) "string" !== typeof OU && "number" !== typeof OU || (WU[FU] = OU);
+      const aU = Array.isArray(qU) ? qU.filter((UU => "string" === typeof UU)).slice(0, OU) : [];
       return {
-        benefit: DO,
-        titleKey: MO,
-        textKey: TO,
-        params: PO,
-        lapsed: kO,
-        ..."string" === typeof aO ? {
-          textKeyNoPurchase: aO
+        benefit: jU,
+        titleKey: eU,
+        textKey: nU,
+        params: WU,
+        lapsed: TU,
+        ..."string" === typeof wU ? {
+          textKeyNoPurchase: wU
         } : {},
-        ...xO.length > 0 ? {
-          details: xO
+        ...aU.length > 0 ? {
+          details: aU
         } : {},
-        ..."string" === typeof LO ? {
-          noteKey: LO
+        ..."string" === typeof uU ? {
+          noteKey: uU
         } : {},
-        ...!0 === gO ? {
-          onlyWhereSold: gO
+        ...!0 === AU ? {
+          onlyWhereSold: AU
         } : {},
-        ..."string" === typeof zO && "" !== zO ? {
-          limitLine: zO.slice(0, uO)
+        ..."string" === typeof lU && "" !== lU ? {
+          limitLine: lU.slice(0, KU)
         } : {}
       }
     }
   },
-  42234: (OO, DO, MO) => {
-    function TO(OO) {
-      return "error" === OO || "notStarted" === OO
+  42588: (UU, jU, eU) => {
+    function nU(UU) {
+      return "error" === UU || "notStarted" === UU
     }
-    MO.d(DO, {
-      c: () => kO,
-      e: () => uO,
-      i: () => HO,
-      l: () => IO,
-      n: () => TO,
-      q: () => SO
+    eU.d(jU, {
+      c: () => TU,
+      g: () => KU,
+      j: () => OU,
+      m: () => pU,
+      n: () => nU,
+      q: () => FU
     });
-    const SO = {
+    const FU = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      HO = "init";
-    const IO = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      uO = "worldCodeCallbackActivity",
-      kO = "codeBlockRun"
+      OU = "init";
+    const pU = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      KU = "worldCodeCallbackActivity",
+      TU = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

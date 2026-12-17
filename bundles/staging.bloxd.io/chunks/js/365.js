@@ -1,143 +1,143 @@
 export const id = 365;
 export const ids = [365];
 export const modules = {
-  46388: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      RESET_AFTER_PICK_MS: () => ZO,
-      chromiumMajorOf: () => XO,
-      pageGpuClass: () => pO,
-      resetStaleWebGpuOff: () => CO,
-      scheduleWebGpuOffReset: () => UO,
-      webGpuOffResetSkip: () => xO
+  46676: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      RESET_AFTER_PICK_MS: () => DU,
+      chromiumMajorOf: () => zU,
+      pageGpuClass: () => fU,
+      resetStaleWebGpuOff: () => HU,
+      scheduleWebGpuOffReset: () => LU,
+      webGpuOffResetSkip: () => aU
     });
-    var TO = MO(383),
-      SO = MO(2218),
-      HO = MO(897),
-      IO = MO(96),
-      uO = MO(761),
-      kO = MO(732),
-      aO = MO(741),
-      QO = MO(27),
-      LO = MO(720),
-      gO = MO(1e3),
-      zO = MO(994),
-      EO = MO(41373);
-    const PO = 134;
+    var nU = eU(460),
+      FU = eU(2323),
+      OU = eU(974),
+      pU = eU(113),
+      KU = eU(858),
+      TU = eU(837),
+      wU = eU(839),
+      qU = eU(32),
+      uU = eU(823),
+      AU = eU(1070),
+      lU = eU(1061),
+      JU = eU(41807);
+    const WU = 134;
 
-    function xO(OO) {
-      if (OO.override()) return "override";
-      if (OO.heldBack()) return "webgl_holdback";
-      const DO = OO.os();
-      if ("ios" === DO) return "ios";
-      if ("windows" === DO) {
-        const DO = OO.chromiumMajor();
-        if (null !== DO && DO <= PO) return "win_old_chromium"
+    function aU(UU) {
+      if (UU.override()) return "override";
+      if (UU.heldBack()) return "webgl_holdback";
+      const jU = UU.os();
+      if ("ios" === jU) return "ios";
+      if ("windows" === jU) {
+        const jU = UU.chromiumMajor();
+        if (null !== jU && jU <= WU) return "win_old_chromium"
       }
-      if (!0 === OO.stored(LO.F)) return "intel_gen9";
-      const MO = OO.stored(LO.H);
-      if (!0 === MO || OO.oldIntelSeen()) return "old_intel";
-      const TO = OO.stored(LO.E);
-      if ("string" === typeof TO || !0 === TO) return "gpu_class_verdict";
-      if (!0 === OO.stored(LO.L)) return "webgl_family";
-      const SO = OO.gpuClass();
-      if (null === SO) return "unknown";
-      if (EO.i.has(SO) || "android_qualcomm" === SO && OO.androidApp()) return "Fk";
-      if ("windows_intel_unknown" === SO && !1 !== MO) return "windows_intel_unprobed";
-      if ("windows" === DO && ("other" === SO || "windows_amd" === SO)) {
-        const DO = OO.gpuNames();
-        if (null === DO) return "unknown";
-        if ("other" === SO && "qualcomm" === (0, IO.normaliseGpuVendor)(DO.vendor)) return "windows_qualcomm";
-        const MO = (0, HO.n)(DO.renderer);
-        if ("windows_amd" === SO && void 0 !== MO && EO.e.has(MO)) return "vega_igpu"
+      if (!0 === UU.stored(uU.T)) return "intel_gen9";
+      const eU = UU.stored(uU.V);
+      if (!0 === eU || UU.oldIntelSeen()) return "old_intel";
+      const nU = UU.stored(uU.R);
+      if ("string" === typeof nU || !0 === nU) return "gpu_class_verdict";
+      if (!0 === UU.stored(uU.X)) return "webgl_family";
+      const FU = UU.gpuClass();
+      if (null === FU) return "unknown";
+      if (JU.g.has(FU) || "android_qualcomm" === FU && UU.androidApp()) return "PT";
+      if ("windows_intel_unknown" === FU && !1 !== eU) return "windows_intel_unprobed";
+      if ("windows" === jU && ("other" === FU || "windows_amd" === FU)) {
+        const jU = UU.gpuNames();
+        if (null === jU) return "unknown";
+        if ("other" === FU && "qualcomm" === (0, pU.normaliseGpuVendor)(jU.vendor)) return "windows_qualcomm";
+        const eU = (0, OU.l)(jU.renderer);
+        if ("windows_amd" === FU && void 0 !== eU && JU.f.has(eU)) return "vega_igpu"
       }
       return null
     }
 
-    function XO(OO, DO) {
-      const MO = null === DO || void 0 === DO ? void 0 : DO.find((OO => {
+    function zU(UU, jU) {
+      const eU = null === jU || void 0 === jU ? void 0 : jU.find((UU => {
         let {
-          brand: DO
-        } = OO;
-        return "Chromium" === DO
+          brand: jU
+        } = UU;
+        return "Chromium" === jU
       }));
-      if (void 0 !== MO) {
-        const OO = Number.parseInt(MO.version, 10);
-        return Number.isFinite(OO) ? OO : null
+      if (void 0 !== eU) {
+        const UU = Number.parseInt(eU.version, 10);
+        return Number.isFinite(UU) ? UU : null
       }
-      if (/\b(Firefox|FxiOS|Edge)\//.test(OO)) return null;
-      const TO = /\bChrome\/(\d+)/.exec(OO);
-      return null === TO ? null : Number.parseInt(TO[1], 10)
+      if (/\b(Firefox|FxiOS|Edge)\//.test(UU)) return null;
+      const nU = /\bChrome\/(\d+)/.exec(UU);
+      return null === nU ? null : Number.parseInt(nU[1], 10)
     }
 
-    function pO() {
-      var OO;
-      const DO = (0, kO.n)();
-      return "windows" === (0, IO.getOperatingSystem)() ? null === DO ? null : (0, HO.u)(DO) : (0, HO.q)(null !== (OO = null === DO || void 0 === DO ? void 0 : DO.vendor) && void 0 !== OO ? OO : "")
+    function fU() {
+      var UU;
+      const jU = (0, TU.h)();
+      return "windows" === (0, pU.getOperatingSystem)() ? null === jU ? null : (0, OU.p)(jU) : (0, OU.o)(null !== (UU = null === jU || void 0 === jU ? void 0 : jU.vendor) && void 0 !== UU ? UU : "")
     }
-    const wO = 2592e6;
+    const tU = 2592e6;
 
-    function CO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          override: () => null !== (0, EO.U)(),
-          heldBack: () => gO.g,
-          os: IO.getOperatingSystem,
+    function HU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          override: () => null !== (0, JU._)(),
+          heldBack: () => AU.e,
+          os: pU.getOperatingSystem,
           chromiumMajor: () => {
-            var OO;
-            const DO = null === (OO = navigator.userAgentData) || void 0 === OO ? void 0 : OO.brands;
-            return XO(navigator.userAgent, DO)
+            var UU;
+            const jU = null === (UU = navigator.userAgentData) || void 0 === UU ? void 0 : UU.brands;
+            return zU(navigator.userAgent, jU)
           },
-          stored: OO => QO.g.getItem(OO),
-          oldIntelSeen: aO.n,
-          gpuClass: pO,
-          androidApp: () => "mobileAndroid" === uO.siteUsed,
-          gpuNames: kO.n
+          stored: UU => qU.g.getItem(UU),
+          oldIntelSeen: wU.w,
+          gpuClass: fU,
+          androidApp: () => "mobileAndroid" === KU.siteUsed,
+          gpuNames: TU.h
         },
-        DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const MO = QO.g.getItem(TO.Hc);
-      if (null !== MO) return function(OO, DO) {
-        if ("object" !== typeof OO || null === OO) return null;
+        jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const eU = qU.g.getItem(nU.Bc);
+      if (null !== eU) return function(UU, jU) {
+        if ("object" !== typeof UU || null === UU) return null;
         const {
-          at: MO,
-          reset: TO
-        } = OO;
-        if (!0 !== TO || "number" !== typeof MO || !Number.isFinite(MO) || DO - MO >= wO) return null;
-        return `after:${(0,zO.m)(DO-MO)}`
-      }(MO, DO);
-      const SO = !1 === QO.g.getItem(TO.Bc) && "nostamp" === (0, zO.p)(!1, DO);
-      if (SO) {
-        let DO;
+          at: eU,
+          reset: nU
+        } = UU;
+        if (!0 !== nU || "number" !== typeof eU || !Number.isFinite(eU) || jU - eU >= tU) return null;
+        return `after:${(0,lU.l)(jU-eU)}`
+      }(eU, jU);
+      const FU = !1 === qU.g.getItem(nU.wc) && "nostamp" === (0, lU.n)(!1, jU);
+      if (FU) {
+        let jU;
         try {
-          DO = xO(OO)
+          jU = aU(UU)
         } catch {
-          DO = "unread"
+          jU = "unread"
         }
-        if ("unknown" === DO) return DO;
-        if (null !== DO) return `skip:${DO}`;
-        QO.g.removeItem(TO.Bc), (0, zO.e)()
+        if ("unknown" === jU) return jU;
+        if (null !== jU) return `skip:${jU}`;
+        qU.g.removeItem(nU.wc), (0, lU.e)()
       }
-      const HO = {
-        at: DO,
-        reset: SO
+      const OU = {
+        at: jU,
+        reset: FU
       };
-      return QO.g.setItem(TO.Hc, HO), SO ? "reset" : null
+      return qU.g.setItem(nU.Bc, OU), FU ? "reset" : null
     }
-    const ZO = 2e4;
-    let KO = !1;
+    const DU = 2e4;
+    let RU = !1;
 
-    function UO() {
-      KO || (KO = !0, setTimeout((() => {
+    function LU() {
+      RU || (RU = !0, setTimeout((() => {
         try {
-          const OO = CO();
-          null !== OO && (0, SO.e)({
+          const UU = HU();
+          null !== UU && (0, FU.e)({
             id: "device.webgpu_off_reset",
-            value: OO
+            value: UU
           })
-        } catch (OO) {
-          console.error("The WebGPU setting's off reset failed", OO)
+        } catch (UU) {
+          console.error("The WebGPU setting's off reset failed", UU)
         }
-      }), ZO))
+      }), DU))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

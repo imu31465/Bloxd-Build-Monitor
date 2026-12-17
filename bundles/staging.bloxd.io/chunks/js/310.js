@@ -1,585 +1,585 @@
-/*! For license information please see kq0h7.310.f53ba4bf.chunk.js.LICENSE.txt */
+/*! For license information please see a7xjci.310.56891473.chunk.js.LICENSE.txt */
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  42469: (OO, DO, MO) => {
-    function TO() {
+  42818: (UU, jU, eU) => {
+    function nU() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function SO(OO) {
-      return OO instanceof Uint8Array && (!TO() || !Buffer.isBuffer(OO))
+    function FU(UU) {
+      return UU instanceof Uint8Array && (!nU() || !Buffer.isBuffer(UU))
     }
 
-    function HO(OO) {
-      return OO instanceof ArrayBuffer
+    function OU(UU) {
+      return UU instanceof ArrayBuffer
     }
 
-    function IO(OO) {
-      return !!TO() && Buffer.isBuffer(OO)
+    function pU(UU) {
+      return !!nU() && Buffer.isBuffer(UU)
     }
-    var uO = MO(42473).c,
-      kO = MO(42477).c,
-      aO = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    DO.e = function(OO) {
-      if (!SO(OO) && !HO(OO) && !IO(OO)) throw new TypeError(aO);
-      var DO = !1,
-        MO = !1;
-      SO(OO) ? DO = !0 : HO(OO) && (MO = !0, OO = new Uint8Array(OO));
-      var TO, uO, QO, LO = new kO(OO),
-        gO = LO.maxCompressedLength();
-      if (DO ? (TO = new Uint8Array(gO), QO = LO.compressToBuffer(TO)) : MO ? (TO = new ArrayBuffer(gO), uO = new Uint8Array(TO), QO = LO.compressToBuffer(uO)) : (TO = Buffer.alloc(gO), QO = LO.compressToBuffer(TO)), !TO.slice) {
-        var zO = new Uint8Array(Array.prototype.slice.call(TO, 0, QO));
-        if (DO) return zO;
-        if (MO) return zO.buffer;
+    var KU = eU(42823).b,
+      TU = eU(42825).e,
+      wU = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    jU.c = function(UU) {
+      if (!FU(UU) && !OU(UU) && !pU(UU)) throw new TypeError(wU);
+      var jU = !1,
+        eU = !1;
+      FU(UU) ? jU = !0 : OU(UU) && (eU = !0, UU = new Uint8Array(UU));
+      var nU, KU, qU, uU = new TU(UU),
+        AU = uU.maxCompressedLength();
+      if (jU ? (nU = new Uint8Array(AU), qU = uU.compressToBuffer(nU)) : eU ? (nU = new ArrayBuffer(AU), KU = new Uint8Array(nU), qU = uU.compressToBuffer(KU)) : (nU = Buffer.alloc(AU), qU = uU.compressToBuffer(nU)), !nU.slice) {
+        var lU = new Uint8Array(Array.prototype.slice.call(nU, 0, qU));
+        if (jU) return lU;
+        if (eU) return lU.buffer;
         throw new Error("Not implemented")
       }
-      return TO.slice(0, QO)
+      return nU.slice(0, qU)
     }
   },
-  42477: (OO, DO) => {
-    var MO = new Array(15);
+  42825: (UU, jU) => {
+    var eU = new Array(15);
 
-    function TO(OO, DO) {
-      return 506832829 * OO >>> DO
+    function nU(UU, jU) {
+      return 506832829 * UU >>> jU
     }
 
-    function SO(OO, DO) {
-      return OO[DO] + (OO[DO + 1] << 8) + (OO[DO + 2] << 16) + (OO[DO + 3] << 24)
+    function FU(UU, jU) {
+      return UU[jU] + (UU[jU + 1] << 8) + (UU[jU + 2] << 16) + (UU[jU + 3] << 24)
     }
 
-    function HO(OO, DO, MO) {
-      return OO[DO] === OO[MO] && OO[DO + 1] === OO[MO + 1] && OO[DO + 2] === OO[MO + 2] && OO[DO + 3] === OO[MO + 3]
+    function OU(UU, jU, eU) {
+      return UU[jU] === UU[eU] && UU[jU + 1] === UU[eU + 1] && UU[jU + 2] === UU[eU + 2] && UU[jU + 3] === UU[eU + 3]
     }
 
-    function IO(OO, DO, MO, TO, SO) {
-      return MO <= 60 ? (TO[SO] = MO - 1 << 2, SO += 1) : MO < 256 ? (TO[SO] = 240, TO[SO + 1] = MO - 1, SO += 2) : (TO[SO] = 244, TO[SO + 1] = MO - 1 & 255, TO[SO + 2] = MO - 1 >>> 8, SO += 3),
-        function(OO, DO, MO, TO, SO) {
-          var HO;
-          for (HO = 0; HO < SO; HO++) MO[TO + HO] = OO[DO + HO]
-        }(OO, DO, TO, SO, MO), SO + MO
+    function pU(UU, jU, eU, nU, FU) {
+      return eU <= 60 ? (nU[FU] = eU - 1 << 2, FU += 1) : eU < 256 ? (nU[FU] = 240, nU[FU + 1] = eU - 1, FU += 2) : (nU[FU] = 244, nU[FU + 1] = eU - 1 & 255, nU[FU + 2] = eU - 1 >>> 8, FU += 3),
+        function(UU, jU, eU, nU, FU) {
+          var OU;
+          for (OU = 0; OU < FU; OU++) eU[nU + OU] = UU[jU + OU]
+        }(UU, jU, nU, FU, eU), FU + eU
     }
 
-    function uO(OO, DO, MO, TO) {
-      return TO < 12 && MO < 2048 ? (OO[DO] = 1 + (TO - 4 << 2) + (MO >>> 8 << 5), OO[DO + 1] = 255 & MO, DO + 2) : (OO[DO] = 2 + (TO - 1 << 2), OO[DO + 1] = 255 & MO, OO[DO + 2] = MO >>> 8, DO + 3)
+    function KU(UU, jU, eU, nU) {
+      return nU < 12 && eU < 2048 ? (UU[jU] = 1 + (nU - 4 << 2) + (eU >>> 8 << 5), UU[jU + 1] = 255 & eU, jU + 2) : (UU[jU] = 2 + (nU - 1 << 2), UU[jU + 1] = 255 & eU, UU[jU + 2] = eU >>> 8, jU + 3)
     }
 
-    function kO(OO, DO, MO, TO) {
-      for (; TO >= 68;) DO = uO(OO, DO, MO, 64), TO -= 64;
-      return TO > 64 && (DO = uO(OO, DO, MO, 60), TO -= 60), uO(OO, DO, MO, TO)
+    function TU(UU, jU, eU, nU) {
+      for (; nU >= 68;) jU = KU(UU, jU, eU, 64), nU -= 64;
+      return nU > 64 && (jU = KU(UU, jU, eU, 60), nU -= 60), KU(UU, jU, eU, nU)
     }
 
-    function aO(OO, DO, uO, aO, QO) {
-      for (var LO = 1; 1 << LO <= uO && LO <= 14;) LO += 1;
-      var gO = 32 - (LO -= 1);
-      "undefined" === typeof MO[LO] && (MO[LO] = new Uint16Array(1 << LO));
-      var zO, EO = MO[LO];
-      for (zO = 0; zO < EO.length; zO++) EO[zO] = 0;
-      var PO, xO, XO, pO, wO, CO, ZO, KO, UO, sO, AO = DO + uO,
-        RO = DO,
-        jO = DO,
-        eO = !0;
-      if (uO >= 15)
-        for (PO = AO - 15, XO = TO(SO(OO, DO += 1), gO); eO;) {
-          CO = 32, pO = DO;
+    function wU(UU, jU, KU, wU, qU) {
+      for (var uU = 1; 1 << uU <= KU && uU <= 14;) uU += 1;
+      var AU = 32 - (uU -= 1);
+      "undefined" === typeof eU[uU] && (eU[uU] = new Uint16Array(1 << uU));
+      var lU, JU = eU[uU];
+      for (lU = 0; lU < JU.length; lU++) JU[lU] = 0;
+      var WU, aU, zU, fU, tU, HU, DU, RU, LU, SU, cU = jU + KU,
+        NU = jU,
+        XU = jU,
+        oU = !0;
+      if (KU >= 15)
+        for (WU = cU - 15, zU = nU(FU(UU, jU += 1), AU); oU;) {
+          HU = 32, fU = jU;
           do {
-            if (xO = XO, ZO = CO >>> 5, CO += 1, pO = (DO = pO) + ZO, DO > PO) {
-              eO = !1;
+            if (aU = zU, DU = HU >>> 5, HU += 1, fU = (jU = fU) + DU, jU > WU) {
+              oU = !1;
               break
             }
-            XO = TO(SO(OO, pO), gO), wO = RO + EO[xO], EO[xO] = DO - RO
-          } while (!HO(OO, DO, wO));
-          if (!eO) break;
-          QO = IO(OO, jO, DO - jO, aO, QO);
+            zU = nU(FU(UU, fU), AU), tU = NU + JU[aU], JU[aU] = jU - NU
+          } while (!OU(UU, jU, tU));
+          if (!oU) break;
+          qU = pU(UU, XU, jU - XU, wU, qU);
           do {
-            for (KO = DO, UO = 4; DO + UO < AO && OO[DO + UO] === OO[wO + UO];) UO += 1;
-            if (DO += UO, QO = kO(aO, QO, KO - wO, UO), jO = DO, DO >= PO) {
-              eO = !1;
+            for (RU = jU, LU = 4; jU + LU < cU && UU[jU + LU] === UU[tU + LU];) LU += 1;
+            if (jU += LU, qU = TU(wU, qU, RU - tU, LU), XU = jU, jU >= WU) {
+              oU = !1;
               break
             }
-            EO[TO(SO(OO, DO - 1), gO)] = DO - 1 - RO, wO = RO + EO[sO = TO(SO(OO, DO), gO)], EO[sO] = DO - RO
-          } while (HO(OO, DO, wO));
-          if (!eO) break;
-          XO = TO(SO(OO, DO += 1), gO)
+            JU[nU(FU(UU, jU - 1), AU)] = jU - 1 - NU, tU = NU + JU[SU = nU(FU(UU, jU), AU)], JU[SU] = jU - NU
+          } while (OU(UU, jU, tU));
+          if (!oU) break;
+          zU = nU(FU(UU, jU += 1), AU)
         }
-      return jO < AO && (QO = IO(OO, jO, AO - jO, aO, QO)), QO
+      return XU < cU && (qU = pU(UU, XU, cU - XU, wU, qU)), qU
     }
 
-    function QO(OO) {
-      this.array = OO
+    function qU(UU) {
+      this.array = UU
     }
-    QO.prototype.maxCompressedLength = function() {
-      var OO = this.array.length;
-      return 32 + OO + Math.floor(OO / 6)
-    }, QO.prototype.compressToBuffer = function(OO) {
-      var DO, MO = this.array,
-        TO = MO.length,
-        SO = 0,
-        HO = 0;
-      for (HO = function(OO, DO, MO) {
+    qU.prototype.maxCompressedLength = function() {
+      var UU = this.array.length;
+      return 32 + UU + Math.floor(UU / 6)
+    }, qU.prototype.compressToBuffer = function(UU) {
+      var jU, eU = this.array,
+        nU = eU.length,
+        FU = 0,
+        OU = 0;
+      for (OU = function(UU, jU, eU) {
           do {
-            DO[MO] = 127 & OO, (OO >>>= 7) > 0 && (DO[MO] += 128), MO += 1
-          } while (OO > 0);
-          return MO
-        }(TO, OO, HO); SO < TO;) HO = aO(MO, SO, DO = Math.min(TO - SO, 65536), OO, HO), SO += DO;
-      return HO
-    }, DO.c = QO
+            jU[eU] = 127 & UU, (UU >>>= 7) > 0 && (jU[eU] += 128), eU += 1
+          } while (UU > 0);
+          return eU
+        }(nU, UU, OU); FU < nU;) OU = wU(eU, FU, jU = Math.min(nU - FU, 65536), UU, OU), FU += jU;
+      return OU
+    }, jU.e = qU
   },
-  42473: (OO, DO) => {
-    var MO = [0, 255, 65535, 16777215, 4294967295];
+  42823: (UU, jU) => {
+    var eU = [0, 255, 65535, 16777215, 4294967295];
 
-    function TO(OO, DO, MO, TO, SO) {
-      var HO;
-      for (HO = 0; HO < SO; HO++) MO[TO + HO] = OO[DO + HO]
+    function nU(UU, jU, eU, nU, FU) {
+      var OU;
+      for (OU = 0; OU < FU; OU++) eU[nU + OU] = UU[jU + OU]
     }
 
-    function SO(OO, DO, MO, TO) {
-      var SO;
-      for (SO = 0; SO < TO; SO++) OO[DO + SO] = OO[DO - MO + SO]
+    function FU(UU, jU, eU, nU) {
+      var FU;
+      for (FU = 0; FU < nU; FU++) UU[jU + FU] = UU[jU - eU + FU]
     }
 
-    function HO(OO) {
-      this.array = OO, this.pos = 0
+    function OU(UU) {
+      this.array = UU, this.pos = 0
     }
-    HO.prototype.readUncompressedLength = function() {
-      for (var OO, DO, MO = 0, TO = 0; TO < 32 && this.pos < this.array.length;) {
-        if (OO = this.array[this.pos], this.pos += 1, (DO = 127 & OO) << TO >>> TO !== DO) return -1;
-        if (MO |= DO << TO, OO < 128) return MO;
-        TO += 7
+    OU.prototype.readUncompressedLength = function() {
+      for (var UU, jU, eU = 0, nU = 0; nU < 32 && this.pos < this.array.length;) {
+        if (UU = this.array[this.pos], this.pos += 1, (jU = 127 & UU) << nU >>> nU !== jU) return -1;
+        if (eU |= jU << nU, UU < 128) return eU;
+        nU += 7
       }
       return -1
-    }, HO.prototype.uncompressToBuffer = function(OO) {
-      for (var DO, HO, IO, uO, kO = this.array, aO = kO.length, QO = this.pos, LO = 0; QO < kO.length;)
-        if (DO = kO[QO], QO += 1, 0 === (3 & DO)) {
-          if ((HO = 1 + (DO >>> 2)) > 60) {
-            if (QO + 3 >= aO) return !1;
-            IO = HO - 60, HO = 1 + ((HO = kO[QO] + (kO[QO + 1] << 8) + (kO[QO + 2] << 16) + (kO[QO + 3] << 24)) & MO[IO]), QO += IO
+    }, OU.prototype.uncompressToBuffer = function(UU) {
+      for (var jU, OU, pU, KU, TU = this.array, wU = TU.length, qU = this.pos, uU = 0; qU < TU.length;)
+        if (jU = TU[qU], qU += 1, 0 === (3 & jU)) {
+          if ((OU = 1 + (jU >>> 2)) > 60) {
+            if (qU + 3 >= wU) return !1;
+            pU = OU - 60, OU = 1 + ((OU = TU[qU] + (TU[qU + 1] << 8) + (TU[qU + 2] << 16) + (TU[qU + 3] << 24)) & eU[pU]), qU += pU
           }
-          if (QO + HO > aO) return !1;
-          TO(kO, QO, OO, LO, HO), QO += HO, LO += HO
+          if (qU + OU > wU) return !1;
+          nU(TU, qU, UU, uU, OU), qU += OU, uU += OU
         } else {
-          switch (3 & DO) {
+          switch (3 & jU) {
             case 1:
-              HO = 4 + (DO >>> 2 & 7), uO = kO[QO] + (DO >>> 5 << 8), QO += 1;
+              OU = 4 + (jU >>> 2 & 7), KU = TU[qU] + (jU >>> 5 << 8), qU += 1;
               break;
             case 2:
-              if (QO + 1 >= aO) return !1;
-              HO = 1 + (DO >>> 2), uO = kO[QO] + (kO[QO + 1] << 8), QO += 2;
+              if (qU + 1 >= wU) return !1;
+              OU = 1 + (jU >>> 2), KU = TU[qU] + (TU[qU + 1] << 8), qU += 2;
               break;
             case 3:
-              if (QO + 3 >= aO) return !1;
-              HO = 1 + (DO >>> 2), uO = kO[QO] + (kO[QO + 1] << 8) + (kO[QO + 2] << 16) + (kO[QO + 3] << 24), QO += 4
+              if (qU + 3 >= wU) return !1;
+              OU = 1 + (jU >>> 2), KU = TU[qU] + (TU[qU + 1] << 8) + (TU[qU + 2] << 16) + (TU[qU + 3] << 24), qU += 4
           }
-          if (0 === uO || uO > LO) return !1;
-          SO(OO, LO, uO, HO), LO += HO
+          if (0 === KU || KU > uU) return !1;
+          FU(UU, uU, KU, OU), uU += OU
         } return !0
-    }, DO.c = HO
+    }, jU.b = OU
   },
-  41154: OO => {
-    OO.exports = function(OO, DO, MO, TO) {
-      var SO = self || window;
+  41584: UU => {
+    UU.exports = function(UU, jU, eU, nU) {
+      var FU = self || window;
       try {
         try {
-          var HO;
+          var OU;
           try {
-            HO = new SO.Blob([OO])
-          } catch (aO) {
-            (HO = new(SO.BlobBuilder || SO.WebKitBlobBuilder || SO.MozBlobBuilder || SO.MSBlobBuilder)).append(OO), HO = HO.getBlob()
+            OU = new FU.Blob([UU])
+          } catch (wU) {
+            (OU = new(FU.BlobBuilder || FU.WebKitBlobBuilder || FU.MozBlobBuilder || FU.MSBlobBuilder)).append(UU), OU = OU.getBlob()
           }
-          var IO = SO.URL || SO.webkitURL,
-            uO = IO.createObjectURL(HO),
-            kO = new SO[DO](uO, MO);
-          return IO.revokeObjectURL(uO), kO
-        } catch (aO) {
-          return new SO[DO]("data:application/javascript,".concat(encodeURIComponent(OO)), MO)
+          var pU = FU.URL || FU.webkitURL,
+            KU = pU.createObjectURL(OU),
+            TU = new FU[jU](KU, eU);
+          return pU.revokeObjectURL(KU), TU
+        } catch (wU) {
+          return new FU[jU]("data:application/javascript,".concat(encodeURIComponent(UU)), eU)
         }
-      } catch (aO) {
-        if (!TO) throw Error("Inline worker is not supported");
-        return new SO[DO](TO, MO)
+      } catch (wU) {
+        if (!nU) throw Error("Inline worker is not supported");
+        return new FU[jU](nU, eU)
       }
     }
   },
-  42637: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      c: () => SO,
-      g: () => aO,
-      i: () => zO,
-      k: () => IO,
-      n: () => EO
+  42979: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU,
+      g: () => FU,
+      j: () => wU,
+      l: () => lU,
+      o: () => pU,
+      s: () => JU
     });
-    var TO = MO(42646);
-    const SO = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
-      HO = [-1, 1, 2, 3, 4, 5, 6, 8],
-      IO = OO => {
-        if (!OO || OO.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
-        const DO = new TO.c(OO),
-          MO = uO(DO),
+    var nU = eU(42985);
+    const FU = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      OU = [-1, 1, 2, 3, 4, 5, 6, 8],
+      pU = UU => {
+        if (!UU || UU.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const jU = new nU.d(UU),
+          eU = KU(jU),
           {
-            frequencyIndex: SO,
-            sampleRate: IO
-          } = kO(DO),
-          aO = DO.readBits(4);
-        let QO = null;
-        aO >= 1 && aO <= 7 && (QO = HO[aO]);
-        let LO = MO,
-          gO = !1,
-          zO = IO;
-        if (5 === MO || 29 === MO) gO = 29 === MO, zO = kO(DO).sampleRate, LO = uO(DO), 22 === LO && DO.skipBits(4);
+            frequencyIndex: FU,
+            sampleRate: pU
+          } = TU(jU),
+          wU = jU.readBits(4);
+        let qU = null;
+        wU >= 1 && wU <= 7 && (qU = OU[wU]);
+        let uU = eU,
+          AU = !1,
+          lU = pU;
+        if (5 === eU || 29 === eU) AU = 29 === eU, lU = TU(jU).sampleRate, uU = KU(jU), 22 === uU && jU.skipBits(4);
         else
-          for (; DO.getBitsLeft() > 15;) {
-            const OO = DO.pos;
-            if (695 === DO.readBits(11)) {
-              5 === uO(DO) && DO.readBits(1) && (zO = kO(DO).sampleRate, DO.getBitsLeft() > 11 && 1352 === DO.readBits(11) && (gO = !!DO.readBits(1)));
+          for (; jU.getBitsLeft() > 15;) {
+            const UU = jU.pos;
+            if (695 === jU.readBits(11)) {
+              5 === KU(jU) && jU.readBits(1) && (lU = TU(jU).sampleRate, jU.getBitsLeft() > 11 && 1352 === jU.readBits(11) && (AU = !!jU.readBits(1)));
               break
             }
-            DO.pos = OO + 1
+            jU.pos = UU + 1
           }
-        return null !== QO && QO > 1 && (gO = !1), {
-          objectType: MO,
-          coreObjectType: LO,
-          frequencyIndex: SO,
-          channelConfiguration: aO,
-          outputSampleRate: zO,
-          outputNumberOfChannels: gO && 1 === QO ? 2 : QO
+        return null !== qU && qU > 1 && (AU = !1), {
+          objectType: eU,
+          coreObjectType: uU,
+          frequencyIndex: FU,
+          channelConfiguration: wU,
+          outputSampleRate: lU,
+          outputNumberOfChannels: AU && 1 === qU ? 2 : qU
         }
       },
-      uO = OO => {
-        const DO = OO.readBits(5);
-        return 31 === DO ? 32 + OO.readBits(6) : DO
+      KU = UU => {
+        const jU = UU.readBits(5);
+        return 31 === jU ? 32 + UU.readBits(6) : jU
       },
-      kO = OO => {
-        const DO = OO.readBits(4);
-        return 15 === DO ? {
-          frequencyIndex: DO,
-          sampleRate: OO.readBits(24)
+      TU = UU => {
+        const jU = UU.readBits(4);
+        return 15 === jU ? {
+          frequencyIndex: jU,
+          sampleRate: UU.readBits(24)
         } : {
-          frequencyIndex: DO,
-          sampleRate: DO < SO.length ? SO[DO] : null
+          frequencyIndex: jU,
+          sampleRate: jU < FU.length ? FU[jU] : null
         }
       },
-      aO = OO => {
-        const DO = 5 === OO.objectType || 29 === OO.objectType,
-          MO = 29 === OO.objectType,
-          SO = DO ? OO.outputSampleRate / 2 : OO.outputSampleRate,
-          IO = MO ? 1 : OO.outputNumberOfChannels,
-          uO = HO.indexOf(IO);
-        if (-1 === uO) throw new TypeError(`Unsupported number of channels: ${OO.outputNumberOfChannels}`);
-        let kO = 16;
-        OO.objectType >= 32 && (kO += 6), 15 === gO(SO) && (kO += 24), DO && (kO += 9, 15 === gO(OO.outputSampleRate) && (kO += 24));
-        const aO = Math.ceil(kO / 8),
-          zO = new Uint8Array(aO),
-          EO = new TO.c(zO);
-        return QO(EO, OO.objectType), LO(EO, SO), EO.writeBits(4, uO), DO && (LO(EO, OO.outputSampleRate), QO(EO, 2)), EO.writeBits(3, 0), zO
+      wU = UU => {
+        const jU = 5 === UU.objectType || 29 === UU.objectType,
+          eU = 29 === UU.objectType,
+          FU = jU ? UU.outputSampleRate / 2 : UU.outputSampleRate,
+          pU = eU ? 1 : UU.outputNumberOfChannels,
+          KU = OU.indexOf(pU);
+        if (-1 === KU) throw new TypeError(`Unsupported number of channels: ${UU.outputNumberOfChannels}`);
+        let TU = 16;
+        UU.objectType >= 32 && (TU += 6), 15 === AU(FU) && (TU += 24), jU && (TU += 9, 15 === AU(UU.outputSampleRate) && (TU += 24));
+        const wU = Math.ceil(TU / 8),
+          lU = new Uint8Array(wU),
+          JU = new nU.d(lU);
+        return qU(JU, UU.objectType), uU(JU, FU), JU.writeBits(4, KU), jU && (uU(JU, UU.outputSampleRate), qU(JU, 2)), JU.writeBits(3, 0), lU
       },
-      QO = (OO, DO) => {
-        DO < 32 ? OO.writeBits(5, DO) : (OO.writeBits(5, 31), OO.writeBits(6, DO - 32))
+      qU = (UU, jU) => {
+        jU < 32 ? UU.writeBits(5, jU) : (UU.writeBits(5, 31), UU.writeBits(6, jU - 32))
       },
-      LO = (OO, DO) => {
-        const MO = gO(DO);
-        OO.writeBits(4, MO), 15 === MO && OO.writeBits(24, DO)
+      uU = (UU, jU) => {
+        const eU = AU(jU);
+        UU.writeBits(4, eU), 15 === eU && UU.writeBits(24, jU)
       },
-      gO = OO => {
-        const DO = SO.indexOf(OO);
-        return -1 === DO ? 15 : DO
+      AU = UU => {
+        const jU = FU.indexOf(UU);
+        return -1 === jU ? 15 : jU
       },
-      zO = OO => {
-        const DO = new Uint8Array(7),
-          MO = new TO.c(DO),
+      lU = UU => {
+        const jU = new Uint8Array(7),
+          eU = new nU.d(jU),
           {
-            coreObjectType: SO,
-            frequencyIndex: HO,
-            channelConfiguration: IO
-          } = OO,
-          uO = SO - 1;
-        return MO.writeBits(12, 4095), MO.writeBits(1, 0), MO.writeBits(2, 0), MO.writeBits(1, 1), MO.writeBits(2, uO), MO.writeBits(4, HO), MO.writeBits(1, 0), MO.writeBits(3, IO), MO.writeBits(1, 0), MO.writeBits(1, 0), MO.writeBits(1, 0), MO.writeBits(1, 0), MO.skipBits(13), MO.writeBits(11, 2047), MO.writeBits(2, 0), {
-          header: DO,
-          bitstream: MO
+            coreObjectType: FU,
+            frequencyIndex: OU,
+            channelConfiguration: pU
+          } = UU,
+          KU = FU - 1;
+        return eU.writeBits(12, 4095), eU.writeBits(1, 0), eU.writeBits(2, 0), eU.writeBits(1, 1), eU.writeBits(2, KU), eU.writeBits(4, OU), eU.writeBits(1, 0), eU.writeBits(3, pU), eU.writeBits(1, 0), eU.writeBits(1, 0), eU.writeBits(1, 0), eU.writeBits(1, 0), eU.skipBits(13), eU.writeBits(11, 2047), eU.writeBits(2, 0), {
+          header: jU,
+          bitstream: eU
         }
       },
-      EO = (OO, DO) => {
-        OO.pos = 30, OO.writeBits(13, DO)
+      JU = (UU, jU) => {
+        UU.pos = 30, UU.writeBits(13, jU)
       }
   },
-  42646: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO
+  42985: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => nU
     });
-    class TO {
-      constructor(OO) {
-        this.bytes = OO, this.pos = 0
+    class nU {
+      constructor(UU) {
+        this.bytes = UU, this.pos = 0
       }
-      seekToByte(OO) {
-        this.pos = 8 * OO
+      seekToByte(UU) {
+        this.pos = 8 * UU
       }
       readBit() {
-        const OO = Math.floor(this.pos / 8),
-          DO = this.bytes[OO] ?? 0,
-          MO = 7 - (7 & this.pos),
-          TO = (DO & 1 << MO) >> MO;
-        return this.pos++, TO
+        const UU = Math.floor(this.pos / 8),
+          jU = this.bytes[UU] ?? 0,
+          eU = 7 - (7 & this.pos),
+          nU = (jU & 1 << eU) >> eU;
+        return this.pos++, nU
       }
-      readBits(OO) {
-        if (1 === OO) return this.readBit();
-        let DO = 0;
-        for (let MO = 0; MO < OO; MO++) DO <<= 1, DO |= this.readBit();
-        return DO
+      readBits(UU) {
+        if (1 === UU) return this.readBit();
+        let jU = 0;
+        for (let eU = 0; eU < UU; eU++) jU <<= 1, jU |= this.readBit();
+        return jU
       }
-      writeBits(OO, DO) {
-        const MO = this.pos + OO;
-        for (let TO = this.pos; TO < MO; TO++) {
-          const OO = Math.floor(TO / 8);
-          let SO = this.bytes[OO];
-          const HO = 7 - (7 & TO);
-          SO &= ~(1 << HO), SO |= (DO & 1 << MO - TO - 1) >> MO - TO - 1 << HO, this.bytes[OO] = SO
+      writeBits(UU, jU) {
+        const eU = this.pos + UU;
+        for (let nU = this.pos; nU < eU; nU++) {
+          const UU = Math.floor(nU / 8);
+          let FU = this.bytes[UU];
+          const OU = 7 - (7 & nU);
+          FU &= ~(1 << OU), FU |= (jU & 1 << eU - nU - 1) >> eU - nU - 1 << OU, this.bytes[UU] = FU
         }
-        this.pos = MO
+        this.pos = eU
       }
-      copyBits(OO, DO) {
-        let MO = 0;
-        for (; MO < OO - 7; MO += 8) this.writeBits(8, DO.readBits(8));
-        const TO = OO - MO;
-        TO > 0 && this.writeBits(TO, DO.readBits(TO))
+      copyBits(UU, jU) {
+        let eU = 0;
+        for (; eU < UU - 7; eU += 8) this.writeBits(8, jU.readBits(8));
+        const nU = UU - eU;
+        nU > 0 && this.writeBits(nU, jU.readBits(nU))
       }
       readAlignedByte() {
         if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
-        const OO = this.pos / 8,
-          DO = this.bytes[OO] ?? 0;
-        return this.pos += 8, DO
+        const UU = this.pos / 8,
+          jU = this.bytes[UU] ?? 0;
+        return this.pos += 8, jU
       }
-      skipBits(OO) {
-        this.pos += OO
+      skipBits(UU) {
+        this.pos += UU
       }
       getBitsLeft() {
         return 8 * this.bytes.length - this.pos
       }
       clone() {
-        const OO = new TO(this.bytes);
-        return OO.pos = this.pos, OO
+        const UU = new nU(this.bytes);
+        return UU.pos = this.pos, UU
       }
     }
   },
-  42653: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => nO,
-      f: () => kO,
-      j: () => OD,
-      k: () => VO,
-      l: () => aO,
-      m: () => BO,
-      o: () => ED,
-      r: () => XO,
-      v: () => pO,
-      x: () => bO,
-      B: () => ZO,
-      C: () => dO,
-      G: () => vO,
-      K: () => JO,
-      I: () => wO,
-      N: () => jO,
-      O: () => EO,
-      S: () => RO,
-      V: () => rO,
-      W: () => gO,
-      X: () => zO,
-      _: () => GO,
-      bb: () => LD,
-      db: () => MD,
-      gb: () => oO,
-      jb: () => mO,
-      lb: () => tO,
-      pb: () => CO,
-      sb: () => lO
+  42994: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => dU,
+      g: () => TU,
+      i: () => Uj,
+      j: () => xU,
+      n: () => wU,
+      p: () => CU,
+      s: () => Jj,
+      v: () => zU,
+      z: () => fU,
+      C: () => vU,
+      F: () => DU,
+      J: () => hU,
+      M: () => MU,
+      Q: () => QU,
+      N: () => tU,
+      S: () => XU,
+      T: () => JU,
+      V: () => NU,
+      Z: () => iU,
+      $: () => AU,
+      bb: () => lU,
+      db: () => PU,
+      fb: () => uj,
+      jb: () => ej,
+      lb: () => bU,
+      nb: () => mU,
+      ob: () => sU,
+      sb: () => HU,
+      ub: () => GU
     });
-    var TO = MO(42651),
-      SO = MO(42614),
-      HO = MO(42657);
-    const IO = [48e3, 44100, 32e3],
-      uO = [24e3, 22050, 16e3];
-    var kO, aO, QO = MO(42646),
-      LO = MO(42664);
-    ! function(OO) {
-      OO[OO.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", OO[OO.SLICE_DPA = 2] = "SLICE_DPA", OO[OO.SLICE_DPB = 3] = "SLICE_DPB", OO[OO.SLICE_DPC = 4] = "SLICE_DPC", OO[OO.IDR = 5] = "IDR", OO[OO.SEI = 6] = "SEI", OO[OO.SPS = 7] = "SPS", OO[OO.PPS = 8] = "PPS", OO[OO.AUD = 9] = "AUD", OO[OO.SPS_EXT = 13] = "SPS_EXT"
-    }(kO || (kO = {})),
-    function(OO) {
-      OO[OO.RASL_N = 8] = "RASL_N", OO[OO.RASL_R = 9] = "RASL_R", OO[OO.BLA_W_LP = 16] = "BLA_W_LP", OO[OO.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", OO[OO.VPS_NUT = 32] = "VPS_NUT", OO[OO.SPS_NUT = 33] = "SPS_NUT", OO[OO.PPS_NUT = 34] = "PPS_NUT", OO[OO.AUD_NUT = 35] = "AUD_NUT", OO[OO.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", OO[OO.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
-    }(aO || (aO = {}));
-    const gO = function*(OO) {
-        let DO = 0,
-          MO = -1;
-        for (; DO < OO.length - 2;) {
-          const TO = OO.indexOf(0, DO);
-          if (-1 === TO || TO >= OO.length - 2) break;
-          DO = TO;
-          let SO = 0;
-          DO + 3 < OO.length && 0 === OO[DO + 1] && 0 === OO[DO + 2] && 1 === OO[DO + 3] ? SO = 4 : 0 === OO[DO + 1] && 1 === OO[DO + 2] && (SO = 3), 0 !== SO ? (-1 !== MO && DO > MO && (yield {
-            offset: MO,
-            length: DO - MO
-          }), MO = DO + SO, DO = MO) : DO++
-        } - 1 !== MO && MO < OO.length && (yield {
-          offset: MO,
-          length: OO.length - MO
+    var nU = eU(42987),
+      FU = eU(42958),
+      OU = eU(43003);
+    const pU = [48e3, 44100, 32e3],
+      KU = [24e3, 22050, 16e3];
+    var TU, wU, qU = eU(42985),
+      uU = eU(43008);
+    ! function(UU) {
+      UU[UU.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", UU[UU.SLICE_DPA = 2] = "SLICE_DPA", UU[UU.SLICE_DPB = 3] = "SLICE_DPB", UU[UU.SLICE_DPC = 4] = "SLICE_DPC", UU[UU.IDR = 5] = "IDR", UU[UU.SEI = 6] = "SEI", UU[UU.SPS = 7] = "SPS", UU[UU.PPS = 8] = "PPS", UU[UU.AUD = 9] = "AUD", UU[UU.SPS_EXT = 13] = "SPS_EXT"
+    }(TU || (TU = {})),
+    function(UU) {
+      UU[UU.RASL_N = 8] = "RASL_N", UU[UU.RASL_R = 9] = "RASL_R", UU[UU.BLA_W_LP = 16] = "BLA_W_LP", UU[UU.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", UU[UU.VPS_NUT = 32] = "VPS_NUT", UU[UU.SPS_NUT = 33] = "SPS_NUT", UU[UU.PPS_NUT = 34] = "PPS_NUT", UU[UU.AUD_NUT = 35] = "AUD_NUT", UU[UU.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", UU[UU.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(wU || (wU = {}));
+    const AU = function*(UU) {
+        let jU = 0,
+          eU = -1;
+        for (; jU < UU.length - 2;) {
+          const nU = UU.indexOf(0, jU);
+          if (-1 === nU || nU >= UU.length - 2) break;
+          jU = nU;
+          let FU = 0;
+          jU + 3 < UU.length && 0 === UU[jU + 1] && 0 === UU[jU + 2] && 1 === UU[jU + 3] ? FU = 4 : 0 === UU[jU + 1] && 1 === UU[jU + 2] && (FU = 3), 0 !== FU ? (-1 !== eU && jU > eU && (yield {
+            offset: eU,
+            length: jU - eU
+          }), eU = jU + FU, jU = eU) : jU++
+        } - 1 !== eU && eU < UU.length && (yield {
+          offset: eU,
+          length: UU.length - eU
         })
       },
-      zO = function*(OO, DO) {
-        let MO = 0;
-        const TO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-        for (; MO + DO <= OO.length;) {
-          let OO;
-          1 === DO ? OO = TO.getUint8(MO) : 2 === DO ? OO = TO.getUint16(MO, !1) : 3 === DO ? OO = (0, SO.wb)(TO, MO, !1) : ((0, SO.Q)(4 === DO), OO = TO.getUint32(MO, !1)), MO += DO, yield {
-            offset: MO,
-            length: OO
-          }, MO += OO
+      lU = function*(UU, jU) {
+        let eU = 0;
+        const nU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+        for (; eU + jU <= UU.length;) {
+          let UU;
+          1 === jU ? UU = nU.getUint8(eU) : 2 === jU ? UU = nU.getUint16(eU, !1) : 3 === jU ? UU = (0, FU.nb)(nU, eU, !1) : ((0, FU.L)(4 === jU), UU = nU.getUint32(eU, !1)), eU += jU, yield {
+            offset: eU,
+            length: UU
+          }, eU += UU
         }
       },
-      EO = OO => 31 & OO,
-      PO = OO => {
-        const DO = [],
-          MO = OO.length;
-        for (let TO = 0; TO < MO; TO++) TO + 2 < MO && 0 === OO[TO] && 0 === OO[TO + 1] && 3 === OO[TO + 2] ? (DO.push(0, 0), TO += 2) : DO.push(OO[TO]);
-        return new Uint8Array(DO)
+      JU = UU => 31 & UU,
+      WU = UU => {
+        const jU = [],
+          eU = UU.length;
+        for (let nU = 0; nU < eU; nU++) nU + 2 < eU && 0 === UU[nU] && 0 === UU[nU + 1] && 3 === UU[nU + 2] ? (jU.push(0, 0), nU += 2) : jU.push(UU[nU]);
+        return new Uint8Array(jU)
       },
-      xO = new Uint8Array([0, 0, 0, 1]),
-      XO = OO => {
-        const DO = OO.reduce(((OO, DO) => OO + xO.byteLength + DO.byteLength), 0),
-          MO = new Uint8Array(DO);
-        let TO = 0;
-        for (const SO of OO) MO.set(xO, TO), TO += xO.byteLength, MO.set(SO, TO), TO += SO.byteLength;
-        return MO
+      aU = new Uint8Array([0, 0, 0, 1]),
+      zU = UU => {
+        const jU = UU.reduce(((UU, jU) => UU + aU.byteLength + jU.byteLength), 0),
+          eU = new Uint8Array(jU);
+        let nU = 0;
+        for (const FU of UU) eU.set(aU, nU), nU += aU.byteLength, eU.set(FU, nU), nU += FU.byteLength;
+        return eU
       },
-      pO = (OO, DO) => {
-        const MO = OO.reduce(((OO, MO) => OO + DO + MO.byteLength), 0),
-          TO = new Uint8Array(MO);
-        let HO = 0;
-        for (const IO of OO) {
-          const OO = new DataView(TO.buffer, TO.byteOffset, TO.byteLength);
-          switch (DO) {
+      fU = (UU, jU) => {
+        const eU = UU.reduce(((UU, eU) => UU + jU + eU.byteLength), 0),
+          nU = new Uint8Array(eU);
+        let OU = 0;
+        for (const pU of UU) {
+          const UU = new DataView(nU.buffer, nU.byteOffset, nU.byteLength);
+          switch (jU) {
             case 1:
-              OO.setUint8(HO, IO.byteLength);
+              UU.setUint8(OU, pU.byteLength);
               break;
             case 2:
-              OO.setUint16(HO, IO.byteLength, !1);
+              UU.setUint16(OU, pU.byteLength, !1);
               break;
             case 3:
-              (0, SO.od)(OO, HO, IO.byteLength, !1);
+              (0, FU.Yc)(UU, OU, pU.byteLength, !1);
               break;
             case 4:
-              OO.setUint32(HO, IO.byteLength, !1)
+              UU.setUint32(OU, pU.byteLength, !1)
           }
-          HO += DO, TO.set(IO, HO), HO += IO.byteLength
+          OU += jU, nU.set(pU, OU), OU += pU.byteLength
         }
-        return TO
+        return nU
       },
-      wO = OO => {
+      tU = UU => {
         try {
-          const DO = [],
-            MO = [],
-            TO = [];
-          for (const SO of gO(OO)) {
-            const HO = OO.subarray(SO.offset, SO.offset + SO.length),
-              IO = EO(HO[0]);
-            IO === kO.SPS ? DO.push(HO) : IO === kO.PPS ? MO.push(HO) : IO === kO.SPS_EXT && TO.push(HO)
+          const jU = [],
+            eU = [],
+            nU = [];
+          for (const FU of AU(UU)) {
+            const OU = UU.subarray(FU.offset, FU.offset + FU.length),
+              pU = JU(OU[0]);
+            pU === TU.SPS ? jU.push(OU) : pU === TU.PPS ? eU.push(OU) : pU === TU.SPS_EXT && nU.push(OU)
           }
-          if (0 === DO.length) return null;
-          if (0 === MO.length) return null;
-          const HO = DO[0],
-            IO = UO(HO);
-          (0, SO.Q)(null !== IO);
-          const uO = 100 === IO.profileIdc || 110 === IO.profileIdc || 122 === IO.profileIdc || 144 === IO.profileIdc;
+          if (0 === jU.length) return null;
+          if (0 === eU.length) return null;
+          const OU = jU[0],
+            pU = LU(OU);
+          (0, FU.L)(null !== pU);
+          const KU = 100 === pU.profileIdc || 110 === pU.profileIdc || 122 === pU.profileIdc || 144 === pU.profileIdc;
           return {
             configurationVersion: 1,
-            avcProfileIndication: IO.profileIdc,
-            profileCompatibility: IO.constraintFlags,
-            avcLevelIndication: IO.levelIdc,
+            avcProfileIndication: pU.profileIdc,
+            profileCompatibility: pU.constraintFlags,
+            avcLevelIndication: pU.levelIdc,
             lengthSizeMinusOne: 3,
-            sequenceParameterSets: DO,
-            pictureParameterSets: MO,
-            chromaFormat: uO ? IO.chromaFormatIdc : null,
-            bitDepthLumaMinus8: uO ? IO.bitDepthLumaMinus8 : null,
-            bitDepthChromaMinus8: uO ? IO.bitDepthChromaMinus8 : null,
-            sequenceParameterSetExt: uO ? TO : null
+            sequenceParameterSets: jU,
+            pictureParameterSets: eU,
+            chromaFormat: KU ? pU.chromaFormatIdc : null,
+            bitDepthLumaMinus8: KU ? pU.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: KU ? pU.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: KU ? nU : null
           }
-        } catch (DO) {
-          return HO.d._error("Error building AVC Decoder Configuration Record:", DO), null
+        } catch (jU) {
+          return OU.b._error("Error building AVC Decoder Configuration Record:", jU), null
         }
       },
-      CO = OO => {
-        const DO = [];
-        DO.push(OO.configurationVersion), DO.push(OO.avcProfileIndication), DO.push(OO.profileCompatibility), DO.push(OO.avcLevelIndication), DO.push(252 | 3 & OO.lengthSizeMinusOne), DO.push(224 | 31 & OO.sequenceParameterSets.length);
-        for (const MO of OO.sequenceParameterSets) {
-          const OO = MO.byteLength;
-          DO.push(OO >> 8), DO.push(255 & OO);
-          for (let TO = 0; TO < OO; TO++) DO.push(MO[TO])
+      HU = UU => {
+        const jU = [];
+        jU.push(UU.configurationVersion), jU.push(UU.avcProfileIndication), jU.push(UU.profileCompatibility), jU.push(UU.avcLevelIndication), jU.push(252 | 3 & UU.lengthSizeMinusOne), jU.push(224 | 31 & UU.sequenceParameterSets.length);
+        for (const eU of UU.sequenceParameterSets) {
+          const UU = eU.byteLength;
+          jU.push(UU >> 8), jU.push(255 & UU);
+          for (let nU = 0; nU < UU; nU++) jU.push(eU[nU])
         }
-        DO.push(OO.pictureParameterSets.length);
-        for (const MO of OO.pictureParameterSets) {
-          const OO = MO.byteLength;
-          DO.push(OO >> 8), DO.push(255 & OO);
-          for (let TO = 0; TO < OO; TO++) DO.push(MO[TO])
+        jU.push(UU.pictureParameterSets.length);
+        for (const eU of UU.pictureParameterSets) {
+          const UU = eU.byteLength;
+          jU.push(UU >> 8), jU.push(255 & UU);
+          for (let nU = 0; nU < UU; nU++) jU.push(eU[nU])
         }
-        if ((100 === OO.avcProfileIndication || 110 === OO.avcProfileIndication || 122 === OO.avcProfileIndication || 144 === OO.avcProfileIndication) && null !== OO.chromaFormat) {
-          (0, SO.Q)(null !== OO.bitDepthLumaMinus8), (0, SO.Q)(null !== OO.bitDepthChromaMinus8), (0, SO.Q)(null !== OO.sequenceParameterSetExt), DO.push(252 | 3 & OO.chromaFormat), DO.push(248 | 7 & OO.bitDepthLumaMinus8), DO.push(248 | 7 & OO.bitDepthChromaMinus8), DO.push(OO.sequenceParameterSetExt.length);
-          for (const MO of OO.sequenceParameterSetExt) {
-            const OO = MO.byteLength;
-            DO.push(OO >> 8), DO.push(255 & OO);
-            for (let TO = 0; TO < OO; TO++) DO.push(MO[TO])
+        if ((100 === UU.avcProfileIndication || 110 === UU.avcProfileIndication || 122 === UU.avcProfileIndication || 144 === UU.avcProfileIndication) && null !== UU.chromaFormat) {
+          (0, FU.L)(null !== UU.bitDepthLumaMinus8), (0, FU.L)(null !== UU.bitDepthChromaMinus8), (0, FU.L)(null !== UU.sequenceParameterSetExt), jU.push(252 | 3 & UU.chromaFormat), jU.push(248 | 7 & UU.bitDepthLumaMinus8), jU.push(248 | 7 & UU.bitDepthChromaMinus8), jU.push(UU.sequenceParameterSetExt.length);
+          for (const eU of UU.sequenceParameterSetExt) {
+            const UU = eU.byteLength;
+            jU.push(UU >> 8), jU.push(255 & UU);
+            for (let nU = 0; nU < UU; nU++) jU.push(eU[nU])
           }
         }
-        return new Uint8Array(DO)
+        return new Uint8Array(jU)
       },
-      ZO = OO => {
+      DU = UU => {
         try {
-          const DO = (0, SO.Ad)(OO);
-          let MO = 0;
-          const TO = DO.getUint8(MO++),
-            HO = DO.getUint8(MO++),
-            IO = DO.getUint8(MO++),
-            uO = DO.getUint8(MO++),
-            kO = 3 & DO.getUint8(MO++),
-            aO = 31 & DO.getUint8(MO++),
-            QO = [];
-          for (let SO = 0; SO < aO; SO++) {
-            const TO = DO.getUint16(MO, !1);
-            MO += 2, QO.push(OO.subarray(MO, MO + TO)), MO += TO
+          const jU = (0, FU.ld)(UU);
+          let eU = 0;
+          const nU = jU.getUint8(eU++),
+            OU = jU.getUint8(eU++),
+            pU = jU.getUint8(eU++),
+            KU = jU.getUint8(eU++),
+            TU = 3 & jU.getUint8(eU++),
+            wU = 31 & jU.getUint8(eU++),
+            qU = [];
+          for (let FU = 0; FU < wU; FU++) {
+            const nU = jU.getUint16(eU, !1);
+            eU += 2, qU.push(UU.subarray(eU, eU + nU)), eU += nU
           }
-          const LO = DO.getUint8(MO++),
-            gO = [];
-          for (let SO = 0; SO < LO; SO++) {
-            const TO = DO.getUint16(MO, !1);
-            MO += 2, gO.push(OO.subarray(MO, MO + TO)), MO += TO
+          const uU = jU.getUint8(eU++),
+            AU = [];
+          for (let FU = 0; FU < uU; FU++) {
+            const nU = jU.getUint16(eU, !1);
+            eU += 2, AU.push(UU.subarray(eU, eU + nU)), eU += nU
           }
-          const zO = {
-            configurationVersion: TO,
-            avcProfileIndication: HO,
-            profileCompatibility: IO,
-            avcLevelIndication: uO,
-            lengthSizeMinusOne: kO,
-            sequenceParameterSets: QO,
-            pictureParameterSets: gO,
+          const lU = {
+            configurationVersion: nU,
+            avcProfileIndication: OU,
+            profileCompatibility: pU,
+            avcLevelIndication: KU,
+            lengthSizeMinusOne: TU,
+            sequenceParameterSets: qU,
+            pictureParameterSets: AU,
             chromaFormat: null,
             bitDepthLumaMinus8: null,
             bitDepthChromaMinus8: null,
             sequenceParameterSetExt: null
           };
-          if ((100 === HO || 110 === HO || 122 === HO || 144 === HO) && MO + 4 <= OO.length) {
-            const TO = 3 & DO.getUint8(MO++),
-              SO = 7 & DO.getUint8(MO++),
-              HO = 7 & DO.getUint8(MO++),
-              IO = DO.getUint8(MO++);
-            zO.chromaFormat = TO, zO.bitDepthLumaMinus8 = SO, zO.bitDepthChromaMinus8 = HO;
-            const uO = [];
-            for (let kO = 0; kO < IO; kO++) {
-              const TO = DO.getUint16(MO, !1);
-              MO += 2, uO.push(OO.subarray(MO, MO + TO)), MO += TO
+          if ((100 === OU || 110 === OU || 122 === OU || 144 === OU) && eU + 4 <= UU.length) {
+            const nU = 3 & jU.getUint8(eU++),
+              FU = 7 & jU.getUint8(eU++),
+              OU = 7 & jU.getUint8(eU++),
+              pU = jU.getUint8(eU++);
+            lU.chromaFormat = nU, lU.bitDepthLumaMinus8 = FU, lU.bitDepthChromaMinus8 = OU;
+            const KU = [];
+            for (let TU = 0; TU < pU; TU++) {
+              const nU = jU.getUint16(eU, !1);
+              eU += 2, KU.push(UU.subarray(eU, eU + nU)), eU += nU
             }
-            zO.sequenceParameterSetExt = uO
+            lU.sequenceParameterSetExt = KU
           }
-          return zO
-        } catch (DO) {
-          return HO.d._error("Error deserializing AVC Decoder Configuration Record:", DO), null
+          return lU
+        } catch (jU) {
+          return OU.b._error("Error deserializing AVC Decoder Configuration Record:", jU), null
         }
       },
-      KO = {
+      RU = {
         1: {
           num: 1,
           den: 1
@@ -645,497 +645,497 @@ export const modules = {
           den: 1
         }
       },
-      UO = OO => {
+      LU = UU => {
         try {
-          const DO = PO(OO),
-            MO = new QO.c(DO);
-          MO.skipBits(1), MO.skipBits(2);
-          if (7 !== MO.readBits(5)) return null;
-          const HO = MO.readAlignedByte(),
-            IO = MO.readAlignedByte(),
-            uO = MO.readAlignedByte();
-          (0, SO.Nc)(MO);
-          let kO = 1,
-            aO = 0,
-            LO = 0,
-            gO = 0;
-          if (100 === HO || 110 === HO || 122 === HO || 244 === HO || 44 === HO || 83 === HO || 86 === HO || 118 === HO || 128 === HO) {
-            kO = (0, SO.Nc)(MO), 3 === kO && (gO = MO.readBits(1)), aO = (0, SO.Nc)(MO), LO = (0, SO.Nc)(MO), MO.skipBits(1);
-            if (MO.readBits(1))
-              for (let OO = 0; OO < (3 !== kO ? 8 : 12); OO++) {
-                if (MO.readBits(1)) {
-                  const DO = OO < 6 ? 16 : 64;
-                  let TO = 8,
-                    HO = 8;
-                  for (let OO = 0; OO < DO; OO++) {
-                    if (0 !== HO) {
-                      HO = (TO + (0, SO.Pc)(MO) + 256) % 256
+          const jU = WU(UU),
+            eU = new qU.d(jU);
+          eU.skipBits(1), eU.skipBits(2);
+          if (7 !== eU.readBits(5)) return null;
+          const OU = eU.readAlignedByte(),
+            pU = eU.readAlignedByte(),
+            KU = eU.readAlignedByte();
+          (0, FU.zc)(eU);
+          let TU = 1,
+            wU = 0,
+            uU = 0,
+            AU = 0;
+          if (100 === OU || 110 === OU || 122 === OU || 244 === OU || 44 === OU || 83 === OU || 86 === OU || 118 === OU || 128 === OU) {
+            TU = (0, FU.zc)(eU), 3 === TU && (AU = eU.readBits(1)), wU = (0, FU.zc)(eU), uU = (0, FU.zc)(eU), eU.skipBits(1);
+            if (eU.readBits(1))
+              for (let UU = 0; UU < (3 !== TU ? 8 : 12); UU++) {
+                if (eU.readBits(1)) {
+                  const jU = UU < 6 ? 16 : 64;
+                  let nU = 8,
+                    OU = 8;
+                  for (let UU = 0; UU < jU; UU++) {
+                    if (0 !== OU) {
+                      OU = (nU + (0, FU.Bc)(eU) + 256) % 256
                     }
-                    TO = 0 === HO ? TO : HO
+                    nU = 0 === OU ? nU : OU
                   }
                 }
               }
-          }(0, SO.Nc)(MO);
-          const zO = (0, SO.Nc)(MO);
-          if (0 === zO)(0, SO.Nc)(MO);
-          else if (1 === zO) {
-            MO.skipBits(1), (0, SO.Pc)(MO), (0, SO.Pc)(MO);
-            const OO = (0, SO.Nc)(MO);
-            for (let DO = 0; DO < OO; DO++)(0, SO.Pc)(MO)
-          }(0, SO.Nc)(MO), MO.skipBits(1);
-          const EO = (0, SO.Nc)(MO),
-            xO = (0, SO.Nc)(MO),
-            XO = 16 * (EO + 1),
-            pO = 16 * (xO + 1);
-          let wO = XO,
-            CO = pO;
-          const ZO = MO.readBits(1);
-          ZO || MO.skipBits(1), MO.skipBits(1);
-          if (MO.readBits(1)) {
-            const OO = (0, SO.Nc)(MO),
-              DO = (0, SO.Nc)(MO),
-              TO = (0, SO.Nc)(MO),
-              HO = (0, SO.Nc)(MO);
-            let IO, uO;
-            if (0 === (0 === gO ? kO : 0)) IO = 1, uO = 2 - ZO;
+          }(0, FU.zc)(eU);
+          const lU = (0, FU.zc)(eU);
+          if (0 === lU)(0, FU.zc)(eU);
+          else if (1 === lU) {
+            eU.skipBits(1), (0, FU.Bc)(eU), (0, FU.Bc)(eU);
+            const UU = (0, FU.zc)(eU);
+            for (let jU = 0; jU < UU; jU++)(0, FU.Bc)(eU)
+          }(0, FU.zc)(eU), eU.skipBits(1);
+          const JU = (0, FU.zc)(eU),
+            aU = (0, FU.zc)(eU),
+            zU = 16 * (JU + 1),
+            fU = 16 * (aU + 1);
+          let tU = zU,
+            HU = fU;
+          const DU = eU.readBits(1);
+          DU || eU.skipBits(1), eU.skipBits(1);
+          if (eU.readBits(1)) {
+            const UU = (0, FU.zc)(eU),
+              jU = (0, FU.zc)(eU),
+              nU = (0, FU.zc)(eU),
+              OU = (0, FU.zc)(eU);
+            let pU, KU;
+            if (0 === (0 === AU ? TU : 0)) pU = 1, KU = 2 - DU;
             else {
-              IO = 3 === kO ? 1 : 2, uO = (1 === kO ? 2 : 1) * (2 - ZO)
+              pU = 3 === TU ? 1 : 2, KU = (1 === TU ? 2 : 1) * (2 - DU)
             }
-            wO -= IO * (OO + DO), CO -= uO * (TO + HO)
+            tU -= pU * (UU + jU), HU -= KU * (nU + OU)
           }
-          let UO = 2,
-            AO = 2,
-            RO = 2,
-            jO = 0,
-            eO = {
+          let LU = 2,
+            cU = 2,
+            NU = 2,
+            XU = 0,
+            oU = {
               num: 1,
               den: 1
             },
-            yO = null,
-            iO = null,
-            YO = null,
-            WO = null;
-          const fO = MO.pos;
-          if (MO.readBits(1)) {
-            if (MO.readBits(1)) {
-              const OO = MO.readBits(8);
-              if (255 === OO) eO = {
-                num: MO.readBits(16),
-                den: MO.readBits(16)
+            EU = null,
+            BU = null,
+            ZU = null,
+            rU = null;
+          const YU = eU.pos;
+          if (eU.readBits(1)) {
+            if (eU.readBits(1)) {
+              const UU = eU.readBits(8);
+              if (255 === UU) oU = {
+                num: eU.readBits(16),
+                den: eU.readBits(16)
               };
               else {
-                const DO = KO[OO];
-                DO && (eO = DO)
+                const jU = RU[UU];
+                jU && (oU = jU)
               }
             }
-            MO.readBits(1) && MO.skipBits(1);
-            if (MO.readBits(1)) {
-              MO.skipBits(3), jO = MO.readBits(1);
-              MO.readBits(1) && (UO = MO.readBits(8), AO = MO.readBits(8), RO = MO.readBits(8))
+            eU.readBits(1) && eU.skipBits(1);
+            if (eU.readBits(1)) {
+              eU.skipBits(3), XU = eU.readBits(1);
+              eU.readBits(1) && (LU = eU.readBits(8), cU = eU.readBits(8), NU = eU.readBits(8))
             }
-            MO.readBits(1) && ((0, SO.Nc)(MO), (0, SO.Nc)(MO));
-            MO.readBits(1) && (MO.skipBits(32), MO.skipBits(32), MO.skipBits(1));
-            const OO = MO.readBits(1);
-            OO && sO(MO);
-            const DO = MO.readBits(1);
-            DO && sO(MO), (OO || DO) && MO.skipBits(1), MO.skipBits(1), YO = MO.pos, WO = MO.readBits(1), WO && (MO.skipBits(1), (0, SO.Nc)(MO), (0, SO.Nc)(MO), (0, SO.Nc)(MO), (0, SO.Nc)(MO), yO = (0, SO.Nc)(MO), iO = (0, SO.Nc)(MO))
+            eU.readBits(1) && ((0, FU.zc)(eU), (0, FU.zc)(eU));
+            eU.readBits(1) && (eU.skipBits(32), eU.skipBits(32), eU.skipBits(1));
+            const UU = eU.readBits(1);
+            UU && SU(eU);
+            const jU = eU.readBits(1);
+            jU && SU(eU), (UU || jU) && eU.skipBits(1), eU.skipBits(1), ZU = eU.pos, rU = eU.readBits(1), rU && (eU.skipBits(1), (0, FU.zc)(eU), (0, FU.zc)(eU), (0, FU.zc)(eU), (0, FU.zc)(eU), EU = (0, FU.zc)(eU), BU = (0, FU.zc)(eU))
           }
-          if (null === yO) {
-            (0, SO.Q)(null === iO);
-            if (44 !== HO && 86 !== HO && 100 !== HO && 110 !== HO && 122 !== HO && 244 !== HO || !(16 & IO)) {
-              const OO = EO + 1,
-                DO = (2 - ZO) * (xO + 1),
-                MO = TO.d.find((OO => OO.level >= uO)) ?? (0, SO.qc)(TO.d),
-                HO = Math.min(Math.floor(MO.maxDpbMbs / (OO * DO)), 16);
-              yO = HO, iO = HO
-            } else yO = 0, iO = 0
+          if (null === EU) {
+            (0, FU.L)(null === BU);
+            if (44 !== OU && 86 !== OU && 100 !== OU && 110 !== OU && 122 !== OU && 244 !== OU || !(16 & pU)) {
+              const UU = JU + 1,
+                jU = (2 - DU) * (aU + 1),
+                eU = nU.h.find((UU => UU.level >= KU)) ?? (0, FU.cc)(nU.h),
+                OU = Math.min(Math.floor(eU.maxDpbMbs / (UU * jU)), 16);
+              EU = OU, BU = OU
+            } else EU = 0, BU = 0
           }
-          return (0, SO.Q)(null !== iO), {
-            emulationUnpreventedBytes: DO,
-            profileIdc: HO,
-            constraintFlags: IO,
-            levelIdc: uO,
-            frameMbsOnlyFlag: ZO,
-            chromaFormatIdc: kO,
-            bitDepthLumaMinus8: aO,
-            bitDepthChromaMinus8: LO,
-            codedWidth: XO,
-            codedHeight: pO,
-            displayWidth: wO,
-            displayHeight: CO,
-            pixelAspectRatio: eO,
-            colourPrimaries: UO,
-            matrixCoefficients: RO,
-            transferCharacteristics: AO,
-            fullRangeFlag: jO,
-            numReorderFrames: yO,
-            maxDecFrameBuffering: iO,
-            vuiParametersFlagBitOffset: fO,
-            bitstreamRestrictionFlagBitOffset: YO,
-            bitstreamRestrictionFlag: WO
+          return (0, FU.L)(null !== BU), {
+            emulationUnpreventedBytes: jU,
+            profileIdc: OU,
+            constraintFlags: pU,
+            levelIdc: KU,
+            frameMbsOnlyFlag: DU,
+            chromaFormatIdc: TU,
+            bitDepthLumaMinus8: wU,
+            bitDepthChromaMinus8: uU,
+            codedWidth: zU,
+            codedHeight: fU,
+            displayWidth: tU,
+            displayHeight: HU,
+            pixelAspectRatio: oU,
+            colourPrimaries: LU,
+            matrixCoefficients: NU,
+            transferCharacteristics: cU,
+            fullRangeFlag: XU,
+            numReorderFrames: EU,
+            maxDecFrameBuffering: BU,
+            vuiParametersFlagBitOffset: YU,
+            bitstreamRestrictionFlagBitOffset: ZU,
+            bitstreamRestrictionFlag: rU
           }
-        } catch (DO) {
-          return HO.d._error("Error parsing AVC SPS:", DO), null
+        } catch (jU) {
+          return OU.b._error("Error parsing AVC SPS:", jU), null
         }
       },
-      sO = OO => {
-        const DO = (0, SO.Nc)(OO);
-        OO.skipBits(4), OO.skipBits(4);
-        for (let MO = 0; MO <= DO; MO++)(0, SO.Nc)(OO), (0, SO.Nc)(OO), OO.skipBits(1);
-        OO.skipBits(5), OO.skipBits(5), OO.skipBits(5), OO.skipBits(5)
+      SU = UU => {
+        const jU = (0, FU.zc)(UU);
+        UU.skipBits(4), UU.skipBits(4);
+        for (let eU = 0; eU <= jU; eU++)(0, FU.zc)(UU), (0, FU.zc)(UU), UU.skipBits(1);
+        UU.skipBits(5), UU.skipBits(5), UU.skipBits(5), UU.skipBits(5)
       },
-      AO = (OO, DO) => {
-        if (DO.description) {
-          const MO = 3 & (0, SO.Bd)(DO.description)[21];
-          return zO(OO, MO + 1)
+      cU = (UU, jU) => {
+        if (jU.description) {
+          const eU = 3 & (0, FU.nd)(jU.description)[21];
+          return lU(UU, eU + 1)
         }
-        return gO(OO)
+        return AU(UU)
       },
-      RO = OO => OO >> 1 & 63,
-      jO = OO => {
+      NU = UU => UU >> 1 & 63,
+      XU = UU => {
         try {
-          const DO = [],
-            MO = [],
-            TO = [],
-            IO = [];
-          for (const SO of gO(OO)) {
-            const HO = OO.subarray(SO.offset, SO.offset + SO.length),
-              uO = RO(HO[0]);
-            uO === aO.VPS_NUT ? DO.push(HO) : uO === aO.SPS_NUT ? MO.push(HO) : uO === aO.PPS_NUT ? TO.push(HO) : uO !== aO.PREFIX_SEI_NUT && uO !== aO.SUFFIX_SEI_NUT || IO.push(HO)
+          const jU = [],
+            eU = [],
+            nU = [],
+            pU = [];
+          for (const FU of AU(UU)) {
+            const OU = UU.subarray(FU.offset, FU.offset + FU.length),
+              KU = NU(OU[0]);
+            KU === wU.VPS_NUT ? jU.push(OU) : KU === wU.SPS_NUT ? eU.push(OU) : KU === wU.PPS_NUT ? nU.push(OU) : KU !== wU.PREFIX_SEI_NUT && KU !== wU.SUFFIX_SEI_NUT || pU.push(OU)
           }
-          if (0 === MO.length || 0 === TO.length) return null;
-          const uO = (OO => {
+          if (0 === eU.length || 0 === nU.length) return null;
+          const KU = (UU => {
             try {
-              const DO = new QO.c(PO(OO));
-              DO.skipBits(16), DO.readBits(4);
-              const MO = DO.readBits(3),
-                TO = DO.readBits(1),
+              const jU = new qU.d(WU(UU));
+              jU.skipBits(16), jU.readBits(4);
+              const eU = jU.readBits(3),
+                nU = jU.readBits(1),
                 {
-                  general_profile_space: HO,
-                  general_tier_flag: IO,
-                  general_profile_idc: uO,
-                  general_profile_compatibility_flags: kO,
-                  general_constraint_indicator_flags: aO,
-                  general_level_idc: LO
-                } = eO(DO, MO);
-              (0, SO.Nc)(DO);
-              const gO = (0, SO.Nc)(DO);
-              let zO = 0;
-              3 === gO && (zO = DO.readBits(1));
-              const EO = (0, SO.Nc)(DO),
-                xO = (0, SO.Nc)(DO);
-              let XO = EO,
-                pO = xO;
-              if (DO.readBits(1)) {
-                const OO = (0, SO.Nc)(DO),
-                  MO = (0, SO.Nc)(DO),
-                  TO = (0, SO.Nc)(DO),
-                  HO = (0, SO.Nc)(DO);
-                let IO = 1,
-                  uO = 1;
-                const kO = 0 === zO ? gO : 0;
-                1 === kO ? (IO = 2, uO = 2) : 2 === kO && (IO = 2, uO = 1), XO -= (OO + MO) * IO, pO -= (TO + HO) * uO
+                  general_profile_space: OU,
+                  general_tier_flag: pU,
+                  general_profile_idc: KU,
+                  general_profile_compatibility_flags: TU,
+                  general_constraint_indicator_flags: wU,
+                  general_level_idc: uU
+                } = oU(jU, eU);
+              (0, FU.zc)(jU);
+              const AU = (0, FU.zc)(jU);
+              let lU = 0;
+              3 === AU && (lU = jU.readBits(1));
+              const JU = (0, FU.zc)(jU),
+                aU = (0, FU.zc)(jU);
+              let zU = JU,
+                fU = aU;
+              if (jU.readBits(1)) {
+                const UU = (0, FU.zc)(jU),
+                  eU = (0, FU.zc)(jU),
+                  nU = (0, FU.zc)(jU),
+                  OU = (0, FU.zc)(jU);
+                let pU = 1,
+                  KU = 1;
+                const TU = 0 === lU ? AU : 0;
+                1 === TU ? (pU = 2, KU = 2) : 2 === TU && (pU = 2, KU = 1), zU -= (UU + eU) * pU, fU -= (nU + OU) * KU
               }
-              const wO = (0, SO.Nc)(DO),
-                CO = (0, SO.Nc)(DO);
-              (0, SO.Nc)(DO);
-              const ZO = DO.readBits(1);
-              let KO = 0;
-              for (let OO = ZO ? 0 : MO; OO <= MO; OO++)(0, SO.Nc)(DO), KO = (0, SO.Nc)(DO), (0, SO.Nc)(DO);
-              (0, SO.Nc)(DO), (0, SO.Nc)(DO), (0, SO.Nc)(DO), (0, SO.Nc)(DO), (0, SO.Nc)(DO), (0, SO.Nc)(DO), DO.readBits(1) && DO.readBits(1) && yO(DO), DO.skipBits(1), DO.skipBits(1), DO.readBits(1) && (DO.skipBits(4), DO.skipBits(4), (0, SO.Nc)(DO), (0, SO.Nc)(DO), DO.skipBits(1));
-              const UO = (0, SO.Nc)(DO);
-              if (iO(DO, UO), DO.readBits(1)) {
-                const OO = (0, SO.Nc)(DO);
-                for (let MO = 0; MO < OO; MO++)(0, SO.Nc)(DO), DO.skipBits(1)
+              const tU = (0, FU.zc)(jU),
+                HU = (0, FU.zc)(jU);
+              (0, FU.zc)(jU);
+              const DU = jU.readBits(1);
+              let RU = 0;
+              for (let UU = DU ? 0 : eU; UU <= eU; UU++)(0, FU.zc)(jU), RU = (0, FU.zc)(jU), (0, FU.zc)(jU);
+              (0, FU.zc)(jU), (0, FU.zc)(jU), (0, FU.zc)(jU), (0, FU.zc)(jU), (0, FU.zc)(jU), (0, FU.zc)(jU), jU.readBits(1) && jU.readBits(1) && EU(jU), jU.skipBits(1), jU.skipBits(1), jU.readBits(1) && (jU.skipBits(4), jU.skipBits(4), (0, FU.zc)(jU), (0, FU.zc)(jU), jU.skipBits(1));
+              const LU = (0, FU.zc)(jU);
+              if (BU(jU, LU), jU.readBits(1)) {
+                const UU = (0, FU.zc)(jU);
+                for (let eU = 0; eU < UU; eU++)(0, FU.zc)(jU), jU.skipBits(1)
               }
-              DO.skipBits(1), DO.skipBits(1);
-              let sO = 2,
-                AO = 2,
-                RO = 2,
-                jO = 0,
-                YO = 0,
-                fO = {
+              jU.skipBits(1), jU.skipBits(1);
+              let SU = 2,
+                cU = 2,
+                NU = 2,
+                XU = 0,
+                ZU = 0,
+                YU = {
                   num: 1,
                   den: 1
                 };
-              if (DO.readBits(1)) {
-                const OO = WO(DO, MO);
-                fO = OO.pixelAspectRatio, sO = OO.colourPrimaries, AO = OO.transferCharacteristics, RO = OO.matrixCoefficients, jO = OO.fullRangeFlag, YO = OO.minSpatialSegmentationIdc
+              if (jU.readBits(1)) {
+                const UU = rU(jU, eU);
+                YU = UU.pixelAspectRatio, SU = UU.colourPrimaries, cU = UU.transferCharacteristics, NU = UU.matrixCoefficients, XU = UU.fullRangeFlag, ZU = UU.minSpatialSegmentationIdc
               }
               return {
-                displayWidth: XO,
-                displayHeight: pO,
-                pixelAspectRatio: fO,
-                colourPrimaries: sO,
-                transferCharacteristics: AO,
-                matrixCoefficients: RO,
-                fullRangeFlag: jO,
-                maxDecFrameBuffering: KO + 1,
-                spsMaxSubLayersMinus1: MO,
-                spsTemporalIdNestingFlag: TO,
-                generalProfileSpace: HO,
-                generalTierFlag: IO,
-                generalProfileIdc: uO,
-                generalProfileCompatibilityFlags: kO,
-                generalConstraintIndicatorFlags: aO,
-                generalLevelIdc: LO,
-                chromaFormatIdc: gO,
-                bitDepthLumaMinus8: wO,
-                bitDepthChromaMinus8: CO,
-                minSpatialSegmentationIdc: YO
+                displayWidth: zU,
+                displayHeight: fU,
+                pixelAspectRatio: YU,
+                colourPrimaries: SU,
+                transferCharacteristics: cU,
+                matrixCoefficients: NU,
+                fullRangeFlag: XU,
+                maxDecFrameBuffering: RU + 1,
+                spsMaxSubLayersMinus1: eU,
+                spsTemporalIdNestingFlag: nU,
+                generalProfileSpace: OU,
+                generalTierFlag: pU,
+                generalProfileIdc: KU,
+                generalProfileCompatibilityFlags: TU,
+                generalConstraintIndicatorFlags: wU,
+                generalLevelIdc: uU,
+                chromaFormatIdc: AU,
+                bitDepthLumaMinus8: tU,
+                bitDepthChromaMinus8: HU,
+                minSpatialSegmentationIdc: ZU
               }
-            } catch (DO) {
-              return HO.d._error("Error parsing HEVC SPS:", DO), null
+            } catch (jU) {
+              return OU.b._error("Error parsing HEVC SPS:", jU), null
             }
-          })(MO[0]);
-          if (!uO) return null;
-          let kO = 0;
-          if (TO.length > 0) {
-            const OO = TO[0],
-              DO = new QO.c(PO(OO));
-            DO.skipBits(16), (0, SO.Nc)(DO), (0, SO.Nc)(DO), DO.skipBits(1), DO.skipBits(1), DO.skipBits(3), DO.skipBits(1), DO.skipBits(1), (0, SO.Nc)(DO), (0, SO.Nc)(DO), (0, SO.Pc)(DO), DO.skipBits(1), DO.skipBits(1), DO.readBits(1) && (0, SO.Nc)(DO), (0, SO.Pc)(DO), (0, SO.Pc)(DO), DO.skipBits(1), DO.skipBits(1), DO.skipBits(1), DO.skipBits(1);
-            const MO = DO.readBits(1),
-              HO = DO.readBits(1);
-            kO = MO || HO ? MO && !HO ? 2 : !MO && HO ? 3 : 0 : 0
+          })(eU[0]);
+          if (!KU) return null;
+          let TU = 0;
+          if (nU.length > 0) {
+            const UU = nU[0],
+              jU = new qU.d(WU(UU));
+            jU.skipBits(16), (0, FU.zc)(jU), (0, FU.zc)(jU), jU.skipBits(1), jU.skipBits(1), jU.skipBits(3), jU.skipBits(1), jU.skipBits(1), (0, FU.zc)(jU), (0, FU.zc)(jU), (0, FU.Bc)(jU), jU.skipBits(1), jU.skipBits(1), jU.readBits(1) && (0, FU.zc)(jU), (0, FU.Bc)(jU), (0, FU.Bc)(jU), jU.skipBits(1), jU.skipBits(1), jU.skipBits(1), jU.skipBits(1);
+            const eU = jU.readBits(1),
+              OU = jU.readBits(1);
+            TU = eU || OU ? eU && !OU ? 2 : !eU && OU ? 3 : 0 : 0
           }
-          const LO = [...DO.length ? [{
+          const uU = [...jU.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: aO.VPS_NUT,
-            nalUnits: DO
-          }] : [], ...MO.length ? [{
+            nalUnitType: wU.VPS_NUT,
+            nalUnits: jU
+          }] : [], ...eU.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: aO.SPS_NUT,
-            nalUnits: MO
-          }] : [], ...TO.length ? [{
+            nalUnitType: wU.SPS_NUT,
+            nalUnits: eU
+          }] : [], ...nU.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: aO.PPS_NUT,
-            nalUnits: TO
-          }] : [], ...IO.length ? [{
+            nalUnitType: wU.PPS_NUT,
+            nalUnits: nU
+          }] : [], ...pU.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: RO(IO[0][0]),
-            nalUnits: IO
+            nalUnitType: NU(pU[0][0]),
+            nalUnits: pU
           }] : []];
           return {
             configurationVersion: 1,
-            generalProfileSpace: uO.generalProfileSpace,
-            generalTierFlag: uO.generalTierFlag,
-            generalProfileIdc: uO.generalProfileIdc,
-            generalProfileCompatibilityFlags: uO.generalProfileCompatibilityFlags,
-            generalConstraintIndicatorFlags: uO.generalConstraintIndicatorFlags,
-            generalLevelIdc: uO.generalLevelIdc,
-            minSpatialSegmentationIdc: uO.minSpatialSegmentationIdc,
-            parallelismType: kO,
-            chromaFormatIdc: uO.chromaFormatIdc,
-            bitDepthLumaMinus8: uO.bitDepthLumaMinus8,
-            bitDepthChromaMinus8: uO.bitDepthChromaMinus8,
+            generalProfileSpace: KU.generalProfileSpace,
+            generalTierFlag: KU.generalTierFlag,
+            generalProfileIdc: KU.generalProfileIdc,
+            generalProfileCompatibilityFlags: KU.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: KU.generalConstraintIndicatorFlags,
+            generalLevelIdc: KU.generalLevelIdc,
+            minSpatialSegmentationIdc: KU.minSpatialSegmentationIdc,
+            parallelismType: TU,
+            chromaFormatIdc: KU.chromaFormatIdc,
+            bitDepthLumaMinus8: KU.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: KU.bitDepthChromaMinus8,
             avgFrameRate: 0,
             constantFrameRate: 0,
-            numTemporalLayers: uO.spsMaxSubLayersMinus1 + 1,
-            temporalIdNested: uO.spsTemporalIdNestingFlag,
+            numTemporalLayers: KU.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: KU.spsTemporalIdNestingFlag,
             lengthSizeMinusOne: 3,
-            arrays: LO
+            arrays: uU
           }
-        } catch (DO) {
-          return HO.d._error("Error building HEVC Decoder Configuration Record:", DO), null
+        } catch (jU) {
+          return OU.b._error("Error building HEVC Decoder Configuration Record:", jU), null
         }
       },
-      eO = (OO, DO) => {
-        const MO = OO.readBits(2),
-          TO = OO.readBits(1),
-          SO = OO.readBits(5);
-        let HO = 0;
-        for (let QO = 0; QO < 32; QO++) HO = HO << 1 | OO.readBits(1);
-        const IO = new Uint8Array(6);
-        for (let QO = 0; QO < 6; QO++) IO[QO] = OO.readBits(8);
-        const uO = OO.readBits(8),
-          kO = [],
-          aO = [];
-        for (let QO = 0; QO < DO; QO++) kO.push(OO.readBits(1)), aO.push(OO.readBits(1));
-        if (DO > 0)
-          for (let QO = DO; QO < 8; QO++) OO.skipBits(2);
-        for (let QO = 0; QO < DO; QO++) kO[QO] && OO.skipBits(88), aO[QO] && OO.skipBits(8);
+      oU = (UU, jU) => {
+        const eU = UU.readBits(2),
+          nU = UU.readBits(1),
+          FU = UU.readBits(5);
+        let OU = 0;
+        for (let qU = 0; qU < 32; qU++) OU = OU << 1 | UU.readBits(1);
+        const pU = new Uint8Array(6);
+        for (let qU = 0; qU < 6; qU++) pU[qU] = UU.readBits(8);
+        const KU = UU.readBits(8),
+          TU = [],
+          wU = [];
+        for (let qU = 0; qU < jU; qU++) TU.push(UU.readBits(1)), wU.push(UU.readBits(1));
+        if (jU > 0)
+          for (let qU = jU; qU < 8; qU++) UU.skipBits(2);
+        for (let qU = 0; qU < jU; qU++) TU[qU] && UU.skipBits(88), wU[qU] && UU.skipBits(8);
         return {
-          general_profile_space: MO,
-          general_tier_flag: TO,
-          general_profile_idc: SO,
-          general_profile_compatibility_flags: HO,
-          general_constraint_indicator_flags: IO,
-          general_level_idc: uO
+          general_profile_space: eU,
+          general_tier_flag: nU,
+          general_profile_idc: FU,
+          general_profile_compatibility_flags: OU,
+          general_constraint_indicator_flags: pU,
+          general_level_idc: KU
         }
       },
-      yO = OO => {
-        for (let DO = 0; DO < 4; DO++)
-          for (let MO = 0; MO < (3 === DO ? 2 : 6); MO++) {
-            if (OO.readBits(1)) {
-              const MO = Math.min(64, 1 << 4 + (DO << 1));
-              DO > 1 && (0, SO.Pc)(OO);
-              for (let DO = 0; DO < MO; DO++)(0, SO.Pc)(OO)
-            } else(0, SO.Nc)(OO)
+      EU = UU => {
+        for (let jU = 0; jU < 4; jU++)
+          for (let eU = 0; eU < (3 === jU ? 2 : 6); eU++) {
+            if (UU.readBits(1)) {
+              const eU = Math.min(64, 1 << 4 + (jU << 1));
+              jU > 1 && (0, FU.Bc)(UU);
+              for (let jU = 0; jU < eU; jU++)(0, FU.Bc)(UU)
+            } else(0, FU.zc)(UU)
           }
       },
-      iO = (OO, DO) => {
-        const MO = [];
-        for (let TO = 0; TO < DO; TO++) MO[TO] = YO(OO, TO, DO, MO)
+      BU = (UU, jU) => {
+        const eU = [];
+        for (let nU = 0; nU < jU; nU++) eU[nU] = ZU(UU, nU, jU, eU)
       },
-      YO = (OO, DO, MO, TO) => {
-        let HO = 0,
-          IO = 0,
-          uO = 0;
-        if (0 !== DO && (IO = OO.readBits(1)), IO) {
-          if (DO === MO) {
-            uO = DO - ((0, SO.Nc)(OO) + 1)
-          } else uO = DO - 1;
-          OO.readBits(1), (0, SO.Nc)(OO);
-          const IO = TO[uO] ?? 0;
-          for (let DO = 0; DO <= IO; DO++) {
-            OO.readBits(1) || OO.readBits(1)
+      ZU = (UU, jU, eU, nU) => {
+        let OU = 0,
+          pU = 0,
+          KU = 0;
+        if (0 !== jU && (pU = UU.readBits(1)), pU) {
+          if (jU === eU) {
+            KU = jU - ((0, FU.zc)(UU) + 1)
+          } else KU = jU - 1;
+          UU.readBits(1), (0, FU.zc)(UU);
+          const pU = nU[KU] ?? 0;
+          for (let jU = 0; jU <= pU; jU++) {
+            UU.readBits(1) || UU.readBits(1)
           }
-          HO = TO[uO]
+          OU = nU[KU]
         } else {
-          const DO = (0, SO.Nc)(OO),
-            MO = (0, SO.Nc)(OO);
-          for (let TO = 0; TO < DO; TO++)(0, SO.Nc)(OO), OO.readBits(1);
-          for (let TO = 0; TO < MO; TO++)(0, SO.Nc)(OO), OO.readBits(1);
-          HO = DO + MO
+          const jU = (0, FU.zc)(UU),
+            eU = (0, FU.zc)(UU);
+          for (let nU = 0; nU < jU; nU++)(0, FU.zc)(UU), UU.readBits(1);
+          for (let nU = 0; nU < eU; nU++)(0, FU.zc)(UU), UU.readBits(1);
+          OU = jU + eU
         }
-        return HO
+        return OU
       },
-      WO = (OO, DO) => {
-        let MO = 2,
-          TO = 2,
-          HO = 2,
-          IO = 0,
-          uO = 0,
-          kO = {
+      rU = (UU, jU) => {
+        let eU = 2,
+          nU = 2,
+          OU = 2,
+          pU = 0,
+          KU = 0,
+          TU = {
             num: 1,
             den: 1
           };
-        if (OO.readBits(1)) {
-          const DO = OO.readBits(8);
-          if (255 === DO) kO = {
-            num: OO.readBits(16),
-            den: OO.readBits(16)
+        if (UU.readBits(1)) {
+          const jU = UU.readBits(8);
+          if (255 === jU) TU = {
+            num: UU.readBits(16),
+            den: UU.readBits(16)
           };
           else {
-            const OO = KO[DO];
-            OO && (kO = OO)
+            const UU = RU[jU];
+            UU && (TU = UU)
           }
         }
-        return OO.readBits(1) && OO.readBits(1), OO.readBits(1) && (OO.readBits(3), IO = OO.readBits(1), OO.readBits(1) && (MO = OO.readBits(8), TO = OO.readBits(8), HO = OO.readBits(8))), OO.readBits(1) && ((0, SO.Nc)(OO), (0, SO.Nc)(OO)), OO.readBits(1), OO.readBits(1), OO.readBits(1), OO.readBits(1) && ((0, SO.Nc)(OO), (0, SO.Nc)(OO), (0, SO.Nc)(OO), (0, SO.Nc)(OO)), OO.readBits(1) && (OO.readBits(32), OO.readBits(32), OO.readBits(1) && (0, SO.Nc)(OO), OO.readBits(1) && fO(OO, !0, DO)), OO.readBits(1) && (OO.readBits(1), OO.readBits(1), OO.readBits(1), uO = (0, SO.Nc)(OO), (0, SO.Nc)(OO), (0, SO.Nc)(OO), (0, SO.Nc)(OO), (0, SO.Nc)(OO)), {
-          pixelAspectRatio: kO,
-          colourPrimaries: MO,
-          transferCharacteristics: TO,
-          matrixCoefficients: HO,
-          fullRangeFlag: IO,
-          minSpatialSegmentationIdc: uO
+        return UU.readBits(1) && UU.readBits(1), UU.readBits(1) && (UU.readBits(3), pU = UU.readBits(1), UU.readBits(1) && (eU = UU.readBits(8), nU = UU.readBits(8), OU = UU.readBits(8))), UU.readBits(1) && ((0, FU.zc)(UU), (0, FU.zc)(UU)), UU.readBits(1), UU.readBits(1), UU.readBits(1), UU.readBits(1) && ((0, FU.zc)(UU), (0, FU.zc)(UU), (0, FU.zc)(UU), (0, FU.zc)(UU)), UU.readBits(1) && (UU.readBits(32), UU.readBits(32), UU.readBits(1) && (0, FU.zc)(UU), UU.readBits(1) && YU(UU, !0, jU)), UU.readBits(1) && (UU.readBits(1), UU.readBits(1), UU.readBits(1), KU = (0, FU.zc)(UU), (0, FU.zc)(UU), (0, FU.zc)(UU), (0, FU.zc)(UU), (0, FU.zc)(UU)), {
+          pixelAspectRatio: TU,
+          colourPrimaries: eU,
+          transferCharacteristics: nU,
+          matrixCoefficients: OU,
+          fullRangeFlag: pU,
+          minSpatialSegmentationIdc: KU
         }
       },
-      fO = (OO, DO, MO) => {
-        let TO = !1,
-          HO = !1,
-          IO = !1;
-        DO && (TO = 1 === OO.readBits(1), HO = 1 === OO.readBits(1), (TO || HO) && (IO = 1 === OO.readBits(1), IO && (OO.readBits(8), OO.readBits(5), OO.readBits(1), OO.readBits(5)), OO.readBits(4), OO.readBits(4), IO && OO.readBits(4), OO.readBits(5), OO.readBits(5), OO.readBits(5)));
-        for (let uO = 0; uO <= MO; uO++) {
-          let DO = !0;
-          1 === OO.readBits(1) || (DO = 1 === OO.readBits(1));
-          let MO = !1;
-          DO ? (0, SO.Nc)(OO) : MO = 1 === OO.readBits(1);
-          let uO = 1;
-          if (!MO) {
-            uO = (0, SO.Nc)(OO) + 1
+      YU = (UU, jU, eU) => {
+        let nU = !1,
+          OU = !1,
+          pU = !1;
+        jU && (nU = 1 === UU.readBits(1), OU = 1 === UU.readBits(1), (nU || OU) && (pU = 1 === UU.readBits(1), pU && (UU.readBits(8), UU.readBits(5), UU.readBits(1), UU.readBits(5)), UU.readBits(4), UU.readBits(4), pU && UU.readBits(4), UU.readBits(5), UU.readBits(5), UU.readBits(5)));
+        for (let KU = 0; KU <= eU; KU++) {
+          let jU = !0;
+          1 === UU.readBits(1) || (jU = 1 === UU.readBits(1));
+          let eU = !1;
+          jU ? (0, FU.zc)(UU) : eU = 1 === UU.readBits(1);
+          let KU = 1;
+          if (!eU) {
+            KU = (0, FU.zc)(UU) + 1
           }
-          TO && NO(OO, uO, IO), HO && NO(OO, uO, IO)
+          nU && IU(UU, KU, pU), OU && IU(UU, KU, pU)
         }
       },
-      NO = (OO, DO, MO) => {
-        for (let TO = 0; TO < DO; TO++)(0, SO.Nc)(OO), (0, SO.Nc)(OO), MO && ((0, SO.Nc)(OO), (0, SO.Nc)(OO)), OO.readBits(1)
+      IU = (UU, jU, eU) => {
+        for (let nU = 0; nU < jU; nU++)(0, FU.zc)(UU), (0, FU.zc)(UU), eU && ((0, FU.zc)(UU), (0, FU.zc)(UU)), UU.readBits(1)
       },
-      lO = OO => {
-        const DO = [];
-        DO.push(OO.configurationVersion), DO.push((3 & OO.generalProfileSpace) << 6 | (1 & OO.generalTierFlag) << 5 | 31 & OO.generalProfileIdc), DO.push(OO.generalProfileCompatibilityFlags >>> 24 & 255), DO.push(OO.generalProfileCompatibilityFlags >>> 16 & 255), DO.push(OO.generalProfileCompatibilityFlags >>> 8 & 255), DO.push(255 & OO.generalProfileCompatibilityFlags), DO.push(...OO.generalConstraintIndicatorFlags), DO.push(255 & OO.generalLevelIdc), DO.push(240 | OO.minSpatialSegmentationIdc >> 8 & 15), DO.push(255 & OO.minSpatialSegmentationIdc), DO.push(252 | 3 & OO.parallelismType), DO.push(252 | 3 & OO.chromaFormatIdc), DO.push(248 | 7 & OO.bitDepthLumaMinus8), DO.push(248 | 7 & OO.bitDepthChromaMinus8), DO.push(OO.avgFrameRate >> 8 & 255), DO.push(255 & OO.avgFrameRate), DO.push((3 & OO.constantFrameRate) << 6 | (7 & OO.numTemporalLayers) << 3 | (1 & OO.temporalIdNested) << 2 | 3 & OO.lengthSizeMinusOne), DO.push(255 & OO.arrays.length);
-        for (const MO of OO.arrays) {
-          DO.push((1 & MO.arrayCompleteness) << 7 | 63 & MO.nalUnitType), DO.push(MO.nalUnits.length >> 8 & 255), DO.push(255 & MO.nalUnits.length);
-          for (const OO of MO.nalUnits) {
-            DO.push(OO.length >> 8 & 255), DO.push(255 & OO.length);
-            for (let MO = 0; MO < OO.length; MO++) DO.push(OO[MO])
+      GU = UU => {
+        const jU = [];
+        jU.push(UU.configurationVersion), jU.push((3 & UU.generalProfileSpace) << 6 | (1 & UU.generalTierFlag) << 5 | 31 & UU.generalProfileIdc), jU.push(UU.generalProfileCompatibilityFlags >>> 24 & 255), jU.push(UU.generalProfileCompatibilityFlags >>> 16 & 255), jU.push(UU.generalProfileCompatibilityFlags >>> 8 & 255), jU.push(255 & UU.generalProfileCompatibilityFlags), jU.push(...UU.generalConstraintIndicatorFlags), jU.push(255 & UU.generalLevelIdc), jU.push(240 | UU.minSpatialSegmentationIdc >> 8 & 15), jU.push(255 & UU.minSpatialSegmentationIdc), jU.push(252 | 3 & UU.parallelismType), jU.push(252 | 3 & UU.chromaFormatIdc), jU.push(248 | 7 & UU.bitDepthLumaMinus8), jU.push(248 | 7 & UU.bitDepthChromaMinus8), jU.push(UU.avgFrameRate >> 8 & 255), jU.push(255 & UU.avgFrameRate), jU.push((3 & UU.constantFrameRate) << 6 | (7 & UU.numTemporalLayers) << 3 | (1 & UU.temporalIdNested) << 2 | 3 & UU.lengthSizeMinusOne), jU.push(255 & UU.arrays.length);
+        for (const eU of UU.arrays) {
+          jU.push((1 & eU.arrayCompleteness) << 7 | 63 & eU.nalUnitType), jU.push(eU.nalUnits.length >> 8 & 255), jU.push(255 & eU.nalUnits.length);
+          for (const UU of eU.nalUnits) {
+            jU.push(UU.length >> 8 & 255), jU.push(255 & UU.length);
+            for (let eU = 0; eU < UU.length; eU++) jU.push(UU[eU])
           }
         }
-        return new Uint8Array(DO)
+        return new Uint8Array(jU)
       },
-      dO = OO => {
+      hU = UU => {
         try {
-          const DO = (0, SO.Ad)(OO);
-          let MO = 0;
-          const TO = DO.getUint8(MO++),
-            HO = DO.getUint8(MO++),
-            IO = HO >> 6 & 3,
-            uO = HO >> 5 & 1,
-            kO = 31 & HO,
-            aO = DO.getUint32(MO, !1);
-          MO += 4;
-          const QO = OO.subarray(MO, MO + 6);
-          MO += 6;
-          const LO = DO.getUint8(MO++),
-            gO = (15 & DO.getUint8(MO++)) << 8 | DO.getUint8(MO++),
-            zO = 3 & DO.getUint8(MO++),
-            EO = 3 & DO.getUint8(MO++),
-            PO = 7 & DO.getUint8(MO++),
-            xO = 7 & DO.getUint8(MO++),
-            XO = DO.getUint16(MO, !1);
-          MO += 2;
-          const pO = DO.getUint8(MO++),
-            wO = pO >> 6 & 3,
-            CO = pO >> 3 & 7,
-            ZO = pO >> 2 & 1,
-            KO = 3 & pO,
-            UO = DO.getUint8(MO++),
-            sO = [];
-          for (let SO = 0; SO < UO; SO++) {
-            const TO = DO.getUint8(MO++),
-              SO = TO >> 7 & 1,
-              HO = 63 & TO,
-              IO = DO.getUint16(MO, !1);
-            MO += 2;
-            const uO = [];
-            for (let kO = 0; kO < IO; kO++) {
-              const TO = DO.getUint16(MO, !1);
-              MO += 2, uO.push(OO.subarray(MO, MO + TO)), MO += TO
+          const jU = (0, FU.ld)(UU);
+          let eU = 0;
+          const nU = jU.getUint8(eU++),
+            OU = jU.getUint8(eU++),
+            pU = OU >> 6 & 3,
+            KU = OU >> 5 & 1,
+            TU = 31 & OU,
+            wU = jU.getUint32(eU, !1);
+          eU += 4;
+          const qU = UU.subarray(eU, eU + 6);
+          eU += 6;
+          const uU = jU.getUint8(eU++),
+            AU = (15 & jU.getUint8(eU++)) << 8 | jU.getUint8(eU++),
+            lU = 3 & jU.getUint8(eU++),
+            JU = 3 & jU.getUint8(eU++),
+            WU = 7 & jU.getUint8(eU++),
+            aU = 7 & jU.getUint8(eU++),
+            zU = jU.getUint16(eU, !1);
+          eU += 2;
+          const fU = jU.getUint8(eU++),
+            tU = fU >> 6 & 3,
+            HU = fU >> 3 & 7,
+            DU = fU >> 2 & 1,
+            RU = 3 & fU,
+            LU = jU.getUint8(eU++),
+            SU = [];
+          for (let FU = 0; FU < LU; FU++) {
+            const nU = jU.getUint8(eU++),
+              FU = nU >> 7 & 1,
+              OU = 63 & nU,
+              pU = jU.getUint16(eU, !1);
+            eU += 2;
+            const KU = [];
+            for (let TU = 0; TU < pU; TU++) {
+              const nU = jU.getUint16(eU, !1);
+              eU += 2, KU.push(UU.subarray(eU, eU + nU)), eU += nU
             }
-            sO.push({
-              arrayCompleteness: SO,
-              nalUnitType: HO,
-              nalUnits: uO
+            SU.push({
+              arrayCompleteness: FU,
+              nalUnitType: OU,
+              nalUnits: KU
             })
           }
           return {
-            configurationVersion: TO,
-            generalProfileSpace: IO,
-            generalTierFlag: uO,
-            generalProfileIdc: kO,
-            generalProfileCompatibilityFlags: aO,
-            generalConstraintIndicatorFlags: QO,
-            generalLevelIdc: LO,
-            minSpatialSegmentationIdc: gO,
-            parallelismType: zO,
-            chromaFormatIdc: EO,
-            bitDepthLumaMinus8: PO,
-            bitDepthChromaMinus8: xO,
-            avgFrameRate: XO,
-            constantFrameRate: wO,
-            numTemporalLayers: CO,
-            temporalIdNested: ZO,
-            lengthSizeMinusOne: KO,
-            arrays: sO
+            configurationVersion: nU,
+            generalProfileSpace: pU,
+            generalTierFlag: KU,
+            generalProfileIdc: TU,
+            generalProfileCompatibilityFlags: wU,
+            generalConstraintIndicatorFlags: qU,
+            generalLevelIdc: uU,
+            minSpatialSegmentationIdc: AU,
+            parallelismType: lU,
+            chromaFormatIdc: JU,
+            bitDepthLumaMinus8: WU,
+            bitDepthChromaMinus8: aU,
+            avgFrameRate: zU,
+            constantFrameRate: tU,
+            numTemporalLayers: HU,
+            temporalIdNested: DU,
+            lengthSizeMinusOne: RU,
+            arrays: SU
           }
-        } catch (DO) {
-          return HO.d._error("Error deserializing HEVC Decoder Configuration Record:", DO), null
+        } catch (jU) {
+          return OU.b._error("Error deserializing HEVC Decoder Configuration Record:", jU), null
         }
       };
-    var qO;
-    ! function(OO) {
-      OO[OO.audAllowed = 0] = "audAllowed", OO[OO.beforeFirstVcl = 1] = "beforeFirstVcl", OO[OO.afterFirstVcl = 2] = "afterFirstVcl", OO[OO.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", OO[OO.noMoreDataAllowed = 4] = "noMoreDataAllowed"
-    }(qO || (qO = {}));
-    const hO = {
+    var VU;
+    ! function(UU) {
+      UU[UU.audAllowed = 0] = "audAllowed", UU[UU.beforeFirstVcl = 1] = "beforeFirstVcl", UU[UU.afterFirstVcl = 2] = "afterFirstVcl", UU[UU.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", UU[UU.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(VU || (VU = {}));
+    const yU = {
         1: {
           colourPrimaries: 5,
           transferCharacteristics: 6,
@@ -1167,648 +1167,648 @@ export const modules = {
           matrixCoefficients: 0
         }
       },
-      rO = OO => {
-        const DO = new QO.c(OO);
-        if (2 !== DO.readBits(2)) return null;
-        const MO = DO.readBits(1),
-          HO = (DO.readBits(1) << 1) + MO;
-        3 === HO && DO.skipBits(1);
-        if (1 === DO.readBits(1)) return null;
-        if (0 !== DO.readBits(1)) return null;
-        DO.skipBits(2);
-        if (4817730 !== DO.readBits(24)) return null;
-        let IO = 8;
-        if (HO >= 2) {
-          IO = DO.readBits(1) ? 12 : 10
+      iU = UU => {
+        const jU = new qU.d(UU);
+        if (2 !== jU.readBits(2)) return null;
+        const eU = jU.readBits(1),
+          OU = (jU.readBits(1) << 1) + eU;
+        3 === OU && jU.skipBits(1);
+        if (1 === jU.readBits(1)) return null;
+        if (0 !== jU.readBits(1)) return null;
+        jU.skipBits(2);
+        if (4817730 !== jU.readBits(24)) return null;
+        let pU = 8;
+        if (OU >= 2) {
+          pU = jU.readBits(1) ? 12 : 10
         }
-        const uO = DO.readBits(3);
-        let kO = 0,
-          aO = 0;
-        if (7 !== uO) {
-          if (aO = DO.readBits(1), 1 === HO || 3 === HO) {
-            const OO = DO.readBits(1),
-              MO = DO.readBits(1);
-            kO = OO || MO ? OO && !MO ? 2 : 1 : 3, DO.skipBits(1)
-          } else kO = 1
-        } else kO = 3, aO = 1;
-        const LO = (DO.readBits(16) + 1) * (DO.readBits(16) + 1);
-        let gO = (0, SO.qc)(TO.p).level;
-        for (const SO of TO.p)
-          if (LO <= SO.maxPictureSize) {
-            gO = SO.level;
+        const KU = jU.readBits(3);
+        let TU = 0,
+          wU = 0;
+        if (7 !== KU) {
+          if (wU = jU.readBits(1), 1 === OU || 3 === OU) {
+            const UU = jU.readBits(1),
+              eU = jU.readBits(1);
+            TU = UU || eU ? UU && !eU ? 2 : 1 : 3, jU.skipBits(1)
+          } else TU = 1
+        } else TU = 3, wU = 1;
+        const uU = (jU.readBits(16) + 1) * (jU.readBits(16) + 1);
+        let AU = (0, FU.cc)(nU.w).level;
+        for (const FU of nU.w)
+          if (uU <= FU.maxPictureSize) {
+            AU = FU.level;
             break
-          } const zO = hO[uO];
+          } const lU = yU[KU];
         return {
-          profile: HO,
-          level: gO,
-          bitDepth: IO,
-          chromaSubsampling: kO,
-          videoFullRangeFlag: aO,
-          colourPrimaries: zO?.colourPrimaries ?? 2,
-          transferCharacteristics: zO?.transferCharacteristics ?? 2,
-          matrixCoefficients: zO?.matrixCoefficients ?? 2
+          profile: OU,
+          level: AU,
+          bitDepth: pU,
+          chromaSubsampling: TU,
+          videoFullRangeFlag: wU,
+          colourPrimaries: lU?.colourPrimaries ?? 2,
+          transferCharacteristics: lU?.transferCharacteristics ?? 2,
+          matrixCoefficients: lU?.matrixCoefficients ?? 2
         }
       },
-      cO = function*(OO) {
-        const DO = new QO.c(OO),
-          MO = () => {
-            let OO = 0;
-            for (let MO = 0; MO < 8; MO++) {
-              const TO = DO.readAlignedByte();
-              if (OO += (127 & TO) * 2 ** (7 * MO), !(128 & TO)) break;
-              if (7 === MO && 128 & TO) return null
+      gU = function*(UU) {
+        const jU = new qU.d(UU),
+          eU = () => {
+            let UU = 0;
+            for (let eU = 0; eU < 8; eU++) {
+              const nU = jU.readAlignedByte();
+              if (UU += (127 & nU) * 2 ** (7 * eU), !(128 & nU)) break;
+              if (7 === eU && 128 & nU) return null
             }
-            return OO > 2 ** 32 - 1 ? null : OO
+            return UU > 2 ** 32 - 1 ? null : UU
           };
-        for (; DO.getBitsLeft() >= 8;) {
-          DO.skipBits(1);
-          const TO = DO.readBits(4),
-            HO = DO.readBits(1),
-            IO = DO.readBits(1);
-          let uO;
-          if (DO.skipBits(1), HO && DO.skipBits(8), IO) {
-            const OO = MO();
-            if (null === OO) return;
-            uO = OO
-          } else uO = Math.floor(DO.getBitsLeft() / 8);
-          (0, SO.Q)(DO.pos % 8 === 0), yield {
-            type: TO,
-            data: OO.subarray(DO.pos / 8, DO.pos / 8 + uO)
-          }, DO.skipBits(8 * uO)
+        for (; jU.getBitsLeft() >= 8;) {
+          jU.skipBits(1);
+          const nU = jU.readBits(4),
+            OU = jU.readBits(1),
+            pU = jU.readBits(1);
+          let KU;
+          if (jU.skipBits(1), OU && jU.skipBits(8), pU) {
+            const UU = eU();
+            if (null === UU) return;
+            KU = UU
+          } else KU = Math.floor(jU.getBitsLeft() / 8);
+          (0, FU.L)(jU.pos % 8 === 0), yield {
+            type: nU,
+            data: UU.subarray(jU.pos / 8, jU.pos / 8 + KU)
+          }, jU.skipBits(8 * KU)
         }
       },
-      JO = OO => {
+      QU = UU => {
         for (const {
-            type: DO,
-            data: MO
+            type: jU,
+            data: eU
           }
-          of cO(OO)) {
-          if (1 !== DO) continue;
-          const OO = new QO.c(MO),
-            TO = OO.readBits(3),
-            SO = (OO.readBits(1), OO.readBits(1));
-          let HO = 0,
-            IO = 0,
-            uO = 0;
-          if (SO) HO = OO.readBits(5);
+          of gU(UU)) {
+          if (1 !== jU) continue;
+          const UU = new qU.d(eU),
+            nU = UU.readBits(3),
+            FU = (UU.readBits(1), UU.readBits(1));
+          let OU = 0,
+            pU = 0,
+            KU = 0;
+          if (FU) OU = UU.readBits(5);
           else {
-            let DO = 0;
-            if (OO.readBits(1)) {
-              OO.skipBits(32), OO.skipBits(32);
-              if (OO.readBits(1)) {
-                let DO = 0;
-                for (; DO < 32 && !OO.readBits(1);) DO++;
-                DO < 32 && OO.skipBits(DO)
+            let jU = 0;
+            if (UU.readBits(1)) {
+              UU.skipBits(32), UU.skipBits(32);
+              if (UU.readBits(1)) {
+                let jU = 0;
+                for (; jU < 32 && !UU.readBits(1);) jU++;
+                jU < 32 && UU.skipBits(jU)
               }
-              DO = OO.readBits(1), DO && (uO = OO.readBits(5), OO.skipBits(32), OO.skipBits(5), OO.skipBits(5))
+              jU = UU.readBits(1), jU && (KU = UU.readBits(5), UU.skipBits(32), UU.skipBits(5), UU.skipBits(5))
             }
-            const MO = OO.readBits(1),
-              TO = OO.readBits(5);
-            for (let SO = 0; SO <= TO; SO++) {
-              OO.skipBits(12);
-              const TO = OO.readBits(5);
-              if (0 === SO && (HO = TO), TO > 7) {
-                const DO = OO.readBits(1);
-                0 === SO && (IO = DO)
+            const eU = UU.readBits(1),
+              nU = UU.readBits(5);
+            for (let FU = 0; FU <= nU; FU++) {
+              UU.skipBits(12);
+              const nU = UU.readBits(5);
+              if (0 === FU && (OU = nU), nU > 7) {
+                const jU = UU.readBits(1);
+                0 === FU && (pU = jU)
               }
-              if (DO) {
-                if (OO.readBits(1)) {
-                  const DO = uO + 1;
-                  OO.skipBits(DO), OO.skipBits(DO), OO.skipBits(1)
+              if (jU) {
+                if (UU.readBits(1)) {
+                  const jU = KU + 1;
+                  UU.skipBits(jU), UU.skipBits(jU), UU.skipBits(1)
                 }
               }
-              if (MO) {
-                OO.readBits(1) && OO.skipBits(4)
+              if (eU) {
+                UU.readBits(1) && UU.skipBits(4)
               }
             }
           }
-          const kO = OO.readBits(4),
-            aO = OO.readBits(4),
-            LO = kO + 1;
-          OO.skipBits(LO);
-          const gO = aO + 1;
-          OO.skipBits(gO);
-          let zO = 0;
-          if (zO = SO ? 0 : OO.readBits(1), zO && (OO.skipBits(4), OO.skipBits(3)), OO.skipBits(1), OO.skipBits(1), OO.skipBits(1), !SO) {
-            OO.skipBits(1), OO.skipBits(1), OO.skipBits(1), OO.skipBits(1);
-            const DO = OO.readBits(1);
-            DO && (OO.skipBits(1), OO.skipBits(1));
-            let MO = 0;
-            if (MO = OO.readBits(1) ? 2 : OO.readBits(1), MO > 0) {
-              OO.readBits(1) || OO.skipBits(1)
+          const TU = UU.readBits(4),
+            wU = UU.readBits(4),
+            uU = TU + 1;
+          UU.skipBits(uU);
+          const AU = wU + 1;
+          UU.skipBits(AU);
+          let lU = 0;
+          if (lU = FU ? 0 : UU.readBits(1), lU && (UU.skipBits(4), UU.skipBits(3)), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), !FU) {
+            UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
+            const jU = UU.readBits(1);
+            jU && (UU.skipBits(1), UU.skipBits(1));
+            let eU = 0;
+            if (eU = UU.readBits(1) ? 2 : UU.readBits(1), eU > 0) {
+              UU.readBits(1) || UU.skipBits(1)
             }
-            DO && OO.skipBits(3)
+            jU && UU.skipBits(3)
           }
-          OO.skipBits(1), OO.skipBits(1), OO.skipBits(1);
-          const EO = OO.readBits(1);
-          let PO = 8;
-          if (2 === TO && EO) {
-            PO = OO.readBits(1) ? 12 : 10
-          } else TO <= 2 && (PO = EO ? 10 : 8);
-          let xO = 0;
-          1 !== TO && (xO = OO.readBits(1));
-          let XO = 2,
-            pO = 2,
-            wO = 2;
-          OO.readBits(1) && (XO = OO.readBits(8), pO = OO.readBits(8), wO = OO.readBits(8));
-          let CO = 0,
-            ZO = 1,
-            KO = 1,
-            UO = 0;
-          return xO ? CO = OO.readBits(1) : 1 === XO && 13 === pO && 0 === wO ? (CO = 1, ZO = 0, KO = 0) : (CO = OO.readBits(1), 0 === TO ? (ZO = 1, KO = 1) : 1 === TO ? (ZO = 0, KO = 0) : 12 === PO ? (ZO = OO.readBits(1), KO = ZO ? OO.readBits(1) : 0) : (ZO = 1, KO = 0), ZO && KO && (UO = OO.readBits(2))), {
-            profile: TO,
-            level: HO,
-            tier: IO,
-            bitDepth: PO,
-            monochrome: xO,
-            chromaSubsamplingX: ZO,
-            chromaSubsamplingY: KO,
-            chromaSamplePosition: UO,
-            videoFullRangeFlag: CO,
-            colourPrimaries: XO,
-            transferCharacteristics: pO,
-            matrixCoefficients: wO
+          UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
+          const JU = UU.readBits(1);
+          let WU = 8;
+          if (2 === nU && JU) {
+            WU = UU.readBits(1) ? 12 : 10
+          } else nU <= 2 && (WU = JU ? 10 : 8);
+          let aU = 0;
+          1 !== nU && (aU = UU.readBits(1));
+          let zU = 2,
+            fU = 2,
+            tU = 2;
+          UU.readBits(1) && (zU = UU.readBits(8), fU = UU.readBits(8), tU = UU.readBits(8));
+          let HU = 0,
+            DU = 1,
+            RU = 1,
+            LU = 0;
+          return aU ? HU = UU.readBits(1) : 1 === zU && 13 === fU && 0 === tU ? (HU = 1, DU = 0, RU = 0) : (HU = UU.readBits(1), 0 === nU ? (DU = 1, RU = 1) : 1 === nU ? (DU = 0, RU = 0) : 12 === WU ? (DU = UU.readBits(1), RU = DU ? UU.readBits(1) : 0) : (DU = 1, RU = 0), DU && RU && (LU = UU.readBits(2))), {
+            profile: nU,
+            level: OU,
+            tier: pU,
+            bitDepth: WU,
+            monochrome: aU,
+            chromaSubsamplingX: DU,
+            chromaSubsamplingY: RU,
+            chromaSamplePosition: LU,
+            videoFullRangeFlag: HU,
+            colourPrimaries: zU,
+            transferCharacteristics: fU,
+            matrixCoefficients: tU
           }
         }
         return null
       },
-      BO = OO => 2 !== OO.colourPrimaries || 2 !== OO.transferCharacteristics || 2 !== OO.matrixCoefficients,
-      mO = OO => {
-        const DO = (0, SO.Ad)(OO),
-          MO = DO.getUint8(9),
-          TO = DO.getUint16(10, !0),
-          HO = DO.getUint32(12, !0),
-          IO = DO.getInt16(16, !0),
-          uO = DO.getUint8(18);
-        let kO = null;
-        return uO && (kO = OO.subarray(19, 21 + MO)), {
-          outputChannelCount: MO,
-          preSkip: TO,
-          inputSampleRate: HO,
-          outputGain: IO,
-          channelMappingFamily: uO,
-          channelMappingTable: kO
+      CU = UU => 2 !== UU.colourPrimaries || 2 !== UU.transferCharacteristics || 2 !== UU.matrixCoefficients,
+      mU = UU => {
+        const jU = (0, FU.ld)(UU),
+          eU = jU.getUint8(9),
+          nU = jU.getUint16(10, !0),
+          OU = jU.getUint32(12, !0),
+          pU = jU.getInt16(16, !0),
+          KU = jU.getUint8(18);
+        let TU = null;
+        return KU && (TU = UU.subarray(19, 21 + eU)), {
+          outputChannelCount: eU,
+          preSkip: nU,
+          inputSampleRate: OU,
+          outputGain: pU,
+          channelMappingFamily: KU,
+          channelMappingTable: TU
         }
       },
-      FO = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
-      tO = OO => {
-        const DO = OO[0] >> 3,
-          MO = 3 & OO[0];
-        let TO;
-        return TO = 0 === MO ? 1 : 1 === MO || 2 === MO ? 2 : 63 & OO[1], {
-          durationInSamples: FO[DO] * TO
+      kU = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      sU = UU => {
+        const jU = UU[0] >> 3,
+          eU = 3 & UU[0];
+        let nU;
+        return nU = 0 === eU ? 1 : 1 === eU || 2 === eU ? 2 : 63 & UU[1], {
+          durationInSamples: kU[jU] * nU
         }
       },
-      oO = OO => {
-        if (OO.length < 7) throw new Error("Setup header is too short.");
-        if (5 !== OO[0]) throw new Error("Wrong packet type in Setup header.");
-        if ("vorbis" !== String.fromCharCode(...OO.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
-        const DO = OO.length,
-          MO = new Uint8Array(DO);
-        for (let QO = 0; QO < DO; QO++) MO[QO] = OO[DO - 1 - QO];
-        const TO = new QO.c(MO);
-        let SO = 0;
-        for (; TO.getBitsLeft() > 97;)
-          if (1 === TO.readBits(1)) {
-            SO = TO.pos;
+      bU = UU => {
+        if (UU.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== UU[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...UU.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const jU = UU.length,
+          eU = new Uint8Array(jU);
+        for (let qU = 0; qU < jU; qU++) eU[qU] = UU[jU - 1 - qU];
+        const nU = new qU.d(eU);
+        let FU = 0;
+        for (; nU.getBitsLeft() > 97;)
+          if (1 === nU.readBits(1)) {
+            FU = nU.pos;
             break
-          } if (0 === SO) throw new Error("Invalid Setup header: framing bit not found.");
-        let HO = 0,
-          IO = !1,
-          uO = 0;
-        for (; TO.getBitsLeft() >= 97;) {
-          const OO = TO.pos,
-            DO = TO.readBits(8),
-            MO = TO.readBits(16),
-            SO = TO.readBits(16);
-          if (DO > 63 || 0 !== MO || 0 !== SO) {
-            TO.pos = OO;
+          } if (0 === FU) throw new Error("Invalid Setup header: framing bit not found.");
+        let OU = 0,
+          pU = !1,
+          KU = 0;
+        for (; nU.getBitsLeft() >= 97;) {
+          const UU = nU.pos,
+            jU = nU.readBits(8),
+            eU = nU.readBits(16),
+            FU = nU.readBits(16);
+          if (jU > 63 || 0 !== eU || 0 !== FU) {
+            nU.pos = UU;
             break
           }
-          if (TO.skipBits(1), HO++, HO > 64) break;
-          TO.clone().readBits(6) + 1 === HO && (IO = !0, uO = HO)
+          if (nU.skipBits(1), OU++, OU > 64) break;
+          nU.clone().readBits(6) + 1 === OU && (pU = !0, KU = OU)
         }
-        if (!IO) throw new Error("Invalid Setup header: mode header not found.");
-        if (uO > 63) throw new Error(`Unsupported mode count: ${uO}.`);
-        const kO = uO;
-        TO.pos = 0, TO.skipBits(SO);
-        const aO = Array(kO).fill(0);
-        for (let QO = kO - 1; QO >= 0; QO--) TO.skipBits(40), aO[QO] = TO.readBits(1);
+        if (!pU) throw new Error("Invalid Setup header: mode header not found.");
+        if (KU > 63) throw new Error(`Unsupported mode count: ${KU}.`);
+        const TU = KU;
+        nU.pos = 0, nU.skipBits(FU);
+        const wU = Array(TU).fill(0);
+        for (let qU = TU - 1; qU >= 0; qU--) nU.skipBits(40), wU[qU] = nU.readBits(1);
         return {
-          modeBlockflags: aO
+          modeBlockflags: wU
         }
       },
-      vO = (OO, DO, MO) => {
-        switch (OO) {
+      MU = (UU, jU, eU) => {
+        switch (UU) {
           case "avc":
-            for (const OO of ((OO, DO) => {
-                if (DO.description) {
-                  const MO = 3 & (0, SO.Bd)(DO.description)[4];
-                  return zO(OO, MO + 1)
+            for (const UU of ((UU, jU) => {
+                if (jU.description) {
+                  const eU = 3 & (0, FU.nd)(jU.description)[4];
+                  return lU(UU, eU + 1)
                 }
-                return gO(OO)
-              })(MO, DO)) {
-              const DO = MO[OO.offset],
-                TO = EO(DO);
-              if (TO >= kO.NON_IDR_SLICE && TO <= kO.SLICE_DPC) return "delta";
-              if (TO === kO.IDR) return "key";
-              if (TO === kO.SEI && !(0, SO.Gb)()) {
-                const DO = MO.subarray(OO.offset, OO.offset + OO.length),
-                  TO = PO(DO);
-                let HO = 1;
+                return AU(UU)
+              })(eU, jU)) {
+              const jU = eU[UU.offset],
+                nU = JU(jU);
+              if (nU >= TU.NON_IDR_SLICE && nU <= TU.SLICE_DPC) return "delta";
+              if (nU === TU.IDR) return "key";
+              if (nU === TU.SEI && !(0, FU.yb)()) {
+                const jU = eU.subarray(UU.offset, UU.offset + UU.length),
+                  nU = WU(jU);
+                let OU = 1;
                 do {
-                  let OO = 0;
+                  let UU = 0;
                   for (;;) {
-                    const DO = TO[HO++];
-                    if (void 0 === DO) break;
-                    if (OO += DO, DO < 255) break
+                    const jU = nU[OU++];
+                    if (void 0 === jU) break;
+                    if (UU += jU, jU < 255) break
                   }
-                  let DO = 0;
+                  let jU = 0;
                   for (;;) {
-                    const OO = TO[HO++];
-                    if (void 0 === OO) break;
-                    if (DO += OO, OO < 255) break
+                    const UU = nU[OU++];
+                    if (void 0 === UU) break;
+                    if (jU += UU, UU < 255) break
                   }
-                  if (OO === 6) {
-                    const OO = new QO.c(TO);
-                    OO.pos = 8 * HO;
-                    const DO = (0, SO.Nc)(OO),
-                      MO = OO.readBits(1);
-                    if (0 === DO && 1 === MO) return "key"
+                  if (UU === 6) {
+                    const UU = new qU.d(nU);
+                    UU.pos = 8 * OU;
+                    const jU = (0, FU.zc)(UU),
+                      eU = UU.readBits(1);
+                    if (0 === jU && 1 === eU) return "key"
                   }
-                  HO += DO
-                } while (HO < TO.length - 1)
+                  OU += jU
+                } while (OU < nU.length - 1)
               }
             }
             return "delta";
           case "hevc":
-            for (const OO of AO(MO, DO)) {
-              const DO = RO(MO[OO.offset]);
-              if (DO < aO.BLA_W_LP) return "delta";
-              if (DO <= aO.RSV_IRAP_VCL23) return "key"
+            for (const UU of cU(eU, jU)) {
+              const jU = NU(eU[UU.offset]);
+              if (jU < wU.BLA_W_LP) return "delta";
+              if (jU <= wU.RSV_IRAP_VCL23) return "key"
             }
             return "delta";
           case "vp8":
-            return 0 === (1 & MO[0]) ? "key" : "delta";
+            return 0 === (1 & eU[0]) ? "key" : "delta";
           case "vp9": {
-            const OO = new QO.c(MO);
-            if (2 !== OO.readBits(2)) return null;
-            const DO = OO.readBits(1);
-            3 === (OO.readBits(1) << 1) + DO && OO.skipBits(1);
-            if (OO.readBits(1)) return null;
-            return 0 === OO.readBits(1) ? "key" : "delta"
+            const UU = new qU.d(eU);
+            if (2 !== UU.readBits(2)) return null;
+            const jU = UU.readBits(1);
+            3 === (UU.readBits(1) << 1) + jU && UU.skipBits(1);
+            if (UU.readBits(1)) return null;
+            return 0 === UU.readBits(1) ? "key" : "delta"
           }
           case "av1": {
-            let OO = !1;
+            let UU = !1;
             for (const {
-                type: DO,
-                data: TO
+                type: jU,
+                data: nU
               }
-              of cO(MO))
-              if (1 === DO) {
-                const DO = new QO.c(TO);
-                DO.skipBits(4), OO = !!DO.readBits(1)
-              } else if (3 === DO || 6 === DO || 7 === DO) {
-              if (OO) return "key";
-              const DO = new QO.c(TO);
-              if (DO.readBits(1)) return null;
-              return 0 === DO.readBits(2) ? "key" : "delta"
+              of gU(eU))
+              if (1 === jU) {
+                const jU = new qU.d(nU);
+                jU.skipBits(4), UU = !!jU.readBits(1)
+              } else if (3 === jU || 6 === jU || 7 === jU) {
+              if (UU) return "key";
+              const jU = new qU.d(nU);
+              if (jU.readBits(1)) return null;
+              return 0 === jU.readBits(2) ? "key" : "delta"
             }
             return null
           }
           case "prores":
             return "key";
           default:
-            (0, SO.M)(OO), (0, SO.Q)(!1)
+            (0, FU.J)(UU), (0, FU.L)(!1)
         }
       };
-    var VO;
-    ! function(OO) {
-      OO[OO.STREAMINFO = 0] = "STREAMINFO", OO[OO.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", OO[OO.PICTURE = 6] = "PICTURE"
-    }(VO || (VO = {}));
-    const bO = (OO, DO, MO) => {
-        const TO = [OO],
-          HO = SO.vd.encode(LO.c);
-        let IO = new Uint8Array(4 + HO.length),
-          uO = new DataView(IO.buffer);
-        uO.setUint32(0, HO.length, !0), IO.set(HO, 4), TO.push(IO);
-        const kO = [],
-          aO = (OO, DO) => {
-            const MO = `${OO}=${DO}`,
-              HO = SO.vd.encode(MO);
-            IO = new Uint8Array(4 + HO.length), uO = new DataView(IO.buffer), uO.setUint32(0, HO.length, !0), IO.set(HO, 4), TO.push(IO), kO.push(OO)
+    var xU;
+    ! function(UU) {
+      UU[UU.STREAMINFO = 0] = "STREAMINFO", UU[UU.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", UU[UU.PICTURE = 6] = "PICTURE"
+    }(xU || (xU = {}));
+    const vU = (UU, jU, eU) => {
+        const nU = [UU],
+          OU = FU.dd.encode(uU.b);
+        let pU = new Uint8Array(4 + OU.length),
+          KU = new DataView(pU.buffer);
+        KU.setUint32(0, OU.length, !0), pU.set(OU, 4), nU.push(pU);
+        const TU = [],
+          wU = (UU, jU) => {
+            const eU = `${UU}=${jU}`,
+              OU = FU.dd.encode(eU);
+            pU = new Uint8Array(4 + OU.length), KU = new DataView(pU.buffer), KU.setUint32(0, OU.length, !0), pU.set(OU, 4), nU.push(pU), TU.push(UU)
           };
         for (const {
-            key: LO,
-            value: PO
+            key: uU,
+            value: WU
           }
-          of(0, SO.pc)(DO)) switch (LO) {
+          of(0, FU.ac)(jU)) switch (uU) {
           case "title":
-            aO("TITLE", PO);
+            wU("TITLE", WU);
             break;
           case "description":
-            aO("DESCRIPTION", PO);
+            wU("DESCRIPTION", WU);
             break;
           case "artist":
-            aO("ARTIST", PO);
+            wU("ARTIST", WU);
             break;
           case "album":
-            aO("ALBUM", PO);
+            wU("ALBUM", WU);
             break;
           case "albumArtist":
-            aO("ALBUMARTIST", PO);
+            wU("ALBUMARTIST", WU);
             break;
           case "genre":
-            aO("GENRE", PO);
+            wU("GENRE", WU);
             break;
           case "date":
-            aO("DATE", PO.toISOString().slice(0, 10));
+            wU("DATE", WU.toISOString().slice(0, 10));
             break;
           case "comment":
-            aO("COMMENT", PO);
+            wU("COMMENT", WU);
             break;
           case "lyrics":
-            aO("LYRICS", PO);
+            wU("LYRICS", WU);
             break;
           case "trackNumber":
-            aO("TRACKNUMBER", PO.toString());
+            wU("TRACKNUMBER", WU.toString());
             break;
           case "tracksTotal":
-            aO("TRACKTOTAL", PO.toString());
+            wU("TRACKTOTAL", WU.toString());
             break;
           case "discNumber":
-            aO("DISCNUMBER", PO.toString());
+            wU("DISCNUMBER", WU.toString());
             break;
           case "discsTotal":
-            aO("DISCTOTAL", PO.toString());
+            wU("DISCTOTAL", WU.toString());
             break;
           case "beatsPerMinute":
-            aO("BPM", PO.toString());
+            wU("BPM", WU.toString());
             break;
           case "images":
-            if (!MO) break;
-            for (const OO of PO) {
-              const DO = "coverFront" === OO.kind ? 3 : "coverBack" === OO.kind ? 4 : 0,
-                MO = new Uint8Array(OO.mimeType.length);
-              for (let SO = 0; SO < OO.mimeType.length; SO++) MO[SO] = OO.mimeType.charCodeAt(SO);
-              const TO = SO.vd.encode(OO.description ?? ""),
-                HO = new Uint8Array(8 + MO.length + 4 + TO.length + 16 + 4 + OO.data.length),
-                IO = (0, SO.Ad)(HO);
-              IO.setUint32(0, DO, !1), IO.setUint32(4, MO.length, !1), HO.set(MO, 8), IO.setUint32(8 + MO.length, TO.length, !1), HO.set(TO, 12 + MO.length), IO.setUint32(28 + MO.length + TO.length, OO.data.length, !1), HO.set(OO.data, 32 + MO.length + TO.length);
-              aO("METADATA_BLOCK_PICTURE", (0, SO.T)(HO))
+            if (!eU) break;
+            for (const UU of WU) {
+              const jU = "coverFront" === UU.kind ? 3 : "coverBack" === UU.kind ? 4 : 0,
+                eU = new Uint8Array(UU.mimeType.length);
+              for (let FU = 0; FU < UU.mimeType.length; FU++) eU[FU] = UU.mimeType.charCodeAt(FU);
+              const nU = FU.dd.encode(UU.description ?? ""),
+                OU = new Uint8Array(8 + eU.length + 4 + nU.length + 16 + 4 + UU.data.length),
+                pU = (0, FU.ld)(OU);
+              pU.setUint32(0, jU, !1), pU.setUint32(4, eU.length, !1), OU.set(eU, 8), pU.setUint32(8 + eU.length, nU.length, !1), OU.set(nU, 12 + eU.length), pU.setUint32(28 + eU.length + nU.length, UU.data.length, !1), OU.set(UU.data, 32 + eU.length + nU.length);
+              wU("METADATA_BLOCK_PICTURE", (0, FU.Q)(OU))
             }
             break;
           case "raw":
             break;
           default:
-            (0, SO.M)(LO)
+            (0, FU.J)(uU)
         }
-        if (DO.raw)
-          for (const SO in DO.raw) {
-            const OO = DO.raw[SO] ?? DO.raw[SO.toLowerCase()];
-            if ("vendor" !== SO && null != OO && !kO.includes(SO))
-              if ("string" === typeof OO) aO(SO, OO);
-              else if (Array.isArray(OO)) {
-              if (OO.every((OO => "string" === typeof OO)))
-                for (const DO of OO) aO(SO, DO)
+        if (jU.raw)
+          for (const FU in jU.raw) {
+            const UU = jU.raw[FU] ?? jU.raw[FU.toLowerCase()];
+            if ("vendor" !== FU && null != UU && !TU.includes(FU))
+              if ("string" === typeof UU) wU(FU, UU);
+              else if (Array.isArray(UU)) {
+              if (UU.every((UU => "string" === typeof UU)))
+                for (const jU of UU) wU(FU, jU)
             }
           }
-        const QO = new Uint8Array(4);
-        (0, SO.Ad)(QO).setUint32(0, kO.length, !0), TO.splice(2, 0, QO);
-        const gO = TO.reduce(((OO, DO) => OO + DO.length), 0),
-          zO = new Uint8Array(gO);
-        let EO = 0;
-        for (const SO of TO) zO.set(SO, EO), EO += SO.length;
-        return zO
+        const qU = new Uint8Array(4);
+        (0, FU.ld)(qU).setUint32(0, TU.length, !0), nU.splice(2, 0, qU);
+        const AU = nU.reduce(((UU, jU) => UU + jU.length), 0),
+          lU = new Uint8Array(AU);
+        let JU = 0;
+        for (const FU of nU) lU.set(FU, JU), JU += FU.length;
+        return lU
       },
-      GO = OO => {
-        if (OO.length < 7) return null;
-        if (11 !== OO[0] || 119 !== OO[1]) return null;
-        const DO = new QO.c(OO);
-        DO.skipBits(16), DO.skipBits(16);
-        const MO = DO.readBits(2);
-        if (3 === MO) return null;
-        const TO = DO.readBits(6),
-          SO = DO.readBits(5);
-        if (SO > 8) return null;
-        const HO = DO.readBits(3),
-          IO = DO.readBits(3);
-        0 !== (1 & IO) && 1 !== IO && DO.skipBits(2), 0 !== (4 & IO) && DO.skipBits(2), 2 === IO && DO.skipBits(2);
+      PU = UU => {
+        if (UU.length < 7) return null;
+        if (11 !== UU[0] || 119 !== UU[1]) return null;
+        const jU = new qU.d(UU);
+        jU.skipBits(16), jU.skipBits(16);
+        const eU = jU.readBits(2);
+        if (3 === eU) return null;
+        const nU = jU.readBits(6),
+          FU = jU.readBits(5);
+        if (FU > 8) return null;
+        const OU = jU.readBits(3),
+          pU = jU.readBits(3);
+        0 !== (1 & pU) && 1 !== pU && jU.skipBits(2), 0 !== (4 & pU) && jU.skipBits(2), 2 === pU && jU.skipBits(2);
         return {
-          fscod: MO,
-          bsid: SO,
-          bsmod: HO,
-          acmod: IO,
-          lfeon: DO.readBits(1),
-          bitRateCode: Math.floor(TO / 2)
+          fscod: eU,
+          bsid: FU,
+          bsmod: OU,
+          acmod: pU,
+          lfeon: jU.readBits(1),
+          bitRateCode: Math.floor(nU / 2)
         }
       },
-      nO = new Uint8Array([5, 4, 65, 67, 45, 51]),
-      OD = new Uint8Array([5, 4, 69, 65, 67, 51]),
-      DD = [1, 2, 3, 6],
-      MD = OO => {
-        if (OO.length < 6) return null;
-        if (11 !== OO[0] || 119 !== OO[1]) return null;
-        const DO = new QO.c(OO);
-        DO.skipBits(16);
-        const MO = DO.readBits(2);
-        if (DO.skipBits(3), 0 !== MO && 2 !== MO) return null;
-        const TO = DO.readBits(11),
-          SO = DO.readBits(2);
-        let HO, kO = 0;
-        3 === SO ? (kO = DO.readBits(2), HO = 3) : HO = DO.readBits(2);
-        const aO = DO.readBits(3),
-          LO = DO.readBits(1),
-          gO = DO.readBits(5);
-        if (gO < 11 || gO > 16) return null;
-        const zO = DD[HO];
-        let EO;
-        EO = SO < 3 ? IO[SO] / 1e3 : uO[kO] / 1e3;
+      dU = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      Uj = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      jj = [1, 2, 3, 6],
+      ej = UU => {
+        if (UU.length < 6) return null;
+        if (11 !== UU[0] || 119 !== UU[1]) return null;
+        const jU = new qU.d(UU);
+        jU.skipBits(16);
+        const eU = jU.readBits(2);
+        if (jU.skipBits(3), 0 !== eU && 2 !== eU) return null;
+        const nU = jU.readBits(11),
+          FU = jU.readBits(2);
+        let OU, TU = 0;
+        3 === FU ? (TU = jU.readBits(2), OU = 3) : OU = jU.readBits(2);
+        const wU = jU.readBits(3),
+          uU = jU.readBits(1),
+          AU = jU.readBits(5);
+        if (AU < 11 || AU > 16) return null;
+        const lU = jj[OU];
+        let JU;
+        JU = FU < 3 ? pU[FU] / 1e3 : KU[TU] / 1e3;
         return {
-          dataRate: Math.round((TO + 1) * EO / (16 * zO)),
+          dataRate: Math.round((nU + 1) * JU / (16 * lU)),
           substreams: [{
-            fscod: SO,
-            fscod2: kO,
-            bsid: gO,
+            fscod: FU,
+            fscod2: TU,
+            bsid: AU,
             bsmod: 0,
-            acmod: aO,
-            lfeon: LO,
+            acmod: wU,
+            lfeon: uU,
             numDepSub: 0,
             chanLoc: 0
           }]
         }
       },
-      TD = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
-      SD = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
-      HD = [16, 16, 20, 20, 0, 24, 24, 0],
-      ID = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
-      uD = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
-      kD = [32e3, 44100, 48e3, 0],
-      aD = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
-      QD = [512, 1024, 2048, 4096],
-      LD = OO => {
-        const DO = gD(OO),
-          MO = (0, SO.Ad)(OO);
-        let TO = DO ? 4 * Math.ceil(DO.frameSize / 4) : 0,
-          HO = null;
-        for (; TO + 4 <= OO.length && 1683496997 === MO.getUint32(TO);) {
-          const DO = zD(OO.subarray(TO));
-          if (!DO) break;
-          HO ??= DO, TO += DO.frameSize
+      nj = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      Fj = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      Oj = [16, 16, 20, 20, 0, 24, 24, 0],
+      pj = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      Kj = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      Tj = [32e3, 44100, 48e3, 0],
+      wj = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      qj = [512, 1024, 2048, 4096],
+      uj = UU => {
+        const jU = Aj(UU),
+          eU = (0, FU.ld)(UU);
+        let nU = jU ? 4 * Math.ceil(jU.frameSize / 4) : 0,
+          OU = null;
+        for (; nU + 4 <= UU.length && 1683496997 === eU.getUint32(nU);) {
+          const jU = lj(UU.subarray(nU));
+          if (!jU) break;
+          OU ??= jU, nU += jU.frameSize
         }
-        if (DO) return {
-          frameSize: HO ? TO : DO.frameSize,
-          sampleRate: DO.sampleRate,
-          numberOfChannels: DO.numberOfChannels,
-          sampleCount: DO.sampleCount,
-          channelLayout: DO.channelLayout,
-          pcmResolution: DO.pcmResolution,
-          bitRate: DO.bitRate,
-          core: DO,
-          hasExtensions: null !== HO
+        if (jU) return {
+          frameSize: OU ? nU : jU.frameSize,
+          sampleRate: jU.sampleRate,
+          numberOfChannels: jU.numberOfChannels,
+          sampleCount: jU.sampleCount,
+          channelLayout: jU.channelLayout,
+          pcmResolution: jU.pcmResolution,
+          bitRate: jU.bitRate,
+          core: jU,
+          hasExtensions: null !== OU
         };
-        if (!HO?.asset) return null;
+        if (!OU?.asset) return null;
         const {
-          asset: IO
-        } = HO;
+          asset: pU
+        } = OU;
         return {
-          frameSize: TO,
-          sampleRate: IO.sampleRate,
-          numberOfChannels: IO.numberOfChannels,
-          sampleCount: IO.sampleCount,
-          channelLayout: IO.channelLayout,
-          pcmResolution: IO.pcmResolution,
+          frameSize: nU,
+          sampleRate: pU.sampleRate,
+          numberOfChannels: pU.numberOfChannels,
+          sampleCount: pU.sampleCount,
+          channelLayout: pU.channelLayout,
+          pcmResolution: pU.pcmResolution,
           bitRate: 0,
           core: null,
           hasExtensions: !0
         }
       },
-      gD = OO => {
-        if (OO.length < 18) return null;
-        if (127 !== OO[0] || 254 !== OO[1] || 128 !== OO[2] || 1 !== OO[3]) return null;
-        const DO = new QO.c(OO);
-        if (DO.skipBits(32), DO.skipBits(1), 31 !== DO.readBits(5)) return null;
-        const MO = DO.readBits(1),
-          TO = DO.readBits(7) + 1;
-        if (TO % 8 !== 0) return null;
-        const SO = DO.readBits(14) + 1;
-        if (SO < 96) return null;
-        const HO = DO.readBits(6);
-        if (HO >= ID.length) return null;
-        const IO = TD[DO.readBits(4)];
-        if (0 === IO) return null;
-        const uO = SD[DO.readBits(5)];
-        if (0 !== DO.readBits(1)) return null;
-        DO.skipBits(4), DO.skipBits(5);
-        const kO = DO.readBits(2);
-        if (3 === kO) return null;
-        DO.skipBits(1), MO && DO.skipBits(16), DO.skipBits(7);
-        const aO = HD[DO.readBits(3)];
-        if (0 === aO) return null;
-        const LO = 0 !== kO;
+      Aj = UU => {
+        if (UU.length < 18) return null;
+        if (127 !== UU[0] || 254 !== UU[1] || 128 !== UU[2] || 1 !== UU[3]) return null;
+        const jU = new qU.d(UU);
+        if (jU.skipBits(32), jU.skipBits(1), 31 !== jU.readBits(5)) return null;
+        const eU = jU.readBits(1),
+          nU = jU.readBits(7) + 1;
+        if (nU % 8 !== 0) return null;
+        const FU = jU.readBits(14) + 1;
+        if (FU < 96) return null;
+        const OU = jU.readBits(6);
+        if (OU >= pj.length) return null;
+        const pU = nj[jU.readBits(4)];
+        if (0 === pU) return null;
+        const KU = Fj[jU.readBits(5)];
+        if (0 !== jU.readBits(1)) return null;
+        jU.skipBits(4), jU.skipBits(5);
+        const TU = jU.readBits(2);
+        if (3 === TU) return null;
+        jU.skipBits(1), eU && jU.skipBits(16), jU.skipBits(7);
+        const wU = Oj[jU.readBits(3)];
+        if (0 === wU) return null;
+        const uU = 0 !== TU;
         return {
-          frameSize: SO,
-          sampleRate: IO,
-          numberOfChannels: ID[HO] + (LO ? 1 : 0),
-          sampleCount: 32 * TO,
-          channelLayout: uD[HO] | (LO ? 8 : 0),
-          amode: HO,
-          lfePresent: LO,
-          bitRate: uO,
-          pcmResolution: aO
+          frameSize: FU,
+          sampleRate: pU,
+          numberOfChannels: pj[OU] + (uU ? 1 : 0),
+          sampleCount: 32 * nU,
+          channelLayout: Kj[OU] | (uU ? 8 : 0),
+          amode: OU,
+          lfePresent: uU,
+          bitRate: KU,
+          pcmResolution: wU
         }
       },
-      zD = OO => {
-        if (OO.length < 10) return null;
-        if (100 !== OO[0] || 88 !== OO[1] || 32 !== OO[2] || 37 !== OO[3]) return null;
-        const DO = new QO.c(OO);
-        DO.skipBits(32), DO.skipBits(8);
-        const MO = DO.readBits(2),
-          TO = DO.readBits(1),
-          HO = 8 + 4 * TO,
-          IO = 16 + 4 * TO;
-        DO.skipBits(HO);
-        const uO = DO.readBits(IO) + 1,
-          kO = {
-            frameSize: uO,
+      lj = UU => {
+        if (UU.length < 10) return null;
+        if (100 !== UU[0] || 88 !== UU[1] || 32 !== UU[2] || 37 !== UU[3]) return null;
+        const jU = new qU.d(UU);
+        jU.skipBits(32), jU.skipBits(8);
+        const eU = jU.readBits(2),
+          nU = jU.readBits(1),
+          OU = 8 + 4 * nU,
+          pU = 16 + 4 * nU;
+        jU.skipBits(OU);
+        const KU = jU.readBits(pU) + 1,
+          TU = {
+            frameSize: KU,
             asset: null
           };
-        if (!DO.readBits(1)) return kO;
-        const aO = kD[DO.readBits(2)],
-          LO = 512 * (DO.readBits(3) + 1);
-        DO.readBits(1) && DO.skipBits(36);
-        const gO = DO.readBits(3) + 1,
-          zO = DO.readBits(3) + 1,
-          EO = [];
-        for (let SO = 0; SO < gO; SO++) EO.push(DO.readBits(MO + 1));
-        for (const QO of EO) DO.skipBits(8 * (0, SO.Ic)(QO));
-        if (DO.readBits(1)) {
-          DO.skipBits(2);
-          const OO = DO.readBits(2) + 1 << 2,
-            MO = DO.readBits(2) + 1;
-          DO.skipBits(MO * OO)
+        if (!jU.readBits(1)) return TU;
+        const wU = Tj[jU.readBits(2)],
+          uU = 512 * (jU.readBits(3) + 1);
+        jU.readBits(1) && jU.skipBits(36);
+        const AU = jU.readBits(3) + 1,
+          lU = jU.readBits(3) + 1,
+          JU = [];
+        for (let FU = 0; FU < AU; FU++) JU.push(jU.readBits(eU + 1));
+        for (const qU of JU) jU.skipBits(8 * (0, FU.uc)(qU));
+        if (jU.readBits(1)) {
+          jU.skipBits(2);
+          const UU = jU.readBits(2) + 1 << 2,
+            eU = jU.readBits(2) + 1;
+          jU.skipBits(eU * UU)
         }
-        for (let SO = 0; SO < zO; SO++) DO.skipBits(IO);
-        DO.skipBits(9), DO.skipBits(3), DO.readBits(1) && DO.skipBits(4), DO.readBits(1) && DO.skipBits(24), DO.readBits(1) && DO.skipBits(8 * (DO.readBits(10) + 1));
-        const PO = DO.readBits(5) + 1,
-          xO = aD[DO.readBits(4)],
-          XO = DO.readBits(8) + 1;
-        let pO = 0;
-        if (DO.readBits(1) && (XO > 2 && DO.skipBits(1), XO > 6 && DO.skipBits(1), DO.readBits(1))) {
-          const OO = DO.readBits(2) + 1 << 2;
-          pO = DO.readBits(OO)
+        for (let FU = 0; FU < lU; FU++) jU.skipBits(pU);
+        jU.skipBits(9), jU.skipBits(3), jU.readBits(1) && jU.skipBits(4), jU.readBits(1) && jU.skipBits(24), jU.readBits(1) && jU.skipBits(8 * (jU.readBits(10) + 1));
+        const WU = jU.readBits(5) + 1,
+          aU = wj[jU.readBits(4)],
+          zU = jU.readBits(8) + 1;
+        let fU = 0;
+        if (jU.readBits(1) && (zU > 2 && jU.skipBits(1), zU > 6 && jU.skipBits(1), jU.readBits(1))) {
+          const UU = jU.readBits(2) + 1 << 2;
+          fU = jU.readBits(UU)
         }
-        return 0 === aO || DO.getBitsLeft() < 0 ? kO : {
-          frameSize: uO,
+        return 0 === wU || jU.getBitsLeft() < 0 ? TU : {
+          frameSize: KU,
           asset: {
-            sampleRate: xO,
-            numberOfChannels: XO,
-            sampleCount: Math.round(LO * xO / aO),
-            channelLayout: pO,
-            pcmResolution: PO
+            sampleRate: aU,
+            numberOfChannels: zU,
+            sampleCount: Math.round(uU * aU / wU),
+            channelLayout: fU,
+            pcmResolution: WU
           }
         }
       },
-      ED = OO => {
-        const DO = new Uint8Array(20),
-          MO = (0, SO.Ad)(DO);
-        MO.setUint32(0, OO.sampleRate), MO.setUint32(4, OO.bitRate), MO.setUint32(8, OO.bitRate), DO[12] = OO.pcmResolution;
-        const TO = OO.core && !OO.hasExtensions ? 1 : 0,
-          HO = new QO.c(DO);
-        return HO.seekToByte(13), HO.writeBits(2, Math.max(QD.indexOf(OO.sampleCount), 0)), HO.writeBits(5, TO), HO.writeBits(1, OO.core?.lfePresent ? 1 : 0), HO.writeBits(6, OO.core?.amode ?? 0), HO.writeBits(14, OO.core ? OO.core.frameSize - 1 : 0), HO.writeBits(1, 0), HO.writeBits(3, 0), HO.writeBits(16, OO.channelLayout), HO.writeBits(1, 0), HO.writeBits(1, 0), HO.writeBits(1, 0), HO.writeBits(5, 0), DO
+      Jj = UU => {
+        const jU = new Uint8Array(20),
+          eU = (0, FU.ld)(jU);
+        eU.setUint32(0, UU.sampleRate), eU.setUint32(4, UU.bitRate), eU.setUint32(8, UU.bitRate), jU[12] = UU.pcmResolution;
+        const nU = UU.core && !UU.hasExtensions ? 1 : 0,
+          OU = new qU.d(jU);
+        return OU.seekToByte(13), OU.writeBits(2, Math.max(qj.indexOf(UU.sampleCount), 0)), OU.writeBits(5, nU), OU.writeBits(1, UU.core?.lfePresent ? 1 : 0), OU.writeBits(6, UU.core?.amode ?? 0), OU.writeBits(14, UU.core ? UU.core.frameSize - 1 : 0), OU.writeBits(1, 0), OU.writeBits(3, 0), OU.writeBits(16, UU.channelLayout), OU.writeBits(1, 0), OU.writeBits(1, 0), OU.writeBits(1, 0), OU.writeBits(5, 0), jU
       }
   },
-  42651: (OO, DO, MO) => {
-    MO.d(DO, {
-      C: () => CO,
-      E: () => yO,
-      I: () => eO,
-      K: () => jO,
-      N: () => RO,
-      O: () => qO,
-      R: () => hO,
-      T: () => lO,
-      b: () => kO,
-      d: () => QO,
-      f: () => uO,
-      i: () => sO,
-      j: () => IO,
-      n: () => aO,
-      o: () => HO,
-      p: () => gO,
-      t: () => UO,
-      x: () => wO,
-      y: () => KO,
-      z: () => ZO
+  42987: (UU, jU, eU) => {
+    eU.d(jU, {
+      A: () => tU,
+      B: () => RU,
+      D: () => DU,
+      F: () => HU,
+      J: () => EU,
+      M: () => oU,
+      N: () => XU,
+      O: () => NU,
+      S: () => VU,
+      U: () => yU,
+      Y: () => GU,
+      e: () => TU,
+      h: () => qU,
+      i: () => KU,
+      l: () => SU,
+      o: () => pU,
+      s: () => wU,
+      v: () => OU,
+      w: () => AU,
+      x: () => LU
     });
-    var TO = MO(42653),
-      SO = MO(42614);
-    const HO = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
-      IO = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
-      uO = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
-      kO = [...uO, ...IO],
-      aO = ["webvtt"],
-      QO = [{
+    var nU = eU(42994),
+      FU = eU(42958);
+    const OU = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      pU = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      KU = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      TU = [...KU, ...pU],
+      wU = ["webvtt"],
+      qU = [{
         maxMacroblocks: 99,
         maxBitrate: 64e3,
         maxDpbMbs: 396,
@@ -1904,7 +1904,7 @@ export const modules = {
         maxDpbMbs: 696320,
         level: 62
       }],
-      LO = [{
+      uU = [{
         maxPictureSize: 36864,
         maxBitrate: 128e3,
         tier: "L",
@@ -2010,7 +2010,7 @@ export const modules = {
         tier: "H",
         level: 186
       }],
-      gO = [{
+      AU = [{
         maxPictureSize: 36864,
         maxBitrate: 2e5,
         level: 10
@@ -2067,7 +2067,7 @@ export const modules = {
         maxBitrate: 48e7,
         level: 62
       }],
-      zO = [{
+      lU = [{
         maxPictureSize: 147456,
         maxBitrate: 15e5,
         tier: "M",
@@ -2188,11 +2188,11 @@ export const modules = {
         tier: "H",
         level: 19
       }],
-      EO = ".01.01.01.01.00",
-      PO = ".0.110.01.01.01.0",
-      xO = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
-      XO = ["dtsc", "dtsh", "dtsl", "dtse"],
-      pO = [{
+      JU = ".01.01.01.01.00",
+      WU = ".0.110.01.01.01.0",
+      aU = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      zU = ["dtsc", "dtsh", "dtsl", "dtse"],
+      fU = [{
         fourCc: "apco",
         bitrate: 45e6,
         alpha: !1
@@ -2217,451 +2217,451 @@ export const modules = {
         bitrate: 5e8,
         alpha: !0
       }],
-      wO = (OO, DO, MO, TO, HO) => {
-        if ("avc" === OO) {
-          const OO = 100,
-            HO = Math.ceil(DO / 16) * Math.ceil(MO / 16),
-            IO = QO.find((OO => HO <= OO.maxMacroblocks && TO <= OO.maxBitrate)) ?? (0, SO.qc)(QO),
-            uO = IO ? IO.level : 0;
-          return `avc1.${OO.toString(16).padStart(2,"0")}${"00"}${uO.toString(16).padStart(2,"0")}`
+      tU = (UU, jU, eU, nU, OU) => {
+        if ("avc" === UU) {
+          const UU = 100,
+            OU = Math.ceil(jU / 16) * Math.ceil(eU / 16),
+            pU = qU.find((UU => OU <= UU.maxMacroblocks && nU <= UU.maxBitrate)) ?? (0, FU.cc)(qU),
+            KU = pU ? pU.level : 0;
+          return `avc1.${UU.toString(16).padStart(2,"0")}${"00"}${KU.toString(16).padStart(2,"0")}`
         }
-        if ("hevc" === OO) {
-          const OO = "",
-            HO = 1,
-            IO = "6",
-            uO = DO * MO,
-            kO = LO.find((OO => uO <= OO.maxPictureSize && TO <= OO.maxBitrate)) ?? (0, SO.qc)(LO),
-            aO = "B0";
-          return `hev1.${OO}${HO}.${IO}.${kO.tier}${kO.level}.${aO}`
+        if ("hevc" === UU) {
+          const UU = "",
+            OU = 1,
+            pU = "6",
+            KU = jU * eU,
+            TU = uU.find((UU => KU <= UU.maxPictureSize && nU <= UU.maxBitrate)) ?? (0, FU.cc)(uU),
+            wU = "B0";
+          return `hev1.${UU}${OU}.${pU}.${TU.tier}${TU.level}.${wU}`
         }
-        if ("vp8" === OO) return "vp8";
-        if ("vp9" === OO) {
-          const OO = DO * MO,
-            HO = "08";
-          return `vp09.${"00"}.${(gO.find((DO=>OO<=DO.maxPictureSize&&TO<=DO.maxBitrate))??(0,SO.qc)(gO)).level.toString().padStart(2,"0")}.${HO}`
+        if ("vp8" === UU) return "vp8";
+        if ("vp9" === UU) {
+          const UU = jU * eU,
+            OU = "08";
+          return `vp09.${"00"}.${(AU.find((jU=>UU<=jU.maxPictureSize&&nU<=jU.maxBitrate))??(0,FU.cc)(AU)).level.toString().padStart(2,"0")}.${OU}`
         }
-        if ("av1" === OO) {
-          const OO = 0,
-            HO = DO * MO,
-            IO = zO.find((OO => HO <= OO.maxPictureSize && TO <= OO.maxBitrate)) ?? (0, SO.qc)(zO),
-            uO = "08";
-          return `av01.${OO}.${IO.level.toString().padStart(2,"0")}${IO.tier}.${uO}`
+        if ("av1" === UU) {
+          const UU = 0,
+            OU = jU * eU,
+            pU = lU.find((UU => OU <= UU.maxPictureSize && nU <= UU.maxBitrate)) ?? (0, FU.cc)(lU),
+            KU = "08";
+          return `av01.${UU}.${pU.level.toString().padStart(2,"0")}${pU.tier}.${KU}`
         }
-        if ("prores" === OO) {
-          const OO = 2073600,
-            SO = Math.pow(DO * MO / OO, .95),
-            IO = pO.filter((OO => OO.alpha === HO));
-          let uO = IO[0].fourCc,
-            kO = 1 / 0;
+        if ("prores" === UU) {
+          const UU = 2073600,
+            FU = Math.pow(jU * eU / UU, .95),
+            pU = fU.filter((UU => UU.alpha === OU));
+          let KU = pU[0].fourCc,
+            TU = 1 / 0;
           for (const {
-              fourCc: DO,
-              bitrate: MO
+              fourCc: jU,
+              bitrate: eU
             }
-            of IO) {
-            const OO = Math.abs(MO * SO - TO);
-            OO < kO && (kO = OO, uO = DO)
+            of pU) {
+            const UU = Math.abs(eU * FU - nU);
+            UU < TU && (TU = UU, KU = jU)
           }
-          return uO
+          return KU
         }
-        throw (0, SO.M)(OO), new TypeError(`Unhandled codec '${String(OO)}'.`)
+        throw (0, FU.J)(UU), new TypeError(`Unhandled codec '${String(UU)}'.`)
       },
-      CO = OO => {
-        const DO = OO.split(".");
-        return [1, 1, Number(DO[1]), 2, 1, Number(DO[2]), 3, 1, Number(DO[3]), 4, 1, DO[4] ? Number(DO[4]) : 1]
+      HU = UU => {
+        const jU = UU.split(".");
+        return [1, 1, Number(jU[1]), 2, 1, Number(jU[2]), 3, 1, Number(jU[3]), 4, 1, jU[4] ? Number(jU[4]) : 1]
       },
-      ZO = OO => {
-        const DO = OO.split("."),
-          MO = Number(DO[1]),
-          TO = DO[2],
-          SO = (MO << 5) + Number(TO.slice(0, -1)),
-          HO = "H" === TO.slice(-1) ? 1 : 0,
-          IO = Number(DO[3]);
-        return [129, SO, (HO << 7) + ((8 === IO ? 0 : 1) << 6) + ((12 === IO ? 1 : 0) << 5) + ((DO[4] ? Number(DO[4]) : 0) << 4) + ((DO[5] ? Number(DO[5][0]) : 1) << 3) + ((DO[5] ? Number(DO[5][1]) : 1) << 2) + (DO[5] ? Number(DO[5][2]) : 0), 0]
+      DU = UU => {
+        const jU = UU.split("."),
+          eU = Number(jU[1]),
+          nU = jU[2],
+          FU = (eU << 5) + Number(nU.slice(0, -1)),
+          OU = "H" === nU.slice(-1) ? 1 : 0,
+          pU = Number(jU[3]);
+        return [129, FU, (OU << 7) + ((8 === pU ? 0 : 1) << 6) + ((12 === pU ? 1 : 0) << 5) + ((jU[4] ? Number(jU[4]) : 0) << 4) + ((jU[5] ? Number(jU[5][0]) : 1) << 3) + ((jU[5] ? Number(jU[5][1]) : 1) << 2) + (jU[5] ? Number(jU[5][2]) : 0), 0]
       },
-      KO = OO => {
+      RU = UU => {
         const {
-          codec: DO,
-          codecDescription: MO,
-          colorSpace: HO,
-          avcCodecInfo: IO,
-          hevcCodecInfo: uO,
-          vp9CodecInfo: kO,
-          av1CodecInfo: aO,
-          proresFormat: QO
-        } = OO;
-        if ("avc" === DO) {
-          if ((0, SO.Q)(null !== OO.avcType), IO) {
-            const DO = new Uint8Array([IO.avcProfileIndication, IO.profileCompatibility, IO.avcLevelIndication]);
-            return `avc${OO.avcType}.${(0,SO.X)(DO)}`
+          codec: jU,
+          codecDescription: eU,
+          colorSpace: OU,
+          avcCodecInfo: pU,
+          hevcCodecInfo: KU,
+          vp9CodecInfo: TU,
+          av1CodecInfo: wU,
+          proresFormat: qU
+        } = UU;
+        if ("avc" === jU) {
+          if ((0, FU.L)(null !== UU.avcType), pU) {
+            const jU = new Uint8Array([pU.avcProfileIndication, pU.profileCompatibility, pU.avcLevelIndication]);
+            return `avc${UU.avcType}.${(0,FU.S)(jU)}`
           }
-          if (!MO || MO.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
-          return `avc${OO.avcType}.${(0,SO.X)(MO.subarray(1,4))}`
+          if (!eU || eU.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${UU.avcType}.${(0,FU.S)(eU.subarray(1,4))}`
         }
-        if ("hevc" === DO) {
-          let OO, DO, TO, HO, IO, kO;
-          if (uO) OO = uO.generalProfileSpace, DO = uO.generalProfileIdc, TO = (0, SO.Tc)(uO.generalProfileCompatibilityFlags), HO = uO.generalTierFlag, IO = uO.generalLevelIdc, kO = [...uO.generalConstraintIndicatorFlags];
+        if ("hevc" === jU) {
+          let UU, jU, nU, OU, pU, TU;
+          if (KU) UU = KU.generalProfileSpace, jU = KU.generalProfileIdc, nU = (0, FU.Fc)(KU.generalProfileCompatibilityFlags), OU = KU.generalTierFlag, pU = KU.generalLevelIdc, TU = [...KU.generalConstraintIndicatorFlags];
           else {
-            if (!MO || MO.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
-            const uO = (0, SO.Ad)(MO),
-              aO = uO.getUint8(1);
-            OO = aO >> 6 & 3, DO = 31 & aO, TO = (0, SO.Tc)(uO.getUint32(2)), HO = aO >> 5 & 1, IO = uO.getUint8(12), kO = [];
-            for (let OO = 0; OO < 6; OO++) kO.push(uO.getUint8(6 + OO))
+            if (!eU || eU.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const KU = (0, FU.ld)(eU),
+              wU = KU.getUint8(1);
+            UU = wU >> 6 & 3, jU = 31 & wU, nU = (0, FU.Fc)(KU.getUint32(2)), OU = wU >> 5 & 1, pU = KU.getUint8(12), TU = [];
+            for (let UU = 0; UU < 6; UU++) TU.push(KU.getUint8(6 + UU))
           }
-          let aO = "hev1.";
-          for (aO += ["", "A", "B", "C"][OO] + DO, aO += ".", aO += TO.toString(16).toUpperCase(), aO += ".", aO += 0 === HO ? "L" : "H", aO += IO; kO.length > 0 && 0 === kO[kO.length - 1];) kO.pop();
-          return kO.length > 0 && (aO += ".", aO += kO.map((OO => OO.toString(16).toUpperCase())).join(".")), aO
+          let wU = "hev1.";
+          for (wU += ["", "A", "B", "C"][UU] + jU, wU += ".", wU += nU.toString(16).toUpperCase(), wU += ".", wU += 0 === OU ? "L" : "H", wU += pU; TU.length > 0 && 0 === TU[TU.length - 1];) TU.pop();
+          return TU.length > 0 && (wU += ".", wU += TU.map((UU => UU.toString(16).toUpperCase())).join(".")), wU
         }
-        if ("vp8" === DO) return "vp8";
-        if ("vp9" === DO) {
-          if (!kO) {
-            const DO = OO.width * OO.height;
-            let MO = (0, SO.qc)(gO).level;
-            for (const OO of gO)
-              if (DO <= OO.maxPictureSize) {
-                MO = OO.level;
+        if ("vp8" === jU) return "vp8";
+        if ("vp9" === jU) {
+          if (!TU) {
+            const jU = UU.width * UU.height;
+            let eU = (0, FU.cc)(AU).level;
+            for (const UU of AU)
+              if (jU <= UU.maxPictureSize) {
+                eU = UU.level;
                 break
-              } return `vp09.00.${MO.toString().padStart(2,"0")}.08`
+              } return `vp09.00.${eU.toString().padStart(2,"0")}.08`
           }
-          let DO = `vp09.${kO.profile.toString().padStart(2,"0")}.${kO.level.toString().padStart(2,"0")}.${kO.bitDepth.toString().padStart(2,"0")}.${kO.chromaSubsampling.toString().padStart(2,"0")}`;
-          return DO += `.${kO.colourPrimaries.toString().padStart(2,"0")}.${kO.transferCharacteristics.toString().padStart(2,"0")}.${kO.matrixCoefficients.toString().padStart(2,"0")}.${kO.videoFullRangeFlag.toString().padStart(2,"0")}`, DO.endsWith(EO) && (DO = DO.slice(0, -15)), DO
+          let jU = `vp09.${TU.profile.toString().padStart(2,"0")}.${TU.level.toString().padStart(2,"0")}.${TU.bitDepth.toString().padStart(2,"0")}.${TU.chromaSubsampling.toString().padStart(2,"0")}`;
+          return jU += `.${TU.colourPrimaries.toString().padStart(2,"0")}.${TU.transferCharacteristics.toString().padStart(2,"0")}.${TU.matrixCoefficients.toString().padStart(2,"0")}.${TU.videoFullRangeFlag.toString().padStart(2,"0")}`, jU.endsWith(JU) && (jU = jU.slice(0, -15)), jU
         }
-        if ("av1" === DO) {
-          if (!aO) {
-            const DO = OO.width * OO.height;
-            let MO = (0, SO.qc)(gO).level;
-            for (const OO of gO)
-              if (DO <= OO.maxPictureSize) {
-                MO = OO.level;
+        if ("av1" === jU) {
+          if (!wU) {
+            const jU = UU.width * UU.height;
+            let eU = (0, FU.cc)(AU).level;
+            for (const UU of AU)
+              if (jU <= UU.maxPictureSize) {
+                eU = UU.level;
                 break
-              } return `av01.0.${MO.toString().padStart(2,"0")}M.08`
+              } return `av01.0.${eU.toString().padStart(2,"0")}M.08`
           }
-          const DO = aO.profile,
-            MO = aO.level.toString().padStart(2, "0"),
-            IO = aO.tier ? "H" : "M",
-            uO = aO.bitDepth.toString().padStart(2, "0"),
-            kO = aO.monochrome ? "1" : "0",
-            QO = 100 * aO.chromaSubsamplingX + 10 * aO.chromaSubsamplingY + 1 * (aO.chromaSubsamplingX && aO.chromaSubsamplingY ? aO.chromaSamplePosition : 0);
-          let LO, zO, EO, xO;
-          (0, TO.m)(aO) ? (LO = aO.colourPrimaries, zO = aO.transferCharacteristics, EO = aO.matrixCoefficients, xO = aO.videoFullRangeFlag) : (LO = HO?.primaries ? SO.h[HO.primaries] : 1, zO = HO?.transfer ? SO.z[HO.transfer] : 1, EO = HO?.matrix ? SO.u[HO.matrix] : 1, xO = HO?.fullRange ? 1 : 0);
-          let XO = `av01.${DO}.${MO}${IO}.${uO}`;
-          return XO += `.${kO}.${QO.toString().padStart(3,"0")}`, XO += `.${LO.toString().padStart(2,"0")}`, XO += `.${zO.toString().padStart(2,"0")}`, XO += `.${EO.toString().padStart(2,"0")}`, XO += `.${xO}`, XO.endsWith(PO) && (XO = XO.slice(0, -17)), XO
+          const jU = wU.profile,
+            eU = wU.level.toString().padStart(2, "0"),
+            pU = wU.tier ? "H" : "M",
+            KU = wU.bitDepth.toString().padStart(2, "0"),
+            TU = wU.monochrome ? "1" : "0",
+            qU = 100 * wU.chromaSubsamplingX + 10 * wU.chromaSubsamplingY + 1 * (wU.chromaSubsamplingX && wU.chromaSubsamplingY ? wU.chromaSamplePosition : 0);
+          let uU, lU, JU, aU;
+          (0, nU.p)(wU) ? (uU = wU.colourPrimaries, lU = wU.transferCharacteristics, JU = wU.matrixCoefficients, aU = wU.videoFullRangeFlag) : (uU = OU?.primaries ? FU.e[OU.primaries] : 1, lU = OU?.transfer ? FU.w[OU.transfer] : 1, JU = OU?.matrix ? FU.p[OU.matrix] : 1, aU = OU?.fullRange ? 1 : 0);
+          let zU = `av01.${jU}.${eU}${pU}.${KU}`;
+          return zU += `.${TU}.${qU.toString().padStart(3,"0")}`, zU += `.${uU.toString().padStart(2,"0")}`, zU += `.${lU.toString().padStart(2,"0")}`, zU += `.${JU.toString().padStart(2,"0")}`, zU += `.${aU}`, zU.endsWith(WU) && (zU = zU.slice(0, -17)), zU
         }
-        if ("prores" === DO) return QO ?? "apch";
-        throw null !== DO && (0, SO.M)(DO), new TypeError(`Unhandled codec '${DO}'.`)
+        if ("prores" === jU) return qU ?? "apch";
+        throw null !== jU && (0, FU.J)(jU), new TypeError(`Unhandled codec '${jU}'.`)
       },
-      UO = (OO, DO, MO) => {
-        if ("aac" === OO) return DO >= 2 && MO <= 24e3 ? "mp4a.40.29" : MO <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
-        if ("mp3" === OO) return "mp3";
-        if ("opus" === OO) return "opus";
-        if ("vorbis" === OO) return "vorbis";
-        if ("flac" === OO) return "flac";
-        if ("ac3" === OO) return "ac-3";
-        if ("eac3" === OO) return "ec-3";
-        if ("dts" === OO) return "dtsc";
-        if (IO.includes(OO)) return OO;
-        throw new TypeError(`Unhandled codec '${OO}'.`)
+      LU = (UU, jU, eU) => {
+        if ("aac" === UU) return jU >= 2 && eU <= 24e3 ? "mp4a.40.29" : eU <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === UU) return "mp3";
+        if ("opus" === UU) return "opus";
+        if ("vorbis" === UU) return "vorbis";
+        if ("flac" === UU) return "flac";
+        if ("ac3" === UU) return "ac-3";
+        if ("eac3" === UU) return "ec-3";
+        if ("dts" === UU) return "dtsc";
+        if (pU.includes(UU)) return UU;
+        throw new TypeError(`Unhandled codec '${UU}'.`)
       },
-      sO = 48e3,
-      AO = /^pcm-([usf])(\d+)(be)?$/,
-      RO = OO => {
-        if ((0, SO.Q)(IO.includes(OO)), "ulaw" === OO) return {
+      SU = 48e3,
+      cU = /^pcm-([usf])(\d+)(be)?$/,
+      NU = UU => {
+        if ((0, FU.L)(pU.includes(UU)), "ulaw" === UU) return {
           dataType: "ulaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 255
         };
-        if ("alaw" === OO) return {
+        if ("alaw" === UU) return {
           dataType: "alaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 213
         };
-        const DO = AO.exec(OO);
-        let MO;
-        (0, SO.Q)(DO), MO = "u" === DO[1] ? "unsigned" : "s" === DO[1] ? "signed" : "float";
+        const jU = cU.exec(UU);
+        let eU;
+        (0, FU.L)(jU), eU = "u" === jU[1] ? "unsigned" : "s" === jU[1] ? "signed" : "float";
         return {
-          dataType: MO,
-          sampleSize: Number(DO[2]) / 8,
-          littleEndian: "be" !== DO[3],
-          silentValue: "pcm-u8" === OO ? 128 : 0
+          dataType: eU,
+          sampleSize: Number(jU[2]) / 8,
+          littleEndian: "be" !== jU[3],
+          silentValue: "pcm-u8" === UU ? 128 : 0
         }
       },
-      jO = OO => OO.startsWith("avc1") || OO.startsWith("avc3") ? "avc" : OO.startsWith("hev1") || OO.startsWith("hvc1") ? "hevc" : "vp8" === OO ? "vp8" : OO.startsWith("vp09") ? "vp9" : OO.startsWith("av01") ? "av1" : xO.includes(OO) ? "prores" : "mp3" === OO || "mp4a.69" === OO || "mp4a.6B" === OO || "mp4a.6b" === OO || "mp4a.40.34" === OO ? "mp3" : OO.startsWith("mp4a.40.") || "mp4a.67" === OO ? "aac" : "opus" === OO || "Opus" === OO ? "opus" : "vorbis" === OO ? "vorbis" : "flac" === OO ? "flac" : "ac-3" === OO || "ac3" === OO ? "ac3" : "ec-3" === OO || "eac3" === OO ? "eac3" : XO.includes(OO) ? "dts" : "ulaw" === OO ? "ulaw" : "alaw" === OO ? "alaw" : AO.test(OO) ? OO : "webvtt" === OO ? "webvtt" : null,
-      eO = OO => "avc" === OO ? {
+      XU = UU => UU.startsWith("avc1") || UU.startsWith("avc3") ? "avc" : UU.startsWith("hev1") || UU.startsWith("hvc1") ? "hevc" : "vp8" === UU ? "vp8" : UU.startsWith("vp09") ? "vp9" : UU.startsWith("av01") ? "av1" : aU.includes(UU) ? "prores" : "mp3" === UU || "mp4a.69" === UU || "mp4a.6B" === UU || "mp4a.6b" === UU || "mp4a.40.34" === UU ? "mp3" : UU.startsWith("mp4a.40.") || "mp4a.67" === UU ? "aac" : "opus" === UU || "Opus" === UU ? "opus" : "vorbis" === UU ? "vorbis" : "flac" === UU ? "flac" : "ac-3" === UU || "ac3" === UU ? "ac3" : "ec-3" === UU || "eac3" === UU ? "eac3" : zU.includes(UU) ? "dts" : "ulaw" === UU ? "ulaw" : "alaw" === UU ? "alaw" : cU.test(UU) ? UU : "webvtt" === UU ? "webvtt" : null,
+      oU = UU => "avc" === UU ? {
         avc: {
           format: "avc"
         }
-      } : "hevc" === OO ? {
+      } : "hevc" === UU ? {
         hevc: {
           format: "hevc"
         }
       } : {},
-      yO = OO => "aac" === OO ? {
+      EU = UU => "aac" === UU ? {
         aac: {
           format: "aac"
         }
-      } : "opus" === OO ? {
+      } : "opus" === UU ? {
         opus: {
           format: "opus"
         }
       } : {},
-      iO = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...xO],
-      YO = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
-      WO = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
-      fO = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
-      NO = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
-      lO = (OO, DO) => {
-        if (!OO) throw new TypeError("Video chunk metadata must be provided.");
-        if ("object" !== typeof OO) throw new TypeError("Video chunk metadata must be an object.");
-        if (!OO.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof OO.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof OO.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
-        if (!iO.some((DO => OO.decoderConfig.codec.startsWith(DO)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(OO.decoderConfig.codedWidth) || OO.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
-        if (!Number.isInteger(OO.decoderConfig.codedHeight) || OO.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
-        if (void 0 !== OO.decoderConfig.displayAspectWidth && (!Number.isInteger(OO.decoderConfig.displayAspectWidth) || OO.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
-        if (void 0 !== OO.decoderConfig.displayAspectHeight && (!Number.isInteger(OO.decoderConfig.displayAspectHeight) || OO.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
-        if (void 0 !== OO.decoderConfig.displayAspectWidth !== (void 0 !== OO.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
-        if (void 0 !== OO.decoderConfig.description && !(0, SO.Eb)(OO.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (void 0 !== OO.decoderConfig.colorSpace) {
+      BU = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...aU],
+      ZU = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      rU = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      YU = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      IU = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      GU = (UU, jU) => {
+        if (!UU) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Video chunk metadata must be an object.");
+        if (!UU.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!BU.some((jU => UU.decoderConfig.codec.startsWith(jU)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(UU.decoderConfig.codedWidth) || UU.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(UU.decoderConfig.codedHeight) || UU.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== UU.decoderConfig.displayAspectWidth && (!Number.isInteger(UU.decoderConfig.displayAspectWidth) || UU.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== UU.decoderConfig.displayAspectHeight && (!Number.isInteger(UU.decoderConfig.displayAspectHeight) || UU.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== UU.decoderConfig.displayAspectWidth !== (void 0 !== UU.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== UU.decoderConfig.description && !(0, FU.xb)(UU.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== UU.decoderConfig.colorSpace) {
           const {
-            colorSpace: DO
-          } = OO.decoderConfig;
-          if ("object" !== typeof DO) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
-          const MO = Object.keys(SO.h);
-          if (null != DO.primaries && !MO.includes(DO.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${MO.join(", ")}.`);
-          const TO = Object.keys(SO.z);
-          if (null != DO.transfer && !TO.includes(DO.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${TO.join(", ")}.`);
-          const HO = Object.keys(SO.u);
-          if (null != DO.matrix && !HO.includes(DO.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${HO.join(", ")}.`);
-          if (null != DO.fullRange && "boolean" !== typeof DO.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+            colorSpace: jU
+          } = UU.decoderConfig;
+          if ("object" !== typeof jU) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const eU = Object.keys(FU.e);
+          if (null != jU.primaries && !eU.includes(jU.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${eU.join(", ")}.`);
+          const nU = Object.keys(FU.w);
+          if (null != jU.transfer && !nU.includes(jU.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${nU.join(", ")}.`);
+          const OU = Object.keys(FU.p);
+          if (null != jU.matrix && !OU.includes(jU.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${OU.join(", ")}.`);
+          if (null != jU.fullRange && "boolean" !== typeof jU.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
         }
-        if (OO.decoderConfig.codec.startsWith("avc1") || OO.decoderConfig.codec.startsWith("avc3")) {
-          if (!YO.test(OO.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
-        } else if (OO.decoderConfig.codec.startsWith("hev1") || OO.decoderConfig.codec.startsWith("hvc1")) {
-          if (!WO.test(OO.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
-        } else if (OO.decoderConfig.codec.startsWith("vp8")) {
-          if ("vp8" !== OO.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
-        } else if (OO.decoderConfig.codec.startsWith("vp09")) {
-          if (!fO.test(OO.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
-        } else if (OO.decoderConfig.codec.startsWith("av01")) {
-          if (!NO.test(OO.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
-        } else if (xO.some((DO => OO.decoderConfig.codec.startsWith(DO))) && !xO.some((DO => OO.decoderConfig.codec === DO))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${xO.join(", ")}.`);
-        if (null !== DO && jO(OO.decoderConfig.codec) !== DO) throw new TypeError(`Video chunk metadata decoder configuration codec string '${OO.decoderConfig.codec}' does not fit to the track codec '${DO}'.`)
+        if (UU.decoderConfig.codec.startsWith("avc1") || UU.decoderConfig.codec.startsWith("avc3")) {
+          if (!ZU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (UU.decoderConfig.codec.startsWith("hev1") || UU.decoderConfig.codec.startsWith("hvc1")) {
+          if (!rU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (UU.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== UU.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (UU.decoderConfig.codec.startsWith("vp09")) {
+          if (!YU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (UU.decoderConfig.codec.startsWith("av01")) {
+          if (!IU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (aU.some((jU => UU.decoderConfig.codec.startsWith(jU))) && !aU.some((jU => UU.decoderConfig.codec === jU))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${aU.join(", ")}.`);
+        if (null !== jU && XU(UU.decoderConfig.codec) !== jU) throw new TypeError(`Video chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${jU}'.`)
       },
-      dO = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
-      qO = (OO, DO) => {
-        if (!OO) throw new TypeError("Audio chunk metadata must be provided.");
-        if ("object" !== typeof OO) throw new TypeError("Audio chunk metadata must be an object.");
-        if (!OO.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof OO.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof OO.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
-        if (!dO.some((DO => OO.decoderConfig.codec.startsWith(DO)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(OO.decoderConfig.sampleRate) || OO.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
-        if (!Number.isInteger(OO.decoderConfig.numberOfChannels) || OO.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
-        if (void 0 !== OO.decoderConfig.description && !(0, SO.Eb)(OO.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (OO.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== OO.decoderConfig.codec && "mp4a.6B" !== OO.decoderConfig.codec && "mp4a.6b" !== OO.decoderConfig.codec) {
-          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(OO.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
-        } else if (OO.decoderConfig.codec.startsWith("mp3") || OO.decoderConfig.codec.startsWith("mp4a")) {
-          if ("mp3" !== OO.decoderConfig.codec && "mp4a.69" !== OO.decoderConfig.codec && "mp4a.6B" !== OO.decoderConfig.codec && "mp4a.6b" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
-        } else if (OO.decoderConfig.codec.startsWith("opus")) {
-          if ("opus" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
-          if (OO.decoderConfig.description && OO.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
-        } else if (OO.decoderConfig.codec.startsWith("vorbis")) {
-          if ("vorbis" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
-          if (!OO.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
-        } else if (OO.decoderConfig.codec.startsWith("flac")) {
-          if ("flac" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
-          const DO = 42;
-          if (!OO.decoderConfig.description || OO.decoderConfig.description.byteLength < DO) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
-        } else if (OO.decoderConfig.codec.startsWith("ac-3") || OO.decoderConfig.codec.startsWith("ac3")) {
-          if ("ac-3" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
-        } else if (OO.decoderConfig.codec.startsWith("ec-3") || OO.decoderConfig.codec.startsWith("eac3")) {
-          if ("ec-3" !== OO.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
-        } else if (OO.decoderConfig.codec.startsWith("dts")) {
-          if (!XO.includes(OO.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${XO.join(", ")}.`)
-        } else if ((OO.decoderConfig.codec.startsWith("pcm") || OO.decoderConfig.codec.startsWith("ulaw") || OO.decoderConfig.codec.startsWith("alaw")) && !IO.includes(OO.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${IO.join(", ")}).`);
-        if (null !== DO && jO(OO.decoderConfig.codec) !== DO) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${OO.decoderConfig.codec}' does not fit to the track codec '${DO}'.`)
+      hU = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      VU = (UU, jU) => {
+        if (!UU) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!UU.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!hU.some((jU => UU.decoderConfig.codec.startsWith(jU)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(UU.decoderConfig.sampleRate) || UU.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(UU.decoderConfig.numberOfChannels) || UU.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== UU.decoderConfig.description && !(0, FU.xb)(UU.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (UU.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(UU.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("mp3") || UU.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== UU.decoderConfig.codec && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (UU.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (UU.decoderConfig.description && UU.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (UU.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!UU.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const jU = 42;
+          if (!UU.decoderConfig.description || UU.decoderConfig.description.byteLength < jU) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("ac-3") || UU.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (UU.decoderConfig.codec.startsWith("ec-3") || UU.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (UU.decoderConfig.codec.startsWith("dts")) {
+          if (!zU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${zU.join(", ")}.`)
+        } else if ((UU.decoderConfig.codec.startsWith("pcm") || UU.decoderConfig.codec.startsWith("ulaw") || UU.decoderConfig.codec.startsWith("alaw")) && !pU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${pU.join(", ")}).`);
+        if (null !== jU && XU(UU.decoderConfig.codec) !== jU) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${jU}'.`)
       },
-      hO = OO => {
-        if (!OO) throw new TypeError("Subtitle metadata must be provided.");
-        if ("object" !== typeof OO) throw new TypeError("Subtitle metadata must be an object.");
-        if (!OO.config) throw new TypeError("Subtitle metadata must include a config object.");
-        if ("object" !== typeof OO.config) throw new TypeError("Subtitle metadata config must be an object.");
-        if ("string" !== typeof OO.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      yU = UU => {
+        if (!UU) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Subtitle metadata must be an object.");
+        if (!UU.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof UU.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof UU.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
       }
   },
-  42701: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => gO,
-      f: () => LO,
-      h: () => XO,
-      l: () => kO,
-      m: () => pO,
-      q: () => aO,
-      s: () => IO
+  43049: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => AU,
+      h: () => uU,
+      j: () => zU,
+      k: () => TU,
+      n: () => fU,
+      q: () => wU,
+      u: () => pU
     });
-    var TO = MO(42651),
-      SO = MO(42614),
-      HO = MO(42703);
+    var nU = eU(42987),
+      FU = eU(42958),
+      OU = eU(43054);
     new Map, new Map;
-    const IO = OO => {
-        if (!OO || "object" !== typeof OO) throw new TypeError("Encoding config must be an object.");
-        if (!TO.o.includes(OO.codec)) throw new TypeError(`Invalid video codec '${OO.codec}'. Must be one of: ${TO.o.join(", ")}.`);
-        const DO = OO.bitrate;
-        if (void 0 === OO.quality && void 0 === DO) throw new TypeError("config.quality must be provided.");
-        if (void 0 !== OO.quality && void 0 !== DO) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== OO.quality && !(OO.quality instanceof gO)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== DO && !(DO instanceof gO) && (!Number.isInteger(DO) || DO <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== OO.keyFrameInterval && (!Number.isFinite(OO.keyFrameInterval) || OO.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
-        if (void 0 !== OO.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(OO.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
-        if (void 0 !== OO.transform) {
-          if ("object" !== typeof OO.transform || !OO.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== OO.transform.width && (!Number.isInteger(OO.transform.width) || OO.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
-          if (void 0 !== OO.transform.height && (!Number.isInteger(OO.transform.height) || OO.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
-          if (void 0 !== OO.transform.fit && !["fill", "contain", "cover"].includes(OO.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
-          if (void 0 !== OO.transform.width && void 0 !== OO.transform.height && void 0 === OO.transform.fit && !["fill", "contain", "cover"].includes(OO.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
-          if (void 0 !== OO.transform.fit && ["fill", "contain", "cover"].includes(OO.sizeChangeBehavior) && OO.transform.fit !== OO.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
-          if (void 0 !== OO.transform.rotate && ![0, 90, 180, 270].includes(OO.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
-          if (void 0 !== OO.transform.flip && "boolean" !== typeof OO.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
-          if (void 0 !== OO.transform.crop && (0, HO.m)(OO.transform.crop, "config.transform."), void 0 !== OO.transform.process && "function" !== typeof OO.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
-          if (void 0 !== OO.transform.frameRate && (!Number.isFinite(OO.transform.frameRate) || OO.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
-          if (void 0 !== OO.transform.force && "boolean" !== typeof OO.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+    const pU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
+        if (!nU.v.includes(UU.codec)) throw new TypeError(`Invalid video codec '${UU.codec}'. Must be one of: ${nU.v.join(", ")}.`);
+        const jU = UU.bitrate;
+        if (void 0 === UU.quality && void 0 === jU) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== UU.quality && void 0 !== jU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== UU.quality && !(UU.quality instanceof AU)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== jU && !(jU instanceof AU) && (!Number.isInteger(jU) || jU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== UU.keyFrameInterval && (!Number.isFinite(UU.keyFrameInterval) || UU.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== UU.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== UU.transform) {
+          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== UU.transform.width && (!Number.isInteger(UU.transform.width) || UU.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.height && (!Number.isInteger(UU.transform.height) || UU.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.fit && !["fill", "contain", "cover"].includes(UU.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== UU.transform.width && void 0 !== UU.transform.height && void 0 === UU.transform.fit && !["fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== UU.transform.fit && ["fill", "contain", "cover"].includes(UU.sizeChangeBehavior) && UU.transform.fit !== UU.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== UU.transform.rotate && ![0, 90, 180, 270].includes(UU.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== UU.transform.flip && "boolean" !== typeof UU.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== UU.transform.crop && (0, OU.n)(UU.transform.crop, "config.transform."), void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== UU.transform.frameRate && (!Number.isFinite(UU.transform.frameRate) || UU.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== UU.transform.force && "boolean" !== typeof UU.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
         }
-        if (void 0 !== OO.onEncodedPacket && "function" !== typeof OO.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== OO.onEncoderConfig && "function" !== typeof OO.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== OO.onEncodedSample && "function" !== typeof OO.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        uO(OO.codec, OO)
+        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        KU(UU.codec, UU)
       },
-      uO = (OO, DO) => {
-        if (!DO || "object" !== typeof DO) throw new TypeError("Encoding options must be an object.");
-        if (void 0 !== DO.alpha && !["discard", "keep"].includes(DO.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
-        const MO = DO.bitrateMode;
-        if (void 0 !== MO && !["constant", "variable"].includes(MO)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== DO.latencyMode && !["quality", "realtime"].includes(DO.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
-        if (void 0 !== DO.fullCodecString && "string" !== typeof DO.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== DO.fullCodecString && (0, TO.K)(DO.fullCodecString) !== OO) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${OO}).`);
-        if (void 0 !== DO.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(DO.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
-        if (void 0 !== DO.scalabilityMode && "string" !== typeof DO.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
-        if (void 0 !== DO.contentHint && "string" !== typeof DO.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      KU = (UU, jU) => {
+        if (!jU || "object" !== typeof jU) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== jU.alpha && !["discard", "keep"].includes(jU.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const eU = jU.bitrateMode;
+        if (void 0 !== eU && !["constant", "variable"].includes(eU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== jU.latencyMode && !["quality", "realtime"].includes(jU.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== jU.fullCodecString && "string" !== typeof jU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== jU.fullCodecString && (0, nU.N)(jU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`);
+        if (void 0 !== jU.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(jU.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== jU.scalabilityMode && "string" !== typeof jU.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== jU.contentHint && "string" !== typeof jU.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
       },
-      kO = OO => {
-        const DO = OO.bitrateMode,
-          MO = OO.quality._toVideoRateControl(OO.codec, OO.width, OO.height, DO),
-          HO = (DO, MO, SO) => ({
-            codec: OO.fullCodecString ?? (0, TO.x)(OO.codec, OO.width, OO.height, SO, "keep" === OO.alpha),
-            width: OO.width,
-            height: OO.height,
-            displayWidth: OO.squarePixelWidth,
-            displayHeight: OO.squarePixelHeight,
-            bitrate: DO,
-            bitrateMode: MO,
-            alpha: OO.alpha ?? "discard",
-            framerate: OO.framerate,
-            latencyMode: OO.latencyMode,
-            hardwareAcceleration: OO.hardwareAcceleration,
-            scalabilityMode: OO.scalabilityMode,
-            contentHint: OO.contentHint,
-            ...(0, TO.I)(OO.codec)
+      TU = UU => {
+        const jU = UU.bitrateMode,
+          eU = UU.quality._toVideoRateControl(UU.codec, UU.width, UU.height, jU),
+          OU = (jU, eU, FU) => ({
+            codec: UU.fullCodecString ?? (0, nU.A)(UU.codec, UU.width, UU.height, FU, "keep" === UU.alpha),
+            width: UU.width,
+            height: UU.height,
+            displayWidth: UU.squarePixelWidth,
+            displayHeight: UU.squarePixelHeight,
+            bitrate: jU,
+            bitrateMode: eU,
+            alpha: UU.alpha ?? "discard",
+            framerate: UU.framerate,
+            latencyMode: UU.latencyMode,
+            hardwareAcceleration: UU.hardwareAcceleration,
+            scalabilityMode: UU.scalabilityMode,
+            contentHint: UU.contentHint,
+            ...(0, nU.M)(UU.codec)
           }),
-          IO = [];
-        return null !== MO.quantizer && IO.push({
-          config: HO(void 0, "quantizer", MO.bitrate),
-          quantizer: MO.quantizer
-        }), "quantizer" !== MO.bitrateMode && IO.push({
-          config: HO(MO.bitrate, MO.bitrateMode, MO.bitrate),
+          pU = [];
+        return null !== eU.quantizer && pU.push({
+          config: OU(void 0, "quantizer", eU.bitrate),
+          quantizer: eU.quantizer
+        }), "quantizer" !== eU.bitrateMode && pU.push({
+          config: OU(eU.bitrate, eU.bitrateMode, eU.bitrate),
           quantizer: null
-        }), (0, SO.Q)(IO.length > 0), IO
+        }), (0, FU.L)(pU.length > 0), pU
       },
-      aO = OO => {
-        if (!OO || "object" !== typeof OO) throw new TypeError("Encoding config must be an object.");
-        if (!TO.b.includes(OO.codec)) throw new TypeError(`Invalid audio codec '${OO.codec}'. Must be one of: ${TO.b.join(", ")}.`);
-        const DO = OO.bitrate;
-        if (void 0 === OO.quality && void 0 === DO && !TO.j.includes(OO.codec) && "flac" !== OO.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
-        if (void 0 !== OO.quality && void 0 !== DO) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== OO.quality && !(OO.quality instanceof gO)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== DO && !(DO instanceof gO) && (!Number.isInteger(DO) || DO <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== OO.transform) {
-          if ("object" !== typeof OO.transform || !OO.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== OO.transform.numberOfChannels && (!Number.isInteger(OO.transform.numberOfChannels) || OO.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
-          if (void 0 !== OO.transform.sampleRate && (!Number.isInteger(OO.transform.sampleRate) || OO.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
-          if (void 0 !== OO.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(OO.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
-          if (void 0 !== OO.transform.process && "function" !== typeof OO.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+      wU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
+        if (!nU.e.includes(UU.codec)) throw new TypeError(`Invalid audio codec '${UU.codec}'. Must be one of: ${nU.e.join(", ")}.`);
+        const jU = UU.bitrate;
+        if (void 0 === UU.quality && void 0 === jU && !nU.o.includes(UU.codec) && "flac" !== UU.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== UU.quality && void 0 !== jU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== UU.quality && !(UU.quality instanceof AU)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== jU && !(jU instanceof AU) && (!Number.isInteger(jU) || jU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== UU.transform) {
+          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== UU.transform.numberOfChannels && (!Number.isInteger(UU.transform.numberOfChannels) || UU.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.sampleRate && (!Number.isInteger(UU.transform.sampleRate) || UU.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(UU.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
         }
-        if (void 0 !== OO.onEncodedPacket && "function" !== typeof OO.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== OO.onEncoderConfig && "function" !== typeof OO.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== OO.onEncodedSample && "function" !== typeof OO.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        QO(OO.codec, OO)
+        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        qU(UU.codec, UU)
       },
-      QO = (OO, DO) => {
-        if (!DO || "object" !== typeof DO) throw new TypeError("Encoding options must be an object.");
-        const MO = DO.bitrateMode;
-        if (void 0 !== MO && !["constant", "variable"].includes(MO)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== DO.fullCodecString && "string" !== typeof DO.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== DO.fullCodecString && (0, TO.K)(DO.fullCodecString) !== OO) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${OO}).`)
+      qU = (UU, jU) => {
+        if (!jU || "object" !== typeof jU) throw new TypeError("Encoding options must be an object.");
+        const eU = jU.bitrateMode;
+        if (void 0 !== eU && !["constant", "variable"].includes(eU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== jU.fullCodecString && "string" !== typeof jU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== jU.fullCodecString && (0, nU.N)(jU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`)
       },
-      LO = OO => {
-        const DO = OO.bitrateMode;
+      uU = UU => {
+        const jU = UU.bitrateMode;
         return {
-          codec: OO.fullCodecString ?? (0, TO.t)(OO.codec, OO.numberOfChannels, OO.sampleRate),
-          numberOfChannels: OO.numberOfChannels,
-          sampleRate: OO.sampleRate,
-          bitrate: OO.quality?._toAudioBitrate(OO.codec),
-          bitrateMode: OO.quality?._bitrateMode ?? DO,
-          ...(0, TO.E)(OO.codec)
+          codec: UU.fullCodecString ?? (0, nU.x)(UU.codec, UU.numberOfChannels, UU.sampleRate),
+          numberOfChannels: UU.numberOfChannels,
+          sampleRate: UU.sampleRate,
+          bitrate: UU.quality?._toAudioBitrate(UU.codec),
+          bitrateMode: UU.quality?._bitrateMode ?? jU,
+          ...(0, nU.J)(UU.codec)
         }
       };
-    class gO {
-      constructor(OO) {
-        if ("number" !== typeof OO && "string" !== typeof OO || (OO = {
-            quality: OO
-          }), !OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (void 0 !== OO.bitrateMode && !["constant", "variable"].includes(OO.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if ("quality" in OO) {
-          if ("string" === typeof OO.quality ? !(OO.quality in zO) : "number" !== typeof OO.quality || Number.isNaN(OO.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
-          if (void 0 !== OO.preferBitrate && "boolean" !== typeof OO.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
-          if ("bitrate" in OO || "quantizer" in OO) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
-          this._quality = "string" === typeof OO.quality ? zO[OO.quality] : OO.quality, this._preferBitrate = OO.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+    class AU {
+      constructor(UU) {
+        if ("number" !== typeof UU && "string" !== typeof UU || (UU = {
+            quality: UU
+          }), !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.bitrateMode && !["constant", "variable"].includes(UU.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in UU) {
+          if ("string" === typeof UU.quality ? !(UU.quality in lU) : "number" !== typeof UU.quality || Number.isNaN(UU.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== UU.preferBitrate && "boolean" !== typeof UU.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in UU || "quantizer" in UU) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof UU.quality ? lU[UU.quality] : UU.quality, this._preferBitrate = UU.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
         } else {
-          if (void 0 !== OO.bitrate && (!Number.isInteger(OO.bitrate) || OO.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
-          if (void 0 !== OO.quantizer && (!Number.isInteger(OO.quantizer) || OO.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
-          if (void 0 === OO.bitrate && void 0 === OO.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
-          if ("preferBitrate" in OO) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
-          this._quality = void 0, this._preferBitrate = !1, this._bitrate = OO.bitrate, this._quantizer = OO.quantizer
+          if (void 0 !== UU.bitrate && (!Number.isInteger(UU.bitrate) || UU.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== UU.quantizer && (!Number.isInteger(UU.quantizer) || UU.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === UU.bitrate && void 0 === UU.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in UU) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = UU.bitrate, this._quantizer = UU.quantizer
         }
-        this._bitrateMode = OO.bitrateMode
+        this._bitrateMode = UU.bitrateMode
       }
-      _toVideoRateControl(OO, DO, MO, TO) {
-        const HO = EO[OO];
-        let IO, uO = null,
-          kO = this._bitrateMode ?? TO ?? "variable";
+      _toVideoRateControl(UU, jU, eU, nU) {
+        const OU = JU[UU];
+        let pU, KU = null,
+          TU = this._bitrateMode ?? nU ?? "variable";
         if (void 0 !== this._quantizer) {
-          if (HO)
-            if (this._quantizer < HO.min || this._quantizer > HO.max) {
-              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${OO}'; must be between ${HO.min} and ${HO.max}.`)
-            } else uO = this._quantizer, void 0 === this._bitrate && (kO = "quantizer");
-          else if (void 0 === this._bitrate) throw new Error(`Codec '${OO}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
-        } else void 0 === this._bitrate && HO && !this._preferBitrate && ((0, SO.Q)(void 0 !== this._quality), uO = (0, SO.cb)(Math.round((0, SO.tc)(HO.worst, HO.best, this._quality)), HO.min, HO.max));
-        if (void 0 !== this._bitrate) IO = this._bitrate;
+          if (OU)
+            if (this._quantizer < OU.min || this._quantizer > OU.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${UU}'; must be between ${OU.min} and ${OU.max}.`)
+            } else KU = this._quantizer, void 0 === this._bitrate && (TU = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${UU}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && OU && !this._preferBitrate && ((0, FU.L)(void 0 !== this._quality), KU = (0, FU.V)(Math.round((0, FU.dc)(OU.worst, OU.best, this._quality)), OU.min, OU.max));
+        if (void 0 !== this._bitrate) pU = this._bitrate;
         else {
-          let TO = this._quality;
-          void 0 === TO && ((0, SO.Q)(null !== uO && HO), TO = (0, SO.cb)((uO - HO.worst) / (HO.best - HO.worst), 0, 1)), IO = xO(OO, DO, MO, PO(TO))
+          let nU = this._quality;
+          void 0 === nU && ((0, FU.L)(null !== KU && OU), nU = (0, FU.V)((KU - OU.worst) / (OU.best - OU.worst), 0, 1)), pU = aU(UU, jU, eU, WU(nU))
         }
         return {
-          quantizer: uO,
-          bitrate: IO,
-          bitrateMode: kO
+          quantizer: KU,
+          bitrate: pU,
+          bitrateMode: TU
         }
       }
-      _toVideoBitrate(OO, DO, MO) {
-        return void 0 !== this._bitrate ? this._bitrate : ((0, SO.Q)(void 0 !== this._quality), xO(OO, DO, MO, PO(this._quality)))
+      _toVideoBitrate(UU, jU, eU) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, FU.L)(void 0 !== this._quality), aU(UU, jU, eU, WU(this._quality)))
       }
-      _toAudioBitrate(OO) {
-        if (TO.j.includes(OO) || "flac" === OO) return;
+      _toAudioBitrate(UU) {
+        if (nU.o.includes(UU) || "flac" === UU) return;
         if (void 0 !== this._bitrate) return this._bitrate;
         if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
-        const DO = PO(this._quality),
-          MO = {
+        const jU = WU(this._quality),
+          eU = {
             aac: 128e3,
             opus: 64e3,
             mp3: 16e4,
@@ -2669,26 +2669,26 @@ export const modules = {
             ac3: 384e3,
             eac3: 192e3,
             dts: 768e3
-          } [OO];
-        if (!MO) throw new Error(`Unhandled codec: ${OO}`);
-        let SO = MO * DO;
-        if ("aac" === OO) {
-          SO = [96e3, 128e3, 16e4, 192e3].reduce(((OO, DO) => Math.abs(DO - SO) < Math.abs(OO - SO) ? DO : OO))
-        } else if ("opus" === OO || "vorbis" === OO) SO = Math.max(6e3, SO);
-        else if ("mp3" === OO) {
-          SO = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((OO, DO) => Math.abs(DO - SO) < Math.abs(OO - SO) ? DO : OO))
+          } [UU];
+        if (!eU) throw new Error(`Unhandled codec: ${UU}`);
+        let FU = eU * jU;
+        if ("aac" === UU) {
+          FU = [96e3, 128e3, 16e4, 192e3].reduce(((UU, jU) => Math.abs(jU - FU) < Math.abs(UU - FU) ? jU : UU))
+        } else if ("opus" === UU || "vorbis" === UU) FU = Math.max(6e3, FU);
+        else if ("mp3" === UU) {
+          FU = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((UU, jU) => Math.abs(jU - FU) < Math.abs(UU - FU) ? jU : UU))
         }
-        return 1e3 * Math.round(SO / 1e3)
+        return 1e3 * Math.round(FU / 1e3)
       }
     }
-    const zO = {
+    const lU = {
         "very-low": 0,
         low: .25,
         medium: .5,
         high: .75,
         "very-high": 1
       },
-      EO = {
+      JU = {
         avc: {
           min: 0,
           max: 51,
@@ -2714,94 +2714,94 @@ export const modules = {
           best: 80
         }
       },
-      PO = OO => .3 * Math.exp(2.5538 * OO),
-      xO = (OO, DO, MO, TO) => {
-        const SO = DO * MO,
-          HO = 3e6,
-          IO = HO * Math.pow(SO / 2073600, .95) * {
+      WU = UU => .3 * Math.exp(2.5538 * UU),
+      aU = (UU, jU, eU, nU) => {
+        const FU = jU * eU,
+          OU = 3e6,
+          pU = OU * Math.pow(FU / 2073600, .95) * {
             avc: 1,
             hevc: .6,
             vp9: .6,
             av1: .4,
             vp8: 1.2,
             prores: 73.33333333333333
-          } [OO] * TO;
-        return 1e3 * Math.ceil(IO / 1e3)
+          } [UU] * nU;
+        return 1e3 * Math.ceil(pU / 1e3)
       },
-      XO = (OO, DO) => "avc" === OO ? {
+      zU = (UU, jU) => "avc" === UU ? {
         avc: {
-          quantizer: DO
+          quantizer: jU
         }
-      } : "hevc" === OO ? {
+      } : "hevc" === UU ? {
         hevc: {
-          quantizer: DO
+          quantizer: jU
         }
-      } : "vp9" === OO ? {
+      } : "vp9" === UU ? {
         vp9: {
-          quantizer: DO
+          quantizer: jU
         }
-      } : "av1" === OO ? {
+      } : "av1" === UU ? {
         av1: {
-          quantizer: DO
+          quantizer: jU
         }
-      } : void(0, SO.Q)(!1),
-      pO = (OO, DO) => void 0 !== OO ? OO : void 0 !== DO ? DO instanceof gO ? DO : new gO({
-        bitrate: DO
+      } : void(0, FU.L)(!1),
+      fU = (UU, jU) => void 0 !== UU ? UU : void 0 !== jU ? jU instanceof AU ? jU : new AU({
+        bitrate: jU
       }) : void 0
   },
-  42657: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO
+  43003: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU
     });
-    var TO, SO = MO(42614);
-    ! function(OO) {
-      OO[OO.Silent = 0] = "Silent", OO[OO.Errors = 1] = "Errors", OO[OO.Warnings = 2] = "Warnings", OO[OO.Info = 3] = "Info"
-    }(TO || (TO = {}));
-    class HO {
+    var nU, FU = eU(42958);
+    ! function(UU) {
+      UU[UU.Silent = 0] = "Silent", UU[UU.Errors = 1] = "Errors", UU[UU.Warnings = 2] = "Warnings", UU[UU.Info = 3] = "Info"
+    }(nU || (nU = {}));
+    class OU {
       constructor() {}
       static get level() {
-        return HO._level
+        return OU._level
       }
-      static set level(OO) {
-        if (OO !== TO.Silent && OO !== TO.Errors && OO !== TO.Warnings && OO !== TO.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
-        HO._level = OO
+      static set level(UU) {
+        if (UU !== nU.Silent && UU !== nU.Errors && UU !== nU.Warnings && UU !== nU.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        OU._level = UU
       }
       static get _emitter() {
-        return HO._emitterInstance ??= new SO.m
+        return OU._emitterInstance ??= new FU.j
       }
-      static on(OO, DO, MO) {
-        return HO._emitter.on(OO, DO, MO)
+      static on(UU, jU, eU) {
+        return OU._emitter.on(UU, jU, eU)
       }
       static _error() {
-        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-        HO._emitter._emit("error", DO), HO._level >= TO.Errors && console.error(...DO)
+        for (var UU = arguments.length, jU = new Array(UU), eU = 0; eU < UU; eU++) jU[eU] = arguments[eU];
+        OU._emitter._emit("error", jU), OU._level >= nU.Errors && console.error(...jU)
       }
       static _warn() {
-        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-        HO._emitter._emit("warn", DO), HO._level >= TO.Warnings && console.warn(...DO)
+        for (var UU = arguments.length, jU = new Array(UU), eU = 0; eU < UU; eU++) jU[eU] = arguments[eU];
+        OU._emitter._emit("warn", jU), OU._level >= nU.Warnings && console.warn(...jU)
       }
       static _info() {
-        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-        HO._emitter._emit("info", DO), HO._level >= TO.Info && console.info(...DO)
+        for (var UU = arguments.length, jU = new Array(UU), eU = 0; eU < UU; eU++) jU[eU] = arguments[eU];
+        OU._emitter._emit("info", jU), OU._level >= nU.Info && console.info(...jU)
       }
     }
-    HO._level = TO.Info, HO._emitterInstance = null
+    OU._level = nU.Info, OU._emitterInstance = null
   },
-  42705: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO,
-      f: () => QO,
-      j: () => kO,
-      n: () => LO,
-      p: () => IO
+  43060: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => wU,
+      c: () => qU,
+      e: () => TU,
+      i: () => uU,
+      k: () => pU
     });
-    MO(42637);
-    var TO = MO(42651);
-    MO(42614), MO(42673);
-    var SO = MO(42692);
-    MO(42703), MO(42701);
-    MO(42653), MO(42657), "function" === typeof SuppressedError && SuppressedError;
-    class HO {
+    eU(42979);
+    var nU = eU(42987);
+    eU(42958), eU(43014);
+    var FU = eU(43042);
+    eU(43054), eU(43049);
+    eU(42994), eU(43003), "function" === typeof SuppressedError && SuppressedError;
+    class OU {
       constructor() {
         this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
       }
@@ -2813,123 +2813,123 @@ export const modules = {
         if (this._closed) throw new Error("Source is closed.")
       }
       async _start() {}
-      async _flushAndClose(OO) {}
+      async _flushAndClose(UU) {}
       close() {
         if (this._closingPromise) return;
-        const OO = this._connectedTrack;
-        if (!OO) throw new Error("Cannot call close without connecting the source to an output track.");
-        if ("pending" === OO.output.state) throw new Error("Cannot call close before output has been started.");
+        const UU = this._connectedTrack;
+        if (!UU) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === UU.output.state) throw new Error("Cannot call close before output has been started.");
         this._closingPromise = (async () => {
-          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== OO.output.state && "finalized" !== OO.output.state && OO.output._muxer.onTrackClose(OO)
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== UU.output.state && "finalized" !== UU.output.state && UU.output._muxer.onTrackClose(UU)
         })()
       }
-      async _flushOrWaitForOngoingClose(OO) {
+      async _flushOrWaitForOngoingClose(UU) {
         return this._closingPromise ??= (async () => {
-          await this._flushAndClose(OO), this._closed = !0
+          await this._flushAndClose(UU), this._closed = !0
         })()
       }
     }
-    class IO extends HO {
-      constructor(OO) {
-        if (super(), !TO.o.includes(OO)) throw new TypeError(`Invalid video codec '${OO}'. Must be one of: ${TO.o.join(", ")}.`);
-        this._codec = OO
+    class pU extends OU {
+      constructor(UU) {
+        if (super(), !nU.v.includes(UU)) throw new TypeError(`Invalid video codec '${UU}'. Must be one of: ${nU.v.join(", ")}.`);
+        this._codec = UU
       }
     }
-    const uO = (OO, DO) => {
-      if (OO.metadata.hasOnlyKeyPackets && "key" !== DO.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    const KU = (UU, jU) => {
+      if (UU.metadata.hasOnlyKeyPackets && "key" !== jU.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
     };
-    class kO extends IO {
-      constructor(OO) {
-        super(OO)
+    class TU extends pU {
+      constructor(UU) {
+        super(UU)
       }
-      add(OO, DO) {
-        if (!(OO instanceof SO.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (OO.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== DO && (!DO || "object" !== typeof DO)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), uO(this._connectedTrack, OO), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, OO, DO)
-      }
-    }
-    class aO extends HO {
-      constructor(OO) {
-        if (super(), !TO.b.includes(OO)) throw new TypeError(`Invalid audio codec '${OO}'. Must be one of: ${TO.b.join(", ")}.`);
-        this._codec = OO
+      add(UU, jU) {
+        if (!(UU instanceof FU.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== jU && (!jU || "object" !== typeof jU)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), KU(this._connectedTrack, UU), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, UU, jU)
       }
     }
-    class QO extends aO {
-      constructor(OO) {
-        super(OO)
-      }
-      add(OO, DO) {
-        if (!(OO instanceof SO.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (OO.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== DO && (!DO || "object" !== typeof DO)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, OO, DO)
+    class wU extends OU {
+      constructor(UU) {
+        if (super(), !nU.e.includes(UU)) throw new TypeError(`Invalid audio codec '${UU}'. Must be one of: ${nU.e.join(", ")}.`);
+        this._codec = UU
       }
     }
-    class LO extends HO {
-      constructor(OO) {
-        if (super(), !TO.n.includes(OO)) throw new TypeError(`Invalid subtitle codec '${OO}'. Must be one of: ${TO.n.join(", ")}.`);
-        this._codec = OO
+    class qU extends wU {
+      constructor(UU) {
+        super(UU)
+      }
+      add(UU, jU) {
+        if (!(UU instanceof FU.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== jU && (!jU || "object" !== typeof jU)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, UU, jU)
+      }
+    }
+    class uU extends OU {
+      constructor(UU) {
+        if (super(), !nU.s.includes(UU)) throw new TypeError(`Invalid subtitle codec '${UU}'. Must be one of: ${nU.s.join(", ")}.`);
+        this._codec = UU
       }
     }
   },
-  42622: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      i: () => kO,
-      l: () => SO,
-      o: () => uO,
-      q: () => IO,
-      s: () => aO
+  42964: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      f: () => TU,
+      j: () => FU,
+      n: () => KU,
+      r: () => pU,
+      t: () => wU
     });
-    var TO = MO(42614);
-    class SO {
-      constructor(OO, DO) {
-        if (this.data = OO, this.mimeType = DO, !(OO instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("string" !== typeof DO) throw new TypeError("mimeType must be a string.")
+    var nU = eU(42958);
+    class FU {
+      constructor(UU, jU) {
+        if (this.data = UU, this.mimeType = jU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof jU) throw new TypeError("mimeType must be a string.")
       }
     }
-    class HO {
-      constructor(OO, DO, MO, TO) {
-        if (this.data = OO, this.mimeType = DO, this.name = MO, this.description = TO, !(OO instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if (void 0 !== DO && "string" !== typeof DO) throw new TypeError("mimeType, when provided, must be a string.");
-        if (void 0 !== MO && "string" !== typeof MO) throw new TypeError("name, when provided, must be a string.");
-        if (void 0 !== TO && "string" !== typeof TO) throw new TypeError("description, when provided, must be a string.")
+    class OU {
+      constructor(UU, jU, eU, nU) {
+        if (this.data = UU, this.mimeType = jU, this.name = eU, this.description = nU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== jU && "string" !== typeof jU) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== eU && "string" !== typeof eU) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== nU && "string" !== typeof nU) throw new TypeError("description, when provided, must be a string.")
       }
     }
-    const IO = OO => {
-        if (!OO || "object" !== typeof OO) throw new TypeError("tags must be an object.");
-        if (void 0 !== OO.title && "string" !== typeof OO.title) throw new TypeError("tags.title, when provided, must be a string.");
-        if (void 0 !== OO.description && "string" !== typeof OO.description) throw new TypeError("tags.description, when provided, must be a string.");
-        if (void 0 !== OO.artist && "string" !== typeof OO.artist) throw new TypeError("tags.artist, when provided, must be a string.");
-        if (void 0 !== OO.album && "string" !== typeof OO.album) throw new TypeError("tags.album, when provided, must be a string.");
-        if (void 0 !== OO.albumArtist && "string" !== typeof OO.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
-        if (void 0 !== OO.trackNumber && (!Number.isInteger(OO.trackNumber) || OO.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
-        if (void 0 !== OO.tracksTotal && (!Number.isInteger(OO.tracksTotal) || OO.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
-        if (void 0 !== OO.discNumber && (!Number.isInteger(OO.discNumber) || OO.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
-        if (void 0 !== OO.discsTotal && (!Number.isInteger(OO.discsTotal) || OO.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
-        if (void 0 !== OO.genre && "string" !== typeof OO.genre) throw new TypeError("tags.genre, when provided, must be a string.");
-        if (void 0 !== OO.date && (!(OO.date instanceof Date) || Number.isNaN(OO.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
-        if (void 0 !== OO.beatsPerMinute && (!Number.isInteger(OO.beatsPerMinute) || OO.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
-        if (void 0 !== OO.lyrics && "string" !== typeof OO.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
-        if (void 0 !== OO.images) {
-          if (!Array.isArray(OO.images)) throw new TypeError("tags.images, when provided, must be an array.");
-          for (const DO of OO.images) {
-            if (!DO || "object" !== typeof DO) throw new TypeError("Each image in tags.images must be an object.");
-            if (!(DO.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
-            if ("string" !== typeof DO.mimeType) throw new TypeError("Each image.mimeType must be a string.");
-            if (!["coverFront", "coverBack", "unknown"].includes(DO.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+    const pU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("tags must be an object.");
+        if (void 0 !== UU.title && "string" !== typeof UU.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== UU.description && "string" !== typeof UU.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== UU.artist && "string" !== typeof UU.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== UU.album && "string" !== typeof UU.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== UU.albumArtist && "string" !== typeof UU.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== UU.trackNumber && (!Number.isInteger(UU.trackNumber) || UU.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== UU.tracksTotal && (!Number.isInteger(UU.tracksTotal) || UU.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== UU.discNumber && (!Number.isInteger(UU.discNumber) || UU.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== UU.discsTotal && (!Number.isInteger(UU.discsTotal) || UU.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== UU.genre && "string" !== typeof UU.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== UU.date && (!(UU.date instanceof Date) || Number.isNaN(UU.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== UU.beatsPerMinute && (!Number.isInteger(UU.beatsPerMinute) || UU.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== UU.lyrics && "string" !== typeof UU.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== UU.images) {
+          if (!Array.isArray(UU.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const jU of UU.images) {
+            if (!jU || "object" !== typeof jU) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(jU.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof jU.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(jU.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
           }
         }
-        if (void 0 !== OO.comment && "string" !== typeof OO.comment) throw new TypeError("tags.comment, when provided, must be a string.");
-        if (void 0 !== OO.raw) {
-          if (!OO.raw || "object" !== typeof OO.raw) throw new TypeError("tags.raw, when provided, must be an object.");
-          for (const DO of Object.values(OO.raw))
-            if (null !== DO && "string" !== typeof DO && (!Array.isArray(DO) || !DO.every((OO => "string" === typeof OO))) && !(DO instanceof Uint8Array) && !(DO instanceof SO) && !(DO instanceof HO) && !(0, TO.$b)(DO)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        if (void 0 !== UU.comment && "string" !== typeof UU.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== UU.raw) {
+          if (!UU.raw || "object" !== typeof UU.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const jU of Object.values(UU.raw))
+            if (null !== jU && "string" !== typeof jU && (!Array.isArray(jU) || !jU.every((UU => "string" === typeof UU))) && !(jU instanceof Uint8Array) && !(jU instanceof FU) && !(jU instanceof OU) && !(0, nU.Rb)(jU)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
         }
       },
-      uO = OO => void 0 === OO.title && void 0 === OO.description && void 0 === OO.artist && void 0 === OO.album && void 0 === OO.albumArtist && void 0 === OO.trackNumber && void 0 === OO.tracksTotal && void 0 === OO.discNumber && void 0 === OO.discsTotal && void 0 === OO.genre && void 0 === OO.beatsPerMinute && void 0 === OO.date && void 0 === OO.lyrics && (!OO.images || 0 === OO.images.length) && void 0 === OO.comment && (void 0 === OO.raw || 0 === Object.keys(OO.raw).length),
-      kO = {
+      KU = UU => void 0 === UU.title && void 0 === UU.description && void 0 === UU.artist && void 0 === UU.album && void 0 === UU.albumArtist && void 0 === UU.trackNumber && void 0 === UU.tracksTotal && void 0 === UU.discNumber && void 0 === UU.discsTotal && void 0 === UU.genre && void 0 === UU.beatsPerMinute && void 0 === UU.date && void 0 === UU.lyrics && (!UU.images || 0 === UU.images.length) && void 0 === UU.comment && (void 0 === UU.raw || 0 === Object.keys(UU.raw).length),
+      TU = {
         default: !0,
         primary: !0,
         forced: !1,
@@ -2938,257 +2938,257 @@ export const modules = {
         hearingImpaired: !1,
         visuallyImpaired: !1
       },
-      aO = OO => {
-        if (!OO || "object" !== typeof OO) throw new TypeError("disposition must be an object.");
-        if (void 0 !== OO.default && "boolean" !== typeof OO.default) throw new TypeError("disposition.default must be a boolean.");
-        if (void 0 !== OO.primary && "boolean" !== typeof OO.primary) throw new TypeError("disposition.primary must be a boolean.");
-        if (void 0 !== OO.forced && "boolean" !== typeof OO.forced) throw new TypeError("disposition.forced must be a boolean.");
-        if (void 0 !== OO.original && "boolean" !== typeof OO.original) throw new TypeError("disposition.original must be a boolean.");
-        if (void 0 !== OO.commentary && "boolean" !== typeof OO.commentary) throw new TypeError("disposition.commentary must be a boolean.");
-        if (void 0 !== OO.hearingImpaired && "boolean" !== typeof OO.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
-        if (void 0 !== OO.visuallyImpaired && "boolean" !== typeof OO.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      wU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("disposition must be an object.");
+        if (void 0 !== UU.default && "boolean" !== typeof UU.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== UU.primary && "boolean" !== typeof UU.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== UU.forced && "boolean" !== typeof UU.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== UU.original && "boolean" !== typeof UU.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== UU.commentary && "boolean" !== typeof UU.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== UU.hearingImpaired && "boolean" !== typeof UU.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== UU.visuallyImpaired && "boolean" !== typeof UU.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
       }
   },
-  42614: (OO, DO, MO) => {
-    function TO(OO) {
-      if (!OO) throw new Error("Assertion failed.")
+  42958: (UU, jU, eU) => {
+    function nU(UU) {
+      if (!UU) throw new Error("Assertion failed.")
     }
-    MO.d(DO, {
-      $: () => kO,
-      $b: () => JD,
-      A: () => AO,
-      Ad: () => UO,
-      Bb: () => wD,
-      Bc: () => EO,
-      Bd: () => KO,
-      D: () => VO,
-      Dc: () => IO,
-      Dd: () => ZD,
-      E: () => RD,
-      Eb: () => fO,
-      Gb: () => gD,
-      Gc: () => KD,
-      Gd: () => eD,
-      Hd: () => hD,
-      I: () => AD,
-      Ic: () => DD,
-      Id: () => ZO,
-      Jb: () => ED,
-      M: () => cO,
-      Mb: () => QD,
-      Mc: () => hO,
-      Nc: () => wO,
-      Pc: () => CO,
-      Q: () => TO,
-      Qb: () => TD,
-      S: () => qO,
-      Sb: () => eO,
-      T: () => CD,
-      Tc: () => dO,
-      Wb: () => pO,
-      Wc: () => LO,
-      X: () => lO,
-      _b: () => UD,
-      _c: () => GO,
-      ac: () => xD,
-      ad: () => bO,
-      cb: () => tO,
-      d: () => NO,
-      dd: () => zO,
-      ec: () => XO,
-      ed: () => dD,
-      gb: () => qD,
-      h: () => yO,
-      hd: () => mO,
-      ic: () => kD,
-      k: () => ID,
-      kb: () => XD,
-      ld: () => FO,
-      m: () => cD,
-      mb: () => WO,
-      mc: () => sD,
-      od: () => BO,
-      pc: () => pD,
-      q: () => uO,
-      qb: () => PO,
-      qc: () => xO,
-      qd: () => jD,
-      rb: () => HD,
-      sb: () => aO,
-      tb: () => rO,
-      tc: () => oO,
-      td: () => RO,
-      u: () => YO,
-      ub: () => nO,
-      uc: () => zD,
-      vd: () => jO,
-      wb: () => JO,
-      x: () => HO,
-      xd: () => rD,
-      y: () => SD,
-      yb: () => OD,
-      yc: () => vO,
-      z: () => iO
+    eU.d(jU, {
+      B: () => xU,
+      Bb: () => qj,
+      Bc: () => HU,
+      F: () => Nj,
+      Fb: () => nj,
+      Fc: () => hU,
+      H: () => cj,
+      Hb: () => oU,
+      J: () => gU,
+      Jc: () => uU,
+      L: () => nU,
+      Lb: () => fU,
+      Lc: () => PU,
+      Nb: () => Lj,
+      O: () => VU,
+      Oc: () => vU,
+      Q: () => Hj,
+      Qc: () => lU,
+      Rb: () => Qj,
+      S: () => GU,
+      U: () => TU,
+      Ub: () => aj,
+      Uc: () => hj,
+      V: () => sU,
+      Vb: () => zU,
+      Vc: () => mU,
+      Wb: () => Tj,
+      Xc: () => kU,
+      Yc: () => CU,
+      Z: () => Vj,
+      Zb: () => Sj,
+      _c: () => Xj,
+      ac: () => fj,
+      ad: () => NU,
+      b: () => IU,
+      bb: () => zj,
+      cb: () => rU,
+      cc: () => aU,
+      dc: () => bU,
+      dd: () => XU,
+      e: () => EU,
+      eb: () => WU,
+      ec: () => lj,
+      gb: () => Oj,
+      hd: () => ij,
+      i: () => pj,
+      ic: () => MU,
+      j: () => gj,
+      jb: () => wU,
+      kb: () => iU,
+      kc: () => JU,
+      lb: () => dU,
+      ld: () => LU,
+      m: () => KU,
+      nb: () => QU,
+      nd: () => RU,
+      oc: () => pU,
+      p: () => ZU,
+      pd: () => Dj,
+      rb: () => Uj,
+      rc: () => Rj,
+      s: () => OU,
+      td: () => oj,
+      u: () => Fj,
+      uc: () => jj,
+      vb: () => tj,
+      vd: () => yj,
+      w: () => BU,
+      wc: () => yU,
+      wd: () => DU,
+      x: () => cU,
+      xb: () => YU,
+      yb: () => Aj,
+      zb: () => Jj,
+      zc: () => tU
     });
-    const SO = Math.PI / 180,
-      HO = 180 / Math.PI,
-      IO = OO => {
-        const DO = (OO % 360 + 360) % 360;
-        if (0 === DO || 90 === DO || 180 === DO || 270 === DO) return DO;
-        throw new Error(`Invalid rotation ${OO}.`)
+    const FU = Math.PI / 180,
+      OU = 180 / Math.PI,
+      pU = UU => {
+        const jU = (UU % 360 + 360) % 360;
+        if (0 === jU || 90 === jU || 180 === jU || 270 === jU) return jU;
+        throw new Error(`Invalid rotation ${UU}.`)
       },
-      uO = [1, 0, 0, 0, 1, 0, 0, 0, 1],
-      kO = (OO, DO, MO) => {
-        const [TO, SO, , HO, IO] = OO, uO = Math.abs(TO) * DO + Math.abs(HO) * MO, kO = Math.abs(SO) * DO + Math.abs(IO) * MO;
-        return EO(EO(gO(-DO / 2, -MO / 2), OO), gO(uO / 2, kO / 2))
+      KU = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      TU = (UU, jU, eU) => {
+        const [nU, FU, , OU, pU] = UU, KU = Math.abs(nU) * jU + Math.abs(OU) * eU, TU = Math.abs(FU) * jU + Math.abs(pU) * eU;
+        return JU(JU(AU(-jU / 2, -eU / 2), UU), AU(KU / 2, TU / 2))
       },
-      aO = OO => {
-        const [DO, MO] = OO, TO = Math.atan2(MO, QO(OO) ? -DO : DO);
-        return IO(bO(TO * HO, 90))
+      wU = UU => {
+        const [jU, eU] = UU, nU = Math.atan2(eU, qU(UU) ? -jU : jU);
+        return pU(vU(nU * OU, 90))
       },
-      QO = OO => {
-        const [DO, MO, , TO, SO] = OO;
-        return DO * SO - MO * TO < 0
+      qU = UU => {
+        const [jU, eU, , nU, FU] = UU;
+        return jU * FU - eU * nU < 0
       },
-      LO = OO => {
-        const DO = OO * SO,
-          MO = Math.round(Math.cos(DO)),
-          TO = Math.round(Math.sin(DO));
-        return [MO, TO, 0, -TO, MO, 0, 0, 0, 1]
+      uU = UU => {
+        const jU = UU * FU,
+          eU = Math.round(Math.cos(jU)),
+          nU = Math.round(Math.sin(jU));
+        return [eU, nU, 0, -nU, eU, 0, 0, 0, 1]
       },
-      gO = (OO, DO) => [1, 0, 0, 0, 1, 0, OO, DO, 1],
-      zO = (OO, DO) => [OO, 0, 0, 0, DO, 0, 0, 0, 1],
-      EO = (OO, DO) => {
-        const MO = new Array(9);
-        for (let TO = 0; TO < 3; TO++)
-          for (let SO = 0; SO < 3; SO++) MO[3 * TO + SO] = OO[3 * TO] * DO[SO] + OO[3 * TO + 1] * DO[3 + SO] + OO[3 * TO + 2] * DO[6 + SO];
-        return MO
+      AU = (UU, jU) => [1, 0, 0, 0, 1, 0, UU, jU, 1],
+      lU = (UU, jU) => [UU, 0, 0, 0, jU, 0, 0, 0, 1],
+      JU = (UU, jU) => {
+        const eU = new Array(9);
+        for (let nU = 0; nU < 3; nU++)
+          for (let FU = 0; FU < 3; FU++) eU[3 * nU + FU] = UU[3 * nU] * jU[FU] + UU[3 * nU + 1] * jU[3 + FU] + UU[3 * nU + 2] * jU[6 + FU];
+        return eU
       },
-      PO = (OO, DO, MO, TO) => ({
-        rotation: IO(OO + (DO ? -MO : MO)),
-        flip: DO !== TO
+      WU = (UU, jU, eU, nU) => ({
+        rotation: pU(UU + (jU ? -eU : eU)),
+        flip: jU !== nU
       }),
-      xO = OO => OO && OO[OO.length - 1],
-      XO = OO => OO >= 0 && OO < 2 ** 32,
-      pO = OO => OO >= -(2 ** 31) && OO < 2 ** 31,
-      wO = OO => {
-        let DO = 0;
-        for (; 0 === OO.readBits(1) && DO < 32;) DO++;
-        if (DO >= 32) throw new Error("Invalid exponential-Golomb code.");
-        return (1 << DO) - 1 + OO.readBits(DO)
+      aU = UU => UU && UU[UU.length - 1],
+      zU = UU => UU >= 0 && UU < 2 ** 32,
+      fU = UU => UU >= -(2 ** 31) && UU < 2 ** 31,
+      tU = UU => {
+        let jU = 0;
+        for (; 0 === UU.readBits(1) && jU < 32;) jU++;
+        if (jU >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << jU) - 1 + UU.readBits(jU)
       },
-      CO = OO => {
-        const DO = wO(OO);
-        return 0 === (1 & DO) ? -(DO >> 1) : DO + 1 >> 1
+      HU = UU => {
+        const jU = tU(UU);
+        return 0 === (1 & jU) ? -(jU >> 1) : jU + 1 >> 1
       },
-      ZO = (OO, DO, MO, TO) => {
-        for (let SO = DO; SO < MO; SO++) {
-          const DO = Math.floor(SO / 8);
-          let HO = OO[DO];
-          const IO = 7 - (7 & SO);
-          HO &= ~(1 << IO), HO |= (TO & 1 << MO - SO - 1) >> MO - SO - 1 << IO, OO[DO] = HO
+      DU = (UU, jU, eU, nU) => {
+        for (let FU = jU; FU < eU; FU++) {
+          const jU = Math.floor(FU / 8);
+          let OU = UU[jU];
+          const pU = 7 - (7 & FU);
+          OU &= ~(1 << pU), OU |= (nU & 1 << eU - FU - 1) >> eU - FU - 1 << pU, UU[jU] = OU
         }
       },
-      KO = OO => OO.constructor === Uint8Array ? OO : ArrayBuffer.isView(OO) ? new Uint8Array(OO.buffer, OO.byteOffset, OO.byteLength) : new Uint8Array(OO),
-      UO = OO => OO.constructor === DataView ? OO : ArrayBuffer.isView(OO) ? new DataView(OO.buffer, OO.byteOffset, OO.byteLength) : new DataView(OO),
-      sO = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+      RU = UU => UU.constructor === Uint8Array ? UU : ArrayBuffer.isView(UU) ? new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength) : new Uint8Array(UU),
+      LU = UU => UU.constructor === DataView ? UU : ArrayBuffer.isView(UU) ? new DataView(UU.buffer, UU.byteOffset, UU.byteLength) : new DataView(UU),
+      SU = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
         constructor() {
           this.encoding = "utf-8"
         }
         encode() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const DO = new Uint8Array(3 * OO.length);
-          let MO = 0;
-          for (let TO = 0; TO < OO.length; TO++) {
-            let SO = OO.charCodeAt(TO);
-            if (SO < 128) DO[MO++] = SO;
-            else if (SO < 2048) DO[MO++] = 192 | SO >> 6, DO[MO++] = 128 | 63 & SO;
-            else if (SO < 55296 || SO > 57343) DO[MO++] = 224 | SO >> 12, DO[MO++] = 128 | SO >> 6 & 63, DO[MO++] = 128 | 63 & SO;
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const jU = new Uint8Array(3 * UU.length);
+          let eU = 0;
+          for (let nU = 0; nU < UU.length; nU++) {
+            let FU = UU.charCodeAt(nU);
+            if (FU < 128) jU[eU++] = FU;
+            else if (FU < 2048) jU[eU++] = 192 | FU >> 6, jU[eU++] = 128 | 63 & FU;
+            else if (FU < 55296 || FU > 57343) jU[eU++] = 224 | FU >> 12, jU[eU++] = 128 | FU >> 6 & 63, jU[eU++] = 128 | 63 & FU;
             else {
-              const HO = TO + 1 < OO.length ? OO.charCodeAt(TO + 1) : 0;
-              SO < 56320 && HO >= 56320 && HO <= 57343 ? (SO = 65536 + (SO - 55296 << 10) + (HO - 56320), TO++, DO[MO++] = 240 | SO >> 18, DO[MO++] = 128 | SO >> 12 & 63, DO[MO++] = 128 | SO >> 6 & 63, DO[MO++] = 128 | 63 & SO) : (DO[MO++] = 239, DO[MO++] = 191, DO[MO++] = 189)
+              const OU = nU + 1 < UU.length ? UU.charCodeAt(nU + 1) : 0;
+              FU < 56320 && OU >= 56320 && OU <= 57343 ? (FU = 65536 + (FU - 55296 << 10) + (OU - 56320), nU++, jU[eU++] = 240 | FU >> 18, jU[eU++] = 128 | FU >> 12 & 63, jU[eU++] = 128 | FU >> 6 & 63, jU[eU++] = 128 | 63 & FU) : (jU[eU++] = 239, jU[eU++] = 191, jU[eU++] = 189)
             }
           }
-          return DO.slice(0, MO)
+          return jU.slice(0, eU)
         }
       },
-      AO = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+      cU = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
         constructor() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
-          const DO = OO.trim().toLowerCase();
-          if ("utf-8" === DO || "utf8" === DO || "unicode-1-1-utf-8" === DO) this.encoding = "utf-8";
-          else if ("utf-16le" === DO || "utf-16" === DO) this.encoding = "utf-16le";
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const jU = UU.trim().toLowerCase();
+          if ("utf-8" === jU || "utf8" === jU || "unicode-1-1-utf-8" === jU) this.encoding = "utf-8";
+          else if ("utf-16le" === jU || "utf-16" === jU) this.encoding = "utf-16le";
           else {
-            if ("utf-16be" !== DO) throw new RangeError(`The encoding label provided ('${OO}') is invalid.`);
+            if ("utf-16be" !== jU) throw new RangeError(`The encoding label provided ('${UU}') is invalid.`);
             this.encoding = "utf-16be"
           }
         }
-        decode(OO) {
-          const DO = OO ? KO(OO) : new Uint8Array(0),
-            MO = [];
+        decode(UU) {
+          const jU = UU ? RU(UU) : new Uint8Array(0),
+            eU = [];
           if ("utf-8" === this.encoding) {
-            let OO = DO.length >= 3 && 239 === DO[0] && 187 === DO[1] && 191 === DO[2] ? 3 : 0;
-            for (; OO < DO.length;) {
-              const TO = DO[OO];
-              if (TO < 128) {
-                MO.push(TO), OO++;
+            let UU = jU.length >= 3 && 239 === jU[0] && 187 === jU[1] && 191 === jU[2] ? 3 : 0;
+            for (; UU < jU.length;) {
+              const nU = jU[UU];
+              if (nU < 128) {
+                eU.push(nU), UU++;
                 continue
               }
-              let SO, HO;
-              if (TO >= 194 && TO < 224) SO = 1, HO = 31 & TO;
-              else if (TO >= 224 && TO < 240) SO = 2, HO = 15 & TO;
+              let FU, OU;
+              if (nU >= 194 && nU < 224) FU = 1, OU = 31 & nU;
+              else if (nU >= 224 && nU < 240) FU = 2, OU = 15 & nU;
               else {
-                if (!(TO >= 240 && TO < 245)) {
-                  MO.push(65533), OO++;
+                if (!(nU >= 240 && nU < 245)) {
+                  eU.push(65533), UU++;
                   continue
                 }
-                SO = 3, HO = 7 & TO
+                FU = 3, OU = 7 & nU
               }
-              let IO = 224 === TO ? 160 : 240 === TO ? 144 : 128,
-                uO = 237 === TO ? 159 : 244 === TO ? 143 : 191,
-                kO = 1;
-              for (; kO <= SO; kO++) {
-                const MO = OO + kO < DO.length ? DO[OO + kO] : 0;
-                if (MO < IO || MO > uO) break;
-                HO = HO << 6 | 63 & MO, IO = 128, uO = 191
+              let pU = 224 === nU ? 160 : 240 === nU ? 144 : 128,
+                KU = 237 === nU ? 159 : 244 === nU ? 143 : 191,
+                TU = 1;
+              for (; TU <= FU; TU++) {
+                const eU = UU + TU < jU.length ? jU[UU + TU] : 0;
+                if (eU < pU || eU > KU) break;
+                OU = OU << 6 | 63 & eU, pU = 128, KU = 191
               }
-              OO += kO, kO <= SO ? MO.push(65533) : HO >= 65536 ? (HO -= 65536, MO.push(55296 | HO >> 10, 56320 | 1023 & HO)) : MO.push(HO)
+              UU += TU, TU <= FU ? eU.push(65533) : OU >= 65536 ? (OU -= 65536, eU.push(55296 | OU >> 10, 56320 | 1023 & OU)) : eU.push(OU)
             }
           } else {
-            const OO = "utf-16le" === this.encoding,
-              TO = OO ? 255 : 254,
-              SO = OO ? 254 : 255;
-            let HO = DO.length >= 2 && DO[0] === TO && DO[1] === SO ? 2 : 0;
-            for (; HO + 1 < DO.length;) {
-              const TO = OO ? DO[HO] | DO[HO + 1] << 8 : DO[HO] << 8 | DO[HO + 1];
-              if (HO += 2, TO >= 55296 && TO <= 56319) {
-                const SO = HO + 1 < DO.length ? OO ? DO[HO] | DO[HO + 1] << 8 : DO[HO] << 8 | DO[HO + 1] : -1;
-                SO >= 56320 && SO <= 57343 ? (MO.push(TO, SO), HO += 2) : MO.push(65533)
-              } else TO >= 56320 && TO <= 57343 ? MO.push(65533) : MO.push(TO)
+            const UU = "utf-16le" === this.encoding,
+              nU = UU ? 255 : 254,
+              FU = UU ? 254 : 255;
+            let OU = jU.length >= 2 && jU[0] === nU && jU[1] === FU ? 2 : 0;
+            for (; OU + 1 < jU.length;) {
+              const nU = UU ? jU[OU] | jU[OU + 1] << 8 : jU[OU] << 8 | jU[OU + 1];
+              if (OU += 2, nU >= 55296 && nU <= 56319) {
+                const FU = OU + 1 < jU.length ? UU ? jU[OU] | jU[OU + 1] << 8 : jU[OU] << 8 | jU[OU + 1] : -1;
+                FU >= 56320 && FU <= 57343 ? (eU.push(nU, FU), OU += 2) : eU.push(65533)
+              } else nU >= 56320 && nU <= 57343 ? eU.push(65533) : eU.push(nU)
             }
-            HO < DO.length && MO.push(65533)
+            OU < jU.length && eU.push(65533)
           }
-          let TO = "";
-          for (let SO = 0; SO < MO.length; SO += 8192) TO += String.fromCharCode(...MO.slice(SO, SO + 8192));
-          return TO
+          let nU = "";
+          for (let FU = 0; FU < eU.length; FU += 8192) nU += String.fromCharCode(...eU.slice(FU, FU + 8192));
+          return nU
         }
       },
-      RO = new AO,
-      jO = new sO,
-      eO = OO => {
-        for (let DO = 0; DO < OO.length; DO++) {
-          if (OO.charCodeAt(DO) > 255) return !1
+      NU = new cU,
+      XU = new SU,
+      oU = UU => {
+        for (let jU = 0; jU < UU.length; jU++) {
+          if (UU.charCodeAt(jU) > 255) return !1
         }
         return !0
       },
-      yO = {
+      EU = {
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         bt2020: 9,
         smpte432: 12
       },
-      iO = {
+      BU = {
         bt709: 1,
         smpte170m: 6,
         linear: 8,
@@ -3196,148 +3196,148 @@ export const modules = {
         pq: 16,
         hlg: 18
       },
-      YO = {
+      ZU = {
         rgb: 0,
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         "bt2020-ncl": 9
       },
-      WO = OO => !OO || null == OO.primaries && null == OO.transfer && null == OO.matrix && null == OO.fullRange,
-      fO = OO => OO instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && OO instanceof SharedArrayBuffer || ArrayBuffer.isView(OO);
-    class NO {
+      rU = UU => !UU || null == UU.primaries && null == UU.transfer && null == UU.matrix && null == UU.fullRange,
+      YU = UU => UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU);
+    class IU {
       constructor() {
         this.currentPromise = Promise.resolve(), this.pending = 0
       }
       async acquire() {
-        let OO;
-        const DO = new Promise((DO => {
-            let MO = !1;
-            OO = () => {
-              MO || (DO(), this.pending--, MO = !0)
+        let UU;
+        const jU = new Promise((jU => {
+            let eU = !1;
+            UU = () => {
+              eU || (jU(), this.pending--, eU = !0)
             }
           })),
-          MO = this.currentPromise;
-        return this.currentPromise = DO, this.pending++, await MO, OO
+          eU = this.currentPromise;
+        return this.currentPromise = jU, this.pending++, await eU, UU
       }
     }
-    const lO = OO => [...OO].map((OO => OO.toString(16).padStart(2, "0"))).join(""),
-      dO = OO => (OO = (OO = (OO = (OO = (OO = OO >> 1 & 1431655765 | (1431655765 & OO) << 1) >> 2 & 858993459 | (858993459 & OO) << 2) >> 4 & 252645135 | (252645135 & OO) << 4) >> 8 & 16711935 | (16711935 & OO) << 8) >> 16 & 65535 | (65535 & OO) << 16) >>> 0,
-      qO = (OO, DO, MO) => {
-        let TO = 0,
-          SO = OO.length - 1,
-          HO = -1;
-        for (; TO <= SO;) {
-          const IO = TO + (SO - TO + 1) / 2 | 0;
-          MO(OO[IO]) <= DO ? (HO = IO, TO = IO + 1) : SO = IO - 1
+    const GU = UU => [...UU].map((UU => UU.toString(16).padStart(2, "0"))).join(""),
+      hU = UU => (UU = (UU = (UU = (UU = (UU = UU >> 1 & 1431655765 | (1431655765 & UU) << 1) >> 2 & 858993459 | (858993459 & UU) << 2) >> 4 & 252645135 | (252645135 & UU) << 4) >> 8 & 16711935 | (16711935 & UU) << 8) >> 16 & 65535 | (65535 & UU) << 16) >>> 0,
+      VU = (UU, jU, eU) => {
+        let nU = 0,
+          FU = UU.length - 1,
+          OU = -1;
+        for (; nU <= FU;) {
+          const pU = nU + (FU - nU + 1) / 2 | 0;
+          eU(UU[pU]) <= jU ? (OU = pU, nU = pU + 1) : FU = pU - 1
         }
-        return HO
+        return OU
       },
-      hO = () => {
-        let OO, DO;
+      yU = () => {
+        let UU, jU;
         return {
-          promise: new Promise(((MO, TO) => {
-            OO = MO, DO = TO
+          promise: new Promise(((eU, nU) => {
+            UU = eU, jU = nU
           })),
-          resolve: OO,
-          reject: DO
+          resolve: UU,
+          reject: jU
         }
       },
-      rO = (OO, DO) => {
-        for (let MO = OO.length - 1; MO >= 0; MO--)
-          if (DO(OO[MO])) return MO;
+      iU = (UU, jU) => {
+        for (let eU = UU.length - 1; eU >= 0; eU--)
+          if (jU(UU[eU])) return eU;
         return -1
       },
-      cO = OO => {
-        throw new Error(`Unexpected value: ${OO}`)
+      gU = UU => {
+        throw new Error(`Unexpected value: ${UU}`)
       },
-      JO = (OO, DO, MO) => {
-        const TO = OO.getUint8(DO),
-          SO = OO.getUint8(DO + 1),
-          HO = OO.getUint8(DO + 2);
-        return MO ? TO | SO << 8 | HO << 16 : TO << 16 | SO << 8 | HO
+      QU = (UU, jU, eU) => {
+        const nU = UU.getUint8(jU),
+          FU = UU.getUint8(jU + 1),
+          OU = UU.getUint8(jU + 2);
+        return eU ? nU | FU << 8 | OU << 16 : nU << 16 | FU << 8 | OU
       },
-      BO = (OO, DO, MO, TO) => {
-        MO >>>= 0, MO &= 16777215, TO ? (OO.setUint8(DO, 255 & MO), OO.setUint8(DO + 1, MO >>> 8 & 255), OO.setUint8(DO + 2, MO >>> 16 & 255)) : (OO.setUint8(DO, MO >>> 16 & 255), OO.setUint8(DO + 1, MO >>> 8 & 255), OO.setUint8(DO + 2, 255 & MO))
+      CU = (UU, jU, eU, nU) => {
+        eU >>>= 0, eU &= 16777215, nU ? (UU.setUint8(jU, 255 & eU), UU.setUint8(jU + 1, eU >>> 8 & 255), UU.setUint8(jU + 2, eU >>> 16 & 255)) : (UU.setUint8(jU, eU >>> 16 & 255), UU.setUint8(jU + 1, eU >>> 8 & 255), UU.setUint8(jU + 2, 255 & eU))
       },
-      mO = (OO, DO, MO, TO) => {
-        (MO = tO(MO, -8388608, 8388607)) < 0 && (MO = MO + 16777216 & 16777215), BO(OO, DO, MO, TO)
+      mU = (UU, jU, eU, nU) => {
+        (eU = sU(eU, -8388608, 8388607)) < 0 && (eU = eU + 16777216 & 16777215), CU(UU, jU, eU, nU)
       },
-      FO = (OO, DO, MO, TO) => {
-        TO ? (OO.setUint32(DO + 0, MO, !0), OO.setInt32(DO + 4, Math.floor(MO / 2 ** 32), !0)) : (OO.setInt32(DO + 0, Math.floor(MO / 2 ** 32), !0), OO.setUint32(DO + 4, MO, !0))
+      kU = (UU, jU, eU, nU) => {
+        nU ? (UU.setUint32(jU + 0, eU, !0), UU.setInt32(jU + 4, Math.floor(eU / 2 ** 32), !0)) : (UU.setInt32(jU + 0, Math.floor(eU / 2 ** 32), !0), UU.setUint32(jU + 4, eU, !0))
       },
-      tO = (OO, DO, MO) => Math.max(DO, Math.min(MO, OO)),
-      oO = (OO, DO, MO) => OO + (DO - OO) * MO,
-      vO = (OO, DO) => OO - Math.floor(OO / DO) * DO,
-      VO = "und",
-      bO = (OO, DO) => Math.round(OO / DO) * DO,
-      GO = (OO, DO) => Math.round(OO * DO) / DO,
-      nO = (OO, DO) => Math.floor(OO * DO) / DO,
-      OD = OO => {
-        let DO = 0;
-        for (; OO;) DO++, OO >>= 1;
-        return DO
+      sU = (UU, jU, eU) => Math.max(jU, Math.min(eU, UU)),
+      bU = (UU, jU, eU) => UU + (jU - UU) * eU,
+      MU = (UU, jU) => UU - Math.floor(UU / jU) * jU,
+      xU = "und",
+      vU = (UU, jU) => Math.round(UU / jU) * jU,
+      PU = (UU, jU) => Math.round(UU * jU) / jU,
+      dU = (UU, jU) => Math.floor(UU * jU) / jU,
+      Uj = UU => {
+        let jU = 0;
+        for (; UU;) jU++, UU >>= 1;
+        return jU
       },
-      DD = OO => {
-        let DO = 0;
-        for (; 0 !== OO;) OO &= OO - 1, DO++;
-        return DO
+      jj = UU => {
+        let jU = 0;
+        for (; 0 !== UU;) UU &= UU - 1, jU++;
+        return jU
       },
-      MD = /^[a-z]{3}$/,
-      TD = OO => MD.test(OO),
-      SD = 1e6 * (1 + Number.EPSILON),
-      HD = (OO, DO) => {
-        const MO = OO < 0 ? -1 : 1;
-        let TO = 0,
-          SO = 1,
-          HO = 1,
-          IO = 0,
-          uO = OO = Math.abs(OO);
+      ej = /^[a-z]{3}$/,
+      nj = UU => ej.test(UU),
+      Fj = 1e6 * (1 + Number.EPSILON),
+      Oj = (UU, jU) => {
+        const eU = UU < 0 ? -1 : 1;
+        let nU = 0,
+          FU = 1,
+          OU = 1,
+          pU = 0,
+          KU = UU = Math.abs(UU);
         for (;;) {
-          const OO = Math.floor(uO),
-            kO = OO * HO + TO,
-            aO = OO * IO + SO;
-          if (aO > DO) return {
-            num: MO * HO,
-            den: IO
+          const UU = Math.floor(KU),
+            TU = UU * OU + nU,
+            wU = UU * pU + FU;
+          if (wU > jU) return {
+            num: eU * OU,
+            den: pU
           };
-          if (TO = HO, SO = IO, HO = kO, IO = aO, uO = 1 / (uO - OO), !isFinite(uO)) break
+          if (nU = OU, FU = pU, OU = TU, pU = wU, KU = 1 / (KU - UU), !isFinite(KU)) break
         }
         return {
-          num: MO * HO,
-          den: IO
+          num: eU * OU,
+          den: pU
         }
       };
-    class ID {
+    class pj {
       constructor() {
         this.currentPromise = Promise.resolve()
       }
-      call(OO) {
-        return this.currentPromise = this.currentPromise.then(OO)
+      call(UU) {
+        return this.currentPromise = this.currentPromise.then(UU)
       }
     }
-    let uD = null;
-    const kD = () => null !== uD ? uD : uD = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
-    let aD = null;
-    const QD = () => null !== aD ? aD : aD = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
-    let LD = null;
-    const gD = () => null !== LD ? LD : LD = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
-    const zD = OO => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${OO} is not available in this environment.` : `${OO} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
-      ED = OO => OO instanceof DOMException && "QuotaExceededError" === OO.name && /reclaimed/i.test(OO.message),
-      PD = (async () => {})().constructor,
-      xD = OO => OO instanceof PD || OO instanceof Promise || "function" === typeof OO?.then,
-      XD = (OO, DO) => -1 !== OO ? OO : DO,
-      pD = function*(OO) {
-        for (const DO in OO) {
-          const MO = OO[DO];
-          void 0 !== MO && (yield {
-            key: DO,
-            value: MO
+    let Kj = null;
+    const Tj = () => null !== Kj ? Kj : Kj = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let wj = null;
+    const qj = () => null !== wj ? wj : wj = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let uj = null;
+    const Aj = () => null !== uj ? uj : uj = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const lj = UU => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${UU} is not available in this environment.` : `${UU} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      Jj = UU => UU instanceof DOMException && "QuotaExceededError" === UU.name && /reclaimed/i.test(UU.message),
+      Wj = (async () => {})().constructor,
+      aj = UU => UU instanceof Wj || UU instanceof Promise || "function" === typeof UU?.then,
+      zj = (UU, jU) => -1 !== UU ? UU : jU,
+      fj = function*(UU) {
+        for (const jU in UU) {
+          const eU = UU[jU];
+          void 0 !== eU && (yield {
+            key: jU,
+            value: eU
           })
         }
       },
-      wD = OO => {
-        switch (OO.toLowerCase()) {
+      tj = UU => {
+        switch (UU.toLowerCase()) {
           case "image/jpeg":
           case "image/jpg":
             return ".jpg";
@@ -3362,218 +3362,218 @@ export const modules = {
             return null
         }
       },
-      CD = OO => {
-        let DO = "";
-        for (let MO = 0; MO < OO.length; MO++) DO += String.fromCharCode(OO[MO]);
-        return btoa(DO)
+      Hj = UU => {
+        let jU = "";
+        for (let eU = 0; eU < UU.length; eU++) jU += String.fromCharCode(UU[eU]);
+        return btoa(jU)
       },
-      ZD = (OO, DO) => {
-        if (OO.length !== DO.length) return !1;
-        for (let MO = 0; MO < OO.length; MO++)
-          if (OO[MO] !== DO[MO]) return !1;
+      Dj = (UU, jU) => {
+        if (UU.length !== jU.length) return !1;
+        for (let eU = 0; eU < UU.length; eU++)
+          if (UU[eU] !== jU[eU]) return !1;
         return !0
       },
-      KD = () => {
+      Rj = () => {
         Symbol.dispose ??= Symbol("Symbol.dispose")
       },
-      UD = OO => "number" === typeof OO && !Number.isNaN(OO),
-      sD = (OO, DO) => {
-        if (DO.includes("://")) return DO;
-        if (OO.includes("://")) {
-          const DO = OO.indexOf("?"); - 1 !== DO && (OO = OO.slice(0, DO))
+      Lj = UU => "number" === typeof UU && !Number.isNaN(UU),
+      Sj = (UU, jU) => {
+        if (jU.includes("://")) return jU;
+        if (UU.includes("://")) {
+          const jU = UU.indexOf("?"); - 1 !== jU && (UU = UU.slice(0, jU))
         }
-        let MO;
-        if (DO.startsWith("/")) {
-          const TO = OO.indexOf("://");
-          if (-1 === TO) MO = DO;
+        let eU;
+        if (jU.startsWith("/")) {
+          const nU = UU.indexOf("://");
+          if (-1 === nU) eU = jU;
           else {
-            const SO = OO.indexOf("/", TO + 3);
-            MO = -1 === SO ? OO + DO : OO.slice(0, SO) + DO
+            const FU = UU.indexOf("/", nU + 3);
+            eU = -1 === FU ? UU + jU : UU.slice(0, FU) + jU
           }
         } else {
-          const TO = OO.lastIndexOf("/");
-          MO = -1 === TO ? DO : OO.slice(0, TO + 1) + DO
+          const nU = UU.lastIndexOf("/");
+          eU = -1 === nU ? jU : UU.slice(0, nU + 1) + jU
         }
-        let TO = "";
-        const SO = MO.indexOf("://");
-        if (-1 !== SO) {
-          const OO = MO.indexOf("/", SO + 3); - 1 !== OO && (TO = MO.slice(0, OO), MO = MO.slice(OO))
+        let nU = "";
+        const FU = eU.indexOf("://");
+        if (-1 !== FU) {
+          const UU = eU.indexOf("/", FU + 3); - 1 !== UU && (nU = eU.slice(0, UU), eU = eU.slice(UU))
         }
-        const HO = MO.split("/"),
-          IO = [];
-        for (const uO of HO) ".." === uO ? IO.pop() : "." !== uO && IO.push(uO);
-        return TO + IO.join("/")
+        const OU = eU.split("/"),
+          pU = [];
+        for (const KU of OU) ".." === KU ? pU.pop() : "." !== KU && pU.push(KU);
+        return nU + pU.join("/")
       },
-      AD = (OO, DO) => {
-        let MO = -1,
-          TO = 1 / 0;
-        for (let SO = 0; SO < OO.length; SO++) {
-          const HO = DO(OO[SO]);
-          HO < TO && (TO = HO, MO = SO)
+      cj = (UU, jU) => {
+        let eU = -1,
+          nU = 1 / 0;
+        for (let FU = 0; FU < UU.length; FU++) {
+          const OU = jU(UU[FU]);
+          OU < nU && (nU = OU, eU = FU)
         }
-        return MO
+        return eU
       },
-      RD = (OO, DO) => {
-        let MO = -1,
-          TO = -1 / 0;
-        for (let SO = 0; SO < OO.length; SO++) {
-          const HO = DO(OO[SO]);
-          HO > TO && (TO = HO, MO = SO)
+      Nj = (UU, jU) => {
+        let eU = -1,
+          nU = -1 / 0;
+        for (let FU = 0; FU < UU.length; FU++) {
+          const OU = jU(UU[FU]);
+          OU > nU && (nU = OU, eU = FU)
         }
-        return MO
+        return eU
       },
-      jD = OO => {
-        TO(Number.isInteger(OO.num)), TO(Number.isInteger(OO.den)), TO(0 !== OO.den);
-        let DO = Math.abs(OO.num),
-          MO = Math.abs(OO.den);
-        for (; 0 !== MO;) {
-          const OO = DO % MO;
-          DO = MO, MO = OO
+      Xj = UU => {
+        nU(Number.isInteger(UU.num)), nU(Number.isInteger(UU.den)), nU(0 !== UU.den);
+        let jU = Math.abs(UU.num),
+          eU = Math.abs(UU.den);
+        for (; 0 !== eU;) {
+          const UU = jU % eU;
+          jU = eU, eU = UU
         }
-        const SO = DO || 1;
+        const FU = jU || 1;
         return {
-          num: OO.num / SO,
-          den: OO.den / SO
+          num: UU.num / FU,
+          den: UU.den / FU
         }
       },
-      eD = (OO, DO) => {
-        if ("object" !== typeof OO || !OO) throw new TypeError(`${DO} must be an object.`);
-        if (!Number.isInteger(OO.left) || OO.left < 0) throw new TypeError(`${DO}.left must be a non-negative integer.`);
-        if (!Number.isInteger(OO.top) || OO.top < 0) throw new TypeError(`${DO}.top must be a non-negative integer.`);
-        if (!Number.isInteger(OO.width) || OO.width < 0) throw new TypeError(`${DO}.width must be a non-negative integer.`);
-        if (!Number.isInteger(OO.height) || OO.height < 0) throw new TypeError(`${DO}.height must be a non-negative integer.`)
+      oj = (UU, jU) => {
+        if ("object" !== typeof UU || !UU) throw new TypeError(`${jU} must be an object.`);
+        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(`${jU}.left must be a non-negative integer.`);
+        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(`${jU}.top must be a non-negative integer.`);
+        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(`${jU}.width must be a non-negative integer.`);
+        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(`${jU}.height must be a non-negative integer.`)
       };
-    let yD, iD = 1;
-    const YD = new Map,
-      WD = new Map,
-      fD = () => "undefined" === typeof window,
-      ND = () => {
-        const OO = new Map,
-          DO = new Map;
-        self.onmessage = MO => {
-          const TO = MO.data;
-          switch (TO.type) {
+    let Ej, Bj = 1;
+    const Zj = new Map,
+      rj = new Map,
+      Yj = () => "undefined" === typeof window,
+      Ij = () => {
+        const UU = new Map,
+          jU = new Map;
+        self.onmessage = eU => {
+          const nU = eU.data;
+          switch (nU.type) {
             case "set-timeout": {
-              const DO = setTimeout((() => {
-                OO.delete(TO.timerId), self.postMessage({
+              const jU = setTimeout((() => {
+                UU.delete(nU.timerId), self.postMessage({
                   type: "fire",
-                  timerId: TO.timerId
+                  timerId: nU.timerId
                 })
-              }), TO.delay);
-              OO.set(TO.timerId, DO)
+              }), nU.delay);
+              UU.set(nU.timerId, jU)
             }
             break;
             case "set-interval": {
-              const OO = setInterval((() => {
+              const UU = setInterval((() => {
                 self.postMessage({
                   type: "fire",
-                  timerId: TO.timerId
+                  timerId: nU.timerId
                 })
-              }), TO.delay);
-              DO.set(TO.timerId, OO)
+              }), nU.delay);
+              jU.set(nU.timerId, UU)
             }
             break;
             case "clear-timeout": {
-              const DO = OO.get(TO.timerId);
-              void 0 !== DO && (clearTimeout(DO), OO.delete(TO.timerId))
+              const jU = UU.get(nU.timerId);
+              void 0 !== jU && (clearTimeout(jU), UU.delete(nU.timerId))
             }
             break;
             case "clear-interval": {
-              const OO = DO.get(TO.timerId);
-              void 0 !== OO && (clearInterval(OO), DO.delete(TO.timerId))
+              const UU = jU.get(nU.timerId);
+              void 0 !== UU && (clearInterval(UU), jU.delete(nU.timerId))
             }
           }
         }
       },
-      lD = () => {
-        if (yD) return yD;
-        const OO = `(${ND.toString()})();`,
-          DO = URL.createObjectURL(new Blob([OO], {
+      Gj = () => {
+        if (Ej) return Ej;
+        const UU = `(${Ij.toString()})();`,
+          jU = URL.createObjectURL(new Blob([UU], {
             type: "text/javascript"
           }));
-        return yD = new Worker(DO), URL.revokeObjectURL(DO), yD.onmessage = OO => {
-          const DO = OO.data,
-            MO = YD.get(DO.timerId);
-          if (MO) return YD.delete(DO.timerId), void MO();
-          const TO = WD.get(DO.timerId);
-          TO && TO()
-        }, yD
+        return Ej = new Worker(jU), URL.revokeObjectURL(jU), Ej.onmessage = UU => {
+          const jU = UU.data,
+            eU = Zj.get(jU.timerId);
+          if (eU) return Zj.delete(jU.timerId), void eU();
+          const nU = rj.get(jU.timerId);
+          nU && nU()
+        }, Ej
       },
-      dD = (OO, DO) => {
-        if (fD()) return {
-          id: setInterval(OO, DO)
+      hj = (UU, jU) => {
+        if (Yj()) return {
+          id: setInterval(UU, jU)
         };
-        const MO = iD++;
-        return WD.set(MO, (() => {
-          OO()
-        })), lD().postMessage({
+        const eU = Bj++;
+        return rj.set(eU, (() => {
+          UU()
+        })), Gj().postMessage({
           type: "set-interval",
-          timerId: MO,
-          delay: DO
+          timerId: eU,
+          delay: jU
         }), {
-          id: MO
+          id: eU
         }
       },
-      qD = OO => {
-        fD() ? clearInterval(OO.id) : (TO("number" === typeof OO.id), WD.delete(OO.id), lD().postMessage({
+      Vj = UU => {
+        Yj() ? clearInterval(UU.id) : (nU("number" === typeof UU.id), rj.delete(UU.id), Gj().postMessage({
           type: "clear-interval",
-          timerId: OO.id
+          timerId: UU.id
         }))
       },
-      hD = OO => new Promise((DO => setTimeout(DO, OO))),
-      rD = OO => Array.isArray(OO) ? OO : [OO];
-    class cD {
+      yj = UU => new Promise((jU => setTimeout(jU, UU))),
+      ij = UU => Array.isArray(UU) ? UU : [UU];
+    class gj {
       constructor() {
         this._listeners = new Map
       }
-      on(OO, DO, MO) {
-        this._listeners.has(OO) || this._listeners.set(OO, new Set);
-        const TO = {
-          PL: DO,
-          once: MO?.once ?? !1
+      on(UU, jU, eU) {
+        this._listeners.has(UU) || this._listeners.set(UU, new Set);
+        const nU = {
+          tu: jU,
+          once: eU?.once ?? !1
         };
-        return this._listeners.get(OO).add(TO), () => {
-          this._listeners.get(OO)?.delete(TO)
+        return this._listeners.get(UU).add(nU), () => {
+          this._listeners.get(UU)?.delete(nU)
         }
       }
       _emit() {
-        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-        const [TO, SO] = DO, HO = this._listeners.get(TO);
-        if (HO)
-          for (const uO of HO) {
+        for (var UU = arguments.length, jU = new Array(UU), eU = 0; eU < UU; eU++) jU[eU] = arguments[eU];
+        const [nU, FU] = jU, OU = this._listeners.get(nU);
+        if (OU)
+          for (const KU of OU) {
             try {
-              uO.PL(SO)
-            } catch (IO) {
-              console.error(IO)
+              KU.tu(FU)
+            } catch (pU) {
+              console.error(pU)
             }
-            uO.once && HO.delete(uO)
+            KU.once && OU.delete(KU)
           }
       }
     }
-    const JD = OO => null !== OO && "object" === typeof OO && Object.getPrototypeOf(OO) === Object.prototype && Object.values(OO).every((OO => "string" === typeof OO))
+    const Qj = UU => null !== UU && "object" === typeof UU && Object.getPrototypeOf(UU) === Object.prototype && Object.values(UU).every((UU => "string" === typeof UU))
   },
-  42629: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => lM,
-      g: () => dM,
-      i: () => NM,
-      k: () => WM,
-      o: () => hM
+  42970: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => Ge,
+      e: () => he,
+      g: () => Ie,
+      j: () => re,
+      k: () => ye
     });
-    var TO = MO(42637),
-      SO = MO(42651);
-    var HO;
-    ! function(OO) {
-      OO[OO.FrameCount = 1] = "FrameCount", OO[OO.FileSize = 2] = "FileSize", OO[OO.Toc = 4] = "Toc"
-    }(HO || (HO = {}));
-    var IO = MO(42657),
-      uO = MO(42614);
-    class kO {
-      constructor(OO, DO, MO, TO, SO) {
-        this.bytes = OO, this.view = DO, this.offset = MO, this.start = TO, this.end = SO, this.bufferPos = TO - MO
+    var nU = eU(42979),
+      FU = eU(42987);
+    var OU;
+    ! function(UU) {
+      UU[UU.FrameCount = 1] = "FrameCount", UU[UU.FileSize = 2] = "FileSize", UU[UU.Toc = 4] = "Toc"
+    }(OU || (OU = {}));
+    var pU = eU(43003),
+      KU = eU(42958);
+    class TU {
+      constructor(UU, jU, eU, nU, FU) {
+        this.bytes = UU, this.view = jU, this.offset = eU, this.start = nU, this.end = FU, this.bufferPos = nU - eU
       }
-      static tempFromBytes(OO) {
-        return new kO(OO, (0, uO.Ad)(OO), 0, 0, OO.length)
+      static tempFromBytes(UU) {
+        return new TU(UU, (0, KU.ld)(UU), 0, 0, UU.length)
       }
       get length() {
         return this.end - this.start
@@ -3581,501 +3581,501 @@ export const modules = {
       get filePos() {
         return this.offset + this.bufferPos
       }
-      set filePos(OO) {
-        this.bufferPos = OO - this.offset
+      set filePos(UU) {
+        this.bufferPos = UU - this.offset
       }
       get remainingLength() {
         return Math.max(this.end - this.filePos, 0)
       }
-      skip(OO) {
-        this.bufferPos += OO
+      skip(UU) {
+        this.bufferPos += UU
       }
-      slice(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - OO;
-        if (OO < this.start || OO + DO > this.end) throw new RangeError("Slicing outside of original slice.");
-        return new kO(this.bytes, this.view, this.offset, OO, OO + DO)
+      slice(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - UU;
+        if (UU < this.start || UU + jU > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new TU(this.bytes, this.view, this.offset, UU, UU + jU)
       }
     }
-    const aO = (OO, DO) => {
-        if (OO.filePos < OO.start || OO.filePos + DO > OO.end) throw new RangeError(`Tried reading [${OO.filePos}, ${OO.filePos+DO}), but slice is [${OO.start}, ${OO.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+    const wU = (UU, jU) => {
+        if (UU.filePos < UU.start || UU.filePos + jU > UU.end) throw new RangeError(`Tried reading [${UU.filePos}, ${UU.filePos+jU}), but slice is [${UU.start}, ${UU.end}). This is likely an internal error, please report it alongside the file that caused it.`)
       },
-      QO = (OO, DO) => {
-        aO(OO, DO);
-        const MO = OO.bytes.subarray(OO.bufferPos, OO.bufferPos + DO);
-        return OO.bufferPos += DO, MO
+      qU = (UU, jU) => {
+        wU(UU, jU);
+        const eU = UU.bytes.subarray(UU.bufferPos, UU.bufferPos + jU);
+        return UU.bufferPos += jU, eU
       };
-    var LO, gO;
-    ! function(OO) {
-      OO[OO.Unsynchronisation = 128] = "Unsynchronisation", OO[OO.ExtendedHeader = 64] = "ExtendedHeader", OO[OO.ExperimentalIndicator = 32] = "ExperimentalIndicator", OO[OO.Footer = 16] = "Footer"
-    }(LO || (LO = {})),
-    function(OO) {
-      OO[OO.ISO_8859_1 = 0] = "ISO_8859_1", OO[OO.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", OO[OO.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", OO[OO.UTF_8 = 3] = "UTF_8"
-    }(gO || (gO = {}));
-    var zO = MO(42622);
-    class EO {
-      constructor(OO) {
-        this.mutex = new uO.d, this.trackTimestampInfo = new WeakMap, this.output = OO
+    var uU, AU;
+    ! function(UU) {
+      UU[UU.Unsynchronisation = 128] = "Unsynchronisation", UU[UU.ExtendedHeader = 64] = "ExtendedHeader", UU[UU.ExperimentalIndicator = 32] = "ExperimentalIndicator", UU[UU.Footer = 16] = "Footer"
+    }(uU || (uU = {})),
+    function(UU) {
+      UU[UU.ISO_8859_1 = 0] = "ISO_8859_1", UU[UU.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", UU[UU.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", UU[UU.UTF_8 = 3] = "UTF_8"
+    }(AU || (AU = {}));
+    var lU = eU(42964);
+    class JU {
+      constructor(UU) {
+        this.mutex = new KU.b, this.trackTimestampInfo = new WeakMap, this.output = UU
       }
-      onTrackClose(OO) {}
-      validateTimestamp(OO, DO, MO) {
-        let TO = this.trackTimestampInfo.get(OO);
-        if (TO) {
-          if (MO && (TO.maxTimestampBeforeLastKeyPacket = TO.maxTimestamp), null !== TO.maxTimestampBeforeLastKeyPacket && DO < TO.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${DO}s, but largest timestamp is ${TO.maxTimestampBeforeLastKeyPacket}s.`);
-          TO.maxTimestamp = Math.max(TO.maxTimestamp, DO)
+      onTrackClose(UU) {}
+      validateTimestamp(UU, jU, eU) {
+        let nU = this.trackTimestampInfo.get(UU);
+        if (nU) {
+          if (eU && (nU.maxTimestampBeforeLastKeyPacket = nU.maxTimestamp), null !== nU.maxTimestampBeforeLastKeyPacket && jU < nU.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${jU}s, but largest timestamp is ${nU.maxTimestampBeforeLastKeyPacket}s.`);
+          nU.maxTimestamp = Math.max(nU.maxTimestamp, jU)
         } else {
-          if (!MO) throw new Error("First packet must be a key packet.");
-          TO = {
-            maxTimestamp: DO,
+          if (!eU) throw new Error("First packet must be a key packet.");
+          nU = {
+            maxTimestamp: jU,
             maxTimestampBeforeLastKeyPacket: null
-          }, this.trackTimestampInfo.set(OO, TO)
+          }, this.trackTimestampInfo.set(UU, nU)
         }
       }
     }
-    var PO = MO(42653),
-      xO = MO(42646);
-    var XO = MO(42673),
-      pO = MO(42664);
-    class wO {
-      constructor(OO) {
-        this.writer = OO, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+    var WU = eU(42994),
+      aU = eU(42985);
+    var zU = eU(43014),
+      fU = eU(43008);
+    class tU {
+      constructor(UU) {
+        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
       }
-      writeU32(OO) {
-        this.helperView.setUint32(0, OO, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeU32(UU) {
+        this.helperView.setUint32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeU64(OO) {
-        this.helperView.setUint32(0, Math.floor(OO / 2 ** 32), !1), this.helperView.setUint32(4, OO, !1), this.writer.write(this.helper.subarray(0, 8))
+      writeU64(UU) {
+        this.helperView.setUint32(0, Math.floor(UU / 2 ** 32), !1), this.helperView.setUint32(4, UU, !1), this.writer.write(this.helper.subarray(0, 8))
       }
-      writeAscii(OO) {
-        for (let DO = 0; DO < OO.length; DO++) this.helperView.setUint8(DO % 8, OO.charCodeAt(DO)), DO % 8 === 7 && this.writer.write(this.helper);
-        OO.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, OO.length % 8))
+      writeAscii(UU) {
+        for (let jU = 0; jU < UU.length; jU++) this.helperView.setUint8(jU % 8, UU.charCodeAt(jU)), jU % 8 === 7 && this.writer.write(this.helper);
+        UU.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, UU.length % 8))
       }
-      writeBox(OO) {
-        if (this.offsets.set(OO, this.writer.getPos()), OO.contents && !OO.children) this.writeBoxHeader(OO, OO.size ?? OO.contents.byteLength + 8), this.writer.write(OO.contents);
+      writeBox(UU) {
+        if (this.offsets.set(UU, this.writer.getPos()), UU.contents && !UU.children) this.writeBoxHeader(UU, UU.size ?? UU.contents.byteLength + 8), this.writer.write(UU.contents);
         else {
-          const DO = this.writer.getPos();
-          if (this.writeBoxHeader(OO, 0), OO.contents && this.writer.write(OO.contents), OO.children)
-            for (const SO of OO.children) SO && this.writeBox(SO);
-          const MO = this.writer.getPos(),
-            TO = OO.size ?? MO - DO;
-          this.writer.seek(DO), this.writeBoxHeader(OO, TO), this.writer.seek(MO)
+          const jU = this.writer.getPos();
+          if (this.writeBoxHeader(UU, 0), UU.contents && this.writer.write(UU.contents), UU.children)
+            for (const FU of UU.children) FU && this.writeBox(FU);
+          const eU = this.writer.getPos(),
+            nU = UU.size ?? eU - jU;
+          this.writer.seek(jU), this.writeBoxHeader(UU, nU), this.writer.seek(eU)
         }
       }
-      writeBoxHeader(OO, DO) {
-        this.writeU32(OO.largeSize ? 1 : DO), this.writeAscii(OO.type), OO.largeSize && this.writeU64(DO)
+      writeBoxHeader(UU, jU) {
+        this.writeU32(UU.largeSize ? 1 : jU), this.writeAscii(UU.type), UU.largeSize && this.writeU64(jU)
       }
-      measureBoxHeader(OO) {
-        return 8 + (OO.largeSize ? 8 : 0)
+      measureBoxHeader(UU) {
+        return 8 + (UU.largeSize ? 8 : 0)
       }
-      patchBox(OO) {
-        const DO = this.offsets.get(OO);
-        (0, uO.Q)(void 0 !== DO);
-        const MO = this.writer.getPos();
-        this.writer.seek(DO), this.writeBox(OO), this.writer.seek(MO)
+      patchBox(UU) {
+        const jU = this.offsets.get(UU);
+        (0, KU.L)(void 0 !== jU);
+        const eU = this.writer.getPos();
+        this.writer.seek(jU), this.writeBox(UU), this.writer.seek(eU)
       }
-      measureBox(OO) {
-        if (OO.contents && !OO.children) {
-          return this.measureBoxHeader(OO) + OO.contents.byteLength
+      measureBox(UU) {
+        if (UU.contents && !UU.children) {
+          return this.measureBoxHeader(UU) + UU.contents.byteLength
         } {
-          let DO = this.measureBoxHeader(OO);
-          if (OO.contents && (DO += OO.contents.byteLength), OO.children)
-            for (const MO of OO.children) MO && (DO += this.measureBox(MO));
-          return DO
+          let jU = this.measureBoxHeader(UU);
+          if (UU.contents && (jU += UU.contents.byteLength), UU.children)
+            for (const eU of UU.children) eU && (jU += this.measureBox(eU));
+          return jU
         }
       }
     }
-    const CO = new Uint8Array(8),
-      ZO = new DataView(CO.buffer),
-      KO = OO => [(OO % 256 + 256) % 256],
-      UO = OO => (ZO.setUint16(0, OO, !1), [CO[0], CO[1]]),
-      sO = OO => (ZO.setInt16(0, OO, !1), [CO[0], CO[1]]),
-      AO = OO => (ZO.setUint32(0, OO, !1), [CO[1], CO[2], CO[3]]),
-      RO = OO => (ZO.setUint32(0, OO, !1), [CO[0], CO[1], CO[2], CO[3]]),
-      jO = OO => (ZO.setInt32(0, OO, !1), [CO[0], CO[1], CO[2], CO[3]]),
-      eO = OO => (ZO.setUint32(0, Math.floor(OO / 2 ** 32), !1), ZO.setUint32(4, OO, !1), [CO[0], CO[1], CO[2], CO[3], CO[4], CO[5], CO[6], CO[7]]),
-      yO = OO => (ZO.setInt32(0, Math.floor(OO / 2 ** 32), !1), ZO.setUint32(4, OO, !1), [CO[0], CO[1], CO[2], CO[3], CO[4], CO[5], CO[6], CO[7]]),
-      iO = OO => (ZO.setInt16(0, 256 * OO, !1), [CO[0], CO[1]]),
-      YO = OO => (ZO.setInt32(0, 65536 * OO, !1), [CO[0], CO[1], CO[2], CO[3]]),
-      WO = OO => (ZO.setInt32(0, 2 ** 30 * OO, !1), [CO[0], CO[1], CO[2], CO[3]]),
-      fO = (OO, DO) => {
-        const MO = [];
-        let TO = OO;
+    const HU = new Uint8Array(8),
+      DU = new DataView(HU.buffer),
+      RU = UU => [(UU % 256 + 256) % 256],
+      LU = UU => (DU.setUint16(0, UU, !1), [HU[0], HU[1]]),
+      SU = UU => (DU.setInt16(0, UU, !1), [HU[0], HU[1]]),
+      cU = UU => (DU.setUint32(0, UU, !1), [HU[1], HU[2], HU[3]]),
+      NU = UU => (DU.setUint32(0, UU, !1), [HU[0], HU[1], HU[2], HU[3]]),
+      XU = UU => (DU.setInt32(0, UU, !1), [HU[0], HU[1], HU[2], HU[3]]),
+      oU = UU => (DU.setUint32(0, Math.floor(UU / 2 ** 32), !1), DU.setUint32(4, UU, !1), [HU[0], HU[1], HU[2], HU[3], HU[4], HU[5], HU[6], HU[7]]),
+      EU = UU => (DU.setInt32(0, Math.floor(UU / 2 ** 32), !1), DU.setUint32(4, UU, !1), [HU[0], HU[1], HU[2], HU[3], HU[4], HU[5], HU[6], HU[7]]),
+      BU = UU => (DU.setInt16(0, 256 * UU, !1), [HU[0], HU[1]]),
+      ZU = UU => (DU.setInt32(0, 65536 * UU, !1), [HU[0], HU[1], HU[2], HU[3]]),
+      rU = UU => (DU.setInt32(0, 2 ** 30 * UU, !1), [HU[0], HU[1], HU[2], HU[3]]),
+      YU = (UU, jU) => {
+        const eU = [];
+        let nU = UU;
         do {
-          let OO = 127 & TO;
-          TO >>= 7, MO.length > 0 && (OO |= 128), MO.push(OO), void 0 !== DO && DO--
-        } while (TO > 0 || DO);
-        return MO.reverse()
+          let UU = 127 & nU;
+          nU >>= 7, eU.length > 0 && (UU |= 128), eU.push(UU), void 0 !== jU && jU--
+        } while (nU > 0 || jU);
+        return eU.reverse()
       },
-      NO = function(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const MO = Array(OO.length).fill(null).map(((DO, MO) => OO.charCodeAt(MO)));
-        return DO && MO.push(0), MO
+      IU = function(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const eU = Array(UU.length).fill(null).map(((jU, eU) => UU.charCodeAt(eU)));
+        return jU && eU.push(0), eU
       },
-      lO = OO => [YO(OO[0]), YO(OO[1]), WO(OO[2]), YO(OO[3]), YO(OO[4]), WO(OO[5]), YO(OO[6]), YO(OO[7]), WO(OO[8])],
-      dO = (OO, DO, MO) => ({
-        type: OO,
-        contents: DO && new Uint8Array(DO.flat(10)),
-        children: MO
+      GU = UU => [ZU(UU[0]), ZU(UU[1]), rU(UU[2]), ZU(UU[3]), ZU(UU[4]), rU(UU[5]), ZU(UU[6]), ZU(UU[7]), rU(UU[8])],
+      hU = (UU, jU, eU) => ({
+        type: UU,
+        contents: jU && new Uint8Array(jU.flat(10)),
+        children: eU
       }),
-      qO = (OO, DO, MO, TO, SO) => dO(OO, [KO(DO), AO(MO), TO ?? []], SO),
-      hO = () => dO("styp", [NO("iso5"), RO(0), NO("iso5"), NO("iso6"), NO("mp41"), NO("cmfc"), NO("dash")]),
-      rO = (OO, DO) => {
-        const MO = Math.max(0, OO.minWrittenTimestamp);
-        let TO = Math.max(0, OO.maxWrittenEndTimestamp - MO);
-        return Number.isFinite(TO) || (TO = 0), qO("sidx", 1, 0, [RO(1), RO(QM), eO(gM(MO, QM)), eO(0), UO(0), UO(1), RO(2147483647 & DO), RO(gM(TO, QM)), RO(0)])
+      VU = (UU, jU, eU, nU, FU) => hU(UU, [RU(jU), cU(eU), nU ?? []], FU),
+      yU = () => hU("styp", [IU("iso5"), NU(0), IU("iso5"), IU("iso6"), IU("mp41"), IU("cmfc"), IU("dash")]),
+      iU = (UU, jU) => {
+        const eU = Math.max(0, UU.minWrittenTimestamp);
+        let nU = Math.max(0, UU.maxWrittenEndTimestamp - eU);
+        return Number.isFinite(nU) || (nU = 0), VU("sidx", 1, 0, [NU(1), NU(qe), oU(Ae(eU, qe)), oU(0), LU(0), LU(1), NU(2147483647 & jU), NU(Ae(nU, qe)), NU(0)])
       },
-      cO = OO => ({
+      gU = UU => ({
         type: "mdat",
-        largeSize: OO
+        largeSize: UU
       }),
-      JO = OO => dO("moov", void 0, [BO(OO.creationTime, OO.trackDatas), ...OO.trackDatas.map((DO => mO(DO, OO.creationTime))), OO.isFragmented ? iD(OO.trackDatas) : null, FD(OO)]),
-      BO = (OO, DO) => {
-        const MO = Math.max(0, ...DO.map((OO => Math.max(0, gM(zM(OO), QM) + gM(OO.startTimestampOffset ?? 0, QM))))),
-          TO = Math.max(0, ...DO.map((OO => OO.track.id))) + 1,
-          SO = !(0, uO.ec)(OO) || !(0, uO.ec)(MO),
-          HO = SO ? eO : RO;
-        return qO("mvhd", +SO, 0, [HO(OO), HO(OO), RO(QM), HO(MO), YO(1), iO(1), Array(10).fill(0), lO(uO.q), Array(24).fill(0), RO(TO)])
+      QU = UU => hU("moov", void 0, [CU(UU.creationTime, UU.trackDatas), ...UU.trackDatas.map((jU => mU(jU, UU.creationTime))), UU.isFragmented ? Bj(UU.trackDatas) : null, kj(UU)]),
+      CU = (UU, jU) => {
+        const eU = Math.max(0, ...jU.map((UU => Math.max(0, Ae(le(UU), qe) + Ae(UU.startTimestampOffset ?? 0, qe))))),
+          nU = Math.max(0, ...jU.map((UU => UU.track.id))) + 1,
+          FU = !(0, KU.Vb)(UU) || !(0, KU.Vb)(eU),
+          OU = FU ? oU : NU;
+        return VU("mvhd", +FU, 0, [OU(UU), OU(UU), NU(qe), OU(eU), ZU(1), BU(1), Array(10).fill(0), GU(KU.m), Array(24).fill(0), NU(nU)])
       },
-      mO = (OO, DO) => {
-        const MO = LM(OO),
-          TO = null !== OO.startTimestampOffset && 0 !== OO.startTimestampOffset;
-        return dO("trak", void 0, [FO(OO, DO), TO ? tO(OO) : null, oO(OO, DO), void 0 !== MO.name ? dO("udta", void 0, [dO("name", [...uO.vd.encode(MO.name)])]) : null])
+      mU = (UU, jU) => {
+        const eU = ue(UU),
+          nU = null !== UU.startTimestampOffset && 0 !== UU.startTimestampOffset;
+        return hU("trak", void 0, [kU(UU, jU), nU ? sU(UU) : null, bU(UU, jU), void 0 !== eU.name ? hU("udta", void 0, [hU("name", [...KU.dd.encode(eU.name)])]) : null])
       },
-      FO = (OO, DO) => {
-        const MO = Math.max(0, gM(zM(OO), QM) + gM(OO.startTimestampOffset ?? 0, QM)),
-          TO = !(0, uO.ec)(DO) || !(0, uO.ec)(MO),
-          SO = TO ? eO : RO;
-        let HO;
-        if ("video" === OO.type && OO.track.metadata.transformationMatrix) HO = OO.track.metadata.transformationMatrix;
-        else if ("video" === OO.type) {
+      kU = (UU, jU) => {
+        const eU = Math.max(0, Ae(le(UU), qe) + Ae(UU.startTimestampOffset ?? 0, qe)),
+          nU = !(0, KU.Vb)(jU) || !(0, KU.Vb)(eU),
+          FU = nU ? oU : NU;
+        let OU;
+        if ("video" === UU.type && UU.track.metadata.transformationMatrix) OU = UU.track.metadata.transformationMatrix;
+        else if ("video" === UU.type) {
           const {
-            rotation: DO,
-            flip: MO
-          } = OO.track.metadata, TO = (0, uO.Bc)((0, uO.Wc)(DO ?? 0), (0, uO.dd)(MO ? -1 : 1, 1));
-          HO = (0, uO.$)(TO, OO.info.width, OO.info.height)
-        } else HO = uO.q;
-        let IO = 2;
-        !1 !== OO.track.metadata.disposition?.default && (IO |= 1);
-        const kO = "video" === OO.type ? 0 : "audio" === OO.type ? 1 : "subtitle" === OO.type ? 2 : (0, uO.M)(OO);
-        return qO("tkhd", +TO, IO, [SO(DO), SO(DO), RO(OO.track.id), RO(0), SO(MO), Array(8).fill(0), UO(0), UO(kO), iO("audio" === OO.type ? 1 : 0), UO(0), lO(HO), YO("video" === OO.type ? OO.info.width : 0), YO("video" === OO.type ? OO.info.height : 0)])
+            rotation: jU,
+            flip: eU
+          } = UU.track.metadata, nU = (0, KU.kc)((0, KU.Jc)(jU ?? 0), (0, KU.Qc)(eU ? -1 : 1, 1));
+          OU = (0, KU.U)(nU, UU.info.width, UU.info.height)
+        } else OU = KU.m;
+        let pU = 2;
+        !1 !== UU.track.metadata.disposition?.default && (pU |= 1);
+        const TU = "video" === UU.type ? 0 : "audio" === UU.type ? 1 : "subtitle" === UU.type ? 2 : (0, KU.J)(UU);
+        return VU("tkhd", +nU, pU, [FU(jU), FU(jU), NU(UU.track.id), NU(0), FU(eU), Array(8).fill(0), LU(0), LU(TU), BU("audio" === UU.type ? 1 : 0), LU(0), GU(OU), ZU("video" === UU.type ? UU.info.width : 0), ZU("video" === UU.type ? UU.info.height : 0)])
       },
-      tO = OO => {
-        const DO = OO.startTimestampOffset;
-        if ((0, uO.Q)(null !== DO), DO > 0) {
-          const MO = gM(DO, QM),
-            TO = gM(zM(OO), QM),
-            SO = !(0, uO.ec)(MO) || !(0, uO.ec)(TO),
-            HO = SO ? eO : RO,
-            IO = SO ? yO : jO;
-          return dO("edts", void 0, [qO("elst", SO ? 1 : 0, 0, [RO(2), HO(MO), IO(-1), YO(1), HO(TO), IO(0), YO(1)])])
+      sU = UU => {
+        const jU = UU.startTimestampOffset;
+        if ((0, KU.L)(null !== jU), jU > 0) {
+          const eU = Ae(jU, qe),
+            nU = Ae(le(UU), qe),
+            FU = !(0, KU.Vb)(eU) || !(0, KU.Vb)(nU),
+            OU = FU ? oU : NU,
+            pU = FU ? EU : XU;
+          return hU("edts", void 0, [VU("elst", FU ? 1 : 0, 0, [NU(2), OU(eU), pU(-1), ZU(1), OU(nU), pU(0), ZU(1)])])
         } {
-          const MO = gM(-DO, OO.timescale),
-            TO = Math.max(0, gM(zM(OO), QM) + gM(DO, QM)),
-            SO = !(0, uO.Wb)(MO) || !(0, uO.ec)(TO),
-            HO = SO ? eO : RO,
-            IO = SO ? yO : jO;
-          return dO("edts", void 0, [qO("elst", SO ? 1 : 0, 0, [RO(1), HO(TO), IO(MO), YO(1)])])
+          const eU = Ae(-jU, UU.timescale),
+            nU = Math.max(0, Ae(le(UU), qe) + Ae(jU, qe)),
+            FU = !(0, KU.Lb)(eU) || !(0, KU.Vb)(nU),
+            OU = FU ? oU : NU,
+            pU = FU ? EU : XU;
+          return hU("edts", void 0, [VU("elst", FU ? 1 : 0, 0, [NU(1), OU(nU), pU(eU), ZU(1)])])
         }
       },
-      oO = (OO, DO) => dO("mdia", void 0, [vO(OO, DO), GO(!0, VO[OO.type], bO[OO.type]), nO(OO)]),
-      vO = (OO, DO) => {
-        const MO = gM(zM(OO), OO.timescale),
-          TO = !(0, uO.ec)(DO) || !(0, uO.ec)(MO),
-          SO = TO ? eO : RO;
-        return qO("mdhd", +TO, 0, [SO(DO), SO(DO), RO(OO.timescale), SO(MO), UO(IM(OO.track.metadata.languageCode ?? uO.D)), UO(0)])
+      bU = (UU, jU) => hU("mdia", void 0, [MU(UU, jU), PU(!0, xU[UU.type], vU[UU.type]), dU(UU)]),
+      MU = (UU, jU) => {
+        const eU = Ae(le(UU), UU.timescale),
+          nU = !(0, KU.Vb)(jU) || !(0, KU.Vb)(eU),
+          FU = nU ? oU : NU;
+        return VU("mdhd", +nU, 0, [FU(jU), FU(jU), NU(UU.timescale), FU(eU), LU(pe(UU.track.metadata.languageCode ?? KU.B)), LU(0)])
       },
-      VO = {
+      xU = {
         video: "vide",
         audio: "soun",
         subtitle: "text"
       },
-      bO = {
+      vU = {
         video: "MediabunnyVideoHandler",
         audio: "MediabunnySoundHandler",
         subtitle: "MediabunnyTextHandler"
       },
-      GO = function(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
-        return qO("hdlr", 0, 0, [OO ? NO("mhlr") : RO(0), NO(DO), NO(TO), RO(0), RO(0), NO(MO, !0)])
+      PU = function(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return VU("hdlr", 0, 0, [UU ? IU("mhlr") : NU(0), IU(jU), IU(nU), NU(0), NU(0), IU(eU, !0)])
       },
-      nO = OO => dO("minf", void 0, [OD[OO.type](), DD(), SD(OO)]),
-      OD = {
-        video: () => qO("vmhd", 0, 1, [UO(0), UO(0), UO(0), UO(0)]),
-        audio: () => qO("smhd", 0, 0, [UO(0), UO(0)]),
-        subtitle: () => qO("nmhd", 0, 0)
+      dU = UU => hU("minf", void 0, [Uj[UU.type](), jj(), Fj(UU)]),
+      Uj = {
+        video: () => VU("vmhd", 0, 1, [LU(0), LU(0), LU(0), LU(0)]),
+        audio: () => VU("smhd", 0, 0, [LU(0), LU(0)]),
+        subtitle: () => VU("nmhd", 0, 0)
       },
-      DD = () => dO("dinf", void 0, [MD()]),
-      MD = () => qO("dref", 0, 0, [RO(1)], [TD()]),
-      TD = () => qO("url ", 0, 1),
-      SD = OO => {
-        const DO = OO.compositionTimeOffsetTable.length > 1 || OO.compositionTimeOffsetTable.some((OO => 0 !== OO.sampleCompositionTimeOffset));
-        return dO("stbl", void 0, [HD(OO), UD(OO), DO ? eD(OO) : null, DO ? yD(OO) : null, AD(OO), RD(OO), jD(OO), sD(OO)])
+      jj = () => hU("dinf", void 0, [ej()]),
+      ej = () => VU("dref", 0, 0, [NU(1)], [nj()]),
+      nj = () => VU("url ", 0, 1),
+      Fj = UU => {
+        const jU = UU.compositionTimeOffsetTable.length > 1 || UU.compositionTimeOffsetTable.some((UU => 0 !== UU.sampleCompositionTimeOffset));
+        return hU("stbl", void 0, [Oj(UU), Lj(UU), jU ? oj(UU) : null, jU ? Ej(UU) : null, cj(UU), Nj(UU), Xj(UU), Sj(UU)])
       },
-      HD = OO => {
-        let DO;
-        if ("video" === OO.type) DO = ID(OM(OO.track.source._codec, OO.info.decoderConfig.codec), OO);
-        else if ("audio" === OO.type) {
-          const MO = MM(OO.track.source._codec, OO.info.decoderConfig.codec, OO.muxer.isQuickTime);
-          (0, uO.Q)(MO), DO = LD(MO, OO)
-        } else "subtitle" === OO.type && (DO = KD(SM[OO.track.source._codec], OO));
-        return (0, uO.Q)(DO), qO("stsd", 0, 0, [RO(1)], [DO])
+      Oj = UU => {
+        let jU;
+        if ("video" === UU.type) jU = pj(Ue(UU.track.source._codec, UU.info.decoderConfig.codec), UU);
+        else if ("audio" === UU.type) {
+          const eU = ee(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime);
+          (0, KU.L)(eU), jU = uj(eU, UU)
+        } else "subtitle" === UU.type && (jU = Rj(Fe[UU.track.source._codec], UU));
+        return (0, KU.L)(jU), VU("stsd", 0, 0, [NU(1)], [jU])
       },
-      ID = (OO, DO) => dO(OO, [Array(6).fill(0), UO(1), UO(0), UO(0), Array(12).fill(0), UO(DO.info.width), UO(DO.info.height), RO(4718592), RO(4718592), RO(0), UO(1), KO(pO.c.length), NO(pO.c), Array(31 - pO.c.length).fill(0), UO(DO.info.hasAlphaChannel ? 32 : 24), sO(65535)], [DM[DO.track.source._codec]?.(DO) ?? null, kD(DO), (0, uO.mb)(DO.info.decoderConfig.colorSpace) ? null : aD(DO), uD(DO)]),
-      uD = OO => 0 === OO.avgBitrate && 0 === OO.maxBitrate ? null : dO("btrt", [RO(0), RO(OO.maxBitrate), RO(OO.avgBitrate)]),
-      kD = OO => OO.info.pixelAspectRatio.num === OO.info.pixelAspectRatio.den ? null : dO("pasp", [RO(OO.info.pixelAspectRatio.num), RO(OO.info.pixelAspectRatio.den)]),
-      aD = OO => {
-        const DO = OO.info.decoderConfig.colorSpace;
-        return dO("colr", [NO(OO.muxer.isQuickTime ? "nclc" : "nclx"), UO(null != DO?.primaries ? uO.h[DO.primaries] : 2), UO(null != DO?.transfer ? uO.z[DO.transfer] : 2), UO(null != DO?.matrix ? uO.u[DO.matrix] : 2), OO.muxer.isQuickTime ? [] : KO((DO?.fullRange ? 1 : 0) << 7)])
+      pj = (UU, jU) => hU(UU, [Array(6).fill(0), LU(1), LU(0), LU(0), Array(12).fill(0), LU(jU.info.width), LU(jU.info.height), NU(4718592), NU(4718592), NU(0), LU(1), RU(fU.b.length), IU(fU.b), Array(31 - fU.b.length).fill(0), LU(jU.info.hasAlphaChannel ? 32 : 24), SU(65535)], [je[jU.track.source._codec]?.(jU) ?? null, Tj(jU), (0, KU.cb)(jU.info.decoderConfig.colorSpace) ? null : wj(jU), Kj(jU)]),
+      Kj = UU => 0 === UU.avgBitrate && 0 === UU.maxBitrate ? null : hU("btrt", [NU(0), NU(UU.maxBitrate), NU(UU.avgBitrate)]),
+      Tj = UU => UU.info.pixelAspectRatio.num === UU.info.pixelAspectRatio.den ? null : hU("pasp", [NU(UU.info.pixelAspectRatio.num), NU(UU.info.pixelAspectRatio.den)]),
+      wj = UU => {
+        const jU = UU.info.decoderConfig.colorSpace;
+        return hU("colr", [IU(UU.muxer.isQuickTime ? "nclc" : "nclx"), LU(null != jU?.primaries ? KU.e[jU.primaries] : 2), LU(null != jU?.transfer ? KU.w[jU.transfer] : 2), LU(null != jU?.matrix ? KU.p[jU.matrix] : 2), UU.muxer.isQuickTime ? [] : RU((jU?.fullRange ? 1 : 0) << 7)])
       },
-      QD = OO => {
-        if (!OO.info.decoderConfig) return null;
-        const DO = OO.info.decoderConfig,
-          MO = DO.codec.split("."),
-          TO = Number(MO[1]),
-          SO = Number(MO[2]),
-          HO = (Number(MO[3]) << 4) + ((MO[4] ? Number(MO[4]) : 1) << 1) + (MO[8] ? Number(MO[8]) : Number(DO.colorSpace?.fullRange ?? 0)),
-          IO = MO[5] ? Number(MO[5]) : DO.colorSpace?.primaries ? uO.h[DO.colorSpace.primaries] : 1,
-          kO = MO[6] ? Number(MO[6]) : DO.colorSpace?.transfer ? uO.z[DO.colorSpace.transfer] : 1,
-          aO = MO[7] ? Number(MO[7]) : DO.colorSpace?.matrix ? uO.u[DO.colorSpace.matrix] : 1;
-        return qO("vpcC", 1, 0, [KO(TO), KO(SO), KO(HO), KO(IO), KO(kO), KO(aO), UO(0)])
+      qj = UU => {
+        if (!UU.info.decoderConfig) return null;
+        const jU = UU.info.decoderConfig,
+          eU = jU.codec.split("."),
+          nU = Number(eU[1]),
+          FU = Number(eU[2]),
+          OU = (Number(eU[3]) << 4) + ((eU[4] ? Number(eU[4]) : 1) << 1) + (eU[8] ? Number(eU[8]) : Number(jU.colorSpace?.fullRange ?? 0)),
+          pU = eU[5] ? Number(eU[5]) : jU.colorSpace?.primaries ? KU.e[jU.colorSpace.primaries] : 1,
+          TU = eU[6] ? Number(eU[6]) : jU.colorSpace?.transfer ? KU.w[jU.colorSpace.transfer] : 1,
+          wU = eU[7] ? Number(eU[7]) : jU.colorSpace?.matrix ? KU.p[jU.colorSpace.matrix] : 1;
+        return VU("vpcC", 1, 0, [RU(nU), RU(FU), RU(OU), RU(pU), RU(TU), RU(wU), LU(0)])
       },
-      LD = (OO, DO) => {
-        let MO, TO = 0,
-          HO = 16;
-        const IO = SO.j.includes(DO.track.source._codec);
-        if (IO) {
-          const OO = DO.track.source._codec,
+      uj = (UU, jU) => {
+        let eU, nU = 0,
+          OU = 16;
+        const pU = FU.o.includes(jU.track.source._codec);
+        if (pU) {
+          const UU = jU.track.source._codec,
             {
-              sampleSize: MO
-            } = (0, SO.N)(OO);
-          HO = 8 * MO, HO > 16 && (TO = 1)
+              sampleSize: eU
+            } = (0, FU.O)(UU);
+          OU = 8 * eU, OU > 16 && (nU = 1)
         }
-        if (DO.muxer.isQuickTime && (TO = 1), 0 === TO) MO = [Array(6).fill(0), UO(1), UO(TO), UO(0), RO(0), UO(DO.info.numberOfChannels), UO(HO), UO(0), UO(0), UO(DO.info.sampleRate < 65536 ? DO.info.sampleRate : 0), UO(0)];
+        if (jU.muxer.isQuickTime && (nU = 1), 0 === nU) eU = [Array(6).fill(0), LU(1), LU(nU), LU(0), NU(0), LU(jU.info.numberOfChannels), LU(OU), LU(0), LU(0), LU(jU.info.sampleRate < 65536 ? jU.info.sampleRate : 0), LU(0)];
         else {
-          const OO = IO ? 0 : -2;
-          MO = [Array(6).fill(0), UO(1), UO(TO), UO(0), RO(0), UO(DO.info.numberOfChannels), UO(Math.min(HO, 16)), sO(OO), UO(0), UO(DO.info.sampleRate < 65536 ? DO.info.sampleRate : 0), UO(0), IO ? [RO(1), RO(HO / 8), RO(DO.info.numberOfChannels * HO / 8)] : [RO(0), RO(0), RO(0)], RO(2)]
+          const UU = pU ? 0 : -2;
+          eU = [Array(6).fill(0), LU(1), LU(nU), LU(0), NU(0), LU(jU.info.numberOfChannels), LU(Math.min(OU, 16)), SU(UU), LU(0), LU(jU.info.sampleRate < 65536 ? jU.info.sampleRate : 0), LU(0), pU ? [NU(1), NU(OU / 8), NU(jU.info.numberOfChannels * OU / 8)] : [NU(0), NU(0), NU(0)], NU(2)]
         }
-        return dO(OO, MO, [TM(DO.track.source._codec, DO.muxer.isQuickTime)?.(DO) ?? null, uD(DO)])
+        return hU(UU, eU, [ne(jU.track.source._codec, jU.muxer.isQuickTime)?.(jU) ?? null, Kj(jU)])
       },
-      gD = OO => {
-        let DO;
-        switch (OO.track.source._codec) {
+      Aj = UU => {
+        let jU;
+        switch (UU.track.source._codec) {
           case "aac":
-            DO = 64;
+            jU = 64;
             break;
           case "mp3":
-            DO = 107;
+            jU = 107;
             break;
           case "vorbis":
-            DO = 221;
+            jU = 221;
             break;
           default:
-            throw new Error(`Unhandled audio codec: ${OO.track.source._codec}`)
+            throw new Error(`Unhandled audio codec: ${UU.track.source._codec}`)
         }
-        let MO = [...KO(DO), ...KO(21), ...AO(0), ...RO(OO.maxBitrate), ...RO(OO.avgBitrate)];
-        if (OO.info.decoderConfig.description) {
-          const DO = (0, uO.Bd)(OO.info.decoderConfig.description);
-          MO = [...MO, ...KO(5), ...fO(DO.byteLength), ...DO]
+        let eU = [...RU(jU), ...RU(21), ...cU(0), ...NU(UU.maxBitrate), ...NU(UU.avgBitrate)];
+        if (UU.info.decoderConfig.description) {
+          const jU = (0, KU.nd)(UU.info.decoderConfig.description);
+          eU = [...eU, ...RU(5), ...YU(jU.byteLength), ...jU]
         }
-        return MO = [...UO(1), ...KO(0), ...KO(4), ...fO(MO.length), ...MO, ...KO(6), ...KO(1), ...KO(2)], MO = [...KO(3), ...fO(MO.length), ...MO], qO("esds", 0, 0, MO)
+        return eU = [...LU(1), ...RU(0), ...RU(4), ...YU(eU.length), ...eU, ...RU(6), ...RU(1), ...RU(2)], eU = [...RU(3), ...YU(eU.length), ...eU], VU("esds", 0, 0, eU)
       },
-      zD = OO => dO("wave", void 0, [ED(OO), PD(OO), dO("\0\0\0\0")]),
-      ED = OO => dO("frma", [NO(MM(OO.track.source._codec, OO.info.decoderConfig.codec, OO.muxer.isQuickTime))]),
-      PD = OO => {
+      lj = UU => hU("wave", void 0, [Jj(UU), Wj(UU), hU("\0\0\0\0")]),
+      Jj = UU => hU("frma", [IU(ee(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime))]),
+      Wj = UU => {
         const {
-          littleEndian: DO
-        } = (0, SO.N)(OO.track.source._codec);
-        return dO("enda", [UO(+DO)])
+          littleEndian: jU
+        } = (0, FU.O)(UU.track.source._codec);
+        return hU("enda", [LU(+jU)])
       },
-      xD = OO => {
-        let DO = OO.info.numberOfChannels,
-          MO = 3840,
-          TO = OO.info.sampleRate,
-          SO = 0,
-          HO = 0,
-          IO = new Uint8Array(0);
-        const kO = OO.info.decoderConfig?.description;
-        if (kO) {
-          (0, uO.Q)(kO.byteLength >= 18);
-          const OO = (0, uO.Bd)(kO),
-            aO = (0, PO.jb)(OO);
-          DO = aO.outputChannelCount, MO = aO.preSkip, TO = aO.inputSampleRate, SO = aO.outputGain, HO = aO.channelMappingFamily, aO.channelMappingTable && (IO = aO.channelMappingTable)
+      aj = UU => {
+        let jU = UU.info.numberOfChannels,
+          eU = 3840,
+          nU = UU.info.sampleRate,
+          FU = 0,
+          OU = 0,
+          pU = new Uint8Array(0);
+        const TU = UU.info.decoderConfig?.description;
+        if (TU) {
+          (0, KU.L)(TU.byteLength >= 18);
+          const UU = (0, KU.nd)(TU),
+            wU = (0, WU.nb)(UU);
+          jU = wU.outputChannelCount, eU = wU.preSkip, nU = wU.inputSampleRate, FU = wU.outputGain, OU = wU.channelMappingFamily, wU.channelMappingTable && (pU = wU.channelMappingTable)
         }
-        return dO("dOps", [KO(0), KO(DO), UO(MO), RO(TO), sO(SO), KO(HO), ...IO])
+        return hU("dOps", [RU(0), RU(jU), LU(eU), NU(nU), SU(FU), RU(OU), ...pU])
       },
-      XD = OO => {
-        const DO = OO.info.decoderConfig?.description;
-        (0, uO.Q)(DO);
-        const MO = (0, uO.Bd)(DO);
-        return qO("dfLa", 0, 0, [...MO.subarray(4)])
+      zj = UU => {
+        const jU = UU.info.decoderConfig?.description;
+        (0, KU.L)(jU);
+        const eU = (0, KU.nd)(jU);
+        return VU("dfLa", 0, 0, [...eU.subarray(4)])
       },
-      pD = OO => {
+      fj = UU => {
         const {
-          littleEndian: DO,
-          sampleSize: MO
-        } = (0, SO.N)(OO.track.source._codec);
-        return qO("pcmC", 0, 0, [KO(+DO), KO(8 * MO)])
+          littleEndian: jU,
+          sampleSize: eU
+        } = (0, FU.O)(UU.track.source._codec);
+        return VU("pcmC", 0, 0, [RU(+jU), RU(8 * eU)])
       },
-      wD = OO => {
-        (0, uO.Q)(OO.info.primingPacket);
-        const DO = (0, PO._)(OO.info.primingPacket.data);
-        if (!DO) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
-        const MO = new Uint8Array(3),
-          TO = new xO.c(MO);
-        return TO.writeBits(2, DO.fscod), TO.writeBits(5, DO.bsid), TO.writeBits(3, DO.bsmod), TO.writeBits(3, DO.acmod), TO.writeBits(1, DO.lfeon), TO.writeBits(5, DO.bitRateCode), TO.writeBits(5, 0), dO("dac3", [...MO])
+      tj = UU => {
+        (0, KU.L)(UU.info.primingPacket);
+        const jU = (0, WU.db)(UU.info.primingPacket.data);
+        if (!jU) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const eU = new Uint8Array(3),
+          nU = new aU.d(eU);
+        return nU.writeBits(2, jU.fscod), nU.writeBits(5, jU.bsid), nU.writeBits(3, jU.bsmod), nU.writeBits(3, jU.acmod), nU.writeBits(1, jU.lfeon), nU.writeBits(5, jU.bitRateCode), nU.writeBits(5, 0), hU("dac3", [...eU])
       },
-      CD = OO => {
-        (0, uO.Q)(OO.info.primingPacket);
-        const DO = (0, PO.db)(OO.info.primingPacket.data);
-        if (!DO) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
-        let MO = 16;
-        for (const IO of DO.substreams) MO += 23, IO.numDepSub > 0 ? MO += 9 : MO += 1;
-        const TO = Math.ceil(MO / 8),
-          SO = new Uint8Array(TO),
-          HO = new xO.c(SO);
-        HO.writeBits(13, DO.dataRate), HO.writeBits(3, DO.substreams.length - 1);
-        for (const IO of DO.substreams) HO.writeBits(2, IO.fscod), HO.writeBits(5, IO.bsid), HO.writeBits(1, 0), HO.writeBits(1, 0), HO.writeBits(3, IO.bsmod), HO.writeBits(3, IO.acmod), HO.writeBits(1, IO.lfeon), HO.writeBits(3, 0), HO.writeBits(4, IO.numDepSub), IO.numDepSub > 0 ? HO.writeBits(9, IO.chanLoc) : HO.writeBits(1, 0);
-        return dO("dec3", [...SO])
+      Hj = UU => {
+        (0, KU.L)(UU.info.primingPacket);
+        const jU = (0, WU.jb)(UU.info.primingPacket.data);
+        if (!jU) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let eU = 16;
+        for (const pU of jU.substreams) eU += 23, pU.numDepSub > 0 ? eU += 9 : eU += 1;
+        const nU = Math.ceil(eU / 8),
+          FU = new Uint8Array(nU),
+          OU = new aU.d(FU);
+        OU.writeBits(13, jU.dataRate), OU.writeBits(3, jU.substreams.length - 1);
+        for (const pU of jU.substreams) OU.writeBits(2, pU.fscod), OU.writeBits(5, pU.bsid), OU.writeBits(1, 0), OU.writeBits(1, 0), OU.writeBits(3, pU.bsmod), OU.writeBits(3, pU.acmod), OU.writeBits(1, pU.lfeon), OU.writeBits(3, 0), OU.writeBits(4, pU.numDepSub), pU.numDepSub > 0 ? OU.writeBits(9, pU.chanLoc) : OU.writeBits(1, 0);
+        return hU("dec3", [...FU])
       },
-      ZD = OO => {
-        (0, uO.Q)(OO.info.primingPacket);
-        const DO = (0, PO.bb)(OO.info.primingPacket.data);
-        if (!DO) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
-        return dO("ddts", [...(0, PO.o)(DO)])
+      Dj = UU => {
+        (0, KU.L)(UU.info.primingPacket);
+        const jU = (0, WU.fb)(UU.info.primingPacket.data);
+        if (!jU) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return hU("ddts", [...(0, WU.s)(jU)])
       },
-      KD = (OO, DO) => dO(OO, [Array(6).fill(0), UO(1)], [HM[DO.track.source._codec](DO), uD(DO)]),
-      UD = OO => qO("stts", 0, 0, [RO(OO.timeToSampleTable.length), OO.timeToSampleTable.map((OO => [RO(OO.sampleCount), RO(OO.sampleDelta)]))]),
-      sD = OO => {
-        if (OO.samples.every((OO => "key" === OO.type))) return null;
-        const DO = [...OO.samples.entries()].filter((OO => {
-          let [, DO] = OO;
-          return "key" === DO.type
+      Rj = (UU, jU) => hU(UU, [Array(6).fill(0), LU(1)], [Oe[jU.track.source._codec](jU), Kj(jU)]),
+      Lj = UU => VU("stts", 0, 0, [NU(UU.timeToSampleTable.length), UU.timeToSampleTable.map((UU => [NU(UU.sampleCount), NU(UU.sampleDelta)]))]),
+      Sj = UU => {
+        if (UU.samples.every((UU => "key" === UU.type))) return null;
+        const jU = [...UU.samples.entries()].filter((UU => {
+          let [, jU] = UU;
+          return "key" === jU.type
         }));
-        return qO("stss", 0, 0, [RO(DO.length), DO.map((OO => {
-          let [DO] = OO;
-          return RO(DO + 1)
+        return VU("stss", 0, 0, [NU(jU.length), jU.map((UU => {
+          let [jU] = UU;
+          return NU(jU + 1)
         }))])
       },
-      AD = OO => qO("stsc", 0, 0, [RO(OO.compactlyCodedChunkTable.length), OO.compactlyCodedChunkTable.map((OO => [RO(OO.firstChunk), RO(OO.samplesPerChunk), RO(1)]))]),
-      RD = OO => {
-        if ("audio" === OO.type && OO.info.requiresPcmTransformation) {
+      cj = UU => VU("stsc", 0, 0, [NU(UU.compactlyCodedChunkTable.length), UU.compactlyCodedChunkTable.map((UU => [NU(UU.firstChunk), NU(UU.samplesPerChunk), NU(1)]))]),
+      Nj = UU => {
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
           const {
-            sampleSize: DO
-          } = (0, SO.N)(OO.track.source._codec);
-          return qO("stsz", 0, 0, [RO(DO * OO.info.numberOfChannels), RO(OO.samples.reduce(((DO, MO) => DO + gM(MO.duration, OO.timescale)), 0))])
+            sampleSize: jU
+          } = (0, FU.O)(UU.track.source._codec);
+          return VU("stsz", 0, 0, [NU(jU * UU.info.numberOfChannels), NU(UU.samples.reduce(((jU, eU) => jU + Ae(eU.duration, UU.timescale)), 0))])
         }
-        return qO("stsz", 0, 0, [RO(0), RO(OO.samples.length), OO.samples.map((OO => RO(OO.size)))])
+        return VU("stsz", 0, 0, [NU(0), NU(UU.samples.length), UU.samples.map((UU => NU(UU.size)))])
       },
-      jD = OO => OO.finalizedChunks.length > 0 && (0, uO.qc)(OO.finalizedChunks).offset >= 2 ** 32 ? qO("co64", 0, 0, [RO(OO.finalizedChunks.length), OO.finalizedChunks.map((OO => eO(OO.offset)))]) : qO("stco", 0, 0, [RO(OO.finalizedChunks.length), OO.finalizedChunks.map((OO => RO(OO.offset)))]),
-      eD = OO => qO("ctts", 1, 0, [RO(OO.compositionTimeOffsetTable.length), OO.compositionTimeOffsetTable.map((OO => [RO(OO.sampleCount), jO(OO.sampleCompositionTimeOffset)]))]),
-      yD = OO => {
-        let DO = 1 / 0,
-          MO = -1 / 0,
-          TO = 1 / 0,
-          SO = -1 / 0;
-        (0, uO.Q)(OO.compositionTimeOffsetTable.length > 0), (0, uO.Q)(OO.samples.length > 0);
-        for (let IO = 0; IO < OO.compositionTimeOffsetTable.length; IO++) {
-          const TO = OO.compositionTimeOffsetTable[IO];
-          DO = Math.min(DO, TO.sampleCompositionTimeOffset), MO = Math.max(MO, TO.sampleCompositionTimeOffset)
+      Xj = UU => UU.finalizedChunks.length > 0 && (0, KU.cc)(UU.finalizedChunks).offset >= 2 ** 32 ? VU("co64", 0, 0, [NU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => oU(UU.offset)))]) : VU("stco", 0, 0, [NU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => NU(UU.offset)))]),
+      oj = UU => VU("ctts", 1, 0, [NU(UU.compositionTimeOffsetTable.length), UU.compositionTimeOffsetTable.map((UU => [NU(UU.sampleCount), XU(UU.sampleCompositionTimeOffset)]))]),
+      Ej = UU => {
+        let jU = 1 / 0,
+          eU = -1 / 0,
+          nU = 1 / 0,
+          FU = -1 / 0;
+        (0, KU.L)(UU.compositionTimeOffsetTable.length > 0), (0, KU.L)(UU.samples.length > 0);
+        for (let pU = 0; pU < UU.compositionTimeOffsetTable.length; pU++) {
+          const nU = UU.compositionTimeOffsetTable[pU];
+          jU = Math.min(jU, nU.sampleCompositionTimeOffset), eU = Math.max(eU, nU.sampleCompositionTimeOffset)
         }
-        for (let IO = 0; IO < OO.samples.length; IO++) {
-          const DO = OO.samples[IO];
-          TO = Math.min(TO, gM(DO.timestamp, OO.timescale)), SO = Math.max(SO, gM(DO.timestamp + DO.duration, OO.timescale))
+        for (let pU = 0; pU < UU.samples.length; pU++) {
+          const jU = UU.samples[pU];
+          nU = Math.min(nU, Ae(jU.timestamp, UU.timescale)), FU = Math.max(FU, Ae(jU.timestamp + jU.duration, UU.timescale))
         }
-        const HO = Math.max(-DO, 0);
-        return SO >= 2 ** 31 ? null : qO("cslg", 0, 0, [jO(HO), jO(DO), jO(MO), jO(TO), jO(SO)])
+        const OU = Math.max(-jU, 0);
+        return FU >= 2 ** 31 ? null : VU("cslg", 0, 0, [XU(OU), XU(jU), XU(eU), XU(nU), XU(FU)])
       },
-      iD = OO => dO("mvex", void 0, OO.map(YD)),
-      YD = OO => qO("trex", 0, 0, [RO(OO.track.id), RO(1), RO(0), RO(0), RO(0)]),
-      WD = (OO, DO) => dO("moof", void 0, [fD(OO), ...DO.map(lD)]),
-      fD = OO => qO("mfhd", 0, 0, [RO(OO)]),
-      ND = OO => {
-        let DO = 0,
-          MO = 0;
-        const TO = "delta" === OO.type;
-        return MO |= +TO, DO |= TO ? 1 : 2, DO << 24 | MO << 16
+      Bj = UU => hU("mvex", void 0, UU.map(Zj)),
+      Zj = UU => VU("trex", 0, 0, [NU(UU.track.id), NU(1), NU(0), NU(0), NU(0)]),
+      rj = (UU, jU) => hU("moof", void 0, [Yj(UU), ...jU.map(Gj)]),
+      Yj = UU => VU("mfhd", 0, 0, [NU(UU)]),
+      Ij = UU => {
+        let jU = 0,
+          eU = 0;
+        const nU = "delta" === UU.type;
+        return eU |= +nU, jU |= nU ? 1 : 2, jU << 24 | eU << 16
       },
-      lD = OO => dO("traf", void 0, [dD(OO), qD(OO), hD(OO)]),
-      dD = OO => {
-        (0, uO.Q)(OO.currentChunk);
-        let DO = 0;
-        DO |= 8, DO |= 16, DO |= 32, DO |= 131072;
-        const MO = OO.currentChunk.samples[1] ?? OO.currentChunk.samples[0],
-          TO = {
-            duration: MO.timescaleUnitsToNextSample,
-            size: MO.size,
-            flags: ND(MO)
+      Gj = UU => hU("traf", void 0, [hj(UU), Vj(UU), yj(UU)]),
+      hj = UU => {
+        (0, KU.L)(UU.currentChunk);
+        let jU = 0;
+        jU |= 8, jU |= 16, jU |= 32, jU |= 131072;
+        const eU = UU.currentChunk.samples[1] ?? UU.currentChunk.samples[0],
+          nU = {
+            duration: eU.timescaleUnitsToNextSample,
+            size: eU.size,
+            flags: Ij(eU)
           };
-        return qO("tfhd", 0, 131128, [RO(OO.track.id), RO(TO.duration), RO(TO.size), RO(TO.flags)])
+        return VU("tfhd", 0, 131128, [NU(UU.track.id), NU(nU.duration), NU(nU.size), NU(nU.flags)])
       },
-      qD = OO => ((0, uO.Q)(OO.currentChunk), qO("tfdt", 1, 0, [eO(gM(OO.currentChunk.startTimestamp, OO.timescale))])),
-      hD = OO => {
-        (0, uO.Q)(OO.currentChunk);
-        const DO = OO.currentChunk.samples.map((OO => OO.timescaleUnitsToNextSample)),
-          MO = OO.currentChunk.samples.map((OO => OO.size)),
-          TO = OO.currentChunk.samples.map(ND),
-          SO = OO.currentChunk.samples.map((DO => gM(DO.timestamp - DO.decodeTimestamp, OO.timescale))),
-          HO = new Set(DO),
-          IO = new Set(MO),
-          kO = new Set(TO),
-          aO = new Set(SO),
-          QO = 2 === kO.size && TO[0] !== TO[1],
-          LO = HO.size > 1,
-          gO = IO.size > 1,
-          zO = !QO && kO.size > 1,
-          EO = aO.size > 1 || [...aO].some((OO => 0 !== OO));
-        let PO = 0;
-        return PO |= 1, PO |= 4 * +QO, PO |= 256 * +LO, PO |= 512 * +gO, PO |= 1024 * +zO, PO |= 2048 * +EO, qO("trun", 1, PO, [RO(OO.currentChunk.samples.length), RO(OO.currentChunk.offset - OO.currentChunk.moofOffset || 0), QO ? RO(TO[0]) : [], OO.currentChunk.samples.map(((OO, HO) => [LO ? RO(DO[HO]) : [], gO ? RO(MO[HO]) : [], zO ? RO(TO[HO]) : [], EO ? jO(SO[HO]) : []]))])
+      Vj = UU => ((0, KU.L)(UU.currentChunk), VU("tfdt", 1, 0, [oU(Ae(UU.currentChunk.startTimestamp, UU.timescale))])),
+      yj = UU => {
+        (0, KU.L)(UU.currentChunk);
+        const jU = UU.currentChunk.samples.map((UU => UU.timescaleUnitsToNextSample)),
+          eU = UU.currentChunk.samples.map((UU => UU.size)),
+          nU = UU.currentChunk.samples.map(Ij),
+          FU = UU.currentChunk.samples.map((jU => Ae(jU.timestamp - jU.decodeTimestamp, UU.timescale))),
+          OU = new Set(jU),
+          pU = new Set(eU),
+          TU = new Set(nU),
+          wU = new Set(FU),
+          qU = 2 === TU.size && nU[0] !== nU[1],
+          uU = OU.size > 1,
+          AU = pU.size > 1,
+          lU = !qU && TU.size > 1,
+          JU = wU.size > 1 || [...wU].some((UU => 0 !== UU));
+        let WU = 0;
+        return WU |= 1, WU |= 4 * +qU, WU |= 256 * +uU, WU |= 512 * +AU, WU |= 1024 * +lU, WU |= 2048 * +JU, VU("trun", 1, WU, [NU(UU.currentChunk.samples.length), NU(UU.currentChunk.offset - UU.currentChunk.moofOffset || 0), qU ? NU(nU[0]) : [], UU.currentChunk.samples.map(((UU, OU) => [uU ? NU(jU[OU]) : [], AU ? NU(eU[OU]) : [], lU ? NU(nU[OU]) : [], JU ? XU(FU[OU]) : []]))])
       },
-      rD = OO => qO("tfra", 1, 0, [RO(OO.track.id), RO(63), RO(OO.finalizedChunks.length), OO.finalizedChunks.map((DO => [eO(gM(DO.samples[0].timestamp, OO.timescale)), eO(DO.moofOffset), RO(DO.trafIndex + 1), RO(1), RO(1)]))]),
-      cD = () => qO("mfro", 0, 0, [RO(0)]),
-      JD = () => dO("vtte"),
-      BD = (OO, DO, MO, TO, SO) => dO("vttc", void 0, [null !== SO ? dO("vsid", [jO(SO)]) : null, null !== MO ? dO("iden", [...uO.vd.encode(MO)]) : null, null !== DO ? dO("ctim", [...uO.vd.encode((0, XO.f)(DO))]) : null, null !== TO ? dO("sttg", [...uO.vd.encode(TO)]) : null, dO("payl", [...uO.vd.encode(OO)])]),
-      mD = OO => dO("vtta", [...uO.vd.encode(OO)]),
-      FD = OO => {
-        const DO = [],
-          MO = OO.format._options.metadataFormat ?? "auto",
-          TO = OO.output._metadataTags;
-        if ("mdir" === MO || "auto" === MO && !OO.isQuickTime) {
-          const OO = bD(TO);
-          OO && DO.push(OO)
-        } else if ("mdta" === MO) {
-          const OO = GD(TO);
-          OO && DO.push(OO)
-        } else("udta" === MO || "auto" === MO && OO.isQuickTime) && tD(DO, OO.output._metadataTags);
-        return 0 === DO.length ? null : dO("udta", void 0, DO)
+      ij = UU => VU("tfra", 1, 0, [NU(UU.track.id), NU(63), NU(UU.finalizedChunks.length), UU.finalizedChunks.map((jU => [oU(Ae(jU.samples[0].timestamp, UU.timescale)), oU(jU.moofOffset), NU(jU.trafIndex + 1), NU(1), NU(1)]))]),
+      gj = () => VU("mfro", 0, 0, [NU(0)]),
+      Qj = () => hU("vtte"),
+      Cj = (UU, jU, eU, nU, FU) => hU("vttc", void 0, [null !== FU ? hU("vsid", [XU(FU)]) : null, null !== eU ? hU("iden", [...KU.dd.encode(eU)]) : null, null !== jU ? hU("ctim", [...KU.dd.encode((0, zU.d)(jU))]) : null, null !== nU ? hU("sttg", [...KU.dd.encode(nU)]) : null, hU("payl", [...KU.dd.encode(UU)])]),
+      mj = UU => hU("vtta", [...KU.dd.encode(UU)]),
+      kj = UU => {
+        const jU = [],
+          eU = UU.format._options.metadataFormat ?? "auto",
+          nU = UU.output._metadataTags;
+        if ("mdir" === eU || "auto" === eU && !UU.isQuickTime) {
+          const UU = vj(nU);
+          UU && jU.push(UU)
+        } else if ("mdta" === eU) {
+          const UU = Pj(nU);
+          UU && jU.push(UU)
+        } else("udta" === eU || "auto" === eU && UU.isQuickTime) && sj(jU, UU.output._metadataTags);
+        return 0 === jU.length ? null : hU("udta", void 0, jU)
       },
-      tD = (OO, DO) => {
+      sj = (UU, jU) => {
         for (const {
-            key: MO,
-            value: TO
+            key: eU,
+            value: nU
           }
-          of(0, uO.pc)(DO)) switch (MO) {
+          of(0, KU.ac)(jU)) switch (eU) {
           case "title":
-            OO.push(oD("\xa9nam", TO));
+            UU.push(bj("\xa9nam", nU));
             break;
           case "description":
-            OO.push(oD("\xa9des", TO));
+            UU.push(bj("\xa9des", nU));
             break;
           case "artist":
-            OO.push(oD("\xa9ART", TO));
+            UU.push(bj("\xa9ART", nU));
             break;
           case "album":
-            OO.push(oD("\xa9alb", TO));
+            UU.push(bj("\xa9alb", nU));
             break;
           case "albumArtist":
-            OO.push(oD("albr", TO));
+            UU.push(bj("albr", nU));
             break;
           case "genre":
-            OO.push(oD("\xa9gen", TO));
+            UU.push(bj("\xa9gen", nU));
             break;
           case "date":
-            OO.push(oD("\xa9day", TO.toISOString().slice(0, 10)));
+            UU.push(bj("\xa9day", nU.toISOString().slice(0, 10)));
             break;
           case "comment":
-            OO.push(oD("\xa9cmt", TO));
+            UU.push(bj("\xa9cmt", nU));
             break;
           case "lyrics":
-            OO.push(oD("\xa9lyr", TO));
+            UU.push(bj("\xa9lyr", nU));
             break;
           case "raw":
           case "discNumber":
@@ -4086,112 +4086,112 @@ export const modules = {
           case "images":
             break;
           default:
-            (0, uO.M)(MO)
+            (0, KU.J)(eU)
         }
-        if (DO.raw)
-          for (const MO in DO.raw) {
-            const TO = DO.raw[MO];
-            null == TO || 4 !== MO.length || OO.some((OO => OO.type === MO)) || ("string" === typeof TO ? OO.push(oD(MO, TO)) : TO instanceof Uint8Array && OO.push(dO(MO, Array.from(TO))))
+        if (jU.raw)
+          for (const eU in jU.raw) {
+            const nU = jU.raw[eU];
+            null == nU || 4 !== eU.length || UU.some((UU => UU.type === eU)) || ("string" === typeof nU ? UU.push(bj(eU, nU)) : nU instanceof Uint8Array && UU.push(hU(eU, Array.from(nU))))
           }
       },
-      oD = (OO, DO) => {
-        const MO = uO.vd.encode(DO);
-        return dO(OO, [UO(MO.length), UO(IM("und")), Array.from(MO)])
+      bj = (UU, jU) => {
+        const eU = KU.dd.encode(jU);
+        return hU(UU, [LU(eU.length), LU(pe("und")), Array.from(eU)])
       },
-      vD = {
+      Mj = {
         "image/jpeg": 13,
         "image/png": 14,
         "image/bmp": 27
       },
-      VD = (OO, DO) => {
-        const MO = [];
+      xj = (UU, jU) => {
+        const eU = [];
         for (const {
-            key: TO,
-            value: SO
+            key: nU,
+            value: FU
           }
-          of(0, uO.pc)(OO)) switch (TO) {
+          of(0, KU.ac)(UU)) switch (nU) {
           case "title":
-            MO.push({
-              key: DO ? "title" : "\xa9nam",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "title" : "\xa9nam",
+              value: dj(FU)
             });
             break;
           case "description":
-            MO.push({
-              key: DO ? "description" : "\xa9des",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "description" : "\xa9des",
+              value: dj(FU)
             });
             break;
           case "artist":
-            MO.push({
-              key: DO ? "artist" : "\xa9ART",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "artist" : "\xa9ART",
+              value: dj(FU)
             });
             break;
           case "album":
-            MO.push({
-              key: DO ? "album" : "\xa9alb",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "album" : "\xa9alb",
+              value: dj(FU)
             });
             break;
           case "albumArtist":
-            MO.push({
-              key: DO ? "album_artist" : "aART",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "album_artist" : "aART",
+              value: dj(FU)
             });
             break;
           case "comment":
-            MO.push({
-              key: DO ? "comment" : "\xa9cmt",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "comment" : "\xa9cmt",
+              value: dj(FU)
             });
             break;
           case "genre":
-            MO.push({
-              key: DO ? "genre" : "\xa9gen",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "genre" : "\xa9gen",
+              value: dj(FU)
             });
             break;
           case "beatsPerMinute":
-            DO || MO.push({
+            jU || eU.push({
               key: "tmpo",
-              value: dO("data", [RO(21), RO(0), UO(SO)])
+              value: hU("data", [NU(21), NU(0), LU(FU)])
             });
             break;
           case "lyrics":
-            MO.push({
-              key: DO ? "lyrics" : "\xa9lyr",
-              value: nD(SO)
+            eU.push({
+              key: jU ? "lyrics" : "\xa9lyr",
+              value: dj(FU)
             });
             break;
           case "date":
-            MO.push({
-              key: DO ? "date" : "\xa9day",
-              value: nD(SO.toISOString().slice(0, 10))
+            eU.push({
+              key: jU ? "date" : "\xa9day",
+              value: dj(FU.toISOString().slice(0, 10))
             });
             break;
           case "images":
-            for (const OO of SO) "coverFront" === OO.kind && MO.push({
+            for (const UU of FU) "coverFront" === UU.kind && eU.push({
               key: "covr",
-              value: dO("data", [RO(vD[OO.mimeType] ?? 0), RO(0), Array.from(OO.data)])
+              value: hU("data", [NU(Mj[UU.mimeType] ?? 0), NU(0), Array.from(UU.data)])
             });
             break;
           case "trackNumber":
-            if (DO) {
-              const DO = void 0 !== OO.tracksTotal ? `${SO}/${OO.tracksTotal}` : SO.toString();
-              MO.push({
+            if (jU) {
+              const jU = void 0 !== UU.tracksTotal ? `${FU}/${UU.tracksTotal}` : FU.toString();
+              eU.push({
                 key: "track",
-                value: nD(DO)
+                value: dj(jU)
               })
-            } else MO.push({
+            } else eU.push({
               key: "trkn",
-              value: dO("data", [RO(0), RO(0), UO(0), UO(SO), UO(OO.tracksTotal ?? 0), UO(0)])
+              value: hU("data", [NU(0), NU(0), LU(0), LU(FU), LU(UU.tracksTotal ?? 0), LU(0)])
             });
             break;
           case "discNumber":
-            DO || MO.push({
+            jU || eU.push({
               key: "disc",
-              value: dO("data", [RO(0), RO(0), UO(0), UO(SO), UO(OO.discsTotal ?? 0), UO(0)])
+              value: hU("data", [NU(0), NU(0), LU(0), LU(FU), LU(UU.discsTotal ?? 0), LU(0)])
             });
             break;
           case "tracksTotal":
@@ -4199,40 +4199,40 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, uO.M)(TO)
+            (0, KU.J)(nU)
         }
-        if (OO.raw)
-          for (const TO in OO.raw) {
-            const SO = OO.raw[TO];
-            null == SO || !DO && 4 !== TO.length || MO.some((OO => OO.key === TO)) || ("string" === typeof SO ? MO.push({
-              key: TO,
-              value: nD(SO)
-            }) : SO instanceof Uint8Array ? MO.push({
-              key: TO,
-              value: dO("data", [RO(0), RO(0), Array.from(SO)])
-            }) : SO instanceof zO.l && MO.push({
-              key: TO,
-              value: dO("data", [RO(vD[SO.mimeType] ?? 0), RO(0), Array.from(SO.data)])
+        if (UU.raw)
+          for (const nU in UU.raw) {
+            const FU = UU.raw[nU];
+            null == FU || !jU && 4 !== nU.length || eU.some((UU => UU.key === nU)) || ("string" === typeof FU ? eU.push({
+              key: nU,
+              value: dj(FU)
+            }) : FU instanceof Uint8Array ? eU.push({
+              key: nU,
+              value: hU("data", [NU(0), NU(0), Array.from(FU)])
+            }) : FU instanceof lU.j && eU.push({
+              key: nU,
+              value: hU("data", [NU(Mj[FU.mimeType] ?? 0), NU(0), Array.from(FU.data)])
             }))
           }
-        return MO
+        return eU
       },
-      bD = OO => {
-        const DO = VD(OO, !1);
-        return 0 === DO.length ? null : qO("meta", 0, 0, void 0, [GO(!1, "mdir", "", "appl"), dO("ilst", void 0, DO.map((OO => dO(OO.key, void 0, [OO.value]))))])
+      vj = UU => {
+        const jU = xj(UU, !1);
+        return 0 === jU.length ? null : VU("meta", 0, 0, void 0, [PU(!1, "mdir", "", "appl"), hU("ilst", void 0, jU.map((UU => hU(UU.key, void 0, [UU.value]))))])
       },
-      GD = OO => {
-        const DO = VD(OO, !0);
-        return 0 === DO.length ? null : dO("meta", void 0, [GO(!1, "mdta", ""), qO("keys", 0, 0, [RO(DO.length)], DO.map((OO => dO("mdta", [...uO.vd.encode(OO.key)])))), dO("ilst", void 0, DO.map(((OO, DO) => {
-          const MO = String.fromCharCode(...RO(DO + 1));
-          return dO(MO, void 0, [OO.value])
+      Pj = UU => {
+        const jU = xj(UU, !0);
+        return 0 === jU.length ? null : hU("meta", void 0, [PU(!1, "mdta", ""), VU("keys", 0, 0, [NU(jU.length)], jU.map((UU => hU("mdta", [...KU.dd.encode(UU.key)])))), hU("ilst", void 0, jU.map(((UU, jU) => {
+          const eU = String.fromCharCode(...NU(jU + 1));
+          return hU(eU, void 0, [UU.value])
         })))])
       },
-      nD = OO => dO("data", [RO(1), RO(0), ...uO.vd.encode(OO)]),
-      OM = (OO, DO) => {
-        switch (OO) {
+      dj = UU => hU("data", [NU(1), NU(0), ...KU.dd.encode(UU)]),
+      Ue = (UU, jU) => {
+        switch (UU) {
           case "avc":
-            return DO.startsWith("avc3") ? "avc3" : "avc1";
+            return jU.startsWith("avc3") ? "avc3" : "avc1";
           case "hevc":
             return "hvc1";
           case "vp8":
@@ -4242,19 +4242,19 @@ export const modules = {
           case "av1":
             return "av01";
           case "prores":
-            return DO
+            return jU
         }
       },
-      DM = {
-        avc: OO => OO.info.decoderConfig && dO("avcC", [...(0, uO.Bd)(OO.info.decoderConfig.description)]),
-        hevc: OO => OO.info.decoderConfig && dO("hvcC", [...(0, uO.Bd)(OO.info.decoderConfig.description)]),
-        vp8: QD,
-        vp9: QD,
-        av1: OO => dO("av1C", (0, SO.z)(OO.info.decoderConfig.codec)),
+      je = {
+        avc: UU => UU.info.decoderConfig && hU("avcC", [...(0, KU.nd)(UU.info.decoderConfig.description)]),
+        hevc: UU => UU.info.decoderConfig && hU("hvcC", [...(0, KU.nd)(UU.info.decoderConfig.description)]),
+        vp8: qj,
+        vp9: qj,
+        av1: UU => hU("av1C", (0, FU.D)(UU.info.decoderConfig.codec)),
         prores: null
       },
-      MM = (OO, DO, MO) => {
-        switch (OO) {
+      ee = (UU, jU, eU) => {
+        switch (UU) {
           case "aac":
           case "mp3":
           case "vorbis":
@@ -4276,9 +4276,9 @@ export const modules = {
           case "eac3":
             return "ec-3";
           case "dts":
-            return DO
+            return jU
         }
-        if (MO) switch (OO) {
+        if (eU) switch (UU) {
           case "pcm-s16":
             return "sowt";
           case "pcm-s16be":
@@ -4295,7 +4295,7 @@ export const modules = {
           case "pcm-f64":
           case "pcm-f64be":
             return "fl64"
-        } else switch (OO) {
+        } else switch (UU) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4310,24 +4310,24 @@ export const modules = {
             return "fpcm"
         }
       },
-      TM = (OO, DO) => {
-        switch (OO) {
+      ne = (UU, jU) => {
+        switch (UU) {
           case "aac":
           case "mp3":
           case "vorbis":
-            return gD;
+            return Aj;
           case "opus":
-            return xD;
+            return aj;
           case "flac":
-            return XD;
+            return zj;
           case "ac3":
-            return wD;
+            return tj;
           case "eac3":
-            return CD;
+            return Hj;
           case "dts":
-            return ZD
+            return Dj
         }
-        if (DO) switch (OO) {
+        if (jU) switch (UU) {
           case "pcm-s24":
           case "pcm-s24be":
           case "pcm-s32":
@@ -4336,8 +4336,8 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return zD
-        } else switch (OO) {
+            return lj
+        } else switch (UU) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4348,192 +4348,192 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return pD
+            return fj
         }
         return null
       },
-      SM = {
+      Fe = {
         webvtt: "wvtt"
       },
-      HM = {
-        webvtt: OO => dO("vttC", [...uO.vd.encode(OO.info.config.description)])
+      Oe = {
+        webvtt: UU => hU("vttC", [...KU.dd.encode(UU.info.config.description)])
       },
-      IM = OO => {
-        (0, uO.Q)(3 === OO.length);
-        let DO = 0;
-        for (let MO = 0; MO < 3; MO++) DO <<= 5, DO += OO.charCodeAt(MO) - 96;
-        return DO
+      pe = UU => {
+        (0, KU.L)(3 === UU.length);
+        let jU = 0;
+        for (let eU = 0; eU < 3; eU++) jU <<= 5, jU += UU.charCodeAt(eU) - 96;
+        return jU
       };
-    var uM = MO(42681),
-      kM = MO(42684);
-    const aM = OO => {
-        const DO = OO.filePos,
-          MO = QO(OO, 9),
-          TO = new xO.c(MO);
-        if (4095 !== TO.readBits(12)) return null;
-        TO.skipBits(1);
-        if (0 !== TO.readBits(2)) return null;
-        const SO = TO.readBits(1),
-          HO = TO.readBits(2) + 1,
-          IO = TO.readBits(4);
-        if (15 === IO) return null;
-        TO.skipBits(1);
-        const uO = TO.readBits(3);
-        if (0 === uO) throw new Error("ADTS frames with channel configuration 0 are not supported.");
-        TO.skipBits(1), TO.skipBits(1), TO.skipBits(1), TO.skipBits(1);
-        const kO = TO.readBits(13);
-        TO.skipBits(11);
-        const aO = TO.readBits(2) + 1;
-        if (1 !== aO) throw new Error("ADTS frames with more than one AAC frame are not supported.");
-        let LO = null;
-        return 1 === SO ? OO.filePos -= 2 : LO = TO.readBits(16), {
-          objectType: HO,
-          samplingFrequencyIndex: IO,
-          channelConfiguration: uO,
-          frameLength: kO,
-          numberOfAacFrames: aO,
-          crcCheck: LO,
-          startPos: DO
+    var Ke = eU(43023),
+      Te = eU(43027);
+    const we = UU => {
+        const jU = UU.filePos,
+          eU = qU(UU, 9),
+          nU = new aU.d(eU);
+        if (4095 !== nU.readBits(12)) return null;
+        nU.skipBits(1);
+        if (0 !== nU.readBits(2)) return null;
+        const FU = nU.readBits(1),
+          OU = nU.readBits(2) + 1,
+          pU = nU.readBits(4);
+        if (15 === pU) return null;
+        nU.skipBits(1);
+        const KU = nU.readBits(3);
+        if (0 === KU) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        nU.skipBits(1), nU.skipBits(1), nU.skipBits(1), nU.skipBits(1);
+        const TU = nU.readBits(13);
+        nU.skipBits(11);
+        const wU = nU.readBits(2) + 1;
+        if (1 !== wU) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let uU = null;
+        return 1 === FU ? UU.filePos -= 2 : uU = nU.readBits(16), {
+          objectType: OU,
+          samplingFrequencyIndex: pU,
+          channelConfiguration: KU,
+          frameLength: TU,
+          numberOfAacFrames: wU,
+          crcCheck: uU,
+          startPos: jU
         }
       },
-      QM = 57600,
-      LM = OO => {
-        const DO = {},
-          MO = OO.track;
-        return void 0 !== MO.metadata.name && (DO.name = MO.metadata.name), DO
+      qe = 57600,
+      ue = UU => {
+        const jU = {},
+          eU = UU.track;
+        return void 0 !== eU.metadata.name && (jU.name = eU.metadata.name), jU
       },
-      gM = function(OO, DO) {
-        const MO = OO * DO;
-        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(MO) : MO
+      Ae = function(UU, jU) {
+        const eU = UU * jU;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(eU) : eU
       },
-      zM = OO => {
-        if (0 === OO.samples.length) return 0;
-        let DO = 1 / 0,
-          MO = -1 / 0;
-        for (let TO = 0; TO < OO.samples.length; TO++) {
-          const SO = OO.samples[TO];
-          SO.timestamp < DO && (DO = SO.timestamp), SO.timestamp + SO.duration > MO && (MO = SO.timestamp + SO.duration)
+      le = UU => {
+        if (0 === UU.samples.length) return 0;
+        let jU = 1 / 0,
+          eU = -1 / 0;
+        for (let nU = 0; nU < UU.samples.length; nU++) {
+          const FU = UU.samples[nU];
+          FU.timestamp < jU && (jU = FU.timestamp), FU.timestamp + FU.duration > eU && (eU = FU.timestamp + FU.duration)
         }
-        return DO === 1 / 0 ? 0 : MO - DO
+        return jU === 1 / 0 ? 0 : eU - jU
       };
-    class EM extends EO {
-      constructor(OO, DO) {
-        super(OO), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new kM.d, this.auxWriter = new uM.c(this.auxTarget, !1), this.auxBoxWriter = new wO(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, uO.Mc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = DO, this.formatOptions = {
-          ...DO._options
-        }, this.isQuickTime = DO instanceof dM, this.isCmaf = DO instanceof lM, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (DO instanceof lM ? 1 / 0 : 1), this.auxWriter.start()
+    class Je extends JU {
+      constructor(UU, jU) {
+        super(UU), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Te.b, this.auxWriter = new Ke.c(this.auxTarget, !1), this.auxBoxWriter = new tU(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, KU.wc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = jU, this.formatOptions = {
+          ...jU._options
+        }, this.isQuickTime = jU instanceof he, this.isCmaf = jU instanceof Ge, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (jU instanceof Ge ? 1 / 0 : 1), this.auxWriter.start()
       }
       async start() {
-        const OO = await this.mutex.acquire();
-        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((OO => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : OO instanceof kM.d)), this.boxWriter = new wO(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof kM.d && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+        const UU = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((UU => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : UU instanceof Te.b)), this.boxWriter = new tU(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Te.b && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
           if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
-          const OO = await this.output._getInitTarget(),
-            DO = new uM.c(OO, !0);
-          DO.start(), this.initWriter = DO, this.initBoxWriter = new wO(DO)
+          const UU = await this.output._getInitTarget(),
+            jU = new Ke.c(UU, !0);
+          jU.start(), this.initWriter = jU, this.initBoxWriter = new tU(jU)
         }
-        const DO = this.output.tracks.some((OO => OO.isVideoTrack() && "avc" === OO.source._codec));
+        const jU = this.output.tracks.some((UU => UU.isVideoTrack() && "avc" === UU.source._codec));
         {
-          const OO = this.initBoxWriter ?? this.boxWriter;
-          if ((0, uO.Q)(OO), this.formatOptions.onFtyp && OO.writer.startTrackingWrites(), OO.writeBox((OO => {
-              const DO = 512;
-              return OO.isQuickTime ? dO("ftyp", [NO("qt  "), RO(DO), NO("qt  ")]) : OO.fragmented ? OO.cmaf ? dO("ftyp", [NO("iso5"), RO(DO), NO("iso5"), NO("iso6"), NO("mp41"), NO("cmfc"), NO("dash")]) : dO("ftyp", [NO("iso5"), RO(DO), NO("iso5"), NO("iso6"), NO("mp41")]) : dO("ftyp", [NO("isom"), RO(DO), NO("isom"), OO.holdsAvc ? NO("avc1") : [], NO("mp41")])
+          const UU = this.initBoxWriter ?? this.boxWriter;
+          if ((0, KU.L)(UU), this.formatOptions.onFtyp && UU.writer.startTrackingWrites(), UU.writeBox((UU => {
+              const jU = 512;
+              return UU.isQuickTime ? hU("ftyp", [IU("qt  "), NU(jU), IU("qt  ")]) : UU.fragmented ? UU.cmaf ? hU("ftyp", [IU("iso5"), NU(jU), IU("iso5"), IU("iso6"), IU("mp41"), IU("cmfc"), IU("dash")]) : hU("ftyp", [IU("iso5"), NU(jU), IU("iso5"), IU("iso6"), IU("mp41")]) : hU("ftyp", [IU("isom"), NU(jU), IU("isom"), UU.holdsAvc ? IU("avc1") : [], IU("mp41")])
             })({
               isQuickTime: this.isQuickTime,
-              holdsAvc: DO,
+              holdsAvc: jU,
               fragmented: this.isFragmented,
               cmaf: this.isCmaf
             })), this.formatOptions.onFtyp) {
             const {
-              data: DO,
-              start: MO
-            } = OO.writer.stopTrackingWrites();
-            this.formatOptions.onFtyp(DO, MO)
+              data: jU,
+              start: eU
+            } = UU.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(jU, eU)
           }
-          this.ftypSize = OO.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+          this.ftypSize = UU.writer.getPos(), this.isCmaf && await this.initWriter.flush()
         }
         if ("in-memory" === this.fastStart);
         else if ("reserve" === this.fastStart) {
-          for (const MO of this.output.tracks)
-            if (void 0 === MO.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
-        } else this.isFragmented || ((0, uO.Q)(this.writer), (0, uO.Q)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = cO(!0), this.boxWriter.writeBox(this.mdat));
+          for (const eU of this.output.tracks)
+            if (void 0 === eU.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, KU.L)(this.writer), (0, KU.L)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = gU(!0), this.boxWriter.writeBox(this.mdat));
         await (this.writer?.flush());
-        for (const MO of this.output.tracks) MO.isVideoTrack() && MO.metadata.decoderConfig ? this.getVideoTrackData(MO, MO.metadata.primingPacket ?? null, {
-          decoderConfig: MO.metadata.decoderConfig
-        }) : MO.isAudioTrack() && MO.metadata.decoderConfig && this.getAudioTrackData(MO, MO.metadata.primingPacket ?? null, {
-          decoderConfig: MO.metadata.decoderConfig
+        for (const eU of this.output.tracks) eU.isVideoTrack() && eU.metadata.decoderConfig ? this.getVideoTrackData(eU, eU.metadata.primingPacket ?? null, {
+          decoderConfig: eU.metadata.decoderConfig
+        }) : eU.isAudioTrack() && eU.metadata.decoderConfig && this.getAudioTrackData(eU, eU.metadata.primingPacket ?? null, {
+          decoderConfig: eU.metadata.decoderConfig
         });
-        OO()
+        UU()
       }
       allTracksAreKnown() {
-        for (const OO of this.output.tracks)
-          if (!OO.source._closed && !this.trackDatas.some((DO => DO.track === OO))) return !1;
+        for (const UU of this.output.tracks)
+          if (!UU.source._closed && !this.trackDatas.some((jU => jU.track === UU))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const OO = this.trackDatas.map((OO => {
-          if ("video" === OO.type) return OO.info.decoderConfig.codec;
-          if ("audio" === OO.type) return OO.info.decoderConfig.codec;
+        const UU = this.trackDatas.map((UU => {
+          if ("video" === UU.type) return UU.info.decoderConfig.codec;
+          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [OO.track.source._codec]
+          } [UU.track.source._codec]
         }));
-        return (OO => {
-          let DO = (OO.hasVideo ? "video/" : OO.hasAudio ? "audio/" : "application/") + (OO.isQuickTime ? "quicktime" : "mp4");
-          OO.codecStrings.length > 0 && (DO += `; codecs="${[...new Set(OO.codecStrings)].join(", ")}"`);
-          return DO
+        return (UU => {
+          let jU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isQuickTime ? "quicktime" : "mp4");
+          UU.codecStrings.length > 0 && (jU += `; codecs="${[...new Set(UU.codecStrings)].join(", ")}"`);
+          return jU
         })({
           isQuickTime: this.isQuickTime,
-          hasVideo: this.trackDatas.some((OO => "video" === OO.type)),
-          hasAudio: this.trackDatas.some((OO => "audio" === OO.type)),
-          codecStrings: OO
+          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
+          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
+          codecStrings: UU
         })
       }
-      getVideoTrackData(OO, DO, MO) {
-        const TO = this.trackDatas.find((DO => DO.track === OO));
-        if (TO) return TO;
-        (0, SO.T)(MO, OO.source._codec), (0, uO.Q)(MO), (0, uO.Q)(MO.decoderConfig);
-        const HO = {
-          ...MO.decoderConfig
+      getVideoTrackData(UU, jU, eU) {
+        const nU = this.trackDatas.find((jU => jU.track === UU));
+        if (nU) return nU;
+        (0, FU.Y)(eU, UU.source._codec), (0, KU.L)(eU), (0, KU.L)(eU.decoderConfig);
+        const OU = {
+          ...eU.decoderConfig
         };
-        (0, uO.Q)(void 0 !== HO.codedWidth), (0, uO.Q)(void 0 !== HO.codedHeight);
-        let IO = !1;
-        if ("avc" !== OO.source._codec || HO.description) {
-          if ("hevc" === OO.source._codec && !HO.description) {
-            if (!DO) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
-            const OO = (0, PO.N)(DO.data);
-            if (!OO) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
-            HO.description = (0, PO.sb)(OO), IO = !0
+        (0, KU.L)(void 0 !== OU.codedWidth), (0, KU.L)(void 0 !== OU.codedHeight);
+        let pU = !1;
+        if ("avc" !== UU.source._codec || OU.description) {
+          if ("hevc" === UU.source._codec && !OU.description) {
+            if (!jU) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const UU = (0, WU.S)(jU.data);
+            if (!UU) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            OU.description = (0, WU.ub)(UU), pU = !0
           }
         } else {
-          if (!DO) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
-          const OO = (0, PO.I)(DO.data);
-          if (!OO) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
-          HO.description = (0, PO.pb)(OO), IO = !0
+          if (!jU) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const UU = (0, WU.N)(jU.data);
+          if (!UU) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          OU.description = (0, WU.sb)(UU), pU = !0
         }
-        const kO = (0, uO.rb)(1 / (OO.metadata.frameRate ?? QM), 1e6).den,
-          aO = HO.displayAspectWidth,
-          QO = HO.displayAspectHeight,
-          LO = void 0 === aO || void 0 === QO ? {
+        const TU = (0, KU.gb)(1 / (UU.metadata.frameRate ?? qe), 1e6).den,
+          wU = OU.displayAspectWidth,
+          qU = OU.displayAspectHeight,
+          uU = void 0 === wU || void 0 === qU ? {
             num: 1,
             den: 1
-          } : (0, uO.qd)({
-            num: aO * HO.codedHeight,
-            den: QO * HO.codedWidth
+          } : (0, KU._c)({
+            num: wU * OU.codedHeight,
+            den: qU * OU.codedWidth
           }),
-          gO = "ap4h" === HO.codec || "ap4x" === HO.codec,
-          zO = {
+          AU = "ap4h" === OU.codec || "ap4x" === OU.codec,
+          lU = {
             muxer: this,
-            track: OO,
+            track: UU,
             type: "video",
             info: {
-              width: HO.codedWidth,
-              height: HO.codedHeight,
-              pixelAspectRatio: LO,
-              decoderConfig: HO,
-              requiresAnnexBTransformation: IO,
-              hasAlphaChannel: gO
+              width: OU.codedWidth,
+              height: OU.codedHeight,
+              pixelAspectRatio: uU,
+              decoderConfig: OU,
+              requiresAnnexBTransformation: pU,
+              hasAlphaChannel: AU
             },
-            timescale: kO,
+            timescale: TU,
             samples: [],
             sampleQueue: [],
             timestampProcessingQueue: [],
@@ -4546,50 +4546,50 @@ export const modules = {
             currentChunk: null,
             compactlyCodedChunkTable: [],
             closed: !1,
-            avgBitrate: OO.source._nominalBitrate ?? OO.metadata.averageBitrate ?? 0,
-            maxBitrate: OO.source._nominalBitrate ?? OO.metadata.bitrate ?? 0
+            avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+            maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
           };
-        return this.trackDatas.push(zO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), zO
+        return this.trackDatas.push(lU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), lU
       }
-      getAudioTrackData(OO, DO, MO) {
-        const HO = this.trackDatas.find((DO => DO.track === OO));
-        if (HO) return HO;
-        (0, SO.O)(MO, OO.source._codec), (0, uO.Q)(MO), (0, uO.Q)(MO.decoderConfig);
-        const IO = {
-          ...MO.decoderConfig
+      getAudioTrackData(UU, jU, eU) {
+        const OU = this.trackDatas.find((jU => jU.track === UU));
+        if (OU) return OU;
+        (0, FU.S)(eU, UU.source._codec), (0, KU.L)(eU), (0, KU.L)(eU.decoderConfig);
+        const pU = {
+          ...eU.decoderConfig
         };
-        let aO = !1;
-        if ("aac" === OO.source._codec && !IO.description) {
-          if (!DO) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const OO = aM(kO.tempFromBytes(DO.data));
-          if (!OO) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const MO = TO.c[OO.samplingFrequencyIndex],
-            SO = TO.b[OO.channelConfiguration];
-          if (void 0 === MO || void 0 === SO) throw new Error("Invalid ADTS frame header.");
-          IO.description = (0, TO.g)({
-            objectType: OO.objectType,
-            outputSampleRate: MO,
-            outputNumberOfChannels: SO
-          }), aO = !0
+        let wU = !1;
+        if ("aac" === UU.source._codec && !pU.description) {
+          if (!jU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const UU = we(TU.tempFromBytes(jU.data));
+          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const eU = nU.g[UU.samplingFrequencyIndex],
+            FU = nU.c[UU.channelConfiguration];
+          if (void 0 === eU || void 0 === FU) throw new Error("Invalid ADTS frame header.");
+          pU.description = (0, nU.j)({
+            objectType: UU.objectType,
+            outputSampleRate: eU,
+            outputNumberOfChannels: FU
+          }), wU = !0
         }
-        if (!DO) {
-          if ("ac3" === OO.source._codec || "eac3" === OO.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
-          if ("dts" === OO.source._codec) throw new Error("DTS requires a priming packet.")
+        if (!jU) {
+          if ("ac3" === UU.source._codec || "eac3" === UU.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === UU.source._codec) throw new Error("DTS requires a priming packet.")
         }
-        const QO = {
+        const qU = {
           muxer: this,
-          track: OO,
+          track: UU,
           type: "audio",
           info: {
-            numberOfChannels: MO.decoderConfig.numberOfChannels,
-            sampleRate: MO.decoderConfig.sampleRate,
-            decoderConfig: IO,
-            requiresPcmTransformation: !this.isFragmented && SO.j.includes(OO.source._codec),
+            numberOfChannels: eU.decoderConfig.numberOfChannels,
+            sampleRate: eU.decoderConfig.sampleRate,
+            decoderConfig: pU,
+            requiresPcmTransformation: !this.isFragmented && FU.o.includes(UU.source._codec),
             expectedNextPcmPacketTimestamp: null,
-            requiresAdtsStripping: aO,
-            primingPacket: DO
+            requiresAdtsStripping: wU,
+            primingPacket: jU
           },
-          timescale: IO.sampleRate,
+          timescale: pU.sampleRate,
           samples: [],
           sampleQueue: [],
           timestampProcessingQueue: [],
@@ -4602,21 +4602,21 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: OO.source._nominalBitrate ?? OO.metadata.averageBitrate ?? 0,
-          maxBitrate: OO.source._nominalBitrate ?? OO.metadata.bitrate ?? 0
+          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
         };
-        return this.trackDatas.push(QO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), QO
+        return this.trackDatas.push(qU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), qU
       }
-      getSubtitleTrackData(OO, DO) {
-        const MO = this.trackDatas.find((DO => DO.track === OO));
-        if (MO) return MO;
-        (0, SO.R)(DO), (0, uO.Q)(DO), (0, uO.Q)(DO.config);
-        const TO = {
+      getSubtitleTrackData(UU, jU) {
+        const eU = this.trackDatas.find((jU => jU.track === UU));
+        if (eU) return eU;
+        (0, FU.U)(jU), (0, KU.L)(jU), (0, KU.L)(jU.config);
+        const nU = {
           muxer: this,
-          track: OO,
+          track: UU,
           type: "subtitle",
           info: {
-            config: DO.config
+            config: jU.config
           },
           timescale: 1e3,
           samples: [],
@@ -4631,618 +4631,618 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: OO.source._nominalBitrate ?? OO.metadata.averageBitrate ?? 0,
-          maxBitrate: OO.source._nominalBitrate ?? OO.metadata.bitrate ?? 0,
+          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0,
           lastCueEndTimestamp: null,
           cueQueue: [],
           nextSourceId: 0,
           cueToSourceId: new WeakMap
         };
-        return this.trackDatas.push(TO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), TO
+        return this.trackDatas.push(nU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), nU
       }
-      async addEncodedVideoPacket(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addEncodedVideoPacket(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getVideoTrackData(OO, DO, MO);
-          let SO = DO.data;
-          if (TO.info.requiresAnnexBTransformation) {
-            const OO = [...(0, PO.W)(SO)].map((OO => SO.subarray(OO.offset, OO.offset + OO.length)));
-            if (0 === OO.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
-            SO = (0, PO.v)(OO, 4)
+          const nU = this.getVideoTrackData(UU, jU, eU);
+          let FU = jU.data;
+          if (nU.info.requiresAnnexBTransformation) {
+            const UU = [...(0, WU.$)(FU)].map((UU => FU.subarray(UU.offset, UU.offset + UU.length)));
+            if (0 === UU.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            FU = (0, WU.z)(UU, 4)
           }
-          this.validateTimestamp(TO.track, DO.timestamp, "key" === DO.type);
-          const HO = this.createSampleForTrack(TO, SO, DO.timestamp, DO.duration, DO.type);
-          await this.registerSample(TO, HO)
+          this.validateTimestamp(nU.track, jU.timestamp, "key" === jU.type);
+          const OU = this.createSampleForTrack(nU, FU, jU.timestamp, jU.duration, jU.type);
+          await this.registerSample(nU, OU)
         } finally {
-          TO()
+          nU()
         }
       }
-      async addEncodedAudioPacket(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addEncodedAudioPacket(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getAudioTrackData(OO, DO, MO);
-          let HO = DO.data;
-          if (TO.info.requiresAdtsStripping) {
-            const OO = aM(kO.tempFromBytes(HO));
-            if (!OO) throw new Error("Expected ADTS frame, didn't get one.");
-            const DO = null === OO.crcCheck ? 7 : 9;
-            HO = HO.subarray(DO)
+          const nU = this.getAudioTrackData(UU, jU, eU);
+          let OU = jU.data;
+          if (nU.info.requiresAdtsStripping) {
+            const UU = we(TU.tempFromBytes(OU));
+            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
+            const jU = null === UU.crcCheck ? 7 : 9;
+            OU = OU.subarray(jU)
           }
-          this.validateTimestamp(TO.track, DO.timestamp, "key" === DO.type);
-          let IO = DO.timestamp,
-            uO = DO.duration;
-          if (TO.info.requiresPcmTransformation) {
-            const OO = (0, SO.N)(TO.info.decoderConfig.codec).sampleSize * TO.info.numberOfChannels;
-            if (uO = HO.byteLength / OO / TO.info.sampleRate, null !== TO.info.expectedNextPcmPacketTimestamp) {
-              const OO = IO - TO.info.expectedNextPcmPacketTimestamp;
-              if (OO < .01) IO = TO.info.expectedNextPcmPacketTimestamp;
+          this.validateTimestamp(nU.track, jU.timestamp, "key" === jU.type);
+          let pU = jU.timestamp,
+            KU = jU.duration;
+          if (nU.info.requiresPcmTransformation) {
+            const UU = (0, FU.O)(nU.info.decoderConfig.codec).sampleSize * nU.info.numberOfChannels;
+            if (KU = OU.byteLength / UU / nU.info.sampleRate, null !== nU.info.expectedNextPcmPacketTimestamp) {
+              const UU = pU - nU.info.expectedNextPcmPacketTimestamp;
+              if (UU < .01) pU = nU.info.expectedNextPcmPacketTimestamp;
               else {
-                const DO = await this.padWithSilence(TO, TO.info.expectedNextPcmPacketTimestamp, OO);
-                IO = TO.info.expectedNextPcmPacketTimestamp + DO
+                const jU = await this.padWithSilence(nU, nU.info.expectedNextPcmPacketTimestamp, UU);
+                pU = nU.info.expectedNextPcmPacketTimestamp + jU
               }
             }
-            TO.info.expectedNextPcmPacketTimestamp = IO + uO
+            nU.info.expectedNextPcmPacketTimestamp = pU + KU
           }
-          const aO = this.createSampleForTrack(TO, HO, IO, uO, DO.type);
-          await this.registerSample(TO, aO)
+          const wU = this.createSampleForTrack(nU, OU, pU, KU, jU.type);
+          await this.registerSample(nU, wU)
         } finally {
-          TO()
+          nU()
         }
       }
-      async padWithSilence(OO, DO, MO) {
-        const TO = gM(MO, OO.timescale);
-        if (MO = TO / OO.timescale, TO > 0) {
+      async padWithSilence(UU, jU, eU) {
+        const nU = Ae(eU, UU.timescale);
+        if (eU = nU / UU.timescale, nU > 0) {
           const {
-            sampleSize: HO,
-            silentValue: IO
-          } = (0, SO.N)(OO.info.decoderConfig.codec), uO = TO * OO.info.numberOfChannels, kO = new Uint8Array(HO * uO).fill(IO), aO = this.createSampleForTrack(OO, new Uint8Array(kO.buffer), DO, MO, "key");
-          await this.registerSample(OO, aO)
+            sampleSize: OU,
+            silentValue: pU
+          } = (0, FU.O)(UU.info.decoderConfig.codec), KU = nU * UU.info.numberOfChannels, TU = new Uint8Array(OU * KU).fill(pU), wU = this.createSampleForTrack(UU, new Uint8Array(TU.buffer), jU, eU, "key");
+          await this.registerSample(UU, wU)
         }
-        return MO
+        return eU
       }
-      async addSubtitleCue(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addSubtitleCue(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getSubtitleTrackData(OO, MO);
-          this.validateTimestamp(TO.track, DO.timestamp, !0), "webvtt" === OO.source._codec && (TO.cueQueue.push(DO), await this.processWebVTTCues(TO, DO.timestamp))
+          const nU = this.getSubtitleTrackData(UU, eU);
+          this.validateTimestamp(nU.track, jU.timestamp, !0), "webvtt" === UU.source._codec && (nU.cueQueue.push(jU), await this.processWebVTTCues(nU, jU.timestamp))
         } finally {
-          TO()
+          nU()
         }
       }
-      async processWebVTTCues(OO, DO) {
-        for (; OO.cueQueue.length > 0;) {
-          OO.lastCueEndTimestamp ??= Math.min(0, OO.cueQueue[0].timestamp);
-          const MO = new Set([]);
-          for (const aO of OO.cueQueue)(0, uO.Q)(aO.timestamp <= DO), (0, uO.Q)(OO.lastCueEndTimestamp <= aO.timestamp + aO.duration), MO.add(Math.max(aO.timestamp, OO.lastCueEndTimestamp)), MO.add(aO.timestamp + aO.duration);
-          const TO = [...MO].sort(((OO, DO) => OO - DO)),
-            SO = TO[0],
-            HO = TO[1] ?? SO;
-          if (DO < HO) break;
-          if (OO.lastCueEndTimestamp < SO) {
+      async processWebVTTCues(UU, jU) {
+        for (; UU.cueQueue.length > 0;) {
+          UU.lastCueEndTimestamp ??= Math.min(0, UU.cueQueue[0].timestamp);
+          const eU = new Set([]);
+          for (const wU of UU.cueQueue)(0, KU.L)(wU.timestamp <= jU), (0, KU.L)(UU.lastCueEndTimestamp <= wU.timestamp + wU.duration), eU.add(Math.max(wU.timestamp, UU.lastCueEndTimestamp)), eU.add(wU.timestamp + wU.duration);
+          const nU = [...eU].sort(((UU, jU) => UU - jU)),
+            FU = nU[0],
+            OU = nU[1] ?? FU;
+          if (jU < OU) break;
+          if (UU.lastCueEndTimestamp < FU) {
             this.auxWriter.seek(0);
-            const DO = JD();
-            this.auxBoxWriter.writeBox(DO);
-            const MO = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-              TO = this.createSampleForTrack(OO, MO, OO.lastCueEndTimestamp, SO - OO.lastCueEndTimestamp, "key");
-            await this.registerSample(OO, TO), OO.lastCueEndTimestamp = SO
+            const jU = Qj();
+            this.auxBoxWriter.writeBox(jU);
+            const eU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              nU = this.createSampleForTrack(UU, eU, UU.lastCueEndTimestamp, FU - UU.lastCueEndTimestamp, "key");
+            await this.registerSample(UU, nU), UU.lastCueEndTimestamp = FU
           }
           this.auxWriter.seek(0);
-          for (let DO = 0; DO < OO.cueQueue.length; DO++) {
-            const MO = OO.cueQueue[DO];
-            if (MO.timestamp >= HO) break;
-            XO.g.lastIndex = 0;
-            const TO = XO.g.test(MO.text),
-              IO = MO.timestamp + MO.duration;
-            let uO = OO.cueToSourceId.get(MO);
-            if (void 0 === uO && HO < IO && (uO = OO.nextSourceId++, OO.cueToSourceId.set(MO, uO)), MO.notes) {
-              const OO = mD(MO.notes);
-              this.auxBoxWriter.writeBox(OO)
+          for (let jU = 0; jU < UU.cueQueue.length; jU++) {
+            const eU = UU.cueQueue[jU];
+            if (eU.timestamp >= OU) break;
+            zU.e.lastIndex = 0;
+            const nU = zU.e.test(eU.text),
+              pU = eU.timestamp + eU.duration;
+            let KU = UU.cueToSourceId.get(eU);
+            if (void 0 === KU && OU < pU && (KU = UU.nextSourceId++, UU.cueToSourceId.set(eU, KU)), eU.notes) {
+              const UU = mj(eU.notes);
+              this.auxBoxWriter.writeBox(UU)
             }
-            const kO = BD(MO.text, TO ? SO : null, MO.identifier ?? null, MO.settings ?? null, uO ?? null);
-            this.auxBoxWriter.writeBox(kO), IO === HO && OO.cueQueue.splice(DO--, 1)
+            const TU = Cj(eU.text, nU ? FU : null, eU.identifier ?? null, eU.settings ?? null, KU ?? null);
+            this.auxBoxWriter.writeBox(TU), pU === OU && UU.cueQueue.splice(jU--, 1)
           }
-          const IO = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-            kO = this.createSampleForTrack(OO, IO, SO, HO - SO, "key");
-          await this.registerSample(OO, kO), OO.lastCueEndTimestamp = HO
+          const pU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            TU = this.createSampleForTrack(UU, pU, FU, OU - FU, "key");
+          await this.registerSample(UU, TU), UU.lastCueEndTimestamp = OU
         }
       }
-      createSampleForTrack(OO, DO, MO, TO, SO) {
+      createSampleForTrack(UU, jU, eU, nU, FU) {
         return {
-          timestamp: MO,
-          decodeTimestamp: MO,
-          duration: TO,
-          data: DO,
-          size: DO.byteLength,
-          type: SO,
-          timescaleUnitsToNextSample: gM(TO, OO.timescale)
+          timestamp: eU,
+          decodeTimestamp: eU,
+          duration: nU,
+          data: jU,
+          size: jU.byteLength,
+          type: FU,
+          timescaleUnitsToNextSample: Ae(nU, UU.timescale)
         }
       }
-      processTimestamps(OO, DO) {
-        if (0 === OO.timestampProcessingQueue.length) return;
-        if ("audio" === OO.type && OO.info.requiresPcmTransformation) {
-          (0, uO.Q)(!this.isFragmented), OO.startTimestampOffset ??= OO.timestampProcessingQueue[0].timestamp;
-          let DO = 0;
-          for (let MO = 0; MO < OO.timestampProcessingQueue.length; MO++) {
-            const TO = OO.timestampProcessingQueue[MO];
-            DO += gM(TO.duration, OO.timescale)
+      processTimestamps(UU, jU) {
+        if (0 === UU.timestampProcessingQueue.length) return;
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
+          (0, KU.L)(!this.isFragmented), UU.startTimestampOffset ??= UU.timestampProcessingQueue[0].timestamp;
+          let jU = 0;
+          for (let eU = 0; eU < UU.timestampProcessingQueue.length; eU++) {
+            const nU = UU.timestampProcessingQueue[eU];
+            jU += Ae(nU.duration, UU.timescale)
           }
-          if (0 === OO.timeToSampleTable.length) OO.timeToSampleTable.push({
-            sampleCount: DO,
+          if (0 === UU.timeToSampleTable.length) UU.timeToSampleTable.push({
+            sampleCount: jU,
             sampleDelta: 1
           });
           else {
-            (0, uO.qc)(OO.timeToSampleTable).sampleCount += DO
+            (0, KU.cc)(UU.timeToSampleTable).sampleCount += jU
           }
-          return void(OO.timestampProcessingQueue.length = 0)
+          return void(UU.timestampProcessingQueue.length = 0)
         }
-        const MO = OO.timestampProcessingQueue.map((OO => OO.timestamp)).sort(((OO, DO) => OO - DO));
-        this.isFragmented ? OO.startTimestampOffset ??= Math.min(MO[0], 0) : OO.startTimestampOffset ??= MO[0];
-        for (let TO = 0; TO < OO.timestampProcessingQueue.length; TO++) {
-          const DO = OO.timestampProcessingQueue[TO];
-          DO.decodeTimestamp = MO[TO];
-          const SO = gM(DO.timestamp - DO.decodeTimestamp, OO.timescale),
-            HO = gM(DO.duration, OO.timescale);
-          if (null !== OO.lastTimescaleUnits) {
-            (0, uO.Q)(OO.lastSample);
-            const MO = gM(DO.decodeTimestamp, OO.timescale, !1),
-              TO = Math.round(MO - OO.lastTimescaleUnits);
-            if ((0, uO.Q)(TO >= 0), OO.lastTimescaleUnits += TO, OO.lastSample.timescaleUnitsToNextSample = TO, !this.isFragmented) {
-              let DO = (0, uO.qc)(OO.timeToSampleTable);
-              if ((0, uO.Q)(DO), 1 === DO.sampleCount) {
-                DO.sampleDelta = TO;
-                const MO = OO.timeToSampleTable[OO.timeToSampleTable.length - 2];
-                MO && MO.sampleDelta === TO && (MO.sampleCount++, OO.timeToSampleTable.pop(), DO = MO)
-              } else DO.sampleDelta !== TO && (DO.sampleCount--, OO.timeToSampleTable.push(DO = {
+        const eU = UU.timestampProcessingQueue.map((UU => UU.timestamp)).sort(((UU, jU) => UU - jU));
+        this.isFragmented ? UU.startTimestampOffset ??= Math.min(eU[0], 0) : UU.startTimestampOffset ??= eU[0];
+        for (let nU = 0; nU < UU.timestampProcessingQueue.length; nU++) {
+          const jU = UU.timestampProcessingQueue[nU];
+          jU.decodeTimestamp = eU[nU];
+          const FU = Ae(jU.timestamp - jU.decodeTimestamp, UU.timescale),
+            OU = Ae(jU.duration, UU.timescale);
+          if (null !== UU.lastTimescaleUnits) {
+            (0, KU.L)(UU.lastSample);
+            const eU = Ae(jU.decodeTimestamp, UU.timescale, !1),
+              nU = Math.round(eU - UU.lastTimescaleUnits);
+            if ((0, KU.L)(nU >= 0), UU.lastTimescaleUnits += nU, UU.lastSample.timescaleUnitsToNextSample = nU, !this.isFragmented) {
+              let jU = (0, KU.cc)(UU.timeToSampleTable);
+              if ((0, KU.L)(jU), 1 === jU.sampleCount) {
+                jU.sampleDelta = nU;
+                const eU = UU.timeToSampleTable[UU.timeToSampleTable.length - 2];
+                eU && eU.sampleDelta === nU && (eU.sampleCount++, UU.timeToSampleTable.pop(), jU = eU)
+              } else jU.sampleDelta !== nU && (jU.sampleCount--, UU.timeToSampleTable.push(jU = {
                 sampleCount: 1,
-                sampleDelta: TO
+                sampleDelta: nU
               }));
-              DO.sampleDelta === HO ? DO.sampleCount++ : OO.timeToSampleTable.push({
+              jU.sampleDelta === OU ? jU.sampleCount++ : UU.timeToSampleTable.push({
                 sampleCount: 1,
-                sampleDelta: HO
+                sampleDelta: OU
               });
-              const MO = (0, uO.qc)(OO.compositionTimeOffsetTable);
-              (0, uO.Q)(MO), MO.sampleCompositionTimeOffset === SO ? MO.sampleCount++ : OO.compositionTimeOffsetTable.push({
+              const eU = (0, KU.cc)(UU.compositionTimeOffsetTable);
+              (0, KU.L)(eU), eU.sampleCompositionTimeOffset === FU ? eU.sampleCount++ : UU.compositionTimeOffsetTable.push({
                 sampleCount: 1,
-                sampleCompositionTimeOffset: SO
+                sampleCompositionTimeOffset: FU
               })
             }
-          } else OO.lastTimescaleUnits = gM(DO.decodeTimestamp, OO.timescale, !1), this.isFragmented || (OO.timeToSampleTable.push({
+          } else UU.lastTimescaleUnits = Ae(jU.decodeTimestamp, UU.timescale, !1), this.isFragmented || (UU.timeToSampleTable.push({
             sampleCount: 1,
-            sampleDelta: HO
-          }), OO.compositionTimeOffsetTable.push({
+            sampleDelta: OU
+          }), UU.compositionTimeOffsetTable.push({
             sampleCount: 1,
-            sampleCompositionTimeOffset: SO
+            sampleCompositionTimeOffset: FU
           }));
-          OO.lastSample = DO
+          UU.lastSample = jU
         }
-        if (OO.timestampProcessingQueue.length = 0, (0, uO.Q)(OO.lastSample), (0, uO.Q)(null !== OO.lastTimescaleUnits), void 0 !== DO && 0 === OO.lastSample.timescaleUnitsToNextSample) {
-          (0, uO.Q)("key" === DO.type);
-          const MO = gM(DO.timestamp, OO.timescale, !1),
-            TO = Math.round(MO - OO.lastTimescaleUnits);
-          OO.lastSample.timescaleUnitsToNextSample = TO
+        if (UU.timestampProcessingQueue.length = 0, (0, KU.L)(UU.lastSample), (0, KU.L)(null !== UU.lastTimescaleUnits), void 0 !== jU && 0 === UU.lastSample.timescaleUnitsToNextSample) {
+          (0, KU.L)("key" === jU.type);
+          const eU = Ae(jU.timestamp, UU.timescale, !1),
+            nU = Math.round(eU - UU.lastTimescaleUnits);
+          UU.lastSample.timescaleUnitsToNextSample = nU
         }
       }
-      async registerSample(OO, DO) {
-        "key" === DO.type && this.processTimestamps(OO, DO), OO.timestampProcessingQueue.push(DO), this.isFragmented ? (OO.sampleQueue.push(DO), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(OO, DO) : await this.addSampleToTrack(OO, DO)
+      async registerSample(UU, jU) {
+        "key" === jU.type && this.processTimestamps(UU, jU), UU.timestampProcessingQueue.push(jU), this.isFragmented ? (UU.sampleQueue.push(jU), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(UU, jU) : await this.addSampleToTrack(UU, jU)
       }
-      async addSampleToTrack(OO, DO) {
-        if (!this.isFragmented && (OO.samples.push(DO), "reserve" === this.fastStart)) {
-          const DO = OO.track.metadata.maximumPacketCount;
-          if ((0, uO.Q)(void 0 !== DO), OO.samples.length > DO) throw new Error(`Track #${OO.track.id} has already reached the maximum packet count (${DO}). Either add less packets or increase the maximum packet count.`)
+      async addSampleToTrack(UU, jU) {
+        if (!this.isFragmented && (UU.samples.push(jU), "reserve" === this.fastStart)) {
+          const jU = UU.track.metadata.maximumPacketCount;
+          if ((0, KU.L)(void 0 !== jU), UU.samples.length > jU) throw new Error(`Track #${UU.track.id} has already reached the maximum packet count (${jU}). Either add less packets or increase the maximum packet count.`)
         }
-        let MO = !1;
-        if (OO.currentChunk) {
-          OO.currentChunk.startTimestamp = Math.min(OO.currentChunk.startTimestamp, DO.timestamp);
-          const TO = DO.timestamp - OO.currentChunk.startTimestamp;
+        let eU = !1;
+        if (UU.currentChunk) {
+          UU.currentChunk.startTimestamp = Math.min(UU.currentChunk.startTimestamp, jU.timestamp);
+          const nU = jU.timestamp - UU.currentChunk.startTimestamp;
           if (this.isFragmented) {
-            const SO = this.trackDatas.every((MO => {
-              if (OO === MO) return "key" === DO.type;
-              const TO = MO.sampleQueue[0];
-              return TO ? "key" === TO.type : MO.closed
+            const FU = this.trackDatas.every((eU => {
+              if (UU === eU) return "key" === jU.type;
+              const nU = eU.sampleQueue[0];
+              return nU ? "key" === nU.type : eU.closed
             }));
-            TO >= this.minimumFragmentDuration && SO && DO.timestamp > this.maxWrittenTimestamp && (MO = !0, await this.finalizeFragment())
-          } else MO = TO >= .5
-        } else MO = !0;
-        MO && (OO.currentChunk && await this.finalizeCurrentChunk(OO), OO.currentChunk = {
-          startTimestamp: DO.timestamp,
+            nU >= this.minimumFragmentDuration && FU && jU.timestamp > this.maxWrittenTimestamp && (eU = !0, await this.finalizeFragment())
+          } else eU = nU >= .5
+        } else eU = !0;
+        eU && (UU.currentChunk && await this.finalizeCurrentChunk(UU), UU.currentChunk = {
+          startTimestamp: jU.timestamp,
           samples: [],
           offset: null,
           moofOffset: null,
           trafIndex: null
-        }), (0, uO.Q)(OO.currentChunk), OO.currentChunk.samples.push(DO), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, DO.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, DO.timestamp + DO.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, DO.timestamp))
+        }), (0, KU.L)(UU.currentChunk), UU.currentChunk.samples.push(jU), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, jU.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, jU.timestamp + jU.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, jU.timestamp))
       }
-      async finalizeCurrentChunk(OO) {
-        if ((0, uO.Q)(!this.isFragmented), (0, uO.Q)(this.writer), !OO.currentChunk) return;
-        OO.finalizedChunks.push(OO.currentChunk), this.finalizedChunks.push(OO.currentChunk);
-        let DO = OO.currentChunk.samples.length;
-        if ("audio" === OO.type && OO.info.requiresPcmTransformation && (DO = OO.currentChunk.samples.reduce(((DO, MO) => DO + gM(MO.duration, OO.timescale)), 0)), 0 !== OO.compactlyCodedChunkTable.length && (0, uO.qc)(OO.compactlyCodedChunkTable).samplesPerChunk === DO || OO.compactlyCodedChunkTable.push({
-            firstChunk: OO.finalizedChunks.length,
-            samplesPerChunk: DO
+      async finalizeCurrentChunk(UU) {
+        if ((0, KU.L)(!this.isFragmented), (0, KU.L)(this.writer), !UU.currentChunk) return;
+        UU.finalizedChunks.push(UU.currentChunk), this.finalizedChunks.push(UU.currentChunk);
+        let jU = UU.currentChunk.samples.length;
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation && (jU = UU.currentChunk.samples.reduce(((jU, eU) => jU + Ae(eU.duration, UU.timescale)), 0)), 0 !== UU.compactlyCodedChunkTable.length && (0, KU.cc)(UU.compactlyCodedChunkTable).samplesPerChunk === jU || UU.compactlyCodedChunkTable.push({
+            firstChunk: UU.finalizedChunks.length,
+            samplesPerChunk: jU
           }), "in-memory" !== this.fastStart) {
-          OO.currentChunk.offset = this.writer.getPos();
-          for (const DO of OO.currentChunk.samples)(0, uO.Q)(DO.data), this.writer.write(DO.data), DO.data = null;
+          UU.currentChunk.offset = this.writer.getPos();
+          for (const jU of UU.currentChunk.samples)(0, KU.L)(jU.data), this.writer.write(jU.data), jU.data = null;
           await this.writer.flush()
-        } else OO.currentChunk.offset = 0
+        } else UU.currentChunk.offset = 0
       }
       async interleaveSamples() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ((0, uO.Q)(this.isFragmented), OO || this.allTracksAreKnown()) OO: for (;;) {
-          let DO = null,
-            MO = 1 / 0;
-          for (const SO of this.trackDatas) {
-            if (!OO && 0 === SO.sampleQueue.length && !SO.closed) break OO;
-            SO.sampleQueue.length > 0 && SO.sampleQueue[0].timestamp < MO && (DO = SO, MO = SO.sampleQueue[0].timestamp)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, KU.L)(this.isFragmented), UU || this.allTracksAreKnown()) UU: for (;;) {
+          let jU = null,
+            eU = 1 / 0;
+          for (const FU of this.trackDatas) {
+            if (!UU && 0 === FU.sampleQueue.length && !FU.closed) break UU;
+            FU.sampleQueue.length > 0 && FU.sampleQueue[0].timestamp < eU && (jU = FU, eU = FU.sampleQueue[0].timestamp)
           }
-          if (!DO) break;
-          const TO = DO.sampleQueue.shift();
-          await this.addSampleToTrack(DO, TO)
+          if (!jU) break;
+          const nU = jU.sampleQueue.shift();
+          await this.addSampleToTrack(jU, nU)
         }
       }
       async finalizeFragment() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
-        if ((0, uO.Q)(this.isFragmented), !this.wroteFragmentedHeader) {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, KU.L)(this.isFragmented), !this.wroteFragmentedHeader) {
           this.wroteFragmentedHeader = !0;
-          const OO = this.initBoxWriter ?? this.boxWriter;
-          (0, uO.Q)(OO), this.formatOptions.onMoov && OO.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
-          const DO = JO(this);
-          if (OO.writeBox(DO), this.formatOptions.onMoov) {
+          const UU = this.initBoxWriter ?? this.boxWriter;
+          (0, KU.L)(UU), this.formatOptions.onMoov && UU.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const jU = QU(this);
+          if (UU.writeBox(jU), this.formatOptions.onMoov) {
             const {
-              data: DO,
-              start: MO
-            } = OO.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(DO, MO)
+              data: jU,
+              start: eU
+            } = UU.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(jU, eU)
           }
           if (this.isCmaf) {
-            (0, uO.Q)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new wO(this.writer);
-            const OO = this.boxWriter.measureBox(hO()),
-              DO = this.boxWriter.measureBox(rO(this, 0));
-            this.segmentHeaderSize = OO + DO, this.writer.seek(this.segmentHeaderSize)
+            (0, KU.L)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new tU(this.writer);
+            const UU = this.boxWriter.measureBox(yU()),
+              jU = this.boxWriter.measureBox(iU(this, 0));
+            this.segmentHeaderSize = UU + jU, this.writer.seek(this.segmentHeaderSize)
           }
-        }(0, uO.Q)(this.writer), (0, uO.Q)(this.boxWriter);
-        const DO = this.trackDatas.filter((OO => OO.currentChunk));
-        if (0 === DO.length) return void(OO && await this.writer.flush());
-        const MO = this.nextFragmentNumber++,
-          TO = WD(MO, DO),
-          SO = this.writer.getPos(),
-          HO = SO + this.boxWriter.measureBox(TO);
-        let IO = HO + 8,
-          kO = 1 / 0;
-        for (let zO = 0; zO < DO.length; zO++) {
-          const OO = DO[zO];
-          (0, uO.Q)(OO.currentChunk), (0, uO.Q)(null !== OO.startTimestampOffset), OO.currentChunk.offset = IO, OO.currentChunk.moofOffset = SO, OO.currentChunk.trafIndex = zO, OO.currentChunk.startTimestamp -= OO.startTimestampOffset;
-          for (const DO of OO.currentChunk.samples) IO += DO.size, DO.timestamp -= OO.startTimestampOffset, DO.decodeTimestamp -= OO.startTimestampOffset;
-          kO = Math.min(kO, OO.currentChunk.startTimestamp)
+        }(0, KU.L)(this.writer), (0, KU.L)(this.boxWriter);
+        const jU = this.trackDatas.filter((UU => UU.currentChunk));
+        if (0 === jU.length) return void(UU && await this.writer.flush());
+        const eU = this.nextFragmentNumber++,
+          nU = rj(eU, jU),
+          FU = this.writer.getPos(),
+          OU = FU + this.boxWriter.measureBox(nU);
+        let pU = OU + 8,
+          TU = 1 / 0;
+        for (let lU = 0; lU < jU.length; lU++) {
+          const UU = jU[lU];
+          (0, KU.L)(UU.currentChunk), (0, KU.L)(null !== UU.startTimestampOffset), UU.currentChunk.offset = pU, UU.currentChunk.moofOffset = FU, UU.currentChunk.trafIndex = lU, UU.currentChunk.startTimestamp -= UU.startTimestampOffset;
+          for (const jU of UU.currentChunk.samples) pU += jU.size, jU.timestamp -= UU.startTimestampOffset, jU.decodeTimestamp -= UU.startTimestampOffset;
+          TU = Math.min(TU, UU.currentChunk.startTimestamp)
         }
-        const aO = IO - HO,
-          QO = aO >= 2 ** 32;
-        if (QO)
-          for (const uO of DO) uO.currentChunk.offset += 8;
+        const wU = pU - OU,
+          qU = wU >= 2 ** 32;
+        if (qU)
+          for (const KU of jU) KU.currentChunk.offset += 8;
         this.formatOptions.onMoof && this.writer.startTrackingWrites();
-        const LO = WD(MO, DO);
-        if (this.boxWriter.writeBox(LO), this.formatOptions.onMoof) {
+        const uU = rj(eU, jU);
+        if (this.boxWriter.writeBox(uU), this.formatOptions.onMoof) {
           const {
-            data: OO,
-            start: DO
+            data: UU,
+            start: jU
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMoof(OO, DO, kO)
-        }(0, uO.Q)(this.writer.getPos() === HO), this.formatOptions.onMdat && this.writer.startTrackingWrites();
-        const gO = cO(QO);
-        gO.size = aO, this.boxWriter.writeBox(gO), this.writer.seek(HO + (QO ? 16 : 8));
-        for (const uO of DO)
-          for (const OO of uO.currentChunk.samples) this.writer.write(OO.data), OO.data = null;
+          this.formatOptions.onMoof(UU, jU, TU)
+        }(0, KU.L)(this.writer.getPos() === OU), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const AU = gU(qU);
+        AU.size = wU, this.boxWriter.writeBox(AU), this.writer.seek(OU + (qU ? 16 : 8));
+        for (const KU of jU)
+          for (const UU of KU.currentChunk.samples) this.writer.write(UU.data), UU.data = null;
         if (this.formatOptions.onMdat) {
           const {
-            data: OO,
-            start: DO
+            data: UU,
+            start: jU
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMdat(OO, DO)
+          this.formatOptions.onMdat(UU, jU)
         }
-        for (const uO of DO) uO.finalizedChunks.push(uO.currentChunk), this.finalizedChunks.push(uO.currentChunk), uO.currentChunk = null;
-        OO && await this.writer.flush()
+        for (const KU of jU) KU.finalizedChunks.push(KU.currentChunk), this.finalizedChunks.push(KU.currentChunk), KU.currentChunk = null;
+        UU && await this.writer.flush()
       }
-      async registerSampleFastStartReserve(OO, DO) {
-        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(OO, DO)) : OO.sampleQueue.push(DO)
+      async registerSampleFastStartReserve(UU, jU) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(UU, jU)) : UU.sampleQueue.push(jU)
       }
       async createFastStartReserveMdat() {
-        (0, uO.Q)(this.writer), (0, uO.Q)(this.boxWriter), this.ensureOneEnabledTrack();
-        const OO = JO(this),
-          DO = this.boxWriter.measureBox(OO) + this.computeSampleTableSizeUpperBound() + 4096;
-        (0, uO.Q)(null !== this.ftypSize), this.writer.seek(this.ftypSize + DO), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = cO(!0), this.boxWriter.writeBox(this.mdat);
-        for (const MO of this.trackDatas) {
-          for (const OO of MO.sampleQueue) await this.addSampleToTrack(MO, OO);
-          MO.sampleQueue.length = 0
+        (0, KU.L)(this.writer), (0, KU.L)(this.boxWriter), this.ensureOneEnabledTrack();
+        const UU = QU(this),
+          jU = this.boxWriter.measureBox(UU) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, KU.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize + jU), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = gU(!0), this.boxWriter.writeBox(this.mdat);
+        for (const eU of this.trackDatas) {
+          for (const UU of eU.sampleQueue) await this.addSampleToTrack(eU, UU);
+          eU.sampleQueue.length = 0
         }
       }
       computeSampleTableSizeUpperBound() {
-        (0, uO.Q)("reserve" === this.fastStart);
-        let OO = 0;
-        for (const DO of this.trackDatas) {
-          const MO = DO.track.metadata.maximumPacketCount;
-          (0, uO.Q)(void 0 !== MO), OO += 8 * Math.ceil(2 / 3 * MO), OO += 4 * MO, OO += 8 * Math.ceil(2 / 3 * MO), OO += 12 * Math.ceil(2 / 3 * MO), OO += 4 * MO, OO += 8 * MO
+        (0, KU.L)("reserve" === this.fastStart);
+        let UU = 0;
+        for (const jU of this.trackDatas) {
+          const eU = jU.track.metadata.maximumPacketCount;
+          (0, KU.L)(void 0 !== eU), UU += 8 * Math.ceil(2 / 3 * eU), UU += 4 * eU, UU += 8 * Math.ceil(2 / 3 * eU), UU += 12 * Math.ceil(2 / 3 * eU), UU += 4 * eU, UU += 8 * eU
         }
-        return OO
+        return UU
       }
-      async onTrackClose(OO) {
-        const DO = await this.mutex.acquire(),
-          MO = this.trackDatas.find((DO => DO.track === OO));
-        MO && (MO.closed = !0, "subtitle" === MO.type && "webvtt" === OO.source._codec && await this.processWebVTTCues(MO, 1 / 0), this.processTimestamps(MO)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), DO()
+      async onTrackClose(UU) {
+        const jU = await this.mutex.acquire(),
+          eU = this.trackDatas.find((jU => jU.track === UU));
+        eU && (eU.closed = !0, "subtitle" === eU.type && "webvtt" === UU.source._codec && await this.processWebVTTCues(eU, 1 / 0), this.processTimestamps(eU)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), jU()
       }
       ensureOneEnabledTrack() {
-        for (const OO of ["video", "audio", "subtitle"]) {
-          const DO = this.trackDatas.filter((DO => DO.type === OO));
-          if (0 === DO.length) continue;
-          if (!DO.some((OO => !1 !== OO.track.metadata.disposition?.default))) {
-            const OO = DO[0];
-            OO.track.metadata.disposition = {
-              ...OO.track.metadata.disposition,
+        for (const UU of ["video", "audio", "subtitle"]) {
+          const jU = this.trackDatas.filter((jU => jU.type === UU));
+          if (0 === jU.length) continue;
+          if (!jU.some((UU => !1 !== UU.track.metadata.disposition?.default))) {
+            const UU = jU[0];
+            UU.track.metadata.disposition = {
+              ...UU.track.metadata.disposition,
               default: !0
             }
           }
         }
       }
       async forceFragmentFinalization() {
-        (0, uO.Q)(this.isFragmented);
-        const OO = await this.mutex.acquire();
+        (0, KU.L)(this.isFragmented);
+        const UU = await this.mutex.acquire();
         try {
-          for (const OO of this.trackDatas) "subtitle" === OO.type && "webvtt" === OO.track.source._codec && await this.processWebVTTCues(OO, 1 / 0), this.processTimestamps(OO);
+          for (const UU of this.trackDatas) "subtitle" === UU.type && "webvtt" === UU.track.source._codec && await this.processWebVTTCues(UU, 1 / 0), this.processTimestamps(UU);
           await this.interleaveSamples(!0), await this.finalizeFragment()
         } finally {
-          OO()
+          UU()
         }
       }
       async finalize() {
-        const OO = await this.mutex.acquire();
+        const UU = await this.mutex.acquire();
         this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
-        for (const MO of this.trackDatas) MO.closed = !0, "subtitle" === MO.type && "webvtt" === MO.track.source._codec && await this.processWebVTTCues(MO, 1 / 0), this.processTimestamps(MO);
+        for (const eU of this.trackDatas) eU.closed = !0, "subtitle" === eU.type && "webvtt" === eU.track.source._codec && await this.processWebVTTCues(eU, 1 / 0), this.processTimestamps(eU);
         if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
         else
-          for (const MO of this.trackDatas) {
-            await this.finalizeCurrentChunk(MO);
-            const OO = zM(MO);
-            if (OO > 0) {
-              let DO = 0;
-              for (const OO of MO.samples) DO += OO.size;
-              MO.avgBitrate = Math.round(8 * DO / OO)
-            } else MO.avgBitrate = 0;
-            let DO = 0,
-              TO = 0,
-              SO = 0;
-            for (let HO = 0; HO < MO.samples.length; HO++) {
-              const OO = MO.samples[HO];
-              for (TO += OO.size; OO.decodeTimestamp - MO.samples[DO].decodeTimestamp >= 1;) TO -= MO.samples[DO].size, DO++;
-              SO = Math.max(SO, TO)
+          for (const eU of this.trackDatas) {
+            await this.finalizeCurrentChunk(eU);
+            const UU = le(eU);
+            if (UU > 0) {
+              let jU = 0;
+              for (const UU of eU.samples) jU += UU.size;
+              eU.avgBitrate = Math.round(8 * jU / UU)
+            } else eU.avgBitrate = 0;
+            let jU = 0,
+              nU = 0,
+              FU = 0;
+            for (let OU = 0; OU < eU.samples.length; OU++) {
+              const UU = eU.samples[OU];
+              for (nU += UU.size; UU.decodeTimestamp - eU.samples[jU].decodeTimestamp >= 1;) nU -= eU.samples[jU].size, jU++;
+              FU = Math.max(FU, nU)
             }
-            if (MO.maxBitrate = 8 * SO, null !== MO.startTimestampOffset)
-              for (let HO = 0; HO < MO.samples.length; HO++) {
-                const OO = MO.samples[HO];
-                OO.timestamp -= MO.startTimestampOffset, OO.decodeTimestamp -= MO.startTimestampOffset
+            if (eU.maxBitrate = 8 * FU, null !== eU.startTimestampOffset)
+              for (let OU = 0; OU < eU.samples.length; OU++) {
+                const UU = eU.samples[OU];
+                UU.timestamp -= eU.startTimestampOffset, UU.decodeTimestamp -= eU.startTimestampOffset
               }
           }
-        if ((0, uO.Q)(this.writer), (0, uO.Q)(this.boxWriter), "in-memory" === this.fastStart) {
-          let OO;
-          this.mdat = cO(!1);
-          for (let MO = 0; MO < 2; MO++) {
-            const DO = JO(this),
-              MO = this.boxWriter.measureBox(DO);
-            OO = this.boxWriter.measureBox(this.mdat);
-            let TO = this.writer.getPos() + MO + OO;
-            for (const SO of this.finalizedChunks) {
-              SO.offset = TO;
+        if ((0, KU.L)(this.writer), (0, KU.L)(this.boxWriter), "in-memory" === this.fastStart) {
+          let UU;
+          this.mdat = gU(!1);
+          for (let eU = 0; eU < 2; eU++) {
+            const jU = QU(this),
+              eU = this.boxWriter.measureBox(jU);
+            UU = this.boxWriter.measureBox(this.mdat);
+            let nU = this.writer.getPos() + eU + UU;
+            for (const FU of this.finalizedChunks) {
+              FU.offset = nU;
               for (const {
-                  data: DO
+                  data: jU
                 }
-                of SO.samples)(0, uO.Q)(DO), TO += DO.byteLength, OO += DO.byteLength
+                of FU.samples)(0, KU.L)(jU), nU += jU.byteLength, UU += jU.byteLength
             }
-            if (TO < 2 ** 32) break;
-            OO >= 2 ** 32 && (this.mdat.largeSize = !0)
+            if (nU < 2 ** 32) break;
+            UU >= 2 ** 32 && (this.mdat.largeSize = !0)
           }
           this.formatOptions.onMoov && this.writer.startTrackingWrites();
-          const DO = JO(this);
-          if (this.boxWriter.writeBox(DO), this.formatOptions.onMoov) {
+          const jU = QU(this);
+          if (this.boxWriter.writeBox(jU), this.formatOptions.onMoov) {
             const {
-              data: OO,
-              start: DO
+              data: UU,
+              start: jU
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(OO, DO)
+            this.formatOptions.onMoov(UU, jU)
           }
-          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = OO, this.boxWriter.writeBox(this.mdat);
-          for (const MO of this.finalizedChunks)
-            for (const OO of MO.samples)(0, uO.Q)(OO.data), this.writer.write(OO.data), OO.data = null;
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = UU, this.boxWriter.writeBox(this.mdat);
+          for (const eU of this.finalizedChunks)
+            for (const UU of eU.samples)(0, KU.L)(UU.data), this.writer.write(UU.data), UU.data = null;
           if (this.formatOptions.onMdat) {
             const {
-              data: OO,
-              start: DO
+              data: UU,
+              start: jU
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(OO, DO)
+            this.formatOptions.onMdat(UU, jU)
           }
         } else if (this.isFragmented)
           if (this.isCmaf) {
-            const OO = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
-            this.writer.seek(0), this.boxWriter.writeBox(hO()), this.boxWriter.writeBox(rO(this, OO))
+            const UU = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(yU()), this.boxWriter.writeBox(iU(this, UU))
           } else {
-            const OO = this.writer.getPos(),
-              MO = (DO = this.trackDatas, dO("mfra", void 0, [...DO.map(rD), cD()]));
-            this.boxWriter.writeBox(MO);
-            const TO = this.writer.getPos() - OO;
-            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(TO)
+            const UU = this.writer.getPos(),
+              eU = (jU = this.trackDatas, hU("mfra", void 0, [...jU.map(ij), gj()]));
+            this.boxWriter.writeBox(eU);
+            const nU = this.writer.getPos() - UU;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(nU)
           }
         else {
-          (0, uO.Q)(this.mdat);
-          const OO = this.boxWriter.offsets.get(this.mdat);
-          (0, uO.Q)(void 0 !== OO);
-          const DO = this.writer.getPos() - OO;
-          if (this.mdat.size = DO, this.mdat.largeSize = DO >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+          (0, KU.L)(this.mdat);
+          const UU = this.boxWriter.offsets.get(this.mdat);
+          (0, KU.L)(void 0 !== UU);
+          const jU = this.writer.getPos() - UU;
+          if (this.mdat.size = jU, this.mdat.largeSize = jU >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
             const {
-              data: OO,
-              start: DO
+              data: UU,
+              start: jU
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(OO, DO)
+            this.formatOptions.onMdat(UU, jU)
           }
-          const MO = JO(this);
+          const eU = QU(this);
           if ("reserve" === this.fastStart) {
-            (0, uO.Q)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(MO);
-            const OO = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            (0, KU.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(eU);
+            const UU = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
             this.boxWriter.writeBox({
               type: "free",
-              size: OO
+              size: UU
             })
-          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(MO);
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(eU);
           if (this.formatOptions.onMoov) {
             const {
-              data: OO,
-              start: DO
+              data: UU,
+              start: jU
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(OO, DO)
+            this.formatOptions.onMoov(UU, jU)
           }
         }
-        var DO;
-        OO()
+        var jU;
+        UU()
       }
     }
-    class PM {
-      constructor(OO) {
-        this.value = OO
+    class We {
+      constructor(UU) {
+        this.value = UU
       }
     }
-    class xM {
-      constructor(OO) {
-        this.value = OO
+    class ae {
+      constructor(UU) {
+        this.value = UU
       }
     }
-    class XM {
-      constructor(OO) {
-        this.value = OO
+    class ze {
+      constructor(UU) {
+        this.value = UU
       }
     }
-    class pM {
-      constructor(OO) {
-        this.value = OO
+    class fe {
+      constructor(UU) {
+        this.value = UU
       }
     }
-    var wM;
-    ! function(OO) {
-      OO[OO.EBML = 440786851] = "EBML", OO[OO.EBMLVersion = 17030] = "EBMLVersion", OO[OO.EBMLReadVersion = 17143] = "EBMLReadVersion", OO[OO.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", OO[OO.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", OO[OO.DocType = 17026] = "DocType", OO[OO.DocTypeVersion = 17031] = "DocTypeVersion", OO[OO.DocTypeReadVersion = 17029] = "DocTypeReadVersion", OO[OO.Void = 236] = "Void", OO[OO.Segment = 408125543] = "Segment", OO[OO.SeekHead = 290298740] = "SeekHead", OO[OO.Seek = 19899] = "Seek", OO[OO.SeekID = 21419] = "SeekID", OO[OO.SeekPosition = 21420] = "SeekPosition", OO[OO.Duration = 17545] = "Duration", OO[OO.Info = 357149030] = "Info", OO[OO.TimestampScale = 2807729] = "TimestampScale", OO[OO.MuxingApp = 19840] = "MuxingApp", OO[OO.WritingApp = 22337] = "WritingApp", OO[OO.Tracks = 374648427] = "Tracks", OO[OO.TrackEntry = 174] = "TrackEntry", OO[OO.TrackNumber = 215] = "TrackNumber", OO[OO.TrackUID = 29637] = "TrackUID", OO[OO.TrackType = 131] = "TrackType", OO[OO.FlagEnabled = 185] = "FlagEnabled", OO[OO.FlagDefault = 136] = "FlagDefault", OO[OO.FlagForced = 21930] = "FlagForced", OO[OO.FlagOriginal = 21934] = "FlagOriginal", OO[OO.FlagHearingImpaired = 21931] = "FlagHearingImpaired", OO[OO.FlagVisualImpaired = 21932] = "FlagVisualImpaired", OO[OO.FlagCommentary = 21935] = "FlagCommentary", OO[OO.FlagLacing = 156] = "FlagLacing", OO[OO.Name = 21358] = "Name", OO[OO.Language = 2274716] = "Language", OO[OO.LanguageBCP47 = 2274717] = "LanguageBCP47", OO[OO.CodecID = 134] = "CodecID", OO[OO.CodecPrivate = 25506] = "CodecPrivate", OO[OO.CodecDelay = 22186] = "CodecDelay", OO[OO.SeekPreRoll = 22203] = "SeekPreRoll", OO[OO.DefaultDuration = 2352003] = "DefaultDuration", OO[OO.Video = 224] = "Video", OO[OO.PixelWidth = 176] = "PixelWidth", OO[OO.PixelHeight = 186] = "PixelHeight", OO[OO.DisplayWidth = 21680] = "DisplayWidth", OO[OO.DisplayHeight = 21690] = "DisplayHeight", OO[OO.DisplayUnit = 21682] = "DisplayUnit", OO[OO.AlphaMode = 21440] = "AlphaMode", OO[OO.Audio = 225] = "Audio", OO[OO.SamplingFrequency = 181] = "SamplingFrequency", OO[OO.Channels = 159] = "Channels", OO[OO.BitDepth = 25188] = "BitDepth", OO[OO.SimpleBlock = 163] = "SimpleBlock", OO[OO.BlockGroup = 160] = "BlockGroup", OO[OO.Block = 161] = "Block", OO[OO.BlockAdditions = 30113] = "BlockAdditions", OO[OO.BlockMore = 166] = "BlockMore", OO[OO.BlockAdditional = 165] = "BlockAdditional", OO[OO.BlockAddID = 238] = "BlockAddID", OO[OO.BlockDuration = 155] = "BlockDuration", OO[OO.ReferenceBlock = 251] = "ReferenceBlock", OO[OO.Cluster = 524531317] = "Cluster", OO[OO.Timestamp = 231] = "Timestamp", OO[OO.Cues = 475249515] = "Cues", OO[OO.CuePoint = 187] = "CuePoint", OO[OO.CueTime = 179] = "CueTime", OO[OO.CueTrackPositions = 183] = "CueTrackPositions", OO[OO.CueTrack = 247] = "CueTrack", OO[OO.CueClusterPosition = 241] = "CueClusterPosition", OO[OO.Colour = 21936] = "Colour", OO[OO.MatrixCoefficients = 21937] = "MatrixCoefficients", OO[OO.TransferCharacteristics = 21946] = "TransferCharacteristics", OO[OO.Primaries = 21947] = "Primaries", OO[OO.Range = 21945] = "Range", OO[OO.Projection = 30320] = "Projection", OO[OO.ProjectionType = 30321] = "ProjectionType", OO[OO.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", OO[OO.ProjectionPosePitch = 30324] = "ProjectionPosePitch", OO[OO.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", OO[OO.Attachments = 423732329] = "Attachments", OO[OO.AttachedFile = 24999] = "AttachedFile", OO[OO.FileDescription = 18046] = "FileDescription", OO[OO.FileName = 18030] = "FileName", OO[OO.FileMediaType = 18016] = "FileMediaType", OO[OO.FileData = 18012] = "FileData", OO[OO.FileUID = 18094] = "FileUID", OO[OO.Chapters = 272869232] = "Chapters", OO[OO.Tags = 307544935] = "Tags", OO[OO.Tag = 29555] = "Tag", OO[OO.Targets = 25536] = "Targets", OO[OO.TargetTypeValue = 26826] = "TargetTypeValue", OO[OO.TargetType = 25546] = "TargetType", OO[OO.TagTrackUID = 25541] = "TagTrackUID", OO[OO.TagEditionUID = 25545] = "TagEditionUID", OO[OO.TagChapterUID = 25540] = "TagChapterUID", OO[OO.TagAttachmentUID = 25542] = "TagAttachmentUID", OO[OO.SimpleTag = 26568] = "SimpleTag", OO[OO.TagName = 17827] = "TagName", OO[OO.TagLanguage = 17530] = "TagLanguage", OO[OO.TagString = 17543] = "TagString", OO[OO.TagBinary = 17541] = "TagBinary", OO[OO.ContentEncodings = 28032] = "ContentEncodings", OO[OO.ContentEncoding = 25152] = "ContentEncoding", OO[OO.ContentEncodingOrder = 20529] = "ContentEncodingOrder", OO[OO.ContentEncodingScope = 20530] = "ContentEncodingScope", OO[OO.ContentCompression = 20532] = "ContentCompression", OO[OO.ContentCompAlgo = 16980] = "ContentCompAlgo", OO[OO.ContentCompSettings = 16981] = "ContentCompSettings", OO[OO.ContentEncryption = 20533] = "ContentEncryption"
-    }(wM || (wM = {}));
-    wM.EBML, wM.Segment, wM.SeekHead, wM.Info, wM.Cluster, wM.Tracks, wM.Cues, wM.Attachments, wM.Chapters, wM.Tags;
-    const CM = OO => OO < 256 ? 1 : OO < 65536 ? 2 : OO < 1 << 24 ? 3 : OO < 2 ** 32 ? 4 : OO < 2 ** 40 ? 5 : 6,
-      ZM = OO => OO < 256n ? 1 : OO < 65536n ? 2 : OO < 1n << 24n ? 3 : OO < 1n << 32n ? 4 : OO < 1n << 40n ? 5 : OO < 1n << 48n ? 6 : OO < 1n << 56n ? 7 : 8,
-      KM = OO => OO >= -64 && OO < 64 ? 1 : OO >= -8192 && OO < 8192 ? 2 : OO >= -1048576 && OO < 1 << 20 ? 3 : OO >= -(1 << 27) && OO < 1 << 27 ? 4 : OO >= -(2 ** 34) && OO < 2 ** 34 ? 5 : 6;
-    class UM {
-      constructor(OO) {
-        this.writer = OO, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+    var te;
+    ! function(UU) {
+      UU[UU.EBML = 440786851] = "EBML", UU[UU.EBMLVersion = 17030] = "EBMLVersion", UU[UU.EBMLReadVersion = 17143] = "EBMLReadVersion", UU[UU.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", UU[UU.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", UU[UU.DocType = 17026] = "DocType", UU[UU.DocTypeVersion = 17031] = "DocTypeVersion", UU[UU.DocTypeReadVersion = 17029] = "DocTypeReadVersion", UU[UU.Void = 236] = "Void", UU[UU.Segment = 408125543] = "Segment", UU[UU.SeekHead = 290298740] = "SeekHead", UU[UU.Seek = 19899] = "Seek", UU[UU.SeekID = 21419] = "SeekID", UU[UU.SeekPosition = 21420] = "SeekPosition", UU[UU.Duration = 17545] = "Duration", UU[UU.Info = 357149030] = "Info", UU[UU.TimestampScale = 2807729] = "TimestampScale", UU[UU.MuxingApp = 19840] = "MuxingApp", UU[UU.WritingApp = 22337] = "WritingApp", UU[UU.Tracks = 374648427] = "Tracks", UU[UU.TrackEntry = 174] = "TrackEntry", UU[UU.TrackNumber = 215] = "TrackNumber", UU[UU.TrackUID = 29637] = "TrackUID", UU[UU.TrackType = 131] = "TrackType", UU[UU.FlagEnabled = 185] = "FlagEnabled", UU[UU.FlagDefault = 136] = "FlagDefault", UU[UU.FlagForced = 21930] = "FlagForced", UU[UU.FlagOriginal = 21934] = "FlagOriginal", UU[UU.FlagHearingImpaired = 21931] = "FlagHearingImpaired", UU[UU.FlagVisualImpaired = 21932] = "FlagVisualImpaired", UU[UU.FlagCommentary = 21935] = "FlagCommentary", UU[UU.FlagLacing = 156] = "FlagLacing", UU[UU.Name = 21358] = "Name", UU[UU.Language = 2274716] = "Language", UU[UU.LanguageBCP47 = 2274717] = "LanguageBCP47", UU[UU.CodecID = 134] = "CodecID", UU[UU.CodecPrivate = 25506] = "CodecPrivate", UU[UU.CodecDelay = 22186] = "CodecDelay", UU[UU.SeekPreRoll = 22203] = "SeekPreRoll", UU[UU.DefaultDuration = 2352003] = "DefaultDuration", UU[UU.Video = 224] = "Video", UU[UU.PixelWidth = 176] = "PixelWidth", UU[UU.PixelHeight = 186] = "PixelHeight", UU[UU.DisplayWidth = 21680] = "DisplayWidth", UU[UU.DisplayHeight = 21690] = "DisplayHeight", UU[UU.DisplayUnit = 21682] = "DisplayUnit", UU[UU.AlphaMode = 21440] = "AlphaMode", UU[UU.Audio = 225] = "Audio", UU[UU.SamplingFrequency = 181] = "SamplingFrequency", UU[UU.Channels = 159] = "Channels", UU[UU.BitDepth = 25188] = "BitDepth", UU[UU.SimpleBlock = 163] = "SimpleBlock", UU[UU.BlockGroup = 160] = "BlockGroup", UU[UU.Block = 161] = "Block", UU[UU.BlockAdditions = 30113] = "BlockAdditions", UU[UU.BlockMore = 166] = "BlockMore", UU[UU.BlockAdditional = 165] = "BlockAdditional", UU[UU.BlockAddID = 238] = "BlockAddID", UU[UU.BlockDuration = 155] = "BlockDuration", UU[UU.ReferenceBlock = 251] = "ReferenceBlock", UU[UU.Cluster = 524531317] = "Cluster", UU[UU.Timestamp = 231] = "Timestamp", UU[UU.Cues = 475249515] = "Cues", UU[UU.CuePoint = 187] = "CuePoint", UU[UU.CueTime = 179] = "CueTime", UU[UU.CueTrackPositions = 183] = "CueTrackPositions", UU[UU.CueTrack = 247] = "CueTrack", UU[UU.CueClusterPosition = 241] = "CueClusterPosition", UU[UU.Colour = 21936] = "Colour", UU[UU.MatrixCoefficients = 21937] = "MatrixCoefficients", UU[UU.TransferCharacteristics = 21946] = "TransferCharacteristics", UU[UU.Primaries = 21947] = "Primaries", UU[UU.Range = 21945] = "Range", UU[UU.Projection = 30320] = "Projection", UU[UU.ProjectionType = 30321] = "ProjectionType", UU[UU.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", UU[UU.ProjectionPosePitch = 30324] = "ProjectionPosePitch", UU[UU.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", UU[UU.Attachments = 423732329] = "Attachments", UU[UU.AttachedFile = 24999] = "AttachedFile", UU[UU.FileDescription = 18046] = "FileDescription", UU[UU.FileName = 18030] = "FileName", UU[UU.FileMediaType = 18016] = "FileMediaType", UU[UU.FileData = 18012] = "FileData", UU[UU.FileUID = 18094] = "FileUID", UU[UU.Chapters = 272869232] = "Chapters", UU[UU.Tags = 307544935] = "Tags", UU[UU.Tag = 29555] = "Tag", UU[UU.Targets = 25536] = "Targets", UU[UU.TargetTypeValue = 26826] = "TargetTypeValue", UU[UU.TargetType = 25546] = "TargetType", UU[UU.TagTrackUID = 25541] = "TagTrackUID", UU[UU.TagEditionUID = 25545] = "TagEditionUID", UU[UU.TagChapterUID = 25540] = "TagChapterUID", UU[UU.TagAttachmentUID = 25542] = "TagAttachmentUID", UU[UU.SimpleTag = 26568] = "SimpleTag", UU[UU.TagName = 17827] = "TagName", UU[UU.TagLanguage = 17530] = "TagLanguage", UU[UU.TagString = 17543] = "TagString", UU[UU.TagBinary = 17541] = "TagBinary", UU[UU.ContentEncodings = 28032] = "ContentEncodings", UU[UU.ContentEncoding = 25152] = "ContentEncoding", UU[UU.ContentEncodingOrder = 20529] = "ContentEncodingOrder", UU[UU.ContentEncodingScope = 20530] = "ContentEncodingScope", UU[UU.ContentCompression = 20532] = "ContentCompression", UU[UU.ContentCompAlgo = 16980] = "ContentCompAlgo", UU[UU.ContentCompSettings = 16981] = "ContentCompSettings", UU[UU.ContentEncryption = 20533] = "ContentEncryption"
+    }(te || (te = {}));
+    te.EBML, te.Segment, te.SeekHead, te.Info, te.Cluster, te.Tracks, te.Cues, te.Attachments, te.Chapters, te.Tags;
+    const He = UU => UU < 256 ? 1 : UU < 65536 ? 2 : UU < 1 << 24 ? 3 : UU < 2 ** 32 ? 4 : UU < 2 ** 40 ? 5 : 6,
+      De = UU => UU < 256n ? 1 : UU < 65536n ? 2 : UU < 1n << 24n ? 3 : UU < 1n << 32n ? 4 : UU < 1n << 40n ? 5 : UU < 1n << 48n ? 6 : UU < 1n << 56n ? 7 : 8,
+      Re = UU => UU >= -64 && UU < 64 ? 1 : UU >= -8192 && UU < 8192 ? 2 : UU >= -1048576 && UU < 1 << 20 ? 3 : UU >= -(1 << 27) && UU < 1 << 27 ? 4 : UU >= -(2 ** 34) && UU < 2 ** 34 ? 5 : 6;
+    class Le {
+      constructor(UU) {
+        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
       }
-      writeByte(OO) {
-        this.helperView.setUint8(0, OO), this.writer.write(this.helper.subarray(0, 1))
+      writeByte(UU) {
+        this.helperView.setUint8(0, UU), this.writer.write(this.helper.subarray(0, 1))
       }
-      writeFloat32(OO) {
-        this.helperView.setFloat32(0, OO, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeFloat32(UU) {
+        this.helperView.setFloat32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeFloat64(OO) {
-        this.helperView.setFloat64(0, OO, !1), this.writer.write(this.helper)
+      writeFloat64(UU) {
+        this.helperView.setFloat64(0, UU, !1), this.writer.write(this.helper)
       }
-      writeUnsignedInt(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CM(OO),
-          MO = 0;
-        switch (DO) {
+      writeUnsignedInt(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : He(UU),
+          eU = 0;
+        switch (jU) {
           case 6:
-            this.helperView.setUint8(MO++, OO / 2 ** 40 | 0);
+            this.helperView.setUint8(eU++, UU / 2 ** 40 | 0);
           case 5:
-            this.helperView.setUint8(MO++, OO / 2 ** 32 | 0);
+            this.helperView.setUint8(eU++, UU / 2 ** 32 | 0);
           case 4:
-            this.helperView.setUint8(MO++, OO >> 24);
+            this.helperView.setUint8(eU++, UU >> 24);
           case 3:
-            this.helperView.setUint8(MO++, OO >> 16);
+            this.helperView.setUint8(eU++, UU >> 16);
           case 2:
-            this.helperView.setUint8(MO++, OO >> 8);
+            this.helperView.setUint8(eU++, UU >> 8);
           case 1:
-            this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, UU);
             break;
           default:
-            throw new Error("Bad unsigned int size " + DO)
+            throw new Error("Bad unsigned int size " + jU)
         }
-        this.writer.write(this.helper.subarray(0, MO))
+        this.writer.write(this.helper.subarray(0, eU))
       }
-      writeUnsignedBigInt(OO) {
-        let DO = 0;
-        for (let MO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZM(OO)) - 1; MO >= 0; MO--) this.helperView.setUint8(DO++, Number(OO >> BigInt(8 * MO) & 0xffn));
-        this.writer.write(this.helper.subarray(0, DO))
+      writeUnsignedBigInt(UU) {
+        let jU = 0;
+        for (let eU = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : De(UU)) - 1; eU >= 0; eU--) this.helperView.setUint8(jU++, Number(UU >> BigInt(8 * eU) & 0xffn));
+        this.writer.write(this.helper.subarray(0, jU))
       }
-      writeSignedInt(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KM(OO);
-        OO < 0 && (OO += 2 ** (8 * DO)), this.writeUnsignedInt(OO, DO)
+      writeSignedInt(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Re(UU);
+        UU < 0 && (UU += 2 ** (8 * jU)), this.writeUnsignedInt(UU, jU)
       }
-      writeVarInt(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (OO => {
-            if (OO < 127) return 1;
-            if (OO < 16383) return 2;
-            if (OO < 2097151) return 3;
-            if (OO < 268435455) return 4;
-            if (OO < 2 ** 35 - 1) return 5;
-            if (OO < 2 ** 42 - 1) return 6;
-            throw new Error("EBML varint size not supported " + OO)
-          })(OO),
-          MO = 0;
-        switch (DO) {
+      writeVarInt(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (UU => {
+            if (UU < 127) return 1;
+            if (UU < 16383) return 2;
+            if (UU < 2097151) return 3;
+            if (UU < 268435455) return 4;
+            if (UU < 2 ** 35 - 1) return 5;
+            if (UU < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + UU)
+          })(UU),
+          eU = 0;
+        switch (jU) {
           case 1:
-            this.helperView.setUint8(MO++, 128 | OO);
+            this.helperView.setUint8(eU++, 128 | UU);
             break;
           case 2:
-            this.helperView.setUint8(MO++, 64 | OO >> 8), this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, 64 | UU >> 8), this.helperView.setUint8(eU++, UU);
             break;
           case 3:
-            this.helperView.setUint8(MO++, 32 | OO >> 16), this.helperView.setUint8(MO++, OO >> 8), this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, 32 | UU >> 16), this.helperView.setUint8(eU++, UU >> 8), this.helperView.setUint8(eU++, UU);
             break;
           case 4:
-            this.helperView.setUint8(MO++, 16 | OO >> 24), this.helperView.setUint8(MO++, OO >> 16), this.helperView.setUint8(MO++, OO >> 8), this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, 16 | UU >> 24), this.helperView.setUint8(eU++, UU >> 16), this.helperView.setUint8(eU++, UU >> 8), this.helperView.setUint8(eU++, UU);
             break;
           case 5:
-            this.helperView.setUint8(MO++, 8 | OO / 2 ** 32 & 7), this.helperView.setUint8(MO++, OO >> 24), this.helperView.setUint8(MO++, OO >> 16), this.helperView.setUint8(MO++, OO >> 8), this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, 8 | UU / 2 ** 32 & 7), this.helperView.setUint8(eU++, UU >> 24), this.helperView.setUint8(eU++, UU >> 16), this.helperView.setUint8(eU++, UU >> 8), this.helperView.setUint8(eU++, UU);
             break;
           case 6:
-            this.helperView.setUint8(MO++, 4 | OO / 2 ** 40 & 3), this.helperView.setUint8(MO++, OO / 2 ** 32 | 0), this.helperView.setUint8(MO++, OO >> 24), this.helperView.setUint8(MO++, OO >> 16), this.helperView.setUint8(MO++, OO >> 8), this.helperView.setUint8(MO++, OO);
+            this.helperView.setUint8(eU++, 4 | UU / 2 ** 40 & 3), this.helperView.setUint8(eU++, UU / 2 ** 32 | 0), this.helperView.setUint8(eU++, UU >> 24), this.helperView.setUint8(eU++, UU >> 16), this.helperView.setUint8(eU++, UU >> 8), this.helperView.setUint8(eU++, UU);
             break;
           default:
-            throw new Error("Bad EBML varint size " + DO)
+            throw new Error("Bad EBML varint size " + jU)
         }
-        this.writer.write(this.helper.subarray(0, MO))
+        this.writer.write(this.helper.subarray(0, eU))
       }
-      writeAsciiString(OO) {
-        this.writer.write(new Uint8Array(OO.split("").map((OO => OO.charCodeAt(0)))))
+      writeAsciiString(UU) {
+        this.writer.write(new Uint8Array(UU.split("").map((UU => UU.charCodeAt(0)))))
       }
-      writeEBML(OO) {
-        if (null !== OO)
-          if (OO instanceof Uint8Array) this.writer.write(OO);
-          else if (Array.isArray(OO))
-          for (const DO of OO) this.writeEBML(DO);
-        else if (this.offsets.set(OO, this.writer.getPos()), this.writeUnsignedInt(OO.id), Array.isArray(OO.data)) {
-          const DO = this.writer.getPos(),
-            MO = -1 === OO.size ? 1 : OO.size ?? 4; - 1 === OO.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + MO);
-          const TO = this.writer.getPos();
-          if (this.dataOffsets.set(OO, TO), this.writeEBML(OO.data), -1 !== OO.size) {
-            const OO = this.writer.getPos() - TO,
-              SO = this.writer.getPos();
-            this.writer.seek(DO), this.writeVarInt(OO, MO), this.writer.seek(SO)
+      writeEBML(UU) {
+        if (null !== UU)
+          if (UU instanceof Uint8Array) this.writer.write(UU);
+          else if (Array.isArray(UU))
+          for (const jU of UU) this.writeEBML(jU);
+        else if (this.offsets.set(UU, this.writer.getPos()), this.writeUnsignedInt(UU.id), Array.isArray(UU.data)) {
+          const jU = this.writer.getPos(),
+            eU = -1 === UU.size ? 1 : UU.size ?? 4; - 1 === UU.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + eU);
+          const nU = this.writer.getPos();
+          if (this.dataOffsets.set(UU, nU), this.writeEBML(UU.data), -1 !== UU.size) {
+            const UU = this.writer.getPos() - nU,
+              FU = this.writer.getPos();
+            this.writer.seek(jU), this.writeVarInt(UU, eU), this.writer.seek(FU)
           }
-        } else if ("number" === typeof OO.data) {
-          const DO = OO.size ?? CM(OO.data);
-          this.writeVarInt(DO), this.writeUnsignedInt(OO.data, DO)
-        } else if ("bigint" === typeof OO.data) {
-          const DO = OO.size ?? ZM(OO.data);
-          this.writeVarInt(DO), this.writeUnsignedBigInt(OO.data, DO)
-        } else if ("string" === typeof OO.data) this.writeVarInt(OO.data.length), this.writeAsciiString(OO.data);
-        else if (OO.data instanceof Uint8Array) this.writeVarInt(OO.data.byteLength, OO.size), this.writer.write(OO.data);
-        else if (OO.data instanceof PM) this.writeVarInt(4), this.writeFloat32(OO.data.value);
-        else if (OO.data instanceof xM) this.writeVarInt(8), this.writeFloat64(OO.data.value);
-        else if (OO.data instanceof XM) {
-          const DO = OO.size ?? KM(OO.data.value);
-          this.writeVarInt(DO), this.writeSignedInt(OO.data.value, DO)
-        } else if (OO.data instanceof pM) {
-          const DO = uO.vd.encode(OO.data.value);
-          this.writeVarInt(DO.length), this.writer.write(DO)
-        } else(0, uO.M)(OO.data)
+        } else if ("number" === typeof UU.data) {
+          const jU = UU.size ?? He(UU.data);
+          this.writeVarInt(jU), this.writeUnsignedInt(UU.data, jU)
+        } else if ("bigint" === typeof UU.data) {
+          const jU = UU.size ?? De(UU.data);
+          this.writeVarInt(jU), this.writeUnsignedBigInt(UU.data, jU)
+        } else if ("string" === typeof UU.data) this.writeVarInt(UU.data.length), this.writeAsciiString(UU.data);
+        else if (UU.data instanceof Uint8Array) this.writeVarInt(UU.data.byteLength, UU.size), this.writer.write(UU.data);
+        else if (UU.data instanceof We) this.writeVarInt(4), this.writeFloat32(UU.data.value);
+        else if (UU.data instanceof ae) this.writeVarInt(8), this.writeFloat64(UU.data.value);
+        else if (UU.data instanceof ze) {
+          const jU = UU.size ?? Re(UU.data.value);
+          this.writeVarInt(jU), this.writeSignedInt(UU.data.value, jU)
+        } else if (UU.data instanceof fe) {
+          const jU = KU.dd.encode(UU.data.value);
+          this.writeVarInt(jU.length), this.writer.write(jU)
+        } else(0, KU.J)(UU.data)
       }
     }
-    const sM = {
+    const Se = {
       avc: "V_MPEG4/ISO/AVC",
       hevc: "V_MPEGH/ISO/HEVC",
       vp8: "V_VP8",
@@ -5268,365 +5268,365 @@ export const modules = {
       "pcm-f64": "A_PCM/FLOAT/IEEE",
       webvtt: "S_TEXT/WEBVTT"
     };
-    const AM = {
+    const ce = {
       video: 1,
       audio: 2,
       subtitle: 17
     };
-    class RM extends EO {
-      constructor(OO, DO) {
-        super(OO), this.trackDatas = [], this.allTracksKnown = (0, uO.Mc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = DO
+    class Ne extends JU {
+      constructor(UU, jU) {
+        super(UU), this.trackDatas = [], this.allTracksKnown = (0, KU.wc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = jU
       }
       async start() {
-        const OO = await this.mutex.acquire();
-        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new UM(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
-        for (const DO of this.output.tracks) DO.isVideoTrack() && DO.metadata.decoderConfig ? this.getVideoTrackData(DO, DO.metadata.primingPacket ?? null, {
-          decoderConfig: DO.metadata.decoderConfig
-        }) : DO.isAudioTrack() && DO.metadata.decoderConfig && this.getAudioTrackData(DO, DO.metadata.primingPacket ?? null, {
-          decoderConfig: DO.metadata.decoderConfig
+        const UU = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new Le(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const jU of this.output.tracks) jU.isVideoTrack() && jU.metadata.decoderConfig ? this.getVideoTrackData(jU, jU.metadata.primingPacket ?? null, {
+          decoderConfig: jU.metadata.decoderConfig
+        }) : jU.isAudioTrack() && jU.metadata.decoderConfig && this.getAudioTrackData(jU, jU.metadata.primingPacket ?? null, {
+          decoderConfig: jU.metadata.decoderConfig
         });
-        OO()
+        UU()
       }
       writeEBMLHeader() {
         this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
-        const OO = {
-          id: wM.EBML,
+        const UU = {
+          id: te.EBML,
           data: [{
-            id: wM.EBMLVersion,
+            id: te.EBMLVersion,
             data: 1
           }, {
-            id: wM.EBMLReadVersion,
+            id: te.EBMLReadVersion,
             data: 1
           }, {
-            id: wM.EBMLMaxIDLength,
+            id: te.EBMLMaxIDLength,
             data: 4
           }, {
-            id: wM.EBMLMaxSizeLength,
+            id: te.EBMLMaxSizeLength,
             data: 8
           }, {
-            id: wM.DocType,
-            data: this.format instanceof hM ? "webm" : "matroska"
+            id: te.DocType,
+            data: this.format instanceof ye ? "webm" : "matroska"
           }, {
-            id: wM.DocTypeVersion,
+            id: te.DocTypeVersion,
             data: 4
           }, {
-            id: wM.DocTypeReadVersion,
+            id: te.DocTypeReadVersion,
             data: 2
           }]
         };
-        if (this.ebmlWriter.writeEBML(OO), this.format._options.onEbmlHeader) {
+        if (this.ebmlWriter.writeEBML(UU), this.format._options.onEbmlHeader) {
           const {
-            data: OO,
-            start: DO
+            data: UU,
+            start: jU
           } = this.writer.stopTrackingWrites();
-          this.format._options.onEbmlHeader(OO, DO)
+          this.format._options.onEbmlHeader(UU, jU)
         }
       }
-      maybeCreateSeekHead(OO) {
+      maybeCreateSeekHead(UU) {
         if (this.format._options.appendOnly) return;
-        const DO = new Uint8Array([28, 83, 187, 107]),
-          MO = new Uint8Array([21, 73, 169, 102]),
-          TO = new Uint8Array([22, 84, 174, 107]),
-          SO = new Uint8Array([25, 65, 164, 105]),
-          HO = new Uint8Array([18, 84, 195, 103]),
-          IO = {
-            id: wM.SeekHead,
+        const jU = new Uint8Array([28, 83, 187, 107]),
+          eU = new Uint8Array([21, 73, 169, 102]),
+          nU = new Uint8Array([22, 84, 174, 107]),
+          FU = new Uint8Array([25, 65, 164, 105]),
+          OU = new Uint8Array([18, 84, 195, 103]),
+          pU = {
+            id: te.SeekHead,
             data: [{
-              id: wM.Seek,
+              id: te.Seek,
               data: [{
-                id: wM.SeekID,
-                data: MO
+                id: te.SeekID,
+                data: eU
               }, {
-                id: wM.SeekPosition,
+                id: te.SeekPosition,
                 size: 5,
-                data: OO ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+                data: UU ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
               }]
             }, {
-              id: wM.Seek,
+              id: te.Seek,
               data: [{
-                id: wM.SeekID,
-                data: TO
+                id: te.SeekID,
+                data: nU
               }, {
-                id: wM.SeekPosition,
+                id: te.SeekPosition,
                 size: 5,
-                data: OO ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+                data: UU ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
               }]
             }, this.attachmentsElement ? {
-              id: wM.Seek,
+              id: te.Seek,
               data: [{
-                id: wM.SeekID,
-                data: SO
+                id: te.SeekID,
+                data: FU
               }, {
-                id: wM.SeekPosition,
+                id: te.SeekPosition,
                 size: 5,
-                data: OO ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+                data: UU ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
               }]
             } : null, this.tagsElement ? {
-              id: wM.Seek,
+              id: te.Seek,
               data: [{
-                id: wM.SeekID,
-                data: HO
+                id: te.SeekID,
+                data: OU
               }, {
-                id: wM.SeekPosition,
+                id: te.SeekPosition,
                 size: 5,
-                data: OO ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+                data: UU ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
               }]
             } : null, {
-              id: wM.Seek,
+              id: te.Seek,
               data: [{
-                id: wM.SeekID,
-                data: DO
+                id: te.SeekID,
+                data: jU
               }, {
-                id: wM.SeekPosition,
+                id: te.SeekPosition,
                 size: 5,
-                data: OO ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+                data: UU ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
               }]
             }]
           };
-        this.seekHead = IO
+        this.seekHead = pU
       }
       createSegmentInfo() {
-        const OO = {
-          id: wM.Duration,
-          data: new xM(0)
+        const UU = {
+          id: te.Duration,
+          data: new ae(0)
         };
-        this.segmentDuration = OO;
-        const DO = {
-          id: wM.Info,
+        this.segmentDuration = UU;
+        const jU = {
+          id: te.Info,
           data: [{
-            id: wM.TimestampScale,
+            id: te.TimestampScale,
             data: 1e6
           }, {
-            id: wM.MuxingApp,
-            data: pO.c
+            id: te.MuxingApp,
+            data: fU.b
           }, {
-            id: wM.WritingApp,
-            data: pO.c
-          }, this.format._options.appendOnly ? null : OO]
+            id: te.WritingApp,
+            data: fU.b
+          }, this.format._options.appendOnly ? null : UU]
         };
-        this.segmentInfo = DO
+        this.segmentInfo = jU
       }
       createTracks() {
-        const OO = {
-          id: wM.Tracks,
+        const UU = {
+          id: te.Tracks,
           data: []
         };
-        this.tracksElement = OO;
-        for (const DO of this.trackDatas) {
-          let MO = sM[DO.track.source._codec];
-          (0, uO.Q)(MO), "audio" === DO.type && "dts" === DO.track.source._codec && ("dtse" === DO.info.decoderConfig.codec ? MO = "A_DTS/EXPRESS" : "dtsl" === DO.info.decoderConfig.codec && (MO = "A_DTS/LOSSLESS"));
-          let TO = 0;
-          if ("audio" === DO.type && "opus" === DO.track.source._codec) {
-            TO = 8e7;
-            const OO = DO.info.decoderConfig.description;
-            if (OO) {
-              const DO = (0, uO.Bd)(OO),
-                MO = (0, PO.jb)(DO);
-              TO = Math.round(MO.preSkip / SO.i * 1e9)
+        this.tracksElement = UU;
+        for (const jU of this.trackDatas) {
+          let eU = Se[jU.track.source._codec];
+          (0, KU.L)(eU), "audio" === jU.type && "dts" === jU.track.source._codec && ("dtse" === jU.info.decoderConfig.codec ? eU = "A_DTS/EXPRESS" : "dtsl" === jU.info.decoderConfig.codec && (eU = "A_DTS/LOSSLESS"));
+          let nU = 0;
+          if ("audio" === jU.type && "opus" === jU.track.source._codec) {
+            nU = 8e7;
+            const UU = jU.info.decoderConfig.description;
+            if (UU) {
+              const jU = (0, KU.nd)(UU),
+                eU = (0, WU.nb)(jU);
+              nU = Math.round(eU.preSkip / FU.l * 1e9)
             }
           }
-          OO.data.push({
-            id: wM.TrackEntry,
+          UU.data.push({
+            id: te.TrackEntry,
             data: [{
-              id: wM.TrackNumber,
-              data: DO.track.id
+              id: te.TrackNumber,
+              data: jU.track.id
             }, {
-              id: wM.TrackUID,
-              data: DO.track.id
+              id: te.TrackUID,
+              data: jU.track.id
             }, {
-              id: wM.TrackType,
-              data: AM[DO.type]
-            }, !1 === DO.track.metadata.disposition?.default ? {
-              id: wM.FlagDefault,
+              id: te.TrackType,
+              data: ce[jU.type]
+            }, !1 === jU.track.metadata.disposition?.default ? {
+              id: te.FlagDefault,
               data: 0
-            } : null, DO.track.metadata.disposition?.forced ? {
-              id: wM.FlagForced,
+            } : null, jU.track.metadata.disposition?.forced ? {
+              id: te.FlagForced,
               data: 1
-            } : null, DO.track.metadata.disposition?.hearingImpaired ? {
-              id: wM.FlagHearingImpaired,
+            } : null, jU.track.metadata.disposition?.hearingImpaired ? {
+              id: te.FlagHearingImpaired,
               data: 1
-            } : null, DO.track.metadata.disposition?.visuallyImpaired ? {
-              id: wM.FlagVisualImpaired,
+            } : null, jU.track.metadata.disposition?.visuallyImpaired ? {
+              id: te.FlagVisualImpaired,
               data: 1
-            } : null, DO.track.metadata.disposition?.original ? {
-              id: wM.FlagOriginal,
+            } : null, jU.track.metadata.disposition?.original ? {
+              id: te.FlagOriginal,
               data: 1
-            } : null, DO.track.metadata.disposition?.commentary ? {
-              id: wM.FlagCommentary,
+            } : null, jU.track.metadata.disposition?.commentary ? {
+              id: te.FlagCommentary,
               data: 1
             } : null, {
-              id: wM.FlagLacing,
+              id: te.FlagLacing,
               data: 0
             }, {
-              id: wM.Language,
-              data: DO.track.metadata.languageCode ?? uO.D
+              id: te.Language,
+              data: jU.track.metadata.languageCode ?? KU.B
             }, {
-              id: wM.CodecID,
-              data: MO
-            }, DO.codecPrivate ? {
-              id: wM.CodecPrivate,
-              data: (0, uO.Bd)(DO.codecPrivate)
-            } : null, TO > 0 ? {
-              id: wM.SeekPreRoll,
-              data: TO
-            } : null, void 0 !== DO.track.metadata.name ? {
-              id: wM.Name,
-              data: new pM(DO.track.metadata.name)
-            } : null, "video" === DO.type ? this.videoSpecificTrackInfo(DO) : null, "audio" === DO.type ? this.audioSpecificTrackInfo(DO) : null, "subtitle" === DO.type ? this.subtitleSpecificTrackInfo(DO) : null]
+              id: te.CodecID,
+              data: eU
+            }, jU.codecPrivate ? {
+              id: te.CodecPrivate,
+              data: (0, KU.nd)(jU.codecPrivate)
+            } : null, nU > 0 ? {
+              id: te.SeekPreRoll,
+              data: nU
+            } : null, void 0 !== jU.track.metadata.name ? {
+              id: te.Name,
+              data: new fe(jU.track.metadata.name)
+            } : null, "video" === jU.type ? this.videoSpecificTrackInfo(jU) : null, "audio" === jU.type ? this.audioSpecificTrackInfo(jU) : null, "subtitle" === jU.type ? this.subtitleSpecificTrackInfo(jU) : null]
           })
         }
       }
-      videoSpecificTrackInfo(OO) {
+      videoSpecificTrackInfo(UU) {
         const {
-          frameRate: DO,
-          transformationMatrix: MO
-        } = OO.track.metadata, TO = [DO ? {
-          id: wM.DefaultDuration,
-          data: 1e9 / DO
+          frameRate: jU,
+          transformationMatrix: eU
+        } = UU.track.metadata, nU = [jU ? {
+          id: te.DefaultDuration,
+          data: 1e9 / jU
         } : null];
-        let SO, HO, IO;
-        if (MO) {
-          SO = (0, uO.sb)(MO);
-          const OO = (0, uO.Bc)((0, uO.Wc)(-SO), MO);
-          HO = Math.sign(OO[0]), IO = Math.sign(OO[4]), -1 === IO && (IO = 1, HO = -HO, SO = (0, uO.Dc)(SO + 180))
-        } else SO = OO.track.metadata.rotation ?? 0, HO = OO.track.metadata.flip ? -1 : 1, IO = 1;
-        const kO = SO ? (0, uO.Dc)(-1 === HO ? SO : -SO) : 0,
-          aO = Math.round(Math.acos(HO) * uO.x),
-          QO = Math.round(Math.acos(IO) * uO.x),
-          LO = !!OO.info.aspectRatio && OO.info.aspectRatio.num * OO.info.height !== OO.info.aspectRatio.den * OO.info.width,
-          gO = OO.info.decoderConfig.colorSpace,
-          zO = {
-            id: wM.Video,
+        let FU, OU, pU;
+        if (eU) {
+          FU = (0, KU.jb)(eU);
+          const UU = (0, KU.kc)((0, KU.Jc)(-FU), eU);
+          OU = Math.sign(UU[0]), pU = Math.sign(UU[4]), -1 === pU && (pU = 1, OU = -OU, FU = (0, KU.oc)(FU + 180))
+        } else FU = UU.track.metadata.rotation ?? 0, OU = UU.track.metadata.flip ? -1 : 1, pU = 1;
+        const TU = FU ? (0, KU.oc)(-1 === OU ? FU : -FU) : 0,
+          wU = Math.round(Math.acos(OU) * KU.s),
+          qU = Math.round(Math.acos(pU) * KU.s),
+          uU = !!UU.info.aspectRatio && UU.info.aspectRatio.num * UU.info.height !== UU.info.aspectRatio.den * UU.info.width,
+          AU = UU.info.decoderConfig.colorSpace,
+          lU = {
+            id: te.Video,
             data: [{
-              id: wM.PixelWidth,
-              data: OO.info.width
+              id: te.PixelWidth,
+              data: UU.info.width
             }, {
-              id: wM.PixelHeight,
-              data: OO.info.height
-            }, LO ? {
-              id: wM.DisplayWidth,
-              data: OO.info.aspectRatio.num
-            } : null, LO ? {
-              id: wM.DisplayHeight,
-              data: OO.info.aspectRatio.den
-            } : null, LO ? {
-              id: wM.DisplayUnit,
+              id: te.PixelHeight,
+              data: UU.info.height
+            }, uU ? {
+              id: te.DisplayWidth,
+              data: UU.info.aspectRatio.num
+            } : null, uU ? {
+              id: te.DisplayHeight,
+              data: UU.info.aspectRatio.den
+            } : null, uU ? {
+              id: te.DisplayUnit,
               data: 3
-            } : null, OO.info.alphaMode ? {
-              id: wM.AlphaMode,
+            } : null, UU.info.alphaMode ? {
+              id: te.AlphaMode,
               data: 1
-            } : null, (0, uO.mb)(gO) ? null : {
-              id: wM.Colour,
+            } : null, (0, KU.cb)(AU) ? null : {
+              id: te.Colour,
               data: [{
-                id: wM.MatrixCoefficients,
-                data: null != gO?.matrix ? uO.u[gO.matrix] : 2
+                id: te.MatrixCoefficients,
+                data: null != AU?.matrix ? KU.p[AU.matrix] : 2
               }, {
-                id: wM.TransferCharacteristics,
-                data: null != gO?.transfer ? uO.z[gO.transfer] : 2
+                id: te.TransferCharacteristics,
+                data: null != AU?.transfer ? KU.w[AU.transfer] : 2
               }, {
-                id: wM.Primaries,
-                data: null != gO?.primaries ? uO.h[gO.primaries] : 2
+                id: te.Primaries,
+                data: null != AU?.primaries ? KU.e[AU.primaries] : 2
               }, {
-                id: wM.Range,
-                data: null != gO?.fullRange ? gO.fullRange ? 2 : 1 : 0
+                id: te.Range,
+                data: null != AU?.fullRange ? AU.fullRange ? 2 : 1 : 0
               }]
-            }, kO || aO || QO ? {
-              id: wM.Projection,
+            }, TU || wU || qU ? {
+              id: te.Projection,
               data: [{
-                id: wM.ProjectionType,
+                id: te.ProjectionType,
                 data: 0
-              }, aO ? {
-                id: wM.ProjectionPoseYaw,
-                data: new PM(aO)
-              } : null, QO ? {
-                id: wM.ProjectionPosePitch,
-                data: new PM(QO)
-              } : null, kO ? {
-                id: wM.ProjectionPoseRoll,
-                data: new PM((kO + 180) % 360 - 180)
+              }, wU ? {
+                id: te.ProjectionPoseYaw,
+                data: new We(wU)
+              } : null, qU ? {
+                id: te.ProjectionPosePitch,
+                data: new We(qU)
+              } : null, TU ? {
+                id: te.ProjectionPoseRoll,
+                data: new We((TU + 180) % 360 - 180)
               } : null]
             } : null]
           };
-        return TO.push(zO), TO
+        return nU.push(lU), nU
       }
-      audioSpecificTrackInfo(OO) {
-        const DO = SO.j.includes(OO.track.source._codec) ? (0, SO.N)(OO.track.source._codec) : null;
+      audioSpecificTrackInfo(UU) {
+        const jU = FU.o.includes(UU.track.source._codec) ? (0, FU.O)(UU.track.source._codec) : null;
         return [{
-          id: wM.Audio,
+          id: te.Audio,
           data: [{
-            id: wM.SamplingFrequency,
-            data: new PM(OO.info.sampleRate)
+            id: te.SamplingFrequency,
+            data: new We(UU.info.sampleRate)
           }, {
-            id: wM.Channels,
-            data: OO.info.numberOfChannels
-          }, DO ? {
-            id: wM.BitDepth,
-            data: 8 * DO.sampleSize
+            id: te.Channels,
+            data: UU.info.numberOfChannels
+          }, jU ? {
+            id: te.BitDepth,
+            data: 8 * jU.sampleSize
           } : null]
         }]
       }
-      subtitleSpecificTrackInfo(OO) {
+      subtitleSpecificTrackInfo(UU) {
         return []
       }
       maybeCreateTags() {
-        const OO = [],
-          DO = (DO, MO) => {
-            OO.push({
-              id: wM.SimpleTag,
+        const UU = [],
+          jU = (jU, eU) => {
+            UU.push({
+              id: te.SimpleTag,
               data: [{
-                id: wM.TagName,
-                data: new pM(DO)
-              }, "string" === typeof MO ? {
-                id: wM.TagString,
-                data: new pM(MO)
+                id: te.TagName,
+                data: new fe(jU)
+              }, "string" === typeof eU ? {
+                id: te.TagString,
+                data: new fe(eU)
               } : {
-                id: wM.TagBinary,
-                data: MO
+                id: te.TagBinary,
+                data: eU
               }]
             })
           },
-          MO = this.output._metadataTags,
-          TO = new Set;
+          eU = this.output._metadataTags,
+          nU = new Set;
         for (const {
-            key: SO,
-            value: HO
+            key: FU,
+            value: OU
           }
-          of(0, uO.pc)(MO)) switch (SO) {
+          of(0, KU.ac)(eU)) switch (FU) {
           case "title":
-            DO("TITLE", HO), TO.add("TITLE");
+            jU("TITLE", OU), nU.add("TITLE");
             break;
           case "description":
-            DO("DESCRIPTION", HO), TO.add("DESCRIPTION");
+            jU("DESCRIPTION", OU), nU.add("DESCRIPTION");
             break;
           case "artist":
-            DO("ARTIST", HO), TO.add("ARTIST");
+            jU("ARTIST", OU), nU.add("ARTIST");
             break;
           case "album":
-            DO("ALBUM", HO), TO.add("ALBUM");
+            jU("ALBUM", OU), nU.add("ALBUM");
             break;
           case "albumArtist":
-            DO("ALBUM_ARTIST", HO), TO.add("ALBUM_ARTIST");
+            jU("ALBUM_ARTIST", OU), nU.add("ALBUM_ARTIST");
             break;
           case "genre":
-            DO("GENRE", HO), TO.add("GENRE");
+            jU("GENRE", OU), nU.add("GENRE");
             break;
           case "beatsPerMinute":
-            DO("BPM", HO.toString()), TO.add("BPM");
+            jU("BPM", OU.toString()), nU.add("BPM");
             break;
           case "comment":
-            DO("COMMENT", HO), TO.add("COMMENT");
+            jU("COMMENT", OU), nU.add("COMMENT");
             break;
           case "lyrics":
-            DO("LYRICS", HO), TO.add("LYRICS");
+            jU("LYRICS", OU), nU.add("LYRICS");
             break;
           case "date":
-            DO("DATE", HO.toISOString().slice(0, 10)), TO.add("DATE");
+            jU("DATE", OU.toISOString().slice(0, 10)), nU.add("DATE");
             break;
           case "trackNumber":
-            DO("PART_NUMBER", void 0 !== MO.tracksTotal ? `${HO}/${MO.tracksTotal}` : HO.toString()), TO.add("PART_NUMBER");
+            jU("PART_NUMBER", void 0 !== eU.tracksTotal ? `${OU}/${eU.tracksTotal}` : OU.toString()), nU.add("PART_NUMBER");
             break;
           case "discNumber":
-            DO("DISC", void 0 !== MO.discsTotal ? `${HO}/${MO.discsTotal}` : HO.toString()), TO.add("DISC");
+            jU("DISC", void 0 !== eU.discsTotal ? `${OU}/${eU.discsTotal}` : OU.toString()), nU.add("DISC");
             break;
           case "tracksTotal":
           case "discsTotal":
@@ -5634,543 +5634,543 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, uO.M)(SO)
+            (0, KU.J)(FU)
         }
-        if (MO.raw)
-          for (const SO in MO.raw) {
-            const OO = MO.raw[SO];
-            null == OO || TO.has(SO) || ("string" === typeof OO || OO instanceof Uint8Array) && DO(SO, OO)
+        if (eU.raw)
+          for (const FU in eU.raw) {
+            const UU = eU.raw[FU];
+            null == UU || nU.has(FU) || ("string" === typeof UU || UU instanceof Uint8Array) && jU(FU, UU)
           }
-        0 !== OO.length && (this.tagsElement = {
-          id: wM.Tags,
+        0 !== UU.length && (this.tagsElement = {
+          id: te.Tags,
           data: [{
-            id: wM.Tag,
+            id: te.Tag,
             data: [{
-              id: wM.Targets,
+              id: te.Targets,
               data: [{
-                id: wM.TargetTypeValue,
+                id: te.TargetTypeValue,
                 data: 50
               }, {
-                id: wM.TargetType,
+                id: te.TargetType,
                 data: "MOVIE"
               }]
-            }, ...OO]
+            }, ...UU]
           }]
         })
       }
       maybeCreateAttachments() {
-        const OO = this.output._metadataTags,
-          DO = [],
-          MO = new Set,
-          TO = OO.images ?? [];
-        for (const SO of TO) {
-          let OO, TO = SO.name;
-          if (void 0 === TO) {
-            TO = ("coverFront" === SO.kind ? "cover" : "coverBack" === SO.kind ? "back" : "image") + ((0, uO.Bb)(SO.mimeType) ?? "")
+        const UU = this.output._metadataTags,
+          jU = [],
+          eU = new Set,
+          nU = UU.images ?? [];
+        for (const FU of nU) {
+          let UU, nU = FU.name;
+          if (void 0 === nU) {
+            nU = ("coverFront" === FU.kind ? "cover" : "coverBack" === FU.kind ? "back" : "image") + ((0, KU.vb)(FU.mimeType) ?? "")
           }
           for (;;) {
-            OO = 0n;
-            for (let DO = 0; DO < 8; DO++) OO <<= 8n, OO |= BigInt(Math.floor(256 * Math.random()));
-            if (0n !== OO && !MO.has(OO)) break
+            UU = 0n;
+            for (let jU = 0; jU < 8; jU++) UU <<= 8n, UU |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== UU && !eU.has(UU)) break
           }
-          MO.add(OO), DO.push({
-            id: wM.AttachedFile,
-            data: [void 0 !== SO.description ? {
-              id: wM.FileDescription,
-              data: new pM(SO.description)
+          eU.add(UU), jU.push({
+            id: te.AttachedFile,
+            data: [void 0 !== FU.description ? {
+              id: te.FileDescription,
+              data: new fe(FU.description)
             } : null, {
-              id: wM.FileName,
-              data: new pM(TO)
+              id: te.FileName,
+              data: new fe(nU)
             }, {
-              id: wM.FileMediaType,
-              data: SO.mimeType
+              id: te.FileMediaType,
+              data: FU.mimeType
             }, {
-              id: wM.FileData,
-              data: SO.data
+              id: te.FileData,
+              data: FU.data
             }, {
-              id: wM.FileUID,
-              data: OO
+              id: te.FileUID,
+              data: UU
             }]
           })
         }
-        for (const [SO, HO] of Object.entries(OO.raw ?? {})) {
-          if (!(HO instanceof zO.e)) continue;
-          /^\d+$/.test(SO) && (TO.find((OO => OO.mimeType === HO.mimeType && (0, uO.Dd)(OO.data, HO.data))) || DO.push({
-            id: wM.AttachedFile,
-            data: [void 0 !== HO.description ? {
-              id: wM.FileDescription,
-              data: new pM(HO.description)
+        for (const [FU, OU] of Object.entries(UU.raw ?? {})) {
+          if (!(OU instanceof lU.b)) continue;
+          /^\d+$/.test(FU) && (nU.find((UU => UU.mimeType === OU.mimeType && (0, KU.pd)(UU.data, OU.data))) || jU.push({
+            id: te.AttachedFile,
+            data: [void 0 !== OU.description ? {
+              id: te.FileDescription,
+              data: new fe(OU.description)
             } : null, {
-              id: wM.FileName,
-              data: new pM(HO.name ?? "")
+              id: te.FileName,
+              data: new fe(OU.name ?? "")
             }, {
-              id: wM.FileMediaType,
-              data: HO.mimeType ?? ""
+              id: te.FileMediaType,
+              data: OU.mimeType ?? ""
             }, {
-              id: wM.FileData,
-              data: HO.data
+              id: te.FileData,
+              data: OU.data
             }, {
-              id: wM.FileUID,
-              data: BigInt(SO)
+              id: te.FileUID,
+              data: BigInt(FU)
             }]
           }))
         }
-        0 !== DO.length && (this.attachmentsElement = {
-          id: wM.Attachments,
-          data: DO
+        0 !== jU.length && (this.attachmentsElement = {
+          id: te.Attachments,
+          data: jU
         })
       }
       createSegment() {
         this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
-        const OO = {
-          id: wM.Segment,
+        const UU = {
+          id: te.Segment,
           size: this.format._options.appendOnly ? -1 : 6,
           data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
         };
-        if (this.segment = OO, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(OO), this.format._options.onSegmentHeader) {
+        if (this.segment = UU, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(UU), this.format._options.onSegmentHeader) {
           const {
-            data: OO,
-            start: DO
+            data: UU,
+            start: jU
           } = this.writer.stopTrackingWrites();
-          this.format._options.onSegmentHeader(OO, DO)
+          this.format._options.onSegmentHeader(UU, jU)
         }
       }
       createCues() {
         this.cues = {
-          id: wM.Cues,
+          id: te.Cues,
           data: []
         }
       }
       get segmentDataOffset() {
-        return (0, uO.Q)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+        return (0, KU.L)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
       }
       allTracksAreKnown() {
-        for (const OO of this.output.tracks)
-          if (!OO.source._closed && !this.trackDatas.some((DO => DO.track === OO))) return !1;
+        for (const UU of this.output.tracks)
+          if (!UU.source._closed && !this.trackDatas.some((jU => jU.track === UU))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const OO = this.trackDatas.map((OO => {
-          if ("video" === OO.type) return OO.info.decoderConfig.codec;
-          if ("audio" === OO.type) return OO.info.decoderConfig.codec;
+        const UU = this.trackDatas.map((UU => {
+          if ("video" === UU.type) return UU.info.decoderConfig.codec;
+          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [OO.track.source._codec]
+          } [UU.track.source._codec]
         }));
-        return (OO => {
-          let DO = (OO.hasVideo ? "video/" : OO.hasAudio ? "audio/" : "application/") + (OO.isWebM ? "webm" : "x-matroska");
-          OO.codecStrings.length > 0 && (DO += `; codecs="${[...new Set(OO.codecStrings.filter(Boolean))].join(", ")}"`);
-          return DO
+        return (UU => {
+          let jU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isWebM ? "webm" : "x-matroska");
+          UU.codecStrings.length > 0 && (jU += `; codecs="${[...new Set(UU.codecStrings.filter(Boolean))].join(", ")}"`);
+          return jU
         })({
-          isWebM: this.format instanceof hM,
-          hasVideo: this.trackDatas.some((OO => "video" === OO.type)),
-          hasAudio: this.trackDatas.some((OO => "audio" === OO.type)),
-          codecStrings: OO
+          isWebM: this.format instanceof ye,
+          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
+          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
+          codecStrings: UU
         })
       }
-      getVideoTrackData(OO, DO, MO) {
-        const TO = this.trackDatas.find((DO => DO.track === OO));
-        if (TO) return TO;
-        (0, SO.T)(MO, OO.source._codec), (0, uO.Q)(MO), (0, uO.Q)(MO.decoderConfig), (0, uO.Q)(void 0 !== MO.decoderConfig.codedWidth), (0, uO.Q)(void 0 !== MO.decoderConfig.codedHeight);
-        const HO = MO.decoderConfig.displayAspectWidth,
-          IO = MO.decoderConfig.displayAspectHeight,
-          kO = void 0 === HO || void 0 === IO ? null : (0, uO.qd)({
-            num: HO,
-            den: IO
+      getVideoTrackData(UU, jU, eU) {
+        const nU = this.trackDatas.find((jU => jU.track === UU));
+        if (nU) return nU;
+        (0, FU.Y)(eU, UU.source._codec), (0, KU.L)(eU), (0, KU.L)(eU.decoderConfig), (0, KU.L)(void 0 !== eU.decoderConfig.codedWidth), (0, KU.L)(void 0 !== eU.decoderConfig.codedHeight);
+        const OU = eU.decoderConfig.displayAspectWidth,
+          pU = eU.decoderConfig.displayAspectHeight,
+          TU = void 0 === OU || void 0 === pU ? null : (0, KU._c)({
+            num: OU,
+            den: pU
           }),
-          aO = {
-            track: OO,
+          wU = {
+            track: UU,
             type: "video",
             info: {
-              width: MO.decoderConfig.codedWidth,
-              height: MO.decoderConfig.codedHeight,
-              aspectRatio: kO,
-              decoderConfig: MO.decoderConfig,
-              alphaMode: OO.metadata.canBeTransparent || (DO ? !!DO.sideData.alpha : null)
+              width: eU.decoderConfig.codedWidth,
+              height: eU.decoderConfig.codedHeight,
+              aspectRatio: TU,
+              decoderConfig: eU.decoderConfig,
+              alphaMode: UU.metadata.canBeTransparent || (jU ? !!jU.sideData.alpha : null)
             },
             chunkQueue: [],
             lastWrittenMsTimestamp: null,
-            codecPrivate: MO.decoderConfig.description ?? null,
+            codecPrivate: eU.decoderConfig.description ?? null,
             closed: !1
           };
-        return "vp9" === OO.source._codec ? aO.codecPrivate = new Uint8Array((0, SO.C)(aO.info.decoderConfig.codec)) : "av1" === OO.source._codec ? aO.codecPrivate = new Uint8Array((0, SO.z)(aO.info.decoderConfig.codec)) : "prores" === OO.source._codec && (aO.codecPrivate = uO.vd.encode(MO.decoderConfig.codec)), this.trackDatas.push(aO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), aO
+        return "vp9" === UU.source._codec ? wU.codecPrivate = new Uint8Array((0, FU.F)(wU.info.decoderConfig.codec)) : "av1" === UU.source._codec ? wU.codecPrivate = new Uint8Array((0, FU.D)(wU.info.decoderConfig.codec)) : "prores" === UU.source._codec && (wU.codecPrivate = KU.dd.encode(eU.decoderConfig.codec)), this.trackDatas.push(wU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), wU
       }
-      getAudioTrackData(OO, DO, MO) {
-        const HO = this.trackDatas.find((DO => DO.track === OO));
-        if (HO) return HO;
-        (0, SO.O)(MO, OO.source._codec), (0, uO.Q)(MO), (0, uO.Q)(MO.decoderConfig);
-        const IO = {
-          ...MO.decoderConfig
+      getAudioTrackData(UU, jU, eU) {
+        const OU = this.trackDatas.find((jU => jU.track === UU));
+        if (OU) return OU;
+        (0, FU.S)(eU, UU.source._codec), (0, KU.L)(eU), (0, KU.L)(eU.decoderConfig);
+        const pU = {
+          ...eU.decoderConfig
         };
-        let aO = !1;
-        if ("aac" === OO.source._codec && !IO.description) {
-          if (!DO) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const OO = aM(kO.tempFromBytes(DO.data));
-          if (!OO) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const MO = TO.c[OO.samplingFrequencyIndex],
-            SO = TO.b[OO.channelConfiguration];
-          if (void 0 === MO || void 0 === SO) throw new Error("Invalid ADTS frame header.");
-          IO.description = (0, TO.g)({
-            objectType: OO.objectType,
-            outputSampleRate: MO,
-            outputNumberOfChannels: SO
-          }), aO = !0
+        let wU = !1;
+        if ("aac" === UU.source._codec && !pU.description) {
+          if (!jU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const UU = we(TU.tempFromBytes(jU.data));
+          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const eU = nU.g[UU.samplingFrequencyIndex],
+            FU = nU.c[UU.channelConfiguration];
+          if (void 0 === eU || void 0 === FU) throw new Error("Invalid ADTS frame header.");
+          pU.description = (0, nU.j)({
+            objectType: UU.objectType,
+            outputSampleRate: eU,
+            outputNumberOfChannels: FU
+          }), wU = !0
         }
-        const QO = {
-          track: OO,
+        const qU = {
+          track: UU,
           type: "audio",
           info: {
-            numberOfChannels: MO.decoderConfig.numberOfChannels,
-            sampleRate: MO.decoderConfig.sampleRate,
-            decoderConfig: IO,
-            requiresAdtsStripping: aO
+            numberOfChannels: eU.decoderConfig.numberOfChannels,
+            sampleRate: eU.decoderConfig.sampleRate,
+            decoderConfig: pU,
+            requiresAdtsStripping: wU
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: IO.description ?? null,
+          codecPrivate: pU.description ?? null,
           closed: !1
         };
-        return this.trackDatas.push(QO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), QO
+        return this.trackDatas.push(qU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), qU
       }
-      getSubtitleTrackData(OO, DO) {
-        const MO = this.trackDatas.find((DO => DO.track === OO));
-        if (MO) return MO;
-        (0, SO.R)(DO), (0, uO.Q)(DO), (0, uO.Q)(DO.config);
-        const TO = {
-          track: OO,
+      getSubtitleTrackData(UU, jU) {
+        const eU = this.trackDatas.find((jU => jU.track === UU));
+        if (eU) return eU;
+        (0, FU.U)(jU), (0, KU.L)(jU), (0, KU.L)(jU.config);
+        const nU = {
+          track: UU,
           type: "subtitle",
           info: {
-            config: DO.config
+            config: jU.config
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: uO.vd.encode(DO.config.description),
+          codecPrivate: KU.dd.encode(jU.config.description),
           closed: !1
         };
-        return this.trackDatas.push(TO), this.trackDatas.sort(((OO, DO) => OO.track.id - DO.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), TO
+        return this.trackDatas.push(nU), this.trackDatas.sort(((UU, jU) => UU.track.id - jU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), nU
       }
-      async addEncodedVideoPacket(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addEncodedVideoPacket(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getVideoTrackData(OO, DO, MO);
-          TO.info.alphaMode ??= !!DO.sideData.alpha;
-          let SO = DO.data;
-          if ("prores" === OO.source._codec) {
-            if (SO.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
-            SO = SO.subarray(8)
+          const nU = this.getVideoTrackData(UU, jU, eU);
+          nU.info.alphaMode ??= !!jU.sideData.alpha;
+          let FU = jU.data;
+          if ("prores" === UU.source._codec) {
+            if (FU.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            FU = FU.subarray(8)
           }
-          const HO = "key" === DO.type;
-          this.validateTimestamp(TO.track, DO.timestamp, HO);
-          let IO = DO.timestamp,
-            kO = DO.duration;
-          void 0 !== OO.metadata.frameRate && (IO = (0, uO._c)(IO, OO.metadata.frameRate), kO = (0, uO._c)(kO, OO.metadata.frameRate));
-          const aO = TO.info.alphaMode ? DO.sideData.alpha ?? null : null,
-            QO = this.createInternalChunk(SO, IO, kO, DO.type, aO);
-          "vp9" === OO.source._codec && this.fixVP9ColorSpace(TO, QO), TO.chunkQueue.push(QO), await this.interleaveChunks()
+          const OU = "key" === jU.type;
+          this.validateTimestamp(nU.track, jU.timestamp, OU);
+          let pU = jU.timestamp,
+            TU = jU.duration;
+          void 0 !== UU.metadata.frameRate && (pU = (0, KU.Lc)(pU, UU.metadata.frameRate), TU = (0, KU.Lc)(TU, UU.metadata.frameRate));
+          const wU = nU.info.alphaMode ? jU.sideData.alpha ?? null : null,
+            qU = this.createInternalChunk(FU, pU, TU, jU.type, wU);
+          "vp9" === UU.source._codec && this.fixVP9ColorSpace(nU, qU), nU.chunkQueue.push(qU), await this.interleaveChunks()
         } finally {
-          TO()
+          nU()
         }
       }
-      async addEncodedAudioPacket(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addEncodedAudioPacket(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getAudioTrackData(OO, DO, MO);
-          let SO = DO.data;
-          if (TO.info.requiresAdtsStripping) {
-            const OO = aM(kO.tempFromBytes(SO));
-            if (!OO) throw new Error("Expected ADTS frame, didn't get one.");
-            const DO = null === OO.crcCheck ? 7 : 9;
-            SO = SO.subarray(DO)
+          const nU = this.getAudioTrackData(UU, jU, eU);
+          let FU = jU.data;
+          if (nU.info.requiresAdtsStripping) {
+            const UU = we(TU.tempFromBytes(FU));
+            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
+            const jU = null === UU.crcCheck ? 7 : 9;
+            FU = FU.subarray(jU)
           }
-          const HO = "key" === DO.type;
-          this.validateTimestamp(TO.track, DO.timestamp, HO);
-          const IO = this.createInternalChunk(SO, DO.timestamp, DO.duration, DO.type);
-          TO.chunkQueue.push(IO), await this.interleaveChunks()
+          const OU = "key" === jU.type;
+          this.validateTimestamp(nU.track, jU.timestamp, OU);
+          const pU = this.createInternalChunk(FU, jU.timestamp, jU.duration, jU.type);
+          nU.chunkQueue.push(pU), await this.interleaveChunks()
         } finally {
-          TO()
+          nU()
         }
       }
-      async addSubtitleCue(OO, DO, MO) {
-        const TO = await this.mutex.acquire();
+      async addSubtitleCue(UU, jU, eU) {
+        const nU = await this.mutex.acquire();
         try {
-          const TO = this.getSubtitleTrackData(OO, MO);
-          this.validateTimestamp(TO.track, DO.timestamp, !0);
-          let SO = DO.text;
-          const HO = Math.round(1e3 * DO.timestamp);
-          XO.g.lastIndex = 0, SO = SO.replace(XO.g, (OO => {
-            const DO = (0, XO.h)(OO.slice(1, -1)) - HO;
-            return `<${(0,XO.f)(DO)}>`
+          const nU = this.getSubtitleTrackData(UU, eU);
+          this.validateTimestamp(nU.track, jU.timestamp, !0);
+          let FU = jU.text;
+          const OU = Math.round(1e3 * jU.timestamp);
+          zU.e.lastIndex = 0, FU = FU.replace(zU.e, (UU => {
+            const jU = (0, zU.f)(UU.slice(1, -1)) - OU;
+            return `<${(0,zU.d)(jU)}>`
           }));
-          const IO = uO.vd.encode(SO),
-            kO = `${DO.settings??""}\n${DO.identifier??""}\n${DO.notes??""}`,
-            aO = this.createInternalChunk(IO, DO.timestamp, DO.duration, "key", kO.trim() ? uO.vd.encode(kO) : null);
-          TO.chunkQueue.push(aO), await this.interleaveChunks()
+          const pU = KU.dd.encode(FU),
+            TU = `${jU.settings??""}\n${jU.identifier??""}\n${jU.notes??""}`,
+            wU = this.createInternalChunk(pU, jU.timestamp, jU.duration, "key", TU.trim() ? KU.dd.encode(TU) : null);
+          nU.chunkQueue.push(wU), await this.interleaveChunks()
         } finally {
-          TO()
+          nU()
         }
       }
       async interleaveChunks() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (OO || this.allTracksAreKnown()) {
-          OO: for (;;) {
-            let DO = null,
-              MO = 1 / 0;
-            for (const SO of this.trackDatas) {
-              if (!OO && 0 === SO.chunkQueue.length && !SO.closed) break OO;
-              SO.chunkQueue.length > 0 && SO.chunkQueue[0].timestamp < MO && (DO = SO, MO = SO.chunkQueue[0].timestamp)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (UU || this.allTracksAreKnown()) {
+          UU: for (;;) {
+            let jU = null,
+              eU = 1 / 0;
+            for (const FU of this.trackDatas) {
+              if (!UU && 0 === FU.chunkQueue.length && !FU.closed) break UU;
+              FU.chunkQueue.length > 0 && FU.chunkQueue[0].timestamp < eU && (jU = FU, eU = FU.chunkQueue[0].timestamp)
             }
-            if (!DO) break;
-            const TO = DO.chunkQueue.shift();
-            this.writeBlock(DO, TO)
+            if (!jU) break;
+            const nU = jU.chunkQueue.shift();
+            this.writeBlock(jU, nU)
           }
-          OO || await this.writer.flush()
+          UU || await this.writer.flush()
         }
       }
-      fixVP9ColorSpace(OO, DO) {
-        if ("key" !== DO.type) return;
-        if (!OO.info.decoderConfig.colorSpace || !OO.info.decoderConfig.colorSpace.matrix) return;
-        const MO = new xO.c(DO.data);
-        MO.skipBits(2);
-        const TO = MO.readBits(1),
-          SO = (MO.readBits(1) << 1) + TO;
-        3 === SO && MO.skipBits(1);
-        if (MO.readBits(1)) return;
-        if (0 !== MO.readBits(1)) return;
-        MO.skipBits(2);
-        if (4817730 !== MO.readBits(24)) return;
-        SO >= 2 && MO.skipBits(1);
-        const HO = {
+      fixVP9ColorSpace(UU, jU) {
+        if ("key" !== jU.type) return;
+        if (!UU.info.decoderConfig.colorSpace || !UU.info.decoderConfig.colorSpace.matrix) return;
+        const eU = new aU.d(jU.data);
+        eU.skipBits(2);
+        const nU = eU.readBits(1),
+          FU = (eU.readBits(1) << 1) + nU;
+        3 === FU && eU.skipBits(1);
+        if (eU.readBits(1)) return;
+        if (0 !== eU.readBits(1)) return;
+        eU.skipBits(2);
+        if (4817730 !== eU.readBits(24)) return;
+        FU >= 2 && eU.skipBits(1);
+        const OU = {
           rgb: 7,
           bt709: 2,
           bt470bg: 1,
           smpte170m: 3
-        } [OO.info.decoderConfig.colorSpace.matrix];
-        (0, uO.Id)(DO.data, MO.pos, MO.pos + 3, HO)
+        } [UU.info.decoderConfig.colorSpace.matrix];
+        (0, KU.wd)(jU.data, eU.pos, eU.pos + 3, OU)
       }
-      createInternalChunk(OO, DO, MO, TO) {
+      createInternalChunk(UU, jU, eU, nU) {
         return {
-          data: OO,
-          type: TO,
-          timestamp: DO,
-          duration: MO,
+          data: UU,
+          type: nU,
+          timestamp: jU,
+          duration: eU,
           additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
         }
       }
-      writeBlock(OO, DO) {
+      writeBlock(UU, jU) {
         this.segment || this.createSegment();
-        const MO = Math.round(1e3 * DO.timestamp),
-          TO = this.trackDatas.every((MO => {
-            if (OO === MO) return "key" === DO.type;
-            const TO = MO.chunkQueue[0];
-            return TO ? "key" === TO.type : MO.closed
+        const eU = Math.round(1e3 * jU.timestamp),
+          nU = this.trackDatas.every((eU => {
+            if (UU === eU) return "key" === jU.type;
+            const nU = eU.chunkQueue[0];
+            return nU ? "key" === nU.type : eU.closed
           }));
-        let SO = !1;
+        let FU = !1;
         if (this.currentCluster) {
-          (0, uO.Q)(null !== this.currentClusterStartMsTimestamp), (0, uO.Q)(null !== this.currentClusterMaxMsTimestamp);
-          const OO = MO - this.currentClusterStartMsTimestamp;
-          SO = TO && MO > this.currentClusterMaxMsTimestamp && OO >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || OO > 32767
-        } else SO = !0;
-        SO && this.createNewCluster(MO);
-        const HO = MO - this.currentClusterStartMsTimestamp;
-        if (HO < -32768) {
+          (0, KU.L)(null !== this.currentClusterStartMsTimestamp), (0, KU.L)(null !== this.currentClusterMaxMsTimestamp);
+          const UU = eU - this.currentClusterStartMsTimestamp;
+          FU = nU && eU > this.currentClusterMaxMsTimestamp && UU >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || UU > 32767
+        } else FU = !0;
+        FU && this.createNewCluster(eU);
+        const OU = eU - this.currentClusterStartMsTimestamp;
+        if (OU < -32768) {
           if (!this.warnedAboutTooNegativeTimestamp) {
-            const OO = this.format instanceof hM ? "WebM" : "Matroska";
-            IO.d._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${OO}.`), this.warnedAboutTooNegativeTimestamp = !0
+            const UU = this.format instanceof ye ? "WebM" : "Matroska";
+            pU.b._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${UU}.`), this.warnedAboutTooNegativeTimestamp = !0
           }
           return
         }
-        const kO = new Uint8Array(4),
-          aO = new DataView(kO.buffer);
-        aO.setUint8(0, 128 | OO.track.id), aO.setInt16(1, HO, !1);
-        const QO = Math.round(1e3 * DO.duration);
-        if (!!DO.additions || "subtitle" === OO.type) {
-          const TO = {
-            id: wM.BlockGroup,
+        const TU = new Uint8Array(4),
+          wU = new DataView(TU.buffer);
+        wU.setUint8(0, 128 | UU.track.id), wU.setInt16(1, OU, !1);
+        const qU = Math.round(1e3 * jU.duration);
+        if (!!jU.additions || "subtitle" === UU.type) {
+          const nU = {
+            id: te.BlockGroup,
             data: [{
-              id: wM.Block,
-              data: [kO, DO.data]
-            }, "delta" === DO.type ? {
-              id: wM.ReferenceBlock,
-              data: new XM(OO.lastWrittenMsTimestamp - MO)
-            } : null, DO.additions ? {
-              id: wM.BlockAdditions,
+              id: te.Block,
+              data: [TU, jU.data]
+            }, "delta" === jU.type ? {
+              id: te.ReferenceBlock,
+              data: new ze(UU.lastWrittenMsTimestamp - eU)
+            } : null, jU.additions ? {
+              id: te.BlockAdditions,
               data: [{
-                id: wM.BlockMore,
+                id: te.BlockMore,
                 data: [{
-                  id: wM.BlockAddID,
+                  id: te.BlockAddID,
                   data: 1
                 }, {
-                  id: wM.BlockAdditional,
-                  data: DO.additions
+                  id: te.BlockAdditional,
+                  data: jU.additions
                 }]
               }]
-            } : null, QO > 0 ? {
-              id: wM.BlockDuration,
-              data: QO
+            } : null, qU > 0 ? {
+              id: te.BlockDuration,
+              data: qU
             } : null]
           };
-          this.ebmlWriter.writeEBML(TO)
+          this.ebmlWriter.writeEBML(nU)
         } else {
-          aO.setUint8(3, Number("key" === DO.type) << 7);
-          const OO = {
-            id: wM.SimpleBlock,
-            data: [kO, DO.data]
+          wU.setUint8(3, Number("key" === jU.type) << 7);
+          const UU = {
+            id: te.SimpleBlock,
+            data: [TU, jU.data]
           };
-          this.ebmlWriter.writeEBML(OO)
+          this.ebmlWriter.writeEBML(UU)
         }
-        this.startTimestamp = Math.min(this.startTimestamp, MO), this.endTimestamp = Math.max(this.endTimestamp, MO + QO), OO.lastWrittenMsTimestamp = MO, this.trackDatasInCurrentCluster.has(OO) || this.trackDatasInCurrentCluster.set(OO, {
-          firstMsTimestamp: MO
-        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, MO)
+        this.startTimestamp = Math.min(this.startTimestamp, eU), this.endTimestamp = Math.max(this.endTimestamp, eU + qU), UU.lastWrittenMsTimestamp = eU, this.trackDatasInCurrentCluster.has(UU) || this.trackDatasInCurrentCluster.set(UU, {
+          firstMsTimestamp: eU
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, eU)
       }
-      createNewCluster(OO) {
-        OO = Math.max(0, OO), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
-          id: wM.Cluster,
+      createNewCluster(UU) {
+        UU = Math.max(0, UU), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: te.Cluster,
           size: this.format._options.appendOnly ? -1 : 5,
           data: [{
-            id: wM.Timestamp,
-            data: OO
+            id: te.Timestamp,
+            data: UU
           }]
-        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = OO, this.currentClusterMaxMsTimestamp = OO, this.trackDatasInCurrentCluster.clear()
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = UU, this.currentClusterMaxMsTimestamp = UU, this.trackDatasInCurrentCluster.clear()
       }
       finalizeCurrentCluster() {
-        if ((0, uO.Q)(this.currentCluster), !this.format._options.appendOnly) {
-          const OO = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
-            DO = this.writer.getPos();
-          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(OO, 5), this.writer.seek(DO)
+        if ((0, KU.L)(this.currentCluster), !this.format._options.appendOnly) {
+          const UU = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            jU = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(UU, 5), this.writer.seek(jU)
         }
         if (this.format._options.onCluster) {
-          (0, uO.Q)(null !== this.currentClusterStartMsTimestamp);
+          (0, KU.L)(null !== this.currentClusterStartMsTimestamp);
           const {
-            data: OO,
-            start: DO
+            data: UU,
+            start: jU
           } = this.writer.stopTrackingWrites();
-          this.format._options.onCluster(OO, DO, this.currentClusterStartMsTimestamp / 1e3)
+          this.format._options.onCluster(UU, jU, this.currentClusterStartMsTimestamp / 1e3)
         }
-        const OO = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
-          DO = new Map;
-        for (const [TO, {
-            firstMsTimestamp: SO
-          }] of this.trackDatasInCurrentCluster) DO.has(SO) || DO.set(SO, []), DO.get(SO).push(TO);
-        const MO = [...DO.entries()].sort(((OO, DO) => OO[0] - DO[0]));
-        for (const [TO, SO] of MO)(0, uO.Q)(this.cues), this.cues.data.push({
-          id: wM.CuePoint,
+        const UU = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          jU = new Map;
+        for (const [nU, {
+            firstMsTimestamp: FU
+          }] of this.trackDatasInCurrentCluster) jU.has(FU) || jU.set(FU, []), jU.get(FU).push(nU);
+        const eU = [...jU.entries()].sort(((UU, jU) => UU[0] - jU[0]));
+        for (const [nU, FU] of eU)(0, KU.L)(this.cues), this.cues.data.push({
+          id: te.CuePoint,
           data: [{
-            id: wM.CueTime,
-            data: Math.max(0, TO)
-          }, ...SO.map((DO => ({
-            id: wM.CueTrackPositions,
+            id: te.CueTime,
+            data: Math.max(0, nU)
+          }, ...FU.map((jU => ({
+            id: te.CueTrackPositions,
             data: [{
-              id: wM.CueTrack,
-              data: DO.track.id
+              id: te.CueTrack,
+              data: jU.track.id
             }, {
-              id: wM.CueClusterPosition,
-              data: OO
+              id: te.CueClusterPosition,
+              data: UU
             }]
           })))]
         })
       }
-      async onTrackClose(OO) {
-        const DO = await this.mutex.acquire(),
-          MO = this.trackDatas.find((DO => DO.track === OO));
-        MO && (MO.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), DO()
+      async onTrackClose(UU) {
+        const jU = await this.mutex.acquire(),
+          eU = this.trackDatas.find((jU => jU.track === UU));
+        eU && (eU.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), jU()
       }
       async finalize() {
-        const OO = await this.mutex.acquire();
+        const UU = await this.mutex.acquire();
         this.allTracksKnown.resolve();
-        for (const DO of this.trackDatas) DO.closed = !0;
-        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, uO.Q)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
-          const OO = this.writer.getPos() - this.segmentDataOffset;
-          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(OO, 6);
-          const DO = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
-          this.segmentDuration.data = new xM(DO), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, uO.Q)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        for (const jU of this.trackDatas) jU.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, KU.L)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const UU = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(UU, 6);
+          const jU = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new ae(jU), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, KU.L)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
         }
-        OO()
+        UU()
       }
     }
-    const jM = new Uint32Array(256);
-    for (let rM = 0; rM < 256; rM++) {
-      let OO = rM << 24;
-      for (let DO = 0; DO < 8; DO++) OO = 2147483648 & OO ? OO << 1 ^ 79764919 : OO << 1;
-      jM[rM] = OO >>> 0 & 4294967295
+    const Xe = new Uint32Array(256);
+    for (let ie = 0; ie < 256; ie++) {
+      let UU = ie << 24;
+      for (let jU = 0; jU < 8; jU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
+      Xe[ie] = UU >>> 0 & 4294967295
     }
     new Uint8Array([9, 240]), new Uint8Array([70, 1]);
-    const eM = new Uint32Array(256);
-    for (let rM = 0; rM < 256; rM++) {
-      let OO = rM << 24;
-      for (let DO = 0; DO < 8; DO++) OO = 2147483648 & OO ? OO << 1 ^ 79764919 : OO << 1;
-      eM[rM] = OO >>> 0 & 4294967295
+    const oe = new Uint32Array(256);
+    for (let ie = 0; ie < 256; ie++) {
+      let UU = ie << 24;
+      for (let jU = 0; jU < 8; jU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
+      oe[ie] = UU >>> 0 & 4294967295
     }
-    const yM = OO => {
-        let DO = 4294967295;
-        for (let MO = 0; MO < OO.length; MO++) {
-          const TO = OO[MO];
-          DO = (DO << 8 ^ eM[DO >>> 24 ^ TO]) >>> 0
+    const Ee = UU => {
+        let jU = 4294967295;
+        for (let eU = 0; eU < UU.length; eU++) {
+          const nU = UU[eU];
+          jU = (jU << 8 ^ oe[jU >>> 24 ^ nU]) >>> 0
         }
-        return DO
+        return jU
       },
-      iM = new Uint8Array(16);
+      Be = new Uint8Array(16);
     {
-      const OO = (0, uO.Ad)(iM);
-      iM[0] = 0, OO.setUint16(1, 45069, !1), OO.setUint16(3, 1, !1), iM[5] = 193, iM[6] = 0, iM[7] = 0, OO.setUint16(8, 1, !1), OO.setUint16(10, 61440, !1), OO.setUint32(12, yM(iM.subarray(0, 12)), !1)
+      const UU = (0, KU.ld)(Be);
+      Be[0] = 0, UU.setUint16(1, 45069, !1), UU.setUint16(3, 1, !1), Be[5] = 193, Be[6] = 0, Be[7] = 0, UU.setUint16(8, 1, !1), UU.setUint16(10, 61440, !1), UU.setUint32(12, Ee(Be.subarray(0, 12)), !1)
     }
-    var YM;
-    MO(42692);
-    ! function(OO) {
-      OO[OO.PCM = 1] = "PCM", OO[OO.IEEE_FLOAT = 3] = "IEEE_FLOAT", OO[OO.ALAW = 6] = "ALAW", OO[OO.MULAW = 7] = "MULAW", OO[OO.EXTENSIBLE = 65534] = "EXTENSIBLE"
-    }(YM || (YM = {}));
-    MO(42701), MO(42705), MO(42608);
-    class WM {
+    var Ze;
+    eU(43042);
+    ! function(UU) {
+      UU[UU.PCM = 1] = "PCM", UU[UU.IEEE_FLOAT = 3] = "IEEE_FLOAT", UU[UU.ALAW = 6] = "ALAW", UU[UU.MULAW = 7] = "MULAW", UU[UU.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(Ze || (Ze = {}));
+    eU(43049), eU(43060), eU(42954);
+    class re {
       get supportsVideoRotationMetadata() {
         return this.supportsVideoTransformationMetadata
       }
       getSupportedVideoCodecs() {
-        return this.getSupportedCodecs().filter((OO => SO.o.includes(OO)))
+        return this.getSupportedCodecs().filter((UU => FU.v.includes(UU)))
       }
       getSupportedAudioCodecs() {
-        return this.getSupportedCodecs().filter((OO => SO.b.includes(OO)))
+        return this.getSupportedCodecs().filter((UU => FU.e.includes(UU)))
       }
       getSupportedSubtitleCodecs() {
-        return this.getSupportedCodecs().filter((OO => SO.n.includes(OO)))
+        return this.getSupportedCodecs().filter((UU => FU.s.includes(UU)))
       }
-      _codecUnsupportedHint(OO) {
+      _codecUnsupportedHint(UU) {
         return ""
       }
       _isFragmentedIsobmff() {
         return !1
       }
     }
-    class fM extends WM {
+    class Ye extends re {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (void 0 !== OO.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(OO.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
-        if (void 0 !== OO.minimumFragmentDuration && (!(0, uO._b)(OO.minimumFragmentDuration) || OO.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
-        if (void 0 !== OO.onFtyp && "function" !== typeof OO.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
-        if (void 0 !== OO.onMoov && "function" !== typeof OO.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
-        if (void 0 !== OO.onMdat && "function" !== typeof OO.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
-        if (void 0 !== OO.onMoof && "function" !== typeof OO.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
-        if (void 0 !== OO.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(OO.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
-        super(), this._options = OO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(UU.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== UU.minimumFragmentDuration && (!(0, KU.Nb)(UU.minimumFragmentDuration) || UU.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== UU.onFtyp && "function" !== typeof UU.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== UU.onMoov && "function" !== typeof UU.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== UU.onMdat && "function" !== typeof UU.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== UU.onMoof && "function" !== typeof UU.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== UU.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(UU.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = UU
       }
       getSupportedTrackCounts() {
-        const OO = 2 ** 32 - 1;
+        const UU = 2 ** 32 - 1;
         return {
           video: {
             min: 0,
-            max: OO
+            max: UU
           },
           audio: {
             min: 0,
-            max: OO
+            max: UU
           },
           subtitle: {
             min: 0,
-            max: OO
+            max: UU
           },
           total: {
             min: 0,
-            max: OO
+            max: UU
           }
         }
       }
@@ -6183,16 +6183,16 @@ export const modules = {
       get negativeTimestampSupport() {
         return "full"
       }
-      _createMuxer(OO) {
-        return new EM(OO, this)
+      _createMuxer(UU) {
+        return new Je(UU, this)
       }
       _isFragmentedIsobmff() {
         return "fragmented" === this._options.fastStart
       }
     }
-    class NM extends fM {
-      constructor(OO) {
-        super(OO)
+    class Ie extends Ye {
+      constructor(UU) {
+        super(UU)
       }
       get _name() {
         return "MP4"
@@ -6204,15 +6204,15 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...SO.o, ...SO.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...SO.n]
+        return [...FU.v, ...FU.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...FU.s]
       }
-      _codecUnsupportedHint(OO) {
-        return (new dM).getSupportedCodecs().includes(OO) ? " Switching to MOV will grant support for this codec." : ""
+      _codecUnsupportedHint(UU) {
+        return (new he).getSupportedCodecs().includes(UU) ? " Switching to MOV will grant support for this codec." : ""
       }
     }
-    class lM extends fM {
-      constructor(OO) {
-        super(OO)
+    class Ge extends Ye {
+      constructor(UU) {
+        super(UU)
       }
       get _name() {
         return "CMAF"
@@ -6224,12 +6224,12 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...SO.o, ...SO.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...SO.n]
+        return [...FU.v, ...FU.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...FU.s]
       }
     }
-    class dM extends fM {
-      constructor(OO) {
-        super(OO)
+    class he extends Ye {
+      constructor(UU) {
+        super(UU)
       }
       get _name() {
         return "MOV"
@@ -6241,47 +6241,47 @@ export const modules = {
         return "video/quicktime"
       }
       getSupportedCodecs() {
-        return [...SO.o, ...SO.b]
+        return [...FU.v, ...FU.e]
       }
-      _codecUnsupportedHint(OO) {
-        return (new NM).getSupportedCodecs().includes(OO) ? " Switching to MP4 will grant support for this codec." : ""
+      _codecUnsupportedHint(UU) {
+        return (new Ie).getSupportedCodecs().includes(UU) ? " Switching to MP4 will grant support for this codec." : ""
       }
     }
-    class qM extends WM {
+    class Ve extends re {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (void 0 !== OO.appendOnly && "boolean" !== typeof OO.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
-        if (void 0 !== OO.minimumClusterDuration && (!(0, uO._b)(OO.minimumClusterDuration) || OO.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
-        if (void 0 !== OO.onEbmlHeader && "function" !== typeof OO.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
-        if (void 0 !== OO.onSegmentHeader && "function" !== typeof OO.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
-        if (void 0 !== OO.onCluster && "function" !== typeof OO.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
-        super(), this._options = OO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.appendOnly && "boolean" !== typeof UU.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== UU.minimumClusterDuration && (!(0, KU.Nb)(UU.minimumClusterDuration) || UU.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== UU.onEbmlHeader && "function" !== typeof UU.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== UU.onSegmentHeader && "function" !== typeof UU.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== UU.onCluster && "function" !== typeof UU.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = UU
       }
-      _createMuxer(OO) {
-        return new RM(OO, this)
+      _createMuxer(UU) {
+        return new Ne(UU, this)
       }
       get _name() {
         return "Matroska"
       }
       getSupportedTrackCounts() {
-        const OO = 127;
+        const UU = 127;
         return {
           video: {
             min: 0,
-            max: OO
+            max: UU
           },
           audio: {
             min: 0,
-            max: OO
+            max: UU
           },
           subtitle: {
             min: 0,
-            max: OO
+            max: UU
           },
           total: {
             min: 0,
-            max: OO
+            max: UU
           }
         }
       }
@@ -6292,7 +6292,7 @@ export const modules = {
         return "video/x-matroska"
       }
       getSupportedCodecs() {
-        return [...SO.o, ...SO.f, ...SO.j.filter((OO => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(OO))), ...SO.n]
+        return [...FU.v, ...FU.i, ...FU.o.filter((UU => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(UU))), ...FU.s]
       }
       get supportsVideoTransformationMetadata() {
         return !1
@@ -6304,12 +6304,12 @@ export const modules = {
         return "prefer-non-negative"
       }
     }
-    class hM extends qM {
-      constructor(OO) {
-        super(OO)
+    class ye extends Ve {
+      constructor(UU) {
+        super(UU)
       }
       getSupportedCodecs() {
-        return [...SO.o.filter((OO => ["vp8", "vp9", "av1"].includes(OO))), ...SO.b.filter((OO => ["opus", "vorbis"].includes(OO))), ...SO.n]
+        return [...FU.v.filter((UU => ["vp8", "vp9", "av1"].includes(UU))), ...FU.e.filter((UU => ["opus", "vorbis"].includes(UU))), ...FU.s]
       }
       get _name() {
         return "WebM"
@@ -6320,28 +6320,28 @@ export const modules = {
       get mimeType() {
         return "video/webm"
       }
-      _codecUnsupportedHint(OO) {
-        return (new qM).getSupportedCodecs().includes(OO) ? " Switching to MKV will grant support for this codec." : ""
+      _codecUnsupportedHint(UU) {
+        return (new Ve).getSupportedCodecs().includes(UU) ? " Switching to MKV will grant support for this codec." : ""
       }
     }
   },
-  42608: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => wO
+  42954: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => tU
     });
-    var TO = MO(42614),
-      SO = MO(42622),
-      HO = MO(42629),
-      IO = MO(42705),
-      uO = MO(42684),
-      kO = MO(42681),
-      aO = MO(42657),
-      QO = MO(42692),
-      LO = MO(42651);
-    const gO = ["video", "audio", "subtitle"];
-    class zO {
-      constructor(OO, DO, MO, TO, SO) {
-        this.id = OO, this.output = DO, this.type = MO, this.source = TO, this.metadata = SO
+    var nU = eU(42958),
+      FU = eU(42964),
+      OU = eU(42970),
+      pU = eU(43060),
+      KU = eU(43027),
+      TU = eU(43023),
+      wU = eU(43003),
+      qU = eU(43042),
+      uU = eU(42987);
+    const AU = ["video", "audio", "subtitle"];
+    class lU {
+      constructor(UU, jU, eU, nU, FU) {
+        this.id = UU, this.output = jU, this.type = eU, this.source = nU, this.metadata = FU
       }
       isVideoTrack() {
         return "video" === this.type
@@ -6352,95 +6352,95 @@ export const modules = {
       isSubtitleTrack() {
         return "subtitle" === this.type
       }
-      canBePairedWith(OO) {
-        if (!(OO instanceof zO)) throw new TypeError("other must be an OutputTrack.");
-        if (this === OO) return !1;
-        const DO = (0, TO.xd)(this.metadata.group),
-          MO = (0, TO.xd)(OO.metadata.group);
-        for (const TO of DO) {
-          if (this.type !== OO.type && MO.some((OO => TO === OO))) return !0;
-          if (MO.some((OO => TO._pairedGroups.has(OO)))) return !0
+      canBePairedWith(UU) {
+        if (!(UU instanceof lU)) throw new TypeError("other must be an OutputTrack.");
+        if (this === UU) return !1;
+        const jU = (0, nU.hd)(this.metadata.group),
+          eU = (0, nU.hd)(UU.metadata.group);
+        for (const nU of jU) {
+          if (this.type !== UU.type && eU.some((UU => nU === UU))) return !0;
+          if (eU.some((UU => nU._pairedGroups.has(UU)))) return !0
         }
         return !1
       }
     }
-    class EO extends zO {
-      constructor(OO, DO, MO, TO) {
-        super(OO, DO, "video", MO, TO)
+    class JU extends lU {
+      constructor(UU, jU, eU, nU) {
+        super(UU, jU, "video", eU, nU)
       }
     }
-    class PO extends zO {
-      constructor(OO, DO, MO, TO) {
-        super(OO, DO, "audio", MO, TO)
+    class WU extends lU {
+      constructor(UU, jU, eU, nU) {
+        super(UU, jU, "audio", eU, nU)
       }
     }
-    class xO extends zO {
-      constructor(OO, DO, MO, TO) {
-        super(OO, DO, "subtitle", MO, TO)
+    class aU extends lU {
+      constructor(UU, jU, eU, nU) {
+        super(UU, jU, "subtitle", eU, nU)
       }
     }
-    class XO {
+    class zU {
       constructor() {
         this._pairedGroups = new Set
       }
-      pairWith(OO) {
-        if (!(OO instanceof XO)) throw new TypeError("other must be an OutputTrackGroup.");
-        if (this === OO) throw new TypeError("Cannot pair a group with itself.");
-        this._pairedGroups.add(OO), OO._pairedGroups.add(this)
+      pairWith(UU) {
+        if (!(UU instanceof zU)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === UU) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(UU), UU._pairedGroups.add(this)
       }
     }
-    const pO = OO => {
-      if (!OO || "object" !== typeof OO) throw new TypeError("metadata must be an object.");
-      if (void 0 !== OO.languageCode && !(0, TO.Qb)(OO.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
-      if (void 0 !== OO.name && "string" !== typeof OO.name) throw new TypeError("metadata.name, when provided, must be a string.");
-      if (void 0 !== OO.disposition && (0, SO.s)(OO.disposition), void 0 !== OO.maximumPacketCount && (!Number.isInteger(OO.maximumPacketCount) || OO.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
-      if (void 0 !== OO.bitrate && (!Number.isFinite(OO.bitrate) || OO.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
-      if (void 0 !== OO.averageBitrate && (!Number.isFinite(OO.averageBitrate) || OO.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
-      if (void 0 !== OO.group && !(OO.group instanceof XO) && (!Array.isArray(OO.group) || OO.group.some((OO => !(OO instanceof XO))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    const fU = UU => {
+      if (!UU || "object" !== typeof UU) throw new TypeError("metadata must be an object.");
+      if (void 0 !== UU.languageCode && !(0, nU.Fb)(UU.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== UU.name && "string" !== typeof UU.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== UU.disposition && (0, FU.t)(UU.disposition), void 0 !== UU.maximumPacketCount && (!Number.isInteger(UU.maximumPacketCount) || UU.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== UU.bitrate && (!Number.isFinite(UU.bitrate) || UU.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== UU.averageBitrate && (!Number.isFinite(UU.averageBitrate) || UU.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== UU.group && !(UU.group instanceof zU) && (!Array.isArray(UU.group) || UU.group.some((UU => !(UU instanceof zU))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
     };
-    class wO extends TO.m {
+    class tU extends nU.j {
       get target() {
-        const OO = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
-        if (this._rootTargetPromise) throw new TypeError(OO);
-        const DO = this._getRootTarget();
-        if ((0, TO.ac)(DO)) throw new TypeError(OO);
-        return DO
+        const UU = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(UU);
+        const jU = this._getRootTarget();
+        if ((0, nU.Ub)(jU)) throw new TypeError(UU);
+        return jU
       }
-      constructor(OO) {
-        if (super(), this.state = "pending", this.defaultTrackGroup = new XO, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new TO.d, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (!(OO.format instanceof HO.k)) throw new TypeError("options.format must be an OutputFormat.");
-        if (!(OO.target instanceof uO.n || OO.target instanceof uO.j)) throw new TypeError("options.target must be a Target or a PathedTarget.");
-        if (OO.target instanceof uO.n && this._rememberTarget(OO.target), void 0 !== OO.initTarget && !(OO.initTarget instanceof uO.n) && "function" !== typeof OO.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
-        if (void 0 !== OO.onFinalize && "function" !== typeof OO.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        this.format = OO.format, this.NL = OO.target, this._onFinalize = OO.onFinalize ?? null, this._initTarget = OO.initTarget ?? null, this._initTarget instanceof uO.n && this._rememberTarget(this._initTarget), this._muxer = OO.format._createMuxer(this)
+      constructor(UU) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new zU, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new nU.b, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (!(UU.format instanceof OU.j)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(UU.target instanceof KU.i || UU.target instanceof KU.f)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (UU.target instanceof KU.i && this._rememberTarget(UU.target), void 0 !== UU.initTarget && !(UU.initTarget instanceof KU.i) && "function" !== typeof UU.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = UU.format, this.iu = UU.target, this._onFinalize = UU.onFinalize ?? null, this._initTarget = UU.initTarget ?? null, this._initTarget instanceof KU.i && this._rememberTarget(this._initTarget), this._muxer = UU.format._createMuxer(this)
       }
-      _getTargetValidated(OO) {
-        (0, TO.Q)(this.NL instanceof uO.j);
-        const DO = this.NL.getTarget(OO),
-          MO = OO => {
-            if (!(OO instanceof uO.n)) throw new TypeError("getTarget must return a Target.");
-            return OO
+      _getTargetValidated(UU) {
+        (0, nU.L)(this.iu instanceof KU.f);
+        const jU = this.iu.getTarget(UU),
+          eU = UU => {
+            if (!(UU instanceof KU.i)) throw new TypeError("getTarget must return a Target.");
+            return UU
           };
-        return (0, TO.ac)(DO) ? DO.then(MO) : MO(DO)
+        return (0, nU.Ub)(jU) ? jU.then(eU) : eU(jU)
       }
-      async _getTarget(OO) {
-        (0, TO.Q)(this.NL instanceof uO.j);
-        const DO = await this._getTargetValidated(OO);
+      async _getTarget(UU) {
+        (0, nU.L)(this.iu instanceof KU.f);
+        const jU = await this._getTargetValidated(UU);
         return this._emit("target", {
-          target: DO,
-          request: OO,
-          isRoot: OO.isRoot
-        }), "canceled" === this.state ? await DO._close() : this._rememberTarget(DO), DO
+          target: jU,
+          request: UU,
+          isRoot: UU.isRoot
+        }), "canceled" === this.state ? await jU._close() : this._rememberTarget(jU), jU
       }
-      _rememberTarget(OO) {
-        this._unfinalizedTargets.add(OO), OO.on("finalized", (() => this._unfinalizedTargets.delete(OO)), {
+      _rememberTarget(UU) {
+        this._unfinalizedTargets.add(UU), UU.on("finalized", (() => this._unfinalizedTargets.delete(UU)), {
           once: !0
         })
       }
       async _getInitTarget() {
-        if ((0, TO.Q)(null !== this._initTarget), this._initTarget instanceof uO.n) return this._initTarget;
-        const OO = await this._initTarget();
-        return "canceled" === this.state ? await OO._close() : this._rememberTarget(OO), OO
+        if ((0, nU.L)(null !== this._initTarget), this._initTarget instanceof KU.i) return this._initTarget;
+        const UU = await this._initTarget();
+        return "canceled" === this.state ? await UU._close() : this._rememberTarget(UU), UU
       }
       _hasInitTarget() {
         return null !== this._initTarget
@@ -6448,129 +6448,129 @@ export const modules = {
       _getRootTarget() {
         if (this._rootTarget) return this._rootTarget;
         if (this._rootTargetPromise) return this._rootTargetPromise;
-        if (this.NL instanceof uO.n) return this._emit("target", {
-          target: this.NL,
+        if (this.iu instanceof KU.i) return this._emit("target", {
+          target: this.iu,
           request: null,
           isRoot: !0
-        }), this._rootTarget = this.NL, this.NL;
-        const OO = {
-            path: this.NL.rootPath,
+        }), this._rootTarget = this.iu, this.iu;
+        const UU = {
+            path: this.iu.rootPath,
             isRoot: !0,
             mimeType: this.format.mimeType
           },
-          DO = this._getTargetValidated(OO),
-          MO = DO => ("canceled" === this.state ? DO._close() : this._rememberTarget(DO), this._emit("target", {
-            target: DO,
-            request: OO,
+          jU = this._getTargetValidated(UU),
+          eU = jU => ("canceled" === this.state ? jU._close() : this._rememberTarget(jU), this._emit("target", {
+            target: jU,
+            request: UU,
             isRoot: !0
-          }), this._rootTarget = DO, DO);
-        return (0, TO.ac)(DO) ? this._rootTargetPromise = DO.then(MO) : MO(DO)
+          }), this._rootTarget = jU, jU);
+        return (0, nU.Ub)(jU) ? this._rootTargetPromise = jU.then(eU) : eU(jU)
       }
-      _getRootWriter(OO) {
+      _getRootWriter(UU) {
         return this._rootWriterPromise ??= (async () => {
-          const DO = await this._getRootTarget(),
-            MO = new kO.c(DO, "boolean" === typeof OO ? OO : OO(DO));
-          return MO.start(), MO
+          const jU = await this._getRootTarget(),
+            eU = new TU.c(jU, "boolean" === typeof UU ? UU : UU(jU));
+          return eU.start(), eU
         })()
       }
-      addVideoTrack(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(OO instanceof IO.p)) throw new TypeError("source must be a VideoSource.");
-        if (pO(DO), void 0 !== DO.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError(`Invalid video rotation: ${DO.rotation}. Has to be 0, 90, 180 or 270.`);
-        if (void 0 !== DO.flip && "boolean" !== typeof DO.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
-        if (void 0 !== DO.transformationMatrix && (!Array.isArray(DO.transformationMatrix) || 9 !== DO.transformationMatrix.length || !DO.transformationMatrix.every((OO => Number.isFinite(OO))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
-        if (void 0 !== DO.frameRate && (!Number.isFinite(DO.frameRate) || DO.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${DO.frameRate}. Must be a positive number.`);
-        if (void 0 !== DO.hasOnlyKeyPackets && "boolean" !== typeof DO.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
-        if (void 0 !== DO.canBeTransparent && "boolean" !== typeof DO.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
-        if (void 0 !== DO.decoderConfig && (0, LO.T)({
-            decoderConfig: DO.decoderConfig
-          }, OO._codec), void 0 !== DO.primingPacket) {
-          if (!(DO.primingPacket instanceof QO.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === DO.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addVideoTrack(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof pU.k)) throw new TypeError("source must be a VideoSource.");
+        if (fU(jU), void 0 !== jU.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError(`Invalid video rotation: ${jU.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== jU.flip && "boolean" !== typeof jU.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== jU.transformationMatrix && (!Array.isArray(jU.transformationMatrix) || 9 !== jU.transformationMatrix.length || !jU.transformationMatrix.every((UU => Number.isFinite(UU))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== jU.frameRate && (!Number.isFinite(jU.frameRate) || jU.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${jU.frameRate}. Must be a positive number.`);
+        if (void 0 !== jU.hasOnlyKeyPackets && "boolean" !== typeof jU.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== jU.canBeTransparent && "boolean" !== typeof jU.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== jU.decoderConfig && (0, uU.Y)({
+            decoderConfig: jU.decoderConfig
+          }, UU._codec), void 0 !== jU.primingPacket) {
+          if (!(jU.primingPacket instanceof qU.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === jU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const MO = {
-          ...DO
+        const eU = {
+          ...jU
         };
-        return MO.group ??= this.defaultTrackGroup, this._addTrack(new EO(this.tracks.length + 1, this, OO, MO))
+        return eU.group ??= this.defaultTrackGroup, this._addTrack(new JU(this.tracks.length + 1, this, UU, eU))
       }
-      addAudioTrack(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(OO instanceof IO.b)) throw new TypeError("source must be an AudioSource.");
-        if (pO(DO), void 0 !== DO.decoderConfig && (0, LO.O)({
-            decoderConfig: DO.decoderConfig
-          }, OO._codec), void 0 !== DO.primingPacket) {
-          if (!(DO.primingPacket instanceof QO.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === DO.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addAudioTrack(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof pU.b)) throw new TypeError("source must be an AudioSource.");
+        if (fU(jU), void 0 !== jU.decoderConfig && (0, uU.S)({
+            decoderConfig: jU.decoderConfig
+          }, UU._codec), void 0 !== jU.primingPacket) {
+          if (!(jU.primingPacket instanceof qU.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === jU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const MO = {
-          ...DO
+        const eU = {
+          ...jU
         };
-        return MO.group ??= this.defaultTrackGroup, this._addTrack(new PO(this.tracks.length + 1, this, OO, MO))
+        return eU.group ??= this.defaultTrackGroup, this._addTrack(new WU(this.tracks.length + 1, this, UU, eU))
       }
-      addSubtitleTrack(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(OO instanceof IO.n)) throw new TypeError("source must be a SubtitleSource.");
-        pO(DO);
-        const MO = {
-          ...DO
+      addSubtitleTrack(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof pU.i)) throw new TypeError("source must be a SubtitleSource.");
+        fU(jU);
+        const eU = {
+          ...jU
         };
-        return MO.group ??= this.defaultTrackGroup, this._addTrack(new xO(this.tracks.length + 1, this, OO, MO))
+        return eU.group ??= this.defaultTrackGroup, this._addTrack(new aU(this.tracks.length + 1, this, UU, eU))
       }
-      setMetadataTags(OO) {
-        if ((0, SO.q)(OO), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
-        this._metadataTags = OO
+      setMetadataTags(UU) {
+        if ((0, FU.r)(UU), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = UU
       }
-      _addTrack(OO) {
+      _addTrack(UU) {
         if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
-        if (OO.source._connectedTrack) throw new Error("Source is already used for a track.");
-        const DO = this.format.getSupportedTrackCounts(),
-          MO = this.tracks.reduce(((DO, MO) => DO + (MO.type === OO.type ? 1 : 0)), 0),
-          TO = DO[OO.type].max;
-        if (MO === TO) throw new Error(0 === TO ? `${this.format._name} does not support ${OO.type} tracks.` : `${this.format._name} does not support more than ${TO} ${OO.type} track` + (1 === TO ? "" : "s") + ".");
-        const SO = DO.total.max;
-        if (this.tracks.length === SO) throw new Error(`${this.format._name} does not support more than ${SO} tracks` + (1 === SO ? "" : "s") + " in total.");
-        if (OO.isVideoTrack()) {
-          const DO = this.format.getSupportedVideoCodecs();
-          if (0 === DO.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(OO.source._codec));
-          if (!DO.includes(OO.source._codec)) throw new Error(`Codec '${OO.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${DO.map((OO=>`'${OO}'`)).join(", ")}.` + this.format._codecUnsupportedHint(OO.source._codec))
-        } else if (OO.isAudioTrack()) {
-          const DO = this.format.getSupportedAudioCodecs();
-          if (0 === DO.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(OO.source._codec));
-          if (!DO.includes(OO.source._codec)) throw new Error(`Codec '${OO.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${DO.map((OO=>`'${OO}'`)).join(", ")}.` + this.format._codecUnsupportedHint(OO.source._codec))
-        } else if (OO.isSubtitleTrack()) {
-          const DO = this.format.getSupportedSubtitleCodecs();
-          if (0 === DO.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(OO.source._codec));
-          if (!DO.includes(OO.source._codec)) throw new Error(`Codec '${OO.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${DO.map((OO=>`'${OO}'`)).join(", ")}.` + this.format._codecUnsupportedHint(OO.source._codec))
+        if (UU.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const jU = this.format.getSupportedTrackCounts(),
+          eU = this.tracks.reduce(((jU, eU) => jU + (eU.type === UU.type ? 1 : 0)), 0),
+          nU = jU[UU.type].max;
+        if (eU === nU) throw new Error(0 === nU ? `${this.format._name} does not support ${UU.type} tracks.` : `${this.format._name} does not support more than ${nU} ${UU.type} track` + (1 === nU ? "" : "s") + ".");
+        const FU = jU.total.max;
+        if (this.tracks.length === FU) throw new Error(`${this.format._name} does not support more than ${FU} tracks` + (1 === FU ? "" : "s") + " in total.");
+        if (UU.isVideoTrack()) {
+          const jU = this.format.getSupportedVideoCodecs();
+          if (0 === jU.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!jU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${jU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        } else if (UU.isAudioTrack()) {
+          const jU = this.format.getSupportedAudioCodecs();
+          if (0 === jU.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!jU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${jU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        } else if (UU.isSubtitleTrack()) {
+          const jU = this.format.getSupportedSubtitleCodecs();
+          if (0 === jU.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!jU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${jU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
         }
-        return this.tracks.push(OO), OO.source._connectedTrack = OO, OO
+        return this.tracks.push(UU), UU.source._connectedTrack = UU, UU
       }
       hasEnoughTracks() {
-        const OO = this.format.getSupportedTrackCounts();
-        for (const MO of gO) {
-          if (this.tracks.reduce(((OO, DO) => OO + (DO.type === MO ? 1 : 0)), 0) < OO[MO].min) return !1
+        const UU = this.format.getSupportedTrackCounts();
+        for (const eU of AU) {
+          if (this.tracks.reduce(((UU, jU) => UU + (jU.type === eU ? 1 : 0)), 0) < UU[eU].min) return !1
         }
-        const DO = OO.total.min;
-        return !(this.tracks.length < DO)
+        const jU = UU.total.min;
+        return !(this.tracks.length < jU)
       }
       async start() {
-        const OO = this.format.getSupportedTrackCounts();
-        for (const MO of gO) {
-          const DO = this.tracks.reduce(((OO, DO) => OO + (DO.type === MO ? 1 : 0)), 0),
-            TO = OO[MO].min;
-          if (DO < TO) throw new Error(TO === OO[MO].max ? `${this.format._name} requires exactly ${TO} ${MO} track${1===TO?"":"s"}.` : `${this.format._name} requires at least ${TO} ${MO} track${1===TO?"":"s"}.`)
+        const UU = this.format.getSupportedTrackCounts();
+        for (const eU of AU) {
+          const jU = this.tracks.reduce(((UU, jU) => UU + (jU.type === eU ? 1 : 0)), 0),
+            nU = UU[eU].min;
+          if (jU < nU) throw new Error(nU === UU[eU].max ? `${this.format._name} requires exactly ${nU} ${eU} track${1===nU?"":"s"}.` : `${this.format._name} requires at least ${nU} ${eU} track${1===nU?"":"s"}.`)
         }
-        const DO = OO.total.min;
-        if (this.tracks.length < DO) throw new Error(DO === OO.total.max ? `${this.format._name} requires exactly ${DO} track` + (1 === DO ? "" : "s") + "." : `${this.format._name} requires at least ${DO} track` + (1 === DO ? "" : "s") + ".");
+        const jU = UU.total.min;
+        if (this.tracks.length < jU) throw new Error(jU === UU.total.max ? `${this.format._name} requires exactly ${jU} track` + (1 === jU ? "" : "s") + "." : `${this.format._name} requires at least ${jU} track` + (1 === jU ? "" : "s") + ".");
         if ("canceled" === this.state) throw new Error("Output has been canceled.");
-        return this._startPromise ? (aO.d._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+        return this._startPromise ? (wU.b._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
           this.state = "started";
-          const OO = this._mutex.acquire();
+          const UU = this._mutex.acquire();
           try {
             await this._muxer.start();
-            const OO = this.tracks.map((OO => OO.source._start()));
-            await Promise.all(OO)
+            const UU = this.tracks.map((UU => UU.source._start()));
+            await Promise.all(UU)
           } finally {
-            (await OO)()
+            (await UU)()
           }
         })()
       }
@@ -6580,69 +6580,69 @@ export const modules = {
       async cancel() {
         return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
           this.state = "canceled";
-          const OO = await this._mutex.acquire();
+          const UU = await this._mutex.acquire();
           try {
-            const OO = this.tracks.map((OO => OO.source._flushOrWaitForOngoingClose(!0)));
-            await Promise.all(OO), await Promise.all([...this._unfinalizedTargets].map((OO => OO._close()))), this._unfinalizedTargets.clear()
+            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(UU), await Promise.all([...this._unfinalizedTargets].map((UU => UU._close()))), this._unfinalizedTargets.clear()
           } finally {
-            OO()
+            UU()
           }
-        })() : void("finalized" === this.state && aO.d._warn("Output has already been finalized."))
+        })() : void("finalized" === this.state && wU.b._warn("Output has already been finalized."))
       }
       async finalize() {
         if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
         if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
-        return this._finalizePromise ? (aO.d._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+        return this._finalizePromise ? (wU.b._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
           this.state = "finalizing";
-          const OO = await this._mutex.acquire();
+          const UU = await this._mutex.acquire();
           try {
-            const OO = this.tracks.map((OO => OO.source._flushOrWaitForOngoingClose(!1)));
-            if (await Promise.all(OO), await this._muxer.finalize(), this._rootWriterPromise) {
-              const OO = await this._rootWriterPromise;
-              OO.finalized || (await OO.flush(), await OO.finalize())
+            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(UU), await this._muxer.finalize(), this._rootWriterPromise) {
+              const UU = await this._rootWriterPromise;
+              UU.finalized || (await UU.flush(), await UU.finalize())
             }
             this._onFinalize && await this._onFinalize(), this.state = "finalized"
-          } catch (DO) {
-            throw this.state = "canceled", DO
+          } catch (jU) {
+            throw this.state = "canceled", jU
           } finally {
-            await Promise.all([...this._unfinalizedTargets].map((OO => OO._close().catch((() => {}))))), this._unfinalizedTargets.clear(), OO()
+            await Promise.all([...this._unfinalizedTargets].map((UU => UU._close().catch((() => {}))))), this._unfinalizedTargets.clear(), UU()
           }
         })()
       }
     }
   },
-  42692: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => SO
+  43042: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      h: () => FU
     });
-    var TO = MO(42614);
-    const SO = new Uint8Array(0);
-    class HO {
-      constructor(OO, DO, MO, TO) {
-        let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          IO = arguments.length > 5 ? arguments[5] : void 0,
-          uO = arguments.length > 6 ? arguments[6] : void 0;
-        if (this.data = OO, this.type = DO, this.timestamp = MO, this.duration = TO, this.sequenceNumber = HO, OO === SO && void 0 === IO) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
-        if (void 0 === IO && (IO = OO.byteLength), !(OO instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("key" !== DO && "delta" !== DO) throw new TypeError('type must be either "key" or "delta".');
-        if (!Number.isFinite(MO)) throw new TypeError("timestamp must be a number.");
-        if (!Number.isFinite(TO) || TO < 0) throw new TypeError("duration must be a non-negative number.");
-        if (!Number.isFinite(HO)) throw new TypeError("sequenceNumber must be a number.");
-        if (!Number.isInteger(IO) || IO < 0) throw new TypeError("byteLength must be a non-negative integer.");
-        if (void 0 !== uO && ("object" !== typeof uO || !uO)) throw new TypeError("sideData, when provided, must be an object.");
-        if (void 0 !== uO?.alpha && !(uO.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
-        if (void 0 !== uO?.alphaByteLength && (!Number.isInteger(uO.alphaByteLength) || uO.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
-        this.byteLength = IO, this.sideData = uO ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+    var nU = eU(42958);
+    const FU = new Uint8Array(0);
+    class OU {
+      constructor(UU, jU, eU, nU) {
+        let OU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          pU = arguments.length > 5 ? arguments[5] : void 0,
+          KU = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = UU, this.type = jU, this.timestamp = eU, this.duration = nU, this.sequenceNumber = OU, UU === FU && void 0 === pU) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === pU && (pU = UU.byteLength), !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== jU && "delta" !== jU) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(eU)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(nU) || nU < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(OU)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(pU) || pU < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== KU && ("object" !== typeof KU || !KU)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== KU?.alpha && !(KU.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== KU?.alphaByteLength && (!Number.isInteger(KU.alphaByteLength) || KU.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = pU, this.sideData = KU ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
       }
       get isMetadataOnly() {
-        return this.data === SO
+        return this.data === FU
       }
       get microsecondTimestamp() {
-        return Math.trunc(TO.y * this.timestamp)
+        return Math.trunc(nU.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(TO.y * this.duration)
+        return Math.trunc(nU.u * this.duration)
       }
       toEncodedVideoChunk() {
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
@@ -6655,13 +6655,13 @@ export const modules = {
         })
       }
       alphaToEncodedVideoChunk() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
         if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
         if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
         return new EncodedVideoChunk({
           data: this.sideData.alpha,
-          type: OO,
+          type: UU,
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration
         })
@@ -6676,104 +6676,104 @@ export const modules = {
           duration: this.microsecondDuration
         })
       }
-      static fromEncodedChunk(OO, DO) {
-        if (!(OO instanceof EncodedVideoChunk || OO instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
-        const MO = new Uint8Array(OO.byteLength);
-        return OO.copyTo(MO), new HO(MO, OO.type, OO.timestamp / 1e6, (OO.duration ?? 0) / 1e6, void 0, void 0, DO)
+      static fromEncodedChunk(UU, jU) {
+        if (!(UU instanceof EncodedVideoChunk || UU instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const eU = new Uint8Array(UU.byteLength);
+        return UU.copyTo(eU), new OU(eU, UU.type, UU.timestamp / 1e6, (UU.duration ?? 0) / 1e6, void 0, void 0, jU)
       }
-      clone(OO) {
-        if (void 0 !== OO && ("object" !== typeof OO || null === OO)) throw new TypeError("options, when provided, must be an object.");
-        if (void 0 !== OO?.data && !(OO.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
-        if (void 0 !== OO?.type && "key" !== OO.type && "delta" !== OO.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
-        if (void 0 !== OO?.timestamp && !Number.isFinite(OO.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
-        if (void 0 !== OO?.duration && !Number.isFinite(OO.duration)) throw new TypeError("options.duration, when provided, must be a number.");
-        if (void 0 !== OO?.sequenceNumber && !Number.isFinite(OO.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
-        if (void 0 !== OO?.sideData && ("object" !== typeof OO.sideData || null === OO.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
-        return new HO(OO?.data ?? this.data, OO?.type ?? this.type, OO?.timestamp ?? this.timestamp, OO?.duration ?? this.duration, OO?.sequenceNumber ?? this.sequenceNumber, this.byteLength, OO?.sideData ?? this.sideData)
+      clone(UU) {
+        if (void 0 !== UU && ("object" !== typeof UU || null === UU)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== UU?.data && !(UU.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== UU?.type && "key" !== UU.type && "delta" !== UU.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== UU?.timestamp && !Number.isFinite(UU.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== UU?.duration && !Number.isFinite(UU.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== UU?.sequenceNumber && !Number.isFinite(UU.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== UU?.sideData && ("object" !== typeof UU.sideData || null === UU.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new OU(UU?.data ?? this.data, UU?.type ?? this.type, UU?.timestamp ?? this.timestamp, UU?.duration ?? this.duration, UU?.sequenceNumber ?? this.sequenceNumber, this.byteLength, UU?.sideData ?? this.sideData)
       }
     }
   },
-  42703: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => YO,
-      f: () => zO,
-      i: () => rO,
-      l: () => qO,
-      m: () => ZO
+  43054: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => ZU,
+      d: () => lU,
+      g: () => iU,
+      j: () => VU,
+      n: () => DU
     });
-    var TO = MO(42614),
-      SO = MO(42657),
-      HO = function(OO, DO, MO) {
-        if (null !== DO && void 0 !== DO) {
-          if ("object" !== typeof DO && "function" !== typeof DO) throw new TypeError("Object expected.");
-          var TO, SO;
-          if (MO) {
+    var nU = eU(42958),
+      FU = eU(43003),
+      OU = function(UU, jU, eU) {
+        if (null !== jU && void 0 !== jU) {
+          if ("object" !== typeof jU && "function" !== typeof jU) throw new TypeError("Object expected.");
+          var nU, FU;
+          if (eU) {
             if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-            TO = DO[Symbol.asyncDispose]
+            nU = jU[Symbol.asyncDispose]
           }
-          if (void 0 === TO) {
+          if (void 0 === nU) {
             if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-            TO = DO[Symbol.dispose], MO && (SO = TO)
+            nU = jU[Symbol.dispose], eU && (FU = nU)
           }
-          if ("function" !== typeof TO) throw new TypeError("Object not disposable.");
-          SO && (TO = function() {
+          if ("function" !== typeof nU) throw new TypeError("Object not disposable.");
+          FU && (nU = function() {
             try {
-              SO.call(this)
-            } catch (OO) {
-              return Promise.reject(OO)
+              FU.call(this)
+            } catch (UU) {
+              return Promise.reject(UU)
             }
-          }), OO.stack.push({
-            value: DO,
-            dispose: TO,
-            async: MO
+          }), UU.stack.push({
+            value: jU,
+            dispose: nU,
+            async: eU
           })
-        } else MO && OO.stack.push({
+        } else eU && UU.stack.push({
           async: !0
         });
-        return DO
+        return jU
       },
-      IO = function(OO) {
-        return function(DO) {
-          function MO(MO) {
-            DO.error = DO.hasError ? new OO(MO, DO.error, "An error was suppressed during disposal.") : MO, DO.hasError = !0
+      pU = function(UU) {
+        return function(jU) {
+          function eU(eU) {
+            jU.error = jU.hasError ? new UU(eU, jU.error, "An error was suppressed during disposal.") : eU, jU.hasError = !0
           }
-          var TO, SO = 0;
-          return function OO() {
-            for (; TO = DO.stack.pop();) try {
-              if (!TO.async && 1 === SO) return SO = 0, DO.stack.push(TO), Promise.resolve().then(OO);
-              if (TO.dispose) {
-                var HO = TO.dispose.call(TO.value);
-                if (TO.async) return SO |= 2, Promise.resolve(HO).then(OO, (function(DO) {
-                  return MO(DO), OO()
+          var nU, FU = 0;
+          return function UU() {
+            for (; nU = jU.stack.pop();) try {
+              if (!nU.async && 1 === FU) return FU = 0, jU.stack.push(nU), Promise.resolve().then(UU);
+              if (nU.dispose) {
+                var OU = nU.dispose.call(nU.value);
+                if (nU.async) return FU |= 2, Promise.resolve(OU).then(UU, (function(jU) {
+                  return eU(jU), UU()
                 }))
-              } else SO |= 1
-            } catch (IO) {
-              MO(IO)
+              } else FU |= 1
+            } catch (pU) {
+              eU(pU)
             }
-            if (1 === SO) return DO.hasError ? Promise.reject(DO.error) : Promise.resolve();
-            if (DO.hasError) throw DO.error
+            if (1 === FU) return jU.hasError ? Promise.reject(jU.error) : Promise.resolve();
+            if (jU.hasError) throw jU.error
           }()
         }
-      }("function" === typeof SuppressedError ? SuppressedError : function(OO, DO, MO) {
-        var TO = new Error(MO);
-        return TO.name = "SuppressedError", TO.error = OO, TO.suppressed = DO, TO
+      }("function" === typeof SuppressedError ? SuppressedError : function(UU, jU, eU) {
+        var nU = new Error(eU);
+        return nU.name = "SuppressedError", nU.error = UU, nU.suppressed = jU, nU
       });
-    (0, TO.Gc)();
-    let uO = -1 / 0,
-      kO = -1 / 0,
-      aO = null;
-    "undefined" !== typeof FinalizationRegistry && (aO = new FinalizationRegistry((OO => {
-      const DO = performance.now();
-      "video" === OO.type ? (DO - uO >= 1e3 && (SO.d._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), uO = DO), "undefined" !== typeof VideoFrame && OO.data instanceof VideoFrame && OO.data.close()) : (DO - kO >= 1e3 && (SO.d._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), kO = DO), "undefined" !== typeof AudioData && OO.data instanceof AudioData && OO.data.close())
+    (0, nU.rc)();
+    let KU = -1 / 0,
+      TU = -1 / 0,
+      wU = null;
+    "undefined" !== typeof FinalizationRegistry && (wU = new FinalizationRegistry((UU => {
+      const jU = performance.now();
+      "video" === UU.type ? (jU - KU >= 1e3 && (FU.b._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), KU = jU), "undefined" !== typeof VideoFrame && UU.data instanceof VideoFrame && UU.data.close()) : (jU - TU >= 1e3 && (FU.b._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), TU = jU), "undefined" !== typeof AudioData && UU.data instanceof AudioData && UU.data.close())
     })));
-    class QO {
+    class qU {
       constructor() {
         this._referenceCount = 0, this._lastAllocationBuffer = null
       }
     }
-    const LO = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
-      gO = new Set(LO);
-    class zO {
+    const uU = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      AU = new Set(uU);
+    class lU {
       get codedWidth() {
         return this.visibleRect.width
       }
@@ -6787,39 +6787,39 @@ export const modules = {
         return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
       }
       get microsecondTimestamp() {
-        return Math.trunc(TO.y * this.timestamp)
+        return Math.trunc(nU.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(TO.y * this.duration)
+        return Math.trunc(nU.u * this.duration)
       }
       get hasAlpha() {
         return this.format && this.format.includes("A")
       }
-      constructor(OO, DO) {
-        if (this._closed = !1, OO instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && OO instanceof SharedArrayBuffer || ArrayBuffer.isView(OO)) {
-          if (!DO || "object" !== typeof DO) throw new TypeError("init must be an object.");
-          if (void 0 === DO.format || !gO.has(DO.format)) throw new TypeError("init.format must be one of: " + LO.join(", "));
-          if (!Number.isInteger(DO.codedWidth) || DO.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
-          if (!Number.isInteger(DO.codedHeight) || DO.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
-          if (void 0 !== DO.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DO.flip && "boolean" !== typeof DO.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DO.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DO.duration && (!Number.isFinite(DO.duration) || DO.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== DO.layout) {
-            if (!Array.isArray(DO.layout)) throw new TypeError("init.layout, when provided, must be an array.");
-            for (const OO of DO.layout) {
-              if (!OO || "object" !== typeof OO || Array.isArray(OO)) throw new TypeError("Each entry in init.layout must be an object.");
-              if (!Number.isInteger(OO.offset) || OO.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-              if (!Number.isInteger(OO.stride) || OO.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      constructor(UU, jU) {
+        if (this._closed = !1, UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU)) {
+          if (!jU || "object" !== typeof jU) throw new TypeError("init must be an object.");
+          if (void 0 === jU.format || !AU.has(jU.format)) throw new TypeError("init.format must be one of: " + uU.join(", "));
+          if (!Number.isInteger(jU.codedWidth) || jU.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(jU.codedHeight) || jU.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== jU.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== jU.flip && "boolean" !== typeof jU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(jU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== jU.duration && (!Number.isFinite(jU.duration) || jU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== jU.layout) {
+            if (!Array.isArray(jU.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const UU of jU.layout) {
+              if (!UU || "object" !== typeof UU || Array.isArray(UU)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(UU.offset) || UU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(UU.stride) || UU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
             }
           }
-          if (void 0 !== DO.visibleRect && (0, TO.Gd)(DO.visibleRect, "init.visibleRect"), void 0 !== DO.displayWidth && (!Number.isInteger(DO.displayWidth) || DO.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
-          if (void 0 !== DO.displayHeight && (!Number.isInteger(DO.displayHeight) || DO.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
-          if (void 0 !== DO.displayWidth !== (void 0 !== DO.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
-          this.format = DO.format, this.rotation = DO.rotation ?? 0, this.flip = DO.flip ?? !1, this.timestamp = DO.timestamp, this.duration = DO.duration ?? 0;
-          const MO = DO.layout ?? UO(DO.format, DO.codedWidth, DO.codedHeight);
-          let SO = DO.colorSpace ?? null;
-          null === SO && (SO = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+          if (void 0 !== jU.visibleRect && (0, nU.td)(jU.visibleRect, "init.visibleRect"), void 0 !== jU.displayWidth && (!Number.isInteger(jU.displayWidth) || jU.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== jU.displayHeight && (!Number.isInteger(jU.displayHeight) || jU.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== jU.displayWidth !== (void 0 !== jU.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = jU.format, this.rotation = jU.rotation ?? 0, this.flip = jU.flip ?? !1, this.timestamp = jU.timestamp, this.duration = jU.duration ?? 0;
+          const eU = jU.layout ?? LU(jU.format, jU.codedWidth, jU.codedHeight);
+          let FU = jU.colorSpace ?? null;
+          null === FU && (FU = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
             primaries: "bt709",
             transfer: "iec61966-2-1",
             matrix: "rgb",
@@ -6830,106 +6830,106 @@ export const modules = {
             matrix: "bt709",
             fullRange: !1
           }), this.visibleRect = {
-            left: DO.visibleRect?.left ?? 0,
-            top: DO.visibleRect?.top ?? 0,
-            width: DO.visibleRect?.width ?? DO.codedWidth,
-            height: DO.visibleRect?.height ?? DO.codedHeight
-          }, void 0 !== DO.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? DO.displayWidth : DO.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? DO.displayHeight : DO.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = DO._doNotCopy ? (0, TO.Bd)(OO) : (0, TO.Bd)(OO).slice(), this._layout = MO, this.colorSpace = new pO(SO)
-        } else if ("undefined" !== typeof VideoFrame && OO instanceof VideoFrame) {
-          if (void 0 !== DO?.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DO?.flip && "boolean" !== typeof DO.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (void 0 !== DO?.timestamp && !Number.isFinite(DO?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
-          if (void 0 !== DO?.duration && (!Number.isFinite(DO.duration) || DO.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          void 0 !== DO?.visibleRect && (0, TO.Gd)(DO.visibleRect, "init.visibleRect"), this._data = OO, this._layout = null, this.format = OO.format, this.visibleRect = {
-            left: OO.visibleRect?.x ?? 0,
-            top: OO.visibleRect?.y ?? 0,
-            width: OO.visibleRect?.width ?? OO.codedWidth,
-            height: OO.visibleRect?.height ?? OO.codedHeight
-          }, this.rotation = DO?.rotation ?? 0, this.flip = DO?.flip ?? !1, this.squarePixelWidth = OO.displayWidth, this.squarePixelHeight = OO.displayHeight, this.timestamp = DO?.timestamp ?? OO.timestamp / 1e6, this.duration = DO?.duration ?? (OO.duration ?? 0) / 1e6, this.colorSpace = new pO(OO.colorSpace)
-        } else if ("undefined" !== typeof HTMLImageElement && OO instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && OO instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && OO instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && OO instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && OO instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && OO instanceof OffscreenCanvas) {
-          if (!DO || "object" !== typeof DO) throw new TypeError("init must be an object.");
-          if (void 0 !== DO.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DO.flip && "boolean" !== typeof DO.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DO.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DO.duration && (!Number.isFinite(DO.duration) || DO.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== DO.visibleRect && (0, TO.Gd)(DO.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new zO(new VideoFrame(OO, {
-            timestamp: Math.trunc(DO.timestamp * TO.y),
-            duration: Math.trunc((DO.duration ?? 0) * TO.y) || void 0,
-            visibleRect: DO.visibleRect && {
-              x: DO.visibleRect.left,
-              y: DO.visibleRect.top,
-              width: DO.visibleRect.width,
-              height: DO.visibleRect.height
+            left: jU.visibleRect?.left ?? 0,
+            top: jU.visibleRect?.top ?? 0,
+            width: jU.visibleRect?.width ?? jU.codedWidth,
+            height: jU.visibleRect?.height ?? jU.codedHeight
+          }, void 0 !== jU.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? jU.displayWidth : jU.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? jU.displayHeight : jU.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = jU._doNotCopy ? (0, nU.nd)(UU) : (0, nU.nd)(UU).slice(), this._layout = eU, this.colorSpace = new fU(FU)
+        } else if ("undefined" !== typeof VideoFrame && UU instanceof VideoFrame) {
+          if (void 0 !== jU?.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== jU?.flip && "boolean" !== typeof jU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== jU?.timestamp && !Number.isFinite(jU?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== jU?.duration && (!Number.isFinite(jU.duration) || jU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== jU?.visibleRect && (0, nU.td)(jU.visibleRect, "init.visibleRect"), this._data = UU, this._layout = null, this.format = UU.format, this.visibleRect = {
+            left: UU.visibleRect?.x ?? 0,
+            top: UU.visibleRect?.y ?? 0,
+            width: UU.visibleRect?.width ?? UU.codedWidth,
+            height: UU.visibleRect?.height ?? UU.codedHeight
+          }, this.rotation = jU?.rotation ?? 0, this.flip = jU?.flip ?? !1, this.squarePixelWidth = UU.displayWidth, this.squarePixelHeight = UU.displayHeight, this.timestamp = jU?.timestamp ?? UU.timestamp / 1e6, this.duration = jU?.duration ?? (UU.duration ?? 0) / 1e6, this.colorSpace = new fU(UU.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && UU instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && UU instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && UU instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && UU instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && UU instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && UU instanceof OffscreenCanvas) {
+          if (!jU || "object" !== typeof jU) throw new TypeError("init must be an object.");
+          if (void 0 !== jU.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== jU.flip && "boolean" !== typeof jU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(jU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== jU.duration && (!Number.isFinite(jU.duration) || jU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== jU.visibleRect && (0, nU.td)(jU.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new lU(new VideoFrame(UU, {
+            timestamp: Math.trunc(jU.timestamp * nU.u),
+            duration: Math.trunc((jU.duration ?? 0) * nU.u) || void 0,
+            visibleRect: jU.visibleRect && {
+              x: jU.visibleRect.left,
+              y: jU.visibleRect.top,
+              width: jU.visibleRect.width,
+              height: jU.visibleRect.height
             }
-          }), DO);
-          let MO = 0,
-            SO = 0;
-          if ("naturalWidth" in OO ? (MO = OO.naturalWidth, SO = OO.naturalHeight) : "videoWidth" in OO ? (MO = OO.videoWidth, SO = OO.videoHeight) : "width" in OO && (MO = Number(OO.width), SO = Number(OO.height)), !MO || !SO) throw new TypeError("Could not determine dimensions.");
-          const HO = DO.visibleRect ?? {
+          }), jU);
+          let eU = 0,
+            FU = 0;
+          if ("naturalWidth" in UU ? (eU = UU.naturalWidth, FU = UU.naturalHeight) : "videoWidth" in UU ? (eU = UU.videoWidth, FU = UU.videoHeight) : "width" in UU && (eU = Number(UU.width), FU = Number(UU.height)), !eU || !FU) throw new TypeError("Could not determine dimensions.");
+          const OU = jU.visibleRect ?? {
               left: 0,
               top: 0,
-              width: MO,
-              height: SO
+              width: eU,
+              height: FU
             },
-            IO = new OffscreenCanvas(HO.width, HO.height),
-            uO = IO.getContext("2d", {
-              alpha: (0, TO.Mb)(),
+            pU = new OffscreenCanvas(OU.width, OU.height),
+            KU = pU.getContext("2d", {
+              alpha: (0, nU.Bb)(),
               willReadFrequently: !0
             });
-          if (!uO) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
-          uO.drawImage(OO, -HO.left, -HO.top), this._data = IO, this._layout = null, this.format = "RGBX", this.visibleRect = {
+          if (!KU) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          KU.drawImage(UU, -OU.left, -OU.top), this._data = pU, this._layout = null, this.format = "RGBX", this.visibleRect = {
             left: 0,
             top: 0,
-            width: HO.width,
-            height: HO.height
-          }, this.squarePixelWidth = HO.width, this.squarePixelHeight = HO.height, this.rotation = DO.rotation ?? 0, this.flip = DO.flip ?? !1, this.timestamp = DO.timestamp, this.duration = DO.duration ?? 0, this.colorSpace = new pO({
+            width: OU.width,
+            height: OU.height
+          }, this.squarePixelWidth = OU.width, this.squarePixelHeight = OU.height, this.rotation = jU.rotation ?? 0, this.flip = jU.flip ?? !1, this.timestamp = jU.timestamp, this.duration = jU.duration ?? 0, this.colorSpace = new fU({
             matrix: "rgb",
             primaries: "bt709",
             transfer: "iec61966-2-1",
             fullRange: !0
           })
         } else {
-          if (!(OO instanceof QO)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
-          if (!DO || "object" !== typeof DO) throw new TypeError("init must be an object.");
-          if (void 0 !== DO.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DO.flip && "boolean" !== typeof DO.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DO.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DO.duration && (!Number.isFinite(DO.duration) || DO.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (this._data = OO, OO._referenceCount++, this.format = OO.getFormat(), null !== this.format && !LO.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (!(UU instanceof qU)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!jU || "object" !== typeof jU) throw new TypeError("init must be an object.");
+          if (void 0 !== jU.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== jU.flip && "boolean" !== typeof jU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(jU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== jU.duration && (!Number.isFinite(jU.duration) || jU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), null !== this.format && !uU.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
           if (this.visibleRect = {
               left: 0,
               top: 0,
-              width: OO.getCodedWidth(),
-              height: OO.getCodedHeight()
+              width: UU.getCodedWidth(),
+              height: UU.getCodedHeight()
             }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
           if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
-          if (this.squarePixelWidth = OO.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
-          if (this.squarePixelHeight = OO.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
-          this.rotation = DO.rotation ?? 0, this.flip = DO.flip ?? !1, this.timestamp = DO.timestamp, this.duration = DO.duration ?? 0, this.colorSpace = OO.getColorSpace()
+          if (this.squarePixelWidth = UU.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = UU.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = jU.rotation ?? 0, this.flip = jU.flip ?? !1, this.timestamp = jU.timestamp, this.duration = jU.duration ?? 0, this.colorSpace = UU.getColorSpace()
         }
-        this.encodeOptions = DO?.encodeOptions ?? {}, this.pixelAspectRatio = (0, TO.qd)({
+        this.encodeOptions = jU?.encodeOptions ?? {}, this.pixelAspectRatio = (0, nU._c)({
           num: this.squarePixelWidth * this.codedHeight,
           den: this.squarePixelHeight * this.codedWidth
-        }), aO?.register(this, {
+        }), wU?.register(this, {
           type: "video",
           data: this._data
         }, this)
       }
       clone() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        return (0, TO.Q)(null !== this._data), this._data instanceof QO ? new zO(this._data, {
+        return (0, nU.L)(null !== this._data), this._data instanceof qU ? new lU(this._data, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : wO(this._data) ? new zO(this._data.clone(), {
+        }) : tU(this._data) ? new lU(this._data.clone(), {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : this._data instanceof Uint8Array ? ((0, TO.Q)(this._layout), new zO(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, nU.L)(this._layout), new lU(this._data, {
           format: this.format,
           layout: this._layout,
           codedWidth: this.codedWidth,
@@ -6944,7 +6944,7 @@ export const modules = {
           displayHeight: this.displayHeight,
           encodeOptions: this.encodeOptions,
           _doNotCopy: !0
-        })) : new zO(this._data, {
+        })) : new lU(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -6960,129 +6960,129 @@ export const modules = {
         })
       }
       close() {
-        this._closed || (aO?.unregister(this), this._data instanceof QO ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : wO(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+        this._closed || (wU?.unregister(this), this._data instanceof qU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : tU(this._data) ? this._data.close() : this._data = null, this._closed = !0)
       }
       allocationSize() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (KO(OO), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (OO.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
-        if (wO(this._data)) return this._data.allocationSize(OO);
-        return AO(this, OO).allocationSize
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (RU(UU), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (UU.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (tU(this._data)) return this._data.allocationSize(UU);
+        return cU(this, UU).allocationSize
       }
-      async copyTo(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(0, TO.Eb)(OO)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (KO(DO), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (DO.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
-        if ((0, TO.Q)(null !== this._data), wO(this._data)) return this._data.copyTo(OO, DO);
-        if (DO.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(DO.format)) {
-          if (!(this._data instanceof QO)) {
+      async copyTo(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, nU.xb)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (RU(jU), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (jU.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, nU.L)(null !== this._data), tU(this._data)) return this._data.copyTo(UU, jU);
+        if (jU.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(jU.format)) {
+          if (!(this._data instanceof qU)) {
             if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
-            const MO = this.toVideoFrame(),
-              TO = await MO.copyTo(OO, DO);
-            return MO.close(), TO
+            const eU = this.toVideoFrame(),
+              nU = await eU.copyTo(UU, jU);
+            return eU.close(), nU
           } {
-            const MO = {
+            const eU = {
               stack: [],
               error: void 0,
               hasError: !1
             };
             try {
-              const TO = HO(MO, await this._data.toRgbSample({
+              const nU = OU(eU, await this._data.toRgbSample({
                 timestamp: this.timestamp,
                 duration: this.duration,
                 rotation: this.rotation,
                 flip: this.flip
-              }, DO.colorSpace ?? "srgb"), !1);
-              if (!(TO instanceof zO)) throw new TypeError("toRgbSample() must return a VideoSample.");
-              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(TO.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${TO.format}' instead.`);
-              return await TO.copyTo(OO, DO)
-            } catch (gO) {
-              MO.error = gO, MO.hasError = !0
+              }, jU.colorSpace ?? "srgb"), !1);
+              if (!(nU instanceof lU)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(nU.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${nU.format}' instead.`);
+              return await nU.copyTo(UU, jU)
+            } catch (AU) {
+              eU.error = AU, eU.hasError = !0
             } finally {
-              IO(MO)
+              pU(eU)
             }
           }
         }
-        const MO = AO(this, DO);
-        (0, TO.Q)(this.format);
-        const SO = (0, TO.Bd)(OO);
-        if (SO.byteLength < MO.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${MO.allocationSize}, Available: ${SO.byteLength}`);
-        const uO = sO(this.format);
-        let kO;
-        if (this._data instanceof QO) {
-          let OO = this._data.getDataPlanes();
-          if ((0, TO.ac)(OO) && (OO = await OO), !Array.isArray(OO) || OO.some((OO => !(OO.data instanceof Uint8Array) || !Number.isInteger(OO.stride) || OO.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
-          kO = OO
-        } else if (this._data instanceof Uint8Array)(0, TO.Q)(this._layout), (0, TO.Q)(this._layout.length === uO.length), kO = this._layout.map(((OO, DO) => {
-          const MO = Math.ceil(this.codedHeight / uO[DO].heightDivisor);
+        const eU = cU(this, jU);
+        (0, nU.L)(this.format);
+        const FU = (0, nU.nd)(UU);
+        if (FU.byteLength < eU.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${eU.allocationSize}, Available: ${FU.byteLength}`);
+        const KU = SU(this.format);
+        let TU;
+        if (this._data instanceof qU) {
+          let UU = this._data.getDataPlanes();
+          if ((0, nU.Ub)(UU) && (UU = await UU), !Array.isArray(UU) || UU.some((UU => !(UU.data instanceof Uint8Array) || !Number.isInteger(UU.stride) || UU.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          TU = UU
+        } else if (this._data instanceof Uint8Array)(0, nU.L)(this._layout), (0, nU.L)(this._layout.length === KU.length), TU = this._layout.map(((UU, jU) => {
+          const eU = Math.ceil(this.codedHeight / KU[jU].heightDivisor);
           return {
-            data: this._data.subarray(OO.offset, OO.offset + OO.stride * MO),
-            stride: OO.stride
+            data: this._data.subarray(UU.offset, UU.offset + UU.stride * eU),
+            stride: UU.stride
           }
         }));
         else {
-          const OO = this._data.getContext("2d");
-          (0, TO.Q)(OO);
-          const DO = OO.getImageData(0, 0, this.codedWidth, this.codedHeight);
-          kO = [{
-            data: (0, TO.Bd)(DO.data),
+          const UU = this._data.getContext("2d");
+          (0, nU.L)(UU);
+          const jU = UU.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          TU = [{
+            data: (0, nU.nd)(jU.data),
             stride: 4 * this.codedWidth
           }]
         }
-        const aO = [],
-          LO = uO.length;
-        for (let TO = 0; TO < LO; TO++) {
-          const OO = MO.computedLayouts[TO],
-            DO = kO[TO].stride,
-            HO = kO[TO].data;
-          let IO = OO.sourceTop * DO;
-          IO += OO.sourceLeftBytes;
-          let uO = OO.destinationOffset;
-          const QO = OO.sourceWidthBytes,
-            LO = {
-              offset: uO,
-              stride: OO.destinationStride
+        const wU = [],
+          uU = KU.length;
+        for (let nU = 0; nU < uU; nU++) {
+          const UU = eU.computedLayouts[nU],
+            jU = TU[nU].stride,
+            OU = TU[nU].data;
+          let pU = UU.sourceTop * jU;
+          pU += UU.sourceLeftBytes;
+          let KU = UU.destinationOffset;
+          const qU = UU.sourceWidthBytes,
+            uU = {
+              offset: KU,
+              stride: UU.destinationStride
             };
-          for (let MO = 0; MO < OO.sourceHeight; MO++) {
-            if (IO + QO > HO.byteLength) throw new Error("Source buffer OOB read.");
-            if (uO + QO > SO.byteLength) throw new Error("Destination buffer OOB write.");
-            const MO = HO.subarray(IO, IO + QO);
-            SO.set(MO, uO), IO += DO, uO += OO.destinationStride
+          for (let eU = 0; eU < UU.sourceHeight; eU++) {
+            if (pU + qU > OU.byteLength) throw new Error("Source buffer OOB read.");
+            if (KU + qU > FU.byteLength) throw new Error("Destination buffer OOB write.");
+            const eU = OU.subarray(pU, pU + qU);
+            FU.set(eU, KU), pU += jU, KU += UU.destinationStride
           }
-          aO.push(LO)
+          wU.push(uU)
         }
-        if (void 0 !== DO.format) {
-          const OO = this.format.startsWith("RGB") !== DO.format.startsWith("RGB"),
-            TO = this.format.includes("X") && DO.format.includes("A");
-          if (OO || TO)
-            for (let DO = 0; DO < MO.allocationSize; DO += 4) {
-              if (OO) {
-                const OO = SO[DO],
-                  MO = SO[DO + 2];
-                SO[DO] = MO, SO[DO + 2] = OO
+        if (void 0 !== jU.format) {
+          const UU = this.format.startsWith("RGB") !== jU.format.startsWith("RGB"),
+            nU = this.format.includes("X") && jU.format.includes("A");
+          if (UU || nU)
+            for (let jU = 0; jU < eU.allocationSize; jU += 4) {
+              if (UU) {
+                const UU = FU[jU],
+                  eU = FU[jU + 2];
+                FU[jU] = eU, FU[jU + 2] = UU
               }
-              TO && (SO[DO + 3] = 255)
+              nU && (FU[jU + 3] = 255)
             }
         }
-        return aO
+        return wU
       }
       toVideoFrame() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, TO.Q)(null !== this._data), this._data instanceof QO) {
+        if ((0, nU.L)(null !== this._data), this._data instanceof qU) {
           if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
-          const OO = this._data.getDataPlanes();
-          if ((0, TO.ac)(OO)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
-          const DO = OO.reduce(((OO, DO) => OO + DO.data.byteLength), 0),
-            MO = new Uint8Array(DO);
-          let SO = 0;
-          const HO = [];
-          for (const TO of OO) MO.set(TO.data, SO), HO.push(SO), SO += TO.data.byteLength;
-          return new VideoFrame(MO, {
+          const UU = this._data.getDataPlanes();
+          if ((0, nU.Ub)(UU)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const jU = UU.reduce(((UU, jU) => UU + jU.data.byteLength), 0),
+            eU = new Uint8Array(jU);
+          let FU = 0;
+          const OU = [];
+          for (const nU of UU) eU.set(nU.data, FU), OU.push(FU), FU += nU.data.byteLength;
+          return new VideoFrame(eU, {
             format: this.format,
-            layout: OO.map(((OO, DO) => ({
-              offset: HO[DO],
-              stride: OO.stride
+            layout: UU.map(((UU, jU) => ({
+              offset: OU[jU],
+              stride: UU.stride
             }))),
             codedWidth: this.codedWidth,
             codedHeight: this.codedHeight,
@@ -7094,10 +7094,10 @@ export const modules = {
             displayHeight: this.squarePixelHeight
           })
         }
-        return wO(this._data) ? new VideoFrame(this._data, {
+        return tU(this._data) ? new VideoFrame(this._data, {
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration || void 0
-        }) : this._data instanceof Uint8Array ? ((0, TO.Q)(this._layout), new VideoFrame(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, nU.L)(this._layout), new VideoFrame(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -7113,244 +7113,244 @@ export const modules = {
           duration: this.microsecondDuration || void 0
         })
       }
-      draw(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
-        let aO = 0,
-          QO = 0,
-          LO = this.displayWidth,
-          gO = this.displayHeight,
-          zO = 0,
-          EO = 0,
-          PO = this.displayWidth,
-          xO = this.displayHeight;
-        if (void 0 !== HO ? (aO = DO, QO = MO, LO = TO, gO = SO, zO = HO, EO = IO, void 0 !== uO ? (PO = uO, xO = kO) : (PO = LO, xO = gO)) : (zO = DO, EO = MO, void 0 !== TO && (PO = TO, xO = SO)), !("undefined" !== typeof CanvasRenderingContext2D && OO instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && OO instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!Number.isFinite(aO)) throw new TypeError("sx must be a number.");
-        if (!Number.isFinite(QO)) throw new TypeError("sy must be a number.");
-        if (!Number.isFinite(LO) || LO < 0) throw new TypeError("sWidth must be a non-negative number.");
-        if (!Number.isFinite(gO) || gO < 0) throw new TypeError("sHeight must be a non-negative number.");
-        if (!Number.isFinite(zO)) throw new TypeError("dx must be a number.");
-        if (!Number.isFinite(EO)) throw new TypeError("dy must be a number.");
-        if (!Number.isFinite(PO) || PO < 0) throw new TypeError("dWidth must be a non-negative number.");
-        if (!Number.isFinite(xO) || xO < 0) throw new TypeError("dHeight must be a non-negative number.");
+      draw(UU, jU, eU, nU, FU, OU, pU, KU, TU) {
+        let wU = 0,
+          qU = 0,
+          uU = this.displayWidth,
+          AU = this.displayHeight,
+          lU = 0,
+          JU = 0,
+          WU = this.displayWidth,
+          aU = this.displayHeight;
+        if (void 0 !== OU ? (wU = jU, qU = eU, uU = nU, AU = FU, lU = OU, JU = pU, void 0 !== KU ? (WU = KU, aU = TU) : (WU = uU, aU = AU)) : (lU = jU, JU = eU, void 0 !== nU && (WU = nU, aU = FU)), !("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(wU)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(qU)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(uU) || uU < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(AU) || AU < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(lU)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(JU)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(WU) || WU < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(aU) || aU < 0) throw new TypeError("dHeight must be a non-negative number.");
         if (this._closed) throw new Error("VideoSample is closed.");
         ({
-          sx: aO,
-          sy: QO,
-          sWidth: LO,
-          sHeight: gO
-        } = this._unmapSourceRegion(aO, QO, LO, gO, this.rotation, this.flip));
-        const XO = this.toCanvasImageSource();
-        OO.save();
-        const pO = zO + PO / 2,
-          wO = EO + xO / 2;
-        OO.translate(pO, wO), this.flip && OO.scale(-1, 1), OO.rotate(this.rotation * Math.PI / 180);
-        const CO = this.rotation % 180 === 0 ? 1 : PO / xO;
-        OO.scale(1 / CO, CO), OO.drawImage(XO, aO, QO, LO, gO, -PO / 2, -xO / 2, PO, xO), OO.restore()
+          sx: wU,
+          sy: qU,
+          sWidth: uU,
+          sHeight: AU
+        } = this._unmapSourceRegion(wU, qU, uU, AU, this.rotation, this.flip));
+        const zU = this.toCanvasImageSource();
+        UU.save();
+        const fU = lU + WU / 2,
+          tU = JU + aU / 2;
+        UU.translate(fU, tU), this.flip && UU.scale(-1, 1), UU.rotate(this.rotation * Math.PI / 180);
+        const HU = this.rotation % 180 === 0 ? 1 : WU / aU;
+        UU.scale(1 / HU, HU), UU.drawImage(zU, wU, qU, uU, AU, -WU / 2, -aU / 2, WU, aU), UU.restore()
       }
-      drawWithFit(OO, DO) {
-        if (!("undefined" !== typeof CanvasRenderingContext2D && OO instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && OO instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!DO || "object" !== typeof DO) throw new TypeError("options must be an object.");
-        if (!["fill", "contain", "cover"].includes(DO.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
-        if (void 0 !== DO.rotation && ![0, 90, 180, 270].includes(DO.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
-        if (void 0 !== DO.flip && "boolean" !== typeof DO.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        void 0 !== DO.crop && ZO(DO.crop, "options.");
-        const MO = OO.canvas.width,
-          TO = OO.canvas.height,
-          SO = DO.rotation ?? this.rotation,
-          HO = DO.flip ?? this.flip,
-          [IO, uO] = SO % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let kO, aO, QO, LO, gO = DO.crop;
-        gO && (gO = CO(gO, IO, uO));
+      drawWithFit(UU, jU) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!jU || "object" !== typeof jU) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(jU.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== jU.rotation && ![0, 90, 180, 270].includes(jU.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== jU.flip && "boolean" !== typeof jU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== jU.crop && DU(jU.crop, "options.");
+        const eU = UU.canvas.width,
+          nU = UU.canvas.height,
+          FU = jU.rotation ?? this.rotation,
+          OU = jU.flip ?? this.flip,
+          [pU, KU] = FU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let TU, wU, qU, uU, AU = jU.crop;
+        AU && (AU = HU(AU, pU, KU));
         const {
-          sx: zO,
-          sy: EO,
-          sWidth: PO,
-          sHeight: xO
-        } = this._unmapSourceRegion(DO.crop?.left ?? 0, DO.crop?.top ?? 0, DO.crop?.width ?? IO, DO.crop?.height ?? uO, SO, HO);
-        if ("fill" === DO.fit) kO = 0, aO = 0, QO = MO, LO = TO;
+          sx: lU,
+          sy: JU,
+          sWidth: WU,
+          sHeight: aU
+        } = this._unmapSourceRegion(jU.crop?.left ?? 0, jU.crop?.top ?? 0, jU.crop?.width ?? pU, jU.crop?.height ?? KU, FU, OU);
+        if ("fill" === jU.fit) TU = 0, wU = 0, qU = eU, uU = nU;
         else {
-          const [OO, SO] = DO.crop ? [DO.crop.width, DO.crop.height] : [IO, uO], HO = "contain" === DO.fit ? Math.min(MO / OO, TO / SO) : Math.max(MO / OO, TO / SO);
-          QO = OO * HO, LO = SO * HO, kO = (MO - QO) / 2, aO = (TO - LO) / 2
+          const [UU, FU] = jU.crop ? [jU.crop.width, jU.crop.height] : [pU, KU], OU = "contain" === jU.fit ? Math.min(eU / UU, nU / FU) : Math.max(eU / UU, nU / FU);
+          qU = UU * OU, uU = FU * OU, TU = (eU - qU) / 2, wU = (nU - uU) / 2
         }
-        OO.save();
-        const XO = SO % 180 === 0 ? 1 : QO / LO;
-        OO.translate(MO / 2, TO / 2), HO && OO.scale(-1, 1), OO.rotate(SO * Math.PI / 180), OO.scale(1 / XO, XO), OO.translate(-MO / 2, -TO / 2), OO.drawImage(this.toCanvasImageSource(), zO, EO, PO, xO, kO, aO, QO, LO), OO.restore()
+        UU.save();
+        const zU = FU % 180 === 0 ? 1 : qU / uU;
+        UU.translate(eU / 2, nU / 2), OU && UU.scale(-1, 1), UU.rotate(FU * Math.PI / 180), UU.scale(1 / zU, zU), UU.translate(-eU / 2, -nU / 2), UU.drawImage(this.toCanvasImageSource(), lU, JU, WU, aU, TU, wU, qU, uU), UU.restore()
       }
-      _unmapSourceRegion(OO, DO, MO, TO, SO, HO) {
-        if (HO) {
-          OO = (SO % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - OO - MO
+      _unmapSourceRegion(UU, jU, eU, nU, FU, OU) {
+        if (OU) {
+          UU = (FU % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - UU - eU
         }
-        return 90 === SO ? [OO, DO, MO, TO] = [DO, this.squarePixelHeight - OO - MO, TO, MO] : 180 === SO ? [OO, DO] = [this.squarePixelWidth - OO - MO, this.squarePixelHeight - DO - TO] : 270 === SO && ([OO, DO, MO, TO] = [this.squarePixelWidth - DO - TO, OO, TO, MO]), {
-          sx: OO,
-          sy: DO,
-          sWidth: MO,
-          sHeight: TO
+        return 90 === FU ? [UU, jU, eU, nU] = [jU, this.squarePixelHeight - UU - eU, nU, eU] : 180 === FU ? [UU, jU] = [this.squarePixelWidth - UU - eU, this.squarePixelHeight - jU - nU] : 270 === FU && ([UU, jU, eU, nU] = [this.squarePixelWidth - jU - nU, UU, nU, eU]), {
+          sx: UU,
+          sy: jU,
+          sWidth: eU,
+          sHeight: nU
         }
       }
-      _drawWithFitAndMipmapping(OO, DO, MO) {
-        const TO = OO.width,
-          SO = OO.height,
-          [HO, IO] = MO.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
-          uO = MO.crop ? MO.crop.width : HO,
-          kO = MO.crop ? MO.crop.height : IO;
-        let aO = 0;
-        2 * TO < uO && 2 * SO < kO && (aO = Math.floor(Math.log2(Math.min(uO / TO, kO / SO))));
-        const QO = TO * 2 ** aO,
-          LO = SO * 2 ** aO,
+      _drawWithFitAndMipmapping(UU, jU, eU) {
+        const nU = UU.width,
+          FU = UU.height,
+          [OU, pU] = eU.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          KU = eU.crop ? eU.crop.width : OU,
+          TU = eU.crop ? eU.crop.height : pU;
+        let wU = 0;
+        2 * nU < KU && 2 * FU < TU && (wU = Math.floor(Math.log2(Math.min(KU / nU, TU / FU))));
+        const qU = nU * 2 ** wU,
+          uU = FU * 2 ** wU,
           {
-            canvas: gO,
-            context: zO,
-            isNew: EO
-          } = aO > 0 ? XO(QO, LO) : {
-            canvas: OO,
-            context: DO,
-            isNew: MO.targetIsFresh
+            canvas: AU,
+            context: lU,
+            isNew: JU
+          } = wU > 0 ? zU(qU, uU) : {
+            canvas: UU,
+            context: jU,
+            isNew: eU.targetIsFresh
           };
-        zO.imageSmoothingQuality = "high", MO.fillBlack ? (zO.fillStyle = "black", zO.fillRect(0, 0, QO, LO)) : EO || zO.clearRect(0, 0, QO, LO), this.drawWithFit(zO, {
-          fit: MO.fit,
-          rotation: MO.rotation,
-          flip: MO.flip,
-          crop: MO.crop
-        }), zO.globalCompositeOperation = "copy";
-        for (let PO = aO; PO > 1; PO--) {
-          const OO = TO * 2 ** PO,
-            DO = SO * 2 ** PO;
-          zO.drawImage(gO, 0, 0, OO, DO, 0, 0, OO / 2, DO / 2)
+        lU.imageSmoothingQuality = "high", eU.fillBlack ? (lU.fillStyle = "black", lU.fillRect(0, 0, qU, uU)) : JU || lU.clearRect(0, 0, qU, uU), this.drawWithFit(lU, {
+          fit: eU.fit,
+          rotation: eU.rotation,
+          flip: eU.flip,
+          crop: eU.crop
+        }), lU.globalCompositeOperation = "copy";
+        for (let WU = wU; WU > 1; WU--) {
+          const UU = nU * 2 ** WU,
+            jU = FU * 2 ** WU;
+          lU.drawImage(AU, 0, 0, UU, jU, 0, 0, UU / 2, jU / 2)
         }
-        zO.globalCompositeOperation = "source-over", aO > 0 && (DO.imageSmoothingQuality = "high", DO.globalCompositeOperation = "copy", DO.drawImage(gO, 0, 0, 2 * TO, 2 * SO, 0, 0, TO, SO), DO.globalCompositeOperation = "source-over")
+        lU.globalCompositeOperation = "source-over", wU > 0 && (jU.imageSmoothingQuality = "high", jU.globalCompositeOperation = "copy", jU.drawImage(AU, 0, 0, 2 * nU, 2 * FU, 0, 0, nU, FU), jU.globalCompositeOperation = "source-over")
       }
       toCanvasImageSource() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, TO.Q)(null !== this._data), this._data instanceof QO || this._data instanceof Uint8Array) {
-          const OO = this.toVideoFrame();
-          return queueMicrotask((() => OO.close())), OO
+        if ((0, nU.L)(null !== this._data), this._data instanceof qU || this._data instanceof Uint8Array) {
+          const UU = this.toVideoFrame();
+          return queueMicrotask((() => UU.close())), UU
         }
         return this._data
       }
-      async transform(OO) {
-        if (!OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (void 0 !== OO.width && (!Number.isInteger(OO.width) || OO.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
-        if (void 0 !== OO.height && (!Number.isInteger(OO.height) || OO.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
-        if (void 0 !== OO.roundDimensionsTo && (!Number.isInteger(OO.roundDimensionsTo) || OO.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
-        if (void 0 !== OO.fit && !["fill", "contain", "cover"].includes(OO.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
-        if (void 0 !== OO.width && void 0 !== OO.height && void 0 === OO.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
-        if (void 0 !== OO.rotate && ![0, 90, 180, 270].includes(OO.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
-        if (void 0 !== OO.flip && "boolean" !== typeof OO.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        if (void 0 !== OO.crop && ZO(OO.crop, "options."), void 0 !== OO.alpha && !["keep", "discard"].includes(OO.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+      async transform(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.width && (!Number.isInteger(UU.width) || UU.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== UU.height && (!Number.isInteger(UU.height) || UU.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== UU.roundDimensionsTo && (!Number.isInteger(UU.roundDimensionsTo) || UU.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== UU.fit && !["fill", "contain", "cover"].includes(UU.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== UU.width && void 0 !== UU.height && void 0 === UU.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== UU.rotate && ![0, 90, 180, 270].includes(UU.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== UU.flip && "boolean" !== typeof UU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== UU.crop && DU(UU.crop, "options."), void 0 !== UU.alpha && !["keep", "discard"].includes(UU.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
         const {
-          rotation: DO,
-          flip: MO
-        } = (0, TO.qb)(this.rotation, this.flip, OO.rotate ?? 0, OO.flip ?? !1), [SO, HO] = DO % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let IO = OO.crop;
-        IO && (IO = CO(IO, SO, HO));
-        const uO = IO ? IO.width : SO,
-          kO = IO ? IO.height : HO,
-          aO = uO / kO;
-        let QO, LO;
-        void 0 !== OO.width && void 0 === OO.height ? (QO = OO.width, LO = QO / aO) : void 0 === OO.width && void 0 !== OO.height ? (LO = OO.height, QO = LO * aO) : void 0 !== OO.width && void 0 !== OO.height ? (QO = OO.width, LO = OO.height) : (QO = uO, LO = kO), QO = (0, TO.ad)(QO, OO.roundDimensionsTo ?? 1), LO = (0, TO.ad)(LO, OO.roundDimensionsTo ?? 1);
-        const gO = {
-          width: QO,
-          height: LO,
-          fit: OO.fit ?? "fill",
-          rotation: DO,
-          flip: MO,
-          crop: IO ?? {
+          rotation: jU,
+          flip: eU
+        } = (0, nU.eb)(this.rotation, this.flip, UU.rotate ?? 0, UU.flip ?? !1), [FU, OU] = jU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let pU = UU.crop;
+        pU && (pU = HU(pU, FU, OU));
+        const KU = pU ? pU.width : FU,
+          TU = pU ? pU.height : OU,
+          wU = KU / TU;
+        let qU, uU;
+        void 0 !== UU.width && void 0 === UU.height ? (qU = UU.width, uU = qU / wU) : void 0 === UU.width && void 0 !== UU.height ? (uU = UU.height, qU = uU * wU) : void 0 !== UU.width && void 0 !== UU.height ? (qU = UU.width, uU = UU.height) : (qU = KU, uU = TU), qU = (0, nU.Oc)(qU, UU.roundDimensionsTo ?? 1), uU = (0, nU.Oc)(uU, UU.roundDimensionsTo ?? 1);
+        const AU = {
+          width: qU,
+          height: uU,
+          fit: UU.fit ?? "fill",
+          rotation: jU,
+          flip: eU,
+          crop: pU ?? {
             left: 0,
             top: 0,
-            width: SO,
-            height: HO
+            width: FU,
+            height: OU
           },
-          alpha: OO.alpha ?? "keep"
+          alpha: UU.alpha ?? "keep"
         };
-        for (const zO of EO) {
-          let OO = zO(this, gO);
-          if ((0, TO.ac)(OO) && (OO = await OO), null !== OO) return OO
+        for (const lU of JU) {
+          let UU = lU(this, AU);
+          if ((0, nU.Ub)(UU) && (UU = await UU), null !== UU) return UU
         }
         const {
-          canvas: PO,
-          context: xO,
-          isNew: pO
-        } = XO(gO.width, gO.height);
-        return this._drawWithFitAndMipmapping(PO, xO, {
-          fit: gO.fit,
-          rotation: gO.rotation,
-          flip: gO.flip,
-          crop: gO.crop,
-          targetIsFresh: pO,
-          fillBlack: "discard" === gO.alpha
-        }), new zO(PO, {
+          canvas: WU,
+          context: aU,
+          isNew: fU
+        } = zU(AU.width, AU.height);
+        return this._drawWithFitAndMipmapping(WU, aU, {
+          fit: AU.fit,
+          rotation: AU.rotation,
+          flip: AU.flip,
+          crop: AU.crop,
+          targetIsFresh: fU,
+          fillBlack: "discard" === AU.alpha
+        }), new lU(WU, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: 0,
           flip: !1
         })
       }
-      setRotation(OO) {
-        if (![0, 90, 180, 270].includes(OO)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
-        this.rotation = OO
+      setRotation(UU) {
+        if (![0, 90, 180, 270].includes(UU)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = UU
       }
-      setFlip(OO) {
-        if ("boolean" !== typeof OO) throw new TypeError("newFlip must be a boolean.");
-        this.flip = OO
+      setFlip(UU) {
+        if ("boolean" !== typeof UU) throw new TypeError("newFlip must be a boolean.");
+        this.flip = UU
       }
-      setTimestamp(OO) {
-        if (!Number.isFinite(OO)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = OO
+      setTimestamp(UU) {
+        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = UU
       }
-      setDuration(OO) {
-        if (!Number.isFinite(OO) || OO < 0) throw new TypeError("newDuration must be a non-negative number.");
-        this.duration = OO
+      setDuration(UU) {
+        if (!Number.isFinite(UU) || UU < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = UU
       }
-      setEncodeOptions(OO) {
-        if (!OO || "object" !== typeof OO) throw new TypeError("newEncodeOptions must be an object.");
-        this.encodeOptions = OO
+      setEncodeOptions(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = UU
       } [Symbol.dispose]() {
         this.close()
       }
     }
-    const EO = [],
-      PO = [];
-    let xO = 0;
-    const XO = (OO, DO) => {
-      for (const TO of PO)
-        if (TO.canvas.width === OO && TO.canvas.height === DO) return TO.age = xO++, {
-          canvas: TO.canvas,
-          context: TO.context,
+    const JU = [],
+      WU = [];
+    let aU = 0;
+    const zU = (UU, jU) => {
+      for (const nU of WU)
+        if (nU.canvas.width === UU && nU.canvas.height === jU) return nU.age = aU++, {
+          canvas: nU.canvas,
+          context: nU.context,
           isNew: !1
         };
-      let MO;
-      if ("undefined" !== typeof OffscreenCanvas) MO = new OffscreenCanvas(OO, DO);
+      let eU;
+      if ("undefined" !== typeof OffscreenCanvas) eU = new OffscreenCanvas(UU, jU);
       else {
         if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
-        MO = document.createElement("canvas"), MO.width = OO, MO.height = DO
+        eU = document.createElement("canvas"), eU.width = UU, eU.height = jU
       }
-      const SO = MO.getContext("2d", {
+      const FU = eU.getContext("2d", {
         alpha: !0,
         willReadFrequently: !1
       });
-      if (!SO) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
-      return PO.length >= 3 && PO.splice((0, TO.I)(PO, (OO => OO.age)), 1), PO.push({
-        canvas: MO,
-        context: SO,
-        age: xO++
+      if (!FU) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return WU.length >= 3 && WU.splice((0, nU.H)(WU, (UU => UU.age)), 1), WU.push({
+        canvas: eU,
+        context: FU,
+        age: aU++
       }), {
-        canvas: MO,
-        context: SO,
+        canvas: eU,
+        context: FU,
         isNew: !0
       }
     };
-    class pO {
-      constructor(OO) {
-        if (void 0 !== OO) {
-          if (!OO || "object" !== typeof OO) throw new TypeError("init.colorSpace, when provided, must be an object.");
-          const DO = Object.keys(TO.h);
-          if (null != OO.primaries && !DO.includes(OO.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${DO.join(", ")}.`);
-          const MO = Object.keys(TO.z);
-          if (null != OO.transfer && !MO.includes(OO.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${MO.join(", ")}.`);
-          const SO = Object.keys(TO.u);
-          if (null != OO.matrix && !SO.includes(OO.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${SO.join(", ")}.`);
-          if (null != OO.fullRange && "boolean" !== typeof OO.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+    class fU {
+      constructor(UU) {
+        if (void 0 !== UU) {
+          if (!UU || "object" !== typeof UU) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const jU = Object.keys(nU.e);
+          if (null != UU.primaries && !jU.includes(UU.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${jU.join(", ")}.`);
+          const eU = Object.keys(nU.w);
+          if (null != UU.transfer && !eU.includes(UU.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${eU.join(", ")}.`);
+          const FU = Object.keys(nU.p);
+          if (null != UU.matrix && !FU.includes(UU.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${FU.join(", ")}.`);
+          if (null != UU.fullRange && "boolean" !== typeof UU.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
         }
-        this.primaries = OO?.primaries ?? null, this.transfer = OO?.transfer ?? null, this.matrix = OO?.matrix ?? null, this.fullRange = OO?.fullRange ?? null
+        this.primaries = UU?.primaries ?? null, this.transfer = UU?.transfer ?? null, this.matrix = UU?.matrix ?? null, this.fullRange = UU?.fullRange ?? null
       }
       toJSON() {
         return {
@@ -7361,114 +7361,114 @@ export const modules = {
         }
       }
     }
-    const wO = OO => "undefined" !== typeof VideoFrame && OO instanceof VideoFrame,
-      CO = (OO, DO, MO) => {
-        const SO = Math.min(OO.left, DO),
-          HO = Math.min(OO.top, MO),
-          IO = Math.min(OO.width, DO - SO),
-          uO = Math.min(OO.height, MO - HO);
-        return (0, TO.Q)(IO >= 0), (0, TO.Q)(uO >= 0), {
-          left: SO,
-          top: HO,
-          width: IO,
-          height: uO
+    const tU = UU => "undefined" !== typeof VideoFrame && UU instanceof VideoFrame,
+      HU = (UU, jU, eU) => {
+        const FU = Math.min(UU.left, jU),
+          OU = Math.min(UU.top, eU),
+          pU = Math.min(UU.width, jU - FU),
+          KU = Math.min(UU.height, eU - OU);
+        return (0, nU.L)(pU >= 0), (0, nU.L)(KU >= 0), {
+          left: FU,
+          top: OU,
+          width: pU,
+          height: KU
         }
       },
-      ZO = (OO, DO) => {
-        if (!OO || "object" !== typeof OO) throw new TypeError(DO + "crop, when provided, must be an object.");
-        if (!Number.isInteger(OO.left) || OO.left < 0) throw new TypeError(DO + "crop.left must be a non-negative integer.");
-        if (!Number.isInteger(OO.top) || OO.top < 0) throw new TypeError(DO + "crop.top must be a non-negative integer.");
-        if (!Number.isInteger(OO.width) || OO.width < 0) throw new TypeError(DO + "crop.width must be a non-negative integer.");
-        if (!Number.isInteger(OO.height) || OO.height < 0) throw new TypeError(DO + "crop.height must be a non-negative integer.")
+      DU = (UU, jU) => {
+        if (!UU || "object" !== typeof UU) throw new TypeError(jU + "crop, when provided, must be an object.");
+        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(jU + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(jU + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(jU + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(jU + "crop.height must be a non-negative integer.")
       },
-      KO = OO => {
-        if (!OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (void 0 !== OO.colorSpace && !["display-p3", "srgb"].includes(OO.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
-        if (void 0 !== OO.format && "string" !== typeof OO.format) throw new TypeError("options.format, when provided, must be a string.");
-        if (void 0 !== OO.layout) {
-          if (!Array.isArray(OO.layout)) throw new TypeError("options.layout, when provided, must be an array.");
-          for (const DO of OO.layout) {
-            if (!DO || "object" !== typeof DO) throw new TypeError("Each entry in options.layout must be an object.");
-            if (!Number.isInteger(DO.offset) || DO.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-            if (!Number.isInteger(DO.stride) || DO.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      RU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.colorSpace && !["display-p3", "srgb"].includes(UU.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== UU.format && "string" !== typeof UU.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== UU.layout) {
+          if (!Array.isArray(UU.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const jU of UU.layout) {
+            if (!jU || "object" !== typeof jU) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(jU.offset) || jU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(jU.stride) || jU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
           }
         }
-        if (void 0 !== OO.rect) {
-          if (!OO.rect || "object" !== typeof OO.rect) throw new TypeError("options.rect, when provided, must be an object.");
-          if (void 0 !== OO.rect.x && (!Number.isInteger(OO.rect.x) || OO.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
-          if (void 0 !== OO.rect.y && (!Number.isInteger(OO.rect.y) || OO.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
-          if (void 0 !== OO.rect.width && (!Number.isInteger(OO.rect.width) || OO.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
-          if (void 0 !== OO.rect.height && (!Number.isInteger(OO.rect.height) || OO.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        if (void 0 !== UU.rect) {
+          if (!UU.rect || "object" !== typeof UU.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== UU.rect.x && (!Number.isInteger(UU.rect.x) || UU.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.y && (!Number.isInteger(UU.rect.y) || UU.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.width && (!Number.isInteger(UU.rect.width) || UU.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.height && (!Number.isInteger(UU.rect.height) || UU.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
         }
       },
-      UO = (OO, DO, MO) => {
-        const TO = sO(OO),
-          SO = [];
-        let HO = 0;
-        for (const IO of TO) {
-          const OO = Math.ceil(DO / IO.widthDivisor),
-            TO = Math.ceil(MO / IO.heightDivisor),
-            uO = OO * IO.sampleBytes,
-            kO = uO * TO;
-          SO.push({
-            offset: HO,
-            stride: uO
-          }), HO += kO
+      LU = (UU, jU, eU) => {
+        const nU = SU(UU),
+          FU = [];
+        let OU = 0;
+        for (const pU of nU) {
+          const UU = Math.ceil(jU / pU.widthDivisor),
+            nU = Math.ceil(eU / pU.heightDivisor),
+            KU = UU * pU.sampleBytes,
+            TU = KU * nU;
+          FU.push({
+            offset: OU,
+            stride: KU
+          }), OU += TU
         }
-        return SO
+        return FU
       },
-      sO = OO => {
-        const DO = (OO, DO, MO, TO, SO) => {
-          const HO = [{
-            sampleBytes: OO,
+      SU = UU => {
+        const jU = (UU, jU, eU, nU, FU) => {
+          const OU = [{
+            sampleBytes: UU,
             widthDivisor: 1,
             heightDivisor: 1
           }, {
-            sampleBytes: DO,
-            widthDivisor: MO,
-            heightDivisor: TO
+            sampleBytes: jU,
+            widthDivisor: eU,
+            heightDivisor: nU
           }, {
-            sampleBytes: DO,
-            widthDivisor: MO,
-            heightDivisor: TO
+            sampleBytes: jU,
+            widthDivisor: eU,
+            heightDivisor: nU
           }];
-          return SO && HO.push({
-            sampleBytes: OO,
+          return FU && OU.push({
+            sampleBytes: UU,
             widthDivisor: 1,
             heightDivisor: 1
-          }), HO
+          }), OU
         };
-        switch (OO) {
+        switch (UU) {
           case "I420":
-            return DO(1, 1, 2, 2, !1);
+            return jU(1, 1, 2, 2, !1);
           case "I420P10":
           case "I420P12":
-            return DO(2, 2, 2, 2, !1);
+            return jU(2, 2, 2, 2, !1);
           case "I420A":
-            return DO(1, 1, 2, 2, !0);
+            return jU(1, 1, 2, 2, !0);
           case "I420AP10":
           case "I420AP12":
-            return DO(2, 2, 2, 2, !0);
+            return jU(2, 2, 2, 2, !0);
           case "I422":
-            return DO(1, 1, 2, 1, !1);
+            return jU(1, 1, 2, 1, !1);
           case "I422P10":
           case "I422P12":
-            return DO(2, 2, 2, 1, !1);
+            return jU(2, 2, 2, 1, !1);
           case "I422A":
-            return DO(1, 1, 2, 1, !0);
+            return jU(1, 1, 2, 1, !0);
           case "I422AP10":
           case "I422AP12":
-            return DO(2, 2, 2, 1, !0);
+            return jU(2, 2, 2, 1, !0);
           case "I444":
-            return DO(1, 1, 1, 1, !1);
+            return jU(1, 1, 1, 1, !1);
           case "I444P10":
           case "I444P12":
-            return DO(2, 2, 1, 1, !1);
+            return jU(2, 2, 1, 1, !1);
           case "I444A":
-            return DO(1, 1, 1, 1, !0);
+            return jU(1, 1, 1, 1, !0);
           case "I444AP10":
           case "I444AP12":
-            return DO(2, 2, 1, 1, !0);
+            return jU(2, 2, 1, 1, !0);
           case "NV12":
             return [{
               sampleBytes: 1,
@@ -7489,64 +7489,64 @@ export const modules = {
               heightDivisor: 1
             }];
           default:
-            (0, TO.M)(OO), (0, TO.Q)(!1)
+            (0, nU.J)(UU), (0, nU.L)(!1)
         }
       },
-      AO = (OO, DO) => {
-        const MO = {
+      cU = (UU, jU) => {
+        const eU = {
             left: 0,
             top: 0,
-            width: OO.codedWidth,
-            height: OO.codedHeight
+            width: UU.codedWidth,
+            height: UU.codedHeight
           },
-          TO = DO.rect,
-          SO = RO(MO, TO, OO.codedWidth, OO.codedHeight, OO.format),
-          HO = DO.layout;
-        let IO;
-        if (DO.format && DO.format !== OO.format) {
-          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(DO.format)) throw new Error("NotSupportedError: Invalid destination format.");
-          IO = DO.format
-        } else IO = OO.format;
-        return eO(SO, IO, HO)
+          nU = jU.rect,
+          FU = NU(eU, nU, UU.codedWidth, UU.codedHeight, UU.format),
+          OU = jU.layout;
+        let pU;
+        if (jU.format && jU.format !== UU.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(jU.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          pU = jU.format
+        } else pU = UU.format;
+        return oU(FU, pU, OU)
       },
-      RO = (OO, DO, MO, TO, SO) => {
-        const HO = {
-          ...OO
+      NU = (UU, jU, eU, nU, FU) => {
+        const OU = {
+          ...UU
         };
-        if (void 0 !== DO) {
-          if (0 === DO.width || 0 === DO.height) throw new TypeError("visibleRect dimensions cannot be zero.");
-          if ((DO.x || 0) + (DO.width || 0) > MO) throw new TypeError("visibleRect exceeds codedWidth.");
-          if ((DO.y || 0) + (DO.height || 0) > TO) throw new TypeError("visibleRect exceeds codedHeight.");
-          HO.x = DO.x || 0, HO.y = DO.y || 0, HO.width = DO.width || 0, HO.height = DO.height || 0
+        if (void 0 !== jU) {
+          if (0 === jU.width || 0 === jU.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((jU.x || 0) + (jU.width || 0) > eU) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((jU.y || 0) + (jU.height || 0) > nU) throw new TypeError("visibleRect exceeds codedHeight.");
+          OU.x = jU.x || 0, OU.y = jU.y || 0, OU.width = jU.width || 0, OU.height = jU.height || 0
         }
-        if (!jO(SO, HO)) throw new TypeError("visibleRect alignment is invalid for the format.");
-        return HO
+        if (!XU(FU, OU)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return OU
       },
-      jO = (OO, DO) => {
-        if (null === OO) return !0;
-        const MO = sO(OO);
-        for (let TO = 0; TO < MO.length; TO++) {
-          const OO = MO[TO],
-            SO = OO.widthDivisor,
-            HO = OO.heightDivisor;
-          if ((DO.x || 0) % SO !== 0) return !1;
-          if ((DO.y || 0) % HO !== 0) return !1
+      XU = (UU, jU) => {
+        if (null === UU) return !0;
+        const eU = SU(UU);
+        for (let nU = 0; nU < eU.length; nU++) {
+          const UU = eU[nU],
+            FU = UU.widthDivisor,
+            OU = UU.heightDivisor;
+          if ((jU.x || 0) % FU !== 0) return !1;
+          if ((jU.y || 0) % OU !== 0) return !1
         }
         return !0
       },
-      eO = (OO, DO, MO) => {
-        const TO = sO(DO),
-          SO = TO.length;
-        if (void 0 !== MO && MO.length !== SO) throw new TypeError(`Layout must have ${SO} planes.`);
-        let HO = 0;
-        const IO = [],
-          uO = [];
-        for (let kO = 0; kO < SO; kO++) {
-          const DO = TO[kO],
-            SO = DO.sampleBytes,
-            aO = DO.widthDivisor,
-            QO = DO.heightDivisor,
-            LO = {
+      oU = (UU, jU, eU) => {
+        const nU = SU(jU),
+          FU = nU.length;
+        if (void 0 !== eU && eU.length !== FU) throw new TypeError(`Layout must have ${FU} planes.`);
+        let OU = 0;
+        const pU = [],
+          KU = [];
+        for (let TU = 0; TU < FU; TU++) {
+          const jU = nU[TU],
+            FU = jU.sampleBytes,
+            wU = jU.widthDivisor,
+            qU = jU.heightDivisor,
+            uU = {
               destinationOffset: 0,
               destinationStride: 0,
               sourceTop: 0,
@@ -7554,200 +7554,200 @@ export const modules = {
               sourceLeftBytes: 0,
               sourceWidthBytes: 0
             };
-          if (LO.sourceTop = Math.ceil(Math.trunc(OO.y || 0) / QO), LO.sourceHeight = Math.ceil(Math.trunc(OO.height || 0) / QO), LO.sourceLeftBytes = Math.floor(Math.trunc(OO.x || 0) / aO) * SO, LO.sourceWidthBytes = Math.floor(Math.trunc(OO.width || 0) / aO) * SO, void 0 !== MO) {
-            const OO = MO[kO];
-            if (OO.stride < LO.sourceWidthBytes) throw new TypeError(`Stride for plane ${kO} is too small.`);
-            LO.destinationOffset = OO.offset, LO.destinationStride = OO.stride
-          } else LO.destinationOffset = HO, LO.destinationStride = LO.sourceWidthBytes;
-          const gO = LO.destinationStride * LO.sourceHeight + LO.destinationOffset;
-          if (gO > 4294967295) throw new TypeError("Allocation size exceeds limit.");
-          uO.push(gO), HO = Math.max(HO, gO);
-          for (let OO = 0; OO < kO; OO++) {
-            const DO = IO[OO];
-            if (!(uO[kO] <= DO.destinationOffset || uO[OO] <= LO.destinationOffset)) throw new TypeError("Planes overlap.")
+          if (uU.sourceTop = Math.ceil(Math.trunc(UU.y || 0) / qU), uU.sourceHeight = Math.ceil(Math.trunc(UU.height || 0) / qU), uU.sourceLeftBytes = Math.floor(Math.trunc(UU.x || 0) / wU) * FU, uU.sourceWidthBytes = Math.floor(Math.trunc(UU.width || 0) / wU) * FU, void 0 !== eU) {
+            const UU = eU[TU];
+            if (UU.stride < uU.sourceWidthBytes) throw new TypeError(`Stride for plane ${TU} is too small.`);
+            uU.destinationOffset = UU.offset, uU.destinationStride = UU.stride
+          } else uU.destinationOffset = OU, uU.destinationStride = uU.sourceWidthBytes;
+          const AU = uU.destinationStride * uU.sourceHeight + uU.destinationOffset;
+          if (AU > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          KU.push(AU), OU = Math.max(OU, AU);
+          for (let UU = 0; UU < TU; UU++) {
+            const jU = pU[UU];
+            if (!(KU[TU] <= jU.destinationOffset || KU[UU] <= uU.destinationOffset)) throw new TypeError("Planes overlap.")
           }
-          IO.push(LO)
+          pU.push(uU)
         }
         return {
-          allocationSize: HO,
-          computedLayouts: IO
+          allocationSize: OU,
+          computedLayouts: pU
         }
       },
-      yO = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
-    class iO {
+      EU = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class BU {
       constructor() {
         this._referenceCount = 0
       }
     }
-    class YO {
+    class ZU {
       get microsecondTimestamp() {
-        return Math.trunc(TO.y * this.timestamp)
+        return Math.trunc(nU.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(TO.y * this.duration)
+        return Math.trunc(nU.u * this.duration)
       }
-      constructor(OO) {
-        if (this._closed = !1, dO(OO)) {
-          if (null === OO.format) throw new TypeError("AudioData with null format is not supported.");
-          this._data = OO, this.format = OO.format, this.sampleRate = OO.sampleRate, this.numberOfFrames = OO.numberOfFrames, this.numberOfChannels = OO.numberOfChannels, this.timestamp = OO.timestamp / 1e6, this.duration = OO.numberOfFrames / OO.sampleRate
-        } else if (OO instanceof iO) {
-          if (this._data = OO, OO._referenceCount++, this.format = OO.getFormat(), !yO.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
-          if (this.sampleRate = OO.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
-          if (this.numberOfFrames = OO.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
-          if (this.numberOfChannels = OO.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
-          if (this.timestamp = OO.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+      constructor(UU) {
+        if (this._closed = !1, hU(UU)) {
+          if (null === UU.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = UU, this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = UU.numberOfFrames, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp / 1e6, this.duration = UU.numberOfFrames / UU.sampleRate
+        } else if (UU instanceof BU) {
+          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), !EU.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = UU.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = UU.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = UU.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = UU.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
           this.duration = this.numberOfFrames / this.sampleRate
         } else {
-          if (!OO || "object" !== typeof OO) throw new TypeError("Invalid AudioDataInit: must be an object.");
-          if (!yO.has(OO.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
-          if (!Number.isFinite(OO.sampleRate) || OO.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
-          if (!Number.isInteger(OO.numberOfChannels) || 0 === OO.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
-          if (!Number.isFinite(OO?.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          const DO = OO.data.byteLength / (WO(OO.format) * OO.numberOfChannels);
-          if (!Number.isInteger(DO)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
-          let MO;
-          if (this.format = OO.format, this.sampleRate = OO.sampleRate, this.numberOfFrames = DO, this.numberOfChannels = OO.numberOfChannels, this.timestamp = OO.timestamp, this.duration = DO / OO.sampleRate, OO.data instanceof ArrayBuffer) MO = new Uint8Array(OO.data);
+          if (!UU || "object" !== typeof UU) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!EU.has(UU.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(UU.sampleRate) || UU.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(UU.numberOfChannels) || 0 === UU.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(UU?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const jU = UU.data.byteLength / (rU(UU.format) * UU.numberOfChannels);
+          if (!Number.isInteger(jU)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let eU;
+          if (this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = jU, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp, this.duration = jU / UU.sampleRate, UU.data instanceof ArrayBuffer) eU = new Uint8Array(UU.data);
           else {
-            if (!ArrayBuffer.isView(OO.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
-            MO = new Uint8Array(OO.data.buffer, OO.data.byteOffset, OO.data.byteLength)
+            if (!ArrayBuffer.isView(UU.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            eU = new Uint8Array(UU.data.buffer, UU.data.byteOffset, UU.data.byteLength)
           }
-          const TO = this.numberOfFrames * this.numberOfChannels * WO(this.format);
-          if (MO.byteLength < TO) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
-          this._data = MO
+          const nU = this.numberOfFrames * this.numberOfChannels * rU(this.format);
+          if (eU.byteLength < nU) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = eU
         }
-        aO?.register(this, {
+        wU?.register(this, {
           type: "audio",
           data: this._data
         }, this)
       }
-      allocationSize(OO) {
-        if (!OO || "object" !== typeof OO) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(OO.planeIndex) || OO.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== OO.format && !yO.has(OO.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== OO.frameOffset && (!Number.isInteger(OO.frameOffset) || OO.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== OO.frameCount && (!Number.isInteger(OO.frameCount) || OO.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      allocationSize(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(UU.planeIndex) || UU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== UU.format && !EU.has(UU.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== UU.frameOffset && (!Number.isInteger(UU.frameOffset) || UU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== UU.frameCount && (!Number.isInteger(UU.frameCount) || UU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const DO = OO.format ?? this.format,
-          MO = OO.frameOffset ?? 0;
-        if (MO >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
-        const TO = void 0 !== OO.frameCount ? OO.frameCount : this.numberOfFrames - MO;
-        if (TO > this.numberOfFrames - MO) throw new RangeError("frameCount out of range");
-        const SO = WO(DO),
-          HO = fO(DO);
-        if (HO && OO.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
-        if (!HO && 0 !== OO.planeIndex) throw new RangeError("planeIndex out of range");
-        return (HO ? TO : TO * this.numberOfChannels) * SO
+        const jU = UU.format ?? this.format,
+          eU = UU.frameOffset ?? 0;
+        if (eU >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const nU = void 0 !== UU.frameCount ? UU.frameCount : this.numberOfFrames - eU;
+        if (nU > this.numberOfFrames - eU) throw new RangeError("frameCount out of range");
+        const FU = rU(jU),
+          OU = YU(jU);
+        if (OU && UU.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!OU && 0 !== UU.planeIndex) throw new RangeError("planeIndex out of range");
+        return (OU ? nU : nU * this.numberOfChannels) * FU
       }
-      copyTo(OO, DO) {
-        if (!(0, TO.Eb)(OO)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (!DO || "object" !== typeof DO) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(DO.planeIndex) || DO.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== DO.format && !yO.has(DO.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== DO.frameOffset && (!Number.isInteger(DO.frameOffset) || DO.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== DO.frameCount && (!Number.isInteger(DO.frameCount) || DO.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      copyTo(UU, jU) {
+        if (!(0, nU.xb)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!jU || "object" !== typeof jU) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(jU.planeIndex) || jU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== jU.format && !EU.has(jU.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== jU.frameOffset && (!Number.isInteger(jU.frameOffset) || jU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== jU.frameCount && (!Number.isInteger(jU.frameCount) || jU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
         const {
-          format: MO,
-          frameCount: SO,
-          frameOffset: HO
-        } = DO;
+          format: eU,
+          frameCount: FU,
+          frameOffset: OU
+        } = jU;
         let {
-          planeIndex: IO
-        } = DO, uO = this.format;
-        const kO = MO ?? this.format;
-        if (!kO) throw new Error("Destination format not determined");
-        const aO = this.numberOfFrames,
-          QO = this.numberOfChannels,
-          LO = HO ?? 0;
-        if (LO >= aO) throw new RangeError("frameOffset out of range");
-        const gO = void 0 !== SO ? SO : aO - LO;
-        if (gO > aO - LO) throw new RangeError("frameCount out of range");
-        const zO = WO(kO),
-          EO = fO(kO);
-        if (EO && IO >= QO) throw new RangeError("planeIndex out of range");
-        if (!EO && 0 !== IO) throw new RangeError("planeIndex out of range");
-        const PO = (EO ? gO : gO * QO) * zO;
-        if (OO.byteLength < PO) throw new RangeError("Destination buffer is too small");
-        const xO = (0, TO.Ad)(OO),
-          XO = lO(kO);
-        if (dO(this._data)) {
-          if ((0, TO.ic)() && QO > 2 && kO !== uO) return void hO(this._data, xO, uO, kO, QO, IO, LO, gO);
+          planeIndex: pU
+        } = jU, KU = this.format;
+        const TU = eU ?? this.format;
+        if (!TU) throw new Error("Destination format not determined");
+        const wU = this.numberOfFrames,
+          qU = this.numberOfChannels,
+          uU = OU ?? 0;
+        if (uU >= wU) throw new RangeError("frameOffset out of range");
+        const AU = void 0 !== FU ? FU : wU - uU;
+        if (AU > wU - uU) throw new RangeError("frameCount out of range");
+        const lU = rU(TU),
+          JU = YU(TU);
+        if (JU && pU >= qU) throw new RangeError("planeIndex out of range");
+        if (!JU && 0 !== pU) throw new RangeError("planeIndex out of range");
+        const WU = (JU ? AU : AU * qU) * lU;
+        if (UU.byteLength < WU) throw new RangeError("Destination buffer is too small");
+        const aU = (0, nU.ld)(UU),
+          zU = GU(TU);
+        if (hU(this._data)) {
+          if ((0, nU.Wb)() && qU > 2 && TU !== KU) return void yU(this._data, aU, KU, TU, qU, pU, uU, AU);
           try {
-            return void this._data.copyTo(OO, {
-              planeIndex: IO,
-              frameOffset: LO,
-              frameCount: gO,
-              format: kO
+            return void this._data.copyTo(UU, {
+              planeIndex: pU,
+              frameOffset: uU,
+              frameCount: AU,
+              format: TU
             })
-          } catch (UO) {
-            if ("f32-planar" === kO) throw UO;
-            uO = "f32-planar"
+          } catch (LU) {
+            if ("f32-planar" === TU) throw LU;
+            KU = "f32-planar"
           }
         }
-        const pO = NO(uO),
-          wO = WO(uO),
-          CO = fO(uO);
-        let ZO;
-        if (this._data instanceof iO) {
-          const OO = OO => {
-            const DO = this._data.getDataPlane(OO);
-            if (!(DO instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
-            const MO = aO * wO * (CO ? 1 : QO);
-            if (DO.byteLength !== MO) throw new TypeError(`Data plane ${OO} has invalid size. Expected exactly ${MO} bytes, got ${DO.byteLength} bytes.`);
-            return DO
+        const fU = IU(KU),
+          tU = rU(KU),
+          HU = YU(KU);
+        let DU;
+        if (this._data instanceof BU) {
+          const UU = UU => {
+            const jU = this._data.getDataPlane(UU);
+            if (!(jU instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const eU = wU * tU * (HU ? 1 : qU);
+            if (jU.byteLength !== eU) throw new TypeError(`Data plane ${UU} has invalid size. Expected exactly ${eU} bytes, got ${jU.byteLength} bytes.`);
+            return jU
           };
-          if (CO)
-            if (EO) ZO = OO(IO), IO = 0;
+          if (HU)
+            if (JU) DU = UU(pU), pU = 0;
             else {
-              ZO = new Uint8Array(aO * wO * QO);
-              for (let DO = 0; DO < QO; DO++) {
-                const MO = OO(DO);
-                ZO.set(MO, DO * aO * wO)
+              DU = new Uint8Array(wU * tU * qU);
+              for (let jU = 0; jU < qU; jU++) {
+                const eU = UU(jU);
+                DU.set(eU, jU * wU * tU)
               }
             }
-          else ZO = OO(0)
-        } else if (this._data instanceof Uint8Array) ZO = this._data;
-        else if ((0, TO.Q)("f32-planar" === uO), EO) ZO = new Uint8Array(this._data.allocationSize({
+          else DU = UU(0)
+        } else if (this._data instanceof Uint8Array) DU = this._data;
+        else if ((0, nU.L)("f32-planar" === KU), JU) DU = new Uint8Array(this._data.allocationSize({
           format: "f32-planar",
-          planeIndex: IO
-        })), this._data.copyTo(ZO, {
+          planeIndex: pU
+        })), this._data.copyTo(DU, {
           format: "f32-planar",
-          planeIndex: IO
-        }), IO = 0;
+          planeIndex: pU
+        }), pU = 0;
         else {
-          ZO = new Uint8Array(this._data.allocationSize({
+          DU = new Uint8Array(this._data.allocationSize({
             format: "f32-planar",
             planeIndex: 0
-          }) * QO);
-          for (let OO = 0; OO < QO; OO++) this._data.copyTo(ZO.subarray(OO * aO * wO, (OO + 1) * aO * wO), {
+          }) * qU);
+          for (let UU = 0; UU < qU; UU++) this._data.copyTo(DU.subarray(UU * wU * tU, (UU + 1) * wU * tU), {
             format: "f32-planar",
-            planeIndex: OO
+            planeIndex: UU
           })
         }
-        const KO = (0, TO.Ad)(ZO);
-        for (let TO = 0; TO < gO; TO++)
-          if (EO) {
-            let OO;
-            OO = CO ? (IO * aO + (TO + LO)) * wO : ((TO + LO) * QO + IO) * wO;
-            XO(xO, TO * zO, pO(KO, OO))
+        const RU = (0, nU.ld)(DU);
+        for (let nU = 0; nU < AU; nU++)
+          if (JU) {
+            let UU;
+            UU = HU ? (pU * wU + (nU + uU)) * tU : ((nU + uU) * qU + pU) * tU;
+            zU(aU, nU * lU, fU(RU, UU))
           } else
-            for (let OO = 0; OO < QO; OO++) {
-              let DO;
-              DO = CO ? (OO * aO + (TO + LO)) * wO : ((TO + LO) * QO + OO) * wO;
-              XO(xO, (TO * QO + OO) * zO, pO(KO, DO))
+            for (let UU = 0; UU < qU; UU++) {
+              let jU;
+              jU = HU ? (UU * wU + (nU + uU)) * tU : ((nU + uU) * qU + UU) * tU;
+              zU(aU, (nU * qU + UU) * lU, fU(RU, jU))
             }
       }
       clone() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        if (this._data instanceof iO) {
-          const OO = new YO(this._data);
-          return OO.setTimestamp(this.timestamp), OO
+        if (this._data instanceof BU) {
+          const UU = new ZU(this._data);
+          return UU.setTimestamp(this.timestamp), UU
         }
-        if (dO(this._data)) {
-          const OO = new YO(this._data.clone());
-          return OO.setTimestamp(this.timestamp), OO
+        if (hU(this._data)) {
+          const UU = new ZU(this._data.clone());
+          return UU.setTimestamp(this.timestamp), UU
         }
-        return new YO({
+        return new ZU({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7756,46 +7756,46 @@ export const modules = {
           data: this._data
         })
       }
-      trim(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
-        if (!Number.isInteger(OO) || OO < 0) throw new TypeError("startFrame must be a non-negative integer.");
-        if (!Number.isInteger(DO) || DO < 0) throw new TypeError("endFrame must be a non-negative integer.");
-        if (OO > this.numberOfFrames) throw new RangeError("startFrame out of range.");
-        if (DO > this.numberOfFrames) throw new RangeError("endFrame out of range.");
-        if (DO < OO) throw new RangeError("endFrame must not be less than startFrame.");
+      trim(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(jU) || jU < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (UU > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (jU > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (jU < UU) throw new RangeError("endFrame must not be less than startFrame.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const MO = DO - OO,
-          TO = WO(this.format);
-        let SO;
-        if (fO(this.format)) {
-          const DO = MO * TO;
-          if (SO = new Uint8Array(DO * this.numberOfChannels), MO > 0)
-            for (let TO = 0; TO < this.numberOfChannels; TO++) this.copyTo(SO.subarray(TO * DO, (TO + 1) * DO), {
-              planeIndex: TO,
+        const eU = jU - UU,
+          nU = rU(this.format);
+        let FU;
+        if (YU(this.format)) {
+          const jU = eU * nU;
+          if (FU = new Uint8Array(jU * this.numberOfChannels), eU > 0)
+            for (let nU = 0; nU < this.numberOfChannels; nU++) this.copyTo(FU.subarray(nU * jU, (nU + 1) * jU), {
+              planeIndex: nU,
               format: this.format,
-              frameOffset: OO,
-              frameCount: MO
+              frameOffset: UU,
+              frameCount: eU
             })
-        } else SO = new Uint8Array(MO * this.numberOfChannels * TO), MO > 0 && this.copyTo(SO, {
+        } else FU = new Uint8Array(eU * this.numberOfChannels * nU), eU > 0 && this.copyTo(FU, {
           planeIndex: 0,
           format: this.format,
-          frameOffset: OO,
-          frameCount: MO
+          frameOffset: UU,
+          frameCount: eU
         });
-        return new YO({
-          data: SO,
+        return new ZU({
+          data: FU,
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfChannels: this.numberOfChannels,
-          timestamp: this.timestamp + OO / this.sampleRate
+          timestamp: this.timestamp + UU / this.sampleRate
         })
       }
       close() {
-        this._closed || (aO?.unregister(this), this._data instanceof iO ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : dO(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+        this._closed || (wU?.unregister(this), this._data instanceof BU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : hU(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
       }
       toAudioData() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        return this._data instanceof iO ? this._createAudioDataFromData() : dO(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+        return this._data instanceof BU ? this._createAudioDataFromData() : hU(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7805,14 +7805,14 @@ export const modules = {
         })
       }
       _createAudioDataFromData() {
-        if (fO(this.format)) {
-          const OO = this.allocationSize({
+        if (YU(this.format)) {
+          const UU = this.allocationSize({
               planeIndex: 0,
               format: this.format
             }),
-            DO = new ArrayBuffer(OO * this.numberOfChannels);
-          for (let MO = 0; MO < this.numberOfChannels; MO++) this.copyTo(new Uint8Array(DO, MO * OO, OO), {
-            planeIndex: MO,
+            jU = new ArrayBuffer(UU * this.numberOfChannels);
+          for (let eU = 0; eU < this.numberOfChannels; eU++) this.copyTo(new Uint8Array(jU, eU * UU, UU), {
+            planeIndex: eU,
             format: this.format
           });
           return new AudioData({
@@ -7821,14 +7821,14 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: DO
+            data: jU
           })
         } {
-          const OO = new ArrayBuffer(this.allocationSize({
+          const UU = new ArrayBuffer(this.allocationSize({
             planeIndex: 0,
             format: this.format
           }));
-          return this.copyTo(OO, {
+          return this.copyTo(UU, {
             planeIndex: 0,
             format: this.format
           }), new AudioData({
@@ -7837,83 +7837,83 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: OO
+            data: UU
           })
         }
       }
       toAudioBuffer() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        const OO = new AudioBuffer({
+        const UU = new AudioBuffer({
             numberOfChannels: this.numberOfChannels,
             length: this.numberOfFrames,
             sampleRate: this.sampleRate
           }),
-          DO = new Float32Array(this.allocationSize({
+          jU = new Float32Array(this.allocationSize({
             planeIndex: 0,
             format: "f32-planar"
           }) / 4);
-        for (let MO = 0; MO < this.numberOfChannels; MO++) this.copyTo(DO, {
-          planeIndex: MO,
+        for (let eU = 0; eU < this.numberOfChannels; eU++) this.copyTo(jU, {
+          planeIndex: eU,
           format: "f32-planar"
-        }), OO.copyToChannel(DO, MO);
-        return OO
+        }), UU.copyToChannel(jU, eU);
+        return UU
       }
-      setTimestamp(OO) {
-        if (!Number.isFinite(OO)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = OO
+      setTimestamp(UU) {
+        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = UU
       } [Symbol.dispose]() {
         this.close()
       }
-      static * _fromAudioBuffer(OO, DO) {
-        if (!(OO instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const MO = OO.numberOfChannels,
-          TO = OO.sampleRate,
-          SO = OO.length,
-          HO = Math.floor(24e4 / MO);
-        let IO = 0,
-          uO = SO;
-        for (; uO > 0;) {
-          const SO = Math.min(HO, uO),
-            kO = new Float32Array(MO * SO);
-          for (let DO = 0; DO < MO; DO++) OO.copyFromChannel(kO.subarray(DO * SO, (DO + 1) * SO), DO, IO);
-          yield new YO({
+      static * _fromAudioBuffer(UU, jU) {
+        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const eU = UU.numberOfChannels,
+          nU = UU.sampleRate,
+          FU = UU.length,
+          OU = Math.floor(24e4 / eU);
+        let pU = 0,
+          KU = FU;
+        for (; KU > 0;) {
+          const FU = Math.min(OU, KU),
+            TU = new Float32Array(eU * FU);
+          for (let jU = 0; jU < eU; jU++) UU.copyFromChannel(TU.subarray(jU * FU, (jU + 1) * FU), jU, pU);
+          yield new ZU({
             format: "f32-planar",
-            sampleRate: TO,
-            numberOfFrames: SO,
-            numberOfChannels: MO,
-            timestamp: DO + IO / TO,
-            data: kO
-          }), IO += SO, uO -= SO
+            sampleRate: nU,
+            numberOfFrames: FU,
+            numberOfChannels: eU,
+            timestamp: jU + pU / nU,
+            data: TU
+          }), pU += FU, KU -= FU
         }
       }
-      static fromAudioBuffer(OO, DO) {
-        if (!(OO instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const MO = OO.numberOfChannels,
-          TO = OO.sampleRate,
-          SO = OO.length,
-          HO = Math.floor(24e4 / MO);
-        let IO = 0,
-          uO = SO;
-        const kO = [];
-        for (; uO > 0;) {
-          const SO = Math.min(HO, uO),
-            aO = new Float32Array(MO * SO);
-          for (let DO = 0; DO < MO; DO++) OO.copyFromChannel(aO.subarray(DO * SO, (DO + 1) * SO), DO, IO);
-          const QO = new YO({
+      static fromAudioBuffer(UU, jU) {
+        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const eU = UU.numberOfChannels,
+          nU = UU.sampleRate,
+          FU = UU.length,
+          OU = Math.floor(24e4 / eU);
+        let pU = 0,
+          KU = FU;
+        const TU = [];
+        for (; KU > 0;) {
+          const FU = Math.min(OU, KU),
+            wU = new Float32Array(eU * FU);
+          for (let jU = 0; jU < eU; jU++) UU.copyFromChannel(wU.subarray(jU * FU, (jU + 1) * FU), jU, pU);
+          const qU = new ZU({
             format: "f32-planar",
-            sampleRate: TO,
-            numberOfFrames: SO,
-            numberOfChannels: MO,
-            timestamp: DO + IO / TO,
-            data: aO
+            sampleRate: nU,
+            numberOfFrames: FU,
+            numberOfChannels: eU,
+            timestamp: jU + pU / nU,
+            data: wU
           });
-          kO.push(QO), IO += SO, uO -= SO
+          TU.push(qU), pU += FU, KU -= FU
         }
-        return kO
+        return TU
       }
     }
-    const WO = OO => {
-        switch (OO) {
+    const rU = UU => {
+        switch (UU) {
           case "u8":
           case "u8-planar":
             return 1;
@@ -7929,8 +7929,8 @@ export const modules = {
             throw new Error("Unknown AudioSampleFormat")
         }
       },
-      fO = OO => {
-        switch (OO) {
+      YU = UU => {
+        switch (UU) {
           case "u8-planar":
           case "s16-planar":
           case "s32-planar":
@@ -7940,41 +7940,41 @@ export const modules = {
             return !1
         }
       },
-      NO = OO => {
-        switch (OO) {
+      IU = UU => {
+        switch (UU) {
           case "u8":
           case "u8-planar":
-            return (OO, DO) => (OO.getUint8(DO) - 128) / 128;
+            return (UU, jU) => (UU.getUint8(jU) - 128) / 128;
           case "s16":
           case "s16-planar":
-            return (OO, DO) => OO.getInt16(DO, !0) / 32768;
+            return (UU, jU) => UU.getInt16(jU, !0) / 32768;
           case "s32":
           case "s32-planar":
-            return (OO, DO) => OO.getInt32(DO, !0) / 2147483648;
+            return (UU, jU) => UU.getInt32(jU, !0) / 2147483648;
           case "f32":
           case "f32-planar":
-            return (OO, DO) => OO.getFloat32(DO, !0)
+            return (UU, jU) => UU.getFloat32(jU, !0)
         }
       },
-      lO = OO => {
-        switch (OO) {
+      GU = UU => {
+        switch (UU) {
           case "u8":
           case "u8-planar":
-            return (OO, DO, MO) => OO.setUint8(DO, (0, TO.cb)(Math.round(128 * MO) + 128, 0, 255));
+            return (UU, jU, eU) => UU.setUint8(jU, (0, nU.V)(Math.round(128 * eU) + 128, 0, 255));
           case "s16":
           case "s16-planar":
-            return (OO, DO, MO) => OO.setInt16(DO, (0, TO.cb)(Math.round(32768 * MO), -32768, 32767), !0);
+            return (UU, jU, eU) => UU.setInt16(jU, (0, nU.V)(Math.round(32768 * eU), -32768, 32767), !0);
           case "s32":
           case "s32-planar":
-            return (OO, DO, MO) => OO.setInt32(DO, (0, TO.cb)(Math.round(2147483648 * MO), -2147483648, 2147483647), !0);
+            return (UU, jU, eU) => UU.setInt32(jU, (0, nU.V)(Math.round(2147483648 * eU), -2147483648, 2147483647), !0);
           case "f32":
           case "f32-planar":
-            return (OO, DO, MO) => OO.setFloat32(DO, MO, !0)
+            return (UU, jU, eU) => UU.setFloat32(jU, eU, !0)
         }
       },
-      dO = OO => "undefined" !== typeof AudioData && OO instanceof AudioData,
-      qO = OO => {
-        switch (OO) {
+      hU = UU => "undefined" !== typeof AudioData && UU instanceof AudioData,
+      VU = UU => {
+        switch (UU) {
           case "u8-planar":
             return "u8";
           case "s16-planar":
@@ -7984,228 +7984,228 @@ export const modules = {
           case "f32-planar":
             return "f32";
           default:
-            return OO
+            return UU
         }
       },
-      hO = (OO, DO, MO, SO, HO, IO, uO, kO) => {
-        const aO = NO(MO),
-          QO = lO(SO),
-          LO = WO(MO),
-          gO = WO(SO),
-          zO = fO(MO);
-        if (fO(SO))
-          if (zO) {
-            const SO = new ArrayBuffer(kO * LO),
-              HO = (0, TO.Ad)(SO);
-            OO.copyTo(SO, {
-              planeIndex: IO,
-              frameOffset: uO,
-              frameCount: kO,
-              format: MO
+      yU = (UU, jU, eU, FU, OU, pU, KU, TU) => {
+        const wU = IU(eU),
+          qU = GU(FU),
+          uU = rU(eU),
+          AU = rU(FU),
+          lU = YU(eU);
+        if (YU(FU))
+          if (lU) {
+            const FU = new ArrayBuffer(TU * uU),
+              OU = (0, nU.ld)(FU);
+            UU.copyTo(FU, {
+              planeIndex: pU,
+              frameOffset: KU,
+              frameCount: TU,
+              format: eU
             });
-            for (let OO = 0; OO < kO; OO++) {
-              QO(DO, OO * gO, aO(HO, OO * LO))
+            for (let UU = 0; UU < TU; UU++) {
+              qU(jU, UU * AU, wU(OU, UU * uU))
             }
           } else {
-            const SO = new ArrayBuffer(kO * HO * LO),
-              zO = (0, TO.Ad)(SO);
-            OO.copyTo(SO, {
+            const FU = new ArrayBuffer(TU * OU * uU),
+              lU = (0, nU.ld)(FU);
+            UU.copyTo(FU, {
               planeIndex: 0,
-              frameOffset: uO,
-              frameCount: kO,
-              format: MO
+              frameOffset: KU,
+              frameCount: TU,
+              format: eU
             });
-            for (let OO = 0; OO < kO; OO++) {
-              QO(DO, OO * gO, aO(zO, (OO * HO + IO) * LO))
+            for (let UU = 0; UU < TU; UU++) {
+              qU(jU, UU * AU, wU(lU, (UU * OU + pU) * uU))
             }
           }
-        else if (zO) {
-          const SO = new ArrayBuffer(kO * LO),
-            IO = (0, TO.Ad)(SO);
-          for (let TO = 0; TO < HO; TO++) {
-            OO.copyTo(SO, {
-              planeIndex: TO,
-              frameOffset: uO,
-              frameCount: kO,
-              format: MO
+        else if (lU) {
+          const FU = new ArrayBuffer(TU * uU),
+            pU = (0, nU.ld)(FU);
+          for (let nU = 0; nU < OU; nU++) {
+            UU.copyTo(FU, {
+              planeIndex: nU,
+              frameOffset: KU,
+              frameCount: TU,
+              format: eU
             });
-            for (let OO = 0; OO < kO; OO++) {
-              QO(DO, (OO * HO + TO) * gO, aO(IO, OO * LO))
+            for (let UU = 0; UU < TU; UU++) {
+              qU(jU, (UU * OU + nU) * AU, wU(pU, UU * uU))
             }
           }
         } else {
-          const SO = new ArrayBuffer(kO * HO * LO),
-            IO = (0, TO.Ad)(SO);
-          OO.copyTo(SO, {
+          const FU = new ArrayBuffer(TU * OU * uU),
+            pU = (0, nU.ld)(FU);
+          UU.copyTo(FU, {
             planeIndex: 0,
-            frameOffset: uO,
-            frameCount: kO,
-            format: MO
+            frameOffset: KU,
+            frameCount: TU,
+            format: eU
           });
-          for (let OO = 0; OO < kO; OO++)
-            for (let MO = 0; MO < HO; MO++) {
-              const TO = OO * HO + MO;
-              QO(DO, TO * gO, aO(IO, TO * LO))
+          for (let UU = 0; UU < TU; UU++)
+            for (let eU = 0; eU < OU; eU++) {
+              const nU = UU * OU + eU;
+              qU(jU, nU * AU, wU(pU, nU * uU))
             }
         }
       },
-      rO = (OO, DO) => {
-        const MO = OO.allocationSize({
-            format: DO,
+      iU = (UU, jU) => {
+        const eU = UU.allocationSize({
+            format: jU,
             planeIndex: 0
           }),
-          TO = new ArrayBuffer(MO);
-        return OO.copyTo(TO, {
-          format: DO,
+          nU = new ArrayBuffer(eU);
+        return UU.copyTo(nU, {
+          format: jU,
           planeIndex: 0
-        }), new YO({
-          data: TO,
-          format: DO,
-          numberOfChannels: OO.numberOfChannels,
-          sampleRate: OO.sampleRate,
-          timestamp: OO.timestamp,
-          duration: OO.duration
+        }), new ZU({
+          data: nU,
+          format: jU,
+          numberOfChannels: UU.numberOfChannels,
+          sampleRate: UU.sampleRate,
+          timestamp: UU.timestamp,
+          duration: UU.duration
         })
       }
   },
-  42673: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      f: () => aO,
-      g: () => HO,
-      h: () => kO
+  43014: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => pU,
+      d: () => wU,
+      e: () => OU,
+      f: () => TU
     });
-    const TO = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
-      SO = /^WEBVTT(.|\n)*?\n{2}/,
-      HO = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
-    class IO {
-      constructor(OO) {
-        this.preambleText = null, this.preambleEmitted = !1, this.options = OO
+    const nU = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      FU = /^WEBVTT(.|\n)*?\n{2}/,
+      OU = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class pU {
+      constructor(UU) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = UU
       }
-      parse(OO) {
-        let DO;
-        if (OO = OO.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), TO.lastIndex = 0, !this.preambleText) {
-          if (!SO.test(OO)) throw new Error("WebVTT preamble incorrect.");
-          DO = TO.exec(OO);
-          const MO = OO.slice(0, DO?.index ?? OO.length).trimEnd();
-          if (!MO) throw new Error("No WebVTT preamble provided.");
-          this.preambleText = MO, DO && (OO = OO.slice(DO.index), TO.lastIndex = 0)
+      parse(UU) {
+        let jU;
+        if (UU = UU.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), nU.lastIndex = 0, !this.preambleText) {
+          if (!FU.test(UU)) throw new Error("WebVTT preamble incorrect.");
+          jU = nU.exec(UU);
+          const eU = UU.slice(0, jU?.index ?? UU.length).trimEnd();
+          if (!eU) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = eU, jU && (UU = UU.slice(jU.index), nU.lastIndex = 0)
         }
-        for (; DO = TO.exec(OO);) {
-          const MO = OO.slice(0, DO.index),
-            SO = DO[1],
-            HO = DO.index + DO[0].length,
-            IO = OO.indexOf("\n", HO) + 1,
-            uO = OO.slice(HO, IO).trim();
-          let aO = OO.indexOf("\n\n", HO); - 1 === aO && (aO = OO.length);
-          const QO = kO(DO[2]),
-            LO = kO(DO[3]) - QO,
-            gO = OO.slice(IO, aO).trim();
-          OO = OO.slice(aO).trimStart(), TO.lastIndex = 0;
-          const zO = {
-              timestamp: QO / 1e3,
-              duration: LO / 1e3,
-              text: gO,
-              identifier: SO,
-              settings: uO,
-              notes: MO
+        for (; jU = nU.exec(UU);) {
+          const eU = UU.slice(0, jU.index),
+            FU = jU[1],
+            OU = jU.index + jU[0].length,
+            pU = UU.indexOf("\n", OU) + 1,
+            KU = UU.slice(OU, pU).trim();
+          let wU = UU.indexOf("\n\n", OU); - 1 === wU && (wU = UU.length);
+          const qU = TU(jU[2]),
+            uU = TU(jU[3]) - qU,
+            AU = UU.slice(pU, wU).trim();
+          UU = UU.slice(wU).trimStart(), nU.lastIndex = 0;
+          const lU = {
+              timestamp: qU / 1e3,
+              duration: uU / 1e3,
+              text: AU,
+              identifier: FU,
+              settings: KU,
+              notes: eU
             },
-            EO = {};
-          this.preambleEmitted || (EO.config = {
+            JU = {};
+          this.preambleEmitted || (JU.config = {
             description: this.preambleText
-          }, this.preambleEmitted = !0), this.options.output(zO, EO)
+          }, this.preambleEmitted = !0), this.options.output(lU, JU)
         }
       }
     }
-    const uO = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
-      kO = OO => {
-        const DO = uO.exec(OO);
-        if (!DO) throw new Error("Expected match.");
-        return 36e5 * Number(DO[1] || "0") + 6e4 * Number(DO[2]) + 1e3 * Number(DO[3]) + Number(DO[4])
+    const KU = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      TU = UU => {
+        const jU = KU.exec(UU);
+        if (!jU) throw new Error("Expected match.");
+        return 36e5 * Number(jU[1] || "0") + 6e4 * Number(jU[2]) + 1e3 * Number(jU[3]) + Number(jU[4])
       },
-      aO = OO => {
-        const DO = Math.floor(OO / 36e5),
-          MO = Math.floor(OO % 36e5 / 6e4),
-          TO = Math.floor(OO % 6e4 / 1e3),
-          SO = OO % 1e3;
-        return DO.toString().padStart(2, "0") + ":" + MO.toString().padStart(2, "0") + ":" + TO.toString().padStart(2, "0") + "." + SO.toString().padStart(3, "0")
+      wU = UU => {
+        const jU = Math.floor(UU / 36e5),
+          eU = Math.floor(UU % 36e5 / 6e4),
+          nU = Math.floor(UU % 6e4 / 1e3),
+          FU = UU % 1e3;
+        return jU.toString().padStart(2, "0") + ":" + eU.toString().padStart(2, "0") + ":" + nU.toString().padStart(2, "0") + "." + FU.toString().padStart(3, "0")
       }
   },
-  42684: (OO, DO, MO) => {
-    var TO;
-    MO.d(DO, {
-      d: () => aO,
-      f: () => QO,
-      j: () => gO,
-      n: () => IO
+  43027: (UU, jU, eU) => {
+    var nU;
+    eU.d(jU, {
+      b: () => wU,
+      d: () => qU,
+      f: () => AU,
+      i: () => pU
     });
-    var SO = MO(42689),
-      HO = MO(42614);
-    "undefined" !== typeof(TO || (TO = MO.t(SO, 2))) && (TO || (TO = MO.t(SO, 2)));
-    class IO extends HO.m {
+    var FU = eU(43035),
+      OU = eU(42958);
+    "undefined" !== typeof(nU || (nU = eU.t(FU, 2))) && (nU || (nU = eU.t(FU, 2)));
+    class pU extends OU.j {
       constructor() {
         super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
       }
-      _setMonotonicity(OO) {
-        !1 !== this._monotonicity && (this._monotonicity = OO)
+      _setMonotonicity(UU) {
+        !1 !== this._monotonicity && (this._monotonicity = UU)
       }
-      _dispatchWrite(OO, DO) {
-        this.onwrite?.(OO, DO), this._emit("write", {
-          start: OO,
-          end: DO
+      _dispatchWrite(UU, jU) {
+        this.onwrite?.(UU, jU), this._emit("write", {
+          start: UU,
+          end: jU
         })
       }
-      slice(OO) {
-        if (!Number.isInteger(OO) || OO < 0) throw new TypeError("offset must be a non-negative integer.");
-        return new LO(this, OO)
+      slice(UU) {
+        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new uU(this, UU)
       }
     }
-    const uO = 65536,
-      kO = 2 ** 32;
-    class aO extends IO {
+    const KU = 65536,
+      TU = 2 ** 32;
+    class wU extends pU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (super(), this.buffer = null, this._maxPos = 0, !OO || "object" !== typeof OO) throw new TypeError("BufferTarget options, when provided, must be an object.");
-        if (void 0 !== OO.onFinalize && "function" !== typeof OO.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        if (this._options = OO, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
-          this._buffer = new ArrayBuffer(uO, {
-            maxByteLength: kO
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !UU || "object" !== typeof UU) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = UU, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(KU, {
+            maxByteLength: TU
           })
         } catch {
-          this._buffer = new ArrayBuffer(uO), this._supportsResize = !1
-        } else this._buffer = new ArrayBuffer(uO);
+          this._buffer = new ArrayBuffer(KU), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(KU);
         this._bytes = new Uint8Array(this._buffer)
       }
-      _ensureSize(OO) {
-        let DO = this._buffer.byteLength;
-        for (; DO < OO;) DO *= 2;
-        if (DO !== this._buffer.byteLength) {
-          if (DO > kO) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
-          if (this._supportsResize) this._buffer.resize(DO);
+      _ensureSize(UU) {
+        let jU = this._buffer.byteLength;
+        for (; jU < UU;) jU *= 2;
+        if (jU !== this._buffer.byteLength) {
+          if (jU > TU) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(jU);
           else {
-            const OO = new ArrayBuffer(DO),
-              MO = new Uint8Array(OO);
-            MO.set(this._bytes, 0), this._buffer = OO, this._bytes = MO
+            const UU = new ArrayBuffer(jU),
+              eU = new Uint8Array(UU);
+            eU.set(this._bytes, 0), this._buffer = UU, this._bytes = eU
           }
         }
       }
       _start() {}
-      _write(OO, DO) {
-        this._ensureSize(DO + OO.byteLength), this._bytes.set(OO, DO), this._maxPos = Math.max(this._maxPos, DO + OO.byteLength), this._dispatchWrite(DO, DO + OO.byteLength)
+      _write(UU, jU) {
+        this._ensureSize(jU + UU.byteLength), this._bytes.set(UU, jU), this._maxPos = Math.max(this._maxPos, jU + UU.byteLength), this._dispatchWrite(jU, jU + UU.byteLength)
       }
       async _flush() {}
       async _finalize() {
         this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
       }
       async _close() {}
-      _getSlice(OO, DO) {
-        return this._bytes.slice(OO, DO)
+      _getSlice(UU, jU) {
+        return this._bytes.slice(UU, jU)
       }
     }
-    class QO extends IO {
+    class qU extends pU {
       _start() {}
-      _write(OO, DO) {
-        this._dispatchWrite(DO, DO + OO.byteLength)
+      _write(UU, jU) {
+        this._dispatchWrite(jU, jU + UU.byteLength)
       }
       async _flush() {}
       async _finalize() {
@@ -8213,13 +8213,13 @@ export const modules = {
       }
       async _close() {}
     }
-    class LO extends IO {
-      constructor(OO, DO) {
-        super(), this._baseTarget = OO, this._offset = DO
+    class uU extends pU {
+      constructor(UU, jU) {
+        super(), this._baseTarget = UU, this._offset = jU
       }
       _start() {}
-      _write(OO, DO) {
-        this._baseTarget._write(OO, this._offset + DO), this._dispatchWrite(DO, DO + OO.byteLength)
+      _write(UU, jU) {
+        this._baseTarget._write(UU, this._offset + jU), this._dispatchWrite(jU, jU + UU.byteLength)
       }
       _flush() {
         return this._baseTarget._flush()
@@ -8228,81 +8228,81 @@ export const modules = {
         this._emit("finalized")
       }
       async _close() {}
-      _setMonotonicity(OO) {
-        super._setMonotonicity(OO), this._baseTarget._setMonotonicity(OO)
+      _setMonotonicity(UU) {
+        super._setMonotonicity(UU), this._baseTarget._setMonotonicity(UU)
       }
     }
-    class gO {
-      constructor(OO, DO) {
-        if (this.rootPath = OO, this.getTarget = DO, "string" !== typeof OO) throw new TypeError("rootPath must be a string.");
-        if ("function" !== typeof DO) throw new TypeError("getTarget must be a function.")
+    class AU {
+      constructor(UU, jU) {
+        if (this.rootPath = UU, this.getTarget = jU, "string" !== typeof UU) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof jU) throw new TypeError("getTarget must be a function.")
       }
     }
   },
-  42664: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO
+  43008: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU
     });
-    const TO = "Mediabunny v1.61.3"
+    const nU = "Mediabunny v1.61.3"
   },
-  42681: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO
+  43023: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU
     });
-    var TO = MO(42614);
-    class SO {
-      constructor(OO, DO) {
-        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, OO._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
-        this.target = OO, OO._setMonotonicity(DO), OO._writerAcquired = !0
+    var nU = eU(42958);
+    class FU {
+      constructor(UU, jU) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, UU._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = UU, UU._setMonotonicity(jU), UU._writerAcquired = !0
       }
       start() {
-        (0, TO.Q)(!this.started), this.target._start(), this.started = !0
+        (0, nU.L)(!this.started), this.target._start(), this.started = !0
       }
-      write(OO) {
-        (0, TO.Q)(this.started && !this.finalized), this.maybeTrackWrites(OO), this.target._write(OO, this.pos), this.pos += OO.byteLength
+      write(UU) {
+        (0, nU.L)(this.started && !this.finalized), this.maybeTrackWrites(UU), this.target._write(UU, this.pos), this.pos += UU.byteLength
       }
-      seek(OO) {
-        this.pos = OO
+      seek(UU) {
+        this.pos = UU
       }
       getPos() {
         return this.pos
       }
       async flush() {
-        return (0, TO.Q)(this.started && !this.finalized), this.target._flush()
+        return (0, nU.L)(this.started && !this.finalized), this.target._flush()
       }
       async finalize() {
-        (0, TO.Q)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+        (0, nU.L)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
       }
-      maybeTrackWrites(OO) {
+      maybeTrackWrites(UU) {
         if (!this.trackedWrites) return;
-        let DO = this.getPos();
-        if (DO < this.trackedStart) {
-          if (DO + OO.byteLength <= this.trackedStart) return;
-          OO = OO.subarray(this.trackedStart - DO), DO = 0
+        let jU = this.getPos();
+        if (jU < this.trackedStart) {
+          if (jU + UU.byteLength <= this.trackedStart) return;
+          UU = UU.subarray(this.trackedStart - jU), jU = 0
         }
-        const MO = DO + OO.byteLength - this.trackedStart;
-        let TO = this.trackedWrites.byteLength;
-        for (; TO < MO;) TO *= 2;
-        if (TO !== this.trackedWrites.byteLength) {
-          const OO = new Uint8Array(TO);
-          OO.set(this.trackedWrites, 0), this.trackedWrites = OO
+        const eU = jU + UU.byteLength - this.trackedStart;
+        let nU = this.trackedWrites.byteLength;
+        for (; nU < eU;) nU *= 2;
+        if (nU !== this.trackedWrites.byteLength) {
+          const UU = new Uint8Array(nU);
+          UU.set(this.trackedWrites, 0), this.trackedWrites = UU
         }
-        this.trackedWrites.set(OO, DO - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, DO + OO.byteLength)
+        this.trackedWrites.set(UU, jU - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, jU + UU.byteLength)
       }
       startTrackingWrites() {
         this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
       }
       stopTrackingWrites() {
         if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
-        const OO = {
+        const UU = {
           data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
           start: this.trackedStart,
           end: this.trackedEnd
         };
-        return this.trackedWrites = null, OO
+        return this.trackedWrites = null, UU
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

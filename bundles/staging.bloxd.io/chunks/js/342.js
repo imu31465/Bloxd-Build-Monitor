@@ -1,58 +1,58 @@
 export const id = 342;
 export const ids = [342];
 export const modules = {
-  43449: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => RO
+  43796: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => NU
     });
-    var TO = MO(43223),
-      SO = MO(43227),
-      HO = MO(43183),
-      IO = MO(43452),
-      uO = MO(43493),
-      kO = MO(43409),
-      aO = MO(43320);
-    let QO = (() => {
-      var OO;
-      let DO, MO, IO, uO, QO, LO, gO, zO, EO, PO, xO, XO = [],
-        pO = [],
-        wO = [],
-        CO = [],
-        ZO = [],
-        KO = [],
-        UO = [],
-        sO = [],
-        AO = [],
-        RO = [],
-        jO = [],
-        eO = [],
-        yO = [],
-        iO = [],
-        YO = [],
-        WO = [],
-        fO = [],
-        NO = [],
-        lO = [],
-        dO = [],
-        qO = [],
-        hO = [];
-      return OO = class {
+    var nU = eU(43581),
+      FU = eU(43589),
+      OU = eU(43547),
+      pU = eU(43799),
+      KU = eU(43836),
+      TU = eU(43769),
+      wU = eU(43673);
+    let qU = (() => {
+      var UU;
+      let jU, eU, pU, KU, qU, uU, AU, lU, JU, WU, aU, zU = [],
+        fU = [],
+        tU = [],
+        HU = [],
+        DU = [],
+        RU = [],
+        LU = [],
+        SU = [],
+        cU = [],
+        NU = [],
+        XU = [],
+        oU = [],
+        EU = [],
+        BU = [],
+        ZU = [],
+        rU = [],
+        YU = [],
+        IU = [],
+        GU = [],
+        hU = [],
+        VU = [],
+        yU = [];
+      return UU = class {
         constructor() {
-          this.keysUp = (0, TO.m)(this, XO, [38]), this.keysUpward = ((0, TO.m)(this, pO), (0, TO.m)(this, wO, [33])), this.keysDown = ((0, TO.m)(this, CO), (0, TO.m)(this, ZO, [40])), this.keysDownward = ((0, TO.m)(this, KO), (0, TO.m)(this, UO, [34])), this.keysLeft = ((0, TO.m)(this, sO), (0, TO.m)(this, AO, [37])), this.keysRight = ((0, TO.m)(this, RO), (0, TO.m)(this, jO, [39])), this.rotationSpeed = ((0, TO.m)(this, eO), (0, TO.m)(this, yO, .5)), this.keysRotateLeft = ((0, TO.m)(this, iO), (0, TO.m)(this, YO, [])), this.keysRotateRight = ((0, TO.m)(this, WO), (0, TO.m)(this, fO, [])), this.keysRotateUp = ((0, TO.m)(this, NO), (0, TO.m)(this, lO, [])), this.keysRotateDown = ((0, TO.m)(this, dO), (0, TO.m)(this, qO, [])), this._keys = ((0, TO.m)(this, hO), new Array)
+          this.keysUp = (0, nU.l)(this, zU, [38]), this.keysUpward = ((0, nU.l)(this, fU), (0, nU.l)(this, tU, [33])), this.keysDown = ((0, nU.l)(this, HU), (0, nU.l)(this, DU, [40])), this.keysDownward = ((0, nU.l)(this, RU), (0, nU.l)(this, LU, [34])), this.keysLeft = ((0, nU.l)(this, SU), (0, nU.l)(this, cU, [37])), this.keysRight = ((0, nU.l)(this, NU), (0, nU.l)(this, XU, [39])), this.rotationSpeed = ((0, nU.l)(this, oU), (0, nU.l)(this, EU, .5)), this.keysRotateLeft = ((0, nU.l)(this, BU), (0, nU.l)(this, ZU, [])), this.keysRotateRight = ((0, nU.l)(this, rU), (0, nU.l)(this, YU, [])), this.keysRotateUp = ((0, nU.l)(this, IU), (0, nU.l)(this, GU, [])), this.keysRotateDown = ((0, nU.l)(this, hU), (0, nU.l)(this, VU, [])), this._keys = ((0, nU.l)(this, yU), new Array)
         }
-        attachControl(OO) {
-          OO = aO.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.iG(), this._engine = this._scene.Dp(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(UU) {
+          UU = wU.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.j_(), this._engine = this._scene.ZH(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((DO => {
-            const MO = DO.event;
-            if (!MO.metaKey)
-              if (DO.type === kO.d.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(MO.keyCode) || -1 !== this.keysDown.indexOf(MO.keyCode) || -1 !== this.keysLeft.indexOf(MO.keyCode) || -1 !== this.keysRight.indexOf(MO.keyCode) || -1 !== this.keysUpward.indexOf(MO.keyCode) || -1 !== this.keysDownward.indexOf(MO.keyCode) || -1 !== this.keysRotateLeft.indexOf(MO.keyCode) || -1 !== this.keysRotateRight.indexOf(MO.keyCode) || -1 !== this.keysRotateUp.indexOf(MO.keyCode) || -1 !== this.keysRotateDown.indexOf(MO.keyCode)) {
-                  -1 === this._keys.indexOf(MO.keyCode) && this._keys.push(MO.keyCode), OO || MO.preventDefault()
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((jU => {
+            const eU = jU.event;
+            if (!eU.metaKey)
+              if (jU.type === TU.b.KEYDOWN) {
+                if (-1 !== this.keysUp.indexOf(eU.keyCode) || -1 !== this.keysDown.indexOf(eU.keyCode) || -1 !== this.keysLeft.indexOf(eU.keyCode) || -1 !== this.keysRight.indexOf(eU.keyCode) || -1 !== this.keysUpward.indexOf(eU.keyCode) || -1 !== this.keysDownward.indexOf(eU.keyCode) || -1 !== this.keysRotateLeft.indexOf(eU.keyCode) || -1 !== this.keysRotateRight.indexOf(eU.keyCode) || -1 !== this.keysRotateUp.indexOf(eU.keyCode) || -1 !== this.keysRotateDown.indexOf(eU.keyCode)) {
+                  -1 === this._keys.indexOf(eU.keyCode) && this._keys.push(eU.keyCode), UU || eU.preventDefault()
                 }
-              } else if (-1 !== this.keysUp.indexOf(MO.keyCode) || -1 !== this.keysDown.indexOf(MO.keyCode) || -1 !== this.keysLeft.indexOf(MO.keyCode) || -1 !== this.keysRight.indexOf(MO.keyCode) || -1 !== this.keysUpward.indexOf(MO.keyCode) || -1 !== this.keysDownward.indexOf(MO.keyCode) || -1 !== this.keysRotateLeft.indexOf(MO.keyCode) || -1 !== this.keysRotateRight.indexOf(MO.keyCode) || -1 !== this.keysRotateUp.indexOf(MO.keyCode) || -1 !== this.keysRotateDown.indexOf(MO.keyCode)) {
-              const DO = this._keys.indexOf(MO.keyCode);
-              DO >= 0 && this._keys.splice(DO, 1), OO || MO.preventDefault()
+              } else if (-1 !== this.keysUp.indexOf(eU.keyCode) || -1 !== this.keysDown.indexOf(eU.keyCode) || -1 !== this.keysLeft.indexOf(eU.keyCode) || -1 !== this.keysRight.indexOf(eU.keyCode) || -1 !== this.keysUpward.indexOf(eU.keyCode) || -1 !== this.keysDownward.indexOf(eU.keyCode) || -1 !== this.keysRotateLeft.indexOf(eU.keyCode) || -1 !== this.keysRotateRight.indexOf(eU.keyCode) || -1 !== this.keysRotateUp.indexOf(eU.keyCode) || -1 !== this.keysRotateDown.indexOf(eU.keyCode)) {
+              const jU = this._keys.indexOf(eU.keyCode);
+              jU >= 0 && this._keys.splice(jU, 1), UU || eU.preventDefault()
             }
           })))
         }
@@ -61,18 +61,18 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const OO = this.camera,
-              DO = OO.movement.input,
-              MO = DO.getEntry("keyboard", "translate"),
-              TO = DO.getEntry("keyboard", "rotate"),
-              SO = TO?.sensitivity ?? 1,
-              IO = OO._localDirection.EMO(0, 0, 0);
-            for (let HO = 0; HO < this._keys.length; HO++) {
-              const DO = this._keys[HO]; - 1 !== this.keysLeft.indexOf(DO) ? IO.x -= 1 : -1 !== this.keysUp.indexOf(DO) ? IO.z += 1 : -1 !== this.keysRight.indexOf(DO) ? IO.x += 1 : -1 !== this.keysDown.indexOf(DO) ? IO.z -= 1 : -1 !== this.keysUpward.indexOf(DO) ? IO.y += 1 : -1 !== this.keysDownward.indexOf(DO) ? IO.y -= 1 : -1 !== this.keysRotateLeft.indexOf(DO) ? TO && (OO.cameraRotation.y -= this._getLocalRotation() * SO) : -1 !== this.keysRotateRight.indexOf(DO) ? TO && (OO.cameraRotation.y += this._getLocalRotation() * SO) : -1 !== this.keysRotateUp.indexOf(DO) ? TO && (OO.cameraRotation.x -= this._getLocalRotation() * SO) : -1 !== this.keysRotateDown.indexOf(DO) && TO && (OO.cameraRotation.x += this._getLocalRotation() * SO)
+            const UU = this.camera,
+              jU = UU.movement.input,
+              eU = jU.getEntry("keyboard", "translate"),
+              nU = jU.getEntry("keyboard", "rotate"),
+              FU = nU?.sensitivity ?? 1,
+              pU = UU._localDirection.ceU(0, 0, 0);
+            for (let OU = 0; OU < this._keys.length; OU++) {
+              const jU = this._keys[OU]; - 1 !== this.keysLeft.indexOf(jU) ? pU.x -= 1 : -1 !== this.keysUp.indexOf(jU) ? pU.z += 1 : -1 !== this.keysRight.indexOf(jU) ? pU.x += 1 : -1 !== this.keysDown.indexOf(jU) ? pU.z -= 1 : -1 !== this.keysUpward.indexOf(jU) ? pU.y += 1 : -1 !== this.keysDownward.indexOf(jU) ? pU.y -= 1 : -1 !== this.keysRotateLeft.indexOf(jU) ? nU && (UU.cameraRotation.y -= this._getLocalRotation() * FU) : -1 !== this.keysRotateRight.indexOf(jU) ? nU && (UU.cameraRotation.y += this._getLocalRotation() * FU) : -1 !== this.keysRotateUp.indexOf(jU) ? nU && (UU.cameraRotation.x -= this._getLocalRotation() * FU) : -1 !== this.keysRotateDown.indexOf(jU) && nU && (UU.cameraRotation.x += this._getLocalRotation() * FU)
             }
-            if (MO && (0 !== IO.x || 0 !== IO.y || 0 !== IO.z)) {
-              const DO = OO._computeLocalCameraSpeed() * (MO.sensitivity ?? 1);
-              IO.normalize().scaleInPlace(DO), OO.iG().useRightHandedSystem && (IO.z *= -1), OO.getViewMatrix().invertToRef(OO._cameraTransformMatrix), HO.p.TransformNormalToRef(IO, OO._cameraTransformMatrix, OO._transformedDirection), OO.cameraDirection.addInPlace(OO._transformedDirection)
+            if (eU && (0 !== pU.x || 0 !== pU.y || 0 !== pU.z)) {
+              const jU = UU._computeLocalCameraSpeed() * (eU.sensitivity ?? 1);
+              pU.normalize().scaleInPlace(jU), UU.j_().useRightHandedSystem && (pU.z *= -1), UU.getViewMatrix().invertToRef(UU._cameraTransformMatrix), OU.s.TransformNormalToRef(pU, UU._cameraTransformMatrix, UU._transformedDirection), UU.cameraDirection.addInPlace(UU._transformedDirection)
             }
           }
         }
@@ -86,237 +86,237 @@ export const modules = {
           return "keyboard"
         }
         _getLocalRotation() {
-          const OO = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * OO
+          const UU = this.camera._calculateHandednessMultiplier();
+          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * UU
         }
       }, (() => {
-        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, SO.J)()], MO = [(0, SO.J)()], IO = [(0, SO.J)()], uO = [(0, SO.J)()], QO = [(0, SO.J)()], LO = [(0, SO.J)()], gO = [(0, SO.J)()], zO = [(0, SO.J)()], EO = [(0, SO.J)()], PO = [(0, SO.J)()], xO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+        const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        jU = [(0, FU.L)()], eU = [(0, FU.L)()], pU = [(0, FU.L)()], KU = [(0, FU.L)()], qU = [(0, FU.L)()], uU = [(0, FU.L)()], AU = [(0, FU.L)()], lU = [(0, FU.L)()], JU = [(0, FU.L)()], WU = [(0, FU.L)()], aU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysUp" in OO,
-            get: OO => OO.keysUp,
-            set: (OO, DO) => {
-              OO.keysUp = DO
+            has: UU => "keysUp" in UU,
+            get: UU => UU.keysUp,
+            set: (UU, jU) => {
+              UU.keysUp = jU
             }
           },
-          metadata: HO
-        }, XO, pO), (0, TO.j)(null, null, MO, {
+          metadata: OU
+        }, zU, fU), (0, nU.i)(null, null, eU, {
           kind: "field",
           name: "keysUpward",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysUpward" in OO,
-            get: OO => OO.keysUpward,
-            set: (OO, DO) => {
-              OO.keysUpward = DO
+            has: UU => "keysUpward" in UU,
+            get: UU => UU.keysUpward,
+            set: (UU, jU) => {
+              UU.keysUpward = jU
             }
           },
-          metadata: HO
-        }, wO, CO), (0, TO.j)(null, null, IO, {
+          metadata: OU
+        }, tU, HU), (0, nU.i)(null, null, pU, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysDown" in OO,
-            get: OO => OO.keysDown,
-            set: (OO, DO) => {
-              OO.keysDown = DO
+            has: UU => "keysDown" in UU,
+            get: UU => UU.keysDown,
+            set: (UU, jU) => {
+              UU.keysDown = jU
             }
           },
-          metadata: HO
-        }, ZO, KO), (0, TO.j)(null, null, uO, {
+          metadata: OU
+        }, DU, RU), (0, nU.i)(null, null, KU, {
           kind: "field",
           name: "keysDownward",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysDownward" in OO,
-            get: OO => OO.keysDownward,
-            set: (OO, DO) => {
-              OO.keysDownward = DO
+            has: UU => "keysDownward" in UU,
+            get: UU => UU.keysDownward,
+            set: (UU, jU) => {
+              UU.keysDownward = jU
             }
           },
-          metadata: HO
-        }, UO, sO), (0, TO.j)(null, null, QO, {
+          metadata: OU
+        }, LU, SU), (0, nU.i)(null, null, qU, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysLeft" in OO,
-            get: OO => OO.keysLeft,
-            set: (OO, DO) => {
-              OO.keysLeft = DO
+            has: UU => "keysLeft" in UU,
+            get: UU => UU.keysLeft,
+            set: (UU, jU) => {
+              UU.keysLeft = jU
             }
           },
-          metadata: HO
-        }, AO, RO), (0, TO.j)(null, null, LO, {
+          metadata: OU
+        }, cU, NU), (0, nU.i)(null, null, uU, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRight" in OO,
-            get: OO => OO.keysRight,
-            set: (OO, DO) => {
-              OO.keysRight = DO
+            has: UU => "keysRight" in UU,
+            get: UU => UU.keysRight,
+            set: (UU, jU) => {
+              UU.keysRight = jU
             }
           },
-          metadata: HO
-        }, jO, eO), (0, TO.j)(null, null, gO, {
+          metadata: OU
+        }, XU, oU), (0, nU.i)(null, null, AU, {
           kind: "field",
           name: "rotationSpeed",
           static: !1,
           private: !1,
           access: {
-            has: OO => "rotationSpeed" in OO,
-            get: OO => OO.rotationSpeed,
-            set: (OO, DO) => {
-              OO.rotationSpeed = DO
+            has: UU => "rotationSpeed" in UU,
+            get: UU => UU.rotationSpeed,
+            set: (UU, jU) => {
+              UU.rotationSpeed = jU
             }
           },
-          metadata: HO
-        }, yO, iO), (0, TO.j)(null, null, zO, {
+          metadata: OU
+        }, EU, BU), (0, nU.i)(null, null, lU, {
           kind: "field",
           name: "keysRotateLeft",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRotateLeft" in OO,
-            get: OO => OO.keysRotateLeft,
-            set: (OO, DO) => {
-              OO.keysRotateLeft = DO
+            has: UU => "keysRotateLeft" in UU,
+            get: UU => UU.keysRotateLeft,
+            set: (UU, jU) => {
+              UU.keysRotateLeft = jU
             }
           },
-          metadata: HO
-        }, YO, WO), (0, TO.j)(null, null, EO, {
+          metadata: OU
+        }, ZU, rU), (0, nU.i)(null, null, JU, {
           kind: "field",
           name: "keysRotateRight",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRotateRight" in OO,
-            get: OO => OO.keysRotateRight,
-            set: (OO, DO) => {
-              OO.keysRotateRight = DO
+            has: UU => "keysRotateRight" in UU,
+            get: UU => UU.keysRotateRight,
+            set: (UU, jU) => {
+              UU.keysRotateRight = jU
             }
           },
-          metadata: HO
-        }, fO, NO), (0, TO.j)(null, null, PO, {
+          metadata: OU
+        }, YU, IU), (0, nU.i)(null, null, WU, {
           kind: "field",
           name: "keysRotateUp",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRotateUp" in OO,
-            get: OO => OO.keysRotateUp,
-            set: (OO, DO) => {
-              OO.keysRotateUp = DO
+            has: UU => "keysRotateUp" in UU,
+            get: UU => UU.keysRotateUp,
+            set: (UU, jU) => {
+              UU.keysRotateUp = jU
             }
           },
-          metadata: HO
-        }, lO, dO), (0, TO.j)(null, null, xO, {
+          metadata: OU
+        }, GU, hU), (0, nU.i)(null, null, aU, {
           kind: "field",
           name: "keysRotateDown",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRotateDown" in OO,
-            get: OO => OO.keysRotateDown,
-            set: (OO, DO) => {
-              OO.keysRotateDown = DO
+            has: UU => "keysRotateDown" in UU,
+            get: UU => UU.keysRotateDown,
+            set: (UU, jU) => {
+              UU.keysRotateDown = jU
             }
           },
-          metadata: HO
-        }, qO, hO), HO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: OU
+        }, VU, yU), OU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: HO
+          value: OU
         })
-      })(), OO
+      })(), UU
     })();
-    uO.b.FreeCameraKeyboardMoveInput = QO;
-    var LO = MO(43027),
-      gO = MO(43405);
-    let zO = (() => {
-      var OO;
-      let DO, MO, HO = [],
-        IO = [],
-        uO = [],
-        kO = [];
-      return OO = class {
-        _applyPointerRotation(OO, DO) {
+    KU.b.FreeCameraKeyboardMoveInput = qU;
+    var uU = eU(43381),
+      AU = eU(43766);
+    let lU = (() => {
+      var UU;
+      let jU, eU, OU = [],
+        pU = [],
+        KU = [],
+        TU = [];
+      return UU = class {
+        _applyPointerRotation(UU, jU) {
           this._pointerConditions.button = this._currentActiveButton;
-          const MO = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!MO || "rotate" !== MO.interaction) return;
-          const TO = MO.mq ?? MO.sensitivity ?? 1 / this.angularSensibility,
-            SO = MO.Fq ?? MO.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += OO * TO, this.camera.cameraRotation.x += DO * SO
+          const eU = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
+          if (!eU || "rotate" !== eU.interaction) return;
+          const nU = eU.FQ ?? eU.sensitivity ?? 1 / this.angularSensibility,
+            FU = eU.nC ?? eU.sensitivity ?? 1 / this.angularSensibility;
+          this.camera.cameraRotation.y += UU * nU, this.camera.cameraRotation.x += jU * FU
         }
         constructor() {
-          let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = OO, this.buttons = (0, TO.m)(this, HO, [0, 1, 2]), this.angularSensibility = ((0, TO.m)(this, IO), (0, TO.m)(this, uO, 2e3)), this._pointerInput = (0, TO.m)(this, kO), this._previousPosition = null, this.onPointerMovedObservable = new LO.b, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
+          let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          this.touchEnabled = UU, this.buttons = (0, nU.l)(this, OU, [0, 1, 2]), this.angularSensibility = ((0, nU.l)(this, pU), (0, nU.l)(this, KU, 2e3)), this._pointerInput = (0, nU.l)(this, TU), this._previousPosition = null, this.onPointerMovedObservable = new uU.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
         }
-        attachControl(OO) {
-          OO = aO.f.BackCompatCameraNoPreventDefault(arguments);
-          const DO = this.camera.Dp(),
-            MO = DO.getInputElement();
-          this._pointerInput || (this._pointerInput = TO => {
-            const SO = TO.event,
-              HO = "touch" === SO.pointerType;
-            if (!this.touchEnabled && HO) return;
-            if (TO.type !== gO.e.POINTERMOVE && -1 === this.buttons.indexOf(SO.button)) return;
-            const IO = SO.target;
-            if (TO.type === gO.e.POINTERDOWN) {
-              if (HO && -1 !== this._activePointerId || !HO && -1 !== this._currentActiveButton) return;
-              this._activePointerId = SO.pointerId;
+        attachControl(UU) {
+          UU = wU.f.BackCompatCameraNoPreventDefault(arguments);
+          const jU = this.camera.ZH(),
+            eU = jU.getInputElement();
+          this._pointerInput || (this._pointerInput = nU => {
+            const FU = nU.event,
+              OU = "touch" === FU.pointerType;
+            if (!this.touchEnabled && OU) return;
+            if (nU.type !== AU.c.POINTERMOVE && -1 === this.buttons.indexOf(FU.button)) return;
+            const pU = FU.target;
+            if (nU.type === AU.c.POINTERDOWN) {
+              if (OU && -1 !== this._activePointerId || !OU && -1 !== this._currentActiveButton) return;
+              this._activePointerId = FU.pointerId;
               try {
-                IO?.setPointerCapture(SO.pointerId)
-              } catch (uO) {} - 1 === this._currentActiveButton && (this._currentActiveButton = SO.button), this._previousPosition = {
-                x: SO.clientX,
-                y: SO.clientY
-              }, OO || (SO.preventDefault(), MO && MO.focus()), DO.isPointerLock && this._onMouseMove && this._onMouseMove(TO.event)
-            } else if (TO.type === gO.e.POINTERUP) {
-              if (HO && this._activePointerId !== SO.pointerId || !HO && this._currentActiveButton !== SO.button) return;
+                pU?.setPointerCapture(FU.pointerId)
+              } catch (KU) {} - 1 === this._currentActiveButton && (this._currentActiveButton = FU.button), this._previousPosition = {
+                x: FU.clientX,
+                y: FU.clientY
+              }, UU || (FU.preventDefault(), eU && eU.focus()), jU.isPointerLock && this._onMouseMove && this._onMouseMove(nU.event)
+            } else if (nU.type === AU.c.POINTERUP) {
+              if (OU && this._activePointerId !== FU.pointerId || !OU && this._currentActiveButton !== FU.button) return;
               try {
-                IO?.releasePointerCapture(SO.pointerId)
-              } catch (uO) {}
-              this._currentActiveButton = -1, this._previousPosition = null, OO || SO.preventDefault(), this._activePointerId = -1
-            } else if (TO.type === gO.e.POINTERMOVE && (this._activePointerId === SO.pointerId || !HO))
-              if (DO.isPointerLock && this._onMouseMove) this._onMouseMove(TO.event);
+                pU?.releasePointerCapture(FU.pointerId)
+              } catch (KU) {}
+              this._currentActiveButton = -1, this._previousPosition = null, UU || FU.preventDefault(), this._activePointerId = -1
+            } else if (nU.type === AU.c.POINTERMOVE && (this._activePointerId === FU.pointerId || !OU))
+              if (jU.isPointerLock && this._onMouseMove) this._onMouseMove(nU.event);
               else if (this._previousPosition) {
-              const DO = this.camera._calculateHandednessMultiplier(),
-                MO = (SO.clientX - this._previousPosition.x) * DO,
-                TO = (SO.clientY - this._previousPosition.y) * DO;
-              this._allowCameraRotation && this._applyPointerRotation(MO, TO), this.onPointerMovedObservable.notifyObservers({
-                offsetX: MO,
-                offsetY: TO
+              const jU = this.camera._calculateHandednessMultiplier(),
+                eU = (FU.clientX - this._previousPosition.x) * jU,
+                nU = (FU.clientY - this._previousPosition.y) * jU;
+              this._allowCameraRotation && this._applyPointerRotation(eU, nU), this.onPointerMovedObservable.notifyObservers({
+                offsetX: eU,
+                offsetY: nU
               }), this._previousPosition = {
-                x: SO.clientX,
-                y: SO.clientY
-              }, OO || SO.preventDefault()
+                x: FU.clientX,
+                y: FU.clientY
+              }, UU || FU.preventDefault()
             }
-          }), this._onMouseMove = MO => {
-            if (!DO.isPointerLock) return;
-            const TO = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(MO.movementX * TO, MO.movementY * TO), this._previousPosition = null, OO || MO.preventDefault()
-          }, this._observer = this.camera.iG()._inputManager._addCameraPointerObserver(this._pointerInput, gO.e.POINTERDOWN | gO.e.POINTERUP | gO.e.POINTERMOVE), MO && (this._contextMenuBind = OO => this.onContextMenu(OO), MO.addEventListener("contextmenu", this._contextMenuBind, !1))
+          }), this._onMouseMove = eU => {
+            if (!jU.isPointerLock) return;
+            const nU = this.camera._calculateHandednessMultiplier();
+            this._applyPointerRotation(eU.movementX * nU, eU.movementY * nU), this._previousPosition = null, UU || eU.preventDefault()
+          }, this._observer = this.camera.j_()._inputManager._addCameraPointerObserver(this._pointerInput, AU.c.POINTERDOWN | AU.c.POINTERUP | AU.c.POINTERMOVE), eU && (this._contextMenuBind = UU => this.onContextMenu(UU), eU.addEventListener("contextmenu", this._contextMenuBind, !1))
         }
-        onContextMenu(OO) {
-          OO.preventDefault()
+        onContextMenu(UU) {
+          UU.preventDefault()
         }
         detachControl() {
           if (this._observer) {
-            if (this.camera.iG()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const OO = this.camera.Dp().getInputElement();
-              OO && OO.removeEventListener("contextmenu", this._contextMenuBind)
+            if (this.camera.j_()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
+              const UU = this.camera.ZH().getInputElement();
+              UU && UU.removeEventListener("contextmenu", this._contextMenuBind)
             }
             this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
           }
@@ -329,65 +329,65 @@ export const modules = {
           return "mouse"
         }
       }, (() => {
-        const aO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, SO.J)()], MO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+        const wU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        jU = [(0, FU.L)()], eU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
           kind: "field",
           name: "buttons",
           static: !1,
           private: !1,
           access: {
-            has: OO => "buttons" in OO,
-            get: OO => OO.buttons,
-            set: (OO, DO) => {
-              OO.buttons = DO
+            has: UU => "buttons" in UU,
+            get: UU => UU.buttons,
+            set: (UU, jU) => {
+              UU.buttons = jU
             }
           },
-          metadata: aO
-        }, HO, IO), (0, TO.j)(null, null, MO, {
+          metadata: wU
+        }, OU, pU), (0, nU.i)(null, null, eU, {
           kind: "field",
           name: "angularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: OO => "angularSensibility" in OO,
-            get: OO => OO.angularSensibility,
-            set: (OO, DO) => {
-              OO.angularSensibility = DO
+            has: UU => "angularSensibility" in UU,
+            get: UU => UU.angularSensibility,
+            set: (UU, jU) => {
+              UU.angularSensibility = jU
             }
           },
-          metadata: aO
-        }, uO, kO), aO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: wU
+        }, KU, TU), wU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: aO
+          value: wU
         })
-      })(), OO
+      })(), UU
     })();
-    uO.b.FreeCameraMouseInput = zO;
-    var EO = MO(43414);
-    let PO = (() => {
-      var OO;
-      let DO, MO, HO, IO = [],
-        uO = [],
-        kO = [],
-        QO = [],
-        zO = [],
-        PO = [];
-      return OO = class {
+    KU.b.FreeCameraMouseInput = lU;
+    var JU = eU(43775);
+    let WU = (() => {
+      var UU;
+      let jU, eU, OU, pU = [],
+        KU = [],
+        TU = [],
+        qU = [],
+        lU = [],
+        WU = [];
+      return UU = class {
         constructor() {
-          this.wheelPrecisionX = (0, TO.m)(this, IO, 3), this.wheelPrecisionY = ((0, TO.m)(this, uO), (0, TO.m)(this, kO, 3)), this.wheelPrecisionZ = ((0, TO.m)(this, QO), (0, TO.m)(this, zO, 3)), this.onChangedObservable = ((0, TO.m)(this, PO), new LO.b), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
+          this.wheelPrecisionX = (0, nU.l)(this, pU, 3), this.wheelPrecisionY = ((0, nU.l)(this, KU), (0, nU.l)(this, TU, 3)), this.wheelPrecisionZ = ((0, nU.l)(this, qU), (0, nU.l)(this, lU, 3)), this.onChangedObservable = ((0, nU.l)(this, WU), new uU.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
         }
-        attachControl(OO) {
-          OO = aO.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = DO => {
-            if (DO.type !== gO.e.POINTERWHEEL) return;
-            const MO = DO.event,
-              TO = MO.deltaMode === EO.b.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * TO * MO.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * TO * MO.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * TO * MO.deltaZ / this._normalize, MO.preventDefault && (OO || MO.preventDefault())
-          }, this._observer = this.camera.iG()._inputManager._addCameraPointerObserver(this._wheel, gO.e.POINTERWHEEL)
+        attachControl(UU) {
+          UU = wU.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = jU => {
+            if (jU.type !== AU.c.POINTERWHEEL) return;
+            const eU = jU.event,
+              nU = eU.deltaMode === JU.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
+            this._wheelDeltaX += this.wheelPrecisionX * nU * eU.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * nU * eU.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * nU * eU.deltaZ / this._normalize, eU.preventDefault && (UU || eU.preventDefault())
+          }, this._observer = this.camera.j_()._inputManager._addCameraPointerObserver(this._wheel, AU.c.POINTERWHEEL)
         }
         detachControl() {
-          this._observer && (this.camera.iG()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
+          this._observer && (this.camera.j_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
         }
         checkInputs() {
           this.onChangedObservable.notifyObservers({
@@ -403,325 +403,325 @@ export const modules = {
           return "mousewheel"
         }
       }, (() => {
-        const aO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, SO.J)()], MO = [(0, SO.J)()], HO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+        const wU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        jU = [(0, FU.L)()], eU = [(0, FU.L)()], OU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
           kind: "field",
           name: "wheelPrecisionX",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelPrecisionX" in OO,
-            get: OO => OO.wheelPrecisionX,
-            set: (OO, DO) => {
-              OO.wheelPrecisionX = DO
+            has: UU => "wheelPrecisionX" in UU,
+            get: UU => UU.wheelPrecisionX,
+            set: (UU, jU) => {
+              UU.wheelPrecisionX = jU
             }
           },
-          metadata: aO
-        }, IO, uO), (0, TO.j)(null, null, MO, {
+          metadata: wU
+        }, pU, KU), (0, nU.i)(null, null, eU, {
           kind: "field",
           name: "wheelPrecisionY",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelPrecisionY" in OO,
-            get: OO => OO.wheelPrecisionY,
-            set: (OO, DO) => {
-              OO.wheelPrecisionY = DO
+            has: UU => "wheelPrecisionY" in UU,
+            get: UU => UU.wheelPrecisionY,
+            set: (UU, jU) => {
+              UU.wheelPrecisionY = jU
             }
           },
-          metadata: aO
-        }, kO, QO), (0, TO.j)(null, null, HO, {
+          metadata: wU
+        }, TU, qU), (0, nU.i)(null, null, OU, {
           kind: "field",
           name: "wheelPrecisionZ",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelPrecisionZ" in OO,
-            get: OO => OO.wheelPrecisionZ,
-            set: (OO, DO) => {
-              OO.wheelPrecisionZ = DO
+            has: UU => "wheelPrecisionZ" in UU,
+            get: UU => UU.wheelPrecisionZ,
+            set: (UU, jU) => {
+              UU.wheelPrecisionZ = jU
             }
           },
-          metadata: aO
-        }, zO, PO), aO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: wU
+        }, lU, WU), wU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: aO
+          value: wU
         })
-      })(), OO
+      })(), UU
     })();
-    var xO;
-    ! function(OO) {
-      OO[OO.MoveRelative = 0] = "MoveRelative", OO[OO.RotateRelative = 1] = "RotateRelative", OO[OO.MoveScene = 2] = "MoveScene"
-    }(xO || (xO = {}));
-    let XO = (() => {
-      var OO;
-      let DO, MO, IO, uO, kO, aO, QO, LO, gO, zO = PO,
-        EO = [];
-      return OO = class extends zO {
+    var aU;
+    ! function(UU) {
+      UU[UU.MoveRelative = 0] = "MoveRelative", UU[UU.RotateRelative = 1] = "RotateRelative", UU[UU.MoveScene = 2] = "MoveScene"
+    }(aU || (aU = {}));
+    let zU = (() => {
+      var UU;
+      let jU, eU, pU, KU, TU, wU, qU, uU, AU, lU = WU,
+        JU = [];
+      return UU = class extends lU {
         constructor() {
-          super(...arguments), this.camera = (0, TO.m)(this, EO), this._moveRelative = HO.p.Zero(), this._rotateRelative = HO.p.Zero(), this._moveScene = HO.p.Zero(), this._wheelXAction = xO.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = xO.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
+          super(...arguments), this.camera = (0, nU.l)(this, JU), this._moveRelative = OU.s.Zero(), this._rotateRelative = OU.s.Zero(), this._moveScene = OU.s.Zero(), this._wheelXAction = aU.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = aU.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
         }
         getClassName() {
           return "FreeCameraMouseWheelInput"
         }
-        set wheelXMoveRelative(OO) {
-          null === OO && this._wheelXAction !== xO.MoveRelative || (this._wheelXAction = xO.MoveRelative, this._wheelXActionCoordinate = OO)
+        set wheelXMoveRelative(UU) {
+          null === UU && this._wheelXAction !== aU.MoveRelative || (this._wheelXAction = aU.MoveRelative, this._wheelXActionCoordinate = UU)
         }
         get wheelXMoveRelative() {
-          return this._wheelXAction !== xO.MoveRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== aU.MoveRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveRelative(OO) {
-          null === OO && this._wheelYAction !== xO.MoveRelative || (this._wheelYAction = xO.MoveRelative, this._wheelYActionCoordinate = OO)
+        set wheelYMoveRelative(UU) {
+          null === UU && this._wheelYAction !== aU.MoveRelative || (this._wheelYAction = aU.MoveRelative, this._wheelYActionCoordinate = UU)
         }
         get wheelYMoveRelative() {
-          return this._wheelYAction !== xO.MoveRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== aU.MoveRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveRelative(OO) {
-          null === OO && this._wheelZAction !== xO.MoveRelative || (this._wheelZAction = xO.MoveRelative, this._wheelZActionCoordinate = OO)
+        set wheelZMoveRelative(UU) {
+          null === UU && this._wheelZAction !== aU.MoveRelative || (this._wheelZAction = aU.MoveRelative, this._wheelZActionCoordinate = UU)
         }
         get wheelZMoveRelative() {
-          return this._wheelZAction !== xO.MoveRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== aU.MoveRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXRotateRelative(OO) {
-          null === OO && this._wheelXAction !== xO.RotateRelative || (this._wheelXAction = xO.RotateRelative, this._wheelXActionCoordinate = OO)
+        set wheelXRotateRelative(UU) {
+          null === UU && this._wheelXAction !== aU.RotateRelative || (this._wheelXAction = aU.RotateRelative, this._wheelXActionCoordinate = UU)
         }
         get wheelXRotateRelative() {
-          return this._wheelXAction !== xO.RotateRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== aU.RotateRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYRotateRelative(OO) {
-          null === OO && this._wheelYAction !== xO.RotateRelative || (this._wheelYAction = xO.RotateRelative, this._wheelYActionCoordinate = OO)
+        set wheelYRotateRelative(UU) {
+          null === UU && this._wheelYAction !== aU.RotateRelative || (this._wheelYAction = aU.RotateRelative, this._wheelYActionCoordinate = UU)
         }
         get wheelYRotateRelative() {
-          return this._wheelYAction !== xO.RotateRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== aU.RotateRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZRotateRelative(OO) {
-          null === OO && this._wheelZAction !== xO.RotateRelative || (this._wheelZAction = xO.RotateRelative, this._wheelZActionCoordinate = OO)
+        set wheelZRotateRelative(UU) {
+          null === UU && this._wheelZAction !== aU.RotateRelative || (this._wheelZAction = aU.RotateRelative, this._wheelZActionCoordinate = UU)
         }
         get wheelZRotateRelative() {
-          return this._wheelZAction !== xO.RotateRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== aU.RotateRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXMoveScene(OO) {
-          null === OO && this._wheelXAction !== xO.MoveScene || (this._wheelXAction = xO.MoveScene, this._wheelXActionCoordinate = OO)
+        set wheelXMoveScene(UU) {
+          null === UU && this._wheelXAction !== aU.MoveScene || (this._wheelXAction = aU.MoveScene, this._wheelXActionCoordinate = UU)
         }
         get wheelXMoveScene() {
-          return this._wheelXAction !== xO.MoveScene ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== aU.MoveScene ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveScene(OO) {
-          null === OO && this._wheelYAction !== xO.MoveScene || (this._wheelYAction = xO.MoveScene, this._wheelYActionCoordinate = OO)
+        set wheelYMoveScene(UU) {
+          null === UU && this._wheelYAction !== aU.MoveScene || (this._wheelYAction = aU.MoveScene, this._wheelYActionCoordinate = UU)
         }
         get wheelYMoveScene() {
-          return this._wheelYAction !== xO.MoveScene ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== aU.MoveScene ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveScene(OO) {
-          null === OO && this._wheelZAction !== xO.MoveScene || (this._wheelZAction = xO.MoveScene, this._wheelZActionCoordinate = OO)
+        set wheelZMoveScene(UU) {
+          null === UU && this._wheelZAction !== aU.MoveScene || (this._wheelZAction = aU.MoveScene, this._wheelZActionCoordinate = UU)
         }
         get wheelZMoveScene() {
-          return this._wheelZAction !== xO.MoveScene ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== aU.MoveScene ? null : this._wheelZActionCoordinate
         }
         checkInputs() {
           if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.Qv(0), this._rotateRelative.Qv(0), this._moveScene.Qv(0), this._updateCamera(), this.camera.iG().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const OO = HO.d.Zero();
-          this.camera.getViewMatrix().invertToRef(OO);
-          const DO = HO.p.Zero();
-          HO.p.TransformNormalToRef(this._moveRelative, OO, DO), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(DO), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
+          this._moveRelative.RP(0), this._rotateRelative.RP(0), this._moveScene.RP(0), this._updateCamera(), this.camera.j_().useRightHandedSystem && (this._moveRelative.z *= -1);
+          const UU = OU.e.Zero();
+          this.camera.getViewMatrix().invertToRef(UU);
+          const jU = OU.s.Zero();
+          OU.s.TransformNormalToRef(this._moveRelative, UU, jU), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(jU), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
         }
         _updateCamera() {
           this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
         }
-        _updateCameraProperty(OO, DO, MO) {
-          if (0 === OO) return;
-          if (null === DO || null === MO) return;
-          let TO = null;
-          switch (DO) {
-            case xO.MoveRelative:
-              TO = this._moveRelative;
+        _updateCameraProperty(UU, jU, eU) {
+          if (0 === UU) return;
+          if (null === jU || null === eU) return;
+          let nU = null;
+          switch (jU) {
+            case aU.MoveRelative:
+              nU = this._moveRelative;
               break;
-            case xO.RotateRelative:
-              TO = this._rotateRelative;
+            case aU.RotateRelative:
+              nU = this._rotateRelative;
               break;
-            case xO.MoveScene:
-              TO = this._moveScene
+            case aU.MoveScene:
+              nU = this._moveScene
           }
-          switch (MO) {
+          switch (eU) {
             case 0:
-              TO.set(OO, 0, 0);
+              nU.set(UU, 0, 0);
               break;
             case 1:
-              TO.set(0, OO, 0);
+              nU.set(0, UU, 0);
               break;
             case 2:
-              TO.set(0, 0, OO)
+              nU.set(0, 0, UU)
           }
         }
       }, (() => {
-        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(zO[Symbol.metadata] ?? null) : void 0;
-        DO = [(0, SO.J)()], MO = [(0, SO.J)()], IO = [(0, SO.J)()], uO = [(0, SO.J)()], kO = [(0, SO.J)()], aO = [(0, SO.J)()], QO = [(0, SO.J)()], LO = [(0, SO.J)()], gO = [(0, SO.J)()], (0, TO.j)(OO, null, DO, {
+        const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(lU[Symbol.metadata] ?? null) : void 0;
+        jU = [(0, FU.L)()], eU = [(0, FU.L)()], pU = [(0, FU.L)()], KU = [(0, FU.L)()], TU = [(0, FU.L)()], wU = [(0, FU.L)()], qU = [(0, FU.L)()], uU = [(0, FU.L)()], AU = [(0, FU.L)()], (0, nU.i)(UU, null, jU, {
           kind: "setter",
           name: "wheelXMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelXMoveRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelXMoveRelative = DO
+            has: UU => "wheelXMoveRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelXMoveRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, MO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, eU, {
           kind: "setter",
           name: "wheelYMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelYMoveRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelYMoveRelative = DO
+            has: UU => "wheelYMoveRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelYMoveRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, IO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, pU, {
           kind: "setter",
           name: "wheelZMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelZMoveRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelZMoveRelative = DO
+            has: UU => "wheelZMoveRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelZMoveRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, uO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, KU, {
           kind: "setter",
           name: "wheelXRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelXRotateRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelXRotateRelative = DO
+            has: UU => "wheelXRotateRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelXRotateRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, kO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, TU, {
           kind: "setter",
           name: "wheelYRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelYRotateRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelYRotateRelative = DO
+            has: UU => "wheelYRotateRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelYRotateRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, aO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, wU, {
           kind: "setter",
           name: "wheelZRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelZRotateRelative" in OO,
-            set: (OO, DO) => {
-              OO.wheelZRotateRelative = DO
+            has: UU => "wheelZRotateRelative" in UU,
+            set: (UU, jU) => {
+              UU.wheelZRotateRelative = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, QO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, qU, {
           kind: "setter",
           name: "wheelXMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelXMoveScene" in OO,
-            set: (OO, DO) => {
-              OO.wheelXMoveScene = DO
+            has: UU => "wheelXMoveScene" in UU,
+            set: (UU, jU) => {
+              UU.wheelXMoveScene = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, LO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, uU, {
           kind: "setter",
           name: "wheelYMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelYMoveScene" in OO,
-            set: (OO, DO) => {
-              OO.wheelYMoveScene = DO
+            has: UU => "wheelYMoveScene" in UU,
+            set: (UU, jU) => {
+              UU.wheelYMoveScene = jU
             }
           },
-          metadata: HO
-        }, null, EO), (0, TO.j)(OO, null, gO, {
+          metadata: OU
+        }, null, JU), (0, nU.i)(UU, null, AU, {
           kind: "setter",
           name: "wheelZMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelZMoveScene" in OO,
-            set: (OO, DO) => {
-              OO.wheelZMoveScene = DO
+            has: UU => "wheelZMoveScene" in UU,
+            set: (UU, jU) => {
+              UU.wheelZMoveScene = jU
             }
           },
-          metadata: HO
-        }, null, EO), HO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: OU
+        }, null, JU), OU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: HO
+          value: OU
         })
-      })(), OO
+      })(), UU
     })();
-    uO.b.FreeCameraMouseWheelInput = XO;
-    let pO = (() => {
-      var OO;
-      let DO, MO, IO = [],
-        uO = [],
-        kO = [],
-        QO = [];
-      return OO = class {
+    KU.b.FreeCameraMouseWheelInput = zU;
+    let fU = (() => {
+      var UU;
+      let jU, eU, pU = [],
+        KU = [],
+        TU = [],
+        qU = [];
+      return UU = class {
         constructor() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = OO, this.touchAngularSensibility = (0, TO.m)(this, IO, 2e5), this.touchMoveSensibility = ((0, TO.m)(this, uO), (0, TO.m)(this, kO, 250)), this.singleFingerRotate = ((0, TO.m)(this, QO), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = aO.f.IsSafari()
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          this.allowMouse = UU, this.touchAngularSensibility = (0, nU.l)(this, pU, 2e5), this.touchMoveSensibility = ((0, nU.l)(this, KU), (0, nU.l)(this, TU, 250)), this.singleFingerRotate = ((0, nU.l)(this, qU), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = wU.f.IsSafari()
         }
-        attachControl(OO) {
-          OO = aO.f.BackCompatCameraNoPreventDefault(arguments);
-          let DO = null;
+        attachControl(UU) {
+          UU = wU.f.BackCompatCameraNoPreventDefault(arguments);
+          let jU = null;
           if (void 0 === this._pointerInput && (this._onLostFocus = () => {
               this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = MO => {
-              const TO = MO.event,
-                SO = "mouse" === TO.pointerType || this._isSafari && "undefined" === typeof TO.pointerType;
-              if (this.allowMouse || !SO)
-                if (MO.type === gO.e.POINTERDOWN) {
-                  if (OO || TO.preventDefault(), this._pointerPressed.push(TO.pointerId), 1 !== this._pointerPressed.length) return;
-                  DO = {
-                    x: TO.clientX,
-                    y: TO.clientY
+            }, this._pointerInput = eU => {
+              const nU = eU.event,
+                FU = "mouse" === nU.pointerType || this._isSafari && "undefined" === typeof nU.pointerType;
+              if (this.allowMouse || !FU)
+                if (eU.type === AU.c.POINTERDOWN) {
+                  if (UU || nU.preventDefault(), this._pointerPressed.push(nU.pointerId), 1 !== this._pointerPressed.length) return;
+                  jU = {
+                    x: nU.clientX,
+                    y: nU.clientY
                   }
-                } else if (MO.type === gO.e.POINTERUP) {
-                OO || TO.preventDefault();
-                const MO = this._pointerPressed.indexOf(TO.pointerId);
-                if (-1 === MO) return;
-                if (this._pointerPressed.splice(MO, 1), 0 != MO) return;
-                DO = null, this._offsetX = null, this._offsetY = null
-              } else if (MO.type === gO.e.POINTERMOVE) {
-                if (OO || TO.preventDefault(), !DO) return;
-                if (0 != this._pointerPressed.indexOf(TO.pointerId)) return;
-                this._offsetX = TO.clientX - DO.x, this._offsetY = -(TO.clientY - DO.y)
+                } else if (eU.type === AU.c.POINTERUP) {
+                UU || nU.preventDefault();
+                const eU = this._pointerPressed.indexOf(nU.pointerId);
+                if (-1 === eU) return;
+                if (this._pointerPressed.splice(eU, 1), 0 != eU) return;
+                jU = null, this._offsetX = null, this._offsetY = null
+              } else if (eU.type === AU.c.POINTERMOVE) {
+                if (UU || nU.preventDefault(), !jU) return;
+                if (0 != this._pointerPressed.indexOf(nU.pointerId)) return;
+                this._offsetX = nU.clientX - jU.x, this._offsetY = -(nU.clientY - jU.y)
               }
-            }), this._observer = this.camera.iG()._inputManager._addCameraPointerObserver(this._pointerInput, gO.e.POINTERDOWN | gO.e.POINTERUP | gO.e.POINTERMOVE), this._onLostFocus) {
-            const OO = this.camera.Dp().getInputElement();
-            OO && OO.addEventListener("blur", this._onLostFocus)
+            }), this._observer = this.camera.j_()._inputManager._addCameraPointerObserver(this._pointerInput, AU.c.POINTERDOWN | AU.c.POINTERUP | AU.c.POINTERMOVE), this._onLostFocus) {
+            const UU = this.camera.ZH().getInputElement();
+            UU && UU.addEventListener("blur", this._onLostFocus)
           }
         }
         detachControl() {
           if (this._pointerInput) {
-            if (this._observer && (this.camera.iG()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const OO = this.camera.Dp().getInputElement();
-              OO && OO.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+            if (this._observer && (this.camera.j_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
+              const UU = this.camera.ZH().getInputElement();
+              UU && UU.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
             }
             this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
           }
@@ -729,21 +729,21 @@ export const modules = {
         checkInputs() {
           if (null === this._offsetX || null === this._offsetY) return;
           if (0 === this._offsetX && 0 === this._offsetY) return;
-          const OO = this.camera,
-            DO = OO.movement.input,
-            MO = DO.getEntry("touch", "rotate"),
-            TO = DO.getEntry("touch", "translate"),
-            SO = OO._calculateHandednessMultiplier(),
-            IO = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (MO) {
-            const DO = MO.sensitivity ?? 1 / this.touchAngularSensibility;
-            OO.cameraRotation.y = this._offsetX * SO * DO, IO && (OO.cameraRotation.x = -this._offsetY * SO * DO)
+          const UU = this.camera,
+            jU = UU.movement.input,
+            eU = jU.getEntry("touch", "rotate"),
+            nU = jU.getEntry("touch", "translate"),
+            FU = UU._calculateHandednessMultiplier(),
+            pU = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
+          if (eU) {
+            const jU = eU.sensitivity ?? 1 / this.touchAngularSensibility;
+            UU.cameraRotation.y = this._offsetX * FU * jU, pU && (UU.cameraRotation.x = -this._offsetY * FU * jU)
           }
-          if (!IO && TO) {
-            const DO = OO._computeLocalCameraSpeed(),
-              MO = TO.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              SO = HO.i.rK[0];
-            SO.EMO(0, 0, DO * this._offsetY * MO), HO.d.RotationYawPitchRollToRef(OO.rotation.y, OO.rotation.x, 0, OO._cameraRotationMatrix), HO.p.TransformCoordinatesToRef(SO, OO._cameraRotationMatrix, SO), OO.cameraDirection.addInPlace(SO)
+          if (!pU && nU) {
+            const jU = UU._computeLocalCameraSpeed(),
+              eU = nU.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
+              FU = OU.n.mN[0];
+            FU.ceU(0, 0, jU * this._offsetY * eU), OU.e.RotationYawPitchRollToRef(UU.rotation.y, UU.rotation.x, 0, UU._cameraRotationMatrix), OU.s.TransformCoordinatesToRef(FU, UU._cameraRotationMatrix, FU), UU.cameraDirection.addInPlace(FU)
           }
         }
         getClassName() {
@@ -753,204 +753,204 @@ export const modules = {
           return "touch"
         }
       }, (() => {
-        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, SO.J)()], MO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+        const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        jU = [(0, FU.L)()], eU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
           kind: "field",
           name: "touchAngularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: OO => "touchAngularSensibility" in OO,
-            get: OO => OO.touchAngularSensibility,
-            set: (OO, DO) => {
-              OO.touchAngularSensibility = DO
+            has: UU => "touchAngularSensibility" in UU,
+            get: UU => UU.touchAngularSensibility,
+            set: (UU, jU) => {
+              UU.touchAngularSensibility = jU
             }
           },
-          metadata: HO
-        }, IO, uO), (0, TO.j)(null, null, MO, {
+          metadata: OU
+        }, pU, KU), (0, nU.i)(null, null, eU, {
           kind: "field",
           name: "touchMoveSensibility",
           static: !1,
           private: !1,
           access: {
-            has: OO => "touchMoveSensibility" in OO,
-            get: OO => OO.touchMoveSensibility,
-            set: (OO, DO) => {
-              OO.touchMoveSensibility = DO
+            has: UU => "touchMoveSensibility" in UU,
+            get: UU => UU.touchMoveSensibility,
+            set: (UU, jU) => {
+              UU.touchMoveSensibility = jU
             }
           },
-          metadata: HO
-        }, kO, QO), HO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: OU
+        }, TU, qU), OU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: HO
+          value: OU
         })
-      })(), OO
+      })(), UU
     })();
-    uO.b.FreeCameraTouchInput = pO;
-    var wO, CO, ZO, KO = MO(43074);
-    class UO extends uO.e {
-      constructor(OO) {
-        super(OO), this._mouseInput = null, this._mouseWheelInput = null
+    KU.b.FreeCameraTouchInput = fU;
+    var tU, HU, DU, RU = eU(43429);
+    class LU extends KU.c {
+      constructor(UU) {
+        super(UU), this._mouseInput = null, this._mouseWheelInput = null
       }
       addKeyboard() {
-        return this.add(new QO), this
+        return this.add(new qU), this
       }
       addMouse() {
-        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new zO(OO), this.add(this._mouseInput)), this
+        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._mouseInput || (this._mouseInput = new lU(UU), this.add(this._mouseInput)), this
       }
       removeMouse() {
         return this._mouseInput && this.remove(this._mouseInput), this
       }
       addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new XO, this.add(this._mouseWheelInput)), this
+        return this._mouseWheelInput || (this._mouseWheelInput = new zU, this.add(this._mouseWheelInput)), this
       }
       removeMouseWheel() {
         return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
       }
       addTouch() {
-        return this.add(new pO), this
+        return this.add(new fU), this
       }
       clear() {
         super.clear(), this._mouseInput = null
       }
-    }(wO = UO.prototype).addDeviceOrientation ?? (wO.addDeviceOrientation = (0, KO.h)("FreeCameraInputsManager", "addDeviceOrientation")), (CO = UO.prototype).addVirtualJoystick ?? (CO.addVirtualJoystick = (0, KO.h)("FreeCameraInputsManager", "addVirtualJoystick")), (ZO = UO.prototype).addGamepad ?? (ZO.addGamepad = (0, KO.h)("FreeCameraInputsManager", "addGamepad"));
-    var sO = MO(43088),
-      AO = MO(43214);
-    let RO = (() => {
-        var OO;
-        let DO, MO, uO, kO, QO = IO.d,
-          LO = [],
-          gO = [],
-          zO = [],
-          EO = [],
-          PO = [],
-          xO = [],
-          XO = [],
-          pO = [];
-        return OO = class extends QO {
+    }(tU = LU.prototype).addDeviceOrientation ?? (tU.addDeviceOrientation = (0, RU.j)("FreeCameraInputsManager", "addDeviceOrientation")), (HU = LU.prototype).addVirtualJoystick ?? (HU.addVirtualJoystick = (0, RU.j)("FreeCameraInputsManager", "addVirtualJoystick")), (DU = LU.prototype).addGamepad ?? (DU.addGamepad = (0, RU.j)("FreeCameraInputsManager", "addGamepad"));
+    var SU = eU(43443),
+      cU = eU(43576);
+    let NU = (() => {
+        var UU;
+        let jU, eU, KU, TU, qU = pU.b,
+          uU = [],
+          AU = [],
+          lU = [],
+          JU = [],
+          WU = [],
+          aU = [],
+          zU = [],
+          fU = [];
+        return UU = class extends qU {
           get angularSensibility() {
-            const OO = this.inputs.attached.mouse;
-            return OO ? OO.angularSensibility : 0
+            const UU = this.inputs.attached.mouse;
+            return UU ? UU.angularSensibility : 0
           }
-          set angularSensibility(OO) {
-            const DO = this.inputs.attached.mouse;
-            DO && (DO.angularSensibility = OO)
+          set angularSensibility(UU) {
+            const jU = this.inputs.attached.mouse;
+            jU && (jU.angularSensibility = UU)
           }
           get keysUp() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysUp : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysUp : []
           }
-          set keysUp(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysUp = OO)
+          set keysUp(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysUp = UU)
           }
           get keysUpward() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysUpward : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysUpward : []
           }
-          set keysUpward(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysUpward = OO)
+          set keysUpward(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysUpward = UU)
           }
           get keysDown() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysDown : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysDown : []
           }
-          set keysDown(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysDown = OO)
+          set keysDown(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysDown = UU)
           }
           get keysDownward() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysDownward : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysDownward : []
           }
-          set keysDownward(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysDownward = OO)
+          set keysDownward(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysDownward = UU)
           }
           get keysLeft() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysLeft : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysLeft : []
           }
-          set keysLeft(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysLeft = OO)
+          set keysLeft(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysLeft = UU)
           }
           get keysRight() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRight : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRight : []
           }
-          set keysRight(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRight = OO)
+          set keysRight(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysRight = UU)
           }
           get keysRotateLeft() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRotateLeft : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateLeft : []
           }
-          set keysRotateLeft(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRotateLeft = OO)
+          set keysRotateLeft(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysRotateLeft = UU)
           }
           get keysRotateRight() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRotateRight : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateRight : []
           }
-          set keysRotateRight(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRotateRight = OO)
+          set keysRotateRight(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysRotateRight = UU)
           }
           get keysRotateUp() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRotateUp : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateUp : []
           }
-          set keysRotateUp(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRotateUp = OO)
+          set keysRotateUp(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysRotateUp = UU)
           }
           get keysRotateDown() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRotateDown : []
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateDown : []
           }
-          set keysRotateDown(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRotateDown = OO)
+          set keysRotateDown(UU) {
+            const jU = this.inputs.attached.keyboard;
+            jU && (jU.keysRotateDown = UU)
           }
-          constructor(OO, DO, MO) {
-            var SO;
-            super(OO, DO, MO, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), SO = this, this.ellipsoid = (0, TO.m)(this, LO, new HO.p(.5, 1, .5)), this.ellipsoidOffset = ((0, TO.m)(this, gO), (0, TO.m)(this, zO, new HO.p(0, 0, 0))), this.checkCollisions = ((0, TO.m)(this, EO), (0, TO.m)(this, PO, !1)), this.applyGravity = ((0, TO.m)(this, xO), (0, TO.m)(this, XO, !1)), this.inputs = (0, TO.m)(this, pO), this._needMoveForGravity = !1, this._oldPosition = HO.p.Zero(), this._diffPosition = HO.p.Zero(), this._newPosition = HO.p.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(OO, DO) {
-              let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              SO._newPosition.lF(DO), SO._newPosition.subtractToRef(SO._oldPosition, SO._diffPosition), SO._diffPosition.length() > sO.d.CollisionsEpsilon && (SO.position.addToRef(SO._diffPosition, SO._deferredPositionUpdate), SO._deferOnly ? SO._deferredUpdated = !0 : SO.position.lF(SO._deferredPositionUpdate), SO.ZE && MO && SO.ZE(MO))
-            }, this.inputs = new UO(this), this.inputs.addKeyboard().addMouse()
+          constructor(UU, jU, eU) {
+            var FU;
+            super(UU, jU, eU, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), FU = this, this.ellipsoid = (0, nU.l)(this, uU, new OU.s(.5, 1, .5)), this.ellipsoidOffset = ((0, nU.l)(this, AU), (0, nU.l)(this, lU, new OU.s(0, 0, 0))), this.checkCollisions = ((0, nU.l)(this, JU), (0, nU.l)(this, WU, !1)), this.applyGravity = ((0, nU.l)(this, aU), (0, nU.l)(this, zU, !1)), this.inputs = (0, nU.l)(this, fU), this._needMoveForGravity = !1, this._oldPosition = OU.s.Zero(), this._diffPosition = OU.s.Zero(), this._newPosition = OU.s.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(UU, jU) {
+              let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              FU._newPosition.Ix(jU), FU._newPosition.subtractToRef(FU._oldPosition, FU._diffPosition), FU._diffPosition.length() > SU.b.CollisionsEpsilon && (FU.position.addToRef(FU._diffPosition, FU._deferredPositionUpdate), FU._deferOnly ? FU._deferredUpdated = !0 : FU.position.Ix(FU._deferredPositionUpdate), FU.WJ && eU && FU.WJ(eU))
+            }, this.inputs = new LU(this), this.inputs.addKeyboard().addMouse()
           }
-          attachControl(OO, DO) {
-            DO = aO.f.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(DO)
+          attachControl(UU, jU) {
+            jU = wU.f.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(jU)
           }
           detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new HO.p(0, 0, 0), this.cameraRotation = new HO.m(0, 0)
+            this.inputs.detachElement(), this.cameraDirection = new OU.s(0, 0, 0), this.cameraRotation = new OU.p(0, 0)
           }
           get collisionMask() {
             return this._collisionMask
           }
-          set collisionMask(OO) {
-            this._collisionMask = isNaN(OO) ? -1 : OO
+          set collisionMask(UU) {
+            this._collisionMask = isNaN(UU) ? -1 : UU
           }
-          _collideWithWorld(OO) {
-            let DO;
-            DO = this.parent ? HO.p.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, DO.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const MO = this.iG().collisionCoordinator;
-            this._collider || (this._collider = MO.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let TO = OO;
-            this.applyGravity && (TO = OO.add(this.iG().gravity)), MO.getNewPosition(this._oldPosition, TO, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+          _collideWithWorld(UU) {
+            let jU;
+            jU = this.parent ? OU.s.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, jU.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
+            const eU = this.j_().collisionCoordinator;
+            this._collider || (this._collider = eU.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
+            let nU = UU;
+            this.applyGravity && (nU = UU.add(this.j_().gravity)), eU.getNewPosition(this._oldPosition, nU, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
           }
           _checkInputs() {
-            this._localDirection || (this._localDirection = HO.p.Zero(), this._transformedDirection = HO.p.Zero()), this.inputs.checkInputs(), super._checkInputs()
+            this._localDirection || (this._localDirection = OU.s.Zero(), this._transformedDirection = OU.s.Zero()), this.inputs.checkInputs(), super._checkInputs()
           }
-          set needMoveForGravity(OO) {
-            this._needMoveForGravity = OO
+          set needMoveForGravity(UU) {
+            this._needMoveForGravity = UU
           }
           get needMoveForGravity() {
             return this._needMoveForGravity
@@ -959,7 +959,7 @@ export const modules = {
             return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
           }
           _updatePosition() {
-            this.checkCollisions && this.iG().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
+            this.checkCollisions && this.j_().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -968,96 +968,96 @@ export const modules = {
             return "FreeCamera"
           }
         }, (() => {
-          const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(QO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, SO.I)()], MO = [(0, SO.I)()], uO = [(0, SO.J)()], kO = [(0, SO.J)()], (0, TO.j)(null, null, DO, {
+          const OU = "function" === typeof Symbol && Symbol.metadata ? Object.create(qU[Symbol.metadata] ?? null) : void 0;
+          jU = [(0, FU.I)()], eU = [(0, FU.I)()], KU = [(0, FU.L)()], TU = [(0, FU.L)()], (0, nU.i)(null, null, jU, {
             kind: "field",
             name: "ellipsoid",
             static: !1,
             private: !1,
             access: {
-              has: OO => "ellipsoid" in OO,
-              get: OO => OO.ellipsoid,
-              set: (OO, DO) => {
-                OO.ellipsoid = DO
+              has: UU => "ellipsoid" in UU,
+              get: UU => UU.ellipsoid,
+              set: (UU, jU) => {
+                UU.ellipsoid = jU
               }
             },
-            metadata: HO
-          }, LO, gO), (0, TO.j)(null, null, MO, {
+            metadata: OU
+          }, uU, AU), (0, nU.i)(null, null, eU, {
             kind: "field",
             name: "ellipsoidOffset",
             static: !1,
             private: !1,
             access: {
-              has: OO => "ellipsoidOffset" in OO,
-              get: OO => OO.ellipsoidOffset,
-              set: (OO, DO) => {
-                OO.ellipsoidOffset = DO
+              has: UU => "ellipsoidOffset" in UU,
+              get: UU => UU.ellipsoidOffset,
+              set: (UU, jU) => {
+                UU.ellipsoidOffset = jU
               }
             },
-            metadata: HO
-          }, zO, EO), (0, TO.j)(null, null, uO, {
+            metadata: OU
+          }, lU, JU), (0, nU.i)(null, null, KU, {
             kind: "field",
             name: "checkCollisions",
             static: !1,
             private: !1,
             access: {
-              has: OO => "checkCollisions" in OO,
-              get: OO => OO.checkCollisions,
-              set: (OO, DO) => {
-                OO.checkCollisions = DO
+              has: UU => "checkCollisions" in UU,
+              get: UU => UU.checkCollisions,
+              set: (UU, jU) => {
+                UU.checkCollisions = jU
               }
             },
-            metadata: HO
-          }, PO, xO), (0, TO.j)(null, null, kO, {
+            metadata: OU
+          }, WU, aU), (0, nU.i)(null, null, TU, {
             kind: "field",
             name: "applyGravity",
             static: !1,
             private: !1,
             access: {
-              has: OO => "applyGravity" in OO,
-              get: OO => OO.applyGravity,
-              set: (OO, DO) => {
-                OO.applyGravity = DO
+              has: UU => "applyGravity" in UU,
+              get: UU => UU.applyGravity,
+              set: (UU, jU) => {
+                UU.applyGravity = jU
               }
             },
-            metadata: HO
-          }, XO, pO), HO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: OU
+          }, zU, fU), OU && Object.defineProperty(UU, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: HO
+            value: OU
           })
-        })(), OO
+        })(), UU
       })(),
-      jO = !1;
-    jO || (jO = !0, (0, AO.d)("BABYLON.FreeCamera", RO))
+      XU = !1;
+    XU || (XU = !0, (0, cU.d)("BABYLON.FreeCamera", NU))
   },
-  43682: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => ZO,
-      h: () => sO
+  44027: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => DU,
+      c: () => SU
     });
-    var TO = MO(43256),
-      SO = MO(43360),
-      HO = MO(43635),
-      IO = MO(43688),
-      uO = MO(43531),
-      kO = MO(43247),
-      aO = MO(43316),
-      QO = MO(43183),
-      LO = MO(43599),
-      gO = MO(43592),
-      zO = MO(43580),
-      EO = MO(43571),
-      PO = MO(43607);
-    const xO = {
+    var nU = eU(43614),
+      FU = eU(43723),
+      OU = eU(43974),
+      pU = eU(44031),
+      KU = eU(43867),
+      TU = eU(43602),
+      wU = eU(43666),
+      qU = eU(43547),
+      uU = eU(43932),
+      AU = eU(43923),
+      lU = eU(43910),
+      JU = eU(43907),
+      WU = eU(43944);
+    const aU = {
       effect: null,
       subMesh: null
     };
-    class XO extends gO.e {
-      constructor(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(OO, DO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new QO.d, this._cachedWorldViewProjectionMatrix = new QO.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = MO, this._options = {
+    class zU extends AU.e {
+      constructor(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(UU, jU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new qU.e, this._cachedWorldViewProjectionMatrix = new qU.e, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = eU, this._options = {
           needAlphaBlending: !1,
           needAlphaTesting: !1,
           attributes: ["position", "normal", "uv"],
@@ -1069,14 +1069,14 @@ export const modules = {
           storageBuffers: [],
           defines: [],
           useClipPlane: !1,
-          ...TO
+          ...nU
         }
       }
       get shaderPath() {
         return this._shaderPath
       }
-      set shaderPath(OO) {
-        this._shaderPath = OO
+      set shaderPath(UU) {
+        this._shaderPath = UU
       }
       get options() {
         return this._options
@@ -1093,414 +1093,414 @@ export const modules = {
       needAlphaTesting() {
         return this._options.needAlphaTesting
       }
-      _checkUniform(OO) {
-        -1 === this._options.uniforms.indexOf(OO) && this._options.uniforms.push(OO)
+      _checkUniform(UU) {
+        -1 === this._options.uniforms.indexOf(UU) && this._options.uniforms.push(UU)
       }
-      setTexture(OO, DO) {
-        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._textures[OO] = DO, this
+      setTexture(UU, jU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._textures[UU] = jU, this
       }
-      setInternalTexture(OO, DO) {
-        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._internalTextures[OO] = DO, this
+      setInternalTexture(UU, jU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._internalTextures[UU] = jU, this
       }
-      removeTexture(OO) {
-        delete this._textures[OO]
+      removeTexture(UU) {
+        delete this._textures[UU]
       }
-      setTextureArray(OO, DO) {
-        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._checkUniform(OO), this._textureArrays[OO] = DO, this
+      setTextureArray(UU, jU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._checkUniform(UU), this._textureArrays[UU] = jU, this
       }
-      setExternalTexture(OO, DO) {
-        return -1 === this._options.externalTextures.indexOf(OO) && this._options.externalTextures.push(OO), this._externalTextures[OO] = DO, this
+      setExternalTexture(UU, jU) {
+        return -1 === this._options.externalTextures.indexOf(UU) && this._options.externalTextures.push(UU), this._externalTextures[UU] = jU, this
       }
-      setFloat(OO, DO) {
-        return this._checkUniform(OO), this._floats[OO] = DO, this
+      setFloat(UU, jU) {
+        return this._checkUniform(UU), this._floats[UU] = jU, this
       }
-      setInt(OO, DO) {
-        return this._checkUniform(OO), this._ints[OO] = DO, this
+      setInt(UU, jU) {
+        return this._checkUniform(UU), this._ints[UU] = jU, this
       }
-      setUInt(OO, DO) {
-        return this._checkUniform(OO), this._uints[OO] = DO, this
+      setUInt(UU, jU) {
+        return this._checkUniform(UU), this._uints[UU] = jU, this
       }
-      setFloats(OO, DO) {
-        return this._checkUniform(OO), this._floatsArrays[OO] = DO, this
+      setFloats(UU, jU) {
+        return this._checkUniform(UU), this._floatsArrays[UU] = jU, this
       }
-      setColor3(OO, DO) {
-        return this._checkUniform(OO), this._colors3[OO] = DO, this
+      setColor3(UU, jU) {
+        return this._checkUniform(UU), this._colors3[UU] = jU, this
       }
-      setColor3Array(OO, DO) {
-        return this._checkUniform(OO), this._colors3Arrays[OO] = DO.reduce(((OO, DO) => (OO.push(DO.r, DO.g, DO.b), OO)), []), this
+      setColor3Array(UU, jU) {
+        return this._checkUniform(UU), this._colors3Arrays[UU] = jU.reduce(((UU, jU) => (UU.push(jU.r, jU.g, jU.b), UU)), []), this
       }
-      setColor4(OO, DO) {
-        return this._checkUniform(OO), this._colors4[OO] = DO, this
+      setColor4(UU, jU) {
+        return this._checkUniform(UU), this._colors4[UU] = jU, this
       }
-      setColor4Array(OO, DO) {
-        return this._checkUniform(OO), this._colors4Arrays[OO] = DO.reduce(((OO, DO) => (OO.push(DO.r, DO.g, DO.b, DO.a), OO)), []), this
+      setColor4Array(UU, jU) {
+        return this._checkUniform(UU), this._colors4Arrays[UU] = jU.reduce(((UU, jU) => (UU.push(jU.r, jU.g, jU.b, jU.a), UU)), []), this
       }
-      setVector2(OO, DO) {
-        return this._checkUniform(OO), this._vectors2[OO] = DO, this
+      setVector2(UU, jU) {
+        return this._checkUniform(UU), this._vectors2[UU] = jU, this
       }
-      setVector3(OO, DO) {
-        return this._checkUniform(OO), this._vectors3[OO] = DO, this
+      setVector3(UU, jU) {
+        return this._checkUniform(UU), this._vectors3[UU] = jU, this
       }
-      setVector4(OO, DO) {
-        return this._checkUniform(OO), this._vectors4[OO] = DO, this
+      setVector4(UU, jU) {
+        return this._checkUniform(UU), this._vectors4[UU] = jU, this
       }
-      setQuaternion(OO, DO) {
-        return this._checkUniform(OO), this._quaternions[OO] = DO, this
+      setQuaternion(UU, jU) {
+        return this._checkUniform(UU), this._quaternions[UU] = jU, this
       }
-      setQuaternionArray(OO, DO) {
-        return this._checkUniform(OO), this._quaternionsArrays[OO] = DO.reduce(((OO, DO) => (DO.toArray(OO, OO.length), OO)), []), this
+      setQuaternionArray(UU, jU) {
+        return this._checkUniform(UU), this._quaternionsArrays[UU] = jU.reduce(((UU, jU) => (jU.toArray(UU, UU.length), UU)), []), this
       }
-      setMatrix(OO, DO) {
-        return this._checkUniform(OO), this._matrices[OO] = DO, this
+      setMatrix(UU, jU) {
+        return this._checkUniform(UU), this._matrices[UU] = jU, this
       }
-      setMatrices(OO, DO) {
-        this._checkUniform(OO);
-        const MO = new Float32Array(16 * DO.length);
-        for (let TO = 0; TO < DO.length; TO++) {
-          DO[TO].copyToArray(MO, 16 * TO)
+      setMatrices(UU, jU) {
+        this._checkUniform(UU);
+        const eU = new Float32Array(16 * jU.length);
+        for (let nU = 0; nU < jU.length; nU++) {
+          jU[nU].copyToArray(eU, 16 * nU)
         }
-        return this._matrixArrays[OO] = MO, this
+        return this._matrixArrays[UU] = eU, this
       }
-      setMatrix3x3(OO, DO) {
-        return this._checkUniform(OO), this._matrices3x3[OO] = DO, this
+      setMatrix3x3(UU, jU) {
+        return this._checkUniform(UU), this._matrices3x3[UU] = jU, this
       }
-      setMatrix2x2(OO, DO) {
-        return this._checkUniform(OO), this._matrices2x2[OO] = DO, this
+      setMatrix2x2(UU, jU) {
+        return this._checkUniform(UU), this._matrices2x2[UU] = jU, this
       }
-      setArray2(OO, DO) {
-        return this._checkUniform(OO), this._vectors2Arrays[OO] = DO, this
+      setArray2(UU, jU) {
+        return this._checkUniform(UU), this._vectors2Arrays[UU] = jU, this
       }
-      setArray3(OO, DO) {
-        return this._checkUniform(OO), this._vectors3Arrays[OO] = DO, this
+      setArray3(UU, jU) {
+        return this._checkUniform(UU), this._vectors3Arrays[UU] = jU, this
       }
-      setArray4(OO, DO) {
-        return this._checkUniform(OO), this._vectors4Arrays[OO] = DO, this
+      setArray4(UU, jU) {
+        return this._checkUniform(UU), this._vectors4Arrays[UU] = jU, this
       }
-      setUniformBuffer(OO, DO) {
-        return -1 === this._options.uniformBuffers.indexOf(OO) && this._options.uniformBuffers.push(OO), this._uniformBuffers[OO] = DO, this
+      setUniformBuffer(UU, jU) {
+        return -1 === this._options.uniformBuffers.indexOf(UU) && this._options.uniformBuffers.push(UU), this._uniformBuffers[UU] = jU, this
       }
-      setTextureSampler(OO, DO) {
-        return -1 === this._options.samplerObjects.indexOf(OO) && this._options.samplerObjects.push(OO), this._textureSamplers[OO] = DO, this
+      setTextureSampler(UU, jU) {
+        return -1 === this._options.samplerObjects.indexOf(UU) && this._options.samplerObjects.push(UU), this._textureSamplers[UU] = jU, this
       }
-      setStorageBuffer(OO, DO) {
-        return -1 === this._options.storageBuffers.indexOf(OO) && this._options.storageBuffers.push(OO), this._storageBuffers[OO] = DO, this
+      setStorageBuffer(UU, jU) {
+        return -1 === this._options.storageBuffers.indexOf(UU) && this._options.storageBuffers.push(UU), this._storageBuffers[UU] = jU, this
       }
-      setDefine(OO, DO) {
-        const MO = OO.trimEnd() + " ",
-          TO = this.options.defines.findIndex((DO => DO === OO || DO.startsWith(MO)));
-        return TO >= 0 && this.options.defines.splice(TO, 1), ("boolean" !== typeof DO || DO) && this.options.defines.push(MO + DO), this
+      setDefine(UU, jU) {
+        const eU = UU.trimEnd() + " ",
+          nU = this.options.defines.findIndex((jU => jU === UU || jU.startsWith(eU)));
+        return nU >= 0 && this.options.defines.splice(nU, 1), ("boolean" !== typeof jU || jU) && this.options.defines.push(eU + jU), this
       }
-      isReadyForSubMesh(OO, DO, MO) {
-        return this.isReady(OO, MO, DO)
+      isReadyForSubMesh(UU, jU, eU) {
+        return this.isReady(UU, eU, jU)
       }
-      isReady(OO, DO, MO) {
-        const TO = MO && this._storeEffectOnSubMeshes;
+      isReady(UU, jU, eU) {
+        const nU = eU && this._storeEffectOnSubMeshes;
         if (this.isFrozen) {
-          const OO = TO ? MO._drawWrapper : this._drawWrapper;
-          if (OO.effect && OO._wasPreviouslyReady && OO._wasPreviouslyUsingInstances === DO) return !0
+          const UU = nU ? eU._drawWrapper : this._drawWrapper;
+          if (UU.effect && UU._wasPreviouslyReady && UU._wasPreviouslyUsingInstances === jU) return !0
         }
-        const HO = this.iG(),
-          IO = HO.Dp(),
-          uO = [],
-          kO = [];
-        let QO = null,
-          gO = this._shaderPath,
-          XO = this._options.uniforms,
-          pO = this._options.uniformBuffers,
-          wO = this._options.samplers;
-        IO.getCaps().multiview && HO.activeCamera && HO.activeCamera.outputRenderTarget && HO.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, uO.push("#define MULTIVIEW"), -1 !== XO.indexOf("viewProjection") && -1 === XO.indexOf("viewProjectionR") && XO.push("viewProjectionR"));
-        for (let SO = 0; SO < this._options.defines.length; SO++) {
-          const OO = 0 === this._options.defines[SO].indexOf("#define") ? this._options.defines[SO] : `#define ${this._options.defines[SO]}`;
-          uO.push(OO)
+        const OU = this.j_(),
+          pU = OU.ZH(),
+          KU = [],
+          TU = [];
+        let qU = null,
+          AU = this._shaderPath,
+          zU = this._options.uniforms,
+          fU = this._options.uniformBuffers,
+          tU = this._options.samplers;
+        pU.getCaps().multiview && OU.activeCamera && OU.activeCamera.outputRenderTarget && OU.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, KU.push("#define MULTIVIEW"), -1 !== zU.indexOf("viewProjection") && -1 === zU.indexOf("viewProjectionR") && zU.push("viewProjectionR"));
+        for (let FU = 0; FU < this._options.defines.length; FU++) {
+          const UU = 0 === this._options.defines[FU].indexOf("#define") ? this._options.defines[FU] : `#define ${this._options.defines[FU]}`;
+          KU.push(UU)
         }
-        for (let SO = 0; SO < this._options.attributes.length; SO++) kO.push(this._options.attributes[SO]);
-        if (OO && OO.isVerticesDataPresent(SO.l.ColorKind) && (-1 === kO.indexOf(SO.l.ColorKind) && kO.push(SO.l.ColorKind), uO.push("#define VERTEXCOLOR")), DO && (uO.push("#define INSTANCES"), (0, EO.ob)(kO, this._materialHelperNeedsPreviousMatrices), OO?.hasThinInstances && (uO.push("#define THIN_INSTANCES"), OO && OO.isVerticesDataPresent(SO.l.ColorInstanceKind) && (kO.push(SO.l.ColorInstanceKind), uO.push("#define INSTANCESCOLOR")))), OO && OO.useBones && OO.computeBonesUsingShaders && OO.skeleton) {
-          kO.push(SO.l.MatricesIndicesKind), kO.push(SO.l.MatricesWeightsKind), OO.numBoneInfluencers > 4 && (kO.push(SO.l.MatricesIndicesExtraKind), kO.push(SO.l.MatricesWeightsExtraKind));
-          const DO = OO.skeleton;
-          uO.push("#define NUM_BONE_INFLUENCERS " + OO.numBoneInfluencers), QO = new LO.b, QO.addCPUSkinningFallback(0, OO), DO.isUsingTextureForMatrices ? (uO.push("#define BONETEXTURE"), -1 === XO.indexOf("boneTextureInfo") && XO.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (uO.push("#define BonesPerMesh " + (DO.bones.length + 1)), -1 === XO.indexOf("mBones") && XO.push("mBones"))
-        } else uO.push("#define NUM_BONE_INFLUENCERS 0");
-        let CO = 0;
-        const ZO = OO ? OO.morphTargetManager : null;
-        if (ZO) {
-          const DO = -1 !== uO.indexOf("#define UV1"),
-            MO = -1 !== uO.indexOf("#define UV2"),
-            TO = -1 !== uO.indexOf("#define TANGENT"),
-            SO = -1 !== uO.indexOf("#define NORMAL"),
-            HO = -1 !== uO.indexOf("#define VERTEXCOLOR");
-          CO = (0, EO.O)(ZO, uO, kO, OO, !0, SO, TO, DO, MO, HO), ZO.isUsingTextureForTargets && (-1 === XO.indexOf("morphTargetTextureIndices") && XO.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), CO > 0 && (XO = XO.slice(), XO.push("morphTargetInfluences"), XO.push("morphTargetCount"), XO.push("morphTargetTextureInfo"), XO.push("morphTargetTextureIndices"))
-        } else uO.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (OO) {
-          const MO = OO.bakedVertexAnimationManager;
-          MO && MO.isEnabled && (uO.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === XO.indexOf("bakedVertexAnimationSettings") && XO.push("bakedVertexAnimationSettings"), -1 === XO.indexOf("bakedVertexAnimationTextureSizeInverted") && XO.push("bakedVertexAnimationTextureSizeInverted"), -1 === XO.indexOf("bakedVertexAnimationTime") && XO.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), DO && kO.push("bakedVertexAnimationSettingsInstanced"))
+        for (let FU = 0; FU < this._options.attributes.length; FU++) TU.push(this._options.attributes[FU]);
+        if (UU && UU.isVerticesDataPresent(FU.l.ColorKind) && (-1 === TU.indexOf(FU.l.ColorKind) && TU.push(FU.l.ColorKind), KU.push("#define VERTEXCOLOR")), jU && (KU.push("#define INSTANCES"), (0, JU.sb)(TU, this._materialHelperNeedsPreviousMatrices), UU?.hasThinInstances && (KU.push("#define THIN_INSTANCES"), UU && UU.isVerticesDataPresent(FU.l.ColorInstanceKind) && (TU.push(FU.l.ColorInstanceKind), KU.push("#define INSTANCESCOLOR")))), UU && UU.useBones && UU.computeBonesUsingShaders && UU.skeleton) {
+          TU.push(FU.l.MatricesIndicesKind), TU.push(FU.l.MatricesWeightsKind), UU.numBoneInfluencers > 4 && (TU.push(FU.l.MatricesIndicesExtraKind), TU.push(FU.l.MatricesWeightsExtraKind));
+          const jU = UU.skeleton;
+          KU.push("#define NUM_BONE_INFLUENCERS " + UU.numBoneInfluencers), qU = new uU.d, qU.addCPUSkinningFallback(0, UU), jU.isUsingTextureForMatrices ? (KU.push("#define BONETEXTURE"), -1 === zU.indexOf("boneTextureInfo") && zU.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (KU.push("#define BonesPerMesh " + (jU.bones.length + 1)), -1 === zU.indexOf("mBones") && zU.push("mBones"))
+        } else KU.push("#define NUM_BONE_INFLUENCERS 0");
+        let HU = 0;
+        const DU = UU ? UU.morphTargetManager : null;
+        if (DU) {
+          const jU = -1 !== KU.indexOf("#define UV1"),
+            eU = -1 !== KU.indexOf("#define UV2"),
+            nU = -1 !== KU.indexOf("#define TANGENT"),
+            FU = -1 !== KU.indexOf("#define NORMAL"),
+            OU = -1 !== KU.indexOf("#define VERTEXCOLOR");
+          HU = (0, JU.N)(DU, KU, TU, UU, !0, FU, nU, jU, eU, OU), DU.isUsingTextureForTargets && (-1 === zU.indexOf("morphTargetTextureIndices") && zU.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), HU > 0 && (zU = zU.slice(), zU.push("morphTargetInfluences"), zU.push("morphTargetCount"), zU.push("morphTargetTextureInfo"), zU.push("morphTargetTextureIndices"))
+        } else KU.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (UU) {
+          const eU = UU.bakedVertexAnimationManager;
+          eU && eU.isEnabled && (KU.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === zU.indexOf("bakedVertexAnimationSettings") && zU.push("bakedVertexAnimationSettings"), -1 === zU.indexOf("bakedVertexAnimationTextureSizeInverted") && zU.push("bakedVertexAnimationTextureSizeInverted"), -1 === zU.indexOf("bakedVertexAnimationTime") && zU.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), jU && TU.push("bakedVertexAnimationSettingsInstanced"))
         }
-        for (const SO in this._textures)
-          if (!this._textures[SO].isReady()) return !1;
-        for (const SO in this._internalTextures)
-          if (!this._internalTextures[SO].isReady) return !1;
-        OO && this.needAlphaTestingForMesh(OO) && uO.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, zO.c)(XO), (0, zO.m)(this, HO, uO)), HO.fogEnabled && OO?.applyFog && HO.fogMode !== aO.f.FOGMODE_NONE && (uO.push("#define FOG"), -1 === XO.indexOf("view") && XO.push("view"), -1 === XO.indexOf("vFogInfos") && XO.push("vFogInfos"), -1 === XO.indexOf("vFogColor") && XO.push("vFogColor")), this._useLogarithmicDepth && (uO.push("#define LOGARITHMICDEPTH"), -1 === XO.indexOf("logarithmicDepthConstant") && XO.push("logarithmicDepthConstant"));
-        const KO = MO ? MO.getRenderingMesh() : OO;
-        if (KO && this.useVertexPulling) {
-          const OO = KO.geometry;
-          OO && (this._vertexPullingMetadata = (0, PO.f)(OO), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((OO, DO) => {
-            XO.push(`vp_${DO}_info`)
-          }))), uO.push("#define USE_VERTEX_PULLING");
-          const DO = KO.geometry?.getIndexBuffer();
-          DO && !KO.isUnIndexed && (uO.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), DO.is32Bits && uO.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        for (const FU in this._textures)
+          if (!this._textures[FU].isReady()) return !1;
+        for (const FU in this._internalTextures)
+          if (!this._internalTextures[FU].isReady) return !1;
+        UU && this.needAlphaTestingForMesh(UU) && KU.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, lU.e)(zU), (0, lU.n)(this, OU, KU)), OU.fogEnabled && UU?.applyFog && OU.fogMode !== wU.f.FOGMODE_NONE && (KU.push("#define FOG"), -1 === zU.indexOf("view") && zU.push("view"), -1 === zU.indexOf("vFogInfos") && zU.push("vFogInfos"), -1 === zU.indexOf("vFogColor") && zU.push("vFogColor")), this._useLogarithmicDepth && (KU.push("#define LOGARITHMICDEPTH"), -1 === zU.indexOf("logarithmicDepthConstant") && zU.push("logarithmicDepthConstant"));
+        const RU = eU ? eU.getRenderingMesh() : UU;
+        if (RU && this.useVertexPulling) {
+          const UU = RU.geometry;
+          UU && (this._vertexPullingMetadata = (0, WU.f)(UU), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((UU, jU) => {
+            zU.push(`vp_${jU}_info`)
+          }))), KU.push("#define USE_VERTEX_PULLING");
+          const jU = RU.geometry?.getIndexBuffer();
+          jU && !RU.isUnIndexed && (KU.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), jU.is32Bits && KU.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
         }
-        this.customShaderNameResolve && (XO = XO.slice(), pO = pO.slice(), wO = wO.slice(), gO = this.customShaderNameResolve(this.name, XO, pO, wO, uO, kO));
-        const UO = TO ? MO._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          sO = UO?.effect ?? null,
-          AO = UO?.defines ?? null,
-          RO = uO.join("\n");
-        let jO = sO;
-        return AO !== RO && (jO = IO.createEffect(gO, {
-          attributes: kO,
-          uniformsNames: XO,
-          uniformBuffersNames: pO,
-          samplers: wO,
-          defines: RO,
-          fallbacks: QO,
+        this.customShaderNameResolve && (zU = zU.slice(), fU = fU.slice(), tU = tU.slice(), AU = this.customShaderNameResolve(this.name, zU, fU, tU, KU, TU));
+        const LU = nU ? eU._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          SU = LU?.effect ?? null,
+          cU = LU?.defines ?? null,
+          NU = KU.join("\n");
+        let XU = SU;
+        return cU !== NU && (XU = pU.createEffect(AU, {
+          attributes: TU,
+          uniformsNames: zU,
+          uniformBuffersNames: fU,
+          samplers: tU,
+          defines: NU,
+          fallbacks: qU,
           onCompiled: this.onCompiled,
           onError: this.onError,
           indexParameters: {
-            maxSimultaneousMorphTargets: CO
+            maxSimultaneousMorphTargets: HU
           },
           shaderLanguage: this._options.shaderLanguage,
           extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, IO), TO ? MO.setEffect(jO, RO, this._materialContext) : UO && UO.setEffect(jO, RO), this._onEffectCreatedObservable && (xO.effect = jO, xO.subMesh = MO ?? OO?.IU[0] ?? null, this._onEffectCreatedObservable.notifyObservers(xO))), UO._wasPreviouslyUsingInstances = !!DO, !!jO?.isReady() && (sO !== jO && HO.resetCachedMaterial(), UO._wasPreviouslyReady = !0, !0)
+        }, pU), nU ? eU.setEffect(XU, NU, this._materialContext) : LU && LU.setEffect(XU, NU), this._onEffectCreatedObservable && (aU.effect = XU, aU.subMesh = eU ?? UU?.FX[0] ?? null, this._onEffectCreatedObservable.notifyObservers(aU))), LU._wasPreviouslyUsingInstances = !!jU, !!XU?.isReady() && (SU !== XU && OU.resetCachedMaterial(), LU._wasPreviouslyReady = !0, !0)
       }
-      bindOnlyWorldMatrix(OO, DO) {
-        const MO = DO ?? this.getEffect();
-        if (!MO) return;
-        const TO = this._options.uniforms; - 1 !== TO.indexOf("world") && MO.setMatrix("world", OO);
-        const SO = this.iG(); - 1 !== TO.indexOf("worldView") && (OO.multiplyToRef(SO.getViewMatrix(), this._cachedWorldViewMatrix), MO.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== TO.indexOf("worldViewProjection") && (OO.multiplyToRef(SO.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), MO.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== TO.indexOf("view") && MO.setMatrix("view", SO.getViewMatrix())
+      bindOnlyWorldMatrix(UU, jU) {
+        const eU = jU ?? this.getEffect();
+        if (!eU) return;
+        const nU = this._options.uniforms; - 1 !== nU.indexOf("world") && eU.setMatrix("world", UU);
+        const FU = this.j_(); - 1 !== nU.indexOf("worldView") && (UU.multiplyToRef(FU.getViewMatrix(), this._cachedWorldViewMatrix), eU.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== nU.indexOf("worldViewProjection") && (UU.multiplyToRef(FU.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), eU.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== nU.indexOf("view") && eU.setMatrix("view", FU.getViewMatrix())
       }
-      bindForSubMesh(OO, DO, MO) {
-        this.bind(OO, DO, MO._drawWrapperOverride?.effect, MO)
+      bindForSubMesh(UU, jU, eU) {
+        this.bind(UU, jU, eU._drawWrapperOverride?.effect, eU)
       }
-      bind(OO, DO, MO, TO) {
-        const SO = TO && this._storeEffectOnSubMeshes,
-          HO = MO ?? (SO ? TO.effect : this.getEffect());
-        if (!HO) return;
-        const IO = this.iG();
-        this._activeEffect = HO, this.bindOnlyWorldMatrix(OO, MO);
-        const uO = this._options.uniformBuffers;
-        let kO = !1;
-        if (HO && uO && uO.length > 0 && IO.Dp().supportsUniformBuffers)
-          for (let QO = 0; QO < uO.length; ++QO) {
-            switch (uO[QO]) {
+      bind(UU, jU, eU, nU) {
+        const FU = nU && this._storeEffectOnSubMeshes,
+          OU = eU ?? (FU ? nU.effect : this.getEffect());
+        if (!OU) return;
+        const pU = this.j_();
+        this._activeEffect = OU, this.bindOnlyWorldMatrix(UU, eU);
+        const KU = this._options.uniformBuffers;
+        let TU = !1;
+        if (OU && KU && KU.length > 0 && pU.ZH().supportsUniformBuffers)
+          for (let qU = 0; qU < KU.length; ++qU) {
+            switch (KU[qU]) {
               case "Mesh":
-                DO && (DO.getMeshUniformBuffer().bindToEffect(HO, "Mesh"), DO.transferToEffect(OO));
+                jU && (jU.getMeshUniformBuffer().bindToEffect(OU, "Mesh"), jU.transferToEffect(UU));
                 break;
               case "Scene":
-                (0, EO.y)(HO, IO.getSceneUniformBuffer()), IO.finalizeSceneUbo(), kO = !0
+                (0, JU.s)(OU, pU.getSceneUniformBuffer()), pU.finalizeSceneUbo(), TU = !0
             }
           }
-        const aO = DO && SO ? this._mustRebind(IO, HO, TO, DO.visibility) : IO.getCachedMaterial() !== this;
-        if (HO && aO) {
-          let OO;
-          for (OO in kO || -1 === this._options.uniforms.indexOf("view") || HO.setMatrix("view", IO.getViewMatrix()), kO || -1 === this._options.uniforms.indexOf("projection") || HO.setMatrix("projection", IO.getProjectionMatrix()), kO || -1 === this._options.uniforms.indexOf("viewProjection") || (HO.setMatrix("viewProjection", IO.getTransformMatrix()), this._multiview && HO.setMatrix("viewProjectionR", IO._transformMatrixR)), IO.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && HO.setVector3("cameraPosition", IO.activeCamera.globalPosition), (0, EO.e)(DO, HO), (0, zO.g)(HO, this, IO), this._vertexPullingMetadata && (0, PO.c)(HO, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, EO.r)(SO ? TO.materialDefines : HO.defines, HO, IO), DO && (0, EO.i)(IO, DO, HO), this._textures) HO.setTexture(OO, this._textures[OO]);
-          for (OO in this._internalTextures) HO._bindTexture(OO, this._internalTextures[OO]);
-          for (OO in this._textureArrays) HO.setTextureArray(OO, this._textureArrays[OO]);
-          for (OO in this._ints) HO.setInt(OO, this._ints[OO]);
-          for (OO in this._uints) HO.setUInt(OO, this._uints[OO]);
-          for (OO in this._floats) HO.setFloat(OO, this._floats[OO]);
-          for (OO in this._floatsArrays) HO.setArray(OO, this._floatsArrays[OO]);
-          for (OO in this._colors3) HO.setColor3(OO, this._colors3[OO]);
-          for (OO in this._colors3Arrays) HO.setArray3(OO, this._colors3Arrays[OO]);
-          for (OO in this._colors4) {
-            const DO = this._colors4[OO];
-            HO.setFloat4(OO, DO.r, DO.g, DO.b, DO.a)
+        const wU = jU && FU ? this._mustRebind(pU, OU, nU, jU.visibility) : pU.getCachedMaterial() !== this;
+        if (OU && wU) {
+          let UU;
+          for (UU in TU || -1 === this._options.uniforms.indexOf("view") || OU.setMatrix("view", pU.getViewMatrix()), TU || -1 === this._options.uniforms.indexOf("projection") || OU.setMatrix("projection", pU.getProjectionMatrix()), TU || -1 === this._options.uniforms.indexOf("viewProjection") || (OU.setMatrix("viewProjection", pU.getTransformMatrix()), this._multiview && OU.setMatrix("viewProjectionR", pU._transformMatrixR)), pU.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && OU.setVector3("cameraPosition", pU.activeCamera.globalPosition), (0, JU.d)(jU, OU), (0, lU.g)(OU, this, pU), this._vertexPullingMetadata && (0, WU.b)(OU, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, JU.m)(FU ? nU.materialDefines : OU.defines, OU, pU), jU && (0, JU.f)(pU, jU, OU), this._textures) OU.setTexture(UU, this._textures[UU]);
+          for (UU in this._internalTextures) OU._bindTexture(UU, this._internalTextures[UU]);
+          for (UU in this._textureArrays) OU.setTextureArray(UU, this._textureArrays[UU]);
+          for (UU in this._ints) OU.setInt(UU, this._ints[UU]);
+          for (UU in this._uints) OU.setUInt(UU, this._uints[UU]);
+          for (UU in this._floats) OU.setFloat(UU, this._floats[UU]);
+          for (UU in this._floatsArrays) OU.setArray(UU, this._floatsArrays[UU]);
+          for (UU in this._colors3) OU.setColor3(UU, this._colors3[UU]);
+          for (UU in this._colors3Arrays) OU.setArray3(UU, this._colors3Arrays[UU]);
+          for (UU in this._colors4) {
+            const jU = this._colors4[UU];
+            OU.setFloat4(UU, jU.r, jU.g, jU.b, jU.a)
           }
-          for (OO in this._colors4Arrays) HO.setArray4(OO, this._colors4Arrays[OO]);
-          for (OO in this._vectors2) HO.setVector2(OO, this._vectors2[OO]);
-          for (OO in this._vectors3) HO.setVector3(OO, this._vectors3[OO]);
-          for (OO in this._vectors4) HO.setVector4(OO, this._vectors4[OO]);
-          for (OO in this._quaternions) HO.setQuaternion(OO, this._quaternions[OO]);
-          for (OO in this._matrices) HO.setMatrix(OO, this._matrices[OO]);
-          for (OO in this._matrixArrays) HO.setMatrices(OO, this._matrixArrays[OO]);
-          for (OO in this._matrices3x3) HO.setMatrix3x3(OO, this._matrices3x3[OO]);
-          for (OO in this._matrices2x2) HO.setMatrix2x2(OO, this._matrices2x2[OO]);
-          for (OO in this._vectors2Arrays) HO.setArray2(OO, this._vectors2Arrays[OO]);
-          for (OO in this._vectors3Arrays) HO.setArray3(OO, this._vectors3Arrays[OO]);
-          for (OO in this._vectors4Arrays) HO.setArray4(OO, this._vectors4Arrays[OO]);
-          for (OO in this._quaternionsArrays) HO.setArray4(OO, this._quaternionsArrays[OO]);
-          for (OO in this._uniformBuffers) {
-            const DO = this._uniformBuffers[OO].getBuffer();
-            DO && HO.bindUniformBuffer(DO, OO)
+          for (UU in this._colors4Arrays) OU.setArray4(UU, this._colors4Arrays[UU]);
+          for (UU in this._vectors2) OU.setVector2(UU, this._vectors2[UU]);
+          for (UU in this._vectors3) OU.setVector3(UU, this._vectors3[UU]);
+          for (UU in this._vectors4) OU.setVector4(UU, this._vectors4[UU]);
+          for (UU in this._quaternions) OU.setQuaternion(UU, this._quaternions[UU]);
+          for (UU in this._matrices) OU.setMatrix(UU, this._matrices[UU]);
+          for (UU in this._matrixArrays) OU.setMatrices(UU, this._matrixArrays[UU]);
+          for (UU in this._matrices3x3) OU.setMatrix3x3(UU, this._matrices3x3[UU]);
+          for (UU in this._matrices2x2) OU.setMatrix2x2(UU, this._matrices2x2[UU]);
+          for (UU in this._vectors2Arrays) OU.setArray2(UU, this._vectors2Arrays[UU]);
+          for (UU in this._vectors3Arrays) OU.setArray3(UU, this._vectors3Arrays[UU]);
+          for (UU in this._vectors4Arrays) OU.setArray4(UU, this._vectors4Arrays[UU]);
+          for (UU in this._quaternionsArrays) OU.setArray4(UU, this._quaternionsArrays[UU]);
+          for (UU in this._uniformBuffers) {
+            const jU = this._uniformBuffers[UU].getBuffer();
+            jU && OU.bindUniformBuffer(jU, UU)
           }
-          const MO = IO.Dp(),
-            uO = MO.setExternalTexture;
-          if (uO)
-            for (OO in this._externalTextures) uO.call(MO, OO, this._externalTextures[OO]);
-          const aO = MO.setTextureSampler;
-          if (aO)
-            for (OO in this._textureSamplers) aO.call(MO, OO, this._textureSamplers[OO]);
-          const QO = MO.setStorageBuffer;
-          if (QO)
-            for (OO in this._storageBuffers) QO.call(MO, OO, this._storageBuffers[OO])
+          const eU = pU.ZH(),
+            KU = eU.setExternalTexture;
+          if (KU)
+            for (UU in this._externalTextures) KU.call(eU, UU, this._externalTextures[UU]);
+          const wU = eU.setTextureSampler;
+          if (wU)
+            for (UU in this._textureSamplers) wU.call(eU, UU, this._textureSamplers[UU]);
+          const qU = eU.setStorageBuffer;
+          if (qU)
+            for (UU in this._storageBuffers) qU.call(eU, UU, this._storageBuffers[UU])
         }
-        if (HO && DO && (aO || !this.isFrozen)) {
-          (0, EO.v)(DO, HO), DO.morphTargetManager && DO.morphTargetManager.isUsingTextureForTargets && DO.morphTargetManager._bind(HO);
-          const OO = DO.bakedVertexAnimationManager;
-          if (OO && OO.isEnabled) {
-            const OO = SO ? TO._drawWrapper : this._drawWrapper;
-            DO.bakedVertexAnimationManager?.bind(HO, !!OO._wasPreviouslyUsingInstances)
+        if (OU && jU && (wU || !this.isFrozen)) {
+          (0, JU.p)(jU, OU), jU.morphTargetManager && jU.morphTargetManager.isUsingTextureForTargets && jU.morphTargetManager._bind(OU);
+          const UU = jU.bakedVertexAnimationManager;
+          if (UU && UU.isEnabled) {
+            const UU = FU ? nU._drawWrapper : this._drawWrapper;
+            jU.bakedVertexAnimationManager?.bind(OU, !!UU._wasPreviouslyUsingInstances)
           }
         }
-        this._afterBind(DO, HO, TO)
+        this._afterBind(jU, OU, nU)
       }
       getActiveTextures() {
-        const OO = super.getActiveTextures();
-        for (const DO in this._textures) OO.push(this._textures[DO]);
-        for (const DO in this._textureArrays) {
-          const MO = this._textureArrays[DO];
-          for (let DO = 0; DO < MO.length; DO++) OO.push(MO[DO])
+        const UU = super.getActiveTextures();
+        for (const jU in this._textures) UU.push(this._textures[jU]);
+        for (const jU in this._textureArrays) {
+          const eU = this._textureArrays[jU];
+          for (let jU = 0; jU < eU.length; jU++) UU.push(eU[jU])
         }
-        return OO
+        return UU
       }
-      hasTexture(OO) {
-        if (super.hasTexture(OO)) return !0;
-        for (const MO in this._textures)
-          if (this._textures[MO] === OO) return !0;
-        const DO = OO.getInternalTexture();
-        for (const MO in this._internalTextures)
-          if (this._internalTextures[MO] === DO) return !0;
-        for (const MO in this._textureArrays) {
-          const DO = this._textureArrays[MO];
-          for (let MO = 0; MO < DO.length; MO++)
-            if (DO[MO] === OO) return !0
+      hasTexture(UU) {
+        if (super.hasTexture(UU)) return !0;
+        for (const eU in this._textures)
+          if (this._textures[eU] === UU) return !0;
+        const jU = UU.getInternalTexture();
+        for (const eU in this._internalTextures)
+          if (this._internalTextures[eU] === jU) return !0;
+        for (const eU in this._textureArrays) {
+          const jU = this._textureArrays[eU];
+          for (let eU = 0; eU < jU.length; eU++)
+            if (jU[eU] === UU) return !0
         }
         return !1
       }
-      clone(OO) {
-        const DO = kO.d.Clone((() => new XO(OO, this.iG(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        DO.name = OO, DO.id = OO, "object" === typeof DO._shaderPath && (DO._shaderPath = {
-          ...DO._shaderPath
+      clone(UU) {
+        const jU = TU.b.Clone((() => new zU(UU, this.j_(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        jU.name = UU, jU.id = UU, "object" === typeof jU._shaderPath && (jU._shaderPath = {
+          ...jU._shaderPath
         }), this._options = {
           ...this._options
         };
-        const MO = Object.keys(this._options);
-        for (const TO of MO) {
-          const OO = this._options[TO];
-          Array.isArray(OO) && (this._options[TO] = OO.slice(0))
+        const eU = Object.keys(this._options);
+        for (const nU of eU) {
+          const UU = this._options[nU];
+          Array.isArray(UU) && (this._options[nU] = UU.slice(0))
         }
-        this.stencil.copyTo(DO.stencil);
-        for (const TO in this._textures) DO.setTexture(TO, this._textures[TO]);
-        for (const TO in this._internalTextures) DO.setInternalTexture(TO, this._internalTextures[TO]);
-        for (const TO in this._textureArrays) DO.setTextureArray(TO, this._textureArrays[TO]);
-        for (const TO in this._externalTextures) DO.setExternalTexture(TO, this._externalTextures[TO]);
-        for (const TO in this._ints) DO.setInt(TO, this._ints[TO]);
-        for (const TO in this._uints) DO.setUInt(TO, this._uints[TO]);
-        for (const TO in this._floats) DO.setFloat(TO, this._floats[TO]);
-        for (const TO in this._floatsArrays) DO.setFloats(TO, this._floatsArrays[TO]);
-        for (const TO in this._colors3) DO.setColor3(TO, this._colors3[TO]);
-        for (const TO in this._colors3Arrays) DO._colors3Arrays[TO] = this._colors3Arrays[TO];
-        for (const TO in this._colors4) DO.setColor4(TO, this._colors4[TO]);
-        for (const TO in this._colors4Arrays) DO._colors4Arrays[TO] = this._colors4Arrays[TO];
-        for (const TO in this._vectors2) DO.setVector2(TO, this._vectors2[TO]);
-        for (const TO in this._vectors3) DO.setVector3(TO, this._vectors3[TO]);
-        for (const TO in this._vectors4) DO.setVector4(TO, this._vectors4[TO]);
-        for (const TO in this._quaternions) DO.setQuaternion(TO, this._quaternions[TO]);
-        for (const TO in this._quaternionsArrays) DO._quaternionsArrays[TO] = this._quaternionsArrays[TO];
-        for (const TO in this._matrices) DO.setMatrix(TO, this._matrices[TO]);
-        for (const TO in this._matrixArrays) DO._matrixArrays[TO] = this._matrixArrays[TO].slice();
-        for (const TO in this._matrices3x3) DO.setMatrix3x3(TO, this._matrices3x3[TO]);
-        for (const TO in this._matrices2x2) DO.setMatrix2x2(TO, this._matrices2x2[TO]);
-        for (const TO in this._vectors2Arrays) DO.setArray2(TO, this._vectors2Arrays[TO]);
-        for (const TO in this._vectors3Arrays) DO.setArray3(TO, this._vectors3Arrays[TO]);
-        for (const TO in this._vectors4Arrays) DO.setArray4(TO, this._vectors4Arrays[TO]);
-        for (const TO in this._uniformBuffers) DO.setUniformBuffer(TO, this._uniformBuffers[TO]);
-        for (const TO in this._textureSamplers) DO.setTextureSampler(TO, this._textureSamplers[TO]);
-        for (const TO in this._storageBuffers) DO.setStorageBuffer(TO, this._storageBuffers[TO]);
-        return DO
+        this.stencil.copyTo(jU.stencil);
+        for (const nU in this._textures) jU.setTexture(nU, this._textures[nU]);
+        for (const nU in this._internalTextures) jU.setInternalTexture(nU, this._internalTextures[nU]);
+        for (const nU in this._textureArrays) jU.setTextureArray(nU, this._textureArrays[nU]);
+        for (const nU in this._externalTextures) jU.setExternalTexture(nU, this._externalTextures[nU]);
+        for (const nU in this._ints) jU.setInt(nU, this._ints[nU]);
+        for (const nU in this._uints) jU.setUInt(nU, this._uints[nU]);
+        for (const nU in this._floats) jU.setFloat(nU, this._floats[nU]);
+        for (const nU in this._floatsArrays) jU.setFloats(nU, this._floatsArrays[nU]);
+        for (const nU in this._colors3) jU.setColor3(nU, this._colors3[nU]);
+        for (const nU in this._colors3Arrays) jU._colors3Arrays[nU] = this._colors3Arrays[nU];
+        for (const nU in this._colors4) jU.setColor4(nU, this._colors4[nU]);
+        for (const nU in this._colors4Arrays) jU._colors4Arrays[nU] = this._colors4Arrays[nU];
+        for (const nU in this._vectors2) jU.setVector2(nU, this._vectors2[nU]);
+        for (const nU in this._vectors3) jU.setVector3(nU, this._vectors3[nU]);
+        for (const nU in this._vectors4) jU.setVector4(nU, this._vectors4[nU]);
+        for (const nU in this._quaternions) jU.setQuaternion(nU, this._quaternions[nU]);
+        for (const nU in this._quaternionsArrays) jU._quaternionsArrays[nU] = this._quaternionsArrays[nU];
+        for (const nU in this._matrices) jU.setMatrix(nU, this._matrices[nU]);
+        for (const nU in this._matrixArrays) jU._matrixArrays[nU] = this._matrixArrays[nU].slice();
+        for (const nU in this._matrices3x3) jU.setMatrix3x3(nU, this._matrices3x3[nU]);
+        for (const nU in this._matrices2x2) jU.setMatrix2x2(nU, this._matrices2x2[nU]);
+        for (const nU in this._vectors2Arrays) jU.setArray2(nU, this._vectors2Arrays[nU]);
+        for (const nU in this._vectors3Arrays) jU.setArray3(nU, this._vectors3Arrays[nU]);
+        for (const nU in this._vectors4Arrays) jU.setArray4(nU, this._vectors4Arrays[nU]);
+        for (const nU in this._uniformBuffers) jU.setUniformBuffer(nU, this._uniformBuffers[nU]);
+        for (const nU in this._textureSamplers) jU.setTextureSampler(nU, this._textureSamplers[nU]);
+        for (const nU in this._storageBuffers) jU.setStorageBuffer(nU, this._storageBuffers[nU]);
+        return jU
       }
-      dispose(OO, DO, MO) {
-        if (DO) {
-          let OO;
-          for (OO in this._textures) this._textures[OO].dispose();
-          for (OO in this._internalTextures) this._internalTextures[OO].dispose();
-          for (OO in this._textureArrays) {
-            const DO = this._textureArrays[OO];
-            for (let OO = 0; OO < DO.length; OO++) DO[OO].dispose()
+      dispose(UU, jU, eU) {
+        if (jU) {
+          let UU;
+          for (UU in this._textures) this._textures[UU].dispose();
+          for (UU in this._internalTextures) this._internalTextures[UU].dispose();
+          for (UU in this._textureArrays) {
+            const jU = this._textureArrays[UU];
+            for (let UU = 0; UU < jU.length; UU++) jU[UU].dispose()
           }
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(OO, DO, MO)
+        this._textures = {}, this._internalTextures = {}, super.dispose(UU, jU, eU)
       }
       serialize() {
-        const OO = kO.d.Serialize(this);
-        let DO;
-        for (DO in OO.customType = "BABYLON.ShaderMaterial", OO.uniqueId = this.uniqueId, OO.options = this._options, OO.shaderPath = this._shaderPath, OO.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, OO.stencil = this.stencil.serialize(), OO.textures = {}, this._textures) OO.textures[DO] = this._textures[DO].serialize();
-        for (DO in OO.textureArrays = {}, this._textureArrays) {
-          OO.textureArrays[DO] = [];
-          const MO = this._textureArrays[DO];
-          for (let TO = 0; TO < MO.length; TO++) OO.textureArrays[DO].push(MO[TO].serialize())
+        const UU = TU.b.Serialize(this);
+        let jU;
+        for (jU in UU.customType = "BABYLON.ShaderMaterial", UU.uniqueId = this.uniqueId, UU.options = this._options, UU.shaderPath = this._shaderPath, UU.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, UU.stencil = this.stencil.serialize(), UU.textures = {}, this._textures) UU.textures[jU] = this._textures[jU].serialize();
+        for (jU in UU.textureArrays = {}, this._textureArrays) {
+          UU.textureArrays[jU] = [];
+          const eU = this._textureArrays[jU];
+          for (let nU = 0; nU < eU.length; nU++) UU.textureArrays[jU].push(eU[nU].serialize())
         }
-        for (DO in OO.ints = {}, this._ints) OO.ints[DO] = this._ints[DO];
-        for (DO in OO.uints = {}, this._uints) OO.uints[DO] = this._uints[DO];
-        for (DO in OO.floats = {}, this._floats) OO.floats[DO] = this._floats[DO];
-        for (DO in OO.floatsArrays = {}, this._floatsArrays) OO.floatsArrays[DO] = this._floatsArrays[DO];
-        for (DO in OO.colors3 = {}, this._colors3) {
-          const MO = this._colors3[DO];
-          OO.colors3[DO] = [MO.r, MO.g, MO.b]
+        for (jU in UU.ints = {}, this._ints) UU.ints[jU] = this._ints[jU];
+        for (jU in UU.uints = {}, this._uints) UU.uints[jU] = this._uints[jU];
+        for (jU in UU.floats = {}, this._floats) UU.floats[jU] = this._floats[jU];
+        for (jU in UU.floatsArrays = {}, this._floatsArrays) UU.floatsArrays[jU] = this._floatsArrays[jU];
+        for (jU in UU.colors3 = {}, this._colors3) {
+          const eU = this._colors3[jU];
+          UU.colors3[jU] = [eU.r, eU.g, eU.b]
         }
-        for (DO in OO.colors3Arrays = {}, this._colors3Arrays) OO.colors3Arrays[DO] = this._colors3Arrays[DO];
-        for (DO in OO.colors4 = {}, this._colors4) {
-          const MO = this._colors4[DO];
-          OO.colors4[DO] = [MO.r, MO.g, MO.b, MO.a]
+        for (jU in UU.colors3Arrays = {}, this._colors3Arrays) UU.colors3Arrays[jU] = this._colors3Arrays[jU];
+        for (jU in UU.colors4 = {}, this._colors4) {
+          const eU = this._colors4[jU];
+          UU.colors4[jU] = [eU.r, eU.g, eU.b, eU.a]
         }
-        for (DO in OO.colors4Arrays = {}, this._colors4Arrays) OO.colors4Arrays[DO] = this._colors4Arrays[DO];
-        for (DO in OO.vectors2 = {}, this._vectors2) {
-          const MO = this._vectors2[DO];
-          OO.vectors2[DO] = [MO.x, MO.y]
+        for (jU in UU.colors4Arrays = {}, this._colors4Arrays) UU.colors4Arrays[jU] = this._colors4Arrays[jU];
+        for (jU in UU.vectors2 = {}, this._vectors2) {
+          const eU = this._vectors2[jU];
+          UU.vectors2[jU] = [eU.x, eU.y]
         }
-        for (DO in OO.vectors3 = {}, this._vectors3) {
-          const MO = this._vectors3[DO];
-          OO.vectors3[DO] = [MO.x, MO.y, MO.z]
+        for (jU in UU.vectors3 = {}, this._vectors3) {
+          const eU = this._vectors3[jU];
+          UU.vectors3[jU] = [eU.x, eU.y, eU.z]
         }
-        for (DO in OO.vectors4 = {}, this._vectors4) {
-          const MO = this._vectors4[DO];
-          OO.vectors4[DO] = [MO.x, MO.y, MO.z, MO.w]
+        for (jU in UU.vectors4 = {}, this._vectors4) {
+          const eU = this._vectors4[jU];
+          UU.vectors4[jU] = [eU.x, eU.y, eU.z, eU.w]
         }
-        for (DO in OO.quaternions = {}, this._quaternions) OO.quaternions[DO] = this._quaternions[DO].QMO();
-        for (DO in OO.matrices = {}, this._matrices) OO.matrices[DO] = this._matrices[DO].QMO();
-        for (DO in OO.matrixArray = {}, this._matrixArrays) OO.matrixArray[DO] = this._matrixArrays[DO];
-        for (DO in OO.matrices3x3 = {}, this._matrices3x3) OO.matrices3x3[DO] = this._matrices3x3[DO];
-        for (DO in OO.matrices2x2 = {}, this._matrices2x2) OO.matrices2x2[DO] = this._matrices2x2[DO];
-        for (DO in OO.vectors2Arrays = {}, this._vectors2Arrays) OO.vectors2Arrays[DO] = this._vectors2Arrays[DO];
-        for (DO in OO.vectors3Arrays = {}, this._vectors3Arrays) OO.vectors3Arrays[DO] = this._vectors3Arrays[DO];
-        for (DO in OO.vectors4Arrays = {}, this._vectors4Arrays) OO.vectors4Arrays[DO] = this._vectors4Arrays[DO];
-        for (DO in OO.quaternionsArrays = {}, this._quaternionsArrays) OO.quaternionsArrays[DO] = this._quaternionsArrays[DO];
-        return OO
+        for (jU in UU.quaternions = {}, this._quaternions) UU.quaternions[jU] = this._quaternions[jU].DeU();
+        for (jU in UU.matrices = {}, this._matrices) UU.matrices[jU] = this._matrices[jU].DeU();
+        for (jU in UU.matrixArray = {}, this._matrixArrays) UU.matrixArray[jU] = this._matrixArrays[jU];
+        for (jU in UU.matrices3x3 = {}, this._matrices3x3) UU.matrices3x3[jU] = this._matrices3x3[jU];
+        for (jU in UU.matrices2x2 = {}, this._matrices2x2) UU.matrices2x2[jU] = this._matrices2x2[jU];
+        for (jU in UU.vectors2Arrays = {}, this._vectors2Arrays) UU.vectors2Arrays[jU] = this._vectors2Arrays[jU];
+        for (jU in UU.vectors3Arrays = {}, this._vectors3Arrays) UU.vectors3Arrays[jU] = this._vectors3Arrays[jU];
+        for (jU in UU.vectors4Arrays = {}, this._vectors4Arrays) UU.vectors4Arrays[jU] = this._vectors4Arrays[jU];
+        for (jU in UU.quaternionsArrays = {}, this._quaternionsArrays) UU.quaternionsArrays[jU] = this._quaternionsArrays[jU];
+        return UU
       }
     }
-    XO.SnippetUrl = "https://snippet.babylonjs.com";
-    var pO, wO, CO = MO(43074);
-    class ZO extends HO.d {
-      _isShaderMaterial(OO) {
-        return !!OO && "ShaderMaterial" === OO.getClassName()
+    zU.SnippetUrl = "https://snippet.babylonjs.com";
+    var fU, tU, HU = eU(43429);
+    class DU extends OU.c {
+      _isShaderMaterial(UU) {
+        return !!UU && "ShaderMaterial" === UU.getClassName()
       }
-      constructor(OO) {
-        let DO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          HO = arguments.length > 5 ? arguments[5] : void 0,
-          IO = arguments.length > 6 ? arguments[6] : void 0,
-          uO = arguments.length > 7 ? arguments[7] : void 0;
-        super(OO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, DO, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = HO, this.useVertexAlpha = IO, this.color = new TO.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, DO && (this.color = DO.color.clone(), this.alpha = DO.alpha, this.useVertexColor = DO.useVertexColor, this.useVertexAlpha = DO.useVertexAlpha), this.intersectionThreshold = .1;
-        const kO = {
-          attributes: [SO.l.PositionKind],
+      constructor(UU) {
+        let jU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          OU = arguments.length > 5 ? arguments[5] : void 0,
+          pU = arguments.length > 6 ? arguments[6] : void 0,
+          KU = arguments.length > 7 ? arguments[7] : void 0;
+        super(UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, jU, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = OU, this.useVertexAlpha = pU, this.color = new nU.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, jU && (this.color = jU.color.clone(), this.alpha = jU.alpha, this.useVertexColor = jU.useVertexColor, this.useVertexAlpha = jU.useVertexAlpha), this.intersectionThreshold = .1;
+        const TU = {
+          attributes: [FU.l.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? kO.defines.push("#define VERTEXALPHA") : kO.needAlphaBlending = !1, this.useVertexColor ? (kO.defines.push("#define VERTEXCOLOR"), kO.attributes.push(SO.l.ColorKind)) : (kO.uniforms.push("color"), this._color4 = new TO.e), uO) this.material = uO;
+        if (this.useVertexAlpha ? TU.defines.push("#define VERTEXALPHA") : TU.needAlphaBlending = !1, this.useVertexColor ? (TU.defines.push("#define VERTEXCOLOR"), TU.attributes.push(FU.l.ColorKind)) : (TU.uniforms.push("color"), this._color4 = new nU.g), KU) this.material = KU;
         else {
-          this.iG().Dp().isWebGPU && !ZO.ForceGLSL && (this._shaderLanguage = 1), kO.shaderLanguage = this._shaderLanguage, kO.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([MO.e(401).then((() => MO(56459))), MO.e(404).then((() => MO(56464)))]) : await Promise.all([MO.e(391).then((() => MO(56468))), MO.e(394).then((() => MO(56476)))])
+          this.j_().ZH().isWebGPU && !DU.ForceGLSL && (this._shaderLanguage = 1), TU.shaderLanguage = this._shaderLanguage, TU.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([eU.e(401).then((() => eU(56665))), eU.e(404).then((() => eU(56672)))]) : await Promise.all([eU.e(391).then((() => eU(56681))), eU.e(394).then((() => eU(56690)))])
           };
-          const OO = new XO("colorShader", this.iG(), "color", kO, !1);
-          OO.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(OO)
+          const UU = new zU("colorShader", this.j_(), "color", TU, !1);
+          UU.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(UU)
         }
       }
       getClassName() {
@@ -1509,81 +1509,81 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(OO) {
-        const DO = this.material;
-        if (DO === OO) return;
-        const MO = DO && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(OO), MO && DO?.dispose()
+      set material(UU) {
+        const jU = this.material;
+        if (jU === UU) return;
+        const eU = jU && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(UU), eU && jU?.dispose()
       }
-      _setInternalMaterial(OO) {
-        this._setMaterial(OO), this.material && (this.material.fillMode = uO.e.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(UU) {
+        this._setMaterial(UU), this.material && (this.material.fillMode = KU.e.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(OO) {}
-      _bind(OO, DO) {
+      set checkCollisions(UU) {}
+      _bind(UU, jU) {
         if (!this._geometry) return this;
-        const MO = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(DO, MO) : this._geometry._bind(DO, MO, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const eU = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(jU, eU) : this._geometry._bind(jU, eU, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: OO,
-            g: DO,
-            b: MO
+            r: UU,
+            g: jU,
+            b: eU
           } = this.color;
-          this._color4.set(OO, DO, MO, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(UU, jU, eU, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(OO, DO, MO) {
+      _draw(UU, jU, eU) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const TO = this.iG().Dp();
-        return this._unIndexed ? TO.drawArraysType(uO.e.LineListDrawMode, OO.verticesStart, OO.verticesCount, MO) : TO.drawElementsType(uO.e.LineListDrawMode, OO.indexStart, OO.indexCount, MO), this
+        const nU = this.j_().ZH();
+        return this._unIndexed ? nU.drawArraysType(KU.e.LineListDrawMode, UU.verticesStart, UU.verticesCount, eU) : nU.drawElementsType(KU.e.LineListDrawMode, UU.indexStart, UU.indexCount, eU), this
       }
-      dispose(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || DO) && this.material?.dispose(!1, !1, !0), super.dispose(OO)
+      dispose(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || jU) && this.material?.dispose(!1, !1, !0), super.dispose(UU)
       }
-      clone(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        if (DO && void 0 === DO._addToSceneRootNodes) {
-          const MO = DO;
-          return MO.source = this, new ZO(OO, this.iG(), MO.parent, MO.source, MO.doNotCloneChildren)
+      clone(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eU = arguments.length > 2 ? arguments[2] : void 0;
+        if (jU && void 0 === jU._addToSceneRootNodes) {
+          const eU = jU;
+          return eU.source = this, new DU(UU, this.j_(), eU.parent, eU.source, eU.doNotCloneChildren)
         }
-        return new ZO(OO, this.iG(), DO, this, MO)
+        return new DU(UU, this.j_(), jU, this, eU)
       }
-      createInstance(OO) {
-        const DO = new KO(OO, this);
-        if (this.JTO) {
-          DO.JTO = {};
-          for (const OO in this.JTO) DO.JTO[OO] = this.JTO[OO]
+      createInstance(UU) {
+        const jU = new RU(UU, this);
+        if (this.PnU) {
+          jU.PnU = {};
+          for (const UU in this.PnU) jU.PnU[UU] = this.PnU[UU]
         }
-        return DO
+        return jU
       }
-      serialize(OO) {
-        super.serialize(OO), OO.color = this.color.QMO(), OO.alpha = this.alpha
+      serialize(UU) {
+        super.serialize(UU), UU.color = this.color.DeU(), UU.alpha = this.alpha
       }
-      static Parse(OO, DO) {
-        const MO = new ZO(OO.name, DO);
-        return MO.color = TO.c.FromArray(OO.color), MO.alpha = OO.alpha, MO
+      static Parse(UU, jU) {
+        const eU = new DU(UU.name, jU);
+        return eU.color = nU.c.FromArray(UU.color), eU.alpha = UU.alpha, eU
       }
     }
-    ZO.ForceGLSL = !1;
-    class KO extends IO.d {
-      constructor(OO, DO) {
-        super(OO, DO), this.intersectionThreshold = DO.intersectionThreshold
+    DU.ForceGLSL = !1;
+    class RU extends pU.b {
+      constructor(UU, jU) {
+        super(UU, jU), this.intersectionThreshold = jU.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let UO = !1;
+    let LU = !1;
 
-    function sO() {
-      UO || (UO = !0, HO.d._LinesMeshParser = (OO, DO) => ZO.Parse(OO, DO))
-    }(pO = ZO.prototype).enableEdgesRendering ?? (pO.enableEdgesRendering = (0, CO.h)("LinesMesh", "enableEdgesRendering")), (wO = KO.prototype).enableEdgesRendering ?? (wO.enableEdgesRendering = (0, CO.h)("InstancedLinesMesh", "enableEdgesRendering"))
+    function SU() {
+      LU || (LU = !0, OU.c._LinesMeshParser = (UU, jU) => DU.Parse(UU, jU))
+    }(fU = DU.prototype).enableEdgesRendering ?? (fU.enableEdgesRendering = (0, HU.j)("LinesMesh", "enableEdgesRendering")), (tU = RU.prototype).enableEdgesRendering ?? (tU.enableEdgesRendering = (0, HU.j)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

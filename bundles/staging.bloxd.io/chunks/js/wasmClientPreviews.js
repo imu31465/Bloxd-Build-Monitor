@@ -1,295 +1,295 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  45730: (OO, DO, MO) => {
-    function TO(OO) {
-      return void 0 === OO ? void 0 : [OO[0], OO[1], OO[2]]
+  46026: (UU, jU, eU) => {
+    function nU(UU) {
+      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
     }
 
-    function SO(OO) {
-      const DO = OO.particles;
+    function FU(UU) {
+      const jU = UU.particles;
       return {
         opts: {
-          texture: DO.texture,
-          capacity: DO.capacity,
-          minLifeTime: DO.minLifeTime,
-          maxLifeTime: DO.maxLifeTime,
-          minSize: DO.minSize,
-          maxSize: DO.maxSize,
-          minEmitPower: DO.minEmitPower,
-          maxEmitPower: DO.maxEmitPower,
-          emitRate: DO.emitRate,
-          gravity: TO(DO.gravity),
-          dir1: TO(DO.dir1),
-          dir2: TO(DO.dir2),
-          colorGradients: DO.colorGradients,
-          blendMode: DO.blendMode
+          texture: jU.texture,
+          capacity: jU.capacity,
+          minLifeTime: jU.minLifeTime,
+          maxLifeTime: jU.maxLifeTime,
+          minSize: jU.minSize,
+          maxSize: jU.maxSize,
+          minEmitPower: jU.minEmitPower,
+          maxEmitPower: jU.maxEmitPower,
+          emitRate: jU.emitRate,
+          gravity: nU(jU.gravity),
+          dir1: nU(jU.dir1),
+          dir2: nU(jU.dir2),
+          colorGradients: jU.colorGradients,
+          blendMode: jU.blendMode
         },
-        half: [DO.width / 2, DO.height / 2, DO.depth / 2]
+        half: [jU.width / 2, jU.height / 2, jU.depth / 2]
       }
     }
-    MO.d(DO, {
-      b: () => SO
+    eU.d(jU, {
+      e: () => FU
     })
   },
-  44901: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO,
-      d: () => kO,
-      h: () => uO
+  45227: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => wU,
+      f: () => TU,
+      h: () => KU
     });
-    var TO = MO(115);
-    const SO = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let HO = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      IO = SO;
+    var nU = eU(144);
+    const FU = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let OU = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      pU = FU;
     new Map, new Map, new Map;
 
-    function uO(OO) {
-      var DO;
-      return null !== (DO = (0, TO.e)(HO, OO)) && void 0 !== DO ? DO : null
+    function KU(UU) {
+      var jU;
+      return null !== (jU = (0, nU.c)(OU, UU)) && void 0 !== jU ? jU : null
     }
 
-    function kO(OO) {
-      var DO;
-      return null !== (DO = (0, TO.e)(IO, OO)) && void 0 !== DO ? DO : null
+    function TU(UU) {
+      var jU;
+      return null !== (jU = (0, nU.c)(pU, UU)) && void 0 !== jU ? jU : null
     }
 
-    function aO(OO, DO) {
-      const MO = OO[DO];
-      return void 0 === MO || null === ("pet" === DO ? uO(MO) : kO(MO)) ? null : MO
+    function wU(UU, jU) {
+      const eU = UU[jU];
+      return void 0 === eU || null === ("pet" === jU ? KU(eU) : TU(eU)) ? null : eU
     }
   },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
+  42143: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      g: () => OU
     });
-    const TO = new WeakMap;
+    const nU = new WeakMap;
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function FU(UU, jU) {
+      return nU.set(UU, jU), UU
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
+    function OU(UU) {
+      var jU;
+      return null !== (jU = nU.get(UU)) && void 0 !== jU ? jU : null
     }
   },
-  45736: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      return new Promise((TO => {
-        const SO = setTimeout((() => {
-            HO(), TO(null)
-          }), MO),
-          HO = DO((() => {
-            clearTimeout(SO);
-            const DO = OO();
-            TO(null === DO ? null : function(OO) {
-              if (0 === OO.width || 0 === OO.height) return null;
-              const DO = document.createElement("canvas");
-              DO.width = OO.width, DO.height = OO.height;
-              const MO = DO.getContext("2d");
-              return MO ? (MO.drawImage(OO, 0, 0), DO) : null
-            }(DO))
+  46033: (UU, jU, eU) => {
+    function nU(UU, jU, eU) {
+      return new Promise((nU => {
+        const FU = setTimeout((() => {
+            OU(), nU(null)
+          }), eU),
+          OU = jU((() => {
+            clearTimeout(FU);
+            const jU = UU();
+            nU(null === jU ? null : function(UU) {
+              if (0 === UU.width || 0 === UU.height) return null;
+              const jU = document.createElement("canvas");
+              jU.width = UU.width, jU.height = UU.height;
+              const eU = jU.getContext("2d");
+              return eU ? (eU.drawImage(UU, 0, 0), jU) : null
+            }(jU))
           }))
       }))
     }
-    MO.d(DO, {
-      d: () => TO
+    eU.d(jU, {
+      c: () => nU
     })
   },
-  41196: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO
+  41631: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU,
+      c: () => OU
     });
-    const TO = 4e5,
-      SO = 2;
+    const nU = 4e5,
+      FU = 2;
 
-    function HO(OO, DO, MO) {
-      let [HO, IO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, DO], uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TO, kO = Math.min(Number.isFinite(MO) && MO > 0 ? MO : 1, SO);
-      const aO = Math.max(0, HO, OO) * Math.max(0, IO, DO) * kO * kO;
-      return aO > uO && (kO *= Math.sqrt(uO / aO)), [Math.max(1, Math.floor(Math.max(0, OO) * kO)), Math.max(1, Math.floor(Math.max(0, DO) * kO))]
+    function OU(UU, jU, eU) {
+      let [OU, pU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, jU], KU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU, TU = Math.min(Number.isFinite(eU) && eU > 0 ? eU : 1, FU);
+      const wU = Math.max(0, OU, UU) * Math.max(0, pU, jU) * TU * TU;
+      return wU > KU && (TU *= Math.sqrt(KU / wU)), [Math.max(1, Math.floor(Math.max(0, UU) * TU)), Math.max(1, Math.floor(Math.max(0, jU) * TU))]
     }
   },
-  41194: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => KO,
-      E: () => sO,
-      d: () => YO,
-      f: () => wO,
-      j: () => iO,
-      k: () => AO,
-      o: () => ZO,
-      p: () => UO,
-      r: () => CO,
-      u: () => WO,
-      x: () => RO,
-      z: () => jO
+  41626: (UU, jU, eU) => {
+    eU.d(jU, {
+      D: () => RU,
+      E: () => SU,
+      d: () => ZU,
+      e: () => tU,
+      g: () => BU,
+      h: () => cU,
+      k: () => DU,
+      o: () => LU,
+      p: () => HU,
+      t: () => rU,
+      x: () => NU,
+      z: () => XU
     });
-    var TO = MO(7162);
-    const SO = 30,
-      HO = 4,
-      IO = 10,
-      uO = 5,
-      kO = 3;
-    let aO = 0,
-      QO = [],
-      LO = !1,
-      gO = !1,
-      zO = null,
-      EO = !1,
-      PO = Number.NEGATIVE_INFINITY,
-      xO = [],
-      XO = [],
-      pO = [];
+    var nU = eU(7332);
+    const FU = 30,
+      OU = 4,
+      pU = 10,
+      KU = 5,
+      TU = 3;
+    let wU = 0,
+      qU = [],
+      uU = !1,
+      AU = !1,
+      lU = null,
+      JU = !1,
+      WU = Number.NEGATIVE_INFINITY,
+      aU = [],
+      zU = [],
+      fU = [];
 
-    function wO() {
-      0 === aO && (LO = !1, gO = !1, zO = null, EO = !1), aO++;
-      let OO = !1;
+    function tU() {
+      0 === wU && (uU = !1, AU = !1, lU = null, JU = !1), wU++;
+      let UU = !1;
       return () => {
-        OO || (OO = !0, aO--)
+        UU || (UU = !0, wU--)
       }
     }
 
-    function CO() {
-      var OO;
-      let DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SO,
-        MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      aO + QO.length === 0 && (LO = !1);
-      const TO = {
-        fps: DO,
-        costAware: null !== (OO = MO.costAware) && void 0 !== OO && OO
+    function HU() {
+      var UU;
+      let jU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : FU,
+        eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      wU + qU.length === 0 && (uU = !1);
+      const nU = {
+        fps: jU,
+        costAware: null !== (UU = eU.costAware) && void 0 !== UU && UU
       };
-      return TO.costAware && !QO.some(eO) && (XO = []), QO.push(TO), () => {
-        const OO = QO.indexOf(TO);
-        OO >= 0 && QO.splice(OO, 1)
+      return nU.costAware && !qU.some(oU) && (zU = []), qU.push(nU), () => {
+        const UU = qU.indexOf(nU);
+        UU >= 0 && qU.splice(UU, 1)
       }
     }
 
-    function ZO(OO) {
-      OO && !gO && (gO = !0, zO = performance.now())
+    function DU(UU) {
+      UU && !AU && (AU = !0, lU = performance.now())
     }
 
-    function KO() {
-      return zO
+    function RU() {
+      return lU
     }
 
-    function UO(OO) {
-      EO = OO
+    function LU(UU) {
+      JU = UU
     }
 
-    function sO() {
-      return EO
+    function SU() {
+      return JU
     }
 
-    function AO(OO) {
-      LO = OO
+    function cU(UU) {
+      uU = UU
     }
 
-    function RO() {
-      return aO > 0
+    function NU() {
+      return wU > 0
     }
 
-    function jO(OO) {
-      if ((0, TO.b)(OO), aO + QO.length > 0) {
-        const DO = yO() ? XO.length < kO ? 0 : Math.min(...XO) : 0;
-        if (LO || OO - PO < function(OO, DO) {
-            return Math.max(1e3 / OO, IO * DO)
-          }(Math.min(aO > 0 ? SO : 1 / 0, ...QO.map((OO => OO.fps))), DO) - HO) return !1
+    function XU(UU) {
+      if ((0, nU.d)(UU), wU + qU.length > 0) {
+        const jU = EU() ? zU.length < TU ? 0 : Math.min(...zU) : 0;
+        if (uU || UU - WU < function(UU, jU) {
+            return Math.max(1e3 / UU, pU * jU)
+          }(Math.min(wU > 0 ? FU : 1 / 0, ...qU.map((UU => UU.fps))), jU) - OU) return !1
       }
-      return PO = OO, !0
+      return WU = UU, !0
     }
 
-    function eO(OO) {
-      return OO.costAware
+    function oU(UU) {
+      return UU.costAware
     }
 
-    function yO() {
-      return 0 === aO && QO.length > 0 && QO.every(eO)
+    function EU() {
+      return 0 === wU && qU.length > 0 && qU.every(oU)
     }
 
-    function iO() {
-      const OO = {
+    function BU() {
+      const UU = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return pO.push(OO), () => (pO = pO.filter((DO => DO !== OO)), OO)
+      return fU.push(UU), () => (fU = fU.filter((jU => jU !== UU)), UU)
     }
 
-    function YO(OO) {
-      return xO.push(OO), () => {
-        xO = xO.filter((DO => DO !== OO))
+    function ZU(UU) {
+      return aU.push(UU), () => {
+        aU = aU.filter((jU => jU !== UU))
       }
     }
 
-    function WO(OO) {
-      yO() && (XO.push(OO), XO.length > uO && XO.shift());
-      for (const TO of pO) TO.draws++, TO.costMs += OO, TO.maxMs = Math.max(TO.maxMs, OO);
-      if (0 === xO.length) return;
-      const DO = xO;
-      xO = [];
-      for (const TO of DO) try {
-        TO()
-      } catch (MO) {
-        console.warn("[bloxd-previews] an after-draw callback threw", MO)
+    function rU(UU) {
+      EU() && (zU.push(UU), zU.length > KU && zU.shift());
+      for (const nU of fU) nU.draws++, nU.costMs += UU, nU.maxMs = Math.max(nU.maxMs, UU);
+      if (0 === aU.length) return;
+      const jU = aU;
+      aU = [];
+      for (const nU of jU) try {
+        nU()
+      } catch (eU) {
+        console.warn("[bloxd-previews] an after-draw callback threw", eU)
       }
     }
   },
-  55448: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      WasmPreviewHost: () => BD,
-      pageBuiltInAnimationPack: () => gO,
-      pagePreviews: () => LD,
-      previewModule: () => MD
+  55708: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      WasmPreviewHost: () => Cj,
+      pageBuiltInAnimationPack: () => AU,
+      pagePreviews: () => uj,
+      previewModule: () => ej
     });
-    var TO = MO(3338),
-      SO = MO(679);
-    const HO = "[bloxd-wasm-client]";
+    var nU = eU(3470),
+      FU = eU(785);
+    const OU = "[bloxd-wasm-client]";
 
-    function IO(OO) {
-      const DO = {
+    function pU(UU) {
+      const jU = {
         wasm: "unknown",
-        client: String(SO.b)
+        client: String(FU.b)
       };
       try {
-        var MO;
-        DO.wasm = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.Pg()) && void 0 !== MO ? MO : DO.wasm
+        var eU;
+        jU.wasm = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.RA()) && void 0 !== eU ? eU : jU.wasm
       } catch {}
-      return DO
+      return jU
     }
-    async function uO(OO) {
-      if (OO.length < 2 || 31 !== OO[0] || 139 !== OO[1]) return OO;
+    async function KU(UU) {
+      if (UU.length < 2 || 31 !== UU[0] || 139 !== UU[1]) return UU;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: DO
-        } = await Promise.resolve().then((() => MO(5755)));
-        return DO(OO)
+          ungzip: jU
+        } = await Promise.resolve().then((() => eU(5943)));
+        return jU(UU)
       }
-      const DO = new Blob([OO]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(DO).arrayBuffer())
+      const jU = new Blob([UU]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(jU).arrayBuffer())
     }
 
-    function kO(OO, DO, TO, SO) {
-      Promise.resolve().then((() => MO(41468))).then((MO => {
+    function TU(UU, jU, nU, FU) {
+      Promise.resolve().then((() => eU(41900))).then((eU => {
         let {
-          reportDataLoadFailure: HO
-        } = MO;
-        HO(OO, DO, TO, SO)
-      }), (DO => {
-        console.warn(`${HO} ${OO} didn't load, and the report couldn't be sent`, TO.error, DO)
+          reportDataLoadFailure: OU
+        } = eU;
+        OU(UU, jU, nU, FU)
+      }), (jU => {
+        console.warn(`${OU} ${UU} didn't load, and the report couldn't be sent`, nU.error, jU)
       }))
     }
-    const aO = [3e4, 12e4, 3e5];
-    class QO {
-      constructor(OO) {
-        this.deps = OO, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((OO => {
-          this.resolveSet = OO
+    const wU = [3e4, 12e4, 3e5];
+    class qU {
+      constructor(UU) {
+        this.deps = UU, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((UU => {
+          this.resolveSet = UU
         }))
       }
-      provide(OO) {
-        return this.loading ??= this.load(OO), this.loading
+      provide(UU) {
+        return this.loading ??= this.load(UU), this.loading
       }
       forgetInstance() {
         this.instance++, this.loading = null, this.retries = 0
@@ -297,249 +297,249 @@ export const modules = {
       whenSet() {
         return this.set
       }
-      async load(OO) {
+      async load(UU) {
         if (null !== this.setBytes) {
-          if (OO.I5(this.setBytes)) return void this.resolveSet(this.setBytes);
+          if (UU.r_(this.setBytes)) return void this.resolveSet(this.setBytes);
           console.warn("[bloxd-wasm-client] the recycled core refused the built-in animation pack it took before: fetching it again"), this.setBytes = null
         }
-        const DO = this.instance,
-          MO = IO(OO),
-          TO = await async function(OO, DO) {
-            let MO;
+        const jU = this.instance,
+          eU = pU(UU),
+          nU = await async function(UU, jU) {
+            let eU;
             try {
-              MO = await OO()
-            } catch (TO) {
+              eU = await UU()
+            } catch (nU) {
               return {
                 stage: "fetch",
-                error: TO
+                error: nU
               }
             }
             try {
-              return DO(MO) ? null : {
+              return jU(eU) ? null : {
                 stage: "decode",
                 error: null
               }
-            } catch (TO) {
+            } catch (nU) {
               return {
                 stage: "decode",
-                error: TO
+                error: nU
               }
             }
-          }((() => this.deps.fetch()), (MO => {
-            if (DO !== this.instance) return this.setBytes = MO, !0;
-            const TO = OO.I5(MO);
-            return TO && (this.setBytes = MO, this.resolveSet(MO)), TO
+          }((() => this.deps.fetch()), (eU => {
+            if (jU !== this.instance) return this.setBytes = eU, !0;
+            const nU = UU.r_(eU);
+            return nU && (this.setBytes = eU, this.resolveSet(eU)), nU
           }));
-        if (null !== TO && DO === this.instance) {
-          if ("fetch" === TO.stage) {
+        if (null !== nU && jU === this.instance) {
+          if ("fetch" === nU.stage) {
             this.loading = null;
-            const MO = aO[this.retries++];
-            void 0 !== MO && this.deps.later((() => {
-              DO === this.instance && this.provide(OO)
-            }), MO)
+            const eU = wU[this.retries++];
+            void 0 !== eU && this.deps.later((() => {
+              jU === this.instance && this.provide(UU)
+            }), eU)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(TO, MO))
+          this.reported || (this.reported = !0, this.deps.onFailed(nU, eU))
         }
       }
     }
-    let LO = null;
+    let uU = null;
 
-    function gO() {
-      return LO ??= new QO({
-        fetch: async () => uO(await (0, TO.F)(zO(), {
+    function AU() {
+      return uU ??= new qU({
+        fetch: async () => KU(await (0, nU.x)(lU(), {
           priority: "low"
         })),
-        onFailed: (OO, DO) => {
-          kO("builtInAnimations", zO(), OO, DO)
+        onFailed: (UU, jU) => {
+          TU("builtInAnimations", lU(), UU, jU)
         },
-        later: (OO, DO) => {
-          setTimeout(OO, DO)
+        later: (UU, jU) => {
+          setTimeout(UU, jU)
         }
-      }), LO
+      }), uU
     }
 
-    function zO() {
-      return MO(55454)
+    function lU() {
+      return eU(55717)
     }
-    var EO = MO(3330),
-      PO = MO(1501),
-      xO = MO(972),
-      XO = MO(964),
-      pO = MO(2444),
-      wO = MO(7734),
-      CO = MO(41373),
-      ZO = MO(41418),
-      KO = MO(44031),
-      UO = (MO(41500), MO(41194));
-    var sO = MO(41583),
-      AO = MO(41589),
-      RO = MO(41598),
-      jO = MO(41394),
-      eO = MO(44079),
-      yO = MO(44083),
-      iO = MO(41369),
-      YO = MO(43900),
-      WO = MO(43953),
-      fO = MO(41627),
-      NO = MO(43970),
-      lO = MO(43964),
-      dO = MO(44046),
-      qO = MO(41225),
-      hO = MO(41164),
-      rO = MO(3323),
-      cO = MO(41196);
-    const JO = "[bloxd-previews]",
-      BO = "their module trapped elsewhere",
-      mO = "it has no renderer build",
-      FO = 0,
-      tO = 1,
-      oO = 2,
-      vO = 3,
-      VO = 1,
-      bO = 2,
-      GO = 3,
-      nO = 0,
-      OD = 1,
-      DD = 2;
+    var JU = eU(3467),
+      WU = eU(1538),
+      aU = eU(1040),
+      zU = eU(1032),
+      fU = eU(2534),
+      tU = eU(7964),
+      HU = eU(41807),
+      DU = eU(41858),
+      RU = eU(44363),
+      LU = (eU(41928), eU(41626));
+    var SU = eU(41988),
+      cU = eU(41998),
+      NU = eU(42001),
+      XU = eU(41826),
+      oU = eU(44403),
+      EU = eU(44411),
+      BU = eU(41801),
+      ZU = eU(44247),
+      rU = eU(44298),
+      YU = eU(42025),
+      IU = eU(44312),
+      GU = eU(44304),
+      hU = eU(44370),
+      VU = eU(41670),
+      yU = eU(41593),
+      iU = eU(3462),
+      gU = eU(41631);
+    const QU = "[bloxd-previews]",
+      CU = "their module trapped elsewhere",
+      mU = "it has no renderer build",
+      kU = 0,
+      sU = 1,
+      bU = 2,
+      MU = 3,
+      xU = 1,
+      vU = 2,
+      PU = 3,
+      dU = 0,
+      Uj = 1,
+      jj = 2;
 
-    function MD(OO) {
-      const DO = OO,
-        MO = (0, CO.ib)(OO),
-        TO = (0, CO.E)(OO);
-      return null !== MO && null !== TO && "function" === typeof DO.fn && "function" === typeof DO.B3 && "function" === typeof DO.Z2 && "function" === typeof DO.Y5 ? DO : null
+    function ej(UU) {
+      const jU = UU,
+        eU = (0, HU.lb)(UU),
+        nU = (0, HU.E)(UU);
+      return null !== eU && null !== nU && "function" === typeof jU.R_ && "function" === typeof jU.N_ && "function" === typeof jU.B_ && "function" === typeof jU.Y_ ? jU : null
     }
 
-    function TD() {
-      return MO(55457)
+    function nj() {
+      return eU(55725)
     }
-    async function SD(OO, DO, TO) {
-      var SO;
-      let HO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === OO && (0, iO.s)();
-      const uO = await (0, iO.J)();
-      if (null === uO || (0, CO.F)(uO) || (0, iO.d)()) return;
-      const kO = "webgpu" === uO.backend;
-      if (!kO && "lost" !== OO) return;
-      const aO = kO && (0, XO.p)(uO.adapter, null !== TO && void 0 !== TO ? TO : null, "lost" === OO, HO),
-        QO = null !== (SO = "lost" === OO ? (0, ZO.l)((0, EO.L)() ? (0, CO.ib)((0, EO.z)()) : null) : void 0) && void 0 !== SO ? SO : DO,
-        LO = kO ? (0, CO.Ab)(OO, void 0, (0, ZO.c)(QO)) : (0, pO.k)() ? null : pO.i;
-      if (null === LO) {
-        (0, iO.n)();
+    async function Fj(UU, jU, nU) {
+      var FU;
+      let OU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === UU && (0, BU.H)();
+      const KU = await (0, BU.Y)();
+      if (null === KU || (0, HU.G)(KU) || (0, BU.g)()) return;
+      const TU = "webgpu" === KU.backend;
+      if (!TU && "lost" !== UU) return;
+      const wU = TU && (0, zU.s)(KU.adapter, null !== nU && void 0 !== nU ? nU : null, "lost" === UU, OU),
+        qU = null !== (FU = "lost" === UU ? (0, DU.n)((0, JU.R)() ? (0, HU.lb)((0, JU.D)()) : null) : void 0) && void 0 !== FU ? FU : jU,
+        uU = TU ? (0, HU.Ab)(UU, void 0, (0, DU.e)(qU)) : (0, fU.m)() ? null : fU.e;
+      if (null === uU) {
+        (0, BU.A)();
         try {
-          await async function(OO, DO, TO, SO, HO) {
+          await async function(UU, jU, nU, FU, OU) {
             let {
-              restoreLost: uO,
-              adapterRemembered: kO
-            } = HO;
-            const aO = (0, EO.L)(),
+              restoreLost: KU,
+              adapterRemembered: TU
+            } = OU;
+            const wU = (0, JU.R)(),
               {
-                flushCrashReports: QO,
-                reportRenderReload: LO
-              } = await Promise.resolve().then((() => MO(41468)));
-            LO(OO.backend, SO, IO(aO ? (0, EO.z)() : null), {
+                flushCrashReports: qU,
+                reportRenderReload: uU
+              } = await Promise.resolve().then((() => eU(41900)));
+            uU(UU.backend, FU, pU(wU ? (0, JU.D)() : null), {
               from: "home",
-              cause: DO,
-              restoreLost: uO,
-              adapterRemembered: kO,
-              hiddenRestores: lO.c.restored,
-              ...HD(OO, DO, TO)
-            }), await QO(WO.e)
-          }(uO, OO, QO, null !== TO && void 0 !== TO ? TO : "start_failed" === OO ? 0 : 1, {
-            restoreLost: HO,
-            adapterRemembered: aO
+              cause: jU,
+              restoreLost: KU,
+              adapterRemembered: TU,
+              hiddenRestores: GU.b.restored,
+              ...Oj(UU, jU, nU)
+            }), await qU(rU.c)
+          }(KU, UU, qU, null !== nU && void 0 !== nU ? nU : "start_failed" === UU ? 0 : 1, {
+            restoreLost: OU,
+            adapterRemembered: wU
           })
-        } catch (zO) {
-          console.warn(`${JO} ${uO.backend} failed at home (${OO}), and its report couldn't be sent`, zO)
-        }(0, WO.k)()
+        } catch (lU) {
+          console.warn(`${QU} ${KU.backend} failed at home (${UU}), and its report couldn't be sent`, lU)
+        }(0, rU.i)()
       } else {
-        var gO;
-        const DO = HD(uO, OO, QO),
-          TO = `${kO?"WebGPU":"WebGL"} failed at home (${OO}${void 0===DO.error?"":`: ${DO.error instanceof Error?DO.error.message:(0,hO.l)(DO.error)}`}) and ${LO}`;
-        console.warn(`${JO} ${TO}: the previews stop`, null !== (gO = DO.error) && void 0 !== gO ? gO : ""), (0, iO.q)({
-          why: TO,
-          webgpu: kO
+        var AU;
+        const jU = Oj(KU, UU, qU),
+          nU = `${TU?"WebGPU":"WebGL"} failed at home (${UU}${void 0===jU.error?"":`: ${jU.error instanceof Error?jU.error.message:(0,yU.i)(jU.error)}`}) and ${uU}`;
+        console.warn(`${QU} ${nU}: the previews stop`, null !== (AU = jU.error) && void 0 !== AU ? AU : ""), (0, BU.C)({
+          why: nU,
+          webgpu: TU
         });
         try {
           const {
-            countRenderLost: TO
-          } = await Promise.resolve().then((() => MO(41468)));
-          TO(OO, DO.error, DO.context)
-        } catch (PO) {
-          console.warn(`${JO} ${uO.backend} failed at home (${OO}), and its count couldn't be sent`, PO)
+            countRenderLost: nU
+          } = await Promise.resolve().then((() => eU(41900)));
+          nU(UU, jU.error, jU.context)
+        } catch (WU) {
+          console.warn(`${QU} ${KU.backend} failed at home (${UU}), and its count couldn't be sent`, WU)
         }
       }
     }
 
-    function HD(OO, DO, MO) {
+    function Oj(UU, jU, eU) {
       let {
-        adapter: TO
-      } = OO;
+        adapter: nU
+      } = UU;
       return {
-        error: MO,
+        error: eU,
         context: {
-          adapter: TO,
-          boundAtMs: "start_failed" === DO ? null : (0, iO.G)(),
-          indirectHangs: (0, iO.v)(),
-          restoresSkipped: (0, iO.H)()
+          adapter: nU,
+          boundAtMs: "start_failed" === jU ? null : (0, BU.S)(),
+          indirectHangs: (0, BU.L)(),
+          restoresSkipped: (0, BU.U)()
         }
       }
     }
-    let ID = mO;
-    async function uD(OO) {
-      if (!(0, EO.L)()) {
-        await (null === OO || void 0 === OO ? void 0 : OO("renderer pick", {
+    let pj = mU;
+    async function Kj(UU) {
+      if (!(0, JU.R)()) {
+        await (null === UU || void 0 === UU ? void 0 : UU("renderer pick", {
           longStep: !0
         }));
-        const DO = await (0, iO.J)();
-        if (null === DO) return ID = mO, null;
-        if ((0, CO.F)(DO)) return ID = function(OO) {
-          return (0, CO.G)(OO) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${OO.missing.join(", ")}`
-        }(DO), null;
-        const MO = await DO.load();
-        if (await (null === OO || void 0 === OO ? void 0 : OO("renderer instantiation", {
+        const jU = await (0, BU.Y)();
+        if (null === jU) return pj = mU, null;
+        if ((0, HU.G)(jU)) return pj = function(UU) {
+          return (0, HU.J)(UU) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${UU.missing.join(", ")}`
+        }(jU), null;
+        const eU = await jU.load();
+        if (await (null === UU || void 0 === UU ? void 0 : UU("renderer instantiation", {
             longStep: !0
-          })), await (0, YO.c)(MO), !(0, EO.L)()) return ID = `its ${DO.backend} renderer build didn't load`, null
+          })), await (0, ZU.b)(eU), !(0, JU.R)()) return pj = `its ${jU.backend} renderer build didn't load`, null
       }
-      const DO = MD((0, EO.z)());
-      return null === DO && (ID = "its module has no previews"), DO
+      const jU = ej((0, JU.D)());
+      return null === jU && (pj = "its module has no previews"), jU
     }
-    class kD {
-      constructor(OO, DO, MO, TO, SO, HO) {
-        this.page = OO, this.host = DO, this.id = MO, this.canvas = TO, this.size = SO, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownAt = null, this.drawScale = null;
-        const IO = {
-            ...HO.images,
-            glbUrl: OO => {
-              var DO;
-              return null !== (DO = this.models.drawnUrl(OO)) && void 0 !== DO ? DO : HO.images.glbUrl(OO)
+    class Tj {
+      constructor(UU, jU, eU, nU, FU, OU) {
+        this.page = UU, this.host = jU, this.id = eU, this.canvas = nU, this.size = FU, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownAt = null, this.drawScale = null;
+        const pU = {
+            ...OU.images,
+            glbUrl: UU => {
+              var jU;
+              return null !== (jU = this.models.drawnUrl(UU)) && void 0 !== jU ? jU : OU.images.glbUrl(UU)
             }
           },
-          uO = DO => OO.modelFile(DO);
-        this.images = new KO.f(IO, (OO => {
-          console.warn(`${JO} image ${OO.key.kind}:${OO.key.index}:${OO.key.word} failed`, OO.error)
+          KU = jU => UU.modelFile(jU);
+        this.images = new RU.e(pU, (UU => {
+          console.warn(`${QU} image ${UU.key.kind}:${UU.key.index}:${UU.key.word} failed`, UU.error)
         }), {
-          fetchFile: uO,
-          fetchImage: DO => OO.imageFile(DO)
-        }), OO.startModels(), this.models = new sO.e(HO.files, ((DO, MO) => OO.buildModel(DO, MO)), (OO => {
-          console.warn(`${JO} model file ${OO.file} (${OO.url}) failed`, OO.error)
+          fetchFile: KU,
+          fetchImage: jU => UU.imageFile(jU)
+        }), UU.startModels(), this.models = new SU.k(OU.files, ((jU, eU) => UU.buildModel(jU, eU)), (UU => {
+          console.warn(`${QU} model file ${UU.file} (${UU.url}) failed`, UU.error)
         }), {
-          fetchFile: uO,
-          onWritten: (OO, DO) => {
-            this.images.glbWritten(OO, DO)
+          fetchFile: KU,
+          onWritten: (UU, jU) => {
+            this.images.glbWritten(UU, jU)
           },
-          onTaken: (OO, DO) => {
-            this.images.glbTaken(OO, DO)
+          onTaken: (UU, jU) => {
+            this.images.glbTaken(UU, jU)
           }
-        }), this.write = (OO, DO, MO) => {
+        }), this.write = (UU, jU, eU) => {
           if (this.closed) return !0;
-          if (OO === sO.b) {
-            const OO = new DataView(MO.buffer, MO.byteOffset, RO.d),
-              TO = OO.getUint32(0, !0),
-              SO = OO.getUint32(RO.h, !0),
-              HO = this.page.hostCall(DD, (() => this.host.DDO(this.id, TO, DO, MO.subarray(RO.d))));
-            return this.outcomes.push([SO, HO]), !0
+          if (UU === SU.e) {
+            const UU = new DataView(eU.buffer, eU.byteOffset, NU.d),
+              nU = UU.getUint32(0, !0),
+              FU = UU.getUint32(NU.e, !0),
+              OU = this.page.hostCall(jj, (() => this.host.ljU(this.id, nU, jU, eU.subarray(NU.d))));
+            return this.outcomes.push([FU, OU]), !0
           }
-          return OO === KO.d && (this.page.hostCall(void 0, (() => {
-            this.host.TDO(this.id, MO)
+          return UU === RU.d && (this.page.hostCall(void 0, (() => {
+            this.host.WjU(this.id, eU)
           })), !0)
         }
       }
@@ -555,70 +555,70 @@ export const modules = {
       get whyStopped() {
         return this.page.whyStopped
       }
-      resize(OO, DO, MO, TO) {
+      resize(UU, jU, eU, nU) {
         if (this.closed) return;
-        this.shownAt = [OO, DO, MO, TO];
-        const SO = this.drawScale,
-          [HO, IO] = null === SO ? (0, cO.c)(OO, DO, this.page.dpr(), MO, TO) : [Math.max(1, Math.floor(OO * SO)), Math.max(1, Math.floor(DO * SO))];
-        HO === this.size[0] && IO === this.size[1] || (this.size = [HO, IO], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, HO, IO)
+        this.shownAt = [UU, jU, eU, nU];
+        const FU = this.drawScale,
+          [OU, pU] = null === FU ? (0, gU.c)(UU, jU, this.page.dpr(), eU, nU) : [Math.max(1, Math.floor(UU * FU)), Math.max(1, Math.floor(jU * FU))];
+        OU === this.size[0] && pU === this.size[1] || (this.size = [OU, pU], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, OU, pU)
         })), this.changed())
       }
-      drawAt(OO) {
-        this.drawScale = OO, null !== this.shownAt && this.resize(...this.shownAt)
+      drawAt(UU) {
+        this.drawScale = UU, null !== this.shownAt && this.resize(...this.shownAt)
       }
-      setMob(OO, DO, MO, TO) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.aDO(this.id, OO, DO, MO, TO))))
+      setMob(UU, jU, eU, nU) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.DjU(this.id, UU, jU, eU, nU))))
       }
-      setPet(OO, DO, MO, TO) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.gDO(this.id, OO, DO, MO, TO))))
+      setPet(UU, jU, eU, nU) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.SjU(this.id, UU, jU, eU, nU))))
       }
-      setPlayer(OO, DO, MO) {
-        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.IDO(this.id, OO, DO, MO))))
+      setPlayer(UU, jU, eU) {
+        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.fjU(this.id, UU, jU, eU))))
       }
-      setCompanions(OO) {
-        var DO;
+      setCompanions(UU) {
+        var jU;
         let {
-          pet: MO,
-          aura: TO
-        } = OO;
+          pet: eU,
+          aura: nU
+        } = UU;
         if (this.closed) return;
-        const SO = null !== (DO = null === MO || void 0 === MO ? void 0 : MO.model) && void 0 !== DO ? DO : -1,
-          HO = new Float64Array(MO ? [MO.scale, ...MO.offset, MO.yawOffset, MO.bobAmplitude, MO.bobHz] : []),
-          IO = new Float64Array(TO ? [...TO.offset, ...TO.half] : []);
+        const FU = null !== (jU = null === eU || void 0 === eU ? void 0 : eU.model) && void 0 !== jU ? jU : -1,
+          OU = new Float64Array(eU ? [eU.scale, ...eU.offset, eU.yawOffset, eU.bobAmplitude, eU.bobHz] : []),
+          pU = new Float64Array(nU ? [...nU.offset, ...nU.half] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var OO, DO;
-          this.host.HDO(this.id, SO, HO, null !== (OO = null === MO || void 0 === MO ? void 0 : MO.flyClip) && void 0 !== OO ? OO : "", null !== (DO = null === TO || void 0 === TO ? void 0 : TO.opts) && void 0 !== DO ? DO : "", IO)
+          var UU, jU;
+          this.host.zjU(this.id, FU, OU, null !== (UU = null === eU || void 0 === eU ? void 0 : eU.flyClip) && void 0 !== UU ? UU : "", null !== (jU = null === nU || void 0 === nU ? void 0 : nU.opts) && void 0 !== jU ? jU : "", pU)
         }))
       }
-      setNametag(OO, DO, MO) {
+      setNametag(UU, jU, eU) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.QDO(this.id, OO, DO, MO)
+          this.host.RjU(this.id, UU, jU, eU)
         })))
       }
-      setFigure(OO, DO, MO, TO) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.uDO(this.id, OO, DO, MO, TO))))
+      setFigure(UU, jU, eU, nU) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.tjU(this.id, UU, jU, eU, nU))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const OO = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === OO || OO.length < 3 ? null : {
-          alpha: OO[0],
-          beta: OO[1],
-          radius: OO[2]
+        const UU = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === UU || UU.length < 3 ? null : {
+          alpha: UU[0],
+          beta: UU[1],
+          radius: UU[2]
         }
       }
-      setOrbit(OO) {
+      setOrbit(UU) {
         let {
-          alpha: DO,
-          beta: MO,
-          radius: TO
-        } = OO;
+          alpha: jU,
+          beta: eU,
+          radius: nU
+        } = UU;
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.LDO(this.id, DO, MO, TO)
+          this.host.LjU(this.id, jU, eU, nU)
         })))
       }
       get skipsFrames() {
@@ -636,18 +636,18 @@ export const modules = {
       get loading() {
         return (this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered) > 0 || this.images.waiting > 0 || this.images.inFlight > 0
       }
-      setParked(OO) {
-        this.closed || OO === this.parked || (this.parked = OO, OO ? this.isSettled || this.startRestage() : (this.endRestage(), this.stirIfStill(), this.page.wake()))
+      setParked(UU) {
+        this.closed || UU === this.parked || (this.parked = UU, UU ? this.isSettled || this.startRestage() : (this.endRestage(), this.stirIfStill(), this.page.wake()))
       }
-      setStill(OO) {
-        this.closed || OO === this.still || (this.still = OO, OO || this.page.wake())
+      setStill(UU) {
+        this.closed || UU === this.still || (this.still = UU, UU || this.page.wake())
       }
       stirIfStill() {
         this.still && !this.closed && (this.quiet = 0, this.shownWhole = !1, this.unshownMs = 0, this.page.wake())
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((OO => {
-          this.settled.push(OO)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((UU => {
+          this.settled.push(UU)
         })))
       }
       drawWaitState() {
@@ -668,7 +668,7 @@ export const modules = {
         }
       }
       packChanged() {
-        this.changed(), this.quiet = 0, this.models.refresh(), (0, eO.h)(this.images)
+        this.changed(), this.quiet = 0, this.models.refresh(), (0, oU.i)(this.images)
       }
       changed() {
         this.restageIfParked(), this.stirIfStill()
@@ -677,34 +677,34 @@ export const modules = {
         this.parked && !this.closed && (this.quiet = 0, this.startRestage())
       }
       startRestage() {
-        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, UO.r)(), this.page.wake()
+        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, LU.p)(), this.page.wake()
       }
       endRestage() {
-        var OO;
-        this.restaging = !1, null === (OO = this.restageHold) || void 0 === OO || OO.call(this), this.restageHold = null
+        var UU;
+        this.restaging = !1, null === (UU = this.restageHold) || void 0 === UU || UU.call(this), this.restageHold = null
       }
       feed() {
         this.models.drain(this.write);
-        for (const [OO, DO] of this.outcomes) {
-          const MO = DO === nO ? [] : [DO === OD ? OO : (OO | sO.d) >>> 0];
-          this.models.taken(OO, MO)
+        for (const [UU, jU] of this.outcomes) {
+          const eU = jU === dU ? [] : [jU === Uj ? UU : (UU | SU.g) >>> 0];
+          this.models.taken(UU, eU)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(OO) {
-        let DO = !1;
-        if (OO) {
-          const OO = this.host.PDO(this.id);
-          for (const DO of OO) this.models.request(DO);
-          const MO = this.host.EDO(this.id);
-          MO.length > 0 && this.images.onEvent(MO), DO = OO.length > 0 || MO.length > 0
+      collect(UU) {
+        let jU = !1;
+        if (UU) {
+          const UU = this.host.XjU(this.id);
+          for (const jU of UU) this.models.request(jU);
+          const eU = this.host.NjU(this.id);
+          eU.length > 0 && this.images.onEvent(eU), jU = UU.length > 0 || eU.length > 0
         }
         this.changedSinceFrame = !1;
-        const MO = DO || this.loading;
-        this.quiet = MO ? 0 : this.quiet + 1;
-        const TO = performance.now(),
-          SO = null === this.collectedAt ? 0 : Math.min(Math.max(TO - this.collectedAt, 0), 100);
-        this.collectedAt = TO, MO ? (this.shownWhole = !1, this.unshownMs = 0) : this.page.lastFrameShown ? (this.shownWhole = !0, this.unshownMs = 0) : (this.shownWhole = !1, this.page.lastFrameDrew && (this.unshownMs += SO)), this.quiet >= 3 ? (this.endRestage(), this.resolveSettled()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
+        const eU = jU || this.loading;
+        this.quiet = eU ? 0 : this.quiet + 1;
+        const nU = performance.now(),
+          FU = null === this.collectedAt ? 0 : Math.min(Math.max(nU - this.collectedAt, 0), 100);
+        this.collectedAt = nU, eU ? (this.shownWhole = !1, this.unshownMs = 0) : this.page.lastFrameShown ? (this.shownWhole = !0, this.unshownMs = 0) : (this.shownWhole = !1, this.page.lastFrameDrew && (this.unshownMs += FU)), this.quiet >= 3 ? (this.endRestage(), this.resolveSettled()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
       }
       close() {
         this.closed || (this.closed = !0, this.endRestage(), this.page.closePreview(this), this.resolveSettled())
@@ -712,509 +712,509 @@ export const modules = {
       abandon() {
         this.endRestage(), this.resolveSettled()
       }
-      dispose(OO) {
+      dispose(UU) {
         this.page.hostCall(void 0, (() => {
-          const DO = this.host.close(this.id);
-          DO.length > 0 && this.images.onEvent(DO), this.page.isTrapped || OO.Z2(this.id)
+          const jU = this.host.close(this.id);
+          jU.length > 0 && this.images.onEvent(jU), this.page.isTrapped || UU.B_(this.id)
         })), this.images.dispose(), this.canvas.remove()
       }
       resolveSettled() {
-        const OO = this.settled;
+        const UU = this.settled;
         this.settled = [];
-        for (const DO of OO) DO()
+        for (const jU of UU) jU()
       }
     }
-    class aD {
-      constructor(OO) {
-        this.deps = OO, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.noHostWhy = mO, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: OO => {
-            this.modelsFailed(OO)
+    class wj {
+      constructor(UU) {
+        this.deps = UU, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.noHostWhy = mU, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: UU => {
+            this.modelsFailed(UU)
           },
-          onWorkerLost: OO => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${JO} a model worker was lost: ${OO}`))
+          onWorkerLost: UU => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${QU} a model worker was lost: ${UU}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.Xg = {
-          setShaderPack: (OO, DO, MO, TO, SO) => this.takeShaderPack((HO => HO.lOO(OO, DO, MO, TO, SO))),
-          setShaderPackPreset: (OO, DO) => this.takeShaderPack((MO => MO.iR(OO, DO)))
-        }, this.frame = OO => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.XA = {
+          setShaderPack: (UU, jU, eU, nU, FU) => this.takeShaderPack((OU => OU.xUU(UU, jU, eU, nU, FU))),
+          setShaderPackPreset: (UU, jU) => this.takeShaderPack((eU => eU.pB(UU, jU)))
+        }, this.frame = UU => {
           this.frameId = null;
-          const DO = this.host;
-          if (!(null === DO || 0 === this.previews.size || this.settleIfTrapped() || this.stopped || this.allSkipFrames))
-            if (this.deps.frameDue(OO)) try {
-              this.drawFrame(DO, OO)
-            } catch (MO) {
-              if (!this.stopIfTrapped(MO) && (this.stop(`their frame threw: ${(0,hO.l)(MO)}`), (0, CO.K)(MO))) return void this.deps.onRenderFailed("frames_refused", MO);
-              console.warn(`${JO} the previews stopped: their frame threw`, MO)
+          const jU = this.host;
+          if (!(null === jU || 0 === this.previews.size || this.settleIfTrapped() || this.stopped || this.allSkipFrames))
+            if (this.deps.frameDue(UU)) try {
+              this.drawFrame(jU, UU)
+            } catch (eU) {
+              if (!this.stopIfTrapped(eU) && (this.stop(`their frame threw: ${(0,yU.i)(eU)}`), (0, HU.N)(eU))) return void this.deps.onRenderFailed("frames_refused", eU);
+              console.warn(`${QU} the previews stopped: their frame threw`, eU)
             } else this.startFrames()
-        }, OO.pack.onChange((() => {
+        }, UU.pack.onChange((() => {
           this.packChanged()
-        })), OO.game.onGameChange((() => {
+        })), UU.game.onGameChange((() => {
           this.tellInGame(), this.stirStill()
         })), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "visible" === document.visibilityState && this.stirStill()
         }))
       }
       stirStill() {
-        for (const OO of this.previews.values()) OO.stirIfStill()
+        for (const UU of this.previews.values()) UU.stirIfStill()
       }
       packChanged() {
         if (!this.stopped)
-          for (const OO of this.previews.values()) OO.packChanged()
+          for (const UU of this.previews.values()) UU.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.host) || void 0 === DO ? void 0 : DO.attached()) && void 0 !== OO && OO
+        var UU, jU;
+        return null !== (UU = null === (jU = this.host) || void 0 === jU ? void 0 : jU.attached()) && void 0 !== UU && UU
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((OO, DO) => OO + DO), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((UU, jU) => UU + jU), 0) / this.costs.length
       }
-      async bindSession(OO, DO, MO) {
-        const TO = this.binding,
-          SO = this.sessionEnds;
+      async bindSession(UU, jU, eU) {
+        const nU = this.binding,
+          FU = this.sessionEnds;
         try {
-          const HO = this.hostOf(OO);
-          if (!HO.MDO()) {
-            const DO = (0, NO.e)().sampleCount,
-              IO = await MO(DO);
-            if (this.sessionEnds !== SO) return this.keepRendererOfEndedSession(OO, HO, IO, DO, TO), DO;
-            if (!HO.NOO(IO)) throw new Error("the page has a renderer already");
-            (0, iO.r)(performance.now()), this.samples = DO, (0, dO.d)((0, CO.E)(OO))
+          const OU = this.hostOf(UU);
+          if (!OU.JjU()) {
+            const jU = (0, IU.d)().sampleCount,
+              pU = await eU(jU);
+            if (this.sessionEnds !== FU) return this.keepRendererOfEndedSession(UU, OU, pU, jU, nU), jU;
+            if (!OU.MUU(pU)) throw new Error("the page has a renderer already");
+            (0, BU.F)(performance.now()), this.samples = jU, (0, hU.f)((0, HU.E)(UU))
           }
-          if (!HO.attach(DO)) throw new Error("the page's renderer is lent to another session");
+          if (!OU.attach(jU)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === TO && this.endBinding()
+          this.binding === nU && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(OO, DO, MO, TO, SO) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== SO) try {
-          MO.free()
-        } catch (HO) {
-          console.warn(`${JO} an ended session's renderer didn't free`, HO)
-        } else DO.NOO(MO) && ((0, iO.r)(performance.now()), this.samples = TO, (0, dO.d)(this.registryOf(OO)))
+      keepRendererOfEndedSession(UU, jU, eU, nU, FU) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== FU) try {
+          eU.free()
+        } catch (OU) {
+          console.warn(`${QU} an ended session's renderer didn't free`, OU)
+        } else jU.MUU(eU) && ((0, BU.F)(performance.now()), this.samples = nU, (0, hU.f)(this.registryOf(UU)))
       }
       async beginSession() {
-        var OO;
-        let DO = () => {};
-        const MO = new Promise((OO => {
-          DO = OO
+        var UU;
+        let jU = () => {};
+        const eU = new Promise((UU => {
+          jU = UU
         }));
         this.binding = {
-          done: MO,
-          release: DO
-        }, await (null === (OO = this.opening) || void 0 === OO ? void 0 : OO.catch((() => null)));
-        const TO = this.pageCanvas;
-        return this.pageCanvas = null, TO
+          done: eU,
+          release: jU
+        }, await (null === (UU = this.opening) || void 0 === UU ? void 0 : UU.catch((() => null)));
+        const nU = this.pageCanvas;
+        return this.pageCanvas = null, nU
       }
-      endSession(OO) {
-        var DO, MO;
-        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = OO, this.endBinding(), OO) {
+      endSession(UU) {
+        var jU, eU;
+        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = UU, this.endBinding(), UU) {
           try {
-            var TO;
-            null === (TO = this.host) || void 0 === TO || TO.detach()
-          } catch (SO) {
-            return void console.warn(`${JO} the session's core kept the page's renderer`, SO)
-          }!0 === (null === (DO = this.host) || void 0 === DO ? void 0 : DO.attached()) && console.warn(`${JO} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (MO = this.host) || void 0 === MO ? void 0 : MO.MDO()) && (0, dO.d)(this.registryOf(this.module))
+            var nU;
+            null === (nU = this.host) || void 0 === nU || nU.detach()
+          } catch (FU) {
+            return void console.warn(`${QU} the session's core kept the page's renderer`, FU)
+          }!0 === (null === (jU = this.host) || void 0 === jU ? void 0 : jU.attached()) && console.warn(`${QU} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (eU = this.host) || void 0 === eU ? void 0 : eU.JjU()) && (0, hU.f)(this.registryOf(this.module))
         }
       }
       canDropInstance() {
         return 0 === this.previews.size && null === this.binding && null === this.opening && !this.stopped
       }
-      onIdle(OO) {
-        return this.idleListeners.add(OO), this.noteIdle(), () => {
-          this.idleListeners.delete(OO)
+      onIdle(UU) {
+        return this.idleListeners.add(UU), this.noteIdle(), () => {
+          this.idleListeners.delete(UU)
         }
       }
       noteIdle() {
         if (0 === this.idleListeners.size || !this.canDropInstance() && !this.isStopped) return;
-        const OO = [...this.idleListeners];
+        const UU = [...this.idleListeners];
         this.idleListeners.clear();
-        for (const MO of OO) try {
-          MO()
-        } catch (DO) {
-          console.warn(`${JO} a wait for the previews to close threw`, DO)
+        for (const eU of UU) try {
+          eU()
+        } catch (jU) {
+          console.warn(`${QU} a wait for the previews to close threw`, jU)
         }
       }
       dropInstance() {
         if (!this.canDropInstance() || this.sessionBound) return !1;
-        const OO = this.host;
-        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, dO.d)(null);
+        const UU = this.host;
+        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, hU.f)(null);
         try {
-          null === OO || void 0 === OO || OO.free()
-        } catch (DO) {
-          console.warn(`${JO} the previews' host didn't free as the core recycled`, DO)
+          null === UU || void 0 === UU || UU.free()
+        } catch (jU) {
+          console.warn(`${QU} the previews' host didn't free as the core recycled`, jU)
         }
         return !0
       }
       endBinding() {
-        var OO;
-        null === (OO = this.binding) || void 0 === OO || OO.release(), this.binding = null, this.noteIdle()
+        var UU;
+        null === (UU = this.binding) || void 0 === UU || UU.release(), this.binding = null, this.noteIdle()
       }
-      async openPreview(OO, DO, MO, TO) {
-        const SO = await this.renderingHost(),
-          HO = this.module;
-        if (null === SO || null === HO) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
-        if (this.animations ??= this.loadAnimations(SO), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
+      async openPreview(UU, jU, eU, nU) {
+        const FU = await this.renderingHost(),
+          OU = this.module;
+        if (null === FU || null === OU) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
+        if (this.animations ??= this.loadAnimations(FU), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(HO)
+          this.deps.provideBuiltInAnimationPack(OU)
         }));
-        const IO = this.nextId++,
-          uO = this.deps.createCanvas(),
-          [kO, aO] = (0, cO.c)(DO, MO, this.deps.dpr(), TO);
-        uO.width = kO, uO.height = aO;
-        if (!this.guarded((() => (HO.B3(IO, uO), SO.open(IO, kO, aO, OO))))) throw this.hostCall(void 0, (() => {
-          HO.Z2(IO)
+        const pU = this.nextId++,
+          KU = this.deps.createCanvas(),
+          [TU, wU] = (0, gU.c)(jU, eU, this.deps.dpr(), nU);
+        KU.width = TU, KU.height = wU;
+        if (!this.guarded((() => (OU.N_(pU, KU), FU.open(pU, TU, wU, UU))))) throw this.hostCall(void 0, (() => {
+          OU.B_(pU)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const QO = new kD(this, SO, IO, uO, [kO, aO], this.deps);
-        return this.previews.set(IO, QO), this.startFrames(), QO
+        const qU = new Tj(this, FU, pU, KU, [TU, wU], this.deps);
+        return this.previews.set(pU, qU), this.startFrames(), qU
       }
-      prefetch(OO) {
+      prefetch(UU) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(OO) : Promise.resolve(this.module)).then((async DO => {
-          null !== DO && (await (null === OO || void 0 === OO ? void 0 : OO("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(UU) : Promise.resolve(this.module)).then((async jU => {
+          null !== jU && (await (null === UU || void 0 === UU ? void 0 : UU("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(OO) {
-        return this.prefetchedOr(OO, this.deps.fetchModel)
+      modelFile(UU) {
+        return this.prefetchedOr(UU, this.deps.fetchModel)
       }
-      imageFile(OO) {
-        return this.prefetchedOr(OO, TO.F)
+      imageFile(UU) {
+        return this.prefetchedOr(UU, nU.x)
       }
-      prefetchedOr(OO, DO) {
-        const MO = this.prefetchedFiles.get(OO);
-        return void 0 === MO ? DO(OO) : MO.catch((() => DO(OO)))
+      prefetchedOr(UU, jU) {
+        const eU = this.prefetchedFiles.get(UU);
+        return void 0 === eU ? jU(UU) : eU.catch((() => jU(UU)))
       }
       async prefetchPlayerFiles() {
-        const OO = this.deps.playerFile().then((OO => this.deps.files.url(OO))),
-          DO = await Promise.all([OO, this.deps.images.lifeformAtlasUrl(eO.e)]).catch((() => null));
-        if (null === DO) return;
-        const [MO, TO] = DO, SO = (OO, DO) => {
-          if (null === OO) return;
-          const MO = DO(OO);
-          this.prefetchedFiles.set(OO, MO), MO.catch((() => {
-            this.prefetchedFiles.delete(OO)
+        const UU = this.deps.playerFile().then((UU => this.deps.files.url(UU))),
+          jU = await Promise.all([UU, this.deps.images.lifeformAtlasUrl(oU.e)]).catch((() => null));
+        if (null === jU) return;
+        const [eU, nU] = jU, FU = (UU, jU) => {
+          if (null === UU) return;
+          const eU = jU(UU);
+          this.prefetchedFiles.set(UU, eU), eU.catch((() => {
+            this.prefetchedFiles.delete(UU)
           }))
         };
-        SO(MO, (OO => this.modelFile(OO))), SO(TO, (OO => this.imageFile(OO)))
+        FU(eU, (UU => this.modelFile(UU))), FU(nU, (UU => this.imageFile(UU)))
       }
-      loadModule(OO) {
-        return this.moduleLoad ??= this.deps.loadModule(OO).then((OO => (null === OO && (this.moduleLoad = null), OO)), (OO => {
-          throw this.moduleLoad = null, OO
+      loadModule(UU) {
+        return this.moduleLoad ??= this.deps.loadModule(UU).then((UU => (null === UU && (this.moduleLoad = null), UU)), (UU => {
+          throw this.moduleLoad = null, UU
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((OO => {
-          throw this.animationTable = null, OO
+        return this.animationTable ??= this.deps.fetchAnimations().catch((UU => {
+          throw this.animationTable = null, UU
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((OO => (this.modelsFailed(OO), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((UU => (this.modelsFailed(UU), () => new Promise((() => {})))))
       }
-      buildModel(OO, DO) {
-        return this.startModels(), this.models.then((MO => MO(OO, DO))).then((OO => this.unavailable ? new Promise((() => {})) : OO))
+      buildModel(UU, jU) {
+        return this.startModels(), this.models.then((eU => eU(UU, jU))).then((UU => this.unavailable ? new Promise((() => {})) : UU))
       }
       restartModelsIfFailed() {
-        const OO = [...this.previews.values()].some((OO => !OO.idleParked));
-        !this.unavailable || this.modelsRestarted || OO || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
+        const UU = [...this.previews.values()].some((UU => !UU.idleParked));
+        !this.unavailable || this.modelsRestarted || UU || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(OO) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${JO} the model workers didn't start: models won't draw in the previews`, OO))
+      modelsFailed(UU) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${QU} the model workers didn't start: models won't draw in the previews`, UU))
       }
-      called(OO) {
-        return 0 !== OO && this.logError(OO, 0), OO
+      called(UU) {
+        return 0 !== UU && this.logError(UU, 0), UU
       }
-      closePreview(OO) {
-        this.previews.delete(OO.id), null !== this.module && OO.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.noteIdle()
+      closePreview(UU) {
+        this.previews.delete(UU.id), null !== this.module && UU.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.noteIdle()
       }
-      hostOf(OO) {
-        if (null !== this.module && this.module !== OO) throw new Error("a second renderer module on one page");
-        return this.module = OO, null === this.host && (this.host = this.guarded((() => new OO.fn)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(UU) {
+        if (null !== this.module && this.module !== UU) throw new Error("a second renderer module on one page");
+        return this.module = UU, null === this.host && (this.host = this.guarded((() => new UU.R_)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: OO
+          host: UU
         } = this;
-        null !== OO && this.outsideCall("the game's start or end", (() => {
-          OO.kDO(this.deps.game.inGame())
+        null !== UU && this.outsideCall("the game's start or end", (() => {
+          UU.HjU(this.deps.game.inGame())
         }))
       }
-      takeShaderPack(OO) {
-        return this.shaderPackCall = OO, this.handOverShaderPack(), !0
+      takeShaderPack(UU) {
+        return this.shaderPackCall = UU, this.handOverShaderPack(), !0
       }
       handOverShaderPack() {
         const {
-          host: OO,
-          shaderPackCall: DO
+          host: UU,
+          shaderPackCall: jU
         } = this;
-        null !== OO && null !== DO && (this.outsideCall("the shader pack's hand-over", (() => {
-          DO(OO) || console.warn(`${JO} the host refused the shader pack: previews draw without it at home`)
+        null !== UU && null !== jU && (this.outsideCall("the shader pack's hand-over", (() => {
+          jU(UU) || console.warn(`${QU} the host refused the shader pack: previews draw without it at home`)
         })), this.stirStill())
       }
-      outsideCall(OO, DO) {
+      outsideCall(UU, jU) {
         try {
-          this.hostCall(void 0, DO)
-        } catch (MO) {
-          this.stop(`${OO} threw: ${(0,hO.l)(MO)}`), console.warn(`${JO} the previews stopped: ${OO} threw`, MO)
+          this.hostCall(void 0, jU)
+        } catch (eU) {
+          this.stop(`${UU} threw: ${(0,yU.i)(eU)}`), console.warn(`${QU} the previews stopped: ${UU} threw`, eU)
         }
       }
-      async loadAnimations(OO) {
-        const DO = IO(null),
-          MO = this.module;
+      async loadAnimations(UU) {
+        const jU = pU(null),
+          eU = this.module;
         try {
-          DO.wasm = null === MO ? DO.wasm : this.hostCall(DO.wasm, (() => MO.Pg()))
+          jU.wasm = null === eU ? jU.wasm : this.hostCall(jU.wasm, (() => eU.RA()))
         } catch {}
-        let TO, SO;
+        let nU, FU;
         try {
-          TO = await this.fetchAnimationTable()
-        } catch (HO) {
+          nU = await this.fetchAnimationTable()
+        } catch (OU) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: HO
-          }, DO)
+            error: OU
+          }, jU)
         }
         if (!this.settleIfTrapped()) {
           try {
-            SO = OO.SDO(TO)
-          } catch (HO) {
-            if (this.stopIfTrapped(HO)) return;
+            FU = UU.ajU(nU)
+          } catch (OU) {
+            if (this.stopIfTrapped(OU)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: HO
-            }, DO)
+              error: OU
+            }, jU)
           }
-          SO || this.deps.onAnimationsFailed({
+          FU || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, DO)
+          }, jU)
         }
       }
       async renderingHost() {
-        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return this.noHostWhy = BO, null;
-        const OO = this.host;
-        return null !== OO && this.guarded((() => OO.MDO())) ? OO : (this.opening ??= this.openAtHome().finally((() => {
+        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return this.noHostWhy = CU, null;
+        const UU = this.host;
+        return null !== UU && this.guarded((() => UU.JjU())) ? UU : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null, this.noteIdle()
         })), this.opening)
       }
       async openAtHome() {
-        var OO;
-        const DO = null !== (OO = this.module) && void 0 !== OO ? OO : await this.loadModule();
-        if (null === DO) return this.noHostWhy = ID, null;
-        const MO = this.hostOf(DO),
-          TO = () => this.guarded((() => MO.MDO()));
-        if (TO()) return MO;
-        const SO = (0, iO.D)();
-        if (null !== SO || (0, iO.d)()) return this.noHostWhy = null !== SO ? `its renderer was lost at home: ${SO.why}` : "it is reloading", null;
-        const HO = this.deps.createCanvas();
-        HO.width = 1, HO.height = 1;
-        const IO = await this.deps.openExtras();
-        if (this.settleIfTrapped()) return this.noHostWhy = BO, null;
-        const uO = (0, NO.e)().sampleCount;
-        let kO;
+        var UU;
+        const jU = null !== (UU = this.module) && void 0 !== UU ? UU : await this.loadModule();
+        if (null === jU) return this.noHostWhy = pj, null;
+        const eU = this.hostOf(jU),
+          nU = () => this.guarded((() => eU.JjU()));
+        if (nU()) return eU;
+        const FU = (0, BU.R)();
+        if (null !== FU || (0, BU.g)()) return this.noHostWhy = null !== FU ? `its renderer was lost at home: ${FU.why}` : "it is reloading", null;
+        const OU = this.deps.createCanvas();
+        OU.width = 1, OU.height = 1;
+        const pU = await this.deps.openExtras();
+        if (this.settleIfTrapped()) return this.noHostWhy = CU, null;
+        const KU = (0, IU.d)().sampleCount;
+        let TU;
         try {
-          kO = await (0, CO.R)(DO, "previewRenderer", HO, uO, qO.c, IO)
-        } catch (aO) {
-          throw aO instanceof jO.d ? this.stopForTrap(aO) : (0, CO.O)(aO) && await this.deps.onRenderFailed("start_failed", aO), aO
+          TU = await (0, HU.S)(jU, "previewRenderer", OU, KU, VU.d, pU)
+        } catch (wU) {
+          throw wU instanceof XU.d ? this.stopForTrap(wU) : (0, HU.O)(wU) && await this.deps.onRenderFailed("start_failed", wU), wU
         }
-        return this.guarded((() => MO.NOO(kO))) ? ((0, iO.r)(performance.now()), this.samples = uO, this.pageCanvas = HO, (0, dO.d)(this.registryOf(DO)), MO) : TO() ? MO : (this.noHostWhy = "its host refused the renderer it opened", null)
+        return this.guarded((() => eU.MUU(TU))) ? ((0, BU.F)(performance.now()), this.samples = KU, this.pageCanvas = OU, (0, hU.f)(this.registryOf(jU)), eU) : nU() ? eU : (this.noHostWhy = "its host refused the renderer it opened", null)
       }
       wake() {
         this.startFrames()
       }
       get allSkipFrames() {
-        for (const OO of this.previews.values())
-          if (!OO.skipsFrames) return !1;
+        for (const UU of this.previews.values())
+          if (!UU.skipsFrames) return !1;
         return !0
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(OO, DO) {
-        for (const uO of this.previews.values()) uO.feed();
+      drawFrame(UU, jU) {
+        for (const KU of this.previews.values()) KU.feed();
         if (this.stopped) return;
-        this.module.Y5(this.deps.heldLow()), lO.c.beforeFrame(this.module, DO);
-        const MO = this.deps.now(),
-          TO = OO.frame(DO),
-          SO = this.deps.now() - MO + OO.bOO();
-        this.costs.push(SO), this.costs.length > 120 && this.costs.shift();
-        const HO = 0 !== (256 & TO),
-          IO = 255 & TO;
-        this.lastFrameDrew = 0 !== (512 & TO), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & TO);
-        for (const uO of this.previews.values()) {
+        this.module.Y_(this.deps.heldLow()), GU.b.beforeFrame(this.module, jU);
+        const eU = this.deps.now(),
+          nU = UU.frame(jU),
+          FU = this.deps.now() - eU + UU.wjU();
+        this.costs.push(FU), this.costs.length > 120 && this.costs.shift();
+        const OU = 0 !== (256 & nU),
+          pU = 255 & nU;
+        this.lastFrameDrew = 0 !== (512 & nU), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & nU);
+        for (const KU of this.previews.values()) {
           if (this.stopped) return;
-          uO.collect(HO)
+          KU.collect(OU)
         }
         if (!this.stopped) {
-          if (0 !== (512 & TO) && this.deps.onDrew(SO), HO) {
-            const DO = OO.zDO();
-            for (let OO = 0; OO + 1 < DO.length; OO += 2) DO[OO] === wO.I.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(DO[OO], DO[OO + 1])
+          if (0 !== (512 & nU) && this.deps.onDrew(FU), OU) {
+            const jU = UU.cjU();
+            for (let UU = 0; UU + 1 < jU.length; UU += 2) jU[UU] === tU.M.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(jU[UU], jU[UU + 1])
           }
-          if (IO === VO) {
-            const DO = OO.ODO(),
-              MO = DO[2] === wO.Wc.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            return this.stop(`the renderer asked for a reload (${MO})`), void this.deps.onRenderFailed(MO, void 0, DO[1], DO[2] === wO.Wc.RESTORE_LOST)
+          if (pU === xU) {
+            const jU = UU.AjU(),
+              eU = jU[2] === tU.jd.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            return this.stop(`the renderer asked for a reload (${eU})`), void this.deps.onRenderFailed(eU, void 0, jU[1], jU[2] === tU.jd.RESTORE_LOST)
           }
-          if (IO === bO) return this.stop(`renderer error ${OO.GOO()} (detail ${OO.nOO()})`), void this.deps.onFatal(OO.GOO(), OO.nOO());
-          if (IO === GO) return this.stop("the page's renderer went with its session"), void console.warn(`${JO} the previews stopped: the page's renderer went with its session`);
-          (0, xO.e)(DO), this.startFrames()
+          if (pU === vU) return this.stop(`renderer error ${UU.qjU()} (detail ${UU.ujU()})`), void this.deps.onFatal(UU.qjU(), UU.ujU());
+          if (pU === PU) return this.stop("the page's renderer went with its session"), void console.warn(`${QU} the previews stopped: the page's renderer went with its session`);
+          (0, aU.c)(jU), this.startFrames()
         }
       }
       get isStopped() {
         return this.stopped || this.isTrapped
       }
       get whyStopped() {
-        return null !== this.stopCause ? this.stopCause : this.isTrapped ? BO : null
+        return null !== this.stopCause ? this.stopCause : this.isTrapped ? CU : null
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, iO.d)() && null === (0, iO.D)()
+        return !this.isStopped && !(0, BU.g)() && null === (0, BU.R)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, jO.g)(this.module) || "failed" === (0, EO.w)())
+        return null !== this.module && ((0, XU.i)(this.module) || "failed" === (0, JU.A)())
       }
-      hostCall(OO, DO) {
-        if (this.settleIfTrapped()) return OO;
+      hostCall(UU, jU) {
+        if (this.settleIfTrapped()) return UU;
         try {
-          return DO()
-        } catch (MO) {
-          if (this.stopIfTrapped(MO)) return OO;
-          throw MO
+          return jU()
+        } catch (eU) {
+          if (this.stopIfTrapped(eU)) return UU;
+          throw eU
         }
       }
-      guarded(OO) {
+      guarded(UU) {
         if (this.settleIfTrapped()) throw new Error("the previews stopped: their module trapped");
         try {
-          return OO()
-        } catch (DO) {
-          throw this.stopIfTrapped(DO), DO
+          return UU()
+        } catch (jU) {
+          throw this.stopIfTrapped(jU), jU
         }
       }
-      registryOf(OO) {
+      registryOf(UU) {
         return {
-          J3: (DO, MO) => {
+          S_: (jU, eU) => {
             this.hostCall(void 0, (() => {
-              OO.J3(DO, MO)
+              UU.S_(jU, eU)
             }))
           },
-          G9: DO => {
+          E_: jU => {
             this.hostCall(void 0, (() => {
-              OO.G9(DO)
+              UU.E_(jU)
             }))
           },
-          ...void 0 === OO.i9 ? {} : {
-            i9: (DO, MO) => {
+          ...void 0 === UU.o_ ? {} : {
+            o_: (jU, eU) => {
               this.hostCall(void 0, (() => {
-                var TO;
-                null === (TO = OO.i9) || void 0 === TO || TO.call(OO, DO, MO)
+                var nU;
+                null === (nU = UU.o_) || void 0 === nU || nU.call(UU, jU, eU)
               }))
             }
           },
-          ...void 0 === OO.K3 ? {} : {
-            K3: DO => {
+          ...void 0 === UU.L_ ? {} : {
+            L_: jU => {
               this.hostCall(void 0, (() => {
-                var MO;
-                null === (MO = OO.K3) || void 0 === MO || MO.call(OO, DO)
+                var eU;
+                null === (eU = UU.L_) || void 0 === eU || eU.call(UU, jU)
               }))
             }
           },
-          ...void 0 === OO.pDO ? {} : {
-            pDO: (DO, MO, TO, SO) => {
+          ...void 0 === UU.BjU ? {} : {
+            BjU: (jU, eU, nU, FU) => {
               this.hostCall(void 0, (() => {
-                var HO;
-                null === (HO = OO.pDO) || void 0 === HO || HO.call(OO, DO, MO, TO, SO)
+                var OU;
+                null === (OU = UU.BjU) || void 0 === OU || OU.call(UU, jU, eU, nU, FU)
               }))
             }
           }
         }
       }
       settleIfTrapped() {
-        return !!this.isTrapped && (this.stopped || (this.stop(BO), (0, dO.d)(null)), !0)
+        return !!this.isTrapped && (this.stopped || (this.stop(CU), (0, hU.f)(null)), !0)
       }
-      stopIfTrapped(OO) {
-        return !(null === this.module || !(0, jO.k)(this.module, OO)) && (this.stopForTrap(OO), !0)
+      stopIfTrapped(UU) {
+        return !(null === this.module || !(0, XU.l)(this.module, UU)) && (this.stopForTrap(UU), !0)
       }
-      stopForTrap(OO) {
-        this.stop(`their module trapped: ${(0,hO.l)(OO)}`), (0, dO.d)(null), (0, rO.b)("previews", OO)
+      stopForTrap(UU) {
+        this.stop(`their module trapped: ${(0,yU.i)(UU)}`), (0, hU.f)(null), (0, iU.b)("previews", UU)
       }
-      stop(OO) {
-        this.stopped = !0, this.stopCause ??= OO;
-        for (const DO of this.previews.values()) DO.abandon();
+      stop(UU) {
+        this.stopped = !0, this.stopCause ??= UU;
+        for (const jU of this.previews.values()) jU.abandon();
         this.noteIdle()
       }
-      logError(OO, DO) {
-        const MO = `${OO}:${DO}`;
-        this.loggedErrors.has(MO) || (this.loggedErrors.add(MO), console.warn(`${JO} error ${OO} (detail ${DO})`))
+      logError(UU, jU) {
+        const eU = `${UU}:${jU}`;
+        this.loggedErrors.has(eU) || (this.loggedErrors.add(eU), console.warn(`${QU} error ${UU} (detail ${jU})`))
       }
     }
-    let QD = null;
+    let qj = null;
 
-    function LD() {
-      return QD ??= new aD(function() {
-        const OO = (0, AO.m)(PO.clientSideServerUrls.staticUrl, {
-          packUrl: OO => {
-            var DO, MO;
-            return null !== (DO = null === (MO = eO.g.current) || void 0 === MO ? void 0 : MO.modelUrl(OO)) && void 0 !== DO ? DO : null
+    function uj() {
+      return qj ??= new wj(function() {
+        const UU = (0, cU.p)(WU.clientSideServerUrls.staticUrl, {
+          packUrl: UU => {
+            var jU, eU;
+            return null !== (jU = null === (eU = oU.h.current) || void 0 === eU ? void 0 : eU.modelUrl(UU)) && void 0 !== jU ? jU : null
           }
         });
         return {
-          loadModule: uD,
-          startModels: async OO => {
+          loadModule: Kj,
+          startModels: async UU => {
             const {
-              pageModelPool: DO
-            } = await MO.e(62).then((() => MO(56587))), {
-              pool: TO
-            } = DO(OO);
-            return (OO, DO) => TO.build(OO, DO)
+              pageModelPool: jU
+            } = await eU.e(62).then((() => eU(56806))), {
+              pool: nU
+            } = jU(UU);
+            return (UU, jU) => nU.build(UU, jU)
           },
-          fetchAnimations: async () => uO(await (0, TO.F)(TD())),
-          playerFile: async () => (await (0, AO.k)()).PLAYER_FILE,
-          onAnimationsFailed: (OO, DO) => {
-            kO("previewAnimations", TD(), OO, DO)
+          fetchAnimations: async () => KU(await (0, nU.x)(nj())),
+          playerFile: async () => (await (0, cU.l)()).PLAYER_FILE,
+          onAnimationsFailed: (UU, jU) => {
+            TU("previewAnimations", nj(), UU, jU)
           },
-          provideBuiltInAnimationPack: OO => {
-            gO().provide(OO)
+          provideBuiltInAnimationPack: UU => {
+            AU().provide(UU)
           },
-          openExtras: iO.y,
-          files: OO,
-          images: (0, eO.j)((0, KO.l)(OO.url), (() => eO.g.current)),
-          pack: eO.g,
-          game: yO.e,
-          fetchModel: OO => (0, AO.f)(OO),
+          openExtras: BU.M,
+          files: UU,
+          images: (0, oU.j)((0, RU.p)(UU.url), (() => oU.h.current)),
+          pack: oU.h,
+          game: EU.c,
+          fetchModel: UU => (0, cU.h)(UU),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: OO => requestAnimationFrame(OO),
-          cancelFrame: OO => {
-            cancelAnimationFrame(OO)
+          requestFrame: UU => requestAnimationFrame(UU),
+          cancelFrame: UU => {
+            cancelAnimationFrame(UU)
           },
-          onRenderFailed: SD,
-          onFatal: (OO, DO) => {
-            console.error(`${JO} the previews stopped: renderer error ${OO} (detail ${DO})`)
+          onRenderFailed: Fj,
+          onFatal: (UU, jU) => {
+            console.error(`${QU} the previews stopped: renderer error ${UU} (detail ${jU})`)
           },
           onDeviceLost: () => {
-            (0, iO.C)() === fO.d.webgpu && ((0, ZO.f)((0, EO.L)() ? (0, CO.ib)((0, EO.z)()) : null), XO.J.lost(), lO.c.lost((0, EO.L)() ? (0, EO.z)() : null))
+            (0, BU.N)() === YU.c.webgpu && ((0, DU.h)((0, JU.R)() ? (0, HU.lb)((0, JU.D)()) : null), zU.O.lost(), GU.b.lost((0, JU.R)() ? (0, JU.D)() : null))
           },
-          onDrew: OO => {
-            XO.J.drew(), (0, UO.u)(OO)
+          onDrew: UU => {
+            zU.O.drew(), (0, LU.t)(UU)
           },
-          frameDue: UO.z,
-          heldLow: UO.x
+          frameDue: LU.z,
+          heldLow: LU.x
         }
-      }()), QD
+      }()), qj
     }
-    var gD = MO(664),
-      zD = MO(41749);
-    const ED = {
+    var Aj = eU(773),
+      lj = eU(42143);
+    const Jj = {
         wave: 0,
         clap: 1,
         point: 2,
@@ -1234,294 +1234,294 @@ export const modules = {
         gunReady: 16,
         gunAimed: 17
       },
-      PD = "[bloxd-previews]";
+      Wj = "[bloxd-previews]";
 
-    function xD(OO, DO) {
+    function aj(UU, jU) {
       const {
-        canvas: MO
-      } = DO;
-      MO.style.width = "100%", MO.style.height = "100%", MO.style.display = "block", OO.appendChild(MO)
+        canvas: eU
+      } = jU;
+      eU.style.width = "100%", eU.style.height = "100%", eU.style.display = "block", UU.appendChild(eU)
     }
 
-    function XD(OO) {
-      const DO = OO.getBoundingClientRect();
-      return [DO.width, DO.height]
+    function zj(UU) {
+      const jU = UU.getBoundingClientRect();
+      return [jU.width, jU.height]
     }
-    const pD = new WeakSet;
+    const fj = new WeakSet;
 
-    function wD(OO) {
-      const DO = (0, zD.e)(OO),
-        MO = null === DO ? -1 : ZD(DO);
-      return -1 !== MO ? MO : (pD.has(OO) || (pD.add(OO), console.warn(`${PD} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function CD(OO) {
-      return null === OO ? -1 : ZD(OO)
+    function tj(UU) {
+      const jU = (0, lj.g)(UU),
+        eU = null === jU ? -1 : Dj(jU);
+      return -1 !== eU ? eU : (fj.has(UU) || (fj.add(UU), console.warn(`${Wj} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function ZD(OO) {
-      var DO;
-      return null !== (DO = ED[OO]) && void 0 !== DO ? DO : -1
+    function Hj(UU) {
+      return null === UU ? -1 : Dj(UU)
     }
-    var KD = MO(45730),
-      UD = MO(44901),
-      sD = MO(46452);
-    class AD {
+
+    function Dj(UU) {
+      var jU;
+      return null !== (jU = Jj[UU]) && void 0 !== jU ? jU : -1
+    }
+    var Rj = eU(46026),
+      Lj = eU(45227),
+      Sj = eU(46769);
+    class cj {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(OO, DO) {
-        const MO = void 0 === OO ? null : (0, UD.h)(OO),
-          TO = void 0 === DO ? null : (0, UD.d)(DO);
-        return MO === this.pet && TO === this.aura || (this.pet = MO, this.aura = TO, this.companions = {
-          pet: MO && RD(MO),
-          aura: TO && jD(TO)
+      of(UU, jU) {
+        const eU = void 0 === UU ? null : (0, Lj.h)(UU),
+          nU = void 0 === jU ? null : (0, Lj.f)(jU);
+        return eU === this.pet && nU === this.aura || (this.pet = eU, this.aura = nU, this.companions = {
+          pet: eU && Nj(eU),
+          aura: nU && Xj(nU)
         }), this.companions
       }
     }
 
-    function RD(OO) {
-      var DO;
-      const MO = sD.COSMETIC_MODEL_KEYS.get(OO.model);
-      if (void 0 === MO) return console.warn(`[bloxd-previews] pet model ${OO.model} isn't a Player attachment model`), null;
+    function Nj(UU) {
+      var jU;
+      const eU = Sj.COSMETIC_MODEL_KEYS.get(UU.model);
+      if (void 0 === eU) return console.warn(`[bloxd-previews] pet model ${UU.model} isn't a Player attachment model`), null;
       const {
-        scale: TO,
-        followOffset: SO,
-        yawOffset: HO,
-        bobAmplitude: IO,
-        bobHz: uO,
-        clips: kO
-      } = OO;
+        scale: nU,
+        followOffset: FU,
+        yawOffset: OU,
+        bobAmplitude: pU,
+        bobHz: KU,
+        clips: TU
+      } = UU;
       return {
-        model: MO,
-        scale: TO,
-        offset: SO,
-        yawOffset: HO,
-        bobAmplitude: IO,
-        bobHz: uO,
-        flyClip: null !== (DO = null === kO || void 0 === kO ? void 0 : kO.fly) && void 0 !== DO ? DO : null
+        model: eU,
+        scale: nU,
+        offset: FU,
+        yawOffset: OU,
+        bobAmplitude: pU,
+        bobHz: KU,
+        flyClip: null !== (jU = null === TU || void 0 === TU ? void 0 : TU.fly) && void 0 !== jU ? jU : null
       }
     }
 
-    function jD(OO) {
+    function Xj(UU) {
       const {
-        opts: DO,
-        half: MO
-      } = (0, KD.b)(OO);
+        opts: jU,
+        half: eU
+      } = (0, Rj.e)(UU);
       return {
-        opts: JSON.stringify(DO),
-        offset: OO.offset,
-        half: MO
+        opts: JSON.stringify(jU),
+        offset: UU.offset,
+        half: eU
       }
     }
-    var eD = MO(5547),
-      yD = MO(41316),
-      iD = MO(45736),
-      YD = MO(6199);
-    const WD = {
+    var oj = eU(5745),
+      Ej = eU(41756),
+      Bj = eU(46033),
+      Zj = eU(6426);
+    const rj = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class fD {
-      constructor(OO, DO, MO, TO, SO) {
-        this.onDrawn = SO, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
+    class Yj {
+      constructor(UU, jU, eU, nU, FU) {
+        this.onDrawn = FU, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, OO(MO.width, TO[1], TO).then((OO => {
-          if (this.closed) return void OO.close();
-          xD(DO, OO);
+        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, UU(eU.width, nU[1], nU).then((UU => {
+          if (this.closed) return void UU.close();
+          aj(jU, UU);
           const {
-            style: MO
-          } = OO.canvas;
-          MO.position = "absolute", MO.top = "0", MO.visibility = "hidden", this.preview = OO, this.apply()
-        })).catch((OO => {
-          console.error(`${PD} couldn't open a lineup figure`, OO)
+            style: eU
+          } = UU.canvas;
+          eU.position = "absolute", eU.top = "0", eU.visibility = "hidden", this.preview = UU, this.apply()
+        })).catch((UU => {
+          console.error(`${Wj} couldn't open a lineup figure`, UU)
         }))
       }
-      isDrawn(OO) {
-        return this.loaded && this.given === OO
+      isDrawn(UU) {
+        return this.loaded && this.given === UU
       }
-      update(OO, DO, MO, TO, SO, HO) {
-        this.figure = OO, this.emote = DO, this.shown = MO, this.order = TO, this.span = SO, this.lineup = HO, this.apply()
+      update(UU, jU, eU, nU, FU, OU) {
+        this.figure = UU, this.emote = jU, this.shown = eU, this.order = nU, this.span = FU, this.lineup = OU, this.apply()
       }
       close() {
-        var OO;
-        this.closed = !0, null === (OO = this.preview) || void 0 === OO || OO.close(), this.preview = null
+        var UU;
+        this.closed = !0, null === (UU = this.preview) || void 0 === UU || UU.close(), this.preview = null
       }
       apply() {
-        var OO;
+        var UU;
         const {
-          preview: DO,
-          figure: MO,
-          lineup: TO
+          preview: jU,
+          figure: eU,
+          lineup: nU
         } = this;
-        if (null === DO || null === MO) return;
-        this.given !== MO ? (this.given = MO, this.loaded = !1, this.setFigure(DO, MO), DO.untilSettled().then((() => {
-          this.given !== MO || this.closed || DO.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
-        }))) : this.givenEmote !== this.emote && this.setFigure(DO, MO);
+        if (null === jU || null === eU) return;
+        this.given !== eU ? (this.given = eU, this.loaded = !1, this.setFigure(jU, eU), jU.untilSettled().then((() => {
+          this.given !== eU || this.closed || jU.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
+        }))) : this.givenEmote !== this.emote && this.setFigure(jU, eU);
         const {
-          left: SO,
-          width: HO
+          left: FU,
+          width: OU
         } = this.span;
-        DO.resize(HO, TO[1], TO);
+        jU.resize(OU, nU[1], nU);
         const {
-          style: IO
-        } = DO.canvas;
-        IO.top = -(null !== (OO = MO.lift) && void 0 !== OO ? OO : 0) * TO[1] + "px", IO.left = `${SO}px`, IO.width = `${HO}px`, IO.zIndex = this.order, IO.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: pU
+        } = jU.canvas;
+        pU.top = -(null !== (UU = eU.lift) && void 0 !== UU ? UU : 0) * nU[1] + "px", pU.left = `${FU}px`, pU.width = `${OU}px`, pU.zIndex = this.order, pU.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
-      setFigure(OO, DO) {
-        var MO;
+      setFigure(UU, jU) {
+        var eU;
         this.givenEmote = this.emote;
-        const TO = null === DO.lK ? 0 : null !== (MO = (0, YD.e)(DO.lK)) && void 0 !== MO ? MO : 0,
-          SO = null === this.emote ? wD(DO.animation) : CD(this.emote);
-        OO.setFigure(function(OO) {
-          return JSON.stringify(Object.fromEntries(OO.cosmetics))
-        }(DO), TO, SO, DO.size)
+        const nU = null === jU.yN ? 0 : null !== (eU = (0, Zj.d)(jU.yN)) && void 0 !== eU ? eU : 0,
+          FU = null === this.emote ? tj(jU.animation) : Hj(this.emote);
+        UU.setFigure(function(UU) {
+          return JSON.stringify(Object.fromEntries(UU.cosmetics))
+        }(jU), nU, FU, jU.size)
       }
     }
-    class ND {
-      constructor(OO, DO) {
-        this.open = DO, this.layer = void 0, this.figures = [], this.view = {
+    class Ij {
+      constructor(UU, jU) {
+        this.open = jU, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.drawnView = null, this.size = void 0, this.size = XD(OO), this.layer = document.createElement("div");
+        }, this.drawnView = null, this.size = void 0, this.size = zj(UU), this.layer = document.createElement("div");
         const {
-          style: MO
+          style: eU
         } = this.layer;
-        MO.position = "relative", MO.isolation = "isolate", MO.overflow = "hidden", MO.width = "100%", MO.height = "100%", MO.pointerEvents = "none", OO.appendChild(this.layer)
+        eU.position = "relative", eU.isolation = "isolate", eU.overflow = "hidden", eU.width = "100%", eU.height = "100%", eU.pointerEvents = "none", UU.appendChild(this.layer)
       }
-      show(OO) {
-        this.view = OO, this.place()
+      show(UU) {
+        this.view = UU, this.place()
       }
-      resize(OO, DO) {
-        this.size = [OO, DO], this.place()
+      resize(UU, jU) {
+        this.size = [UU, jU], this.place()
       }
       close() {
-        for (const OO of this.figures) OO.close();
+        for (const UU of this.figures) UU.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: OO,
-          shown: DO,
-          emotes: MO
+          figures: UU,
+          shown: jU,
+          emotes: eU
         } = this.view;
-        for (const SO of this.figures.splice(OO.length)) SO.close();
+        for (const FU of this.figures.splice(UU.length)) FU.close();
         const {
-          size: TO
+          size: nU
         } = this;
-        OO.forEach(((SO, HO) => {
-          var IO, uO;
-          const kO = function(OO, DO, MO, TO) {
-            let [SO, HO] = TO;
-            const IO = (OO + .5) * SO / DO,
-              uO = Math.min(Math.max(SO / DO, 2 * MO * HO), 2 * Math.max(IO, SO - IO));
+        UU.forEach(((FU, OU) => {
+          var pU, KU;
+          const TU = function(UU, jU, eU, nU) {
+            let [FU, OU] = nU;
+            const pU = (UU + .5) * FU / jU,
+              KU = Math.min(Math.max(FU / jU, 2 * eU * OU), 2 * Math.max(pU, FU - pU));
             return {
-              left: IO - uO / 2,
-              width: uO
+              left: pU - KU / 2,
+              width: KU
             }
-          }(HO, OO.length, function(OO) {
+          }(OU, UU.length, function(UU) {
             let {
-              animation: DO,
-              size: MO
-            } = OO;
+              animation: jU,
+              size: eU
+            } = UU;
             const {
-              aimed: TO,
-              ready: SO
-            } = WD;
-            return (wD(DO) === ED.gunAimed ? TO : SO) * MO
-          }(SO), TO);
-          this.figures[HO] ??= new fD(this.open, this.layer, kO, TO, (() => {
+              aimed: nU,
+              ready: FU
+            } = rj;
+            return (tj(jU) === Jj.gunAimed ? nU : FU) * eU
+          }(FU), nU);
+          this.figures[OU] ??= new Yj(this.open, this.layer, TU, nU, (() => {
             this.checkDrawn()
-          })), this.figures[HO].update(SO, null !== (IO = null === MO || void 0 === MO ? void 0 : MO[HO]) && void 0 !== IO ? IO : null, null !== (uO = DO[HO]) && void 0 !== uO && uO, function(OO, DO) {
-            return String(Math.round(1e3 * OO) + DO)
-          }(SO.size, HO), kO, TO)
+          })), this.figures[OU].update(FU, null !== (pU = null === eU || void 0 === eU ? void 0 : eU[OU]) && void 0 !== pU ? pU : null, null !== (KU = jU[OU]) && void 0 !== KU && KU, function(UU, jU) {
+            return String(Math.round(1e3 * UU) + jU)
+          }(FU.size, OU), TU, nU)
         })), this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: OO
+          view: UU
         } = this;
-        var DO;
-        OO.figures.every(((DO, MO) => !OO.shown[MO] || this.figures[MO].isDrawn(DO))) && this.drawnView !== OO && (this.drawnView = OO, null === (DO = OO.onDrawn) || void 0 === DO || DO.call(OO))
+        var jU;
+        UU.figures.every(((jU, eU) => !UU.shown[eU] || this.figures[eU].isDrawn(jU))) && this.drawnView !== UU && (this.drawnView = UU, null === (jU = UU.onDrawn) || void 0 === jU || jU.call(UU))
       }
     }
-    const lD = new Uint32Array(5);
+    const Gj = new Uint32Array(5);
 
-    function dD(OO) {
-      return gD.j.indexOf(OO)
+    function hj(UU) {
+      return Aj.i.indexOf(UU)
     }
-    class qD {
-      constructor(OO, DO) {
-        this.preview = OO, this.showView = DO
+    class Vj {
+      constructor(UU, jU) {
+        this.preview = UU, this.showView = jU
       }
-      show(OO) {
-        this.showView(this.preview, OO)
+      show(UU) {
+        this.showView(this.preview, UU)
       }
-      resize(OO, DO) {
-        this.preview.resize(OO, DO)
+      resize(UU, jU) {
+        this.preview.resize(UU, jU)
       }
       close() {
         this.preview.close()
       }
     }
-    class hD {
-      constructor(OO) {
-        this.preview = OO, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = lD, this.tunings = new AD, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.detachControls = (0, eD.h)(OO, (() => {
-          var OO;
-          return null !== (OO = this.zoom) && void 0 !== OO ? OO : eD.g
+    class yj {
+      constructor(UU) {
+        this.preview = UU, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = Gj, this.tunings = new cj, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.detachControls = (0, oj.h)(UU, (() => {
+          var UU;
+          return null !== (UU = this.zoom) && void 0 !== UU ? UU : oj.f
         })), this.dev = {
-          canvas: () => OO.canvas,
-          captureFrame: DO => (0, iD.d)((() => OO.isClosed ? null : OO.canvas), UO.d, DO),
+          canvas: () => UU.canvas,
+          captureFrame: jU => (0, Bj.c)((() => UU.isClosed ? null : UU.canvas), LU.d, jU),
           isolateHead: () => {
-            console.warn(`${PD} isolateHead: noa's character preview only`)
+            console.warn(`${Wj} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${PD} isolatePet: noa's character preview only`)
+            console.warn(`${Wj} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${PD} fitOutfit: noa's character preview only`)
+            console.warn(`${Wj} fitOutfit: noa's character preview only`)
           },
-          drawAt: DO => {
-            OO.drawAt(DO)
+          drawAt: jU => {
+            UU.drawAt(jU)
           }
-        }, this.apply(), this.ready = OO.untilSettled().then((() => {
-          if (OO.isStopped) throw new Error(`${PD} the previews stopped before the character drew: ${OO.whyStopped}`);
+        }, this.apply(), this.ready = UU.untilSettled().then((() => {
+          if (UU.isStopped) throw new Error(`${Wj} the previews stopped before the character drew: ${UU.whyStopped}`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(OO, DO) {
-        this.cosmetics[OO] = DO, this.apply()
+      setCosmetic(UU, jU) {
+        this.cosmetics[UU] = jU, this.apply()
       }
-      setArmour(OO) {
-        OO.length === this.armour.length && OO.every(((OO, DO) => OO === this.armour[DO])) || (this.armour = OO, this.apply())
+      setArmour(UU) {
+        UU.length === this.armour.length && UU.every(((UU, jU) => UU === this.armour[jU])) || (this.armour = UU, this.apply())
       }
-      setParked(OO) {
-        this.preview.setParked(OO)
+      setParked(UU) {
+        this.preview.setParked(UU)
       }
-      setStill(OO) {
-        this.preview.setStill(OO)
+      setStill(UU) {
+        this.preview.setStill(UU)
       }
-      setNametag(OO) {
-        var DO;
-        if (this.nametag = OO, null === (DO = this.stopRasteringNametag) || void 0 === DO || DO.call(this), this.stopRasteringNametag = null, null === OO || void 0 === OO || !OO.name) return void this.preview.setNametag("", "null", "null");
-        const MO = () => {
-          this.preview.setNametag(OO.name, JSON.stringify(OO.nameColour), JSON.stringify(OO.ranks))
+      setNametag(UU) {
+        var jU;
+        if (this.nametag = UU, null === (jU = this.stopRasteringNametag) || void 0 === jU || jU.call(this), this.stopRasteringNametag = null, null === UU || void 0 === UU || !UU.name) return void this.preview.setNametag("", "null", "null");
+        const eU = () => {
+          this.preview.setNametag(UU.name, JSON.stringify(UU.nameColour), JSON.stringify(UU.ranks))
         };
-        yD.l.untilLoadedFor(OO.name).then((() => {
-          this.nametag !== OO || this.preview.isClosed || (MO(), this.stopRasteringNametag = (0, yD.k)(MO))
+        Ej.l.untilLoadedFor(UU.name).then((() => {
+          this.nametag !== UU || this.preview.isClosed || (eU(), this.stopRasteringNametag = (0, Ej.h)(eU))
         }))
       }
-      playEmote(OO) {
-        null === OO || OO !== this.emote ? (this.emote = OO, this.apply()) : this.preview.replay()
+      playEmote(UU) {
+        null === UU || UU !== this.emote ? (this.emote = UU, this.apply()) : this.preview.replay()
       }
-      untilDrawn(OO) {
+      untilDrawn(UU) {
         return this.preview.untilSettled()
       }
       drawWaitState() {
@@ -1530,110 +1530,110 @@ export const modules = {
       cantDraw() {
         return this.preview.cantDraw
       }
-      setOrbit(OO) {
+      setOrbit(UU) {
         let {
-          yaw: DO,
-          pitch: MO,
-          radius: TO
-        } = OO;
-        const SO = this.preview.orbit;
-        null !== SO && this.preview.setOrbit({
-          alpha: DO,
-          beta: MO,
-          radius: null !== TO && void 0 !== TO ? TO : SO.radius
+          yaw: jU,
+          pitch: eU,
+          radius: nU
+        } = UU;
+        const FU = this.preview.orbit;
+        null !== FU && this.preview.setOrbit({
+          alpha: jU,
+          beta: eU,
+          radius: null !== nU && void 0 !== nU ? nU : FU.radius
         })
       }
       resetCamera() {
         this.zoom = null
       }
-      setZoom(OO) {
-        this.zoom = OO;
-        const DO = this.preview.orbit;
-        null !== OO && null !== DO && this.preview.setOrbit({
-          ...DO,
-          radius: OO.radius
+      setZoom(UU) {
+        this.zoom = UU;
+        const jU = this.preview.orbit;
+        null !== UU && null !== jU && this.preview.setOrbit({
+          ...jU,
+          radius: UU.radius
         })
       }
-      resize(OO, DO, MO) {
-        this.preview.resize(OO, DO, void 0, MO)
+      resize(UU, jU, eU) {
+        this.preview.resize(UU, jU, void 0, eU)
       }
       close() {
-        var OO;
-        null === (OO = this.stopRasteringNametag) || void 0 === OO || OO.call(this), this.detachControls(), this.preview.close()
+        var UU;
+        null === (UU = this.stopRasteringNametag) || void 0 === UU || UU.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, CD(this.emote));
-        const OO = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        OO !== this.companions && (this.companions = OO, this.preview.setCompanions(OO))
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, Hj(this.emote));
+        const UU = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        UU !== this.companions && (this.companions = UU, this.preview.setCompanions(UU))
       }
     }
 
-    function rD(OO, DO) {
+    function ij(UU, jU) {
       let {
-        mobType: MO,
-        variation: TO,
-        animation: SO
-      } = DO;
-      OO.setMob(dD(MO), null !== TO && void 0 !== TO ? TO : "", 1, wD(SO))
+        mobType: eU,
+        variation: nU,
+        animation: FU
+      } = jU;
+      UU.setMob(hj(eU), null !== nU && void 0 !== nU ? nU : "", 1, tj(FU))
     }
 
-    function cD(OO, DO) {
+    function gj(UU, jU) {
       let {
-        mobType: MO,
-        variation: TO,
-        metaInfo: SO,
-        tamed: HO
-      } = DO;
-      OO.setPet(dD(MO), TO, SO, HO)
+        mobType: eU,
+        variation: nU,
+        metaInfo: FU,
+        tamed: OU
+      } = jU;
+      UU.setPet(hj(eU), nU, FU, OU)
     }
-    const JD = {
-      player: tO,
-      store: oO,
-      showcase: vO
+    const Qj = {
+      player: sU,
+      store: bU,
+      showcase: MU
     };
-    class BD {
-      constructor(OO) {
-        this.page = OO, this.client = "wasm"
+    class Cj {
+      constructor(UU) {
+        this.page = UU, this.client = "wasm"
       }
-      async openMob(OO) {
-        return new qD(await this.open(OO, FO), rD)
+      async openMob(UU) {
+        return new Vj(await this.open(UU, kU), ij)
       }
-      async openPet(OO) {
-        return new qD(await this.open(OO, FO), cD)
+      async openPet(UU) {
+        return new Vj(await this.open(UU, kU), gj)
       }
-      openMobLineup(OO) {
-        return new ND(OO, ((OO, DO, MO) => this.page.openPreview(FO, OO, DO, MO)))
+      openMobLineup(UU) {
+        return new Ij(UU, ((UU, jU, eU) => this.page.openPreview(kU, UU, jU, eU)))
       }
-      async openCharacter(OO, DO) {
-        return new hD(await this.open(OO, JD[DO]))
+      async openCharacter(UU, jU) {
+        return new yj(await this.open(UU, Qj[jU]))
       }
-      async open(OO, DO) {
-        const [MO, TO] = XD(OO), SO = await this.page.openPreview(DO, MO, TO);
-        return xD(OO, SO), SO
+      async open(UU, jU) {
+        const [eU, nU] = zj(UU), FU = await this.page.openPreview(jU, eU, nU);
+        return aj(UU, FU), FU
       }
     }
   },
-  55454: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
+  55717: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
   },
-  55457: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
+  55725: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   },
-  44073: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  44396: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  44056: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  44380: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  44062: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44385: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44050: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  44373: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  44070: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44390: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

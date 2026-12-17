@@ -1,19 +1,19 @@
 export const id = 418;
 export const ids = [418];
 export const modules = {
-  67255: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      passPixelShaderWGSL: () => IO
+  67288: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      passPixelShaderWGSL: () => pU
     });
-    var TO = MO(43051);
-    const SO = "passPixelShader",
-      HO = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    TO.e.ShadersStoreWGSL[SO] || (TO.e.ShadersStoreWGSL[SO] = HO);
-    const IO = {
-      name: SO,
-      shader: HO
+    var nU = eU(43404);
+    const FU = "passPixelShader",
+      OU = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    nU.e.ShadersStoreWGSL[FU] || (nU.e.ShadersStoreWGSL[FU] = OU);
+    const pU = {
+      name: FU,
+      shader: OU
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

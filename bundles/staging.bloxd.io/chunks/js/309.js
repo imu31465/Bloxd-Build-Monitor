@@ -1,166 +1,166 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  39233: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      packDisplayName: () => PO,
-      packModelMessage: () => xO,
-      packModelSummary: () => pO,
-      refusedPackModels: () => XO
+  39667: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      packDisplayName: () => WU,
+      packModelMessage: () => aU,
+      packModelSummary: () => fU,
+      refusedPackModels: () => zU
     });
-    var TO = MO(6105),
-      SO = MO(6113);
-    const HO = "DRACO",
-      IO = 0,
-      uO = 1,
-      kO = 0,
-      aO = 1,
-      QO = 32768;
+    var nU = eU(6300),
+      FU = eU(6306);
+    const OU = "DRACO",
+      pU = 0,
+      KU = 1,
+      TU = 0,
+      wU = 1,
+      qU = 32768;
 
-    function LO(OO) {
-      const DO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      let MO = 0;
-      const TO = () => {
-          if (MO >= OO.byteLength) throw new RangeError("past the stream");
-          return OO[MO++]
+    function uU(UU) {
+      const jU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      let eU = 0;
+      const nU = () => {
+          if (eU >= UU.byteLength) throw new RangeError("past the stream");
+          return UU[eU++]
         },
-        SO = () => {
-          if (MO + 4 > OO.byteLength) throw new RangeError("past the stream");
-          const TO = DO.getUint32(MO, !0);
-          return MO += 4, TO
+        FU = () => {
+          if (eU + 4 > UU.byteLength) throw new RangeError("past the stream");
+          const nU = jU.getUint32(eU, !0);
+          return eU += 4, nU
         },
-        LO = () => {
-          let OO = 0;
-          for (let DO = 0; DO < 35; DO += 7) {
-            const MO = TO();
-            if (OO += (127 & MO) * 2 ** DO, 0 === (128 & MO)) return OO
+        uU = () => {
+          let UU = 0;
+          for (let jU = 0; jU < 35; jU += 7) {
+            const eU = nU();
+            if (UU += (127 & eU) * 2 ** jU, 0 === (128 & eU)) return UU
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let OO = 0; OO < HO.length; OO++)
-          if (TO() !== HO.charCodeAt(OO)) return null;
-        const DO = TO(),
-          gO = TO(),
-          zO = TO(),
-          EO = TO(),
-          PO = TO() | TO() << 8;
-        if (2 !== DO) return null;
-        0 !== (PO & QO) && function(OO, DO, MO) {
-          const TO = () => {
-              DO(MO())
+        for (let UU = 0; UU < OU.length; UU++)
+          if (nU() !== OU.charCodeAt(UU)) return null;
+        const jU = nU(),
+          AU = nU(),
+          lU = nU(),
+          JU = nU(),
+          WU = nU() | nU() << 8;
+        if (2 !== jU) return null;
+        0 !== (WU & qU) && function(UU, jU, eU) {
+          const nU = () => {
+              jU(eU())
             },
-            SO = () => {
-              let MO = 1,
-                SO = !0;
-              for (; MO > 0;) {
-                MO--, SO || TO(), SO = !1;
-                const HO = OO();
-                for (let MO = 0; MO < HO; MO++) TO(), DO(OO());
-                MO += OO()
+            FU = () => {
+              let eU = 1,
+                FU = !0;
+              for (; eU > 0;) {
+                eU--, FU || nU(), FU = !1;
+                const OU = UU();
+                for (let eU = 0; eU < OU; eU++) nU(), jU(UU());
+                eU += UU()
               }
             },
-            HO = OO();
-          for (let IO = 0; IO < HO; IO++) OO(), SO();
-          SO()
-        }(LO, (DO => {
-          if (MO + DO > OO.byteLength) throw new RangeError("past the stream");
-          MO += DO
-        }), TO);
-        const xO = gO < 2 ? SO : LO;
-        if (zO === IO) return {
+            OU = UU();
+          for (let pU = 0; pU < OU; pU++) UU(), FU();
+          FU()
+        }(uU, (jU => {
+          if (eU + jU > UU.byteLength) throw new RangeError("past the stream");
+          eU += jU
+        }), nU);
+        const aU = AU < 2 ? FU : uU;
+        if (lU === pU) return {
           faces: 0,
-          vertices: SO(),
-          minor: gO
+          vertices: FU(),
+          minor: AU
         };
-        if (zO !== uO) return null;
-        if (EO === kO) {
+        if (lU !== KU) return null;
+        if (JU === TU) {
           return {
-            faces: xO(),
-            vertices: xO(),
-            minor: gO
+            faces: aU(),
+            vertices: aU(),
+            minor: AU
           }
         }
-        if (EO !== aO) return null;
-        TO(), gO < 2 && LO();
-        const XO = LO();
+        if (JU !== wU) return null;
+        nU(), AU < 2 && uU();
+        const zU = uU();
         return {
-          faces: LO(),
-          vertices: XO,
-          minor: gO
+          faces: uU(),
+          vertices: zU,
+          minor: AU
         }
       } catch {
         return null
       }
     }
 
-    function gO(OO, DO, MO) {
-      var TO, SO;
-      if (null === (TO = null === (SO = OO.extensionsUsed) || void 0 === SO ? void 0 : SO.includes("KHR_draco_mesh_compression")) || void 0 === TO || !TO) return null;
-      for (const PO of null !== (HO = OO.meshes) && void 0 !== HO ? HO : []) {
-        var HO;
-        for (const TO of PO.primitives) {
-          var IO, uO, kO, aO, QO, gO;
-          const SO = null === (IO = TO.extensions) || void 0 === IO ? void 0 : IO.KHR_draco_mesh_compression;
-          if ("object" !== typeof SO || null === SO) continue;
-          const HO = null === (uO = OO.bufferViews) || void 0 === uO ? void 0 : uO[SO.bufferView];
-          if (null === DO || void 0 === HO) return zO;
-          const PO = null !== (kO = HO.byteOffset) && void 0 !== kO ? kO : 0,
-            xO = LO(DO.subarray(PO, PO + HO.byteLength));
-          if (null === xO && !MO) continue;
-          const XO = null !== (aO = OO.accessors) && void 0 !== aO ? aO : [],
-            pO = null === (QO = XO[TO.attributes.POSITION]) || void 0 === QO ? void 0 : QO.count,
-            wO = void 0 === TO.indices ? 0 : null === (gO = XO[TO.indices]) || void 0 === gO ? void 0 : gO.count;
-          if (null === xO || void 0 === pO || void 0 === wO || 3 * xO.faces !== wO || xO.vertices > pO) return zO;
-          if (MO && xO.minor < 2) return EO
+    function AU(UU, jU, eU) {
+      var nU, FU;
+      if (null === (nU = null === (FU = UU.extensionsUsed) || void 0 === FU ? void 0 : FU.includes("KHR_draco_mesh_compression")) || void 0 === nU || !nU) return null;
+      for (const WU of null !== (OU = UU.meshes) && void 0 !== OU ? OU : []) {
+        var OU;
+        for (const nU of WU.primitives) {
+          var pU, KU, TU, wU, qU, AU;
+          const FU = null === (pU = nU.extensions) || void 0 === pU ? void 0 : pU.KHR_draco_mesh_compression;
+          if ("object" !== typeof FU || null === FU) continue;
+          const OU = null === (KU = UU.bufferViews) || void 0 === KU ? void 0 : KU[FU.bufferView];
+          if (null === jU || void 0 === OU) return lU;
+          const WU = null !== (TU = OU.byteOffset) && void 0 !== TU ? TU : 0,
+            aU = uU(jU.subarray(WU, WU + OU.byteLength));
+          if (null === aU && !eU) continue;
+          const zU = null !== (wU = UU.accessors) && void 0 !== wU ? wU : [],
+            fU = null === (qU = zU[nU.attributes.POSITION]) || void 0 === qU ? void 0 : qU.count,
+            tU = void 0 === nU.indices ? 0 : null === (AU = zU[nU.indices]) || void 0 === AU ? void 0 : AU.count;
+          if (null === aU || void 0 === fU || void 0 === tU || 3 * aU.faces !== tU || aU.vertices > fU) return lU;
+          if (eU && aU.minor < 2) return JU
         }
       }
       return null
     }
-    const zO = "has a Draco stream whose counts don't match its accessors",
-      EO = "has a Draco stream too old to decode: export it again";
+    const lU = "has a Draco stream whose counts don't match its accessors",
+      JU = "has a Draco stream too old to decode: export it again";
 
-    function PO(OO) {
-      var DO;
-      return null !== (DO = OO.name) && void 0 !== DO ? DO : OO.fromFolderName || OO.id
+    function WU(UU) {
+      var jU;
+      return null !== (jU = UU.name) && void 0 !== jU ? jU : UU.fromFolderName || UU.id
     }
 
-    function xO(OO, DO, MO) {
-      return `Texture pack "${OO}": model "${DO}" was not loaded because it ${MO}. The default model is used instead.`
+    function aU(UU, jU, eU) {
+      return `Texture pack "${UU}": model "${jU}" was not loaded because it ${eU}. The default model is used instead.`
     }
 
-    function XO(OO, DO, MO) {
+    function zU(UU, jU, eU) {
       let {
-        strictDraco: HO = !1
+        strictDraco: OU = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const IO = {};
-      for (const [uO, kO] of Object.entries(DO)) {
-        let DO;
-        if (kO.startsWith("data:")) try {
-          const OO = new Uint8Array((0, SO.t)(kO));
-          if (DO = (0, TO.c)(OO), null === DO) {
+      const pU = {};
+      for (const [KU, TU] of Object.entries(jU)) {
+        let jU;
+        if (TU.startsWith("data:")) try {
+          const UU = new Uint8Array((0, FU.v)(TU));
+          if (jU = (0, nU.b)(UU), null === jU) {
             const {
-              json: MO,
-              bin: TO
-            } = (0, SO.A)(OO);
-            DO = gO(MO, TO, HO)
+              json: eU,
+              bin: nU
+            } = (0, FU.B)(UU);
+            jU = AU(eU, nU, OU)
           }
         } catch {
-          DO = "is not a binary glTF 2.0 file"
-        } else DO = "loads data from outside the file";
-        DO && (IO[uO] = DO, MO && console.warn(xO(OO, uO, DO)))
+          jU = "is not a binary glTF 2.0 file"
+        } else jU = "loads data from outside the file";
+        jU && (pU[KU] = jU, eU && console.warn(aU(UU, KU, jU)))
       }
-      return IO
+      return pU
     }
 
-    function pO(OO, DO) {
-      const MO = Object.keys(DO);
-      if (0 === MO.length) return null;
-      if (1 === MO.length) return xO(OO, MO[0], DO[MO[0]]);
-      const TO = MO.map((OO => `"${OO}" ${DO[OO]}`)).join("; ");
-      return `Texture pack "${OO}": ${MO.length} models were not loaded (${TO}). The default models are used instead.`
+    function fU(UU, jU) {
+      const eU = Object.keys(jU);
+      if (0 === eU.length) return null;
+      if (1 === eU.length) return aU(UU, eU[0], jU[eU[0]]);
+      const nU = eU.map((UU => `"${UU}" ${jU[UU]}`)).join("; ");
+      return `Texture pack "${UU}": ${eU.length} models were not loaded (${nU}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,293 +1,293 @@
 export const id = 64;
 export const ids = [64, 309];
 export const modules = {
-  39233: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      packDisplayName: () => PO,
-      packModelMessage: () => xO,
-      packModelSummary: () => pO,
-      refusedPackModels: () => XO
+  39667: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      packDisplayName: () => WU,
+      packModelMessage: () => aU,
+      packModelSummary: () => fU,
+      refusedPackModels: () => zU
     });
-    var TO = MO(6105),
-      SO = MO(6113);
-    const HO = "DRACO",
-      IO = 0,
-      uO = 1,
-      kO = 0,
-      aO = 1,
-      QO = 32768;
+    var nU = eU(6300),
+      FU = eU(6306);
+    const OU = "DRACO",
+      pU = 0,
+      KU = 1,
+      TU = 0,
+      wU = 1,
+      qU = 32768;
 
-    function LO(OO) {
-      const DO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      let MO = 0;
-      const TO = () => {
-          if (MO >= OO.byteLength) throw new RangeError("past the stream");
-          return OO[MO++]
+    function uU(UU) {
+      const jU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      let eU = 0;
+      const nU = () => {
+          if (eU >= UU.byteLength) throw new RangeError("past the stream");
+          return UU[eU++]
         },
-        SO = () => {
-          if (MO + 4 > OO.byteLength) throw new RangeError("past the stream");
-          const TO = DO.getUint32(MO, !0);
-          return MO += 4, TO
+        FU = () => {
+          if (eU + 4 > UU.byteLength) throw new RangeError("past the stream");
+          const nU = jU.getUint32(eU, !0);
+          return eU += 4, nU
         },
-        LO = () => {
-          let OO = 0;
-          for (let DO = 0; DO < 35; DO += 7) {
-            const MO = TO();
-            if (OO += (127 & MO) * 2 ** DO, 0 === (128 & MO)) return OO
+        uU = () => {
+          let UU = 0;
+          for (let jU = 0; jU < 35; jU += 7) {
+            const eU = nU();
+            if (UU += (127 & eU) * 2 ** jU, 0 === (128 & eU)) return UU
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let OO = 0; OO < HO.length; OO++)
-          if (TO() !== HO.charCodeAt(OO)) return null;
-        const DO = TO(),
-          gO = TO(),
-          zO = TO(),
-          EO = TO(),
-          PO = TO() | TO() << 8;
-        if (2 !== DO) return null;
-        0 !== (PO & QO) && function(OO, DO, MO) {
-          const TO = () => {
-              DO(MO())
+        for (let UU = 0; UU < OU.length; UU++)
+          if (nU() !== OU.charCodeAt(UU)) return null;
+        const jU = nU(),
+          AU = nU(),
+          lU = nU(),
+          JU = nU(),
+          WU = nU() | nU() << 8;
+        if (2 !== jU) return null;
+        0 !== (WU & qU) && function(UU, jU, eU) {
+          const nU = () => {
+              jU(eU())
             },
-            SO = () => {
-              let MO = 1,
-                SO = !0;
-              for (; MO > 0;) {
-                MO--, SO || TO(), SO = !1;
-                const HO = OO();
-                for (let MO = 0; MO < HO; MO++) TO(), DO(OO());
-                MO += OO()
+            FU = () => {
+              let eU = 1,
+                FU = !0;
+              for (; eU > 0;) {
+                eU--, FU || nU(), FU = !1;
+                const OU = UU();
+                for (let eU = 0; eU < OU; eU++) nU(), jU(UU());
+                eU += UU()
               }
             },
-            HO = OO();
-          for (let IO = 0; IO < HO; IO++) OO(), SO();
-          SO()
-        }(LO, (DO => {
-          if (MO + DO > OO.byteLength) throw new RangeError("past the stream");
-          MO += DO
-        }), TO);
-        const xO = gO < 2 ? SO : LO;
-        if (zO === IO) return {
+            OU = UU();
+          for (let pU = 0; pU < OU; pU++) UU(), FU();
+          FU()
+        }(uU, (jU => {
+          if (eU + jU > UU.byteLength) throw new RangeError("past the stream");
+          eU += jU
+        }), nU);
+        const aU = AU < 2 ? FU : uU;
+        if (lU === pU) return {
           faces: 0,
-          vertices: SO(),
-          minor: gO
+          vertices: FU(),
+          minor: AU
         };
-        if (zO !== uO) return null;
-        if (EO === kO) {
+        if (lU !== KU) return null;
+        if (JU === TU) {
           return {
-            faces: xO(),
-            vertices: xO(),
-            minor: gO
+            faces: aU(),
+            vertices: aU(),
+            minor: AU
           }
         }
-        if (EO !== aO) return null;
-        TO(), gO < 2 && LO();
-        const XO = LO();
+        if (JU !== wU) return null;
+        nU(), AU < 2 && uU();
+        const zU = uU();
         return {
-          faces: LO(),
-          vertices: XO,
-          minor: gO
+          faces: uU(),
+          vertices: zU,
+          minor: AU
         }
       } catch {
         return null
       }
     }
 
-    function gO(OO, DO, MO) {
-      var TO, SO;
-      if (null === (TO = null === (SO = OO.extensionsUsed) || void 0 === SO ? void 0 : SO.includes("KHR_draco_mesh_compression")) || void 0 === TO || !TO) return null;
-      for (const PO of null !== (HO = OO.meshes) && void 0 !== HO ? HO : []) {
-        var HO;
-        for (const TO of PO.primitives) {
-          var IO, uO, kO, aO, QO, gO;
-          const SO = null === (IO = TO.extensions) || void 0 === IO ? void 0 : IO.KHR_draco_mesh_compression;
-          if ("object" !== typeof SO || null === SO) continue;
-          const HO = null === (uO = OO.bufferViews) || void 0 === uO ? void 0 : uO[SO.bufferView];
-          if (null === DO || void 0 === HO) return zO;
-          const PO = null !== (kO = HO.byteOffset) && void 0 !== kO ? kO : 0,
-            xO = LO(DO.subarray(PO, PO + HO.byteLength));
-          if (null === xO && !MO) continue;
-          const XO = null !== (aO = OO.accessors) && void 0 !== aO ? aO : [],
-            pO = null === (QO = XO[TO.attributes.POSITION]) || void 0 === QO ? void 0 : QO.count,
-            wO = void 0 === TO.indices ? 0 : null === (gO = XO[TO.indices]) || void 0 === gO ? void 0 : gO.count;
-          if (null === xO || void 0 === pO || void 0 === wO || 3 * xO.faces !== wO || xO.vertices > pO) return zO;
-          if (MO && xO.minor < 2) return EO
+    function AU(UU, jU, eU) {
+      var nU, FU;
+      if (null === (nU = null === (FU = UU.extensionsUsed) || void 0 === FU ? void 0 : FU.includes("KHR_draco_mesh_compression")) || void 0 === nU || !nU) return null;
+      for (const WU of null !== (OU = UU.meshes) && void 0 !== OU ? OU : []) {
+        var OU;
+        for (const nU of WU.primitives) {
+          var pU, KU, TU, wU, qU, AU;
+          const FU = null === (pU = nU.extensions) || void 0 === pU ? void 0 : pU.KHR_draco_mesh_compression;
+          if ("object" !== typeof FU || null === FU) continue;
+          const OU = null === (KU = UU.bufferViews) || void 0 === KU ? void 0 : KU[FU.bufferView];
+          if (null === jU || void 0 === OU) return lU;
+          const WU = null !== (TU = OU.byteOffset) && void 0 !== TU ? TU : 0,
+            aU = uU(jU.subarray(WU, WU + OU.byteLength));
+          if (null === aU && !eU) continue;
+          const zU = null !== (wU = UU.accessors) && void 0 !== wU ? wU : [],
+            fU = null === (qU = zU[nU.attributes.POSITION]) || void 0 === qU ? void 0 : qU.count,
+            tU = void 0 === nU.indices ? 0 : null === (AU = zU[nU.indices]) || void 0 === AU ? void 0 : AU.count;
+          if (null === aU || void 0 === fU || void 0 === tU || 3 * aU.faces !== tU || aU.vertices > fU) return lU;
+          if (eU && aU.minor < 2) return JU
         }
       }
       return null
     }
-    const zO = "has a Draco stream whose counts don't match its accessors",
-      EO = "has a Draco stream too old to decode: export it again";
+    const lU = "has a Draco stream whose counts don't match its accessors",
+      JU = "has a Draco stream too old to decode: export it again";
 
-    function PO(OO) {
-      var DO;
-      return null !== (DO = OO.name) && void 0 !== DO ? DO : OO.fromFolderName || OO.id
+    function WU(UU) {
+      var jU;
+      return null !== (jU = UU.name) && void 0 !== jU ? jU : UU.fromFolderName || UU.id
     }
 
-    function xO(OO, DO, MO) {
-      return `Texture pack "${OO}": model "${DO}" was not loaded because it ${MO}. The default model is used instead.`
+    function aU(UU, jU, eU) {
+      return `Texture pack "${UU}": model "${jU}" was not loaded because it ${eU}. The default model is used instead.`
     }
 
-    function XO(OO, DO, MO) {
+    function zU(UU, jU, eU) {
       let {
-        strictDraco: HO = !1
+        strictDraco: OU = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const IO = {};
-      for (const [uO, kO] of Object.entries(DO)) {
-        let DO;
-        if (kO.startsWith("data:")) try {
-          const OO = new Uint8Array((0, SO.t)(kO));
-          if (DO = (0, TO.c)(OO), null === DO) {
+      const pU = {};
+      for (const [KU, TU] of Object.entries(jU)) {
+        let jU;
+        if (TU.startsWith("data:")) try {
+          const UU = new Uint8Array((0, FU.v)(TU));
+          if (jU = (0, nU.b)(UU), null === jU) {
             const {
-              json: MO,
-              bin: TO
-            } = (0, SO.A)(OO);
-            DO = gO(MO, TO, HO)
+              json: eU,
+              bin: nU
+            } = (0, FU.B)(UU);
+            jU = AU(eU, nU, OU)
           }
         } catch {
-          DO = "is not a binary glTF 2.0 file"
-        } else DO = "loads data from outside the file";
-        DO && (IO[uO] = DO, MO && console.warn(xO(OO, uO, DO)))
+          jU = "is not a binary glTF 2.0 file"
+        } else jU = "loads data from outside the file";
+        jU && (pU[KU] = jU, eU && console.warn(aU(UU, KU, jU)))
       }
-      return IO
+      return pU
     }
 
-    function pO(OO, DO) {
-      const MO = Object.keys(DO);
-      if (0 === MO.length) return null;
-      if (1 === MO.length) return xO(OO, MO[0], DO[MO[0]]);
-      const TO = MO.map((OO => `"${OO}" ${DO[OO]}`)).join("; ");
-      return `Texture pack "${OO}": ${MO.length} models were not loaded (${TO}). The default models are used instead.`
+    function fU(UU, jU) {
+      const eU = Object.keys(jU);
+      if (0 === eU.length) return null;
+      if (1 === eU.length) return aU(UU, eU[0], jU[eU[0]]);
+      const nU = eU.map((UU => `"${UU}" ${jU[UU]}`)).join("; ");
+      return `Texture pack "${UU}": ${eU.length} models were not loaded (${nU}). The default models are used instead.`
     }
   },
-  67277: (OO, DO, MO) => {
-    MO.d(DO, {
-      packAssets: () => pO
+  67312: (UU, jU, eU) => {
+    eU.d(jU, {
+      packAssets: () => fU
     });
-    var TO = MO(2988),
-      SO = MO(2978),
-      HO = MO(6103),
-      IO = MO(39233),
-      uO = MO(6139),
-      kO = MO(6162);
+    var nU = eU(3115),
+      FU = eU(3094),
+      OU = eU(6295),
+      pU = eU(39667),
+      KU = eU(6339),
+      TU = eU(6368);
 
-    function aO(OO, DO, MO, TO) {
-      const SO = `${(0,uO.b)(OO,DO)}|sheets${MO}`;
-      return TO === kO.c ? SO : `${SO}|layers${TO}`
+    function wU(UU, jU, eU, nU) {
+      const FU = `${(0,KU.d)(UU,jU)}|sheets${eU}`;
+      return nU === TU.c ? FU : `${FU}|layers${nU}`
     }
-    var QO = MO(6166),
-      LO = MO(6091),
-      gO = MO(6082),
-      zO = MO(6146);
-    var EO = MO(56543);
-    const PO = 256;
-    let xO = null,
-      XO = null;
+    var qU = eU(6377),
+      uU = eU(6280),
+      AU = eU(6265),
+      lU = eU(6347);
+    var JU = eU(56755);
+    const WU = 256;
+    let aU = null,
+      zU = null;
 
-    function pO(OO) {
-      var DO;
-      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO.c;
-      if ((null === (DO = xO) || void 0 === DO ? void 0 : DO.pack) === OO.pack && xO.maxLayerWidth === MO) return xO.assets;
-      const pO = (0, EO.e)(OO.pack, (0, EO.i)(OO));
-      if (null === pO || !(0, SO.h)(pO)) return Promise.resolve(null);
-      const CO = async function(OO, DO, MO) {
-        var EO;
-        const xO = null !== (EO = OO.textureOverrides) && void 0 !== EO ? EO : {},
+    function fU(UU) {
+      var jU;
+      let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TU.c;
+      if ((null === (jU = aU) || void 0 === jU ? void 0 : jU.pack) === UU.pack && aU.maxLayerWidth === eU) return aU.assets;
+      const fU = (0, JU.e)(UU.pack, (0, JU.k)(UU));
+      if (null === fU || !(0, FU.g)(fU)) return Promise.resolve(null);
+      const HU = async function(UU, jU, eU) {
+        var JU;
+        const aU = null !== (JU = UU.textureOverrides) && void 0 !== JU ? JU : {},
           {
-            id: pO,
-            version: CO
-          } = OO.metaData,
-          ZO = DO && pO !== TO.n.CUSTOM,
-          KO = {};
-        ZO && (XO = KO);
-        let UO, sO, AO = ZO ? await async function(OO, DO, MO, TO) {
-          const SO = aO(OO, DO, MO, kO.c),
-            HO = aO(OO, DO, MO, TO),
-            IO = await (0, uO.i)((OO => OO === SO || OO === HO));
-          return null !== IO && (TO === kO.c || IO.blockAtlasWidth <= TO) ? IO : null
-        }(pO, CO, PO, MO): null;
-        if (null === AO) {
+            id: fU,
+            version: HU
+          } = UU.metaData,
+          DU = jU && fU !== nU.r.CUSTOM,
+          RU = {};
+        DU && (zU = RU);
+        let LU, SU, cU = DU ? await async function(UU, jU, eU, nU) {
+          const FU = wU(UU, jU, eU, TU.c),
+            OU = wU(UU, jU, eU, nU),
+            pU = await (0, KU.i)((UU => UU === FU || UU === OU));
+          return null !== pU && (nU === TU.c || pU.blockAtlasWidth <= nU) ? pU : null
+        }(fU, HU, WU, eU): null;
+        if (null === cU) {
           const {
-            blockMetadata: OO,
-            getDefaultTexture: DO,
-            textureNameToIndex: HO
-          } = await (0, SO.m)(), IO = (0, LO.d)(OO, ((OO, MO) => ({
-            url: wO(xO, DO, OO, "block" === MO ? gO.d.BLOCK : gO.d.ITEM)
-          }))), kO = await
-          function(OO, DO, MO, TO, SO, HO) {
-            return (0, zO.c)((IO => IO.WasmTextureWorker.generateRequired(OO, DO, MO, TO, SO, HO)))
-          }(OO, HO, IO, pO === TO.d, MO, PO), QO = kO.assets;
-          AO = {
-            ...QO,
+            blockMetadata: UU,
+            getDefaultTexture: jU,
+            textureNameToIndex: OU
+          } = await (0, FU.l)(), pU = (0, uU.c)(UU, ((UU, eU) => ({
+            url: tU(aU, jU, UU, "block" === eU ? AU.d.BLOCK : AU.d.ITEM)
+          }))), TU = await
+          function(UU, jU, eU, nU, FU, OU) {
+            return (0, lU.b)((pU => pU.WasmTextureWorker.generateRequired(UU, jU, eU, nU, FU, OU)))
+          }(UU, OU, pU, fU === nU.e, eU, WU), qU = TU.assets;
+          cU = {
+            ...qU,
             averageColors: {}
-          }, UO = kO.averageColors(), ZO && (sO = UO.then((async OO => {
-            null !== OO && XO === KO && await
-            function(OO, DO, MO, TO, SO) {
-              return (0, uO.m)(aO(OO, DO, TO, SO), MO)
-            }(pO, CO, {
-              ...QO,
-              averageColors: OO
-            }, PO, kO.layerCap)
+          }, LU = TU.averageColors(), DU && (SU = LU.then((async UU => {
+            null !== UU && zU === RU && await
+            function(UU, jU, eU, nU, FU) {
+              return (0, KU.l)(wU(UU, jU, nU, FU), eU)
+            }(fU, HU, {
+              ...qU,
+              averageColors: UU
+            }, WU, TU.layerCap)
           })))
         }
-        return function(OO, DO) {
-          var MO, TO;
-          let SO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((kO = OO.averageColors, 0 === Object.keys(null !== kO && void 0 !== kO ? kO : {}).length ? null : OO.averageColors)),
-            uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var kO;
-          const aO = null !== (MO = DO.textureOverrides) && void 0 !== MO ? MO : {},
-            LO = null !== (TO = DO.modelOverrides) && void 0 !== TO ? TO : {},
-            gO = 0 === Object.keys(LO).length ? {} : (0, IO.refusedPackModels)((0, IO.packDisplayName)(DO.metaData), LO, !0, {
+        return function(UU, jU) {
+          var eU, nU;
+          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((TU = UU.averageColors, 0 === Object.keys(null !== TU && void 0 !== TU ? TU : {}).length ? null : UU.averageColors)),
+            KU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var TU;
+          const wU = null !== (eU = jU.textureOverrides) && void 0 !== eU ? eU : {},
+            uU = null !== (nU = jU.modelOverrides) && void 0 !== nU ? nU : {},
+            AU = 0 === Object.keys(uU).length ? {} : (0, pU.refusedPackModels)((0, pU.packDisplayName)(jU.metaData), uU, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: zO,
-              rotatedBlockTextures: EO
-            } = OO,
-            PO = (0, HO.d)((OO => void 0 === gO[OO] && LO[OO] || null)),
-            xO = OO => {
-              var DO, MO;
-              return null !== (DO = null !== (MO = zO[OO]) && void 0 !== MO ? MO : EO[OO]) && void 0 !== DO ? DO : null
+              animatedBlockTextures: lU,
+              rotatedBlockTextures: JU
+            } = UU,
+            WU = (0, OU.b)((UU => void 0 === AU[UU] && uU[UU] || null)),
+            aU = UU => {
+              var jU, eU;
+              return null !== (jU = null !== (eU = lU[UU]) && void 0 !== eU ? eU : JU[UU]) && void 0 !== jU ? jU : null
             };
           return {
             terrain: {
-              atlasSheets: OO.blockAtlasArr,
-              texture: xO
+              atlasSheets: UU.blockAtlasArr,
+              texture: aU
             },
-            sheetPixels: [...OO.blockAtlasPixels],
-            heldUntil: uO,
-            sheetLayout: OO.imagesPerAtlas,
-            sheetWidth: OO.blockAtlasWidth,
-            armourAtlasUrl: OO.armourAtlas,
-            texture: OO => {
-              var DO, MO;
-              return null !== (DO = null !== (MO = xO(OO)) && void 0 !== MO ? MO : (0, QO.f)(aO, OO)) && void 0 !== DO ? DO : null
+            sheetPixels: [...UU.blockAtlasPixels],
+            heldUntil: KU,
+            sheetLayout: UU.imagesPerAtlas,
+            sheetWidth: UU.blockAtlasWidth,
+            armourAtlasUrl: UU.armourAtlas,
+            texture: UU => {
+              var jU, eU;
+              return null !== (jU = null !== (eU = aU(UU)) && void 0 !== eU ? eU : (0, qU.e)(wU, UU)) && void 0 !== jU ? jU : null
             },
-            model: PO,
-            averageColours: SO
+            model: WU,
+            averageColours: FU
           }
-        }(AO, OO, UO, sO)
-      }(pO, null === OO.gameSource, MO), ZO = {
-        pack: OO.pack,
-        maxLayerWidth: MO,
-        assets: CO
+        }(cU, UU, LU, SU)
+      }(fU, null === UU.gameSource, eU), DU = {
+        pack: UU.pack,
+        maxLayerWidth: eU,
+        assets: HU
       };
-      return xO = ZO, CO.catch((() => {
-        xO === ZO && (xO = null)
-      })), CO
+      return aU = DU, HU.catch((() => {
+        aU === DU && (aU = null)
+      })), HU
     }
 
-    function wO(OO, DO, TO, SO) {
-      const HO = (0, QO.b)(OO, TO);
-      if (HO) return HO;
+    function tU(UU, jU, nU, FU) {
+      const OU = (0, qU.b)(UU, nU);
+      if (OU) return OU;
       try {
-        return DO(TO, SO).url
+        return jU(nU, FU).url
       } catch {
-        return MO(6223)
+        return eU(6457)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

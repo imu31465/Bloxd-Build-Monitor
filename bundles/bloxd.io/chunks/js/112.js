@@ -1,402 +1,402 @@
 export const id = 112;
 export const ids = [112];
 export const modules = {
-  10233: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      AdinPlaySdkAdaptor: () => yO
+  10574: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      AdinPlaySdkAdaptor: () => EU
     });
-    var TO = MO(1774),
-      SO = MO(355),
-      HO = MO(1476),
-      IO = MO(863),
-      uO = MO(5791),
-      kO = MO(5797);
+    var nU = eU(1818),
+      FU = eU(423),
+      OU = eU(1507),
+      pU = eU(946),
+      KU = eU(5985),
+      TU = eU(5994);
 
-    function aO(OO) {
-      let DO = 0;
-      OO("addEventListener", 2, ((OO, MO) => {
-        if (!MO) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === OO.gdprApplies && (0, uO.noteNoGdprChoiceComing)();
-        const TO = function(OO) {
-          const DO = "useractioncomplete" === OO.eventStatus || "tcloaded" === OO.eventStatus && !!OO.tcString;
-          return OO.gdprApplies && DO ? kO.d.every((DO => !0 === OO.purpose.consents[DO])) : null
-        }(OO);
-        if (null === TO) return;
-        const SO = ++DO;
-        if (!TO) return void(0, uO.updateAnalyticsConsent)(!1);
-        const HO = window.__tcfapi;
-        HO ? HO("getNonIABVendorConsents", 2, ((OO, MO) => {
-          var TO;
-          SO === DO && (0, uO.updateAnalyticsConsent)(MO && !0 === (null === (TO = OO.nonIabVendorConsents) || void 0 === TO ? void 0 : TO[5]))
+    function wU(UU) {
+      let jU = 0;
+      UU("addEventListener", 2, ((UU, eU) => {
+        if (!eU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === UU.gdprApplies && (0, KU.noteNoGdprChoiceComing)();
+        const nU = function(UU) {
+          const jU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
+          return UU.gdprApplies && jU ? TU.b.every((jU => !0 === UU.purpose.consents[jU])) : null
+        }(UU);
+        if (null === nU) return;
+        const FU = ++jU;
+        if (!nU) return void(0, KU.updateAnalyticsConsent)(!1);
+        const OU = window.__tcfapi;
+        OU ? OU("getNonIABVendorConsents", 2, ((UU, eU) => {
+          var nU;
+          FU === jU && (0, KU.updateAnalyticsConsent)(eU && !0 === (null === (nU = UU.nonIabVendorConsents) || void 0 === nU ? void 0 : nU[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    var QO = MO(854),
-      LO = MO(5979),
-      gO = MO(1981);
+    var qU = eU(926),
+      uU = eU(6171),
+      AU = eU(2014);
 
-    function zO(OO) {
-      const DO = Array.isArray(OO) ? OO.flat(2)[0] : void 0;
-      if ("string" !== typeof DO) return "";
-      const MO = DO.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
-      return QO.m.test(MO) ? MO : ""
+    function lU(UU) {
+      const jU = Array.isArray(UU) ? UU.flat(2)[0] : void 0;
+      if ("string" !== typeof jU) return "";
+      const eU = jU.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
+      return qU.l.test(eU) ? eU : ""
     }
 
-    function EO(OO) {
-      return "number" === typeof OO && Number.isSafeInteger(OO) && OO >= 0 ? OO : 0
+    function JU(UU) {
+      return "number" === typeof UU && Number.isSafeInteger(UU) && UU >= 0 ? UU : 0
     }
 
-    function PO(OO) {
-      var DO, MO, TO;
-      const SO = "string" === typeof OO ? OO : "",
-        HO = "" === SO ? null : null !== (DO = null === (MO = document.getElementById(SO)) || void 0 === MO ? void 0 : MO.closest(`[${LO.d}]`)) && void 0 !== DO ? DO : null,
-        IO = null !== (TO = null === HO || void 0 === HO ? void 0 : HO.getAttribute(LO.d)) && void 0 !== TO ? TO : "";
+    function WU(UU) {
+      var jU, eU, nU;
+      const FU = "string" === typeof UU ? UU : "",
+        OU = "" === FU ? null : null !== (jU = null === (eU = document.getElementById(FU)) || void 0 === eU ? void 0 : eU.closest(`[${uU.d}]`)) && void 0 !== jU ? jU : null,
+        pU = null !== (nU = null === OU || void 0 === OU ? void 0 : OU.getAttribute(uU.d)) && void 0 !== nU ? nU : "";
       return {
-        placement: QO.p.test(IO) ? IO : "",
-        adUnit: ((null === HO || void 0 === HO ? void 0 : HO.id) || SO).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, QO.kb)
+        placement: qU.n.test(pU) ? pU : "",
+        adUnit: ((null === OU || void 0 === OU ? void 0 : OU.id) || FU).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, qU.T)
       }
     }
-    class xO {
+    class aU {
       constructor() {
         this.counts = new Map
       }
-      add(OO) {
-        const DO = JSON.stringify(OO),
-          MO = this.counts.get(DO);
-        void 0 === MO ? (this.counts.set(DO, {
-          count: OO,
+      add(UU) {
+        const jU = JSON.stringify(UU),
+          eU = this.counts.get(jU);
+        void 0 === eU ? (this.counts.set(jU, {
+          count: UU,
           ads: 1
-        }), this.counts.size >= 20 && this.send()) : MO.ads = Math.min(MO.ads + 1, QO.jb)
+        }), this.counts.size >= 20 && this.send()) : eU.ads = Math.min(eU.ads + 1, qU.R)
       }
       send() {
         for (const {
-            count: OO,
-            ads: DO
+            count: UU,
+            ads: jU
           }
-          of this.counts.values())(0, gO.reportClientAnalyticsEvent)({
+          of this.counts.values())(0, AU.reportClientAnalyticsEvent)({
           type: "adAdvertiser",
-          ...OO,
-          count: DO
+          ...UU,
+          count: jU
         });
         this.counts.clear()
       }
     }
-    class XO {
+    class zU {
       constructor() {
         this.domains = new WeakMap
       }
-      requested(OO) {
-        const DO = null === OO || void 0 === OO ? void 0 : OO.slot;
-        var MO;
-        "object" === typeof DO && null !== DO && this.domains.set(DO, zO(null === (MO = DO.getTargeting) || void 0 === MO ? void 0 : MO.call(DO, "hb_adomain")))
+      requested(UU) {
+        const jU = null === UU || void 0 === UU ? void 0 : UU.slot;
+        var eU;
+        "object" === typeof jU && null !== jU && this.domains.set(jU, lU(null === (eU = jU.getTargeting) || void 0 === eU ? void 0 : eU.call(jU, "hb_adomain")))
       }
-      rendered(OO) {
-        var DO;
-        if ("object" !== typeof OO || null === OO) return "";
-        const MO = this.domains.get(OO);
-        return this.domains.delete(OO), null !== MO && void 0 !== MO ? MO : zO(null === (DO = OO.getTargeting) || void 0 === DO ? void 0 : DO.call(OO, "hb_adomain"))
+      rendered(UU) {
+        var jU;
+        if ("object" !== typeof UU || null === UU) return "";
+        const eU = this.domains.get(UU);
+        return this.domains.delete(UU), null !== eU && void 0 !== eU ? eU : lU(null === (jU = UU.getTargeting) || void 0 === jU ? void 0 : jU.call(UU, "hb_adomain"))
       }
     }
 
-    function pO(OO, DO) {
-      return MO => {
+    function fU(UU, jU) {
+      return eU => {
         try {
-          DO(MO)
-        } catch (TO) {
-          console.error(`AD: couldn't count ${OO}`, TO)
+          jU(eU)
+        } catch (nU) {
+          console.error(`AD: couldn't count ${UU}`, nU)
         }
       }
     }
 
-    function wO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const DO = new xO,
-        MO = new XO;
-      let TO = !1;
-      const SO = pO("a GPT request", (OO => {
-          MO.requested(OO)
+    function tU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const jU = new aU,
+        eU = new zU;
+      let nU = !1;
+      const FU = fU("a GPT request", (UU => {
+          eU.requested(UU)
         })),
-        HO = pO("a GPT render", (OO => {
-          TO || function(OO, DO, MO) {
-            var TO, SO;
-            !1 === (null === MO || void 0 === MO ? void 0 : MO.isEmpty) && OO.add({
-              ...PO(null === (TO = MO.slot) || void 0 === TO || null === (SO = TO.getSlotElementId) || void 0 === SO ? void 0 : SO.call(TO)),
+        OU = fU("a GPT render", (UU => {
+          nU || function(UU, jU, eU) {
+            var nU, FU;
+            !1 === (null === eU || void 0 === eU ? void 0 : eU.isEmpty) && UU.add({
+              ...WU(null === (nU = eU.slot) || void 0 === nU || null === (FU = nU.getSlotElementId) || void 0 === FU ? void 0 : FU.call(nU)),
               source: "gpt",
-              advertiserDomain: DO.rendered(MO.slot),
-              gptAdvertiserId: EO(MO.advertiserId),
-              gptOrderId: EO(MO.campaignId)
+              advertiserDomain: jU.rendered(eU.slot),
+              gptAdvertiserId: JU(eU.advertiserId),
+              gptOrderId: JU(eU.campaignId)
             })
-          }(DO, MO, OO)
+          }(jU, eU, UU)
         })),
-        IO = function(OO, DO, MO) {
-          let TO = 0,
-            SO = null;
-          const HO = () => {
-            SO = null;
-            const IO = DO();
-            "function" === typeof(null === IO || void 0 === IO ? void 0 : IO.push) ? IO.push(MO): ++TO < 120 ? SO = setTimeout(HO, 1e3) : console.warn(`AD: no ${OO} to count ads from`)
+        pU = function(UU, jU, eU) {
+          let nU = 0,
+            FU = null;
+          const OU = () => {
+            FU = null;
+            const pU = jU();
+            "function" === typeof(null === pU || void 0 === pU ? void 0 : pU.push) ? pU.push(eU): ++nU < 120 ? FU = setTimeout(OU, 1e3) : console.warn(`AD: no ${UU} to count ads from`)
           };
-          return HO(), () => {
-            null !== SO && clearTimeout(SO)
+          return OU(), () => {
+            null !== FU && clearTimeout(FU)
           }
         }("googletag.cmd", (() => {
-          var DO;
-          return null === (DO = OO.googletag) || void 0 === DO ? void 0 : DO.cmd
-        }), pO("GPT's events: no listeners", (() => {
-          var DO, MO, TO, IO;
-          const uO = null === (DO = OO.googletag) || void 0 === DO || null === (MO = DO.pubads) || void 0 === MO ? void 0 : MO.call(DO);
-          null === uO || void 0 === uO || null === (TO = uO.addEventListener) || void 0 === TO || TO.call(uO, "slotRequested", SO), null === uO || void 0 === uO || null === (IO = uO.addEventListener) || void 0 === IO || IO.call(uO, "slotRenderEnded", HO)
+          var jU;
+          return null === (jU = UU.googletag) || void 0 === jU ? void 0 : jU.cmd
+        }), fU("GPT's events: no listeners", (() => {
+          var jU, eU, nU, pU;
+          const KU = null === (jU = UU.googletag) || void 0 === jU || null === (eU = jU.pubads) || void 0 === eU ? void 0 : eU.call(jU);
+          null === KU || void 0 === KU || null === (nU = KU.addEventListener) || void 0 === nU || nU.call(KU, "slotRequested", FU), null === KU || void 0 === KU || null === (pU = KU.addEventListener) || void 0 === pU || pU.call(KU, "slotRenderEnded", OU)
         }))),
-        uO = setInterval((() => {
-          DO.send()
+        KU = setInterval((() => {
+          jU.send()
         }), 3e5),
-        kO = (0, gO.onFlushingClientAnalyticsEvents)((() => {
-          DO.send()
+        TU = (0, AU.onFlushingClientAnalyticsEvents)((() => {
+          jU.send()
         }));
       return () => {
-        TO || (TO = !0, IO(), clearInterval(uO), kO(), DO.send())
+        nU || (nU = !0, pU(), clearInterval(KU), TU(), jU.send())
       }
     }
-    var CO = MO(7578),
-      ZO = MO(7580),
-      KO = MO(2310);
-    const UO = "data-preroll-unseen";
+    var HU = eU(7805),
+      DU = eU(7813),
+      RU = eU(2408);
+    const LU = "data-preroll-unseen";
 
-    function sO() {
-      const OO = document.getElementById(CO.l);
-      if (null === OO) return () => {};
-      let DO = !1,
-        MO = null;
-      const TO = () => {
-          if (DO) return;
-          ! function(OO) {
-            const DO = OO.ownerDocument.defaultView;
-            if (null === DO) return;
-            const MO = (OO, TO) => {
-              const SO = TO * (0, ZO.i)(OO, DO),
-                HO = SO < ZO.j;
-              HO !== OO.hasAttribute(UO) && (HO ? OO.setAttribute(UO, "") : OO.removeAttribute(UO));
-              for (const DO of OO.children) MO(DO, SO)
+    function SU() {
+      const UU = document.getElementById(HU.j);
+      if (null === UU) return () => {};
+      let jU = !1,
+        eU = null;
+      const nU = () => {
+          if (jU) return;
+          ! function(UU) {
+            const jU = UU.ownerDocument.defaultView;
+            if (null === jU) return;
+            const eU = (UU, nU) => {
+              const FU = nU * (0, DU.d)(UU, jU),
+                OU = FU < DU.h;
+              OU !== UU.hasAttribute(LU) && (OU ? UU.setAttribute(LU, "") : UU.removeAttribute(LU));
+              for (const jU of UU.children) eU(jU, FU)
             };
-            MO(OO, 1)
-          }(OO);
-          const SO = null !== OO.firstElementChild && function() {
-            if ((0, KO.f)()) return !0;
-            const OO = (0, KO.c)();
-            return null !== OO && performance.now() - OO.endedAt < 5e3
+            eU(UU, 1)
+          }(UU);
+          const FU = null !== UU.firstElementChild && function() {
+            if ((0, RU.g)()) return !0;
+            const UU = (0, RU.e)();
+            return null !== UU && performance.now() - UU.endedAt < 5e3
           }();
-          SO && null === MO ? MO = setInterval(TO, 250) : SO || null === MO || (clearInterval(MO), MO = null)
+          FU && null === eU ? eU = setInterval(nU, 250) : FU || null === eU || (clearInterval(eU), eU = null)
         },
-        SO = new MutationObserver(TO);
-      return SO.observe(OO, {
+        FU = new MutationObserver(nU);
+      return FU.observe(UU, {
         subtree: !0,
         childList: !0,
         attributeFilter: ["style", "class"]
-      }), (0, KO.n)(TO), TO(), () => {
-        DO = !0, SO.disconnect(), null !== MO && clearInterval(MO)
+      }), (0, RU.p)(nU), nU(), () => {
+        jU = !0, FU.disconnect(), null !== eU && clearInterval(eU)
       }
     }
-    var AO = MO(761),
-      RO = MO(102);
-    const jO = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
-      eO = CO.q;
-    class yO extends TO.d {
+    var cU = eU(858),
+      NU = eU(123);
+    const XU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      oU = HU.o;
+    class EU extends nU.c {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = jO, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = XU, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
       }
       static async setup() {
-        return (0, IO.canonicaliseZonesWhenIdle)(jO), (0, uO.setUpGtag)({
+        return (0, pU.canonicaliseZonesWhenIdle)(XU), (0, KU.setUpGtag)({
             tcfCmp: !0
-          }), sO(), await (0, HO.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), SU(), await (0, OU.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void aO(window.__tcfapi);
-            let OO = 0;
-            const DO = window.setInterval((() => {
-              OO++;
-              const MO = window.__tcfapi;
-              MO ? (window.clearInterval(DO), aO(MO)) : OO >= 150 && window.clearInterval(DO)
+            if (window.__tcfapi) return void wU(window.__tcfapi);
+            let UU = 0;
+            const jU = window.setInterval((() => {
+              UU++;
+              const eU = window.__tcfapi;
+              eU ? (window.clearInterval(jU), wU(eU)) : UU >= 150 && window.clearInterval(jU)
             }), 200)
-          }(), wO(), "bloxd" === AO.siteUsed && (0, SO.g)() && "1" === RO.currentUrl.getSearchParam("hash") && MO.e(349).then((() => MO(43768))).then((OO => {
+          }(), tU(), "bloxd" === cU.siteUsed && (0, FU.f)() && "1" === NU.currentUrl.getSearchParam("hash") && eU.e(349).then((() => eU(44121))).then((UU => {
             let {
-              startVenatusHashedEmailId: DO
-            } = OO;
-            DO()
-          })).catch((OO => {
-            console.error("AD: Failed to load the hashed email ID:", OO)
-          })), new yO
+              startVenatusHashedEmailId: jU
+            } = UU;
+            jU()
+          })).catch((UU => {
+            console.error("AD: Failed to load the hashed email ID:", UU)
+          })), new EU
       }
-      playRewarded(OO, DO) {
+      playRewarded(UU, jU) {
         if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const MO = "video_reward";
+          const eU = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: MO
+              alias: eU
             })
-          })), window.adStartSoPause(OO, {
-            onFailCb: DO
+          })), window.adStartSoPause(UU, {
+            onFailCb: jU
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), DO()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), jU()
       }
-      playVideoAd(OO, DO) {
-        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (DO ? ` (alias: ${DO})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(UU, jU) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (jU ? ` (alias: ${jU})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: DO
+            alias: jU
           })
-        })), window.adStartSoPause(OO)) : (OO(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(UU)) : (UU(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(OO) {
-        return (0, CO.d)(OO)
+      whenVideoAdShows(UU) {
+        return (0, HU.e)(UU)
       }
       isVideoAdLayerShowing() {
-        const OO = document.getElementById(CO.l);
-        return null !== OO && OO.childElementCount > 0 && "none" !== getComputedStyle(OO).display
+        const UU = document.getElementById(HU.j);
+        return null !== UU && UU.childElementCount > 0 && "none" !== getComputedStyle(UU).display
       }
       clearUnseenVideoAd() {
-        const OO = document.getElementById(CO.l);
-        if (null === OO) return;
-        const DO = () => {
-          null !== OO.firstChild && OO.replaceChildren(), "none" !== OO.style.display && (OO.style.display = "none")
+        const UU = document.getElementById(HU.j);
+        if (null === UU) return;
+        const jU = () => {
+          null !== UU.firstChild && UU.replaceChildren(), "none" !== UU.style.display && (UU.style.display = "none")
         };
-        DO(), this.stopKeepingCleared();
-        const MO = new MutationObserver(DO);
-        MO.observe(OO, {
+        jU(), this.stopKeepingCleared();
+        const eU = new MutationObserver(jU);
+        eU.observe(UU, {
           childList: !0,
           attributeFilter: ["style"]
         });
-        const TO = setTimeout((() => {
+        const nU = setTimeout((() => {
           this.stopKeepingCleared()
-        }), eO);
+        }), oU);
         this.stopKeepingCleared = () => {
-          MO.disconnect(), clearTimeout(TO), this.stopKeepingCleared = () => {}
+          eU.disconnect(), clearTimeout(nU), this.stopKeepingCleared = () => {}
         }
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(OO) {
+      renderBanner(UU) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: DO,
-          alias: MO
-        } = OO;
+          divId: jU,
+          alias: eU
+        } = UU;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: DO,
-            alias: MO
+            adUnitName: jU,
+            alias: eU
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(OO.divId), MO ? `(alias: ${MO})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), eU ? `(alias: ${eU})` : "")
       }
-      clearBanner(OO) {
+      clearBanner(UU) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(OO.divId)
-        })), console.log(`AD: Clearing aip banner ad ${OO.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(UU.divId)
+        })), console.log(`AD: Clearing aip banner ad ${UU.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(OO, DO) {
+      setBannerAutoRefreshEnabled(UU, jU) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(OO.divId, DO)
+          window.aipDisplayTag.setAutoRefresh(UU.divId, jU)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(OO, DO) {
-            DO.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(UU, jU) {
+            jU.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  7578: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => wO,
-      h: () => LO,
-      l: () => SO,
-      n: () => gO,
-      q: () => xO
+  7805: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => tU,
+      h: () => uU,
+      j: () => FU,
+      k: () => AU,
+      o: () => aU
     });
-    var TO = MO(7580);
-    const SO = "preroll",
-      HO = "PrerollWaiting",
-      IO = 1e4,
-      uO = /click the play icon/i,
-      kO = 200;
-    let aO = 0,
-      QO = null;
+    var nU = eU(7813);
+    const FU = "preroll",
+      OU = "PrerollWaiting",
+      pU = 1e4,
+      KU = /click the play icon/i,
+      TU = 200;
+    let wU = 0,
+      qU = null;
 
-    function LO() {
+    function uU() {
       return {
-        waiting: aO > 0,
-        newest: QO
+        waiting: wU > 0,
+        newest: qU
       }
     }
 
-    function gO() {
-      const OO = document.getElementById(SO);
-      return null === OO ? null : zO(OO).filter(EO).map((OO => ({
-        width: OO.clientWidth,
-        height: OO.clientHeight,
-        state: OO.ended ? "ended" : PO(OO) ? "playing" : "paused",
-        playedS: OO.currentTime
+    function AU() {
+      const UU = document.getElementById(FU);
+      return null === UU ? null : lU(UU).filter(JU).map((UU => ({
+        width: UU.clientWidth,
+        height: UU.clientHeight,
+        state: UU.ended ? "ended" : WU(UU) ? "playing" : "paused",
+        playedS: UU.currentTime
       })))
     }
 
-    function zO(OO) {
-      const DO = [...OO.querySelectorAll("video")];
-      for (const MO of OO.querySelectorAll("iframe")) {
-        let OO = null;
+    function lU(UU) {
+      const jU = [...UU.querySelectorAll("video")];
+      for (const eU of UU.querySelectorAll("iframe")) {
+        let UU = null;
         try {
-          OO = MO.contentDocument
+          UU = eU.contentDocument
         } catch {}
-        null !== OO && DO.push(...zO(OO))
+        null !== UU && jU.push(...lU(UU))
       }
-      return DO
+      return jU
     }
 
-    function EO(OO) {
-      return OO.clientWidth > 1 && OO.clientHeight > 1
+    function JU(UU) {
+      return UU.clientWidth > 1 && UU.clientHeight > 1
     }
 
-    function PO(OO) {
-      return !OO.paused && OO.currentTime > 0
+    function WU(UU) {
+      return !UU.paused && UU.currentTime > 0
     }
-    const xO = 6e4,
-      XO = 1e3,
-      pO = 5e3;
+    const aU = 6e4,
+      zU = 1e3,
+      fU = 5e3;
 
-    function wO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IO,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xO;
-      const LO = document.getElementById(SO);
-      if (null === LO) return OO(!0), () => {};
-      const gO = {
+    function tU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU,
+        eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aU;
+      const uU = document.getElementById(FU);
+      if (null === uU) return UU(!0), () => {};
+      const AU = {
         opened: null,
         shown: null
       };
-      QO = gO;
-      let wO = !1;
-      const CO = OO => {
-        wO || (wO = !0, gO.opened = {
-          why: OO,
+      qU = AU;
+      let tU = !1;
+      const HU = UU => {
+        tU || (tU = !0, AU.opened = {
+          why: UU,
           at: performance.now()
-        }, clearTimeout(rO), aO--, 0 === aO && LO.classList.remove(HO))
+        }, clearTimeout(iU), wU--, 0 === wU && uU.classList.remove(OU))
       };
-      let ZO = !1;
-      const KO = DO => {
-          if (ZO) return;
-          ZO = !0, clearInterval(WO), clearTimeout(cO), YO.disconnect(), AO.clear();
-          for (const OO of lO) OO.removeEventListener("resize", NO);
-          window.removeEventListener("orientationchange", NO), eO.abort();
-          const MO = wO;
-          CO(DO), "ended" !== DO && (MO && (gO.shown = {
-            why: DO,
+      let DU = !1;
+      const RU = jU => {
+          if (DU) return;
+          DU = !0, clearInterval(rU), clearTimeout(gU), ZU.disconnect(), cU.clear();
+          for (const UU of GU) UU.removeEventListener("resize", IU);
+          window.removeEventListener("orientationchange", IU), oU.abort();
+          const eU = tU;
+          HU(jU), "ended" !== jU && (eU && (AU.shown = {
+            why: jU,
             at: performance.now()
-          }), OO(!0))
+          }), UU(!0))
         },
-        UO = new WeakSet,
-        sO = new WeakSet,
-        AO = new Set,
-        RO = OO => {
-          YO.observe(OO, {
+        LU = new WeakSet,
+        SU = new WeakSet,
+        cU = new Set,
+        NU = UU => {
+          ZU.observe(UU, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -404,107 +404,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        jO = new WeakSet,
-        eO = new AbortController,
-        yO = OO => {
-          if (ZO) return;
-          jO.has(OO) || (jO.add(OO), OO.addEventListener("load", (() => {
-            yO(OO)
+        XU = new WeakSet,
+        oU = new AbortController,
+        EU = UU => {
+          if (DU) return;
+          XU.has(UU) || (XU.add(UU), UU.addEventListener("load", (() => {
+            EU(UU)
           }), {
-            signal: eO.signal
+            signal: oU.signal
           }));
-          let DO = null;
+          let jU = null;
           try {
-            DO = OO.contentDocument
+            jU = UU.contentDocument
           } catch {}
-          if (null !== DO && !AO.has(DO)) {
-            AO.add(DO), RO(DO);
-            for (const OO of DO.querySelectorAll("iframe")) yO(OO)
+          if (null !== jU && !cU.has(jU)) {
+            cU.add(jU), NU(jU);
+            for (const UU of jU.querySelectorAll("iframe")) EU(UU)
           }
         },
-        iO = OO => {
-          let DO = !1;
-          for (const SO of OO) {
-            var MO;
-            "characterData" === SO.type && uO.test(null !== (MO = SO.target.textContent) && void 0 !== MO ? MO : "") && (DO = !0), "attributes" === SO.type && (null === SO.oldValue || SO.target.hasAttribute("autoplay") || UO.add(SO.target));
-            for (const OO of SO.addedNodes) {
-              var TO;
-              if (uO.test(null !== (TO = OO.textContent) && void 0 !== TO ? TO : "") && (DO = !0), "IFRAME" === OO.nodeName) yO(OO);
-              else if (OO.nodeType === Node.ELEMENT_NODE)
-                for (const DO of OO.querySelectorAll("iframe")) yO(DO)
+        BU = UU => {
+          let jU = !1;
+          for (const FU of UU) {
+            var eU;
+            "characterData" === FU.type && KU.test(null !== (eU = FU.target.textContent) && void 0 !== eU ? eU : "") && (jU = !0), "attributes" === FU.type && (null === FU.oldValue || FU.target.hasAttribute("autoplay") || LU.add(FU.target));
+            for (const UU of FU.addedNodes) {
+              var nU;
+              if (KU.test(null !== (nU = UU.textContent) && void 0 !== nU ? nU : "") && (jU = !0), "IFRAME" === UU.nodeName) EU(UU);
+              else if (UU.nodeType === Node.ELEMENT_NODE)
+                for (const jU of UU.querySelectorAll("iframe")) EU(jU)
             }
           }
-          DO && KO("clickToPlay")
+          jU && RU("clickToPlay")
         },
-        YO = new MutationObserver(iO);
-      RO(LO);
-      for (const TO of LO.querySelectorAll("iframe")) yO(TO);
-      aO++, LO.classList.add(HO);
-      const WO = setInterval((() => {
-        if (iO(YO.takeRecords()), !ZO) {
-          for (const OO of LO.querySelectorAll("iframe")) yO(OO);
-          if ((0, TO.e)(LO)) KO("frame");
+        ZU = new MutationObserver(BU);
+      NU(uU);
+      for (const nU of uU.querySelectorAll("iframe")) EU(nU);
+      wU++, uU.classList.add(OU);
+      const rU = setInterval((() => {
+        if (BU(ZU.takeRecords()), !DU) {
+          for (const UU of uU.querySelectorAll("iframe")) EU(UU);
+          if ((0, nU.c)(uU)) RU("frame");
           else
-            for (const OO of zO(LO))
-              if (OO.autoplay ? sO.add(OO) : sO.has(OO) && UO.add(OO), EO(OO) && (PO(OO) || UO.has(OO) && !OO.autoplay)) return void KO("video")
+            for (const UU of lU(uU))
+              if (UU.autoplay ? SU.add(UU) : SU.has(UU) && LU.add(UU), JU(UU) && (WU(UU) || LU.has(UU) && !UU.autoplay)) return void RU("video")
         }
-      }), kO);
-      let fO = -1 / 0;
-      const NO = () => {
-          fO = Date.now()
+      }), TU);
+      let YU = -1 / 0;
+      const IU = () => {
+          YU = Date.now()
         },
-        lO = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const TO of lO) TO.addEventListener("resize", NO);
-      window.addEventListener("orientationchange", NO);
-      const dO = Date.now(),
-        qO = dO + DO + pO,
-        hO = () => {
-          const DO = fO + XO - Date.now();
-          DO > 0 && Date.now() < qO ? rO = setTimeout(hO, Math.min(DO, qO - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-dO)/1e3}s, letting it take clicks`), CO("bound"), OO(!1))
+        GU = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const nU of GU) nU.addEventListener("resize", IU);
+      window.addEventListener("orientationchange", IU);
+      const hU = Date.now(),
+        VU = hU + jU + fU,
+        yU = () => {
+          const jU = YU + zU - Date.now();
+          jU > 0 && Date.now() < VU ? iU = setTimeout(yU, Math.min(jU, VU - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-hU)/1e3}s, letting it take clicks`), HU("bound"), UU(!1))
         };
-      let rO = setTimeout(hO, DO);
-      const cO = setTimeout((() => {
-        KO("ended")
-      }), Math.max(DO, MO));
+      let iU = setTimeout(yU, jU);
+      const gU = setTimeout((() => {
+        RU("ended")
+      }), Math.max(jU, eU));
       return () => {
-        KO("ended")
+        RU("ended")
       }
     }
   },
-  7580: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      i: () => HO,
-      j: () => TO
+  7813: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => KU,
+      d: () => OU,
+      h: () => nU
     });
-    const TO = .05,
-      SO = .25;
+    const nU = .05,
+      FU = .25;
 
-    function HO(OO, DO) {
-      const MO = Number.parseFloat(DO.getComputedStyle(OO).opacity);
-      return Number.isNaN(MO) ? 1 : MO
+    function OU(UU, jU) {
+      const eU = Number.parseFloat(jU.getComputedStyle(UU).opacity);
+      return Number.isNaN(eU) ? 1 : eU
     }
 
-    function IO(OO, DO, MO) {
-      let TO = 1,
-        SO = OO;
-      for (; null !== SO;) TO *= HO(SO, MO), SO = SO === DO ? null : SO.parentElement;
-      return TO
+    function pU(UU, jU, eU) {
+      let nU = 1,
+        FU = UU;
+      for (; null !== FU;) nU *= OU(FU, eU), FU = FU === jU ? null : FU.parentElement;
+      return nU
     }
 
-    function uO(OO) {
-      const DO = OO.ownerDocument.defaultView;
-      if (null === DO) return !1;
-      const MO = DO.innerWidth * DO.innerHeight * SO;
-      for (const SO of OO.querySelectorAll("iframe")) {
-        var HO;
-        if (!(SO.clientWidth * SO.clientHeight < MO || !1 === (null === (HO = SO.checkVisibility) || void 0 === HO ? void 0 : HO.call(SO, {
+    function KU(UU) {
+      const jU = UU.ownerDocument.defaultView;
+      if (null === jU) return !1;
+      const eU = jU.innerWidth * jU.innerHeight * FU;
+      for (const FU of UU.querySelectorAll("iframe")) {
+        var OU;
+        if (!(FU.clientWidth * FU.clientHeight < eU || !1 === (null === (OU = FU.checkVisibility) || void 0 === OU ? void 0 : OU.call(FU, {
             visibilityProperty: !0
-          }))) && IO(SO, OO, DO) >= TO) return !0
+          }))) && pU(FU, UU, jU) >= nU) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

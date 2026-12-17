@@ -1,138 +1,138 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  38531: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  38943: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU
     });
-    var TO = MO(3320);
+    var nU = eU(3454);
 
-    function SO(OO) {
-      return OO === (0, TO.f)().pW ? (0, TO.f)().wW : OO
+    function FU(UU) {
+      return UU === (0, nU.h)().WG ? (0, nU.h)().rG : UU
     }
   },
-  38521: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      soundManager: () => jO,
-      soundVolumes: () => sO
+  38931: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      soundManager: () => XU,
+      soundVolumes: () => SU
     });
-    var TO = MO(13260),
-      SO = MO(861),
-      HO = MO(7799),
-      IO = MO(13258),
-      uO = MO(38528),
-      kO = MO(38587),
-      aO = MO(38531),
-      QO = MO(398),
-      LO = MO.n(QO),
-      gO = MO(3320),
-      zO = MO(38582),
-      EO = MO(18),
-      PO = MO(13),
-      xO = MO(38538),
-      XO = MO(38543),
-      pO = MO(38551),
-      wO = MO(38559),
-      CO = MO(38565),
-      ZO = MO(38572),
-      KO = MO(38579);
-    const UO = new Set(["note"]),
-      sO = {
+    var nU = eU(13544),
+      FU = eU(938),
+      OU = eU(8051),
+      pU = eU(13538),
+      KU = eU(38939),
+      TU = eU(38993),
+      wU = eU(38943),
+      qU = eU(486),
+      uU = eU.n(qU),
+      AU = eU(3454),
+      lU = eU(38984),
+      JU = eU(22),
+      WU = eU(15),
+      aU = eU(38947),
+      zU = eU(38949),
+      fU = eU(38957),
+      tU = eU(38959),
+      HU = eU(38969),
+      DU = eU(38974),
+      RU = eU(38980);
+    const LU = new Set(["note"]),
+      SU = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const AO = {
-      stop: () => AO,
-      fade: () => AO,
-      rate: () => AO,
+    const cU = {
+      stop: () => cU,
+      fade: () => cU,
+      rate: () => cU,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => AO,
-      setPannerAttr: () => AO,
-      setPosition: () => AO,
-      setMuffle: () => AO
+      setRelativeVolume: () => cU,
+      setPannerAttr: () => cU,
+      setPosition: () => cU,
+      setMuffle: () => cU
     };
-    class RO {
-      constructor(OO, DO) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kO.f, this._volumeMultiplier.setMultiplierType("globalVolume", DO), this._howl = (0, uO.countDecodesAs)(new HO.Howl({
-          src: [...(0, TO.x)(OO).src],
+    class NU {
+      constructor(UU, jU) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new TU.e, this._volumeMultiplier.setMultiplierType("globalVolume", jU), this._howl = (0, KU.countDecodesAs)(new OU.Howl({
+          src: [...(0, nU.r)(UU).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = this._howl.play(IO.e);
-        OO && this._howl.loop(!0, DO);
-        let MO = 1;
-        (0, IO.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), DO);
-        const TO = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const jU = this._howl.play(pU.b);
+        UU && this._howl.loop(!0, jU);
+        let eU = 1;
+        (0, pU.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), jU);
+        const nU = {
           stop: () => {
-            var OO;
-            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(DO), TO
+            var UU;
+            return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(jU), nU
           },
-          fade: (OO, MO, SO) => {
-            var HO;
-            return null === (HO = this.liveHowl()) || void 0 === HO || HO.fade(OO, MO, SO, DO), TO
+          fade: (UU, eU, FU) => {
+            var OU;
+            return null === (OU = this.liveHowl()) || void 0 === OU || OU.fade(UU, eU, FU, jU), nU
           },
-          rate: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.rate(OO, DO), TO
+          rate: UU => {
+            var eU;
+            return null === (eU = this.liveHowl()) || void 0 === eU || eU.rate(UU, jU), nU
           },
-          stopsAtOnce: () => this._howl.playing(DO) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(jU) && !this._howl._playLock,
           isAlive: () => {
-            const OO = this._howl._soundById(DO);
-            return !this._loadFailed && !!OO && !OO._ended
+            const UU = this._howl._soundById(jU);
+            return !this._loadFailed && !!UU && !UU._ended
           },
-          getDurationMs: () => this._howl._soundById(DO) ? 1e3 * this._howl.duration(DO) / this._howl.rate(DO) : 0,
-          getVolume: () => MO * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => MO,
-          setRelativeVolume: OO => {
-            if (OO > 1) throw new Error("Volume should be <= 1");
-            MO = PO.e.get("soundOnFromAd") ? OO : 0;
-            const SO = this.liveHowl();
-            return SO && (0, IO.h)(SO, Math.min(1, MO * this._volumeMultiplier.getTotalMultipliedVal()), DO), TO
+          getDurationMs: () => this._howl._soundById(jU) ? 1e3 * this._howl.duration(jU) / this._howl.rate(jU) : 0,
+          getVolume: () => eU * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => eU,
+          setRelativeVolume: UU => {
+            if (UU > 1) throw new Error("Volume should be <= 1");
+            eU = WU.e.get("soundOnFromAd") ? UU : 0;
+            const FU = this.liveHowl();
+            return FU && (0, pU.c)(FU, Math.min(1, eU * this._volumeMultiplier.getTotalMultipliedVal()), jU), nU
           },
-          setPannerAttr: OO => {
+          setPannerAttr: UU => {
             let {
-              coneInnerAngle: MO,
-              coneOuterAngle: SO = 360,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            } = OO;
+              coneInnerAngle: eU,
+              coneOuterAngle: FU = 360,
+              coneOuterGain: OU,
+              distanceModel: pU,
+              maxDistance: KU,
+              panningModel: TU,
+              refDistance: wU,
+              rolloffFactor: qU
+            } = UU;
             return this._setPannerAttr({
-              id: DO,
-              coneInnerAngle: MO,
-              coneOuterAngle: SO,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            }), TO
+              id: jU,
+              coneInnerAngle: eU,
+              coneOuterAngle: FU,
+              coneOuterGain: OU,
+              distanceModel: pU,
+              maxDistance: KU,
+              panningModel: TU,
+              refDistance: wU,
+              rolloffFactor: qU
+            }), nU
           },
-          setPosition: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.pos(OO[2], OO[1], OO[0], DO), TO
+          setPosition: UU => {
+            var eU;
+            return null === (eU = this.liveHowl()) || void 0 === eU || eU.pos(UU[2], UU[1], UU[0], jU), nU
           },
-          setMuffle: OO => {
-            const MO = this.liveHowl();
-            return MO && (0, KO.e)(MO, DO, OO), TO
+          setMuffle: UU => {
+            const eU = this.liveHowl();
+            return eU && (0, RU.c)(eU, jU, UU), nU
           }
         };
-        return TO
+        return nU
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -141,143 +141,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, IO.k)(this._howl, (() => {
+        (0, pU.f)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(OO) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
+      setGlobalVolume(UU) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
       }
-      _setPannerAttr(OO) {
+      _setPannerAttr(UU) {
         let {
-          id: DO,
-          coneInnerAngle: MO = 360,
-          coneOuterAngle: TO = 360,
-          coneOuterGain: SO = 0,
-          distanceModel: HO = "inverse",
-          maxDistance: IO = 1e3,
-          panningModel: uO = "HRTF",
-          refDistance: kO = zO.h,
-          rolloffFactor: aO = 1
-        } = OO;
-        const QO = this.liveHowl();
-        if (null === QO) return;
-        QO.pannerAttr({
-          coneOuterAngle: TO
-        }, DO);
-        const LO = {
-          coneInnerAngle: MO,
-          coneOuterAngle: TO,
-          coneOuterGain: SO,
-          distanceModel: HO,
-          maxDistance: IO,
-          panningModel: uO,
-          refDistance: kO,
-          rolloffFactor: aO
+          id: jU,
+          coneInnerAngle: eU = 360,
+          coneOuterAngle: nU = 360,
+          coneOuterGain: FU = 0,
+          distanceModel: OU = "inverse",
+          maxDistance: pU = 1e3,
+          panningModel: KU = "HRTF",
+          refDistance: TU = lU.e,
+          rolloffFactor: wU = 1
+        } = UU;
+        const qU = this.liveHowl();
+        if (null === qU) return;
+        qU.pannerAttr({
+          coneOuterAngle: nU
+        }, jU);
+        const uU = {
+          coneInnerAngle: eU,
+          coneOuterAngle: nU,
+          coneOuterGain: FU,
+          distanceModel: OU,
+          maxDistance: pU,
+          panningModel: KU,
+          refDistance: TU,
+          rolloffFactor: wU
         };
-        QO.pannerAttr(LO, DO)
+        qU.pannerAttr(uU, jU)
       }
     }
-    const jO = new class {
+    const XU = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xO.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, EO.k.subscribe("appManagerUpdated|soundVolume", (OO => {
-          const DO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const MO of DO) MO.setGlobalVolume(OO)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new aU.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, JU.m.subscribe("appManagerUpdated|soundVolume", (UU => {
+          const jU = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const eU of jU) eU.setGlobalVolume(UU)
         }))
       }
-      play(OO, DO) {
-        var MO;
-        let HO, IO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (MO = (0, gO.f)()) || void 0 === MO ? void 0 : MO.wW,
-          uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zO.e,
-          kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zO.h,
-          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var EO;
-        (0, gO.f)() ? HO = !!Array.isArray(IO) || (0, aO.e)(IO) !== (null === (EO = (0, gO.f)()) || void 0 === EO ? void 0 : EO.wW): HO = !1;
-        const PO = (0, TO.o)(OO),
-          XO = this.loadSound(HO ? this.spatialSounds : this.stereoSounds, OO);
-        if (!HO) {
-          const OO = XO.play(QO);
-          return OO.setRelativeVolume(DO), OO
+      play(UU, jU) {
+        var eU;
+        let OU, pU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (eU = (0, AU.h)()) || void 0 === eU ? void 0 : eU.rG,
+          KU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lU.d,
+          TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lU.e,
+          qU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var JU;
+        (0, AU.h)() ? OU = !!Array.isArray(pU) || (0, wU.b)(pU) !== (null === (JU = (0, AU.h)()) || void 0 === JU ? void 0 : JU.rG): OU = !1;
+        const WU = (0, nU.j)(UU),
+          zU = this.loadSound(OU ? this.spatialSounds : this.stereoSounds, UU);
+        if (!OU) {
+          const UU = zU.play(qU);
+          return UU.setRelativeVolume(jU), UU
         }
-        const pO = (0, gO.f)(),
-          wO = Array.isArray(IO) ? IO : pO.pU.gC(IO),
-          CO = pO.pU.gC(pO.wW);
-        if (!wO || LO().sqrDist(wO, CO) > uO * uO) return AO;
-        let KO;
-        if (!QO) {
+        const fU = (0, AU.h)(),
+          tU = Array.isArray(pU) ? pU : fU.OE.jR(pU),
+          HU = fU.OE.jR(fU.rG);
+        if (!tU || uU().sqrDist(tU, HU) > KU * KU) return cU;
+        let RU;
+        if (!qU) {
           if (!this.spatialVoices.admit({
-              group: UO.has(PO) ? null : (0, xO.j)(OO),
-              loudness: (0, xO.g)(DO, LO().KQ(wO, CO), kO),
+              group: LU.has(WU) ? null : (0, aU.h)(UU),
+              loudness: (0, aU.f)(jU, uU().Xq(tU, HU), TU),
               startMs: performance.now(),
               getDurationMs: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.getDurationMs()) && void 0 !== OO ? OO : 0
+                var UU, jU;
+                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.getDurationMs()) && void 0 !== UU ? UU : 0
               },
               isAlive: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.isAlive()) && void 0 !== OO && OO
+                var UU, jU;
+                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.isAlive()) && void 0 !== UU && UU
               },
               canStop: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.stopsAtOnce()) && void 0 !== OO && OO
+                var UU, jU;
+                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.stopsAtOnce()) && void 0 !== UU && UU
               },
               stop: () => {
-                var OO;
-                null === (OO = KO) || void 0 === OO || OO.stop()
+                var UU;
+                null === (UU = RU) || void 0 === UU || UU.stop()
               }
-            })) return AO
+            })) return cU
         }
-        return KO = XO.play(QO), KO.setRelativeVolume(DO), KO.setPannerAttr({
-          refDistance: kO
-        }), KO.setPosition([wO[0], wO[1] + SO.g.mg * SO.g.playerEyeToHeightRatio, wO[2]]), !QO && (0, ZO.j)() && (0, ZO.f)(PO, OO, wO[0] - CO[0], wO[2] - CO[2]), KO
+        return RU = zU.play(qU), RU.setRelativeVolume(jU), RU.setPannerAttr({
+          refDistance: TU
+        }), RU.setPosition([tU[0], tU[1] + FU.g.Tl * FU.g.playerEyeToHeightRatio, tU[2]]), !qU && (0, DU.m)() && (0, DU.i)(WU, UU, tU[0] - HU[0], tU[2] - HU[2]), RU
       }
-      preload(OO) {
-        const DO = (0, TO.u)(OO) ? [OO] : (0, TO.B)(OO);
-        if (0 === DO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
-        for (const MO of DO) this.loadSound(this.stereoSounds, MO)
+      preload(UU) {
+        const jU = (0, nU.m)(UU) ? [UU] : (0, nU.t)(UU);
+        if (0 === jU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
+        for (const eU of jU) this.loadSound(this.stereoSounds, eU)
       }
-      preloadAtIdle(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO.b;
-        const MO = OO.filter((OO => !this.idlePreloads.has(OO)));
-        for (const SO of MO) this.idlePreloads.add(SO);
-        const TO = this.idlePreloadGeneration;
-        (0, pO.e)(MO, {
-          ...DO,
-          WO: () => TO !== this.idlePreloadGeneration,
-          fetchFile: OO => {
-            this.idlePreloads.delete(OO);
+      preloadAtIdle(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.e;
+        const eU = UU.filter((UU => !this.idlePreloads.has(UU)));
+        for (const FU of eU) this.idlePreloads.add(FU);
+        const nU = this.idlePreloadGeneration;
+        (0, fU.b)(eU, {
+          ...jU,
+          ZU: () => nU !== this.idlePreloadGeneration,
+          fetchFile: UU => {
+            this.idlePreloads.delete(UU);
             try {
-              return this.preload(OO), Promise.resolve()
-            } catch (DO) {
-              return Promise.reject(DO)
+              return this.preload(UU), Promise.resolve()
+            } catch (jU) {
+              return Promise.reject(jU)
             }
           }
         })
       }
-      loadSound(OO, DO) {
-        const MO = OO[DO];
-        if (MO) return MO;
-        const SO = this.makeSound(OO, DO);
-        for (const IO of null !== (HO = (0, TO.v)(DO)) && void 0 !== HO ? HO : []) {
-          var HO;
-          OO[IO] || this.makeSound(OO, IO)
+      loadSound(UU, jU) {
+        const eU = UU[jU];
+        if (eU) return eU;
+        const FU = this.makeSound(UU, jU);
+        for (const pU of null !== (OU = (0, nU.q)(jU)) && void 0 !== OU ? OU : []) {
+          var OU;
+          UU[pU] || this.makeSound(UU, pU)
         }
-        return SO
+        return FU
       }
-      makeSound(OO, DO) {
-        (0, wO.e)(DO);
-        const MO = new RO(DO, PO.e.get("soundVolume"));
-        return OO[DO] = MO, MO
+      makeSound(UU, jU) {
+        (0, tU.i)(jU);
+        const eU = new NU(jU, WU.e.get("soundVolume"));
+        return UU[jU] = eU, eU
       }
       freeSoundsAfterGame() {
-        (0, CO.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, HU.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const OO of [this.stereoSounds, this.spatialSounds])
-          for (const [DO, MO] of Object.entries(OO)) !XO.c.has((0, TO.o)(DO)) && MO.loaded() && (MO.unloadOnceIdle(), delete OO[DO])
+        for (const UU of [this.stereoSounds, this.spatialSounds])
+          for (const [jU, eU] of Object.entries(UU)) !zU.d.has((0, nU.j)(jU)) && eU.loaded() && (eU.unloadOnceIdle(), delete UU[jU])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

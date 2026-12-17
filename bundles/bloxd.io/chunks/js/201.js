@@ -1,176 +1,176 @@
 export const id = 201;
 export const ids = [201];
 export const modules = {
-  10077: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => jO,
-      g: () => eO,
-      j: () => sO,
-      k: () => UO
+  10404: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => XU,
+      f: () => oU,
+      g: () => SU,
+      k: () => LU
     });
-    var TO = MO(5660);
-    const SO = 8,
-      HO = 3,
-      IO = 1,
-      uO = 2,
-      kO = 4,
-      aO = 8,
-      QO = 16,
-      LO = 32,
-      gO = 64,
-      zO = 128,
-      EO = 256,
-      PO = 512,
-      xO = 1024,
-      XO = 2048,
-      pO = 16384,
-      wO = 32768,
-      CO = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", TO.k, TO.h];
+    var nU = eU(5848);
+    const FU = 8,
+      OU = 3,
+      pU = 1,
+      KU = 2,
+      TU = 4,
+      wU = 8,
+      qU = 16,
+      uU = 32,
+      AU = 64,
+      lU = 128,
+      JU = 256,
+      WU = 512,
+      aU = 1024,
+      zU = 2048,
+      fU = 16384,
+      tU = 32768,
+      HU = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", nU.l, nU.i];
 
-    function ZO(OO) {
-      if (!OO) return 0;
-      const DO = CO.indexOf(OO);
-      if (DO <= 0) throw new Error(`"${OO}" is not a shader pack hook function`);
-      return DO
+    function DU(UU) {
+      if (!UU) return 0;
+      const jU = HU.indexOf(UU);
+      if (jU <= 0) throw new Error(`"${UU}" is not a shader pack hook function`);
+      return jU
     }
 
-    function KO(OO) {
-      if (0 === OO) return null;
-      const DO = CO[OO];
-      if (void 0 === DO) throw new Error(`${OO} is not a shader pack hook function id`);
-      return DO
+    function RU(UU) {
+      if (0 === UU) return null;
+      const jU = HU[UU];
+      if (void 0 === jU) throw new Error(`${UU} is not a shader pack hook function id`);
+      return jU
     }
 
-    function UO(OO) {
-      const DO = TO.c.length;
+    function LU(UU) {
+      const jU = nU.c.length;
       return {
-        strict: OO >= DO,
-        program: TO.c[OO % DO]
+        strict: UU >= jU,
+        program: nU.c[UU % jU]
       }
     }
 
-    function sO(OO) {
-      return Number(OO.strict) * TO.c.length + TO.c.indexOf(OO.program)
+    function SU(UU) {
+      return Number(UU.strict) * nU.c.length + nU.c.indexOf(UU.program)
     }
 
-    function AO(OO) {
-      return "" === OO ? [] : OO.split(" ")
+    function cU(UU) {
+      return "" === UU ? [] : UU.split(" ")
     }
 
-    function RO(OO) {
-      if (null === OO) return 0;
-      if (OO === TO.k) return EO;
-      if (OO === TO.h) return PO;
-      throw new Error(`"${OO}" is not what bloxdSky calls`)
+    function NU(UU) {
+      if (null === UU) return 0;
+      if (UU === nU.l) return JU;
+      if (UU === nU.i) return WU;
+      throw new Error(`"${UU}" is not what bloxdSky calls`)
     }
 
-    function jO(OO) {
-      const DO = {
-        variantFlags: new Uint16Array(SO),
-        hooks: new Uint8Array(SO * HO),
-        moduleCodes: Array(SO).fill(""),
-        reads: Array(2 * SO).fill("")
+    function XU(UU) {
+      const jU = {
+        variantFlags: new Uint16Array(FU),
+        hooks: new Uint8Array(FU * OU),
+        moduleCodes: Array(FU).fill(""),
+        reads: Array(2 * FU).fill("")
       };
-      for (const MO of OO) {
-        const OO = sO(MO.key),
-          TO = (OO, DO) => null === MO.hooks.surface || MO.reads.fragment.includes(OO) ? 0 : DO;
-        DO.variantFlags[OO] = (MO.sceneDepth ? IO : 0) | (MO.movesVertices ? uO : 0) | (MO.sunShadow ? kO : 0) | (MO.airShadow ? aO : 0) | (MO.discards ? QO : 0) | TO("localPosition", LO) | TO("enchantSpeed", gO) | TO("enchantTier", zO) | RO(MO.sky) | (MO.noise ? xO : 0) | (MO.stars ? XO : 0) | (MO.texel ? pO : 0) | (MO.skyCells ? wO : 0), DO.hooks[OO * HO] = ZO(MO.hooks.vertex), DO.hooks[OO * HO + 1] = ZO(MO.hooks.surface), DO.hooks[OO * HO + 2] = ZO(MO.hooks.light), DO.moduleCodes[OO] = MO.moduleCode, DO.reads[2 * OO] = MO.reads.vertex.join(" "), DO.reads[2 * OO + 1] = MO.reads.fragment.join(" ")
+      for (const eU of UU) {
+        const UU = SU(eU.key),
+          nU = (UU, jU) => null === eU.hooks.surface || eU.reads.fragment.includes(UU) ? 0 : jU;
+        jU.variantFlags[UU] = (eU.sceneDepth ? pU : 0) | (eU.movesVertices ? KU : 0) | (eU.sunShadow ? TU : 0) | (eU.airShadow ? wU : 0) | (eU.discards ? qU : 0) | nU("localPosition", uU) | nU("enchantSpeed", AU) | nU("enchantTier", lU) | NU(eU.sky) | (eU.noise ? aU : 0) | (eU.stars ? zU : 0) | (eU.texel ? fU : 0) | (eU.skyCells ? tU : 0), jU.hooks[UU * OU] = DU(eU.hooks.vertex), jU.hooks[UU * OU + 1] = DU(eU.hooks.surface), jU.hooks[UU * OU + 2] = DU(eU.hooks.light), jU.moduleCodes[UU] = eU.moduleCode, jU.reads[2 * UU] = eU.reads.vertex.join(" "), jU.reads[2 * UU + 1] = eU.reads.fragment.join(" ")
       }
-      if (OO.some((OO => void 0 !== OO.retryModuleCode))) {
-        const MO = Array(SO).fill("");
-        for (const DO of OO) MO[sO(DO.key)] = DO.retryModuleCode ?? "";
-        DO.moduleCodes.push(...MO)
+      if (UU.some((UU => void 0 !== UU.retryModuleCode))) {
+        const eU = Array(FU).fill("");
+        for (const jU of UU) eU[SU(jU.key)] = jU.retryModuleCode ?? "";
+        jU.moduleCodes.push(...eU)
       }
-      return DO
+      return jU
     }
 
-    function eO(OO) {
+    function oU(UU) {
       const {
-        hooks: DO,
-        moduleCodes: MO,
-        reads: LO
-      } = OO;
-      return Array.from(OO.variantFlags, ((OO, gO) => {
-        const zO = gO * HO,
-          CO = MO[SO + gO];
+        hooks: jU,
+        moduleCodes: eU,
+        reads: uU
+      } = UU;
+      return Array.from(UU.variantFlags, ((UU, AU) => {
+        const lU = AU * OU,
+          HU = eU[FU + AU];
         return {
-          key: UO(gO),
+          key: LU(AU),
           hooks: {
-            vertex: KO(DO[zO]),
-            surface: KO(DO[zO + 1]),
-            light: KO(DO[zO + 2])
+            vertex: RU(jU[lU]),
+            surface: RU(jU[lU + 1]),
+            light: RU(jU[lU + 2])
           },
-          moduleCode: MO[gO],
-          sceneDepth: 0 !== (OO & IO),
-          sunShadow: 0 !== (OO & kO),
-          airShadow: 0 !== (OO & aO),
-          movesVertices: 0 !== (OO & uO),
-          discards: 0 !== (OO & QO),
-          sky: 0 !== (OO & EO) ? TO.k : 0 !== (OO & PO) ? TO.h : null,
-          noise: 0 !== (OO & xO),
-          stars: 0 !== (OO & XO),
-          texel: 0 !== (OO & pO),
-          skyCells: 0 !== (OO & wO),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(MO[gO]),
+          moduleCode: eU[AU],
+          sceneDepth: 0 !== (UU & pU),
+          sunShadow: 0 !== (UU & TU),
+          airShadow: 0 !== (UU & wU),
+          movesVertices: 0 !== (UU & KU),
+          discards: 0 !== (UU & qU),
+          sky: 0 !== (UU & JU) ? nU.l : 0 !== (UU & WU) ? nU.i : null,
+          noise: 0 !== (UU & aU),
+          stars: 0 !== (UU & zU),
+          texel: 0 !== (UU & fU),
+          skyCells: 0 !== (UU & tU),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(eU[AU]),
           reads: {
-            vertex: AO(LO[2 * gO]),
-            fragment: AO(LO[2 * gO + 1])
+            vertex: cU(uU[2 * AU]),
+            fragment: cU(uU[2 * AU + 1])
           },
-          ...CO ? {
-            retryModuleCode: CO
+          ...HU ? {
+            retryModuleCode: HU
           } : {}
         }
       }))
     }
   },
-  41571: (OO, DO, MO) => {
-    MO.d(DO, {
-      D: () => kO,
-      E: () => IO,
-      G: () => wO,
-      H: () => xO,
-      K: () => XO,
-      O: () => pO,
-      d: () => SO,
-      e: () => TO,
-      h: () => PO,
-      j: () => zO,
-      m: () => CO,
-      o: () => QO,
-      r: () => LO,
-      t: () => HO,
-      x: () => aO,
-      z: () => uO
+  41978: (UU, jU, eU) => {
+    eU.d(jU, {
+      B: () => TU,
+      E: () => pU,
+      F: () => tU,
+      J: () => aU,
+      M: () => zU,
+      N: () => fU,
+      d: () => FU,
+      h: () => nU,
+      l: () => WU,
+      m: () => lU,
+      o: () => HU,
+      q: () => qU,
+      s: () => uU,
+      t: () => OU,
+      w: () => wU,
+      y: () => KU
     });
-    const TO = 3,
-      SO = 0,
-      HO = 1,
-      IO = 2,
-      uO = {
+    const nU = 3,
+      FU = 0,
+      OU = 1,
+      pU = 2,
+      KU = {
         uniform: 3,
-        wg: 4,
+        EA: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      kO = 10,
-      aO = {
+      TU = 10,
+      wU = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      QO = {
+      qU = {
         texture: 14,
         sampler: 15
       },
-      LO = 256,
-      gO = "BloxdPackInputs",
-      zO = "bloxdPackInputs",
-      EO = [{
+      uU = 256,
+      AU = "BloxdPackInputs",
+      lU = "bloxdPackInputs",
+      JU = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,93 +195,93 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      PO = 80;
+      WU = 80;
 
-    function xO() {
-      const OO = EO.map((OO => {
+    function aU() {
+      const UU = JU.map((UU => {
           let {
-            name: DO,
-            type: MO
-          } = OO;
-          return `    ${DO}: ${MO},\n`
+            name: jU,
+            type: eU
+          } = UU;
+          return `    ${jU}: ${eU},\n`
         })).join(""),
-        DO = `@group(${TO})`,
-        MO = QO;
-      return `struct ${gO} {\n${OO}}\n${DO} @binding(${SO}) var<uniform> ${zO}: ${gO};\n${DO} @binding(${MO.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${DO} @binding(${MO.sampler}) var bloxdNoiseSampler: sampler;\n`
+        jU = `@group(${nU})`,
+        eU = qU;
+      return `struct ${AU} {\n${UU}}\n${jU} @binding(${FU}) var<uniform> ${lU}: ${AU};\n${jU} @binding(${eU.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${jU} @binding(${eU.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function XO() {
-      const OO = new Uint8Array(LO * LO * 4);
-      for (let DO = 0; DO < OO.length; DO++) {
-        let MO = DO ^ DO >>> 16;
-        MO = Math.imul(MO, 2146121005), MO ^= MO >>> 15, MO = Math.imul(MO, 2221713035), OO[DO] = (MO ^ MO >>> 16) >>> 24
+    function zU() {
+      const UU = new Uint8Array(uU * uU * 4);
+      for (let jU = 0; jU < UU.length; jU++) {
+        let eU = jU ^ jU >>> 16;
+        eU = Math.imul(eU, 2146121005), eU ^= eU >>> 15, eU = Math.imul(eU, 2221713035), UU[jU] = (eU ^ eU >>> 16) >>> 24
       }
-      return OO
+      return UU
     }
 
-    function pO(OO, DO) {
-      const MO = new DataView(OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, PO),
-        [TO, SO, HO, IO, uO, kO] = EO;
-      MO.setFloat32(TO.offset, DO.seconds, !0), MO.setUint32(SO.offset, DO.lit ? 1 : 0, !0);
-      for (let aO = 0; aO < 3; aO++) MO.setInt32(HO.offset + 4 * aO, DO.renderOffset[aO], !0), MO.setFloat32(IO.offset + 4 * aO, DO.sunDirection[aO], !0), MO.setFloat32(uO.offset + 4 * aO, DO.eyePosition[aO], !0), MO.setFloat32(kO.offset + 4 * aO, DO.shadowDirection[aO], !0)
+    function fU(UU, jU) {
+      const eU = new DataView(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, WU),
+        [nU, FU, OU, pU, KU, TU] = JU;
+      eU.setFloat32(nU.offset, jU.seconds, !0), eU.setUint32(FU.offset, jU.lit ? 1 : 0, !0);
+      for (let wU = 0; wU < 3; wU++) eU.setInt32(OU.offset + 4 * wU, jU.renderOffset[wU], !0), eU.setFloat32(pU.offset + 4 * wU, jU.sunDirection[wU], !0), eU.setFloat32(KU.offset + 4 * wU, jU.eyePosition[wU], !0), eU.setFloat32(TU.offset + 4 * wU, jU.shadowDirection[wU], !0)
     }
 
-    function wO(OO) {
-      const DO = new Uint32Array(Math.max(1, OO.length));
-      return OO.forEach(((OO, MO) => {
+    function tU(UU) {
+      const jU = new Uint32Array(Math.max(1, UU.length));
+      return UU.forEach(((UU, eU) => {
         let {
-          id: TO,
-          rotation: SO
-        } = OO;
-        DO[MO] = 65535 & TO | (3 & SO) << 16
-      })), DO
+          id: nU,
+          rotation: FU
+        } = UU;
+        jU[eU] = 65535 & nU | (3 & FU) << 16
+      })), jU
     }
-    const CO = {
+    const HU = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  55426: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      SHADER_PACK_BUILT_IN_PRESETS: () => SO.c,
-      SHADER_PACK_INPUTS_BINDING: () => IO.d,
-      SHADER_PACK_INPUTS_GROUP: () => IO.e,
-      SHADER_PACK_INPUTS_SIZE: () => IO.h,
-      SHADER_PACK_INPUTS_VAR: () => IO.j,
-      SHADER_PACK_MODES: () => IO.m,
-      SHADER_PACK_NOISE_BINDINGS: () => IO.o,
-      SHADER_PACK_NOISE_SIZE: () => IO.r,
-      SHADER_PACK_PROGRAMS: () => TO.c,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => IO.t,
-      SHADER_PACK_SKY_BINDINGS: () => IO.x,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => IO.z,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => IO.D,
-      SHADER_PACK_TEXTURES_BINDING: () => IO.E,
-      SKY_ACCESSOR: () => TO.d,
-      SKY_DEFAULT_ACCESSOR: () => TO.h,
-      SKY_HOOK: () => TO.k,
-      builtInPresetId: () => SO.f,
-      builtInPresetLevers: () => SO.j,
-      builtInPresetRunsIn: () => SO.m,
-      encodeTextureLayers: () => IO.G,
-      flattenVariants: () => HO.d,
-      hasPlantlessTwin: () => SO.q,
-      isBuiltInPreset: () => SO.t,
-      isVariantOff: () => TO.m,
-      packRunsIn: () => TO.o,
-      pagePackRunsIn: () => SO.u,
-      shaderPackInputsWgsl: () => IO.H,
-      shaderPackNoiseTexels: () => IO.K,
-      shaderPackVariantKeys: () => TO.p,
-      variantKeyId: () => TO.r,
-      writeShaderPackInputs: () => IO.O
+  55686: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => FU.c,
+      SHADER_PACK_INPUTS_BINDING: () => pU.d,
+      SHADER_PACK_INPUTS_GROUP: () => pU.h,
+      SHADER_PACK_INPUTS_SIZE: () => pU.l,
+      SHADER_PACK_INPUTS_VAR: () => pU.m,
+      SHADER_PACK_MODES: () => pU.o,
+      SHADER_PACK_NOISE_BINDINGS: () => pU.q,
+      SHADER_PACK_NOISE_SIZE: () => pU.s,
+      SHADER_PACK_PROGRAMS: () => nU.c,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => pU.t,
+      SHADER_PACK_SKY_BINDINGS: () => pU.w,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => pU.y,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => pU.B,
+      SHADER_PACK_TEXTURES_BINDING: () => pU.E,
+      SKY_ACCESSOR: () => nU.g,
+      SKY_DEFAULT_ACCESSOR: () => nU.i,
+      SKY_HOOK: () => nU.l,
+      builtInPresetId: () => FU.d,
+      builtInPresetLevers: () => FU.g,
+      builtInPresetRunsIn: () => FU.k,
+      encodeTextureLayers: () => pU.F,
+      flattenVariants: () => OU.b,
+      hasPlantlessTwin: () => FU.l,
+      isBuiltInPreset: () => FU.p,
+      isVariantOff: () => nU.m,
+      packRunsIn: () => nU.n,
+      pagePackRunsIn: () => FU.t,
+      shaderPackInputsWgsl: () => pU.J,
+      shaderPackNoiseTexels: () => pU.M,
+      shaderPackVariantKeys: () => nU.q,
+      variantKeyId: () => nU.t,
+      writeShaderPackInputs: () => pU.N
     });
-    var TO = MO(5660),
-      SO = MO(5653),
-      HO = MO(10077),
-      IO = MO(41571)
+    var nU = eU(5848),
+      FU = eU(5841),
+      OU = eU(10404),
+      pU = eU(41978)
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

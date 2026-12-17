@@ -1,514 +1,514 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  9523: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO
+  9891: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => TU
     });
-    MO(9531);
-    var TO = MO(1489),
-      SO = MO(2248),
-      HO = MO(1386);
-    const IO = "help@bloxd.io";
+    eU(9894);
+    var nU = eU(1527),
+      FU = eU(2359),
+      OU = eU(1435);
+    const pU = "help@bloxd.io";
 
-    function uO(OO, DO, MO) {
-      return "deletionPending" === MO.reason ? OO("creatorMonetise:heldDeletionPending") : null === MO.until ? OO("creatorMonetise:heldBanned") : OO("creatorMonetise:heldBannedUntil", {
-        date: (0, TO.g)(DO, "creatorMonetise:heldBannedUntil", MO.until, {
+    function KU(UU, jU, eU) {
+      return "deletionPending" === eU.reason ? UU("creatorMonetise:heldDeletionPending") : null === eU.until ? UU("creatorMonetise:heldBanned") : UU("creatorMonetise:heldBannedUntil", {
+        date: (0, nU.h)(jU, "creatorMonetise:heldBannedUntil", eU.until, {
           dateStyle: "medium"
         })
       })
     }
 
-    function kO(OO) {
+    function TU(UU) {
       let {
-        status: DO
-      } = OO;
+        status: jU
+      } = UU;
       const {
-        t: MO,
-        selectedLanguage: kO
-      } = (0, TO.E)();
-      if (null === DO.revokedAt && null !== DO.hold) return (0, HO.jsx)("div", {
+        t: eU,
+        selectedLanguage: TU
+      } = (0, nU.P)();
+      if (null === jU.revokedAt && null !== jU.hold) return (0, OU.jsx)("div", {
         className: "StudioPageMessage",
-        children: uO(MO, kO.code, DO.hold)
+        children: KU(eU, TU.code, jU.hold)
       });
-      null === DO.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", DO.dbId);
-      const [aO, QO] = (0, SO.e)(MO, "creatorMonetise:revokedLine", "email");
-      return (0, HO.jsxs)("div", {
+      null === jU.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", jU.dbId);
+      const [wU, qU] = (0, FU.e)(eU, "creatorMonetise:revokedLine", "email");
+      return (0, OU.jsxs)("div", {
         className: "StudioPageMessage",
-        children: [aO, (0, HO.jsx)("a", {
+        children: [wU, (0, OU.jsx)("a", {
           className: "StudioMonetiseLink",
-          href: `mailto:${IO}`,
-          children: IO
-        }), QO]
+          href: `mailto:${pU}`,
+          children: pU
+        }), qU]
       })
     }
   },
-  9790: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO
+  10164: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => TU
     });
-    var TO = MO(63),
-      SO = MO(9552),
-      HO = MO(1844),
-      IO = MO(2765),
-      uO = MO(1386);
-    const kO = (0, TO.memo)((function(OO) {
-      var DO;
+    var nU = eU(70),
+      FU = eU(9923),
+      OU = eU(1899),
+      pU = eU(2867),
+      KU = eU(1435);
+    const TU = (0, nU.memo)((function(UU) {
+      var jU;
       let {
-        name: MO,
-        assets: kO
-      } = OO;
-      const aO = (0, SO.h)(MO),
-        QO = aO ? null : null !== (DO = null === kO || void 0 === kO ? void 0 : kO.getItemIconUrl(MO)) && void 0 !== DO ? DO : null,
-        LO = (0, SO.g)(MO),
-        [gO, zO] = (0, TO.useState)(null),
-        EO = null !== QO && QO !== gO ? QO : null,
-        PO = () => {
-          console.warn(`Creator product icon: could not load ${MO}'s texture`), zO(EO)
+        name: eU,
+        assets: TU
+      } = UU;
+      const wU = (0, FU.j)(eU),
+        qU = wU ? null : null !== (jU = null === TU || void 0 === TU ? void 0 : TU.getItemIconUrl(eU)) && void 0 !== jU ? jU : null,
+        uU = (0, FU.h)(eU),
+        [AU, lU] = (0, nU.useState)(null),
+        JU = null !== qU && qU !== AU ? qU : null,
+        WU = () => {
+          console.warn(`Creator product icon: could not load ${eU}'s texture`), lU(JU)
         };
-      return (0, uO.jsxs)("span", {
+      return (0, KU.jsxs)("span", {
         className: "CreatorProductIcon",
-        children: [aO && (0, uO.jsx)(HO.b, {
-          name: MO
-        }), null !== EO && null !== LO && (0, uO.jsx)(IO.c, {
-          url: EO,
-          colour: `rgb(${LO.join(", ")})`,
+        children: [wU && (0, KU.jsx)(OU.c, {
+          name: eU
+        }), null !== JU && null !== uU && (0, KU.jsx)(pU.d, {
+          url: JU,
+          colour: `rgb(${uU.join(", ")})`,
           alt: "",
-          onError: PO
-        }), null !== EO && null === LO && (0, uO.jsx)("img", {
-          src: EO,
+          onError: WU
+        }), null !== JU && null === uU && (0, KU.jsx)("img", {
+          src: JU,
           alt: "",
           loading: "lazy",
-          onError: PO
+          onError: WU
         })]
       })
     }))
   },
-  9796: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      c: () => IO
+  10169: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      f: () => pU
     });
-    var TO = MO(4203),
-      SO = MO(1386);
+    var nU = eU(4297),
+      FU = eU(1435);
 
-    function HO(OO) {
+    function OU(UU) {
       let {
-        kind: DO
-      } = OO;
-      return "product" === DO ? (0, SO.jsx)(TO.k, {}) : (0, SO.jsx)(TO.f, {})
+        kind: jU
+      } = UU;
+      return "product" === jU ? (0, FU.jsx)(nU.h, {}) : (0, FU.jsx)(nU.d, {})
     }
 
-    function IO(OO) {
+    function pU(UU) {
       let {
-        kind: DO,
-        price: MO
-      } = OO;
-      return (0, SO.jsxs)("span", {
+        kind: jU,
+        price: eU
+      } = UU;
+      return (0, FU.jsxs)("span", {
         className: "CreatorProductPrice",
-        children: [(0, SO.jsx)(HO, {
-          kind: DO
-        }), MO.toLocaleString()]
+        children: [(0, FU.jsx)(OU, {
+          kind: jU
+        }), eU.toLocaleString()]
       })
     }
   },
-  9777: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => ZO
+  10149: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => DU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(9543),
-      uO = MO(1489),
-      kO = MO(1844),
-      aO = MO(1564),
-      QO = MO(1940),
-      LO = MO(1410),
-      gO = MO(9779),
-      zO = MO(9790),
-      EO = MO(9796),
-      PO = MO(9802),
-      xO = MO(9782),
-      XO = MO(9810),
-      pO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(70),
+      pU = eU(9913),
+      KU = eU(1527),
+      TU = eU(1899),
+      wU = eU(1621),
+      qU = eU(1979),
+      uU = eU(1468),
+      AU = eU(10151),
+      lU = eU(10164),
+      JU = eU(10169),
+      WU = eU(10175),
+      aU = eU(10159),
+      zU = eU(10177),
+      fU = eU(1435);
 
-    function wO(OO) {
-      var DO;
+    function tU(UU) {
+      var jU;
       let {
-        listing: MO,
-        sku: TO
-      } = OO;
+        listing: eU,
+        sku: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, uO.E)();
-      return (0, pO.jsxs)("div", {
+        t: FU
+      } = (0, KU.P)();
+      return (0, fU.jsxs)("div", {
         className: "CreatorProductRowText",
-        children: [(0, pO.jsx)("div", {
+        children: [(0, fU.jsx)("div", {
           className: "CreatorProductRowName",
-          children: null !== (DO = null === MO || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : TO
-        }), null !== MO && "" !== MO.description && (0, pO.jsx)("div", {
+          children: null !== (jU = null === eU || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : nU
+        }), null !== eU && "" !== eU.description && (0, fU.jsx)("div", {
           className: "CreatorProductRowDescription",
-          children: MO.description
-        }), (0, pO.jsx)("div", {
+          children: eU.description
+        }), (0, fU.jsx)("div", {
           className: "CreatorProductRowSku",
-          children: SO("creatorMonetise:skuShort", {
-            sku: TO
+          children: FU("creatorMonetise:skuShort", {
+            sku: nU
           })
         })]
       })
     }
 
-    function CO(OO) {
+    function HU(UU) {
       let {
-        product: DO,
-        assets: MO,
-        withSaleActions: TO,
-        onProduct: SO
-      } = OO;
+        product: jU,
+        assets: eU,
+        withSaleActions: nU,
+        onProduct: FU
+      } = UU;
       const {
-        t: aO
-      } = (0, uO.E)(), {
-        userContext: PO
-      } = (0, LO.d)(), [CO, ZO] = (0, HO.useState)(!1), [KO, UO] = (0, HO.useState)(!1);
-      if (!(0, XO.i)(DO, TO)) return null;
-      const sO = TO && (0, XO.d)(DO),
-        AO = (0, IO.c)(DO),
-        RO = OO => {
-          ZO(!0), OO.then((OO => {
+        t: wU
+      } = (0, KU.P)(), {
+        userContext: WU
+      } = (0, uU.b)(), [HU, DU] = (0, OU.useState)(!1), [RU, LU] = (0, OU.useState)(!1);
+      if (!(0, zU.h)(jU, nU)) return null;
+      const SU = nU && (0, zU.c)(jU),
+        cU = (0, pU.d)(jU),
+        NU = UU => {
+          DU(!0), UU.then((UU => {
             let {
-              product: DO,
-              problemKey: MO
-            } = OO;
-            ZO(!1), null !== DO && SO(DO), null !== MO && (0, xO.e)(MO)
+              product: jU,
+              problemKey: eU
+            } = UU;
+            DU(!1), null !== jU && FU(jU), null !== eU && (0, aU.d)(eU)
           }))
         };
-      return (0, pO.jsxs)("div", {
+      return (0, fU.jsxs)("div", {
         className: "CreatorProductDev",
-        children: [null !== DO.draft && null !== DO.live && (0, pO.jsxs)("div", {
+        children: [null !== jU.draft && null !== jU.live && (0, fU.jsxs)("div", {
           className: "CreatorProductDevChange",
-          children: [(0, pO.jsx)("span", {
+          children: [(0, fU.jsx)("span", {
             className: "CreatorProductDevChangeLabel",
-            children: aO("creatorMonetise:devChange")
-          }), (0, pO.jsx)(zO.b, {
-            name: DO.draft.icon,
-            assets: MO
-          }), (0, pO.jsx)(wO, {
-            listing: DO.draft,
-            sku: DO.sku
-          }), (0, pO.jsx)(EO.c, {
-            kind: DO.kind,
-            price: DO.draft.price
+            children: wU("creatorMonetise:devChange")
+          }), (0, fU.jsx)(lU.b, {
+            name: jU.draft.icon,
+            assets: eU
+          }), (0, fU.jsx)(tU, {
+            listing: jU.draft,
+            sku: jU.sku
+          }), (0, fU.jsx)(JU.f, {
+            kind: jU.kind,
+            price: jU.draft.price
           })]
-        }), AO && (0, pO.jsxs)("div", {
+        }), cU && (0, fU.jsxs)("div", {
           className: "CreatorProductDevButtons",
-          children: [(0, pO.jsxs)(QO.m, {
-            loading: CO,
-            disabled: KO,
+          children: [(0, fU.jsxs)(qU.o, {
+            loading: HU,
+            disabled: RU,
             onClick: () => {
-              RO((0, xO.r)(PO, DO, "approve"))
+              NU((0, aU.l)(WU, jU, "approve"))
             },
-            children: [(0, pO.jsx)(kO.b, {
+            children: [(0, fU.jsx)(TU.c, {
               name: "check"
-            }), aO("creatorMonetise:approve")]
-          }), (0, pO.jsxs)(QO.R, {
-            disabled: CO || KO,
+            }), wU("creatorMonetise:approve")]
+          }), (0, fU.jsxs)(qU.T, {
+            disabled: HU || RU,
             onClick: () => {
-              UO(!0), (0, xO.g)(DO).then((OO => {
-                UO(!1), null !== OO && RO((0, xO.r)(PO, DO, "reject", OO))
+              LU(!0), (0, aU.f)(jU).then((UU => {
+                LU(!1), null !== UU && NU((0, aU.l)(WU, jU, "reject", UU))
               }))
             },
-            children: [(0, pO.jsx)(kO.b, {
+            children: [(0, fU.jsx)(TU.c, {
               name: "xmark"
-            }), aO("creatorMonetise:reject")]
+            }), wU("creatorMonetise:reject")]
           })]
-        }), sO && (0, pO.jsx)(gO.d, {
-          product: DO,
-          disabled: CO || KO,
+        }), SU && (0, fU.jsx)(AU.d, {
+          product: jU,
+          disabled: HU || RU,
           asDeveloper: !0,
           askStop: () => {
-            UO(!0), (0, xO.k)(DO).then((OO => {
-              UO(!1), OO && RO((0, xO.u)(PO, DO, !1))
+            LU(!0), (0, aU.g)(jU).then((UU => {
+              LU(!1), UU && NU((0, aU.o)(WU, jU, !1))
             }))
           },
-          act: RO
+          act: NU
         })]
       })
     }
-    const ZO = (0, HO.memo)((function(OO) {
-      var DO;
+    const DU = (0, OU.memo)((function(UU) {
+      var jU;
       let {
-        product: MO,
-        assets: TO,
-        isDeveloper: HO,
-        onEdit: LO,
-        onProduct: gO,
-        inReviewQueue: xO = !1
-      } = OO;
+        product: eU,
+        assets: nU,
+        isDeveloper: OU,
+        onEdit: uU,
+        onProduct: AU,
+        inReviewQueue: aU = !1
+      } = UU;
       const {
-        t: XO
-      } = (0, uO.E)(), ZO = null !== (DO = MO.live) && void 0 !== DO ? DO : MO.draft;
-      return (0, pO.jsxs)(aO.b, {
+        t: zU
+      } = (0, KU.P)(), DU = null !== (jU = eU.live) && void 0 !== jU ? jU : eU.draft;
+      return (0, fU.jsxs)(wU.c, {
         level: 2,
         surface: "card",
         as: "li",
-        className: SO()("CreatorProductRow", {
-          CreatorProductRowReviewing: HO && (0, IO.c)(MO)
+        className: FU()("CreatorProductRow", {
+          CreatorProductRowReviewing: OU && (0, pU.d)(eU)
         }),
-        children: [(0, pO.jsxs)("div", {
+        children: [(0, fU.jsxs)("div", {
           className: "CreatorProductRowMain",
-          children: [null !== ZO && (0, pO.jsx)(zO.b, {
-            name: ZO.icon,
-            assets: TO
-          }), (0, pO.jsx)(wO, {
-            listing: ZO,
-            sku: MO.sku
-          }), (0, pO.jsxs)("div", {
+          children: [null !== DU && (0, fU.jsx)(lU.b, {
+            name: DU.icon,
+            assets: nU
+          }), (0, fU.jsx)(tU, {
+            listing: DU,
+            sku: eU.sku
+          }), (0, fU.jsxs)("div", {
             className: "CreatorProductRowSide",
-            children: [null !== ZO && (0, pO.jsx)(EO.c, {
-              kind: MO.kind,
-              price: ZO.price
-            }), (0, pO.jsx)(PO.d, {
-              product: MO,
-              inReviewQueue: xO
+            children: [null !== DU && (0, fU.jsx)(JU.f, {
+              kind: eU.kind,
+              price: DU.price
+            }), (0, fU.jsx)(WU.e, {
+              product: eU,
+              inReviewQueue: aU
             })]
-          }), void 0 !== LO && (0, pO.jsxs)(QO.X, {
+          }), void 0 !== uU && (0, fU.jsxs)(qU.Z, {
             className: "CreatorProductRowEdit",
             onClick: () => {
-              LO(MO.sku)
+              uU(eU.sku)
             },
-            children: [(0, pO.jsx)(kO.b, {
+            children: [(0, fU.jsx)(TU.c, {
               name: "pen"
-            }), XO("general:edit")]
+            }), zU("general:edit")]
           })]
-        }), (0, pO.jsx)(PO.h, {
-          product: MO
-        }), HO && (0, pO.jsx)(CO, {
-          product: MO,
-          assets: TO,
-          withSaleActions: !xO && (void 0 === LO || MO.disabledByDeveloper),
-          onProduct: gO
+        }), (0, fU.jsx)(WU.i, {
+          product: eU
+        }), OU && (0, fU.jsx)(HU, {
+          product: eU,
+          assets: nU,
+          withSaleActions: !aU && (void 0 === uU || eU.disabledByDeveloper),
+          onProduct: AU
         })]
       })
     }))
   },
-  9779: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => aO,
-      h: () => QO
+  10151: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => wU,
+      h: () => qU
     });
-    var TO = MO(1489),
-      SO = MO(1809),
-      HO = MO(1940),
-      IO = MO(1410),
-      uO = MO(9782),
-      kO = MO(1386);
+    var nU = eU(1527),
+      FU = eU(1858),
+      OU = eU(1979),
+      pU = eU(1468),
+      KU = eU(10159),
+      TU = eU(1435);
 
-    function aO(OO) {
+    function wU(UU) {
       let {
-        product: DO,
-        disabled: MO,
-        asDeveloper: SO,
-        askStop: aO,
-        act: QO
-      } = OO;
+        product: jU,
+        disabled: eU,
+        asDeveloper: FU,
+        askStop: wU,
+        act: qU
+      } = UU;
       const {
-        t: LO
-      } = (0, TO.E)(), {
-        userContext: gO
-      } = (0, IO.d)(), zO = "disabled" === DO.status && !DO.disabledByDeveloper;
-      return (0, kO.jsxs)("div", {
+        t: uU
+      } = (0, nU.P)(), {
+        userContext: AU
+      } = (0, pU.b)(), lU = "disabled" === jU.status && !jU.disabledByDeveloper;
+      return (0, TU.jsxs)("div", {
         className: "CreatorProductSaleActions",
-        children: ["approved" === DO.status && (0, kO.jsx)(HO.U, {
-          disabled: MO,
+        children: ["approved" === jU.status && (0, TU.jsx)(OU.V, {
+          disabled: eU,
           padDestructive: !0,
-          onClick: aO,
-          children: LO("creatorMonetise:stop")
-        }), "disabled" === DO.status && (SO || zO) && (0, kO.jsx)(HO.f, {
-          disabled: MO,
+          onClick: wU,
+          children: uU("creatorMonetise:stop")
+        }), "disabled" === jU.status && (FU || lU) && (0, TU.jsx)(OU.f, {
+          disabled: eU,
           onClick: () => {
-            QO((0, uO.u)(gO, DO, !0))
+            qU((0, KU.o)(AU, jU, !0))
           },
-          children: LO("creatorMonetise:sellAgain")
-        }), SO && zO && (0, kO.jsx)(HO.U, {
-          disabled: MO,
+          children: uU("creatorMonetise:sellAgain")
+        }), FU && lU && (0, TU.jsx)(OU.V, {
+          disabled: eU,
           padDestructive: !0,
           onClick: () => {
-            QO((0, uO.u)(gO, DO, !1))
+            qU((0, KU.o)(AU, jU, !1))
           },
-          children: LO("creatorMonetise:lockOffSale")
+          children: uU("creatorMonetise:lockOffSale")
         })]
       })
     }
 
-    function QO(OO) {
+    function qU(UU) {
       let {
-        product: DO,
-        saving: MO,
-        answer: TO,
-        act: HO,
-        onKeep: aO
-      } = OO;
+        product: jU,
+        saving: eU,
+        answer: nU,
+        act: OU,
+        onKeep: wU
+      } = UU;
       const {
-        userContext: QO
-      } = (0, IO.d)(), {
-        confirmText: LO,
-        cancelText: gO,
-        ...zO
-      } = (0, uO.n)(DO);
-      return (0, kO.jsx)(SO.g, {
-        close: aO,
-        disablePressBackgroundToClose: MO,
+        userContext: qU
+      } = (0, pU.b)(), {
+        confirmText: uU,
+        cancelText: AU,
+        ...lU
+      } = (0, KU.j)(jU);
+      return (0, TU.jsx)(FU.j, {
+        close: wU,
+        disablePressBackgroundToClose: eU,
         className: "CreatorProductEditorStop",
-        ...zO,
+        ...lU,
         confirm: {
-          text: LO,
-          loading: MO,
+          text: uU,
+          loading: eU,
           onClick: () => {
-            HO((0, uO.u)(QO, DO, !1))
+            OU((0, KU.o)(qU, jU, !1))
           }
         },
         cancel: {
-          text: gO,
-          disabled: MO,
-          onClick: aO
+          text: AU,
+          disabled: eU,
+          onClick: wU
         },
-        footer: TO
+        footer: nU
       })
     }
   },
-  9802: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => aO,
-      h: () => LO,
-      j: () => gO
+  10175: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => wU,
+      i: () => uU,
+      j: () => AU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1489),
-      IO = MO(9810),
-      uO = MO(9796),
-      kO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1527),
+      pU = eU(10177),
+      KU = eU(10169),
+      TU = eU(1435);
 
-    function aO(OO) {
+    function wU(UU) {
       let {
-        product: DO,
-        inReviewQueue: MO
-      } = OO;
+        product: jU,
+        inReviewQueue: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, HO.E)();
-      return (0, kO.jsx)("span", {
+        t: nU
+      } = (0, OU.P)();
+      return (0, TU.jsx)("span", {
         className: "CreatorProductBadges",
-        children: (0, IO.g)(DO, MO).map((OO => (0, kO.jsx)("span", {
-          className: SO()("CreatorProductBadge", `CreatorProductBadge_${OO}`),
-          children: TO(`creatorMonetise:badge_${OO}`)
-        }, OO)))
+        children: (0, pU.g)(jU, eU).map((UU => (0, TU.jsx)("span", {
+          className: FU()("CreatorProductBadge", `CreatorProductBadge_${UU}`),
+          children: nU(`creatorMonetise:badge_${UU}`)
+        }, UU)))
       })
     }
 
-    function QO(OO) {
-      return "approved" === OO.status ? null === OO.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === OO.status ? OO.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${OO.status}`
+    function qU(UU) {
+      return "approved" === UU.status ? null === UU.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === UU.status ? UU.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${UU.status}`
     }
 
-    function LO(OO) {
+    function uU(UU) {
       let {
-        product: DO
-      } = OO;
+        product: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, HO.E)();
-      return null === DO.rejectionReason ? null : (0, kO.jsx)("div", {
+        t: eU
+      } = (0, OU.P)();
+      return null === jU.rejectionReason ? null : (0, TU.jsx)("div", {
         className: "CreatorProductRejection",
-        children: "" === DO.rejectionReason ? MO("creatorMonetise:rejectedNoReason") : MO("creatorMonetise:rejectedBecause", {
-          reason: DO.rejectionReason
+        children: "" === jU.rejectionReason ? eU("creatorMonetise:rejectedNoReason") : eU("creatorMonetise:rejectedBecause", {
+          reason: jU.rejectionReason
         })
       })
     }
 
-    function gO(OO) {
+    function AU(UU) {
       let {
-        product: DO
-      } = OO;
+        product: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, HO.E)();
-      return (0, kO.jsxs)("div", {
+        t: eU
+      } = (0, OU.P)();
+      return (0, TU.jsxs)("div", {
         className: "CreatorProductStatusLine",
-        children: [(0, kO.jsx)(aO, {
-          product: DO,
+        children: [(0, TU.jsx)(wU, {
+          product: jU,
           inReviewQueue: !1
-        }), (0, kO.jsx)("span", {
+        }), (0, TU.jsx)("span", {
           className: "CreatorProductStatusLineText",
-          children: MO(QO(DO))
-        }), null !== DO.draft && null !== DO.live && (0, kO.jsxs)("span", {
+          children: eU(qU(jU))
+        }), null !== jU.draft && null !== jU.live && (0, TU.jsxs)("span", {
           className: "CreatorProductStatusLineLive",
-          children: [MO("creatorMonetise:sellingNow", {
-            name: DO.live.name
-          }), (0, kO.jsx)(uO.c, {
-            kind: DO.kind,
-            price: DO.live.price
+          children: [eU("creatorMonetise:sellingNow", {
+            name: jU.live.name
+          }), (0, TU.jsx)(KU.f, {
+            kind: jU.kind,
+            price: jU.live.price
           })]
-        }), (0, kO.jsx)(LO, {
-          product: DO
+        }), (0, TU.jsx)(uU, {
+          product: jU
         })]
       })
     }
   },
-  9782: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO,
-      g: () => aO,
-      k: () => LO,
-      n: () => QO,
-      r: () => kO,
-      u: () => uO
+  10159: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU,
+      f: () => wU,
+      g: () => uU,
+      j: () => qU,
+      l: () => TU,
+      o: () => KU
     });
-    var TO = MO(1804),
-      SO = MO(9545),
-      HO = MO(9533);
-    async function IO(OO, DO) {
+    var nU = eU(1853),
+      FU = eU(9919),
+      OU = eU(9899);
+    async function pU(UU, jU) {
       try {
-        const OO = await DO();
-        return "saved" === OO.outcome ? {
-          product: OO.product,
+        const UU = await jU();
+        return "saved" === UU.outcome ? {
+          product: UU.product,
           problemKey: null
         } : {
-          product: "conflict" === OO.outcome ? OO.product : null,
-          problemKey: (0, SO.k)(OO)
+          product: "conflict" === UU.outcome ? UU.product : null,
+          problemKey: (0, FU.p)(UU)
         }
-      } catch (MO) {
-        return console.error(`Failed to ${OO} a creator product`, MO), {
+      } catch (eU) {
+        return console.error(`Failed to ${UU} a creator product`, eU), {
           product: null,
           problemKey: "creatorMonetise:saveFailed"
         }
       }
     }
-    async function uO(OO, DO, MO) {
-      return await IO("turn on or off", (() => (0, HO.j)(OO, {
-        schematicId: DO.schematicId,
-        sku: DO.sku,
-        enabled: MO,
-        expectedVersion: DO.version
+    async function KU(UU, jU, eU) {
+      return await pU("turn on or off", (() => (0, OU.m)(UU, {
+        schematicId: jU.schematicId,
+        sku: jU.sku,
+        enabled: eU,
+        expectedVersion: jU.version
       })))
     }
-    async function kO(OO, DO, MO, TO) {
-      return await IO(MO, (() => (0, HO.g)(OO, {
-        schematicId: DO.schematicId,
-        sku: DO.sku,
-        decision: MO,
-        reason: TO,
-        expectedVersion: DO.version
+    async function TU(UU, jU, eU, nU) {
+      return await pU(eU, (() => (0, OU.i)(UU, {
+        schematicId: jU.schematicId,
+        sku: jU.sku,
+        decision: eU,
+        reason: nU,
+        expectedVersion: jU.version
       })))
     }
-    async function aO(OO) {
-      var DO, MO;
-      const SO = await TO.NotificationProvider.showInputPopup({
+    async function wU(UU) {
+      var jU, eU;
+      const FU = await nU.NotificationProvider.showInputPopup({
         title: "creatorMonetise:rejectTitle",
         subtitle: "creatorMonetise:rejectLine",
         textOpts: {
           title: {
-            name: null !== (DO = null === (MO = OO.draft) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+            name: null !== (jU = null === (eU = UU.draft) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : UU.sku
           }
         },
         maxLength: 500,
@@ -518,17 +518,17 @@ export const modules = {
         tone: "destructive",
         disableExitButton: !0
       }).getResult();
-      return "object" === typeof SO && "submit" === (null === SO || void 0 === SO ? void 0 : SO.type) ? SO.value.trim() : null
+      return "object" === typeof FU && "submit" === (null === FU || void 0 === FU ? void 0 : FU.type) ? FU.value.trim() : null
     }
 
-    function QO(OO) {
-      var DO, MO;
+    function qU(UU) {
+      var jU, eU;
       return {
         title: "creatorMonetise:stopTitle",
-        subtitle: `creatorMonetise:stopLine_${OO.kind}`,
+        subtitle: `creatorMonetise:stopLine_${UU.kind}`,
         textOpts: {
           title: {
-            name: null !== (DO = null === (MO = OO.live) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+            name: null !== (jU = null === (eU = UU.live) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : UU.sku
           }
         },
         confirmText: "creatorMonetise:stop",
@@ -536,134 +536,134 @@ export const modules = {
         tone: "destructive"
       }
     }
-    async function LO(OO) {
-      return !0 === await TO.NotificationProvider.showPromptPopup(QO(OO)).getResult()
+    async function uU(UU) {
+      return !0 === await nU.NotificationProvider.showPromptPopup(qU(UU)).getResult()
     }
 
-    function gO(OO) {
-      TO.NotificationProvider.showAlertPopup({
-        title: OO
+    function AU(UU) {
+      nU.NotificationProvider.showAlertPopup({
+        title: UU
       })
     }
   },
-  9545: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO,
-      e: () => HO,
-      g: () => zO,
-      h: () => gO,
-      k: () => PO,
-      o: () => QO,
-      s: () => xO,
-      w: () => EO,
-      z: () => uO
+  9919: (UU, jU, eU) => {
+    eU.d(jU, {
+      B: () => KU,
+      e: () => wU,
+      h: () => OU,
+      j: () => lU,
+      n: () => AU,
+      p: () => WU,
+      q: () => qU,
+      t: () => aU,
+      x: () => JU
     });
-    var TO = MO(9543),
-      SO = MO(9552);
-    const HO = {
-        nameMax: TO.k,
-        descriptionMax: TO.d,
-        productMin: TO.n.product.min.toLocaleString(),
-        productMax: TO.n.product.max.toLocaleString(),
-        membershipMin: TO.n.membership.min,
-        membershipMax: TO.n.membership.max,
-        skusMax: TO.j,
-        pendingMax: TO.g
+    var nU = eU(9913),
+      FU = eU(9923);
+    const OU = {
+        nameMax: nU.o,
+        descriptionMax: nU.e,
+        productMin: nU.p.product.min.toLocaleString(),
+        productMax: nU.p.product.max.toLocaleString(),
+        membershipMin: nU.p.membership.min,
+        membershipMax: nU.p.membership.max,
+        skusMax: nU.l,
+        pendingMax: nU.g
       },
-      IO = {
+      pU = {
         product: "Gold Coin",
         membership: "Gold Trophy"
       };
 
-    function uO(OO) {
+    function KU(UU) {
       return {
         sku: "",
         name: "",
         description: "",
-        icon: IO[OO],
-        price: String(TO.n[OO].min)
+        icon: pU[UU],
+        price: String(nU.p[UU].min)
       }
     }
 
-    function kO(OO) {
-      var DO;
-      return null !== (DO = OO.draft) && void 0 !== DO ? DO : OO.live
+    function TU(UU) {
+      var jU;
+      return null !== (jU = UU.draft) && void 0 !== jU ? jU : UU.live
     }
 
-    function aO(OO) {
-      const DO = kO(OO);
-      return null === DO ? {
-        ...uO(OO.kind),
-        sku: OO.sku
+    function wU(UU) {
+      const jU = TU(UU);
+      return null === jU ? {
+        ...KU(UU.kind),
+        sku: UU.sku
       } : {
-        sku: OO.sku,
-        name: DO.name,
-        description: DO.description,
-        icon: DO.icon,
-        price: String(DO.price)
+        sku: UU.sku,
+        name: jU.name,
+        description: jU.description,
+        icon: jU.icon,
+        price: String(jU.price)
       }
     }
 
-    function QO(OO) {
-      return OO.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, TO.o).replace(/_+$/, "")
+    function qU(UU) {
+      return UU.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, nU.q).replace(/_+$/, "")
     }
 
-    function LO(OO) {
-      const DO = OO.replace(/\s/g, "");
-      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(DO) ? Number(DO.replace(/[,.']/g, "")) : NaN
+    function uU(UU) {
+      const jU = UU.replace(/\s/g, "");
+      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(jU) ? Number(jU.replace(/[,.']/g, "")) : NaN
     }
 
-    function gO(OO) {
+    function AU(UU) {
       return {
-        name: OO.name.trim(),
-        description: OO.description.trim(),
-        icon: OO.icon,
-        price: LO(OO.price)
+        name: UU.name.trim(),
+        description: UU.description.trim(),
+        icon: UU.icon,
+        price: uU(UU.price)
       }
     }
 
-    function zO(OO, DO, MO) {
-      const HO = {};
-      null !== MO && ((0, TO.r)(DO.sku) ? MO.some((OO => OO.sku === DO.sku)) && (HO.sku = "creatorMonetise:skuTaken") : HO.sku = "" === DO.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
-      const IO = DO.name.trim();
-      "" === IO ? HO.name = "creatorMonetise:nameMissing" : IO.length > TO.k && (HO.name = "creatorMonetise:nameTooLong"), DO.description.trim().length > TO.d && (HO.description = "creatorMonetise:descriptionTooLong");
+    function lU(UU, jU, eU) {
+      const OU = {};
+      null !== eU && ((0, nU.u)(jU.sku) ? eU.some((UU => UU.sku === jU.sku)) && (OU.sku = "creatorMonetise:skuTaken") : OU.sku = "" === jU.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
+      const pU = jU.name.trim();
+      "" === pU ? OU.name = "creatorMonetise:nameMissing" : pU.length > nU.o && (OU.name = "creatorMonetise:nameTooLong"), jU.description.trim().length > nU.e && (OU.description = "creatorMonetise:descriptionTooLong");
       const {
-        min: uO,
-        max: kO
-      } = TO.n[OO], aO = LO(DO.price);
-      return aO >= uO && aO <= kO || (HO.price = `creatorMonetise:priceRange_${OO}`), (0, SO.j)(DO.icon) || (HO.icon = "creatorMonetise:iconMissing"), HO
+        min: KU,
+        max: TU
+      } = nU.p[UU], wU = uU(jU.price);
+      return wU >= KU && wU <= TU || (OU.price = `creatorMonetise:priceRange_${UU}`), (0, FU.k)(jU.icon) || (OU.icon = "creatorMonetise:iconMissing"), OU
     }
 
-    function EO(OO, DO) {
-      const MO = OO && kO(OO);
-      if (!MO) return !1;
-      const TO = gO(DO);
-      return TO.name === MO.name && TO.description === MO.description && TO.icon === MO.icon && TO.price === MO.price
+    function JU(UU, jU) {
+      const eU = UU && TU(UU);
+      if (!eU) return !1;
+      const nU = AU(jU);
+      return nU.name === eU.name && nU.description === eU.description && nU.icon === eU.icon && nU.price === eU.price
     }
 
-    function PO(OO) {
-      switch (OO.outcome) {
+    function WU(UU) {
+      switch (UU.outcome) {
         case "conflict":
           return "creatorMonetise:saveConflict";
         case "limit":
-          return `creatorMonetise:limit_${OO.limit}`;
+          return `creatorMonetise:limit_${UU.limit}`;
         case "notAllowed":
           return "creatorMonetise:saveNotAllowed";
         case "failed":
           return "creatorMonetise:saveFailed"
       }
-      return console.warn("Unknown creator product write outcome", OO), "creatorMonetise:saveFailed"
+      return console.warn("Unknown creator product write outcome", UU), "creatorMonetise:saveFailed"
     }
 
-    function xO(OO, DO) {
-      if ("invalid" === OO.outcome) switch (OO.problem) {
+    function aU(UU, jU) {
+      if ("invalid" === UU.outcome) switch (UU.problem) {
         case "name":
         case "description":
         case "price":
         case "icon":
         case "sku":
           return {
-            field: OO.problem, key: `creatorMonetise:invalid_${OO.problem}`
+            field: UU.problem, key: `creatorMonetise:invalid_${UU.problem}`
           };
         case "membershipPrice":
           return {
@@ -674,219 +674,219 @@ export const modules = {
             field: null, key: "creatorMonetise:saveConflict"
           }
       }
-      return "conflict" === OO.outcome && DO ? {
+      return "conflict" === UU.outcome && jU ? {
         field: "sku",
         key: "creatorMonetise:skuTaken"
       } : {
         field: null,
-        key: PO(OO)
+        key: WU(UU)
       }
     }
   },
-  9539: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      g: () => SO
+  9904: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => OU,
+      e: () => FU
     });
-    var TO = MO(9543);
+    var nU = eU(9913);
 
-    function SO(OO, DO) {
-      return OO.some((OO => OO.sku === DO.sku)) ? OO.map((OO => OO.sku === DO.sku ? DO : OO)) : [...OO, DO]
+    function FU(UU, jU) {
+      return UU.some((UU => UU.sku === jU.sku)) ? UU.map((UU => UU.sku === jU.sku ? jU : UU)) : [...UU, jU]
     }
 
-    function HO(OO) {
-      return OO.reduce(((OO, DO) => OO + DO.products.filter(TO.c).length), 0)
+    function OU(UU) {
+      return UU.reduce(((UU, jU) => UU + jU.products.filter(nU.d).length), 0)
     }
   },
-  9810: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      g: () => SO,
-      i: () => IO,
-      j: () => kO
+  10177: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU,
+      g: () => FU,
+      h: () => pU,
+      j: () => TU
     });
-    var TO = MO(9543);
+    var nU = eU(9913);
 
-    function SO(OO, DO) {
-      const MO = [];
-      return "disabled" === OO.status ? MO.push(OO.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === OO.status || "pendingReview" === OO.status && !DO) && MO.push(OO.status), null === OO.draft || null === OO.live || DO || MO.push("editPending"), MO
+    function FU(UU, jU) {
+      const eU = [];
+      return "disabled" === UU.status ? eU.push(UU.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === UU.status || "pendingReview" === UU.status && !jU) && eU.push(UU.status), null === UU.draft || null === UU.live || jU || eU.push("editPending"), eU
     }
 
-    function HO(OO) {
-      return "approved" === OO.status || "disabled" === OO.status
+    function OU(UU) {
+      return "approved" === UU.status || "disabled" === UU.status
     }
 
-    function IO(OO, DO) {
-      return (0, TO.c)(OO) || DO && HO(OO)
+    function pU(UU, jU) {
+      return (0, nU.d)(UU) || jU && OU(UU)
     }
-    const uO = {
+    const KU = {
       rejected: 0,
       pendingReview: 1,
       approved: 2,
       disabled: 3
     };
 
-    function kO(OO) {
-      return [...OO].sort(((OO, DO) => {
-        const MO = (0, TO.c)(OO) ? 0 : 1,
-          SO = (0, TO.c)(DO) ? 0 : 1;
-        return uO[OO.status] - uO[DO.status] || MO - SO
+    function TU(UU) {
+      return [...UU].sort(((UU, jU) => {
+        const eU = (0, nU.d)(UU) ? 0 : 1,
+          FU = (0, nU.d)(jU) ? 0 : 1;
+        return KU[UU.status] - KU[jU.status] || eU - FU
       }))
     }
   },
-  9533: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => LO,
-      d: () => gO,
-      g: () => QO,
-      j: () => aO,
-      k: () => kO,
-      n: () => zO,
-      q: () => EO
+  9899: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => uU,
+      f: () => AU,
+      i: () => qU,
+      m: () => wU,
+      n: () => TU,
+      o: () => lU,
+      p: () => JU
     });
-    var TO = MO(63),
-      SO = MO(1989),
-      HO = MO(1410),
-      IO = MO(9398),
-      uO = MO(9539);
-    async function kO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-products/upsert", OO, DO)
+    var nU = eU(70),
+      FU = eU(2020),
+      OU = eU(1468),
+      pU = eU(9728),
+      KU = eU(9904);
+    async function TU(UU, jU) {
+      return await FU.e.makeSocialApiRequest("/social/creator-products/upsert", UU, jU)
     }
-    async function aO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-products/set-enabled", OO, DO)
+    async function wU(UU, jU) {
+      return await FU.e.makeSocialApiRequest("/social/creator-products/set-enabled", UU, jU)
     }
-    async function QO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-products/review", OO, DO)
+    async function qU(UU, jU) {
+      return await FU.e.makeSocialApiRequest("/social/creator-products/review", UU, jU)
     }
-    async function LO(OO, DO) {
-      const MO = await SO.d.makeSocialApiRequest("/social/creator-products/review-queue", OO, {
-        cursor: DO
+    async function uU(UU, jU) {
+      const eU = await FU.e.makeSocialApiRequest("/social/creator-products/review-queue", UU, {
+        cursor: jU
       }, {
         retries: 2
       });
-      if ("ok" !== MO.outcome) throw new Error(`Creator product review queue answered ${MO.outcome}`);
+      if ("ok" !== eU.outcome) throw new Error(`Creator product review queue answered ${eU.outcome}`);
       return {
-        items: MO.items,
-        cursor: MO.cursor
+        items: eU.items,
+        cursor: eU.cursor
       }
     }
-    async function gO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-sales/summary", OO, {
-        schematicId: DO
+    async function AU(UU, jU) {
+      return await FU.e.makeSocialApiRequest("/social/creator-sales/summary", UU, {
+        schematicId: jU
       }, {
         retries: 2
       })
     }
 
-    function zO(OO) {
+    function lU(UU) {
       const {
-        userContext: DO,
-        isUserContextUpdating: MO
-      } = (0, HO.d)(), [kO, aO] = (0, IO.h)((async () => await async function(OO, DO) {
-        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/list", OO, {
-          schematicId: DO
+        userContext: jU,
+        isUserContextUpdating: eU
+      } = (0, OU.b)(), [TU, wU] = (0, pU.h)((async () => await async function(UU, jU) {
+        const eU = await FU.e.makeSocialApiRequest("/social/creator-products/list", UU, {
+          schematicId: jU
         }, {
           retries: 2
         });
-        if ("ok" !== MO.outcome) throw new Error(`Creator products answered ${MO.outcome}`);
+        if ("ok" !== eU.outcome) throw new Error(`Creator products answered ${eU.outcome}`);
         return {
-          schematicId: DO,
-          ownerDbId: MO.ownerDbId,
-          products: MO.products
+          schematicId: jU,
+          ownerDbId: eU.ownerDbId,
+          products: eU.products
         }
-      }(DO, OO)), [DO, OO], !MO, "Failed to load creator products", {
-        keepOnReload: DO => DO.schematicId === OO
+      }(jU, UU)), [jU, UU], !eU, "Failed to load creator products", {
+        keepOnReload: jU => jU.schematicId === UU
       });
       return {
-        state: kO,
-        onProduct: (0, TO.useCallback)((OO => {
-          aO((DO => ({
-            ...DO,
-            products: (0, uO.g)(DO.products, OO)
+        state: TU,
+        onProduct: (0, nU.useCallback)((UU => {
+          wU((jU => ({
+            ...jU,
+            products: (0, KU.e)(jU.products, UU)
           })))
-        }), [aO])
+        }), [wU])
       }
     }
 
-    function EO(OO, DO) {
+    function JU(UU, jU) {
       const {
-        userContext: MO,
-        isUserContextUpdating: kO
-      } = (0, HO.d)(), [aO, QO] = (0, IO.h)((async () => await async function(OO, DO) {
-        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/games", OO, void 0 === DO ? {} : {
-          ownerDbId: DO
+        userContext: eU,
+        isUserContextUpdating: TU
+      } = (0, OU.b)(), [wU, qU] = (0, pU.h)((async () => await async function(UU, jU) {
+        const eU = await FU.e.makeSocialApiRequest("/social/creator-products/games", UU, void 0 === jU ? {} : {
+          ownerDbId: jU
         }, {
           retries: 2
         });
-        if ("ok" !== MO.outcome) throw new Error(`Creator product games answered ${MO.outcome}`);
-        return MO.games
-      }(MO, OO)), [MO, OO], DO && !kO, "Failed to load creator products");
+        if ("ok" !== eU.outcome) throw new Error(`Creator product games answered ${eU.outcome}`);
+        return eU.games
+      }(eU, UU)), [eU, UU], jU && !TU, "Failed to load creator products");
       return {
-        state: aO,
-        onProduct: (0, TO.useCallback)((OO => {
-          QO((DO => DO.map((DO => DO.schematicId !== OO.schematicId ? DO : {
-            ...DO,
-            products: (0, uO.g)(DO.products, OO)
+        state: wU,
+        onProduct: (0, nU.useCallback)((UU => {
+          qU((jU => jU.map((jU => jU.schematicId !== UU.schematicId ? jU : {
+            ...jU,
+            products: (0, KU.e)(jU.products, UU)
           }))))
-        }), [QO])
+        }), [qU])
       }
     }
   },
-  9770: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      d: () => HO,
-      e: () => uO
+  10146: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => pU,
+      h: () => OU,
+      i: () => KU
     });
-    var TO = MO(1309),
-      SO = MO(2028);
+    var nU = eU(1383),
+      FU = eU(2069);
 
-    function HO(OO) {
-      return (0, SO.r)((0, TO.e)(OO), "monetise")
+    function OU(UU) {
+      return (0, FU.q)((0, nU.d)(UU), "monetise")
     }
 
-    function IO(OO) {
-      return `${SO.v.monetise}/${encodeURIComponent(OO)}`
+    function pU(UU) {
+      return `${FU.v.monetise}/${encodeURIComponent(UU)}`
     }
-    const uO = "/docs/how-to-monetise-your-game"
+    const KU = "/docs/how-to-monetise-your-game"
   },
-  7753: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  7990: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => OU
     });
-    var TO = MO(63);
-    let SO = null;
+    var nU = eU(70);
+    let FU = null;
 
-    function HO() {
-      const [OO, DO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        let OO = !1;
-        return SO ??= Promise.all([MO.e(104), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(178), MO.e(40), MO.e(181)]).then((() => MO(42724))), SO.then((MO => {
-          OO || DO(MO)
-        }), (OO => {
-          console.error("Could not load the default textures", OO), SO = null
+    function OU() {
+      const [UU, jU] = (0, nU.useState)(null);
+      return (0, nU.useEffect)((() => {
+        let UU = !1;
+        return FU ??= Promise.all([eU.e(104), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(178), eU.e(40), eU.e(181)]).then((() => eU(43080))), FU.then((eU => {
+          UU || jU(eU)
+        }), (UU => {
+          console.error("Could not load the default textures", UU), FU = null
         })), () => {
-          OO = !0
+          UU = !0
         }
-      }), []), OO
+      }), []), UU
     }
   },
-  9569: (OO, DO, MO) => {
-    function TO(OO) {
-      let DO = HO[OO];
-      const MO = OO.split(" ");
-      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
-        const OO = MO.join(" "),
-          TO = SO[OO];
-        TO && (DO = TO)
+  9933: (UU, jU, eU) => {
+    function nU(UU) {
+      let jU = OU[UU];
+      const eU = UU.split(" ");
+      if (eU.splice(eU.length - 2, 2), eU.length > 0) {
+        const UU = eU.join(" "),
+          nU = FU[UU];
+        nU && (jU = nU)
       }
-      return DO
+      return jU
     }
-    MO.d(DO, {
-      d: () => HO,
-      f: () => TO
+    eU.d(jU, {
+      d: () => OU,
+      e: () => nU
     });
-    const SO = {
+    const FU = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -904,7 +904,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      HO = {
+      OU = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -912,11 +912,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  9758: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  10123: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => nU
     });
-    const TO = {
+    const nU = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1076,65 +1076,65 @@ export const modules = {
       }
     }
   },
-  9552: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => EO,
-      g: () => PO,
-      h: () => LO,
-      j: () => gO
+  9923: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => JU,
+      h: () => WU,
+      j: () => uU,
+      k: () => AU
     });
-    var TO = MO(9561),
-      SO = MO(9572),
-      HO = MO(9569),
-      IO = MO(115);
-    const uO = new Set(["Air", "Unloaded", "temp"]),
-      kO = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      aO = new Set(TO.c);
+    var nU = eU(9931),
+      FU = eU(9937),
+      OU = eU(9933),
+      pU = eU(144);
+    const KU = new Set(["Air", "Unloaded", "temp"]),
+      TU = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      wU = new Set(nU.e);
 
-    function QO(OO) {
-      var DO;
-      return !uO.has(OO) && !kO.test(OO) && (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.name) === OO
+    function qU(UU) {
+      var jU;
+      return !KU.has(UU) && !TU.test(UU) && (null === (jU = (0, pU.c)(FU.q, UU)) || void 0 === jU ? void 0 : jU.name) === UU
     }
 
-    function LO(OO) {
-      return aO.has(OO)
+    function uU(UU) {
+      return wU.has(UU)
     }
 
-    function gO(OO) {
-      return QO(OO) || LO(OO)
+    function AU(UU) {
+      return qU(UU) || uU(UU)
     }
-    let zO = null;
+    let lU = null;
 
-    function EO() {
-      return zO ??= Object.keys(SO.l).filter(QO).sort(((OO, DO) => Number(void 0 === SO.l[OO].type) - Number(void 0 === SO.l[DO].type))), zO
+    function JU() {
+      return lU ??= Object.keys(FU.q).filter(qU).sort(((UU, jU) => Number(void 0 === FU.q[UU].type) - Number(void 0 === FU.q[jU].type))), lU
     }
 
-    function PO(OO) {
-      var DO, MO;
-      return ("GrayscaleArmour" === (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.type) || Object.hasOwn(HO.d, OO)) && null !== (MO = (0, HO.f)(OO)) && void 0 !== MO ? MO : null
+    function WU(UU) {
+      var jU, eU;
+      return ("GrayscaleArmour" === (null === (jU = (0, pU.c)(FU.q, UU)) || void 0 === jU ? void 0 : jU.type) || Object.hasOwn(OU.d, UU)) && null !== (eU = (0, OU.e)(UU)) && void 0 !== eU ? eU : null
     }
   },
-  9543: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      d: () => uO,
-      g: () => LO,
-      h: () => aO,
-      j: () => QO,
-      k: () => IO,
-      n: () => kO,
-      o: () => TO,
-      r: () => HO
+  9913: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => AU,
+      e: () => KU,
+      g: () => uU,
+      k: () => wU,
+      l: () => qU,
+      o: () => pU,
+      p: () => TU,
+      q: () => nU,
+      u: () => OU
     });
-    const TO = 32,
-      SO = new RegExp(`^[a-z0-9_]{1,${TO}}$`);
+    const nU = 32,
+      FU = new RegExp(`^[a-z0-9_]{1,${nU}}$`);
 
-    function HO(OO) {
-      return "string" === typeof OO && SO.test(OO)
+    function OU(UU) {
+      return "string" === typeof UU && FU.test(UU)
     }
-    const IO = 40,
-      uO = 200,
-      kO = {
+    const pU = 40,
+      KU = 200,
+      TU = {
         product: {
           min: 250,
           max: 1e4
@@ -1144,35 +1144,35 @@ export const modules = {
           max: 10
         }
       },
-      aO = {
+      wU = {
         product: 30,
         membership: 5
       },
-      QO = 100,
-      LO = 20;
+      qU = 100,
+      uU = 20;
 
-    function gO(OO) {
-      return void 0 !== OO.draft && null !== OO.draft && "rejected" !== OO.status
+    function AU(UU) {
+      return void 0 !== UU.draft && null !== UU.draft && "rejected" !== UU.status
     }
   },
-  9561: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => SO
+  9931: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU,
+      e: () => FU
     });
-    const TO = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      SO = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const nU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      FU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  9713: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => HO
+  10072: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU,
+      d: () => OU
     });
-    var TO = MO(9620);
-    const SO = "Air",
-      HO = Object.freeze(new TO.h(SO, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var nU = eU(9986);
+    const FU = "Air",
+      OU = Object.freeze(new nU.f(FU, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  9531: () => {}
+  9894: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

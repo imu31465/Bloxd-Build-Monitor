@@ -1,163 +1,163 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  56518: (OO, DO, MO) => {
-    MO.d(DO, {
-      startPlayerCountDebug: () => uO
+  56729: (UU, jU, eU) => {
+    eU.d(jU, {
+      startPlayerCountDebug: () => KU
     });
-    var TO = MO(44133),
-      SO = MO(1687);
-    let HO = 0,
-      IO = !1;
+    var nU = eU(44465),
+      FU = eU(1731);
+    let OU = 0,
+      pU = !1;
 
-    function uO() {
-      IO || (IO = !0, (0, TO.c)((OO => {
-        "reset" !== OO.kind || OO.resume || (HO = 0), kO()
-      })), kO())
+    function KU() {
+      pU || (pU = !0, (0, nU.e)((UU => {
+        "reset" !== UU.kind || UU.resume || (OU = 0), TU()
+      })), TU())
     }
 
-    function kO() {
-      const OO = TO.g.ids().length;
-      0 !== OO && OO !== HO && (HO = OO, (0, SO.f)("playercount", `players ${OO}`))
+    function TU() {
+      const UU = nU.f.ids().length;
+      0 !== UU && UU !== OU && (OU = UU, (0, FU.h)("playercount", `players ${UU}`))
     }
   },
-  44133: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      g: () => kO,
-      j: () => QO
+  44465: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => AU,
+      f: () => TU,
+      g: () => qU
     });
-    var TO = MO(2605),
-      SO = MO(1615),
-      HO = MO(43807),
-      IO = MO(43813),
-      uO = MO(43830);
-    const kO = new class {
+    var nU = eU(2698),
+      FU = eU(1670),
+      OU = eU(44153),
+      pU = eU(44155),
+      KU = eU(44174);
+    const TU = new class {
       constructor() {
         this.members = new Map
       }
-      apply(OO) {
-        const DO = {
+      apply(UU) {
+        const jU = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const TO of OO.FH) {
-          let OO = this.members.get(TO.tH);
-          if (OO || (OO = {
+        for (const nU of UU.bO) {
+          let UU = this.members.get(nU.MO);
+          if (UU || (UU = {
               name: null,
               settings: {}
-            }, this.members.set(TO.tH, OO), DO.added.push(TO.tH)), null !== TO.oH && (OO.name = TO.oH), null !== TO.vH || TO.VH.length > 0) {
-            const MO = null === TO.vH ? {} : JSON.parse(TO.vH);
-            Object.assign(OO.settings, MO);
-            for (const DO of TO.VH) delete OO.settings[DO], MO[DO] = void 0;
-            DO.settingChanges.push({
-              playerId: TO.tH,
-              settings: MO
+            }, this.members.set(nU.MO, UU), jU.added.push(nU.MO)), null !== nU.xO && (UU.name = nU.xO), null !== nU.vO || nU.PO.length > 0) {
+            const eU = null === nU.vO ? {} : JSON.parse(nU.vO);
+            Object.assign(UU.settings, eU);
+            for (const jU of nU.PO) delete UU.settings[jU], eU[jU] = void 0;
+            jU.settingChanges.push({
+              playerId: nU.MO,
+              settings: eU
             })
           }
         }
-        for (const TO of OO.bH) {
-          const OO = this.members.get(TO);
-          var MO;
-          if (OO) this.members.delete(TO), DO.removed.push({
-            playerId: TO,
-            name: null !== (MO = OO.name) && void 0 !== MO ? MO : void 0
+        for (const nU of UU.dO) {
+          const UU = this.members.get(nU);
+          var eU;
+          if (UU) this.members.delete(nU), jU.removed.push({
+            playerId: nU,
+            name: null !== (eU = UU.name) && void 0 !== eU ? eU : void 0
           })
         }
-        return DO
+        return jU
       }
-      has(OO) {
-        return this.members.has(OO)
+      has(UU) {
+        return this.members.has(UU)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(OO) {
-        var DO, MO;
-        return null !== (DO = null === (MO = this.members.get(OO)) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : void 0
+      getName(UU) {
+        var jU, eU;
+        return null !== (jU = null === (eU = this.members.get(UU)) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : void 0
       }
-      getSettings(OO) {
-        var DO;
-        return null === (DO = this.members.get(OO)) || void 0 === DO ? void 0 : DO.settings
+      getSettings(UU) {
+        var jU;
+        return null === (jU = this.members.get(UU)) || void 0 === jU ? void 0 : jU.settings
       }
-      getSetting(OO, DO) {
-        var MO;
-        return null === (MO = this.members.get(OO)) || void 0 === MO ? void 0 : MO.settings[DO]
+      getSetting(UU, jU) {
+        var eU;
+        return null === (eU = this.members.get(UU)) || void 0 === eU ? void 0 : eU.settings[jU]
       }
       clear() {
         this.members.clear()
       }
     };
-    let aO = {};
+    let wU = {};
 
-    function QO(OO) {
-      return aO[OO]
+    function qU(UU) {
+      return wU[UU]
     }
-    const LO = new SO.e;
+    const uU = new FU.e;
 
-    function gO(OO) {
-      return LO.add(OO)
+    function AU(UU) {
+      return uU.add(UU)
     }
 
-    function zO(OO) {
-      LO.callEach(OO, "a roster listener")
-    }(0, uO.n)(HO.T, (OO => {
-      const DO = (0, IO.d)(HO.T, OO);
-      if (void 0 === DO) return;
-      const MO = DO.FH.some((OO => {
+    function lU(UU) {
+      uU.callEach(UU, "a roster listener")
+    }(0, KU.k)(OU.V, (UU => {
+      const jU = (0, pU.f)(OU.V, UU);
+      if (void 0 === jU) return;
+      const eU = jU.bO.some((UU => {
           let {
-            tH: DO,
-            oH: MO
-          } = OO;
-          return null !== MO && kO.has(DO) && kO.getName(DO) !== MO
+            MO: jU,
+            xO: eU
+          } = UU;
+          return null !== eU && TU.has(jU) && TU.getName(jU) !== eU
         })),
         {
-          added: SO,
-          removed: uO,
-          settingChanges: aO
-        } = kO.apply(DO),
-        QO = new Set;
-      for (const TO of aO)
-        for (const OO in TO.settings) QO.add(OO);
-      const LO = MO || SO.length > 0 || uO.length > 0;
-      (LO || QO.has("hideNameSeed")) && function() {
-        const OO = new Map;
-        for (const DO of kO.ids()) {
-          const MO = kO.getName(DO),
-            TO = kO.getSetting(DO, "hideNameSeed");
-          void 0 !== MO && void 0 !== TO && null !== TO && OO.set(MO, TO)
+          added: FU,
+          removed: KU,
+          settingChanges: wU
+        } = TU.apply(jU),
+        qU = new Set;
+      for (const nU of wU)
+        for (const UU in nU.settings) qU.add(UU);
+      const uU = eU || FU.length > 0 || KU.length > 0;
+      (uU || qU.has("hideNameSeed")) && function() {
+        const UU = new Map;
+        for (const jU of TU.ids()) {
+          const eU = TU.getName(jU),
+            nU = TU.getSetting(jU, "hideNameSeed");
+          void 0 !== eU && void 0 !== nU && null !== nU && UU.set(eU, nU)
         }
-        TO.d.replaceAll(OO)
-      }(), zO({
+        nU.e.replaceAll(UU)
+      }(), lU({
         kind: "roster",
-        members: LO,
-        settings: QO
+        members: uU,
+        settings: qU
       })
-    })), (0, uO.n)(HO.I, (OO => {
-      const DO = (0, IO.d)(HO.I, OO);
-      if (void 0 !== DO) {
+    })), (0, KU.k)(OU.I, (UU => {
+      const jU = (0, pU.f)(OU.I, UU);
+      if (void 0 !== jU) {
         for (const {
-            ND: OO,
-            lD: MO,
-            dD: TO
+            Bj: UU,
+            Zj: eU,
+            rj: nU
           }
-          of DO) aO[OO] = {
-          ...aO[OO],
-          [MO]: TO
+          of jU) wU[UU] = {
+          ...wU[UU],
+          [eU]: nU
         };
-        zO({
+        lU({
           kind: "cosmetics",
-          updates: DO
+          updates: jU
         })
       }
-    })), (0, uO.i)((() => {
-      kO.clear(), aO = {}, TO.d.clear(), zO({
+    })), (0, KU.f)((() => {
+      TU.clear(), wU = {}, nU.e.clear(), lU({
         kind: "reset",
         resume: !1
       })
-    })), (0, uO.l)((() => {
-      kO.clear(), zO({
+    })), (0, KU.h)((() => {
+      TU.clear(), lU({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

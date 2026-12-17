@@ -1,259 +1,259 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  43009: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => aD
+  43363: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => wj
     });
-    MO(9414);
-    var TO = MO(63),
-      SO = MO(43017),
-      HO = MO(43310),
-      IO = MO(43449),
-      uO = MO(43497),
-      kO = MO(43514),
-      aO = MO(43621),
-      QO = MO(43627),
-      LO = MO(43183),
-      gO = MO(43256),
-      zO = MO(43635),
-      EO = MO(43647),
-      PO = MO(43667);
+    eU(9750);
+    var nU = eU(70),
+      FU = eU(43370),
+      OU = eU(43657),
+      pU = eU(43796),
+      KU = eU(43845),
+      TU = eU(43856),
+      wU = eU(43960),
+      qU = eU(43966),
+      uU = eU(43547),
+      AU = eU(43614),
+      lU = eU(43974),
+      JU = eU(43990),
+      WU = eU(44015);
 
-    function xO(OO) {
-      let DO = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const MO = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        TO = [],
-        SO = OO.width || OO.size || 1,
-        HO = OO.height || OO.size || 1,
-        IO = OO.depth || OO.size || 1,
-        uO = OO.wrap || !1;
-      let kO = void 0 === OO.topBaseAt ? 1 : OO.topBaseAt,
-        aO = void 0 === OO.bottomBaseAt ? 0 : OO.bottomBaseAt;
-      kO = (kO + 4) % 4, aO = (aO + 4) % 4;
-      let QO = [2, 0, 3, 1][kO],
-        zO = [2, 0, 1, 3][aO],
-        xO = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (uO) {
-        DO = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], xO = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let OO = [
+    function aU(UU) {
+      let jU = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const eU = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        nU = [],
+        FU = UU.width || UU.size || 1,
+        OU = UU.height || UU.size || 1,
+        pU = UU.depth || UU.size || 1,
+        KU = UU.wrap || !1;
+      let TU = void 0 === UU.topBaseAt ? 1 : UU.topBaseAt,
+        wU = void 0 === UU.bottomBaseAt ? 0 : UU.bottomBaseAt;
+      TU = (TU + 4) % 4, wU = (wU + 4) % 4;
+      let qU = [2, 0, 3, 1][TU],
+        lU = [2, 0, 1, 3][wU],
+        aU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (KU) {
+        jU = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], aU = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let UU = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          MO = [
+          eU = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const TO = [17, 18, 19, 16],
-          SO = [22, 23, 20, 21];
-        for (; QO > 0;) OO.unshift(OO.pop()), TO.unshift(TO.pop()), QO--;
-        for (; zO > 0;) MO.unshift(MO.pop()), SO.unshift(SO.pop()), zO--;
-        OO = OO.flat(), MO = MO.flat(), xO = xO.concat(OO).concat(MO), DO.push(TO[0], TO[2], TO[3], TO[0], TO[1], TO[2]), DO.push(SO[0], SO[2], SO[3], SO[0], SO[1], SO[2])
+        const nU = [17, 18, 19, 16],
+          FU = [22, 23, 20, 21];
+        for (; qU > 0;) UU.unshift(UU.pop()), nU.unshift(nU.pop()), qU--;
+        for (; lU > 0;) eU.unshift(eU.pop()), FU.unshift(FU.pop()), lU--;
+        UU = UU.flat(), eU = eU.flat(), aU = aU.concat(UU).concat(eU), jU.push(nU[0], nU[2], nU[3], nU[0], nU[1], nU[2]), jU.push(FU[0], FU[2], FU[3], FU[0], FU[1], FU[2])
       }
-      const XO = [SO / 2, HO / 2, IO / 2],
-        pO = xO.reduce(((OO, DO, MO) => OO.concat(DO * XO[MO % 3])), []),
-        wO = 0 === OO.sideOrientation ? 0 : OO.sideOrientation || EO.b.DEFAULTSIDE,
-        CO = OO.faceUV || new Array(6),
-        ZO = OO.faceColors,
-        KO = [];
-      for (let EO = 0; EO < 6; EO++) void 0 === CO[EO] && (CO[EO] = new LO.q(0, 0, 1, 1)), ZO && void 0 === ZO[EO] && (ZO[EO] = new gO.e(1, 1, 1, 1));
-      for (let LO = 0; LO < 6; LO++)
-        if (TO.push(CO[LO].z, PO.e ? 1 - CO[LO].w : CO[LO].w), TO.push(CO[LO].x, PO.e ? 1 - CO[LO].w : CO[LO].w), TO.push(CO[LO].x, PO.e ? 1 - CO[LO].y : CO[LO].y), TO.push(CO[LO].z, PO.e ? 1 - CO[LO].y : CO[LO].y), ZO)
-          for (let OO = 0; OO < 4; OO++) KO.push(ZO[LO].r, ZO[LO].g, ZO[LO].b, ZO[LO].a);
-      EO.b._ComputeSides(wO, pO, DO, MO, TO, OO.frontUVs, OO.backUVs);
-      const UO = new EO.b;
-      if (UO.indices = DO, UO.positions = pO, UO.normals = MO, UO.uvs = TO, ZO) {
-        const OO = wO === EO.b.DOUBLESIDE ? KO.concat(KO) : KO;
-        UO.colors = OO
+      const zU = [FU / 2, OU / 2, pU / 2],
+        fU = aU.reduce(((UU, jU, eU) => UU.concat(jU * zU[eU % 3])), []),
+        tU = 0 === UU.sideOrientation ? 0 : UU.sideOrientation || JU.e.DEFAULTSIDE,
+        HU = UU.faceUV || new Array(6),
+        DU = UU.faceColors,
+        RU = [];
+      for (let JU = 0; JU < 6; JU++) void 0 === HU[JU] && (HU[JU] = new uU.t(0, 0, 1, 1)), DU && void 0 === DU[JU] && (DU[JU] = new AU.g(1, 1, 1, 1));
+      for (let uU = 0; uU < 6; uU++)
+        if (nU.push(HU[uU].z, WU.c ? 1 - HU[uU].w : HU[uU].w), nU.push(HU[uU].x, WU.c ? 1 - HU[uU].w : HU[uU].w), nU.push(HU[uU].x, WU.c ? 1 - HU[uU].y : HU[uU].y), nU.push(HU[uU].z, WU.c ? 1 - HU[uU].y : HU[uU].y), DU)
+          for (let UU = 0; UU < 4; UU++) RU.push(DU[uU].r, DU[uU].g, DU[uU].b, DU[uU].a);
+      JU.e._ComputeSides(tU, fU, jU, eU, nU, UU.frontUVs, UU.backUVs);
+      const LU = new JU.e;
+      if (LU.indices = jU, LU.positions = fU, LU.normals = eU, LU.uvs = nU, DU) {
+        const UU = tU === JU.e.DOUBLESIDE ? RU.concat(RU) : RU;
+        LU.colors = UU
       }
-      return UO
+      return LU
     }
 
-    function XO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = new zO.d(OO, MO);
-      DO.sideOrientation = zO.d._GetDefaultSideOrientation(DO.sideOrientation), TO._originalBuilderSideOrientation = DO.sideOrientation;
-      return xO(DO).applyToMesh(TO, DO.updatable), TO
+    function zU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nU = new lU.c(UU, eU);
+      jU.sideOrientation = lU.c._GetDefaultSideOrientation(jU.sideOrientation), nU._originalBuilderSideOrientation = jU.sideOrientation;
+      return aU(jU).applyToMesh(nU, jU.updatable), nU
     }
-    let pO = !1;
-    pO || (pO = !0, EO.b.CreateBox = xO, zO.d.CreateBox = function(OO, DO) {
-      return XO(OO, {
-        size: DO,
+    let fU = !1;
+    fU || (fU = !0, JU.e.CreateBox = aU, lU.c.CreateBox = function(UU, jU) {
+      return zU(UU, {
+        size: jU,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     });
-    var wO = MO(43682),
-      CO = MO(43360),
-      ZO = MO(43048);
+    var tU = eU(44027),
+      HU = eU(43723),
+      DU = eU(43397);
 
-    function KO(OO) {
-      const DO = [],
-        MO = [],
-        TO = OO.lines,
-        SO = OO.colors,
-        HO = [];
-      let IO = 0;
-      for (let kO = 0; kO < TO.length; kO++) {
-        const OO = TO[kO];
-        for (let TO = 0; TO < OO.length; TO++) {
+    function RU(UU) {
+      const jU = [],
+        eU = [],
+        nU = UU.lines,
+        FU = UU.colors,
+        OU = [];
+      let pU = 0;
+      for (let TU = 0; TU < nU.length; TU++) {
+        const UU = nU[TU];
+        for (let nU = 0; nU < UU.length; nU++) {
           const {
-            x: uO,
-            y: aO,
-            z: QO
-          } = OO[TO];
-          if (MO.push(uO, aO, QO), SO) {
-            const OO = SO[kO],
+            x: KU,
+            y: wU,
+            z: qU
+          } = UU[nU];
+          if (eU.push(KU, wU, qU), FU) {
+            const UU = FU[TU],
               {
-                r: DO,
-                g: MO,
-                b: IO,
-                a: uO
-              } = OO[TO];
-            HO.push(DO, MO, IO, uO)
+                r: jU,
+                g: eU,
+                b: pU,
+                a: KU
+              } = UU[nU];
+            OU.push(jU, eU, pU, KU)
           }
-          TO > 0 && (DO.push(IO - 1), DO.push(IO)), IO++
+          nU > 0 && (jU.push(pU - 1), jU.push(pU)), pU++
         }
       }
-      const uO = new EO.b;
-      return uO.indices = DO, uO.positions = MO, SO && (uO.colors = HO), uO
+      const KU = new JU.e;
+      return KU.indices = jU, KU.positions = eU, FU && (KU.colors = OU), KU
     }
 
-    function UO(OO) {
-      const DO = OO.dashSize || 3,
-        MO = OO.gapSize || 1,
-        TO = OO.dashNb || 200,
-        SO = OO.points,
-        HO = [],
-        IO = [],
-        uO = LO.p.Zero();
-      let kO, aO, QO, gO = 0,
-        zO = 0;
-      for (QO = 0; QO < SO.length - 1; QO++) SO[QO + 1].subtractToRef(SO[QO], uO), gO += uO.length();
-      const PO = gO / TO,
-        xO = DO * PO / (DO + MO);
-      for (QO = 0; QO < SO.length - 1; QO++) {
-        SO[QO + 1].subtractToRef(SO[QO], uO), kO = Math.floor(uO.length() / PO), uO.normalize();
-        for (let OO = 0; OO < kO; OO++) aO = PO * OO, HO.push(SO[QO].x + aO * uO.x, SO[QO].y + aO * uO.y, SO[QO].z + aO * uO.z), HO.push(SO[QO].x + (aO + xO) * uO.x, SO[QO].y + (aO + xO) * uO.y, SO[QO].z + (aO + xO) * uO.z), IO.push(zO, zO + 1), zO += 2
+    function LU(UU) {
+      const jU = UU.dashSize || 3,
+        eU = UU.gapSize || 1,
+        nU = UU.dashNb || 200,
+        FU = UU.points,
+        OU = [],
+        pU = [],
+        KU = uU.s.Zero();
+      let TU, wU, qU, AU = 0,
+        lU = 0;
+      for (qU = 0; qU < FU.length - 1; qU++) FU[qU + 1].subtractToRef(FU[qU], KU), AU += KU.length();
+      const WU = AU / nU,
+        aU = jU * WU / (jU + eU);
+      for (qU = 0; qU < FU.length - 1; qU++) {
+        FU[qU + 1].subtractToRef(FU[qU], KU), TU = Math.floor(KU.length() / WU), KU.normalize();
+        for (let UU = 0; UU < TU; UU++) wU = WU * UU, OU.push(FU[qU].x + wU * KU.x, FU[qU].y + wU * KU.y, FU[qU].z + wU * KU.z), OU.push(FU[qU].x + (wU + aU) * KU.x, FU[qU].y + (wU + aU) * KU.y, FU[qU].z + (wU + aU) * KU.z), pU.push(lU, lU + 1), lU += 2
       }
-      const XO = new EO.b;
-      return XO.positions = HO, XO.indices = IO, XO
+      const zU = new JU.e;
+      return zU.positions = OU, zU.indices = pU, zU
     }
 
-    function sO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = DO.instance,
-        SO = DO.lines,
-        HO = DO.colors;
-      if (TO) {
-        const OO = TO.getVerticesData(CO.l.PositionKind);
-        let DO, MO;
-        HO && (DO = TO.getVerticesData(CO.l.ColorKind));
-        let IO = 0,
-          uO = 0;
-        for (let TO = 0; TO < SO.length; TO++) {
-          const kO = SO[TO];
-          for (let SO = 0; SO < kO.length; SO++) OO[IO] = kO[SO].x, OO[IO + 1] = kO[SO].y, OO[IO + 2] = kO[SO].z, HO && DO && (MO = HO[TO], DO[uO] = MO[SO].r, DO[uO + 1] = MO[SO].g, DO[uO + 2] = MO[SO].b, DO[uO + 3] = MO[SO].a, uO += 4), IO += 3
+    function SU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nU = jU.instance,
+        FU = jU.lines,
+        OU = jU.colors;
+      if (nU) {
+        const UU = nU.getVerticesData(HU.l.PositionKind);
+        let jU, eU;
+        OU && (jU = nU.getVerticesData(HU.l.ColorKind));
+        let pU = 0,
+          KU = 0;
+        for (let nU = 0; nU < FU.length; nU++) {
+          const TU = FU[nU];
+          for (let FU = 0; FU < TU.length; FU++) UU[pU] = TU[FU].x, UU[pU + 1] = TU[FU].y, UU[pU + 2] = TU[FU].z, OU && jU && (eU = OU[nU], jU[KU] = eU[FU].r, jU[KU + 1] = eU[FU].g, jU[KU + 2] = eU[FU].b, jU[KU + 3] = eU[FU].a, KU += 4), pU += 3
         }
-        return TO.updateVerticesData(CO.l.PositionKind, OO, !1, !1), HO && DO && TO.updateVerticesData(CO.l.ColorKind, DO, !1, !1), TO.refreshBoundingInfo(), TO
+        return nU.updateVerticesData(HU.l.PositionKind, UU, !1, !1), OU && jU && nU.updateVerticesData(HU.l.ColorKind, jU, !1, !1), nU.refreshBoundingInfo(), nU
       }
-      const IO = !!HO,
-        uO = new wO.e(OO, MO, null, void 0, void 0, IO, DO.useVertexAlpha, DO.material);
-      return KO(DO).applyToMesh(uO, DO.updatable), uO
+      const pU = !!OU,
+        KU = new tU.b(UU, eU, null, void 0, void 0, pU, jU.useVertexAlpha, jU.material);
+      return RU(jU).applyToMesh(KU, jU.updatable), KU
     }
 
-    function AO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = DO.colors ? [DO.colors] : null;
-      return sO(OO, {
-        lines: [DO.points],
-        updatable: DO.updatable,
-        instance: DO.instance,
-        colors: TO,
-        useVertexAlpha: DO.useVertexAlpha,
-        material: DO.material
-      }, MO)
+    function cU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nU = jU.colors ? [jU.colors] : null;
+      return SU(UU, {
+        lines: [jU.points],
+        updatable: jU.updatable,
+        instance: jU.instance,
+        colors: nU,
+        useVertexAlpha: jU.useVertexAlpha,
+        material: jU.material
+      }, eU)
     }
 
-    function RO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = DO.points,
-        SO = DO.instance,
-        HO = DO.gapSize || 1,
-        IO = DO.dashSize || 3;
-      if (SO) {
-        const OO = OO => {
-          const DO = LO.p.Zero(),
-            MO = OO.length / 6;
-          let HO, IO, uO, kO, aO = 0,
-            QO = 0;
-          for (uO = 0; uO < TO.length - 1; uO++) TO[uO + 1].subtractToRef(TO[uO], DO), aO += DO.length();
-          const gO = aO / MO,
-            zO = SO._creationDataStorage.dashSize,
-            EO = zO * gO / (zO + SO._creationDataStorage.gapSize);
-          for (uO = 0; uO < TO.length - 1; uO++)
-            for (TO[uO + 1].subtractToRef(TO[uO], DO), HO = Math.floor(DO.length() / gO), DO.normalize(), kO = 0; kO < HO && QO < OO.length;) IO = gO * kO, OO[QO] = TO[uO].x + IO * DO.x, OO[QO + 1] = TO[uO].y + IO * DO.y, OO[QO + 2] = TO[uO].z + IO * DO.z, OO[QO + 3] = TO[uO].x + (IO + EO) * DO.x, OO[QO + 4] = TO[uO].y + (IO + EO) * DO.y, OO[QO + 5] = TO[uO].z + (IO + EO) * DO.z, QO += 6, kO++;
-          for (; QO < OO.length;) OO[QO] = TO[uO].x, OO[QO + 1] = TO[uO].y, OO[QO + 2] = TO[uO].z, QO += 3
+    function NU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nU = jU.points,
+        FU = jU.instance,
+        OU = jU.gapSize || 1,
+        pU = jU.dashSize || 3;
+      if (FU) {
+        const UU = UU => {
+          const jU = uU.s.Zero(),
+            eU = UU.length / 6;
+          let OU, pU, KU, TU, wU = 0,
+            qU = 0;
+          for (KU = 0; KU < nU.length - 1; KU++) nU[KU + 1].subtractToRef(nU[KU], jU), wU += jU.length();
+          const AU = wU / eU,
+            lU = FU._creationDataStorage.dashSize,
+            JU = lU * AU / (lU + FU._creationDataStorage.gapSize);
+          for (KU = 0; KU < nU.length - 1; KU++)
+            for (nU[KU + 1].subtractToRef(nU[KU], jU), OU = Math.floor(jU.length() / AU), jU.normalize(), TU = 0; TU < OU && qU < UU.length;) pU = AU * TU, UU[qU] = nU[KU].x + pU * jU.x, UU[qU + 1] = nU[KU].y + pU * jU.y, UU[qU + 2] = nU[KU].z + pU * jU.z, UU[qU + 3] = nU[KU].x + (pU + JU) * jU.x, UU[qU + 4] = nU[KU].y + (pU + JU) * jU.y, UU[qU + 5] = nU[KU].z + (pU + JU) * jU.z, qU += 6, TU++;
+          for (; qU < UU.length;) UU[qU] = nU[KU].x, UU[qU + 1] = nU[KU].y, UU[qU + 2] = nU[KU].z, qU += 3
         };
-        return (DO.dashNb || DO.dashSize || DO.gapSize || DO.useVertexAlpha || DO.material) && ZO.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), SO.updateMeshPositions(OO, !1), SO
+        return (jU.dashNb || jU.dashSize || jU.gapSize || jU.useVertexAlpha || jU.material) && DU.d.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), FU.updateMeshPositions(UU, !1), FU
       }
-      const uO = new wO.e(OO, MO, null, void 0, void 0, void 0, DO.useVertexAlpha, DO.material);
-      return UO(DO).applyToMesh(uO, DO.updatable), uO._creationDataStorage = new zO.i, uO._creationDataStorage.dashSize = IO, uO._creationDataStorage.gapSize = HO, uO
+      const KU = new tU.b(UU, eU, null, void 0, void 0, void 0, jU.useVertexAlpha, jU.material);
+      return LU(jU).applyToMesh(KU, jU.updatable), KU._creationDataStorage = new lU.e, KU._creationDataStorage.dashSize = pU, KU._creationDataStorage.gapSize = OU, KU
     }
-    let jO = !1;
-    jO || (jO = !0, EO.b.CreateLineSystem = KO, EO.b.CreateDashedLines = UO, zO.d.CreateLines = function(OO, DO) {
-      return AO(OO, {
-        points: DO,
+    let XU = !1;
+    XU || (XU = !0, JU.e.CreateLineSystem = RU, JU.e.CreateDashedLines = LU, lU.c.CreateLines = function(UU, jU) {
+      return cU(UU, {
+        points: jU,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, zO.d.CreateDashedLines = function(OO, DO, MO, TO, SO) {
-      return RO(OO, {
-        points: DO,
-        dashSize: MO,
-        gapSize: TO,
-        dashNb: SO,
+    }, lU.c.CreateDashedLines = function(UU, jU, eU, nU, FU) {
+      return NU(UU, {
+        points: jU,
+        dashSize: eU,
+        gapSize: nU,
+        dashNb: FU,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     });
-    MO(43692);
-    var eO = MO(372),
-      yO = MO(861),
-      iO = MO(1489),
-      YO = MO(13),
-      WO = MO(5591),
-      fO = MO(1940),
-      NO = MO(1844),
-      lO = MO(9411),
-      dO = MO(9420),
-      qO = MO(43701),
-      hO = MO(42106),
-      rO = MO(1386);
-    const cO = 1.2,
-      JO = .2,
-      BO = new Set(["Escape", "KeyG"]),
-      mO = {
+    eU(44035);
+    var oU = eU(448),
+      EU = eU(938),
+      BU = eU(1527),
+      ZU = eU(15),
+      rU = eU(5792),
+      YU = eU(1979),
+      IU = eU(1899),
+      GU = eU(9747),
+      hU = eU(9753),
+      VU = eU(44042),
+      yU = eU(42491),
+      iU = eU(1435);
+    const gU = 1.2,
+      QU = .2,
+      CU = new Set(["Escape", "KeyG"]),
+      mU = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      FO = "ArrowUp",
-      tO = new Set([...Object.keys(mO), FO, "ArrowDown"]),
-      oO = 32,
-      vO = 1,
-      VO = 10,
-      bO = "F4",
-      GO = "Period",
-      nO = Math.PI / 2 - .001,
-      OD = Math.PI / 6,
-      DD = Math.PI / 6,
-      MD = 1.08,
-      TD = [{
+      kU = "ArrowUp",
+      sU = new Set([...Object.keys(mU), kU, "ArrowDown"]),
+      bU = 32,
+      MU = 1,
+      xU = 10,
+      vU = "F4",
+      PU = "Period",
+      dU = Math.PI / 2 - .001,
+      Uj = Math.PI / 6,
+      jj = Math.PI / 6,
+      ej = 1.08,
+      nj = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -266,387 +266,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      SD = 24,
-      HD = 7,
-      ID = 4,
-      uD = .01,
-      kD = 4;
+      Fj = 24,
+      Oj = 7,
+      pj = 4,
+      Kj = .01,
+      Tj = 4;
 
-    function aD(OO) {
+    function wj(UU) {
       let {
-        heatmap: DO,
-        scale: MO,
-        fullyOpaqueFrom: LO,
-        bounds: gO,
-        fitBounds: zO,
-        schematic: EO,
-        controls: PO,
-        onStepTime: xO,
-        onShowAllTime: pO,
-        onTogglePlaying: wO,
-        getReadout: CO = null
-      } = OO;
+        heatmap: jU,
+        scale: eU,
+        fullyOpaqueFrom: uU,
+        bounds: AU,
+        fitBounds: lU,
+        schematic: JU,
+        controls: WU,
+        onStepTime: aU,
+        onShowAllTime: fU,
+        onTogglePlaying: tU,
+        getReadout: HU = null
+      } = UU;
       const {
-        t: ZO
-      } = (0, iO.E)(), {
-        clientEscMenuOptions: KO
-      } = (0, YO.n)(["clientEscMenuOptions"]), UO = (0, TO.useRef)(null), AO = (0, TO.useRef)(null), RO = (0, TO.useRef)(null), jO = (0, WO.b)(UO), [vO, OD] = (0, TO.useState)(!1), [DD, MD] = (0, TO.useState)(!1), [TD, SD] = (0, TO.useState)(!0), HD = (0, TO.useRef)(!1), [ID, kD] = (0, TO.useState)(!1), aD = DD || !TD && ID, [CD, UD] = (0, TO.useState)(!1), [sD, AD] = (0, TO.useState)(!0), [RD, jD] = (0, TO.useState)(null), eD = gO.min, [yD, iD] = (0, TO.useState)(eD);
-      yD[0] === eD[0] && yD[1] === eD[1] && yD[2] === eD[2] || (iD(eD), null !== RD && jD({
-        ...RD,
-        position: ZD(RD.position, ZD(yD, KD(eD, -1)))
+        t: DU
+      } = (0, BU.P)(), {
+        clientEscMenuOptions: RU
+      } = (0, ZU.p)(["clientEscMenuOptions"]), LU = (0, nU.useRef)(null), cU = (0, nU.useRef)(null), NU = (0, nU.useRef)(null), XU = (0, rU.e)(LU), [MU, Uj] = (0, nU.useState)(!1), [jj, ej] = (0, nU.useState)(!1), [nj, Fj] = (0, nU.useState)(!0), Oj = (0, nU.useRef)(!1), [pj, Tj] = (0, nU.useState)(!1), wj = jj || !nj && pj, [Hj, Lj] = (0, nU.useState)(!1), [Sj, cj] = (0, nU.useState)(!0), [Nj, Xj] = (0, nU.useState)(null), oj = AU.min, [Ej, Bj] = (0, nU.useState)(oj);
+      Ej[0] === oj[0] && Ej[1] === oj[1] && Ej[2] === oj[2] || (Bj(oj), null !== Nj && Xj({
+        ...Nj,
+        position: Dj(Nj.position, Dj(Ej, Rj(oj, -1)))
       }));
-      const YD = (0, TO.useMemo)((() => function(OO) {
-          return [OO.max[0] - OO.min[0] + 1, OO.max[1] - OO.min[1] + 1, OO.max[2] - OO.min[2] + 1]
-        }(gO)), [gO]),
-        WD = (0, TO.useMemo)((() => function(OO, DO) {
-          const MO = [],
-            TO = [];
-          for (const [SO, HO] of Object.entries(OO.frequencies)) {
-            const OO = Number(SO);
-            for (const [SO, IO] of Object.entries(HO)) {
-              const HO = Number(SO);
-              for (const [SO, uO] of Object.entries(IO)) uO <= 0 || (MO.push(OO - DO[0], HO - DO[1], Number(SO) - DO[2]), TO.push(uO))
+      const Zj = (0, nU.useMemo)((() => function(UU) {
+          return [UU.max[0] - UU.min[0] + 1, UU.max[1] - UU.min[1] + 1, UU.max[2] - UU.min[2] + 1]
+        }(AU)), [AU]),
+        rj = (0, nU.useMemo)((() => function(UU, jU) {
+          const eU = [],
+            nU = [];
+          for (const [FU, OU] of Object.entries(UU.frequencies)) {
+            const UU = Number(FU);
+            for (const [FU, pU] of Object.entries(OU)) {
+              const OU = Number(FU);
+              for (const [FU, KU] of Object.entries(pU)) KU <= 0 || (eU.push(UU - jU[0], OU - jU[1], Number(FU) - jU[2]), nU.push(KU))
             }
           }
           return {
-            positions: Int32Array.from(MO),
-            values: Float64Array.from(TO),
-            count: TO.length
+            positions: Int32Array.from(eU),
+            values: Float64Array.from(nU),
+            count: nU.length
           }
-        }(DO, eD)), [DO, eD]),
-        fD = cO * KO.cameraFOV / 100,
-        ND = jO.height > 0 ? jO.width / jO.height : 1,
-        lD = (0, TO.useMemo)((() => function(OO, DO) {
+        }(jU, oj)), [jU, oj]),
+        Yj = gU * RU.cameraFOV / 100,
+        Ij = XU.height > 0 ? XU.width / XU.height : 1,
+        Gj = (0, nU.useMemo)((() => function(UU, jU) {
           return {
-            min: [OO.min[0] - DO[0], OO.min[1] - DO[1], OO.min[2] - DO[2]],
-            max: [OO.max[0] - DO[0] + 1, OO.max[1] - DO[1] + 1, OO.max[2] - DO[2] + 1]
+            min: [UU.min[0] - jU[0], UU.min[1] - jU[1], UU.min[2] - jU[2]],
+            max: [UU.max[0] - jU[0] + 1, UU.max[1] - jU[1] + 1, UU.max[2] - jU[2] + 1]
           }
-        }(zO, eD)), [zO, eD]),
-        dD = XD(lD, ND, fD),
-        qD = null !== RD && void 0 !== RD ? RD : dD,
-        hD = (0, TO.useRef)({
-          fittedView: dD,
-          fieldOfView: fD,
-          mouseSensitivity: KO.mouseSensitivity,
-          canLock: TD
+        }(lU, oj)), [lU, oj]),
+        hj = zj(Gj, Ij, Yj),
+        Vj = null !== Nj && void 0 !== Nj ? Nj : hj,
+        yj = (0, nU.useRef)({
+          fittedView: hj,
+          fieldOfView: Yj,
+          mouseSensitivity: RU.mouseSensitivity,
+          canLock: nj
         });
-      hD.current = {
-        fittedView: dD,
-        fieldOfView: fD,
-        mouseSensitivity: KO.mouseSensitivity,
-        canLock: TD
+      yj.current = {
+        fittedView: hj,
+        fieldOfView: Yj,
+        mouseSensitivity: RU.mouseSensitivity,
+        canLock: nj
       };
-      const rD = (0, TO.useMemo)((() => {
-          if (!aD) return null;
-          const OO = (OO, MO, TO) => {
-              var SO, HO, IO;
-              return null !== (SO = null === (HO = DO.frequencies[OO + eD[0]]) || void 0 === HO || null === (IO = HO[MO + eD[1]]) || void 0 === IO ? void 0 : IO[TO + eD[2]]) && void 0 !== SO ? SO : 0
+      const ij = (0, nU.useMemo)((() => {
+          if (!wj) return null;
+          const UU = (UU, eU, nU) => {
+              var FU, OU, pU;
+              return null !== (FU = null === (OU = jU.frequencies[UU + oj[0]]) || void 0 === OU || null === (pU = OU[eU + oj[1]]) || void 0 === pU ? void 0 : pU[nU + oj[2]]) && void 0 !== FU ? FU : 0
             },
-            TO = function(OO, DO, MO, TO) {
-              let SO = 0,
-                HO = 1 / 0;
-              for (const LO of [0, 1, 2]) {
-                if (0 === DO[LO]) {
-                  if (OO[LO] < 0 || OO[LO] > MO[LO]) return null;
+            nU = function(UU, jU, eU, nU) {
+              let FU = 0,
+                OU = 1 / 0;
+              for (const uU of [0, 1, 2]) {
+                if (0 === jU[uU]) {
+                  if (UU[uU] < 0 || UU[uU] > eU[uU]) return null;
                   continue
                 }
-                const TO = (0 - OO[LO]) / DO[LO],
-                  IO = (MO[LO] - OO[LO]) / DO[LO];
-                SO = Math.max(SO, Math.min(TO, IO)), HO = Math.min(HO, Math.max(TO, IO))
+                const nU = (0 - UU[uU]) / jU[uU],
+                  pU = (eU[uU] - UU[uU]) / jU[uU];
+                FU = Math.max(FU, Math.min(nU, pU)), OU = Math.min(OU, Math.max(nU, pU))
               }
-              if (SO > HO) return null;
-              const IO = [0, 1, 2].map((TO => Math.min(MO[TO] - 1, Math.max(0, Math.floor(OO[TO] + DO[TO] * SO))))),
-                uO = [0, 1, 2].map((OO => Math.sign(DO[OO]))),
-                kO = [0, 1, 2].map((MO => {
-                  if (0 === uO[MO]) return 1 / 0;
-                  return ((uO[MO] > 0 ? IO[MO] + 1 : IO[MO]) - OO[MO]) / DO[MO]
+              if (FU > OU) return null;
+              const pU = [0, 1, 2].map((nU => Math.min(eU[nU] - 1, Math.max(0, Math.floor(UU[nU] + jU[nU] * FU))))),
+                KU = [0, 1, 2].map((UU => Math.sign(jU[UU]))),
+                TU = [0, 1, 2].map((eU => {
+                  if (0 === KU[eU]) return 1 / 0;
+                  return ((KU[eU] > 0 ? pU[eU] + 1 : pU[eU]) - UU[eU]) / jU[eU]
                 })),
-                aO = [0, 1, 2].map((OO => 0 === uO[OO] ? 1 / 0 : Math.abs(1 / DO[OO])));
-              let QO = null;
+                wU = [0, 1, 2].map((UU => 0 === KU[UU] ? 1 / 0 : Math.abs(1 / jU[UU])));
+              let qU = null;
               for (;;) {
-                const OO = TO(IO[0], IO[1], IO[2]);
-                if (OO >= 1) return IO;
-                OO > 0 && (QO = [IO[0], IO[1], IO[2]]);
-                const DO = kO[0] < kO[1] ? kO[0] < kO[2] ? 0 : 2 : kO[1] < kO[2] ? 1 : 2;
-                if (kO[DO] > HO) return QO;
-                if (IO[DO] += uO[DO], kO[DO] += aO[DO], IO[DO] < 0 || IO[DO] >= MO[DO]) return QO
+                const UU = nU(pU[0], pU[1], pU[2]);
+                if (UU >= 1) return pU;
+                UU > 0 && (qU = [pU[0], pU[1], pU[2]]);
+                const jU = TU[0] < TU[1] ? TU[0] < TU[2] ? 0 : 2 : TU[1] < TU[2] ? 1 : 2;
+                if (TU[jU] > OU) return qU;
+                if (pU[jU] += KU[jU], TU[jU] += wU[jU], pU[jU] < 0 || pU[jU] >= eU[jU]) return qU
               }
-            }(qD.position, PD(qD), YD, ((DO, TO, SO) => (0, lO.x)(OO(DO, TO, SO), MO, LO)));
-          return null === TO ? null : {
-            x: TO[0] + eD[0],
-            y: TO[1] + eD[1],
-            z: TO[2] + eD[2],
-            value: OO(TO[0], TO[1], TO[2])
+            }(Vj.position, Wj(Vj), Zj, ((jU, nU, FU) => (0, GU.y)(UU(jU, nU, FU), eU, uU)));
+          return null === nU ? null : {
+            x: nU[0] + oj[0],
+            y: nU[1] + oj[1],
+            z: nU[2] + oj[2],
+            value: UU(nU[0], nU[1], nU[2])
           }
-        }), [aD, DO, eD, qD, YD, MO, LO]),
+        }), [wj, jU, oj, Vj, Zj, eU, uU]),
         {
-          keyHandlers: cD
-        } = (0, dO.f)({
-          isEnabled: aD,
-          claimedKeyCodes: tO,
-          UE: OO => {
-            jD((DO => function(OO, DO) {
-              const MO = [Math.sin(OO.heading), 0, Math.cos(OO.heading)],
-                TO = ZD(ZD(KD(MO, DO.forward), KD(xD(OO.heading), DO.right)), [0, DO.up, 0]);
+          keyHandlers: gj
+        } = (0, hU.g)({
+          isEnabled: wj,
+          claimedKeyCodes: sU,
+          zJ: UU => {
+            Xj((jU => function(UU, jU) {
+              const eU = [Math.sin(UU.heading), 0, Math.cos(UU.heading)],
+                nU = Dj(Dj(Rj(eU, jU.forward), Rj(aj(UU.heading), jU.right)), [0, jU.up, 0]);
               return {
-                ...OO,
-                position: ZD(OO.position, TO)
+                ...UU,
+                position: Dj(UU.position, nU)
               }
-            }(null !== DO && void 0 !== DO ? DO : hD.current.fittedView, OO)))
+            }(null !== jU && void 0 !== jU ? jU : yj.current.fittedView, UU)))
           },
-          onZoomChange: UD
+          onZoomChange: Lj
         });
-      (0, TO.useEffect)((() => {
-        const OO = AO.current;
-        if (!OO) return;
-        let DO;
+      (0, nU.useEffect)((() => {
+        const UU = cU.current;
+        if (!UU) return;
+        let jU;
         try {
-          DO = function(OO, DO) {
-            const MO = new SO.d(OO, !0, {
+          jU = function(UU, jU) {
+            const eU = new FU.b(UU, !0, {
                 stencil: !1
               }, !0),
-              TO = new HO.e(MO),
-              [LO, gO, zO] = lO.N;
-            TO.clearColor = new aO.e(LO / 255, gO / 255, zO / 255, 1);
-            const EO = new IO.c("Heatmap3DCamera", QO.k.Zero(), TO);
-            EO.fov = DO, EO.minZ = .05;
-            const PO = new uO.c("Heatmap3DLight", new QO.k(.4, 1, -.6), TO);
-            PO.diffuse = aO.d.White(), PO.groundColor = aO.d.Black(), PO.specular = aO.d.Black();
-            const xO = new kO.c("Heatmap3DCellMaterial", TO);
-            xO.diffuseColor = new aO.d(.4, .4, .4), xO.emissiveColor = new aO.d(.62, .62, .62), xO.specularColor = aO.d.Black();
-            const pO = XO("Heatmap3DCells", {
+              nU = new OU.c(eU),
+              [uU, AU, lU] = GU.S;
+            nU.clearColor = new wU.e(uU / 255, AU / 255, lU / 255, 1);
+            const JU = new pU.d("Heatmap3DCamera", qU.h.Zero(), nU);
+            JU.fov = jU, JU.minZ = .05;
+            const WU = new KU.b("Heatmap3DLight", new qU.h(.4, 1, -.6), nU);
+            WU.diffuse = wU.c.White(), WU.groundColor = wU.c.Black(), WU.specular = wU.c.Black();
+            const aU = new TU.d("Heatmap3DCellMaterial", nU);
+            aU.diffuseColor = new wU.c(.4, .4, .4), aU.emissiveColor = new wU.c(.62, .62, .62), aU.specularColor = wU.c.Black();
+            const fU = zU("Heatmap3DCells", {
               size: 1
-            }, TO);
-            pO.material = xO, pO.dW = !1, pO.FW = !0, pO.isVisible = !1;
-            const wO = XO("Heatmap3DTranslucentCells", {
+            }, nU);
+            fU.material = aU, fU.xG = !1, fU.vG = !0, fU.isVisible = !1;
+            const tU = zU("Heatmap3DTranslucentCells", {
               size: 1
-            }, TO);
-            wO.material = xO, wO.hasVertexAlpha = !0, wO.dW = !1, wO.FW = !0, wO.isVisible = !1;
-            const CO = new kO.c("Heatmap3DSchematicMaterial", TO);
-            CO.diffuseColor = new aO.d(.6, .6, .6), CO.emissiveColor = new aO.d(.4, .4, .4), CO.specularColor = aO.d.Black();
-            const ZO = XO("Heatmap3DSchematicBlocks", {
+            }, nU);
+            tU.material = aU, tU.hasVertexAlpha = !0, tU.xG = !1, tU.vG = !0, tU.isVisible = !1;
+            const HU = new TU.d("Heatmap3DSchematicMaterial", nU);
+            HU.diffuseColor = new wU.c(.6, .6, .6), HU.emissiveColor = new wU.c(.4, .4, .4), HU.specularColor = wU.c.Black();
+            const DU = zU("Heatmap3DSchematicBlocks", {
               size: 1
-            }, TO);
-            ZO.material = CO, ZO.dW = !1, ZO.FW = !0, ZO.isVisible = !1;
-            const KO = sO("Heatmap3DTarget", {
-              lines: ED([-.52, -.52, -.52], [.52, .52, .52])
-            }, TO);
-            return KO.color = new aO.d(.06, .14, .23), KO.renderingGroupId = 1, KO.dW = !1, KO.isVisible = !1, {
-              engine: MO,
-              TO: TO,
-              camera: EO,
-              cells: pO,
-              translucentCells: wO,
+            }, nU);
+            DU.material = HU, DU.xG = !1, DU.vG = !0, DU.isVisible = !1;
+            const RU = SU("Heatmap3DTarget", {
+              lines: Jj([-.52, -.52, -.52], [.52, .52, .52])
+            }, nU);
+            return RU.color = new wU.c(.06, .14, .23), RU.renderingGroupId = 1, RU.xG = !1, RU.isVisible = !1, {
+              engine: eU,
+              OF: nU,
+              camera: JU,
+              cells: fU,
+              translucentCells: tU,
               translucent: {
-                Qz: new Float32Array(0),
+                QA: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: ZO,
-              targetOutline: KO,
+              schematicBlocks: DU,
+              targetOutline: RU,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: DO,
+              targetFieldOfView: jU,
               needsRender: !0
             }
-          }(OO, hD.current.fieldOfView)
-        } catch (MO) {
-          return console.error("Failed to start the 3D heatmap", MO), void OD(!0)
+          }(UU, yj.current.fieldOfView)
+        } catch (eU) {
+          return console.error("Failed to start the 3D heatmap", eU), void Uj(!0)
         }
-        return RO.current = DO, DO.engine.runRenderLoop((() => {
-          const OO = DO.camera;
-          OO.fov !== DO.targetFieldOfView && (OO.fov += (DO.targetFieldOfView - OO.fov) * (OO.fov > DO.targetFieldOfView ? .3 : .2), Math.abs(DO.targetFieldOfView - OO.fov) < 5e-4 && (OO.fov = DO.targetFieldOfView), DO.needsRender = !0), DO.needsRender && (DO.TO.render(), DO.needsRender = !DO.TO.isReady() || !DO.engine.areAllEffectsReady())
+        return NU.current = jU, jU.engine.runRenderLoop((() => {
+          const UU = jU.camera;
+          UU.fov !== jU.targetFieldOfView && (UU.fov += (jU.targetFieldOfView - UU.fov) * (UU.fov > jU.targetFieldOfView ? .3 : .2), Math.abs(jU.targetFieldOfView - UU.fov) < 5e-4 && (UU.fov = jU.targetFieldOfView), jU.needsRender = !0), jU.needsRender && (jU.OF.render(), jU.needsRender = !jU.OF.isReady() || !jU.engine.areAllEffectsReady())
         })), () => {
-          RO.current = null, DO.engine.dispose()
+          NU.current = null, jU.engine.dispose()
         }
-      }), []), (0, TO.useEffect)((() => {
-        const OO = AO.current;
-        if (!OO) return;
-        const DO = () => {
-            HD.current = !1, MD(document.pointerLockElement === OO)
+      }), []), (0, nU.useEffect)((() => {
+        const UU = cU.current;
+        if (!UU) return;
+        const jU = () => {
+            Oj.current = !1, ej(document.pointerLockElement === UU)
           },
-          MO = () => {
-            HD.current && (HD.current = !1, SD(!1))
+          eU = () => {
+            Oj.current && (Oj.current = !1, Fj(!1))
           },
-          TO = DO => {
-            const MO = !hD.current.canLock && document.activeElement === OO && 0 !== (1 & DO.buttons);
-            if (document.pointerLockElement !== OO && !MO) return;
-            const TO = hD.current.mouseSensitivity * hO.f;
-            jD((OO => function(OO, DO, MO) {
-              const TO = 2 * Math.PI;
+          nU = jU => {
+            const eU = !yj.current.canLock && document.activeElement === UU && 0 !== (1 & jU.buttons);
+            if (document.pointerLockElement !== UU && !eU) return;
+            const nU = yj.current.mouseSensitivity * yU.i;
+            Xj((UU => function(UU, jU, eU) {
+              const nU = 2 * Math.PI;
               return {
-                ...OO,
-                heading: ((OO.heading + DO) % TO + TO) % TO,
-                pitch: Math.max(-nO, Math.min(nO, OO.pitch + MO))
+                ...UU,
+                heading: ((UU.heading + jU) % nU + nU) % nU,
+                pitch: Math.max(-dU, Math.min(dU, UU.pitch + eU))
               }
-            }(null !== OO && void 0 !== OO ? OO : hD.current.fittedView, DO.movementX * TO, DO.movementY * TO)))
+            }(null !== UU && void 0 !== UU ? UU : yj.current.fittedView, jU.movementX * nU, jU.movementY * nU)))
           };
-        return document.addEventListener("pointerlockchange", DO), document.addEventListener("pointerlockerror", MO), document.addEventListener("pointermove", TO), () => {
-          document.removeEventListener("pointerlockchange", DO), document.removeEventListener("pointerlockerror", MO), document.removeEventListener("pointermove", TO), document.pointerLockElement === OO && (0, qO.c)()
+        return document.addEventListener("pointerlockchange", jU), document.addEventListener("pointerlockerror", eU), document.addEventListener("pointermove", nU), () => {
+          document.removeEventListener("pointerlockchange", jU), document.removeEventListener("pointerlockerror", eU), document.removeEventListener("pointermove", nU), document.pointerLockElement === UU && (0, VU.d)()
         }
-      }), []), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && 0 !== jO.width && 0 !== jO.height && (OO.engine.resize(), OO.needsRender = !0)
-      }), [jO.width, jO.height]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && (OO.targetFieldOfView = fD * (CD ? JO : 1))
-      }), [fD, CD]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && function(OO, DO, MO, TO) {
-          const SO = [],
-            HO = [],
-            IO = [],
-            uO = [];
-          for (let kO = 0; kO < DO.count; kO++) {
-            const OO = DO.values[kO],
-              aO = (0, lO.x)(OO, MO, TO);
-            if (aO <= 0) continue;
-            const [QO, LO, gO] = (0, lO.q)((0, lO.F)(OO, MO)), zO = aO >= 1;
-            (zO ? SO : IO).push(DO.positions[3 * kO] + .5, DO.positions[3 * kO + 1] + .5, DO.positions[3 * kO + 2] + .5), (zO ? HO : uO).push(QO / 255, LO / 255, gO / 255, aO)
+      }), []), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && 0 !== XU.width && 0 !== XU.height && (UU.engine.resize(), UU.needsRender = !0)
+      }), [XU.width, XU.height]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && (UU.targetFieldOfView = Yj * (Hj ? QU : 1))
+      }), [Yj, Hj]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && function(UU, jU, eU, nU) {
+          const FU = [],
+            OU = [],
+            pU = [],
+            KU = [];
+          for (let TU = 0; TU < jU.count; TU++) {
+            const UU = jU.values[TU],
+              wU = (0, GU.y)(UU, eU, nU);
+            if (wU <= 0) continue;
+            const [qU, uU, AU] = (0, GU.s)((0, GU.H)(UU, eU)), lU = wU >= 1;
+            (lU ? FU : pU).push(jU.positions[3 * TU] + .5, jU.positions[3 * TU + 1] + .5, jU.positions[3 * TU + 2] + .5), (lU ? OU : KU).push(qU / 255, uU / 255, AU / 255, wU)
           }
-          gD(OO.cells, Float32Array.from(SO), Float32Array.from(HO), HO.length / 4), OO.translucent = {
-            Qz: Float32Array.from(IO),
-            colours: Float32Array.from(uO),
-            count: uO.length / 4
-          }, OO.translucentSortedFrom = null, zD(OO), OO.needsRender = !0
-        }(OO, WD, MO, LO)
-      }), [WD, MO, LO]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && function(OO, DO) {
-          OO.chunkGridOrigin = DO, OO.chunkGridCentre = null, LD(OO)
-        }(OO, gO.min)
-      }), [gO]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && function(OO, DO, MO) {
-          const TO = [],
-            SO = [];
-          if (null !== DO) {
+          Aj(UU.cells, Float32Array.from(FU), Float32Array.from(OU), OU.length / 4), UU.translucent = {
+            QA: Float32Array.from(pU),
+            colours: Float32Array.from(KU),
+            count: KU.length / 4
+          }, UU.translucentSortedFrom = null, lj(UU), UU.needsRender = !0
+        }(UU, rj, eU, uU)
+      }), [rj, eU, uU]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && function(UU, jU) {
+          UU.chunkGridOrigin = jU, UU.chunkGridCentre = null, uj(UU)
+        }(UU, AU.min)
+      }), [AU]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && function(UU, jU, eU) {
+          const nU = [],
+            FU = [];
+          if (null !== jU) {
             const {
-              positions: OO,
-              colours: HO,
-              count: IO
-            } = DO.surface;
-            for (let DO = 0; DO < IO; DO++) {
-              const IO = [OO[3 * DO], OO[3 * DO + 1], OO[3 * DO + 2]];
-              [0, 1, 2].every((OO => IO[OO] >= MO.min[OO] - oO && IO[OO] <= MO.max[OO] + oO)) && (TO.push(IO[0] - MO.min[0] + .5, IO[1] - MO.min[1] + .5, IO[2] - MO.min[2] + .5), SO.push(HO[3 * DO] / 255, HO[3 * DO + 1] / 255, HO[3 * DO + 2] / 255, 1))
+              positions: UU,
+              colours: OU,
+              count: pU
+            } = jU.surface;
+            for (let jU = 0; jU < pU; jU++) {
+              const pU = [UU[3 * jU], UU[3 * jU + 1], UU[3 * jU + 2]];
+              [0, 1, 2].every((UU => pU[UU] >= eU.min[UU] - bU && pU[UU] <= eU.max[UU] + bU)) && (nU.push(pU[0] - eU.min[0] + .5, pU[1] - eU.min[1] + .5, pU[2] - eU.min[2] + .5), FU.push(OU[3 * jU] / 255, OU[3 * jU + 1] / 255, OU[3 * jU + 2] / 255, 1))
             }
           }
-          gD(OO.schematicBlocks, Float32Array.from(TO), Float32Array.from(SO), SO.length / 4), OO.needsRender = !0
-        }(OO, EO, gO)
-      }), [EO, gO]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && null !== OO.chunkGrid && (OO.chunkGrid.isVisible = sD, OO.needsRender = !0)
-      }), [sD, gO]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && function(OO, DO, MO) {
+          Aj(UU.schematicBlocks, Float32Array.from(nU), Float32Array.from(FU), FU.length / 4), UU.needsRender = !0
+        }(UU, JU, AU)
+      }), [JU, AU]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && null !== UU.chunkGrid && (UU.chunkGrid.isVisible = Sj, UU.needsRender = !0)
+      }), [Sj, AU]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && function(UU, jU, eU) {
           const {
-            camera: TO
-          } = OO;
-          TO.position.set(DO.position[0], DO.position[1], DO.position[2]), TO.rotation.set(DO.pitch, DO.heading, 0);
-          const SO = (VO + 1) * yO.g.UL * Math.sqrt(3);
-          TO.maxZ = Math.max(SO, Math.hypot(...ZD(DO.position, KD(wD({
+            camera: nU
+          } = UU;
+          nU.position.set(jU.position[0], jU.position[1], jU.position[2]), nU.rotation.set(jU.pitch, jU.heading, 0);
+          const FU = (xU + 1) * EU.g.ou * Math.sqrt(3);
+          nU.maxZ = Math.max(FU, Math.hypot(...Dj(jU.position, Rj(tj({
             min: [0, 0, 0],
-            max: MO
-          }), -1))) + 2 * Math.hypot(...MO)), LD(OO), zD(OO), OO.needsRender = !0
-        }(OO, qD, YD)
-      }), [qD, YD]), (0, TO.useEffect)((() => {
-        const OO = RO.current;
-        null !== OO && (OO.targetOutline.isVisible = null !== rD, null !== rD && OO.targetOutline.position.set(rD.x - eD[0] + .5, rD.y - eD[1] + .5, rD.z - eD[2] + .5), OO.needsRender = !0)
-      }), [rD, eD]);
-      return (0, rO.jsxs)("div", {
+            max: eU
+          }), -1))) + 2 * Math.hypot(...eU)), uj(UU), lj(UU), UU.needsRender = !0
+        }(UU, Vj, Zj)
+      }), [Vj, Zj]), (0, nU.useEffect)((() => {
+        const UU = NU.current;
+        null !== UU && (UU.targetOutline.isVisible = null !== ij, null !== ij && UU.targetOutline.position.set(ij.x - oj[0] + .5, ij.y - oj[1] + .5, ij.z - oj[2] + .5), UU.needsRender = !0)
+      }), [ij, oj]);
+      return (0, iU.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: UO,
-        children: [(0, rO.jsx)("canvas", {
+        ref: LU,
+        children: [(0, iU.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: AO,
+          ref: cU,
           style: {
-            width: `${jO.width}px`,
-            height: `${jO.height}px`
+            width: `${XU.width}px`,
+            height: `${XU.height}px`
           },
           tabIndex: 0,
-          "aria-label": ZO("3D heatmap"),
+          "aria-label": DU("3D heatmap"),
           onClick: () => {
-            const OO = AO.current;
-            if (null === OO) return;
-            if (OO.focus({
+            const UU = cU.current;
+            if (null === UU) return;
+            if (UU.focus({
                 preventScroll: !0
-              }), DD || !TD) return;
-            const DO = OO.requestPointerLock();
-            DO instanceof Promise ? DO.catch((OO => {
-              OO instanceof DOMException && ("WrongDocumentError" === OO.name || "NotSupportedError" === OO.name) && SD(!1)
-            })) : HD.current = !0
+              }), jj || !nj) return;
+            const jU = UU.requestPointerLock();
+            jU instanceof Promise ? jU.catch((UU => {
+              UU instanceof DOMException && ("WrongDocumentError" === UU.name || "NotSupportedError" === UU.name) && Fj(!1)
+            })) : Oj.current = !0
           },
-          ...cD,
-          onKeyDown: OO => {
-            if (aD && BO.has(OO.code)) return OO.preventDefault(), void(() => {
-              const OO = AO.current;
-              null !== OO && document.pointerLockElement === OO ? (0, qO.c)() : null === OO || void 0 === OO || OO.blur()
+          ...gj,
+          onKeyDown: UU => {
+            if (wj && CU.has(UU.code)) return UU.preventDefault(), void(() => {
+              const UU = cU.current;
+              null !== UU && document.pointerLockElement === UU ? (0, VU.d)() : null === UU || void 0 === UU || UU.blur()
             })();
-            const DO = mO[OO.code];
-            return aD && void 0 !== DO ? (OO.preventDefault(), void xO(DO)) : aD && (0, dO.d)("replayPlayPause", OO.code) && !(0, dO.d)("Zoom", OO.code) ? (OO.preventDefault(), void(OO.repeat || wO())) : aD && OO.code === FO ? (OO.preventDefault(), void pO()) : aD && OO.code === GO ? (OO.preventDefault(), void jD(null)) : aD && OO.code === bO ? (OO.preventDefault(), void AD((OO => !OO))) : void cD.onKeyDown(OO)
+            const jU = mU[UU.code];
+            return wj && void 0 !== jU ? (UU.preventDefault(), void aU(jU)) : wj && (0, hU.c)("replayPlayPause", UU.code) && !(0, hU.c)("Zoom", UU.code) ? (UU.preventDefault(), void(UU.repeat || tU())) : wj && UU.code === kU ? (UU.preventDefault(), void fU()) : wj && UU.code === PU ? (UU.preventDefault(), void Xj(null)) : wj && UU.code === vU ? (UU.preventDefault(), void cj((UU => !UU))) : void gj.onKeyDown(UU)
           },
           onFocus: () => {
-            kD(!0)
+            Tj(!0)
           },
           onBlur: () => {
-            kD(!1), cD.onBlur()
+            Tj(!1), gj.onBlur()
           }
-        }), vO && (0, rO.jsx)("div", {
+        }), MU && (0, iU.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: ZO("3D view isn't available in this browser.")
-        }), aD && (0, rO.jsx)("div", {
+          children: DU("3D view isn't available in this browser.")
+        }), wj && (0, iU.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, rO.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: qD.position.map(((OO, DO) => (OO + eD[DO]).toFixed(2))).join(" ")
-        }), sD && (0, rO.jsx)(QD, {
-          heading: qD.heading,
-          pitch: qD.pitch,
-          onViewFrom: OO => {
-            const DO = KD(OO, -1),
-              MO = 0 === DO[1] ? {
-                heading: Math.atan2(DO[0], DO[2]),
+          children: Vj.position.map(((UU, jU) => (UU + oj[jU]).toFixed(2))).join(" ")
+        }), Sj && (0, iU.jsx)(qj, {
+          heading: Vj.heading,
+          pitch: Vj.pitch,
+          onViewFrom: UU => {
+            const jU = Rj(UU, -1),
+              eU = 0 === jU[1] ? {
+                heading: Math.atan2(jU[0], jU[2]),
                 pitch: 0
               } : {
-                heading: qD.heading,
-                pitch: DO[1] < 0 ? nO : -nO
+                heading: Vj.heading,
+                pitch: jU[1] < 0 ? dU : -dU
               };
-            jD(XD(lD, ND, fD, MO))
+            Xj(zj(Gj, Ij, Yj, eU))
           },
-          onTurn: (OO, DO) => {
-            jD((MO => function(OO, DO, MO, TO) {
-              return pD(OO, DO, {
-                heading: OO.heading + MO * uD,
-                pitch: Math.max(-nO, Math.min(nO, OO.pitch + TO * uD))
+          onTurn: (UU, jU) => {
+            Xj((eU => function(UU, jU, eU, nU) {
+              return fj(UU, jU, {
+                heading: UU.heading + eU * Kj,
+                pitch: Math.max(-dU, Math.min(dU, UU.pitch + nU * Kj))
               })
-            }(null !== MO && void 0 !== MO ? MO : hD.current.fittedView, wD(lD), OO, DO)))
+            }(null !== eU && void 0 !== eU ? eU : yj.current.fittedView, tj(Gj), UU, jU)))
           },
           onFlip: () => {
-            jD((OO => function(OO, DO) {
-              return pD(OO, DO, {
-                heading: OO.heading + Math.PI,
-                pitch: -OO.pitch
+            Xj((UU => function(UU, jU) {
+              return fj(UU, jU, {
+                heading: UU.heading + Math.PI,
+                pitch: -UU.pitch
               })
-            }(null !== OO && void 0 !== OO ? OO : hD.current.fittedView, wD(lD))))
+            }(null !== UU && void 0 !== UU ? UU : yj.current.fittedView, tj(Gj))))
           }
-        }), null !== rD && (0, rO.jsx)("div", {
+        }), null !== ij && (0, iU.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === CO ? ZO("studio:heatmapBlockReadout", {
-            x: rD.x,
-            y: rD.y,
-            z: rD.z,
-            count: (0, eO.M)(rD.value)
-          }) : CO(rD.x, rD.y, rD.z, rD.value)
-        }), (0, rO.jsxs)("div", {
+          children: null === HU ? DU("studio:heatmapBlockReadout", {
+            x: ij.x,
+            y: ij.y,
+            z: ij.z,
+            count: (0, oU.H)(ij.value)
+          }) : HU(ij.x, ij.y, ij.z, ij.value)
+        }), (0, iU.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [PO, (0, rO.jsx)(fO.X, {
-            active: null === RD,
+          children: [WU, (0, iU.jsx)(YU.Z, {
+            active: null === Nj,
             onClick: () => {
-              jD(null)
+              Xj(null)
             },
-            children: (0, rO.jsx)(NO.b, {
+            children: (0, iU.jsx)(IU.c, {
               name: "eye"
             })
           })]
@@ -654,330 +654,330 @@ export const modules = {
       })
     }
 
-    function QD(OO) {
+    function qj(UU) {
       let {
-        heading: DO,
-        pitch: MO,
-        onViewFrom: SO,
-        onTurn: HO,
-        onFlip: IO
-      } = OO;
+        heading: jU,
+        pitch: eU,
+        onViewFrom: FU,
+        onTurn: OU,
+        onFlip: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, iO.E)(), kO = (0, TO.useRef)(null), aO = PD({
-        heading: DO,
-        pitch: MO
-      }), QO = xD(DO), LO = sD(aO, QO), gO = SD + HD + 2, zO = TD.flatMap((OO => [1, -1].map((DO => {
-        const MO = KD(OO.direction, DO);
+        t: KU
+      } = (0, BU.P)(), TU = (0, nU.useRef)(null), wU = Wj({
+        heading: jU,
+        pitch: eU
+      }), qU = aj(jU), uU = Sj(wU, qU), AU = Fj + Oj + 2, lU = nj.flatMap((UU => [1, -1].map((jU => {
+        const eU = Rj(UU.direction, jU);
         return {
-          ...OO,
-          sign: DO,
-          direction: MO,
-          endX: gO + UD(MO, QO) * SD,
-          endY: gO - UD(MO, LO) * SD,
-          depth: UD(MO, aO)
+          ...UU,
+          sign: jU,
+          direction: eU,
+          endX: AU + Lj(eU, qU) * Fj,
+          endY: AU - Lj(eU, uU) * Fj,
+          depth: Lj(eU, wU)
         }
-      })))).sort(((OO, DO) => DO.depth - OO.depth));
-      return (0, rO.jsxs)("svg", {
+      })))).sort(((UU, jU) => jU.depth - UU.depth));
+      return (0, iU.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * gO,
-        height: 2 * gO,
+        width: 2 * AU,
+        height: 2 * AU,
         "aria-hidden": !0,
-        onPointerDown: OO => {
-          var DO, MO;
-          OO.currentTarget.setPointerCapture(OO.pointerId);
-          const TO = OO.target,
-            SO = TO.getAttribute("data-end");
-          kO.current = {
-            pointerId: OO.pointerId,
-            x: OO.clientX,
-            y: OO.clientY,
+        onPointerDown: UU => {
+          var jU, eU;
+          UU.currentTarget.setPointerCapture(UU.pointerId);
+          const nU = UU.target,
+            FU = nU.getAttribute("data-end");
+          TU.current = {
+            pointerId: UU.pointerId,
+            x: UU.clientX,
+            y: UU.clientY,
             travel: 0,
-            side: null === SO ? null : null !== (DO = null === (MO = zO[Number(SO)]) || void 0 === MO ? void 0 : MO.direction) && void 0 !== DO ? DO : null,
-            isOnMiddle: TO.hasAttribute("data-middle")
+            side: null === FU ? null : null !== (jU = null === (eU = lU[Number(FU)]) || void 0 === eU ? void 0 : eU.direction) && void 0 !== jU ? jU : null,
+            isOnMiddle: nU.hasAttribute("data-middle")
           }
         },
-        onPointerMove: OO => {
-          const DO = kO.current;
-          if (null === DO || DO.pointerId !== OO.pointerId) return;
-          const MO = OO.clientX - DO.x,
-            TO = OO.clientY - DO.y;
-          DO.x = OO.clientX, DO.y = OO.clientY, DO.travel += Math.abs(MO) + Math.abs(TO), DO.travel >= kD && HO(MO, TO)
+        onPointerMove: UU => {
+          const jU = TU.current;
+          if (null === jU || jU.pointerId !== UU.pointerId) return;
+          const eU = UU.clientX - jU.x,
+            nU = UU.clientY - jU.y;
+          jU.x = UU.clientX, jU.y = UU.clientY, jU.travel += Math.abs(eU) + Math.abs(nU), jU.travel >= Tj && OU(eU, nU)
         },
-        onPointerUp: OO => {
-          const DO = kO.current;
-          kO.current = null, null === DO || DO.pointerId !== OO.pointerId || DO.travel >= kD || (null !== DO.side ? SO(DO.side) : DO.isOnMiddle && IO())
+        onPointerUp: UU => {
+          const jU = TU.current;
+          TU.current = null, null === jU || jU.pointerId !== UU.pointerId || jU.travel >= Tj || (null !== jU.side ? FU(jU.side) : jU.isOnMiddle && pU())
         },
         onPointerCancel: () => {
-          kO.current = null
+          TU.current = null
         },
-        children: [zO.map(((OO, DO) => {
-          const MO = OO.sign > 0;
-          return (0, rO.jsxs)("g", {
-            children: [(0, rO.jsx)("line", {
-              x1: gO,
-              y1: gO,
-              x2: OO.endX,
-              y2: OO.endY,
-              stroke: OO.colour,
-              strokeOpacity: MO ? 1 : .5,
+        children: [lU.map(((UU, jU) => {
+          const eU = UU.sign > 0;
+          return (0, iU.jsxs)("g", {
+            children: [(0, iU.jsx)("line", {
+              x1: AU,
+              y1: AU,
+              x2: UU.endX,
+              y2: UU.endY,
+              stroke: UU.colour,
+              strokeOpacity: eU ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, rO.jsx)("circle", {
+            }), (0, iU.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": DO,
-              cx: OO.endX,
-              cy: OO.endY,
-              r: MO ? HD : HD - 1,
-              fill: OO.colour,
-              fillOpacity: MO ? 1 : .3,
-              stroke: OO.colour,
-              strokeWidth: MO ? 0 : 1.5,
-              children: (0, rO.jsx)("title", {
-                children: `${uO("View from")} ${MO?"+":"\u2212"}${OO.name}`
+              "data-end": jU,
+              cx: UU.endX,
+              cy: UU.endY,
+              r: eU ? Oj : Oj - 1,
+              fill: UU.colour,
+              fillOpacity: eU ? 1 : .3,
+              stroke: UU.colour,
+              strokeWidth: eU ? 0 : 1.5,
+              children: (0, iU.jsx)("title", {
+                children: `${KU("View from")} ${eU?"+":"\u2212"}${UU.name}`
               })
-            }), MO && (0, rO.jsx)("text", {
+            }), eU && (0, iU.jsx)("text", {
               pointerEvents: "none",
-              x: OO.endX,
-              y: OO.endY,
+              x: UU.endX,
+              y: UU.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: OO.name
+              children: UU.name
             })]
-          }, `${MO?"+":"-"}${OO.name}`)
-        })), (0, rO.jsx)("circle", {
+          }, `${eU?"+":"-"}${UU.name}`)
+        })), (0, iU.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: gO,
-          cy: gO,
-          r: ID,
+          cx: AU,
+          cy: AU,
+          r: pj,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, rO.jsx)("title", {
-            children: uO("View from the opposite side")
+          children: (0, iU.jsx)("title", {
+            children: KU("View from the opposite side")
           })
         })]
       })
     }
 
-    function LD(OO) {
-      var DO, MO, TO;
+    function uj(UU) {
+      var jU, eU, nU;
       const {
-        chunkGridOrigin: SO,
-        camera: HO
-      } = OO;
-      if (null === SO) return;
-      const IO = [HO.position.x, HO.position.y, HO.position.z],
-        uO = [0, 2].map((OO => Math.floor((IO[OO] + SO[OO]) / yO.g.UL))),
-        kO = OO.chunkGridCentre;
-      if (null !== kO && kO.every(((OO, DO) => OO === uO[DO]))) return;
-      const LO = null === (DO = null === (MO = OO.chunkGrid) || void 0 === MO ? void 0 : MO.isVisible) || void 0 === DO || DO;
-      null === (TO = OO.chunkGrid) || void 0 === TO || TO.dispose();
-      const [gO, zO] = [0, 2].map(((OO, DO) => {
-        const MO = [];
-        for (let TO = uO[DO] - VO; TO <= uO[DO] + VO + 1; TO++) MO.push(TO * yO.g.UL - SO[OO]);
-        return MO
-      })), EO = -SO[1], PO = [];
-      for (const aO of zO) PO.push([new QO.k(gO[0], EO, aO), new QO.k(gO[gO.length - 1], EO, aO)]);
-      for (const aO of gO) PO.push([new QO.k(aO, EO, zO[0]), new QO.k(aO, EO, zO[zO.length - 1])]);
-      const xO = sO("Heatmap3DChunkGrid", {
-        lines: PO
-      }, OO.TO);
-      xO.color = new aO.d(.45, .6, .78), xO.dW = !1, xO.isVisible = LO, OO.chunkGrid = xO, OO.chunkGridCentre = uO, OO.needsRender = !0
+        chunkGridOrigin: FU,
+        camera: OU
+      } = UU;
+      if (null === FU) return;
+      const pU = [OU.position.x, OU.position.y, OU.position.z],
+        KU = [0, 2].map((UU => Math.floor((pU[UU] + FU[UU]) / EU.g.ou))),
+        TU = UU.chunkGridCentre;
+      if (null !== TU && TU.every(((UU, jU) => UU === KU[jU]))) return;
+      const uU = null === (jU = null === (eU = UU.chunkGrid) || void 0 === eU ? void 0 : eU.isVisible) || void 0 === jU || jU;
+      null === (nU = UU.chunkGrid) || void 0 === nU || nU.dispose();
+      const [AU, lU] = [0, 2].map(((UU, jU) => {
+        const eU = [];
+        for (let nU = KU[jU] - xU; nU <= KU[jU] + xU + 1; nU++) eU.push(nU * EU.g.ou - FU[UU]);
+        return eU
+      })), JU = -FU[1], WU = [];
+      for (const wU of lU) WU.push([new qU.h(AU[0], JU, wU), new qU.h(AU[AU.length - 1], JU, wU)]);
+      for (const wU of AU) WU.push([new qU.h(wU, JU, lU[0]), new qU.h(wU, JU, lU[lU.length - 1])]);
+      const aU = SU("Heatmap3DChunkGrid", {
+        lines: WU
+      }, UU.OF);
+      aU.color = new wU.c(.45, .6, .78), aU.xG = !1, aU.isVisible = uU, UU.chunkGrid = aU, UU.chunkGridCentre = KU, UU.needsRender = !0
     }
 
-    function gD(OO, DO, MO, TO) {
-      OO.kN("matrix", function(OO, DO) {
-        const MO = new Float32Array(16 * DO);
-        for (let TO = 0; TO < DO; TO++) {
-          const DO = 16 * TO;
-          MO[DO] = 1, MO[DO + 5] = 1, MO[DO + 10] = 1, MO[DO + 12] = OO[3 * TO], MO[DO + 13] = OO[3 * TO + 1], MO[DO + 14] = OO[3 * TO + 2], MO[DO + 15] = 1
+    function Aj(UU, jU, eU, nU) {
+      UU.jV("matrix", function(UU, jU) {
+        const eU = new Float32Array(16 * jU);
+        for (let nU = 0; nU < jU; nU++) {
+          const jU = 16 * nU;
+          eU[jU] = 1, eU[jU + 5] = 1, eU[jU + 10] = 1, eU[jU + 12] = UU[3 * nU], eU[jU + 13] = UU[3 * nU + 1], eU[jU + 14] = UU[3 * nU + 2], eU[jU + 15] = 1
         }
-        return MO
-      }(DO, TO), 16, !0), OO.kN("color", MO, 4, !0), OO.isVisible = TO > 0
+        return eU
+      }(jU, nU), 16, !0), UU.jV("color", eU, 4, !0), UU.isVisible = nU > 0
     }
 
-    function zD(OO) {
+    function lj(UU) {
       const {
-        camera: DO,
-        translucent: MO
-      } = OO, TO = [DO.position.x, DO.position.y, DO.position.z], SO = OO.translucentSortedFrom;
-      if (null !== SO && Math.hypot(TO[0] - SO[0], TO[1] - SO[1], TO[2] - SO[2]) < vO) return;
-      OO.translucentSortedFrom = TO;
-      const HO = new Float64Array(MO.count),
-        IO = new Uint32Array(MO.count);
-      for (let aO = 0; aO < MO.count; aO++) {
-        const OO = MO.Qz[3 * aO] - TO[0],
-          DO = MO.Qz[3 * aO + 1] - TO[1],
-          SO = MO.Qz[3 * aO + 2] - TO[2];
-        HO[aO] = OO * OO + DO * DO + SO * SO, IO[aO] = aO
+        camera: jU,
+        translucent: eU
+      } = UU, nU = [jU.position.x, jU.position.y, jU.position.z], FU = UU.translucentSortedFrom;
+      if (null !== FU && Math.hypot(nU[0] - FU[0], nU[1] - FU[1], nU[2] - FU[2]) < MU) return;
+      UU.translucentSortedFrom = nU;
+      const OU = new Float64Array(eU.count),
+        pU = new Uint32Array(eU.count);
+      for (let wU = 0; wU < eU.count; wU++) {
+        const UU = eU.QA[3 * wU] - nU[0],
+          jU = eU.QA[3 * wU + 1] - nU[1],
+          FU = eU.QA[3 * wU + 2] - nU[2];
+        OU[wU] = UU * UU + jU * jU + FU * FU, pU[wU] = wU
       }
-      IO.sort(((OO, DO) => HO[DO] - HO[OO]));
-      const uO = new Float32Array(3 * MO.count),
-        kO = new Float32Array(4 * MO.count);
-      IO.forEach(((OO, DO) => {
-        uO.set(MO.Qz.subarray(3 * OO, 3 * OO + 3), 3 * DO), kO.set(MO.colours.subarray(4 * OO, 4 * OO + 4), 4 * DO)
-      })), gD(OO.translucentCells, uO, kO, MO.count), OO.needsRender = !0
+      pU.sort(((UU, jU) => OU[jU] - OU[UU]));
+      const KU = new Float32Array(3 * eU.count),
+        TU = new Float32Array(4 * eU.count);
+      pU.forEach(((UU, jU) => {
+        KU.set(eU.QA.subarray(3 * UU, 3 * UU + 3), 3 * jU), TU.set(eU.colours.subarray(4 * UU, 4 * UU + 4), 4 * jU)
+      })), Aj(UU.translucentCells, KU, TU, eU.count), UU.needsRender = !0
     }
 
-    function ED(OO, DO) {
-      const MO = (MO, TO, SO) => new QO.k(0 === MO ? OO[0] : DO[0], 0 === TO ? OO[1] : DO[1], 0 === SO ? OO[2] : DO[2]),
-        TO = [];
-      for (const SO of [0, 1])
-        for (const OO of [0, 1]) TO.push([MO(0, SO, OO), MO(1, SO, OO)], [MO(SO, 0, OO), MO(SO, 1, OO)], [MO(SO, OO, 0), MO(SO, OO, 1)]);
-      return TO
+    function Jj(UU, jU) {
+      const eU = (eU, nU, FU) => new qU.h(0 === eU ? UU[0] : jU[0], 0 === nU ? UU[1] : jU[1], 0 === FU ? UU[2] : jU[2]),
+        nU = [];
+      for (const FU of [0, 1])
+        for (const UU of [0, 1]) nU.push([eU(0, FU, UU), eU(1, FU, UU)], [eU(FU, 0, UU), eU(FU, 1, UU)], [eU(FU, UU, 0), eU(FU, UU, 1)]);
+      return nU
     }
 
-    function PD(OO) {
-      return [Math.sin(OO.heading) * Math.cos(OO.pitch), -Math.sin(OO.pitch), Math.cos(OO.heading) * Math.cos(OO.pitch)]
+    function Wj(UU) {
+      return [Math.sin(UU.heading) * Math.cos(UU.pitch), -Math.sin(UU.pitch), Math.cos(UU.heading) * Math.cos(UU.pitch)]
     }
 
-    function xD(OO) {
-      return [Math.cos(OO), 0, -Math.sin(OO)]
+    function aj(UU) {
+      return [Math.cos(UU), 0, -Math.sin(UU)]
     }
 
-    function XD(OO, DO, MO) {
-      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: OD,
-        pitch: DD
+    function zj(UU, jU, eU) {
+      let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: Uj,
+        pitch: jj
       };
-      const SO = [OO.max[0] - OO.min[0], OO.max[1] - OO.min[1], OO.max[2] - OO.min[2]],
-        HO = PD(TO),
-        IO = xD(TO.heading),
-        uO = sD(HO, IO),
-        kO = Math.tan(MO / 2),
-        aO = kO * DO;
-      let QO = 1;
-      for (const LO of [-SO[0] / 2, SO[0] / 2])
-        for (const OO of [-SO[1] / 2, SO[1] / 2])
-          for (const DO of [-SO[2] / 2, SO[2] / 2]) {
-            const MO = [LO, OO, DO],
-              TO = UD(MO, HO);
-            QO = Math.max(QO, Math.abs(UD(MO, IO)) / aO - TO, Math.abs(UD(MO, uO)) / kO - TO)
+      const FU = [UU.max[0] - UU.min[0], UU.max[1] - UU.min[1], UU.max[2] - UU.min[2]],
+        OU = Wj(nU),
+        pU = aj(nU.heading),
+        KU = Sj(OU, pU),
+        TU = Math.tan(eU / 2),
+        wU = TU * jU;
+      let qU = 1;
+      for (const uU of [-FU[0] / 2, FU[0] / 2])
+        for (const UU of [-FU[1] / 2, FU[1] / 2])
+          for (const jU of [-FU[2] / 2, FU[2] / 2]) {
+            const eU = [uU, UU, jU],
+              nU = Lj(eU, OU);
+            qU = Math.max(qU, Math.abs(Lj(eU, pU)) / wU - nU, Math.abs(Lj(eU, KU)) / TU - nU)
           }
       return {
-        position: ZD([OO.min[0] + SO[0] / 2, OO.min[1] + SO[1] / 2, OO.min[2] + SO[2] / 2], KD(HO, -QO * MD)),
-        heading: TO.heading,
-        pitch: TO.pitch
+        position: Dj([UU.min[0] + FU[0] / 2, UU.min[1] + FU[1] / 2, UU.min[2] + FU[2] / 2], Rj(OU, -qU * ej)),
+        heading: nU.heading,
+        pitch: nU.pitch
       }
     }
 
-    function pD(OO, DO, MO) {
-      const TO = CD(OO),
-        SO = CD(MO),
-        HO = ZD(OO.position, KD(DO, -1)),
-        IO = [0, 1, 2].reduce(((OO, DO) => ZD(OO, KD(SO[DO], UD(HO, TO[DO])))), [0, 0, 0]);
+    function fj(UU, jU, eU) {
+      const nU = Hj(UU),
+        FU = Hj(eU),
+        OU = Dj(UU.position, Rj(jU, -1)),
+        pU = [0, 1, 2].reduce(((UU, jU) => Dj(UU, Rj(FU[jU], Lj(OU, nU[jU])))), [0, 0, 0]);
       return {
-        position: ZD(DO, IO),
-        heading: MO.heading,
-        pitch: MO.pitch
+        position: Dj(jU, pU),
+        heading: eU.heading,
+        pitch: eU.pitch
       }
     }
 
-    function wD(OO) {
-      return KD(ZD(OO.min, OO.max), .5)
+    function tj(UU) {
+      return Rj(Dj(UU.min, UU.max), .5)
     }
 
-    function CD(OO) {
-      const DO = PD(OO),
-        MO = xD(OO.heading);
-      return [DO, MO, sD(DO, MO)]
+    function Hj(UU) {
+      const jU = Wj(UU),
+        eU = aj(UU.heading);
+      return [jU, eU, Sj(jU, eU)]
     }
 
-    function ZD(OO, DO) {
-      return [OO[0] + DO[0], OO[1] + DO[1], OO[2] + DO[2]]
+    function Dj(UU, jU) {
+      return [UU[0] + jU[0], UU[1] + jU[1], UU[2] + jU[2]]
     }
 
-    function KD(OO, DO) {
-      return [OO[0] * DO, OO[1] * DO, OO[2] * DO]
+    function Rj(UU, jU) {
+      return [UU[0] * jU, UU[1] * jU, UU[2] * jU]
     }
 
-    function UD(OO, DO) {
-      return OO[0] * DO[0] + OO[1] * DO[1] + OO[2] * DO[2]
+    function Lj(UU, jU) {
+      return UU[0] * jU[0] + UU[1] * jU[1] + UU[2] * jU[2]
     }
 
-    function sD(OO, DO) {
-      return [OO[1] * DO[2] - OO[2] * DO[1], OO[2] * DO[0] - OO[0] * DO[2], OO[0] * DO[1] - OO[1] * DO[0]]
-    }
-  },
-  42106: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      f: () => SO,
-      g: () => gO,
-      i: () => LO,
-      l: () => uO,
-      o: () => EO,
-      r: () => PO,
-      t: () => aO,
-      x: () => kO,
-      y: () => QO
-    });
-    const TO = Math.PI / 2 - .001,
-      SO = .0066 * Math.PI / 180,
-      HO = 2 * Math.PI,
-      IO = 1e-9;
-
-    function uO(OO, DO) {
-      DO.heading = OO.heading, DO.pitch = OO.pitch
-    }
-
-    function kO(OO, DO) {
-      const MO = DO - OO;
-      return MO - HO * Math.floor((MO + Math.PI) / HO)
-    }
-
-    function aO(OO) {
-      if (!Number.isFinite(OO)) return OO;
-      const DO = OO - HO * Math.floor(OO / HO);
-      return DO < HO ? DO : 0
-    }
-
-    function QO(OO, DO) {
-      return OO + kO(OO, DO)
-    }
-
-    function LO(OO) {
-      return Math.max(-TO, Math.min(TO, OO))
-    }
-
-    function gO(OO, DO, MO) {
-      const TO = Math.cos(DO);
-      return MO[0] = TO * Math.sin(OO), MO[1] = -Math.sin(DO), MO[2] = TO * Math.cos(OO), MO
-    }
-
-    function zO(OO, DO, MO, TO) {
-      const SO = Math.sqrt(OO * OO + MO * MO);
-      return SO < IO && Math.abs(DO) < IO || (SO >= IO && (TO.heading = Math.atan2(OO, MO)), TO.pitch = LO(Math.atan2(-DO, SO) + 0)), TO
-    }
-
-    function EO(OO, DO) {
-      return zO(OO[0], OO[1], OO[2], DO)
-    }
-
-    function PO(OO, DO, MO) {
-      return zO(DO[0] - OO[0], DO[1] - OO[1], DO[2] - OO[2], MO)
+    function Sj(UU, jU) {
+      return [UU[1] * jU[2] - UU[2] * jU[1], UU[2] * jU[0] - UU[0] * jU[2], UU[0] * jU[1] - UU[1] * jU[0]]
     }
   },
-  43701: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => IO
+  42491: (UU, jU, eU) => {
+    eU.d(jU, {
+      A: () => qU,
+      e: () => nU,
+      i: () => FU,
+      k: () => AU,
+      m: () => uU,
+      n: () => KU,
+      r: () => JU,
+      v: () => WU,
+      w: () => wU,
+      z: () => TU
     });
-    var TO = MO(4205),
-      SO = MO(4209);
+    const nU = Math.PI / 2 - .001,
+      FU = .0066 * Math.PI / 180,
+      OU = 2 * Math.PI,
+      pU = 1e-9;
 
-    function HO() {
+    function KU(UU, jU) {
+      jU.heading = UU.heading, jU.pitch = UU.pitch
+    }
+
+    function TU(UU, jU) {
+      const eU = jU - UU;
+      return eU - OU * Math.floor((eU + Math.PI) / OU)
+    }
+
+    function wU(UU) {
+      if (!Number.isFinite(UU)) return UU;
+      const jU = UU - OU * Math.floor(UU / OU);
+      return jU < OU ? jU : 0
+    }
+
+    function qU(UU, jU) {
+      return UU + TU(UU, jU)
+    }
+
+    function uU(UU) {
+      return Math.max(-nU, Math.min(nU, UU))
+    }
+
+    function AU(UU, jU, eU) {
+      const nU = Math.cos(jU);
+      return eU[0] = nU * Math.sin(UU), eU[1] = -Math.sin(jU), eU[2] = nU * Math.cos(UU), eU
+    }
+
+    function lU(UU, jU, eU, nU) {
+      const FU = Math.sqrt(UU * UU + eU * eU);
+      return FU < pU && Math.abs(jU) < pU || (FU >= pU && (nU.heading = Math.atan2(UU, eU)), nU.pitch = uU(Math.atan2(-jU, FU) + 0)), nU
+    }
+
+    function JU(UU, jU) {
+      return lU(UU[0], UU[1], UU[2], jU)
+    }
+
+    function WU(UU, jU, eU) {
+      return lU(jU[0] - UU[0], jU[1] - UU[1], jU[2] - UU[2], eU)
+    }
+  },
+  44042: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => pU
+    });
+    var nU = eU(4301),
+      FU = eU(4307);
+
+    function OU() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function IO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HO;
-      (0, SO.r)(TO.i.PointerLock, TO.k.Releasing, 0, 0, 0), OO()
+    function pU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : OU;
+      (0, FU.q)(nU.j.PointerLock, nU.k.Releasing, 0, 0, 0), UU()
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,85 +1,85 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  45565: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO,
-      i: () => TO,
-      l: () => aO,
-      m: () => SO,
-      n: () => IO,
-      q: () => uO,
-      t: () => kO
+  45863: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => uU,
+      e: () => nU,
+      i: () => wU,
+      l: () => FU,
+      o: () => pU,
+      s: () => KU,
+      u: () => TU
     });
-    const TO = 1.001,
-      SO = .501,
-      HO = .025,
-      IO = .75,
-      uO = .375,
-      kO = 1 - (1 - IO) / (1 - uO);
-    const aO = .08,
-      QO = 4;
+    const nU = 1.001,
+      FU = .501,
+      OU = .025,
+      pU = .75,
+      KU = .375,
+      TU = 1 - (1 - pU) / (1 - KU);
+    const wU = .08,
+      qU = 4;
 
-    function LO() {
-      const OO = SO,
-        DO = HO,
-        MO = OO - DO / 2,
-        TO = (2 * OO - 2 * DO) / (2 * QO - 1),
-        IO = [];
-      for (const SO of [-MO, MO])
-        for (const HO of [-MO, MO])
-          for (let MO = 0; MO < QO; MO++) {
-            const uO = -OO + DO + TO * (2 * MO + .5);
-            IO.push([TO, DO, DO, uO, SO, HO]), IO.push([DO, TO, DO, SO, uO, HO]), IO.push([DO, DO, TO, SO, HO, uO])
+    function uU() {
+      const UU = FU,
+        jU = OU,
+        eU = UU - jU / 2,
+        nU = (2 * UU - 2 * jU) / (2 * qU - 1),
+        pU = [];
+      for (const FU of [-eU, eU])
+        for (const OU of [-eU, eU])
+          for (let eU = 0; eU < qU; eU++) {
+            const KU = -UU + jU + nU * (2 * eU + .5);
+            pU.push([nU, jU, jU, KU, FU, OU]), pU.push([jU, nU, jU, FU, KU, OU]), pU.push([jU, jU, nU, FU, OU, KU])
           }
-      for (const SO of [-MO, MO])
-        for (const OO of [-MO, MO])
-          for (const TO of [-MO, MO]) IO.push([DO, DO, DO, SO, OO, TO]);
-      return IO
+      for (const FU of [-eU, eU])
+        for (const UU of [-eU, eU])
+          for (const nU of [-eU, eU]) pU.push([jU, jU, jU, FU, UU, nU]);
+      return pU
     }
   },
-  45730: (OO, DO, MO) => {
-    function TO(OO) {
-      return void 0 === OO ? void 0 : [OO[0], OO[1], OO[2]]
+  46026: (UU, jU, eU) => {
+    function nU(UU) {
+      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
     }
 
-    function SO(OO) {
-      const DO = OO.particles;
+    function FU(UU) {
+      const jU = UU.particles;
       return {
         opts: {
-          texture: DO.texture,
-          capacity: DO.capacity,
-          minLifeTime: DO.minLifeTime,
-          maxLifeTime: DO.maxLifeTime,
-          minSize: DO.minSize,
-          maxSize: DO.maxSize,
-          minEmitPower: DO.minEmitPower,
-          maxEmitPower: DO.maxEmitPower,
-          emitRate: DO.emitRate,
-          gravity: TO(DO.gravity),
-          dir1: TO(DO.dir1),
-          dir2: TO(DO.dir2),
-          colorGradients: DO.colorGradients,
-          blendMode: DO.blendMode
+          texture: jU.texture,
+          capacity: jU.capacity,
+          minLifeTime: jU.minLifeTime,
+          maxLifeTime: jU.maxLifeTime,
+          minSize: jU.minSize,
+          maxSize: jU.maxSize,
+          minEmitPower: jU.minEmitPower,
+          maxEmitPower: jU.maxEmitPower,
+          emitRate: jU.emitRate,
+          gravity: nU(jU.gravity),
+          dir1: nU(jU.dir1),
+          dir2: nU(jU.dir2),
+          colorGradients: jU.colorGradients,
+          blendMode: jU.blendMode
         },
-        half: [DO.width / 2, DO.height / 2, DO.depth / 2]
+        half: [jU.width / 2, jU.height / 2, jU.depth / 2]
       }
     }
-    MO.d(DO, {
-      b: () => SO
+    eU.d(jU, {
+      e: () => FU
     })
   },
-  45727: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO,
-      e: () => QO,
-      i: () => aO,
-      j: () => gO
+  46024: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => TU,
+      f: () => qU,
+      h: () => wU,
+      k: () => AU
     });
-    var TO = MO(115),
-      SO = MO(3269),
-      HO = MO(4820);
-    const IO = {
+    var nU = eU(144),
+      FU = eU(3368),
+      OU = eU(4978);
+    const pU = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -203,224 +203,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      uO = ["hat", "head"];
-    class kO {
+      KU = ["hat", "head"];
+    class TU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = OO, this.pose = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = UU, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Tx = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.xW = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(OO) {
-        var DO;
+      step(UU) {
+        var jU;
         const {
-          feet: MO,
-          heading: TO,
-          tuning: SO
-        } = OO, HO = Math.min(Math.max(OO.dt, 0), .1), {
-          pose: IO,
-          Tx: uO,
-          target: kO
+          feet: eU,
+          heading: nU,
+          tuning: FU
+        } = UU, OU = Math.min(Math.max(UU.dt, 0), .1), {
+          pose: pU,
+          xW: KU,
+          target: TU
         } = this;
-        if (this.started && HO > 0) {
-          const OO = Math.hypot(MO[0] - this.lastFeet[0], MO[1] - this.lastFeet[1], MO[2] - this.lastFeet[2]);
-          this.speed += (OO / HO - this.speed) * Math.min(HO / .15, 1)
+        if (this.started && OU > 0) {
+          const UU = Math.hypot(eU[0] - this.lastFeet[0], eU[1] - this.lastFeet[1], eU[2] - this.lastFeet[2]);
+          this.speed += (UU / OU - this.speed) * Math.min(OU / .15, 1)
         }
-        this.lastFeet[0] = MO[0], this.lastFeet[1] = MO[1], this.lastFeet[2] = MO[2];
-        const QO = this.speed > .3;
-        this.stillS = QO ? 0 : this.stillS + HO;
-        const LO = this.stillS >= .6 && !this.tricking(SO) ? "perched" : "flying";
-        "flying" === LO && "perched" === IO.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += HO, this.stepTrick(SO, "flying" === LO && QO && this.sinceTakeOffS >= .4, HO), IO.mode = LO, IO.moving = QO;
-        const zO = Math.sin(TO),
-          EO = Math.cos(TO);
-        "perched" === LO ? (gO(kO, MO, SO.perchOffset, zO, EO), kO[1] += OO.headTopY - MO[1]) : (gO(kO, MO, SO.followOffset, zO, EO), kO[1] += aO(SO, OO.timeS));
+        this.lastFeet[0] = eU[0], this.lastFeet[1] = eU[1], this.lastFeet[2] = eU[2];
+        const qU = this.speed > .3;
+        this.stillS = qU ? 0 : this.stillS + OU;
+        const uU = this.stillS >= .6 && !this.tricking(FU) ? "perched" : "flying";
+        "flying" === uU && "perched" === pU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += OU, this.stepTrick(FU, "flying" === uU && qU && this.sinceTakeOffS >= .4, OU), pU.mode = uU, pU.moving = qU;
+        const lU = Math.sin(nU),
+          JU = Math.cos(nU);
+        "perched" === uU ? (AU(TU, eU, FU.perchOffset, lU, JU), TU[1] += UU.headTopY - eU[1]) : (AU(TU, eU, FU.followOffset, lU, JU), TU[1] += wU(FU, UU.timeS));
         const {
-          pos: PO
-        } = IO, xO = Math.hypot(kO[0] - PO[0], kO[1] - PO[1], kO[2] - PO[2]);
-        if (!this.started || xO > 8 || "perched" === LO && (this.perchLocked || xO < .05)) this.perchLocked = this.started && "perched" === LO, PO[0] = kO[0], PO[1] = kO[1], PO[2] = kO[2], uO[0] = uO[1] = uO[2] = 0;
+          pos: WU
+        } = pU, aU = Math.hypot(TU[0] - WU[0], TU[1] - WU[1], TU[2] - WU[2]);
+        if (!this.started || aU > 8 || "perched" === uU && (this.perchLocked || aU < .05)) this.perchLocked = this.started && "perched" === uU, WU[0] = TU[0], WU[1] = TU[1], WU[2] = TU[2], KU[0] = KU[1] = KU[2] = 0;
         else {
-          const OO = SO.followStiffness;
-          for (let DO = 0; DO < 3; DO++) uO[DO] += (OO * OO * (kO[DO] - PO[DO]) - 2 * OO * uO[DO]) * HO, PO[DO] += uO[DO] * HO
+          const UU = FU.followStiffness;
+          for (let jU = 0; jU < 3; jU++) KU[jU] += (UU * UU * (TU[jU] - WU[jU]) - 2 * UU * KU[jU]) * OU, WU[jU] += KU[jU] * OU
         }
-        const XO = TO + SO.yawOffset;
-        var pO;
-        return this.started ? IO.yaw += ((pO = XO - IO.yaw) - 2 * Math.PI * Math.round(pO / (2 * Math.PI))) * Math.min(8 * HO, 1) : IO.yaw = XO, this.started = !0, IO.seated = "perched" === LO && this.perchLocked, IO.clip = null === (DO = SO.clips) || void 0 === DO ? void 0 : DO[this.ST(LO, SO)], IO
+        const zU = nU + FU.yawOffset;
+        var fU;
+        return this.started ? pU.yaw += ((fU = zU - pU.yaw) - 2 * Math.PI * Math.round(fU / (2 * Math.PI))) * Math.min(8 * OU, 1) : pU.yaw = zU, this.started = !0, pU.seated = "perched" === uU && this.perchLocked, pU.clip = null === (jU = FU.clips) || void 0 === jU ? void 0 : jU[this.Tn(uU, FU)], pU
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(OO) {
-        return void 0 !== OO.trick && this.trickS < OO.trick.lengthS
+      tricking(UU) {
+        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
       }
-      stepTrick(OO, DO, MO) {
-        var TO;
-        this.trickS += MO;
+      stepTrick(UU, jU, eU) {
+        var nU;
+        this.trickS += eU;
         const {
-          trick: SO
-        } = OO;
-        SO && void 0 !== (null === (TO = OO.clips) || void 0 === TO ? void 0 : TO.trick) && DO && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(SO)), this.untilTrickS -= MO, this.untilTrickS <= 0 && !this.tricking(OO) && (this.trickS = 0, this.untilTrickS = this.trickGap(SO)))
+          trick: FU
+        } = UU;
+        FU && void 0 !== (null === (nU = UU.clips) || void 0 === nU ? void 0 : nU.trick) && jU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(FU)), this.untilTrickS -= eU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(FU)))
       }
-      trickGap(OO) {
+      trickGap(UU) {
         let {
-          minGapS: DO,
-          maxGapS: MO
-        } = OO;
-        return DO + (MO - DO) * this.random()
+          minGapS: jU,
+          maxGapS: eU
+        } = UU;
+        return jU + (eU - jU) * this.random()
       }
-      ST(OO, DO) {
-        return "perched" === OO ? this.perchLocked ? "perch" : "land" : this.tricking(DO) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Tn(UU, jU) {
+        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(jU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function aO(OO, DO) {
-      return OO.bobAmplitude * Math.sin(2 * Math.PI * OO.bobHz * DO)
+    function wU(UU, jU) {
+      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * jU)
     }
 
-    function QO(OO, DO) {
-      let MO = HO.g;
-      for (const HO of uO) {
-        const uO = OO[HO];
-        if (void 0 === uO) continue;
-        const kO = (0, TO.e)(IO[HO], uO);
-        void 0 !== kO && kO > MO && !LO((0, TO.e)(SO.c[HO], uO), DO) && (MO = kO)
+    function qU(UU, jU) {
+      let eU = OU.h;
+      for (const OU of KU) {
+        const KU = UU[OU];
+        if (void 0 === KU) continue;
+        const TU = (0, nU.c)(pU[OU], KU);
+        void 0 !== TU && TU > eU && !uU((0, nU.c)(FU.g[OU], KU), jU) && (eU = TU)
       }
-      return (MO - HO.g) / 64
+      return (eU - OU.h) / 64
     }
 
-    function LO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.attachments) && void 0 !== MO ? MO : [];
-      return TO.length > 0 && TO.every((OO => {
-        var MO, TO;
-        return null !== (MO = null === (TO = OO.hideOnArmourPartsEquip) || void 0 === TO ? void 0 : TO.some(DO)) && void 0 !== MO && MO
+    function uU(UU, jU) {
+      var eU;
+      const nU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== eU ? eU : [];
+      return nU.length > 0 && nU.every((UU => {
+        var eU, nU;
+        return null !== (eU = null === (nU = UU.hideOnArmourPartsEquip) || void 0 === nU ? void 0 : nU.some(jU)) && void 0 !== eU && eU
       }))
     }
 
-    function gO(OO, DO, MO, TO, SO) {
-      const [HO, IO, uO] = MO;
-      OO[0] = DO[0] + HO * SO + uO * TO, OO[1] = DO[1] + IO, OO[2] = DO[2] - HO * TO + uO * SO
+    function AU(UU, jU, eU, nU, FU) {
+      const [OU, pU, KU] = eU;
+      UU[0] = jU[0] + OU * FU + KU * nU, UU[1] = jU[1] + pU, UU[2] = jU[2] - OU * nU + KU * FU
     }
   },
-  7792: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => QO,
-      c: () => LO
+  8047: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => qU,
+      f: () => uU
     });
-    var TO = MO(7799),
-      SO = MO(13);
-    const HO = .25,
-      IO = .85,
-      uO = .02,
-      kO = .01;
+    var nU = eU(8051),
+      FU = eU(15);
+    const OU = .25,
+      pU = .85,
+      KU = .02,
+      TU = .01;
 
-    function aO(OO, DO, MO, TO, SO, HO, uO) {
+    function wU(UU, jU, eU, nU, FU, OU, KU) {
       const {
-        waveform: kO,
-        pitchHz: aO,
-        attackMs: QO,
-        releaseMs: LO,
-        lowpassHz: gO
-      } = MO, zO = SO + TO.durationMs / 1e3, EO = aO * 2 ** (TO.semitones / 12), PO = OO.createOscillator();
-      PO.type = kO, PO.frequency.setValueAtTime(EO, SO), PO.frequency.exponentialRampToValueAtTime(EO * 2 ** (TO.glideSemitones / 12), zO);
-      const xO = SO + Math.min(QO, TO.durationMs) / 1e3,
-        XO = OO.createGain();
-      XO.gain.setValueAtTime(0, SO), XO.gain.linearRampToValueAtTime(HO, xO), XO.gain.linearRampToValueAtTime(HO * IO, Math.max(xO, zO - LO / 1e3)), XO.gain.linearRampToValueAtTime(0, zO);
-      const pO = [PO];
-      if (null !== gO) {
-        const DO = OO.createBiquadFilter();
-        DO.type = "lowpass", DO.frequency.value = gO, pO.push(DO)
+        waveform: TU,
+        pitchHz: wU,
+        attackMs: qU,
+        releaseMs: uU,
+        lowpassHz: AU
+      } = eU, lU = FU + nU.durationMs / 1e3, JU = wU * 2 ** (nU.semitones / 12), WU = UU.createOscillator();
+      WU.type = TU, WU.frequency.setValueAtTime(JU, FU), WU.frequency.exponentialRampToValueAtTime(JU * 2 ** (nU.glideSemitones / 12), lU);
+      const aU = FU + Math.min(qU, nU.durationMs) / 1e3,
+        zU = UU.createGain();
+      zU.gain.setValueAtTime(0, FU), zU.gain.linearRampToValueAtTime(OU, aU), zU.gain.linearRampToValueAtTime(OU * pU, Math.max(aU, lU - uU / 1e3)), zU.gain.linearRampToValueAtTime(0, lU);
+      const fU = [WU];
+      if (null !== AU) {
+        const jU = UU.createBiquadFilter();
+        jU.type = "lowpass", jU.frequency.value = AU, fU.push(jU)
       }
-      pO.push(XO, DO);
-      for (let IO = 1; IO < pO.length; IO++) pO[IO - 1].connect(pO[IO]);
-      return PO.onended = () => {
-        for (const OO of pO.slice(0, -1)) OO.disconnect();
-        uO()
-      }, PO.start(SO), PO.stop(zO), PO
+      fU.push(zU, jU);
+      for (let pU = 1; pU < fU.length; pU++) fU[pU - 1].connect(fU[pU]);
+      return WU.onended = () => {
+        for (const UU of fU.slice(0, -1)) UU.disconnect();
+        KU()
+      }, WU.start(FU), WU.stop(lU), WU
     }
 
-    function QO(OO, DO, MO, TO, SO, IO) {
-      if (0 === TO.length) return IO(), () => {};
-      const QO = HO * MO.volume * SO,
-        LO = OO.createGain();
-      LO.connect(DO);
-      const gO = OO.currentTime + uO,
-        zO = new Set;
-      for (const HO of TO) {
-        const DO = aO(OO, LO, MO, HO, gO + HO.atMs / 1e3, QO * HO.level, (() => {
-          zO.delete(DO), 0 === zO.size && (LO.disconnect(), IO())
+    function qU(UU, jU, eU, nU, FU, pU) {
+      if (0 === nU.length) return pU(), () => {};
+      const qU = OU * eU.volume * FU,
+        uU = UU.createGain();
+      uU.connect(jU);
+      const AU = UU.currentTime + KU,
+        lU = new Set;
+      for (const OU of nU) {
+        const jU = wU(UU, uU, eU, OU, AU + OU.atMs / 1e3, qU * OU.level, (() => {
+          lU.delete(jU), 0 === lU.size && (uU.disconnect(), pU())
         }));
-        zO.add(DO)
+        lU.add(jU)
       }
       return () => {
-        const DO = OO.currentTime;
-        LO.gain.setTargetAtTime(0, DO, kO);
-        for (const OO of zO) try {
-          OO.stop(DO + 5 * kO)
+        const jU = UU.currentTime;
+        uU.gain.setTargetAtTime(0, jU, TU);
+        for (const UU of lU) try {
+          UU.stop(jU + 5 * TU)
         } catch {}
       }
     }
 
-    function LO(OO, DO) {
-      var MO;
-      const HO = TO.Howler.ctx,
-        IO = TO.Howler.masterGain;
-      if (!HO || !IO || !SO.e.get("soundOnFromAd")) return () => {};
-      const uO = TO.Howler;
-      return null === (MO = uO._autoResume) || void 0 === MO || MO.call(uO), QO(HO, IO, OO, DO, SO.e.get("soundVolume"), (() => {
-        var OO;
-        null === (OO = uO._autoSuspend) || void 0 === OO || OO.call(uO)
+    function uU(UU, jU) {
+      var eU;
+      const OU = nU.Howler.ctx,
+        pU = nU.Howler.masterGain;
+      if (!OU || !pU || !FU.e.get("soundOnFromAd")) return () => {};
+      const KU = nU.Howler;
+      return null === (eU = KU._autoResume) || void 0 === eU || eU.call(KU), qU(OU, pU, UU, jU, FU.e.get("soundVolume"), (() => {
+        var UU;
+        null === (UU = KU._autoSuspend) || void 0 === UU || UU.call(KU)
       }))
     }
   },
-  66425: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      closeClientGame: () => jD,
-      createDefaultClientPlugins: () => RD
+  66374: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      closeClientGame: () => Xj,
+      createDefaultClientPlugins: () => Nj
     });
-    var TO = MO(390);
+    var nU = eU(474);
 
-    function SO() {
-      let OO;
+    function FU() {
+      let UU;
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(jU) {
+          UU = jU
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(DO, MO, SO, HO, IO, uO) {
-          var kO, aO;
-          if ("Iron Chest" !== OO.getMetaInfo(IO).rootName) return;
-          if (!OO.hasEffect(DO, "Thief")) return;
-          const QO = OO.getBlockData(MO, SO, HO);
-          return OO.getPlayerDbId(DO) !== (null === QO || void 0 === QO || null === (kO = QO.persisted) || void 0 === kO || null === (aO = kO.shared) || void 0 === aO ? void 0 : aO.ownerDbId) ? (OO.sendMessage(DO, [{
+        onPlayerAttemptAltAction(jU, eU, FU, OU, pU, KU) {
+          var TU, wU;
+          if ("Iron Chest" !== UU.getMetaInfo(pU).rootName) return;
+          if (!UU.hasEffect(jU, "Thief")) return;
+          const qU = UU.getBlockData(eU, FU, OU);
+          return UU.getPlayerDbId(jU) !== (null === qU || void 0 === qU || null === (TU = qU.persisted) || void 0 === TU || null === (wU = TU.shared) || void 0 === wU ? void 0 : wU.ownerDbId) ? (UU.sendMessage(jU, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: TO.H.redUiText
+              color: nU.B.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var HO = MO(3911),
-      IO = MO(706);
-    const uO = 8.4,
-      kO = 1e-4,
-      aO = .15,
-      QO = .04,
-      LO = [.12, .04, .12],
-      gO = 26,
-      zO = {
+    var OU = eU(4005),
+      pU = eU(811);
+    const KU = 8.4,
+      TU = 1e-4,
+      wU = .15,
+      qU = .04,
+      uU = [.12, .04, .12],
+      AU = 26,
+      lU = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: kO,
-        maxLifeTime: kO,
+        minLifeTime: TU,
+        maxLifeTime: TU,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -433,9 +433,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: HO.h.Standard
+        blendMode: OU.h.Standard
       },
-      EO = {
+      JU = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -445,7 +445,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: gO,
+        emitRate: AU,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -459,159 +459,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: HO.h.Standard
+        blendMode: OU.h.Standard
       },
-      PO = [0, 0, 0],
-      xO = [0, 0, 0];
+      WU = [0, 0, 0],
+      aU = [0, 0, 0];
 
-    function XO(OO) {
-      const DO = new Map;
-      let MO = null;
+    function zU(UU) {
+      const jU = new Map;
+      let eU = null;
 
-      function TO(OO) {
-        var DO, MO;
-        null === (DO = OO.bubbles) || void 0 === DO || DO.stop(), null === (MO = OO.fish) || void 0 === MO || MO.stop()
+      function nU(UU) {
+        var jU, eU;
+        null === (jU = UU.bubbles) || void 0 === jU || jU.stop(), null === (eU = UU.fish) || void 0 === eU || eU.stop()
       }
 
-      function SO(MO) {
-        if (!MO.readDrawnPosition(OO, xO)) {
-          for (const OO of DO.values()) {
-            var TO;
-            null === (TO = OO.bubbles) || void 0 === TO || TO.setEmitRate(0)
+      function FU(eU) {
+        if (!eU.readDrawnPosition(UU, aU)) {
+          for (const UU of jU.values()) {
+            var nU;
+            null === (nU = UU.bubbles) || void 0 === nU || nU.setEmitRate(0)
           }
           return
         }
-        const SO = performance.now();
-        for (const [OO, IO] of DO) {
-          var HO;
-          if (null === (HO = IO.bubbles) || void 0 === HO || HO.setEmitRate(0), !MO.readDrawnPosition(OO, PO)) continue;
-          if (!((PO[0] - xO[0]) ** 2 + (PO[1] - xO[1]) ** 2 + (PO[2] - xO[2]) ** 2 < 900)) continue;
-          const DO = Math.max(0, IO.biteAt - SO),
-            TO = IO.approachDurationMs > 0 ? Math.min(1, 1 - DO / IO.approachDurationMs) : 1,
-            kO = (IO.approachDurationMs - DO) / 1e3,
-            XO = IO.phase + .25 * Math.sin(1.7 * kO + IO.phase),
-            pO = Math.min(IO.approachDurationMs / 3e3 * 2.8, uO) * (1 - TO) * (1 + .15 * Math.sin(2.1 * kO + IO.phase)),
-            wO = Math.min(1, 4 * (1 - TO)),
-            CO = (.45 * Math.sin(4.1 * kO + IO.phase) + .18 * Math.sin(9.7 * kO + 2 * IO.phase)) * wO,
-            ZO = PO[0] + Math.cos(XO) * pO - Math.sin(XO) * CO,
-            KO = Math.ceil(IO.surfaceY),
-            UO = PO[2] + Math.sin(XO) * pO + Math.cos(XO) * CO,
+        const FU = performance.now();
+        for (const [UU, pU] of jU) {
+          var OU;
+          if (null === (OU = pU.bubbles) || void 0 === OU || OU.setEmitRate(0), !eU.readDrawnPosition(UU, WU)) continue;
+          if (!((WU[0] - aU[0]) ** 2 + (WU[1] - aU[1]) ** 2 + (WU[2] - aU[2]) ** 2 < 900)) continue;
+          const jU = Math.max(0, pU.biteAt - FU),
+            nU = pU.approachDurationMs > 0 ? Math.min(1, 1 - jU / pU.approachDurationMs) : 1,
+            TU = (pU.approachDurationMs - jU) / 1e3,
+            zU = pU.phase + .25 * Math.sin(1.7 * TU + pU.phase),
+            fU = Math.min(pU.approachDurationMs / 3e3 * 2.8, KU) * (1 - nU) * (1 + .15 * Math.sin(2.1 * TU + pU.phase)),
+            tU = Math.min(1, 4 * (1 - nU)),
+            HU = (.45 * Math.sin(4.1 * TU + pU.phase) + .18 * Math.sin(9.7 * TU + 2 * pU.phase)) * tU,
+            DU = WU[0] + Math.cos(zU) * fU - Math.sin(zU) * HU,
+            RU = Math.ceil(pU.surfaceY),
+            LU = WU[2] + Math.sin(zU) * fU + Math.cos(zU) * HU,
             {
-              fishAt: sO,
-              bubblesAt: AO
-            } = IO;
-          sO[0] = AO[0] = ZO, sO[1] = KO + aO, AO[1] = KO + QO, sO[2] = AO[2] = UO, IO.fish ??= MO.createParticles(zO, {
-            pos: sO
-          }), IO.fish.moveTo(sO), IO.fish.emit(1), IO.bubbles ??= MO.createParticles(EO, {
-            pos: AO,
-            half: LO
-          }), IO.bubbles.moveTo(AO), IO.bubbles.setEmitRate(gO + 32 * (.5 + .5 * Math.sin(9 * kO + IO.phase)) ** 4 + 13 * TO)
+              fishAt: SU,
+              bubblesAt: cU
+            } = pU;
+          SU[0] = cU[0] = DU, SU[1] = RU + wU, cU[1] = RU + qU, SU[2] = cU[2] = LU, pU.fish ??= eU.createParticles(lU, {
+            pos: SU
+          }), pU.fish.moveTo(SU), pU.fish.emit(1), pU.bubbles ??= eU.createParticles(JU, {
+            pos: cU,
+            half: uU
+          }), pU.bubbles.moveTo(cU), pU.bubbles.setEmitRate(AU + 32 * (.5 + .5 * Math.sin(9 * TU + pU.phase)) ** 4 + 13 * nU)
         }
       }
       return {
-        onCreate(OO) {
-          MO = OO
+        onCreate(UU) {
+          eU = UU
         },
         onAfterRender() {
-          MO && SO(MO)
+          eU && FU(eU)
         },
         onClose() {
-          for (const OO of DO.values()) TO(OO);
-          DO.clear(), MO = null
+          for (const UU of jU.values()) nU(UU);
+          jU.clear(), eU = null
         },
-        onReceivedMessageFromServer(OO, MO) {
-          if (OO !== IO.z) return;
+        onReceivedMessageFromServer(UU, eU) {
+          if (UU !== pU.u) return;
           const {
-            hookId: SO,
-            waiting: HO
-          } = MO;
-          if (HO) DO.has(SO) || DO.set(SO, {
+            hookId: FU,
+            waiting: OU
+          } = eU;
+          if (OU) jU.has(FU) || jU.set(FU, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + HO.remainingMs,
-            approachDurationMs: HO.durationMs,
-            surfaceY: HO.surfaceY,
+            biteAt: performance.now() + OU.remainingMs,
+            approachDurationMs: OU.durationMs,
+            surfaceY: OU.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const OO = DO.get(SO);
-            OO && TO(OO), DO.delete(SO)
+            const UU = jU.get(FU);
+            UU && nU(UU), jU.delete(FU)
           }
         }
       }
     }
-    var pO = MO(7792),
-      wO = MO(7782);
+    var fU = eU(8047),
+      tU = eU(8029);
 
-    function CO(OO) {
-      let DO, MO = null,
-        TO = null;
-      const SO = () => {
-        var OO;
-        null === (OO = TO) || void 0 === OO || OO(), TO = null
+    function HU(UU) {
+      let jU, eU = null,
+        nU = null;
+      const FU = () => {
+        var UU;
+        null === (UU = nU) || void 0 === UU || UU(), nU = null
       };
       return {
-        onCreate(TO) {
-          DO = TO, MO = DO.getClientOption(OO, "dialogue")
+        onCreate(nU) {
+          jU = nU, eU = jU.getClientOption(UU, "dialogue")
         },
         onAfterRender() {
-          if (!DO) return;
-          const HO = DO.getClientOption(OO, "dialogue");
-          if (HO === MO) return;
-          if (MO = HO, SO(), !HO || !1 === HO.animateIn) return;
+          if (!jU) return;
+          const OU = jU.getClientOption(UU, "dialogue");
+          if (OU === eU) return;
+          if (eU = OU, FU(), !OU || !1 === OU.animateIn) return;
           const {
-            plan: IO,
-            synth: uO
-          } = (0, wO.f)(HO);
-          uO && (TO = (0, pO.c)(uO, IO.blips))
+            plan: pU,
+            synth: KU
+          } = (0, tU.f)(OU);
+          KU && (nU = (0, fU.f)(KU, pU.blips))
         },
-        onClose: SO
+        onClose: FU
       }
     }
-    var ZO = MO(66430);
-    const KO = [
+    var DU = eU(66381);
+    const RU = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      UO = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      sO = [0, 1, 2, 0, 2, 3];
+      LU = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      SU = [0, 1, 2, 0, 2, 3];
 
-    function AO(OO, DO, MO) {
-      var TO;
-      let [SO, HO, IO] = DO;
-      if (OO.hasPackModel("Furnace")) return null;
-      const uO = ((null !== (TO = OO.getMetaInfo(MO).rot) && void 0 !== TO ? TO : 1) - 1) * Math.PI / 2,
-        kO = Math.PI + uO,
-        aO = Math.cos(kO),
-        QO = Math.sin(kO),
-        LO = [];
-      for (const [EO, PO] of KO) LO.push(EO * aO, PO, -EO * QO);
-      const gO = {
-          positions: LO,
-          indices: sO,
-          uvs: UO
+    function cU(UU, jU, eU) {
+      var nU;
+      let [FU, OU, pU] = jU;
+      if (UU.hasPackModel("Furnace")) return null;
+      const KU = ((null !== (nU = UU.getMetaInfo(eU).rot) && void 0 !== nU ? nU : 1) - 1) * Math.PI / 2,
+        TU = Math.PI + KU,
+        wU = Math.cos(TU),
+        qU = Math.sin(TU),
+        uU = [];
+      for (const [JU, WU] of RU) uU.push(JU * wU, WU, -JU * qU);
+      const AU = {
+          positions: uU,
+          indices: SU,
+          uvs: LU
         },
-        zO = [SO + .5 + .51 * Math.sin(uO), HO + .375, IO + .5 + .51 * Math.cos(uO)];
-      return OO.createGameMesh(gO, {
+        lU = [FU + .5 + .51 * Math.sin(KU), OU + .375, pU + .5 + .51 * Math.cos(KU)];
+      return UU.createGameMesh(AU, {
         kind: "furnaceFire"
-      }, zO)
+      }, lU)
     }
 
-    function RO(OO) {
-      return Math.floor(OO / 200) % 3
+    function NU(UU) {
+      return Math.floor(UU / 200) % 3
     }
 
-    function jO(OO, DO, MO) {
-      OO.setGameMesh(DO, {
-        uvOffset: [0, MO / 3]
+    function XU(UU, jU, eU) {
+      UU.setGameMesh(jU, {
+        uvOffset: [0, eU / 3]
       })
     }
-    const eO = [.12, .025, .12],
-      yO = [{
+    const oU = [.12, .025, .12],
+      EU = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -624,7 +624,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: HO.h.Standard,
+          blendMode: OU.h.Standard,
           soft: !0
         },
         perSecond: 7
@@ -641,145 +641,145 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: HO.h.Add,
+          blendMode: OU.h.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class iO {
+    class BU {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(OO, DO) {
-        const MO = OO.getBlockId(DO[0], DO[1], DO[2]);
-        if ("Furnace" !== OO.getMetaInfo(MO).rootName) return;
-        const TO = performance.now();
-        let SO = this.smokes.find((OO => OO.pos[0] === DO[0] && OO.pos[1] === DO[1] && OO.pos[2] === DO[2] && OO.dQ === MO));
-        if (SO || (SO = {
-            pos: [DO[0], DO[1], DO[2]],
-            dQ: MO,
-            endMs: TO,
+      start(UU, jU) {
+        const eU = UU.getBlockId(jU[0], jU[1], jU[2]);
+        if ("Furnace" !== UU.getMetaInfo(eU).rootName) return;
+        const nU = performance.now();
+        let FU = this.smokes.find((UU => UU.pos[0] === jU[0] && UU.pos[1] === jU[1] && UU.pos[2] === jU[2] && UU.Qq === eU));
+        if (FU || (FU = {
+            pos: [jU[0], jU[1], jU[2]],
+            Qq: eU,
+            endMs: nU,
             lastBurstMs: -1 / 0,
-            pending: new Array(yO.length).fill(0),
-            fire: AO(OO, DO, MO)
-          }, this.smokes.push(SO), null !== SO.fire && (jO(OO, SO.fire, RO(TO)), this.shownFireFrame = -1)), SO.endMs = TO + 6e3, this.smokes.length > 4) {
-          const DO = this.smokes.reduce(((OO, DO) => DO.endMs < OO.endMs ? DO : OO));
-          YO(OO, DO), this.smokes.splice(this.smokes.indexOf(DO), 1)
+            pending: new Array(EU.length).fill(0),
+            fire: cU(UU, jU, eU)
+          }, this.smokes.push(FU), null !== FU.fire && (XU(UU, FU.fire, NU(nU)), this.shownFireFrame = -1)), FU.endMs = nU + 6e3, this.smokes.length > 4) {
+          const jU = this.smokes.reduce(((UU, jU) => jU.endMs < UU.endMs ? jU : UU));
+          ZU(UU, jU), this.smokes.splice(this.smokes.indexOf(jU), 1)
         }
-        TO - SO.lastBurstMs >= 300 && (SO.lastBurstMs = TO, yO.forEach(((OO, DO) => {
-          SO.pending[DO] += OO.style.count
+        nU - FU.lastBurstMs >= 300 && (FU.lastBurstMs = nU, EU.forEach(((UU, jU) => {
+          FU.pending[jU] += UU.style.count
         })))
       }
-      onAfterRender(OO, DO) {
+      onAfterRender(UU, jU) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const MO = performance.now();
-        this.smokes = this.smokes.filter((DO => {
-          const [TO, SO, HO] = DO.pos, IO = MO < DO.endMs && OO.getBlockId(TO, SO, HO) === DO.dQ;
-          return IO || YO(OO, DO), IO
+        const eU = performance.now();
+        this.smokes = this.smokes.filter((jU => {
+          const [nU, FU, OU] = jU.pos, pU = eU < jU.endMs && UU.getBlockId(nU, FU, OU) === jU.Qq;
+          return pU || ZU(UU, jU), pU
         }));
-        const TO = RO(MO);
-        if (TO !== this.shownFireFrame) {
-          this.shownFireFrame = TO;
-          for (const DO of this.smokes) null !== DO.fire && jO(OO, DO.fire, TO)
+        const nU = NU(eU);
+        if (nU !== this.shownFireFrame) {
+          this.shownFireFrame = nU;
+          for (const jU of this.smokes) null !== jU.fire && XU(UU, jU.fire, nU)
         }
-        if (!OO.particlesEnabled()) {
-          for (const OO of this.smokes) OO.pending.fill(0);
+        if (!UU.particlesEnabled()) {
+          for (const UU of this.smokes) UU.pending.fill(0);
           return
         }
-        const SO = Math.min(DO, 250) / 1e3;
-        for (const HO of this.smokes) {
-          const [DO, TO, IO] = HO.pos;
-          if (0 !== OO.getBlockId(DO, TO + 1, IO)) {
-            HO.pending.fill(0);
+        const FU = Math.min(jU, 250) / 1e3;
+        for (const OU of this.smokes) {
+          const [jU, nU, pU] = OU.pos;
+          if (0 !== UU.getBlockId(jU, nU + 1, pU)) {
+            OU.pending.fill(0);
             continue
           }
-          const uO = (HO.endMs - MO) / 6e3,
-            kO = this.centre;
-          kO[0] = DO + .5, kO[1] = TO + 1.275, kO[2] = IO + .5, yO.forEach(((DO, MO) => {
-            HO.pending[MO] += DO.perSecond * uO * SO;
-            const TO = Math.floor(HO.pending[MO]);
-            TO > 0 && this.emit(OO, MO, kO, TO) && (HO.pending[MO] -= TO)
+          const KU = (OU.endMs - eU) / 6e3,
+            TU = this.centre;
+          TU[0] = jU + .5, TU[1] = nU + 1.275, TU[2] = pU + .5, EU.forEach(((jU, eU) => {
+            OU.pending[eU] += jU.perSecond * KU * FU;
+            const nU = Math.floor(OU.pending[eU]);
+            nU > 0 && this.emit(UU, eU, TU, nU) && (OU.pending[eU] -= nU)
           }))
         }
       }
-      dispose(OO) {
-        for (const MO of this.smokes) YO(OO, MO);
+      dispose(UU) {
+        for (const eU of this.smokes) ZU(UU, eU);
         this.smokes = [];
-        for (const MO of null !== (DO = this.puffers) && void 0 !== DO ? DO : []) {
-          var DO;
-          MO.dispose()
+        for (const eU of null !== (jU = this.puffers) && void 0 !== jU ? jU : []) {
+          var jU;
+          eU.dispose()
         }
         this.puffers = null
       }
-      emit(OO, DO, MO, TO) {
-        return this.puffers ??= yO.map((OO => {
+      emit(UU, jU, eU, nU) {
+        return this.puffers ??= EU.map((UU => {
           let {
-            style: DO,
-            perSecond: MO
-          } = OO;
-          const TO = (DO.count / .3 + MO) * DO.life[1];
-          return new ZO.d(DO, Math.ceil(4 * TO), eO)
-        })), this.puffers[DO].emit(OO, MO, this.renderFrame, TO)
+            style: jU,
+            perSecond: eU
+          } = UU;
+          const nU = (jU.count / .3 + eU) * jU.life[1];
+          return new DU.g(jU, Math.ceil(4 * nU), oU)
+        })), this.puffers[jU].emit(UU, eU, this.renderFrame, nU)
       }
     }
 
-    function YO(OO, DO) {
-      null !== DO.fire && (OO.disposeGameMesh(DO.fire), DO.fire = null)
+    function ZU(UU, jU) {
+      null !== jU.fire && (UU.disposeGameMesh(jU.fire), jU.fire = null)
     }
 
-    function WO() {
-      let OO;
-      const DO = new iO;
+    function rU() {
+      let UU;
+      const jU = new BU;
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(jU) {
+          UU = jU
         },
-        onReceivedMessageFromServer(MO, TO) {
-          MO === IO.B && DO.start(OO, TO)
+        onReceivedMessageFromServer(eU, nU) {
+          eU === pU.w && jU.start(UU, nU)
         },
-        onAfterRender(MO) {
-          DO.onAfterRender(OO, MO)
+        onAfterRender(eU) {
+          jU.onAfterRender(UU, eU)
         },
         onClose() {
-          DO.dispose(OO)
+          jU.dispose(UU)
         }
       }
     }
-    var fO = MO(861),
-      NO = MO(5719),
-      lO = MO(44901),
-      dO = MO(45727),
-      qO = MO(45730);
-    class hO {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.wearer = DO, this.name = MO, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new dO.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new rO(OO, {
+    var YU = eU(938),
+      IU = eU(5907),
+      GU = eU(45227),
+      hU = eU(46024),
+      VU = eU(46026);
+    class yU {
+      constructor(UU, jU, eU) {
+        this.api = UU, this.wearer = jU, this.name = eU, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new hU.e, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new iU(UU, {
           local: !1
         })
       }
-      update(OO) {
-        var DO;
-        const MO = (0, lO.h)(this.name);
-        if (!MO) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === MO.model && this.madeFrom.scale === MO.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(MO.model, MO.scale), this.madeFrom = MO, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!OO.petShown) return this.trail.update(this.trailOf(MO), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const TO = this.motion.step({
-          dt: OO.dt,
-          feet: OO.feet,
-          heading: OO.heading,
-          headTopY: OO.headTopY + this.rise,
-          tuning: MO,
-          timeS: OO.timeS
+      update(UU) {
+        var jU;
+        const eU = (0, GU.h)(this.name);
+        if (!eU) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === eU.model && this.madeFrom.scale === eU.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(eU.model, eU.scale), this.madeFrom = eU, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!UU.petShown) return this.trail.update(this.trailOf(eU), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const nU = this.motion.step({
+          dt: UU.dt,
+          feet: UU.feet,
+          heading: UU.heading,
+          headTopY: UU.headTopY + this.rise,
+          tuning: eU,
+          timeS: UU.timeS
         });
-        this.model.setPose(TO.pos, TO.yaw + Math.PI), this.model.setClip(null !== (DO = TO.clip) && void 0 !== DO ? DO : null);
-        const SO = TO.seated && OO.onDrawnHead ? MO : null;
-        SO !== this.perchedWith && (this.perchedWith = SO, this.setPerch()), this.setShown(!0), this.raiseNametag(MO.nametagRaise + this.rise), this.trail.update(this.trailOf(MO), "flying" === TO.mode && TO.moving ? TO.pos : null, TO.yaw)
+        this.model.setPose(nU.pos, nU.yaw + Math.PI), this.model.setClip(null !== (jU = nU.clip) && void 0 !== jU ? jU : null);
+        const FU = nU.seated && UU.onDrawnHead ? eU : null;
+        FU !== this.perchedWith && (this.perchedWith = FU, this.setPerch()), this.setShown(!0), this.raiseNametag(eU.nametagRaise + this.rise), this.trail.update(this.trailOf(eU), "flying" === nU.mode && nU.moving ? nU.pos : null, nU.yaw)
       }
-      allowTrail(OO) {
-        this.trailAllowed = OO
+      allowTrail(UU) {
+        this.trailAllowed = UU
       }
-      wearOver(OO) {
-        OO !== this.rise && (this.rise = OO, this.setPerch())
+      wearOver(UU) {
+        UU !== this.rise && (this.rise = UU, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -787,104 +787,104 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(OO) {
-        var DO;
-        return this.trailAllowed && null !== (DO = OO.trail) && void 0 !== DO ? DO : null
+      trailOf(UU) {
+        var jU;
+        return this.trailAllowed && null !== (jU = UU.trail) && void 0 !== jU ? jU : null
       }
-      raiseNametag(OO) {
-        OO !== this.raised && (this.raised = OO, this.api.setNametagOffset(this.wearer, OO))
+      raiseNametag(UU) {
+        UU !== this.raised && (this.raised = UU, this.api.setNametagOffset(this.wearer, UU))
       }
       freeModel() {
-        var OO;
-        null === (OO = this.model) || void 0 === OO || OO.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var UU;
+        null === (UU = this.model) || void 0 === UU || UU.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var OO;
-        const DO = this.perchedWith;
-        var MO;
-        if (!DO) return void(null === (MO = this.model) || void 0 === MO || MO.setPerch(null));
-        const [TO, SO, HO] = DO.perchOffset;
-        null === (OO = this.model) || void 0 === OO || OO.setPerch({
-          OT: this.wearer,
-          offset: [TO, SO + this.rise, HO],
-          yaw: DO.yawOffset
+        var UU;
+        const jU = this.perchedWith;
+        var eU;
+        if (!jU) return void(null === (eU = this.model) || void 0 === eU || eU.setPerch(null));
+        const [nU, FU, OU] = jU.perchOffset;
+        null === (UU = this.model) || void 0 === UU || UU.setPerch({
+          nn: this.wearer,
+          offset: [nU, FU + this.rise, OU],
+          yaw: jU.yawOffset
         })
       }
-      setShown(OO) {
-        this.model && OO !== this.shown && (this.shown = OO, this.model.setVisible(OO))
+      setShown(UU) {
+        this.model && UU !== this.shown && (this.shown = UU, this.model.setVisible(UU))
       }
     }
-    class rO {
-      constructor(OO, DO) {
-        this.api = OO, this.opts = DO, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class iU {
+      constructor(UU, jU) {
+        this.api = UU, this.opts = jU, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== DO;
-        if (OO !== this.madeFrom && this.stop(), !OO) return;
-        const SO = TO && null !== DO;
-        if (DO) {
+      update(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== jU;
+        if (UU !== this.madeFrom && this.stop(), !UU) return;
+        const FU = nU && null !== jU;
+        if (jU) {
           const {
-            centre: TO
+            centre: nU
           } = this;
-          if ((0, dO.j)(TO, DO, OO.offset, Math.sin(MO), Math.cos(MO)), this.particles) this.particles.moveTo(TO, this.half);
-          else if (SO) {
-            const DO = (0, qO.b)(OO);
-            this.half = DO.half, this.particles = this.api.createParticles({
-              ...DO.opts,
+          if ((0, hU.k)(nU, jU, UU.offset, Math.sin(eU), Math.cos(eU)), this.particles) this.particles.moveTo(nU, this.half);
+          else if (FU) {
+            const jU = (0, VU.e)(UU);
+            this.half = jU.half, this.particles = this.api.createParticles({
+              ...jU.opts,
               isLocal: this.opts.local
             }, {
-              pos: TO,
-              half: DO.half
-            }), this.madeFrom = OO, this.emitting = !0
+              pos: nU,
+              half: jU.half
+            }), this.madeFrom = UU, this.emitting = !0
           }
         }
-        this.particles && SO !== this.emitting && (this.emitting = SO, this.particles.setEmitRate(SO ? OO.particles.emitRate : 0))
+        this.particles && FU !== this.emitting && (this.emitting = FU, this.particles.setEmitRate(FU ? UU.particles.emitRate : 0))
       }
       stop() {
-        var OO;
-        null === (OO = this.particles) || void 0 === OO || OO.stop(), this.particles = null, this.madeFrom = null
+        var UU;
+        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class cO {
-      constructor(OO, DO) {
-        this.name = DO, this.particles = void 0, this.particles = new rO(OO, {
+    class gU {
+      constructor(UU, jU) {
+        this.name = jU, this.particles = void 0, this.particles = new iU(UU, {
           local: !0
         })
       }
-      update(OO) {
-        const DO = (0, lO.d)(this.name),
-          MO = null !== DO && OO.auraShown;
-        this.particles.update(DO, OO.placed ? OO.feet : null, OO.heading, MO)
+      update(UU) {
+        const jU = (0, GU.f)(this.name),
+          eU = null !== jU && UU.auraShown;
+        this.particles.update(jU, UU.placed ? UU.feet : null, UU.heading, eU)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const JO = .25,
-      BO = 48,
-      mO = 4,
-      FO = 24,
-      tO = 12,
-      oO = 12,
-      vO = .6,
-      VO = 1 / fO.g.playerEyeToHeightRatio;
+    const QU = .25,
+      CU = 48,
+      mU = 4,
+      kU = 24,
+      sU = 12,
+      bU = 12,
+      MU = .6,
+      xU = 1 / YU.g.playerEyeToHeightRatio;
 
-    function bO(OO, DO, MO) {
-      const TO = OO.filter((OO => OO[DO] <= BO));
-      return TO.sort(((OO, MO) => OO[DO] - MO[DO])), new Set(TO.slice(0, MO).map((OO => OO.id)))
+    function vU(UU, jU, eU) {
+      const nU = UU.filter((UU => UU[jU] <= CU));
+      return nU.sort(((UU, eU) => UU[jU] - eU[jU])), new Set(nU.slice(0, eU).map((UU => UU.id)))
     }
 
-    function GO() {
-      let OO;
-      const DO = new Map;
-      let MO = 0,
-        TO = 0;
-      const SO = [0, 0, 0],
-        HO = (0, NO.g)();
-      let IO = !1,
-        uO = 0;
-      const kO = {
-        feet: SO,
+    function PU() {
+      let UU;
+      const jU = new Map;
+      let eU = 0,
+        nU = 0;
+      const FU = [0, 0, 0],
+        OU = (0, IU.e)();
+      let pU = !1,
+        KU = 0;
+      const TU = {
+        feet: FU,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -895,106 +895,106 @@ export const modules = {
         timeS: 0
       };
 
-      function aO(OO) {
-        var DO, MO;
-        null === (DO = OO.pet) || void 0 === DO || DO.dispose(), null === (MO = OO.aura) || void 0 === MO || MO.stop()
+      function wU(UU) {
+        var jU, eU;
+        null === (jU = UU.pet) || void 0 === jU || jU.dispose(), null === (eU = UU.aura) || void 0 === eU || eU.stop()
       }
 
-      function QO(DO, MO) {
-        var TO, HO;
+      function qU(jU, eU) {
+        var nU, OU;
         const {
-          id: IO
-        } = DO, aO = OO.readDrawnPosition(IO, SO) ? OO.getDrawnHeading(IO) : null, QO = null === aO ? null : OO.getDrawnEyeHeight(IO);
-        if (kO.placed = null !== aO && null !== QO, kO.petShown = !1, kO.auraShown = !1, null !== aO && null !== QO) {
-          const TO = MO.cameraPosition;
-          kO.heading = aO, kO.headTopY = SO[1] + QO * VO;
-          const HO = OO.isAlive(IO),
-            uO = HO && OO.isLocalPlayer(IO) && Math.hypot(TO[0] - SO[0], TO[1] - SO[1] - QO, TO[2] - SO[2]) < vO;
-          kO.onDrawnHead = !uO, uO ? (kO.heading = MO.cameraHeading, kO.petShown = null !== DO.pet && OO.showOwnInFirstPerson(DO.pet.name), kO.auraShown = null !== DO.aura && OO.showOwnInFirstPerson(DO.aura.name)) : kO.petShown = kO.auraShown = HO && OO.isEntityDrawn(IO)
+          id: pU
+        } = jU, wU = UU.readDrawnPosition(pU, FU) ? UU.getDrawnHeading(pU) : null, qU = null === wU ? null : UU.getDrawnEyeHeight(pU);
+        if (TU.placed = null !== wU && null !== qU, TU.petShown = !1, TU.auraShown = !1, null !== wU && null !== qU) {
+          const nU = eU.cameraPosition;
+          TU.heading = wU, TU.headTopY = FU[1] + qU * xU;
+          const OU = UU.isAlive(pU),
+            KU = OU && UU.isLocalPlayer(pU) && Math.hypot(nU[0] - FU[0], nU[1] - FU[1] - qU, nU[2] - FU[2]) < MU;
+          TU.onDrawnHead = !KU, KU ? (TU.heading = eU.cameraHeading, TU.petShown = null !== jU.pet && UU.showOwnInFirstPerson(jU.pet.name), TU.auraShown = null !== jU.aura && UU.showOwnInFirstPerson(jU.aura.name)) : TU.petShown = TU.auraShown = OU && UU.isEntityDrawn(pU)
         }
-        null === (TO = DO.pet) || void 0 === TO || TO.update(kO), null === (HO = DO.aura) || void 0 === HO || HO.update(kO), uO += (DO.pet && kO.petShown ? 1 : 0) + (DO.aura && kO.auraShown ? 1 : 0)
+        null === (nU = jU.pet) || void 0 === nU || nU.update(TU), null === (OU = jU.aura) || void 0 === OU || OU.update(TU), KU += (jU.pet && TU.petShown ? 1 : 0) + (jU.aura && TU.auraShown ? 1 : 0)
       }
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(jU) {
+          UU = jU
         },
-        onAfterRender(LO, gO) {
-          const zO = LO / 1e3;
-          TO += zO, MO -= zO, MO <= 0 && (MO = JO, function(MO) {
-            const TO = [];
-            (0, NO.c)(HO);
-            for (const IO of OO.getPlayerIds()) {
-              const uO = OO.getPlayerCosmetics(IO);
-              if (!uO || !OO.readDrawnPosition(IO, SO)) continue;
-              const kO = (0, lO.b)(uO, "pet"),
-                aO = (0, lO.b)(uO, "aura"),
-                QO = Math.hypot(SO[0] - MO[0], SO[1] - MO[1], SO[2] - MO[2]);
-              if (QO <= BO && OO.isAlive(IO) && (OO.isLocalPlayer(IO) || OO.isEntityDrawn(IO)) && (0, NO.p)(HO, uO, null !== aO, null !== kO), null === kO && null === aO) continue;
-              const LO = DO.get(IO);
-              TO.push({
-                id: IO,
-                pet: kO,
-                aura: aO,
-                rise: null === kO ? 0 : (0, dO.e)(uO, (DO => OO.isArmourPartWorn(IO, DO))),
-                petDist: null === kO ? 1 / 0 : QO - (null !== LO && void 0 !== LO && LO.pet ? mO : 0),
-                auraDist: null === aO ? 1 / 0 : QO - (null !== LO && void 0 !== LO && LO.aura ? mO : 0)
+        onAfterRender(uU, AU) {
+          const lU = uU / 1e3;
+          nU += lU, eU -= lU, eU <= 0 && (eU = QU, function(eU) {
+            const nU = [];
+            (0, IU.b)(OU);
+            for (const pU of UU.getPlayerIds()) {
+              const KU = UU.getPlayerCosmetics(pU);
+              if (!KU || !UU.readDrawnPosition(pU, FU)) continue;
+              const TU = (0, GU.c)(KU, "pet"),
+                wU = (0, GU.c)(KU, "aura"),
+                qU = Math.hypot(FU[0] - eU[0], FU[1] - eU[1], FU[2] - eU[2]);
+              if (qU <= CU && UU.isAlive(pU) && (UU.isLocalPlayer(pU) || UU.isEntityDrawn(pU)) && (0, IU.o)(OU, KU, null !== wU, null !== TU), null === TU && null === wU) continue;
+              const uU = jU.get(pU);
+              nU.push({
+                id: pU,
+                pet: TU,
+                aura: wU,
+                rise: null === TU ? 0 : (0, hU.f)(KU, (jU => UU.isArmourPartWorn(pU, jU))),
+                petDist: null === TU ? 1 / 0 : qU - (null !== uU && void 0 !== uU && uU.pet ? mU : 0),
+                auraDist: null === wU ? 1 / 0 : qU - (null !== uU && void 0 !== uU && uU.aura ? mU : 0)
               })
             }
-            const uO = bO(TO, "petDist", FO),
-              kO = OO.particlesEnabled(),
-              QO = kO ? bO(TO, "auraDist", tO) : new Set,
-              LO = kO ? bO(TO.filter((OO => {
-                var DO;
-                return null !== OO.pet && uO.has(OO.id) && void 0 !== (null === (DO = (0, lO.h)(OO.pet)) || void 0 === DO ? void 0 : DO.trail)
-              })), "petDist", oO) : new Set,
-              gO = new Set;
+            const KU = vU(nU, "petDist", kU),
+              TU = UU.particlesEnabled(),
+              qU = TU ? vU(nU, "auraDist", sU) : new Set,
+              uU = TU ? vU(nU.filter((UU => {
+                var jU;
+                return null !== UU.pet && KU.has(UU.id) && void 0 !== (null === (jU = (0, GU.h)(UU.pet)) || void 0 === jU ? void 0 : jU.trail)
+              })), "petDist", bU) : new Set,
+              AU = new Set;
             for (const {
-                id: SO,
-                pet: HO,
-                aura: IO,
-                rise: aO
+                id: FU,
+                pet: OU,
+                aura: pU,
+                rise: wU
               }
-              of TO) {
-              var zO, EO, PO, xO, XO;
-              const MO = null !== (zO = DO.get(SO)) && void 0 !== zO ? zO : {
-                  id: SO,
+              of nU) {
+              var lU, JU, WU, aU, zU;
+              const eU = null !== (lU = jU.get(FU)) && void 0 !== lU ? lU : {
+                  id: FU,
                   pet: null,
                   aura: null
                 },
-                TO = uO.has(SO) ? HO : null,
-                kO = QO.has(SO) ? IO : null;
-              var pO, wO, CO;
-              (null === (EO = MO.pet) || void 0 === EO ? void 0 : EO.name) !== TO ? (null === (pO = MO.pet) || void 0 === pO || pO.dispose(), MO.pet = null === TO ? null : new hO(OO, SO, TO)) : null === (wO = MO.pet) || void 0 === wO || wO.refreshNametag(), null === (PO = MO.pet) || void 0 === PO || PO.wearOver(aO), null === (xO = MO.pet) || void 0 === xO || xO.allowTrail(LO.has(SO)), (null === (XO = MO.aura) || void 0 === XO ? void 0 : XO.name) !== kO && (null === (CO = MO.aura) || void 0 === CO || CO.stop(), MO.aura = null === kO ? null : new cO(OO, kO)), (MO.pet || MO.aura) && (DO.set(SO, MO), gO.add(SO))
+                nU = KU.has(FU) ? OU : null,
+                TU = qU.has(FU) ? pU : null;
+              var fU, tU, HU;
+              (null === (JU = eU.pet) || void 0 === JU ? void 0 : JU.name) !== nU ? (null === (fU = eU.pet) || void 0 === fU || fU.dispose(), eU.pet = null === nU ? null : new yU(UU, FU, nU)) : null === (tU = eU.pet) || void 0 === tU || tU.refreshNametag(), null === (WU = eU.pet) || void 0 === WU || WU.wearOver(wU), null === (aU = eU.pet) || void 0 === aU || aU.allowTrail(uU.has(FU)), (null === (zU = eU.aura) || void 0 === zU ? void 0 : zU.name) !== TU && (null === (HU = eU.aura) || void 0 === HU || HU.stop(), eU.aura = null === TU ? null : new gU(UU, TU)), (eU.pet || eU.aura) && (jU.set(FU, eU), AU.add(FU))
             }
-            for (const [OO, SO] of DO) gO.has(OO) || (aO(SO), DO.delete(OO));
-            IO = !0
-          }(gO.cameraPosition)), kO.dt = zO, kO.timeS = TO, uO = 0;
-          for (const OO of DO.values()) QO(OO, gO);
-          IO && (IO = !1, (0, NO.i)(HO, uO))
+            for (const [UU, FU] of jU) AU.has(UU) || (wU(FU), jU.delete(UU));
+            pU = !0
+          }(AU.cameraPosition)), TU.dt = lU, TU.timeS = nU, KU = 0;
+          for (const UU of jU.values()) qU(UU, AU);
+          pU && (pU = !1, (0, IU.i)(OU, KU))
         },
         onClose() {
-          for (const OO of DO.values()) aO(OO);
-          DO.clear()
+          for (const UU of jU.values()) wU(UU);
+          jU.clear()
         }
       }
     }
-    var nO = MO(12565);
-    const OD = "skyblockLoot",
-      DD = "autoPickupClick";
-    var MD = MO(2218);
+    var dU = eU(12898);
+    const Uj = "skyblockLoot",
+      jj = "autoPickupClick";
+    var ej = eU(2323);
 
-    function TD(OO, DO) {
+    function nj(UU, jU) {
       return [{
         timeFraction: 0,
-        minColor: [255 * OO[0], 255 * OO[1], 255 * OO[2], 1],
-        maxColor: [255 * DO[0], 255 * DO[1], 255 * DO[2], 1]
+        minColor: [255 * UU[0], 255 * UU[1], 255 * UU[2], 1],
+        maxColor: [255 * jU[0], 255 * jU[1], 255 * jU[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const SD = [0, 0, 0],
-      HD = {
+    const Fj = [0, 0, 0],
+      Oj = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1005,20 +1005,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: SD,
-        dir2: SD,
-        blendMode: HO.h.OneOne
+        dir1: Fj,
+        dir2: Fj,
+        blendMode: OU.h.OneOne
       },
-      ID = {
-        ...HD,
-        colorGradients: TD([1, .88, .38], [1, .65, .15])
+      pj = {
+        ...Oj,
+        colorGradients: nj([1, .88, .38], [1, .65, .15])
       },
-      uD = {
-        ...HD,
-        colorGradients: TD([.55, .95, 1], [.9, 1, 1])
+      Kj = {
+        ...Oj,
+        colorGradients: nj([.55, .95, 1], [.9, 1, 1])
       },
-      kD = [.5, .5, .5],
-      aD = {
+      Tj = [.5, .5, .5],
+      wj = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1029,24 +1029,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: TD([1, .12, .12], [1, .35, .2]),
-        blendMode: HO.h.OneOne
+        colorGradients: nj([1, .12, .12], [1, .35, .2]),
+        blendMode: OU.h.OneOne
       };
-    class QD {
+    class qj {
       constructor() {
         this.drops = new Map
       }
-      iL(OO, DO) {
-        if ("overflowFlash" === DO.kind) {
-          const [MO, TO, SO] = DO.position, HO = OO.createParticles(aD, {
-            pos: [MO, TO, SO],
-            half: kD
+      Gu(UU, jU) {
+        if ("overflowFlash" === jU.kind) {
+          const [eU, nU, FU] = jU.position, OU = UU.createParticles(wj, {
+            pos: [eU, nU, FU],
+            half: Tj
           });
-          return HO.emit(18), void HO.stop()
+          return OU.emit(18), void OU.stop()
         }
-        this.drops.has(DO.itemId) || this.drops.set(DO.itemId, {
-          owner: DO.owner,
-          cosmetic: DO.cosmetic,
+        this.drops.has(jU.itemId) || this.drops.set(jU.itemId, {
+          owner: jU.owner,
+          cosmetic: jU.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1055,280 +1055,280 @@ export const modules = {
           particles: null
         })
       }
-      fL(OO) {
+      yu(UU) {
         if (0 === this.drops.size) return;
-        const DO = performance.now(),
-          MO = OO.getCameraPosition();
-        let TO = 0;
-        for (const HO of this.drops.values()) null !== HO.particles && TO++;
-        for (const [HO, IO] of this.drops) {
-          const uO = OO.getPositionView(HO);
-          if (null === uO) {
-            var SO;
-            if (IO.seen || DO - IO.markedAt > 5e3) null !== IO.particles && TO--, null === (SO = IO.particles) || void 0 === SO || SO.stop(), this.drops.delete(HO);
+        const jU = performance.now(),
+          eU = UU.getCameraPosition();
+        let nU = 0;
+        for (const OU of this.drops.values()) null !== OU.particles && nU++;
+        for (const [OU, pU] of this.drops) {
+          const KU = UU.getPositionView(OU);
+          if (null === KU) {
+            var FU;
+            if (pU.seen || jU - pU.markedAt > 5e3) null !== pU.particles && nU--, null === (FU = pU.particles) || void 0 === FU || FU.stop(), this.drops.delete(OU);
             continue
           }
-          IO.cosmetic || !OO.isLocalPlayer(IO.owner) || IO.pickupDelayCleared || (OO.clearPickupDelay(HO), IO.pickupDelayCleared = !0);
-          const kO = IO.lastPosition,
-            aO = IO.seen && (uO[0] - kO[0]) ** 2 + (uO[1] - kO[1]) ** 2 + (uO[2] - kO[2]) ** 2 > 4e-4,
-            QO = (uO[0] - MO[0]) ** 2 + (uO[1] - MO[1]) ** 2 + (uO[2] - MO[2]) ** 2 < 2025;
-          IO.seen = !0, kO[0] = uO[0], kO[1] = uO[1], kO[2] = uO[2], aO && (IO.lastMovingAt = DO), null !== IO.particles && (!QO || DO - IO.lastMovingAt > 500) && (IO.particles.stop(), IO.particles = null, TO--), aO && QO && null === IO.particles && TO < 32 && (IO.particles = OO.createParticles(IO.cosmetic ? uD : ID, {
-            pos: uO
-          }), TO++), null !== IO.particles && (IO.particles.moveTo(uO), IO.particles.setEmitRate(aO ? 12 : 0)), !aO && null === IO.particles && DO - Math.max(IO.lastMovingAt, IO.markedAt) > 2e3 && this.drops.delete(HO)
+          pU.cosmetic || !UU.isLocalPlayer(pU.owner) || pU.pickupDelayCleared || (UU.clearPickupDelay(OU), pU.pickupDelayCleared = !0);
+          const TU = pU.lastPosition,
+            wU = pU.seen && (KU[0] - TU[0]) ** 2 + (KU[1] - TU[1]) ** 2 + (KU[2] - TU[2]) ** 2 > 4e-4,
+            qU = (KU[0] - eU[0]) ** 2 + (KU[1] - eU[1]) ** 2 + (KU[2] - eU[2]) ** 2 < 2025;
+          pU.seen = !0, TU[0] = KU[0], TU[1] = KU[1], TU[2] = KU[2], wU && (pU.lastMovingAt = jU), null !== pU.particles && (!qU || jU - pU.lastMovingAt > 500) && (pU.particles.stop(), pU.particles = null, nU--), wU && qU && null === pU.particles && nU < 32 && (pU.particles = UU.createParticles(pU.cosmetic ? Kj : pj, {
+            pos: KU
+          }), nU++), null !== pU.particles && (pU.particles.moveTo(KU), pU.particles.setEmitRate(wU ? 12 : 0)), !wU && null === pU.particles && jU - Math.max(pU.lastMovingAt, pU.markedAt) > 2e3 && this.drops.delete(OU)
         }
       }
       dispose() {
-        for (const DO of this.drops.values()) {
-          var OO;
-          null === (OO = DO.particles) || void 0 === OO || OO.stop()
+        for (const jU of this.drops.values()) {
+          var UU;
+          null === (UU = jU.particles) || void 0 === UU || UU.stop()
         }
         this.drops.clear()
       }
     }
-    const LD = new Set;
+    const uj = new Set;
 
-    function gD() {
-      let OO;
-      const DO = new QD;
+    function Aj() {
+      let UU;
+      const jU = new qj;
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(jU) {
+          UU = jU
         },
-        onReceivedMessageFromServer(MO, TO) {
-          if (MO === OD) DO.iL(OO, TO);
-          else if (MO === DD) {
-            const OO = TO,
-              DO = `${OO.id}|${OO.value}`;
-            LD.has(DO) || (LD.add(DO), (0, MD.e)({
-              id: OO.id,
-              value: OO.value
+        onReceivedMessageFromServer(eU, nU) {
+          if (eU === Uj) jU.Gu(UU, nU);
+          else if (eU === jj) {
+            const UU = nU,
+              jU = `${UU.id}|${UU.value}`;
+            uj.has(jU) || (uj.add(jU), (0, ej.e)({
+              id: UU.id,
+              value: UU.value
             }))
           }
         },
-        fL() {
-          DO.fL(OO)
+        yu() {
+          jU.yu(UU)
         },
         onClose() {
-          DO.dispose()
+          jU.dispose()
         }
       }
     }
-    var zD = MO(66437),
-      ED = MO(42317);
-    const PD = "worldBuilderSelection";
-    var xD = MO(45565),
-      XD = MO(66441);
-    const pD = .06,
-      wD = .02,
-      CD = {
+    var lj = eU(66385),
+      Jj = eU(42672);
+    const Wj = "worldBuilderSelection";
+    var aj = eU(45863),
+      zj = eU(66388);
+    const fj = .06,
+      tj = .02,
+      Hj = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      ZD = {
+      Dj = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      KD = (xD.m + wD) / xD.m,
-      UD = (0, xD.e)().map((OO => {
-        let [DO, MO, TO, SO, HO, IO] = OO;
-        return [DO * KD, MO * KD, TO * KD, SO * KD, HO * KD, IO * KD]
+      Rj = (aj.l + tj) / aj.l,
+      Lj = (0, aj.d)().map((UU => {
+        let [jU, eU, nU, FU, OU, pU] = UU;
+        return [jU * Rj, eU * Rj, nU * Rj, FU * Rj, OU * Rj, pU * Rj]
       })),
-      sD = [{
+      Sj = [{
         rgb: [1, .45, .35],
-        alpha: xD.n
+        alpha: aj.o
       }, {
         rgb: [.35, .65, 1],
-        alpha: xD.n
+        alpha: aj.o
       }];
 
-    function AD() {
-      let OO, DO = [];
-      const MO = [null, null];
+    function cj() {
+      let UU, jU = [];
+      const eU = [null, null];
 
-      function SO(DO, TO) {
-        const SO = MO[DO];
-        null !== SO ? OO.setGameMesh(SO, TO ? {
-          anchor: TO,
+      function FU(jU, nU) {
+        const FU = eU[jU];
+        null !== FU ? UU.setGameMesh(FU, nU ? {
+          anchor: nU,
           visible: !0
         } : {
           visible: !1
-        }) : TO && (MO[DO] = (0, XD.n)(OO, UD, sD[DO], TO))
+        }) : nU && (eU[jU] = (0, zj.l)(UU, Lj, Sj[jU], nU))
       }
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(jU) {
+          UU = jU
         },
-        onReceivedMessageFromServer(MO, HO) {
-          MO === PD && function(MO) {
-            let [HO, IO] = MO;
-            for (const TO of DO) OO.disposeGameMesh(TO);
-            if (DO = [], HO && IO) {
+        onReceivedMessageFromServer(eU, OU) {
+          eU === Wj && function(eU) {
+            let [OU, pU] = eU;
+            for (const nU of jU) UU.disposeGameMesh(nU);
+            if (jU = [], OU && pU) {
               const {
-                low: MO,
-                high: SO
-              } = (0, TO.$b)(HO, IO), uO = [SO[0] + 1, SO[1] + 1, SO[2] + 1], kO = [(MO[0] + uO[0]) / 2, (MO[1] + uO[1]) / 2, (MO[2] + uO[2]) / 2], aO = [uO[0] - MO[0] + 2 * wD, uO[1] - MO[1] + 2 * wD, uO[2] - MO[2] + 2 * wD];
-              DO = [(0, XD.m)(OO, [
-                [kO, aO]
-              ], ZD), (0, XD.m)(OO, (0, XD.p)(MO, uO, pD), CD)]
+                low: eU,
+                high: FU
+              } = (0, nU.Rb)(OU, pU), KU = [FU[0] + 1, FU[1] + 1, FU[2] + 1], TU = [(eU[0] + KU[0]) / 2, (eU[1] + KU[1]) / 2, (eU[2] + KU[2]) / 2], wU = [KU[0] - eU[0] + 2 * tj, KU[1] - eU[1] + 2 * tj, KU[2] - eU[2] + 2 * tj];
+              jU = [(0, zj.k)(UU, [
+                [TU, wU]
+              ], Dj), (0, zj.k)(UU, (0, zj.n)(eU, KU, fj), Hj)]
             }
-            SO(0, HO), SO(1, (0, ED.e)(HO, IO) ? null : IO)
-          }(HO)
+            FU(0, OU), FU(1, (0, Jj.e)(OU, pU) ? null : pU)
+          }(OU)
         }
       }
     }
 
-    function RD(OO, DO, MO, TO) {
+    function Nj(UU, jU, eU, nU) {
       return {
-        cosmeticCompanions: GO(),
-        dialogue: CO(TO.localPlayerId),
-        fishing: XO(TO.localPlayerId),
-        furnaceSmoke: WO(),
-        ironChest: SO(),
-        lavaParticles: (0, zD.d)(TO.localPlayerId),
-        localBlockBroken: (0, nO.d)(),
-        magnetLoot: gD(),
-        worldBuilderSelection: AD()
+        cosmeticCompanions: PU(),
+        dialogue: HU(nU.localPlayerId),
+        fishing: zU(nU.localPlayerId),
+        furnaceSmoke: rU(),
+        ironChest: FU(),
+        lavaParticles: (0, lj.d)(nU.localPlayerId),
+        localBlockBroken: (0, dU.c)(),
+        magnetLoot: Aj(),
+        worldBuilderSelection: cj()
       }
     }
 
-    function jD(OO, DO) {
-      for (const SO of [OO, ...null !== DO && void 0 !== DO ? DO : []]) try {
-        var MO;
-        null === SO || void 0 === SO || null === (MO = SO.onClose) || void 0 === MO || MO.call(SO)
-      } catch (TO) {
-        console.error("Error in client onClose callback", TO)
+    function Xj(UU, jU) {
+      for (const FU of [UU, ...null !== jU && void 0 !== jU ? jU : []]) try {
+        var eU;
+        null === FU || void 0 === FU || null === (eU = FU.onClose) || void 0 === eU || eU.call(FU)
+      } catch (nU) {
+        console.error("Error in client onClose callback", nU)
       }
     }
   },
-  66441: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO,
-      g: () => IO,
-      i: () => uO,
-      k: () => aO,
-      m: () => LO,
-      n: () => gO,
-      p: () => QO
+  66388: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => TU,
+      e: () => pU,
+      h: () => KU,
+      i: () => wU,
+      k: () => uU,
+      l: () => AU,
+      n: () => qU
     });
-    const TO = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      SO = [0, 1, 2, 0, 2, 3],
-      HO = [4, 5];
+    const nU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      FU = [0, 1, 2, 0, 2, 3],
+      OU = [4, 5];
 
-    function IO(OO, DO, MO, TO, SO) {
-      for (let IO = 0; IO < 6; IO++) HO.includes(IO) === SO && zO(OO, DO, MO, TO, IO)
+    function pU(UU, jU, eU, nU, FU) {
+      for (let pU = 0; pU < 6; pU++) OU.includes(pU) === FU && lU(UU, jU, eU, nU, pU)
     }
 
-    function uO(OO, DO, MO, TO) {
-      for (let SO = 0; SO < 6; SO++) zO(OO, DO, MO, TO, SO)
+    function KU(UU, jU, eU, nU) {
+      for (let FU = 0; FU < 6; FU++) lU(UU, jU, eU, nU, FU)
     }
 
-    function kO(OO, DO, MO, TO, SO) {
-      for (let HO = 0; HO < 3; HO++) {
-        const [IO, kO] = [(HO + 1) % 3, (HO + 2) % 3];
-        for (const aO of [-1, 1])
-          for (const QO of [-1, 1]) {
-            const LO = [MO[0], MO[1], MO[2]];
-            LO[IO] += aO * TO[IO] / 2, LO[kO] += QO * TO[kO] / 2;
-            const gO = [SO, SO, SO];
-            gO[HO] = TO[HO] + SO, uO(OO, DO, LO, gO)
+    function TU(UU, jU, eU, nU, FU) {
+      for (let OU = 0; OU < 3; OU++) {
+        const [pU, TU] = [(OU + 1) % 3, (OU + 2) % 3];
+        for (const wU of [-1, 1])
+          for (const qU of [-1, 1]) {
+            const uU = [eU[0], eU[1], eU[2]];
+            uU[pU] += wU * nU[pU] / 2, uU[TU] += qU * nU[TU] / 2;
+            const AU = [FU, FU, FU];
+            AU[OU] = nU[OU] + FU, KU(UU, jU, uU, AU)
           }
       }
     }
 
-    function aO(OO, DO, MO, HO, IO) {
-      for (let uO = 0; uO < 6; uO++)
-        for (const kO of [0, 1]) {
-          const [aO, QO, LO] = [kO + 2, kO + 1, (kO + 3) % 4], gO = OO.length / 3;
-          for (const [DO, SO] of [
-              [kO, QO],
-              [aO, QO],
-              [aO, LO],
-              [kO, LO]
+    function wU(UU, jU, eU, OU, pU) {
+      for (let KU = 0; KU < 6; KU++)
+        for (const TU of [0, 1]) {
+          const [wU, qU, uU] = [TU + 2, TU + 1, (TU + 3) % 4], AU = UU.length / 3;
+          for (const [jU, FU] of [
+              [TU, qU],
+              [wU, qU],
+              [wU, uU],
+              [TU, uU]
             ])
-            for (let kO = 0; kO < 3; kO++) {
-              const aO = TO[3 * (4 * uO + DO) + kO],
-                QO = TO[3 * (4 * uO + SO) + kO];
-              OO.push((aO + (QO - aO) * IO) * HO / 2 + MO[kO])
+            for (let TU = 0; TU < 3; TU++) {
+              const wU = nU[3 * (4 * KU + jU) + TU],
+                qU = nU[3 * (4 * KU + FU) + TU];
+              UU.push((wU + (qU - wU) * pU) * OU / 2 + eU[TU])
             }
-          for (const OO of SO) DO.push(gO + OO)
+          for (const UU of FU) jU.push(AU + UU)
         }
     }
 
-    function QO(OO, DO, MO) {
-      const TO = [DO[0] - OO[0], DO[1] - OO[1], DO[2] - OO[2]],
-        SO = [(OO[0] + DO[0]) / 2, (OO[1] + DO[1]) / 2, (OO[2] + DO[2]) / 2],
-        HO = [];
-      for (let IO = 0; IO < 3; IO++) {
-        const uO = (IO + 1) % 3,
-          kO = (IO + 2) % 3;
-        for (const aO of [OO[uO], DO[uO]])
-          for (const QO of [OO[kO], DO[kO]]) {
-            const OO = [0, 0, 0],
-              DO = [MO, MO, MO];
-            OO[IO] = SO[IO], DO[IO] = TO[IO] + MO, OO[uO] = aO, OO[kO] = QO, HO.push([OO, DO])
+    function qU(UU, jU, eU) {
+      const nU = [jU[0] - UU[0], jU[1] - UU[1], jU[2] - UU[2]],
+        FU = [(UU[0] + jU[0]) / 2, (UU[1] + jU[1]) / 2, (UU[2] + jU[2]) / 2],
+        OU = [];
+      for (let pU = 0; pU < 3; pU++) {
+        const KU = (pU + 1) % 3,
+          TU = (pU + 2) % 3;
+        for (const wU of [UU[KU], jU[KU]])
+          for (const qU of [UU[TU], jU[TU]]) {
+            const UU = [0, 0, 0],
+              jU = [eU, eU, eU];
+            UU[pU] = FU[pU], jU[pU] = nU[pU] + eU, UU[KU] = wU, UU[TU] = qU, OU.push([UU, jU])
           }
       }
-      return HO
+      return OU
     }
 
-    function LO(OO, DO, MO) {
-      const TO = DO[0][0],
-        SO = [],
-        HO = [];
-      for (const [IO, kO] of DO) uO(SO, HO, [IO[0] - TO[0], IO[1] - TO[1], IO[2] - TO[2]], kO);
-      return OO.createGameMesh({
-        positions: SO,
-        indices: HO
-      }, MO, TO)
+    function uU(UU, jU, eU) {
+      const nU = jU[0][0],
+        FU = [],
+        OU = [];
+      for (const [pU, TU] of jU) KU(FU, OU, [pU[0] - nU[0], pU[1] - nU[1], pU[2] - nU[2]], TU);
+      return UU.createGameMesh({
+        positions: FU,
+        indices: OU
+      }, eU, nU)
     }
 
-    function gO(OO, DO, MO, TO) {
-      const SO = [],
-        HO = [];
-      for (const [IO, kO, aO, QO, LO, gO] of DO) uO(SO, HO, [QO + .5, LO + .5, gO + .5], [IO, kO, aO]);
-      return OO.createGameMesh({
-        positions: SO,
-        indices: HO
-      }, MO, TO)
+    function AU(UU, jU, eU, nU) {
+      const FU = [],
+        OU = [];
+      for (const [pU, TU, wU, qU, uU, AU] of jU) KU(FU, OU, [qU + .5, uU + .5, AU + .5], [pU, TU, wU]);
+      return UU.createGameMesh({
+        positions: FU,
+        indices: OU
+      }, eU, nU)
     }
 
-    function zO(OO, DO, MO, HO, IO) {
-      let [uO, kO, aO] = MO, [QO, LO, gO] = HO;
-      const zO = OO.length / 3;
-      for (let SO = 4 * IO; SO < 4 * IO + 4; SO++) OO.push(TO[3 * SO] * QO / 2 + uO, TO[3 * SO + 1] * LO / 2 + kO, TO[3 * SO + 2] * gO / 2 + aO);
-      for (const TO of SO) DO.push(zO + TO)
+    function lU(UU, jU, eU, OU, pU) {
+      let [KU, TU, wU] = eU, [qU, uU, AU] = OU;
+      const lU = UU.length / 3;
+      for (let FU = 4 * pU; FU < 4 * pU + 4; FU++) UU.push(nU[3 * FU] * qU / 2 + KU, nU[3 * FU + 1] * uU / 2 + TU, nU[3 * FU + 2] * AU / 2 + wU);
+      for (const nU of FU) jU.push(lU + nU)
     }
   },
-  12565: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      g: () => SO
+  12898: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU,
+      d: () => FU
     });
-    var TO = MO(18);
-    const SO = "localBlockBroken";
+    var nU = eU(22);
+    const FU = "localBlockBroken";
 
-    function HO() {
+    function OU() {
       return {
-        onPlayerChangeBlock(OO, DO, MO, HO, IO, uO) {
-          "Air" === uO && TO.k.kL(SO)
+        onPlayerChangeBlock(UU, jU, eU, OU, pU, KU) {
+          "Air" === KU && nU.m.Au(FU)
         }
       }
     }
   },
-  42317: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      return null === OO || null === DO ? OO === DO : OO[0] === DO[0] && OO[1] === DO[1] && OO[2] === DO[2]
+  42672: (UU, jU, eU) => {
+    function nU(UU, jU) {
+      return null === UU || null === jU ? UU === jU : UU[0] === jU[0] && UU[1] === jU[1] && UU[2] === jU[2]
     }
 
-    function SO(OO) {
-      return [OO[0] + .5, OO[1] + .5, OO[2] + .5]
+    function FU(UU) {
+      return [UU[0] + .5, UU[1] + .5, UU[2] + .5]
     }
-    MO.d(DO, {
-      c: () => SO,
-      e: () => TO
+    eU.d(jU, {
+      c: () => FU,
+      e: () => nU
     })
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,421 +1,421 @@
 export const id = 95;
 export const ids = [95];
 export const modules = {
-  66459: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/bloxd_wasm_replay_bg.03ff6c6737166903da62.wasm"
+  66414: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/bloxd_wasm_replay_bg.30cf27d637d72d632420.wasm"
   },
-  10066: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO
+  10392: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => pU
     });
-    var TO = MO(3338);
-    const SO = {
-      bloxd_wasm: () => "ac1745b812854f0245e4dcaecd6c4517fd34a0e5cbeae62ae3e5cec2370aef3a",
-      bloxd_wasm_client: () => "b1c62058b6a79b6b6644665e1932d10904aa00b788782516418e1ff72c8403bc",
-      bloxd_wasm_workers: () => "9853c6fa86f7854c166d9d9e5a39c811b2f80ab8466d7158e2fad80ea8bbe1e8",
-      bloxd_wasm_models: () => "0d3fbdd92dc27435d571b4b74c5849530612d424ea837582d540e6c81e273d56",
-      bloxd_wasm_webgpu: () => "67f3d75cfd8aaea5f644c931408cf25c9f5881d164f4b76ffc151d3c0f37b330",
-      bloxd_wasm_webgl: () => "ff98888c91b51657836efeeb58e2e156a8f03b1c854ae285d72b6e318b3f271b",
-      bloxd_wasm_webgl1: () => "fd9a6fc279e51830e6dcfff114425a93a87333cce9e041a85543f48c69f21bea",
-      bloxd_wasm_replay: () => "9b458f53173693283834334c54eec1452c8b1ab08b5037ab7e0bb63432e448dd",
-      bloxd_wasm_recorder: () => "ed4d8434053a4a196614a191a1205d787e6fbd104524fa8ea6471a7ef73a27b8",
-      bloxd_wasm_anim: () => "09f46ac75827827d12893959684881e172a509d0a94435ed90fe37d6b26d4e79",
-      bloxd_wasm_textures: () => "d8e9d184ecdfe946d645e3db58b025e2ec122932639ce3af04d7ffab2d4b6052",
-      bloxd_wasm_shader_pack: () => "ebe393651b15beec8c3cf5761f276cfafe08920002ee98b58dda610998232c77"
+    var nU = eU(3470);
+    const FU = {
+      bloxd_wasm: () => "04815e65ac6080ff34356203111a85921968b1f1a1f568a227df6fc360fab224",
+      bloxd_wasm_client: () => "4869ee95b7788304d5f6a5ccda6be8ee777b47fc0d717b19726c4889cd4241ae",
+      bloxd_wasm_workers: () => "d1e7f202f860a029489d21387b6f05f2743d9ca7c16b8d5a29cd9c0b21e8a3de",
+      bloxd_wasm_models: () => "2ed043414fcb2711ee39f579e2f517ae97263b93f18c573691a47e983e14da69",
+      bloxd_wasm_webgpu: () => "7f80a44f345e5c96bb26a842b81749a7344aec15ab3a6b9c7aa4519f58e1ff23",
+      bloxd_wasm_webgl: () => "325e49b05ce886ecde2920fdf1034ca75377125db307e6dc2097caaf10f7a1ea",
+      bloxd_wasm_webgl1: () => "ec62be1470314d2b0af726d3a980dbb0a38e472f5f8fab2c077f575e4dee77ab",
+      bloxd_wasm_replay: () => "8307f2e3943cdebd9e6d2266bcd78b6dc2b63a7af1709267b3c3a1b7ba06bb76",
+      bloxd_wasm_recorder: () => "96a6c24ec5ee5e5efc28d2bdee61a14c0f22c2af9f40d86a404521695d8ede1d",
+      bloxd_wasm_anim: () => "23645f9a13f6c2ff1cb908ff842b929fd1286399b585a09b40a5bd076a235c31",
+      bloxd_wasm_textures: () => "fcecd693921f6752d030aa3309fd8d31529deb37b368626b68ea7d9ab07c6249",
+      bloxd_wasm_shader_pack: () => "cde0e35fc1504959a24d3b287604bba92093fdcc34ae3fc5693465c8a5f6fb39"
     };
-    var HO = MO(7561);
+    var OU = eU(7771);
 
-    function IO(OO, DO) {
-      const MO = Object.prototype.hasOwnProperty.call(SO, OO) ? SO[OO]() : void 0;
-      if (void 0 !== MO) return {
-        sha256: MO,
+    function pU(UU, jU) {
+      const eU = Object.prototype.hasOwnProperty.call(FU, UU) ? FU[UU]() : void 0;
+      if (void 0 !== eU) return {
+        sha256: eU,
         onMismatch: () => {
-          (0, HO.l)(OO, DO)
+          (0, OU.r)(UU, jU)
         },
         onReloaded: () => {
-          (0, HO.l)(OO, "reload")
+          (0, OU.r)(UU, "reload")
         }
       };
-      throw new TO.k(`${OO} has no release digest, so this build refuses it`)
+      throw new nU.h(`${UU} has no release digest, so this build refuses it`)
     }
   },
-  66457: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      BloxdReplayWasmError: () => qO,
-      loadReplayModule: () => FO,
-      markReplayTrapped: () => vO,
-      replayMemoryBytes: () => oO,
-      unloadReplayModule: () => tO
+  66406: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      BloxdReplayWasmError: () => VU,
+      loadReplayModule: () => kU,
+      markReplayTrapped: () => MU,
+      replayMemoryBytes: () => bU,
+      unloadReplayModule: () => sU
     });
-    var TO = {};
-    MO.r(TO), MO.d(TO, {
-      JDO: () => SO,
-      pg: () => NO,
-      ID: () => HO,
-      default: () => fO,
-      initSync: () => WO,
-      FD: () => IO,
-      xOO: () => uO,
-      BDO: () => kO
+    var nU = {};
+    eU.r(nU), eU.d(nU, {
+      jeU: () => FU,
+      oA: () => IU,
+      le: () => OU,
+      default: () => YU,
+      initSync: () => rU,
+      We: () => pU,
+      BUU: () => KU,
+      eeU: () => TU
     });
-    class SO {
+    class FU {
       __destroy_into_raw() {
-        this.__wbg_generation !== QO && gO("JDO");
-        const OO = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, zO.unregister(this), OO
+        this.__wbg_generation !== qU && AU("jeU");
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, lU.unregister(this), UU
       }
       free() {
-        if (this.__wbg_generation !== QO) return void(this.__wbg_ptr = 0);
-        const OO = this.__destroy_into_raw();
-        yO.htYO(OO, 0)
+        if (this.__wbg_generation !== qU) return void(this.__wbg_ptr = 0);
+        const UU = this.__destroy_into_raw();
+        EU.ggVM(UU, 0)
       }
-      tDO(OO, DO, MO, TO, SO, HO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.MzPk(this.__wbg_ptr, OO, DO, MO, TO, SO, HO)
+      OeU(UU, jU, eU, nU, FU, OU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.nfA3(this.__wbg_ptr, UU, jU, eU, nU, FU, OU)
       }
       close() {
-        this.__wbg_generation !== QO && gO("JDO"), yO.TmM8(this.__wbg_ptr)
+        this.__wbg_generation !== qU && AU("jeU"), EU.ti8R(this.__wbg_ptr)
       }
-      crop(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.KsLJ(this.__wbg_ptr, OO, DO)
+      crop(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.TEmZ(this.__wbg_ptr, UU, jU)
       }
-      VDO(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.Dm8v(this.__wbg_ptr, OO, DO)
+      TeU(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.aGHt(this.__wbg_ptr, UU, jU)
       }
-      GDO() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.CopD(this.__wbg_ptr) >>> 0
+      qeU() {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.pS2y(this.__wbg_ptr) >>> 0
       }
-      bDO() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.ljGE(this.__wbg_ptr) >>> 0
+      weU() {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.cOvU(this.__wbg_ptr) >>> 0
       }
-      nDO() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.oYYf(this.__wbg_ptr) >>> 0
+      ueU() {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.PWTO(this.__wbg_ptr) >>> 0
       }
-      OMO() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.PFYD(this.__wbg_ptr) >>> 0
+      AeU() {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.WQR1(this.__wbg_ptr) >>> 0
       }
-      vDO(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.Xrf5(this.__wbg_ptr, OO, DO)
+      KeU(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.FSpH(this.__wbg_ptr, UU, jU)
       }
       constructor() {
-        const OO = yO.FRjb();
-        return this.__wbg_ptr = OO, this.__wbg_generation = QO, zO.register(this, this.__wbg_ptr, this), this
+        const UU = EU.e8eh();
+        return this.__wbg_ptr = UU, this.__wbg_generation = qU, lU.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        this.__wbg_generation !== QO && gO("JDO"), yO.HU2r(this.__wbg_ptr)
+        this.__wbg_generation !== qU && AU("jeU"), EU.mcXF(this.__wbg_ptr)
       }
-      qDO() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.UlhG(this.__wbg_ptr) >>> 0
+      vjU() {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.tHY0(this.__wbg_ptr) >>> 0
       }
       pause() {
-        this.__wbg_generation !== QO && gO("JDO"), yO.MY00(this.__wbg_ptr)
+        this.__wbg_generation !== qU && AU("jeU"), EU.Wl64(this.__wbg_ptr)
       }
       play() {
-        this.__wbg_generation !== QO && gO("JDO"), yO.OioO(this.__wbg_ptr)
+        this.__wbg_generation !== qU && AU("jeU"), EU.Ug6H(this.__wbg_ptr)
       }
       save() {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.sfVc(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.gznE(this.__wbg_ptr) >>> 0
       }
-      DMO() {
-        this.__wbg_generation !== QO && gO("JDO"), yO.VDP6(this.__wbg_ptr)
+      leU() {
+        this.__wbg_generation !== qU && AU("jeU"), EU.xNNi(this.__wbg_ptr)
       }
-      seek(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.Q1b1(this.__wbg_ptr, OO, DO)
+      seek(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.L9zH(this.__wbg_ptr, UU, jU)
       }
-      TMO(OO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.n59P(this.__wbg_ptr, OO)
+      WeU(UU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.hf0u(this.__wbg_ptr, UU)
       }
-      mDO(OO) {
-        this.__wbg_generation !== QO && gO("JDO");
-        const DO = ZO(OO, yO.rF4S, yO.qdsf),
-          MO = iO;
-        yO.B8yp(this.__wbg_ptr, DO, MO)
+      neU(UU) {
+        this.__wbg_generation !== qU && AU("jeU");
+        const jU = DU(UU, EU.igxo, EU.FZP1),
+          eU = BU;
+        EU.zOa1(this.__wbg_ptr, jU, eU)
       }
-      oDO(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO");
-        const MO = function(OO, DO) {
-            const MO = DO(8 * OO.length, 8) >>> 0;
+      peU(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU");
+        const eU = function(UU, jU) {
+            const eU = jU(8 * UU.length, 8) >>> 0;
             return function() {
-              null !== PO && 0 !== PO.byteLength || (PO = new Float64Array(yO.memory.buffer));
-              return PO
-            }().set(OO, MO / 8), iO = OO.length, MO
-          }(DO, yO.rF4S),
-          TO = iO;
-        yO.iaMe(this.__wbg_ptr, OO, MO, TO)
+              null !== WU && 0 !== WU.byteLength || (WU = new Float64Array(EU.memory.buffer));
+              return WU
+            }().set(UU, eU / 8), BU = UU.length, eU
+          }(jU, EU.igxo),
+          nU = BU;
+        EU.wO4E(this.__wbg_ptr, UU, eU, nU)
       }
-      FDO(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.JF6N(this.__wbg_ptr, OO, DO)
+      FeU(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.Vzvw(this.__wbg_ptr, UU, jU)
       }
-      MMO(OO) {
-        this.__wbg_generation !== QO && gO("JDO"), yO.yh7b(this.__wbg_ptr, OO)
+      JeU(UU) {
+        this.__wbg_generation !== qU && AU("jeU"), EU.My06(this.__wbg_ptr, UU)
       }
-      stage(OO) {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.ADhd(this.__wbg_ptr, OO) >>> 0
+      stage(UU) {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.LwYr(this.__wbg_ptr, UU) >>> 0
       }
-      step(OO, DO) {
-        this.__wbg_generation !== QO && gO("JDO");
-        return yO.HXUY(this.__wbg_ptr, OO, DO) >>> 0
+      step(UU, jU) {
+        this.__wbg_generation !== qU && AU("jeU");
+        return EU.qldw(this.__wbg_ptr, UU, jU) >>> 0
       }
     }
 
-    function HO(OO, DO) {
-      const MO = ZO(OO, yO.rF4S, yO.qdsf),
-        TO = iO,
-        SO = yO.XgZn(MO, TO, DO);
-      if (SO[1]) throw KO(SO[0])
+    function OU(UU, jU) {
+      const eU = DU(UU, EU.igxo, EU.FZP1),
+        nU = BU,
+        FU = EU.x1dI(eU, nU, jU);
+      if (FU[1]) throw RU(FU[0])
     }
 
-    function IO() {
-      yO.v71M()
+    function pU() {
+      EU.xFxx()
     }
 
-    function uO() {
-      return yO.dBPI() >>> 0
+    function KU() {
+      return EU.evwe() >>> 0
     }
 
-    function kO() {
-      return KO(yO.o34g())
+    function TU() {
+      return RU(EU.o7Mm())
     }
 
-    function aO() {
+    function wU() {
       return {
         __proto__: null,
-        E84I: {
+        JtnP: {
           __proto__: null,
-          yNet: function(OO, DO) {
-            return EO(Error(xO(OO, DO)))
+          kTJV: function(UU, jU) {
+            return JU(Error(aU(UU, jU)))
           },
-          mxwn: function() {
-            return EO(yO.memory)
+          yFFy: function() {
+            return JU(EU.memory)
           },
-          nwea: function(OO, DO) {
-            throw new Error(xO(OO, DO))
+          H0dR: function(UU, jU) {
+            throw new Error(aU(UU, jU))
           },
-          fITE: function(OO, DO) {
-            console.error(xO(OO, DO))
+          KR5C: function(UU, jU) {
+            console.error(aU(UU, jU))
           },
-          Hw24: function() {
+          oHVy: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (SO.prototype[Symbol.dispose] = SO.prototype.free);
-    let QO = 0;
+    Symbol.dispose && (FU.prototype[Symbol.dispose] = FU.prototype.free);
+    let qU = 0;
 
-    function LO(OO) {
+    function uU(UU) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const DO = QO;
-      return new FinalizationRegistry((MO => {
-        DO === QO && void 0 !== yO && OO(MO)
+      const jU = qU;
+      return new FinalizationRegistry((eU => {
+        jU === qU && void 0 !== EU && UU(eU)
       }))
     }
 
-    function gO(OO) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_replay's ${OO} was used after its instance was recycled (__wbg_reset)`)
+    function AU(UU) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_replay's ${UU} was used after its instance was recycled (__wbg_reset)`)
     }
-    let zO = LO((OO => yO.htYO(OO, 1)));
+    let lU = uU((UU => EU.ggVM(UU, 1)));
 
-    function EO(OO) {
-      CO === wO.length && wO.push(wO.length + 1);
-      const DO = CO;
-      return CO = wO[DO], wO[DO] = OO, DO
+    function JU(UU) {
+      HU === tU.length && tU.push(tU.length + 1);
+      const jU = HU;
+      return HU = tU[jU], tU[jU] = UU, jU
     }
-    let PO = null;
+    let WU = null;
 
-    function xO(OO, DO) {
-      return function(OO, DO) {
-        AO += DO, AO >= sO && (UO = new TextDecoder("utf-8", {
+    function aU(UU, jU) {
+      return function(UU, jU) {
+        cU += jU, cU >= SU && (LU = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), UO.decode(), AO = DO);
-        return UO.decode(pO().subarray(OO, OO + DO))
-      }(OO >>> 0, DO)
+        }), LU.decode(), cU = jU);
+        return LU.decode(fU().subarray(UU, UU + jU))
+      }(UU >>> 0, jU)
     }
-    let XO = null;
+    let zU = null;
 
-    function pO() {
-      return null !== XO && 0 !== XO.byteLength || (XO = new Uint8Array(yO.memory.buffer)), XO
+    function fU() {
+      return null !== zU && 0 !== zU.byteLength || (zU = new Uint8Array(EU.memory.buffer)), zU
     }
-    let wO = new Array(1024).fill(void 0);
-    wO.push(void 0, null, !0, !1);
-    let CO = wO.length;
+    let tU = new Array(1024).fill(void 0);
+    tU.push(void 0, null, !0, !1);
+    let HU = tU.length;
 
-    function ZO(OO, DO, MO) {
-      if (void 0 === MO) {
-        const MO = RO.encode(OO),
-          TO = DO(MO.length, 1) >>> 0;
-        return pO().subarray(TO, TO + MO.length).set(MO), iO = MO.length, TO
+    function DU(UU, jU, eU) {
+      if (void 0 === eU) {
+        const eU = NU.encode(UU),
+          nU = jU(eU.length, 1) >>> 0;
+        return fU().subarray(nU, nU + eU.length).set(eU), BU = eU.length, nU
       }
-      let TO = OO.length,
-        SO = DO(TO, 1) >>> 0;
-      const HO = pO();
-      let IO = 0;
-      for (; IO < TO; IO++) {
-        const DO = OO.charCodeAt(IO);
-        if (DO > 127) break;
-        HO[SO + IO] = DO
+      let nU = UU.length,
+        FU = jU(nU, 1) >>> 0;
+      const OU = fU();
+      let pU = 0;
+      for (; pU < nU; pU++) {
+        const jU = UU.charCodeAt(pU);
+        if (jU > 127) break;
+        OU[FU + pU] = jU
       }
-      if (IO !== TO) {
-        0 !== IO && (OO = OO.slice(IO)), SO = MO(SO, TO, TO = IO + 3 * OO.length, 1) >>> 0;
-        const DO = pO().subarray(SO + IO, SO + TO);
-        IO += RO.encodeInto(OO, DO).written, SO = MO(SO, TO, IO, 1) >>> 0
+      if (pU !== nU) {
+        0 !== pU && (UU = UU.slice(pU)), FU = eU(FU, nU, nU = pU + 3 * UU.length, 1) >>> 0;
+        const jU = fU().subarray(FU + pU, FU + nU);
+        pU += NU.encodeInto(UU, jU).written, FU = eU(FU, nU, pU, 1) >>> 0
       }
-      return iO = IO, SO
+      return BU = pU, FU
     }
 
-    function KO(OO) {
-      const DO = function(OO) {
-        return wO[OO]
-      }(OO);
-      return function(OO) {
-        OO < 1028 || (wO[OO] = CO, CO = OO)
-      }(OO), DO
+    function RU(UU) {
+      const jU = function(UU) {
+        return tU[UU]
+      }(UU);
+      return function(UU) {
+        UU < 1028 || (tU[UU] = HU, HU = UU)
+      }(UU), jU
     }
-    let UO = new TextDecoder("utf-8", {
+    let LU = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    UO.decode();
-    const sO = 2146435072;
-    let AO = 0;
-    const RO = new TextEncoder;
-    "encodeInto" in RO || (RO.encodeInto = function(OO, DO) {
-      const MO = RO.encode(OO);
-      return DO.set(MO), {
-        read: OO.length,
-        written: MO.length
+    LU.decode();
+    const SU = 2146435072;
+    let cU = 0;
+    const NU = new TextEncoder;
+    "encodeInto" in NU || (NU.encodeInto = function(UU, jU) {
+      const eU = NU.encode(UU);
+      return jU.set(eU), {
+        read: UU.length,
+        written: eU.length
       }
     });
-    let jO, eO, yO, iO = 0;
+    let XU, oU, EU, BU = 0;
 
-    function YO(OO, DO) {
-      return eO = OO, yO = OO.exports, jO = DO, PO = null, XO = null, yO.a1jR(), yO
+    function ZU(UU, jU) {
+      return oU = UU, EU = UU.exports, XU = jU, WU = null, zU = null, EU.Fspd(), EU
     }
 
-    function WO(OO) {
-      if (void 0 !== yO) return yO;
-      void 0 !== OO && (Object.getPrototypeOf(OO) === Object.prototype ? ({
-        module: OO
-      } = OO) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const DO = aO();
-      OO instanceof WebAssembly.Module || (OO = new WebAssembly.Module(OO));
-      return YO(new WebAssembly.Instance(OO, DO), OO)
+    function rU(UU) {
+      if (void 0 !== EU) return EU;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module: UU
+      } = UU) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const jU = wU();
+      UU instanceof WebAssembly.Module || (UU = new WebAssembly.Module(UU));
+      return ZU(new WebAssembly.Instance(UU, jU), UU)
     }
-    async function fO(OO) {
-      if (void 0 !== yO) return yO;
-      void 0 !== OO && (Object.getPrototypeOf(OO) === Object.prototype ? ({
-        module_or_path: OO
-      } = OO) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const DO = aO();
-      ("string" === typeof OO || "function" === typeof Request && OO instanceof Request || "function" === typeof URL && OO instanceof URL) && (OO = fetch(OO));
+    async function YU(UU) {
+      if (void 0 !== EU) return EU;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module_or_path: UU
+      } = UU) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const jU = wU();
+      ("string" === typeof UU || "function" === typeof Request && UU instanceof Request || "function" === typeof URL && UU instanceof URL) && (UU = fetch(UU));
       const {
-        instance: MO,
-        module: TO
-      } = await async function(OO, DO) {
-        if ("function" === typeof Response && OO instanceof Response) {
-          if (!OO.ok) throw new Error(`failed to fetch Wasm: ${OO.status} ${OO.statusText} fetching '${OO.url}'`);
+        instance: eU,
+        module: nU
+      } = await async function(UU, jU) {
+        if ("function" === typeof Response && UU instanceof Response) {
+          if (!UU.ok) throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching '${UU.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(OO, DO)
-          } catch (MO) {
-            if (! function(OO) {
-                switch (OO) {
+            return await WebAssembly.instantiateStreaming(UU, jU)
+          } catch (eU) {
+            if (! function(UU) {
+                switch (UU) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(OO.type) || "application/wasm" === OO.headers.get("Content-Type")) throw MO;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", MO)
+              }(UU.type) || "application/wasm" === UU.headers.get("Content-Type")) throw eU;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eU)
           }
-          const TO = await OO.arrayBuffer();
-          return await WebAssembly.instantiate(TO, DO)
+          const nU = await UU.arrayBuffer();
+          return await WebAssembly.instantiate(nU, jU)
         } {
-          const MO = await WebAssembly.instantiate(OO, DO);
-          return MO instanceof WebAssembly.Instance ? {
-            instance: MO,
-            module: OO
-          } : MO
+          const eU = await WebAssembly.instantiate(UU, jU);
+          return eU instanceof WebAssembly.Instance ? {
+            instance: eU,
+            module: UU
+          } : eU
         }
-      }(await OO, DO);
-      return YO(MO, TO)
+      }(await UU, jU);
+      return ZU(eU, nU)
     }
 
-    function NO() {
-      yO = void 0, eO = void 0, PO = null, XO = null, wO = new Array(1024).fill(void 0), wO.push(void 0, null, !0, !1), CO = wO.length, QO++, zO = LO((OO => yO.htYO(OO, 1)))
+    function IU() {
+      EU = void 0, oU = void 0, WU = null, zU = null, tU = new Array(1024).fill(void 0), tU.push(void 0, null, !0, !1), HU = tU.length, qU++, lU = uU((UU => EU.ggVM(UU, 1)))
     }
-    var lO = MO(3338),
-      dO = MO(10066);
-    class qO extends Error {
+    var GU = eU(3470),
+      hU = eU(10392);
+    class VU extends Error {
       stage;
-      constructor(OO, DO) {
-        super((0, lO.B)(OO, DO), {
-          cause: DO
-        }), this.name = "BloxdReplayWasmError", this.stage = OO
+      constructor(UU, jU) {
+        super((0, GU.t)(UU, jU), {
+          cause: jU
+        }), this.name = "BloxdReplayWasmError", this.stage = UU
       }
     }
-    let hO = null,
-      rO = null,
-      cO = Promise.resolve(),
-      JO = 0,
-      BO = null,
-      mO = null;
+    let yU = null,
+      iU = null,
+      gU = Promise.resolve(),
+      QU = 0,
+      CU = null,
+      mU = null;
 
-    function FO() {
-      if (mO) return Promise.reject(mO);
-      if (rO) return rO;
-      const OO = JO,
-        DO = cO,
-        SO = (async () => {
-          let SO;
-          await DO, hO ??= (0, lO.C)(new MO.U(MO(66459)), (0, dO.d)("bloxd_wasm_replay", "optional"));
+    function kU() {
+      if (mU) return Promise.reject(mU);
+      if (iU) return iU;
+      const UU = QU,
+        jU = gU,
+        FU = (async () => {
+          let FU;
+          await jU, yU ??= (0, GU.w)(new eU.U(eU(66414)), (0, hU.e)("bloxd_wasm_replay", "optional"));
           try {
-            SO = await hO
-          } catch (HO) {
-            throw hO = null, new qO((0, lO.I)(HO), HO)
+            FU = await yU
+          } catch (OU) {
+            throw yU = null, new VU((0, GU.B)(OU), OU)
           }
-          if (OO !== JO) throw new qO("instantiate", new Error("unloaded while loading"));
+          if (UU !== QU) throw new VU("instantiate", new Error("unloaded while loading"));
           try {
-            await fO({
-              module_or_path: SO
+            await YU({
+              module_or_path: FU
             })
-          } catch (HO) {
-            throw NO(), new qO("instantiate", HO)
+          } catch (OU) {
+            throw IU(), new VU("instantiate", OU)
           }
-          if (OO !== JO) throw NO(), new qO("instantiate", new Error("unloaded while loading"));
-          return BO = kO(), TO
+          if (UU !== QU) throw IU(), new VU("instantiate", new Error("unloaded while loading"));
+          return CU = TU(), nU
         })();
-      return rO = SO, cO = SO.catch((() => {})), SO.catch((() => {
-        rO === SO && (rO = null)
-      })), SO
+      return iU = FU, gU = FU.catch((() => {})), FU.catch((() => {
+        iU === FU && (iU = null)
+      })), FU
     }
 
-    function tO() {
-      mO || VO()
+    function sU() {
+      mU || xU()
     }
 
-    function oO() {
-      return BO?.buffer.byteLength ?? 0
+    function bU() {
+      return CU?.buffer.byteLength ?? 0
     }
 
-    function vO(OO) {
-      return mO || (mO = new qO("call", OO), VO()), mO
+    function MU(UU) {
+      return mU || (mU = new VU("call", UU), xU()), mU
     }
 
-    function VO() {
-      JO++, NO(), rO = null, BO = null
+    function xU() {
+      QU++, IU(), iU = null, CU = null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

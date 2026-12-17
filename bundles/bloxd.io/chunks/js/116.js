@@ -1,25 +1,25 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  7626: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      d: () => kO,
-      h: () => gO,
-      k: () => IO,
-      o: () => zO,
-      p: () => EO
+  7861: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => KU,
+      g: () => TU,
+      i: () => AU,
+      j: () => pU,
+      m: () => lU,
+      q: () => JU
     });
-    var TO = MO(1779),
-      SO = MO(7629);
-    const HO = "skyblock_hub";
+    var nU = eU(1827),
+      FU = eU(7864);
+    const OU = "skyblock_hub";
 
-    function IO() {
-      var OO;
-      const DO = (0, TO.b)();
-      return DO.gameNameWithVariation !== HO || null === DO.websocketUrl ? null : `${DO.websocketUrl} ${null!==(OO=DO.lobbyName)&&void 0!==OO?OO:""}`
+    function pU() {
+      var UU;
+      const jU = (0, nU.d)();
+      return jU.gameNameWithVariation !== OU || null === jU.websocketUrl ? null : `${jU.websocketUrl} ${null!==(UU=jU.lobbyName)&&void 0!==UU?UU:""}`
     }
-    const uO = new Map([
+    const KU = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      kO = "other",
-      aO = new Map;
-    let QO = null,
-      LO = new Map;
+      TU = "other",
+      wU = new Map;
+    let qU = null,
+      uU = new Map;
 
-    function gO() {
-      aO.clear(), QO = null
+    function AU() {
+      wU.clear(), qU = null
     }
 
-    function zO(OO, DO, MO, TO) {
-      var HO, gO;
-      const zO = IO();
-      if (null === zO) return;
-      zO !== QO && (aO.clear(), QO = zO);
-      const EO = (0, SO.m)(OO, {}),
-        PO = "string" === typeof EO.opts ? EO.opts : null,
-        xO = "string" === typeof EO.top ? EO.top : null,
-        XO = JSON.stringify(null !== (HO = EO.around) && void 0 !== HO ? HO : null),
-        pO = function(OO) {
-          var DO;
-          const MO = null === (DO = (0, SO.m)(OO, null)) || void 0 === DO ? void 0 : DO.leaderboard;
-          return "string" === typeof MO ? MO : ""
-        }(PO),
-        wO = null !== (gO = uO.get(pO)) && void 0 !== gO ? gO : kO;
-      let CO = LO.get(wO);
-      void 0 === CO && (CO = {
+    function lU(UU, jU, eU, nU) {
+      var OU, AU;
+      const lU = pU();
+      if (null === lU) return;
+      lU !== qU && (wU.clear(), qU = lU);
+      const JU = (0, FU.m)(UU, {}),
+        WU = "string" === typeof JU.opts ? JU.opts : null,
+        aU = "string" === typeof JU.top ? JU.top : null,
+        zU = JSON.stringify(null !== (OU = JU.around) && void 0 !== OU ? OU : null),
+        fU = function(UU) {
+          var jU;
+          const eU = null === (jU = (0, FU.m)(UU, null)) || void 0 === jU ? void 0 : jU.leaderboard;
+          return "string" === typeof eU ? eU : ""
+        }(WU),
+        tU = null !== (AU = KU.get(fU)) && void 0 !== AU ? AU : TU;
+      let HU = uU.get(tU);
+      void 0 === HU && (HU = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,253 +61,253 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, LO.set(wO, CO)), CO.rasters++, CO.pixels += DO * MO, CO.ms += TO;
-      const ZO = aO.get(pO);
-      void 0 === ZO ? CO.first++ : ZO.text === OO ? CO.same++ : ZO.top !== xO ? CO.top++ : ZO.around !== XO ? CO.around++ : CO.opts++, aO.set(pO, {
-        text: OO,
-        top: xO,
-        around: XO
+      }, uU.set(tU, HU)), HU.rasters++, HU.pixels += jU * eU, HU.ms += nU;
+      const DU = wU.get(fU);
+      void 0 === DU ? HU.first++ : DU.text === UU ? HU.same++ : DU.top !== aU ? HU.top++ : DU.around !== zU ? HU.around++ : HU.opts++, wU.set(fU, {
+        text: UU,
+        top: aU,
+        around: zU
       })
     }
 
-    function EO() {
-      const OO = LO;
-      return LO = new Map, OO
+    function JU() {
+      const UU = uU;
+      return uU = new Map, UU
     }
   },
-  7629: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => PO,
-      i: () => EO,
-      j: () => gO,
-      m: () => QO,
-      p: () => LO
+  7864: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => WU,
+      e: () => JU,
+      i: () => AU,
+      m: () => qU,
+      p: () => uU
     });
-    var TO = MO(3911),
-      SO = MO(390);
-    const HO = 1024,
-      IO = 1536,
-      uO = 2 * TO.n + 1,
-      kO = new Intl.NumberFormat("en", {
+    var nU = eU(4005),
+      FU = eU(474);
+    const OU = 1024,
+      pU = 1536,
+      KU = 2 * nU.l + 1,
+      TU = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      aO = 1.5;
+      wU = 1.5;
 
-    function QO(OO, DO, MO) {
-      if ("string" !== typeof OO) return DO;
+    function qU(UU, jU, eU) {
+      if ("string" !== typeof UU) return jU;
       try {
-        const MO = JSON.parse(OO);
-        return MO && "object" === typeof MO ? MO : DO
-      } catch (TO) {
-        return void 0 !== MO && console.error(`Couldn't parse ${MO}`, TO), DO
+        const eU = JSON.parse(UU);
+        return eU && "object" === typeof eU ? eU : jU
+      } catch (nU) {
+        return void 0 !== eU && console.error(`Couldn't parse ${eU}`, nU), jU
       }
     }
 
-    function LO(OO) {
-      return QO(OO, null, "a leaderboard's rows")
+    function uU(UU) {
+      return qU(UU, null, "a leaderboard's rows")
     }
 
-    function gO(OO, DO) {
-      var MO, TO;
-      return null !== DO && void 0 !== DO ? DO : {
-        status: null !== (MO = OO.status) && void 0 !== MO ? MO : "loading",
-        entries: null !== (TO = OO.entries) && void 0 !== TO ? TO : []
+    function AU(UU, jU) {
+      var eU, nU;
+      return null !== jU && void 0 !== jU ? jU : {
+        status: null !== (eU = UU.status) && void 0 !== eU ? eU : "loading",
+        entries: null !== (nU = UU.entries) && void 0 !== nU ? nU : []
       }
     }
 
-    function zO(OO, DO) {
-      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? OO : DO
+    function lU(UU, jU) {
+      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? UU : jU
     }
 
-    function EO(OO, DO) {
-      const MO = zO(OO.size, 1);
-      let TO = zO(OO.width, zO(2.5 * MO, 2.5)),
-        SO = zO(OO.height, zO(3.75 * MO, 3.75));
-      Number.isFinite(HO * SO / TO) && Number.isFinite(IO * TO / SO) || (TO = 2.5, SO = 3.75);
-      const uO = SO / TO,
-        kO = Math.max(1, Math.min(HO, DO / uO));
+    function JU(UU, jU) {
+      const eU = lU(UU.size, 1);
+      let nU = lU(UU.width, lU(2.5 * eU, 2.5)),
+        FU = lU(UU.height, lU(3.75 * eU, 3.75));
+      Number.isFinite(OU * FU / nU) && Number.isFinite(pU * nU / FU) || (nU = 2.5, FU = 3.75);
+      const KU = FU / nU,
+        TU = Math.max(1, Math.min(OU, jU / KU));
       return {
-        width: TO,
-        height: SO,
-        layoutWidth: Math.max(HO, IO / uO),
-        layoutHeight: Math.max(IO, HO * uO),
-        pixelWidth: Math.round(kO),
-        pixelHeight: Math.round(Math.max(1, Math.min(DO, kO * uO)))
+        width: nU,
+        height: FU,
+        layoutWidth: Math.max(OU, pU / KU),
+        layoutHeight: Math.max(pU, OU * KU),
+        pixelWidth: Math.round(TU),
+        pixelHeight: Math.round(Math.max(1, Math.min(jU, TU * KU)))
       }
     }
 
-    function PO(OO, DO, MO, IO, QO, LO) {
-      OO.setTransform(1, 0, 0, 1, 0, 0), OO.fillStyle = SO.H.defaultNameTagBackground, OO.fillRect(0, 0, DO, MO), OO.scale(DO / IO.layoutWidth, MO / IO.layoutHeight), OO.translate((IO.layoutWidth - HO) / 2, 0),
-        function(OO, DO, MO, HO) {
-          var IO, QO, LO, gO;
+    function WU(UU, jU, eU, pU, qU, uU) {
+      UU.setTransform(1, 0, 0, 1, 0, 0), UU.fillStyle = FU.B.defaultNameTagBackground, UU.fillRect(0, 0, jU, eU), UU.scale(jU / pU.layoutWidth, eU / pU.layoutHeight), UU.translate((pU.layoutWidth - OU) / 2, 0),
+        function(UU, jU, eU, OU) {
+          var pU, qU, uU, AU;
           const {
-            top: zO,
-            around: EO,
-            showPlayerText: PO,
-            localPlayerDbId: pO
-          } = MO, {
-            whiteUiText: wO,
-            grayUiText: CO,
-            yellowUiText: ZO
-          } = SO.H;
-          OO.textBaseline = "middle";
-          const KO = function(DO, MO, TO, SO, HO, IO) {
-              let uO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              OO.font = `bold ${SO}px 'Jetbrains Mono', monospace`, OO.fillStyle = HO, OO.textAlign = uO;
-              let kO = DO.replace(/[\r\n\t]/g, " ");
-              if (OO.measureText(kO).width > IO) {
-                for (; kO.length > 0 && OO.measureText(`${kO}\u2026`).width > IO;) kO = kO.slice(0, -1);
-                kO += "\u2026"
+            top: lU,
+            around: JU,
+            showPlayerText: WU,
+            localPlayerDbId: fU
+          } = eU, {
+            whiteUiText: tU,
+            grayUiText: HU,
+            yellowUiText: DU
+          } = FU.B;
+          UU.textBaseline = "middle";
+          const RU = function(jU, eU, nU, FU, OU, pU) {
+              let KU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              UU.font = `bold ${FU}px 'Jetbrains Mono', monospace`, UU.fillStyle = OU, UU.textAlign = KU;
+              let TU = jU.replace(/[\r\n\t]/g, " ");
+              if (UU.measureText(TU).width > pU) {
+                for (; TU.length > 0 && UU.measureText(`${TU}\u2026`).width > pU;) TU = TU.slice(0, -1);
+                TU += "\u2026"
               }
-              OO.fillText(kO, MO, TO)
+              UU.fillText(TU, eU, nU)
             },
-            UO = DO => {
-              OO.fillStyle = wO, OO.globalAlpha = .15, OO.fillRect(24, DO, 976, 2), OO.globalAlpha = 1
+            LU = jU => {
+              UU.fillStyle = tU, UU.globalAlpha = .15, UU.fillRect(24, jU, 976, 2), UU.globalAlpha = 1
             },
-            sO = null === pO ? null : (0, SO.zc)(pO),
-            AO = OO => null !== sO && OO.playerHash === sO,
-            RO = xO(zO.entries, TO.q),
-            jO = "ready" === zO.status && RO.length > 0,
-            eO = null === EO ? [] : xO(EO.entries, uO),
-            yO = RO.some(AO),
-            iO = null === EO ? null : function(OO) {
-              const DO = OO;
-              if (!DO || !Number.isFinite(DO.rank) || !Number.isFinite(DO.tied) || !Number.isFinite(DO.total)) return null;
-              return DO
-            }(EO.standing),
-            YO = eO.find(AO),
-            WO = RO.find(AO),
-            fO = null === iO || void 0 === YO ? null : {
-              value: YO.value,
-              rank: iO.rank
+            SU = null === fU ? null : (0, FU.nc)(fU),
+            cU = UU => null !== SU && UU.playerHash === SU,
+            NU = aU(lU.entries, nU.m),
+            XU = "ready" === lU.status && NU.length > 0,
+            oU = null === JU ? [] : aU(JU.entries, KU),
+            EU = NU.some(cU),
+            BU = null === JU ? null : function(UU) {
+              const jU = UU;
+              if (!jU || !Number.isFinite(jU.rank) || !Number.isFinite(jU.tied) || !Number.isFinite(jU.total)) return null;
+              return jU
+            }(JU.standing),
+            ZU = oU.find(cU),
+            rU = NU.find(cU),
+            YU = null === BU || void 0 === ZU ? null : {
+              value: ZU.value,
+              rank: BU.rank
             },
-            NO = XO(RO, void 0 === WO || WO.value === (null === fO || void 0 === fO ? void 0 : fO.value) ? fO : null),
-            lO = XO(eO, fO),
-            dO = (OO, DO) => {
-              const MO = OO.findIndex(AO);
-              return MO >= 0 ? DO[MO] : null
+            IU = zU(NU, void 0 === rU || rU.value === (null === YU || void 0 === YU ? void 0 : YU.value) ? YU : null),
+            GU = zU(oU, YU),
+            hU = (UU, jU) => {
+              const eU = UU.findIndex(cU);
+              return eU >= 0 ? jU[eU] : null
             },
-            qO = null !== (IO = null !== (QO = null === iO || void 0 === iO ? void 0 : iO.rank) && void 0 !== QO ? QO : dO(eO, lO)) && void 0 !== IO ? IO : dO(RO, NO);
-          OO.font = "bold 34px 'Jetbrains Mono', monospace";
-          const hO = [...jO ? NO : [], ...yO ? [] : lO],
-            rO = Math.min(280, Math.max(0, ...hO.map((DO => OO.measureText(kO.format(DO)).width)))),
-            cO = rO <= 80,
-            JO = cO ? 80 : 32 + rO,
-            BO = cO ? 148 : JO + 28,
-            mO = 660 - BO;
-          KO(`TOP ${TO.q}  /  ALL TIME`, 24, 52, 28, CO, 976), KO(PO ? String(null !== (LO = DO.title) && void 0 !== LO ? LO : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wO, 976), KO("RANK", 32, 174, 28, CO, BO - 40), KO("PLAYER", BO, 174, 28, CO, mO), KO(PO ? String(null !== (gO = DO.scoreLabel) && void 0 !== gO ? gO : "Score").slice(0, 24) : "Score", 992, 174, 28, CO, 304, "right"), UO(202);
-          const FO = (HO - 232) / (TO.q + aO + uO),
-            tO = 208 + TO.q * FO,
-            oO = tO + aO * FO,
-            vO = (DO, MO, TO, SO) => {
-              const HO = AO(DO);
-              OO.fillStyle = HO ? ZO : wO, OO.globalAlpha = HO ? .15 : SO ? .035 : 0, OO.fillRect(24, TO - FO / 2 + 1, 976, FO - 2), OO.globalAlpha = 1;
-              const IO = HO ? ZO : wO;
-              KO(kO.format(MO), JO, TO, 34, IO, cO ? 80 : rO, cO ? "center" : "right"), KO(PO ? String(DO.name).slice(0, 64) : "Player", BO, TO, 34, IO, mO);
-              const uO = kO.format(DO.value);
-              KO(OO.measureText(uO).width > 304 ? DO.value.toExponential(6) : uO, 992, TO, 34, IO, 304, "right")
+            VU = null !== (pU = null !== (qU = null === BU || void 0 === BU ? void 0 : BU.rank) && void 0 !== qU ? qU : hU(oU, GU)) && void 0 !== pU ? pU : hU(NU, IU);
+          UU.font = "bold 34px 'Jetbrains Mono', monospace";
+          const yU = [...XU ? IU : [], ...EU ? [] : GU],
+            iU = Math.min(280, Math.max(0, ...yU.map((jU => UU.measureText(TU.format(jU)).width)))),
+            gU = iU <= 80,
+            QU = gU ? 80 : 32 + iU,
+            CU = gU ? 148 : QU + 28,
+            mU = 660 - CU;
+          RU(`TOP ${nU.m}  /  ALL TIME`, 24, 52, 28, HU, 976), RU(WU ? String(null !== (uU = jU.title) && void 0 !== uU ? uU : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, tU, 976), RU("RANK", 32, 174, 28, HU, CU - 40), RU("PLAYER", CU, 174, 28, HU, mU), RU(WU ? String(null !== (AU = jU.scoreLabel) && void 0 !== AU ? AU : "Score").slice(0, 24) : "Score", 992, 174, 28, HU, 304, "right"), LU(202);
+          const kU = (OU - 232) / (nU.m + wU + KU),
+            sU = 208 + nU.m * kU,
+            bU = sU + wU * kU,
+            MU = (jU, eU, nU, FU) => {
+              const OU = cU(jU);
+              UU.fillStyle = OU ? DU : tU, UU.globalAlpha = OU ? .15 : FU ? .035 : 0, UU.fillRect(24, nU - kU / 2 + 1, 976, kU - 2), UU.globalAlpha = 1;
+              const pU = OU ? DU : tU;
+              RU(TU.format(eU), QU, nU, 34, pU, gU ? 80 : iU, gU ? "center" : "right"), RU(WU ? String(jU.name).slice(0, 64) : "Player", CU, nU, 34, pU, mU);
+              const KU = TU.format(jU.value);
+              RU(UU.measureText(KU).width > 304 ? jU.value.toExponential(6) : KU, 992, nU, 34, pU, 304, "right")
             };
-          if (jO)
-            for (const [TO, SO] of RO.entries()) vO(SO, NO[TO], 208 + (TO + .5) * FO, TO % 2 === 0);
+          if (XU)
+            for (const [nU, FU] of NU.entries()) MU(FU, IU[nU], 208 + (nU + .5) * kU, nU % 2 === 0);
           else {
-            const OO = "error" === zO.status,
-              DO = OO ? "Couldn't load leaderboard" : "ready" === zO.status ? "No scores yet" : "Loading leaderboard\u2026",
-              MO = OO ? "Trying again shortly" : "ready" === zO.status ? "Be the first on the board!" : "Fetching the top players",
-              TO = (208 + tO) / 2;
-            KO(DO, 512, TO - 28, 40, OO ? SO.H.redUiText : wO, 960, "center"), KO(MO, 512, TO + 27, 30, CO, 960, "center")
+            const UU = "error" === lU.status,
+              jU = UU ? "Couldn't load leaderboard" : "ready" === lU.status ? "No scores yet" : "Loading leaderboard\u2026",
+              eU = UU ? "Trying again shortly" : "ready" === lU.status ? "Be the first on the board!" : "Fetching the top players",
+              nU = (208 + sU) / 2;
+            RU(jU, 512, nU - 28, 40, UU ? FU.B.redUiText : tU, 960, "center"), RU(eU, 512, nU + 27, 30, HU, 960, "center")
           }
-          const VO = tO + aO * FO / 2;
-          if (null === qO) UO(VO);
+          const xU = sU + wU * kU / 2;
+          if (null === VU) LU(xU);
           else {
-            const DO = null === iO ? 0 : iO.tied - 1,
-              MO = `YOUR RANK #${kO.format(qO)}${null===iO?"":` of ${kO.format(iO.total)}`}`;
-            OO.font = "bold 36px 'Jetbrains Mono', monospace";
-            const TO = Math.max(20, Math.min(36, Math.floor(34560 / OO.measureText(MO).width)));
-            KO(MO, 512, VO - (DO > 0 ? 15 : 0), TO, ZO, 960, "center"), DO > 0 && KO(`Tied with ${kO.format(DO)} other${1===DO?"":"s"}`, 512, VO + 24, 24, CO, 960, "center")
+            const jU = null === BU ? 0 : BU.tied - 1,
+              eU = `YOUR RANK #${TU.format(VU)}${null===BU?"":` of ${TU.format(BU.total)}`}`;
+            UU.font = "bold 36px 'Jetbrains Mono', monospace";
+            const nU = Math.max(20, Math.min(36, Math.floor(34560 / UU.measureText(eU).width)));
+            RU(eU, 512, xU - (jU > 0 ? 15 : 0), nU, DU, 960, "center"), jU > 0 && RU(`Tied with ${TU.format(jU)} other${1===jU?"":"s"}`, 512, xU + 24, 24, HU, 960, "center")
           }
-          if (null === EO) return;
-          const bO = oO + uO * FO / 2;
-          if (yO) KO(`You're in the top ${TO.q}!`, 512, bO, 40, ZO, 960, "center");
-          else if (0 === eO.length) KO("You're not on this board yet", 512, bO, 34, CO, 960, "center");
+          if (null === JU) return;
+          const vU = bU + KU * kU / 2;
+          if (EU) RU(`You're in the top ${nU.m}!`, 512, vU, 40, DU, 960, "center");
+          else if (0 === oU.length) RU("You're not on this board yet", 512, vU, 34, HU, 960, "center");
           else
-            for (const [TO, SO] of eO.entries()) vO(SO, lO[TO], oO + (TO + .5) * FO, TO % 2 === 0)
-        }(OO, QO, LO, IO.layoutHeight)
+            for (const [nU, FU] of oU.entries()) MU(FU, GU[nU], bU + (nU + .5) * kU, nU % 2 === 0)
+        }(UU, qU, uU, pU.layoutHeight)
     }
 
-    function xO(OO, DO) {
-      return Array.isArray(OO) ? OO.slice(0, DO).filter((OO => OO && Number.isFinite(OO.rank) && Number.isFinite(OO.value))) : []
+    function aU(UU, jU) {
+      return Array.isArray(UU) ? UU.slice(0, jU).filter((UU => UU && Number.isFinite(UU.rank) && Number.isFinite(UU.value))) : []
     }
 
-    function XO(OO, DO) {
-      const MO = [];
-      let TO = !1;
-      return OO.forEach(((SO, HO) => {
-        if (null !== DO && SO.value === DO.value) return void MO.push(DO.rank);
-        const IO = HO > 0 && SO.value === OO[HO - 1].value;
-        IO || (TO = 0 === HO && 1 !== SO.rank), MO.push(IO && !TO ? MO[HO - 1] : SO.rank)
-      })), MO
+    function zU(UU, jU) {
+      const eU = [];
+      let nU = !1;
+      return UU.forEach(((FU, OU) => {
+        if (null !== jU && FU.value === jU.value) return void eU.push(jU.rank);
+        const pU = OU > 0 && FU.value === UU[OU - 1].value;
+        pU || (nU = 0 === OU && 1 !== FU.rank), eU.push(pU && !nU ? eU[OU - 1] : FU.rank)
+      })), eU
     }
   },
-  41223: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO
+  41664: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU
     });
-    const TO = {
+    const nU = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  41225: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => VO,
-      g: () => qO,
-      h: () => cO
+  41670: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => xU,
+      e: () => VU,
+      i: () => gU
     });
-    var TO = MO(41313),
-      SO = MO(7626),
-      HO = MO(1687),
-      IO = MO(41232);
-    const uO = 32;
+    var nU = eU(41751),
+      FU = eU(7861),
+      OU = eU(1731),
+      pU = eU(41676);
+    const KU = 32;
 
-    function kO(OO) {
-      return Array.from(OO).length
+    function TU(UU) {
+      return Array.from(UU).length
     }
 
-    function aO(OO) {
-      const DO = [""];
-      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        TO = "";
-      const SO = () => {
-        DO.push(""), MO = 0, TO = ""
+    function wU(UU) {
+      const jU = [""];
+      let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        nU = "";
+      const FU = () => {
+        jU.push(""), eU = 0, nU = ""
       };
-      for (const HO of OO.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(HO)) SO();
-        else if (/^\s+$/.test(HO)) TO += HO;
-      else if (HO.length > 0) {
-        const OO = Array.from(HO);
-        MO > 0 && MO + TO.length + OO.length > uO && SO(), DO[DO.length - 1] += TO, MO += TO.length, TO = "";
-        for (const TO of OO) MO >= uO && SO(), DO[DO.length - 1] += TO, MO++
+      for (const OU of UU.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(OU)) FU();
+        else if (/^\s+$/.test(OU)) nU += OU;
+      else if (OU.length > 0) {
+        const UU = Array.from(OU);
+        eU > 0 && eU + nU.length + UU.length > KU && FU(), jU[jU.length - 1] += nU, eU += nU.length, nU = "";
+        for (const nU of UU) eU >= KU && FU(), jU[jU.length - 1] += nU, eU++
       }
-      return DO[DO.length - 1] += TO, DO
+      return jU[jU.length - 1] += nU, jU
     }
-    var QO = MO(41241);
+    var qU = eU(41685);
 
-    function LO(OO, DO, MO) {
-      const TO = "object" === typeof OO && null !== OO ? OO : {},
-        SO = function(OO, DO, MO) {
-          if (!Array.isArray(OO) || 0 === OO.length) return [];
-          const TO = [{
+    function uU(UU, jU, eU) {
+      const nU = "object" === typeof UU && null !== UU ? UU : {},
+        FU = function(UU, jU, eU) {
+          if (!Array.isArray(UU) || 0 === UU.length) return [];
+          const nU = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const HO of (0, QO.k)(OO, QO.e.DEFAULT_FONT_SIZE, MO)) {
-            if ("text" !== HO.kind) {
-              TO[TO.length - 1].items.push({
-                content: HO,
+          for (const OU of (0, qU.h)(UU, qU.d.DEFAULT_FONT_SIZE, eU)) {
+            if ("text" !== OU.kind) {
+              nU[nU.length - 1].items.push({
+                content: OU,
                 chars: 1,
                 size: {
                   x: 0,
@@ -316,20 +316,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === HO.text.length) continue;
-            const OO = TO[TO.length - 1].items.reduce(((OO, DO) => OO + ("text" === DO.content.kind ? kO(DO.content.text) : DO.chars)), 0);
-            aO(HO.text, OO).forEach(((OO, DO) => {
-              DO > 0 && TO.push({
+            if (0 === OU.text.length) continue;
+            const UU = nU[nU.length - 1].items.reduce(((UU, jU) => UU + ("text" === jU.content.kind ? TU(jU.content.text) : jU.chars)), 0);
+            wU(OU.text, UU).forEach(((UU, jU) => {
+              jU > 0 && nU.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), OO.length > 0 && TO[TO.length - 1].items.push({
+              }), UU.length > 0 && nU[nU.length - 1].items.push({
                 content: {
-                  ...HO,
-                  text: OO
+                  ...OU,
+                  text: UU
                 },
-                chars: OO.length,
+                chars: UU.length,
                 size: {
                   x: 0,
                   width: 0
@@ -337,64 +337,64 @@ export const modules = {
               })
             }))
           }
-          let SO = QO.e.VERTICAL_PADDING / 2;
-          for (const HO of TO) {
-            if (0 === HO.items.length) continue;
+          let FU = qU.d.VERTICAL_PADDING / 2;
+          for (const OU of nU) {
+            if (0 === OU.items.length) continue;
             const {
-              width: OO,
-              height: TO,
-              sizes: IO
-            } = (0, QO.h)(HO.items.map((OO => OO.content)), DO, MO);
-            HO.items.forEach(((OO, DO) => {
-              OO.size = IO[DO]
-            })), HO.width = OO, HO.height = TO, HO.y = SO, SO += TO + QO.e.LINE_SPACING
+              width: UU,
+              height: nU,
+              sizes: pU
+            } = (0, qU.f)(OU.items.map((UU => UU.content)), jU, eU);
+            OU.items.forEach(((UU, jU) => {
+              UU.size = pU[jU]
+            })), OU.width = UU, OU.height = nU, OU.y = FU, FU += nU + qU.d.LINE_SPACING
           }
-          return TO
-        }(TO.content, DO, MO);
-      let HO = 0,
-        IO = QO.e.VERTICAL_PADDING,
-        uO = 0;
-      for (const kO of SO) {
-        HO = Math.max(HO, kO.width + 2 * QO.e.HORIZONTAL_PADDING), IO += kO.height + QO.e.LINE_SPACING;
-        for (const OO of kO.items) uO += OO.chars
+          return nU
+        }(nU.content, jU, eU);
+      let OU = 0,
+        pU = qU.d.VERTICAL_PADDING,
+        KU = 0;
+      for (const TU of FU) {
+        OU = Math.max(OU, TU.width + 2 * qU.d.HORIZONTAL_PADDING), pU += TU.height + qU.d.LINE_SPACING;
+        for (const UU of TU.items) KU += UU.chars
       }
-      const LO = "string" === typeof TO.backgroundColor ? TO.backgroundColor : "#22283b";
+      const uU = "string" === typeof nU.backgroundColor ? nU.backgroundColor : "#22283b";
       return {
-        width: HO,
-        height: IO,
-        chars: uO,
-        draw: (OO, DO) => {
-          const TO = [];
-          if (OO.fillStyle = LO, OO.fillRect(0, 0, HO, IO), null === DO)
-            for (const HO of SO) HO.items.length > 0 && (0, QO.q)(HO.items.map((OO => OO.content)), 0, HO.y, HO.height, OO, MO, TO);
+        width: OU,
+        height: pU,
+        chars: KU,
+        draw: (UU, jU) => {
+          const nU = [];
+          if (UU.fillStyle = uU, UU.fillRect(0, 0, OU, pU), null === jU)
+            for (const OU of FU) OU.items.length > 0 && (0, qU.k)(OU.items.map((UU => UU.content)), 0, OU.y, OU.height, UU, eU, nU);
           else {
-            let HO = 0;
-            for (const IO of SO)
-              for (const SO of IO.items) {
-                if (HO >= DO) break;
-                const uO = "text" === SO.content.kind ? {
-                  ...SO.content,
-                  text: SO.content.text.substring(0, DO - HO)
-                } : SO.content;
-                (0, QO.n)(uO, SO.size.x, IO.y, IO.height, OO, MO, TO, SO.size.width), HO += SO.chars
+            let OU = 0;
+            for (const pU of FU)
+              for (const FU of pU.items) {
+                if (OU >= jU) break;
+                const KU = "text" === FU.content.kind ? {
+                  ...FU.content,
+                  text: FU.content.text.substring(0, jU - OU)
+                } : FU.content;
+                (0, qU.j)(KU, FU.size.x, pU.y, pU.height, UU, eU, nU, FU.size.width), OU += FU.chars
               }
-          }(0, QO.l)(TO, OO)
+          }(0, qU.i)(nU, UU)
         }
       }
     }
-    var gO = MO(41266),
-      zO = MO(372);
+    var AU = eU(41705),
+      lU = eU(448);
 
-    function EO(OO) {
-      const DO = /(\d*\.?\d+)px/.exec(OO);
-      return DO ? Number(DO[1]) : null
+    function JU(UU) {
+      const jU = /(\d*\.?\d+)px/.exec(UU);
+      return jU ? Number(jU[1]) : null
     }
 
-    function PO(OO) {
-      return OO.split(/[\s,]+/).pop()
+    function WU(UU) {
+      return UU.split(/[\s,]+/).pop()
     }
-    let xO = !1;
-    const XO = {
+    let aU = !1;
+    const zU = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -405,369 +405,369 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(OO, DO, TO, SO, HO, IO) {
-          if (HO <= 0 || IO <= 0 || this.fontSize <= 0) return {
+        drawText: function(UU, jU, nU, FU, OU, pU) {
+          if (OU <= 0 || pU <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: uO,
-            fontVariant: kO,
-            fontWeight: aO,
-            fontSize: QO,
-            font: LO
-          } = this, gO = [uO, kO, aO, `${QO}px`, LO].filter(Boolean).join(" "), zO = [
-            [aO, `${QO}px`, PO(LO)].filter(Boolean).join(" "), `${QO}px sans-serif`
-          ], XO = OO.font, pO = function(OO, DO, MO) {
-            for (const TO of DO) {
-              OO.font = TO;
-              const DO = EO(OO.font),
-                SO = PO(TO);
-              if (null !== DO && Math.abs(DO - MO) <= .5 && OO.font.toLowerCase().includes(SO.toLowerCase())) return TO
+            fontStyle: KU,
+            fontVariant: TU,
+            fontWeight: wU,
+            fontSize: qU,
+            font: uU
+          } = this, AU = [KU, TU, wU, `${qU}px`, uU].filter(Boolean).join(" "), lU = [
+            [wU, `${qU}px`, WU(uU)].filter(Boolean).join(" "), `${qU}px sans-serif`
+          ], zU = UU.font, fU = function(UU, jU, eU) {
+            for (const nU of jU) {
+              UU.font = nU;
+              const jU = JU(UU.font),
+                FU = WU(nU);
+              if (null !== jU && Math.abs(jU - eU) <= .5 && UU.font.toLowerCase().includes(FU.toLowerCase())) return nU
             }
             return null
-          }(OO, [gO, ...zO], QO);
-          pO !== gO && function(OO, DO, TO) {
-            xO || (xO = !0, Promise.resolve().then((() => MO(1627))).then((MO => {
+          }(UU, [AU, ...lU], qU);
+          fU !== AU && function(UU, jU, nU) {
+            aU || (aU = !0, Promise.resolve().then((() => eU(1686))).then((eU => {
               let {
-                Jw: SO
-              } = MO;
-              SO(new Error("A canvas didn't take canvasTxt's font"), {
-                font: OO,
-                LL: DO,
-                drawnWith: null !== TO && void 0 !== TO ? TO : "the kept font, scaled"
+                rD: FU
+              } = eU;
+              FU(new Error("A canvas didn't take canvasTxt's font"), {
+                font: UU,
+                Wu: jU,
+                drawnWith: null !== nU && void 0 !== nU ? nU : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(gO, XO, pO);
-          const wO = EO(OO.font);
-          if (null === pO && null !== wO && wO > 0) {
-            const MO = QO / wO;
-            OO.save();
+          }(AU, zU, fU);
+          const tU = JU(UU.font);
+          if (null === fU && null !== tU && tU > 0) {
+            const eU = qU / tU;
+            UU.save();
             try {
-              return OO.scale(MO, MO), {
-                height: this.drawLines(OO, DO, TO / MO, SO / MO, HO / MO, IO / MO, wO).height * MO
+              return UU.scale(eU, eU), {
+                height: this.drawLines(UU, jU, nU / eU, FU / eU, OU / eU, pU / eU, tU).height * eU
               }
             } finally {
-              OO.restore()
+              UU.restore()
             }
           }
-          return this.drawLines(OO, DO, TO, SO, HO, IO, QO)
+          return this.drawLines(UU, jU, nU, FU, OU, pU, qU)
         },
-        drawLines: function(OO, DO, MO, TO, SO, HO, IO) {
-          const uO = MO + SO,
-            kO = TO + HO;
-          let aO, QO = TO + HO / 2 + IO / 2;
-          "right" === this.align ? (aO = uO, OO.textAlign = "right") : "left" === this.align ? (aO = MO, OO.textAlign = "left") : (aO = MO + SO / 2, OO.textAlign = "center");
-          for (const zO of DO) {
-            OO.measureText(zO).width >= SO && (DO = DO.replace(zO, ""))
+        drawLines: function(UU, jU, eU, nU, FU, OU, pU) {
+          const KU = eU + FU,
+            TU = nU + OU;
+          let wU, qU = nU + OU / 2 + pU / 2;
+          "right" === this.align ? (wU = KU, UU.textAlign = "right") : "left" === this.align ? (wU = eU, UU.textAlign = "left") : (wU = eU + FU / 2, UU.textAlign = "center");
+          for (const lU of jU) {
+            UU.measureText(lU).width >= FU && (jU = jU.replace(lU, ""))
           }
-          DO = (0, zO.Q)(DO);
-          const LO = [],
-            gO = DO.split("\n"),
-            EO = this.justify ? OO.measureText("\u200a").width : 0;
-          gO.forEach((DO => {
-            let MO = OO.measureText(DO).width;
-            if (MO <= SO) LO.push(DO);
+          jU = (0, lU.L)(jU);
+          const uU = [],
+            AU = jU.split("\n"),
+            JU = this.justify ? UU.measureText("\u200a").width : 0;
+          AU.forEach((jU => {
+            let eU = UU.measureText(jU).width;
+            if (eU <= FU) uU.push(jU);
             else {
-              let TO = DO;
-              const HO = SO;
-              let IO, uO, kO;
-              for (MO = OO.measureText(TO).width; MO > HO;) {
-                for (IO = 0, uO = 0, kO = ""; uO < HO;) IO++, kO = TO.substr(0, IO), uO = OO.measureText(kO).width;
-                IO--, kO = kO.substr(0, IO);
-                const DO = IO;
-                if (" " !== TO.substr(IO, 1)) {
+              let nU = jU;
+              const OU = FU;
+              let pU, KU, TU;
+              for (eU = UU.measureText(nU).width; eU > OU;) {
+                for (pU = 0, KU = 0, TU = ""; KU < OU;) pU++, TU = nU.substr(0, pU), KU = UU.measureText(TU).width;
+                pU--, TU = TU.substr(0, pU);
+                const jU = pU;
+                if (" " !== nU.substr(pU, 1)) {
                   for (;
-                    " " !== TO.substr(IO, 1) && 0 !== IO;) IO--;
-                  0 === IO && (IO = DO), kO = TO.substr(0, IO)
+                    " " !== nU.substr(pU, 1) && 0 !== pU;) pU--;
+                  0 === pU && (pU = jU), TU = nU.substr(0, pU)
                 }
-                kO = this.justify ? this.justifyLine(OO, kO, EO, "\u200a", SO) : kO, TO = TO.substr(IO), MO = OO.measureText(TO).width, LO.push(kO)
+                TU = this.justify ? this.justifyLine(UU, TU, JU, "\u200a", FU) : TU, nU = nU.substr(pU), eU = UU.measureText(nU).width, uU.push(TU)
               }
-              MO > 0 && LO.push(TO)
+              eU > 0 && uU.push(nU)
             }
           }));
-          const PO = this.lineHeight ? this.lineHeight : this.getTextHeight(OO, DO),
-            xO = PO * (LO.length - 1),
-            XO = xO / 2;
-          let pO = TO;
-          "top" === this.vAlign ? QO = TO + IO : "bottom" === this.vAlign ? (QO = kO - xO, pO = kO) : (pO = TO + HO / 2, QO -= XO), LO.forEach((DO => {
-            DO = DO.trim(), OO.fillText(DO, aO, QO), QO += PO
-          })), this.debug && (OO.lineWidth = 3, OO.strokeStyle = "#00909e", OO.strokeRect(MO, TO, SO, HO), OO.lineWidth = 2, OO.strokeStyle = "#f6d743", OO.beginPath(), OO.moveTo(aO, TO), OO.lineTo(aO, kO), OO.stroke(), OO.strokeStyle = "#ff6363", OO.beginPath(), OO.moveTo(MO, pO), OO.lineTo(uO, pO), OO.stroke());
+          const WU = this.lineHeight ? this.lineHeight : this.getTextHeight(UU, jU),
+            aU = WU * (uU.length - 1),
+            zU = aU / 2;
+          let fU = nU;
+          "top" === this.vAlign ? qU = nU + pU : "bottom" === this.vAlign ? (qU = TU - aU, fU = TU) : (fU = nU + OU / 2, qU -= zU), uU.forEach((jU => {
+            jU = jU.trim(), UU.fillText(jU, wU, qU), qU += WU
+          })), this.debug && (UU.lineWidth = 3, UU.strokeStyle = "#00909e", UU.strokeRect(eU, nU, FU, OU), UU.lineWidth = 2, UU.strokeStyle = "#f6d743", UU.beginPath(), UU.moveTo(wU, nU), UU.lineTo(wU, TU), UU.stroke(), UU.strokeStyle = "#ff6363", UU.beginPath(), UU.moveTo(eU, fU), UU.lineTo(KU, fU), UU.stroke());
           return {
-            height: xO + PO
+            height: aU + WU
           }
         },
-        getTextHeight: function(OO, DO) {
-          const MO = OO.textBaseline;
-          OO.textBaseline = "bottom";
+        getTextHeight: function(UU, jU) {
+          const eU = UU.textBaseline;
+          UU.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: TO
-          } = OO.measureText(DO);
-          return OO.textBaseline = MO, TO
+            actualBoundingBoxAscent: nU
+          } = UU.measureText(jU);
+          return UU.textBaseline = eU, nU
         },
-        justifyLine: function(OO, DO, MO, TO, SO) {
-          const HO = DO.trim(),
-            IO = OO.measureText(HO).width,
-            uO = HO.split(/\s+/).length - 1,
-            kO = Math.floor((SO - IO) / MO);
-          if (uO <= 0 || kO <= 0) return HO;
-          const aO = Math.floor(kO / uO);
-          let QO = kO - uO * aO,
-            LO = [];
-          for (let gO = 0; gO < aO; gO++) LO.push(TO);
-          LO = LO.join("");
-          return HO.replace(/\s+/g, (OO => {
-            const DO = QO > 0 ? LO + TO : LO;
-            return QO--, OO + DO
+        justifyLine: function(UU, jU, eU, nU, FU) {
+          const OU = jU.trim(),
+            pU = UU.measureText(OU).width,
+            KU = OU.split(/\s+/).length - 1,
+            TU = Math.floor((FU - pU) / eU);
+          if (KU <= 0 || TU <= 0) return OU;
+          const wU = Math.floor(TU / KU);
+          let qU = TU - KU * wU,
+            uU = [];
+          for (let AU = 0; AU < wU; AU++) uU.push(nU);
+          uU = uU.join("");
+          return OU.replace(/\s+/g, (UU => {
+            const jU = qU > 0 ? uU + nU : uU;
+            return qU--, UU + jU
           }))
         }
       },
-      pO = 256,
-      wO = 1024,
-      CO = {
+      fU = 256,
+      tU = 1024,
+      HU = {
         width: 1,
         height: 7 / 8
       };
-    var ZO = MO(7629);
-    const KO = {
+    var DU = eU(7864);
+    const RU = {
       leaderboard: ""
     };
-    var UO = MO(41316),
-      sO = MO(41223);
-    const AO = 2048,
-      RO = 256,
-      jO = 10,
-      eO = 4,
-      yO = 65536,
-      iO = new TextDecoder;
-    let YO = UO.q,
-      WO = -1;
-    const fO = new Map,
-      NO = new Map;
-    let lO = 0;
-    const dO = new TextEncoder;
+    var LU = eU(41756),
+      SU = eU(41664);
+    const cU = 2048,
+      NU = 256,
+      XU = 10,
+      oU = 4,
+      EU = 65536,
+      BU = new TextDecoder;
+    let ZU = LU.t,
+      rU = -1;
+    const YU = new Map,
+      IU = new Map;
+    let GU = 0;
+    const hU = new TextEncoder;
 
-    function qO(OO, DO) {
-      const MO = dO.encode(JSON.stringify(DO)),
-        TO = new Uint8Array(MO.length + 1);
-      return TO[0] = OO, TO.set(MO, 1), TO
+    function VU(UU, jU) {
+      const eU = hU.encode(JSON.stringify(jU)),
+        nU = new Uint8Array(eU.length + 1);
+      return nU[0] = UU, nU.set(eU, 1), nU
     }
-    const hO = {
+    const yU = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        KQ: null,
+        Xq: null,
         hideNameSeed: null
       },
-      rO = [qO(sO.c.Nametag, hO), qO(sO.c.Nametag, {
-        ...hO,
+      iU = [VU(SU.c.Nametag, yU), VU(SU.c.Nametag, {
+        ...yU,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), qO(sO.c.MultilineText, {
+      }), VU(SU.c.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...TO.b.map(((OO, DO) => qO(sO.c.Board, {
+      }), ...nU.d.map(((UU, jU) => VU(SU.c.Board, {
         shared: {
           text: "Ag",
-          textSize: DO
+          textSize: jU
         },
         w: 0,
         h: 0
       })))];
 
-    function cO(OO) {
-      UO.l.load().then((() => {
-        if (OO()) return;
-        const DO = "undefined" === typeof document ? (0, IO.c)(1, 1, {
+    function gU(UU) {
+      LU.l.load().then((() => {
+        if (UU()) return;
+        const jU = "undefined" === typeof document ? (0, pU.g)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var MO;
-        DO && (MO = DO.canvas, rO.map((OO => VO(OO, MO))))
+        var eU;
+        jU && (eU = jU.canvas, iU.map((UU => xU(UU, eU))))
       }))
     }
-    let JO = UO.u;
+    let QU = LU.y;
 
-    function BO() {
-      fO.clear(), NO.clear()
+    function CU() {
+      YU.clear(), IU.clear()
     }
 
-    function mO(OO, DO) {
-      const MO = OO.get(DO);
-      return void 0 !== MO && (OO.delete(DO), OO.set(DO, MO)), MO
+    function mU(UU, jU) {
+      const eU = UU.get(jU);
+      return void 0 !== eU && (UU.delete(jU), UU.set(jU, eU)), eU
     }
 
-    function FO(OO, DO, MO) {
-      OO.set(DO, MO), OO.size > RO && OO.delete(OO.keys().next().value)
+    function kU(UU, jU, eU) {
+      UU.set(jU, eU), UU.size > NU && UU.delete(UU.keys().next().value)
     }
 
-    function tO(OO, DO, MO) {
-      if (OO === sO.c.Nametag) {
-        let OO = mO(fO, DO);
-        return void 0 === OO && (OO = (0, gO.d)(JSON.parse(DO), MO, YO), FO(fO, DO, OO)), OO
+    function sU(UU, jU, eU) {
+      if (UU === SU.c.Nametag) {
+        let UU = mU(YU, jU);
+        return void 0 === UU && (UU = (0, AU.e)(JSON.parse(jU), eU, ZU), kU(YU, jU, UU)), UU
       }
-      if (OO === sO.c.MultilineText) {
-        var SO;
-        const OO = JSON.parse(DO),
-          TO = JSON.stringify(null !== (SO = OO.box) && void 0 !== SO ? SO : null),
-          HO = "number" === typeof OO.shown ? OO.shown : null;
-        let IO = mO(NO, TO);
-        void 0 === IO && (IO = LO(OO.box, MO, YO), FO(NO, TO, IO));
-        const uO = null === HO ? null : Math.min(Math.max(0, Math.floor(HO)), IO.chars),
-          kO = IO;
+      if (UU === SU.c.MultilineText) {
+        var FU;
+        const UU = JSON.parse(jU),
+          nU = JSON.stringify(null !== (FU = UU.box) && void 0 !== FU ? FU : null),
+          OU = "number" === typeof UU.shown ? UU.shown : null;
+        let pU = mU(IU, nU);
+        void 0 === pU && (pU = uU(UU.box, eU, ZU), kU(IU, nU, pU));
+        const KU = null === OU ? null : Math.min(Math.max(0, Math.floor(OU)), pU.chars),
+          TU = pU;
         return {
-          width: kO.width,
-          height: kO.height,
-          draw: OO => {
-            kO.draw(OO, uO)
+          width: TU.width,
+          height: TU.height,
+          draw: UU => {
+            TU.draw(UU, KU)
           }
         }
       }
-      if (OO === sO.c.Board) return function(OO, DO) {
-        var MO;
-        if (!DO.canSeePlayerWrittenText) return null;
+      if (UU === SU.c.Board) return function(UU, jU) {
+        var eU;
+        if (!jU.canSeePlayerWrittenText) return null;
         const {
-          shared: SO,
-          w: HO = 0,
-          h: IO = 0
-        } = OO, uO = !HO;
-        let kO;
-        if (uO) {
-          var aO, QO;
-          kO = null !== (aO = null === SO || void 0 === SO || null === (QO = SO.text) || void 0 === QO ? void 0 : QO.toString()) && void 0 !== aO ? aO : ""
+          shared: FU,
+          w: OU = 0,
+          h: pU = 0
+        } = UU, KU = !OU;
+        let TU;
+        if (KU) {
+          var wU, qU;
+          TU = null !== (wU = null === FU || void 0 === FU || null === (qU = FU.text) || void 0 === qU ? void 0 : qU.toString()) && void 0 !== wU ? wU : ""
         } else {
-          if ("string" !== typeof(null === SO || void 0 === SO ? void 0 : SO.text)) return null;
-          kO = SO.text
+          if ("string" !== typeof(null === FU || void 0 === FU ? void 0 : FU.text)) return null;
+          TU = FU.text
         }
-        if ("" === kO.trim()) return null;
-        const LO = null !== (MO = null === SO || void 0 === SO ? void 0 : SO.textSize) && void 0 !== MO ? MO : 0,
-          gO = TO.b[LO].ingameFontSize;
-        let zO = CO,
-          EO = pO;
-        uO || (kO = (0, TO.r)(kO, LO, HO, IO), zO = (0, TO.B)(HO, IO), EO = Math.min(pO, wO / Math.max(zO.width, zO.height)));
-        const PO = Math.round(EO * zO.width),
-          xO = Math.round(EO * zO.height),
-          ZO = EO / pO;
+        if ("" === TU.trim()) return null;
+        const uU = null !== (eU = null === FU || void 0 === FU ? void 0 : FU.textSize) && void 0 !== eU ? eU : 0,
+          AU = nU.d[uU].ingameFontSize;
+        let lU = HU,
+          JU = fU;
+        KU || (TU = (0, nU.s)(TU, uU, OU, pU), lU = (0, nU.B)(OU, pU), JU = Math.min(fU, tU / Math.max(lU.width, lU.height)));
+        const WU = Math.round(JU * lU.width),
+          aU = Math.round(JU * lU.height),
+          DU = JU / fU;
         return {
-          width: PO,
-          height: xO,
-          draw: OO => {
-            XO.fontSize = gO * ZO, XO.fontWeight = "bold", XO.font = "'Jetbrains Mono', monospace", XO.drawText(OO, kO, 0, (-10 - 7 * LO) * ZO, PO, xO)
+          width: WU,
+          height: aU,
+          draw: UU => {
+            zU.fontSize = AU * DU, zU.fontWeight = "bold", zU.font = "'Jetbrains Mono', monospace", zU.drawText(UU, TU, 0, (-10 - 7 * uU) * DU, WU, aU)
           }
         }
-      }(JSON.parse(DO), YO);
-      if (OO === sO.c.Leaderboard) return function(OO, DO, MO) {
-        var TO;
-        const SO = (0, ZO.m)(OO.opts, KO),
-          HO = (0, ZO.i)(SO, MO),
-          IO = {
-            top: (0, ZO.j)(SO, (0, ZO.p)(OO.top)),
-            around: null !== (TO = OO.around) && void 0 !== TO ? TO : null,
-            showPlayerText: DO.canSeePlayerWrittenText,
-            localPlayerDbId: DO.localPlayerDbId
+      }(JSON.parse(jU), ZU);
+      if (UU === SU.c.Leaderboard) return function(UU, jU, eU) {
+        var nU;
+        const FU = (0, DU.m)(UU.opts, RU),
+          OU = (0, DU.e)(FU, eU),
+          pU = {
+            top: (0, DU.i)(FU, (0, DU.p)(UU.top)),
+            around: null !== (nU = UU.around) && void 0 !== nU ? nU : null,
+            showPlayerText: jU.canSeePlayerWrittenText,
+            localPlayerDbId: jU.localPlayerDbId
           };
         return {
-          width: HO.pixelWidth,
-          height: HO.pixelHeight,
-          draw: OO => {
+          width: OU.pixelWidth,
+          height: OU.pixelHeight,
+          draw: UU => {
             const {
-              a: DO,
-              d: MO
-            } = OO.getTransform();
-            (0, ZO.e)(OO, Math.round(HO.pixelWidth * DO), Math.round(HO.pixelHeight * MO), HO, SO, IO)
+              a: jU,
+              d: eU
+            } = UU.getTransform();
+            (0, DU.d)(UU, Math.round(OU.pixelWidth * jU), Math.round(OU.pixelHeight * eU), OU, FU, pU)
           }
         }
-      }(JSON.parse(DO), YO, AO);
-      throw new Error(`unknown text plane kind ${OO}`)
+      }(JSON.parse(jU), ZU, cU);
+      throw new Error(`unknown text plane kind ${UU}`)
     }
 
-    function oO(OO, DO) {
-      lO < jO && (lO++, console.warn(`[bloxd-wasm-client] ${OO}`, DO))
+    function bU(UU, jU) {
+      GU < XU && (GU++, console.warn(`[bloxd-wasm-client] ${UU}`, jU))
     }
-    const vO = 2 ** Math.floor(Math.log2(AO));
+    const MU = 2 ** Math.floor(Math.log2(cU));
 
-    function VO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function xU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (OO.length < 2) return [0, 0];
-        const kO = (0, IO.b)(DO);
-        if (!kO) return [0, 0];
-        const aO = JO();
-        aO !== WO && (WO = aO, BO());
-        const [QO] = OO, LO = iO.decode(OO.subarray(1));
-        QO !== sO.c.Board && QO !== sO.c.Leaderboard || (YO.boardDrawn(LO, QO === sO.c.Leaderboard), YO.canSeePlayerWrittenText && YO.glyphsShown(LO));
-        const gO = QO === sO.c.Leaderboard && (0, HO.k)("boards") ? performance.now() : null;
-        let zO;
-        kO.save();
+        if (UU.length < 2) return [0, 0];
+        const TU = (0, pU.c)(jU);
+        if (!TU) return [0, 0];
+        const wU = QU();
+        wU !== rU && (rU = wU, CU());
+        const [qU] = UU, uU = BU.decode(UU.subarray(1));
+        qU !== SU.c.Board && qU !== SU.c.Leaderboard || (ZU.boardDrawn(uU, qU === SU.c.Leaderboard), ZU.canSeePlayerWrittenText && ZU.glyphsShown(uU));
+        const AU = qU === SU.c.Leaderboard && (0, OU.k)("boards") ? performance.now() : null;
+        let lU;
+        TU.save();
         try {
-          zO = tO(QO, LO, kO)
+          lU = sU(qU, uU, TU)
         } finally {
-          kO.restore()
+          TU.restore()
         }
-        if (null === zO || !(zO.width > 0 && zO.height > 0)) return [0, 0];
-        const EO = Math.min(1, AO / zO.width, AO / zO.height),
-          PO = OO => TO ? function(OO) {
-            const DO = 2 ** Math.ceil(Math.log2(OO));
-            return Math.min(vO, DO - OO > OO - DO / 2 ? DO / 2 : DO)
-          }(OO) : Math.min(AO, Math.ceil(OO * EO)),
-          [xO, XO] = [PO(zO.width), PO(zO.height)];
-        ! function(OO, DO, MO, TO, SO) {
-          const HO = Math.max(OO.width, MO),
-            IO = Math.max(OO.height, TO),
-            uO = SO || HO * IO > Math.max(eO * MO * TO, yO),
-            [kO, aO] = uO ? [MO, TO] : [HO, IO];
-          kO === OO.width && aO === OO.height ? DO.clearRect(0, 0, kO, aO) : (OO.width = kO, OO.height = aO)
-        }(DO, kO, xO, XO, MO), kO.save();
+        if (null === lU || !(lU.width > 0 && lU.height > 0)) return [0, 0];
+        const JU = Math.min(1, cU / lU.width, cU / lU.height),
+          WU = UU => nU ? function(UU) {
+            const jU = 2 ** Math.ceil(Math.log2(UU));
+            return Math.min(MU, jU - UU > UU - jU / 2 ? jU / 2 : jU)
+          }(UU) : Math.min(cU, Math.ceil(UU * JU)),
+          [aU, zU] = [WU(lU.width), WU(lU.height)];
+        ! function(UU, jU, eU, nU, FU) {
+          const OU = Math.max(UU.width, eU),
+            pU = Math.max(UU.height, nU),
+            KU = FU || OU * pU > Math.max(oU * eU * nU, EU),
+            [TU, wU] = KU ? [eU, nU] : [OU, pU];
+          TU === UU.width && wU === UU.height ? jU.clearRect(0, 0, TU, wU) : (UU.width = TU, UU.height = wU)
+        }(jU, TU, aU, zU, eU), TU.save();
         try {
-          const [OO, DO] = TO ? [xO / zO.width, XO / zO.height] : [EO, EO];
-          1 === OO && 1 === DO || kO.scale(OO, DO), zO.draw(kO)
+          const [UU, jU] = nU ? [aU / lU.width, zU / lU.height] : [JU, JU];
+          1 === UU && 1 === jU || TU.scale(UU, jU), lU.draw(TU)
         } finally {
-          kO.restore()
+          TU.restore()
         }
-        if (null !== gO) try {
-          (0, SO.o)(LO, xO, XO, performance.now() - gO)
-        } catch (uO) {
-          oO("could not count a leaderboard raster", uO)
+        if (null !== AU) try {
+          (0, FU.m)(uU, aU, zU, performance.now() - AU)
+        } catch (KU) {
+          bU("could not count a leaderboard raster", KU)
         }
-        return [xO, XO]
-      } catch (uO) {
-        oO("could not raster a text plane", uO);
+        return [aU, zU]
+      } catch (KU) {
+        bU("could not raster a text plane", KU);
         try {
-          DO.width = 1
+          jU.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  41313: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => QO,
-      E: () => LO,
-      G: () => wO,
-      K: () => XO,
-      O: () => pO,
-      S: () => ZO,
-      b: () => SO,
-      f: () => EO,
-      j: () => IO,
-      m: () => PO,
-      o: () => CO,
-      r: () => gO,
-      u: () => KO,
-      y: () => HO
+  41751: (UU, jU, eU) => {
+    eU.d(jU, {
+      B: () => qU,
+      D: () => uU,
+      H: () => tU,
+      L: () => zU,
+      P: () => fU,
+      Q: () => DU,
+      d: () => FU,
+      e: () => JU,
+      i: () => pU,
+      l: () => WU,
+      o: () => HU,
+      s: () => AU,
+      w: () => RU,
+      x: () => OU
     });
-    var TO = MO(2555);
-    const SO = [{
+    var nU = eU(2641);
+    const FU = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -784,78 +784,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function HO(OO) {
-      return (0, TO.p)(OO.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function OU(UU) {
+      return (0, nU.k)(UU.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function IO(OO, DO) {
+    function pU(UU, jU) {
       const {
-        numLines: MO,
-        charsPerLine: TO
-      } = SO[DO];
-      return UO(OO, MO, TO, !1)
+        numLines: eU,
+        charsPerLine: nU
+      } = FU[jU];
+      return LU(UU, eU, nU, !1)
     }
-    const uO = 7 / 8,
-      kO = .25,
-      aO = 8;
+    const KU = 7 / 8,
+      TU = .25,
+      wU = 8;
 
-    function QO(OO, DO) {
+    function qU(UU, jU) {
       return {
-        width: Math.min(OO, aO) - 2 * kO,
-        height: Math.min(DO, aO) - 2 * kO
+        width: Math.min(UU, wU) - 2 * TU,
+        height: Math.min(jU, wU) - 2 * TU
       }
     }
 
-    function LO(OO, DO, MO) {
-      const TO = QO(OO, DO),
+    function uU(UU, jU, eU) {
+      const nU = qU(UU, jU),
         {
-          numLines: HO,
-          charsPerLine: IO
-        } = SO[MO];
+          numLines: OU,
+          charsPerLine: pU
+        } = FU[eU];
       return {
-        numLines: Math.max(1, Math.floor(HO / uO * TO.height)),
-        charsPerLine: Math.max(1, Math.floor(IO * TO.width))
+        numLines: Math.max(1, Math.floor(OU / KU * nU.height)),
+        charsPerLine: Math.max(1, Math.floor(pU * nU.width))
       }
     }
 
-    function gO(OO, DO, MO, TO) {
+    function AU(UU, jU, eU, nU) {
       const {
-        numLines: SO,
-        charsPerLine: HO
-      } = LO(MO, TO, DO);
-      return UO(OO, SO, HO, !1)
+        numLines: FU,
+        charsPerLine: OU
+      } = uU(eU, nU, jU);
+      return LU(UU, FU, OU, !1)
     }
-    const zO = Math.max(...SO.map(((OO, DO) => {
+    const lU = Math.max(...FU.map(((UU, jU) => {
         const {
-          numLines: MO,
-          charsPerLine: TO
-        } = LO(aO, aO, DO);
-        return MO * (3 * TO + 1)
+          numLines: eU,
+          charsPerLine: nU
+        } = uU(wU, wU, jU);
+        return eU * (3 * nU + 1)
       }))),
-      EO = (Math.max(17e3, zO + 1e3), 32e3);
+      JU = (Math.max(17e3, lU + 1e3), 32e3);
 
-    function PO(OO) {
-      return OO.slice(0, EO)
+    function WU(UU) {
+      return UU.slice(0, JU)
     }
-    const xO = 512e3,
-      XO = 64,
-      pO = xO;
+    const aU = 512e3,
+      zU = 64,
+      fU = aU;
 
-    function wO(OO) {
-      const DO = Math.max(0, pO - OO);
-      return Math.min(xO, DO)
+    function tU(UU) {
+      const jU = Math.max(0, fU - UU);
+      return Math.min(aU, jU)
     }
 
-    function CO(OO, DO) {
-      return OO.slice(0, wO(DO))
+    function HU(UU, jU) {
+      return UU.slice(0, tU(jU))
     }
-    const ZO = {
+    const DU = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      pI: {
+      Hp: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -867,25 +867,25 @@ export const modules = {
       }
     };
 
-    function KO(OO, DO) {
+    function RU(UU, jU) {
       const {
-        numLines: MO,
-        charsPerLine: TO
-      } = ZO[DO];
-      return UO(OO, MO, TO, !1)
+        numLines: eU,
+        charsPerLine: nU
+      } = DU[jU];
+      return LU(UU, eU, nU, !1)
     }
 
-    function UO(OO, DO, MO, TO, SO) {
-      (SO || TO) && (OO = OO.slice(0, null !== SO && void 0 !== SO ? SO : DO * MO));
-      const HO = OO.split("\n");
-      if (HO.length > DO && HO.splice(DO, HO.length - DO), !TO)
-        for (let IO = 0; IO < HO.length; IO++) {
-          const OO = HO[IO];
-          OO.length > MO && (HO[IO] = OO.substring(0, MO), HO.length < DO && HO.splice(IO + 1, 0, OO.substring(MO)))
+    function LU(UU, jU, eU, nU, FU) {
+      (FU || nU) && (UU = UU.slice(0, null !== FU && void 0 !== FU ? FU : jU * eU));
+      const OU = UU.split("\n");
+      if (OU.length > jU && OU.splice(jU, OU.length - jU), !nU)
+        for (let pU = 0; pU < OU.length; pU++) {
+          const UU = OU[pU];
+          UU.length > eU && (OU[pU] = UU.substring(0, eU), OU.length < jU && OU.splice(pU + 1, 0, UU.substring(eU)))
         }
-      return HO.join("\n")
+      return OU.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

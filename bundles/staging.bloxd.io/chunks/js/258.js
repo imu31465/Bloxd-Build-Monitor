@@ -1,156 +1,156 @@
 export const id = 258;
 export const ids = [258, 302];
 export const modules = {
-  38698: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      EverythingMenu: () => PP,
-      preloadAchievementsBody: () => EP
+  39128: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      EverythingMenu: () => HW,
+      preloadAchievementsBody: () => tW
     });
-    var TO = MO(63),
-      SO = MO(80),
-      HO = MO(1410),
-      IO = MO(1142),
-      uO = MO(4238),
-      kO = MO(96),
-      aO = MO(1489),
-      QO = MO(2601),
-      LO = MO(6918),
-      gO = MO(1869),
-      zO = MO(13),
-      EO = MO(1357),
-      PO = MO(1372),
-      xO = MO(1926),
-      XO = MO(383),
-      pO = MO(675),
-      wO = MO(761),
-      CO = MO(38706),
-      ZO = MO(2555),
-      KO = MO(5032),
-      UO = MO(1856),
-      sO = MO(27),
-      AO = MO(6805);
-    const RO = new Map([
+    var nU = eU(70),
+      FU = eU(91),
+      OU = eU(1468),
+      pU = eU(1206),
+      KU = eU(4340),
+      TU = eU(113),
+      wU = eU(1527),
+      qU = eU(2690),
+      uU = eU(7086),
+      AU = eU(1918),
+      lU = eU(15),
+      JU = eU(1414),
+      WU = eU(1424),
+      aU = eU(1970),
+      zU = eU(460),
+      fU = eU(783),
+      tU = eU(858),
+      HU = eU(39137),
+      DU = eU(2641),
+      RU = eU(5221),
+      LU = eU(1908),
+      SU = eU(32),
+      cU = eU(6951);
+    const NU = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function jO(OO) {
-      return RO.has(OO) ? QO.gameBridge.lookup("hC", null) : null
+    function XU(UU) {
+      return NU.has(UU) ? qU.gameBridge.lookup("oR", null) : null
     }
 
-    function eO(OO) {
-      if (!(0, pO.B)(zO.e.get("clientEscMenuOptions")[OO])) return zO.e.get("clientEscMenuOptions")[OO];
-      const DO = jO(OO);
-      return null !== DO ? DO[RO.get(OO)] : sO.g.getItem(OO)
+    function oU(UU) {
+      if (!(0, fU.I)(lU.e.get("clientEscMenuOptions")[UU])) return lU.e.get("clientEscMenuOptions")[UU];
+      const jU = XU(UU);
+      return null !== jU ? jU[NU.get(UU)] : SU.g.getItem(UU)
     }
 
-    function yO(OO, DO, MO) {
-      return null !== MO && OO >= DO && MO > OO
+    function EU(UU, jU, eU) {
+      return null !== eU && UU >= jU && eU > UU
     }
 
-    function iO(OO) {
-      let DO, MO = null;
-      const TO = {
-        own(TO) {
-          const SO = function(OO, DO) {
-            if ((0, pO.B)(sO.g.getItem(OO))) return null;
-            const MO = "vertical" === RO.get(OO) ? 1 : 0;
-            return (0, ZO.e)((0, LO.e)()[MO], DO[MO], (0, CO.e)(DO)[MO])
-          }(OO, TO);
-          return void 0 !== DO && SO === DO || (MO = SO), MO
+    function BU(UU) {
+      let jU, eU = null;
+      const nU = {
+        own(nU) {
+          const FU = function(UU, jU) {
+            if ((0, fU.I)(SU.g.getItem(UU))) return null;
+            const eU = "vertical" === NU.get(UU) ? 1 : 0;
+            return (0, DU.d)((0, uU.f)()[eU], jU[eU], (0, HU.e)(jU)[eU])
+          }(UU, nU);
+          return void 0 !== jU && FU === jU || (eU = FU), eU
         },
-        toSave(OO, MO, SO) {
-          const HO = TO.own(SO);
-          return DO = yO(OO, MO, HO) ? HO : OO, DO
+        toSave(UU, eU, FU) {
+          const OU = nU.own(FU);
+          return jU = EU(UU, eU, OU) ? OU : UU, jU
         }
       };
-      return TO
+      return nU
     }
 
-    function YO(OO, DO, MO) {
-      return TO => {
-        const SO = DO.own(MO);
-        return yO(TO, OO, SO) ? `\u2066${`${SO}\xa0\u2192\xa0${TO}`}\u2069` : String(TO)
+    function ZU(UU, jU, eU) {
+      return nU => {
+        const FU = jU.own(eU);
+        return EU(nU, UU, FU) ? `\u2066${`${FU}\xa0\u2192\xa0${nU}`}\u2069` : String(nU)
       }
     }
 
-    function WO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DO;
-      if ("useTouchControls" === OO) return void(0, AO.c)(DO);
-      OO in zO.e.get("clientEscMenuOptions") && zO.e.setClientEscMenuOptions({
-        [OO]: DO
+    function rU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jU;
+      if ("useTouchControls" === UU) return void(0, cU.d)(jU);
+      UU in lU.e.get("clientEscMenuOptions") && lU.e.setClientEscMenuOptions({
+        [UU]: jU
       });
-      const TO = jO(OO);
-      null !== TO && QO.gameBridge.send("setChunkAddDistance", {
-        ...TO,
-        [RO.get(OO)]: DO
-      }), sO.g.setItem(OO, MO)
+      const nU = XU(UU);
+      null !== nU && qU.gameBridge.send("setChunkAddDistance", {
+        ...nU,
+        [NU.get(UU)]: jU
+      }), SU.g.setItem(UU, eU)
     }
-    var fO = MO(854),
-      NO = MO(1960);
-    const lO = /party\s*voice/i;
-    let dO = !1;
+    var YU = eU(926),
+      IU = eU(2004);
+    const GU = /party\s*voice/i;
+    let hU = !1;
 
-    function qO(OO) {
-      return Object.keys(OO).some((OO => OO.startsWith("__reactFiber$")))
+    function VU(UU) {
+      return Object.keys(UU).some((UU => UU.startsWith("__reactFiber$")))
     }
-    const hO = ".MenuBarTabs, .MenuBarTabsDropdown, .SegmentedToggle, .MenuSideBarBody, .MenuSideBarTabs";
+    const yU = ".MenuBarTabs, .MenuBarTabsDropdown, .SegmentedToggle, .MenuSideBarBody, .MenuSideBarTabs";
 
-    function rO(OO) {
-      var DO;
-      return (null !== (DO = OO.textContent) && void 0 !== DO ? DO : "").replace(/\s+/g, " ").trim()
+    function iU(UU) {
+      var jU;
+      return (null !== (jU = UU.textContent) && void 0 !== jU ? jU : "").replace(/\s+/g, " ").trim()
     }
 
-    function cO(OO) {
-      for (const DO of function(OO) {
-          const DO = new Set;
-          for (const MO of OO.querySelectorAll(".SegmentedToggleOption, [data-pad-tab]")) DO.add(MO);
-          for (const MO of [OO, ...OO.querySelectorAll(hO)])
-            for (const OO of MO.children) DO.add(OO);
-          return [...DO]
-        }(OO))
-        if (!qO(DO) || !DO.matches(hO) && lO.test(rO(DO))) return DO;
+    function gU(UU) {
+      for (const jU of function(UU) {
+          const jU = new Set;
+          for (const eU of UU.querySelectorAll(".SegmentedToggleOption, [data-pad-tab]")) jU.add(eU);
+          for (const eU of [UU, ...UU.querySelectorAll(yU)])
+            for (const UU of eU.children) jU.add(UU);
+          return [...jU]
+        }(UU))
+        if (!VU(jU) || !jU.matches(yU) && GU.test(iU(jU))) return jU;
       return null
     }
 
-    function JO(OO) {
-      return OO.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function QU(UU) {
+      return UU.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const BO = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const CU = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function mO(OO) {
-      const DO = document.createTreeWalker(OO, NodeFilter.SHOW_TEXT, {
-        acceptNode: OO => {
-          var DO, MO;
-          return BO.has(null !== (DO = null === (MO = OO.parentElement) || void 0 === MO ? void 0 : MO.tagName.toUpperCase()) && void 0 !== DO ? DO : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function mU(UU) {
+      const jU = document.createTreeWalker(UU, NodeFilter.SHOW_TEXT, {
+        acceptNode: UU => {
+          var jU, eU;
+          return CU.has(null !== (jU = null === (eU = UU.parentElement) || void 0 === eU ? void 0 : eU.tagName.toUpperCase()) && void 0 !== jU ? jU : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let HO = DO.nextNode(); null !== HO; HO = DO.nextNode()) {
-        var MO;
-        const OO = (null !== (MO = HO.textContent) && void 0 !== MO ? MO : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== OO) {
-          var TO, SO;
-          return (null !== (TO = null === (SO = OO.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === SO ? void 0 : SO[0]) && void 0 !== TO ? TO : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let OU = jU.nextNode(); null !== OU; OU = jU.nextNode()) {
+        var eU;
+        const UU = (null !== (eU = OU.textContent) && void 0 !== eU ? eU : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== UU) {
+          var nU, FU;
+          return (null !== (nU = null === (FU = UU.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === FU ? void 0 : FU[0]) && void 0 !== nU ? nU : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function FO(OO, DO) {
-      const MO = JO(DO).slice(0, 40) || "blank";
-      return `${(JO(OO.toLowerCase())||"none").slice(0,Math.max(23,fO.pb-1-MO.length))}:${MO}`.slice(0, fO.pb)
+    function kU(UU, jU) {
+      const eU = QU(jU).slice(0, 40) || "blank";
+      return `${(QU(UU.toLowerCase())||"none").slice(0,Math.max(23,YU.Z-1-eU.length))}:${eU}`.slice(0, YU.Z)
     }
-    const tO = ["bug", "feedback"],
-      oO = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      vO = ["idea", "balance", "like", "dislike", "other"],
-      VO = {
-        bug: oO,
-        feedback: vO
+    const sU = ["bug", "feedback"],
+      bU = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      MU = ["idea", "balance", "like", "dislike", "other"],
+      xU = {
+        bug: bU,
+        feedback: MU
       },
-      bO = ["minor", "moderate", "urgent"];
-    const GO = ["image/png", "image/jpeg", "image/webp"],
-      nO = [...GO, "video/mp4", "video/webm"];
-    const OD = {
+      vU = ["minor", "moderate", "urgent"];
+    const PU = ["image/png", "image/jpeg", "image/webp"],
+      dU = [...PU, "video/mp4", "video/webm"];
+    const Uj = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -160,301 +160,301 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      DD = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var MD = MO(38713),
-      TD = MO(662),
-      SD = MO(1520),
-      HD = MO(1501),
-      ID = MO(1415);
-    const uD = 1024 * Number.parseInt("32KB", 10),
-      kD = ["recentErrors", "deviceLines"];
+      jj = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var ej = eU(39143),
+      nj = eU(769),
+      Fj = eU(1560),
+      Oj = eU(1538),
+      pj = eU(1475);
+    const Kj = 1024 * Number.parseInt("32KB", 10),
+      Tj = ["recentErrors", "deviceLines"];
 
-    function aD(OO) {
-      var DO;
-      return (new TextEncoder).encode(null !== (DO = JSON.stringify(OO)) && void 0 !== DO ? DO : "").length
+    function wj(UU) {
+      var jU;
+      return (new TextEncoder).encode(null !== (jU = JSON.stringify(UU)) && void 0 !== jU ? jU : "").length
     }
 
-    function QD(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var OO, DO;
-          const MO = null !== (OO = null === (DO = ID.userContextManager.peekCurrentUserContext()) || void 0 === DO ? void 0 : DO.getMetricsCookies()) && void 0 !== OO ? OO : null;
-          return uD - (null === MO ? 4096 : aD(MO) + 512)
+    function qj(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var UU, jU;
+          const eU = null !== (UU = null === (jU = pj.userContextManager.peekCurrentUserContext()) || void 0 === jU ? void 0 : jU.getMetricsCookies()) && void 0 !== UU ? UU : null;
+          return Kj - (null === eU ? 4096 : wj(eU) + 512)
         }(),
-        MO = OO;
-      for (const TO of kD) {
-        if (aD(MO) <= DO) break;
-        const OO = {
-          ...MO.context
+        eU = UU;
+      for (const nU of Tj) {
+        if (wj(eU) <= jU) break;
+        const UU = {
+          ...eU.context
         };
-        delete OO[TO], MO = {
-          ...MO,
-          context: OO
+        delete UU[nU], eU = {
+          ...eU,
+          context: UU
         }
       }
-      return MO
+      return eU
     }
-    var LD = MO(679),
-      gD = MO(372),
-      zD = MO(1966),
-      ED = MO(2256),
-      PD = MO(5966),
-      xD = MO(2444),
-      XD = MO(1779),
-      pD = MO(1186),
-      wD = MO(1540);
-    async function CD(OO, DO) {
-      let MO;
-      const TO = new Promise((OO => {
-        MO = setTimeout((() => {
-          OO(!1)
-        }), DO)
+    var uj = eU(785),
+      Aj = eU(448),
+      lj = eU(2008),
+      Jj = eU(2367),
+      Wj = eU(6155),
+      aj = eU(2534),
+      zj = eU(1827),
+      fj = eU(1254),
+      tj = eU(1586);
+    async function Hj(UU, jU) {
+      let eU;
+      const nU = new Promise((UU => {
+        eU = setTimeout((() => {
+          UU(!1)
+        }), jU)
       }));
       try {
-        return await Promise.race([OO.then((() => !0)), TO])
+        return await Promise.race([UU.then((() => !0)), nU])
       } finally {
-        clearTimeout(MO)
+        clearTimeout(eU)
       }
     }
-    var ZD = MO(1173),
-      KD = MO(1785),
-      UD = MO(1913);
+    var Dj = eU(1246),
+      Rj = eU(1836),
+      Lj = eU(1957);
 
-    function sD(OO, DO) {
-      const MO = 10 ** DO;
-      return Math.round(OO * MO) / MO
+    function Sj(UU, jU) {
+      const eU = 10 ** jU;
+      return Math.round(UU * eU) / eU
     }
 
-    function AD(OO, DO) {
-      return `${sD(OO,1)}x${sD(DO,1)}`
+    function cj(UU, jU) {
+      return `${Sj(UU,1)}x${Sj(jU,1)}`
     }
 
-    function RD(OO, DO, MO, TO) {
-      return `${AD(OO,DO)}+${sD(MO,1)}+${sD(TO,1)}`
+    function Nj(UU, jU, eU, nU) {
+      return `${cj(UU,jU)}+${Sj(eU,1)}+${Sj(nU,1)}`
     }
 
-    function jD() {
-      var OO, DO;
-      const MO = [`inner ${AD(window.innerWidth,window.innerHeight)}`, `screen ${AD(window.screen.width,window.screen.height)}`],
-        TO = window.visualViewport;
-      TO && MO.push(`visual ${RD(TO.width,TO.height,TO.offsetLeft,TO.offsetTop)}@${sD(TO.scale,2)}`), MO.push(`dpr ${sD(window.devicePixelRatio,2)}`, "fullscreen " + ((0, UD.r)() ? "yes" : "no"));
-      const SO = null === (OO = window.screen.orientation) || void 0 === OO ? void 0 : OO.type;
-      SO && MO.push(`orientation ${SO}`);
-      const HO = null !== (DO = document.getElementById("wasm-game-canvas")) && void 0 !== DO ? DO : document.getElementById("noa-canvas");
-      if (HO) {
-        const OO = HO.getBoundingClientRect(),
-          DO = "hidden" === getComputedStyle(HO).visibility ? " hidden" : "";
-        MO.push(`canvas ${RD(OO.width,OO.height,OO.left,OO.top)}${DO}`)
-      } else MO.push("canvas none");
-      return MO.join(" ")
+    function Xj() {
+      var UU, jU;
+      const eU = [`inner ${cj(window.innerWidth,window.innerHeight)}`, `screen ${cj(window.screen.width,window.screen.height)}`],
+        nU = window.visualViewport;
+      nU && eU.push(`visual ${Nj(nU.width,nU.height,nU.offsetLeft,nU.offsetTop)}@${Sj(nU.scale,2)}`), eU.push(`dpr ${Sj(window.devicePixelRatio,2)}`, "fullscreen " + ((0, Lj.t)() ? "yes" : "no"));
+      const FU = null === (UU = window.screen.orientation) || void 0 === UU ? void 0 : UU.type;
+      FU && eU.push(`orientation ${FU}`);
+      const OU = null !== (jU = document.getElementById("wasm-game-canvas")) && void 0 !== jU ? jU : document.getElementById("noa-canvas");
+      if (OU) {
+        const UU = OU.getBoundingClientRect(),
+          jU = "hidden" === getComputedStyle(OU).visibility ? " hidden" : "";
+        eU.push(`canvas ${Nj(UU.width,UU.height,UU.left,UU.top)}${jU}`)
+      } else eU.push("canvas none");
+      return eU.join(" ")
     }
-    let eD = null;
-    var yD = MO(2412);
-    async function iD(OO) {
-      const DO = OD,
-        TO = (0, pD.c)(),
-        SO = {
-          build: "" === TO ? String(LD.b) : `${LD.b}+${TO}`,
-          client: xD.p.client,
-          site: wO.siteUsed,
-          userAgent: navigator.userAgent.slice(0, DO.userAgentLength),
-          language: wD.d.get().getCurrentLanguageCode()
+    let oj = null;
+    var Ej = eU(2500);
+    async function Bj(UU) {
+      const jU = Uj,
+        nU = (0, fj.f)(),
+        FU = {
+          build: "" === nU ? String(uj.b) : `${uj.b}+${nU}`,
+          client: aj.p.client,
+          site: tU.siteUsed,
+          userAgent: navigator.userAgent.slice(0, jU.userAgentLength),
+          language: tj.h.get().getCurrentLanguageCode()
         },
-        HO = (0, ZD.peekVisitSessionId)();
-      null !== HO && (SO.visitSessionId = HO);
-      const IO = (0, zD.e)().route.slice(0, DO.routeLength);
-      "" !== IO && (SO.route = IO), SO.viewport = function() {
-        var OO;
-        return null !== (OO = eD) && void 0 !== OO ? OO : jD()
-      }().slice(0, DO.stringLength);
-      const uO = (0, PD.h)();
-      null !== uO && (SO.replayRecordingId = uO);
-      const kO = ED.appBridge.appHello;
-      if (kO) {
-        SO.app = {
-          platform: kO.platform
+        OU = (0, Dj.peekVisitSessionId)();
+      null !== OU && (FU.visitSessionId = OU);
+      const pU = (0, lj.e)().route.slice(0, jU.routeLength);
+      "" !== pU && (FU.route = pU), FU.viewport = function() {
+        var UU;
+        return null !== (UU = oj) && void 0 !== UU ? UU : Xj()
+      }().slice(0, jU.stringLength);
+      const KU = (0, Wj.k)();
+      null !== KU && (FU.replayRecordingId = KU);
+      const TU = Jj.appBridge.appHello;
+      if (TU) {
+        FU.app = {
+          platform: TU.platform
         };
-        const OO = [kO.appVersion, "" === kO.build ? "" : `(${kO.build})`].filter(Boolean).join(" ");
-        "" !== OO && (SO.app.version = OO.slice(0, DO.stringLength))
+        const UU = [TU.appVersion, "" === TU.build ? "" : `(${TU.build})`].filter(Boolean).join(" ");
+        "" !== UU && (FU.app.version = UU.slice(0, jU.stringLength))
       }
-      const aO = (0, KD.o)();
-      null !== aO.renderBackend && (SO.renderBackend = aO.renderBackend.slice(0, DO.stringLength));
-      const QO = (0, XD.b)();
-      if (null !== QO.gameNameWithVariation) {
-        SO.game = QO.gameNameWithVariation, null !== QO.lobbyName && (SO.lobby = (0, gD.H)(QO.lobbyName) ? String(QO.lobbyName) : "private");
-        const OO = function(OO) {
-          if (null !== OO) try {
-            return new URL(OO).host || void 0
+      const wU = (0, Rj.n)();
+      null !== wU.renderBackend && (FU.renderBackend = wU.renderBackend.slice(0, jU.stringLength));
+      const qU = (0, zj.d)();
+      if (null !== qU.gameNameWithVariation) {
+        FU.game = qU.gameNameWithVariation, null !== qU.lobbyName && (FU.lobby = (0, Aj.z)(qU.lobbyName) ? String(qU.lobbyName) : "private");
+        const UU = function(UU) {
+          if (null !== UU) try {
+            return new URL(UU).host || void 0
           } catch {
             return
           }
-        }(QO.websocketUrl);
-        void 0 !== OO && (SO.serverId = OO.slice(0, DO.stringLength)), null !== aO.fps && (SO.fps = Math.round(10 * aO.fps) / 10), null !== aO.pingMs && (SO.pingMs = Math.round(aO.pingMs))
-      } else void 0 !== OO && "" !== OO && (SO.game = OO.slice(0, DO.stringLength));
-      const LO = function() {
-        const OO = OD.recentErrorFieldLength;
-        return (0, yD.o)().slice(-OD.recentErrors).map((DO => {
+        }(qU.websocketUrl);
+        void 0 !== UU && (FU.serverId = UU.slice(0, jU.stringLength)), null !== wU.fps && (FU.fps = Math.round(10 * wU.fps) / 10), null !== wU.pingMs && (FU.pingMs = Math.round(wU.pingMs))
+      } else void 0 !== UU && "" !== UU && (FU.game = UU.slice(0, jU.stringLength));
+      const uU = function() {
+        const UU = Uj.recentErrorFieldLength;
+        return (0, Ej.n)().slice(-Uj.recentErrors).map((jU => {
           let {
-            atMs: MO,
-            kind: TO,
-            code: SO,
-            message: HO,
-            fingerprint: IO
-          } = DO;
-          const uO = {
-            atMs: Math.round(MO),
-            kind: TO.slice(0, OO),
-            code: SO.slice(0, OO),
-            message: HO
+            atMs: eU,
+            kind: nU,
+            code: FU,
+            message: OU,
+            fingerprint: pU
+          } = jU;
+          const KU = {
+            atMs: Math.round(eU),
+            kind: nU.slice(0, UU),
+            code: FU.slice(0, UU),
+            message: OU
           };
-          return null !== IO && (uO.fingerprint = IO), uO
+          return null !== pU && (KU.fingerprint = pU), KU
         }))
       }();
-      LO.length > 0 && (SO.recentErrors = LO);
-      const gO = await async function() {
-        let OO;
-        return await CD((async () => {
-          const DO = await MO.e(39).then((() => MO(10168)));
-          await CD(DO.clientHintsRead, 300), OO = DO.debugDeviceLines().slice(0, OD.deviceLines).map((OO => OO.slice(0, OD.deviceLineLength)))
-        })().catch((OO => {
-          console.warn("The player report's device lines didn't load", OO)
-        })), 1500), OO
+      uU.length > 0 && (FU.recentErrors = uU);
+      const AU = await async function() {
+        let UU;
+        return await Hj((async () => {
+          const jU = await eU.e(39).then((() => eU(10496)));
+          await Hj(jU.clientHintsRead, 300), UU = jU.debugDeviceLines().slice(0, Uj.deviceLines).map((UU => UU.slice(0, Uj.deviceLineLength)))
+        })().catch((UU => {
+          console.warn("The player report's device lines didn't load", UU)
+        })), 1500), UU
       }();
-      return void 0 !== gO && (SO.deviceLines = gO), SO
+      return void 0 !== AU && (FU.deviceLines = AU), FU
     }
-    var YD = MO(937),
-      WD = MO(1748);
-    let fD = null,
-      ND = !1,
-      lD = null,
-      dD = 0;
-    const qD = new Set;
+    var Zj = eU(1010),
+      rj = eU(1780);
+    let Yj = null,
+      Ij = !1,
+      Gj = null,
+      hj = 0;
+    const Vj = new Set;
 
-    function hD() {
-      return !0 === fD && !ND
+    function yj() {
+      return !0 === Yj && !Ij
     }
 
-    function rD() {
-      for (const DO of [...qD]) try {
-        DO()
-      } catch (OO) {
-        console.warn("A player report listener threw", OO)
+    function ij() {
+      for (const jU of [...Vj]) try {
+        jU()
+      } catch (UU) {
+        console.warn("A player report listener threw", UU)
       }
     }
 
-    function cD() {
-      return null !== lD || null !== fD || performance.now() < dD || (lD = (0, WD.l)(YD.J).catch((OO => (console.warn("The player reports flag couldn't be read", OO), null))).then((OO => {
-        if (lD = null, null === OO) return void(dD = performance.now() + 6e4);
-        const DO = hD();
-        fD = OO, hD() !== DO && rD()
-      }))), hD()
+    function gj() {
+      return null !== Gj || null !== Yj || performance.now() < hj || (Gj = (0, rj.l)(Zj.H).catch((UU => (console.warn("The player reports flag couldn't be read", UU), null))).then((UU => {
+        if (Gj = null, null === UU) return void(hj = performance.now() + 6e4);
+        const jU = yj();
+        Yj = UU, yj() !== jU && ij()
+      }))), yj()
     }
 
-    function JD(OO) {
+    function Qj(UU) {
       const {
-        maxAttachments: DO,
-        contentTypes: MO
-      } = function(OO) {
-        return OO ? {
+        maxAttachments: jU,
+        contentTypes: eU
+      } = function(UU) {
+        return UU ? {
           maxAttachments: 2,
-          contentTypes: GO
+          contentTypes: PU
         } : {
           maxAttachments: 5,
-          contentTypes: nO
+          contentTypes: dU
         }
-      }(OO);
+      }(UU);
       return {
-        maxFiles: DO,
-        contentTypes: MO,
+        maxFiles: jU,
+        contentTypes: eU,
         maxFileBytes: 10485760,
         minTextLength: 10,
         maxTextLength: 1e3
       }
     }
 
-    function BD() {
-      return JD(function() {
-        var OO;
-        const DO = null === (OO = ID.userContextManager.peekCurrentUserContext()) || void 0 === OO ? void 0 : OO.signedInAccountId();
-        return void 0 === DO || null === DO
+    function Cj() {
+      return Qj(function() {
+        var UU;
+        const jU = null === (UU = pj.userContextManager.peekCurrentUserContext()) || void 0 === UU ? void 0 : UU.signedInAccountId();
+        return void 0 === jU || null === jU
       }())
     }
 
-    function mD(OO, DO) {
+    function mj(UU, jU) {
       let {
-        kind: MO,
-        category: TO,
-        severity: SO,
-        text: HO,
-        files: IO
-      } = OO;
-      if (!(MO in VO)) return "invalid";
-      if (!VO[MO].includes(TO)) return "badCategory";
-      if (! function(OO, DO) {
-          return void 0 === DO || null === DO ? "bug" !== OO : bO.includes(DO)
-        }(MO, SO)) return "badSeverity";
-      if (HO.length < DO.minTextLength) return "textTooShort";
-      if (HO.length > DO.maxTextLength) return "textTooLong";
-      if (IO.length > DO.maxFiles) return "tooManyAttachments";
-      for (const uO of IO) {
-        if (!DO.contentTypes.includes(uO.type)) return "attachmentTypeNotAllowed";
-        if (uO.size < 1) return "invalid";
-        if (uO.size > DO.maxFileBytes) return "attachmentTooLarge"
+        kind: eU,
+        category: nU,
+        severity: FU,
+        text: OU,
+        files: pU
+      } = UU;
+      if (!(eU in xU)) return "invalid";
+      if (!xU[eU].includes(nU)) return "badCategory";
+      if (! function(UU, jU) {
+          return void 0 === jU || null === jU ? "bug" !== UU : vU.includes(jU)
+        }(eU, FU)) return "badSeverity";
+      if (OU.length < jU.minTextLength) return "textTooShort";
+      if (OU.length > jU.maxTextLength) return "textTooLong";
+      if (pU.length > jU.maxFiles) return "tooManyAttachments";
+      for (const KU of pU) {
+        if (!jU.contentTypes.includes(KU.type)) return "attachmentTypeNotAllowed";
+        if (KU.size < 1) return "invalid";
+        if (KU.size > jU.maxFileBytes) return "attachmentTooLarge"
       }
       return null
     }
-    async function FD(OO, DO) {
-      const MO = new Set,
-        TO = new Set;
-      return await Promise.all(OO.map((async OO => {
-        const SO = DO[OO.index];
-        void 0 === SO || TO.has(OO.index) || (TO.add(OO.index), await async function(OO, DO) {
+    async function kj(UU, jU) {
+      const eU = new Set,
+        nU = new Set;
+      return await Promise.all(UU.map((async UU => {
+        const FU = jU[UU.index];
+        void 0 === FU || nU.has(UU.index) || (nU.add(UU.index), await async function(UU, jU) {
           try {
-            const MO = await fetch(OO.uploadUrl, {
+            const eU = await fetch(UU.uploadUrl, {
                 method: "PUT",
-                headers: OO.headers,
-                body: DO,
+                headers: UU.headers,
+                body: jU,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, SD.A)(MD.r + (0, MD.v)(DO.size))
+                signal: (0, Fj.x)(ej.r + (0, ej.s)(jU.size))
               }),
-              TO = MO.ok || 412 === MO.status;
-            return TO || console.warn(`A player report attachment's upload was answered ${MO.status}`), TO
-          } catch (MO) {
-            return console.warn("A player report attachment didn't upload", MO instanceof Error ? MO.name : ""), !1
+              nU = eU.ok || 412 === eU.status;
+            return nU || console.warn(`A player report attachment's upload was answered ${eU.status}`), nU
+          } catch (eU) {
+            return console.warn("A player report attachment didn't upload", eU instanceof Error ? eU.name : ""), !1
           }
-        }(OO, SO) && MO.add(OO.index))
-      }))), DO.flatMap(((OO, DO) => MO.has(DO) ? [] : [DO]))
+        }(UU, FU) && eU.add(UU.index))
+      }))), jU.flatMap(((UU, jU) => eU.has(jU) ? [] : [jU]))
     }
 
-    function tD(OO) {
-      if (!(OO instanceof TD.b)) return {
+    function sj(UU) {
+      if (!(UU instanceof nj.e)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === OO.httpCode) {
-        const DO = OO.responseBody,
-          MO = function(OO) {
-            return "string" === typeof OO && DD.includes(OO)
-          }(null === DO || void 0 === DO ? void 0 : DO.reason) ? DO.reason : "invalid";
-        return "disabled" === MO ? (function() {
-          const OO = hD();
-          ND = !0, OO && rD()
+      if (435 === UU.httpCode) {
+        const jU = UU.responseBody,
+          eU = function(UU) {
+            return "string" === typeof UU && jj.includes(UU)
+          }(null === jU || void 0 === jU ? void 0 : jU.reason) ? jU.reason : "invalid";
+        return "disabled" === eU ? (function() {
+          const UU = yj();
+          Ij = !0, UU && ij()
         }(), {
           ok: !1,
-          reason: MO
-        }) : "rateLimited" === MO ? {
+          reason: eU
+        }) : "rateLimited" === eU ? {
           ok: !1,
-          reason: MO
+          reason: eU
         } : {
           ok: !1,
           reason: "refused",
-          refusal: MO
+          refusal: eU
         }
       }
-      return 429 === OO.httpCode ? {
+      return 429 === UU.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === OO.httpCode || 400 === OO.httpCode ? {
+      } : 413 === UU.httpCode || 400 === UU.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -464,585 +464,585 @@ export const modules = {
       }
     }
 
-    function oD(OO) {
-      return (0, ID.postJsonWithMetricsCookiesAndJsonResponse)(`${HD.clientSideServerUrls.indexUrl}/index/player-report/submit`, OO, {
+    function bj(UU) {
+      return (0, pj.postJsonWithMetricsCookiesAndJsonResponse)(`${Oj.clientSideServerUrls.indexUrl}/index/player-report/submit`, UU, {
         retries: 0
       })
     }
-    async function vD(OO) {
+    async function Mj(UU) {
       try {
-        if (!1 === fD || ND) return {
+        if (!1 === Yj || Ij) return {
           ok: !1,
           reason: "disabled"
         };
-        const MO = {
-            ...OO,
-            text: OO.text.trim(),
-            files: [...OO.files]
+        const eU = {
+            ...UU,
+            text: UU.text.trim(),
+            files: [...UU.files]
           },
-          TO = mD(MO, BD());
-        if (null !== TO) return {
+          nU = mj(eU, Cj());
+        if (null !== nU) return {
           ok: !1,
           reason: "refused",
-          refusal: TO
+          refusal: nU
         };
-        const SO = MO.files.map((OO => ({
-            contentType: OO.type,
-            byteLength: OO.size
+        const FU = eU.files.map((UU => ({
+            contentType: UU.type,
+            byteLength: UU.size
           }))),
-          HO = await iD(MO.game).catch((OO => (console.warn("A player report's context couldn't be read", OO), {}))),
-          IO = {
-            kind: MO.kind,
-            category: MO.category,
-            text: MO.text,
-            attachments: SO,
-            context: HO
+          OU = await Bj(eU.game).catch((UU => (console.warn("A player report's context couldn't be read", UU), {}))),
+          pU = {
+            kind: eU.kind,
+            category: eU.category,
+            text: eU.text,
+            attachments: FU,
+            context: OU
           };
-        let uO;
-        void 0 !== MO.severity && (IO.severity = MO.severity);
+        let KU;
+        void 0 !== eU.severity && (pU.severity = eU.severity);
         try {
-          uO = await async function(OO) {
-            const DO = QD(OO);
+          KU = await async function(UU) {
+            const jU = qj(UU);
             try {
-              return await oD(DO)
-            } catch (MO) {
-              const TO = QD(OO, 0);
-              if (!(MO instanceof TD.b) || 413 !== MO.httpCode || JSON.stringify(TO) === JSON.stringify(DO)) throw MO;
-              return await oD(TO)
+              return await bj(jU)
+            } catch (eU) {
+              const nU = qj(UU, 0);
+              if (!(eU instanceof nj.e) || 413 !== eU.httpCode || JSON.stringify(nU) === JSON.stringify(jU)) throw eU;
+              return await bj(nU)
             }
-          }(IO)
-        } catch (DO) {
-          return tD(DO)
+          }(pU)
+        } catch (jU) {
+          return sj(jU)
         }
-        const kO = !0 === uO.attachmentsRefused,
-          aO = kO ? [] : await FD(Array.isArray(uO.uploads) ? uO.uploads : [], MO.files);
+        const TU = !0 === KU.attachmentsRefused,
+          wU = TU ? [] : await kj(Array.isArray(KU.uploads) ? KU.uploads : [], eU.files);
         return {
           ok: !0,
-          reportId: String(uO.reportId),
-          attachmentsFailed: aO.length,
-          attachmentsRefused: kO
+          reportId: String(KU.reportId),
+          attachmentsFailed: wU.length,
+          attachmentsRefused: TU
         }
-      } catch (MO) {
-        return console.warn("A player report couldn't be sent", MO instanceof Error ? MO.name : ""), {
+      } catch (eU) {
+        return console.warn("A player report couldn't be sent", eU instanceof Error ? eU.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
 
-    function VD() {
-      const [OO, DO] = (0, TO.useState)(cD);
-      return (0, TO.useEffect)((() => {
-        const OO = () => {
-          DO(cD())
+    function xj() {
+      const [UU, jU] = (0, nU.useState)(gj);
+      return (0, nU.useEffect)((() => {
+        const UU = () => {
+          jU(gj())
         };
-        return OO(), MO = OO, qD.add(MO), () => {
-          qD.delete(MO)
+        return UU(), eU = UU, Vj.add(eU), () => {
+          Vj.delete(eU)
         };
-        var MO
-      }), []), OO
+        var eU
+      }), []), UU
     }
-    var bD = MO(38719),
-      GD = MO(38727),
-      nD = MO(1940),
-      OM = MO(1844),
-      DM = MO(1951),
-      MM = MO(2236),
-      TM = MO(10125),
-      SM = MO(38762),
-      HM = MO(4438),
-      IM = MO(1386);
+    var vj = eU(39153),
+      Pj = eU(39160),
+      dj = eU(1979),
+      Ue = eU(1899),
+      je = eU(1985),
+      ee = eU(2351),
+      ne = eU(10450),
+      Fe = eU(39188),
+      Oe = eU(4559),
+      pe = eU(1435);
 
-    function uM(OO) {
+    function Ke(UU) {
       let {
-        setApplySettingsCallback: DO
-      } = OO;
+        setApplySettingsCallback: jU
+      } = UU;
       const {
-        clientEscMenuOptions: MO
-      } = (0, zO.n)(["clientEscMenuOptions"]), [SO, HO] = (0, TO.useState)(!1), [IO, uO] = (0, TO.useState)(!1), [kO, aO] = (0, TO.useState)(6400), [QO, LO] = (0, TO.useState)(3600), [gO, EO] = (0, TO.useState)(!1), [PO, xO] = (0, TO.useState)(!1);
+        clientEscMenuOptions: eU
+      } = (0, lU.p)(["clientEscMenuOptions"]), [FU, OU] = (0, nU.useState)(!1), [pU, KU] = (0, nU.useState)(!1), [TU, wU] = (0, nU.useState)(6400), [qU, uU] = (0, nU.useState)(3600), [AU, JU] = (0, nU.useState)(!1), [WU, aU] = (0, nU.useState)(!1);
 
-      function XO(OO) {
-        const DO = "screenshot" === OO ? uO : HO;
-        DO(!0);
-        const MO = gO ? "normals" : PO ? "depth" : null;
-        SM.devTools.downloadScene(OO, {
-          width: kO,
-          height: QO,
-          colouring: MO
-        }).catch((OO => {
-          console.error("Couldn't download the scene", OO)
+      function zU(UU) {
+        const jU = "screenshot" === UU ? KU : OU;
+        jU(!0);
+        const eU = AU ? "normals" : WU ? "depth" : null;
+        Fe.devTools.downloadScene(UU, {
+          width: TU,
+          height: qU,
+          colouring: eU
+        }).catch((UU => {
+          console.error("Couldn't download the scene", UU)
         })).finally((() => {
-          DO(!1)
+          jU(!1)
         }))
       }
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "SettingLabel",
             children: "Console logs"
-          }), (0, IM.jsx)(nD.f, {
-            onClick: HM.e,
+          }), (0, pe.jsx)(dj.f, {
+            onClick: Oe.g,
             children: "Open Console"
           })]
-        }), (0, IM.jsx)(TM.b, {
+        }), (0, pe.jsx)(ne.e, {
           label: "Disable Ambient Occlusion",
-          checked: MO.disableAmbientOcclusion,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              disableAmbientOcclusion: OO
-            }), DO(TM.k)
+          checked: eU.disableAmbientOcclusion,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              disableAmbientOcclusion: UU
+            }), jU(ne.l)
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), SM.devTools.supports("ambientLight") && (0, IM.jsx)(TM.g, {
+        }), Fe.devTools.supports("ambientLight") && (0, pe.jsx)(ne.i, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: MO.ambientLightIntensity,
-          onChange: OO => {
-            SM.devTools.setAmbientLightIntensity(OO).then((() => {
-              zO.e.setClientEscMenuOptions({
-                ambientLightIntensity: OO
+          initValue: eU.ambientLightIntensity,
+          onChange: UU => {
+            Fe.devTools.setAmbientLightIntensity(UU).then((() => {
+              lU.e.setClientEscMenuOptions({
+                ambientLightIntensity: UU
               })
-            })).catch((OO => {
-              console.error("Couldn't set the ambient light", OO)
+            })).catch((UU => {
+              console.error("Couldn't set the ambient light", UU)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), SM.devTools.supports("weaponRaycasts") && (0, IM.jsx)(TM.b, {
+        }), Fe.devTools.supports("weaponRaycasts") && (0, pe.jsx)(ne.e, {
           label: "Show Weapon Raycasts",
-          checked: MO.showWeaponRaycasts,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              showWeaponRaycasts: OO
+          checked: eU.showWeaponRaycasts,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              showWeaponRaycasts: UU
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), (0, IM.jsx)(TM.b, {
+        }), (0, pe.jsx)(ne.e, {
           label: "Hide Nametags",
-          checked: MO.hideNametags,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              hideNametags: OO
+          checked: eU.hideNametags,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              hideNametags: UU
             })
           },
           circleInfoText: "Hides nametags and the text boxes over entities, as the Hide UI key does with Hide UI Toggle on, whatever the replay viewer's Nametags box says. Stays on, across reloads, until unticked."
-        }), SM.devTools.supports("sceneDownload") && (0, IM.jsxs)("div", {
+        }), Fe.devTools.supports("sceneDownload") && (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.b, {
+          children: [(0, pe.jsx)(ne.e, {
             label: "Apply normal-based coloring",
-            checked: gO,
-            onClick: OO => {
-              EO(OO), OO && xO(!1)
+            checked: AU,
+            onClick: UU => {
+              JU(UU), UU && aU(!1)
             },
             circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-          }), (0, IM.jsx)(TM.b, {
+          }), (0, pe.jsx)(ne.e, {
             label: "Apply depth-based coloring",
-            checked: PO,
-            onClick: OO => {
-              xO(OO), OO && EO(!1)
+            checked: WU,
+            onClick: UU => {
+              aU(UU), UU && JU(!1)
             },
             circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "SettingLabel",
               children: "Screenshot size in pixels (width x height)"
-            }), (0, IM.jsx)(MM.b, {
+            }), (0, pe.jsx)(ee.c, {
               className: "SettingsTextInput SmallTextLight",
-              onValueChange: (OO, DO) => {
-                const MO = parseInt(OO) || 6400;
-                aO(MO)
+              onValueChange: (UU, jU) => {
+                const eU = parseInt(UU) || 6400;
+                wU(eU)
               },
               placeholderText: "width",
               maxLength: 10,
-              defaultValue: kO.toString()
-            }), (0, IM.jsx)("span", {
+              defaultValue: TU.toString()
+            }), (0, pe.jsx)("span", {
               children: "X"
-            }), (0, IM.jsx)(MM.b, {
+            }), (0, pe.jsx)(ee.c, {
               className: "SettingsTextInput SmallTextLight",
-              onValueChange: (OO, DO) => {
-                const MO = parseInt(OO) || 3600;
-                LO(MO)
+              onValueChange: (UU, jU) => {
+                const eU = parseInt(UU) || 3600;
+                uU(eU)
               },
               placeholderText: "height",
               maxLength: 10,
-              defaultValue: QO.toString()
-            }), (0, IM.jsxs)("div", {
+              defaultValue: qU.toString()
+            }), (0, pe.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, IM.jsxs)(nD.f, {
+              children: [(0, pe.jsxs)(dj.f, {
                 onClick: () => {
-                  XO("screenshot")
+                  zU("screenshot")
                 },
-                disabled: IO,
-                children: [IO && (0, IM.jsx)(DM.c, {}), "Download Screenshot"]
-              }), (0, IM.jsxs)(nD.f, {
+                disabled: pU,
+                children: [pU && (0, pe.jsx)(je.e, {}), "Download Screenshot"]
+              }), (0, pe.jsxs)(dj.f, {
                 onClick: () => {
-                  XO("glb")
+                  zU("glb")
                 },
-                disabled: SO,
-                children: [SO && (0, IM.jsx)(DM.c, {}), "Download GLB"]
+                disabled: FU,
+                children: [FU && (0, pe.jsx)(je.e, {}), "Download GLB"]
               })]
             })]
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var kM = MO(3928),
-      aM = MO(5598),
-      QM = MO(38774),
-      LM = MO(4771),
-      gM = MO(4792),
-      zM = MO(2005),
-      EM = MO(702),
-      PM = MO(2792),
-      xM = MO(2910),
-      XM = MO(38781),
-      pM = MO(1989),
-      wM = MO(390),
-      CM = MO(647),
-      ZM = MO(4129),
-      KM = MO(2722),
-      UM = MO(6752),
-      sM = MO(1525),
-      AM = MO(4631),
-      RM = MO(1804),
-      jM = MO(4571),
-      eM = MO(5020);
+    var Te = eU(4031),
+      we = eU(5801),
+      qe = eU(39202),
+      ue = eU(4925),
+      Ae = eU(4945),
+      le = eU(2037),
+      Je = eU(803),
+      We = eU(2895),
+      ae = eU(3037),
+      ze = eU(39207),
+      fe = eU(2020),
+      te = eU(474),
+      He = eU(752),
+      De = eU(4234),
+      Re = eU(2817),
+      Le = eU(6915),
+      Se = eU(1567),
+      ce = eU(4754),
+      Ne = eU(1853),
+      Xe = eU(4702),
+      oe = eU(5206);
 
-    function yM(OO) {
+    function Ee(UU) {
       let {
-        preview: DO
-      } = OO;
+        preview: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), TO = (0, eM.i)(DO, "store:retiredRankRefundText"), SO = DO.premiumCurrency.toLocaleString();
-      return (0, IM.jsx)(IM.Fragment, {
-        children: MO("store:retiredRankRefundText", {
-          time: TO,
-          amount: SO,
-          superFriendLimit: (0, sM.d)([CM.o.rank]),
-          friendLimit: (0, sM.d)([])
+        t: eU
+      } = (0, wU.P)(), nU = (0, oe.f)(jU, "store:retiredRankRefundText"), FU = jU.premiumCurrency.toLocaleString();
+      return (0, pe.jsx)(pe.Fragment, {
+        children: eU("store:retiredRankRefundText", {
+          time: nU,
+          amount: FU,
+          superFriendLimit: (0, Se.b)([He.w.rank]),
+          friendLimit: (0, Se.b)([])
         })
       })
     }
 
-    function iM(OO, DO) {
-      RM.NotificationProvider.showAlertPopup({
-        title: OO,
-        textOpts: DO,
+    function Be(UU, jU) {
+      Ne.NotificationProvider.showAlertPopup({
+        title: UU,
+        textOpts: jU,
         confirmText: "general:ok",
         unlockPointerKey: "retiredRankRefund"
       })
     }
 
-    function YM(OO, DO, MO) {
-      const TO = DO instanceof TD.b ? DO.errorMessageForUser : null;
-      null === TO && console.error(`Retired rank refund: ${OO} failed:`, DO), iM(null !== TO && void 0 !== TO ? TO : MO)
+    function Ze(UU, jU, eU) {
+      const nU = jU instanceof nj.e ? jU.errorMessageForUser : null;
+      null === nU && console.error(`Retired rank refund: ${UU} failed:`, jU), Be(null !== nU && void 0 !== nU ? nU : eU)
     }
 
-    function WM(OO) {
+    function re(UU) {
       let {
-        className: DO
-      } = OO;
+        className: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), [SO, HO] = (0, TO.useState)(!1);
-      return (0, IM.jsx)(nD.i, {
-        className: DO,
-        loading: SO,
+        t: eU
+      } = (0, wU.P)(), [FU, OU] = (0, nU.useState)(!1);
+      return (0, pe.jsx)(dj.i, {
+        className: jU,
+        loading: FU,
         analyticsClick: {
           id: "store.retired_rank_refund"
         },
         onClick: () => {
-          HO(!0), async function() {
-            let OO;
+          OU(!0), async function() {
+            let UU;
             try {
-              OO = await (0, AM.g)()
-            } catch (DO) {
-              return void YM("loading the preview", DO, "store:rankCheckFailed")
+              UU = await (0, ce.j)()
+            } catch (jU) {
+              return void Ze("loading the preview", jU, "store:rankCheckFailed")
             }
-            if (!0 === await RM.NotificationProvider.showPromptPopup({
+            if (!0 === await Ne.NotificationProvider.showPromptPopup({
                 title: "store:retiredRankRefundTitle",
-                subtitle: (0, IM.jsx)(yM, {
-                  preview: OO
+                subtitle: (0, pe.jsx)(Ee, {
+                  preview: UU
                 }),
                 confirmText: "store:retiredRankRefundConfirm",
                 cancelText: "general:cancel",
                 unlockPointerKey: "retiredRankRefundConfirm"
               }).getResult()) try {
-              const OO = await (0, AM.m)();
-              (await ID.userContextManager.getCurrentUserContext()).setRanks(OO.ranks), jM.premiumCurrencyWalletStore.refresh(), iM("store:retiredRankRefunded", {
+              const UU = await (0, ce.o)();
+              (await pj.userContextManager.getCurrentUserContext()).setRanks(UU.ranks), Xe.premiumCurrencyWalletStore.refresh(), Be("store:retiredRankRefunded", {
                 title: {
-                  amount: OO.premiumCurrency.toLocaleString()
+                  amount: UU.premiumCurrency.toLocaleString()
                 }
               })
-            } catch (DO) {
-              YM("refunding", DO, "store:retiredRankRefundFailed")
+            } catch (jU) {
+              Ze("refunding", jU, "store:retiredRankRefundFailed")
             }
           }().finally((() => {
-            HO(!1)
+            OU(!1)
           }))
         },
-        children: MO("store:retiredRankRefund")
+        children: eU("store:retiredRankRefund")
       })
     }
-    var fM = MO(4650),
-      NM = MO(6737),
-      lM = MO(6746);
-    var dM = MO(6619),
-      qM = MO(4780),
-      hM = MO(9883);
-    var rM = MO(9904);
+    var Ye = eU(4782),
+      Ie = eU(6907),
+      Ge = eU(6912);
+    var he = eU(6794),
+      Ve = eU(4929),
+      ye = eU(10252);
+    var ie = eU(10267);
 
-    function cM(OO) {
+    function ge(UU) {
       let {
-        className: DO
-      } = OO;
+        className: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), TO = function() {
+        t: eU
+      } = (0, wU.P)(), nU = function() {
         const {
-          userContext: OO
-        } = (0, HO.d)(), {
-          superRankInfo: DO
-        } = OO, MO = (0, wM.Mc)(DO) ? DO.tier : null, TO = null === MO ? null : (0, CM.g)(MO), SO = null === TO ? null : {
-          entitlementId: TO,
-          placementId: (0, ZM.m)(CM.d.id).placementId
-        }, IO = (0, hM.b)(SO, null !== MO || OO.ranksMayChange);
+          userContext: UU
+        } = (0, OU.b)(), {
+          superRankInfo: jU
+        } = UU, eU = (0, te.Bc)(jU) ? jU.tier : null, nU = null === eU ? null : (0, He.n)(eU), FU = null === nU ? null : {
+          entitlementId: nU,
+          placementId: (0, De.j)(He.h.id).placementId
+        }, pU = (0, ye.c)(FU, null !== eU || UU.ranksMayChange);
         return {
-          ...IO,
-          tierId: null === IO.subscription ? null : MO
+          ...pU,
+          tierId: null === pU.subscription ? null : eU
         }
       }();
-      return (0, IM.jsx)(rM.e, {
-        management: TO,
-        name: null === TO.tierId ? "" : MO((0, ZM.m)(TO.tierId).nameKey),
-        className: DO
+      return (0, pe.jsx)(ie.c, {
+        management: nU,
+        name: null === nU.tierId ? "" : eU((0, De.j)(nU.tierId).nameKey),
+        className: jU
       })
     }
-    var JM = MO(3204),
-      BM = MO(4607),
-      mM = MO(2685),
-      FM = MO(4663),
-      tM = MO(4575),
-      oM = MO(2153),
-      vM = MO(4709),
-      VM = MO(9890),
-      bM = MO(9895);
+    var Qe = eU(3319),
+      Ce = eU(4732),
+      me = eU(2776),
+      ke = eU(4798),
+      se = eU(4710),
+      be = eU(2240),
+      Me = eU(4848),
+      xe = eU(10255),
+      ve = eU(10257);
 
-    function GM(OO) {
+    function Pe(UU) {
       const {
-        t: DO,
-        selectedLanguage: MO
-      } = (0, aO.E)(), {
-        userContext: SO
-      } = (0, HO.d)(), {
-        superRankInfo: IO
-      } = SO, uO = (0, mM.usePurchasesAllowed)(), kO = OO && ((0, wM.Mc)(IO) || SO.ranksMayChange) && uO, {
-        accountId: QO,
-        data: LO
-      } = (0, tM.f)(vM.c, kO);
-      if ((0, TO.useEffect)((() => {
-          if (kO) return vM.c.watchAccount(), vM.c.refreshOnPush(oM.b, "billing")
-        }), [kO]), !kO || !(0, wM.Mc)(IO) || null === LO || QO !== SO.whamm) return null;
-      const gO = (0, CM.g)(IO.tier),
-        zO = null === gO ? null : (0, bM.e)(LO, gO, Date.now());
-      if (null === zO) return null;
-      const EO = zO.renews ? "store:renewsOn" : "store:endsOn",
-        PO = (0, aO.g)(MO.code, EO, zO.at, {
+        t: jU,
+        selectedLanguage: eU
+      } = (0, wU.P)(), {
+        userContext: FU
+      } = (0, OU.b)(), {
+        superRankInfo: pU
+      } = FU, KU = (0, me.usePurchasesAllowed)(), TU = UU && ((0, te.Bc)(pU) || FU.ranksMayChange) && KU, {
+        accountId: qU,
+        data: uU
+      } = (0, se.j)(Me.c, TU);
+      if ((0, nU.useEffect)((() => {
+          if (TU) return Me.c.watchAccount(), Me.c.refreshOnPush(be.d, "billing")
+        }), [TU]), !TU || !(0, te.Bc)(pU) || null === uU || qU !== FU.whamm) return null;
+      const AU = (0, He.n)(pU.tier),
+        lU = null === AU ? null : (0, ve.c)(uU, AU, Date.now());
+      if (null === lU) return null;
+      const JU = lU.renews ? "store:renewsOn" : "store:endsOn",
+        WU = (0, wU.h)(eU.code, JU, lU.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        xO = (0, mM.getBillingStore)(),
-        XO = null !== xO && (0, FM.i)(xO) ? (0, VM.i)(LO, xO) : null;
+        aU = (0, me.getBillingStore)(),
+        zU = null !== aU && (0, ke.j)(aU) ? (0, xe.j)(uU, aU) : null;
       return {
-        text: DO(EO, {
-          date: PO
+        text: jU(JU, {
+          date: WU
         }),
-        manageUrl: XO
+        manageUrl: zU
       }
     }
-    var nM = MO(5127),
-      OT = MO(5200),
-      DT = MO(1348),
-      MT = MO.n(DT);
+    var de = eU(5299),
+      Un = eU(5363),
+      jn = eU(1406),
+      en = eU.n(jn);
 
-    function TT(OO) {
+    function nn(UU) {
       let {
-        subscribable: DO,
-        days: MO,
-        price: SO,
-        buying: HO,
-        onBuyDays: IO
-      } = OO;
+        subscribable: jU,
+        days: eU,
+        price: FU,
+        buying: OU,
+        onBuyDays: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), [kO, QO] = (0, TO.useState)(mM.subscriptionsSold), LO = (0, nM.f)(DO && kO), gO = DO && kO && !LO;
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [DO && (0, IM.jsx)("div", {
+        t: KU
+      } = (0, wU.P)(), [TU, qU] = (0, nU.useState)(me.subscriptionsSold), uU = (0, de.c)(jU && TU), AU = jU && TU && !uU;
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [jU && (0, pe.jsx)("div", {
           className: "AccountSettingsHyperRankSubscribe",
-          children: (0, IM.jsx)(OT.e, {
-            onOfferedChange: QO,
+          children: (0, pe.jsx)(Un.c, {
+            onOfferedChange: qU,
             source: "accountSettings"
           })
-        }), gO && (0, IM.jsx)(nM.b, {
-          days: MO,
-          price: SO,
-          disabled: HO,
-          onClick: IO
-        }), !gO && (0, IM.jsxs)(nD.m, {
-          className: MT()("AccountSettingsHyperRankProlong", {
-            GemSalientB: LO
+        }), AU && (0, pe.jsx)(de.b, {
+          days: eU,
+          price: FU,
+          disabled: OU,
+          onClick: pU
+        }), !AU && (0, pe.jsxs)(dj.o, {
+          className: en()("AccountSettingsHyperRankProlong", {
+            GemSalientB: uU
           }),
-          loading: HO,
-          onClick: IO,
-          children: [(0, IM.jsx)(ZM.j, {}), uO("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-            days: MO,
-            price: SO
+          loading: OU,
+          onClick: pU,
+          children: [(0, pe.jsx)(De.f, {}), KU("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+            days: eU,
+            price: FU
           })]
         })]
       })
     }
-    var ST = MO(1564),
-      HT = MO(38789),
-      IT = MO(5526),
-      uT = MO(4198);
+    var Fn = eU(1621),
+      On = eU(39217),
+      pn = eU(5724),
+      Kn = eU(4293);
 
-    function kT() {
+    function Tn() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        data: DO,
-        failed: MO
-      } = (0, tM.f)(IT.e, !0);
-      return 0 === (null === DO || void 0 === DO ? void 0 : DO.length) || null === DO && !MO ? null : (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)(), {
+        data: jU,
+        failed: eU
+      } = (0, se.j)(pn.e, !0);
+      return 0 === (null === jU || void 0 === jU ? void 0 : jU.length) || null === jU && !eU ? null : (0, pe.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: OO("paymentHistory:title")
-        }), null === DO && MO && (0, IM.jsx)("div", {
+          children: UU("paymentHistory:title")
+        }), null === jU && eU && (0, pe.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: OO("paymentHistory:loadFailed")
-        }), null !== DO && (0, IM.jsx)("ul", {
+          children: UU("paymentHistory:loadFailed")
+        }), null !== jU && (0, pe.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: DO.map((DO => (0, IM.jsxs)("li", {
+          children: jU.map((jU => (0, pe.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, IM.jsx)(uT.d, {
-              entry: DO
-            }), (0, IM.jsxs)("div", {
+            children: [(0, pe.jsx)(Kn.b, {
+              entry: jU
+            }), (0, pe.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, IM.jsx)("div", {
-                children: (0, uT.j)(OO, DO)
-              }), (0, IM.jsxs)("div", {
+              children: [(0, pe.jsx)("div", {
+                children: (0, Kn.g)(UU, jU)
+              }), (0, pe.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(DO.at).toLocaleDateString(), "number" === typeof DO.orderId && ` \xb7 ${OO("paymentHistory:order",{orderId:DO.orderId})}`]
+                children: [new Date(jU.at).toLocaleDateString(), "number" === typeof jU.orderId && ` \xb7 ${UU("paymentHistory:order",{orderId:jU.orderId})}`]
               })]
             })]
-          }, (0, IT.d)(DO))))
+          }, (0, pn.c)(jU))))
         })]
       })
     }
-    var aT = MO(2710),
-      QT = MO(9867),
-      LT = MO(9873),
-      gT = MO(9925),
-      zT = MO(3149),
-      ET = MO(9899),
-      PT = MO(4937),
-      xT = MO(4203),
-      XT = MO(9918);
+    var wn = eU(2799),
+      qn = eU(10236),
+      un = eU(10242),
+      An = eU(10286),
+      Jn = eU(3272),
+      Wn = eU(10259),
+      an = eU(5106),
+      zn = eU(4297),
+      fn = eU(10278);
 
-    function pT() {
-      return aT.g ? (0, IM.jsx)(wT, {}) : null
+    function tn() {
+      return wn.g ? (0, pe.jsx)(Hn, {}) : null
     }
 
-    function wT() {
-      var OO;
+    function Hn() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), {
-        data: MO,
-        failed: TO
-      } = (0, QT.g)(), SO = (0, hM.b)(LT.n, !0), HO = null !== (OO = null === MO || void 0 === MO ? void 0 : MO.active) && void 0 !== OO ? OO : [], IO = null !== MO && (MO.ownedCores > 0 || HO.length > 0) || null !== SO.subscription && (null !== MO || TO), uO = null !== MO && SO.loaded && !IO, kO = (0, XT.g)(uO);
-      return IO || null !== kO ? (0, IM.jsxs)("div", {
+        t: jU
+      } = (0, wU.P)(), {
+        data: eU,
+        failed: nU
+      } = (0, qn.e)(), FU = (0, ye.c)(un.j, !0), OU = null !== (UU = null === eU || void 0 === eU ? void 0 : eU.active) && void 0 !== UU ? UU : [], pU = null !== eU && (eU.ownedCores > 0 || OU.length > 0) || null !== FU.subscription && (null !== eU || nU), KU = null !== eU && FU.loaded && !pU, TU = (0, fn.k)(KU);
+      return pU || null !== TU ? (0, pe.jsxs)("div", {
         className: "SettingBox AccountSettingsMemberCores",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "AccountSettingsLabel AccountSettingsLabelMemberCores",
-          children: [(0, IM.jsx)(xT.f, {}), DO("memberCores:planName"), null !== MO && MO.ownedCores > 0 && (0, IM.jsxs)("div", {
+          children: [(0, pe.jsx)(zn.d, {}), jU("memberCores:planName"), null !== eU && eU.ownedCores > 0 && (0, pe.jsxs)("div", {
             className: "AccountSettingsMemberCoresFree",
-            children: ["(", DO("memberCores:freeCount", {
-              free: String(MO.freeCores),
-              owned: String(MO.ownedCores)
+            children: ["(", jU("memberCores:freeCount", {
+              free: String(eU.freeCores),
+              owned: String(eU.ownedCores)
             }), ")"]
           })]
-        }), null !== kO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)("div", {
+        }), null !== TU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)("div", {
             className: "SettingNote",
-            children: DO("memberCores:getNote")
-          }), (0, IM.jsx)("div", {
+            children: jU("memberCores:getNote")
+          }), (0, pe.jsx)("div", {
             className: "AccountSettingsMemberCoresActions",
-            children: (0, IM.jsxs)(nD.m, {
+            children: (0, pe.jsxs)(dj.o, {
               className: "AccountSettingsMemberCoresAction",
-              to: zT.i,
+              to: Jn.e,
               analyticsClick: {
                 id: "settings.member_cores",
                 value: "get"
               },
-              onClick: EO.e,
-              children: [(0, IM.jsx)(xT.f, {}), DO("memberCores:fromMonthly", {
-                price: (0, PT.e)(kO.smallestPlan)
+              onClick: JU.c,
+              children: [(0, pe.jsx)(zn.d, {}), jU("memberCores:fromMonthly", {
+                price: (0, an.f)(TU.smallestPlan)
               })]
             })
           })]
-        }), IO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(ET.b, {
-            management: SO,
-            backsMemberships: null === MO || HO.length > 0
-          }), null === MO && (0, IM.jsx)("div", {
+        }), pU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(Wn.e, {
+            management: FU,
+            backsMemberships: null === eU || OU.length > 0
+          }), null === eU && (0, pe.jsx)("div", {
             className: "SettingNote",
-            children: DO("memberCores:loadFailed")
-          }), HO.length > 0 && (0, IM.jsxs)("div", {
+            children: jU("memberCores:loadFailed")
+          }), OU.length > 0 && (0, pe.jsxs)("div", {
             className: "AccountSettingsMemberCoresList",
-            children: [(0, QT.f)(MO, SO) && (0, IM.jsx)("div", {
+            children: [(0, qn.d)(eU, FU) && (0, pe.jsx)("div", {
               className: "SettingNote",
-              children: DO("memberCores:coresEnded")
-            }), HO.map((OO => (0, IM.jsx)(gT.c, {
-              delegation: OO,
+              children: jU("memberCores:coresEnded")
+            }), OU.map((UU => (0, pe.jsx)(An.d, {
+              delegation: UU,
               compact: !0
-            }, OO.delegationId)))]
-          }), (0, IM.jsx)("div", {
+            }, UU.delegationId)))]
+          }), (0, pe.jsx)("div", {
             className: "AccountSettingsMemberCoresActions",
-            children: (0, IM.jsx)(nD.i, {
+            children: (0, pe.jsx)(dj.i, {
               className: "AccountSettingsMemberCoresAction",
-              to: zT.i,
+              to: Jn.e,
               analyticsClick: {
                 id: "settings.member_cores",
                 value: "mine"
               },
-              onClick: EO.e,
-              children: DO("memberCores:title")
+              onClick: JU.c,
+              children: jU("memberCores:title")
             })
           })]
         })]
       }) : null
     }
-    var CT = MO(2918),
-      ZT = MO(38791),
-      KT = MO(38793);
+    var Dn = eU(3039),
+      Rn = eU(39224),
+      Ln = eU(39232);
 
-    function UT() {
-      RM.NotificationProvider.showCustomPopup({
-        body: OO => (0, IM.jsx)(KT.b, {
+    function Sn() {
+      Ne.NotificationProvider.showCustomPopup({
+        body: UU => (0, pe.jsx)(Ln.d, {
           initialCode: null,
           onSpend: () => {
-            OO(), (0, JM.s)({
+            UU(), (0, Qe.s)({
               mode: "self",
               source: "giftCardRedeem"
             })
@@ -1054,74 +1054,74 @@ export const modules = {
       })
     }
 
-    function sT() {
+    function cn() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, ZT.g)() ? (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)();
+      return (0, Rn.h)() ? (0, pe.jsxs)("div", {
         className: "SettingBox",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: OO("giftCardRedeem:settingsLabel")
-        }), (0, IM.jsx)(CT.b, {
-          onClick: UT,
-          children: OO("giftCardRedeem:link")
+          children: UU("giftCardRedeem:settingsLabel")
+        }), (0, pe.jsx)(Dn.e, {
+          onClick: Sn,
+          children: UU("giftCardRedeem:link")
         })]
       }) : null
     }
-    var AT = MO(5212),
-      RT = MO(1538),
-      jT = MO(1552),
-      eT = MO(7224),
-      yT = MO(1093),
-      iT = MO(1770),
-      YT = MO(2951),
-      WT = MO(4383);
-    const fT = {
+    var Nn = eU(5372),
+      Xn = eU(1580),
+      En = eU(1609),
+      Bn = eU(7394),
+      Zn = eU(1167),
+      rn = eU(1812),
+      Yn = eU(3075),
+      In = eU(4503);
+    const Gn = {
       appStore: {
-        name: VM.l.appStore,
-        ...XO.rc.appStore
+        name: xe.m.appStore,
+        ...zU.gc.appStore
       },
       googlePlay: {
-        name: VM.l.googlePlay,
-        ...XO.rc.googlePlay
+        name: xe.m.googlePlay,
+        ...zU.gc.googlePlay
       },
       discord: {
-        name: VM.l.discord,
-        ...XO.rc.discord
+        name: xe.m.discord,
+        ...zU.gc.discord
       }
     };
 
-    function NT(OO) {
+    function hn(UU) {
       let {
-        warnings: DO,
-        subscriptions: MO
-      } = OO;
+        warnings: jU,
+        subscriptions: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [DO.map((OO => (0, IM.jsx)("div", {
+        children: [jU.map((UU => (0, pe.jsx)("div", {
           className: "DeleteAccountSubtitleWarning",
-          children: TO(OO)
-        }, OO))), null === MO && (0, IM.jsx)("div", {
+          children: nU(UU)
+        }, UU))), null === eU && (0, pe.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: TO("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== MO && MO.length > 0 && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)("div", {
+          children: nU("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== eU && eU.length > 0 && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: TO("auth:deleteAccountStoreSubscriptions")
-          }), (0, IM.jsx)(WT.e, {
+            children: nU("auth:deleteAccountStoreSubscriptions")
+          }), (0, pe.jsx)(In.b, {
             className: "DeleteAccountSubtitleLinks",
-            links: MO.map((OO => {
+            links: eU.map((UU => {
               let {
-                store: DO,
-                managementUrl: MO
-              } = OO;
+                store: jU,
+                managementUrl: eU
+              } = UU;
               return {
-                ...fT[DO],
-                url: MO
+                ...Gn[jU],
+                url: eU
               }
             }))
           })]
@@ -1129,782 +1129,782 @@ export const modules = {
       })
     }
 
-    function lT(OO) {
+    function Vn(UU) {
       let {
-        deletion: DO
-      } = OO;
+        deletion: jU
+      } = UU;
       const {
-        t: MO,
-        selectedLanguage: TO
-      } = (0, aO.E)(), SO = OO => null === OO ? "" : (0, aO.g)(TO.code, DO.message, OO, {
+        t: eU,
+        selectedLanguage: nU
+      } = (0, wU.P)(), FU = UU => null === UU ? "" : (0, wU.h)(nU.code, jU.message, UU, {
         dateStyle: "medium"
       });
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [MO(DO.message, {
-          date: SO(DO.erasesAt),
-          until: SO(DO.keptUntil),
-          reviewDate: SO(DO.reviewAt)
-        }), (0, IM.jsx)("div", {
+        children: [eU(jU.message, {
+          date: FU(jU.erasesAt),
+          until: FU(jU.keptUntil),
+          reviewDate: FU(jU.reviewAt)
+        }), (0, pe.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: MO("auth:accountDeletionFooter")
+          children: eU("auth:accountDeletionFooter")
         })]
       })
     }
-    var dT = MO(7243);
+    var yn = eU(7428);
 
-    function qT() {
+    function gn() {
       const {
-        userContext: OO,
-        isUserContextUpdating: DO
-      } = (0, HO.d)(), {
-        t: MO
-      } = (0, aO.E)(), [SO, IO] = (0, TO.useState)(!1), [uO, QO] = (0, TO.useState)(null), [LO, gO] = (0, TO.useState)(null), EO = (0, YT.b)(), PO = DO || SO, xO = SO || DO && (null === LO || void 0 === LO ? void 0 : LO.account) === OO.whamm;
-      return (0, IM.jsxs)("div", {
+        userContext: UU,
+        isUserContextUpdating: jU
+      } = (0, OU.b)(), {
+        t: eU
+      } = (0, wU.P)(), [FU, pU] = (0, nU.useState)(!1), [KU, qU] = (0, nU.useState)(null), [uU, AU] = (0, nU.useState)(null), JU = (0, Yn.d)(), WU = jU || FU, aU = FU || jU && (null === uU || void 0 === uU ? void 0 : uU.account) === UU.whamm;
+      return (0, pe.jsxs)("div", {
         className: "AccountSettingsDeleteAccount",
-        children: [(0, IM.jsxs)(CT.b, {
+        children: [(0, pe.jsxs)(Dn.e, {
           onClick: async function() {
-            if (!SO) {
-              IO(!0);
+            if (!FU) {
+              pU(!0);
               try {
-                const DO = await async function() {
-                  const [DO, TO] = await Promise.all([(0, VM.d)(), rT(OO)]);
-                  if (!EO.current) return RT.d.ok();
-                  const SO = (0, jT.c)(OO.getPlayerName(), !kO.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await RM.NotificationProvider.showPromptPopup({
+                const jU = await async function() {
+                  const [jU, nU] = await Promise.all([(0, xe.c)(), Cn(UU)]);
+                  if (!JU.current) return Xn.e.ok();
+                  const FU = (0, En.d)(UU.getPlayerName(), !TU.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await Ne.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: SO
+                          playerName: FU
                         }
                       },
-                      subtitle: (0, IM.jsx)(NT, {
-                        warnings: hT(OO.hasLogin(), TO),
-                        subscriptions: DO
+                      subtitle: (0, pe.jsx)(hn, {
+                        warnings: Qn(UU.hasLogin(), nU),
+                        subscriptions: jU
                       }),
                       confirmText: "auth:deleteAccount",
                       tone: "destructive",
-                      typedConfirm: TO ? MO("auth:deleteAccountTypedConfirm", {
-                        playerName: SO
+                      typedConfirm: nU ? eU("auth:deleteAccountTypedConfirm", {
+                        playerName: FU
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return RT.d.ok();
-                  const HO = await (0, ID.postJsonWithMetricsCookiesAndJsonResponse)(`${HD.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: zO.e.get("gameState")
+                    }).getResult()) return Xn.e.ok();
+                  const OU = await (0, pj.postJsonWithMetricsCookiesAndJsonResponse)(`${Oj.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: lU.e.get("gameState")
                   }, {
                     retries: 3
-                  }, OO.getMetricsCookies());
-                  if (HO.error) return RT.d.error(HO.error);
+                  }, UU.getMetricsCookies());
+                  if (OU.error) return Xn.e.error(OU.error);
                   const {
-                    deletion: IO
-                  } = HO;
-                  return await RM.NotificationProvider.showAlertPopup({
+                    deletion: pU
+                  } = OU;
+                  return await Ne.NotificationProvider.showAlertPopup({
                     title: "auth:accountDeletionTitle",
-                    subtitle: (0, IM.jsx)(lT, {
-                      deletion: IO
+                    subtitle: (0, pe.jsx)(Vn, {
+                      deletion: pU
                     }),
                     confirmText: "general:ok"
-                  }).getResult(), (0, wO.isDiscordClient)() && (0, iT.u)("User deleted their account"), dT.c.stopRecordingHere("the player deleted their account", {
+                  }).getResult(), (0, tU.isDiscordClient)() && (0, rn.u)("User deleted their account"), yn.b.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), gO({
-                    account: OO.whamm
-                  }), (0, eT.h)(OO.whamm, {
+                  }), AU({
+                    account: UU.whamm
+                  }), (0, Bn.f)(UU.whamm, {
                     keepStoredGuest: !0
-                  }), RT.d.ok()
-                }(), TO = DO.isError() ? DO.asError().message : null;
-                QO(TO)
-              } catch (DO) {
-                console.error("Failed to delete account:", DO), QO(MO("auth:genericDeleteAccountError"))
+                  }), Xn.e.ok()
+                }(), nU = jU.isError() ? jU.asError().message : null;
+                qU(nU)
+              } catch (jU) {
+                console.error("Failed to delete account:", jU), qU(eU("auth:genericDeleteAccountError"))
               }
-              IO(!1)
+              pU(!1)
             }
           },
           className: "AccountSettingsDeleteAccountLink",
-          disabled: PO,
-          children: [MO("auth:deleteAccount"), xO ? (0, IM.jsx)("span", {
+          disabled: WU,
+          children: [eU("auth:deleteAccount"), aU ? (0, pe.jsx)("span", {
             className: "DeletingAccountLoader",
-            children: (0, IM.jsx)(DM.c, {})
-          }) : (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(je.e, {})
+          }) : (0, pe.jsx)(Ue.c, {
             name: "arrow-up-right-from-square"
           })]
-        }), uO && (0, IM.jsx)("div", {
+        }), KU && (0, pe.jsx)("div", {
           className: "DeleteAccountError",
-          children: uO
+          children: KU
         })]
       })
     }
 
-    function hT(OO, DO) {
-      const MO = OO ? ["auth:deleteAccountPromptWarning"] : [DO ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"];
-      return (0, wO.isDiscordClient)() ? [...MO, "auth:discordActivityKickWarning"] : MO
+    function Qn(UU, jU) {
+      const eU = UU ? ["auth:deleteAccountPromptWarning"] : [jU ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"];
+      return (0, tU.isDiscordClient)() ? [...eU, "auth:discordActivityKickWarning"] : eU
     }
-    async function rT(OO) {
+    async function Cn(UU) {
       try {
         const {
-          accountCreatedAt: DO
-        } = await (0, yT.k)(pM.d.getPlayerProfile(OO, {
-          lowerCaseName: OO.getPlayerName().toLowerCase()
+          accountCreatedAt: jU
+        } = await (0, Zn.j)(fe.e.getPlayerProfile(UU, {
+          lowerCaseName: UU.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== DO && Date.now() - DO >= 7 * wM.l
-      } catch (DO) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", DO), !0
+        return null !== jU && Date.now() - jU >= 7 * te.i
+      } catch (jU) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", jU), !0
       }
     }
-    var cT = MO(5316),
-      JT = MO(6593),
-      BT = MO(6585);
+    var mn = eU(5487),
+      kn = eU(6768),
+      sn = eU(6765);
 
-    function mT() {
+    function bn() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        data: DO,
-        failed: MO
-      } = (0, tM.f)(cT.d, !0), TO = null === DO ? null : (0, cT.f)(DO);
-      return (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)(), {
+        data: jU,
+        failed: eU
+      } = (0, se.j)(mn.c, !0), nU = null === jU ? null : (0, mn.d)(jU);
+      return (0, pe.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: OO("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === TO && !MO && (0, IM.jsx)(DM.c, {}), null === TO && MO && (0, IM.jsxs)("div", {
+          children: UU("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === nU && !eU && (0, pe.jsx)(je.e, {}), null === nU && eU && (0, pe.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [OO("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, IM.jsx)(nD.f, {
+          children: [UU("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, pe.jsx)(dj.f, {
             className: "SmallTextLight",
             onClick: () => {
-              cT.d.refresh()
+              mn.c.refresh()
             },
-            children: OO("general:tryAgain")
+            children: UU("general:tryAgain")
           })]
-        }), 0 === (null === TO || void 0 === TO ? void 0 : TO.length) && (0, IM.jsx)("div", {
+        }), 0 === (null === nU || void 0 === nU ? void 0 : nU.length) && (0, pe.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: OO("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== TO && TO.length > 0 && (0, IM.jsx)("ul", {
+          children: UU("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== nU && nU.length > 0 && (0, pe.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: TO.map((DO => {
+          children: nU.map((jU => {
             let {
-              name: MO,
-              exclusion: TO
-            } = DO;
-            const SO = BT.e[TO];
-            return (0, IM.jsxs)("li", {
+              name: eU,
+              exclusion: nU
+            } = jU;
+            const FU = sn.i[nU];
+            return (0, pe.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: MO
-              }), (0, IM.jsx)(nD.i, {
+                children: eU
+              }), (0, pe.jsx)(dj.i, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, JT.h)(SO, MO, {
+                  (0, kn.e)(FU, eU, {
                     chatMessage: null
                   })
                 },
-                children: OO(BT.g[SO].text)
+                children: UU(sn.k[FU].text)
               })]
-            }, MO)
+            }, eU)
           }))
         })]
       })
     }
-    const FT = (0, TO.memo)((function(OO) {
-      var DO;
+    const Mn = (0, nU.memo)((function(UU) {
+      var jU;
       let {
-        inGame: MO
-      } = OO;
+        inGame: eU
+      } = UU;
       const {
-        t: SO,
-        selectedLanguage: IO
-      } = (0, aO.E)(), {
-        hideSocialLocationFrom: uO
-      } = (0, zO.n)(["hideSocialLocationFrom"]), QO = (0, mM.usePurchasesAllowed)(), LO = (0, AT.i)();
-      (0, qM.d)();
-      const gO = (0, kM.e)(),
+        t: FU,
+        selectedLanguage: pU
+      } = (0, wU.P)(), {
+        hideSocialLocationFrom: KU
+      } = (0, lU.p)(["hideSocialLocationFrom"]), qU = (0, me.usePurchasesAllowed)(), uU = (0, Nn.j)();
+      (0, Ve.k)();
+      const AU = (0, Te.c)(),
         {
-          userContext: PO,
-          isUserContextUpdating: xO
-        } = (0, HO.d)(),
-        XO = (0, wM.rc)((0, aO.q)(IO.code, "general:timeLeft"), PO.superRankInfo),
-        pO = null === (DO = GM(!0)) || void 0 === DO ? void 0 : DO.text,
-        wO = Date.now(),
-        CO = (0, KM.i)(wO),
-        ZO = (0, ZM.v)(wO),
-        KO = (0, KM.g)(wO),
-        UO = (0, ZM.m)(CO.id),
+          userContext: WU,
+          isUserContextUpdating: aU
+        } = (0, OU.b)(),
+        zU = (0, te.fc)((0, wU.t)(pU.code, "general:timeLeft"), WU.superRankInfo),
+        fU = null === (jU = Pe(!0)) || void 0 === jU ? void 0 : jU.text,
+        tU = Date.now(),
+        HU = (0, Re.g)(tU),
+        DU = (0, De.q)(tU),
+        RU = (0, Re.c)(tU),
+        LU = (0, De.j)(HU.id),
         {
-          purchasing: sO,
-          error: AO,
-          purchase: RO
-        } = (0, LM.c)(gM.c),
-        jO = KO && (0, IM.jsxs)(nD.m, {
+          purchasing: SU,
+          error: cU,
+          purchase: NU
+        } = (0, ue.c)(Ae.c),
+        XU = RU && (0, pe.jsxs)(dj.o, {
           className: "AccountSettingsHyperRankProlong",
           onClick: () => {
-            (0, BM.d)({
-              productId: ZO.id,
+            (0, Ce.e)({
+              productId: DU.id,
               start: "ask",
               source: "accountSettings"
             })
           },
-          children: [(0, IM.jsx)(ZM.j, {}), SO(UO.giftKey)]
+          children: [(0, pe.jsx)(De.f, {}), FU(LU.giftKey)]
         }),
-        eO = (0, ZM.k)(PO.getPlayerRanks(), wO),
-        yO = (0, ZM.p)(PO.superRankInfo, wO),
-        iO = function() {
-          var OO;
-          return (0, fM.e)(YD.bb, (null !== (OO = (0, lM.c)()) && void 0 !== OO ? OO : NM.k).settingsLine)
+        oU = (0, De.h)(WU.getPlayerRanks(), tU),
+        EU = (0, De.l)(WU.superRankInfo, tU),
+        BU = function() {
+          var UU;
+          return (0, Ye.c)(Zj._, (null !== (UU = (0, Ge.f)()) && void 0 !== UU ? UU : Ie.j).settingsLine)
         }(),
-        YO = (0, dM.c)(null !== yO && void 0 !== yO ? yO : wO, "superRankEnds:settingsLine"),
-        WO = CO.id !== CM.o.id || (0, wM.Mc)(PO.superRankInfo),
-        fO = WO && !eO && (0, wM.Mc)(PO.superRankInfo) ? PO.superRankInfo : null,
-        lO = XO ? SO("general:timeLeft", {
-          time: XO
-        }) : !(WO && QO) && pO,
-        [dO, qO] = (0, TO.useState)(!1),
-        hO = (0, TO.useRef)(null);
-      (0, aM.d)(hO, MO);
-      const rO = (0, PM.f)({
+        ZU = (0, he.b)(null !== EU && void 0 !== EU ? EU : tU, "superRankEnds:settingsLine"),
+        rU = HU.id !== He.w.id || (0, te.Bc)(WU.superRankInfo),
+        YU = rU && !oU && (0, te.Bc)(WU.superRankInfo) ? WU.superRankInfo : null,
+        GU = zU ? FU("general:timeLeft", {
+          time: zU
+        }) : !(rU && qU) && fU,
+        [hU, VU] = (0, nU.useState)(!1),
+        yU = (0, nU.useRef)(null);
+      (0, we.e)(yU, eU);
+      const iU = (0, We.d)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        cO = PO !== ID.NULL_USER_CONTEXT && !PO.isLoggedIn() && 0 !== (null === rO || void 0 === rO ? void 0 : rO.length),
-        [JO, BO] = (0, TO.useState)([]),
-        [mO, FO] = (0, TO.useState)(!1),
-        tO = PO.playerHasRank("youtuber"),
-        oO = (0, TO.useCallback)((() => pM.d.getPlayerProfile(PO, {
-          lowerCaseName: PO.getPlayerName().toLowerCase()
-        }).then((OO => {
-          BO(OO.socialLinks)
-        })).catch((OO => {
-          console.error("Failed to refresh social links", OO)
-        }))), [PO]);
-      (0, TO.useEffect)((() => {
-        const OO = setInterval(gO, 1e3);
+        gU = WU !== pj.NULL_USER_CONTEXT && !WU.isLoggedIn() && 0 !== (null === iU || void 0 === iU ? void 0 : iU.length),
+        [QU, CU] = (0, nU.useState)([]),
+        [mU, kU] = (0, nU.useState)(!1),
+        sU = WU.playerHasRank("youtuber"),
+        bU = (0, nU.useCallback)((() => fe.e.getPlayerProfile(WU, {
+          lowerCaseName: WU.getPlayerName().toLowerCase()
+        }).then((UU => {
+          CU(UU.socialLinks)
+        })).catch((UU => {
+          console.error("Failed to refresh social links", UU)
+        }))), [WU]);
+      (0, nU.useEffect)((() => {
+        const UU = setInterval(AU, 1e3);
         return () => {
-          clearInterval(OO)
+          clearInterval(UU)
         }
-      }), [gO]), (0, TO.useEffect)((() => {
-        if (!tO || xO) return;
-        let OO = !1;
-        return FO(!0), BO([]), pM.d.getPlayerProfile(PO, {
-          lowerCaseName: PO.getPlayerName().toLowerCase()
-        }).then((DO => {
-          OO || BO(DO.socialLinks)
-        })).catch((OO => {
-          console.error("Failed to load social links", OO)
+      }), [AU]), (0, nU.useEffect)((() => {
+        if (!sU || aU) return;
+        let UU = !1;
+        return kU(!0), CU([]), fe.e.getPlayerProfile(WU, {
+          lowerCaseName: WU.getPlayerName().toLowerCase()
+        }).then((jU => {
+          UU || CU(jU.socialLinks)
+        })).catch((UU => {
+          console.error("Failed to load social links", UU)
         })).finally((() => {
-          OO || FO(!1)
+          UU || kU(!1)
         })), () => {
-          OO = !0
+          UU = !0
         }
-      }), [tO, xO, PO]);
-      const vO = (0, IM.jsxs)("div", {
+      }), [sU, aU, WU]);
+      const MU = (0, pe.jsxs)("div", {
         className: "AccountSettingsLabel AccountSettingsNameLabel",
-        children: [SO("homePage:discordNamePopupTitle"), (0, IM.jsxs)(zM.LinkPreserveSearch, {
+        children: [FU("homePage:discordNamePopupTitle"), (0, pe.jsxs)(le.LinkPreserveSearch, {
           className: "AccountSettingsViewProfile",
-          to: (0, EM.l)({
-            name: PO.getPlayerName()
+          to: (0, Je.d)({
+            name: WU.getPlayerName()
           }),
-          onClick: MO ? void 0 : () => {
-            EO.i.close()
+          onClick: eU ? void 0 : () => {
+            JU.d.close()
           },
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "arrow-up-right-from-square"
-          }), " ", SO(MO ? "profileCard:viewProfileLeavesGame" : "profileCard:viewProfile")]
+          }), " ", FU(eU ? "profileCard:viewProfileLeavesGame" : "profileCard:viewProfile")]
         })]
       });
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner AccountSettings",
-        children: [MO && (0, IM.jsx)(ST.b, {
+        children: [eU && (0, pe.jsx)(Fn.c, {
           level: 3,
           className: "AccountSettingsInGameWarning",
-          children: SO("settingsMenu:accountSettingsInGameWarning")
-        }), MO && (0, IM.jsx)("div", {
+          children: FU("settingsMenu:accountSettingsInGameWarning")
+        }), eU && (0, pe.jsx)("div", {
           className: "SettingBox AccountSettingsInGameProfile SmallTextLight",
-          children: vO
-        }), (0, IM.jsxs)("div", {
-          ref: hO,
-          className: MT()("AccountSettingsLockable", {
-            AccountSettingsLocked: MO
+          children: MU
+        }), (0, pe.jsxs)("div", {
+          ref: yU,
+          className: en()("AccountSettingsLockable", {
+            AccountSettingsLocked: eU
           }),
-          "data-pad-ignore": MO || void 0,
-          children: [(0, IM.jsxs)("div", {
+          "data-pad-ignore": eU || void 0,
+          children: [(0, pe.jsxs)("div", {
             className: "SettingBox SetAccountNameDiv SmallTextLight",
-            children: [!MO && vO, (0, IM.jsx)(XM.b, {})]
-          }), (0, IM.jsx)(TM.b, {
+            children: [!eU && MU, (0, pe.jsx)(ze.d, {})]
+          }), (0, pe.jsx)(ne.e, {
             label: (() => {
-              if ((0, sM.j)(uO)) {
-                const OO = (0, aO.q)(IO.code, "general:timeLeft"),
-                  DO = (0, wM.ib)(OO, Date.now(), uO + sM.i);
-                return `${SO("settingsMenu:hideSocialLocation")} (${SO("general:timeLeft",{time:DO})})`
+              if ((0, Se.k)(KU)) {
+                const UU = (0, wU.t)(pU.code, "general:timeLeft"),
+                  jU = (0, te.$)(UU, Date.now(), KU + Se.i);
+                return `${FU("settingsMenu:hideSocialLocation")} (${FU("general:timeLeft",{time:jU})})`
               }
-              return SO("settingsMenu:hideSocialLocation")
+              return FU("settingsMenu:hideSocialLocation")
             })(),
             onClick: () => {
-              const OO = !(0, sM.j)(uO);
-              (0, NO.reportAnalyticsClick)({
+              const UU = !(0, Se.k)(KU);
+              (0, IU.reportAnalyticsClick)({
                 id: "social.hide_location",
-                value: OO ? "on" : "off"
-              }), qO(!0), pM.d.setHideSocialLocation(PO, OO).then((() => {
-                zO.e.set({
-                  hideSocialLocationFrom: OO ? Date.now() : null
+                value: UU ? "on" : "off"
+              }), VU(!0), fe.e.setHideSocialLocation(WU, UU).then((() => {
+                lU.e.set({
+                  hideSocialLocationFrom: UU ? Date.now() : null
                 })
               })).finally((() => {
-                qO(!1)
+                VU(!1)
               }))
             },
-            checked: (0, sM.j)(uO),
-            disabled: dO
-          }), tO && (0, IM.jsxs)("div", {
+            checked: (0, Se.k)(KU),
+            disabled: hU
+          }), sU && (0, pe.jsxs)("div", {
             className: "SettingBox AccountSettingsSocialLinks",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: SO("settingsMenu:socialLinks")
-            }), mO && (0, IM.jsx)(DM.c, {}), !mO && (0, IM.jsx)(HT.d, {
-              socialLinks: JO,
+              children: FU("settingsMenu:socialLinks")
+            }), mU && (0, pe.jsx)(je.e, {}), !mU && (0, pe.jsx)(On.b, {
+              socialLinks: QU,
               editable: !0,
-              userContext: PO,
-              onLinksUpdated: oO
+              userContext: WU,
+              onLinksUpdated: bU
             })]
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: SO(cO ? "auth:loginOrSwitchAccount" : "auth:login")
-            }), (0, IM.jsx)(xM.d, {
+              children: FU(gU ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, pe.jsx)(ae.d, {
               showProgressUpdateMessage: !0,
               screenLocksInGame: !0,
               withLostAccountLink: !0
-            }), (0, QM.d)(PO) && (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)("div", {
+            }), (0, qe.d)(WU) && (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)("div", {
                 className: "AccountSettingsLoginDivider"
-              }), (0, IM.jsx)(QM.b, {
+              }), (0, pe.jsx)(qe.b, {
                 className: "AccountSettingsSignedInButton"
               })]
-            }), (0, IM.jsx)(qT, {})]
-          }), null !== fO && (0, IM.jsxs)("div", {
+            }), (0, pe.jsx)(gn, {})]
+          }), null !== YU && (0, pe.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, IM.jsx)(ZM.g, {
-                tierId: fO.tier
+              children: (0, pe.jsx)(De.c, {
+                tierId: YU.tier
               })
-            }), (0, IM.jsx)(cM, {})]
-          }), !eO && QO && (0, IM.jsxs)("div", {
+            }), (0, pe.jsx)(ge, {})]
+          }), !oU && qU && (0, pe.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, IM.jsx)(ZM.g, {
-                tierId: CO.id
+              children: (0, pe.jsx)(De.c, {
+                tierId: HU.id
               })
-            }), null !== yO && (0, IM.jsx)(UM.d, {
+            }), null !== EU && (0, pe.jsx)(Le.c, {
               className: "AccountSettingsHyperRankRetired SmallTextBold",
-              until: yO,
-              timeLeft: iO ? YO : void 0
-            }), (0, IM.jsxs)("div", {
+              until: EU,
+              timeLeft: BU ? ZU : void 0
+            }), (0, pe.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [(0, IM.jsxs)(nD.m, {
+              children: [(0, pe.jsxs)(dj.o, {
                 className: "AccountSettingsHyperRankProlong",
                 onClick: () => {
-                  (0, JM.s)({
+                  (0, Qe.s)({
                     mode: "self",
                     source: "accountSettings",
                     openItem: "superRank"
                   })
                 },
-                children: [(0, IM.jsx)(ZM.j, {}), SO(null !== yO ? "store:upgradeToHyperRank" : UO.getKey)]
-              }), null !== yO && (0, IM.jsx)(WM, {
+                children: [(0, pe.jsx)(De.f, {}), FU(null !== EU ? "store:upgradeToHyperRank" : LU.getKey)]
+              }), null !== EU && (0, pe.jsx)(re, {
                 className: "AccountSettingsHyperRankProlong"
-              }), jO]
-            }), (0, IM.jsx)(AT.d, {
-              ...LO
+              }), XU]
+            }), (0, pe.jsx)(Nn.b, {
+              ...uU
             })]
-          }), eO && (0, IM.jsxs)("div", {
+          }), oU && (0, pe.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, IM.jsxs)("div", {
+            children: [(0, pe.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: [(0, IM.jsx)(ZM.g, {
-                tierId: CO.id
-              }), lO && (0, IM.jsxs)("div", {
+              children: [(0, pe.jsx)(De.c, {
+                tierId: HU.id
+              }), GU && (0, pe.jsxs)("div", {
                 className: "AccountSettingsHyperRankTimeLeft",
-                children: ["(", lO, ")"]
+                children: ["(", GU, ")"]
               })]
-            }), WO && (0, IM.jsx)(cM, {}), QO && KO && (0, IM.jsxs)("div", {
+            }), rU && (0, pe.jsx)(ge, {}), qU && RU && (0, pe.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [!(0, wM.Mc)(PO.superRankInfo) && (0, IM.jsx)(TT, {
-                subscribable: CO.id === CM.d.id,
-                days: ZO.product.days,
-                price: ZO.price,
-                buying: sO,
+              children: [!(0, te.Bc)(WU.superRankInfo) && (0, pe.jsx)(nn, {
+                subscribable: HU.id === He.h.id,
+                days: DU.product.days,
+                price: DU.price,
+                buying: SU,
                 onBuyDays: () => {
-                  RO(ZO.id, "accountSettings")
+                  NU(DU.id, "accountSettings")
                 }
-              }), jO]
-            }), AO && (0, IM.jsx)("div", {
+              }), XU]
+            }), cU && (0, pe.jsx)("div", {
               className: "AccountSettingsHyperRankProlongError SmallTextBold",
-              children: SO(AO)
-            }), (0, IM.jsx)(AT.d, {
-              ...LO
+              children: FU(cU)
+            }), (0, pe.jsx)(Nn.b, {
+              ...uU
             })]
-          }), (0, IM.jsx)(pT, {}), (0, IM.jsx)(sT, {}), (0, IM.jsx)(kT, {}), kO.featureFlags.useSocialFeatures && (0, IM.jsx)(mT, {})]
+          }), (0, pe.jsx)(tn, {}), (0, pe.jsx)(cn, {}), (0, pe.jsx)(Tn, {}), TU.featureFlags.useSocialFeatures && (0, pe.jsx)(bn, {})]
         })]
       })
     }));
-    var tT = MO(38822),
-      oT = MO(5173),
-      vT = MO(38834),
-      VT = MO(2654),
-      bT = MO(12780),
-      GT = MO(38842);
+    var xn = eU(39255),
+      vn = eU(5339),
+      Pn = eU(39262),
+      dn = eU(2742),
+      UF = eU(13101),
+      jF = eU(39270);
 
-    function nT() {
+    function eF() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, VT.i)("localPlayerAlive") ? (0, IM.jsx)(bT.c, {
+        t: UU
+      } = (0, wU.P)();
+      return (0, dn.j)("localPlayerAlive") ? (0, pe.jsx)(UF.e, {
         icon: "camera-alt",
-        title: OO("screenshotMode:title"),
-        sub: OO("screenshotMode:entrySub"),
-        onClick: GT.e
+        title: UU("screenshotMode:title"),
+        sub: UU("screenshotMode:entrySub"),
+        onClick: jF.e
       }) : null
     }
-    var OS = MO(38853),
-      DS = MO(6714),
-      MS = MO(4464);
+    var nF = eU(39276),
+      FF = eU(6887),
+      OF = eU(4599);
 
-    function TS() {
+    function pF() {
       const {
-        state: OO
-      } = (0, DS.z)();
-      return (0, MS.j)() && (0, DS.i)(OO) ? (0, IM.jsxs)("div", {
+        state: UU
+      } = (0, FF.t)();
+      return (0, OF.h)() && (0, FF.h)(UU) ? (0, pe.jsxs)("div", {
         className: "SettingBox SettingsGamePicks",
-        children: [(0, IM.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "SliderText",
           children: "Your game picks"
-        }), (0, IM.jsx)(nD.f, {
+        }), (0, pe.jsx)(dj.f, {
           onClick: () => {
-            var OO, DO;
-            EO.i.close();
-            (null !== (OO = null === (DO = (0, MS.n)()) || void 0 === DO ? void 0 : DO.changePicks) && void 0 !== OO ? OO : DS.j)()
+            var UU, jU;
+            JU.d.close();
+            (null !== (UU = null === (jU = (0, OF.n)()) || void 0 === jU ? void 0 : jU.changePicks) && void 0 !== UU ? UU : FF.i)()
           },
           children: "Change"
         })]
       }) : null
     }
-    const SS = [.8, .9, 1, 1.1, 1.25];
+    const KF = [.8, .9, 1, 1.1, 1.25];
 
-    function HS(OO, DO) {
-      if (null !== OO && "site" !== OO) return DO("disableChat" === OO ? "settingsMenu:chatOffOnCrazyGames" : "settingsMenu:chatUnavailable")
+    function TF(UU, jU) {
+      if (null !== UU && "site" !== UU) return jU("disableChat" === UU ? "settingsMenu:chatOffOnCrazyGames" : "settingsMenu:chatUnavailable")
     }
-    const IS = (0, TO.memo)((function(OO) {
+    const wF = (0, nU.memo)((function(UU) {
       let {
-        inGame: DO
-      } = OO;
+        inGame: jU
+      } = UU;
       const {
-        t: MO,
-        selectedLanguage: TO
-      } = (0, aO.E)(), {
-        clientEscMenuOptions: SO,
-        showDebugOverlay: HO,
-        isTouchScreen: IO
-      } = (0, zO.n)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), QO = (0, uO.i)("hideCoordinates"), LO = (0, vT.e)();
-      let gO = "settingsMenu:showCoordinates",
-        EO = "settingsMenu:showChunkCoordinates";
+        t: eU,
+        selectedLanguage: nU
+      } = (0, wU.P)(), {
+        clientEscMenuOptions: FU,
+        showDebugOverlay: OU,
+        isTouchScreen: pU
+      } = (0, lU.p)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), qU = (0, KU.h)("hideCoordinates"), uU = (0, Pn.f)();
+      let AU = "settingsMenu:showCoordinates",
+        JU = "settingsMenu:showChunkCoordinates";
 
-      function PO(OO) {
-        const DO = new Intl.DisplayNames([OO], {
+      function WU(UU) {
+        const jU = new Intl.DisplayNames([UU], {
           type: "language"
-        }).of(OO);
-        return DO.charAt(0).toUpperCase() + DO.slice(1)
+        }).of(UU);
+        return jU.charAt(0).toUpperCase() + jU.slice(1)
       }
-      return QO && (gO = "settingsMenu:showCoordinatesHidden", EO = "settingsMenu:showChunkCoordinatesHidden"), (0, IM.jsxs)("div", {
+      return qU && (AU = "settingsMenu:showCoordinatesHidden", JU = "settingsMenu:showChunkCoordinatesHidden"), (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, IM.jsx)(TS, {}), DO && kO.featureFlags.canUseInviteLinks && (0, IM.jsxs)("div", {
+        children: [(0, pe.jsx)(pF, {}), jU && TU.featureFlags.canUseInviteLinks && (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "SettingsMenuInviteHeader",
-            children: MO("settingsMenu:inviteLink")
-          }), (0, IM.jsx)(tT.f, {})]
-        }), (0, IM.jsxs)("div", {
+            children: eU("settingsMenu:inviteLink")
+          }), (0, pe.jsx)(xn.d, {})]
+        }), (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "SliderText SettingsMenuLanguageLabel",
-            children: MO("settingsMenu:language")
-          }), (0, IM.jsx)(oT.d, {
-            options: Object.entries(aO.j).map((OO => {
-              let [DO, MO] = OO;
+            children: eU("settingsMenu:language")
+          }), (0, pe.jsx)(vn.e, {
+            options: Object.entries(wU.p).map((UU => {
+              let [jU, eU] = UU;
               return {
-                label: (0, IM.jsxs)("div", {
+                label: (0, pe.jsxs)("div", {
                   className: "SettingsMenuLanguageOption",
-                  children: [(0, IM.jsx)("img", {
-                    src: MO.flagImg,
+                  children: [(0, pe.jsx)("img", {
+                    src: eU.flagImg,
                     alt: "flag"
-                  }), (0, IM.jsxs)("span", {
-                    children: [PO(DO), " ", (0, IM.jsxs)("span", {
+                  }), (0, pe.jsxs)("span", {
+                    children: [WU(jU), " ", (0, pe.jsxs)("span", {
                       className: "SettingsMenuLanguageOptionCode",
-                      children: ["(", DO, ")"]
+                      children: ["(", jU, ")"]
                     })]
                   })]
                 }),
-                value: DO
+                value: jU
               }
             })),
-            value: TO.code,
-            onChange: OO => {
-              wD.d.get().setCurrentLanguage(OO.value)
+            value: nU.code,
+            onChange: UU => {
+              tj.h.get().setCurrentLanguage(UU.value)
             }
           })]
-        }), (0, IM.jsx)(TM.e, {
-          label: MO("settingsMenu:uiSize"),
-          options: SS.map((OO => ({
-            value: String(OO),
-            label: `${Math.round(100*OO)}%`
+        }), (0, pe.jsx)(ne.g, {
+          label: eU("settingsMenu:uiSize"),
+          options: KF.map((UU => ({
+            value: String(UU),
+            label: `${Math.round(100*UU)}%`
           }))),
-          value: String(SO.uiSize),
-          onChange: OO => {
-            zO.e.setClientEscMenuOptions({
-              uiSize: Number(OO)
+          value: String(FU.uiSize),
+          onChange: UU => {
+            lU.e.setClientEscMenuOptions({
+              uiSize: Number(UU)
             })
           },
-          circleInfoText: MO("settingsMenu:uiSizeInfo")
-        }), DO && IO && (0, OS.c)() && (0, IM.jsx)(nT, {}), !(0, kO.isMobileApp)() && (0, UD.m)() && kO.featureFlags.useForceRotateForceFullscreenOverlay && (0, IM.jsx)(TM.b, {
-          label: MO("settingsMenu:disableFullscreenMode"),
-          checked: SO.disableFullscreen,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              disableFullscreen: OO
+          circleInfoText: eU("settingsMenu:uiSizeInfo")
+        }), jU && pU && (0, nF.e)() && (0, pe.jsx)(eF, {}), !(0, TU.isMobileApp)() && (0, Lj.k)() && TU.featureFlags.useForceRotateForceFullscreenOverlay && (0, pe.jsx)(ne.e, {
+          label: eU("settingsMenu:disableFullscreenMode"),
+          checked: FU.disableFullscreen,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              disableFullscreen: UU
             })
           }
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.b, {
-            label: MO(gO),
-            checked: SO.showCoordinates,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showCoordinates: OO
+          children: [(0, pe.jsx)(ne.e, {
+            label: eU(AU),
+            checked: FU.showCoordinates,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showCoordinates: UU
               })
             },
-            disabled: QO
-          }), (0, IM.jsx)(TM.b, {
-            label: MO(EO),
-            checked: SO.showChunkCoordinates,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showChunkCoordinates: OO
+            disabled: qU
+          }), (0, pe.jsx)(ne.e, {
+            label: eU(JU),
+            checked: FU.showChunkCoordinates,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showChunkCoordinates: UU
               })
             },
-            disabled: QO
-          }), (0, IM.jsx)(TM.b, {
-            label: MO("settingsMenu:showFps"),
-            checked: SO.showFPS,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showFPS: OO
+            disabled: qU
+          }), (0, pe.jsx)(ne.e, {
+            label: eU("settingsMenu:showFps"),
+            checked: FU.showFPS,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showFPS: UU
               })
             }
-          }), "site" !== LO && (0, IM.jsx)(TM.b, {
-            label: MO("settingsMenu:showChat"),
-            checked: null === LO && SO.showChat,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showChat: OO
+          }), "site" !== uU && (0, pe.jsx)(ne.e, {
+            label: eU("settingsMenu:showChat"),
+            checked: null === uU && FU.showChat,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showChat: UU
               })
             },
-            disabled: null !== LO,
-            note: HS(LO, MO)
-          }), (0, IM.jsx)(TM.b, {
-            label: MO("settingsMenu:showDebugOverlay"),
-            checked: HO,
-            onClick: OO => {
-              zO.e.set({
-                showDebugOverlay: OO
+            disabled: null !== uU,
+            note: TF(uU, eU)
+          }), (0, pe.jsx)(ne.e, {
+            label: eU("settingsMenu:showDebugOverlay"),
+            checked: OU,
+            onClick: UU => {
+              lU.e.set({
+                showDebugOverlay: UU
               })
             }
-          }), (0, IM.jsx)(TM.b, {
-            label: MO("settingsMenu:showNewItemIndicator"),
-            checked: SO.showNewItemIndicator,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showNewItemIndicator: OO
+          }), (0, pe.jsx)(ne.e, {
+            label: eU("settingsMenu:showNewItemIndicator"),
+            checked: FU.showNewItemIndicator,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showNewItemIndicator: UU
               })
             }
-          }), (0, IM.jsx)(TM.b, {
-            label: MO("settingsMenu:showTeamSymbols"),
-            checked: SO.showTeamSymbols,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showTeamSymbols: OO
+          }), (0, pe.jsx)(ne.e, {
+            label: eU("settingsMenu:showTeamSymbols"),
+            checked: FU.showTeamSymbols,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showTeamSymbols: UU
               })
             },
-            circleInfoText: MO("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: eU("settingsMenu:showTeamSymbolsInfo")
           })]
-        }), (0, IM.jsx)(TM.b, {
-          label: MO("settingsMenu:legacyNavigationBar"),
-          checked: SO.legacyNavigationBar,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              legacyNavigationBar: OO
+        }), (0, pe.jsx)(ne.e, {
+          label: eU("settingsMenu:legacyNavigationBar"),
+          checked: FU.legacyNavigationBar,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              legacyNavigationBar: UU
             })
           },
-          circleInfoText: MO("settingsMenu:legacyNavigationBarInfo")
+          circleInfoText: eU("settingsMenu:legacyNavigationBarInfo")
         })]
       })
     }));
 
-    function uS(OO) {
-      return `${Math.round(100*OO)}%`
+    function qF(UU) {
+      return `${Math.round(100*UU)}%`
     }
-    const kS = (0, TO.memo)((function() {
+    const uF = (0, nU.memo)((function() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        soundVolume: DO,
-        musicVolume: MO,
-        clientEscMenuOptions: TO
-      } = (0, zO.n)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-      return (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)(), {
+        soundVolume: jU,
+        musicVolume: eU,
+        clientEscMenuOptions: nU
+      } = (0, lU.p)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.g, {
-            name: OO("settingsMenu:musicVolume"),
+          children: [(0, pe.jsx)(ne.i, {
+            name: UU("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: MO,
-            onChange: OO => {
-              zO.e.set({
-                musicVolume: Math.round(100 * OO) / 100
+            initValue: eU,
+            onChange: UU => {
+              lU.e.set({
+                musicVolume: Math.round(100 * UU) / 100
               })
             },
-            format: uS
-          }), (0, IM.jsx)(TM.g, {
-            name: OO("settingsMenu:soundEffectsVolume"),
+            format: qF
+          }), (0, pe.jsx)(ne.i, {
+            name: UU("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: DO,
-            onChange: OO => {
-              zO.e.set({
-                soundVolume: Math.round(100 * OO) / 100
+            initValue: jU,
+            onChange: UU => {
+              lU.e.set({
+                soundVolume: Math.round(100 * UU) / 100
               })
             },
-            format: uS
+            format: qF
           })]
-        }), (0, IM.jsx)(TM.b, {
-          label: OO("settingsMenu:showSoundDirections"),
-          checked: TO.showSoundDirections,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              showSoundDirections: OO
+        }), (0, pe.jsx)(ne.e, {
+          label: UU("settingsMenu:showSoundDirections"),
+          checked: nU.showSoundDirections,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              showSoundDirections: UU
             })
           },
-          circleInfoText: OO("settingsMenu:showSoundDirectionsInfo")
+          circleInfoText: UU("settingsMenu:showSoundDirectionsInfo")
         })]
       })
     }));
-    var aS = MO(1061),
-      QS = MO(3160),
-      LS = MO(3153);
-    const gS = {
+    var AF = eU(1140),
+      lF = eU(3286),
+      JF = eU(3278);
+    const WF = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function zS() {
+    function aF() {
       const {
-        t: OO
-      } = (0, aO.E)(), DO = (0, YT.b)(), {
-        mobilePushNotificationsCanAsk: MO
-      } = (0, zO.n)(["mobilePushNotificationsCanAsk"]), [SO, HO] = (0, TO.useState)(null), [IO, uO] = (0, TO.useState)(!1), [kO, QO] = (0, TO.useState)(null), [LO, gO] = (0, TO.useState)(!1), EO = (0, TO.useCallback)((() => {
-        (0, QS.e)().then((OO => {
-          DO.current && (HO(OO), uO(!1))
-        })).catch((OO => {
-          console.error("Failed to load push notification targets:", OO), DO.current && uO(!0)
+        t: UU
+      } = (0, wU.P)(), jU = (0, Yn.d)(), {
+        mobilePushNotificationsCanAsk: eU
+      } = (0, lU.p)(["mobilePushNotificationsCanAsk"]), [FU, OU] = (0, nU.useState)(null), [pU, KU] = (0, nU.useState)(!1), [TU, qU] = (0, nU.useState)(null), [uU, AU] = (0, nU.useState)(!1), JU = (0, nU.useCallback)((() => {
+        (0, lF.e)().then((UU => {
+          jU.current && (OU(UU), KU(!1))
+        })).catch((UU => {
+          console.error("Failed to load push notification targets:", UU), jU.current && KU(!0)
         }))
-      }), [DO]), PO = (0, TO.useCallback)((() => {
-        (0, LS.e)().then((OO => {
-          DO.current && QO((() => OO))
+      }), [jU]), WU = (0, nU.useCallback)((() => {
+        (0, JF.f)().then((UU => {
+          jU.current && qU((() => UU))
         }))
-      }), [DO]);
-      (0, TO.useEffect)((() => {
-        EO()
-      }), [EO]), (0, TO.useEffect)((() => {
-        PO()
-      }), [PO, MO]), (0, xO.f)(QS.l, EO);
-      const XO = null === SO ? [] : Object.keys(gS).filter((OO => SO[OO] > 0));
-      return (0, IM.jsxs)("div", {
+      }), [jU]);
+      (0, nU.useEffect)((() => {
+        JU()
+      }), [JU]), (0, nU.useEffect)((() => {
+        WU()
+      }), [WU, eU]), (0, aU.f)(lF.k, JU);
+      const zU = null === FU ? [] : Object.keys(WF).filter((UU => FU[UU] > 0));
+      return (0, pe.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "SliderText",
-          children: OO("notificationSettings:pushNotifications")
-        }), null === SO && IO && (0, IM.jsx)("div", {
+          children: UU("notificationSettings:pushNotifications")
+        }), null === FU && pU && (0, pe.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: OO("notificationSettings:pushTargetsLoadFailed")
-        }), null !== SO && 0 === XO.length && (0, IM.jsx)("div", {
+          children: UU("notificationSettings:pushTargetsLoadFailed")
+        }), null !== FU && 0 === zU.length && (0, pe.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: OO("notificationSettings:pushTargetsNone")
-        }), XO.length > 0 && (0, IM.jsx)("ul", {
+          children: UU("notificationSettings:pushTargetsNone")
+        }), zU.length > 0 && (0, pe.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: XO.map((DO => {
-            var MO;
-            return (0, IM.jsx)("li", {
-              children: OO(gS[DO], {
-                count: null !== (MO = null === SO || void 0 === SO ? void 0 : SO[DO]) && void 0 !== MO ? MO : 0
+          children: zU.map((jU => {
+            var eU;
+            return (0, pe.jsx)("li", {
+              children: UU(WF[jU], {
+                count: null !== (eU = null === FU || void 0 === FU ? void 0 : FU[jU]) && void 0 !== eU ? eU : 0
               })
-            }, DO)
+            }, jU)
           }))
-        }), null !== kO && (0, IM.jsx)(nD.f, {
+        }), null !== TU && (0, pe.jsx)(dj.f, {
           className: "PushNotificationSettingsButton",
-          loading: LO,
+          loading: uU,
           onClick: () => {
-            gO(!0), kO().catch((OO => {
-              console.error("Failed to turn on push notifications:", OO)
+            AU(!0), TU().catch((UU => {
+              console.error("Failed to turn on push notifications:", UU)
             })).finally((() => {
-              DO.current && (gO(!1), PO())
+              jU.current && (AU(!1), WU())
             }))
           },
-          children: OO("notificationSettings:pushTurnOn")
+          children: UU("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var ES = MO(4479),
-      PS = MO(3132),
-      xS = MO(2160);
-    async function XS() {
-      return "dailyDropReminderAsked_" + (await ID.userContextManager.getCurrentUserContext()).whamm
+    var zF = eU(4624),
+      fF = eU(3250),
+      tF = eU(2246);
+    async function HF() {
+      return "dailyDropReminderAsked_" + (await pj.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function pS(OO) {
-      return async function(OO) {
-        if (OO.remindersOn || (0, zO.g)(zO.e.get("gameState"))) return null;
-        const DO = await XS();
-        if (null !== sO.g.getItem(DO)) return null;
-        const [MO, TO] = await Promise.all([(0, LS.e)().catch((OO => (console.error("Couldn't tell whether this device can take push notifications:", OO), null))), wS()]);
-        if (null === MO && !TO) return null;
-        if (null !== MO && ((0, PS.b)() || (0, LS.f)())) return null;
+    function DF(UU) {
+      return async function(UU) {
+        if (UU.remindersOn || (0, lU.h)(lU.e.get("gameState"))) return null;
+        const jU = await HF();
+        if (null !== SU.g.getItem(jU)) return null;
+        const [eU, nU] = await Promise.all([(0, JF.f)().catch((UU => (console.error("Couldn't tell whether this device can take push notifications:", UU), null))), RF()]);
+        if (null === eU && !nU) return null;
+        if (null !== eU && ((0, fF.d)() || (0, JF.i)())) return null;
         return {
-          askedKey: DO,
-          requester: MO
+          askedKey: jU,
+          requester: eU
         }
-      }(OO).catch((OO => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", OO), null)))
+      }(UU).catch((UU => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", UU), null)))
     }
 
-    function wS() {
-      return (0, QS.e)().then((OO => OO.app + OO.browser + OO.msnPlay > 0), (OO => (console.error("Couldn't tell where push notifications reach this account:", OO), !0)))
+    function RF() {
+      return (0, lF.e)().then((UU => UU.app + UU.browser + UU.msnPlay > 0), (UU => (console.error("Couldn't tell where push notifications reach this account:", UU), !0)))
     }
-    async function CS(OO) {
-      const DO = (0, ES.t)({
+    async function LF(UU) {
+      const jU = (0, zF.t)({
           remindersOn: !0
         }),
-        MO = null === OO ? Promise.resolve() : OO(),
-        [TO, SO] = await Promise.allSettled([DO, MO]);
-      "rejected" === TO.status && console.error("Failed to turn on Lucky Skin Block reminders:", TO.reason), "rejected" === SO.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", SO.reason), "rejected" !== TO.status && "rejected" !== SO.status || xS.g.showMessage({
+        eU = null === UU ? Promise.resolve() : UU(),
+        [nU, FU] = await Promise.allSettled([jU, eU]);
+      "rejected" === nU.status && console.error("Failed to turn on Lucky Skin Block reminders:", nU.reason), "rejected" === FU.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", FU.reason), "rejected" !== nU.status && "rejected" !== FU.status || tF.h.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const ZS = {
+    const SF = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1918,7 +1918,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      KS = {
+      cF = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1929,448 +1929,448 @@ export const modules = {
         }
       };
 
-    function US(OO) {
+    function NF(UU) {
       let {
-        setting: DO,
-        value: MO
-      } = OO;
+        setting: jU,
+        value: eU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), HO = (0, YT.b)(), [IO, uO] = (0, TO.useState)(null), [kO, QO] = (0, TO.useState)(!1), [LO, gO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        "remindersOn" === DO && (0, LS.e)().then((OO => {
-          HO.current && gO((() => OO))
-        }), (OO => {
-          console.error("Couldn't tell whether this device can take push notifications:", OO)
+        t: FU
+      } = (0, wU.P)(), OU = (0, Yn.d)(), [pU, KU] = (0, nU.useState)(null), [TU, qU] = (0, nU.useState)(!1), [uU, AU] = (0, nU.useState)(null);
+      return (0, nU.useEffect)((() => {
+        "remindersOn" === jU && (0, JF.f)().then((UU => {
+          OU.current && AU((() => UU))
+        }), (UU => {
+          console.error("Couldn't tell whether this device can take push notifications:", UU)
         }))
-      }), [DO, HO]), (0, IM.jsx)(TM.b, {
-        className: MT()({
-          DailyDropSettingFailed: kO
+      }), [jU, OU]), (0, pe.jsx)(ne.e, {
+        className: en()({
+          DailyDropSettingFailed: TU
         }),
-        label: SO(KS[DO].label),
-        checked: null !== IO && void 0 !== IO ? IO : MO,
-        note: kO ? SO("dailyDrop:settingFailed") : void 0,
-        onClick: OO => {
-          null === IO && (uO(OO), QO(!1), OO && null !== LO && LO().catch((OO => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", OO)
-          })), (0, ES.q)("daily_drop.setting", `${KS[DO].reportAs}_${OO?"on":"off"}`), "remindersOn" === DO && XS().then((OO => {
-            sO.g.setItem(OO, !0)
-          }), (OO => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", OO)
-          })), (0, ES.t)("hidden" === DO ? {
-            hidden: OO
+        label: FU(cF[jU].label),
+        checked: null !== pU && void 0 !== pU ? pU : eU,
+        note: TU ? FU("dailyDrop:settingFailed") : void 0,
+        onClick: UU => {
+          null === pU && (KU(UU), qU(!1), UU && null !== uU && uU().catch((UU => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", UU)
+          })), (0, zF.s)("daily_drop.setting", `${cF[jU].reportAs}_${UU?"on":"off"}`), "remindersOn" === jU && HF().then((UU => {
+            SU.g.setItem(UU, !0)
+          }), (UU => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", UU)
+          })), (0, zF.t)("hidden" === jU ? {
+            hidden: UU
           } : {
-            remindersOn: OO
-          }).catch((OO => {
-            console.error(`Failed to save the Lucky Skin Block's ${DO} setting:`, OO), HO.current && QO(!0)
+            remindersOn: UU
+          }).catch((UU => {
+            console.error(`Failed to save the Lucky Skin Block's ${jU} setting:`, UU), OU.current && qU(!0)
           })).finally((() => {
-            HO.current && uO(null)
+            OU.current && KU(null)
           })))
         }
       })
     }
-    const sS = (0, TO.memo)((function() {
+    const XF = (0, nU.memo)((function() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        clientEscMenuOptions: DO
-      } = (0, zO.n)(["clientEscMenuOptions"]), {
-        userContext: MO
-      } = (0, HO.d)(), TO = MO.dailyDrop;
-      return (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)(), {
+        clientEscMenuOptions: jU
+      } = (0, lU.p)(["clientEscMenuOptions"]), {
+        userContext: eU
+      } = (0, OU.b)(), nU = eU.dailyDrop;
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [kO.featureFlags.useSocialFeatures && (0, IM.jsx)(TM.e, {
-          label: OO("notificationSettings:friendRequests"),
-          options: aS.b.map((DO => ({
-            value: DO,
-            label: OO(ZS[DO].label)
+        children: [TU.featureFlags.useSocialFeatures && (0, pe.jsx)(ne.g, {
+          label: UU("notificationSettings:friendRequests"),
+          options: AF.e.map((jU => ({
+            value: jU,
+            label: UU(SF[jU].label)
           }))),
-          value: DO.friendRequestNotifications,
-          onChange: OO => {
-            zO.e.setClientEscMenuOptions({
-              friendRequestNotifications: OO
+          value: jU.friendRequestNotifications,
+          onChange: UU => {
+            lU.e.setClientEscMenuOptions({
+              friendRequestNotifications: UU
             })
           },
-          circleInfoText: (0, IM.jsx)("div", {
+          circleInfoText: (0, pe.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: aS.b.map((DO => (0, IM.jsxs)("div", {
-              children: [(0, IM.jsx)("b", {
-                children: OO(ZS[DO].label)
-              }), ": ", OO(ZS[DO].info)]
-            }, DO)))
+            children: AF.e.map((jU => (0, pe.jsxs)("div", {
+              children: [(0, pe.jsx)("b", {
+                children: UU(SF[jU].label)
+              }), ": ", UU(SF[jU].info)]
+            }, jU)))
           })
-        }), kO.featureFlags.useSocialFeatures && (0, IM.jsx)(TM.b, {
-          label: OO("settingsMenu:showFriendOnlineToasts"),
-          checked: DO.showFriendOnlineToasts,
-          onClick: OO => {
-            zO.e.setClientEscMenuOptions({
-              showFriendOnlineToasts: OO
+        }), TU.featureFlags.useSocialFeatures && (0, pe.jsx)(ne.e, {
+          label: UU("settingsMenu:showFriendOnlineToasts"),
+          checked: jU.showFriendOnlineToasts,
+          onClick: UU => {
+            lU.e.setClientEscMenuOptions({
+              showFriendOnlineToasts: UU
             })
           }
-        }), null !== TO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(US, {
+        }), null !== nU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(NF, {
             setting: "remindersOn",
-            value: TO.remindersOn
-          }), (0, IM.jsx)(US, {
+            value: nU.remindersOn
+          }), (0, pe.jsx)(NF, {
             setting: "hidden",
-            value: TO.hidden
+            value: nU.hidden
           })]
-        }), (0, IM.jsx)(zS, {})]
+        }), (0, pe.jsx)(aF, {})]
       })
     }));
-    var AS = MO(861),
-      RS = MO(964),
-      jS = MO(1022),
-      eS = MO(5689),
-      yS = MO(5684),
-      iS = MO(18),
-      YS = MO(1105),
-      WS = MO(1121),
-      fS = MO(1109);
+    var oF = eU(938),
+      EF = eU(1032),
+      BF = eU(1093),
+      ZF = eU(5877),
+      rF = eU(5874),
+      YF = eU(22),
+      IF = eU(1171),
+      GF = eU(1187),
+      hF = eU(1173);
 
-    function NS() {
+    function VF() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        clientEscMenuOptions: DO
-      } = (0, zO.n)(["clientEscMenuOptions"]), MO = (0, fS.r)(YS.i), SO = (0, TO.useRef)({
+        t: UU
+      } = (0, wU.P)(), {
+        clientEscMenuOptions: jU
+      } = (0, lU.p)(["clientEscMenuOptions"]), eU = (0, hF.o)(IF.m), FU = (0, nU.useRef)({
         landscape: !1,
         portrait: !1
       });
-      SO.current.landscape ||= (0, WS.e)(), SO.current.portrait ||= (0, WS.h)();
-      const HO = function(OO, DO, MO) {
-        return OO ? DO ? ["portrait", "landscape"] : ["portrait"] : MO ? ["landscape", "portrait"] : ["landscape"]
-      }(MO, SO.current.landscape, SO.current.portrait);
-      return (0, IM.jsx)(IM.Fragment, {
-        children: HO.map((MO => {
-          const TO = function(OO) {
-              return "portrait" === OO ? "cameraFOVPortrait" : "cameraFOV"
-            }(MO),
-            SO = "portrait" === MO || HO.length > 1,
-            IO = OO("portrait" === MO ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, IM.jsx)(TM.g, {
-            name: SO ? `${OO("settingsMenu:fieldOfView")} (${IO})` : OO("settingsMenu:fieldOfView"),
-            min: YS.f,
-            max: YS.e,
+      FU.current.landscape ||= (0, GF.e)(), FU.current.portrait ||= (0, GF.i)();
+      const OU = function(UU, jU, eU) {
+        return UU ? jU ? ["portrait", "landscape"] : ["portrait"] : eU ? ["landscape", "portrait"] : ["landscape"]
+      }(eU, FU.current.landscape, FU.current.portrait);
+      return (0, pe.jsx)(pe.Fragment, {
+        children: OU.map((eU => {
+          const nU = function(UU) {
+              return "portrait" === UU ? "cameraFOVPortrait" : "cameraFOV"
+            }(eU),
+            FU = "portrait" === eU || OU.length > 1,
+            pU = UU("portrait" === eU ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, pe.jsx)(ne.i, {
+            name: FU ? `${UU("settingsMenu:fieldOfView")} (${pU})` : UU("settingsMenu:fieldOfView"),
+            min: IF.h,
+            max: IF.g,
             step: 1,
-            initValue: DO[TO],
-            onChange: OO => {
-              zO.e.setClientEscMenuOptions("cameraFOVPortrait" === TO ? {
-                cameraFOVPortrait: OO
+            initValue: jU[nU],
+            onChange: UU => {
+              lU.e.setClientEscMenuOptions("cameraFOVPortrait" === nU ? {
+                cameraFOVPortrait: UU
               } : {
-                cameraFOV: OO
+                cameraFOV: UU
               })
             }
-          }, MO)
+          }, eU)
         }))
       })
     }
-    var lS = MO(38855);
-    var dS = MO(6925),
-      qS = MO(38863);
+    var yF = eU(39282);
+    var iF = eU(7089),
+      gF = eU(39287);
 
-    function hS() {
-      var OO;
+    function QF() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), {
-        clientEscMenuOptions: MO
-      } = (0, zO.n)(["clientEscMenuOptions"]), [SO, HO] = (0, TO.useState)(!1), [IO, uO] = (0, TO.useState)(!1), kO = () => {
-        HO((0, qS.v)()), uO((0, dS.d)("pixelScale"))
+        t: jU
+      } = (0, wU.P)(), {
+        clientEscMenuOptions: eU
+      } = (0, lU.p)(["clientEscMenuOptions"]), [FU, OU] = (0, nU.useState)(!1), [pU, KU] = (0, nU.useState)(!1), TU = () => {
+        OU((0, gF.m)()), KU((0, iF.f)("pixelScale"))
       };
-      (0, TO.useEffect)((() => (kO(), (0, qS.F)(kO))), []), (0, xO.f)("appManagerUpdated|clientEscMenuOptions", kO);
-      const QO = MO.pixelSmoothing && (IO || SO) ? (0, IM.jsx)(rS, {
-        on: !IO
+      (0, nU.useEffect)((() => (TU(), (0, gF.s)(TU))), []), (0, aU.f)("appManagerUpdated|clientEscMenuOptions", TU);
+      const qU = eU.pixelSmoothing && (pU || FU) ? (0, pe.jsx)(CF, {
+        on: !pU
       }) : null;
-      return (0, IM.jsx)(TM.g, {
-        name: DO("settingsMenu:pixelScale"),
+      return (0, pe.jsx)(ne.i, {
+        name: jU("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (OO = MO.pixelScale) && void 0 !== OO ? OO : 1,
-        onChange: OO => {
-          const DO = OO !== zO.e.get("clientEscMenuOptions").pixelScale || (0, qS.r)();
-          DO && (0, dS.h)("pixelScale"), zO.e.setClientEscMenuOptions({
-            pixelScale: OO
-          }), DO && (0, qS.g)()
+        initValue: null !== (UU = eU.pixelScale) && void 0 !== UU ? UU : 1,
+        onChange: UU => {
+          const jU = UU !== lU.e.get("clientEscMenuOptions").pixelScale || (0, gF.l)();
+          jU && (0, iF.g)("pixelScale"), lU.e.setClientEscMenuOptions({
+            pixelScale: UU
+          }), jU && (0, gF.c)()
         },
-        circleInfoText: DO("settingsMenu:pixelScaleInfo"),
-        note: SO ? DO("settingsMenu:pixelScaleLowered") : void 0,
-        format: OO => `${OO}x`,
-        labelAction: QO
+        circleInfoText: jU("settingsMenu:pixelScaleInfo"),
+        note: FU ? jU("settingsMenu:pixelScaleLowered") : void 0,
+        format: UU => `${UU}x`,
+        labelAction: qU
       })
     }
 
-    function rS(OO) {
+    function CF(UU) {
       let {
-        on: DO
-      } = OO;
+        on: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)();
-      return (0, IM.jsx)(nD.X, {
-        ariaLabel: MO("settingsMenu:pixelScaleAutoLabel"),
-        active: DO,
-        pressed: DO,
+        t: eU
+      } = (0, wU.P)();
+      return (0, pe.jsx)(dj.Z, {
+        ariaLabel: eU("settingsMenu:pixelScaleAutoLabel"),
+        active: jU,
+        pressed: jU,
         onClick: () => {
-          DO ? (0, dS.h)("pixelScale") : ((0, dS.b)("pixelScale"), zO.e.setClientEscMenuOptions({
-            pixelScale: (0, kO.getDeviceDefaultPixelScale)()
-          })), (0, qS.g)()
+          jU ? (0, iF.g)("pixelScale") : ((0, iF.d)("pixelScale"), lU.e.setClientEscMenuOptions({
+            pixelScale: (0, TU.getDeviceDefaultPixelScale)()
+          })), (0, gF.c)()
         },
-        children: MO("settingsMenu:pixelScaleAuto")
+        children: eU("settingsMenu:pixelScaleAuto")
       })
     }
-    var cS = MO(38877),
-      JS = MO(38882),
-      BS = MO(38891);
+    var mF = eU(39300),
+      kF = eU(39306),
+      sF = eU(39315);
 
-    function mS(OO) {
-      var DO, SO, HO;
+    function bF(UU) {
+      var jU, FU, OU;
       let {
-        minChunkAddDist: IO,
-        getValue: QO,
-        onChange: LO,
-        setApplySettingsCallback: gO
-      } = OO;
+        minChunkAddDist: pU,
+        getValue: qU,
+        onChange: uU,
+        setApplySettingsCallback: AU
+      } = UU;
       const {
-        t: EO
-      } = (0, aO.E)(), {
-        clientEscMenuOptions: PO
-      } = (0, zO.n)(["clientEscMenuOptions", "showDistantNametags"]), [, wO] = (0, TO.useReducer)((OO => OO + 1), 0);
-      (0, xO.f)("updatedChunkLoadDist", wO);
-      const ZO = (0, TO.useRef)(PO.antiAliasing),
-        KO = (0, TO.useRef)(PO.useWebGpu),
-        [UO, AO] = (0, TO.useState)(null),
-        [RO, jO] = (0, TO.useState)(!1),
-        [eO, yO] = (0, TO.useState)((() => (0, yS.f)(kO.featureFlags.settings.canUseShaderPacks))),
-        [WO] = (0, TO.useState)((() => zO.e.isWebGpuDefaultOff())),
-        [fO] = (0, TO.useState)(RS.l),
-        [NO] = (0, TO.useState)(jS.l),
-        [lO] = (0, TO.useState)((() => !0 === sO.g.getItem(XO.Bc)));
-      (0, TO.useEffect)((() => {
-        let OO = !1;
-        return (0, kO.hasUsableWebGpuAdapter)().then((async DO => {
-          const MO = !DO && await (0, BS.e)();
-          OO || (AO(DO || MO), jO(MO))
-        })), (0, yS.m)(kO.featureFlags.settings.canUseShaderPacks) && (0, eS.f)().then((async DO => {
-          const TO = null !== DO && await async function(OO) {
+        t: JU
+      } = (0, wU.P)(), {
+        clientEscMenuOptions: WU
+      } = (0, lU.p)(["clientEscMenuOptions", "showDistantNametags"]), [, tU] = (0, nU.useReducer)((UU => UU + 1), 0);
+      (0, aU.f)("updatedChunkLoadDist", tU);
+      const DU = (0, nU.useRef)(WU.antiAliasing),
+        RU = (0, nU.useRef)(WU.useWebGpu),
+        [LU, cU] = (0, nU.useState)(null),
+        [NU, XU] = (0, nU.useState)(!1),
+        [oU, EU] = (0, nU.useState)((() => (0, rF.d)(TU.featureFlags.settings.canUseShaderPacks))),
+        [rU] = (0, nU.useState)((() => lU.e.isWebGpuDefaultOff())),
+        [YU] = (0, nU.useState)(EF.k),
+        [IU] = (0, nU.useState)(BF.p),
+        [GU] = (0, nU.useState)((() => !0 === SU.g.getItem(zU.wc)));
+      (0, nU.useEffect)((() => {
+        let UU = !1;
+        return (0, TU.hasUsableWebGpuAdapter)().then((async jU => {
+          const eU = !jU && await (0, sF.f)();
+          UU || (cU(jU || eU), XU(eU))
+        })), (0, rF.l)(TU.featureFlags.settings.canUseShaderPacks) && (0, ZF.e)().then((async jU => {
+          const nU = null !== jU && await async function(UU) {
             const [{
-              isShaderPackActive: DO
+              isShaderPackActive: jU
             }, {
-              loadPageShaderPackCompiler: TO
-            }] = await Promise.all([MO.e(204).then((() => MO(10096))), Promise.all([MO.e(110), MO.e(197)]).then((() => MO(10060)))]);
-            return DO(OO, await TO())
-          }(DO);
-          OO || yO(TO)
+              loadPageShaderPackCompiler: nU
+            }] = await Promise.all([eU.e(204).then((() => eU(10423))), Promise.all([eU.e(110), eU.e(197)]).then((() => eU(10387)))]);
+            return jU(UU, await nU())
+          }(jU);
+          UU || EU(nU)
         })), () => {
-          OO = !0
+          UU = !0
         }
       }), []);
-      const dO = (!(eO && !lO) || !RO) && UO,
-        qO = function(OO, DO, MO, TO, SO, HO) {
-          return HO ? {
+      const hU = (!(oU && !GU) || !NU) && LU,
+        VU = function(UU, jU, eU, nU, FU, OU) {
+          return OU ? {
             translationKey: "ios27WebGpuPause:graphicsLabel",
             checked: !1,
             disabled: !0
-          } : (0, lS.c)(MO, TO) && !0 === DO ? {
+          } : (0, yF.e)(eU, nU) && !0 === jU ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== DO ? "settingsMenu:newWebGpu" : SO ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: OO && !1 !== DO,
-            disabled: !0 !== DO
+            translationKey: !1 !== jU ? "settingsMenu:newWebGpu" : FU ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: UU && !1 !== jU,
+            disabled: !0 !== jU
           }
-        }(PO.useWebGpu, dO, eO, WO, fO, NO),
-        hO = (0, uO.i)("lightingOverride"),
-        rO = !(0, pO.B)(hO);
-      let cO = "settingsMenu:enableLighting";
-      rO && (cO = hO ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const JO = OO => {
-          var DO, MO;
-          const TO = null !== (DO = OO.antiAliasing) && void 0 !== DO ? DO : PO.antiAliasing,
-            SO = null !== (MO = OO.useWebGpu) && void 0 !== MO ? MO : PO.useWebGpu,
-            HO = TO !== ZO.current || SO !== KO.current;
-          gO(HO ? TM.k : null)
+        }(WU.useWebGpu, hU, oU, rU, YU, IU),
+        yU = (0, KU.h)("lightingOverride"),
+        iU = !(0, fU.I)(yU);
+      let gU = "settingsMenu:enableLighting";
+      iU && (gU = yU ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const QU = UU => {
+          var jU, eU;
+          const nU = null !== (jU = UU.antiAliasing) && void 0 !== jU ? jU : WU.antiAliasing,
+            FU = null !== (eU = UU.useWebGpu) && void 0 !== eU ? eU : WU.useWebGpu,
+            OU = nU !== DU.current || FU !== RU.current;
+          AU(OU ? ne.l : null)
         },
-        BO = (0, uO.i)("fogChunkDistanceOverride"),
-        mO = (0, uO.i)("fogBlockDistanceOverride"),
-        FO = !(0, pO.B)(BO) || !(0, pO.B)(mO),
-        tO = FO ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [oO, vO] = (0, CO.e)(IO),
-        [VO, bO] = (0, JS.e)(IO),
-        GO = EO("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        nO = Math.min(null !== (DO = QO("chunkHorizAddDist")) && void 0 !== DO ? DO : IO[0], VO),
-        [OD] = (0, TO.useState)((() => iO("chunkHorizAddDist"))),
-        [DD] = (0, TO.useState)((() => iO("chunkVertAddDist"))),
-        MD = !FO && function(OO, DO) {
-          return !0 === OO.showFog && OO.fogChunkDistance > DO
-        }(PO, nO);
-      return (0, IM.jsxs)("div", {
+        CU = (0, KU.h)("fogChunkDistanceOverride"),
+        mU = (0, KU.h)("fogBlockDistanceOverride"),
+        kU = !(0, fU.I)(CU) || !(0, fU.I)(mU),
+        sU = kU ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [bU, MU] = (0, HU.e)(pU),
+        [xU, vU] = (0, kF.c)(pU),
+        PU = JU("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        dU = Math.min(null !== (jU = qU("chunkHorizAddDist")) && void 0 !== jU ? jU : pU[0], xU),
+        [Uj] = (0, nU.useState)((() => BU("chunkHorizAddDist"))),
+        [jj] = (0, nU.useState)((() => BU("chunkVertAddDist"))),
+        ej = !kU && function(UU, jU) {
+          return !0 === UU.showFog && UU.fogChunkDistance > jU
+        }(WU, dU);
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.g, {
-            name: EO("settingsMenu:horizontalChunkLoadDistance"),
-            min: IO[0],
-            max: oO,
-            selectableMax: VO,
-            cappedNote: GO,
+          children: [(0, pe.jsx)(ne.i, {
+            name: JU("settingsMenu:horizontalChunkLoadDistance"),
+            min: pU[0],
+            max: bU,
+            selectableMax: xU,
+            cappedNote: PU,
             cappedNoteOnPush: !0,
-            formatLabel: YO(VO, OD, IO),
+            formatLabel: ZU(xU, Uj, pU),
             step: 1,
-            initValue: nO,
-            onChange: OO => {
-              !0 === QO("showFog") && OO < QO("fogChunkDistance") && LO("fogChunkDistance", OO), LO("chunkHorizAddDist", OO, OD.toSave(OO, VO, IO)), iS.k.kL("updatedChunkLoadDist")
+            initValue: dU,
+            onChange: UU => {
+              !0 === qU("showFog") && UU < qU("fogChunkDistance") && uU("fogChunkDistance", UU), uU("chunkHorizAddDist", UU, Uj.toSave(UU, xU, pU)), YF.m.Au("updatedChunkLoadDist")
             },
-            circleInfoText: EO("settingsMenu:chunkLoadDistanceInfo")
-          }), (0, IM.jsx)(TM.g, {
-            name: EO("settingsMenu:verticalChunkLoadDistance"),
-            min: IO[1],
-            max: vO,
-            selectableMax: bO,
-            cappedNote: GO,
+            circleInfoText: JU("settingsMenu:chunkLoadDistanceInfo")
+          }), (0, pe.jsx)(ne.i, {
+            name: JU("settingsMenu:verticalChunkLoadDistance"),
+            min: pU[1],
+            max: MU,
+            selectableMax: vU,
+            cappedNote: PU,
             cappedNoteOnPush: !0,
-            formatLabel: YO(bO, DD, IO),
+            formatLabel: ZU(vU, jj, pU),
             step: 1,
-            initValue: Math.min(null !== (SO = QO("chunkVertAddDist")) && void 0 !== SO ? SO : IO[1], bO),
-            onChange: OO => {
-              LO("chunkVertAddDist", OO, DD.toSave(OO, bO, IO)), iS.k.kL("updatedChunkLoadDist")
+            initValue: Math.min(null !== (FU = qU("chunkVertAddDist")) && void 0 !== FU ? FU : pU[1], vU),
+            onChange: UU => {
+              uU("chunkVertAddDist", UU, jj.toSave(UU, vU, pU)), YF.m.Au("updatedChunkLoadDist")
             },
-            circleInfoText: EO("settingsMenu:chunkLoadDistanceInfo")
+            circleInfoText: JU("settingsMenu:chunkLoadDistanceInfo")
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.b, {
-            label: EO(tO),
-            checked: PO.showFog,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showFog: OO
+          children: [(0, pe.jsx)(ne.e, {
+            label: JU(sU),
+            checked: WU.showFog,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showFog: UU
               })
             },
-            disabled: FO,
-            className: MT()({
-              SettingBoxWarning: MD
+            disabled: kU,
+            className: en()({
+              SettingBoxWarning: ej
             })
-          }), (0, IM.jsx)(TM.g, {
-            name: EO("settingsMenu:fogChunkDistance"),
-            min: IO[0],
-            max: AS.g.maxChunkHorizAddDistance,
+          }), (0, pe.jsx)(ne.i, {
+            name: JU("settingsMenu:fogChunkDistance"),
+            min: pU[0],
+            max: oF.g.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (HO = PO.fogChunkDistance) && void 0 !== HO ? HO : IO[0],
-            onChange: OO => {
-              zO.e.setClientEscMenuOptions({
-                fogChunkDistance: OO
-              }), iS.k.kL("fogChunkDistanceChanged", OO)
+            initValue: null !== (OU = WU.fogChunkDistance) && void 0 !== OU ? OU : pU[0],
+            onChange: UU => {
+              lU.e.setClientEscMenuOptions({
+                fogChunkDistance: UU
+              }), YF.m.Au("fogChunkDistanceChanged", UU)
             },
-            circleInfoText: EO("settingsMenu:fogChunkDistanceInfo"),
-            disabled: FO || !1 === QO("showFog"),
-            className: MT()({
-              SettingBoxWarning: MD
+            circleInfoText: JU("settingsMenu:fogChunkDistanceInfo"),
+            disabled: kU || !1 === qU("showFog"),
+            className: en()({
+              SettingBoxWarning: ej
             })
-          }), MD && (0, IM.jsx)("div", {
+          }), ej && (0, pe.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: EO("settingsMenu:fogChunkDistanceInfo")
+            children: JU("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(NS, {}), (0, IM.jsx)(hS, {})]
-        }), (0, IM.jsxs)("div", {
+          children: [(0, pe.jsx)(VF, {}), (0, pe.jsx)(QF, {})]
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:chunkFadeIn"),
-            checked: PO.chunkFadeIn,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                chunkFadeIn: OO
+          children: [(0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:chunkFadeIn"),
+            checked: WU.chunkFadeIn,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                chunkFadeIn: UU
               })
             },
-            circleInfoText: EO("settingsMenu:chunkFadeInInfo")
-          }), SM.devTools.supports("chunkBorders") && (0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:showChunkBorders"),
-            checked: PO.showChunkBorders,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                showChunkBorders: OO
+            circleInfoText: JU("settingsMenu:chunkFadeInInfo")
+          }), Fe.devTools.supports("chunkBorders") && (0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:showChunkBorders"),
+            checked: WU.showChunkBorders,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                showChunkBorders: UU
               })
             },
-            circleInfoText: EO("settingsMenu:showChunkBordersInfo")
-          }), (0, IM.jsx)(TM.b, {
-            label: EO(cO),
-            checked: PO.enableLighting,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                enableLighting: OO
+            circleInfoText: JU("settingsMenu:showChunkBordersInfo")
+          }), (0, pe.jsx)(ne.e, {
+            label: JU(gU),
+            checked: WU.enableLighting,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                enableLighting: UU
               })
             },
-            disabled: rO
-          }), (0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:disableViewBobbing"),
-            checked: PO.disableBobbing,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                disableBobbing: OO
+            disabled: iU
+          }), (0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:disableViewBobbing"),
+            checked: WU.disableBobbing,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                disableBobbing: UU
               })
             },
-            circleInfoText: EO("settingsMenu:disableViewBobbingInfo")
-          }), (0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:antiAliasing"),
-            checked: PO.antiAliasing,
-            onClick: OO => {
-              JO({
-                antiAliasing: OO
-              }), (0, dS.h)("antiAliasing"), zO.e.setClientEscMenuOptions({
-                antiAliasing: OO
+            circleInfoText: JU("settingsMenu:disableViewBobbingInfo")
+          }), (0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:antiAliasing"),
+            checked: WU.antiAliasing,
+            onClick: UU => {
+              QU({
+                antiAliasing: UU
+              }), (0, iF.g)("antiAliasing"), lU.e.setClientEscMenuOptions({
+                antiAliasing: UU
               })
             },
-            circleInfoText: EO("settingsMenu:antiAliasingInfo")
-          }), (0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:pixelSmoothing"),
-            checked: PO.pixelSmoothing,
-            onClick: OO => {
-              zO.e.setClientEscMenuOptions({
-                pixelSmoothing: OO
+            circleInfoText: JU("settingsMenu:antiAliasingInfo")
+          }), (0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:pixelSmoothing"),
+            checked: WU.pixelSmoothing,
+            onClick: UU => {
+              lU.e.setClientEscMenuOptions({
+                pixelSmoothing: UU
               })
             },
-            circleInfoText: EO("settingsMenu:pixelSmoothingInfo")
-          }), (0, IM.jsx)(TM.b, {
-            label: EO("settingsMenu:distantNametags"),
-            checked: (0, cS.b)(),
-            onClick: OO => {
-              zO.e.set({
-                showDistantNametags: OO
+            circleInfoText: JU("settingsMenu:pixelSmoothingInfo")
+          }), (0, pe.jsx)(ne.e, {
+            label: JU("settingsMenu:distantNametags"),
+            checked: (0, mF.e)(),
+            onClick: UU => {
+              lU.e.set({
+                showDistantNametags: UU
               })
             },
-            circleInfoText: EO("settingsMenu:distantNametagsInfo")
-          }), (0, IM.jsx)(TM.b, {
-            label: EO(qO.translationKey),
-            checked: qO.checked,
-            onClick: OO => {
-              JO({
-                useWebGpu: OO
-              }), zO.e.setWebGpuSettingByToggle(OO)
+            circleInfoText: JU("settingsMenu:distantNametagsInfo")
+          }), (0, pe.jsx)(ne.e, {
+            label: JU(VU.translationKey),
+            checked: VU.checked,
+            onClick: UU => {
+              QU({
+                useWebGpu: UU
+              }), lU.e.setWebGpuSettingByToggle(UU)
             },
-            circleInfoText: EO("settingsMenu:newWebGpuInfo"),
-            disabled: qO.disabled
+            circleInfoText: JU("settingsMenu:newWebGpuInfo"),
+            disabled: VU.disabled
           })]
         })]
       })
     }
-    var FS = MO(12755),
-      tS = MO(38897),
-      oS = MO(12764),
-      vS = MO(12861),
-      VS = MO(38900);
-    const bS = {
+    var MF = eU(13071),
+      xF = eU(39323),
+      vF = eU(13089),
+      PF = eU(13170),
+      dF = eU(39330);
+    const UO = {
         color: 16777215,
         name: "white"
       },
-      GS = {
+      jO = {
         color: 0,
         name: "black"
       },
-      nS = [bS, {
+      eO = [UO, {
         color: 5046092,
         name: "green"
       }, {
@@ -2385,133 +2385,133 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, GS],
-      OH = [GS, bS];
+      }, jO],
+      nO = [jO, UO];
 
-    function DH(OO) {
-      return `${OO} px`
+    function FO(UU) {
+      return `${UU} px`
     }
 
-    function MH(OO) {
-      return `${OO}%`
+    function OO(UU) {
+      return `${UU}%`
     }
 
-    function TH(OO) {
+    function pO(UU) {
       let {
-        settings: DO,
-        onChange: MO
-      } = OO;
+        settings: jU,
+        onChange: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)(), SO = (OO, TO) => {
-        MO((0, VS.t)(DO, OO, TO))
-      }, HO = function(OO, MO) {
-        let TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DH;
+        t: nU
+      } = (0, wU.P)(), FU = (UU, nU) => {
+        eU((0, dF.u)(jU, UU, nU))
+      }, OU = function(UU, eU) {
+        let nU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FO;
         const {
-          min: HO,
-          max: IO,
-          step: uO
-        } = VS.b[OO];
-        return (0, IM.jsx)(TM.g, {
-          name: MO,
-          min: HO,
-          max: IO,
-          step: uO,
-          initValue: DO[OO],
-          format: TO,
-          onChange: DO => {
-            SO(OO, DO)
+          min: OU,
+          max: pU,
+          step: KU
+        } = dF.e[UU];
+        return (0, pe.jsx)(ne.i, {
+          name: eU,
+          min: OU,
+          max: pU,
+          step: KU,
+          initValue: jU[UU],
+          format: nU,
+          onChange: jU => {
+            FU(UU, jU)
           }
-        }, OO)
-      }, IO = (OO, MO, HO) => (0, IM.jsx)(vS.e, {
-        label: OO,
-        value: (0, VS.g)(DO[MO]),
-        swatches: HO.map((OO => {
+        }, UU)
+      }, pU = (UU, eU, OU) => (0, pe.jsx)(PF.b, {
+        label: UU,
+        value: (0, dF.n)(jU[eU]),
+        swatches: OU.map((UU => {
           let {
-            color: DO,
-            name: MO
-          } = OO;
+            color: jU,
+            name: eU
+          } = UU;
           return {
-            colour: (0, VS.g)(DO),
-            label: TO(`crosshairSettings:color_${MO}`)
+            colour: (0, dF.n)(jU),
+            label: nU(`crosshairSettings:color_${eU}`)
           }
         })),
-        customLabel: TO("crosshairSettings:customColor"),
-        onChange: OO => {
-          const DO = (0, VS.o)(OO);
-          null !== DO && SO(MO, DO)
+        customLabel: nU("crosshairSettings:customColor"),
+        onChange: UU => {
+          const jU = (0, dF.s)(UU);
+          null !== jU && FU(eU, jU)
         }
-      }), uO = ["lines", "dot", "circle"].filter((OO => DO[OO])), kO = (OO, MO, TO) => (0, IM.jsx)(TM.b, {
-        label: MO,
-        checked: DO[OO],
-        disabled: 1 === uO.length && uO[0] === OO,
-        circleInfoText: TO,
-        onClick: DO => {
-          SO(OO, DO)
+      }), KU = ["lines", "dot", "circle"].filter((UU => jU[UU])), TU = (UU, eU, nU) => (0, pe.jsx)(ne.e, {
+        label: eU,
+        checked: jU[UU],
+        disabled: 1 === KU.length && KU[0] === UU,
+        circleInfoText: nU,
+        onClick: jU => {
+          FU(UU, jU)
         }
-      }, OO), QO = "shapes" === DO.style;
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [(0, IM.jsx)(TM.e, {
-          label: TO("crosshairSettings:style"),
+      }, UU), qU = "shapes" === jU.style;
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsx)(ne.g, {
+          label: nU("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: TO("crosshairSettings:styleClassic")
+            label: nU("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: TO("crosshairSettings:styleShapes")
+            label: nU("crosshairSettings:styleShapes")
           }],
-          value: DO.style,
-          onChange: OO => {
-            SO("style", OO)
+          value: jU.style,
+          onChange: UU => {
+            FU("style", UU)
           }
-        }), IO(TO("crosshairSettings:color"), "color", nS), HO("opacity", TO("crosshairSettings:opacity"), MH), !QO && HO("size", TO("crosshairSettings:size"), MH), QO && (0, IM.jsxs)("div", {
+        }), pU(nU("crosshairSettings:color"), "color", eO), OU("opacity", nU("crosshairSettings:opacity"), OO), !qU && OU("size", nU("crosshairSettings:size"), OO), qU && (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [kO("lines", TO("crosshairSettings:lines")), DO.lines && HO("lineLength", TO("crosshairSettings:lineLength")), DO.lines && HO("lineThickness", TO("crosshairSettings:lineThickness")), DO.lines && HO("gap", TO("crosshairSettings:gap")), DO.lines && kO("tStyle", TO("crosshairSettings:tStyle"))]
-        }), QO && (0, IM.jsxs)("div", {
+          children: [TU("lines", nU("crosshairSettings:lines")), jU.lines && OU("lineLength", nU("crosshairSettings:lineLength")), jU.lines && OU("lineThickness", nU("crosshairSettings:lineThickness")), jU.lines && OU("gap", nU("crosshairSettings:gap")), jU.lines && TU("tStyle", nU("crosshairSettings:tStyle"))]
+        }), qU && (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [kO("dot", TO("crosshairSettings:dot")), DO.dot && HO("dotSize", TO("crosshairSettings:dotSize"))]
-        }), QO && (0, IM.jsxs)("div", {
+          children: [TU("dot", nU("crosshairSettings:dot")), jU.dot && OU("dotSize", nU("crosshairSettings:dotSize"))]
+        }), qU && (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [kO("circle", TO("crosshairSettings:circle")), DO.circle && HO("circleRadius", TO("crosshairSettings:circleRadius")), DO.circle && HO("circleThickness", TO("crosshairSettings:circleThickness"))]
-        }), (0, IM.jsxs)("div", {
+          children: [TU("circle", nU("crosshairSettings:circle")), jU.circle && OU("circleRadius", nU("crosshairSettings:circleRadius")), jU.circle && OU("circleThickness", nU("crosshairSettings:circleThickness"))]
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [HO("outline", TO("crosshairSettings:outline"), (OO => OO > 0 ? DH(OO) : TO("crosshairSettings:off"))), DO.outline > 0 && IO(TO("crosshairSettings:outlineColor"), "outlineColor", OH)]
-        }), kO("growOnClick", TO("crosshairSettings:growOnClick")), QO && kO("forGuns", TO("crosshairSettings:forGuns"), TO("crosshairSettings:forGunsInfo"))]
+          children: [OU("outline", nU("crosshairSettings:outline"), (UU => UU > 0 ? FO(UU) : nU("crosshairSettings:off"))), jU.outline > 0 && pU(nU("crosshairSettings:outlineColor"), "outlineColor", nO)]
+        }), TU("growOnClick", nU("crosshairSettings:growOnClick")), qU && TU("forGuns", nU("crosshairSettings:forGuns"), nU("crosshairSettings:forGunsInfo"))]
       })
     }
-    var SH = MO(1579),
-      HH = MO(7348),
-      IH = MO(7451),
-      uH = MO(7483),
-      kH = MO(7497);
-    const aH = ["sky", "grass", "stone", "sand", "snow", "night"],
-      QH = "4rem";
+    var KO = eU(1637),
+      TO = eU(7536),
+      wO = eU(7651),
+      qO = eU(7693),
+      uO = eU(7703);
+    const AO = ["sky", "grass", "stone", "sand", "snow", "night"],
+      lO = "4rem";
 
-    function LH(OO) {
+    function JO(UU) {
       return {
-        backgroundImage: `url(${OO})`,
-        backgroundSize: `${QH} ${QH}`,
+        backgroundImage: `url(${UU})`,
+        backgroundSize: `${lO} ${lO}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function gH(OO) {
+    function WO(UU) {
       return {
         ...(() => {
-          switch (OO) {
+          switch (UU) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return LH(HH);
+              return JO(TO);
             case "stone":
-              return LH(IH);
+              return JO(wO);
             case "sand":
-              return LH(uH);
+              return JO(qO);
             case "snow":
-              return LH(kH);
+              return JO(uO);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2522,21 +2522,21 @@ export const modules = {
       }
     }
 
-    function zH(OO) {
+    function aO(UU) {
       return Object.freeze({
-        ...VS.c,
+        ...dF.g,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...OO
+        ...UU
       })
     }
-    const EH = [{
+    const zO = [{
         id: "default",
-        settings: VS.c
+        settings: dF.g
       }, {
         id: "cross",
-        settings: zH({
+        settings: aO({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2545,7 +2545,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: zH({
+        settings: aO({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2556,13 +2556,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: zH({
+        settings: aO({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: zH({
+        settings: aO({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2571,7 +2571,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: zH({
+        settings: aO({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2581,7 +2581,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: zH({
+        settings: aO({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2590,7 +2590,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: zH({
+        settings: aO({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2598,569 +2598,569 @@ export const modules = {
           outline: 1.5
         })
       }],
-      PH = ["growOnClick", "forGuns"];
-    var xH = MO(38906);
+      fO = ["growOnClick", "forGuns"];
+    var tO = eU(39336);
 
-    function XH(OO) {
+    function HO(UU) {
       let {
-        label: DO,
-        selected: MO,
-        onClick: TO,
-        className: SO,
-        style: HO,
-        children: IO
-      } = OO;
-      return (0, IM.jsx)("button", {
+        label: jU,
+        selected: eU,
+        onClick: nU,
+        className: FU,
+        style: OU,
+        children: pU
+      } = UU;
+      return (0, pe.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": MO,
-        title: DO,
-        "aria-label": DO,
+        "aria-checked": eU,
+        title: jU,
+        "aria-label": jU,
         "data-pad-focusable": !0,
-        className: MT()("CrosshairBackdropSwatch", SO, {
-          Selected: MO
+        className: en()("CrosshairBackdropSwatch", FU, {
+          Selected: eU
         }),
-        style: HO,
-        onClick: TO,
-        children: IO
+        style: OU,
+        onClick: nU,
+        children: pU
       })
     }
 
-    function pH(OO) {
+    function DO(UU) {
       let {
-        backdrop: DO,
-        onChange: MO,
-        game: TO
-      } = OO;
+        backdrop: jU,
+        onChange: eU,
+        game: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: FU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": SO("crosshairSettings:background"),
-        children: [TO && (0, IM.jsx)(XH, {
-          label: SO("crosshairSettings:bg_game"),
-          selected: TO.selected,
-          onClick: TO.onSelect,
+        "aria-label": FU("crosshairSettings:background"),
+        children: [nU && (0, pe.jsx)(HO, {
+          label: FU("crosshairSettings:bg_game"),
+          selected: nU.selected,
+          onClick: nU.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, IM.jsx)(OM.b, {
+          children: (0, pe.jsx)(Ue.c, {
             name: "cube"
           })
-        }), aH.map((OO => (0, IM.jsx)(XH, {
-          label: SO(`crosshairSettings:bg_${OO}`),
-          selected: !(null !== TO && void 0 !== TO && TO.selected) && OO === DO,
-          style: gH(OO),
+        }), AO.map((UU => (0, pe.jsx)(HO, {
+          label: FU(`crosshairSettings:bg_${UU}`),
+          selected: !(null !== nU && void 0 !== nU && nU.selected) && UU === jU,
+          style: WO(UU),
           onClick: () => {
-            MO(OO)
+            eU(UU)
           }
-        }, OO)))]
+        }, UU)))]
       })
     }
 
-    function wH(OO) {
+    function RO(UU) {
       let {
-        settings: DO,
-        touch: MO,
-        backdrop: TO,
-        onChange: SO
-      } = OO;
+        settings: jU,
+        touch: eU,
+        backdrop: nU,
+        onChange: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, aO.E)(), IO = function(OO) {
-        var DO;
-        return null !== (DO = EH.find((DO => (0, VS.s)(DO.settings, OO, PH)))) && void 0 !== DO ? DO : null
-      }(DO);
-      return (0, IM.jsx)("div", {
+        t: OU
+      } = (0, wU.P)(), pU = function(UU) {
+        var jU;
+        return null !== (jU = zO.find((jU => (0, dF.t)(jU.settings, UU, fO)))) && void 0 !== jU ? jU : null
+      }(jU);
+      return (0, pe.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": HO("crosshairSettings:presets"),
-        children: EH.map((OO => {
-          const uO = (null === IO || void 0 === IO ? void 0 : IO.id) === OO.id;
-          return (0, IM.jsxs)("button", {
+        "aria-label": OU("crosshairSettings:presets"),
+        children: zO.map((UU => {
+          const KU = (null === pU || void 0 === pU ? void 0 : pU.id) === UU.id;
+          return (0, pe.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": uO,
+            "aria-checked": KU,
             "data-pad-focusable": !0,
-            className: MT()("CrosshairPreset", {
-              Selected: uO
+            className: en()("CrosshairPreset", {
+              Selected: KU
             }),
             onClick: () => {
-              SO(function(OO, DO) {
+              FU(function(UU, jU) {
                 return {
-                  ...DO.settings,
-                  growOnClick: OO.growOnClick,
-                  forGuns: OO.forGuns
+                  ...jU.settings,
+                  growOnClick: UU.growOnClick,
+                  forGuns: UU.forGuns
                 }
-              }(DO, OO))
+              }(jU, UU))
             },
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: gH(TO),
-              children: (0, IM.jsx)(xH.e, {
-                settings: OO.settings,
-                touch: MO,
+              style: WO(nU),
+              children: (0, pe.jsx)(tO.e, {
+                settings: UU.settings,
+                touch: eU,
                 inPreview: !0
               })
-            }), (0, IM.jsx)("div", {
+            }), (0, pe.jsx)("div", {
               className: "CrosshairPresetName",
-              children: HO(`crosshairSettings:preset_${OO.id}`)
+              children: OU(`crosshairSettings:preset_${UU.id}`)
             })]
-          }, OO.id)
+          }, UU.id)
         }))
       })
     }
-    var CH = MO(2226);
+    var LO = eU(2338);
 
-    function ZH(OO, DO) {
-      const [MO, SO] = (0, TO.useState)(!1), HO = () => {
-        SO(!1)
-      }, [IO, uO] = (0, TO.useState)(!1), kO = (0, TO.useRef)({
-        growOnClick: OO.growOnClick,
-        forGuns: OO.forGuns
+    function SO(UU, jU) {
+      const [eU, FU] = (0, nU.useState)(!1), OU = () => {
+        FU(!1)
+      }, [pU, KU] = (0, nU.useState)(!1), TU = (0, nU.useRef)({
+        growOnClick: UU.growOnClick,
+        forGuns: UU.forGuns
       });
-      (0, TO.useEffect)((() => {
-        const DO = kO.current;
-        kO.current = {
-          growOnClick: OO.growOnClick,
-          forGuns: OO.forGuns
-        }, (OO.growOnClick && !DO.growOnClick || OO.forGuns && !DO.forGuns) && uO(!0)
-      }), [OO.growOnClick, OO.forGuns]), (0, TO.useEffect)((() => {
-        if (!IO) return;
-        const OO = setTimeout((() => {
-          uO(!1)
+      (0, nU.useEffect)((() => {
+        const jU = TU.current;
+        TU.current = {
+          growOnClick: UU.growOnClick,
+          forGuns: UU.forGuns
+        }, (UU.growOnClick && !jU.growOnClick || UU.forGuns && !jU.forGuns) && KU(!0)
+      }), [UU.growOnClick, UU.forGuns]), (0, nU.useEffect)((() => {
+        if (!pU) return;
+        const UU = setTimeout((() => {
+          KU(!1)
         }), 600);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(UU)
         }
-      }), [IO]);
-      const aO = MO || IO;
+      }), [pU]);
+      const wU = eU || pU;
       return {
         view: {
-          pressed: aO,
-          spread: aO && OO.forGuns && !OO.growOnClick ? 6 : 0
+          pressed: wU,
+          spread: wU && UU.forGuns && !UU.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: OO => {
-            !OO.target.closest(DO) && (0, CH.d)(OO.currentTarget, OO.pointerId) && SO(!0)
+          onPointerDown: UU => {
+            !UU.target.closest(jU) && (0, LO.e)(UU.currentTarget, UU.pointerId) && FU(!0)
           },
-          onPointerUp: HO,
-          onPointerCancel: HO,
-          onLostPointerCapture: HO
+          onPointerUp: OU,
+          onPointerCancel: OU,
+          onLostPointerCapture: OU
         }
       }
     }
 
-    function KH(OO) {
+    function cO(UU) {
       let {
-        settings: DO,
-        touch: MO,
-        backdrop: TO,
-        className: SO,
-        children: HO,
-        label: IO
-      } = OO;
-      const uO = ZH(DO, ".CrosshairStageControls");
-      return (0, IM.jsxs)(ST.b, {
+        settings: jU,
+        touch: eU,
+        backdrop: nU,
+        className: FU,
+        children: OU,
+        label: pU
+      } = UU;
+      const KU = SO(jU, ".CrosshairStageControls");
+      return (0, pe.jsxs)(Fn.c, {
         level: 2,
-        className: MT()("CrosshairStage", SO),
-        style: gH(TO),
-        ...uO.handlers,
-        children: [(0, IM.jsx)("div", {
+        className: en()("CrosshairStage", FU),
+        style: WO(nU),
+        ...KU.handlers,
+        children: [(0, pe.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": IO,
-          children: (0, IM.jsx)(xH.e, {
-            settings: DO,
-            touch: MO,
+          "aria-label": pU,
+          children: (0, pe.jsx)(tO.e, {
+            settings: jU,
+            touch: eU,
             inPreview: !0,
-            ...uO.view
+            ...KU.view
           })
-        }), HO]
+        }), OU]
       })
     }
-    const UH = "crosshairFullScreen";
+    const NO = "crosshairFullScreen";
 
-    function sH(OO) {
+    function XO(UU) {
       let {
-        settings: DO,
-        touch: MO,
-        backdrop: HO,
-        onBackdrop: IO,
-        inGame: uO,
-        onChange: kO,
-        onClose: QO
-      } = OO;
+        settings: jU,
+        touch: eU,
+        backdrop: OU,
+        onBackdrop: pU,
+        inGame: KU,
+        onChange: TU,
+        onClose: qU
+      } = UU;
       const {
-        t: LO
-      } = (0, aO.E)(), gO = (0, TO.useRef)(null);
-      (0, SH.r)("popup", gO, QO),
-      function(OO) {
-        const DO = (0, TO.useRef)(OO);
-        DO.current = OO, (0, TO.useEffect)((() => {
+        t: uU
+      } = (0, wU.P)(), AU = (0, nU.useRef)(null);
+      (0, KO.r)("popup", AU, qU),
+      function(UU) {
+        const jU = (0, nU.useRef)(UU);
+        jU.current = UU, (0, nU.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [UH]: !0
+            [NO]: !0
           }, "");
-          let OO = !1;
-          const MO = () => {
-            OO = !0, DO.current()
+          let UU = !1;
+          const eU = () => {
+            UU = !0, jU.current()
           };
-          return window.addEventListener("popstate", MO), () => {
-            var DO;
-            window.removeEventListener("popstate", MO), !OO && null !== (DO = window.history.state) && void 0 !== DO && DO[UH] && window.history.back()
+          return window.addEventListener("popstate", eU), () => {
+            var jU;
+            window.removeEventListener("popstate", eU), !UU && null !== (jU = window.history.state) && void 0 !== jU && jU[NO] && window.history.back()
           }
         }), [])
-      }(QO);
-      const EO = (0, TO.useRef)(QO);
-      EO.current = QO, (0, TO.useEffect)((() => {
-        function OO(OO) {
-          "Escape" === OO.key && (OO.stopPropagation(), EO.current())
+      }(qU);
+      const JU = (0, nU.useRef)(qU);
+      JU.current = qU, (0, nU.useEffect)((() => {
+        function UU(UU) {
+          "Escape" === UU.key && (UU.stopPropagation(), JU.current())
         }
-        return window.addEventListener("keydown", OO, !0), () => {
-          window.removeEventListener("keydown", OO, !0)
+        return window.addEventListener("keydown", UU, !0), () => {
+          window.removeEventListener("keydown", UU, !0)
         }
       }), []);
-      const PO = ZH(DO, ".CrosshairFullScreenPanel"),
-        [xO, XO] = (0, TO.useState)(!0),
-        pO = xO && uO;
-      (0, TO.useEffect)((() => {
-        if (pO) return zO.e.set({
+      const WU = SO(jU, ".CrosshairFullScreenPanel"),
+        [aU, zU] = (0, nU.useState)(!0),
+        fU = aU && KU;
+      (0, nU.useEffect)((() => {
+        if (fU) return lU.e.set({
           crosshairGameView: !0
         }), () => {
-          zO.e.set({
+          lU.e.set({
             crosshairGameView: !1
           })
         }
-      }), [pO]);
-      const [wO, CO] = (0, TO.useState)(!0);
-      return (0, SO.createPortal)((0, IM.jsxs)("div", {
-        ref: gO,
+      }), [fU]);
+      const [tU, HU] = (0, nU.useState)(!0);
+      return (0, FU.createPortal)((0, pe.jsxs)("div", {
+        ref: AU,
         className: "CrosshairFullScreen",
-        style: pO ? void 0 : gH(HO),
-        ...PO.handlers,
-        children: [(0, IM.jsx)(xH.e, {
-          settings: DO,
-          touch: MO,
+        style: fU ? void 0 : WO(OU),
+        ...WU.handlers,
+        children: [(0, pe.jsx)(tO.e, {
+          settings: jU,
+          touch: eU,
           inEditor: !0,
-          ...PO.view
-        }), (0, IM.jsxs)(ST.b, {
+          ...WU.view
+        }), (0, pe.jsxs)(Fn.c, {
           level: 2,
-          className: MT()("CrosshairFullScreenPanel", {
-            Collapsed: !wO
+          className: en()("CrosshairFullScreenPanel", {
+            Collapsed: !tU
           }),
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, IM.jsx)(pH, {
-              backdrop: HO,
-              onChange: OO => {
-                XO(!1), IO(OO)
+            children: [(0, pe.jsx)(DO, {
+              backdrop: OU,
+              onChange: UU => {
+                zU(!1), pU(UU)
               },
-              game: uO ? {
-                selected: pO,
+              game: KU ? {
+                selected: fU,
                 onSelect: () => {
-                  XO(!0)
+                  zU(!0)
                 }
               } : void 0
-            }), (0, IM.jsx)(nD.X, {
+            }), (0, pe.jsx)(dj.Z, {
               className: "CrosshairPanelToggle",
-              ariaLabel: LO(wO ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: uU(tU ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                CO(!wO)
+                HU(!tU)
               },
-              children: (0, IM.jsx)(OM.b, {
-                name: wO ? "caret-up" : "pen"
+              children: (0, pe.jsx)(Ue.c, {
+                name: tU ? "caret-up" : "pen"
               })
-            }), (0, IM.jsx)(nD.f, {
+            }), (0, pe.jsx)(dj.f, {
               className: "CrosshairFullScreenDone",
-              onClick: QO,
+              onClick: qU,
               padDefaultFocus: !0,
-              children: LO("crosshairSettings:done")
+              children: uU("crosshairSettings:done")
             })]
-          }), wO && (0, IM.jsxs)("div", {
+          }), tU && (0, pe.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, IM.jsx)(wH, {
-              settings: DO,
-              touch: MO,
-              backdrop: HO,
-              onChange: kO
-            }), (0, IM.jsx)(TH, {
-              settings: DO,
-              onChange: kO
+            children: [(0, pe.jsx)(RO, {
+              settings: jU,
+              touch: eU,
+              backdrop: OU,
+              onChange: TU
+            }), (0, pe.jsx)(pO, {
+              settings: jU,
+              onChange: TU
             })]
           })]
         })]
       }), document.body)
     }
-    var AH = MO(5342),
-      RH = MO(38917);
+    var oO = eU(5520),
+      EO = eU(39345);
 
-    function jH(OO) {
+    function BO(UU) {
       let {
-        settings: DO,
-        onChange: MO
-      } = OO;
+        settings: jU,
+        onChange: eU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), HO = (0, RH.l)(DO), [IO, uO] = (0, AH.k)(), [kO, QO] = (0, TO.useState)(!1), LO = (0, TO.useRef)(null), [gO, zO] = (0, AH.k)(), [EO, PO] = (0, TO.useState)(!1);
-      return (0, IM.jsxs)("div", {
+        t: FU
+      } = (0, wU.P)(), OU = (0, EO.h)(jU), [pU, KU] = (0, oO.h)(), [TU, qU] = (0, nU.useState)(!1), uU = (0, nU.useRef)(null), [AU, lU] = (0, oO.h)(), [JU, WU] = (0, nU.useState)(!1);
+      return (0, pe.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, IM.jsxs)(nD.X, {
-            className: MT()("CrosshairCopy", {
-              ActiveSecondaryButton: IO
+          children: [(0, pe.jsxs)(dj.Z, {
+            className: en()("CrosshairCopy", {
+              ActiveSecondaryButton: pU
             }),
             onClick: () => {
-              (0, AH.i)(HO, {
+              (0, oO.d)(OU, {
                 useShareSheet: !1,
-                onOutcome: OO => {
-                  QO("failed" === OO), "copied" === OO && uO()
+                onOutcome: UU => {
+                  qU("failed" === UU), "copied" === UU && KU()
                 }
               })
             },
-            children: [(0, IM.jsx)(OM.b, {
-              name: IO ? "check" : "copy"
-            }), " ", SO(IO ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, IM.jsx)(MM.b, {
+            children: [(0, pe.jsx)(Ue.c, {
+              name: pU ? "check" : "copy"
+            }), " ", FU(pU ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, pe.jsx)(ee.c, {
             className: "CrosshairPaste",
-            domRef: LO,
-            ariaLabel: SO("crosshairSettings:paste"),
-            placeholderText: SO("crosshairSettings:paste"),
-            onValueChange: OO => {
-              const DO = (0, RH.i)(OO);
-              PO(!DO && OO.trim().length >= RH.e), DO && (MO(DO), LO.current.value = "", zO())
+            domRef: uU,
+            ariaLabel: FU("crosshairSettings:paste"),
+            placeholderText: FU("crosshairSettings:paste"),
+            onValueChange: UU => {
+              const jU = (0, EO.g)(UU);
+              WU(!jU && UU.trim().length >= EO.c), jU && (eU(jU), uU.current.value = "", lU())
             }
           })]
-        }), kO && (0, IM.jsx)("input", {
+        }), TU && (0, pe.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: HO,
-          "aria-label": SO("crosshairSettings:copy"),
-          onFocus: OO => {
-            OO.currentTarget.select()
+          value: OU,
+          "aria-label": FU("crosshairSettings:copy"),
+          onFocus: UU => {
+            UU.currentTarget.select()
           }
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           "aria-live": "polite",
-          children: [EO && (0, IM.jsx)("div", {
+          children: [JU && (0, pe.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: SO("crosshairSettings:pasteInvalid")
-          }), gO && !EO && (0, IM.jsx)("div", {
+            children: FU("crosshairSettings:pasteInvalid")
+          }), AU && !JU && (0, pe.jsx)("div", {
             className: "CrosshairShareNote",
-            children: SO("crosshairSettings:applied")
+            children: FU("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var eH = MO(38926);
-    let yH = "sky";
+    var ZO = eU(39350);
+    let rO = "sky";
 
-    function iH() {
+    function YO() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        isTouchScreen: DO,
-        gameState: MO,
-        clientEscMenuOptions: SO
-      } = (0, zO.n)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), HO = (0, eH.i)(), [IO, uO] = (0, TO.useState)(yH), kO = OO => {
-        yH = OO, uO(OO)
-      }, [QO, LO] = (0, TO.useState)(!1);
-      return (0, IM.jsxs)("div", {
+        t: UU
+      } = (0, wU.P)(), {
+        isTouchScreen: jU,
+        gameState: eU,
+        clientEscMenuOptions: FU
+      } = (0, lU.p)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), OU = (0, ZO.l)(), [pU, KU] = (0, nU.useState)(rO), TU = UU => {
+        rO = UU, KU(UU)
+      }, [qU, uU] = (0, nU.useState)(!1);
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, IM.jsx)(KH, {
+          children: (0, pe.jsx)(cO, {
             className: "CrosshairPreviewStage",
-            settings: HO,
-            touch: DO,
-            backdrop: IO,
-            label: OO("crosshairSettings:preview"),
-            children: (0, IM.jsxs)("div", {
+            settings: OU,
+            touch: jU,
+            backdrop: pU,
+            label: UU("crosshairSettings:preview"),
+            children: (0, pe.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, IM.jsx)(pH, {
-                backdrop: IO,
-                onChange: kO
-              }), (0, IM.jsxs)(nD.X, {
+              children: [(0, pe.jsx)(DO, {
+                backdrop: pU,
+                onChange: TU
+              }), (0, pe.jsxs)(dj.Z, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  LO(!0)
+                  uU(!0)
                 },
-                children: [(0, IM.jsx)(OM.b, {
+                children: [(0, pe.jsx)(Ue.c, {
                   name: "expand"
-                }), " ", OO("crosshairSettings:fullScreen")]
+                }), " ", UU("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "SettingBox",
-          children: (0, IM.jsx)(wH, {
-            settings: HO,
-            touch: DO,
-            backdrop: IO,
-            onChange: eH.d
+          children: (0, pe.jsx)(RO, {
+            settings: OU,
+            touch: jU,
+            backdrop: pU,
+            onChange: ZO.f
           })
-        }), (0, IM.jsx)(jH, {
-          settings: HO,
-          onChange: eH.d
-        }), DO && (0, IM.jsx)(oS.e, {
-          note: (0, tS.g)(DO, SO.touchActionButtons) ? OO("crosshairSettings:touchNote") : void 0
-        }), (0, IM.jsx)(TH, {
-          settings: HO,
-          onChange: eH.d
-        }), QO && (0, IM.jsx)(sH, {
-          settings: HO,
-          touch: DO,
-          backdrop: IO,
-          onBackdrop: kO,
-          inGame: "inGame" === MO,
-          onChange: eH.d,
+        }), (0, pe.jsx)(BO, {
+          settings: OU,
+          onChange: ZO.f
+        }), jU && (0, pe.jsx)(vF.b, {
+          note: (0, xF.e)(jU, FU.touchActionButtons) ? UU("crosshairSettings:touchNote") : void 0
+        }), (0, pe.jsx)(pO, {
+          settings: OU,
+          onChange: ZO.f
+        }), qU && (0, pe.jsx)(XO, {
+          settings: OU,
+          touch: jU,
+          backdrop: pU,
+          onBackdrop: TU,
+          inGame: "inGame" === eU,
+          onChange: ZO.f,
           onClose: () => {
-            LO(!1)
+            uU(!1)
           }
         })]
       })
     }
-    var YH = MO(12757),
-      WH = MO(7931),
-      fH = MO(38931),
-      NH = MO(6610),
-      lH = MO(2564),
-      dH = MO(38938),
-      qH = MO(12899),
-      hH = MO(1064);
-    const rH = (0, TO.memo)((function() {
+    var IO = eU(13080),
+      GO = eU(8207),
+      hO = eU(39354),
+      VO = eU(6778),
+      yO = eU(2650),
+      iO = eU(39361),
+      gO = eU(13204),
+      QO = eU(1143);
+    const CO = (0, nU.memo)((function() {
       const {
-        clientEscMenuOptions: OO
-      } = (0, zO.n)(["clientEscMenuOptions"]), {
-        recording: DO,
-        clipping: MO,
-        hasClipBuffer: SO
-      } = (0, VT.i)("replayRecorder"), HO = (0, VT.e)("connectedGame", (OO => OO.replay)), IO = (0, NH.k)(), kO = !1 === (0, uO.i)("canRecordReplays"), aO = !(0, dH.h)();
-      (0, TO.useEffect)((() => {
-        QO.gameBridge.send("setRecorderPrefs", {
-          clipping: OO.enableClipping,
-          clipSeconds: OO.clipDurationSeconds
+        clientEscMenuOptions: UU
+      } = (0, lU.p)(["clientEscMenuOptions"]), {
+        recording: jU,
+        clipping: eU,
+        hasClipBuffer: FU
+      } = (0, dn.j)("replayRecorder"), OU = (0, dn.h)("connectedGame", (UU => UU.replay)), pU = (0, VO.j)(), TU = !1 === (0, KU.h)("canRecordReplays"), wU = !(0, iO.g)();
+      (0, nU.useEffect)((() => {
+        qU.gameBridge.send("setRecorderPrefs", {
+          clipping: UU.enableClipping,
+          clipSeconds: UU.clipDurationSeconds
         })
-      }), [OO.enableClipping, OO.clipDurationSeconds]);
-      const LO = IO || HO,
-        gO = !LO && !kO && !aO,
-        PO = DO || gO,
-        xO = gO,
-        XO = xO && MO && !DO;
+      }), [UU.enableClipping, UU.clipDurationSeconds]);
+      const uU = pU || OU,
+        AU = !uU && !TU && !wU,
+        WU = jU || AU,
+        aU = AU,
+        zU = aU && eU && !jU;
 
-      function pO() {
-        PO && QO.gameBridge.send("toggleRecording", null)
+      function fU() {
+        WU && qU.gameBridge.send("toggleRecording", null)
       }
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: DO ? (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsxs)(nD.R, {
+            children: jU ? (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsxs)(dj.T, {
                 className: "ReplayViewerCategoryButton",
-                onClick: pO,
-                disabled: !PO,
-                children: [(0, IM.jsx)("span", {
+                onClick: fU,
+                disabled: !WU,
+                children: [(0, pe.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, IM.jsx)(lH.c, {
+                }), (0, pe.jsx)(yO.d, {
                   noaAction: "recordGame"
                 })]
-              }), (0, IM.jsx)(fH.c, {
+              }), (0, pe.jsx)(hO.e, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, IM.jsxs)(nD.f, {
+            }) : (0, pe.jsxs)(dj.f, {
               className: "ReplayViewerCategoryButton",
-              onClick: pO,
-              disabled: !PO,
-              children: [(0, IM.jsx)("span", {
+              onClick: fU,
+              disabled: !WU,
+              children: [(0, pe.jsx)("span", {
                 children: "Start Recording"
-              }), (0, IM.jsx)(lH.c, {
+              }), (0, pe.jsx)(yO.d, {
                 noaAction: "recordGame"
               })]
             })
-          }), aO && (0, IM.jsx)("div", {
+          }), wU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
-            children: qH.e.appCantSave.text
-          }), kO && !aO && (0, IM.jsx)("div", {
+            children: gO.c.appCantSave.text
+          }), TU && !wU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), LO && !DO && !aO && (0, IM.jsx)("div", {
+          }), uU && !jU && !wU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, IM.jsx)(TM.b, {
+          children: [(0, pe.jsx)(ne.e, {
             label: "Enable clipping",
-            checked: OO.enableClipping,
-            disabled: !xO,
-            onClick: function(OO) {
-              xO && zO.e.setClientEscMenuOptions({
-                enableClipping: OO
+            checked: UU.enableClipping,
+            disabled: !aU,
+            onClick: function(UU) {
+              aU && lU.e.setClientEscMenuOptions({
+                enableClipping: UU
               })
             },
-            className: MT()({
-              SettingBoxDisabled: !xO
+            className: en()({
+              SettingBoxDisabled: !aU
             })
-          }), (0, IM.jsx)(TM.g, {
+          }), (0, pe.jsx)(ne.i, {
             name: "Clip duration (seconds)",
-            min: hH.l,
-            max: hH.j,
-            step: hH.b,
-            initValue: OO.clipDurationSeconds,
-            onChange: function(OO) {
-              zO.e.setClientEscMenuOptions({
-                clipDurationSeconds: OO
+            min: QO.j,
+            max: QO.g,
+            step: QO.b,
+            initValue: UU.clipDurationSeconds,
+            onChange: function(UU) {
+              lU.e.setClientEscMenuOptions({
+                clipDurationSeconds: UU
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !xO || !OO.enableClipping
+            disabled: !aU || !UU.enableClipping
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsxs)(nD.f, {
+          children: [(0, pe.jsxs)(dj.f, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              XO && QO.gameBridge.send("saveClip", null)
+              zU && qU.gameBridge.send("saveClip", null)
             },
-            disabled: !XO,
-            children: [(0, IM.jsx)("span", {
+            disabled: !zU,
+            children: [(0, pe.jsx)("span", {
               children: "Record clip"
-            }), (0, IM.jsx)(lH.c, {
+            }), (0, pe.jsx)(yO.d, {
               noaAction: "recordClip"
             })]
-          }), OO.enableClipping && !SO && xO && !DO && (0, IM.jsx)("div", {
+          }), UU.enableClipping && !FU && aU && !jU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), DO && (0, IM.jsx)("div", {
+          }), jU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsxs)(nD.f, {
+          children: [(0, pe.jsxs)(dj.f, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, NH.j)(!0), EO.i.close()
+              (0, VO.g)(!0), JU.d.close()
             },
-            disabled: IO,
-            children: [(0, IM.jsx)("span", {
+            disabled: pU,
+            children: [(0, pe.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, IM.jsx)(lH.c, {
+            }), (0, pe.jsx)(yO.d, {
               noaAction: "replayViewerOpen"
             })]
-          }), IO && (0, IM.jsx)("div", {
+          }), pU && (0, pe.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, IM.jsx)("iframe", {
+          }), (0, pe.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -3171,8 +3171,8 @@ export const modules = {
         })]
       })
     }));
-    var cH = MO(4987);
-    const JH = {
+    var mO = eU(5158);
+    const kO = {
       kind: "bug",
       categories: {
         bug: null,
@@ -3185,48 +3185,48 @@ export const modules = {
       text: "",
       game: ""
     };
-    let BH = JH,
-      mH = null,
-      FH = 0;
+    let sO = kO,
+      bO = null,
+      MO = 0;
 
-    function tH() {
-      var OO;
-      const DO = ID.userContextManager.peekCurrentUserContextOwner();
-      return null === DO ? null : null !== (OO = DO.signedInAccountId()) && void 0 !== OO ? OO : "guest"
+    function xO() {
+      var UU;
+      const jU = pj.userContextManager.peekCurrentUserContextOwner();
+      return null === jU ? null : null !== (UU = jU.signedInAccountId()) && void 0 !== UU ? UU : "guest"
     }
 
-    function oH(OO, DO) {
-      return OO.kind === DO.kind && OO.categories.bug === DO.categories.bug && OO.categories.feedback === DO.categories.feedback && OO.severities.bug === DO.severities.bug && OO.severities.feedback === DO.severities.feedback && OO.text === DO.text && OO.game === DO.game
+    function vO(UU, jU) {
+      return UU.kind === jU.kind && UU.categories.bug === jU.categories.bug && UU.categories.feedback === jU.categories.feedback && UU.severities.bug === jU.severities.bug && UU.severities.feedback === jU.severities.feedback && UU.text === jU.text && UU.game === jU.game
     }
 
-    function vH() {
-      const OO = tH();
-      return null !== OO && null !== mH && OO !== mH && bH(), {
-        opened: BH,
-        owner: null !== OO && void 0 !== OO ? OO : mH,
-        confirmedSends: FH
+    function PO() {
+      const UU = xO();
+      return null !== UU && null !== bO && UU !== bO && Up(), {
+        opened: sO,
+        owner: null !== UU && void 0 !== UU ? UU : bO,
+        confirmedSends: MO
       }
     }
 
-    function VH(OO, DO) {
-      BH = function(OO) {
+    function dO(UU, jU) {
+      sO = function(UU) {
         let {
-          categories: DO,
-          text: MO,
-          game: TO
-        } = OO;
-        return null === DO.bug && null === DO.feedback && "" === MO && "" === TO
-      }(OO) ? JH : OO, mH = null !== DO && void 0 !== DO ? DO : tH()
+          categories: jU,
+          text: eU,
+          game: nU
+        } = UU;
+        return null === jU.bug && null === jU.feedback && "" === eU && "" === nU
+      }(UU) ? kO : UU, bO = null !== jU && void 0 !== jU ? jU : xO()
     }
 
-    function bH() {
-      BH = JH, mH = null
+    function Up() {
+      sO = kO, bO = null
     }
-    const GH = {
+    const jp = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      nH = {
+      ep = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -3240,18 +3240,18 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      OI = {
+      np = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      DI = {
+      Fp = {
         bug: "feedback:howBad",
         feedback: "feedback:howImportant"
       },
-      MI = {
+      Op = {
         bug: {
           minor: "feedback:severityMinor",
           moderate: "feedback:severityModerate",
@@ -3263,28 +3263,28 @@ export const modules = {
           urgent: "feedback:importanceHigh"
         }
       },
-      TI = {
+      pp = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      SI = {
+      Kp = {
         bug: "feedback:sent",
         feedback: "feedback:sentFeedback"
       },
-      HI = 1048576;
+      Tp = 1048576;
 
-    function II(OO) {
-      return OO.contentTypes.some((OO => OO.startsWith("video/")))
+    function wp(UU) {
+      return UU.contentTypes.some((UU => UU.startsWith("video/")))
     }
 
-    function uI(OO) {
+    function qp(UU) {
       return {
-        min: String(OO.minTextLength),
-        max: String(OO.maxFiles),
-        size: String(Math.floor(OO.maxFileBytes / HI))
+        min: String(UU.minTextLength),
+        max: String(UU.maxFiles),
+        size: String(Math.floor(UU.maxFileBytes / Tp))
       }
     }
-    const kI = {
+    const Ap = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -3295,11 +3295,11 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function aI(OO, DO) {
-      return "attachmentTypeNotAllowed" !== OO || II(DO) ? kI[OO] : "feedback:fileTypeImages"
+    function lp(UU, jU) {
+      return "attachmentTypeNotAllowed" !== UU || wp(jU) ? Ap[UU] : "feedback:fileTypeImages"
     }
-    var QI = MO(6020);
-    const LI = {
+    var Jp = eU(6202);
+    const Wp = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -3308,875 +3308,875 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function gI(OO) {
-      var DO;
-      const MO = null === (DO = /\.([a-z0-9]+)$/i.exec(OO.name)) || void 0 === DO ? void 0 : DO[1].toLowerCase(),
-        TO = "" === OO.type && void 0 !== MO ? LI[MO] : void 0;
-      return void 0 === TO ? OO : new File([OO], OO.name, {
-        type: TO,
-        lastModified: OO.lastModified
+    function ap(UU) {
+      var jU;
+      const eU = null === (jU = /\.([a-z0-9]+)$/i.exec(UU.name)) || void 0 === jU ? void 0 : jU[1].toLowerCase(),
+        nU = "" === UU.type && void 0 !== eU ? Wp[eU] : void 0;
+      return void 0 === nU ? UU : new File([UU], UU.name, {
+        type: nU,
+        lastModified: UU.lastModified
       })
     }
 
-    function zI(OO, DO) {
-      return OO.contentTypes.some((OO => OO === DO))
+    function zp(UU, jU) {
+      return UU.contentTypes.some((UU => UU === jU))
     }
 
-    function EI(OO) {
+    function fp(UU) {
       let {
-        files: DO,
-        onChange: MO,
-        limits: SO,
-        disabled: HO
-      } = OO;
+        files: jU,
+        onChange: eU,
+        limits: FU,
+        disabled: OU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), uO = (0, TO.useRef)(null), [kO, QO] = (0, TO.useState)(null), LO = uI(SO);
-      return (0, IM.jsxs)("div", {
+        t: pU
+      } = (0, wU.P)(), KU = (0, nU.useRef)(null), [TU, qU] = (0, nU.useState)(null), uU = qp(FU);
+      return (0, pe.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [II(SO) && IO("feedback:attachHintClips", LO), !II(SO) && IO("feedback:attachHintImages", LO)]
-          }), (0, IM.jsx)("input", {
-            ref: uO,
+            children: [wp(FU) && pU("feedback:attachHintClips", uU), !wp(FU) && pU("feedback:attachHintImages", uU)]
+          }), (0, pe.jsx)("input", {
+            ref: KU,
             type: "file",
-            accept: SO.contentTypes.join(","),
+            accept: FU.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: OO => {
-              var TO;
-              const HO = Array.from(null !== (TO = OO.target.files) && void 0 !== TO ? TO : []);
-              OO.target.value = "";
-              const IO = function(OO, DO, MO) {
-                const TO = [...OO];
-                let SO = null;
-                for (const HO of DO.map(gI)) {
-                  let OO = null;
-                  zI(MO, HO.type) ? 0 === HO.size ? OO = "invalid" : HO.size > MO.maxFileBytes ? OO = "attachmentTooLarge" : TO.length >= MO.maxFiles && (OO = "tooManyAttachments") : OO = "attachmentTypeNotAllowed", null === OO ? TO.push(HO) : SO ??= OO
+            onChange: UU => {
+              var nU;
+              const OU = Array.from(null !== (nU = UU.target.files) && void 0 !== nU ? nU : []);
+              UU.target.value = "";
+              const pU = function(UU, jU, eU) {
+                const nU = [...UU];
+                let FU = null;
+                for (const OU of jU.map(ap)) {
+                  let UU = null;
+                  zp(eU, OU.type) ? 0 === OU.size ? UU = "invalid" : OU.size > eU.maxFileBytes ? UU = "attachmentTooLarge" : nU.length >= eU.maxFiles && (UU = "tooManyAttachments") : UU = "attachmentTypeNotAllowed", null === UU ? nU.push(OU) : FU ??= UU
                 }
                 return {
-                  files: TO,
-                  refusal: SO
+                  files: nU,
+                  refusal: FU
                 }
-              }(DO, HO, SO);
-              QO(IO.refusal), MO(IO.files)
+              }(jU, OU, FU);
+              qU(pU.refusal), eU(pU.files)
             }
-          }), (0, IM.jsx)(nD.f, {
+          }), (0, pe.jsx)(dj.f, {
             className: "PlayerFeedbackAttachButton",
-            disabled: HO || DO.length >= SO.maxFiles,
+            disabled: OU || jU.length >= FU.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, QI.e)(uO.current)
+              (0, Jp.e)(KU.current)
             },
-            children: IO("feedback:attach")
+            children: pU("feedback:attach")
           })]
-        }), DO.length > 0 && (0, IM.jsx)("ul", {
+        }), jU.length > 0 && (0, pe.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: DO.map(((OO, TO) => {
-            return (0, IM.jsxs)(ST.b, {
+          children: jU.map(((UU, nU) => {
+            return (0, pe.jsxs)(Fn.c, {
               level: 2,
               surface: "card",
               as: "li",
               className: "PlayerFeedbackFile",
-              children: [(0, IM.jsx)("span", {
+              children: [(0, pe.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: OO.name
-              }), (0, IM.jsx)("span", {
+                children: UU.name
+              }), (0, pe.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (SO = OO.size, SO >= HI ? `${(SO/HI).toFixed(1)} MB` : `${Math.max(1,Math.round(SO/1024))} KB`)
-              }), (0, IM.jsx)("button", {
+                children: (FU = UU.size, FU >= Tp ? `${(FU/Tp).toFixed(1)} MB` : `${Math.max(1,Math.round(FU/1024))} KB`)
+              }), (0, pe.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": IO("feedback:removeFile", {
-                  name: OO.name
+                "aria-label": pU("feedback:removeFile", {
+                  name: UU.name
                 }),
                 onClick: () => {
-                  QO(null), MO(DO.filter(((OO, DO) => DO !== TO)))
+                  qU(null), eU(jU.filter(((UU, jU) => jU !== nU)))
                 },
-                children: (0, IM.jsx)(OM.b, {
+                children: (0, pe.jsx)(Ue.c, {
                   name: "xmark"
                 })
               })]
-            }, `${TO}:${OO.name}`);
-            var SO
+            }, `${nU}:${UU.name}`);
+            var FU
           }))
-        }), null !== kO && (0, IM.jsx)("div", {
+        }), null !== TU && (0, pe.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: IO(aI(kO, SO), LO)
+          children: pU(lp(TU, FU), uU)
         })]
       })
     }
 
-    function PI(OO, DO, MO) {
-      return OO.attachmentsRefused && DO > 0 ? "feedback:sentWithoutAttachments" : OO.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : SI[MO]
+    function tp(UU, jU, eU) {
+      return UU.attachmentsRefused && jU > 0 ? "feedback:sentWithoutAttachments" : UU.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : Kp[eU]
     }
 
-    function xI(OO) {
+    function Hp(UU) {
       let {
-        onSent: DO
-      } = OO;
+        onSent: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        gameState: SO
-      } = (0, zO.n)(["gameState"]), HO = BD(), [IO] = (0, TO.useState)(vH), {
-        opened: uO
-      } = IO, [QO, LO] = (0, TO.useState)(uO.kind), [gO, PO] = (0, TO.useState)(uO.categories), [xO, pO] = (0, TO.useState)(uO.severities), [wO, CO] = (0, TO.useState)(uO.text), [ZO, KO] = (0, TO.useState)(uO.game), [UO, sO] = (0, TO.useState)([]), [AO, RO] = (0, TO.useState)(!1), [jO, eO] = (0, TO.useState)(null), [yO, iO] = (0, TO.useState)(0), YO = (0, TO.useRef)(!0), WO = (0, TO.useRef)(!1), fO = (0, TO.useRef)(uO);
-      fO.current = {
-        kind: QO,
-        categories: gO,
-        severities: xO,
-        text: wO,
-        game: ZO
-      }, (0, TO.useEffect)((() => () => {
-        YO.current = !1, WO.current || function(OO, DO) {
-          DO.confirmedSends !== FH && oH(OO, DO.opened) || VH(OO, DO.owner)
-        }(fO.current, IO)
-      }), [IO]);
-      const NO = "bug" === QO,
-        lO = gO[QO],
-        dO = xO[QO],
-        qO = wO.trim(),
-        hO = qO.length >= HO.minTextLength,
-        rO = null !== lO && hO && !AO,
-        cO = "inGame" !== SO,
-        JO = !(0, kO.isMobileApp)(),
-        BO = uI(HO),
-        mO = async () => {
-          if (null === lO || !rO) return;
-          RO(!0), eO(null);
-          const OO = ZO.trim(),
-            MO = {
-              kind: QO,
-              category: lO,
-              ...null === dO ? {} : {
-                severity: dO
+        t: eU
+      } = (0, wU.P)(), {
+        gameState: FU
+      } = (0, lU.p)(["gameState"]), OU = Cj(), [pU] = (0, nU.useState)(PO), {
+        opened: KU
+      } = pU, [qU, uU] = (0, nU.useState)(KU.kind), [AU, WU] = (0, nU.useState)(KU.categories), [aU, fU] = (0, nU.useState)(KU.severities), [tU, HU] = (0, nU.useState)(KU.text), [DU, RU] = (0, nU.useState)(KU.game), [LU, SU] = (0, nU.useState)([]), [cU, NU] = (0, nU.useState)(!1), [XU, oU] = (0, nU.useState)(null), [EU, BU] = (0, nU.useState)(0), ZU = (0, nU.useRef)(!0), rU = (0, nU.useRef)(!1), YU = (0, nU.useRef)(KU);
+      YU.current = {
+        kind: qU,
+        categories: AU,
+        severities: aU,
+        text: tU,
+        game: DU
+      }, (0, nU.useEffect)((() => () => {
+        ZU.current = !1, rU.current || function(UU, jU) {
+          jU.confirmedSends !== MO && vO(UU, jU.opened) || dO(UU, jU.owner)
+        }(YU.current, pU)
+      }), [pU]);
+      const IU = "bug" === qU,
+        GU = AU[qU],
+        hU = aU[qU],
+        VU = tU.trim(),
+        yU = VU.length >= OU.minTextLength,
+        iU = null !== GU && yU && !cU,
+        gU = "inGame" !== FU,
+        QU = !(0, TU.isMobileApp)(),
+        CU = qp(OU),
+        mU = async () => {
+          if (null === GU || !iU) return;
+          NU(!0), oU(null);
+          const UU = DU.trim(),
+            eU = {
+              kind: qU,
+              category: GU,
+              ...null === hU ? {} : {
+                severity: hU
               },
-              text: qO,
-              files: UO,
-              ...cO && "" !== OO ? {
-                game: OO
+              text: VU,
+              files: LU,
+              ...gU && "" !== UU ? {
+                game: UU
               } : {}
             },
-            TO = fO.current;
-          let SO;
-          WO.current = !0, VH(TO, IO.owner);
+            nU = YU.current;
+          let FU;
+          rU.current = !0, dO(nU, pU.owner);
           try {
-            SO = await vD(MO)
-          } catch (kO) {
-            console.warn("The feedback form's report threw", kO), SO = {
+            FU = await Mj(eU)
+          } catch (TU) {
+            console.warn("The feedback form's report threw", TU), FU = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === SO.ok) return FH++, oH(BH, TO) && bH(), xS.g.showMessage({
-            translationKey: PI(SO, UO.length, QO)
-          }), void DO();
-          if (!YO.current) {
-            const OO = "disabled" === SO.reason ? "feedback:disabled" : function(OO) {
-              const DO = tH();
-              return oH(BH, OO) && (null === DO || null === mH || DO === mH)
-            }(TO) ? "feedback:failedKept" : "feedback:failed";
-            return void xS.g.showMessage({
-              translationKey: OO
+          if (!0 === FU.ok) return MO++, vO(sO, nU) && Up(), tF.h.showMessage({
+            translationKey: tp(FU, LU.length, qU)
+          }), void jU();
+          if (!ZU.current) {
+            const UU = "disabled" === FU.reason ? "feedback:disabled" : function(UU) {
+              const jU = xO();
+              return vO(sO, UU) && (null === jU || null === bO || jU === bO)
+            }(nU) ? "feedback:failedKept" : "feedback:failed";
+            return void tF.h.showMessage({
+              translationKey: UU
             })
           }
-          const uO = function(OO, DO) {
-            switch (OO.reason) {
+          const KU = function(UU, jU) {
+            switch (UU.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return aI(OO.refusal, DO);
+                return lp(UU.refusal, jU);
               default:
                 return "feedback:failed"
             }
-          }(SO, HO);
-          WO.current = !1, RO(!1), eO(uO)
-        }, FO = NO ? oO.map((OO => ({
-          value: OO,
-          label: MO(nH[OO])
-        }))) : vO.map((OO => ({
-          value: OO,
-          label: MO(OI[OO])
+          }(FU, OU);
+          rU.current = !1, NU(!1), oU(KU)
+        }, kU = IU ? bU.map((UU => ({
+          value: UU,
+          label: eU(ep[UU])
+        }))) : MU.map((UU => ({
+          value: UU,
+          label: eU(np[UU])
         })));
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "PlayerFeedbackForm",
-        children: [(0, IM.jsx)("fieldset", {
+        children: [(0, pe.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: AO,
-          children: (0, IM.jsxs)("div", {
+          disabled: cU,
+          children: (0, pe.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, IM.jsx)(cH.c, {
+              children: (0, pe.jsx)(mO.b, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: MO("feedback:title"),
-                options: tO.map((OO => ({
-                  value: OO,
-                  label: MO(GH[OO])
+                ariaLabel: eU("feedback:title"),
+                options: sU.map((UU => ({
+                  value: UU,
+                  label: eU(jp[UU])
                 }))),
-                value: QO,
-                onChange: LO
+                value: qU,
+                onChange: uU
               })
-            }), (0, IM.jsxs)("div", {
+            }), (0, pe.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: MO("feedback:type")
-              }), (0, IM.jsx)(oT.d, {
-                options: FO,
-                value: null !== lO && void 0 !== lO ? lO : "",
-                placeholder: MO("feedback:chooseType"),
-                disabled: AO,
+                children: eU("feedback:type")
+              }), (0, pe.jsx)(vn.e, {
+                options: kU,
+                value: null !== GU && void 0 !== GU ? GU : "",
+                placeholder: eU("feedback:chooseType"),
+                disabled: cU,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: OO => {
-                  if (NO && "social" === OO.value) return iO(yO + 1), void
-                  function(OO) {
-                    "inGame" === OO ? (EO.i.openPage(XO.s.LOBBY_LEADERBOARD), xS.g.showMessage({
+                onChange: UU => {
+                  if (IU && "social" === UU.value) return BU(EU + 1), void
+                  function(UU) {
+                    "inGame" === UU ? (JU.d.openPage(zU.q.LOBBY_LEADERBOARD), tF.h.showMessage({
                       translationKey: "feedback:reportPlayerInGame"
-                    })) : kO.featureFlags.useSocialFeatures ? (EO.i.openPage(XO.s.SOCIAL), xS.g.showMessage({
+                    })) : TU.featureFlags.useSocialFeatures ? (JU.d.openPage(zU.q.SOCIAL), tF.h.showMessage({
                       translationKey: "feedback:reportPlayerOutOfGame"
-                    })) : xS.g.showMessage({
+                    })) : tF.h.showMessage({
                       translationKey: "general:reportFromGame"
                     })
-                  }(SO);
-                  PO(NO ? {
-                    ...gO,
-                    bug: OO.value
+                  }(FU);
+                  WU(IU ? {
+                    ...AU,
+                    bug: UU.value
                   } : {
-                    ...gO,
-                    feedback: OO.value
+                    ...AU,
+                    feedback: UU.value
                   })
                 }
-              }, `${QO}-${yO}`)]
-            }), (0, IM.jsxs)("div", {
+              }, `${qU}-${EU}`)]
+            }), (0, pe.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: MO(DI[QO])
-              }), (0, IM.jsx)(cH.c, {
+                children: eU(Fp[qU])
+              }), (0, pe.jsx)(mO.b, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: MO(DI[QO]),
-                options: bO.map((OO => ({
-                  value: OO,
-                  label: MO(MI[QO][OO])
+                ariaLabel: eU(Fp[qU]),
+                options: vU.map((UU => ({
+                  value: UU,
+                  label: eU(Op[qU][UU])
                 }))),
-                value: dO,
-                onChange: OO => {
-                  pO({
-                    ...xO,
-                    [QO]: OO
+                value: hU,
+                onChange: UU => {
+                  fU({
+                    ...aU,
+                    [qU]: UU
                   })
                 }
               })]
-            }), cO && (0, IM.jsxs)("div", {
+            }), gU && (0, pe.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: MO("general:game")
-              }), (0, IM.jsx)(MM.b, {
+                children: eU("general:game")
+              }), (0, pe.jsx)(ee.c, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: uO.game,
-                placeholderText: MO("feedback:gamePlaceholder"),
-                ariaLabel: MO("feedback:gamePlaceholder"),
-                onValueChange: KO
+                defaultValue: KU.game,
+                placeholderText: eU("feedback:gamePlaceholder"),
+                ariaLabel: eU("feedback:gamePlaceholder"),
+                onValueChange: RU
               })]
-            }), (0, IM.jsx)(MM.b, {
+            }), (0, pe.jsx)(ee.c, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: HO.maxTextLength,
-              defaultValue: uO.text,
-              placeholderText: MO(TI[QO]),
-              ariaLabel: MO(TI[QO]),
-              onValueChange: CO
-            }), (0, IM.jsxs)("div", {
+              maxLength: OU.maxTextLength,
+              defaultValue: KU.text,
+              placeholderText: eU(pp[qU]),
+              ariaLabel: eU(pp[qU]),
+              onValueChange: HU
+            }), (0, pe.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, IM.jsxs)("div", {
+              children: [(0, pe.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!hO && MO("feedback:tooShort", BO), hO && null === lO && MO("feedback:chooseTypeToSend")]
-              }), (0, IM.jsx)("div", {
+                children: [!yU && eU("feedback:tooShort", CU), yU && null === GU && eU("feedback:chooseTypeToSend")]
+              }), (0, pe.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${wO.length} / ${HO.maxTextLength}`
+                children: `${tU.length} / ${OU.maxTextLength}`
               })]
-            }), JO && (0, IM.jsx)(EI, {
-              files: UO,
-              onChange: sO,
-              limits: HO,
-              disabled: AO
-            }), NO && (0, IM.jsx)("div", {
+            }), QU && (0, pe.jsx)(fp, {
+              files: LU,
+              onChange: SU,
+              limits: OU,
+              disabled: cU
+            }), IU && (0, pe.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: MO("feedback:playerReportNote")
+              children: eU("feedback:playerReportNote")
             })]
           })
-        }), null !== jO && (0, IM.jsx)("div", {
+        }), null !== XU && (0, pe.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: MO(jO, BO)
-        }), (0, IM.jsx)("div", {
+          children: eU(XU, CU)
+        }), (0, pe.jsx)("div", {
           className: "PlayerFeedbackActions",
-          children: (0, IM.jsx)(nD.f, {
+          children: (0, pe.jsx)(dj.f, {
             className: "PlayerFeedbackSend",
             onClick: () => {
-              mO()
+              mU()
             },
-            disabled: !rO,
-            loading: AO,
-            children: MO("feedback:send")
+            disabled: !iU,
+            loading: cU,
+            children: eU("feedback:send")
           })
         })]
       })
     }
 
-    function XI() {
-      const [OO, DO] = (0, TO.useState)(0);
-      return (0, TO.useEffect)((() => {
+    function Dp() {
+      const [UU, jU] = (0, nU.useState)(0);
+      return (0, nU.useEffect)((() => {
         ! function() {
           try {
-            eD = jD()
-          } catch (OO) {
-            eD = null, console.warn("The player report's viewport wasn't read", OO)
+            oj = Xj()
+          } catch (UU) {
+            oj = null, console.warn("The player report's viewport wasn't read", UU)
           }
         }()
-      }), []), (0, IM.jsx)("div", {
+      }), []), (0, pe.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, IM.jsx)(xI, {
+        children: (0, pe.jsx)(Hp, {
           onSent: () => {
-            DO((OO => OO + 1))
+            jU((UU => UU + 1))
           }
-        }, OO)
+        }, UU)
       })
     }
-    var pI = MO(4125),
-      wI = MO(4116);
+    var Rp = eU(4228),
+      Lp = eU(4219);
 
-    function CI() {
-      EO.i.close()
+    function Sp() {
+      JU.d.close()
     }
 
-    function ZI() {
-      const [OO, DO] = (0, TO.useState)([]);
-      return (0, TO.useEffect)((() => {
-        let OO = !1;
-        return (0, pI.d)().then((MO => {
-          OO || DO(MO)
-        })).catch((OO => {
-          console.warn("Failed to load the update logs", OO)
+    function cp() {
+      const [UU, jU] = (0, nU.useState)([]);
+      return (0, nU.useEffect)((() => {
+        let UU = !1;
+        return (0, Rp.c)().then((eU => {
+          UU || jU(eU)
+        })).catch((UU => {
+          console.warn("Failed to load the update logs", UU)
         })), () => {
-          OO = !0
+          UU = !0
         }
-      }), []), (0, IM.jsx)("div", {
+      }), []), (0, pe.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, IM.jsx)("div", {
+        children: (0, pe.jsx)("div", {
           className: "UpdateLogsContainer",
-          children: OO.map(((OO, DO) => (0, IM.jsx)(wI.c, {
-            updateLog: OO,
-            index: DO,
-            close: CI
-          }, DO)))
+          children: UU.map(((UU, jU) => (0, pe.jsx)(Lp.c, {
+            updateLog: UU,
+            index: jU,
+            close: Sp
+          }, jU)))
         })
       })
     }
 
-    function KI() {
-      return Promise.all([MO.e(110), MO.e(196), MO.e(197), MO.e(142)]).then((() => MO(44709))).then((OO => ({
-        default: OO.ShaderPackCategory
-      })), (OO => (console.error("Failed to load the shader pack settings", OO), {
-        default: UI
+    function Np() {
+      return Promise.all([eU.e(110), eU.e(196), eU.e(197), eU.e(142)]).then((() => eU(45055))).then((UU => ({
+        default: UU.ShaderPackCategory
+      })), (UU => (console.error("Failed to load the shader pack settings", UU), {
+        default: Xp
       })))
     }
 
-    function UI() {
+    function Xp() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, IM.jsx)("div", {
+        t: UU
+      } = (0, wU.P)();
+      return (0, pe.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: OO("shaderPack:tabLoadFailed")
+        children: UU("shaderPack:tabLoadFailed")
       })
     }
-    const sI = (0, TO.lazy)((() => MO.e(359).then((() => MO(44698))).then((OO => ({
-        default: OO.BloxdInformation
+    const op = (0, nU.lazy)((() => eU.e(359).then((() => eU(45045))).then((UU => ({
+        default: UU.BloxdInformation
       }))))),
-      AI = (0, TO.lazy)(KI);
+      Ep = (0, nU.lazy)(Np);
 
-    function RI() {
-      const OO = new Date,
-        DO = 6 * (OO.getMonth() + OO.getDate()) % XO.K.length;
-      return [...XO.K, ...XO.K].slice(DO, DO + 6)
+    function Bp() {
+      const UU = new Date,
+        jU = 6 * (UU.getMonth() + UU.getDate()) % zU.D.length;
+      return [...zU.D, ...zU.D].slice(jU, jU + 6)
     }
 
-    function jI() {
+    function Zp() {
       const {
-        t: OO
-      } = (0, aO.E)(), [DO] = (0, TO.useState)(RI);
-      return (0, IM.jsx)("div", {
+        t: UU
+      } = (0, wU.P)(), [jU] = (0, nU.useState)(Bp);
+      return (0, pe.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, IM.jsxs)("div", {
+        children: (0, pe.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "AlternativeDomainsTitle",
-            children: OO("settingsMenu:unblockedDomainsDescription")
-          }), (0, IM.jsx)("div", {
+            children: UU("settingsMenu:unblockedDomainsDescription")
+          }), (0, pe.jsx)("div", {
             className: "AlternativeDomainsList",
-            children: DO.map((OO => (0, IM.jsxs)(nD.f, {
+            children: jU.map((UU => (0, pe.jsxs)(dj.f, {
               onClick: () => {
-                window.open(`https://${OO}`)
+                window.open(`https://${UU}`)
               },
-              children: [(0, IM.jsx)(OM.b, {
+              children: [(0, pe.jsx)(Ue.c, {
                 name: "arrow-up-right-from-square"
-              }), " ", OO]
-            }, OO)))
+              }), " ", UU]
+            }, UU)))
           })]
         })
       })
     }
-    const eI = (0, TO.memo)((function(OO) {
+    const rp = (0, nU.memo)((function(UU) {
       let {
-        tab: DO,
-        inGame: MO,
-        minChunkAddDist: SO,
-        setApplySettingsCallback: HO
-      } = OO;
-      switch (DO) {
+        tab: jU,
+        inGame: eU,
+        minChunkAddDist: FU,
+        setApplySettingsCallback: OU
+      } = UU;
+      switch (jU) {
         case "account":
-          return (0, IM.jsx)(FT, {
-            inGame: MO
+          return (0, pe.jsx)(Mn, {
+            inGame: eU
           });
         case "general":
-          return (0, IM.jsx)(IS, {
-            inGame: MO
+          return (0, pe.jsx)(wF, {
+            inGame: eU
           });
         case "audio":
-          return (0, IM.jsx)(kS, {});
+          return (0, pe.jsx)(uF, {});
         case "notifications":
-          return (0, IM.jsx)(sS, {});
+          return (0, pe.jsx)(XF, {});
         case "graphics":
-          return (0, IM.jsx)(mS, {
-            minChunkAddDist: SO,
-            getValue: eO,
-            onChange: WO,
-            setApplySettingsCallback: HO
+          return (0, pe.jsx)(bF, {
+            minChunkAddDist: FU,
+            getValue: oU,
+            onChange: rU,
+            setApplySettingsCallback: OU
           });
         case "texturePack":
-          return (0, IM.jsx)(WH.e, {});
-        case "Xg":
-          return (0, IM.jsx)(TO.Suspense, {
-            fallback: (0, IM.jsx)(DM.c, {}),
-            children: (0, IM.jsx)(AI, {
-              setApplySettingsCallback: HO
+          return (0, pe.jsx)(GO.e, {});
+        case "XA":
+          return (0, pe.jsx)(nU.Suspense, {
+            fallback: (0, pe.jsx)(je.e, {}),
+            children: (0, pe.jsx)(Ep, {
+              setApplySettingsCallback: OU
             })
           });
         case "controls":
-          return (0, IM.jsx)(FS.d, {});
+          return (0, pe.jsx)(MF.e, {});
         case "crosshair":
-          return (0, IM.jsx)(iH, {});
+          return (0, pe.jsx)(YO, {});
         case "controller":
-          return (0, IM.jsx)(YH.b, {});
+          return (0, pe.jsx)(IO.b, {});
         case "updateLog":
-          return (0, IM.jsx)(ZI, {});
+          return (0, pe.jsx)(cp, {});
         case "information":
-          return (0, IM.jsx)("div", {
+          return (0, pe.jsx)("div", {
             className: "SettingsMenuRightInner",
-            children: (0, IM.jsx)("div", {
+            children: (0, pe.jsx)("div", {
               className: "SettingBox",
-              children: (0, IM.jsx)(TO.Suspense, {
+              children: (0, pe.jsx)(nU.Suspense, {
                 fallback: null,
-                children: (0, IM.jsx)(sI, {})
+                children: (0, pe.jsx)(op, {})
               })
             })
           });
         case "alternativeDomains":
-          return (0, IM.jsx)(jI, {});
+          return (0, pe.jsx)(Zp, {});
         case "replayViewer":
-          return (0, IM.jsx)(rH, {});
+          return (0, pe.jsx)(CO, {});
         case "developerTools":
-          return (0, IM.jsx)("div", {
+          return (0, pe.jsx)("div", {
             className: "SettingsMenuRightInner",
-            children: (0, IM.jsx)(uM, {
-              setApplySettingsCallback: HO
+            children: (0, pe.jsx)(Ke, {
+              setApplySettingsCallback: OU
             })
           });
         case "feedback":
-          return (0, IM.jsx)(XI, {})
+          return (0, pe.jsx)(Dp, {})
       }
     }));
 
-    function yI(OO) {
-      return OO ? "general" : "account"
+    function Yp(UU) {
+      return UU ? "general" : "account"
     }
-    const iI = new Map,
-      YI = [2, 2],
-      WI = (0, TO.memo)((function(OO) {
+    const Ip = new Map,
+      Gp = [2, 2],
+      hp = (0, nU.memo)((function(UU) {
         let {
-          show: DO
-        } = OO;
+          show: jU
+        } = UU;
         const {
-          gameState: MO,
-          openSettingsCategory: SO
-        } = (0, zO.n)(["gameState", "openSettingsCategory"]), {
-          userContext: sO
-        } = (0, HO.d)(), {
-          t: AO
-        } = (0, aO.E)(), RO = VD(), jO = (0, TO.useContext)(bD.f).tabs, [yO, iO] = (0, TO.useState)(null), YO = (0, TO.useRef)(null), fO = (0, uO.i)("minChunkAddDist"), lO = "inGame" === MO, [qO, hO] = (0, TO.useState)({
-          tab: yI(lO),
+          gameState: eU,
+          openSettingsCategory: FU
+        } = (0, lU.p)(["gameState", "openSettingsCategory"]), {
+          userContext: SU
+        } = (0, OU.b)(), {
+          t: cU
+        } = (0, wU.P)(), NU = xj(), XU = (0, nU.useContext)(vj.f).tabs, [EU, BU] = (0, nU.useState)(null), ZU = (0, nU.useRef)(null), YU = (0, KU.h)("minChunkAddDist"), GU = "inGame" === eU, [VU, yU] = (0, nU.useState)({
+          tab: Yp(GU),
           seq: 0
-        }), rO = (0, TO.useRef)(0), [JO, BO] = (0, TO.useState)(null), tO = (0, TO.useRef)(JO);
-        tO.current = JO;
-        const [oO, vO] = (0, TO.useState)(!1), VO = (0, TO.useRef)(null), bO = (0, xO.g)(gO.f, (0, gO.c)()), GO = (OO, DO, MO) => {
-          switch (OO) {
+        }), iU = (0, nU.useRef)(0), [QU, CU] = (0, nU.useState)(null), sU = (0, nU.useRef)(QU);
+        sU.current = QU;
+        const [bU, MU] = (0, nU.useState)(!1), xU = (0, nU.useRef)(null), vU = (0, aU.i)(AU.h, (0, AU.d)()), PU = (UU, jU, eU) => {
+          switch (UU) {
             case "replayViewer":
-              return lO;
+              return GU;
             case "developerTools":
-              return (0, IO.e)(sO);
+              return (0, pU.e)(SU);
             case "texturePack":
-              return kO.featureFlags.settings.canChangeTexturePack;
-            case "Xg":
-              return kO.featureFlags.settings.canUseShaderPacks;
+              return TU.featureFlags.settings.canChangeTexturePack;
+            case "XA":
+              return TU.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return kO.featureFlags.useSocialFeatures || null !== sO.dailyDrop;
+              return TU.featureFlags.useSocialFeatures || null !== SU.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== wO.siteUsed;
+              return "crazygames" !== tU.siteUsed;
             case "controller":
-              return kO.featureFlags.useControllerSupport && (bO || "controller" === DO);
+              return TU.featureFlags.useControllerSupport && (vU || "controller" === jU);
             case "feedback":
-              return MO;
+              return eU;
             default:
               return !0
           }
-        }, nO = qO.tab, OD = Object.keys(KO.e).filter((OO => GO(OO, nO, RO || oO))), DD = OD.includes(nO) ? nO : yI(lO), [MD, TD] = (0, TO.useState)(!1);
-        if (MD !== DO && (TD(DO), rO.current++, DO)) {
-          const OO = zO.e.get("openSettingsCategory");
-          VO.current = OO, vO(RO);
-          const DO = (0, UO.m)() ? iI.get(lO) : void 0,
-            MO = null !== OO && void 0 !== OO ? OO : DO;
-          hO({
-            tab: void 0 !== MO && GO(MO, MO, RO) ? MO : yI(lO),
-            seq: qO.seq + 1
-          }), BO(null)
-        }(0, xO.f)("toggleFullCoordinateOverlay", (() => {
-          const OO = eO("showCoordinates") && eO("showChunkCoordinates") && eO("showFPS");
-          WO("showCoordinates", !OO), WO("showChunkCoordinates", !OO), WO("showFPS", !OO)
+        }, dU = VU.tab, Uj = Object.keys(RU.d).filter((UU => PU(UU, dU, NU || bU))), jj = Uj.includes(dU) ? dU : Yp(GU), [ej, nj] = (0, nU.useState)(!1);
+        if (ej !== jU && (nj(jU), iU.current++, jU)) {
+          const UU = lU.e.get("openSettingsCategory");
+          xU.current = UU, MU(NU);
+          const jU = (0, LU.m)() ? Ip.get(GU) : void 0,
+            eU = null !== UU && void 0 !== UU ? UU : jU;
+          yU({
+            tab: void 0 !== eU && PU(eU, eU, NU) ? eU : Yp(GU),
+            seq: VU.seq + 1
+          }), CU(null)
+        }(0, aU.f)("toggleFullCoordinateOverlay", (() => {
+          const UU = oU("showCoordinates") && oU("showChunkCoordinates") && oU("showFPS");
+          rU("showCoordinates", !UU), rU("showChunkCoordinates", !UU), rU("showFPS", !UU)
         }));
-        const SD = null !== yO && void 0 !== yO ? yO : jO;
-        (0, TO.useEffect)((() => {
-          if (DO && null !== SD) return function(OO) {
-            if (dO) return () => {};
-            let DO = null,
-              MO = null;
-            const TO = () => {
-                var OO;
-                null !== MO && (clearTimeout(MO), MO = null), null === (OO = DO) || void 0 === OO || OO.disconnect(), DO = null
+        const Fj = null !== EU && void 0 !== EU ? EU : XU;
+        (0, nU.useEffect)((() => {
+          if (jU && null !== Fj) return function(UU) {
+            if (hU) return () => {};
+            let jU = null,
+              eU = null;
+            const nU = () => {
+                var UU;
+                null !== eU && (clearTimeout(eU), eU = null), null === (UU = jU) || void 0 === UU || UU.disconnect(), jU = null
               },
-              SO = () => {
-                const DO = cO(OO);
-                null !== DO && (dO = !0, TO(), (0, NO.reportAnalyticsClick)({
+              FU = () => {
+                const jU = gU(UU);
+                null !== jU && (hU = !0, nU(), (0, IU.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: FO(window.location.hostname, mO(DO))
+                  value: kU(window.location.hostname, mU(jU))
                 }))
               };
-            return MO = setTimeout((() => {
-              MO = null, SO(), dO || (DO = new MutationObserver(SO), DO.observe(OO, {
+            return eU = setTimeout((() => {
+              eU = null, FU(), hU || (jU = new MutationObserver(FU), jU.observe(UU, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), TO
-          }(SD)
-        }), [DO, SD]), (0, TO.useLayoutEffect)((() => {
-          null !== YO.current && (YO.current.scrollTop = 0)
-        }), [qO.seq]), (0, TO.useEffect)((() => {
-          if ((0, pO.B)(fO)) return;
-          const [OO, DO] = (0, LO.e)(), [MO, TO] = (0, CO.e)(fO), SO = (0, ZO.e)(fO[0], OO, MO), HO = (0, ZO.e)(fO[1], DO, TO);
-          QO.gameBridge.send("setChunkAddDistance", {
-            horizontal: SO,
-            vertical: HO
+            }), 2e3), nU
+          }(Fj)
+        }), [jU, Fj]), (0, nU.useLayoutEffect)((() => {
+          null !== ZU.current && (ZU.current.scrollTop = 0)
+        }), [VU.seq]), (0, nU.useEffect)((() => {
+          if ((0, fU.I)(YU)) return;
+          const [UU, jU] = (0, uU.f)(), [eU, nU] = (0, HU.e)(YU), FU = (0, DU.d)(YU[0], UU, eU), OU = (0, DU.d)(YU[1], jU, nU);
+          qU.gameBridge.send("setChunkAddDistance", {
+            horizontal: FU,
+            vertical: OU
           })
-        }), [fO]);
-        const HD = (0, TO.useCallback)((OO => {
-            BO((() => OO))
+        }), [YU]);
+        const Oj = (0, nU.useCallback)((UU => {
+            CU((() => UU))
           }), []),
-          ID = (0, TO.useRef)(!1),
-          uD = (0, TO.useCallback)((async () => {
-            const OO = tO.current;
-            if (null !== OO) {
-              tO.current = null, BO(null), ID.current = !0;
+          pj = (0, nU.useRef)(!1),
+          Kj = (0, nU.useCallback)((async () => {
+            const UU = sU.current;
+            if (null !== UU) {
+              sU.current = null, CU(null), pj.current = !0;
               try {
-                await OO()
+                await UU()
               } finally {
-                ID.current = !1
+                pj.current = !1
               }
             }
           }), []),
-          kD = (0, TO.useCallback)((async OO => {
-            iI.set(lO, OO);
-            const DO = ++rO.current;
-            OO !== DD && await uD(), DO === rO.current && hO((DO => ({
-              tab: OO,
-              seq: DO.seq + 1
+          Tj = (0, nU.useCallback)((async UU => {
+            Ip.set(GU, UU);
+            const jU = ++iU.current;
+            UU !== jj && await Kj(), jU === iU.current && yU((jU => ({
+              tab: UU,
+              seq: jU.seq + 1
             })))
-          }), [lO, DD, uD]);
-        return (0, TO.useEffect)((() => {
-          if (null !== SO) {
-            if (zO.e.set({
+          }), [GU, jj, Kj]);
+        return (0, nU.useEffect)((() => {
+          if (null !== FU) {
+            if (lU.e.set({
                 openSettingsCategory: null
-              }), VO.current === SO) return VO.current = null, void iI.set(lO, SO);
-            kD(SO)
+              }), xU.current === FU) return xU.current = null, void Ip.set(GU, FU);
+            Tj(FU)
           }
-        }), [SO, lO, kD]), (0, TO.useEffect)((() => {
-          if (!DO) return;
-          const OO = EO.i.registerStepBack((() => !!ID.current || null !== tO.current && (uD().then((() => {
-            (0, PO.q)(EO.i.stack()) === XO.s.SETTINGS && EO.i.back()
+        }), [FU, GU, Tj]), (0, nU.useEffect)((() => {
+          if (!jU) return;
+          const UU = JU.d.registerStepBack((() => !!pj.current || null !== sU.current && (Kj().then((() => {
+            (0, WU.r)(JU.d.stack()) === zU.q.SETTINGS && JU.d.back()
           })), !0)));
           return () => {
-            OO(), uD()
+            UU(), Kj()
           }
-        }), [DO, uD]), DO ? (0, IM.jsx)(GD.d, {
-          tabs: OD.map((OO => ({
-            value: OO,
-            icon: KO.e[OO].icon,
-            label: AO(KO.e[OO].displayName)
+        }), [jU, Kj]), jU ? (0, pe.jsx)(Pj.g, {
+          tabs: Uj.map((UU => ({
+            value: UU,
+            icon: RU.d[UU].icon,
+            label: cU(RU.d[UU].displayName)
           }))),
-          value: DD,
-          ariaLabel: AO("general:settings"),
+          value: jj,
+          ariaLabel: cU("general:settings"),
           swipeable: !0,
-          tabsRef: iO,
+          tabsRef: BU,
           tallTabs: !0,
-          onChange: OO => {
-            kD(OO)
+          onChange: UU => {
+            Tj(UU)
           },
-          children: (0, IM.jsx)("div", {
-            ref: YO,
+          children: (0, pe.jsx)("div", {
+            ref: ZU,
             className: "SettingsMenu",
-            children: (0, IM.jsxs)("div", {
+            children: (0, pe.jsxs)("div", {
               className: "SettingsMenuRight",
-              children: [(0, IM.jsx)(eI, {
-                tab: DD,
-                inGame: lO,
-                minChunkAddDist: null !== fO && void 0 !== fO ? fO : YI,
-                setApplySettingsCallback: HD
-              }, DD), null !== JO && (0, IM.jsx)("div", {
+              children: [(0, pe.jsx)(rp, {
+                tab: jj,
+                inGame: GU,
+                minChunkAddDist: null !== YU && void 0 !== YU ? YU : Gp,
+                setApplySettingsCallback: Oj
+              }, jj), null !== QU && (0, pe.jsx)("div", {
                 className: "SettingsMenuRightFooter",
-                children: (0, IM.jsx)(nD.f, {
+                children: (0, pe.jsx)(dj.f, {
                   className: "SettingsMenuRightFooterButton",
                   onClick: () => {
-                    uD()
+                    Kj()
                   },
-                  children: AO("general:apply")
+                  children: cU("general:apply")
                 })
               })]
             })
           })
         }) : null
       }));
-    var fI = MO(4803);
+    var Vp = eU(4957);
 
-    function NI() {
+    function yp() {
       const {
-        userContext: OO
-      } = (0, HO.d)(), [DO] = (0, TO.useState)(fI.h);
-      return (0, IM.jsxs)("div", {
+        userContext: UU
+      } = (0, OU.b)(), [jU] = (0, nU.useState)(Vp.j);
+      return (0, pe.jsxs)("div", {
         className: "CharacterCustomisationLoading",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "CharacterCustomisationLoadingItems"
-        }), (0, IM.jsx)("div", {
-          className: MT()("CharacterCustomisationLoadingFigure", {
-            CharacterCustomisationLoadingJsCanvas: DO
+        }), (0, pe.jsx)("div", {
+          className: en()("CharacterCustomisationLoadingFigure", {
+            CharacterCustomisationLoadingJsCanvas: jU
           }),
-          children: (0, IM.jsx)(fI.c, {
-            outfit: OO.getPlayerCosmetics()
+          children: (0, pe.jsx)(Vp.d, {
+            outfit: UU.getPlayerCosmetics()
           })
         })]
       })
     }
-    var lI = MO(4828),
-      dI = MO(3260),
-      qI = MO(5257);
-    const hI = (0, TO.lazy)((() => (0, lI.b)((OO => OO.loadCharacterCustomisationUI()), (OO => OO.CharacterCustomisationUI)))),
-      rI = "openCustomisationTab";
+    var ip = eU(4990),
+      gp = eU(3361),
+      Qp = eU(5421);
+    const Cp = (0, nU.lazy)((() => (0, ip.c)((UU => UU.loadCharacterCustomisationUI()), (UU => UU.CharacterCustomisationUI)))),
+      mp = "openCustomisationTab";
 
-    function cI() {
+    function kp() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        userContext: DO
-      } = (0, HO.d)(), MO = (0, GD.h)(), {
-        pageTabs: SO
-      } = (0, TO.useContext)(bD.f), IO = (0, IM.jsxs)(zM.LinkPreserveSearch, {
+        t: UU
+      } = (0, wU.P)(), {
+        userContext: jU
+      } = (0, OU.b)(), eU = (0, Pj.i)(), {
+        pageTabs: FU
+      } = (0, nU.useContext)(vj.f), pU = (0, pe.jsxs)(le.LinkPreserveSearch, {
         className: "CharCustomisationViewProfile",
-        to: (0, EM.l)({
-          name: DO.getPlayerName()
+        to: (0, Je.d)({
+          name: jU.getPlayerName()
         }),
         onClick: () => {
-          EO.i.close()
+          JU.d.close()
         },
-        children: [(0, IM.jsx)(OM.b, {
+        children: [(0, pe.jsx)(Ue.c, {
           name: "arrow-up-right-from-square"
-        }), " ", OO("profileCard:viewProfile")]
+        }), " ", UU("profileCard:viewProfile")]
       });
-      return "sideways" !== MO || SO ? IO : (0, IM.jsx)(bD.e, {
-        children: IO
+      return "sideways" !== eU || FU ? pU : (0, pe.jsx)(vj.e, {
+        children: pU
       })
     }
 
-    function JI(OO) {
-      var DO, MO, SO;
+    function sp(UU) {
+      var jU, eU, FU;
       let {
-        show: IO
-      } = OO;
+        show: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), {
-        userContext: kO
-      } = (0, HO.d)(), QO = (0, mM.usePurchasesAllowed)(), LO = (0, TO.useRef)(null);
-      var gO, zO;
-      kO !== ID.NULL_USER_CONTEXT && (null === (DO = LO.current) || void 0 === DO ? void 0 : DO.whamm) !== kO.whamm && (LO.current = {
-        whamm: kO.whamm,
-        mountKey: (null !== (gO = null === (zO = LO.current) || void 0 === zO ? void 0 : zO.mountKey) && void 0 !== gO ? gO : -1) + 1
+        t: KU
+      } = (0, wU.P)(), {
+        userContext: TU
+      } = (0, OU.b)(), qU = (0, me.usePurchasesAllowed)(), uU = (0, nU.useRef)(null);
+      var AU, lU;
+      TU !== pj.NULL_USER_CONTEXT && (null === (jU = uU.current) || void 0 === jU ? void 0 : jU.whamm) !== TU.whamm && (uU.current = {
+        whamm: TU.whamm,
+        mountKey: (null !== (AU = null === (lU = uU.current) || void 0 === lU ? void 0 : lU.mountKey) && void 0 !== AU ? AU : -1) + 1
       });
-      const [EO, PO] = (0, TO.useState)("characters"), [pO, wO] = (0, TO.useState)({
+      const [JU, WU] = (0, nU.useState)("characters"), [fU, tU] = (0, nU.useState)({
         tab: "characters",
         seq: 0
-      }), CO = OO => {
-        wO((DO => ({
-          tab: OO,
-          seq: DO.seq + 1
+      }), HU = UU => {
+        tU((jU => ({
+          tab: UU,
+          seq: jU.seq + 1
         })))
       };
-      (0, xO.f)(rI, CO);
-      const ZO = null !== (0, qI.i)(),
-        KO = kO.getOwnedCosmeticPacks(),
-        UO = XO.mc.filter((OO => "pet" === OO || "aura" === OO || "hands" === OO || "walk" === OO ? ZO || (0, dI.m)(OO).some((DO => DO !== `${OO}_none` && (0, dI.y)(OO, DO, KO))) : "cape" !== OO && "nameColour" !== OO || ((0, CM.b)(kO.getPlayerRanks()) || QO || "cape" === OO && (0, dI.m)(OO).some((DO => !(0, dI.q)(OO, DO) && (0, dI.y)(OO, DO, KO)))))).join(),
-        sO = (0, TO.useMemo)((() => UO.split(",")), [UO]);
-      return IO ? (0, IM.jsx)(GD.d, {
-        tabs: sO.map((OO => ({
-          value: OO,
-          icon: XO.S[OO],
-          label: uO(XO.V[OO])
+      (0, aU.f)(mp, HU);
+      const DU = null !== (0, Qp.l)(),
+        RU = TU.getOwnedCosmeticPacks(),
+        LU = zU.$b.filter((UU => "pet" === UU || "aura" === UU || "hands" === UU || "walk" === UU ? DU || (0, gp.o)(UU).some((jU => jU !== `${UU}_none` && (0, gp.F)(UU, jU, RU))) : "cape" !== UU && "nameColour" !== UU || ((0, He.d)(TU.getPlayerRanks()) || qU || "cape" === UU && (0, gp.o)(UU).some((jU => !(0, gp.s)(UU, jU) && (0, gp.F)(UU, jU, RU)))))).join(),
+        SU = (0, nU.useMemo)((() => LU.split(",")), [LU]);
+      return pU ? (0, pe.jsx)(Pj.g, {
+        tabs: SU.map((UU => ({
+          value: UU,
+          icon: zU.K[UU],
+          label: KU(zU.O[UU])
         }))),
-        value: EO,
-        ariaLabel: uO("general:customize"),
+        value: JU,
+        ariaLabel: KU("general:customize"),
         reselectable: !0,
-        onChange: CO,
-        children: (0, IM.jsx)("div", {
+        onChange: HU,
+        children: (0, pe.jsx)("div", {
           className: "Menu CharCustomisation",
-          children: (0, IM.jsxs)("div", {
+          children: (0, pe.jsxs)("div", {
             className: "CharCustomisationMain",
-            children: [(0, MS.j)() && (0, IM.jsx)(cI, {}), (0, IM.jsx)(TO.Suspense, {
-              fallback: (0, IM.jsx)(NI, {}),
-              children: (0, IM.jsx)(hI, {
-                sections: sO,
-                jump: pO,
-                onSectionShown: PO
-              }, null !== (MO = null === (SO = LO.current) || void 0 === SO ? void 0 : SO.mountKey) && void 0 !== MO ? MO : 0)
+            children: [(0, OF.h)() && (0, pe.jsx)(kp, {}), (0, pe.jsx)(nU.Suspense, {
+              fallback: (0, pe.jsx)(yp, {}),
+              children: (0, pe.jsx)(Cp, {
+                sections: SU,
+                jump: fU,
+                onSectionShown: WU
+              }, null !== (eU = null === (FU = uU.current) || void 0 === FU ? void 0 : FU.mountKey) && void 0 !== eU ? eU : 0)
             })]
           })
         })
       }) : null
     }
-    var BI = MO(38945),
-      mI = MO(6974),
-      FI = MO(6345),
-      tI = MO(6457),
-      oI = MO(12615),
-      vI = MO(38948),
-      VI = MO(38958),
-      bI = MO(2743),
-      GI = MO(7848);
+    var bp = eU(39368),
+      Mp = eU(7146),
+      xp = eU(6564),
+      vp = eU(6657),
+      Pp = eU(12952),
+      dp = eU(39374),
+      UK = eU(39390),
+      jK = eU(2841),
+      eK = eU(8109);
 
-    function nI(OO) {
+    function nK(UU) {
       let {
-        item: DO,
-        size: MO
-      } = OO;
+        item: jU,
+        size: eU
+      } = UU;
       const {
-        image: TO,
-        schematicId: SO,
-        imageColour: HO
-      } = DO;
-      if (SO) return (0, IM.jsx)("div", {
+        image: nU,
+        schematicId: FU,
+        imageColour: OU
+      } = jU;
+      if (FU) return (0, pe.jsx)("div", {
         className: "ShopSchematic",
-        style: MO && {
-          width: `${MO.width}rem`,
-          height: `${MO.height}rem`
+        style: eU && {
+          width: `${eU.width}rem`,
+          height: `${eU.height}rem`
         },
-        children: (0, IM.jsx)(GI.e, {
+        children: (0, pe.jsx)(eK.d, {
           game: {
-            schematicId: SO
+            schematicId: FU
           }
         })
       });
-      var IO, uO, kO;
-      if ((0, bI.i)(TO)) return MO ? (0, IM.jsx)("div", {
+      var pU, KU, TU;
+      if ((0, jK.e)(nU)) return eU ? (0, pe.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${MO.width}rem`,
+          minWidth: `${eU.width}rem`,
           height: "0",
-          minHeight: `${MO.height}rem`
+          minHeight: `${eU.height}rem`
         },
-        children: (0, IM.jsx)(bI.e, {
-          itemName: TO,
-          amount: null !== (IO = DO.amount) && void 0 !== IO ? IO : 0,
-          amountFontSize: MO.height / 4 + "rem",
-          enchantmentTier: null === (uO = DO.enchant) || void 0 === uO ? void 0 : uO.tier
+        children: (0, pe.jsx)(jK.c, {
+          itemName: nU,
+          amount: null !== (pU = jU.amount) && void 0 !== pU ? pU : 0,
+          amountFontSize: eU.height / 4 + "rem",
+          enchantmentTier: null === (KU = jU.enchant) || void 0 === KU ? void 0 : KU.tier
         })
-      }) : (0, IM.jsx)(bI.e, {
-        itemName: TO,
+      }) : (0, pe.jsx)(jK.c, {
+        itemName: nU,
         amount: 0,
-        enchantmentTier: null === (kO = DO.enchant) || void 0 === kO ? void 0 : kO.tier
+        enchantmentTier: null === (TU = jU.enchant) || void 0 === TU ? void 0 : TU.tier
       });
-      const aO = TO.slice(-4);
-      return ".jpg" === aO || ".png" === aO ? (0, IM.jsx)(Ou, {
-        image: TO,
-        width: null === MO || void 0 === MO ? void 0 : MO.width
-      }) : (0, IM.jsx)(OM.b, {
-        name: TO,
+      const wU = nU.slice(-4);
+      return ".jpg" === wU || ".png" === wU ? (0, pe.jsx)(FK, {
+        image: nU,
+        width: null === eU || void 0 === eU ? void 0 : eU.width
+      }) : (0, pe.jsx)(Ue.c, {
+        name: nU,
         className: "SelectedItemImage",
         style: {
-          color: HO
+          color: OU
         }
       })
     }
 
-    function Ou(OO) {
+    function FK(UU) {
       let {
-        image: DO,
-        width: MO
-      } = OO;
+        image: jU,
+        width: eU
+      } = UU;
       const {
-        gameNameWithVariation: TO
-      } = (0, VT.i)("connectedGame"), SO = DO.endsWith(".jpg");
-      return (0, IM.jsx)("img", {
-        className: MT()({
-          ShopPixelImage: !SO
+        gameNameWithVariation: nU
+      } = (0, dn.j)("connectedGame"), FU = jU.endsWith(".jpg");
+      return (0, pe.jsx)("img", {
+        className: en()({
+          ShopPixelImage: !FU
         }),
-        style: void 0 === MO ? void 0 : {
-          width: `${SO?1.6*MO:MO}rem`,
+        style: void 0 === eU ? void 0 : {
+          width: `${FU?1.6*eU:eU}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,wM.Xb)(TO)}/${DO}`,
-        alt: DO,
+        src: `/textures/games/${(0,te.Nb)(nU)}/${jU}`,
+        alt: jU,
         draggable: !1
       })
     }
-    var Du = MO(2828),
-      Mu = MO(38755),
-      Tu = MO(2558),
-      Su = MO(38970),
-      Hu = MO(1548),
-      Iu = MO(2222),
-      uu = MO(12736),
-      ku = MO(4248),
-      au = MO(4256),
-      Qu = MO(38976);
-    const Lu = [{
+    var OK = eU(2941),
+      pK = eU(39181),
+      KK = eU(2648),
+      TK = eU(39400),
+      wK = eU(1600),
+      qK = eU(2332),
+      uK = eU(13061),
+      AK = eU(4359),
+      lK = eU(4364),
+      JK = eU(39405);
+    const WK = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -4190,293 +4190,293 @@ export const modules = {
       suffix: "K"
     }];
 
-    function gu(OO) {
+    function aK(UU) {
       for (const {
-          threshold: DO,
-          suffix: MO
+          threshold: jU,
+          suffix: eU
         }
-        of Lu)
-        if (OO >= DO) {
-          const TO = OO / DO;
-          return TO >= 100 ? `${Math.floor(TO)}${MO}` : TO >= 10 ? `${TO.toFixed(1).replace(/\.0$/,"")}${MO}` : `${TO.toFixed(2).replace(/\.?0+$/,"")}${MO}`
-        } return String(OO)
+        of WK)
+        if (UU >= jU) {
+          const nU = UU / jU;
+          return nU >= 100 ? `${Math.floor(nU)}${eU}` : nU >= 10 ? `${nU.toFixed(1).replace(/\.0$/,"")}${eU}` : `${nU.toFixed(2).replace(/\.?0+$/,"")}${eU}`
+        } return String(UU)
     }
-    const zu = {
+    const zK = {
         normal: "0.8em",
         big: "1em"
       },
-      Eu = (0, TO.memo)((function(OO) {
+      fK = (0, nU.memo)((function(UU) {
         let {
-          item: DO,
-          amount: MO = 0,
-          size: TO = "normal",
-          tier: SO = null
-        } = OO;
-        return (0, IM.jsx)("div", {
-          className: MT()("SmpSlot", `SmpSlot-${TO}`),
-          children: DO && (0, IM.jsx)(bI.e, {
-            itemName: DO,
-            amount: MO > 1 ? MO : 0,
-            amountFontSize: zu[TO],
-            enchantmentTier: SO
+          item: jU,
+          amount: eU = 0,
+          size: nU = "normal",
+          tier: FU = null
+        } = UU;
+        return (0, pe.jsx)("div", {
+          className: en()("SmpSlot", `SmpSlot-${nU}`),
+          children: jU && (0, pe.jsx)(jK.c, {
+            itemName: jU,
+            amount: eU > 1 ? eU : 0,
+            amountFontSize: zK[nU],
+            enchantmentTier: FU
           })
         })
       }));
 
-    function Pu(OO) {
+    function tK(UU) {
       let {
-        enchant: DO
-      } = OO;
-      const MO = DO ? (0, vI.j)(DO.enchantments) : [];
-      return 0 === MO.length ? null : (0, IM.jsx)("small", {
+        enchant: jU
+      } = UU;
+      const eU = jU ? (0, dp.i)(jU.enchantments) : [];
+      return 0 === eU.length ? null : (0, pe.jsx)("small", {
         className: "SmpEnchantments",
-        children: MO.map((OO => {
-          let [MO, TO] = OO;
-          return (0, IM.jsxs)("span", {
-            children: [(0, IM.jsx)(Tu.d, {
+        children: eU.map((UU => {
+          let [eU, nU] = UU;
+          return (0, pe.jsxs)("span", {
+            children: [(0, pe.jsx)(KK.c, {
               text: [{
-                icon: (0, vI.e)(MO, null === DO || void 0 === DO ? void 0 : DO.enchantmentData)
+                icon: (0, dp.e)(eU, null === jU || void 0 === jU ? void 0 : jU.enchantmentData)
               }]
-            }), (0, vI.i)(MO, TO)]
-          }, MO)
+            }), (0, dp.h)(eU, nU)]
+          }, eU)
         }))
       })
     }
 
-    function xu(OO) {
+    function HK(UU) {
       let {
-        amount: DO,
-        exact: MO = !1,
-        className: TO
-      } = OO;
-      return (0, IM.jsxs)("span", {
-        className: MT()("SmpGold", TO),
-        children: [(0, IM.jsx)("span", {
+        amount: jU,
+        exact: eU = !1,
+        className: nU
+      } = UU;
+      return (0, pe.jsxs)("span", {
+        className: en()("SmpGold", nU),
+        children: [(0, pe.jsx)("span", {
           className: "SmpCoin",
-          children: (0, IM.jsx)(bI.e, {
+          children: (0, pe.jsx)(jK.c, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), MO ? DO.toLocaleString("en-US") : gu(DO)]
+        }), eU ? jU.toLocaleString("en-US") : aK(jU)]
       })
     }
 
-    function Xu(OO) {
+    function DK(UU) {
       let {
-        className: DO,
-        children: MO
-      } = OO;
-      return (0, IM.jsx)(ST.b, {
+        className: jU,
+        children: eU
+      } = UU;
+      return (0, pe.jsx)(Fn.c, {
         level: 3,
         size: "medium",
         surface: "raised",
-        className: DO,
-        children: MO
+        className: jU,
+        children: eU
       })
     }
 
-    function pu(OO) {
+    function RK(UU) {
       let {
-        className: DO,
-        children: MO,
-        ...TO
-      } = OO;
-      return (0, IM.jsx)(ST.b, {
-        ...TO,
+        className: jU,
+        children: eU,
+        ...nU
+      } = UU;
+      return (0, pe.jsx)(Fn.c, {
+        ...nU,
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
-        className: DO,
-        children: MO
+        className: jU,
+        children: eU
       })
     }
 
-    function wu(OO) {
+    function LK(UU) {
       let {
-        count: DO = 5,
-        grid: MO = !1
-      } = OO;
-      return (0, IM.jsx)("div", {
-        className: MO ? "SmpCardGrid" : "SmpList",
+        count: jU = 5,
+        grid: eU = !1
+      } = UU;
+      return (0, pe.jsx)("div", {
+        className: eU ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: DO
-        }, ((OO, DO) => (0, IM.jsxs)(Xu, {
-          className: MT()(MO ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, IM.jsx)("div", {
-            className: MT()("SmpSlot", MO ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, IM.jsxs)("div", {
+          length: jU
+        }, ((UU, jU) => (0, pe.jsxs)(DK, {
+          className: en()(eU ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, pe.jsx)("div", {
+            className: en()("SmpSlot", eU ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, pe.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, IM.jsx)("b", {}), (0, IM.jsx)("small", {})]
-          }), (0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("b", {}), (0, pe.jsx)("small", {})]
+          }), (0, pe.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, DO)))
+        }, jU)))
       })
     }
 
-    function Cu(OO) {
+    function SK(UU) {
       let {
-        title: DO,
-        children: MO
-      } = OO;
-      return (0, IM.jsxs)(ST.b, {
+        title: jU,
+        children: eU
+      } = UU;
+      return (0, pe.jsxs)(Fn.c, {
         level: 2,
         surface: "raised",
         className: "SmpEmpty",
-        children: [(0, IM.jsx)("b", {
-          children: DO
-        }), MO && (0, IM.jsx)("small", {
-          children: MO
+        children: [(0, pe.jsx)("b", {
+          children: jU
+        }), eU && (0, pe.jsx)("small", {
+          children: eU
         })]
       })
     }
 
-    function Zu(OO) {
+    function cK(UU) {
       let {
-        entry: DO
-      } = OO;
-      return (0, IM.jsx)(Cu, {
-        title: (0, IM.jsx)(Tu.d, {
-          text: DO.item.customTitle
+        entry: jU
+      } = UU;
+      return (0, pe.jsx)(SK, {
+        title: (0, pe.jsx)(KK.c, {
+          text: jU.item.customTitle
         }),
-        children: (0, IM.jsx)(Tu.d, {
-          text: DO.item.description
+        children: (0, pe.jsx)(KK.c, {
+          text: jU.item.description
         })
       })
     }
 
-    function Ku(OO) {
-      return 0 === OO.options.length ? null : (0, IM.jsx)(cH.c, {
-        ...OO,
-        className: MT()("SmpChoice", OO.className),
+    function NK(UU) {
+      return 0 === UU.options.length ? null : (0, pe.jsx)(mO.b, {
+        ...UU,
+        className: en()("SmpChoice", UU.className),
         reselectable: !0
       })
     }
 
-    function Uu() {
-      return (0, IM.jsx)("span", {
+    function XK() {
+      return (0, pe.jsx)("span", {
         className: "SmpLoader",
-        children: (0, IM.jsx)(DM.c, {})
+        children: (0, pe.jsx)(je.e, {})
       })
     }
 
-    function su(OO) {
+    function oK(UU) {
       let {
-        value: DO,
-        onChange: MO,
-        min: SO = 1,
-        max: HO,
-        step: IO = 1,
-        label: uO
-      } = OO;
-      const kO = (0, TO.useRef)(null),
-        aO = (0, TO.useRef)(DO);
-      aO.current = DO;
-      const [QO, LO] = (0, TO.useState)(null), gO = OO => Math.max(SO, Math.min(HO, Math.floor(OO))), zO = OO => {
-        const DO = aO.current,
-          TO = "function" === typeof IO ? IO(DO, OO) : IO,
-          SO = gO(DO + TO * OO);
-        aO.current = SO, MO(SO)
+        value: jU,
+        onChange: eU,
+        min: FU = 1,
+        max: OU,
+        step: pU = 1,
+        label: KU
+      } = UU;
+      const TU = (0, nU.useRef)(null),
+        wU = (0, nU.useRef)(jU);
+      wU.current = jU;
+      const [qU, uU] = (0, nU.useState)(null), AU = UU => Math.max(FU, Math.min(OU, Math.floor(UU))), lU = UU => {
+        const jU = wU.current,
+          nU = "function" === typeof pU ? pU(jU, UU) : pU,
+          FU = AU(jU + nU * UU);
+        wU.current = FU, eU(FU)
       };
-      (0, TO.useEffect)((() => {
-        if (null === QO) return;
-        let OO;
-        const DO = () => {
-            LO(null)
+      (0, nU.useEffect)((() => {
+        if (null === qU) return;
+        let UU;
+        const jU = () => {
+            uU(null)
           },
-          MO = setTimeout((() => {
-            OO = setInterval((() => {
-              zO(QO);
-              const OO = aO.current;
-              (QO > 0 ? OO >= HO : OO <= SO) && DO()
+          eU = setTimeout((() => {
+            UU = setInterval((() => {
+              lU(qU);
+              const UU = wU.current;
+              (qU > 0 ? UU >= OU : UU <= FU) && jU()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", DO), window.addEventListener("pointercancel", DO), window.addEventListener("blur", DO), () => {
-          clearTimeout(MO), clearInterval(OO), window.removeEventListener("pointerup", DO), window.removeEventListener("pointercancel", DO), window.removeEventListener("blur", DO)
+        return window.addEventListener("pointerup", jU), window.addEventListener("pointercancel", jU), window.addEventListener("blur", jU), () => {
+          clearTimeout(eU), clearInterval(UU), window.removeEventListener("pointerup", jU), window.removeEventListener("pointercancel", jU), window.removeEventListener("blur", jU)
         }
-      }), [QO]), (0, TO.useEffect)((() => {
-        const OO = kO.current;
-        OO && document.activeElement !== OO && OO.value !== String(DO) && (OO.value = String(DO))
-      }), [DO]), (0, TO.useEffect)((() => {
-        const OO = kO.current;
-        if (!OO) return;
-        const DO = () => {
-          OO.value = String(aO.current)
+      }), [qU]), (0, nU.useEffect)((() => {
+        const UU = TU.current;
+        UU && document.activeElement !== UU && UU.value !== String(jU) && (UU.value = String(jU))
+      }), [jU]), (0, nU.useEffect)((() => {
+        const UU = TU.current;
+        if (!UU) return;
+        const jU = () => {
+          UU.value = String(wU.current)
         };
-        return OO.addEventListener("blur", DO), () => {
-          OO.removeEventListener("blur", DO)
+        return UU.addEventListener("blur", jU), () => {
+          UU.removeEventListener("blur", jU)
         }
       }), []);
-      const EO = OO => (0, IM.jsx)("button", {
+      const JU = UU => (0, pe.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${OO>0?"More":"Less"} ${uO}`,
-        disabled: OO > 0 ? DO >= HO : DO <= SO,
-        onPointerDown: DO => {
-          0 === DO.button && (zO(OO), LO(OO))
+        "aria-label": `${UU>0?"More":"Less"} ${KU}`,
+        disabled: UU > 0 ? jU >= OU : jU <= FU,
+        onPointerDown: jU => {
+          0 === jU.button && (lU(UU), uU(UU))
         },
-        onKeyDown: DO => {
-          "Enter" !== DO.key && " " !== DO.key || zO(OO)
+        onKeyDown: jU => {
+          "Enter" !== jU.key && " " !== jU.key || lU(UU)
         },
-        onContextMenu: OO => {
-          OO.preventDefault()
+        onContextMenu: UU => {
+          UU.preventDefault()
         },
-        children: OO > 0 ? "+" : "\u2212"
+        children: UU > 0 ? "+" : "\u2212"
       });
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "SmpStepper",
-        children: [EO(-1), (0, IM.jsx)(MM.b, {
+        children: [JU(-1), (0, pe.jsx)(ee.c, {
           className: "SmpStepperInput",
-          domRef: kO,
-          defaultValue: String(DO),
-          ariaLabel: uO,
+          domRef: TU,
+          defaultValue: String(jU),
+          ariaLabel: KU,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: OO => {
-            const DO = OO.replace(/[^\d]/g, "");
-            kO.current && DO !== OO && (kO.current.value = DO), "" !== DO && MO(gO(Number(DO)))
+          onValueChange: UU => {
+            const jU = UU.replace(/[^\d]/g, "");
+            TU.current && jU !== UU && (TU.current.value = jU), "" !== jU && eU(AU(Number(jU)))
           }
-        }), EO(1)]
+        }), JU(1)]
       })
     }
 
-    function Au(OO) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, OO))) - 1))
+    function EK(UU) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, UU))) - 1))
     }
-    var Ru = MO(38979),
-      ju = MO(706);
-    const eu = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    ju.v, wM.Tc.length;
+    var BK = eU(39407),
+      ZK = eU(811);
+    const rK = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    ZK.r, te.Jc.length;
     new Map;
-    var yu = MO(6199);
+    var YK = eU(6426);
 
-    function iu(OO, DO) {
-      var MO;
-      return DO && (null === (MO = OO[DO]) || void 0 === MO ? void 0 : MO.smp) || null
+    function IK(UU, jU) {
+      var eU;
+      return jU && (null === (eU = UU[jU]) || void 0 === eU ? void 0 : eU.smp) || null
     }
 
-    function Yu(OO, DO) {
-      const MO = [];
-      for (const SO of (0, Qu.q)(OO)) {
-        var TO;
-        const HO = OO[SO];
-        (null === (TO = HO.smp) || void 0 === TO ? void 0 : TO.kind) === DO && MO.push({
-          key: SO,
-          item: HO,
-          meta: HO.smp
+    function GK(UU, jU) {
+      const eU = [];
+      for (const FU of (0, JK.m)(UU)) {
+        var nU;
+        const OU = UU[FU];
+        (null === (nU = OU.smp) || void 0 === nU ? void 0 : nU.kind) === jU && eU.push({
+          key: FU,
+          item: OU,
+          meta: OU.smp
         })
       }
-      return MO
+      return eU
     }
 
-    function Wu(OO, DO) {
-      var MO;
-      return null !== (MO = Yu(OO, DO)[0]) && void 0 !== MO ? MO : null
+    function hK(UU, jU) {
+      var eU;
+      return null !== (eU = GK(UU, jU)[0]) && void 0 !== eU ? eU : null
     }
-    const fu = "50% 0% 50% 0%",
-      Nu = [{
+    const VK = "50% 0% 50% 0%",
+      yK = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -4490,745 +4490,745 @@ export const modules = {
         suffix: "s"
       }];
 
-    function lu(OO) {
-      const DO = OO - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function iK(UU) {
+      const jU = UU - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: MO,
-          suffix: TO
+          divisor: eU,
+          suffix: nU
         }
-        of Nu)
-        if (DO >= MO) return `${Math.floor(DO/MO)}${TO}`;
+        of yK)
+        if (jU >= eU) return `${Math.floor(jU/eU)}${nU}`;
       return "<1s"
     }
 
-    function du(OO) {
-      const DO = OO.map(oI.g),
-        MO = [];
-      return DO.forEach(((OO, TO) => {
-        const SO = function(OO) {
-            const DO = OO.match(/\d+/);
-            return DO ? Number(DO[0]) : 0
-          }(OO),
-          HO = TO === DO.length - 1;
-        (HO || 1 === SO || 10 === SO || 100 === SO) && MO.push({
-          label: OO,
-          quantity: SO,
-          isAll: HO
+    function gK(UU) {
+      const jU = UU.map(Pp.f),
+        eU = [];
+      return jU.forEach(((UU, nU) => {
+        const FU = function(UU) {
+            const jU = UU.match(/\d+/);
+            return jU ? Number(jU[0]) : 0
+          }(UU),
+          OU = nU === jU.length - 1;
+        (OU || 1 === FU || 10 === FU || 100 === FU) && eU.push({
+          label: UU,
+          quantity: FU,
+          isAll: OU
         })
-      })), MO
+      })), eU
     }
-    let qu = null;
+    let QK = null;
 
-    function hu(OO, DO) {
-      const MO = DO.trim().toLowerCase();
-      if (!MO) return [];
-      const TO = OO => {
-          if (OO === MO) return 0;
-          if (OO.startsWith(MO)) return 1;
-          const DO = OO.indexOf(MO);
-          return -1 === DO ? -1 : 2 + DO
+    function CK(UU, jU) {
+      const eU = jU.trim().toLowerCase();
+      if (!eU) return [];
+      const nU = UU => {
+          if (UU === eU) return 0;
+          if (UU.startsWith(eU)) return 1;
+          const jU = UU.indexOf(eU);
+          return -1 === jU ? -1 : 2 + jU
         },
-        SO = [];
-      for (const uO of OO) {
-        const OO = [TO(uO.lowerLabel), TO(uO.lowerName)].filter((OO => -1 !== OO));
-        OO.length && SO.push({
-          item: uO,
-          rank: Math.min(...OO)
+        FU = [];
+      for (const KU of UU) {
+        const UU = [nU(KU.lowerLabel), nU(KU.lowerName)].filter((UU => -1 !== UU));
+        UU.length && FU.push({
+          item: KU,
+          rank: Math.min(...UU)
         })
       }
-      if (SO.length > 0) return SO.sort(((OO, DO) => OO.rank - DO.rank)).map((OO => OO.item));
-      const HO = [...MO],
-        IO = OO => {
-          let DO = 0;
-          for (const MO of HO) {
-            if (DO = OO.indexOf(MO, DO), -1 === DO) return !1;
-            DO++
+      if (FU.length > 0) return FU.sort(((UU, jU) => UU.rank - jU.rank)).map((UU => UU.item));
+      const OU = [...eU],
+        pU = UU => {
+          let jU = 0;
+          for (const eU of OU) {
+            if (jU = UU.indexOf(eU, jU), -1 === jU) return !1;
+            jU++
           }
           return !0
         };
-      return OO.filter((OO => IO(OO.lowerLabel) || IO(OO.lowerName)))
+      return UU.filter((UU => pU(UU.lowerLabel) || pU(UU.lowerName)))
     }
 
-    function ru(OO, DO) {
-      var MO;
-      return null !== (MO = null === OO || void 0 === OO ? void 0 : OO[DO]) && void 0 !== MO ? MO : DO
+    function mK(UU, jU) {
+      var eU;
+      return null !== (eU = null === UU || void 0 === UU ? void 0 : UU[jU]) && void 0 !== eU ? eU : jU
     }
 
-    function cu(OO, DO) {
-      const MO = OO.userInput;
-      return void 0 !== DO && "dropdown" === (null === MO || void 0 === MO ? void 0 : MO.type) && MO.dropdownOptions.map(oI.g).includes(DO) ? DO : function(OO) {
-        const DO = OO.userInput;
-        if ("dropdown" !== (null === DO || void 0 === DO ? void 0 : DO.type) || 0 === DO.dropdownOptions.length) return null;
-        const MO = DO.dropdownOptions.map(oI.g);
-        return DO.initialValue && MO.includes(DO.initialValue) ? DO.initialValue : MO[MO.length - 1]
-      }(OO)
+    function kK(UU, jU) {
+      const eU = UU.userInput;
+      return void 0 !== jU && "dropdown" === (null === eU || void 0 === eU ? void 0 : eU.type) && eU.dropdownOptions.map(Pp.f).includes(jU) ? jU : function(UU) {
+        const jU = UU.userInput;
+        if ("dropdown" !== (null === jU || void 0 === jU ? void 0 : jU.type) || 0 === jU.dropdownOptions.length) return null;
+        const eU = jU.dropdownOptions.map(Pp.f);
+        return jU.initialValue && eU.includes(jU.initialValue) ? jU.initialValue : eU[eU.length - 1]
+      }(UU)
     }
 
-    function Ju(OO) {
-      return void 0 === OO ? "" : JSON.stringify(OO)
+    function sK(UU) {
+      return void 0 === UU ? "" : JSON.stringify(UU)
     }
-    const Bu = (0, TO.createContext)(null);
+    const bK = (0, nU.createContext)(null);
 
-    function mu() {
-      return (0, TO.useContext)(Bu)
+    function MK() {
+      return (0, nU.useContext)(bK)
     }
-    var Fu = MO(5430);
-    const tu = (0, TO.memo)((function(OO) {
+    var xK = eU(5609);
+    const vK = (0, nU.memo)((function(UU) {
         let {
-          name: DO,
-          label: MO,
-          onPick: TO
-        } = OO;
-        return (0, IM.jsxs)(pu, {
+          name: jU,
+          label: eU,
+          onPick: nU
+        } = UU;
+        return (0, pe.jsxs)(RK, {
           className: "SmpCatalogueTile",
-          title: MO,
+          title: eU,
           onClick: () => {
-            TO(DO)
+            nU(jU)
           },
-          children: [(0, IM.jsx)(Eu, {
-            item: DO,
+          children: [(0, pe.jsx)(fK, {
+            item: jU,
             size: "big"
-          }), (0, IM.jsx)("span", {
-            children: MO
+          }), (0, pe.jsx)("span", {
+            children: eU
           })]
         })
       })),
-      ou = (0, TO.memo)((function(OO) {
+      PK = (0, nU.memo)((function(UU) {
         let {
-          items: DO,
-          query: MO,
-          onPick: SO
-        } = OO;
+          items: jU,
+          query: eU,
+          onPick: FU
+        } = UU;
         const {
-          t: HO
-        } = (0, aO.E)(), [IO, uO] = (0, TO.useState)(new Set), kO = (0, TO.useMemo)((() => function(OO) {
-          const DO = new Map;
-          for (const MO of OO) {
-            let OO = DO.get(MO.category);
-            OO || (OO = [], DO.set(MO.category, OO)), OO.push(MO)
+          t: OU
+        } = (0, wU.P)(), [pU, KU] = (0, nU.useState)(new Set), TU = (0, nU.useMemo)((() => function(UU) {
+          const jU = new Map;
+          for (const eU of UU) {
+            let UU = jU.get(eU.category);
+            UU || (UU = [], jU.set(eU.category, UU)), UU.push(eU)
           }
-          return [...eu, "other"].filter((OO => DO.has(OO))).map((OO => ({
-            category: OO,
-            items: DO.get(OO)
+          return [...rK, "other"].filter((UU => jU.has(UU))).map((UU => ({
+            category: UU,
+            items: jU.get(UU)
           })))
-        }(DO)), [DO]), QO = (0, TO.useMemo)((() => hu(DO, MO).slice(0, 60)), [DO, MO]);
-        return MO.trim() ? 0 === QO.length ? (0, IM.jsx)(Cu, {
-          title: HO("smpShop:noItemsFound", {
-            query: MO.trim()
+        }(jU)), [jU]), qU = (0, nU.useMemo)((() => CK(jU, eU).slice(0, 60)), [jU, eU]);
+        return eU.trim() ? 0 === qU.length ? (0, pe.jsx)(SK, {
+          title: OU("smpShop:noItemsFound", {
+            query: eU.trim()
           }),
-          children: HO("smpShop:tryShorterName")
-        }) : (0, IM.jsx)(Fu.b, {
+          children: OU("smpShop:tryShorterName")
+        }) : (0, pe.jsx)(xK.c, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: fu,
-          observerUpdateDeps: [MO],
-          children: QO.map((OO => (0, IM.jsx)(tu, {
-            name: OO.name,
-            label: OO.label,
-            onPick: SO
-          }, OO.name)))
-        }) : (0, IM.jsx)(IM.Fragment, {
-          children: kO.map((OO => {
+          rootMargin: VK,
+          observerUpdateDeps: [eU],
+          children: qU.map((UU => (0, pe.jsx)(vK, {
+            name: UU.name,
+            label: UU.label,
+            onPick: FU
+          }, UU.name)))
+        }) : (0, pe.jsx)(pe.Fragment, {
+          children: TU.map((UU => {
             let {
-              category: DO,
-              items: MO
-            } = OO;
-            const TO = IO.has(DO) || MO.length <= 48,
-              kO = TO ? MO : MO.slice(0, 48);
-            return (0, IM.jsxs)("section", {
+              category: jU,
+              items: eU
+            } = UU;
+            const nU = pU.has(jU) || eU.length <= 48,
+              TU = nU ? eU : eU.slice(0, 48);
+            return (0, pe.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, IM.jsxs)("h4", {
-                children: [HO("other" === DO ? "smpShop:otherItems" : `creativeInventory:${DO}`), !TO && (0, IM.jsx)("button", {
+              children: [(0, pe.jsxs)("h4", {
+                children: [OU("other" === jU ? "smpShop:otherItems" : `creativeInventory:${jU}`), !nU && (0, pe.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    uO(new Set([...IO, DO]))
+                    KU(new Set([...pU, jU]))
                   },
-                  children: HO("smpShop:showAll", {
-                    count: MO.length
+                  children: OU("smpShop:showAll", {
+                    count: eU.length
                   })
                 })]
-              }), (0, IM.jsx)(Fu.b, {
+              }), (0, pe.jsx)(xK.c, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: fu,
-                observerUpdateDeps: [TO],
-                children: kO.map((OO => (0, IM.jsx)(tu, {
-                  name: OO.name,
-                  label: OO.label,
-                  onPick: SO
-                }, OO.name)))
+                rootMargin: VK,
+                observerUpdateDeps: [nU],
+                children: TU.map((UU => (0, pe.jsx)(vK, {
+                  name: UU.name,
+                  label: UU.label,
+                  onPick: FU
+                }, UU.name)))
               })]
-            }, DO)
+            }, jU)
           }))
         })
       }));
 
-    function vu(OO, DO) {
+    function dK(UU, jU) {
       const {
-        searched: MO,
-        shown: SO,
-        searchFor: HO,
-        loading: IO
-      } = function(OO, DO) {
-        var MO;
-        const SO = mu(),
-          [HO, IO] = (0, TO.useState)(void 0),
-          uO = (0, TO.useRef)(void 0),
-          kO = (0, TO.useRef)(0),
-          aO = (0, TO.useRef)(void 0),
-          QO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.meta.item) && void 0 !== MO ? MO : null,
-          LO = !!OO && SO.isPending(OO.key);
-        (0, TO.useEffect)((() => {
-          if (!OO || LO || !DO || void 0 === HO || HO === QO) return;
-          const MO = HO === uO.current && SO.gaveUpAt(OO.key) > kO.current && aO.current !== HO;
-          (HO !== uO.current || MO) && SO.act(OO.key, null !== HO && void 0 !== HO ? HO : "*", MO) && (MO && (aO.current = HO), uO.current = HO, kO.current = Date.now())
-        }), [OO, LO, DO, HO, QO, SO]);
-        const gO = (0, TO.useCallback)((OO => {
-            uO.current = void 0, aO.current = void 0, IO(OO)
+        searched: eU,
+        shown: FU,
+        searchFor: OU,
+        loading: pU
+      } = function(UU, jU) {
+        var eU;
+        const FU = MK(),
+          [OU, pU] = (0, nU.useState)(void 0),
+          KU = (0, nU.useRef)(void 0),
+          TU = (0, nU.useRef)(0),
+          wU = (0, nU.useRef)(void 0),
+          qU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.meta.item) && void 0 !== eU ? eU : null,
+          uU = !!UU && FU.isPending(UU.key);
+        (0, nU.useEffect)((() => {
+          if (!UU || uU || !jU || void 0 === OU || OU === qU) return;
+          const eU = OU === KU.current && FU.gaveUpAt(UU.key) > TU.current && wU.current !== OU;
+          (OU !== KU.current || eU) && FU.act(UU.key, null !== OU && void 0 !== OU ? OU : "*", eU) && (eU && (wU.current = OU), KU.current = OU, TU.current = Date.now())
+        }), [UU, uU, jU, OU, qU, FU]);
+        const AU = (0, nU.useCallback)((UU => {
+            KU.current = void 0, wU.current = void 0, pU(UU)
           }), []),
-          zO = void 0 !== HO && HO !== QO && (LO || uO.current !== HO);
+          lU = void 0 !== OU && OU !== qU && (uU || KU.current !== OU);
         return {
-          searched: QO,
-          shown: zO ? HO : QO,
-          searchFor: gO,
-          loading: zO || LO || null !== QO && !DO
+          searched: qU,
+          shown: lU ? OU : qU,
+          searchFor: AU,
+          loading: lU || uU || null !== qU && !jU
         }
-      }(OO, DO), uO = (0, TO.useMemo)((() => function() {
-        var OO;
-        let DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const SO = `${(0,yu.l)()}\x1f${DO.join("\x1e")}\x1f${MO.join("\x1e")}\x1f${JSON.stringify(TO)}`;
-        if ((null === (OO = qu) || void 0 === OO ? void 0 : OO.key) === SO) return qu.items;
-        const HO = new Set(MO),
-          IO = new Set,
-          uO = [],
-          kO = (OO, DO) => {
-            var MO;
-            if (!OO || IO.has(OO) || HO.has(OO)) return;
-            IO.add(OO);
-            const SO = null !== (MO = TO[OO]) && void 0 !== MO ? MO : OO;
-            uO.push({
-              name: OO,
-              label: SO,
-              lowerLabel: SO.toLowerCase(),
-              lowerName: OO.toLowerCase(),
-              category: DO
+      }(UU, jU), KU = (0, nU.useMemo)((() => function() {
+        var UU;
+        let jU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          nU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const FU = `${(0,YK.g)()}\x1f${jU.join("\x1e")}\x1f${eU.join("\x1e")}\x1f${JSON.stringify(nU)}`;
+        if ((null === (UU = QK) || void 0 === UU ? void 0 : UU.key) === FU) return QK.items;
+        const OU = new Set(eU),
+          pU = new Set,
+          KU = [],
+          TU = (UU, jU) => {
+            var eU;
+            if (!UU || pU.has(UU) || OU.has(UU)) return;
+            pU.add(UU);
+            const FU = null !== (eU = nU[UU]) && void 0 !== eU ? eU : UU;
+            KU.push({
+              name: UU,
+              label: FU,
+              lowerLabel: FU.toLowerCase(),
+              lowerName: UU.toLowerCase(),
+              category: jU
             })
           };
-        for (const QO of (0, Ru.creativeItemIds)()) {
-          var aO;
-          (0, Ru.itemIsDisabled)(QO, !0, !0, !1) || (0, Ru.showOnlyInCreativeSearch)(QO) || kO((0, yu.i)(QO), null !== (aO = (0, Ru.creativeCategoryOf)(QO)) && void 0 !== aO ? aO : "other")
+        for (const qU of (0, BK.creativeItemIds)()) {
+          var wU;
+          (0, BK.itemIsDisabled)(qU, !0, !0, !1) || (0, BK.showOnlyInCreativeSearch)(qU) || TU((0, YK.e)(qU), null !== (wU = (0, BK.creativeCategoryOf)(qU)) && void 0 !== wU ? wU : "other")
         }
-        for (const QO of DO) kO(QO, "other");
-        return qu = {
-          key: SO,
-          items: uO
-        }, uO
-      }(null === OO || void 0 === OO ? void 0 : OO.meta.extra, null === OO || void 0 === OO ? void 0 : OO.meta.excluded, null === OO || void 0 === OO ? void 0 : OO.meta.names)), [null === OO || void 0 === OO ? void 0 : OO.meta.extra, null === OO || void 0 === OO ? void 0 : OO.meta.excluded, null === OO || void 0 === OO ? void 0 : OO.meta.names]), [kO, aO] = (0, TO.useState)(""), [QO, LO] = (0, TO.useState)(0), [gO, zO] = (0, TO.useState)("recent"), EO = (0, TO.useCallback)((OO => {
-        aO(""), LO((OO => OO + 1)), HO(OO)
-      }), [HO]), PO = "browse" === gO || "" !== kO.trim();
+        for (const qU of jU) TU(qU, "other");
+        return QK = {
+          key: FU,
+          items: KU
+        }, KU
+      }(null === UU || void 0 === UU ? void 0 : UU.meta.extra, null === UU || void 0 === UU ? void 0 : UU.meta.excluded, null === UU || void 0 === UU ? void 0 : UU.meta.names)), [null === UU || void 0 === UU ? void 0 : UU.meta.extra, null === UU || void 0 === UU ? void 0 : UU.meta.excluded, null === UU || void 0 === UU ? void 0 : UU.meta.names]), [TU, wU] = (0, nU.useState)(""), [qU, uU] = (0, nU.useState)(0), [AU, lU] = (0, nU.useState)("recent"), JU = (0, nU.useCallback)((UU => {
+        wU(""), uU((UU => UU + 1)), OU(UU)
+      }), [OU]), WU = "browse" === AU || "" !== TU.trim();
       return {
-        searched: MO,
-        shown: SO,
-        searchFor: HO,
-        loading: IO,
-        catalogue: uO,
-        names: null === OO || void 0 === OO ? void 0 : OO.meta.names,
-        query: kO,
-        setQuery: aO,
-        searchBoxKey: QO,
-        pickItem: EO,
-        setView: zO,
-        browsing: PO
+        searched: eU,
+        shown: FU,
+        searchFor: OU,
+        loading: pU,
+        catalogue: KU,
+        names: null === UU || void 0 === UU ? void 0 : UU.meta.names,
+        query: TU,
+        setQuery: wU,
+        searchBoxKey: qU,
+        pickItem: JU,
+        setView: lU,
+        browsing: WU
       }
     }
 
-    function Vu(OO) {
+    function UT(UU) {
       let {
-        browser: DO,
-        children: MO
-      } = OO;
+        browser: jU,
+        children: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)(), SO = mu();
-      return (0, IM.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)(), FU = MK();
+      return (0, pe.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "SmpSearch",
-          children: (0, IM.jsx)(MM.b, {
+          children: (0, pe.jsx)(ee.c, {
             className: "SmpSearchInput",
-            placeholderText: TO("smpShop:searchPlaceholder"),
-            defaultValue: DO.query,
-            onValueChange: OO => {
-              DO.setQuery(OO), DO.searched && OO.trim() && DO.searchFor(null)
+            placeholderText: nU("smpShop:searchPlaceholder"),
+            defaultValue: jU.query,
+            onValueChange: UU => {
+              jU.setQuery(UU), jU.searched && UU.trim() && jU.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const OO = hu(DO.catalogue, DO.query)[0];
-              OO ? DO.pickItem(OO.name) : DO.query.trim() && SO.notify(TO("smpShop:noItemsFound", {
-                query: DO.query.trim()
+              const UU = CK(jU.catalogue, jU.query)[0];
+              UU ? jU.pickItem(UU.name) : jU.query.trim() && FU.notify(nU("smpShop:noItemsFound", {
+                query: jU.query.trim()
               }))
             }
-          }, DO.searchBoxKey)
-        }), MO]
+          }, jU.searchBoxKey)
+        }), eU]
       })
     }
 
-    function bu(OO) {
+    function jT(UU) {
       let {
-        browser: DO,
-        recentLabel: MO,
-        children: TO
-      } = OO;
+        browser: jU,
+        recentLabel: eU,
+        children: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: FU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, IM.jsx)(Ku, {
+        children: [(0, pe.jsx)(NK, {
           options: [{
             value: "recent",
-            label: MO
+            label: eU
           }, {
             value: "browse",
-            label: SO("smpShop:browseItems")
+            label: FU("smpShop:browseItems")
           }],
-          value: DO.browsing ? "browse" : "recent",
-          onChange: DO.setView,
-          ariaLabel: SO("smpShop:show")
-        }), !DO.browsing && TO]
+          value: jU.browsing ? "browse" : "recent",
+          onChange: jU.setView,
+          ariaLabel: FU("smpShop:show")
+        }), !jU.browsing && nU]
       })
     }
 
-    function Gu(OO) {
+    function eT(UU) {
       let {
-        item: DO,
-        names: MO,
-        summary: TO,
-        onBack: SO,
-        children: HO
-      } = OO;
+        item: jU,
+        names: eU,
+        summary: nU,
+        onBack: FU,
+        children: OU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: pU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, IM.jsx)(nD.b, {
+        children: [(0, pe.jsx)(dj.c, {
           className: "SmpBackButton",
-          onClick: SO,
-          children: IO("general:back")
-        }), (0, IM.jsx)(Eu, {
-          item: DO,
+          onClick: FU,
+          children: pU("general:back")
+        }), (0, pe.jsx)(fK, {
+          item: jU,
           size: "big"
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, IM.jsx)("b", {
-            children: ru(MO, DO)
-          }), TO && (0, IM.jsx)("small", {
-            children: TO
+          children: [(0, pe.jsx)("b", {
+            children: mK(eU, jU)
+          }), nU && (0, pe.jsx)("small", {
+            children: nU
           })]
-        }), HO]
+        }), OU]
       })
     }
 
-    function nu(OO) {
+    function nT(UU) {
       let {
-        browser: DO,
-        className: MO,
-        action: TO,
-        above: SO,
-        list: HO,
-        summary: IO,
-        recentLabel: uO,
-        listControls: kO,
-        onBack: aO
-      } = OO;
-      return (0, IM.jsxs)("div", {
-        className: MT()("SmpScreen", MO),
-        children: [(0, IM.jsx)(Vu, {
-          browser: DO,
-          children: TO
-        }), DO.shown && (0, IM.jsx)(Gu, {
-          item: DO.shown,
-          names: DO.names,
-          summary: !DO.loading && IO,
+        browser: jU,
+        className: eU,
+        action: nU,
+        above: FU,
+        list: OU,
+        summary: pU,
+        recentLabel: KU,
+        listControls: TU,
+        onBack: wU
+      } = UU;
+      return (0, pe.jsxs)("div", {
+        className: en()("SmpScreen", eU),
+        children: [(0, pe.jsx)(UT, {
+          browser: jU,
+          children: nU
+        }), jU.shown && (0, pe.jsx)(eT, {
+          item: jU.shown,
+          names: jU.names,
+          summary: !jU.loading && pU,
           onBack: () => {
-            null === aO || void 0 === aO || aO(), DO.searchFor(null)
+            null === wU || void 0 === wU || wU(), jU.searchFor(null)
           },
-          children: kO
-        }), SO, DO.shown ? HO : (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(bu, {
-            browser: DO,
-            recentLabel: uO,
-            children: kO
-          }), DO.browsing ? (0, IM.jsx)(ou, {
-            items: DO.catalogue,
-            query: DO.query,
-            onPick: DO.pickItem
-          }) : HO]
+          children: TU
+        }), FU, jU.shown ? OU : (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(jT, {
+            browser: jU,
+            recentLabel: KU,
+            children: TU
+          }), jU.browsing ? (0, pe.jsx)(PK, {
+            items: jU.catalogue,
+            query: jU.query,
+            onPick: jU.pickItem
+          }) : OU]
         })]
       })
     }
 
-    function Ok(OO, DO) {
-      const MO = OO.map((OO => {
+    function FT(UU, jU) {
+      const eU = UU.map((UU => {
         let {
-          meta: DO
-        } = OO;
-        return DO.pricePerItem
+          meta: jU
+        } = UU;
+        return jU.pricePerItem
       }));
-      return "min" === DO ? Math.min(...MO) : Math.max(...MO)
+      return "min" === jU ? Math.min(...eU) : Math.max(...eU)
     }
-    var Dk = MO(10020);
-    const Mk = (0, TO.memo)((function(OO) {
-      var DO, MO, TO;
+    var OT = eU(10352);
+    const pT = (0, nU.memo)((function(UU) {
+      var jU, eU, nU;
       const {
-        t: SO
-      } = (0, aO.E)(), HO = null === OO.seller, IO = OO.quantity * OO.pricePerItem;
-      return (0, IM.jsxs)(Xu, {
-        className: OO.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, IM.jsx)(Eu, {
-          item: OO.item,
-          amount: OO.quantity,
-          size: OO.grid ? "big" : "normal",
-          tier: null !== (DO = null === (MO = OO.enchant) || void 0 === MO ? void 0 : MO.tier) && void 0 !== DO ? DO : null
-        }), (0, IM.jsxs)("div", {
+        t: FU
+      } = (0, wU.P)(), OU = null === UU.seller, pU = UU.quantity * UU.pricePerItem;
+      return (0, pe.jsxs)(DK, {
+        className: UU.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, pe.jsx)(fK, {
+          item: UU.item,
+          amount: UU.quantity,
+          size: UU.grid ? "big" : "normal",
+          tier: null !== (jU = null === (eU = UU.enchant) || void 0 === eU ? void 0 : eU.tier) && void 0 !== jU ? jU : null
+        }), (0, pe.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, IM.jsx)("b", {
-            children: (0, IM.jsx)(Tu.d, {
-              text: null !== (TO = OO.title) && void 0 !== TO ? TO : `${OO.quantity}x ${OO.item}`
+          children: [(0, pe.jsx)("b", {
+            children: (0, pe.jsx)(KK.c, {
+              text: null !== (nU = UU.title) && void 0 !== nU ? nU : `${UU.quantity}x ${UU.item}`
             })
-          }), (0, IM.jsx)(Pu, {
-            enchant: OO.enchant
-          }), (0, IM.jsxs)("small", {
+          }), (0, pe.jsx)(tK, {
+            enchant: UU.enchant
+          }), (0, pe.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, IM.jsx)("span", {
-              children: HO ? SO("smpShop:you") : (0, IM.jsx)(Tu.d, {
+            children: [(0, pe.jsx)("span", {
+              children: OU ? FU("smpShop:you") : (0, pe.jsx)(KK.c, {
                 text: [{
-                  entityName: OO.seller
+                  entityName: UU.seller
                 }]
               })
-            }), (0, IM.jsx)("span", {
-              children: SO("smpShop:timeLeft", {
-                time: lu(OO.expiresAt)
+            }), (0, pe.jsx)("span", {
+              children: FU("smpShop:timeLeft", {
+                time: iK(UU.expiresAt)
               })
             })]
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, IM.jsx)(xu, {
-            amount: OO.pricePerItem
-          }), (0, IM.jsx)("small", {
-            children: SO("smpShop:each")
+          children: [(0, pe.jsx)(HK, {
+            amount: UU.pricePerItem
+          }), (0, pe.jsx)("small", {
+            children: FU("smpShop:each")
           })]
-        }), (0, IM.jsx)(nD.f, {
+        }), (0, pe.jsx)(dj.f, {
           className: "SmpBuyButton",
-          disabled: HO || !OO.canAfford && !OO.busy,
-          loading: OO.busy,
+          disabled: OU || !UU.canAfford && !UU.busy,
+          loading: UU.busy,
           onClick: () => {
-            OO.onBuy(OO.itemKey)
+            UU.onBuy(UU.itemKey)
           },
-          children: HO ? SO("smpShop:yours") : (0, IM.jsx)(xu, {
-            amount: IO
+          children: OU ? FU("smpShop:yours") : (0, pe.jsx)(HK, {
+            amount: pU
           })
         })]
       })
     }));
 
-    function Tk(OO) {
+    function KT(UU) {
       let {
-        view: DO,
-        onChange: MO
-      } = OO;
+        view: jU,
+        onChange: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, IM.jsx)(cH.c, {
+        t: nU
+      } = (0, wU.P)();
+      return (0, pe.jsx)(mO.b, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: TO("smpShop:layout"),
+        ariaLabel: nU("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, IM.jsx)(OM.b, {
+          label: (0, pe.jsx)(Ue.c, {
             name: "list"
           }),
-          ariaLabel: TO("smpShop:listView")
+          ariaLabel: nU("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, IM.jsx)(OM.b, {
+          label: (0, pe.jsx)(Ue.c, {
             name: "grid-2"
           }),
-          ariaLabel: TO("smpShop:gridView")
+          ariaLabel: nU("smpShop:gridView")
         }],
-        value: DO,
-        onChange: MO
+        value: jU,
+        onChange: eU
       })
     }
 
-    function Sk(OO) {
+    function TT(UU) {
       let {
-        entries: DO,
-        view: MO
-      } = OO;
+        entries: jU,
+        view: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)(), SO = mu(), HO = "grid" === MO;
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [!HO && (0, IM.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)(), FU = MK(), OU = "grid" === eU;
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [!OU && (0, pe.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, IM.jsx)("span", {}), (0, IM.jsx)("span", {
-            children: TO("smpShop:columnItem")
-          }), (0, IM.jsx)("span", {
-            children: TO("smpShop:columnPriceEach")
-          }), (0, IM.jsx)("span", {
-            children: TO("smpShop:columnTotal")
+          children: [(0, pe.jsx)("span", {}), (0, pe.jsx)("span", {
+            children: nU("smpShop:columnItem")
+          }), (0, pe.jsx)("span", {
+            children: nU("smpShop:columnPriceEach")
+          }), (0, pe.jsx)("span", {
+            children: nU("smpShop:columnTotal")
           })]
-        }), (0, IM.jsx)(Fu.b, {
-          lazyLoadedClassName: HO ? "SmpCardGrid" : "SmpList",
+        }), (0, pe.jsx)(xK.c, {
+          lazyLoadedClassName: OU ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: fu,
-          observerUpdateDeps: [DO.length],
-          children: DO.map((OO => {
+          rootMargin: VK,
+          observerUpdateDeps: [jU.length],
+          children: jU.map((UU => {
             let {
-              key: DO,
-              item: MO,
-              meta: TO
-            } = OO;
-            const IO = TO.quantity * TO.pricePerItem;
-            return (0, IM.jsx)(Mk, {
-              itemKey: DO,
-              item: TO.item,
-              title: MO.customTitle,
-              quantity: TO.quantity,
-              pricePerItem: TO.pricePerItem,
-              seller: TO.seller,
-              expiresAt: TO.expiresAt,
-              enchant: MO.enchant,
-              busy: SO.isPending(DO) || null !== TO.seller && !1 === MO.canBuy,
-              canAfford: SO.canAfford(MO, IO),
-              grid: HO,
-              onBuy: SO.act
-            }, DO)
+              key: jU,
+              item: eU,
+              meta: nU
+            } = UU;
+            const pU = nU.quantity * nU.pricePerItem;
+            return (0, pe.jsx)(pT, {
+              itemKey: jU,
+              item: nU.item,
+              title: eU.customTitle,
+              quantity: nU.quantity,
+              pricePerItem: nU.pricePerItem,
+              seller: nU.seller,
+              expiresAt: nU.expiresAt,
+              enchant: eU.enchant,
+              busy: FU.isPending(jU) || null !== nU.seller && !1 === eU.canBuy,
+              canAfford: FU.canAfford(eU, pU),
+              grid: OU,
+              onBuy: FU.act
+            }, jU)
           }))
-        }, MO)]
+        }, eU)]
       })
     }
-    const Hk = [1, 10, 100],
-      Ik = [1, 10, 100, 999];
+    const wT = [1, 10, 100],
+      qT = [1, 10, 100, 999];
 
-    function uk(OO) {
-      var DO, MO, SO, HO, IO, uO, kO, QO, LO, gO;
+    function uT(UU) {
+      var jU, eU, FU, OU, pU, KU, TU, qU, uU, AU;
       const {
-        t: zO
-      } = (0, aO.E)(), EO = mu(), {
-        creator: PO,
-        mode: xO
-      } = OO, [XO, pO] = (0, TO.useState)(null !== (DO = null === PO || void 0 === PO ? void 0 : PO.meta.item) && void 0 !== DO ? DO : null), [wO, CO] = (0, TO.useState)(1), [ZO, KO] = (0, TO.useState)(0), [UO, sO] = (0, TO.useState)(""), [AO, RO] = (0, TO.useState)(0), jO = (0, TO.useRef)(XO), eO = (0, TO.useRef)(!1), [yO, iO] = (0, TO.useState)(!1), YO = null !== (MO = null === PO || void 0 === PO ? void 0 : PO.meta.item) && void 0 !== MO ? MO : null, WO = null !== (SO = null === PO || void 0 === PO ? void 0 : PO.meta.owned) && void 0 !== SO ? SO : 0;
-      (0, TO.useEffect)((() => {
-        OO.searching || null === YO || YO === jO.current || (jO.current = YO, eO.current = !1, pO(YO), KO(0), CO("list" === xO ? Math.max(1, WO) : 1))
-      }), [YO, OO.searching]);
-      const fO = !!PO && !!XO && PO.meta.item === XO,
-        NO = fO ? PO.meta.owned : null !== (HO = null === (IO = OO.inventory) || void 0 === IO || null === (uO = IO.find((OO => OO.item === XO))) || void 0 === uO ? void 0 : uO.quantity) && void 0 !== HO ? HO : 0,
-        lO = "list" === xO ? Math.max(1, NO) : 45954,
-        dO = null !== (kO = OO.prices[0]) && void 0 !== kO ? kO : null,
-        qO = OO.prices.length ? Math.round(OO.prices.reduce(((OO, DO) => OO + DO), 0) / OO.prices.length) : null,
-        hO = null === (QO = OO.inventory) || void 0 === QO || null === (LO = QO.find((OO => OO.item === XO))) || void 0 === LO ? void 0 : LO.sellPrice;
-      (0, TO.useEffect)((() => {
-        var OO;
-        fO && (CO((OO => "list" === xO ? Math.min(Math.max(1, OO), Math.max(1, NO)) : OO)), eO.current || KO(null !== (OO = null !== dO && void 0 !== dO ? dO : qO) && void 0 !== OO ? OO : Math.max(1, null !== hO && void 0 !== hO ? hO : 1)))
-      }), [fO, NO, XO, dO, qO]);
-      const rO = OO => {
-          eO.current = !0, KO(OO)
+        t: lU
+      } = (0, wU.P)(), JU = MK(), {
+        creator: WU,
+        mode: aU
+      } = UU, [zU, fU] = (0, nU.useState)(null !== (jU = null === WU || void 0 === WU ? void 0 : WU.meta.item) && void 0 !== jU ? jU : null), [tU, HU] = (0, nU.useState)(1), [DU, RU] = (0, nU.useState)(0), [LU, SU] = (0, nU.useState)(""), [cU, NU] = (0, nU.useState)(0), XU = (0, nU.useRef)(zU), oU = (0, nU.useRef)(!1), [EU, BU] = (0, nU.useState)(!1), ZU = null !== (eU = null === WU || void 0 === WU ? void 0 : WU.meta.item) && void 0 !== eU ? eU : null, rU = null !== (FU = null === WU || void 0 === WU ? void 0 : WU.meta.owned) && void 0 !== FU ? FU : 0;
+      (0, nU.useEffect)((() => {
+        UU.searching || null === ZU || ZU === XU.current || (XU.current = ZU, oU.current = !1, fU(ZU), RU(0), HU("list" === aU ? Math.max(1, rU) : 1))
+      }), [ZU, UU.searching]);
+      const YU = !!WU && !!zU && WU.meta.item === zU,
+        IU = YU ? WU.meta.owned : null !== (OU = null === (pU = UU.inventory) || void 0 === pU || null === (KU = pU.find((UU => UU.item === zU))) || void 0 === KU ? void 0 : KU.quantity) && void 0 !== OU ? OU : 0,
+        GU = "list" === aU ? Math.max(1, IU) : 45954,
+        hU = null !== (TU = UU.prices[0]) && void 0 !== TU ? TU : null,
+        VU = UU.prices.length ? Math.round(UU.prices.reduce(((UU, jU) => UU + jU), 0) / UU.prices.length) : null,
+        yU = null === (qU = UU.inventory) || void 0 === qU || null === (uU = qU.find((UU => UU.item === zU))) || void 0 === uU ? void 0 : uU.sellPrice;
+      (0, nU.useEffect)((() => {
+        var UU;
+        YU && (HU((UU => "list" === aU ? Math.min(Math.max(1, UU), Math.max(1, IU)) : UU)), oU.current || RU(null !== (UU = null !== hU && void 0 !== hU ? hU : VU) && void 0 !== UU ? UU : Math.max(1, null !== yU && void 0 !== yU ? yU : 1)))
+      }), [YU, IU, zU, hU, VU]);
+      const iU = UU => {
+          oU.current = !0, RU(UU)
         },
-        cO = DO => {
-          var MO, TO, SO;
-          jO.current = DO, eO.current = !1, iO(!1), sO(""), RO((OO => OO + 1)), pO(DO), KO(0), CO("list" === xO && null !== (MO = null === (TO = OO.inventory) || void 0 === TO || null === (SO = TO.find((OO => OO.item === DO))) || void 0 === SO ? void 0 : SO.quantity) && void 0 !== MO ? MO : 1), (null === PO || void 0 === PO ? void 0 : PO.meta.item) !== DO && OO.onPickItem(DO)
+        gU = jU => {
+          var eU, nU, FU;
+          XU.current = jU, oU.current = !1, BU(!1), SU(""), NU((UU => UU + 1)), fU(jU), RU(0), HU("list" === aU && null !== (eU = null === (nU = UU.inventory) || void 0 === nU || null === (FU = nU.find((UU => UU.item === jU))) || void 0 === FU ? void 0 : FU.quantity) && void 0 !== eU ? eU : 1), (null === WU || void 0 === WU ? void 0 : WU.meta.item) !== jU && UU.onPickItem(jU)
         },
-        JO = wO * ZO,
-        BO = "list" === xO && null !== PO && void 0 !== PO && PO.meta.fee ? function(OO, DO) {
-          const MO = Math.max(0, DO - OO.taxFreeAllowance);
-          return Math.ceil(Math.round(MO * OO.rate * 1e6) / 1e6)
-        }(PO.meta.fee, JO) : 0,
-        mO = !!PO && EO.isPending(PO.key),
-        FO = fO && !OO.searching && wO >= 1 && ZO >= 1 && ("order" === xO || NO >= wO) && !mO,
-        tO = !!XO && !fO && !OO.searching && wO >= 1 && ZO >= 1,
-        oO = () => {
-          FO ? EO.act(PO.key, `${wO}|${ZO}`) : tO && (OO.onPickItem(XO), iO(!0))
+        QU = tU * DU,
+        CU = "list" === aU && null !== WU && void 0 !== WU && WU.meta.fee ? function(UU, jU) {
+          const eU = Math.max(0, jU - UU.taxFreeAllowance);
+          return Math.ceil(Math.round(eU * UU.rate * 1e6) / 1e6)
+        }(WU.meta.fee, QU) : 0,
+        mU = !!WU && JU.isPending(WU.key),
+        kU = YU && !UU.searching && tU >= 1 && DU >= 1 && ("order" === aU || IU >= tU) && !mU,
+        sU = !!zU && !YU && !UU.searching && tU >= 1 && DU >= 1,
+        bU = () => {
+          kU ? JU.act(WU.key, `${tU}|${DU}`) : sU && (UU.onPickItem(zU), BU(!0))
         };
-      (0, TO.useEffect)((() => {
-        yO && fO && !OO.searching && (iO(!1), oO())
-      }), [yO, fO, OO.searching]);
-      const vO = !!XO && !fO && (OO.searching || yO),
-        VO = XO ? ru(OO.names, XO) : "",
-        bO = (0, TO.useMemo)((() => hu(OO.catalogue, UO).slice(0, 8)), [OO.catalogue, UO]),
-        GO = ("list" === xO ? Hk.filter((OO => OO < NO)) : Ik).map((OO => ({
-          value: OO,
-          label: String(OO)
+      (0, nU.useEffect)((() => {
+        EU && YU && !UU.searching && (BU(!1), bU())
+      }), [EU, YU, UU.searching]);
+      const MU = !!zU && !YU && (UU.searching || EU),
+        xU = zU ? mK(UU.names, zU) : "",
+        vU = (0, nU.useMemo)((() => CK(UU.catalogue, LU).slice(0, 8)), [UU.catalogue, LU]),
+        PU = ("list" === aU ? wT.filter((UU => UU < IU)) : qT).map((UU => ({
+          value: UU,
+          label: String(UU)
         })));
-      "list" === xO && NO > 0 && GO.push({
-        value: NO,
-        label: zO("smpShop:all", {
-          count: NO
+      "list" === aU && IU > 0 && PU.push({
+        value: IU,
+        label: lU("smpShop:all", {
+          count: IU
         })
       });
-      const nO = [];
-      return null !== dO && (dO > 1 && nO.push({
-        value: dO - 1,
-        label: zO("smpShop:undercut", {
-          price: gu(dO - 1)
+      const dU = [];
+      return null !== hU && (hU > 1 && dU.push({
+        value: hU - 1,
+        label: lU("smpShop:undercut", {
+          price: aK(hU - 1)
         })
-      }), nO.push({
-        value: dO,
-        label: zO("smpShop:lowest", {
-          price: gu(dO)
+      }), dU.push({
+        value: hU,
+        label: lU("smpShop:lowest", {
+          price: aK(hU)
         })
-      })), null !== qO && qO !== dO && nO.push({
-        value: qO,
-        label: zO("smpShop:average", {
-          price: gu(qO)
+      })), null !== VU && VU !== hU && dU.push({
+        value: VU,
+        label: lU("smpShop:average", {
+          price: aK(VU)
         })
-      }), (0, IM.jsxs)(ST.b, {
+      }), (0, pe.jsxs)(Fn.c, {
         level: 3,
         surface: "panel",
         className: "SmpTradeForm",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, IM.jsx)("b", {
-            children: zO("list" === xO ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, IM.jsx)(pu, {
+          children: [(0, pe.jsx)("b", {
+            children: lU("list" === aU ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, pe.jsx)(RK, {
             className: "SmpIconButton",
-            "aria-label": zO("smpShop:close"),
-            onClick: OO.onClose,
-            children: (0, IM.jsx)(OM.b, {
+            "aria-label": lU("smpShop:close"),
+            onClick: UU.onClose,
+            children: (0, pe.jsx)(Ue.c, {
               name: "xmark"
             })
           })]
-        }), "list" === xO && (0, IM.jsx)("div", {
+        }), "list" === aU && (0, pe.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (gO = OO.inventory) && void 0 !== gO && gO.length ? OO.inventory.map((OO => {
+          children: null !== (AU = UU.inventory) && void 0 !== AU && AU.length ? UU.inventory.map((UU => {
             let {
-              item: DO,
-              quantity: MO
-            } = OO;
-            return (0, IM.jsx)(pu, {
-              title: DO,
-              className: MT()("SmpPickerSlot", {
-                SmpPickerSlotOn: DO === XO
+              item: jU,
+              quantity: eU
+            } = UU;
+            return (0, pe.jsx)(RK, {
+              title: jU,
+              className: en()("SmpPickerSlot", {
+                SmpPickerSlotOn: jU === zU
               }),
               onClick: () => {
-                cO(DO)
+                gU(jU)
               },
-              children: (0, IM.jsx)(Eu, {
-                item: DO,
-                amount: MO
+              children: (0, pe.jsx)(fK, {
+                item: jU,
+                amount: eU
               })
-            }, DO)
-          })) : (0, IM.jsx)("span", {
+            }, jU)
+          })) : (0, pe.jsx)("span", {
             className: "SmpMuted",
-            children: zO("smpShop:nothingToList")
+            children: lU("smpShop:nothingToList")
           })
-        }), ("list" === xO || !XO) && (0, IM.jsxs)("div", {
+        }), ("list" === aU || !zU) && (0, pe.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, IM.jsx)(MM.b, {
+          children: [(0, pe.jsx)(ee.c, {
             className: "SmpSearchInput",
-            placeholderText: zO("list" === xO ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: UO,
-            onValueChange: sO,
+            placeholderText: lU("list" === aU ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: LU,
+            onValueChange: SU,
             blurOnEnter: !0,
             onEnter: () => {
-              bO[0] && cO(bO[0].name)
+              vU[0] && gU(vU[0].name)
             }
-          }, AO), bO.length > 0 && (0, IM.jsx)("div", {
+          }, cU), vU.length > 0 && (0, pe.jsx)("div", {
             className: "SmpPicker",
-            children: bO.map((OO => {
+            children: vU.map((UU => {
               let {
-                name: DO
-              } = OO;
-              return (0, IM.jsx)(pu, {
-                title: DO,
-                className: MT()("SmpPickerSlot", {
-                  SmpPickerSlotOn: DO === XO
+                name: jU
+              } = UU;
+              return (0, pe.jsx)(RK, {
+                title: jU,
+                className: en()("SmpPickerSlot", {
+                  SmpPickerSlotOn: jU === zU
                 }),
                 onClick: () => {
-                  cO(DO)
+                  gU(jU)
                 },
-                children: (0, IM.jsx)(Eu, {
-                  item: DO
+                children: (0, pe.jsx)(fK, {
+                  item: jU
                 })
-              }, DO)
+              }, jU)
             }))
           })]
-        }), XO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsxs)("div", {
+        }), zU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsxs)("div", {
             className: "SmpPickedName",
-            children: [VO, vO && (0, IM.jsx)(Uu, {})]
-          }), (0, IM.jsxs)("div", {
+            children: [xU, MU && (0, pe.jsx)(XK, {})]
+          }), (0, pe.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, IM.jsxs)("div", {
+            children: [(0, pe.jsxs)("div", {
               className: "SmpField",
-              children: [(0, IM.jsxs)("span", {
-                children: [zO("smpShop:quantity"), "list" === xO && fO && (0, IM.jsx)("small", {
-                  children: zO("smpShop:youHave", {
-                    count: NO
+              children: [(0, pe.jsxs)("span", {
+                children: [lU("smpShop:quantity"), "list" === aU && YU && (0, pe.jsx)("small", {
+                  children: lU("smpShop:youHave", {
+                    count: IU
                   })
                 })]
-              }), (0, IM.jsx)(su, {
-                value: wO,
-                onChange: CO,
-                max: lO,
-                label: zO("smpShop:quantity")
-              }), (0, IM.jsx)(Ku, {
-                options: GO,
-                value: wO,
-                onChange: CO,
-                ariaLabel: zO("smpShop:quantity")
+              }), (0, pe.jsx)(oK, {
+                value: tU,
+                onChange: HU,
+                max: GU,
+                label: lU("smpShop:quantity")
+              }), (0, pe.jsx)(NK, {
+                options: PU,
+                value: tU,
+                onChange: HU,
+                ariaLabel: lU("smpShop:quantity")
               })]
-            }), (0, IM.jsxs)("div", {
+            }), (0, pe.jsxs)("div", {
               className: "SmpField",
-              children: [(0, IM.jsx)("span", {
-                children: zO("smpShop:pricePerItem")
-              }), (0, IM.jsx)(su, {
-                value: Math.max(1, ZO),
-                onChange: rO,
+              children: [(0, pe.jsx)("span", {
+                children: lU("smpShop:pricePerItem")
+              }), (0, pe.jsx)(oK, {
+                value: Math.max(1, DU),
+                onChange: iU,
                 max: 9999999,
-                step: Au,
-                label: zO("smpShop:pricePerItem")
-              }), (0, IM.jsx)(Ku, {
-                options: nO,
-                value: ZO,
-                onChange: rO,
-                ariaLabel: zO("smpShop:pricePerItem")
+                step: EK,
+                label: lU("smpShop:pricePerItem")
+              }), (0, pe.jsx)(NK, {
+                options: dU,
+                value: DU,
+                onChange: iU,
+                ariaLabel: lU("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === xO && (0, IM.jsxs)("div", {
+          }), "list" === aU && (0, pe.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, IM.jsxs)("span", {
-              children: [zO("smpShop:youGet"), " ", (0, IM.jsx)(xu, {
-                amount: Math.max(0, JO - BO),
+            children: [(0, pe.jsxs)("span", {
+              children: [lU("smpShop:youGet"), " ", (0, pe.jsx)(HK, {
+                amount: Math.max(0, QU - CU),
                 exact: !0
               })]
-            }), (0, IM.jsx)("small", {
-              children: BO > 0 ? zO("smpShop:listingFee", {
-                fee: BO.toLocaleString("en-US")
-              }) : zO("smpShop:listingRules")
+            }), (0, pe.jsx)("small", {
+              children: CU > 0 ? lU("smpShop:listingFee", {
+                fee: CU.toLocaleString("en-US")
+              }) : lU("smpShop:listingRules")
             })]
-          }), (0, IM.jsx)(nD.r, {
+          }), (0, pe.jsx)(dj.r, {
             className: "SmpSubmit",
-            disabled: !FO && !tO && !mO,
-            loading: mO || vO || fO && OO.searching,
-            onClick: oO,
-            children: "list" === xO ? zO("smpShop:listButton", {
-              count: wO,
-              item: VO
-            }) : (0, IM.jsxs)(IM.Fragment, {
-              children: [zO("smpShop:orderButton", {
-                count: wO,
-                item: VO
-              }), " ", ZO >= 1 && (0, IM.jsx)(xu, {
-                amount: JO
+            disabled: !kU && !sU && !mU,
+            loading: mU || MU || YU && UU.searching,
+            onClick: bU,
+            children: "list" === aU ? lU("smpShop:listButton", {
+              count: tU,
+              item: xU
+            }) : (0, pe.jsxs)(pe.Fragment, {
+              children: [lU("smpShop:orderButton", {
+                count: tU,
+                item: xU
+              }), " ", DU >= 1 && (0, pe.jsx)(HK, {
+                amount: QU
               })]
             })
           })]
@@ -5236,659 +5236,659 @@ export const modules = {
       })
     }
 
-    function kk() {
-      var OO;
+    function AT() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = mu(), SO = null === (OO = MO.shopInfo[MO.categoryKey]) || void 0 === OO ? void 0 : OO.items, HO = Wu(SO, "search"), IO = Wu(SO, "creator"), uO = Yu(SO, "enchantedCreator"), kO = Yu(SO, "listing"), QO = Wu(SO, "empty"), LO = vu(HO, kO.length > 0 || null !== QO), {
-        searched: gO,
-        shown: zO,
-        loading: EO
-      } = LO, [PO, xO] = (0, TO.useState)(!1), [XO, pO] = function() {
-        const [OO, DO] = (0, Dk.c)("smpMarketView", "list");
-        return ["grid" === OO ? "grid" : "list", DO]
-      }(), wO = "grid" === XO, CO = (0, TO.useMemo)((() => kO.filter((OO => {
+        t: jU
+      } = (0, wU.P)(), eU = MK(), FU = null === (UU = eU.shopInfo[eU.categoryKey]) || void 0 === UU ? void 0 : UU.items, OU = hK(FU, "search"), pU = hK(FU, "creator"), KU = GK(FU, "enchantedCreator"), TU = GK(FU, "listing"), qU = hK(FU, "empty"), uU = dK(OU, TU.length > 0 || null !== qU), {
+        searched: AU,
+        shown: lU,
+        loading: JU
+      } = uU, [WU, aU] = (0, nU.useState)(!1), [zU, fU] = function() {
+        const [UU, jU] = (0, OT.b)("smpMarketView", "list");
+        return ["grid" === UU ? "grid" : "list", jU]
+      }(), tU = "grid" === zU, HU = (0, nU.useMemo)((() => TU.filter((UU => {
         let {
-          meta: DO
-        } = OO;
-        return null !== DO.seller && DO.item === gO
-      })).map((OO => {
+          meta: jU
+        } = UU;
+        return null !== jU.seller && jU.item === AU
+      })).map((UU => {
         let {
-          meta: DO
-        } = OO;
-        return DO.pricePerItem
-      })).sort(((OO, DO) => OO - DO))), [kO, gO]), ZO = (0, TO.useMemo)((() => {
-        const OO = new Set(LO.catalogue.map((OO => {
+          meta: jU
+        } = UU;
+        return jU.pricePerItem
+      })).sort(((UU, jU) => UU - jU))), [TU, AU]), DU = (0, nU.useMemo)((() => {
+        const UU = new Set(uU.catalogue.map((UU => {
           let {
-            name: DO
-          } = OO;
-          return DO
+            name: jU
+          } = UU;
+          return jU
         })));
-        return function(OO) {
-          for (const DO in OO)
-            if ("sell" === OO[DO].smp) return Yu(OO[DO].items, "sell").filter((OO => {
+        return function(UU) {
+          for (const jU in UU)
+            if ("sell" === UU[jU].smp) return GK(UU[jU].items, "sell").filter((UU => {
               let {
-                item: DO
-              } = OO;
-              return !DO.enchant
-            })).map((OO => {
+                item: jU
+              } = UU;
+              return !jU.enchant
+            })).map((UU => {
               let {
-                meta: DO
-              } = OO;
+                meta: jU
+              } = UU;
               return {
-                item: DO.item,
-                quantity: DO.quantity,
-                sellPrice: DO.pricePerItem
+                item: jU.item,
+                quantity: jU.quantity,
+                sellPrice: jU.pricePerItem
               }
             }));
           return []
-        }(MO.shopInfo).filter((DO => {
+        }(eU.shopInfo).filter((jU => {
           let {
-            item: MO
-          } = DO;
-          return OO.has(MO)
+            item: eU
+          } = jU;
+          return UU.has(eU)
         }))
-      }), [MO.shopInfo, LO.catalogue]);
-      return (0, IM.jsx)(nu, {
-        browser: LO,
+      }), [eU.shopInfo, uU.catalogue]);
+      return (0, pe.jsx)(nT, {
+        browser: uU,
         className: "SmpMarketTab",
-        recentLabel: DO("smpShop:recentlyListed"),
-        action: (0, IM.jsx)(nD.r, {
+        recentLabel: jU("smpShop:recentlyListed"),
+        action: (0, pe.jsx)(dj.r, {
           className: "SmpSellButton",
           onClick: () => {
-            xO((OO => !OO))
+            aU((UU => !UU))
           },
-          children: DO("smpShop:sell")
+          children: jU("smpShop:sell")
         }),
-        above: PO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(uk, {
+        above: WU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(uT, {
             mode: "list",
-            creator: IO,
-            inventory: ZO,
-            catalogue: LO.catalogue,
-            names: LO.names,
-            searching: EO,
-            prices: CO,
-            onPickItem: LO.searchFor,
+            creator: pU,
+            inventory: DU,
+            catalogue: uU.catalogue,
+            names: uU.names,
+            searching: JU,
+            prices: HU,
+            onPickItem: uU.searchFor,
             onClose: () => {
-              xO(!1)
+              aU(!1)
             }
-          }), uO.length > 0 && (0, IM.jsx)(ak, {
-            entries: uO
+          }), KU.length > 0 && (0, pe.jsx)(lT, {
+            entries: KU
           })]
         }),
-        listControls: (0, IM.jsx)(Tk, {
-          view: XO,
-          onChange: pO
+        listControls: (0, pe.jsx)(KT, {
+          view: zU,
+          onChange: fU
         }),
-        summary: zO && (kO.length > 0 ? DO(1 === kO.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: kO.length,
-          price: gu(Ok(kO, "min"))
-        }) : DO("smpShop:noOneSelling", {
-          item: ru(LO.names, zO)
+        summary: lU && (TU.length > 0 ? jU(1 === TU.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: TU.length,
+          price: aK(FT(TU, "min"))
+        }) : jU("smpShop:noOneSelling", {
+          item: mK(uU.names, lU)
         })),
-        list: EO ? (0, IM.jsx)(wu, {
-          grid: wO
-        }) : kO.length > 0 ? (0, IM.jsx)(Sk, {
-          entries: kO,
-          view: XO
-        }) : QO ? (0, IM.jsx)(Zu, {
-          entry: QO
-        }) : (0, IM.jsx)(wu, {
+        list: JU ? (0, pe.jsx)(LK, {
+          grid: tU
+        }) : TU.length > 0 ? (0, pe.jsx)(TT, {
+          entries: TU,
+          view: zU
+        }) : qU ? (0, pe.jsx)(cK, {
+          entry: qU
+        }) : (0, pe.jsx)(LK, {
           count: 3,
-          grid: wO
+          grid: tU
         })
       })
     }
 
-    function ak(OO) {
+    function lT(UU) {
       let {
-        entries: DO
-      } = OO;
+        entries: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), SO = mu(), [HO, IO] = (0, TO.useState)({});
-      return (0, IM.jsx)("div", {
+        t: eU
+      } = (0, wU.P)(), FU = MK(), [OU, pU] = (0, nU.useState)({});
+      return (0, pe.jsx)("div", {
         className: "SmpList",
-        children: DO.map((OO => {
-          var DO, TO, uO;
+        children: jU.map((UU => {
+          var jU, nU, KU;
           let {
-            key: kO,
-            item: aO,
-            meta: QO
-          } = OO;
-          const LO = null !== (DO = HO[kO]) && void 0 !== DO ? DO : 1;
-          return (0, IM.jsxs)(Xu, {
+            key: TU,
+            item: wU,
+            meta: qU
+          } = UU;
+          const uU = null !== (jU = OU[TU]) && void 0 !== jU ? jU : 1;
+          return (0, pe.jsxs)(DK, {
             className: "SmpRow",
-            children: [(0, IM.jsx)(Eu, {
-              item: QO.item,
-              amount: QO.quantity,
-              tier: null !== (TO = null === (uO = aO.enchant) || void 0 === uO ? void 0 : uO.tier) && void 0 !== TO ? TO : null
-            }), (0, IM.jsxs)("div", {
+            children: [(0, pe.jsx)(fK, {
+              item: qU.item,
+              amount: qU.quantity,
+              tier: null !== (nU = null === (KU = wU.enchant) || void 0 === KU ? void 0 : KU.tier) && void 0 !== nU ? nU : null
+            }), (0, pe.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, IM.jsx)("b", {
-                children: (0, IM.jsx)(Tu.d, {
-                  text: aO.customTitle
+              children: [(0, pe.jsx)("b", {
+                children: (0, pe.jsx)(KK.c, {
+                  text: wU.customTitle
                 })
-              }), (0, IM.jsx)(Pu, {
-                enchant: aO.enchant
+              }), (0, pe.jsx)(tK, {
+                enchant: wU.enchant
               })]
-            }), (0, IM.jsx)(su, {
-              value: LO,
-              onChange: OO => {
-                IO({
-                  ...HO,
-                  [kO]: OO
+            }), (0, pe.jsx)(oK, {
+              value: uU,
+              onChange: UU => {
+                pU({
+                  ...OU,
+                  [TU]: UU
                 })
               },
               max: 9999999,
-              step: Au,
-              label: MO("smpShop:pricePerItem")
-            }), (0, IM.jsxs)(nD.r, {
-              loading: SO.isPending(kO),
+              step: EK,
+              label: eU("smpShop:pricePerItem")
+            }), (0, pe.jsxs)(dj.r, {
+              loading: FU.isPending(TU),
               onClick: () => {
-                SO.act(kO, String(LO))
+                FU.act(TU, String(uU))
               },
-              children: [MO("smpShop:list"), " ", (0, IM.jsx)(xu, {
-                amount: LO
+              children: [eU("smpShop:list"), " ", (0, pe.jsx)(HK, {
+                amount: uU
               })]
             })]
-          }, kO)
+          }, TU)
         }))
       })
     }
-    const Qk = (0, TO.memo)((function(OO) {
+    const JT = (0, nU.memo)((function(UU) {
       let {
-        itemKey: DO,
-        item: MO,
-        quantity: TO,
-        pricePerItem: SO,
-        tier: HO,
-        selected: IO,
-        onSelect: uO
-      } = OO;
-      return (0, IM.jsxs)(pu, {
-        className: MT()("SmpInventorySlot", {
-          SmpInventorySlotOn: IO
+        itemKey: jU,
+        item: eU,
+        quantity: nU,
+        pricePerItem: FU,
+        tier: OU,
+        selected: pU,
+        onSelect: KU
+      } = UU;
+      return (0, pe.jsxs)(RK, {
+        className: en()("SmpInventorySlot", {
+          SmpInventorySlotOn: pU
         }),
-        title: MO,
+        title: eU,
         onClick: () => {
-          uO(DO)
+          KU(jU)
         },
-        children: [(0, IM.jsx)(Eu, {
-          item: MO,
-          amount: TO,
-          tier: HO
-        }), (0, IM.jsx)(xu, {
-          amount: SO
+        children: [(0, pe.jsx)(fK, {
+          item: eU,
+          amount: nU,
+          tier: OU
+        }), (0, pe.jsx)(HK, {
+          amount: FU
         })]
       })
     }));
 
-    function Lk() {
-      var OO;
+    function WT() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = mu(), SO = null === (OO = MO.shopInfo[MO.categoryKey]) || void 0 === OO ? void 0 : OO.items, HO = Yu(SO, "sell"), IO = Wu(SO, "empty"), [uO, kO] = (0, TO.useState)(null), [QO, LO] = (0, TO.useState)({}), gO = HO.find((OO => {
+        t: jU
+      } = (0, wU.P)(), eU = MK(), FU = null === (UU = eU.shopInfo[eU.categoryKey]) || void 0 === UU ? void 0 : UU.items, OU = GK(FU, "sell"), pU = hK(FU, "empty"), [KU, TU] = (0, nU.useState)(null), [qU, uU] = (0, nU.useState)({}), AU = OU.find((UU => {
         let {
-          key: DO
-        } = OO;
-        return DO === uO
+          key: jU
+        } = UU;
+        return jU === KU
       }));
-      return 0 === HO.length ? (0, IM.jsx)("div", {
+      return 0 === OU.length ? (0, pe.jsx)("div", {
         className: "SmpScreen",
-        children: (0, IM.jsx)(Cu, {
-          title: IO ? (0, IM.jsx)(Tu.d, {
-            text: IO.item.customTitle
-          }) : DO("smpShop:nothingToSell"),
-          children: IO && (0, IM.jsx)(Tu.d, {
-            text: IO.item.description
+        children: (0, pe.jsx)(SK, {
+          title: pU ? (0, pe.jsx)(KK.c, {
+            text: pU.item.customTitle
+          }) : jU("smpShop:nothingToSell"),
+          children: pU && (0, pe.jsx)(KK.c, {
+            text: pU.item.description
           })
         })
-      }) : (0, IM.jsxs)("div", {
+      }) : (0, pe.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, IM.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: HO.map((OO => {
-            var DO, MO;
+          children: OU.map((UU => {
+            var jU, eU;
             let {
-              key: TO,
-              item: SO,
-              meta: HO
-            } = OO;
-            return (0, IM.jsx)(Qk, {
-              itemKey: TO,
-              item: HO.item,
-              quantity: HO.quantity,
-              pricePerItem: HO.pricePerItem,
-              tier: null !== (DO = null === (MO = SO.enchant) || void 0 === MO ? void 0 : MO.tier) && void 0 !== DO ? DO : null,
-              selected: TO === uO,
-              onSelect: kO
-            }, TO)
+              key: nU,
+              item: FU,
+              meta: OU
+            } = UU;
+            return (0, pe.jsx)(JT, {
+              itemKey: nU,
+              item: OU.item,
+              quantity: OU.quantity,
+              pricePerItem: OU.pricePerItem,
+              tier: null !== (jU = null === (eU = FU.enchant) || void 0 === eU ? void 0 : eU.tier) && void 0 !== jU ? jU : null,
+              selected: nU === KU,
+              onSelect: TU
+            }, nU)
           }))
-        }), (0, IM.jsx)(ST.b, {
+        }), (0, pe.jsx)(Fn.c, {
           level: 3,
           surface: "panel",
-          className: MT()("SmpSellBar", {
-            SmpSellBarIdle: !gO
+          className: en()("SmpSellBar", {
+            SmpSellBarIdle: !AU
           }),
-          children: gO ? (0, IM.jsx)(gk, {
-            entry: gO,
-            choice: cu(gO.item, QO[gO.key]),
-            onChoose: OO => {
-              LO({
-                ...QO,
-                [gO.key]: OO
+          children: AU ? (0, pe.jsx)(aT, {
+            entry: AU,
+            choice: kK(AU.item, qU[AU.key]),
+            onChoose: UU => {
+              uU({
+                ...qU,
+                [AU.key]: UU
               })
             }
-          }) : (0, IM.jsx)("span", {
+          }) : (0, pe.jsx)("span", {
             className: "SmpMuted",
-            children: DO("smpShop:tapToSell")
+            children: jU("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function gk(OO) {
-      var DO, MO, TO, SO;
+    function aT(UU) {
+      var jU, eU, nU, FU;
       let {
-        entry: HO,
-        choice: IO,
-        onChoose: uO
-      } = OO;
+        entry: OU,
+        choice: pU,
+        onChoose: KU
+      } = UU;
       const {
-        t: kO
-      } = (0, aO.E)(), QO = mu(), {
-        key: LO,
-        item: gO,
-        meta: zO
-      } = HO, EO = du("dropdown" === (null === (DO = gO.userInput) || void 0 === DO ? void 0 : DO.type) ? gO.userInput.dropdownOptions : []), PO = null === IO ? 0 : -(0, oI.e)(gO, IO);
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [(0, IM.jsx)(Eu, {
-          item: zO.item,
-          amount: zO.quantity,
-          tier: null !== (MO = null === (TO = gO.enchant) || void 0 === TO ? void 0 : TO.tier) && void 0 !== MO ? MO : null
-        }), (0, IM.jsxs)("div", {
+        t: TU
+      } = (0, wU.P)(), qU = MK(), {
+        key: uU,
+        item: AU,
+        meta: lU
+      } = OU, JU = gK("dropdown" === (null === (jU = AU.userInput) || void 0 === jU ? void 0 : jU.type) ? AU.userInput.dropdownOptions : []), WU = null === pU ? 0 : -(0, Pp.b)(AU, pU);
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsx)(fK, {
+          item: lU.item,
+          amount: lU.quantity,
+          tier: null !== (eU = null === (nU = AU.enchant) || void 0 === nU ? void 0 : nU.tier) && void 0 !== eU ? eU : null
+        }), (0, pe.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, IM.jsx)("b", {
-            children: (0, IM.jsx)(Tu.d, {
-              text: null !== (SO = gO.customTitle) && void 0 !== SO ? SO : zO.item
+          children: [(0, pe.jsx)("b", {
+            children: (0, pe.jsx)(KK.c, {
+              text: null !== (FU = AU.customTitle) && void 0 !== FU ? FU : lU.item
             })
-          }), (0, IM.jsx)(Pu, {
-            enchant: gO.enchant
-          }), (0, IM.jsx)("small", {
-            children: kO("smpShop:sellEach", {
-              count: zO.quantity
+          }), (0, pe.jsx)(tK, {
+            enchant: AU.enchant
+          }), (0, pe.jsx)("small", {
+            children: TU("smpShop:sellEach", {
+              count: lU.quantity
             })
           })]
-        }), (0, IM.jsx)(Ku, {
-          options: EO.map((OO => {
+        }), (0, pe.jsx)(NK, {
+          options: JU.map((UU => {
             let {
-              label: DO,
-              quantity: MO,
-              isAll: TO
-            } = OO;
+              label: jU,
+              quantity: eU,
+              isAll: nU
+            } = UU;
             return {
-              value: DO,
-              label: TO ? kO("smpShop:all", {
-                count: MO
-              }) : String(MO)
+              value: jU,
+              label: nU ? TU("smpShop:all", {
+                count: eU
+              }) : String(eU)
             }
           })),
-          value: IO,
-          onChange: uO,
-          ariaLabel: kO("smpShop:quantity")
-        }), (0, IM.jsxs)(nD.r, {
-          loading: QO.isPending(LO),
-          disabled: null === IO,
+          value: pU,
+          onChange: KU,
+          ariaLabel: TU("smpShop:quantity")
+        }), (0, pe.jsxs)(dj.r, {
+          loading: qU.isPending(uU),
+          disabled: null === pU,
           onClick: () => {
-            QO.act(LO, IO)
+            qU.act(uU, pU)
           },
-          children: [kO("smpShop:sellButton"), " ", (0, IM.jsx)(xu, {
-            amount: PO
+          children: [TU("smpShop:sellButton"), " ", (0, pe.jsx)(HK, {
+            amount: WU
           })]
         })]
       })
     }
-    var zk = MO(3941),
-      Ek = MO(2768),
-      Pk = MO(2680),
-      xk = MO(3936);
+    var zT = eU(4045),
+      fT = eU(2869),
+      tT = eU(2767),
+      HT = eU(4040);
 
-    function Xk(OO) {
+    function DT(UU) {
       let {
-        count: DO
-      } = OO;
+        count: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), TO = (0, HO.d)().userContext.getPlayerRanks().includes(CM.d.rank), SO = (0, Pk.f)(), IO = TO ? zk.h : zk.e;
-      return (0, IM.jsxs)("h3", {
+        t: eU
+      } = (0, wU.P)(), nU = (0, OU.b)().userContext.getPlayerRanks().includes(He.h.rank), FU = (0, tT.c)(), pU = nU ? zT.m : zT.h;
+      return (0, pe.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [MO(DO > IO ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: DO,
-          limit: IO
-        }), !TO && SO && (0, IM.jsxs)(pu, {
+        children: [eU(jU > pU ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: jU,
+          limit: pU
+        }), !nU && FU && (0, pe.jsxs)(RK, {
           className: "SmpHyperLimit",
           onClick: () => {
-            (0, xk.p)("smpListings", "hyperLimit:smpListings")
+            (0, HT.u)("smpListings", "hyperLimit:smpListings")
           },
-          children: [(0, IM.jsx)(Ek.e, {}), " ", MO("smpShop:hyperRankUpTo", {
-            count: zk.h
+          children: [(0, pe.jsx)(fT.d, {}), " ", eU("smpShop:hyperRankUpTo", {
+            count: zT.m
           })]
         })]
       })
     }
 
-    function pk() {
-      var OO;
+    function RT() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = mu(), TO = null === (OO = MO.shopInfo[MO.categoryKey]) || void 0 === OO ? void 0 : OO.items, SO = Yu(TO, "collect"), HO = Yu(TO, "myListing"), IO = (OO, DO) => MO.isPending(OO) || !1 === DO.canBuy;
-      return (0, IM.jsxs)("div", {
+        t: jU
+      } = (0, wU.P)(), eU = MK(), nU = null === (UU = eU.shopInfo[eU.categoryKey]) || void 0 === UU ? void 0 : UU.items, FU = GK(nU, "collect"), OU = GK(nU, "myListing"), pU = (UU, jU) => eU.isPending(UU) || !1 === jU.canBuy;
+      return (0, pe.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, IM.jsx)("h3", {
+        children: [(0, pe.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: DO("smpShop:readyToCollect")
-        }), SO.length > 0 ? (0, IM.jsx)("div", {
+          children: jU("smpShop:readyToCollect")
+        }), FU.length > 0 ? (0, pe.jsx)("div", {
           className: "SmpList",
-          children: SO.map((OO => {
-            var TO, SO;
+          children: FU.map((UU => {
+            var nU, FU;
             let {
-              key: HO,
-              item: uO,
-              meta: kO
-            } = OO;
-            return (0, IM.jsxs)(Xu, {
+              key: OU,
+              item: KU,
+              meta: TU
+            } = UU;
+            return (0, pe.jsxs)(DK, {
               className: "SmpRow",
-              children: [(0, IM.jsx)(Eu, {
-                item: "sold" === kO.type ? "Gold Coin" : kO.item,
-                amount: "sold" === kO.type ? 0 : kO.quantity,
-                tier: null !== (TO = null === (SO = uO.enchant) || void 0 === SO ? void 0 : SO.tier) && void 0 !== TO ? TO : null
-              }), (0, IM.jsxs)("div", {
+              children: [(0, pe.jsx)(fK, {
+                item: "sold" === TU.type ? "Gold Coin" : TU.item,
+                amount: "sold" === TU.type ? 0 : TU.quantity,
+                tier: null !== (nU = null === (FU = KU.enchant) || void 0 === FU ? void 0 : FU.tier) && void 0 !== nU ? nU : null
+              }), (0, pe.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, IM.jsx)("b", {
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: uO.customTitle
+                children: [(0, pe.jsx)("b", {
+                  children: (0, pe.jsx)(KK.c, {
+                    text: KU.customTitle
                   })
-                }), (0, IM.jsx)(Pu, {
-                  enchant: uO.enchant
-                }), (0, IM.jsx)("small", {
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: uO.description
+                }), (0, pe.jsx)(tK, {
+                  enchant: KU.enchant
+                }), (0, pe.jsx)("small", {
+                  children: (0, pe.jsx)(KK.c, {
+                    text: KU.description
                   })
                 })]
-              }), (0, IM.jsx)(nD.m, {
-                loading: IO(HO, uO),
+              }), (0, pe.jsx)(dj.o, {
+                loading: pU(OU, KU),
                 onClick: () => {
-                  MO.act(HO)
+                  eU.act(OU)
                 },
-                children: DO("smpShop:collect")
+                children: jU("smpShop:collect")
               })]
-            }, HO)
+            }, OU)
           }))
-        }) : (0, IM.jsx)(Cu, {
-          title: DO("smpShop:nothingToCollect"),
-          children: DO("smpShop:nothingToCollectHint")
-        }), (0, IM.jsx)(Xk, {
-          count: HO.length
-        }), HO.length > 0 ? (0, IM.jsx)("div", {
+        }) : (0, pe.jsx)(SK, {
+          title: jU("smpShop:nothingToCollect"),
+          children: jU("smpShop:nothingToCollectHint")
+        }), (0, pe.jsx)(DT, {
+          count: OU.length
+        }), OU.length > 0 ? (0, pe.jsx)("div", {
           className: "SmpList",
-          children: HO.map((OO => {
-            var TO, SO;
+          children: OU.map((UU => {
+            var nU, FU;
             let {
-              key: HO,
-              item: uO,
-              meta: kO
-            } = OO;
-            return (0, IM.jsxs)(Xu, {
+              key: OU,
+              item: KU,
+              meta: TU
+            } = UU;
+            return (0, pe.jsxs)(DK, {
               className: "SmpRow",
-              children: [(0, IM.jsx)(Eu, {
-                item: kO.item,
-                amount: kO.quantity,
-                tier: null !== (TO = null === (SO = uO.enchant) || void 0 === SO ? void 0 : SO.tier) && void 0 !== TO ? TO : null
-              }), (0, IM.jsxs)("div", {
+              children: [(0, pe.jsx)(fK, {
+                item: TU.item,
+                amount: TU.quantity,
+                tier: null !== (nU = null === (FU = KU.enchant) || void 0 === FU ? void 0 : FU.tier) && void 0 !== nU ? nU : null
+              }), (0, pe.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, IM.jsx)("b", {
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: uO.customTitle
+                children: [(0, pe.jsx)("b", {
+                  children: (0, pe.jsx)(KK.c, {
+                    text: KU.customTitle
                   })
-                }), (0, IM.jsx)(Pu, {
-                  enchant: uO.enchant
-                }), (0, IM.jsx)("small", {
-                  children: DO("smpShop:timeLeft", {
-                    time: lu(kO.expiresAt)
+                }), (0, pe.jsx)(tK, {
+                  enchant: KU.enchant
+                }), (0, pe.jsx)("small", {
+                  children: jU("smpShop:timeLeft", {
+                    time: iK(TU.expiresAt)
                   })
                 })]
-              }), (0, IM.jsxs)("div", {
+              }), (0, pe.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, IM.jsx)(xu, {
-                  amount: kO.pricePerItem
-                }), (0, IM.jsx)("small", {
-                  children: DO("smpShop:each")
+                children: [(0, pe.jsx)(HK, {
+                  amount: TU.pricePerItem
+                }), (0, pe.jsx)("small", {
+                  children: jU("smpShop:each")
                 })]
-              }), (0, IM.jsx)(nD.R, {
-                loading: IO(HO, uO),
+              }), (0, pe.jsx)(dj.T, {
+                loading: pU(OU, KU),
                 onClick: () => {
-                  MO.act(HO)
+                  eU.act(OU)
                 },
-                children: DO("smpShop:cancel")
+                children: jU("smpShop:cancel")
               })]
-            }, HO)
+            }, OU)
           }))
-        }) : (0, IM.jsx)(Cu, {
-          title: DO("smpShop:noActiveListings"),
-          children: DO("smpShop:noActiveListingsHint")
+        }) : (0, pe.jsx)(SK, {
+          title: jU("smpShop:noActiveListings"),
+          children: jU("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function wk(OO) {
+    function LT(UU) {
       let {
-        done: DO,
-        of: MO
-      } = OO;
-      return (0, IM.jsx)("span", {
+        done: jU,
+        of: eU
+      } = UU;
+      return (0, pe.jsx)("span", {
         className: "SmpProgress",
-        children: (0, IM.jsx)("i", {
+        children: (0, pe.jsx)("i", {
           style: {
-            width: `${Math.min(100,DO/Math.max(1,MO)*100)}%`
+            width: `${Math.min(100,jU/Math.max(1,eU)*100)}%`
           }
         })
       })
     }
 
-    function Ck(OO) {
-      var DO, MO, TO;
+    function ST(UU) {
+      var jU, eU, nU;
       let {
-        entry: SO,
-        choice: HO,
-        onChoose: IO
-      } = OO;
+        entry: FU,
+        choice: OU,
+        onChoose: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = mu(), {
-        key: QO,
-        item: LO,
-        meta: gO
-      } = SO, zO = "dropdown" === (null === (DO = LO.userInput) || void 0 === DO ? void 0 : DO.type) ? LO.userInput.dropdownOptions : [], EO = !0 === gO.processing, PO = null !== gO.creator && (gO.owned > 0 || EO), xO = PO && gO.owned > 0 ? du(zO) : [], XO = null === HO ? 0 : null !== (MO = null === (TO = xO.find((OO => OO.label === HO))) || void 0 === TO ? void 0 : TO.quantity) && void 0 !== MO ? MO : 0;
-      return (0, IM.jsxs)(Xu, {
+        t: KU
+      } = (0, wU.P)(), TU = MK(), {
+        key: qU,
+        item: uU,
+        meta: AU
+      } = FU, lU = "dropdown" === (null === (jU = uU.userInput) || void 0 === jU ? void 0 : jU.type) ? uU.userInput.dropdownOptions : [], JU = !0 === AU.processing, WU = null !== AU.creator && (AU.owned > 0 || JU), aU = WU && AU.owned > 0 ? gK(lU) : [], zU = null === OU ? 0 : null !== (eU = null === (nU = aU.find((UU => UU.label === OU))) || void 0 === nU ? void 0 : nU.quantity) && void 0 !== eU ? eU : 0;
+      return (0, pe.jsxs)(DK, {
         className: "SmpRow SmpOrderRow",
-        children: [(0, IM.jsx)(Eu, {
-          item: gO.item
-        }), (0, IM.jsxs)("div", {
+        children: [(0, pe.jsx)(fK, {
+          item: AU.item
+        }), (0, pe.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, IM.jsx)("b", {
-            children: (0, IM.jsx)(Tu.d, {
-              text: LO.customTitle
+          children: [(0, pe.jsx)("b", {
+            children: (0, pe.jsx)(KK.c, {
+              text: uU.customTitle
             })
-          }), (0, IM.jsxs)("small", {
-            children: [(0, IM.jsx)(xu, {
-              amount: gO.pricePerItem
-            }), " ", uO("smpShop:each"), " \xb7", " ", null === gO.creator ? uO("smpShop:you") : (0, IM.jsx)(Tu.d, {
+          }), (0, pe.jsxs)("small", {
+            children: [(0, pe.jsx)(HK, {
+              amount: AU.pricePerItem
+            }), " ", KU("smpShop:each"), " \xb7", " ", null === AU.creator ? KU("smpShop:you") : (0, pe.jsx)(KK.c, {
               text: [{
-                entityName: gO.creator
+                entityName: AU.creator
               }]
             })]
-          }), (0, IM.jsx)(wk, {
-            done: gO.delivered,
-            of: gO.wanted
+          }), (0, pe.jsx)(LT, {
+            done: AU.delivered,
+            of: AU.wanted
           })]
-        }), PO ? (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(Ku, {
-            options: xO.map((OO => {
+        }), WU ? (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(NK, {
+            options: aU.map((UU => {
               let {
-                label: DO,
-                quantity: MO,
-                isAll: TO
-              } = OO;
+                label: jU,
+                quantity: eU,
+                isAll: nU
+              } = UU;
               return {
-                value: DO,
-                label: TO ? uO("smpShop:max", {
-                  count: MO
-                }) : String(MO)
+                value: jU,
+                label: nU ? KU("smpShop:max", {
+                  count: eU
+                }) : String(eU)
               }
             })),
-            value: HO,
-            onChange: IO,
-            ariaLabel: uO("smpShop:quantity")
-          }), (0, IM.jsxs)(nD.r, {
-            loading: kO.isPending(QO) || EO,
-            disabled: null === HO,
+            value: OU,
+            onChange: pU,
+            ariaLabel: KU("smpShop:quantity")
+          }), (0, pe.jsxs)(dj.r, {
+            loading: TU.isPending(qU) || JU,
+            disabled: null === OU,
             onClick: () => {
-              kO.act(QO, HO)
+              TU.act(qU, OU)
             },
-            children: [uO("smpShop:deliver"), " ", (0, IM.jsx)(xu, {
-              amount: XO * gO.pricePerItem
+            children: [KU("smpShop:deliver"), " ", (0, pe.jsx)(HK, {
+              amount: zU * AU.pricePerItem
             })]
           })]
-        }) : (0, IM.jsx)("span", {
+        }) : (0, pe.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === gO.creator ? uO("smpShop:yourOrder") : uO("smpShop:youHave", {
+          children: null === AU.creator ? KU("smpShop:yourOrder") : KU("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function Zk() {
-      var OO;
+    function cT() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = mu(), SO = null === (OO = MO.shopInfo[MO.categoryKey]) || void 0 === OO ? void 0 : OO.items, HO = Wu(SO, "search"), IO = Wu(SO, "creator"), uO = Yu(SO, "order"), kO = Wu(SO, "empty"), QO = vu(HO, uO.length > 0 || null !== kO), [LO, gO] = (0, TO.useState)(!1), [zO, EO] = (0, TO.useState)({});
-      return (0, IM.jsx)(nu, {
-        browser: QO,
-        recentLabel: DO("smpShop:recentOrders"),
-        action: (0, IM.jsx)(nD.r, {
+        t: jU
+      } = (0, wU.P)(), eU = MK(), FU = null === (UU = eU.shopInfo[eU.categoryKey]) || void 0 === UU ? void 0 : UU.items, OU = hK(FU, "search"), pU = hK(FU, "creator"), KU = GK(FU, "order"), TU = hK(FU, "empty"), qU = dK(OU, KU.length > 0 || null !== TU), [uU, AU] = (0, nU.useState)(!1), [lU, JU] = (0, nU.useState)({});
+      return (0, pe.jsx)(nT, {
+        browser: qU,
+        recentLabel: jU("smpShop:recentOrders"),
+        action: (0, pe.jsx)(dj.r, {
           onClick: () => {
-            gO((OO => !OO))
+            AU((UU => !UU))
           },
-          children: DO("smpShop:createOrder")
+          children: jU("smpShop:createOrder")
         }),
-        above: LO && (0, IM.jsx)(uk, {
+        above: uU && (0, pe.jsx)(uT, {
           mode: "order",
-          creator: IO,
-          catalogue: QO.catalogue,
-          names: QO.names,
-          searching: QO.loading,
+          creator: pU,
+          catalogue: qU.catalogue,
+          names: qU.names,
+          searching: qU.loading,
           prices: [],
-          onPickItem: QO.searchFor,
+          onPickItem: qU.searchFor,
           onClose: () => {
-            gO(!1)
+            AU(!1)
           }
         }),
         onBack: () => {
-          gO(!1)
+          AU(!1)
         },
-        summary: uO.length > 0 && DO(1 === uO.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: uO.length,
-          price: gu(Ok(uO, "max"))
+        summary: KU.length > 0 && jU(1 === KU.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: KU.length,
+          price: aK(FT(KU, "max"))
         }),
-        list: QO.loading ? (0, IM.jsx)(wu, {}) : uO.length > 0 ? (0, IM.jsx)(Fu.b, {
+        list: qU.loading ? (0, pe.jsx)(LK, {}) : KU.length > 0 ? (0, pe.jsx)(xK.c, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: fu,
-          observerUpdateDeps: [uO.length],
-          children: uO.map((OO => (0, IM.jsx)(Ck, {
-            entry: OO,
-            choice: cu(OO.item, zO[OO.key]),
-            onChoose: DO => {
-              EO({
-                ...zO,
-                [OO.key]: DO
+          rootMargin: VK,
+          observerUpdateDeps: [KU.length],
+          children: KU.map((UU => (0, pe.jsx)(ST, {
+            entry: UU,
+            choice: kK(UU.item, lU[UU.key]),
+            onChoose: jU => {
+              JU({
+                ...lU,
+                [UU.key]: jU
               })
             }
-          }, OO.key)))
-        }) : kO ? (0, IM.jsx)(Zu, {
-          entry: kO
-        }) : (0, IM.jsx)(wu, {
+          }, UU.key)))
+        }) : TU ? (0, pe.jsx)(cK, {
+          entry: TU
+        }) : (0, pe.jsx)(LK, {
           count: 3
         })
       })
     }
 
-    function Kk() {
-      var OO;
+    function NT() {
+      var UU;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = mu(), TO = Yu(null === (OO = MO.shopInfo[MO.categoryKey]) || void 0 === OO ? void 0 : OO.items, "myOrder");
-      return 0 === TO.length ? (0, IM.jsx)("div", {
+        t: jU
+      } = (0, wU.P)(), eU = MK(), nU = GK(null === (UU = eU.shopInfo[eU.categoryKey]) || void 0 === UU ? void 0 : UU.items, "myOrder");
+      return 0 === nU.length ? (0, pe.jsx)("div", {
         className: "SmpScreen",
-        children: (0, IM.jsx)(Cu, {
-          title: DO("smpShop:noOrders"),
-          children: DO("smpShop:noOrdersHint")
+        children: (0, pe.jsx)(SK, {
+          title: jU("smpShop:noOrders"),
+          children: jU("smpShop:noOrdersHint")
         })
-      }) : (0, IM.jsx)("div", {
+      }) : (0, pe.jsx)("div", {
         className: "SmpScreen",
-        children: (0, IM.jsx)("div", {
+        children: (0, pe.jsx)("div", {
           className: "SmpList",
-          children: TO.map((OO => {
+          children: nU.map((UU => {
             let {
-              key: TO,
-              item: SO,
-              meta: HO
-            } = OO;
-            const IO = MO.isPending(TO) || !1 === SO.canBuy;
-            return (0, IM.jsxs)(Xu, {
+              key: nU,
+              item: FU,
+              meta: OU
+            } = UU;
+            const pU = eU.isPending(nU) || !1 === FU.canBuy;
+            return (0, pe.jsxs)(DK, {
               className: "SmpRow",
-              children: [(0, IM.jsx)(Eu, {
-                item: HO.item,
-                amount: HO.collectable
-              }), (0, IM.jsxs)("div", {
+              children: [(0, pe.jsx)(fK, {
+                item: OU.item,
+                amount: OU.collectable
+              }), (0, pe.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, IM.jsx)("b", {
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: SO.customTitle
+                children: [(0, pe.jsx)("b", {
+                  children: (0, pe.jsx)(KK.c, {
+                    text: FU.customTitle
                   })
-                }), (0, IM.jsxs)("small", {
-                  children: [(0, IM.jsx)(xu, {
-                    amount: HO.pricePerItem
-                  }), " ", DO("smpShop:each"), HO.collectable > 0 && ` \xb7 ${DO("smpShop:readyCount",{count:HO.collectable})}`]
-                }), (0, IM.jsx)(wk, {
-                  done: HO.delivered,
-                  of: HO.wanted
+                }), (0, pe.jsxs)("small", {
+                  children: [(0, pe.jsx)(HK, {
+                    amount: OU.pricePerItem
+                  }), " ", jU("smpShop:each"), OU.collectable > 0 && ` \xb7 ${jU("smpShop:readyCount",{count:OU.collectable})}`]
+                }), (0, pe.jsx)(LT, {
+                  done: OU.delivered,
+                  of: OU.wanted
                 })]
-              }), HO.collectable > 0 ? (0, IM.jsx)(nD.m, {
-                loading: IO,
+              }), OU.collectable > 0 ? (0, pe.jsx)(dj.o, {
+                loading: pU,
                 onClick: () => {
-                  MO.act(TO)
+                  eU.act(nU)
                 },
-                children: DO("smpShop:collectCount", {
-                  count: HO.collectable
+                children: jU("smpShop:collectCount", {
+                  count: OU.collectable
                 })
-              }) : (0, IM.jsx)(nD.R, {
-                loading: IO,
+              }) : (0, pe.jsx)(dj.T, {
+                loading: pU,
                 onClick: () => {
-                  MO.act(TO)
+                  eU.act(nU)
                 },
-                children: DO("smpShop:cancel")
+                children: jU("smpShop:cancel")
               })]
-            }, TO)
+            }, nU)
           }))
         })
       })
     }
-    const Uk = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      sk = {
+    const XT = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      oT = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -5896,313 +5896,313 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function Ak(OO, DO) {
-      let MO = !1;
-      const TO = {};
-      for (const SO in OO) DO(SO, OO[SO]) ? TO[SO] = OO[SO] : MO = !0;
-      return MO ? TO : OO
+    function ET(UU, jU) {
+      let eU = !1;
+      const nU = {};
+      for (const FU in UU) jU(FU, UU[FU]) ? nU[FU] = UU[FU] : eU = !0;
+      return eU ? nU : UU
     }
 
-    function Rk(OO) {
-      var DO, MO, SO, HO;
+    function BT(UU) {
+      var jU, eU, FU, OU;
       const {
-        show: IO,
-        shopInfo: uO,
-        selectedCategoryKey: kO
-      } = OO, {
-        t: QO
-      } = (0, aO.E)(), LO = null !== kO && void 0 !== kO ? kO : "", gO = iu(uO, LO), zO = null === (DO = uO[LO]) || void 0 === DO ? void 0 : DO.items, EO = null !== gO, [PO, xO] = (0, TO.useState)({}), [XO, pO] = (0, TO.useState)([]), [wO, CO] = (0, TO.useState)(!1), [ZO, KO] = (0, TO.useState)(null), [, UO] = (0, TO.useState)(0), sO = (0, TO.useRef)(0), AO = (0, TO.useRef)({}), RO = (0, TO.useRef)({
-        items: zO,
-        pending: PO,
-        shopInfo: uO,
-        active: EO,
-        show: IO,
-        canAfford: OO.canAfford,
-        buy: OO.buy
+        show: pU,
+        shopInfo: KU,
+        selectedCategoryKey: TU
+      } = UU, {
+        t: qU
+      } = (0, wU.P)(), uU = null !== TU && void 0 !== TU ? TU : "", AU = IK(KU, uU), lU = null === (jU = KU[uU]) || void 0 === jU ? void 0 : jU.items, JU = null !== AU, [WU, aU] = (0, nU.useState)({}), [zU, fU] = (0, nU.useState)([]), [tU, HU] = (0, nU.useState)(!1), [DU, RU] = (0, nU.useState)(null), [, LU] = (0, nU.useState)(0), SU = (0, nU.useRef)(0), cU = (0, nU.useRef)({}), NU = (0, nU.useRef)({
+        items: lU,
+        pending: WU,
+        shopInfo: KU,
+        active: JU,
+        show: pU,
+        canAfford: UU.canAfford,
+        buy: UU.buy
       });
-      RO.current = {
-        items: zO,
-        pending: PO,
-        shopInfo: uO,
-        active: EO,
-        show: IO,
-        canAfford: OO.canAfford,
-        buy: OO.buy
+      NU.current = {
+        items: lU,
+        pending: WU,
+        shopInfo: KU,
+        active: JU,
+        show: pU,
+        canAfford: UU.canAfford,
+        buy: UU.buy
       };
-      const jO = (0, TO.useCallback)((OO => {
-        sO.current++;
-        const DO = sO.current;
-        pO((MO => [{
-          id: DO,
-          text: OO
-        }, ...MO].slice(0, 8))), KO(DO)
+      const XU = (0, nU.useCallback)((UU => {
+        SU.current++;
+        const jU = SU.current;
+        fU((eU => [{
+          id: jU,
+          text: UU
+        }, ...eU].slice(0, 8))), RU(jU)
       }), []);
-      (0, TO.useEffect)((() => {
-        if (null === ZO) return;
-        const OO = setTimeout((() => {
-          KO(null)
-        }), Qu.e);
+      (0, nU.useEffect)((() => {
+        if (null === DU) return;
+        const UU = setTimeout((() => {
+          RU(null)
+        }), JK.b);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(UU)
         }
-      }), [ZO]), (0, TO.useEffect)((() => {
-        const DO = OO.message;
-        if (!DO) return;
+      }), [DU]), (0, nU.useEffect)((() => {
+        const jU = UU.message;
+        if (!jU) return;
         const {
-          shopInfo: MO,
-          active: TO,
-          items: SO
-        } = RO.current, HO = null !== DO.categoryKey ? null !== iu(MO, DO.categoryKey) : TO;
-        (HO || TO) && jO(DO.text), HO && xO((OO => Ak(OO, (OO => {
-          var DO, MO;
-          return !Uk.has(null === SO || void 0 === SO || null === (DO = SO[OO]) || void 0 === DO || null === (MO = DO.smp) || void 0 === MO ? void 0 : MO.kind)
+          shopInfo: eU,
+          active: nU,
+          items: FU
+        } = NU.current, OU = null !== jU.categoryKey ? null !== IK(eU, jU.categoryKey) : nU;
+        (OU || nU) && XU(jU.text), OU && aU((UU => ET(UU, (UU => {
+          var jU, eU;
+          return !XT.has(null === FU || void 0 === FU || null === (jU = FU[UU]) || void 0 === jU || null === (eU = jU.smp) || void 0 === eU ? void 0 : eU.kind)
         }))))
-      }), [OO.message, jO]), (0, TO.useEffect)((() => {
-        xO((OO => Ak(OO, ((OO, DO) => Ju(null === zO || void 0 === zO ? void 0 : zO[OO]) === DO.snapshot))))
-      }), [uO, zO]);
-      const eO = Object.keys(PO).length > 0;
-      (0, TO.useEffect)((() => {
-        if (!eO) return;
-        const OO = setInterval((() => {
+      }), [UU.message, XU]), (0, nU.useEffect)((() => {
+        aU((UU => ET(UU, ((UU, jU) => sK(null === lU || void 0 === lU ? void 0 : lU[UU]) === jU.snapshot))))
+      }), [KU, lU]);
+      const oU = Object.keys(WU).length > 0;
+      (0, nU.useEffect)((() => {
+        if (!oU) return;
+        const UU = setInterval((() => {
           const {
-            pending: OO,
-            items: DO,
-            show: MO
-          } = RO.current;
-          if (!MO) return;
-          UO((OO => OO + 1));
-          const TO = Date.now(),
-            SO = Object.keys(OO).filter((MO => TO - OO[MO].at >= 12e3 && Ju(null === DO || void 0 === DO ? void 0 : DO[MO]) === OO[MO].snapshot));
-          if (0 === SO.length) return;
-          const HO = SO.some((MO => {
-            var TO, SO;
-            return "search" !== (null === DO || void 0 === DO || null === (TO = DO[MO]) || void 0 === TO || null === (SO = TO.smp) || void 0 === SO ? void 0 : SO.kind) || OO[MO].resend
+            pending: UU,
+            items: jU,
+            show: eU
+          } = NU.current;
+          if (!eU) return;
+          LU((UU => UU + 1));
+          const nU = Date.now(),
+            FU = Object.keys(UU).filter((eU => nU - UU[eU].at >= 12e3 && sK(null === jU || void 0 === jU ? void 0 : jU[eU]) === UU[eU].snapshot));
+          if (0 === FU.length) return;
+          const OU = FU.some((eU => {
+            var nU, FU;
+            return "search" !== (null === jU || void 0 === jU || null === (nU = jU[eU]) || void 0 === nU || null === (FU = nU.smp) || void 0 === FU ? void 0 : FU.kind) || UU[eU].resend
           }));
-          for (const IO of SO) AO.current[IO] = TO;
-          xO((OO => Ak(OO, (OO => !SO.includes(OO))))), HO && jO(QO("smpShop:noAnswer"))
+          for (const pU of FU) cU.current[pU] = nU;
+          aU((UU => ET(UU, (UU => !FU.includes(UU))))), OU && XU(qU("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(OO)
+          clearInterval(UU)
         }
-      }), [eO]), (0, TO.useEffect)((() => {
-        xO({})
-      }), [LO]), (0, TO.useEffect)((() => {
-        IO || CO(!1)
-      }), [IO]);
-      const yO = (0, TO.useCallback)((function(OO, DO) {
-          let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [oU]), (0, nU.useEffect)((() => {
+        aU({})
+      }), [uU]), (0, nU.useEffect)((() => {
+        pU || HU(!1)
+      }), [pU]);
+      const EU = (0, nU.useCallback)((function(UU, jU) {
+          let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: TO,
-            pending: SO,
-            canAfford: HO,
-            buy: IO
-          } = RO.current, uO = null === TO || void 0 === TO ? void 0 : TO[OO];
-          if (!uO || OO in SO || !1 === uO.canBuy) return !1;
-          if (!HO(uO, (0, oI.e)(uO, DO))) return !1;
-          IO(OO, uO, DO);
-          const kO = {
-            snapshot: Ju(uO),
+            items: nU,
+            pending: FU,
+            canAfford: OU,
+            buy: pU
+          } = NU.current, KU = null === nU || void 0 === nU ? void 0 : nU[UU];
+          if (!KU || UU in FU || !1 === KU.canBuy) return !1;
+          if (!OU(KU, (0, Pp.b)(KU, jU))) return !1;
+          pU(UU, KU, jU);
+          const TU = {
+            snapshot: sK(KU),
             at: Date.now(),
-            resend: MO
+            resend: eU
           };
-          return RO.current.pending = {
-            ...RO.current.pending,
-            [OO]: kO
-          }, xO((DO => ({
-            ...DO,
-            [OO]: kO
+          return NU.current.pending = {
+            ...NU.current.pending,
+            [UU]: TU
+          }, aU((jU => ({
+            ...jU,
+            [UU]: TU
           }))), !0
         }), []),
-        iO = (0, TO.useMemo)((() => ({
-          shopInfo: uO,
-          categoryKey: LO,
-          canAfford: OO.canAfford,
-          isPending: OO => OO in PO,
-          gaveUpAt: OO => {
-            var DO;
-            return null !== (DO = AO.current[OO]) && void 0 !== DO ? DO : 0
+        BU = (0, nU.useMemo)((() => ({
+          shopInfo: KU,
+          categoryKey: uU,
+          canAfford: UU.canAfford,
+          isPending: UU => UU in WU,
+          gaveUpAt: UU => {
+            var jU;
+            return null !== (jU = cU.current[UU]) && void 0 !== jU ? jU : 0
           },
-          act: yO,
-          notify: jO
-        })), [uO, LO, OO.canAfford, PO, yO, jO]),
-        YO = Math.min(...Object.values(PO).map((OO => OO.at))),
-        WO = eO && Date.now() - YO > 1500,
-        fO = XO.length > 1,
-        NO = null !== (MO = null === (SO = uO[LO]) || void 0 === SO ? void 0 : SO.customTitle) && void 0 !== MO ? MO : LO,
-        lO = null === (HO = uO[LO]) || void 0 === HO ? void 0 : HO.description;
-      let dO = null;
-      return "market" === gO ? dO = (0, IM.jsx)(kk, {}) : "sell" === gO ? dO = (0, IM.jsx)(Lk, {}) : "collect" === gO ? dO = (0, IM.jsx)(pk, {}) : "orders" === gO ? dO = (0, IM.jsx)(Zk, {}) : "myOrders" === gO && (dO = (0, IM.jsx)(Kk, {})), (0, IM.jsx)(Bu.Provider, {
-        value: iO,
-        children: (0, IM.jsx)("div", {
+          act: EU,
+          notify: XU
+        })), [KU, uU, UU.canAfford, WU, EU, XU]),
+        ZU = Math.min(...Object.values(WU).map((UU => UU.at))),
+        rU = oU && Date.now() - ZU > 1500,
+        YU = zU.length > 1,
+        IU = null !== (eU = null === (FU = KU[uU]) || void 0 === FU ? void 0 : FU.customTitle) && void 0 !== eU ? eU : uU,
+        GU = null === (OU = KU[uU]) || void 0 === OU ? void 0 : OU.description;
+      let hU = null;
+      return "market" === AU ? hU = (0, pe.jsx)(AT, {}) : "sell" === AU ? hU = (0, pe.jsx)(WT, {}) : "collect" === AU ? hU = (0, pe.jsx)(RT, {}) : "orders" === AU ? hU = (0, pe.jsx)(cT, {}) : "myOrders" === AU && (hU = (0, pe.jsx)(NT, {})), (0, pe.jsx)(bK.Provider, {
+        value: BU,
+        children: (0, pe.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !EO,
-          children: (0, IM.jsxs)("div", {
+          hidden: !JU,
+          children: (0, pe.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, IM.jsx)("header", {
+            children: [(0, pe.jsx)("header", {
               className: "SmpHeader",
-              children: (0, IM.jsxs)("div", {
+              children: (0, pe.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, IM.jsxs)("h2", {
-                  children: [gO && (0, IM.jsx)(OM.b, {
-                    name: sk[gO]
-                  }), QO(NO)]
-                }), lO && (0, IM.jsx)("p", {
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: lO
+                children: [(0, pe.jsxs)("h2", {
+                  children: [AU && (0, pe.jsx)(Ue.c, {
+                    name: oT[AU]
+                  }), qU(IU)]
+                }), GU && (0, pe.jsx)("p", {
+                  children: (0, pe.jsx)(KK.c, {
+                    text: GU
                   })
                 })]
               })
-            }), (0, IM.jsx)("main", {
+            }), (0, pe.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: IO && dO
-            }), (0, IM.jsxs)("button", {
+              children: pU && hU
+            }), (0, pe.jsxs)("button", {
               type: "button",
-              className: MT()("SmpStatus", {
-                SmpStatusWaiting: eO,
-                SmpStatusFresh: !eO && null !== ZO,
-                SmpStatusHasHistory: fO
+              className: en()("SmpStatus", {
+                SmpStatusWaiting: oU,
+                SmpStatusFresh: !oU && null !== DU,
+                SmpStatusHasHistory: YU
               }),
               "aria-live": "polite",
-              "aria-expanded": fO ? wO : void 0,
+              "aria-expanded": YU ? tU : void 0,
               onClick: () => {
-                fO && CO((OO => !OO))
+                YU && HU((UU => !UU))
               },
-              children: [eO ? (0, IM.jsxs)("span", {
+              children: [oU ? (0, pe.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, IM.jsx)(Uu, {}), QO(WO ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : XO[0] ? (0, IM.jsx)("span", {
+                children: [(0, pe.jsx)(XK, {}), qU(rU ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : zU[0] ? (0, pe.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, IM.jsx)(Tu.d, {
-                  text: XO[0].text
+                children: (0, pe.jsx)(KK.c, {
+                  text: zU[0].text
                 })
-              }, XO[0].id) : (0, IM.jsx)("span", {
+              }, zU[0].id) : (0, pe.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: QO("smpShop:ready")
-              }), fO && (0, IM.jsx)("small", {
-                children: QO("smpShop:recentMessages", {
-                  count: XO.length
+                children: qU("smpShop:ready")
+              }), YU && (0, pe.jsx)("small", {
+                children: qU("smpShop:recentMessages", {
+                  count: zU.length
                 })
               })]
-            }), wO && fO && (0, IM.jsx)(ST.b, {
+            }), tU && YU && (0, pe.jsx)(Fn.c, {
               level: 3,
               surface: "panel",
               className: "SmpStatusHistory",
-              children: XO.map((OO => (0, IM.jsx)("div", {
-                children: (0, IM.jsx)(Tu.d, {
-                  text: OO.text
+              children: zU.map((UU => (0, pe.jsx)("div", {
+                children: (0, pe.jsx)(KK.c, {
+                  text: UU.text
                 })
-              }, OO.id)))
+              }, UU.id)))
             })]
           })
         })
       })
     }
-    var jk = MO(2627),
-      ek = MO(9734);
-    const yk = "\x1floadout";
+    var ZT = eU(2719),
+      rT = eU(10102);
+    const YT = "\x1floadout";
 
-    function ik(OO) {
-      const DO = [];
-      for (const MO in OO) {
-        const TO = OO[MO].loadout;
-        TO && DO.push({
-          categoryKey: MO,
-          config: TO
+    function IT(UU) {
+      const jU = [];
+      for (const eU in UU) {
+        const nU = UU[eU].loadout;
+        nU && jU.push({
+          categoryKey: eU,
+          config: nU
         })
       }
-      return DO.sort(((OO, DO) => Yk(OO.config) - Yk(DO.config)))
+      return jU.sort(((UU, jU) => GT(UU.config) - GT(jU.config)))
     }
 
-    function Yk(OO) {
-      return "gun" === OO.slot ? 0 : OO.tier
+    function GT(UU) {
+      return "gun" === UU.slot ? 0 : UU.tier
     }
 
-    function Wk(OO) {
-      const DO = [];
-      for (const MO of (0, Qu.q)(OO)) OO[MO].loadout ? DO.includes(yk) || DO.push(yk) : DO.push(MO);
-      return DO
+    function hT(UU) {
+      const jU = [];
+      for (const eU of (0, JK.m)(UU)) UU[eU].loadout ? jU.includes(YT) || jU.push(YT) : jU.push(eU);
+      return jU
     }
 
-    function fk(OO, DO) {
-      const MO = [];
-      for (const TO in OO) {
-        const SO = OO[TO].loadout;
-        (null === SO || void 0 === SO ? void 0 : SO.kind) === DO && MO.push({
-          key: TO,
-          item: OO[TO],
-          meta: SO
+    function VT(UU, jU) {
+      const eU = [];
+      for (const nU in UU) {
+        const FU = UU[nU].loadout;
+        (null === FU || void 0 === FU ? void 0 : FU.kind) === jU && eU.push({
+          key: nU,
+          item: UU[nU],
+          meta: FU
         })
       }
-      return MO.sort(((OO, DO) => {
-        const MO = lk(OO.meta) - lk(DO.meta);
-        return 0 !== MO ? MO : OO.meta.free !== DO.meta.free ? OO.meta.free ? -1 : 1 : OO.key.localeCompare(DO.key)
+      return eU.sort(((UU, jU) => {
+        const eU = iT(UU.meta) - iT(jU.meta);
+        return 0 !== eU ? eU : UU.meta.free !== jU.meta.free ? UU.meta.free ? -1 : 1 : UU.key.localeCompare(jU.key)
       }))
     }
-    const Nk = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const yT = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function lk(OO) {
-      return "gun" === OO.kind ? Nk.indexOf(OO.gunClass) : 0
+    function iT(UU) {
+      return "gun" === UU.kind ? yT.indexOf(UU.gunClass) : 0
     }
-    const dk = ["damage", "fireRate", "accuracy"];
+    const gT = ["damage", "fireRate", "accuracy"];
 
-    function qk(OO, DO) {
-      var MO, TO, SO;
-      const HO = ek.b[OO];
-      if (!HO) return null;
-      const IO = {
-        ...HO,
-        ...DO
+    function QT(UU, jU) {
+      var eU, nU, FU;
+      const OU = rT.e[UU];
+      if (!OU) return null;
+      const pU = {
+        ...OU,
+        ...jU
       };
       return {
-        damage: IO.damage * (null !== (MO = IO.shotPelletCount) && void 0 !== MO ? MO : 1),
-        fireRate: hk(IO.fireRate, null !== (TO = IO.burstCount) && void 0 !== TO ? TO : 1, null !== (SO = IO.burstDelay) && void 0 !== SO ? SO : 0),
-        accuracy: -(IO.altInaccuracyStanding + IO.altInaccuracyFromShot),
-        clipSize: IO.clipSize
+        damage: pU.damage * (null !== (eU = pU.shotPelletCount) && void 0 !== eU ? eU : 1),
+        fireRate: CT(pU.fireRate, null !== (nU = pU.burstCount) && void 0 !== nU ? nU : 1, null !== (FU = pU.burstDelay) && void 0 !== FU ? FU : 0),
+        accuracy: -(pU.altInaccuracyStanding + pU.altInaccuracyFromShot),
+        clipSize: pU.clipSize
       }
     }
 
-    function hk(OO, DO, MO) {
-      return 6e4 * DO / (6e4 / OO + (DO - 1) * MO)
+    function CT(UU, jU, eU) {
+      return 6e4 * jU / (6e4 / UU + (jU - 1) * eU)
     }
 
-    function rk(OO, DO, MO, TO) {
-      if ("accuracy" !== OO) return MO <= 0 ? 1 : DO / MO;
-      const SO = Math.sqrt(-TO) - Math.sqrt(-MO);
-      return SO <= 0 ? 1 : 1 - (Math.sqrt(-DO) - Math.sqrt(-MO)) / SO * .94
+    function mT(UU, jU, eU, nU) {
+      if ("accuracy" !== UU) return eU <= 0 ? 1 : jU / eU;
+      const FU = Math.sqrt(-nU) - Math.sqrt(-eU);
+      return FU <= 0 ? 1 : 1 - (Math.sqrt(-jU) - Math.sqrt(-eU)) / FU * .94
     }
 
-    function ck(OO) {
+    function kT(UU) {
       let {
-        iconName: DO
-      } = OO;
-      return QO.gameBridge.lookup("isItemName", DO) ? (0, IM.jsx)(bI.e, {
-        itemName: DO,
+        iconName: jU
+      } = UU;
+      return qU.gameBridge.lookup("isItemName", jU) ? (0, pe.jsx)(jK.c, {
+        itemName: jU,
         amount: 1
-      }) : (0, IM.jsx)(OM.b, {
-        name: DO,
+      }) : (0, pe.jsx)(Ue.c, {
+        name: jU,
         className: "2x"
       })
     }
 
-    function Jk(OO) {
+    function sT(UU) {
       let {
-        currency: DO,
-        className: MO,
-        iconRef: TO
-      } = OO;
-      return (0, IM.jsx)("span", {
-        ref: TO,
-        className: MO,
+        currency: jU,
+        className: eU,
+        iconRef: nU
+      } = UU;
+      return (0, pe.jsx)("span", {
+        ref: nU,
+        className: eU,
         style: {
-          color: DO.iconColour
+          color: jU.iconColour
         },
-        children: (0, IM.jsx)(ck, {
-          iconName: DO.icon
+        children: (0, pe.jsx)(kT, {
+          iconName: jU.icon
         })
       })
     }
-    const Bk = {
+    const bT = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -6214,247 +6214,247 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function mk(OO) {
+    function MT(UU) {
       let {
-        entry: DO,
-        stats: MO,
-        bars: TO,
-        compared: SO,
-        buy: HO,
-        canAfford: IO,
-        currency: uO
-      } = OO;
+        entry: jU,
+        stats: eU,
+        bars: nU,
+        compared: FU,
+        buy: OU,
+        canAfford: pU,
+        currency: KU
+      } = UU;
       const {
-        t: kO
-      } = (0, aO.E)(), {
-        meta: QO
-      } = DO;
-      return (0, IM.jsxs)("div", {
-        className: MT()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: QO.equipped,
-          LoadoutCardLocked: !QO.unlocked
+        t: TU
+      } = (0, wU.P)(), {
+        meta: qU
+      } = jU;
+      return (0, pe.jsxs)("div", {
+        className: en()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: qU.equipped,
+          LoadoutCardLocked: !qU.unlocked
         }),
-        children: [!QO.unlocked && (0, IM.jsx)(OM.b, {
+        children: [!qU.unlocked && (0, pe.jsx)(Ue.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, IM.jsx)(bI.e, {
-            itemName: QO.gun,
+          children: (0, pe.jsx)(jK.c, {
+            itemName: qU.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, IM.jsx)("b", {
-            children: DO.key
-          }), (0, IM.jsxs)("small", {
-            children: [kO(Bk[QO.gunClass]), MO && (0, IM.jsxs)(IM.Fragment, {
-              children: [" \xb7 ", kO("loadoutShop:rounds", {
-                count: MO.clipSize
+          children: [(0, pe.jsx)("b", {
+            children: jU.key
+          }), (0, pe.jsxs)("small", {
+            children: [TU(bT[qU.gunClass]), eU && (0, pe.jsxs)(pe.Fragment, {
+              children: [" \xb7 ", TU("loadoutShop:rounds", {
+                count: eU.clipSize
               })]
             })]
           })]
-        }), MO && TO && (0, IM.jsx)("div", {
+        }), eU && nU && (0, pe.jsx)("div", {
           className: "LoadoutStats",
-          children: dk.map((OO => {
-            const DO = SO ? function(OO, DO) {
-              const MO = Math.max(Math.abs(OO), Math.abs(DO), 1);
-              return Math.abs(OO - DO) / MO < .05 ? null : OO > DO ? "better" : "worse"
-            }(MO[OO], SO[OO]) : null;
-            return (0, IM.jsxs)("div", {
+          children: gT.map((UU => {
+            const jU = FU ? function(UU, jU) {
+              const eU = Math.max(Math.abs(UU), Math.abs(jU), 1);
+              return Math.abs(UU - jU) / eU < .05 ? null : UU > jU ? "better" : "worse"
+            }(eU[UU], FU[UU]) : null;
+            return (0, pe.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, IM.jsx)("span", {
-                children: kO(`loadoutShop:${OO}`)
-              }), (0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("span", {
+                children: TU(`loadoutShop:${UU}`)
+              }), (0, pe.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, IM.jsx)("i", {
-                  className: MT()({
-                    LoadoutBarBetter: "better" === DO,
-                    LoadoutBarWorse: "worse" === DO
+                children: (0, pe.jsx)("i", {
+                  className: en()({
+                    LoadoutBarBetter: "better" === jU,
+                    LoadoutBarWorse: "worse" === jU
                   }),
                   style: {
-                    width: 100 * TO[OO] + "%"
+                    width: 100 * nU[UU] + "%"
                   }
                 })
               })]
-            }, OO)
+            }, UU)
           }))
-        }), (0, IM.jsx)(tk, {
-          entry: DO,
-          buy: HO,
-          canAfford: IO,
-          currency: uO
+        }), (0, pe.jsx)(vT, {
+          entry: jU,
+          buy: OU,
+          canAfford: pU,
+          currency: KU
         })]
       })
     }
 
-    function Fk(OO) {
+    function xT(UU) {
       let {
-        entry: DO,
-        buy: MO,
-        canAfford: TO,
-        currency: SO
-      } = OO;
+        entry: jU,
+        buy: eU,
+        canAfford: nU,
+        currency: FU
+      } = UU;
       const {
-        meta: HO
-      } = DO;
-      return (0, IM.jsxs)("div", {
-        className: MT()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: HO.equipped,
-          LoadoutCardLocked: !HO.unlocked
+        meta: OU
+      } = jU;
+      return (0, pe.jsxs)("div", {
+        className: en()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: OU.equipped,
+          LoadoutCardLocked: !OU.unlocked
         }),
-        children: [!HO.unlocked && (0, IM.jsx)(OM.b, {
+        children: [!OU.unlocked && (0, pe.jsx)(Ue.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, IM.jsx)(OM.b, {
-            name: HO.icon
+          children: (0, pe.jsx)(Ue.c, {
+            name: OU.icon
           })
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, IM.jsx)("b", {
-            children: DO.key
-          }), (0, IM.jsx)("small", {
-            children: HO.description
+          children: [(0, pe.jsx)("b", {
+            children: jU.key
+          }), (0, pe.jsx)("small", {
+            children: OU.description
           })]
-        }), (0, IM.jsx)(tk, {
-          entry: DO,
-          buy: MO,
-          canAfford: TO,
-          currency: SO
+        }), (0, pe.jsx)(vT, {
+          entry: jU,
+          buy: eU,
+          canAfford: nU,
+          currency: FU
         })]
       })
     }
 
-    function tk(OO) {
+    function vT(UU) {
       let {
-        entry: DO,
-        buy: MO,
-        canAfford: TO,
-        currency: SO
-      } = OO;
+        entry: jU,
+        buy: eU,
+        canAfford: nU,
+        currency: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, aO.E)(), {
-        meta: IO,
-        item: uO
-      } = DO, kO = () => {
-        MO(DO.key, uO)
+        t: OU
+      } = (0, wU.P)(), {
+        meta: pU,
+        item: KU
+      } = jU, TU = () => {
+        eU(jU.key, KU)
       };
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [IO.equipped && (0, IM.jsxs)("span", {
+        children: [pU.equipped && (0, pe.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), HO("loadoutShop:equipped")]
-        }), IO.unlocked && !IO.equipped && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)("span", {
+          }), OU("loadoutShop:equipped")]
+        }), pU.unlocked && !pU.equipped && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)("span", {
             className: "LoadoutCardState",
-            children: IO.free ? HO("loadoutShop:free") : HO("loadoutShop:owned")
-          }), (0, IM.jsx)(nD.f, {
+            children: pU.free ? OU("loadoutShop:free") : OU("loadoutShop:owned")
+          }), (0, pe.jsx)(dj.f, {
             className: "LoadoutCardButton",
-            disabled: !TO,
-            onClick: kO,
-            children: HO("loadoutShop:equip")
+            disabled: !nU,
+            onClick: TU,
+            children: OU("loadoutShop:equip")
           })]
-        }), !IO.unlocked && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsxs)("span", {
-            className: MT()("LoadoutPrice", {
-              LoadoutPriceShort: !TO
+        }), !pU.unlocked && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsxs)("span", {
+            className: en()("LoadoutPrice", {
+              LoadoutPriceShort: !nU
             }),
-            children: [SO && (0, IM.jsx)(Jk, {
-              currency: SO,
+            children: [FU && (0, pe.jsx)(sT, {
+              currency: FU,
               className: "LoadoutPriceIcon"
-            }), uO.cost]
-          }), (0, IM.jsx)(nD.m, {
+            }), KU.cost]
+          }), (0, pe.jsx)(dj.o, {
             className: "LoadoutCardButton",
-            disabled: !TO,
-            onClick: kO,
-            children: HO("loadoutShop:unlock")
+            disabled: !nU,
+            onClick: TU,
+            children: OU("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function vk(OO) {
+    function PT(UU) {
       let {
-        shopInfo: DO,
-        selectedCategoryKey: MO,
-        selectCategory: SO,
-        buy: HO,
-        canAfford: IO,
-        currencyAmounts: uO
-      } = OO;
+        shopInfo: jU,
+        selectedCategoryKey: eU,
+        selectCategory: FU,
+        buy: OU,
+        canAfford: pU,
+        currencyAmounts: KU
+      } = UU;
       const {
-        t: kO
-      } = (0, aO.E)(), QO = ik(DO), {
-        loadout: LO,
-        items: gO
-      } = DO[MO], zO = OO => IO(OO, (0, oI.e)(OO, null)), EO = {
-        buy: (OO, DO) => {
-          zO(DO) && HO(OO, DO)
+        t: TU
+      } = (0, wU.P)(), qU = IT(jU), {
+        loadout: uU,
+        items: AU
+      } = jU[eU], lU = UU => pU(UU, (0, Pp.b)(UU, null)), JU = {
+        buy: (UU, jU) => {
+          lU(jU) && OU(UU, jU)
         },
-        affordable: zO,
-        currencyAmounts: uO
+        affordable: lU,
+        currencyAmounts: KU
       };
-      return (0, IM.jsx)("div", {
+      return (0, pe.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, IM.jsxs)("div", {
+        children: (0, pe.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, IM.jsxs)("header", {
+          children: [(0, pe.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, IM.jsx)("h2", {
-              children: kO("loadoutShop:title")
-            }), (0, IM.jsx)("p", {
-              children: kO("loadoutShop:subtitle")
+            children: [(0, pe.jsx)("h2", {
+              children: TU("loadoutShop:title")
+            }), (0, pe.jsx)("p", {
+              children: TU("loadoutShop:subtitle")
             })]
-          }), (0, IM.jsx)("nav", {
+          }), (0, pe.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: QO.map((OO => {
-              var HO, IO;
+            children: qU.map((UU => {
+              var OU, pU;
               const {
-                config: kO
-              } = OO;
-              return (0, IM.jsxs)(TO.Fragment, {
-                children: ["perk" === kO.slot && (0, IM.jsx)(bk, {
-                  points: kO.points,
-                  reached: (null !== (HO = null === uO || void 0 === uO || null === (IO = uO[kO.pointsCurrency]) || void 0 === IO ? void 0 : IO.amount) && void 0 !== HO ? HO : 0) >= kO.points
-                }), (0, IM.jsx)(Gk, {
-                  slot: OO,
-                  items: DO[OO.categoryKey].items,
-                  selected: OO.categoryKey === MO,
+                config: TU
+              } = UU;
+              return (0, pe.jsxs)(nU.Fragment, {
+                children: ["perk" === TU.slot && (0, pe.jsx)(Uw, {
+                  points: TU.points,
+                  reached: (null !== (OU = null === KU || void 0 === KU || null === (pU = KU[TU.pointsCurrency]) || void 0 === pU ? void 0 : pU.amount) && void 0 !== OU ? OU : 0) >= TU.points
+                }), (0, pe.jsx)(jw, {
+                  slot: UU,
+                  items: jU[UU.categoryKey].items,
+                  selected: UU.categoryKey === eU,
                   onClick: () => {
-                    SO(OO.categoryKey)
+                    FU(UU.categoryKey)
                   }
                 })]
-              }, OO.categoryKey)
+              }, UU.categoryKey)
             }))
-          }), (0, IM.jsxs)("main", {
+          }), (0, pe.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
             "data-pad-tab-panel": !0,
-            children: ["gun" === (null === LO || void 0 === LO ? void 0 : LO.slot) && (0, IM.jsx)(Oa, {
-              items: gO,
-              ...EO
-            }), "perk" === (null === LO || void 0 === LO ? void 0 : LO.slot) && (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)("p", {
+            children: ["gun" === (null === uU || void 0 === uU ? void 0 : uU.slot) && (0, pe.jsx)(nw, {
+              items: AU,
+              ...JU
+            }), "perk" === (null === uU || void 0 === uU ? void 0 : uU.slot) && (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: kO("loadoutShop:tierPicker", {
-                  tier: LO.tier,
-                  points: LO.points
+                children: TU("loadoutShop:tierPicker", {
+                  tier: uU.tier,
+                  points: uU.points
                 })
-              }), (0, IM.jsx)("div", {
+              }), (0, pe.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: fk(gO, "perk").map((OO => (0, IM.jsx)(Fk, {
-                  entry: OO,
-                  buy: EO.buy,
-                  canAfford: zO(OO.item),
-                  currency: Vk(uO, OO.item)
-                }, OO.key)))
+                children: VT(AU, "perk").map((UU => (0, pe.jsx)(xT, {
+                  entry: UU,
+                  buy: JU.buy,
+                  canAfford: lU(UU.item),
+                  currency: dT(KU, UU.item)
+                }, UU.key)))
               })]
             })]
           })]
@@ -6462,460 +6462,460 @@ export const modules = {
       })
     }
 
-    function Vk(OO, DO) {
-      return DO.currency ? null === OO || void 0 === OO ? void 0 : OO[DO.currency] : void 0
+    function dT(UU, jU) {
+      return jU.currency ? null === UU || void 0 === UU ? void 0 : UU[jU.currency] : void 0
     }
 
-    function bk(OO) {
+    function Uw(UU) {
       let {
-        points: DO,
-        reached: MO
-      } = OO;
+        points: jU,
+        reached: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
-        className: MT()("LoadoutStep", {
-          LoadoutStepReached: MO
+        t: nU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
+        className: en()("LoadoutStep", {
+          LoadoutStepReached: eU
         }),
-        title: TO("loadoutShop:pointsTooltip", {
-          points: DO
+        title: nU("loadoutShop:pointsTooltip", {
+          points: jU
         }),
-        children: [(0, IM.jsx)(OM.b, {
+        children: [(0, pe.jsx)(Ue.c, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, IM.jsxs)("span", {
-          children: [MO && (0, IM.jsx)(OM.b, {
+        }), (0, pe.jsxs)("span", {
+          children: [eU && (0, pe.jsx)(Ue.c, {
             name: "check"
-          }), TO("loadoutShop:points", {
-            points: DO
+          }), nU("loadoutShop:points", {
+            points: jU
           })]
         })]
       })
     }
 
-    function Gk(OO) {
+    function jw(UU) {
       let {
-        slot: DO,
-        items: MO,
-        selected: TO,
-        onClick: SO
-      } = OO;
+        slot: jU,
+        items: eU,
+        selected: nU,
+        onClick: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, aO.E)(), {
-        config: IO
-      } = DO, uO = "gun" === IO.slot ? nk(fk(MO, "gun")) : nk(fk(MO, "perk")), kO = "gun" === IO.slot ? HO("loadoutShop:gun") : HO("loadoutShop:tier", {
-        tier: IO.tier
+        t: OU
+      } = (0, wU.P)(), {
+        config: pU
+      } = jU, KU = "gun" === pU.slot ? ew(VT(eU, "gun")) : ew(VT(eU, "perk")), TU = "gun" === pU.slot ? OU("loadoutShop:gun") : OU("loadoutShop:tier", {
+        tier: pU.tier
       });
-      return (0, IM.jsxs)("button", {
+      return (0, pe.jsxs)("button", {
         type: "button",
-        className: MT()("LoadoutSlot", {
-          LoadoutSlotSelected: TO,
-          LoadoutSlotEmpty: !uO
+        className: en()("LoadoutSlot", {
+          LoadoutSlotSelected: nU,
+          LoadoutSlotEmpty: !KU
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": TO ? "true" : void 0,
-        "aria-pressed": TO,
-        onClick: SO,
-        children: [(0, IM.jsxs)("span", {
+        "data-pad-selected": nU ? "true" : void 0,
+        "aria-pressed": nU,
+        onClick: FU,
+        children: [(0, pe.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === uO || void 0 === uO ? void 0 : uO.meta.kind) && (0, IM.jsx)(bI.e, {
-            itemName: uO.meta.gun,
+          children: ["gun" === (null === KU || void 0 === KU ? void 0 : KU.meta.kind) && (0, pe.jsx)(jK.c, {
+            itemName: KU.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === uO || void 0 === uO ? void 0 : uO.meta.kind) && (0, IM.jsx)(OM.b, {
-            name: uO.meta.icon
-          }), !uO && (0, IM.jsx)(OM.b, {
+          }), "perk" === (null === KU || void 0 === KU ? void 0 : KU.meta.kind) && (0, pe.jsx)(Ue.c, {
+            name: KU.meta.icon
+          }), !KU && (0, pe.jsx)(Ue.c, {
             name: "plus"
           })]
-        }), (0, IM.jsxs)("span", {
+        }), (0, pe.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, IM.jsx)("small", {
-            children: kO
-          }), (0, IM.jsx)("b", {
-            children: uO ? uO.key : HO("gun" === IO.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, pe.jsx)("small", {
+            children: TU
+          }), (0, pe.jsx)("b", {
+            children: KU ? KU.key : OU("gun" === pU.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function nk(OO) {
-      var DO;
-      return null !== (DO = OO.find((OO => OO.meta.equipped))) && void 0 !== DO ? DO : null
+    function ew(UU) {
+      var jU;
+      return null !== (jU = UU.find((UU => UU.meta.equipped))) && void 0 !== jU ? jU : null
     }
 
-    function Oa(OO) {
+    function nw(UU) {
       let {
-        items: DO,
-        buy: MO,
-        affordable: TO,
-        currencyAmounts: SO
-      } = OO;
+        items: jU,
+        buy: eU,
+        affordable: nU,
+        currencyAmounts: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, aO.E)(), IO = fk(DO, "gun"), uO = nk(IO), kO = {};
+        t: OU
+      } = (0, wU.P)(), pU = VT(jU, "gun"), KU = ew(pU), TU = {};
       for (const {
-          meta: aO
+          meta: wU
         }
-        of IO) {
-        const OO = jk.c.get(`${aO.gun}GunStats`),
-          DO = qk(aO.gun, OO);
-        DO && (kO[aO.gun] = DO)
+        of pU) {
+        const UU = ZT.e.get(`${wU.gun}GunStats`),
+          jU = QT(wU.gun, UU);
+        jU && (TU[wU.gun] = jU)
       }
-      const QO = function(OO) {
-          const DO = {},
-            MO = {};
-          for (const SO of dk) {
-            DO[SO] = -1 / 0, MO[SO] = 1 / 0;
-            for (const TO in OO) DO[SO] = Math.max(DO[SO], OO[TO][SO]), MO[SO] = Math.min(MO[SO], OO[TO][SO])
+      const qU = function(UU) {
+          const jU = {},
+            eU = {};
+          for (const FU of gT) {
+            jU[FU] = -1 / 0, eU[FU] = 1 / 0;
+            for (const nU in UU) jU[FU] = Math.max(jU[FU], UU[nU][FU]), eU[FU] = Math.min(eU[FU], UU[nU][FU])
           }
-          const TO = {};
-          for (const SO in OO) {
-            TO[SO] = {};
-            for (const HO of dk) TO[SO][HO] = Math.max(.06, rk(HO, OO[SO][HO], DO[HO], MO[HO]))
+          const nU = {};
+          for (const FU in UU) {
+            nU[FU] = {};
+            for (const OU of gT) nU[FU][OU] = Math.max(.06, mT(OU, UU[FU][OU], jU[OU], eU[OU]))
           }
-          return TO
-        }(kO),
-        LO = uO ? kO[uO.meta.gun] : void 0,
-        [gO, zO] = HO("loadoutShop:comparing", {
+          return nU
+        }(TU),
+        uU = KU ? TU[KU.meta.gun] : void 0,
+        [AU, lU] = OU("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [uO && (0, IM.jsxs)("p", {
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [KU && (0, pe.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [gO, (0, IM.jsx)("b", {
+          children: [AU, (0, pe.jsx)("b", {
             className: "LoadoutGold",
-            children: uO.key
-          }), zO]
-        }), (0, IM.jsx)("div", {
+            children: KU.key
+          }), lU]
+        }), (0, pe.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: IO.map((OO => (0, IM.jsx)(mk, {
-            entry: OO,
-            stats: kO[OO.meta.gun],
-            bars: QO[OO.meta.gun],
-            compared: OO.meta.equipped ? void 0 : LO,
-            buy: MO,
-            canAfford: TO(OO.item),
-            currency: Vk(SO, OO.item)
-          }, OO.key)))
+          children: pU.map((UU => (0, pe.jsx)(MT, {
+            entry: UU,
+            stats: TU[UU.meta.gun],
+            bars: qU[UU.meta.gun],
+            compared: UU.meta.equipped ? void 0 : uU,
+            buy: eU,
+            canAfford: nU(UU.item),
+            currency: dT(FU, UU.item)
+          }, UU.key)))
         })]
       })
     }
-    var Da = MO(2341);
-    const Ma = (0, TO.createContext)((() => {
+    var Fw = eU(2427);
+    const Ow = (0, nU.createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }));
-    var Ta = MO(6336),
-      Sa = MO(38985);
+    var pw = eU(6556),
+      Kw = eU(39415);
 
-    function Ha(OO, DO, MO) {
-      const TO = OO.filter((OO => OO !== DO));
-      return TO.splice(MO, 0, DO), TO
+    function Tw(UU, jU, eU) {
+      const nU = UU.filter((UU => UU !== jU));
+      return nU.splice(eU, 0, jU), nU
     }
 
-    function Ia(OO, DO) {
-      return OO.length === DO.length && OO.every(((OO, MO) => OO === DO[MO]))
+    function ww(UU, jU) {
+      return UU.length === jU.length && UU.every(((UU, eU) => UU === jU[eU]))
     }
-    var ua = MO(39e3);
+    var qw = eU(39429);
 
-    function ka(OO) {
+    function uw(UU) {
       let {
-        count: DO,
-        max: MO,
-        canReset: SO,
-        onReset: HO,
-        onDone: IO
-      } = OO;
+        count: jU,
+        max: eU,
+        canReset: FU,
+        onReset: OU,
+        onDone: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), [kO, QO] = (0, TO.useState)(!1);
-      return (0, TO.useEffect)((() => {
-        if (!kO) return;
-        const OO = window.setTimeout((() => {
-          QO(!1)
+        t: KU
+      } = (0, wU.P)(), [TU, qU] = (0, nU.useState)(!1);
+      return (0, nU.useEffect)((() => {
+        if (!TU) return;
+        const UU = window.setTimeout((() => {
+          qU(!1)
         }), 3e3);
         return () => {
-          window.clearTimeout(OO)
+          window.clearTimeout(UU)
         }
-      }), [kO]), (0, IM.jsxs)("div", {
+      }), [TU]), (0, pe.jsxs)("div", {
         className: "BedwarsQuickBuyEditBar",
-        children: [(0, IM.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "BedwarsQuickBuyEditLabel",
-          children: uO("bedwarsShop:editing")
-        }), (0, IM.jsxs)(ST.b, {
+          children: KU("bedwarsShop:editing")
+        }), (0, pe.jsxs)(Fn.c, {
           level: 2,
           surface: "sunken",
           as: "span",
-          className: MT()("BedwarsQuickBuyEditCount", {
-            BedwarsQuickBuyEditCountFull: DO >= MO
+          className: en()("BedwarsQuickBuyEditCount", {
+            BedwarsQuickBuyEditCountFull: jU >= eU
           }),
-          title: uO("bedwarsShop:pinnedCount", {
-            pinned: DO,
-            max: MO
+          title: KU("bedwarsShop:pinnedCount", {
+            pinned: jU,
+            max: eU
           }),
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "thumbs-up"
-          }), DO, "/", MO]
-        }), (0, IM.jsxs)(ST.b, {
+          }), jU, "/", eU]
+        }), (0, pe.jsxs)(Fn.c, {
           level: 3,
           surface: "raised",
-          interactive: SO,
+          interactive: FU,
           as: "button",
           type: "button",
-          className: MT()("BedwarsQuickBuyEditButton", {
-            BedwarsQuickBuyEditResetArmed: kO
+          className: en()("BedwarsQuickBuyEditButton", {
+            BedwarsQuickBuyEditResetArmed: TU
           }),
-          disabled: !SO,
-          "aria-label": uO("bedwarsShop:resetQuickBuy"),
-          title: uO("bedwarsShop:resetQuickBuy"),
+          disabled: !FU,
+          "aria-label": KU("bedwarsShop:resetQuickBuy"),
+          title: KU("bedwarsShop:resetQuickBuy"),
           onClick: () => {
-            kO ? (QO(!1), HO()) : QO(!0)
+            TU ? (qU(!1), OU()) : qU(!0)
           },
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "rotate-left"
-          }), kO && uO("bedwarsShop:resetConfirm")]
-        }), (0, IM.jsxs)(ST.b, {
+          }), TU && KU("bedwarsShop:resetConfirm")]
+        }), (0, pe.jsxs)(Fn.c, {
           level: 3,
           surface: "raised",
           interactive: !0,
           as: "button",
           type: "button",
           className: "BedwarsQuickBuyEditButton BedwarsQuickBuyEditDone",
-          onClick: IO,
-          children: [(0, IM.jsx)(OM.b, {
+          onClick: pU,
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), uO("bedwarsShop:done")]
+          }), KU("bedwarsShop:done")]
         })]
       })
     }
-    var aa = MO(39003),
-      Qa = MO(1957);
+    var Aw = eU(39433),
+      lw = eU(1995);
 
-    function La(OO) {
+    function Jw(UU) {
       let {
-        item: DO,
-        state: MO,
-        currency: TO
-      } = OO;
+        item: jU,
+        state: eU,
+        currency: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)();
-      if ((0, Sa.C)(MO)) {
-        var HO;
-        const OO = null === (HO = DO.bedwars) || void 0 === HO ? void 0 : HO.tiers,
-          TO = void 0 !== OO && OO.owned >= OO.total;
-        return (0, IM.jsxs)("span", {
+        t: FU
+      } = (0, wU.P)();
+      if ((0, Kw.y)(eU)) {
+        var OU;
+        const UU = null === (OU = jU.bedwars) || void 0 === OU ? void 0 : OU.tiers,
+          nU = void 0 !== UU && UU.owned >= UU.total;
+        return (0, pe.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, IM.jsx)(OM.b, {
-            name: "done" === MO ? "check" : "xmark"
-          }), TO && SO("bedwarsShop:max"), !TO && DO.buyButtonText && (0, IM.jsx)(Tu.d, {
-            text: DO.buyButtonText
+          children: [(0, pe.jsx)(Ue.c, {
+            name: "done" === eU ? "check" : "xmark"
+          }), nU && FU("bedwarsShop:max"), !nU && jU.buyButtonText && (0, pe.jsx)(KK.c, {
+            text: jU.buyButtonText
           })]
         })
       }
-      return (0, IM.jsxs)("span", {
+      return (0, pe.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [TO && (0, IM.jsx)(Jk, {
-          currency: TO,
+        children: [nU && (0, pe.jsx)(sT, {
+          currency: nU,
           className: "BedwarsTilePriceIcon"
-        }), (0, IM.jsx)("b", {
-          children: (0, oI.e)(DO, null)
-        }), "short" === MO && (0, IM.jsx)(OM.b, {
+        }), (0, pe.jsx)("b", {
+          children: (0, Pp.b)(jU, null)
+        }), "short" === eU && (0, pe.jsx)(Ue.c, {
           name: "lock"
         })]
       })
     }
 
-    function ga(OO) {
+    function Ww(UU) {
       let {
-        paid: DO,
-        price: MO
-      } = OO;
-      return (0, IM.jsxs)("span", {
+        paid: jU,
+        price: eU
+      } = UU;
+      return (0, pe.jsxs)("span", {
         className: "BedwarsTileChipIn",
-        children: [(0, IM.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "BedwarsTileChipInFill",
           style: {
-            width: 100 * DO / MO + "%"
+            width: 100 * jU / eU + "%"
           }
-        }), (0, IM.jsxs)("b", {
-          children: [DO, "/", MO]
+        }), (0, pe.jsxs)("b", {
+          children: [jU, "/", eU]
         })]
       })
     }
 
-    function za(OO) {
-      var DO;
+    function aw(UU) {
+      var jU;
       let {
-        item: MO
-      } = OO;
-      return (0, IM.jsx)("span", {
+        item: eU
+      } = UU;
+      return (0, pe.jsx)("span", {
         className: "BedwarsTileArt",
-        children: (0, IM.jsxs)("span", {
+        children: (0, pe.jsxs)("span", {
           className: "BedwarsTileArtBox",
-          children: [MO.image && (0, IM.jsx)(nI, {
-            item: MO
-          }), (null !== (DO = MO.amount) && void 0 !== DO ? DO : 0) > 1 && (0, IM.jsx)("b", {
+          children: [eU.image && (0, pe.jsx)(nK, {
+            item: eU
+          }), (null !== (jU = eU.amount) && void 0 !== jU ? jU : 0) > 1 && (0, pe.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: MO.amount
+            children: eU.amount
           })]
         })
       })
     }
 
-    function Ea(OO) {
-      var DO, MO, SO, HO, IO, uO;
+    function zw(UU) {
+      var jU, eU, FU, OU, pU, KU;
       let {
-        itemKey: kO,
-        keyCode: QO,
-        touch: LO,
-        item: gO,
-        state: zO,
-        currency: EO,
-        waiting: PO,
-        actions: xO
-      } = OO;
+        itemKey: TU,
+        keyCode: qU,
+        touch: uU,
+        item: AU,
+        state: lU,
+        currency: JU,
+        waiting: WU,
+        actions: aU
+      } = UU;
       const {
-        t: XO
-      } = (0, aO.E)(), pO = (0, TO.useRef)(null), wO = (0, TO.useRef)({
-        itemKey: kO,
-        state: zO,
-        actions: xO
+        t: zU
+      } = (0, wU.P)(), fU = (0, nU.useRef)(null), tU = (0, nU.useRef)({
+        itemKey: TU,
+        state: lU,
+        actions: aU
       });
-      wO.current = {
-        itemKey: kO,
-        state: zO,
-        actions: xO
+      tU.current = {
+        itemKey: TU,
+        state: lU,
+        actions: aU
       };
-      const CO = (0, TO.useRef)(null),
-        ZO = (0, TO.useRef)(0),
-        KO = (0, TO.useRef)(0),
-        UO = (0, TO.useRef)(null),
-        sO = (0, TO.useRef)(!1),
-        AO = !0 === (null === (DO = gO.bedwars) || void 0 === DO ? void 0 : DO.stackable),
-        RO = null === (MO = gO.bedwars) || void 0 === MO ? void 0 : MO.board,
-        jO = () => {
-          var OO, DO;
-          window.clearTimeout(ZO.current), window.clearInterval(KO.current), null === (OO = UO.current) || void 0 === OO || OO.abort(), UO.current = null, CO.current = null, null === (DO = pO.current) || void 0 === DO || DO.classList.remove("BedwarsTileHolding")
+      const HU = (0, nU.useRef)(null),
+        DU = (0, nU.useRef)(0),
+        RU = (0, nU.useRef)(0),
+        LU = (0, nU.useRef)(null),
+        SU = (0, nU.useRef)(!1),
+        cU = !0 === (null === (jU = AU.bedwars) || void 0 === jU ? void 0 : jU.stackable),
+        NU = null === (eU = AU.bedwars) || void 0 === eU ? void 0 : eU.board,
+        XU = () => {
+          var UU, jU;
+          window.clearTimeout(DU.current), window.clearInterval(RU.current), null === (UU = LU.current) || void 0 === UU || UU.abort(), LU.current = null, HU.current = null, null === (jU = fU.current) || void 0 === jU || jU.classList.remove("BedwarsTileHolding")
         };
-      (0, TO.useEffect)((() => jO), []);
-      const eO = (0, Sa.C)(zO);
-      return (0, IM.jsxs)(ST.b, {
+      (0, nU.useEffect)((() => XU), []);
+      const oU = (0, Kw.y)(lU);
+      return (0, pe.jsxs)(Fn.c, {
         as: "button",
         level: 3,
-        interactive: !eO,
-        ref: pO,
+        interactive: !oU,
+        ref: fU,
         type: "button",
-        className: MT()("BedwarsTile", `BedwarsTile-${zO}`),
-        "data-key-code": null !== QO && void 0 !== QO ? QO : void 0,
-        "aria-disabled": eO || void 0,
-        "data-pad-repeat": null !== (SO = (0, uu.b)(gO)) && void 0 !== SO ? SO : void 0,
-        "data-pad-repeat-wait": PO || void 0,
-        onPointerDown: OO => {
-          if (OO.button > 0 || (0, Iu.p)(OO.nativeEvent)) return;
-          jO(), sO.current = !1, CO.current = {
-            x: OO.clientX,
-            y: OO.clientY
+        className: en()("BedwarsTile", `BedwarsTile-${lU}`),
+        "data-key-code": null !== qU && void 0 !== qU ? qU : void 0,
+        "aria-disabled": oU || void 0,
+        "data-pad-repeat": null !== (FU = (0, uK.c)(AU)) && void 0 !== FU ? FU : void 0,
+        "data-pad-repeat-wait": WU || void 0,
+        onPointerDown: UU => {
+          if (UU.button > 0 || (0, qK.q)(UU.nativeEvent)) return;
+          XU(), SU.current = !1, HU.current = {
+            x: UU.clientX,
+            y: UU.clientY
           };
-          const DO = "mouse" !== OO.pointerType;
-          ZO.current = window.setTimeout((() => {
-            (OO => {
-              const DO = pO.current;
-              if (!CO.current || !DO) return;
-              const MO = AO && "buy" === wO.current.state;
-              if ((MO || OO) && (sO.current = !0, OO && wO.current.actions.showTip(wO.current.itemKey, DO), MO && wO.current.actions.attempt(wO.current.itemKey, DO, !1))) {
-                DO.classList.add("BedwarsTileHolding");
-                const OO = new AbortController;
-                window.addEventListener("pointerdown", jO, {
+          const jU = "mouse" !== UU.pointerType;
+          DU.current = window.setTimeout((() => {
+            (UU => {
+              const jU = fU.current;
+              if (!HU.current || !jU) return;
+              const eU = cU && "buy" === tU.current.state;
+              if ((eU || UU) && (SU.current = !0, UU && tU.current.actions.showTip(tU.current.itemKey, jU), eU && tU.current.actions.attempt(tU.current.itemKey, jU, !1))) {
+                jU.classList.add("BedwarsTileHolding");
+                const UU = new AbortController;
+                window.addEventListener("pointerdown", XU, {
                   capture: !0,
-                  signal: OO.signal
-                }), window.addEventListener("blur", jO, {
-                  signal: OO.signal
-                }), document.addEventListener("visibilitychange", jO, {
-                  signal: OO.signal
-                }), UO.current = OO;
-                let MO = 0;
-                KO.current = window.setInterval((() => {
-                  (++MO > 16 || !wO.current.actions.attempt(wO.current.itemKey, DO, !0)) && jO()
+                  signal: UU.signal
+                }), window.addEventListener("blur", XU, {
+                  signal: UU.signal
+                }), document.addEventListener("visibilitychange", XU, {
+                  signal: UU.signal
+                }), LU.current = UU;
+                let eU = 0;
+                RU.current = window.setInterval((() => {
+                  (++eU > 16 || !tU.current.actions.attempt(tU.current.itemKey, jU, !0)) && XU()
                 }), 250)
               }
-            })(DO)
+            })(jU)
           }), 380)
         },
-        onPointerMove: OO => {
-          const DO = CO.current;
-          !DO || sO.current || (0, Qa.c)(DO, OO) || window.clearTimeout(ZO.current)
+        onPointerMove: UU => {
+          const jU = HU.current;
+          !jU || SU.current || (0, lw.d)(jU, UU) || window.clearTimeout(DU.current)
         },
-        onPointerUp: jO,
-        onPointerCancel: jO,
-        onPointerLeave: OO => {
-          jO(), "mouse" === OO.pointerType && xO.showTip(null, null)
+        onPointerUp: XU,
+        onPointerCancel: XU,
+        onPointerLeave: UU => {
+          XU(), "mouse" === UU.pointerType && aU.showTip(null, null)
         },
-        onPointerEnter: OO => {
-          "mouse" === OO.pointerType && pO.current && xO.showTip(kO, pO.current)
+        onPointerEnter: UU => {
+          "mouse" === UU.pointerType && fU.current && aU.showTip(TU, fU.current)
         },
-        onContextMenu: OO => {
-          OO.preventDefault()
+        onContextMenu: UU => {
+          UU.preventDefault()
         },
-        onClick: OO => {
-          const DO = sO.current && OO.detail > 0;
-          OO.detail > 0 && (sO.current = !1), DO || pO.current && xO.attempt(kO, pO.current, !1)
+        onClick: UU => {
+          const jU = SU.current && UU.detail > 0;
+          UU.detail > 0 && (SU.current = !1), jU || fU.current && aU.attempt(TU, fU.current, !1)
         },
-        children: [(QO || LO || gO.badge) && (0, IM.jsxs)("span", {
+        children: [(qU || uU || AU.badge) && (0, pe.jsxs)("span", {
           className: "BedwarsTileCorner",
-          children: [QO && (0, IM.jsx)(lH.c, {
-            keyCode: QO,
+          children: [qU && (0, pe.jsx)(yO.d, {
+            keyCode: qU,
             padHidesKey: !0
-          }), LO && (0, IM.jsx)(ST.b, {
+          }), uU && (0, pe.jsx)(Fn.c, {
             level: 2,
             surface: "raised",
             as: "span",
             className: "BedwarsTileInfo",
             "aria-hidden": "true",
-            onPointerDown: OO => {
-              OO.stopPropagation()
+            onPointerDown: UU => {
+              UU.stopPropagation()
             },
-            onClick: OO => {
-              OO.stopPropagation(), xO.showTip(kO, pO.current)
+            onClick: UU => {
+              UU.stopPropagation(), aU.showTip(TU, fU.current)
             },
-            children: (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(Ue.c, {
               name: "circle-info"
             })
-          }), gO.badge && (0, IM.jsx)("span", {
+          }), AU.badge && (0, pe.jsx)("span", {
             className: "BedwarsTileBadge",
-            children: (0, IM.jsx)(Tu.d, {
-              text: gO.badge.text
+            children: (0, pe.jsx)(KK.c, {
+              text: AU.badge.text
             })
           })]
-        }), (null === (HO = gO.bedwars) || void 0 === HO ? void 0 : HO.tiers) && (0, IM.jsx)(aa.e, {
-          owned: gO.bedwars.tiers.owned,
-          total: gO.bedwars.tiers.total
-        }), (0, IM.jsx)(za, {
-          item: gO
-        }), (0, IM.jsxs)("span", {
+        }), (null === (OU = AU.bedwars) || void 0 === OU ? void 0 : OU.tiers) && (0, pe.jsx)(Aw.b, {
+          owned: AU.bedwars.tiers.owned,
+          total: AU.bedwars.tiers.total
+        }), (0, pe.jsx)(aw, {
+          item: AU
+        }), (0, pe.jsxs)("span", {
           className: "BedwarsTileName",
-          children: [RO && XO(`bedwarsShop:${RO}`), !RO && (0, IM.jsx)(Tu.d, {
-            text: null !== (IO = gO.customTitle) && void 0 !== IO ? IO : kO
+          children: [NU && zU(`bedwarsShop:${NU}`), !NU && (0, pe.jsx)(KK.c, {
+            text: null !== (pU = AU.customTitle) && void 0 !== pU ? pU : TU
           })]
-        }), RO && (0, IM.jsx)("span", {
+        }), NU && (0, pe.jsx)("span", {
           className: "BedwarsTileText",
-          children: (0, IM.jsx)(Tu.d, {
-            text: gO.description
+          children: (0, pe.jsx)(KK.c, {
+            text: AU.description
           })
-        }), (null === (uO = gO.bedwars) || void 0 === uO ? void 0 : uO.chipIn) && (0, IM.jsx)(ga, {
-          paid: gO.bedwars.chipIn.paid,
-          price: gO.bedwars.chipIn.price
-        }), (0, IM.jsx)(La, {
-          item: gO,
-          state: zO,
-          currency: EO
+        }), (null === (KU = AU.bedwars) || void 0 === KU ? void 0 : KU.chipIn) && (0, pe.jsx)(Ww, {
+          paid: AU.bedwars.chipIn.paid,
+          price: AU.bedwars.chipIn.price
+        }), (0, pe.jsx)(Jw, {
+          item: AU,
+          state: lU,
+          currency: JU
         })]
       })
     }
 
-    function Pa(OO) {
-      OO.animate([{
+    function fw(UU) {
+      UU.animate([{
         translate: "0"
       }, {
         translate: "-6px"
@@ -6932,294 +6932,294 @@ export const modules = {
       })
     }
 
-    function xa(OO) {
-      var DO, MO;
+    function tw(UU) {
+      var jU, eU;
       let {
-        itemKey: TO,
-        item: SO,
-        className: HO,
-        corner: IO,
-        extra: uO,
-        bar: kO,
-        ...aO
-      } = OO;
-      return (0, IM.jsxs)(ST.b, {
+        itemKey: nU,
+        item: FU,
+        className: OU,
+        corner: pU,
+        extra: KU,
+        bar: TU,
+        ...wU
+      } = UU;
+      return (0, pe.jsxs)(Fn.c, {
         as: "button",
         level: 3,
         type: "button",
-        className: MT()("BedwarsTile", "BedwarsEditTile", HO),
-        onContextMenu: OO => {
-          OO.preventDefault()
+        className: en()("BedwarsTile", "BedwarsEditTile", OU),
+        onContextMenu: UU => {
+          UU.preventDefault()
         },
-        ...aO,
-        children: [(0, IM.jsx)("span", {
+        ...wU,
+        children: [(0, pe.jsx)("span", {
           className: "BedwarsTileCorner",
-          children: IO
-        }), uO, (null === (DO = SO.bedwars) || void 0 === DO ? void 0 : DO.tiers) && (0, IM.jsx)(aa.e, {
-          owned: SO.bedwars.tiers.owned,
-          total: SO.bedwars.tiers.total
-        }), (0, IM.jsx)(za, {
-          item: SO
-        }), (0, IM.jsx)("span", {
+          children: pU
+        }), KU, (null === (jU = FU.bedwars) || void 0 === jU ? void 0 : jU.tiers) && (0, pe.jsx)(Aw.b, {
+          owned: FU.bedwars.tiers.owned,
+          total: FU.bedwars.tiers.total
+        }), (0, pe.jsx)(aw, {
+          item: FU
+        }), (0, pe.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, IM.jsx)(Tu.d, {
-            text: null !== (MO = SO.customTitle) && void 0 !== MO ? MO : TO
+          children: (0, pe.jsx)(KK.c, {
+            text: null !== (eU = FU.customTitle) && void 0 !== eU ? eU : nU
           })
-        }), kO]
+        }), TU]
       })
     }
 
-    function Xa(OO) {
+    function Hw(UU) {
       let {
-        shopInfo: DO,
-        categoryKey: MO,
-        editable: SO,
-        draft: HO,
-        setDraft: IO,
-        touch: uO,
-        tileStateOf: kO,
-        currencyOf: QO,
-        keyCodes: LO
-      } = OO;
+        shopInfo: jU,
+        categoryKey: eU,
+        editable: FU,
+        draft: OU,
+        setDraft: pU,
+        touch: KU,
+        tileStateOf: TU,
+        currencyOf: qU,
+        keyCodes: uU
+      } = UU;
       const {
-        t: gO
-      } = (0, aO.E)(), zO = SO.maxPins, [EO, PO] = (0, TO.useState)(null), xO = null !== EO && HO.includes(EO) ? EO : null, XO = function(OO) {
-        const [DO, MO] = (0, TO.useState)(null), SO = (0, TO.useRef)(null), HO = (0, TO.useRef)(null), IO = (0, TO.useRef)(!1), uO = (0, TO.useRef)(OO);
-        return uO.current = OO, (0, TO.useEffect)((() => () => {
-          var OO;
-          null === (OO = HO.current) || void 0 === OO || OO.abort()
+        t: AU
+      } = (0, wU.P)(), lU = FU.maxPins, [JU, WU] = (0, nU.useState)(null), aU = null !== JU && OU.includes(JU) ? JU : null, zU = function(UU) {
+        const [jU, eU] = (0, nU.useState)(null), FU = (0, nU.useRef)(null), OU = (0, nU.useRef)(null), pU = (0, nU.useRef)(!1), KU = (0, nU.useRef)(UU);
+        return KU.current = UU, (0, nU.useEffect)((() => () => {
+          var UU;
+          null === (UU = OU.current) || void 0 === UU || UU.abort()
         }), []), {
-          dragging: DO,
-          ghostRef: SO,
-          onPointerDown: (OO, DO) => {
-            var TO;
-            if (IO.current = !1, DO.button > 0 || (0, Iu.p)(DO.nativeEvent)) return;
-            null === (TO = HO.current) || void 0 === TO || TO.abort();
-            const kO = new AbortController;
-            HO.current = kO;
-            const aO = {
-                x: DO.clientX,
-                y: DO.clientY
+          dragging: jU,
+          ghostRef: FU,
+          onPointerDown: (UU, jU) => {
+            var nU;
+            if (pU.current = !1, jU.button > 0 || (0, qK.q)(jU.nativeEvent)) return;
+            null === (nU = OU.current) || void 0 === nU || nU.abort();
+            const TU = new AbortController;
+            OU.current = TU;
+            const wU = {
+                x: jU.clientX,
+                y: jU.clientY
               },
-              QO = DO.pointerId;
-            let LO = !1;
-            window.addEventListener("pointermove", (DO => {
-              if (DO.pointerId !== QO || !LO && (0, Qa.c)(aO, DO)) return;
-              LO || (LO = !0, MO({
-                pin: OO,
-                x: DO.clientX,
-                y: DO.clientY
+              qU = jU.pointerId;
+            let uU = !1;
+            window.addEventListener("pointermove", (jU => {
+              if (jU.pointerId !== qU || !uU && (0, lw.d)(wU, jU)) return;
+              uU || (uU = !0, eU({
+                pin: UU,
+                x: jU.clientX,
+                y: jU.clientY
               }));
-              const TO = SO.current;
-              TO && (TO.style.left = `${DO.clientX}px`, TO.style.top = `${DO.clientY}px`), uO.current(OO, DO.clientX, DO.clientY)
+              const nU = FU.current;
+              nU && (nU.style.left = `${jU.clientX}px`, nU.style.top = `${jU.clientY}px`), KU.current(UU, jU.clientX, jU.clientY)
             }), {
-              signal: kO.signal
+              signal: TU.signal
             });
-            const gO = OO => {
-              OO.pointerId === QO && (kO.abort(), LO && (IO.current = !0, MO(null)))
+            const AU = UU => {
+              UU.pointerId === qU && (TU.abort(), uU && (pU.current = !0, eU(null)))
             };
-            window.addEventListener("pointerup", gO, {
-              signal: kO.signal
-            }), window.addEventListener("pointercancel", gO, {
-              signal: kO.signal
+            window.addEventListener("pointerup", AU, {
+              signal: TU.signal
+            }), window.addEventListener("pointercancel", AU, {
+              signal: TU.signal
             })
           },
           endsDrag: () => {
-            const OO = IO.current;
-            return IO.current = !1, OO
+            const UU = pU.current;
+            return pU.current = !1, UU
           }
         }
-      }(((OO, DO, MO) => {
-        var TO;
-        const SO = null === (TO = document.elementFromPoint(DO, MO)) || void 0 === TO ? void 0 : TO.closest("[data-qb-slot]"),
-          uO = SO ? Math.min(Number(SO.dataset.qbSlot), HO.length - 1) : -1; - 1 !== uO && HO[uO] !== OO && IO(Ha(HO, OO, uO))
-      })), pO = DO[MO].items;
-      if (MO !== SO.categoryKey) return (0, IM.jsx)("div", {
+      }(((UU, jU, eU) => {
+        var nU;
+        const FU = null === (nU = document.elementFromPoint(jU, eU)) || void 0 === nU ? void 0 : nU.closest("[data-qb-slot]"),
+          KU = FU ? Math.min(Number(FU.dataset.qbSlot), OU.length - 1) : -1; - 1 !== KU && OU[KU] !== UU && pU(Tw(OU, UU, KU))
+      })), fU = jU[eU].items;
+      if (eU !== FU.categoryKey) return (0, pe.jsx)("div", {
         className: "BedwarsShopGrid",
-        children: (0, Sa.K)(pO).map((OO => {
-          var DO;
-          const MO = pO[OO],
-            TO = null === (DO = MO.bedwars) || void 0 === DO ? void 0 : DO.pin,
-            SO = void 0 !== TO && HO.includes(TO);
-          return (0, IM.jsx)(xa, {
-            itemKey: OO,
-            item: MO,
-            className: MT()({
-              BedwarsEditTilePinned: SO,
-              BedwarsEditTileOff: void 0 === TO || !SO && HO.length >= zO
+        children: (0, Kw.K)(fU).map((UU => {
+          var jU;
+          const eU = fU[UU],
+            nU = null === (jU = eU.bedwars) || void 0 === jU ? void 0 : jU.pin,
+            FU = void 0 !== nU && OU.includes(nU);
+          return (0, pe.jsx)(tw, {
+            itemKey: UU,
+            item: eU,
+            className: en()({
+              BedwarsEditTilePinned: FU,
+              BedwarsEditTileOff: void 0 === nU || !FU && OU.length >= lU
             }),
-            "aria-disabled": void 0 === TO || void 0,
-            "aria-pressed": SO,
+            "aria-disabled": void 0 === nU || void 0,
+            "aria-pressed": FU,
             corner: null,
-            bar: (0, IM.jsxs)("span", {
+            bar: (0, pe.jsxs)("span", {
               className: "BedwarsTilePrice",
-              children: [(0, IM.jsx)(OM.b, {
-                name: SO ? "check" : "plus"
-              }), gO(SO ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
+              children: [(0, pe.jsx)(Ue.c, {
+                name: FU ? "check" : "plus"
+              }), AU(FU ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
             }),
-            onClick: OO => {
-              const DO = void 0 === TO ? null : function(OO, DO, MO) {
-                return OO.includes(DO) ? OO.filter((OO => OO !== DO)) : OO.length < MO ? [...OO, DO] : null
-              }(HO, TO, zO);
-              DO ? IO(DO) : Pa(OO.currentTarget)
+            onClick: UU => {
+              const jU = void 0 === nU ? null : function(UU, jU, eU) {
+                return UU.includes(jU) ? UU.filter((UU => UU !== jU)) : UU.length < eU ? [...UU, jU] : null
+              }(OU, nU, lU);
+              jU ? pU(jU) : fw(UU.currentTarget)
             }
-          }, OO)
+          }, UU)
         }))
       });
-      const wO = function(OO) {
-          const DO = new Map;
+      const tU = function(UU) {
+          const jU = new Map;
           for (const {
-              categoryKey: TO,
-              tab: SO
+              categoryKey: nU,
+              tab: FU
             }
-            of(0, Sa.h)(OO)) {
-            if (null === SO || "quickBuy" === SO) continue;
-            const HO = OO[TO].items;
-            for (const OO in HO) {
-              var MO;
-              const SO = null === (MO = HO[OO].bedwars) || void 0 === MO ? void 0 : MO.pin;
-              void 0 === SO || DO.has(SO) || DO.set(SO, {
-                categoryKey: TO,
-                itemKey: OO
+            of(0, Kw.g)(UU)) {
+            if (null === FU || "quickBuy" === FU) continue;
+            const OU = UU[nU].items;
+            for (const UU in OU) {
+              var eU;
+              const FU = null === (eU = OU[UU].bedwars) || void 0 === eU ? void 0 : eU.pin;
+              void 0 === FU || jU.has(FU) || jU.set(FU, {
+                categoryKey: nU,
+                itemKey: UU
               })
             }
           }
-          return DO
-        }(DO),
-        CO = HO.flatMap((OO => {
-          const MO = wO.get(OO);
-          return MO ? [{
-            pin: OO,
-            ...MO,
-            item: DO[MO.categoryKey].items[MO.itemKey]
+          return jU
+        }(jU),
+        HU = OU.flatMap((UU => {
+          const eU = tU.get(UU);
+          return eU ? [{
+            pin: UU,
+            ...eU,
+            item: jU[eU.categoryKey].items[eU.itemKey]
           }] : []
         })),
-        ZO = function(OO) {
-          return (0, Sa.K)(OO).filter((DO => {
-            var MO;
-            return void 0 === (null === (MO = OO[DO].bedwars) || void 0 === MO ? void 0 : MO.pin)
+        DU = function(UU) {
+          return (0, Kw.K)(UU).filter((jU => {
+            var eU;
+            return void 0 === (null === (eU = UU[jU].bedwars) || void 0 === eU ? void 0 : eU.pin)
           }))
-        }(pO),
-        KO = Math.max(0, zO - CO.length),
-        UO = XO.dragging && wO.get(XO.dragging.pin),
-        sO = OO => {
-          null !== xO && IO(Ha(HO, xO, Math.min(OO, HO.length - 1))), PO(null)
+        }(fU),
+        RU = Math.max(0, lU - HU.length),
+        LU = zU.dragging && tU.get(zU.dragging.pin),
+        SU = UU => {
+          null !== aU && pU(Tw(OU, aU, Math.min(UU, OU.length - 1))), WU(null)
         };
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "BedwarsShopGrid BedwarsQuickBuyEditGrid",
-        children: [CO.map(((OO, DO) => {
-          var MO, TO;
+        children: [HU.map(((UU, jU) => {
+          var eU, nU;
           let {
-            pin: SO,
-            itemKey: aO,
-            item: zO
-          } = OO;
-          const EO = uO ? null : null !== (MO = LO[DO]) && void 0 !== MO ? MO : null;
-          return (0, IM.jsx)(xa, {
-            itemKey: aO,
-            item: zO,
-            className: MT()("BedwarsEditTileMovable", `BedwarsTile-${kO(zO)}`, {
-              BedwarsEditTileSelected: xO === SO,
-              BedwarsEditTileDragging: (null === (TO = XO.dragging) || void 0 === TO ? void 0 : TO.pin) === SO
+            pin: FU,
+            itemKey: wU,
+            item: lU
+          } = UU;
+          const JU = KU ? null : null !== (eU = uU[jU]) && void 0 !== eU ? eU : null;
+          return (0, pe.jsx)(tw, {
+            itemKey: wU,
+            item: lU,
+            className: en()("BedwarsEditTileMovable", `BedwarsTile-${TU(lU)}`, {
+              BedwarsEditTileSelected: aU === FU,
+              BedwarsEditTileDragging: (null === (nU = zU.dragging) || void 0 === nU ? void 0 : nU.pin) === FU
             }),
-            "data-qb-slot": DO,
-            "data-pad-key": `quickBuy-${SO}`,
-            "aria-pressed": xO === SO,
-            corner: (0, IM.jsxs)(IM.Fragment, {
-              children: [EO && (0, IM.jsx)(lH.c, {
-                keyCode: EO,
+            "data-qb-slot": jU,
+            "data-pad-key": `quickBuy-${FU}`,
+            "aria-pressed": aU === FU,
+            corner: (0, pe.jsxs)(pe.Fragment, {
+              children: [JU && (0, pe.jsx)(yO.d, {
+                keyCode: JU,
                 padHidesKey: !0
-              }), uO && (0, IM.jsx)(OM.b, {
+              }), KU && (0, pe.jsx)(Ue.c, {
                 name: "grip-dots-vertical"
               })]
             }),
-            extra: (0, IM.jsx)(ST.b, {
+            extra: (0, pe.jsx)(Fn.c, {
               level: 2,
               as: "span",
               className: "BedwarsEditRemove",
-              "aria-label": gO("bedwarsShop:removePin"),
+              "aria-label": AU("bedwarsShop:removePin"),
               "data-pad-secondary": "bedwarsShop:removePin",
-              onPointerDown: OO => {
-                OO.stopPropagation()
+              onPointerDown: UU => {
+                UU.stopPropagation()
               },
-              onClick: OO => {
-                OO.stopPropagation(), PO(null), IO(HO.filter((OO => OO !== SO)))
+              onClick: UU => {
+                UU.stopPropagation(), WU(null), pU(OU.filter((UU => UU !== FU)))
               },
-              children: (0, IM.jsx)(OM.b, {
+              children: (0, pe.jsx)(Ue.c, {
                 name: "xmark"
               })
             }),
-            bar: (0, IM.jsx)(La, {
-              item: zO,
-              state: kO(zO),
-              currency: QO(zO)
+            bar: (0, pe.jsx)(Jw, {
+              item: lU,
+              state: TU(lU),
+              currency: qU(lU)
             }),
-            onPointerDown: OO => {
-              XO.onPointerDown(SO, OO)
+            onPointerDown: UU => {
+              zU.onPointerDown(FU, UU)
             },
             onClick: () => {
-              XO.endsDrag() || (null === xO || xO === SO ? PO(xO === SO ? null : SO) : sO(DO))
+              zU.endsDrag() || (null === aU || aU === FU ? WU(aU === FU ? null : FU) : SU(jU))
             }
-          }, SO)
-        })), ZO.map(((OO, DO) => {
-          var MO;
-          const TO = pO[OO],
-            SO = uO ? null : null !== (MO = LO[CO.length + DO]) && void 0 !== MO ? MO : null;
-          return (0, IM.jsx)(xa, {
-            itemKey: OO,
-            item: TO,
-            className: MT()("BedwarsEditTileLocked", `BedwarsTile-${kO(TO)}`),
-            "data-qb-slot": CO.length + DO,
-            title: gO("bedwarsShop:luckyLocked"),
-            corner: (0, IM.jsxs)(IM.Fragment, {
-              children: [SO && (0, IM.jsx)(lH.c, {
-                keyCode: SO,
+          }, FU)
+        })), DU.map(((UU, jU) => {
+          var eU;
+          const nU = fU[UU],
+            FU = KU ? null : null !== (eU = uU[HU.length + jU]) && void 0 !== eU ? eU : null;
+          return (0, pe.jsx)(tw, {
+            itemKey: UU,
+            item: nU,
+            className: en()("BedwarsEditTileLocked", `BedwarsTile-${TU(nU)}`),
+            "data-qb-slot": HU.length + jU,
+            title: AU("bedwarsShop:luckyLocked"),
+            corner: (0, pe.jsxs)(pe.Fragment, {
+              children: [FU && (0, pe.jsx)(yO.d, {
+                keyCode: FU,
                 padHidesKey: !0
-              }), TO.badge && (0, IM.jsx)("span", {
+              }), nU.badge && (0, pe.jsx)("span", {
                 className: "BedwarsTileBadge",
-                children: (0, IM.jsx)(Tu.d, {
-                  text: TO.badge.text
+                children: (0, pe.jsx)(KK.c, {
+                  text: nU.badge.text
                 })
               })]
             }),
-            extra: (0, IM.jsx)("span", {
+            extra: (0, pe.jsx)("span", {
               className: "BedwarsEditLock",
-              children: (0, IM.jsx)(OM.b, {
+              children: (0, pe.jsx)(Ue.c, {
                 name: "lock"
               })
             }),
-            bar: (0, IM.jsx)(La, {
-              item: TO,
-              state: kO(TO),
-              currency: QO(TO)
+            bar: (0, pe.jsx)(Jw, {
+              item: nU,
+              state: TU(nU),
+              currency: qU(nU)
             }),
-            onClick: OO => {
-              null === xO ? Pa(OO.currentTarget) : sO(HO.length - 1)
+            onClick: UU => {
+              null === aU ? fw(UU.currentTarget) : SU(OU.length - 1)
             }
-          }, OO)
+          }, UU)
         })), Array.from({
-          length: KO
-        }, ((OO, DO) => (0, IM.jsx)("span", {
+          length: RU
+        }, ((UU, jU) => (0, pe.jsx)("span", {
           className: "BedwarsEditFree",
-          "data-qb-slot": CO.length + ZO.length + DO,
-          children: (0, IM.jsx)(OM.b, {
+          "data-qb-slot": HU.length + DU.length + jU,
+          children: (0, pe.jsx)(Ue.c, {
             name: "plus"
           })
-        }, DO))), XO.dragging && UO && (0, IM.jsx)("span", {
-          ref: XO.ghostRef,
+        }, jU))), zU.dragging && LU && (0, pe.jsx)("span", {
+          ref: zU.ghostRef,
           className: "BedwarsEditGhost",
           style: {
-            left: XO.dragging.x,
-            top: XO.dragging.y
+            left: zU.dragging.x,
+            top: zU.dragging.y
           },
-          children: (0, IM.jsx)(nI, {
-            item: DO[UO.categoryKey].items[UO.itemKey]
+          children: (0, pe.jsx)(nK, {
+            item: jU[LU.categoryKey].items[LU.itemKey]
           })
         })]
       })
     }
-    var pa = MO(2631);
-    const wa = {
+    var Dw = eU(2723);
+    const Rw = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -7230,276 +7230,276 @@ export const modules = {
         luckyBlocks: "cube",
         recycle: "recycle"
       },
-      Ca = new Map([
-        [pa.j, "shield-halved"],
-        [pa.k, "gavel"],
-        [pa.o, "hammer"]
+      Lw = new Map([
+        [Dw.j, "shield-halved"],
+        [Dw.m, "gavel"],
+        [Dw.p, "hammer"]
       ]);
 
-    function Za(OO) {
+    function Sw(UU) {
       let {
-        tabs: DO,
-        labels: MO,
-        named: TO,
-        selectedCategoryKey: SO,
-        selectCategory: HO,
-        traderDot: IO,
-        disabled: uO,
-        editKey: kO,
-        manageLobby: QO
-      } = OO;
+        tabs: jU,
+        labels: eU,
+        named: nU,
+        selectedCategoryKey: FU,
+        selectCategory: OU,
+        traderDot: pU,
+        disabled: KU,
+        editKey: TU,
+        manageLobby: qU
+      } = UU;
       const {
-        t: LO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("nav", {
-        className: MT()("BedwarsShopTabs", {
-          BedwarsShopTabsNamed: TO
+        t: uU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("nav", {
+        className: en()("BedwarsShopTabs", {
+          BedwarsShopTabsNamed: nU
         }),
         "data-pad-tabs": "2",
-        children: [DO.map(((OO, DO) => {
-          var kO;
+        children: [jU.map(((UU, jU) => {
+          var TU;
           const {
-            categoryKey: aO,
-            tab: QO
-          } = OO, LO = aO === SO, gO = MO[DO], zO = uO(OO);
-          return (0, IM.jsxs)(ST.b, {
+            categoryKey: wU,
+            tab: qU
+          } = UU, uU = wU === FU, AU = eU[jU], lU = KU(UU);
+          return (0, pe.jsxs)(Fn.c, {
             level: 3,
             surface: "raised",
-            interactive: !zO,
+            interactive: !lU,
             as: "button",
             type: "button",
-            className: MT()("BedwarsShopTab", {
-              BedwarsShopTabSelected: LO
+            className: en()("BedwarsShopTab", {
+              BedwarsShopTabSelected: uU
             }),
-            "aria-label": TO ? void 0 : gO,
-            title: TO ? void 0 : gO,
-            "aria-pressed": LO,
-            disabled: zO,
+            "aria-label": nU ? void 0 : AU,
+            title: nU ? void 0 : AU,
+            "aria-pressed": uU,
+            disabled: lU,
             "data-pad-tab": !0,
-            "data-pad-selected": LO ? "true" : void 0,
-            "data-pad-default-focus": LO && (0, uu.f)(aO) || void 0,
+            "data-pad-selected": uU ? "true" : void 0,
+            "data-pad-default-focus": uU && (0, uK.g)(wU) || void 0,
             onClick: () => {
-              HO(aO)
+              OU(wU)
             },
-            children: [(0, IM.jsx)(OM.b, {
-              name: null === QO ? null !== (kO = Ca.get(aO)) && void 0 !== kO ? kO : "list" : wa[QO]
-            }), TO && (0, IM.jsx)("span", {
+            children: [(0, pe.jsx)(Ue.c, {
+              name: null === qU ? null !== (TU = Lw.get(wU)) && void 0 !== TU ? TU : "list" : Rw[qU]
+            }), nU && (0, pe.jsx)("span", {
               className: "BedwarsShopTabName",
-              children: gO
-            }), (0, Sa.D)(QO) && !LO && IO && (0, IM.jsx)(Du.c, {
+              children: AU
+            }), (0, Kw.C)(qU) && !uU && pU && (0, pe.jsx)(OK.b, {
               gold: !0,
               top: "3px",
               right: "3px"
             })]
-          }, aO)
-        })), kO && (0, IM.jsx)(ST.b, {
+          }, wU)
+        })), TU && (0, pe.jsx)(Fn.c, {
           level: 3,
           surface: "raised",
-          interactive: !kO.disabled,
+          interactive: !TU.disabled,
           as: "button",
           type: "button",
-          className: MT()("BedwarsShopTab", {
-            BedwarsShopTabSelected: kO.editing
+          className: en()("BedwarsShopTab", {
+            BedwarsShopTabSelected: TU.editing
           }),
-          "aria-label": LO(kO.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          title: LO(kO.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          "aria-pressed": kO.editing,
-          disabled: kO.disabled,
-          onClick: kO.toggle,
-          children: (0, IM.jsx)(OM.b, {
-            name: kO.editing ? "check" : "pen"
+          "aria-label": uU(TU.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          title: uU(TU.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          "aria-pressed": TU.editing,
+          disabled: TU.disabled,
+          onClick: TU.toggle,
+          children: (0, pe.jsx)(Ue.c, {
+            name: TU.editing ? "check" : "pen"
           })
-        }), QO && (0, IM.jsx)(ST.b, {
+        }), qU && (0, pe.jsx)(Fn.c, {
           level: 3,
           surface: "raised",
           interactive: !0,
           as: "button",
           type: "button",
           className: "BedwarsShopTab",
-          "aria-label": LO("lobbyManageEntry:manageLobby"),
-          title: LO("lobbyManageEntry:manageLobby"),
-          onClick: QO,
+          "aria-label": uU("lobbyManageEntry:manageLobby"),
+          title: uU("lobbyManageEntry:manageLobby"),
+          onClick: qU,
           "data-pad-destructive": !0,
-          children: (0, IM.jsx)(OM.b, {
+          children: (0, pe.jsx)(Ue.c, {
             name: "users-gear"
           })
         })]
       })
     }
 
-    function Ka(OO) {
-      var DO;
-      const MO = function(OO) {
-          var DO;
-          const MO = (0, Sa.h)(OO).find((OO => {
+    function Nw(UU) {
+      var jU;
+      const eU = function(UU) {
+          var jU;
+          const eU = (0, Kw.g)(UU).find((UU => {
               let {
-                tab: DO
-              } = OO;
-              return "quickBuy" === DO
+                tab: jU
+              } = UU;
+              return "quickBuy" === jU
             })),
-            TO = MO && (null === (DO = OO[MO.categoryKey].bedwars) || void 0 === DO ? void 0 : DO.quickBuy);
-          return MO && TO ? {
-            categoryKey: MO.categoryKey,
-            ...TO
+            nU = eU && (null === (jU = UU[eU.categoryKey].bedwars) || void 0 === jU ? void 0 : jU.quickBuy);
+          return eU && nU ? {
+            categoryKey: eU.categoryKey,
+            ...nU
           } : null
-        }(OO),
-        [SO, HO] = (0, TO.useState)(null),
-        IO = (0, TO.useRef)(SO);
-      IO.current = SO;
-      const uO = null === MO || void 0 === MO ? void 0 : MO.pins,
-        kO = (0, TO.useRef)(uO);
-      kO.current = uO;
-      const [aO, LO] = (0, TO.useState)(null), gO = () => {
-        var OO;
-        const DO = IO.current;
-        if (!DO) return null;
-        const MO = null !== (OO = kO.current) && void 0 !== OO ? OO : DO.from;
-        return Ia(DO.pins, DO.from) || Ia(DO.pins, MO) ? null : (QO.gameBridge.send("saveBedwarsQuickBuy", {
-          pins: DO.pins
-        }), MO)
-      }, zO = () => {
-        const OO = gO();
-        OO && LO(OO), HO(null)
-      }, EO = null !== MO;
-      (0, TO.useEffect)((() => {
-        !EO && IO.current && zO()
-      }), [EO]), (0, TO.useEffect)((() => () => {
-        gO()
+        }(UU),
+        [FU, OU] = (0, nU.useState)(null),
+        pU = (0, nU.useRef)(FU);
+      pU.current = FU;
+      const KU = null === eU || void 0 === eU ? void 0 : eU.pins,
+        TU = (0, nU.useRef)(KU);
+      TU.current = KU;
+      const [wU, uU] = (0, nU.useState)(null), AU = () => {
+        var UU;
+        const jU = pU.current;
+        if (!jU) return null;
+        const eU = null !== (UU = TU.current) && void 0 !== UU ? UU : jU.from;
+        return ww(jU.pins, jU.from) || ww(jU.pins, eU) ? null : (qU.gameBridge.send("saveBedwarsQuickBuy", {
+          pins: jU.pins
+        }), eU)
+      }, lU = () => {
+        const UU = AU();
+        UU && uU(UU), OU(null)
+      }, JU = null !== eU;
+      (0, nU.useEffect)((() => {
+        !JU && pU.current && lU()
+      }), [JU]), (0, nU.useEffect)((() => () => {
+        AU()
       }), []);
-      const PO = null !== aO && void 0 !== uO && Ia(uO, aO);
-      return aO && !PO && LO(null), {
-        editable: MO,
-        saving: PO,
-        draft: null !== (DO = null === SO || void 0 === SO ? void 0 : SO.pins) && void 0 !== DO ? DO : null,
-        setDraft: OO => {
-          HO((DO => DO && {
-            from: DO.from,
-            pins: OO
+      const WU = null !== wU && void 0 !== KU && ww(KU, wU);
+      return wU && !WU && uU(null), {
+        editable: eU,
+        saving: WU,
+        draft: null !== (jU = null === FU || void 0 === FU ? void 0 : FU.pins) && void 0 !== jU ? jU : null,
+        setDraft: UU => {
+          OU((jU => jU && {
+            from: jU.from,
+            pins: UU
           }))
         },
         start: () => {
-          MO && HO({
-            from: MO.pins,
-            pins: [...MO.pins]
+          eU && OU({
+            from: eU.pins,
+            pins: [...eU.pins]
           })
         },
-        finish: zO
+        finish: lU
       }
     }
 
-    function Ua(OO) {
+    function Xw(UU) {
       let {
-        scrollerRef: DO
-      } = OO;
-      const MO = (0, TO.useRef)(null),
-        SO = (0, TO.useRef)(null);
-      (0, TO.useEffect)((() => {
-        const OO = DO.current,
-          TO = MO.current,
-          HO = SO.current;
-        if (!OO || !TO || !HO) return;
-        const IO = () => {
-          const DO = OO.clientHeight / Math.max(1, OO.scrollHeight);
-          TO.classList.toggle("BedwarsShopScrollbarIdle", OO.scrollHeight - OO.clientHeight <= 1);
-          const MO = Math.max(28, Math.round(TO.clientHeight * Math.min(1, DO))),
-            SO = Math.max(1, OO.scrollHeight - OO.clientHeight);
-          HO.style.height = `${MO}px`, HO.style.transform = `translateY(${Math.round((TO.clientHeight-MO)*OO.scrollTop/SO)}px)`
+        scrollerRef: jU
+      } = UU;
+      const eU = (0, nU.useRef)(null),
+        FU = (0, nU.useRef)(null);
+      (0, nU.useEffect)((() => {
+        const UU = jU.current,
+          nU = eU.current,
+          OU = FU.current;
+        if (!UU || !nU || !OU) return;
+        const pU = () => {
+          const jU = UU.clientHeight / Math.max(1, UU.scrollHeight);
+          nU.classList.toggle("BedwarsShopScrollbarIdle", UU.scrollHeight - UU.clientHeight <= 1);
+          const eU = Math.max(28, Math.round(nU.clientHeight * Math.min(1, jU))),
+            FU = Math.max(1, UU.scrollHeight - UU.clientHeight);
+          OU.style.height = `${eU}px`, OU.style.transform = `translateY(${Math.round((nU.clientHeight-eU)*UU.scrollTop/FU)}px)`
         };
-        IO(), OO.addEventListener("scroll", IO, {
+        pU(), UU.addEventListener("scroll", pU, {
           passive: !0
         });
-        const uO = new ResizeObserver(IO);
-        return uO.observe(OO), OO.firstElementChild && uO.observe(OO.firstElementChild), () => {
-          OO.removeEventListener("scroll", IO), uO.disconnect()
+        const KU = new ResizeObserver(pU);
+        return KU.observe(UU), UU.firstElementChild && KU.observe(UU.firstElementChild), () => {
+          UU.removeEventListener("scroll", pU), KU.disconnect()
         }
-      }), [DO]);
-      return (0, IM.jsx)("div", {
-        ref: MO,
+      }), [jU]);
+      return (0, pe.jsx)("div", {
+        ref: eU,
         className: "BedwarsShopScrollbar",
-        onPointerDown: OO => {
-          const MO = DO.current,
-            TO = SO.current;
-          if (!MO || !TO || OO.target !== OO.currentTarget) return;
-          const HO = OO.clientY < TO.getBoundingClientRect().top;
-          MO.scrollBy({
-            top: (HO ? -1 : 1) * MO.clientHeight * .8,
+        onPointerDown: UU => {
+          const eU = jU.current,
+            nU = FU.current;
+          if (!eU || !nU || UU.target !== UU.currentTarget) return;
+          const OU = UU.clientY < nU.getBoundingClientRect().top;
+          eU.scrollBy({
+            top: (OU ? -1 : 1) * eU.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, IM.jsx)(ST.b, {
+        children: (0, pe.jsx)(Fn.c, {
           level: 2,
           surface: "control",
-          ref: SO,
+          ref: FU,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: OO => {
-            const TO = DO.current,
-              HO = MO.current,
-              IO = SO.current;
-            if (!TO || !HO || !IO) return;
-            OO.preventDefault(), OO.stopPropagation(), IO.setPointerCapture(OO.pointerId);
-            const uO = OO.clientY,
-              kO = TO.scrollTop,
-              aO = (TO.scrollHeight - TO.clientHeight) / Math.max(1, HO.clientHeight - IO.offsetHeight),
-              QO = OO => {
-                TO.scrollTop = kO + (OO.clientY - uO) * aO
+          onPointerDown: UU => {
+            const nU = jU.current,
+              OU = eU.current,
+              pU = FU.current;
+            if (!nU || !OU || !pU) return;
+            UU.preventDefault(), UU.stopPropagation(), pU.setPointerCapture(UU.pointerId);
+            const KU = UU.clientY,
+              TU = nU.scrollTop,
+              wU = (nU.scrollHeight - nU.clientHeight) / Math.max(1, OU.clientHeight - pU.offsetHeight),
+              qU = UU => {
+                nU.scrollTop = TU + (UU.clientY - KU) * wU
               },
-              LO = () => {
-                IO.removeEventListener("pointermove", QO), IO.removeEventListener("pointerup", LO), IO.removeEventListener("pointercancel", LO)
+              uU = () => {
+                pU.removeEventListener("pointermove", qU), pU.removeEventListener("pointerup", uU), pU.removeEventListener("pointercancel", uU)
               };
-            IO.addEventListener("pointermove", QO), IO.addEventListener("pointerup", LO), IO.addEventListener("pointercancel", LO)
+            pU.addEventListener("pointermove", qU), pU.addEventListener("pointerup", uU), pU.addEventListener("pointercancel", uU)
           }
         })
       })
     }
-    var sa = MO(39017),
-      Aa = MO(4584),
-      Ra = MO(39008);
+    var ow = eU(39448),
+      Ew = eU(4714),
+      Bw = eU(39440);
 
-    function ja(OO) {
+    function Zw(UU) {
       let {
-        currencyAmounts: DO,
-        fx: MO,
-        onFxEnd: TO
-      } = OO;
-      return (0, IM.jsx)("div", {
+        currencyAmounts: jU,
+        fx: eU,
+        onFxEnd: nU
+      } = UU;
+      return (0, pe.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: DO && ea(Object.keys(DO)).map((OO => {
-          const SO = DO[OO];
-          return SO.hidden ? null : (0, IM.jsx)(ya, {
-            currency: OO,
-            info: SO,
-            fx: MO.filter((DO => DO.currency === OO)),
-            onFxEnd: TO
-          }, OO)
+        children: jU && rw(Object.keys(jU)).map((UU => {
+          const FU = jU[UU];
+          return FU.hidden ? null : (0, pe.jsx)(Yw, {
+            currency: UU,
+            info: FU,
+            fx: eU.filter((jU => jU.currency === UU)),
+            onFxEnd: nU
+          }, UU)
         }))
       })
     }
 
-    function ea(OO) {
-      const DO = OO => {
-        const DO = Ra.c.indexOf(OO);
-        return -1 === DO ? Ra.c.length : DO
+    function rw(UU) {
+      const jU = UU => {
+        const jU = Bw.c.indexOf(UU);
+        return -1 === jU ? Bw.c.length : jU
       };
-      return [...OO].sort(((OO, MO) => DO(OO) - DO(MO)))
+      return [...UU].sort(((UU, eU) => jU(UU) - jU(eU)))
     }
 
-    function ya(OO) {
-      var DO;
+    function Yw(UU) {
+      var jU;
       let {
-        currency: MO,
-        info: SO,
-        fx: HO,
-        onFxEnd: IO
-      } = OO;
-      const uO = (0, TO.useRef)(null),
-        kO = (0, TO.useRef)(null);
-      (0, Aa.k)(MO, kO);
-      const aO = (0, Aa.o)(MO, SO.amount),
-        QO = null === (DO = HO.findLast((OO => null === OO.amount))) || void 0 === DO ? void 0 : DO.id;
-      return (0, TO.useEffect)((() => {
-        var OO;
-        void 0 !== QO && (null === (OO = uO.current) || void 0 === OO || OO.animate([{
+        currency: eU,
+        info: FU,
+        fx: OU,
+        onFxEnd: pU
+      } = UU;
+      const KU = (0, nU.useRef)(null),
+        TU = (0, nU.useRef)(null);
+      (0, Ew.k)(eU, TU);
+      const wU = (0, Ew.n)(eU, FU.amount),
+        qU = null === (jU = OU.findLast((UU => null === UU.amount))) || void 0 === jU ? void 0 : jU.id;
+      return (0, nU.useEffect)((() => {
+        var UU;
+        void 0 !== qU && (null === (UU = KU.current) || void 0 === UU || UU.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -7512,151 +7512,151 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [QO]), (0, IM.jsxs)(ST.b, {
+      }), [qU]), (0, pe.jsxs)(Fn.c, {
         level: 2,
         surface: "sunken",
         as: "span",
-        ref: uO,
-        className: MT()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === aO
+        ref: KU,
+        className: en()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === wU
         }),
-        title: MO,
-        children: [(0, IM.jsx)(Jk, {
-          currency: SO,
+        title: eU,
+        children: [(0, pe.jsx)(sT, {
+          currency: FU,
           className: "BedwarsShopChipIcon",
-          iconRef: kO
-        }), (0, IM.jsx)("b", {
-          children: (0, sa.b)(aO, 4)
-        }), HO.map((OO => (0, IM.jsx)("i", {
-          className: null === OO.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: TU
+        }), (0, pe.jsx)("b", {
+          children: (0, ow.e)(wU, 4)
+        }), OU.map((UU => (0, pe.jsx)("i", {
+          className: null === UU.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            IO(OO.id)
+            pU(UU.id)
           },
-          children: null !== OO.amount && `-${OO.amount}`
-        }, OO.id)))]
+          children: null !== UU.amount && `-${UU.amount}`
+        }, UU.id)))]
       })
     }
-    const ia = ".BedwarsShopWallet, .BedwarsQuickBuyEditBar";
-    const Ya = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
-    let Wa = !1;
+    const Iw = ".BedwarsShopWallet, .BedwarsQuickBuyEditBar";
+    const Gw = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
+    let hw = !1;
 
-    function fa() {
-      return !Wa
+    function Vw() {
+      return !hw
     }
-    const Na = ["upgrades", "luckyUpgrades"],
-      la = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
+    const yw = ["upgrades", "luckyUpgrades"],
+      iw = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
 
-    function da(OO) {
-      var DO, MO, SO;
+    function gw(UU) {
+      var jU, eU, FU;
       const {
-        shopInfo: HO,
-        selectedCategoryKey: IO,
-        selectCategory: uO,
-        canAfford: kO,
-        currencyAmounts: QO,
-        awaitingPurchase: LO,
-        message: gO,
-        renderCategoryRows: EO,
-        manageLobby: PO
-      } = OO, {
-        t: xO
-      } = (0, aO.E)(), {
-        isTouchScreen: XO
-      } = (0, zO.n)(["isTouchScreen"]), pO = !0 === (null === (DO = (0, ua.c)()) || void 0 === DO ? void 0 : DO.goldDot), wO = (0, TO.useContext)(Ma), CO = (0, fS.r)(Sa.f), ZO = (0, Sa.b)(HO, CO), KO = (0, Sa.H)(HO, ZO), UO = (0, Sa.W)(HO, ZO, CO), sO = (0, TO.useRef)(null), AO = (0, TO.useRef)(null), RO = (0, TO.useRef)(null), jO = (0, TO.useRef)(0), [eO, yO] = (0, TO.useState)(null), [iO, YO] = (0, TO.useState)([]), [WO, fO] = (0, TO.useState)([]), NO = Ka(HO), lO = NO.draft, dO = (0, Sa.h)(HO), qO = (0, TO.useRef)(null), hO = dO.map((OO => {
-        var DO;
+        shopInfo: OU,
+        selectedCategoryKey: pU,
+        selectCategory: KU,
+        canAfford: TU,
+        currencyAmounts: qU,
+        awaitingPurchase: uU,
+        message: AU,
+        renderCategoryRows: JU,
+        manageLobby: WU
+      } = UU, {
+        t: aU
+      } = (0, wU.P)(), {
+        isTouchScreen: zU
+      } = (0, lU.p)(["isTouchScreen"]), fU = !0 === (null === (jU = (0, qw.f)()) || void 0 === jU ? void 0 : jU.goldDot), tU = (0, nU.useContext)(Ow), HU = (0, hF.o)(Kw.d), DU = (0, Kw.b)(OU, HU), RU = (0, Kw.E)(OU, DU), LU = (0, Kw.Q)(OU, DU, HU), SU = (0, nU.useRef)(null), cU = (0, nU.useRef)(null), NU = (0, nU.useRef)(null), XU = (0, nU.useRef)(0), [oU, EU] = (0, nU.useState)(null), [BU, ZU] = (0, nU.useState)([]), [rU, YU] = (0, nU.useState)([]), IU = Nw(OU), GU = IU.draft, hU = (0, Kw.g)(OU), VU = (0, nU.useRef)(null), yU = hU.map((UU => {
+        var jU;
         let {
-          categoryKey: MO,
-          tab: TO
-        } = OO;
-        return xO(null === TO ? null !== (DO = HO[MO].customTitle) && void 0 !== DO ? DO : MO : `bedwarsShop:${TO}`)
-      })), rO = [...hO, PO && "manageLobby", NO.editable && "editQuickBuy", lO && "editing"].join(), cO = function(OO, DO) {
-        const [MO, SO] = (0, TO.useState)(""), [HO, IO] = (0, TO.useState)("measureIcons"), uO = (0, TO.useRef)(0), [kO, aO] = (0, TO.useState)(""), QO = `${MO}|${DO}`, LO = (0, TO.useRef)(null);
-        return (0, TO.useLayoutEffect)((() => {
-          const DO = OO.current;
-          if (!DO) return;
-          const MO = new ResizeObserver((() => {
-            var OO, MO;
-            const TO = DO.querySelector(ia);
-            SO(`${DO.offsetWidth}:${null!==(OO=null===TO||void 0===TO?void 0:TO.offsetWidth)&&void 0!==OO?OO:0}x${null!==(MO=null===TO||void 0===TO?void 0:TO.offsetHeight)&&void 0!==MO?MO:0}`)
+          categoryKey: eU,
+          tab: nU
+        } = UU;
+        return aU(null === nU ? null !== (jU = OU[eU].customTitle) && void 0 !== jU ? jU : eU : `bedwarsShop:${nU}`)
+      })), iU = [...yU, WU && "manageLobby", IU.editable && "editQuickBuy", GU && "editing"].join(), gU = function(UU, jU) {
+        const [eU, FU] = (0, nU.useState)(""), [OU, pU] = (0, nU.useState)("measureIcons"), KU = (0, nU.useRef)(0), [TU, wU] = (0, nU.useState)(""), qU = `${eU}|${jU}`, uU = (0, nU.useRef)(null);
+        return (0, nU.useLayoutEffect)((() => {
+          const jU = UU.current;
+          if (!jU) return;
+          const eU = new ResizeObserver((() => {
+            var UU, eU;
+            const nU = jU.querySelector(Iw);
+            FU(`${jU.offsetWidth}:${null!==(UU=null===nU||void 0===nU?void 0:nU.offsetWidth)&&void 0!==UU?UU:0}x${null!==(eU=null===nU||void 0===nU?void 0:nU.offsetHeight)&&void 0!==eU?eU:0}`)
           }));
-          return MO.observe(DO), LO.current = MO, () => {
-            MO.disconnect(), LO.current = null
+          return eU.observe(jU), uU.current = eU, () => {
+            eU.disconnect(), uU.current = null
           }
-        }), [OO]), (0, TO.useLayoutEffect)((() => {
-          var DO;
-          const MO = LO.current,
-            TO = null === (DO = OO.current) || void 0 === DO ? void 0 : DO.querySelector(ia);
-          if (MO && TO) return MO.observe(TO), () => {
-            MO.unobserve(TO)
+        }), [UU]), (0, nU.useLayoutEffect)((() => {
+          var jU;
+          const eU = uU.current,
+            nU = null === (jU = UU.current) || void 0 === jU ? void 0 : jU.querySelector(Iw);
+          if (eU && nU) return eU.observe(nU), () => {
+            eU.unobserve(nU)
           }
-        }), [OO, DO]), (0, TO.useLayoutEffect)((() => {
-          IO("measureIcons")
-        }), [MO, DO]), (0, TO.useLayoutEffect)((() => {
-          const DO = OO.current;
-          if (DO && 0 !== DO.offsetWidth)
-            if ("measureIcons" === HO) uO.current = DO.offsetHeight, IO("measureNames");
-            else if ("measureNames" === HO) {
-            aO(QO);
-            const OO = DO.querySelector(".BedwarsShopTabs"),
-              MO = DO.getBoundingClientRect().right - parseFloat(getComputedStyle(DO).paddingRight),
-              TO = DO.scrollWidth > DO.clientWidth + 1 || null !== OO && OO.getBoundingClientRect().right > MO + 1;
-            IO(DO.offsetHeight > uO.current || TO ? "icons" : "names")
+        }), [UU, jU]), (0, nU.useLayoutEffect)((() => {
+          pU("measureIcons")
+        }), [eU, jU]), (0, nU.useLayoutEffect)((() => {
+          const jU = UU.current;
+          if (jU && 0 !== jU.offsetWidth)
+            if ("measureIcons" === OU) KU.current = jU.offsetHeight, pU("measureNames");
+            else if ("measureNames" === OU) {
+            wU(qU);
+            const UU = jU.querySelector(".BedwarsShopTabs"),
+              eU = jU.getBoundingClientRect().right - parseFloat(getComputedStyle(jU).paddingRight),
+              nU = jU.scrollWidth > jU.clientWidth + 1 || null !== UU && UU.getBoundingClientRect().right > eU + 1;
+            pU(jU.offsetHeight > KU.current || nU ? "icons" : "names")
           }
-        }), [HO, MO, OO, QO]), {
-          named: "names" === HO || "measureNames" === HO,
-          settled: ("names" === HO || "icons" === HO) && kO === QO
+        }), [OU, eU, UU, qU]), {
+          named: "names" === OU || "measureNames" === OU,
+          settled: ("names" === OU || "icons" === OU) && TU === qU
         }
-      }(qO, rO), JO = function(OO, DO, MO, SO, HO) {
-        const [IO, uO] = (0, TO.useState)(""), [kO, aO] = (0, TO.useState)(!1);
-        return (0, TO.useLayoutEffect)((() => {
-          const DO = OO.current;
-          if (!DO) return;
-          const MO = new ResizeObserver((() => {
-            uO(`${DO.offsetWidth}x${DO.offsetHeight}`)
+      }(VU, iU), QU = function(UU, jU, eU, FU, OU) {
+        const [pU, KU] = (0, nU.useState)(""), [TU, wU] = (0, nU.useState)(!1);
+        return (0, nU.useLayoutEffect)((() => {
+          const jU = UU.current;
+          if (!jU) return;
+          const eU = new ResizeObserver((() => {
+            KU(`${jU.offsetWidth}x${jU.offsetHeight}`)
           }));
-          return MO.observe(DO), () => {
-            MO.disconnect()
+          return eU.observe(jU), () => {
+            eU.disconnect()
           }
-        }), [OO]), (0, TO.useLayoutEffect)((() => {
-          aO(!1)
-        }), [IO, SO]), (0, TO.useLayoutEffect)((() => {
-          const OO = DO.current,
-            TO = MO.current;
-          !kO && HO && OO && TO && OO.offsetHeight > 0 && TO.offsetHeight > OO.offsetHeight + 1 && aO(!0)
-        }), [DO, MO, kO, HO, IO, SO]), kO
-      }(sO, AO, RO, `${UO}|${rO}`, cO.settled), BO = null === (MO = dO.find((OO => OO.categoryKey === IO))) || void 0 === MO ? void 0 : MO.tab, mO = (0, Sa.z)(null !== BO && void 0 !== BO ? BO : null), FO = HO[IO].items, tO = (0, Sa.k)(FO), oO = (0, Sa.K)(FO), vO = (0, Sa.S)(HO, IO, CO), VO = OO => kO(OO, (0, oI.e)(OO, null)), bO = OO => OO.currency ? null === QO || void 0 === QO ? void 0 : QO[OO.currency] : void 0, GO = (0, TO.useRef)({
-        props: OO,
-        items: FO,
-        selectedTab: BO
+        }), [UU]), (0, nU.useLayoutEffect)((() => {
+          wU(!1)
+        }), [pU, FU]), (0, nU.useLayoutEffect)((() => {
+          const UU = jU.current,
+            nU = eU.current;
+          !TU && OU && UU && nU && UU.offsetHeight > 0 && nU.offsetHeight > UU.offsetHeight + 1 && wU(!0)
+        }), [jU, eU, TU, OU, pU, FU]), TU
+      }(SU, cU, NU, `${LU}|${iU}`, gU.settled), CU = null === (eU = hU.find((UU => UU.categoryKey === pU))) || void 0 === eU ? void 0 : eU.tab, mU = (0, Kw.u)(null !== CU && void 0 !== CU ? CU : null), kU = OU[pU].items, sU = (0, Kw.j)(kU), bU = (0, Kw.K)(kU), MU = (0, Kw.P)(OU, pU, HU), xU = UU => TU(UU, (0, Pp.b)(UU, null)), vU = UU => UU.currency ? null === qU || void 0 === qU ? void 0 : qU[UU.currency] : void 0, PU = (0, nU.useRef)({
+        props: UU,
+        items: kU,
+        selectedTab: CU
       });
-      GO.current = {
-        props: OO,
-        items: FO,
-        selectedTab: BO
-      }, (0, TO.useEffect)((() => {
-        var OO;
-        null === (OO = AO.current) || void 0 === OO || OO.scrollTo({
+      PU.current = {
+        props: UU,
+        items: kU,
+        selectedTab: CU
+      }, (0, nU.useEffect)((() => {
+        var UU;
+        null === (UU = cU.current) || void 0 === UU || UU.scrollTo({
           top: 0
-        }), yO(null)
-      }), [IO]), (0, Ta.d)((OO => !XO && la.includes(OO.code) && !OO.ctrlKey && !OO.altKey && !OO.metaKey && !(0, Da.isTypingInInput)()), (OO => {
-        var DO, MO;
-        (OO.stopPropagation(), OO.repeat) || (null === (DO = AO.current) || void 0 === DO || null === (MO = DO.querySelector(`.BedwarsTile[data-key-code="${OO.code}"]`)) || void 0 === MO || MO.click())
+        }), EU(null)
+      }), [pU]), (0, pw.b)((UU => !zU && iw.includes(UU.code) && !UU.ctrlKey && !UU.altKey && !UU.metaKey && !(0, Fw.isTypingInInput)()), (UU => {
+        var jU, eU;
+        (UU.stopPropagation(), UU.repeat) || (null === (jU = cU.current) || void 0 === jU || null === (eU = jU.querySelector(`.BedwarsTile[data-key-code="${UU.code}"]`)) || void 0 === eU || eU.click())
       }));
-      const nO = OO => {
-          YO((DO => [...DO, OO]))
+      const dU = UU => {
+          ZU((jU => [...jU, UU]))
         },
-        OD = {
-          attempt: (OO, DO, MO) => {
+        Uj = {
+          attempt: (UU, jU, eU) => {
             const {
-              props: TO,
-              items: SO,
-              selectedTab: HO
-            } = GO.current, IO = SO[OO];
-            if (!IO) return !1;
-            if (MO && TO.awaitingPurchase) return !0;
-            const uO = (0, oI.e)(IO, null),
-              kO = (0, Sa.O)(IO, TO.canAfford(IO, uO));
-            if ("buy" !== kO) return DO.animate([{
+              props: nU,
+              items: FU,
+              selectedTab: OU
+            } = PU.current, pU = FU[UU];
+            if (!pU) return !1;
+            if (eU && nU.awaitingPurchase) return !0;
+            const KU = (0, Pp.b)(pU, null),
+              TU = (0, Kw.N)(pU, nU.canAfford(pU, KU));
+            if ("buy" !== TU) return jU.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -7670,941 +7670,941 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === kO && IO.currency && nO({
-              id: jO.current++,
-              currency: IO.currency,
+            }), "short" === TU && pU.currency && dU({
+              id: XU.current++,
+              currency: pU.currency,
               amount: null
             }), !1;
-            TO.buy(OO, IO), DO.animate([{
+            nU.buy(UU, pU), jU.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), IO.currency && uO > 0 && nO({
-              id: jO.current++,
-              currency: IO.currency,
-              amount: uO
+            }), pU.currency && KU > 0 && dU({
+              id: XU.current++,
+              currency: pU.currency,
+              amount: KU
             });
-            const aO = DO.querySelector(".BedwarsTileArtBox");
-            if (aO && HO && !Na.includes(HO)) {
-              const OO = aO.getBoundingClientRect(),
-                DO = {
-                  id: jO.current++,
-                  item: IO,
-                  left: OO.left,
-                  top: OO.top,
-                  size: OO.width,
-                  drop: window.innerHeight - OO.top
+            const wU = jU.querySelector(".BedwarsTileArtBox");
+            if (wU && OU && !yw.includes(OU)) {
+              const UU = wU.getBoundingClientRect(),
+                jU = {
+                  id: XU.current++,
+                  item: pU,
+                  left: UU.left,
+                  top: UU.top,
+                  size: UU.width,
+                  drop: window.innerHeight - UU.top
                 };
-              fO((OO => [...OO, DO]))
+              YU((UU => [...UU, jU]))
             }
             return !0
           },
-          showTip: (OO, DO) => {
-            if (null === OO || null === DO) return void yO(null);
-            const MO = DO.getBoundingClientRect();
-            yO({
-              itemKey: OO,
-              left: MO.left + MO.width / 2,
-              top: MO.top,
-              bottom: MO.bottom
+          showTip: (UU, jU) => {
+            if (null === UU || null === jU) return void EU(null);
+            const eU = jU.getBoundingClientRect();
+            EU({
+              itemKey: UU,
+              left: eU.left + eU.width / 2,
+              top: eU.top,
+              bottom: eU.bottom
             })
           }
         },
-        DD = (OO, DO, MO) => {
-          var TO;
-          const SO = FO[DO];
-          return (0, IM.jsx)(Ea, {
-            itemKey: DO,
-            keyCode: null !== (TO = la[MO]) && void 0 !== TO ? TO : null,
-            touch: XO,
-            item: SO,
-            state: (0, Sa.O)(SO, VO(SO)),
-            currency: bO(SO),
-            waiting: LO,
-            actions: OD
-          }, OO)
+        jj = (UU, jU, eU) => {
+          var nU;
+          const FU = kU[jU];
+          return (0, pe.jsx)(zw, {
+            itemKey: jU,
+            keyCode: null !== (nU = iw[eU]) && void 0 !== nU ? nU : null,
+            touch: zU,
+            item: FU,
+            state: (0, Kw.N)(FU, xU(FU)),
+            currency: vU(FU),
+            waiting: uU,
+            actions: Uj
+          }, UU)
         },
-        MD = NO.editable,
-        TD = MD && {
-          editing: null !== lO,
-          disabled: NO.saving,
+        ej = IU.editable,
+        nj = ej && {
+          editing: null !== GU,
+          disabled: IU.saving,
           toggle: () => {
-            null === lO ? NO.start() : NO.finish(), uO(MD.categoryKey)
+            null === GU ? IU.start() : IU.finish(), KU(ej.categoryKey)
           }
         },
-        SD = eO ? FO[eO.itemKey] : void 0;
-      ! function(OO, DO) {
-        const MO = (0, TO.useRef)(OO);
-        MO.current = OO, (0, TO.useEffect)((() => {
-          const OO = () => {
-            Wa = MO.current, DO(null)
+        Fj = oU ? kU[oU.itemKey] : void 0;
+      ! function(UU, jU) {
+        const eU = (0, nU.useRef)(UU);
+        eU.current = UU, (0, nU.useEffect)((() => {
+          const UU = () => {
+            hw = eU.current, jU(null)
           };
-          return window.addEventListener("pointerdown", OO, {
+          return window.addEventListener("pointerdown", UU, {
             capture: !0
           }), () => {
-            window.removeEventListener("pointerdown", OO, {
+            window.removeEventListener("pointerdown", UU, {
               capture: !0
-            }), Wa = !1
+            }), hw = !1
           }
-        }), [DO])
-      }(void 0 !== SD, yO);
-      const HD = {
-        "--bwRows": KO,
-        "--bwCols": ZO.columns,
-        "--bwTileMinW": `${ZO.minTileWidth}px`,
+        }), [jU])
+      }(void 0 !== Fj, EU);
+      const Oj = {
+        "--bwRows": RU,
+        "--bwCols": DU.columns,
+        "--bwTileMinW": `${DU.minTileWidth}px`,
         "--bwRepeat": "250ms"
       };
-      return (0, IM.jsxs)("div", {
-        ref: sO,
-        className: MT()("BedwarsShopHost", {
-          BedwarsShopTouch: XO,
-          BedwarsShopScrolls: JO,
-          BedwarsShopFullTiles: ZO.fullTiles
+      return (0, pe.jsxs)("div", {
+        ref: SU,
+        className: en()("BedwarsShopHost", {
+          BedwarsShopTouch: zU,
+          BedwarsShopScrolls: QU,
+          BedwarsShopFullTiles: DU.fullTiles
         }),
-        style: HD,
-        children: [(0, IM.jsxs)(ST.b, {
+        style: Oj,
+        children: [(0, pe.jsxs)(Fn.c, {
           level: 3,
           size: "large",
           surface: "panel",
-          className: MT()("BedwarsShop", {
-            BedwarsShopEditing: lO
+          className: en()("BedwarsShop", {
+            BedwarsShopEditing: GU
           }),
-          children: [(0, IM.jsxs)("header", {
-            ref: qO,
+          children: [(0, pe.jsxs)("header", {
+            ref: VU,
             className: "BedwarsShopHead",
-            children: [(0, IM.jsx)(Za, {
-              tabs: dO,
-              labels: hO,
-              named: cO.named,
-              selectedCategoryKey: IO,
-              selectCategory: uO,
-              traderDot: pO,
-              disabled: OO => {
+            children: [(0, pe.jsx)(Sw, {
+              tabs: hU,
+              labels: yU,
+              named: gU.named,
+              selectedCategoryKey: pU,
+              selectCategory: KU,
+              traderDot: fU,
+              disabled: UU => {
                 let {
-                  categoryKey: DO,
-                  tab: MO
-                } = OO;
-                return null !== lO && ! function(OO, DO) {
-                  return "quickBuy" === OO || Object.values(DO).some((OO => {
-                    var DO;
-                    return void 0 !== (null === (DO = OO.bedwars) || void 0 === DO ? void 0 : DO.pin)
+                  categoryKey: jU,
+                  tab: eU
+                } = UU;
+                return null !== GU && ! function(UU, jU) {
+                  return "quickBuy" === UU || Object.values(jU).some((UU => {
+                    var jU;
+                    return void 0 !== (null === (jU = UU.bedwars) || void 0 === jU ? void 0 : jU.pin)
                   }))
-                }(MO, HO[DO].items)
+                }(eU, OU[jU].items)
               },
-              editKey: TD,
-              manageLobby: PO
-            }), lO && MD && TD && (0, IM.jsx)(ka, {
-              count: lO.length,
-              max: MD.maxPins,
-              canReset: !Ia(lO, MD.defaults),
+              editKey: nj,
+              manageLobby: WU
+            }), GU && ej && nj && (0, pe.jsx)(uw, {
+              count: GU.length,
+              max: ej.maxPins,
+              canReset: !ww(GU, ej.defaults),
               onReset: () => {
-                NO.setDraft([...MD.defaults])
+                IU.setDraft([...ej.defaults])
               },
-              onDone: TD.toggle
-            }), !lO && (0, IM.jsx)(ja, {
-              currencyAmounts: QO,
-              fx: iO,
-              onFxEnd: OO => {
-                YO((DO => DO.filter((DO => DO.id !== OO))))
+              onDone: nj.toggle
+            }), !GU && (0, pe.jsx)(Zw, {
+              currencyAmounts: qU,
+              fx: BU,
+              onFxEnd: UU => {
+                ZU((jU => jU.filter((jU => jU.id !== UU))))
               }
-            }), (0, IM.jsx)("div", {
-              ref: wO,
+            }), (0, pe.jsx)("div", {
+              ref: tU,
               className: "BedwarsShopClose"
             })]
-          }), (0, IM.jsxs)(ST.b, {
+          }), (0, pe.jsxs)(Fn.c, {
             level: 2,
             surface: "sunken",
             className: "BedwarsShopMain",
             style: {
-              "--bwWellH": UO
+              "--bwWellH": LU
             },
-            children: [(0, IM.jsx)("div", {
-              ref: RO,
+            children: [(0, pe.jsx)("div", {
+              ref: NU,
               className: "BedwarsShopRuler",
               "aria-hidden": !0
-            }), (0, IM.jsx)("div", {
-              ref: AO,
+            }), (0, pe.jsx)("div", {
+              ref: cU,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               "data-pad-tab-panel": !0,
               onScroll: () => {
-                yO(null)
+                EU(null)
               },
-              children: (0, IM.jsxs)("div", {
-                className: MT()("BedwarsShopWellInner", {
-                  BedwarsShopWellChipIn: (0, Sa.r)(FO)
+              children: (0, pe.jsxs)("div", {
+                className: en()("BedwarsShopWellInner", {
+                  BedwarsShopWellChipIn: (0, Kw.m)(kU)
                 }),
-                children: [mO && (0, IM.jsx)("div", {
+                children: [mU && (0, pe.jsx)("div", {
                   className: "BedwarsShopRows",
-                  children: EO()
-                }), tO.length > 0 && (0, IM.jsx)("div", {
+                  children: JU()
+                }), sU.length > 0 && (0, pe.jsx)("div", {
                   className: "BedwarsShopBoard",
                   style: {
-                    "--bwStats": tO.length
+                    "--bwStats": sU.length
                   },
-                  children: tO.map(((OO, DO) => {
+                  children: sU.map(((UU, jU) => {
                     let {
-                      stat: MO,
-                      itemKey: TO
-                    } = OO;
-                    return DD(MO, TO, DO)
+                      stat: eU,
+                      itemKey: nU
+                    } = UU;
+                    return jj(eU, nU, jU)
                   }))
-                }), lO && MD && !mO && (0, IM.jsx)(Xa, {
-                  shopInfo: HO,
-                  categoryKey: IO,
-                  editable: MD,
-                  draft: lO,
-                  setDraft: NO.setDraft,
-                  touch: XO,
-                  tileStateOf: OO => (0, Sa.O)(OO, VO(OO)),
-                  currencyOf: bO,
-                  keyCodes: la
-                }, IO), !lO && !mO && (0, IM.jsx)("div", {
-                  className: MT()("BedwarsShopGrid", {
-                    BedwarsShopGridTransposed: null !== vO
+                }), GU && ej && !mU && (0, pe.jsx)(Hw, {
+                  shopInfo: OU,
+                  categoryKey: pU,
+                  editable: ej,
+                  draft: GU,
+                  setDraft: IU.setDraft,
+                  touch: zU,
+                  tileStateOf: UU => (0, Kw.N)(UU, xU(UU)),
+                  currencyOf: vU,
+                  keyCodes: iw
+                }, pU), !GU && !mU && (0, pe.jsx)("div", {
+                  className: en()("BedwarsShopGrid", {
+                    BedwarsShopGridTransposed: null !== MU
                   }),
-                  style: null === vO ? void 0 : {
-                    "--bwGridRows": vO
+                  style: null === MU ? void 0 : {
+                    "--bwGridRows": MU
                   },
-                  children: oO.map(((OO, DO) => DD(OO, OO, tO.length + DO)))
+                  children: bU.map(((UU, jU) => jj(UU, UU, sU.length + jU)))
                 })]
               })
-            }), (0, IM.jsx)(Ua, {
-              scrollerRef: AO
+            }), (0, pe.jsx)(Xw, {
+              scrollerRef: cU
             })]
-          }), gO]
-        }), eO && SD && (0, IM.jsxs)(ST.b, {
+          }), AU]
+        }), oU && Fj && (0, pe.jsxs)(Fn.c, {
           level: 3,
           surface: "page",
-          className: MT()("BedwarsShopTip", {
-            BedwarsShopTipBelow: eO.top < 120
+          className: en()("BedwarsShopTip", {
+            BedwarsShopTipBelow: oU.top < 120
           }),
           style: {
-            "--bwTipX": `${eO.left}px`,
-            top: eO.top < 120 ? eO.bottom : eO.top
+            "--bwTipX": `${oU.left}px`,
+            top: oU.top < 120 ? oU.bottom : oU.top
           },
-          children: [(0, IM.jsx)("b", {
-            children: (0, IM.jsx)(Tu.d, {
-              text: null !== (SO = SD.customTitle) && void 0 !== SO ? SO : eO.itemKey
+          children: [(0, pe.jsx)("b", {
+            children: (0, pe.jsx)(KK.c, {
+              text: null !== (FU = Fj.customTitle) && void 0 !== FU ? FU : oU.itemKey
             })
-          }), (0, IM.jsx)(Tu.d, {
-            text: SD.description
+          }), (0, pe.jsx)(KK.c, {
+            text: Fj.description
           })]
-        }), WO.map((OO => (0, IM.jsx)("span", {
+        }), rU.map((UU => (0, pe.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: OO.left,
-            top: OO.top,
-            width: OO.size,
-            height: OO.size,
-            "--bwDrop": `${OO.drop}px`
+            left: UU.left,
+            top: UU.top,
+            width: UU.size,
+            height: UU.size,
+            "--bwDrop": `${UU.drop}px`
           },
           onAnimationEnd: () => {
-            fO((DO => DO.filter((DO => DO.id !== OO.id))))
+            YU((jU => jU.filter((jU => jU.id !== UU.id))))
           },
-          children: OO.item.image && (0, IM.jsx)(nI, {
-            item: OO.item
+          children: UU.item.image && (0, pe.jsx)(nK, {
+            item: UU.item
           })
-        }, OO.id)))]
+        }, UU.id)))]
       })
     }
 
-    function qa(OO) {
+    function Qw(UU) {
       let {
-        currency: DO,
-        info: MO,
-        smaller: SO,
-        show: HO
-      } = OO;
-      const IO = (0, TO.useRef)(null);
-      (0, Aa.k)(DO, IO, HO);
-      const uO = (0, Aa.o)(DO, MO.amount);
-      return (0, IM.jsxs)("div", {
-        className: MT()("ShopCurrencyDiv", {
-          SmallText: SO
+        currency: jU,
+        info: eU,
+        smaller: FU,
+        show: OU
+      } = UU;
+      const pU = (0, nU.useRef)(null);
+      (0, Ew.k)(jU, pU, OU);
+      const KU = (0, Ew.n)(jU, eU.amount);
+      return (0, pe.jsxs)("div", {
+        className: en()("ShopCurrencyDiv", {
+          SmallText: FU
         }),
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, IM.jsx)("div", {
-            ref: IO,
+          children: [(0, pe.jsx)("div", {
+            ref: pU,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: MO.iconColour
+              color: eU.iconColour
             },
-            children: (0, IM.jsx)(ck, {
-              iconName: MO.icon
+            children: (0, pe.jsx)(kT, {
+              iconName: eU.icon
             })
-          }), "\xa0", (0, sa.b)(uO, 6)]
-        }), void 0 !== MO.subtext && MO.subtext.length > 0 && (0, IM.jsx)("div", {
+          }), "\xa0", (0, ow.e)(KU, 6)]
+        }), void 0 !== eU.subtext && eU.subtext.length > 0 && (0, pe.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, IM.jsx)(Tu.d, {
-            text: MO.subtext
+          children: (0, pe.jsx)(KK.c, {
+            text: eU.subtext
           })
         })]
       })
     }
-    class ha {
-      constructor(OO) {
-        this.info = OO
+    class Cw {
+      constructor(UU) {
+        this.info = UU
       }
-      static fromShopInfo(OO) {
-        const DO = {};
-        for (const MO in OO) {
-          const TO = !0 === OO[MO].redDot && !0 !== OO[MO].forceRemoveRedDot;
-          DO[MO] = {
-            redDot: TO,
+      static fromShopInfo(UU) {
+        const jU = {};
+        for (const eU in UU) {
+          const nU = !0 === UU[eU].redDot && !0 !== UU[eU].forceRemoveRedDot;
+          jU[eU] = {
+            redDot: nU,
             items: {}
           };
-          for (const SO in OO[MO].items) {
-            const TO = OO[MO].items[SO],
-              HO = !0 === TO.redDot && !0 !== TO.forceRemoveRedDot;
-            DO[MO].items[SO] = {
-              redDot: HO
+          for (const FU in UU[eU].items) {
+            const nU = UU[eU].items[FU],
+              OU = !0 === nU.redDot && !0 !== nU.forceRemoveRedDot;
+            jU[eU].items[FU] = {
+              redDot: OU
             }
           }
         }
-        return new ha(DO)
+        return new Cw(jU)
       }
       anyCategoryHasRedDots() {
-        for (const OO in this.info)
-          if (this.categoryHasRedDot(OO)) return !0;
+        for (const UU in this.info)
+          if (this.categoryHasRedDot(UU)) return !0;
         return !1
       }
-      doesCategoryExist(OO) {
-        return !(0, pO.B)(this.info[OO])
+      doesCategoryExist(UU) {
+        return !(0, fU.I)(this.info[UU])
       }
-      categoryHasRedDot(OO) {
-        return !0 === this.info[OO].redDot
+      categoryHasRedDot(UU) {
+        return !0 === this.info[UU].redDot
       }
-      updateCategoryRedDot(OO, DO) {
-        this.info[OO].redDot = DO
+      updateCategoryRedDot(UU, jU) {
+        this.info[UU].redDot = jU
       }
-      doesItemExist(OO, DO) {
-        return this.doesCategoryExist(OO) && !(0, pO.B)(this.info[OO].items[DO])
+      doesItemExist(UU, jU) {
+        return this.doesCategoryExist(UU) && !(0, fU.I)(this.info[UU].items[jU])
       }
-      itemHasRedDot(OO, DO) {
-        return !0 === this.info[OO].items[DO].redDot
+      itemHasRedDot(UU, jU) {
+        return !0 === this.info[UU].items[jU].redDot
       }
-      updateItemRedDot(OO, DO, MO) {
-        this.info[OO].items[DO].redDot = MO
+      updateItemRedDot(UU, jU, eU) {
+        this.info[UU].items[jU].redDot = eU
       }
       shallowCopy() {
-        return new ha(this.info)
+        return new Cw(this.info)
       }
     }
 
-    function ra(OO, DO) {
-      return `${OO}\x1f${DO}`
+    function mw(UU, jU) {
+      return `${UU}\x1f${jU}`
     }
 
-    function ca(OO, DO, MO) {
-      const TO = ha.fromShopInfo(OO);
-      for (const uO in OO) {
-        var SO;
-        if (MO.doesCategoryExist(uO)) {
-          (null === (SO = DO[uO]) || void 0 === SO ? void 0 : SO.redDot) === OO[uO].redDot && TO.updateCategoryRedDot(uO, MO.categoryHasRedDot(uO));
-          for (const SO in OO[uO].items) {
-            var HO, IO;
-            MO.doesItemExist(uO, SO) && ((null === (HO = DO[uO]) || void 0 === HO || null === (IO = HO.items[SO]) || void 0 === IO ? void 0 : IO.redDot) === OO[uO].items[SO].redDot && TO.updateItemRedDot(uO, SO, MO.itemHasRedDot(uO, SO)))
+    function kw(UU, jU, eU) {
+      const nU = Cw.fromShopInfo(UU);
+      for (const KU in UU) {
+        var FU;
+        if (eU.doesCategoryExist(KU)) {
+          (null === (FU = jU[KU]) || void 0 === FU ? void 0 : FU.redDot) === UU[KU].redDot && nU.updateCategoryRedDot(KU, eU.categoryHasRedDot(KU));
+          for (const FU in UU[KU].items) {
+            var OU, pU;
+            eU.doesItemExist(KU, FU) && ((null === (OU = jU[KU]) || void 0 === OU || null === (pU = OU.items[FU]) || void 0 === pU ? void 0 : pU.redDot) === UU[KU].items[FU].redDot && nU.updateItemRedDot(KU, FU, eU.itemHasRedDot(KU, FU)))
           }
         }
       }
-      return TO
+      return nU
     }
 
-    function Ja(OO, DO, MO, TO, SO) {
-      if (null !== DO && !TO) return DO;
-      if (null === MO || !OO[MO] || SO && !TO) {
-        const DO = (0, Sa.n)(OO);
-        return DO.length > 0 ? DO[0] : null
+    function sw(UU, jU, eU, nU, FU) {
+      if (null !== jU && !nU) return jU;
+      if (null === eU || !UU[eU] || FU && !nU) {
+        const jU = (0, Kw.l)(UU);
+        return jU.length > 0 ? jU[0] : null
       }
-      return MO
+      return eU
     }
 
-    function Ba(OO, DO, MO) {
-      if ((0, pO.B)(OO) || 0 === Object.keys(OO).length) return {
+    function bw(UU, jU, eU) {
+      if ((0, fU.I)(UU) || 0 === Object.keys(UU).length) return {
         shopInfo: {},
-        redDotInfo: ha.fromShopInfo({}),
+        redDotInfo: Cw.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: TO,
-        autoSelectCategory: SO
-      } = function(OO) {
-        const DO = wO.siteUsedData[wO.siteUsed].adConfig.showRewardedAds,
-          MO = {};
-        let TO = null;
-        for (const SO in OO) {
-          const HO = OO[SO],
-            IO = {};
-          let uO = !1;
-          for (const OO in HO.items) {
-            const MO = HO.items[OO];
-            (0, oI.m)(MO, DO) && (IO[OO] = MO, uO = !0)
+        shopInfo: nU,
+        autoSelectCategory: FU
+      } = function(UU) {
+        const jU = tU.siteUsedData[tU.siteUsed].adConfig.showRewardedAds,
+          eU = {};
+        let nU = null;
+        for (const FU in UU) {
+          const OU = UU[FU],
+            pU = {};
+          let KU = !1;
+          for (const UU in OU.items) {
+            const eU = OU.items[UU];
+            (0, Pp.m)(eU, jU) && (pU[UU] = eU, KU = !0)
           }
-          uO && (MO[SO] = {
-            ...HO,
-            items: IO
-          }, !0 === HO.autoSelectCategory && (TO = SO))
+          KU && (eU[FU] = {
+            ...OU,
+            items: pU
+          }, !0 === OU.autoSelectCategory && (nU = FU))
         }
         return {
-          shopInfo: MO,
-          autoSelectCategory: TO
+          shopInfo: eU,
+          autoSelectCategory: nU
         }
-      }(OO);
+      }(UU);
       return {
-        shopInfo: TO,
-        redDotInfo: ca(TO, DO.shopInfo, DO.redDotInfo),
-        selectedCategoryKey: Ja(TO, SO, DO.selectedCategoryKey, MO, (0, Sa.v)(TO) && !(0, Sa.v)(DO.shopInfo))
+        shopInfo: nU,
+        redDotInfo: kw(nU, jU.shopInfo, jU.redDotInfo),
+        selectedCategoryKey: sw(nU, FU, jU.selectedCategoryKey, eU, (0, Kw.q)(nU) && !(0, Kw.q)(jU.shopInfo))
       }
     }
 
-    function ma(OO, DO, MO, TO, SO) {
-      const HO = {},
-        IO = (OO, DO, IO, uO) => {
-          var kO, aO;
-          const QO = ra(OO, DO),
-            LO = null !== (kO = MO[QO]) && void 0 !== kO ? kO : MO[DO];
-          if (null !== (aO = uO.userInput) && void 0 !== aO && aO.type) switch (uO.userInput.type) {
+    function Mw(UU, jU, eU, nU, FU) {
+      const OU = {},
+        pU = (UU, jU, pU, KU) => {
+          var TU, wU;
+          const qU = mw(UU, jU),
+            uU = null !== (TU = eU[qU]) && void 0 !== TU ? TU : eU[jU];
+          if (null !== (wU = KU.userInput) && void 0 !== wU && wU.type) switch (KU.userInput.type) {
             case "dropdown": {
-              var gO;
-              const OO = !LO || !uO.userInput.dropdownOptions.some((OO => (0, oI.g)(OO) === LO)),
-                DO = uO.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === IO || void 0 === IO || null === (gO = IO.userInput) || void 0 === gO ? void 0 : gO.type) || JSON.stringify(IO.userInput.dropdownOptions) !== JSON.stringify(uO.userInput.dropdownOptions)),
-                MO = uO.userInput,
-                TO = !(0, pO.B)(MO.initialValue) && MO.dropdownOptions.some((OO => (0, oI.g)(OO) === MO.initialValue));
-              var zO;
-              if (OO || DO)
-                if (TO) HO[QO] = null !== (zO = uO.userInput.initialValue) && void 0 !== zO ? zO : null;
-                else uO.userInput.dropdownOptions.length > 0 ? HO[QO] = (0, oI.g)(uO.userInput.dropdownOptions[0]) : HO[QO] = null;
-              else HO[QO] = LO;
+              var AU;
+              const UU = !uU || !KU.userInput.dropdownOptions.some((UU => (0, Pp.f)(UU) === uU)),
+                jU = KU.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === pU || void 0 === pU || null === (AU = pU.userInput) || void 0 === AU ? void 0 : AU.type) || JSON.stringify(pU.userInput.dropdownOptions) !== JSON.stringify(KU.userInput.dropdownOptions)),
+                eU = KU.userInput,
+                nU = !(0, fU.I)(eU.initialValue) && eU.dropdownOptions.some((UU => (0, Pp.f)(UU) === eU.initialValue));
+              var lU;
+              if (UU || jU)
+                if (nU) OU[qU] = null !== (lU = KU.userInput.initialValue) && void 0 !== lU ? lU : null;
+                else KU.userInput.dropdownOptions.length > 0 ? OU[qU] = (0, Pp.f)(KU.userInput.dropdownOptions[0]) : OU[qU] = null;
+              else OU[qU] = uU;
               return
             }
             case "text":
             case "number":
-              var EO, PO, xO;
-              if ((null === IO || void 0 === IO ? void 0 : IO.userInput) !== uO.userInput) HO[QO] = null !== (EO = null !== (PO = uO.userInput.initialValue) && void 0 !== PO ? PO : LO) && void 0 !== EO ? EO : "";
-              else HO[QO] = null !== (xO = null !== LO && void 0 !== LO ? LO : uO.userInput.initialValue) && void 0 !== xO ? xO : "";
+              var JU, WU, aU;
+              if ((null === pU || void 0 === pU ? void 0 : pU.userInput) !== KU.userInput) OU[qU] = null !== (JU = null !== (WU = KU.userInput.initialValue) && void 0 !== WU ? WU : uU) && void 0 !== JU ? JU : "";
+              else OU[qU] = null !== (aU = null !== uU && void 0 !== uU ? uU : KU.userInput.initialValue) && void 0 !== aU ? aU : "";
               return;
             case "color":
-              var XO, wO, CO;
-              if ((null === IO || void 0 === IO ? void 0 : IO.userInput) !== uO.userInput) HO[QO] = null !== (XO = null !== (wO = uO.userInput.initialValue) && void 0 !== wO ? wO : LO) && void 0 !== XO ? XO : "#000000";
-              else HO[QO] = null !== (CO = null !== LO && void 0 !== LO ? LO : uO.userInput.initialValue) && void 0 !== CO ? CO : "#000000";
+              var zU, tU, HU;
+              if ((null === pU || void 0 === pU ? void 0 : pU.userInput) !== KU.userInput) OU[qU] = null !== (zU = null !== (tU = KU.userInput.initialValue) && void 0 !== tU ? tU : uU) && void 0 !== zU ? zU : "#000000";
+              else OU[qU] = null !== (HU = null !== uU && void 0 !== uU ? uU : KU.userInput.initialValue) && void 0 !== HU ? HU : "#000000";
               return;
             case "player": {
-              const OO = (0, oI.j)(TO, SO, uO.userInput);
-              return void(LO && OO.includes(LO) ? HO[QO] = LO : HO[QO] = OO.length > 0 ? OO[0] : null)
+              const UU = (0, Pp.j)(nU, FU, KU.userInput);
+              return void(uU && UU.includes(uU) ? OU[qU] = uU : OU[qU] = UU.length > 0 ? UU[0] : null)
             }
           }
         };
-      for (const kO in OO)
-        for (const MO in OO[kO].items) {
-          var uO;
-          const TO = OO[kO].items[MO];
-          IO(kO, MO, null === (uO = DO[kO]) || void 0 === uO ? void 0 : uO.items[MO], TO)
+      for (const TU in UU)
+        for (const eU in UU[TU].items) {
+          var KU;
+          const nU = UU[TU].items[eU];
+          pU(TU, eU, null === (KU = jU[TU]) || void 0 === KU ? void 0 : KU.items[eU], nU)
         }
-      return HO
+      return OU
     }
-    const Fa = (0, TO.memo)((function(OO) {
+    const xw = (0, nU.memo)((function(UU) {
       let {
-        show: DO
-      } = OO;
+        show: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), SO = (0, VT.e)("players", Va), HO = (0, VT.e)("players", ba), IO = (0, ku.b)(), [kO, LO] = (0, TO.useState)({
+        t: eU
+      } = (0, wU.P)(), FU = (0, dn.h)("players", Uq), OU = (0, dn.h)("players", jq), pU = (0, AK.e)(), [TU, uU] = (0, nU.useState)({
         shopInfo: {},
         userInputsPerItem: {},
-        redDotInfo: ha.fromShopInfo({}),
+        redDotInfo: Cw.fromShopInfo({}),
         currencyAmounts: {},
         selectedCategoryKey: null,
         onBoughtInfo: null,
         awaitingPurchase: !1
-      }), gO = (0, TO.useRef)(""), zO = (0, TO.useRef)(null), PO = (0, TO.useRef)(0), pO = (0, TO.useRef)(void 0), wO = (0, TO.useRef)(null), CO = (0, TO.useRef)(kO), ZO = (0, TO.useRef)(null), KO = (0, TO.useRef)(!1), UO = kO.redDotInfo.anyCategoryHasRedDots(), [sO, AO] = (0, TO.useState)(null), RO = (0, TO.useRef)(!1);
-      let jO = !1,
-        eO = 0,
-        yO = 0;
-      if (kO.currencyAmounts) {
-        for (const OO in kO.currencyAmounts) {
-          var iO;
-          const DO = kO.currencyAmounts[OO];
-          DO.hidden || (eO++, (null === (iO = DO.subtext) || void 0 === iO ? void 0 : iO.length) > 0 && yO++)
+      }), AU = (0, nU.useRef)(""), lU = (0, nU.useRef)(null), WU = (0, nU.useRef)(0), fU = (0, nU.useRef)(void 0), tU = (0, nU.useRef)(null), HU = (0, nU.useRef)(TU), DU = (0, nU.useRef)(null), RU = (0, nU.useRef)(!1), LU = TU.redDotInfo.anyCategoryHasRedDots(), [SU, cU] = (0, nU.useState)(null), NU = (0, nU.useRef)(!1);
+      let XU = !1,
+        oU = 0,
+        EU = 0;
+      if (TU.currencyAmounts) {
+        for (const UU in TU.currencyAmounts) {
+          var BU;
+          const jU = TU.currencyAmounts[UU];
+          jU.hidden || (oU++, (null === (BU = jU.subtext) || void 0 === BU ? void 0 : BU.length) > 0 && EU++)
         }
-        jO = eO + yO > 4
-      }(0, TO.useEffect)((() => {
-        iS.k.kL("showShopIconRedDot", UO, !0)
-      }), [UO]), (0, TO.useEffect)((() => {
-        QO.gameBridge.send("setShopOpen", DO), DO || (clearTimeout(pO.current), LO((OO => OO.awaitingPurchase ? {
-          ...OO,
+        XU = oU + EU > 4
+      }(0, nU.useEffect)((() => {
+        YF.m.Au("showShopIconRedDot", LU, !0)
+      }), [LU]), (0, nU.useEffect)((() => {
+        qU.gameBridge.send("setShopOpen", jU), jU || (clearTimeout(fU.current), uU((UU => UU.awaitingPurchase ? {
+          ...UU,
           awaitingPurchase: !1
-        } : OO)))
-      }), [DO]), (0, TO.useEffect)((() => () => {
-        QO.gameBridge.send("setShopOpen", !1), clearTimeout(pO.current)
-      }), []), (0, TO.useEffect)((() => {
-        var OO;
-        CO.current = kO, (0, ua.b)((null !== (OO = ZO.current) && void 0 !== OO ? OO : kO).shopInfo, kO.currencyAmounts)
-      }), [kO]), (0, TO.useEffect)((() => {
-        if (null === sO) return;
-        return (0, Iu.b)("pointerdown", (OO => {
-          const DO = OO.target;
-          null !== DO && void 0 !== DO && DO.closest(".ShopItem") || AO(null)
+        } : UU)))
+      }), [jU]), (0, nU.useEffect)((() => () => {
+        qU.gameBridge.send("setShopOpen", !1), clearTimeout(fU.current)
+      }), []), (0, nU.useEffect)((() => {
+        var UU;
+        HU.current = TU, (0, qw.d)((null !== (UU = DU.current) && void 0 !== UU ? UU : TU).shopInfo, TU.currencyAmounts)
+      }), [TU]), (0, nU.useEffect)((() => {
+        if (null === SU) return;
+        return (0, qK.c)("pointerdown", (UU => {
+          const jU = UU.target;
+          null !== jU && void 0 !== jU && jU.closest(".ShopItem") || cU(null)
         }))
-      }), [sO]);
-      const YO = OO => {
-          LO((DO => ({
-            ...DO,
-            ...OO
+      }), [SU]);
+      const ZU = UU => {
+          uU((jU => ({
+            ...jU,
+            ...UU
           })))
         },
-        WO = OO => {
-          var DO;
-          clearTimeout(null === (DO = kO.onBoughtInfo) || void 0 === DO ? void 0 : DO.timeout);
-          const MO = setTimeout((() => {
-            YO({
+        rU = UU => {
+          var jU;
+          clearTimeout(null === (jU = TU.onBoughtInfo) || void 0 === jU ? void 0 : jU.timeout);
+          const eU = setTimeout((() => {
+            ZU({
               onBoughtInfo: null
             })
-          }), Qu.e);
-          gO.current = OO, YO({
+          }), JK.b);
+          AU.current = UU, ZU({
             onBoughtInfo: {
-              text: OO,
-              timeout: MO,
-              categoryKey: zO.current
+              text: UU,
+              timeout: eU,
+              categoryKey: lU.current
             }
           })
         },
-        fO = OO => {
-          const DO = Ba(OO, kO, !0);
-          return (0 === Object.keys(DO.shopInfo).length || KO.current && !(0, Sa.v)(DO.shopInfo)) && EO.i.closePage(XO.s.SHOP), {
-            ...DO,
-            userInputsPerItem: ma(DO.shopInfo, kO.shopInfo, kO.userInputsPerItem, SO, HO)
+        YU = UU => {
+          const jU = bw(UU, TU, !0);
+          return (0 === Object.keys(jU.shopInfo).length || RU.current && !(0, Kw.q)(jU.shopInfo)) && JU.d.closePage(zU.q.SHOP), {
+            ...jU,
+            userInputsPerItem: Mw(jU.shopInfo, TU.shopInfo, TU.userInputsPerItem, FU, OU)
           }
         },
-        NO = () => {
-          var OO;
-          return null !== (OO = ZO.current) && void 0 !== OO ? OO : kO
+        IU = () => {
+          var UU;
+          return null !== (UU = DU.current) && void 0 !== UU ? UU : TU
         },
-        lO = OO => {
-          const DO = NO(),
-            MO = Ba(OO, DO, !1);
-          ZO.current = MO, (0, ua.b)(MO.shopInfo, CO.current.currencyAmounts);
-          const TO = MO.redDotInfo.anyCategoryHasRedDots();
-          TO !== DO.redDotInfo.anyCategoryHasRedDots() && iS.k.kL("showShopIconRedDot", TO, !0)
+        GU = UU => {
+          const jU = IU(),
+            eU = bw(UU, jU, !1);
+          DU.current = eU, (0, qw.d)(eU.shopInfo, HU.current.currencyAmounts);
+          const nU = eU.redDotInfo.anyCategoryHasRedDots();
+          nU !== jU.redDotInfo.anyCategoryHasRedDots() && YF.m.Au("showShopIconRedDot", nU, !0)
         },
-        dO = () => {
-          const OO = ZO.current;
-          null !== OO && (ZO.current = null, LO((DO => {
-            const MO = ma(OO.shopInfo, DO.shopInfo, DO.userInputsPerItem, SO, HO);
+        hU = () => {
+          const UU = DU.current;
+          null !== UU && (DU.current = null, uU((jU => {
+            const eU = Mw(UU.shopInfo, jU.shopInfo, jU.userInputsPerItem, FU, OU);
             return {
-              ...DO,
-              ...OO,
-              userInputsPerItem: MO
+              ...jU,
+              ...UU,
+              userInputsPerItem: eU
             }
           })))
         },
-        qO = (OO, DO, MO) => {
-          const TO = kO.selectedCategoryKey,
-            SO = ra(TO, OO),
-            HO = null !== MO && void 0 !== MO ? MO : kO.userInputsPerItem[SO],
-            IO = {
-              categoryKey: TO,
-              itemKey: OO,
-              userInput: HO
+        VU = (UU, jU, eU) => {
+          const nU = TU.selectedCategoryKey,
+            FU = mw(nU, UU),
+            OU = null !== eU && void 0 !== eU ? eU : TU.userInputsPerItem[FU],
+            pU = {
+              categoryKey: nU,
+              itemKey: UU,
+              userInput: OU
             };
-          if (zO.current = TO, DO.isRewardedAd) {
-            if (Date.now() - PO.current < 5e3) return;
-            (0, iT.ib)((() => {
-              var MO, TO, HO;
+          if (lU.current = nU, jU.isRewardedAd) {
+            if (Date.now() - WU.current < 5e3) return;
+            (0, rn.ib)((() => {
+              var eU, nU, OU;
               console.log("bought rewarded ad");
-              const uO = ZO.current,
-                kO = (null !== uO && void 0 !== uO ? uO : CO.current).shopInfo,
-                aO = IO.categoryKey ? null === (MO = kO[IO.categoryKey]) || void 0 === MO ? void 0 : MO.items[OO] : null;
-              if (!aO || !aO.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (TO = DO.userInput) || void 0 === TO ? void 0 : TO.type) === (null === aO || void 0 === aO || null === (HO = aO.userInput) || void 0 === HO ? void 0 : HO.type))) return void console.warn("Shop item input type changed, early out");
+              const KU = DU.current,
+                TU = (null !== KU && void 0 !== KU ? KU : HU.current).shopInfo,
+                wU = pU.categoryKey ? null === (eU = TU[pU.categoryKey]) || void 0 === eU ? void 0 : eU.items[UU] : null;
+              if (!wU || !wU.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (nU = jU.userInput) || void 0 === nU ? void 0 : nU.type) === (null === wU || void 0 === wU || null === (OU = wU.userInput) || void 0 === OU ? void 0 : OU.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: LO,
-                userInputsPerItem: gO
-              } = CO.current, zO = cO.current;
-              IO.userInput = (null === uO ? gO : ma(uO.shopInfo, LO, gO, zO.playerIds, zO.localPlayerId))[SO], QO.gameBridge.send("buyShopItem", IO), DO.onBoughtMessage && WO(DO.onBoughtMessage)
-            })), PO.current = Date.now()
+                shopInfo: uU,
+                userInputsPerItem: AU
+              } = HU.current, lU = gU.current;
+              pU.userInput = (null === KU ? AU : Mw(KU.shopInfo, uU, AU, lU.playerIds, lU.localPlayerId))[FU], qU.gameBridge.send("buyShopItem", pU), jU.onBoughtMessage && rU(jU.onBoughtMessage)
+            })), WU.current = Date.now()
           } else {
-            QO.gameBridge.send("buyShopItem", IO), YO({
+            qU.gameBridge.send("buyShopItem", pU), ZU({
               awaitingPurchase: !0
-            }), clearTimeout(pO.current), pO.current = setTimeout((() => {
-              wO.current = null, YO({
+            }), clearTimeout(fU.current), fU.current = setTimeout((() => {
+              tU.current = null, ZU({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const OO = (0, oI.e)(DO, HO);
-            if (wO.current = null, !isNaN(OO) && (0, Qu.j)(kO.currencyAmounts, DO.currency)) {
-              0 !== OO && (wO.current = {
-                currency: DO.currency,
-                amountBefore: kO.currencyAmounts[DO.currency].amount
+            const UU = (0, Pp.b)(jU, OU);
+            if (tU.current = null, !isNaN(UU) && (0, JK.h)(TU.currencyAmounts, jU.currency)) {
+              0 !== UU && (tU.current = {
+                currency: jU.currency,
+                amountBefore: TU.currencyAmounts[jU.currency].amount
               });
-              const MO = {
-                ...kO.currencyAmounts
+              const eU = {
+                ...TU.currencyAmounts
               };
-              MO[DO.currency].amount -= OO, YO({
-                currencyAmounts: MO
+              eU[jU.currency].amount -= UU, ZU({
+                currencyAmounts: eU
               })
             }
-            DO.onBoughtMessage && WO(DO.onBoughtMessage)
+            jU.onBoughtMessage && rU(jU.onBoughtMessage)
           }
         },
-        hO = (OO, DO) => {
-          if (null === DO || !OO.shopInfo[DO]) return OO;
-          let MO = OO.redDotInfo;
-          return MO.categoryHasRedDot(DO) && (MO.updateCategoryRedDot(DO, !1), MO = MO.shallowCopy()), {
-            ...OO,
-            selectedCategoryKey: DO,
-            redDotInfo: MO
+        yU = (UU, jU) => {
+          if (null === jU || !UU.shopInfo[jU]) return UU;
+          let eU = UU.redDotInfo;
+          return eU.categoryHasRedDot(jU) && (eU.updateCategoryRedDot(jU, !1), eU = eU.shallowCopy()), {
+            ...UU,
+            selectedCategoryKey: jU,
+            redDotInfo: eU
           }
         },
-        rO = OO => {
-          dO(), LO((DO => hO(DO, OO)))
+        iU = UU => {
+          hU(), uU((jU => yU(jU, UU)))
         };
-      (0, xO.f)(uu.l, (() => {
-        dO(), LO((OO => {
-          const DO = (0, uu.p)((0, Sa.n)(OO.shopInfo), OO.selectedCategoryKey, (DO => (0, uu.j)(OO.shopInfo[DO].items)));
-          return DO === OO.selectedCategoryKey ? OO : hO(OO, DO)
+      (0, aU.f)(uK.l, (() => {
+        hU(), uU((UU => {
+          const jU = (0, uK.n)((0, Kw.l)(UU.shopInfo), UU.selectedCategoryKey, (jU => (0, uK.k)(UU.shopInfo[jU].items)));
+          return jU === UU.selectedCategoryKey ? UU : yU(UU, jU)
         }))
-      })), (0, xO.f)("showShopFromServer", (OO => {
+      })), (0, aU.f)("showShopFromServer", (UU => {
         let {
-          toggle: MO,
-          xD: TO
-        } = OO;
-        const SO = 0 !== Object.keys(NO().shopInfo).length;
-        TO && rO(TO), !SO || MO && DO ? EO.i.closePage(XO.s.SHOP) : EO.i.openPage(XO.s.SHOP)
-      })), (0, xO.f)(Qu.m, (OO => {
-        rO(OO), EO.i.openPage(XO.s.SHOP)
-      })), (0, xO.f)("closeShopOnDamaged", (() => {
-        DO && EO.i.close()
-      })), (0, xO.f)("overShopInfo", (OO => {
-        WO(OO)
-      })), (0, uO.g)("currencyAmounts", (OO => {
-        var DO;
-        const MO = wO.current;
-        MO && (null === OO || void 0 === OO || null === (DO = OO[MO.currency]) || void 0 === DO ? void 0 : DO.amount) === MO.amountBefore ? YO({
-          currencyAmounts: OO
-        }) : (wO.current = null, YO({
-          currencyAmounts: OO,
+          toggle: eU,
+          Aj: nU
+        } = UU;
+        const FU = 0 !== Object.keys(IU().shopInfo).length;
+        nU && iU(nU), !FU || eU && jU ? JU.d.closePage(zU.q.SHOP) : JU.d.openPage(zU.q.SHOP)
+      })), (0, aU.f)(JK.j, (UU => {
+        iU(UU), JU.d.openPage(zU.q.SHOP)
+      })), (0, aU.f)("closeShopOnDamaged", (() => {
+        jU && JU.d.close()
+      })), (0, aU.f)("overShopInfo", (UU => {
+        rU(UU)
+      })), (0, KU.f)("currencyAmounts", (UU => {
+        var jU;
+        const eU = tU.current;
+        eU && (null === UU || void 0 === UU || null === (jU = UU[eU.currency]) || void 0 === jU ? void 0 : jU.amount) === eU.amountBefore ? ZU({
+          currencyAmounts: UU
+        }) : (tU.current = null, ZU({
+          currencyAmounts: UU,
           awaitingPurchase: !1
         }))
-      })), (0, uO.g)("shopInfo", (OO => {
-        DO ? YO({
-          ...fO(OO),
+      })), (0, KU.f)("shopInfo", (UU => {
+        jU ? ZU({
+          ...YU(UU),
           awaitingPurchase: !1
-        }) : lO(OO)
-      })), (0, TO.useLayoutEffect)((() => {
-        DO && (KO.current = (0, Sa.v)(NO().shopInfo), dO())
-      }), [DO]);
-      const cO = (0, TO.useRef)({
-        playerIds: SO,
-        localPlayerId: HO
+        }) : GU(UU)
+      })), (0, nU.useLayoutEffect)((() => {
+        jU && (RU.current = (0, Kw.q)(IU().shopInfo), hU())
+      }), [jU]);
+      const gU = (0, nU.useRef)({
+        playerIds: FU,
+        localPlayerId: OU
       });
-      (0, TO.useEffect)((() => {
-        cO.current.playerIds === SO && cO.current.localPlayerId === HO || (cO.current = {
-          playerIds: SO,
-          localPlayerId: HO
-        }, DO ? LO((OO => {
-          const DO = fO(OO.shopInfo);
+      (0, nU.useEffect)((() => {
+        gU.current.playerIds === FU && gU.current.localPlayerId === OU || (gU.current = {
+          playerIds: FU,
+          localPlayerId: OU
+        }, jU ? uU((UU => {
+          const jU = YU(UU.shopInfo);
           return {
-            ...OO,
-            ...DO
+            ...UU,
+            ...jU
           }
-        })) : lO(NO().shopInfo))
-      }), [SO, HO]);
-      const JO = kO.selectedCategoryKey,
-        BO = (0, Pk.f)(),
-        mO = (OO, DO) => (0, Qu.g)(kO.currencyAmounts, OO, DO),
-        FO = (OO, DO) => {
-          var MO, TO, SO;
-          const HO = ra(JO, OO),
-            IO = kO.shopInfo[JO].items[OO],
-            uO = BO ? IO : function(OO) {
-              var DO, MO, TO, SO, HO;
-              const IO = OO.ifHyperRankUnsold;
-              if (!IO) return OO;
+        })) : GU(IU().shopInfo))
+      }), [FU, OU]);
+      const QU = TU.selectedCategoryKey,
+        CU = (0, tT.c)(),
+        mU = (UU, jU) => (0, JK.e)(TU.currencyAmounts, UU, jU),
+        kU = (UU, jU) => {
+          var eU, nU, FU;
+          const OU = mw(QU, UU),
+            pU = TU.shopInfo[QU].items[UU],
+            KU = CU ? pU : function(UU) {
+              var jU, eU, nU, FU, OU;
+              const pU = UU.ifHyperRankUnsold;
+              if (!pU) return UU;
               return {
-                ...OO,
-                canBuy: null !== (DO = IO.canBuy) && void 0 !== DO ? DO : OO.canBuy,
-                buyButtonText: null !== (MO = IO.buyButtonText) && void 0 !== MO ? MO : OO.buyButtonText,
-                customTitle: null !== (TO = IO.customTitle) && void 0 !== TO ? TO : OO.customTitle,
-                description: null !== (SO = IO.description) && void 0 !== SO ? SO : OO.description,
-                hidden: null !== (HO = IO.hidden) && void 0 !== HO ? HO : OO.hidden
+                ...UU,
+                canBuy: null !== (jU = pU.canBuy) && void 0 !== jU ? jU : UU.canBuy,
+                buyButtonText: null !== (eU = pU.buyButtonText) && void 0 !== eU ? eU : UU.buyButtonText,
+                customTitle: null !== (nU = pU.customTitle) && void 0 !== nU ? nU : UU.customTitle,
+                description: null !== (FU = pU.description) && void 0 !== FU ? FU : UU.description,
+                hidden: null !== (OU = pU.hidden) && void 0 !== OU ? OU : UU.hidden
               }
-            }(IO);
-          if (uO.hidden) return null;
-          const aO = kO.userInputsPerItem[HO],
-            QO = (0, oI.e)(uO, aO),
-            LO = mO(uO, QO),
-            gO = uO.enchant,
-            zO = gO ? (0, wM.zb)(null !== (MO = uO.customTitle) && void 0 !== MO ? MO : OO, {
-              colour: wM.sb[gO.tier]
-            }) : null !== (TO = uO.customTitle) && void 0 !== TO ? TO : OO,
-            EO = DO => {
-              const MO = null !== DO && void 0 !== DO ? DO : aO,
-                TO = void 0 !== DO ? (0, oI.e)(uO, DO) : QO;
-              mO(uO, TO) && null !== MO && qO(OO, uO, DO);
-              let SO = kO.redDotInfo;
-              SO.itemHasRedDot(JO, OO) && (SO.updateItemRedDot(JO, OO, !1), SO = SO.shallowCopy()), YO({
-                redDotInfo: SO
+            }(pU);
+          if (KU.hidden) return null;
+          const wU = TU.userInputsPerItem[OU],
+            qU = (0, Pp.b)(KU, wU),
+            uU = mU(KU, qU),
+            AU = KU.enchant,
+            lU = AU ? (0, te.sb)(null !== (eU = KU.customTitle) && void 0 !== eU ? eU : UU, {
+              colour: te.mb[AU.tier]
+            }) : null !== (nU = KU.customTitle) && void 0 !== nU ? nU : UU,
+            JU = jU => {
+              const eU = null !== jU && void 0 !== jU ? jU : wU,
+                nU = void 0 !== jU ? (0, Pp.b)(KU, jU) : qU;
+              mU(KU, nU) && null !== eU && VU(UU, KU, jU);
+              let FU = TU.redDotInfo;
+              FU.itemHasRedDot(QU, UU) && (FU.updateItemRedDot(QU, UU, !1), FU = FU.shallowCopy()), ZU({
+                redDotInfo: FU
               })
             };
-          return uO.hyperRankOffer && !uO.userInput ? (0, IM.jsx)(Su.e, {
-            title: zO,
-            buttonText: uO.buyButtonText,
+          return KU.hyperRankOffer && !KU.userInput ? (0, pe.jsx)(TK.c, {
+            title: lU,
+            buttonText: KU.buyButtonText,
             onClick: () => {
-              EO()
+              JU()
             }
-          }, HO) : (0, IM.jsxs)(ST.b, {
+          }, OU) : (0, pe.jsxs)(Fn.c, {
             level: 3,
             size: "medium",
-            interactive: !uO.userInput && LO,
-            className: MT()("ShopItem", {
-              ShopItemNoInput: !uO.userInput,
-              ShopItemNoInputCanBuy: !uO.userInput && LO,
-              ShopItemNoInputSelected: uO.isSelected,
-              ShopItemEnchant: !!gO
+            interactive: !KU.userInput && uU,
+            className: en()("ShopItem", {
+              ShopItemNoInput: !KU.userInput,
+              ShopItemNoInputCanBuy: !KU.userInput && uU,
+              ShopItemNoInputSelected: KU.isSelected,
+              ShopItemEnchant: !!AU
             }),
-            "data-pad-focusable": !uO.userInput || void 0,
-            "data-pad-unavailable": !uO.userInput && !LO || void 0,
-            "data-pad-repeat": null !== (SO = (0, uu.b)(uO)) && void 0 !== SO ? SO : void 0,
-            "data-pad-repeat-wait": kO.awaitingPurchase || void 0,
+            "data-pad-focusable": !KU.userInput || void 0,
+            "data-pad-unavailable": !KU.userInput && !uU || void 0,
+            "data-pad-repeat": null !== (FU = (0, uK.c)(KU)) && void 0 !== FU ? FU : void 0,
+            "data-pad-repeat-wait": TU.awaitingPurchase || void 0,
             onClick: () => {
-              if (gO && RO.current) {
-                if (sO !== HO) return void AO(HO);
-                AO(null)
+              if (AU && NU.current) {
+                if (SU !== OU) return void cU(OU);
+                cU(null)
               }
-              uO.userInput || EO()
+              KU.userInput || JU()
             },
-            onPointerDown: OO => {
-              gO && (RO.current = (0, VI.r)(OO))
+            onPointerDown: UU => {
+              AU && (NU.current = (0, UK.n)(UU))
             },
-            onPointerEnter: OO => {
-              gO && !(0, VI.r)(OO) && AO(HO)
+            onPointerEnter: UU => {
+              AU && !(0, UK.n)(UU) && cU(OU)
             },
-            onPointerLeave: OO => {
-              gO && !(0, VI.r)(OO) && AO((OO => OO === HO ? null : OO))
+            onPointerLeave: UU => {
+              AU && !(0, UK.n)(UU) && cU((UU => UU === OU ? null : UU))
             },
             style: {
-              zIndex: Object.keys(kO.shopInfo[JO].items).length - DO
+              zIndex: Object.keys(TU.shopInfo[QU].items).length - jU
             },
-            children: [kO.redDotInfo.itemHasRedDot(JO, OO) && (0, IM.jsx)(Du.c, {
+            children: [TU.redDotInfo.itemHasRedDot(QU, UU) && (0, pe.jsx)(OK.b, {
               top: "-6px",
               right: "-6px"
-            }), uO.badge && (0, IM.jsx)("div", {
+            }), KU.badge && (0, pe.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, IM.jsx)("div", {
-                className: MT()("ShopBadgeMain", uO.badge.type),
-                children: (0, IM.jsx)(Tu.d, {
-                  text: uO.badge.text
+              children: (0, pe.jsx)("div", {
+                className: en()("ShopBadgeMain", KU.badge.type),
+                children: (0, pe.jsx)(KK.c, {
+                  text: KU.badge.text
                 })
               })
-            }), (0, IM.jsx)("div", {
+            }), (0, pe.jsx)("div", {
               className: "ShopItemLeft",
-              children: uO.image && (0, IM.jsx)(nI, {
-                item: uO,
+              children: KU.image && (0, pe.jsx)(nK, {
+                item: KU,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, IM.jsxs)("div", {
+            }), (0, pe.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, IM.jsxs)("div", {
+              children: [(0, pe.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, IM.jsx)("div", {
+                children: [(0, pe.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: zO
+                  children: (0, pe.jsx)(KK.c, {
+                    text: lU
                   })
-                }), (0, IM.jsx)("div", {
+                }), (0, pe.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, IM.jsx)(Tu.d, {
-                    text: uO.description
+                  children: (0, pe.jsx)(KK.c, {
+                    text: KU.description
                   })
                 })]
-              }), uO.userInput && (0, IM.jsxs)("div", {
+              }), KU.userInput && (0, pe.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: OO => {
-                  OO.stopPropagation()
+                onClick: UU => {
+                  UU.stopPropagation()
                 },
-                children: [(0, IM.jsx)(oa, {
-                  item: uO,
-                  currInput: aO,
-                  updateInput: DO => {
-                    ((OO, DO, MO) => {
-                      const TO = ra(OO, DO),
-                        SO = {
-                          ...kO.userInputsPerItem
+                children: [(0, pe.jsx)(Pw, {
+                  item: KU,
+                  currInput: wU,
+                  updateInput: jU => {
+                    ((UU, jU, eU) => {
+                      const nU = mw(UU, jU),
+                        FU = {
+                          ...TU.userInputsPerItem
                         };
-                      SO[TO] = MO, YO({
-                        userInputsPerItem: SO
+                      FU[nU] = eU, ZU({
+                        userInputsPerItem: FU
                       })
-                    })(JO, OO, DO)
+                    })(QU, UU, jU)
                   },
-                  onSubmit: OO => {
-                    EO(OO)
+                  onSubmit: UU => {
+                    JU(UU)
                   }
-                }), ("dropdown" !== uO.userInput.type || !uO.userInput.autoSubmit) && (0, IM.jsx)(nD.f, {
+                }), ("dropdown" !== KU.userInput.type || !KU.userInput.autoSubmit) && (0, pe.jsx)(dj.f, {
                   className: "ItemCostButton",
-                  disabled: !LO && null !== aO,
+                  disabled: !uU && null !== wU,
                   onClick: () => {
-                    EO()
+                    JU()
                   },
-                  children: (0, IM.jsx)(ta, {
-                    item: uO,
-                    cost: QO,
-                    currencyAmounts: kO.currencyAmounts
+                  children: (0, pe.jsx)(vw, {
+                    item: KU,
+                    cost: qU,
+                    currencyAmounts: TU.currencyAmounts
                   })
                 })]
               })]
-            }), !uO.userInput && (0, IM.jsx)("div", {
+            }), !KU.userInput && (0, pe.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, IM.jsx)(ta, {
-                item: uO,
-                cost: QO,
-                currencyAmounts: kO.currencyAmounts
+              children: (0, pe.jsx)(vw, {
+                item: KU,
+                cost: qU,
+                currencyAmounts: TU.currencyAmounts
               })
-            }), gO && sO === HO && (0, IM.jsxs)(ST.b, {
+            }), AU && SU === OU && (0, pe.jsxs)(Fn.c, {
               level: 2,
               surface: "page",
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, IM.jsx)(Tu.d, {
-                text: zO
-              }), (0, IM.jsx)("div", {
+              children: [(0, pe.jsx)(KK.c, {
+                text: lU
+              }), (0, pe.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, IM.jsx)(Tu.d, {
-                  text: (0, vI.d)("", gO.enchantments, gO.enchantmentData)
+                children: (0, pe.jsx)(KK.c, {
+                  text: (0, dp.b)("", AU.enchantments, AU.enchantmentData)
                 })
               })]
             })]
-          }, HO)
+          }, OU)
         },
-        tO = function(OO) {
-          for (const DO in OO)
-            if (OO[DO].smp) return !0;
+        sU = function(UU) {
+          for (const jU in UU)
+            if (UU[jU].smp) return !0;
           return !1
-        }(kO.shopInfo),
-        oO = iu(kO.shopInfo, JO),
-        vO = function(OO, DO) {
-          var MO;
-          return !!DO && !(null === (MO = OO[DO]) || void 0 === MO || !MO.loadout)
-        }(kO.shopInfo, JO),
-        VO = () => {
-          (0, au.h)({
-            page: (0, au.d)(),
+        }(TU.shopInfo),
+        bU = IK(TU.shopInfo, QU),
+        MU = function(UU, jU) {
+          var eU;
+          return !!jU && !(null === (eU = UU[jU]) || void 0 === eU || !eU.loadout)
+        }(TU.shopInfo, QU),
+        xU = () => {
+          (0, lK.i)({
+            page: (0, lK.e)(),
             source: "shop"
           })
         },
-        bO = (0, Sa.v)(kO.shopInfo),
-        GO = bO && DO,
-        nO = () => {
-          var OO, MO;
-          return (0, IM.jsxs)(IM.Fragment, {
-            children: [(null === (OO = kO.shopInfo[JO]) || void 0 === OO ? void 0 : OO.description) && (0, IM.jsx)(ST.b, {
+        vU = (0, Kw.q)(TU.shopInfo),
+        PU = vU && jU,
+        dU = () => {
+          var UU, eU;
+          return (0, pe.jsxs)(pe.Fragment, {
+            children: [(null === (UU = TU.shopInfo[QU]) || void 0 === UU ? void 0 : UU.description) && (0, pe.jsx)(Fn.c, {
               level: 2,
               surface: "raised",
               className: "ShopCategoryDescription",
-              children: (0, IM.jsx)(Tu.d, {
-                text: kO.shopInfo[JO].description
+              children: (0, pe.jsx)(KK.c, {
+                text: TU.shopInfo[QU].description
               })
-            }), DO && (0, IM.jsx)("div", {
+            }), jU && (0, pe.jsx)("div", {
               className: "ShopItems",
               "data-pad-initial-area": !0,
-              children: (0, Qu.q)(null === (MO = kO.shopInfo[JO]) || void 0 === MO ? void 0 : MO.items).map(((OO, DO) => FO(OO, DO)))
+              children: (0, JK.m)(null === (eU = TU.shopInfo[QU]) || void 0 === eU ? void 0 : eU.items).map(((UU, jU) => kU(UU, jU)))
             })]
           })
         },
-        OD = (0, IM.jsx)("div", {
-          className: MT()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== kO.onBoughtInfo
+        Uj = (0, pe.jsx)("div", {
+          className: en()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== TU.onBoughtInfo
           }),
-          children: (0, IM.jsx)(Tu.d, {
-            text: gO.current
+          children: (0, pe.jsx)(KK.c, {
+            text: AU.current
           })
         });
-      return (0, IM.jsxs)(FI.d, {
-        className: MT()("Menu ShopBody", {
-          ShopBodyBedwars: GO
+      return (0, pe.jsxs)(xp.e, {
+        className: en()("Menu ShopBody", {
+          ShopBodyBedwars: PU
         }),
-        show: DO,
-        children: [GO && kO.shopInfo[JO] && (0, IM.jsx)(da, {
-          shopInfo: kO.shopInfo,
-          selectedCategoryKey: JO,
-          selectCategory: rO,
-          buy: qO,
-          canAfford: mO,
-          currencyAmounts: kO.currencyAmounts,
-          awaitingPurchase: kO.awaitingPurchase,
-          message: OD,
-          renderCategoryRows: nO,
-          manageLobby: IO ? VO : null
-        }), 0 !== Object.keys(kO.shopInfo).length && !bO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsxs)("div", {
+        show: jU,
+        children: [PU && TU.shopInfo[QU] && (0, pe.jsx)(gw, {
+          shopInfo: TU.shopInfo,
+          selectedCategoryKey: QU,
+          selectCategory: iU,
+          buy: VU,
+          canAfford: mU,
+          currencyAmounts: TU.currencyAmounts,
+          awaitingPurchase: TU.awaitingPurchase,
+          message: Uj,
+          renderCategoryRows: dU,
+          manageLobby: pU ? xU : null
+        }), 0 !== Object.keys(TU.shopInfo).length && !vU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, IM.jsx)(Mu.b, {
-              items: Wk(kO.shopInfo).map((OO => {
-                var DO;
-                return OO === yk ? {
-                  id: OO,
-                  title: MO("loadoutShop:title"),
+            children: [(0, pe.jsx)(pK.b, {
+              items: hT(TU.shopInfo).map((UU => {
+                var jU;
+                return UU === YT ? {
+                  id: UU,
+                  title: eU("loadoutShop:title"),
                   redDot: !1
                 } : {
-                  id: OO,
-                  title: MO(null !== (DO = kO.shopInfo[OO].customTitle) && void 0 !== DO ? DO : OO),
-                  redDot: kO.redDotInfo.categoryHasRedDot(OO)
+                  id: UU,
+                  title: eU(null !== (jU = TU.shopInfo[UU].customTitle) && void 0 !== jU ? jU : UU),
+                  redDot: TU.redDotInfo.categoryHasRedDot(UU)
                 }
               })),
-              link: IO ? {
+              link: pU ? {
                 faIcon: "users-gear",
-                title: MO("lobbyManageEntry:manageLobby"),
-                onClick: VO
+                title: eU("lobbyManageEntry:manageLobby"),
+                onClick: xU
               } : void 0,
-              selectedItemId: vO ? yk : JO,
-              onClick: OO => {
-                OO !== yk ? rO(OO) : vO || rO(ik(kO.shopInfo)[0].categoryKey)
+              selectedItemId: MU ? YT : QU,
+              onClick: UU => {
+                UU !== YT ? iU(UU) : MU || iU(IT(TU.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, uu.f)(JO)
-            }), (0, IM.jsx)("div", {
+              padStartsOnTab: (0, uK.g)(QU)
+            }), (0, pe.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: kO.currencyAmounts && Object.keys(kO.currencyAmounts).map((OO => {
-                const MO = kO.currencyAmounts[OO];
-                return MO.hidden ? null : (0, IM.jsx)(qa, {
-                  currency: OO,
-                  info: MO,
-                  smaller: jO,
-                  show: DO
-                }, OO)
+              children: TU.currencyAmounts && Object.keys(TU.currencyAmounts).map((UU => {
+                const eU = TU.currencyAmounts[UU];
+                return eU.hidden ? null : (0, pe.jsx)(Qw, {
+                  currency: UU,
+                  info: eU,
+                  smaller: XU,
+                  show: jU
+                }, UU)
               }))
             })]
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
             "data-pad-tab-panel": !0,
-            children: [tO && (0, IM.jsx)(Rk, {
-              show: DO,
-              shopInfo: kO.shopInfo,
-              selectedCategoryKey: JO,
-              buy: (OO, DO, MO) => {
-                qO(OO, DO, MO)
+            children: [sU && (0, pe.jsx)(BT, {
+              show: jU,
+              shopInfo: TU.shopInfo,
+              selectedCategoryKey: QU,
+              buy: (UU, jU, eU) => {
+                VU(UU, jU, eU)
               },
-              canAfford: mO,
-              message: kO.onBoughtInfo
-            }), vO && DO && (0, IM.jsxs)(IM.Fragment, {
-              children: [OD, (0, IM.jsx)(vk, {
-                shopInfo: kO.shopInfo,
-                selectedCategoryKey: JO,
-                selectCategory: rO,
-                buy: qO,
-                canAfford: mO,
-                currencyAmounts: kO.currencyAmounts
+              canAfford: mU,
+              message: TU.onBoughtInfo
+            }), MU && jU && (0, pe.jsxs)(pe.Fragment, {
+              children: [Uj, (0, pe.jsx)(PT, {
+                shopInfo: TU.shopInfo,
+                selectedCategoryKey: QU,
+                selectCategory: iU,
+                buy: VU,
+                canAfford: mU,
+                currencyAmounts: TU.currencyAmounts
               })]
-            }), null === oO && !vO && (0, IM.jsxs)(IM.Fragment, {
-              children: [OD, (0, IM.jsx)("div", {
+            }), null === bU && !MU && (0, pe.jsxs)(pe.Fragment, {
+              children: [Uj, (0, pe.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, IM.jsx)("div", {
+                children: (0, pe.jsx)("div", {
                   className: "ShopItemsInner",
-                  children: nO()
+                  children: dU()
                 })
               })]
             })]
@@ -8613,720 +8613,720 @@ export const modules = {
       })
     }));
 
-    function ta(OO) {
+    function vw(UU) {
       let {
-        item: DO,
-        cost: MO,
-        currencyAmounts: TO
-      } = OO;
-      const SO = !isNaN(MO) && 0 !== MO && (0, Qu.j)(TO, DO.currency);
-      let HO = null;
-      return DO.buyButtonText ? HO = DO.buyButtonText : SO ? (HO = MO, DO.sell && (HO = -1 * MO), HO = HO.toString()) : 0 === MO ? HO = "Free" : DO.isRewardedAd && (HO = "Watch ad"), (0, pO.B)(HO) || " " === HO ? null : (0, IM.jsxs)("div", {
+        item: jU,
+        cost: eU,
+        currencyAmounts: nU
+      } = UU;
+      const FU = !isNaN(eU) && 0 !== eU && (0, JK.h)(nU, jU.currency);
+      let OU = null;
+      return jU.buyButtonText ? OU = jU.buyButtonText : FU ? (OU = eU, jU.sell && (OU = -1 * eU), OU = OU.toString()) : 0 === eU ? OU = "Free" : jU.isRewardedAd && (OU = "Watch ad"), (0, fU.I)(OU) || " " === OU ? null : (0, pe.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [SO && (0, IM.jsx)("div", {
+        children: [FU && (0, pe.jsx)("div", {
           style: {
-            color: TO[DO.currency].iconColour
+            color: nU[jU.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, IM.jsx)(ck, {
-            iconName: TO[DO.currency].icon
+          children: (0, pe.jsx)(kT, {
+            iconName: nU[jU.currency].icon
           })
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, IM.jsx)(Tu.d, {
-            text: HO
+          children: (0, pe.jsx)(KK.c, {
+            text: OU
           })
         })]
       })
     }
 
-    function oa(OO) {
+    function Pw(UU) {
       let {
-        item: DO,
-        currInput: MO,
-        updateInput: SO,
-        onSubmit: HO
-      } = OO;
+        item: jU,
+        currInput: eU,
+        updateInput: FU,
+        onSubmit: OU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), uO = (0, TO.useRef)(null);
-      if ((0, TO.useEffect)((() => {
-          const OO = uO.current;
-          OO && OO.value !== MO && document.activeElement !== OO && (OO.value = null !== MO && void 0 !== MO ? MO : "")
-        }), [MO]), !DO.userInput) return null;
-      let QO = DO.userInput;
-      if (kO.featureFlags.sanitizeShopInput && "text" === DO.userInput.type && (QO = {
+        t: pU
+      } = (0, wU.P)(), KU = (0, nU.useRef)(null);
+      if ((0, nU.useEffect)((() => {
+          const UU = KU.current;
+          UU && UU.value !== eU && document.activeElement !== UU && (UU.value = null !== eU && void 0 !== eU ? eU : "")
+        }), [eU]), !jU.userInput) return null;
+      let qU = jU.userInput;
+      if (TU.featureFlags.sanitizeShopInput && "text" === jU.userInput.type && (qU = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === QO.type || "number" === QO.type) {
-        var LO, gO;
-        console.assert(void 0 !== MO, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(DO)}`);
-        const OO = "text" === QO.type && QO.wordCharsOnly;
-        return (0, IM.jsx)("div", {
+        }), "text" === qU.type || "number" === qU.type) {
+        var uU, AU;
+        console.assert(void 0 !== eU, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(jU)}`);
+        const UU = "text" === qU.type && qU.wordCharsOnly;
+        return (0, pe.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, IM.jsx)(MM.b, {
+          children: (0, pe.jsx)(ee.c, {
             className: "ShopItemUserInputText",
-            placeholderText: IO(QO.placeholderText),
-            defaultValue: MO,
-            domRef: uO,
-            onValueChange: (DO, MO) => {
-              !0 === OO && (DO = (0, gD.hb)(DO)), uO.current.value = DO, SO(DO)
+            placeholderText: pU(qU.placeholderText),
+            defaultValue: eU,
+            domRef: KU,
+            onValueChange: (jU, eU) => {
+              !0 === UU && (jU = (0, Aj.$)(jU)), KU.current.value = jU, FU(jU)
             },
-            onEnter: HO,
-            type: QO.type
-          }, (null !== (LO = QO.initialValue) && void 0 !== LO ? LO : "") + (null !== (gO = QO.placeholderText) && void 0 !== gO ? gO : ""))
+            onEnter: OU,
+            type: qU.type
+          }, (null !== (uU = qU.initialValue) && void 0 !== uU ? uU : "") + (null !== (AU = qU.placeholderText) && void 0 !== AU ? AU : ""))
         })
       }
-      if ("dropdown" === QO.type) {
-        console.assert(void 0 !== MO, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(DO)}`);
-        const OO = QO.autoSubmit;
-        return (0, IM.jsx)("div", {
+      if ("dropdown" === qU.type) {
+        console.assert(void 0 !== eU, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(jU)}`);
+        const UU = qU.autoSubmit;
+        return (0, pe.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, IM.jsx)(oT.d, {
+          children: (0, pe.jsx)(vn.e, {
             revealOnOpen: !0,
-            options: QO.dropdownOptions.map((OO => (0, oI.g)(OO))),
-            value: MO,
-            onChange: DO => {
+            options: qU.dropdownOptions.map((UU => (0, Pp.f)(UU))),
+            value: eU,
+            onChange: jU => {
               let {
-                value: MO
-              } = DO;
-              SO(MO), OO && HO(MO)
+                value: eU
+              } = jU;
+              FU(eU), UU && OU(eU)
             }
           })
         })
       }
-      return "player" === QO.type ? (0, IM.jsx)(va, {
-        userInput: QO,
-        currInput: MO,
-        updateInput: SO
-      }) : "color" === QO.type ? (0, IM.jsx)("div", {
+      return "player" === qU.type ? (0, pe.jsx)(dw, {
+        userInput: qU,
+        currInput: eU,
+        updateInput: FU
+      }) : "color" === qU.type ? (0, pe.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, IM.jsx)("input", {
+        children: (0, pe.jsx)("input", {
           type: "color",
-          value: MO,
-          onChange: OO => {
-            SO(OO.target.value)
+          value: eU,
+          onChange: UU => {
+            FU(UU.target.value)
           }
         })
       }) : null
     }
 
-    function va(OO) {
+    function dw(UU) {
       let {
-        userInput: DO,
-        currInput: MO,
-        updateInput: TO
-      } = OO;
-      const SO = (0, VT.i)("players"),
-        HO = (0, VT.i)("hiddenPlayerNames"),
-        IO = (0, oI.j)(SO.ids, SO.localId, DO);
-      return (0, IM.jsx)("div", {
+        userInput: jU,
+        currInput: eU,
+        updateInput: nU
+      } = UU;
+      const FU = (0, dn.j)("players"),
+        OU = (0, dn.j)("hiddenPlayerNames"),
+        pU = (0, Pp.j)(FU.ids, FU.localId, jU);
+      return (0, pe.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, IM.jsx)(oT.d, {
+        children: (0, pe.jsx)(vn.e, {
           revealOnOpen: !0,
-          options: IO.map((OO => {
+          options: pU.map((UU => {
             const {
-              name: DO
-            } = SO.byId[OO];
+              name: jU
+            } = FU.byId[UU];
             return {
-              value: OO,
-              label: null === DO ? "" : (0, Hu.h)(DO, HO)
+              value: UU,
+              label: null === jU ? "" : (0, wK.d)(jU, OU)
             }
           })),
-          value: MO,
-          onChange: OO => {
+          value: eU,
+          onChange: UU => {
             let {
-              value: DO
-            } = OO;
-            TO(DO)
+              value: jU
+            } = UU;
+            nU(jU)
           }
         })
       })
     }
 
-    function Va(OO) {
+    function Uq(UU) {
       let {
-        ids: DO
-      } = OO;
-      return DO
+        ids: jU
+      } = UU;
+      return jU
     }
 
-    function ba(OO) {
+    function jq(UU) {
       let {
-        localId: DO
-      } = OO;
-      return DO
+        localId: jU
+      } = UU;
+      return jU
     }
-    var Ga = MO(38469),
-      na = MO(39022),
-      OQ = MO(38733);
-    const DQ = (0, TO.lazy)((() => Promise.resolve().then((() => MO(7228))).then((OO => OO.inGameUiLoaded().then((() => ({
-        default: OO.Lobbyleaderboard
+    var eq = eU(38871),
+      nq = eU(39454),
+      Fq = eU(39164);
+    const Oq = (0, nU.lazy)((() => Promise.resolve().then((() => eU(7402))).then((UU => UU.inGameUiLoaded().then((() => ({
+        default: UU.Lobbyleaderboard
       }))))))),
-      MQ = (0, TO.lazy)((() => MO.e(333).then((() => MO(44716))).then((OO => ({
-        default: OO.LobbyManageView
+      pq = (0, nU.lazy)((() => eU.e(333).then((() => eU(45064))).then((UU => ({
+        default: UU.LobbyManageView
       })))));
 
-    function TQ(OO) {
+    function Kq(UU) {
       let {
-        show: DO
-      } = OO;
-      return DO ? (0, IM.jsx)(SQ, {}) : null
+        show: jU
+      } = UU;
+      return jU ? (0, pe.jsx)(Tq, {}) : null
     }
 
-    function SQ() {
+    function Tq() {
       const {
-        t: OO
-      } = (0, aO.E)(), DO = (0, ku.b)();
-      return (0, IM.jsxs)(TO.Suspense, {
-        fallback: (0, IM.jsx)("div", {
+        t: UU
+      } = (0, wU.P)(), jU = (0, AK.e)();
+      return (0, pe.jsxs)(nU.Suspense, {
+        fallback: (0, pe.jsx)("div", {
           className: "LobbyLeaderboardLoading",
-          children: (0, IM.jsx)(DM.c, {})
+          children: (0, pe.jsx)(je.e, {})
         }),
-        children: [DO && (0, IM.jsx)(MQ, {
-          leaderboard: (0, IM.jsx)(DQ, {})
-        }), !DO && (0, IM.jsxs)(GD.b, {
+        children: [jU && (0, pe.jsx)(pq, {
+          leaderboard: (0, pe.jsx)(Oq, {})
+        }), !jU && (0, pe.jsxs)(Pj.c, {
           bleed: !0,
-          children: [(0, IM.jsx)(OQ.b, {
+          children: [(0, pe.jsx)(Fq.d, {
             tabs: [{
               value: "lobby",
               icon: "trophy",
-              label: OO("general:lobby")
+              label: UU("general:lobby")
             }],
             value: "lobby",
-            ariaLabel: OO("general:lobby"),
+            ariaLabel: UU("general:lobby"),
             onChange: () => {}
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "LobbyLeaderboardPage",
-            children: [(0, IM.jsx)(na.d, {}), (0, IM.jsx)(DQ, {})]
+            children: [(0, pe.jsx)(nq.e, {}), (0, pe.jsx)(Oq, {})]
           })]
         })]
       })
     }
-    var HQ = MO(1609),
-      IQ = MO(5034),
-      uQ = MO(4418);
-    const kQ = (0, uQ.e)() ? {
-      Label: (0, TO.lazy)((() => Promise.all([MO.e(275), MO.e(320), MO.e(273), MO.e(324), MO.e(358), MO.e(357)]).then((() => MO(44623))).then((OO => ({
-        default: OO.AchievementsTabLabel
+    var wq = eU(1666),
+      qq = eU(5228),
+      uq = eU(4542);
+    const Aq = (0, uq.d)() ? {
+      Label: (0, nU.lazy)((() => Promise.all([eU.e(275), eU.e(320), eU.e(273), eU.e(324), eU.e(358), eU.e(357)]).then((() => eU(44955))).then((UU => ({
+        default: UU.AchievementsTabLabel
       }))))),
-      Shown: (0, TO.lazy)((() => Promise.all([MO.e(275), MO.e(320), MO.e(273), MO.e(324), MO.e(358), MO.e(357)]).then((() => MO(44623))).then((OO => ({
-        default: OO.AchievementsTabShown
+      Shown: (0, nU.lazy)((() => Promise.all([eU.e(275), eU.e(320), eU.e(273), eU.e(324), eU.e(358), eU.e(357)]).then((() => eU(44955))).then((UU => ({
+        default: UU.AchievementsTabShown
       })))))
     } : null;
-    const aQ = kQ && {
-      Label: function(OO) {
+    const lq = Aq && {
+      Label: function(UU) {
         let {
-          nameClassName: DO
-        } = OO;
+          nameClassName: jU
+        } = UU;
         const {
-          Label: MO
-        } = kQ;
-        return (0, IM.jsx)(TO.Suspense, {
+          Label: eU
+        } = Aq;
+        return (0, pe.jsx)(nU.Suspense, {
           fallback: null,
-          children: (0, IM.jsx)(MO, {
-            nameClassName: DO
+          children: (0, pe.jsx)(eU, {
+            nameClassName: jU
           })
         })
       },
-      Shown: function(OO) {
+      Shown: function(UU) {
         let {
-          children: DO
-        } = OO;
+          children: jU
+        } = UU;
         const {
-          Shown: MO
-        } = kQ;
-        return (0, IM.jsx)(TO.Suspense, {
-          fallback: DO,
-          children: (0, IM.jsx)(MO, {
-            children: DO
+          Shown: eU
+        } = Aq;
+        return (0, pe.jsx)(nU.Suspense, {
+          fallback: jU,
+          children: (0, pe.jsx)(eU, {
+            children: jU
           })
         })
       }
     };
-    var QQ = MO(38749),
-      LQ = MO(654),
-      gQ = MO(4798),
-      zQ = MO(5555),
-      EQ = MO(4189),
-      PQ = MO(1116),
-      xQ = MO(39030);
-    const XQ = {
+    var Jq = eU(39175),
+      Wq = eU(763),
+      aq = eU(4954),
+      zq = eU(5750),
+      fq = eU(4290),
+      tq = eU(1180),
+      Hq = eU(39456);
+    const Dq = {
       radius: 50,
       min: 36,
       max: 70
     };
 
-    function pQ() {
+    function Rq() {
       const {
-        userContext: OO
-      } = (0, HO.d)(), DO = (0, TO.useRef)(null), MO = (0, zQ.e)("pauseMenu"), SO = (0, PQ.e)("(max-aspect-ratio: 2/3)"), [IO, uO] = (0, TO.useState)(!1), kO = (0, TO.useMemo)((() => {
-        var DO;
+        userContext: UU
+      } = (0, OU.b)(), jU = (0, nU.useRef)(null), eU = (0, zq.f)("pauseMenu"), FU = (0, tq.f)("(max-aspect-ratio: 2/3)"), [pU, KU] = (0, nU.useState)(!1), TU = (0, nU.useMemo)((() => {
+        var jU;
         return {
-          name: OO === ID.NULL_USER_CONTEXT ? "" : OO.getPlayerName(),
-          ranks: OO.getPlayerRanks(),
-          nameColour: null !== (DO = OO.getPlayerCosmetics().nameColour) && void 0 !== DO ? DO : LQ.c
+          name: UU === pj.NULL_USER_CONTEXT ? "" : UU.getPlayerName(),
+          ranks: UU.getPlayerRanks(),
+          nameColour: null !== (jU = UU.getPlayerCosmetics().nameColour) && void 0 !== jU ? jU : Wq.e
         }
-      }), [OO]), aO = OO.getPlayerCosmetics(), QO = JSON.stringify(aO);
-      (0, TO.useEffect)((() => {
-        var OO;
-        null !== (OO = DO.current) && void 0 !== OO && OO.isReady() && DO.current.setAllCosmetics(aO)
-      }), [QO]);
-      const LO = (0, IM.jsx)("div", {
+      }), [UU]), wU = UU.getPlayerCosmetics(), qU = JSON.stringify(wU);
+      (0, nU.useEffect)((() => {
+        var UU;
+        null !== (UU = jU.current) && void 0 !== UU && UU.isReady() && jU.current.setAllCosmetics(wU)
+      }), [qU]);
+      const uU = (0, pe.jsx)("div", {
         className: "PauseMenuCharacterFallback",
-        children: (0, IM.jsx)(EQ.e, {
-          cosmetics: aO
+        children: (0, pe.jsx)(fq.b, {
+          cosmetics: wU
         })
       });
-      return MO || IO ? (0, IM.jsx)("div", {
+      return eU || pU ? (0, pe.jsx)("div", {
         className: "PauseMenuCharacter",
-        children: LO
-      }) : (0, IM.jsx)("div", {
+        children: uU
+      }) : (0, pe.jsx)("div", {
         className: "PauseMenuCharacter",
-        children: (0, IM.jsx)(gQ.e, {
-          ref: DO,
+        children: (0, pe.jsx)(aq.b, {
+          ref: jU,
           owner: "pauseMenu",
-          nametag: kO,
-          zoom: SO ? void 0 : XQ,
-          loadingOutfit: aO,
-          still: !(0, xQ.w)(aO),
+          nametag: TU,
+          zoom: FU ? void 0 : Dq,
+          loadingOutfit: wU,
+          still: !(0, Hq.A)(wU),
           onReady: () => {
-            DO.current.setAllCosmetics(aO)
+            jU.current.setAllCosmetics(wU)
           },
           onSetupFailed: () => {
-            uO(!0)
+            KU(!0)
           }
         })
       })
     }
-    var wQ = MO(4272),
-      CQ = MO(39039);
+    var Lq = eU(4388),
+      Sq = eU(39461);
 
-    function ZQ(OO) {
+    function cq(UU) {
       let {
-        canInvite: DO
-      } = OO;
+        canInvite: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        shownLobbyName: TO
-      } = (0, VT.i)("connectedGame"), SO = (0, CQ.b)();
-      return (0, IM.jsxs)("div", {
+        t: eU
+      } = (0, wU.P)(), {
+        shownLobbyName: nU
+      } = (0, dn.j)("connectedGame"), FU = (0, Sq.d)();
+      return (0, pe.jsxs)("div", {
         className: "PauseMenuHeaderRow",
-        children: [(0, IM.jsx)(KQ, {
-          gameTitle: SO,
-          lobbyName: TO
-        }), DO && (0, IM.jsxs)(nD.X, {
+        children: [(0, pe.jsx)(Nq, {
+          gameTitle: FU,
+          lobbyName: nU
+        }), jU && (0, pe.jsxs)(dj.Z, {
           className: "PauseMenuHeaderInvite",
           showPress: !0,
           touchPressOn: "pointerup",
           padKey: "pauseMenu-invite",
-          onClick: wQ.g,
-          children: [(0, IM.jsx)(OM.b, {
+          onClick: Lq.h,
+          children: [(0, pe.jsx)(Ue.c, {
             name: "user-plus"
-          }), MO("general:invite")]
+          }), eU("general:invite")]
         })]
       })
     }
 
-    function KQ(OO) {
+    function Nq(UU) {
       let {
-        gameTitle: DO,
-        lobbyName: MO
-      } = OO;
-      const SO = (0, TO.useRef)(null),
-        [HO, IO] = (0, TO.useState)("closed"),
-        [uO, kO] = (0, TO.useState)(!1);
-      (0, TO.useLayoutEffect)((() => {
-        const OO = SO.current,
-          DO = new ResizeObserver((() => {
-            const DO = Array.from(OO.children).some((OO => OO.scrollWidth > OO.clientWidth));
-            kO(DO), DO || IO("closed")
+        gameTitle: jU,
+        lobbyName: eU
+      } = UU;
+      const FU = (0, nU.useRef)(null),
+        [OU, pU] = (0, nU.useState)("closed"),
+        [KU, TU] = (0, nU.useState)(!1);
+      (0, nU.useLayoutEffect)((() => {
+        const UU = FU.current,
+          jU = new ResizeObserver((() => {
+            const jU = Array.from(UU.children).some((UU => UU.scrollWidth > UU.clientWidth));
+            TU(jU), jU || pU("closed")
           }));
-        return DO.observe(OO), () => {
-          DO.disconnect()
+        return jU.observe(UU), () => {
+          jU.disconnect()
         }
-      }), [DO, MO]);
-      const aO = "closed" !== HO && uO;
-      return (0, IM.jsxs)("div", {
-        className: MT()("PauseMenuGameNames", {
-          Expandable: uO
+      }), [jU, eU]);
+      const wU = "closed" !== OU && KU;
+      return (0, pe.jsxs)("div", {
+        className: en()("PauseMenuGameNames", {
+          Expandable: KU
         }),
-        ...uO ? (0, nD.kb)() : {},
-        "aria-expanded": uO ? "open" === HO : void 0,
-        onClick: uO ? () => {
-          IO("open" === HO ? "closing" : "open")
+        ...KU ? (0, dj.jb)() : {},
+        "aria-expanded": KU ? "open" === OU : void 0,
+        onClick: KU ? () => {
+          pU("open" === OU ? "closing" : "open")
         } : void 0,
-        children: [(0, IM.jsxs)("div", {
-          ref: SO,
+        children: [(0, pe.jsxs)("div", {
+          ref: FU,
           className: "PauseMenuHeaderSubtitle",
-          "aria-hidden": "open" === HO || void 0,
-          children: [(0, IM.jsxs)("div", {
+          "aria-hidden": "open" === OU || void 0,
+          children: [(0, pe.jsxs)("div", {
             className: "PauseMenuHeaderGame",
-            children: [null === DO && (0, IM.jsx)(DM.c, {}), DO]
-          }), MO && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)("div", {
+            children: [null === jU && (0, pe.jsx)(je.e, {}), jU]
+          }), eU && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)("div", {
               className: "PauseMenuHeaderSpacer"
-            }), (0, IM.jsx)("div", {
+            }), (0, pe.jsx)("div", {
               className: "PauseMenuHeaderLobby",
-              children: MO
+              children: eU
             })]
           })]
-        }), aO && (0, IM.jsxs)("div", {
-          className: MT()("PauseMenuGameNamesFull", {
-            Closing: "closing" === HO
+        }), wU && (0, pe.jsxs)("div", {
+          className: en()("PauseMenuGameNamesFull", {
+            Closing: "closing" === OU
           }),
           onAnimationEnd: () => {
-            "closing" === HO && IO("closed")
+            "closing" === OU && pU("closed")
           },
-          children: [(0, IM.jsxs)("div", {
-            children: [null === DO && (0, IM.jsx)(DM.c, {}), DO]
-          }), MO && (0, IM.jsx)("div", {
+          children: [(0, pe.jsxs)("div", {
+            children: [null === jU && (0, pe.jsx)(je.e, {}), jU]
+          }), eU && (0, pe.jsx)("div", {
             className: "PauseMenuGameNamesFullLobby",
-            children: MO
+            children: eU
           })]
         })]
       })
     }
-    var UQ = MO(1400),
-      sQ = MO(1383),
-      AQ = MO(3994),
-      RQ = MO(4458);
+    var Xq = eU(1456),
+      oq = eU(1433),
+      Eq = eU(4093),
+      Bq = eU(4587);
 
-    function jQ() {
+    function Zq() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, wO.isDiscordClient)() ? (0, IM.jsx)(nD.R, {
+        t: UU
+      } = (0, wU.P)();
+      return (0, tU.isDiscordClient)() ? (0, pe.jsx)(dj.T, {
         onClick: () => {
-          (0, iT.u)()
+          (0, rn.u)()
         },
-        children: (0, IM.jsxs)("span", {
+        children: (0, pe.jsxs)("span", {
           className: "PauseMenuButtonLabel",
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "right-from-bracket"
-          }), OO("settingsMenu:exitGame")]
+          }), UU("settingsMenu:exitGame")]
         })
       }) : null
     }
 
-    function eQ() {
+    function rq() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        userContext: DO,
-        isUserContextUpdating: MO
-      } = (0, HO.d)(), TO = (0, PM.j)({
-        enabled: !MO && !DO.isLoggedIn()
+        t: UU
+      } = (0, wU.P)(), {
+        userContext: jU,
+        isUserContextUpdating: eU
+      } = (0, OU.b)(), nU = (0, We.f)({
+        enabled: !eU && !jU.isLoggedIn()
       });
-      return null === TO || 0 === TO.length ? null : (0, IM.jsx)(nD.f, {
+      return null === nU || 0 === nU.length ? null : (0, pe.jsx)(dj.f, {
         padKey: "pauseMenu-login",
         touchPressOn: "pointerup",
         onClick: () => {
-          EO.i.openAccountSettings()
+          JU.d.openAccountSettings()
         },
-        children: (0, IM.jsxs)("span", {
+        children: (0, pe.jsxs)("span", {
           className: "PauseMenuButtonLabel",
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "triangle-exclamation"
-          }), OO("auth:login")]
+          }), UU("auth:login")]
         })
       })
     }
 
-    function yQ() {
+    function Yq() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        userContext: DO,
-        isUserContextUpdating: MO
-      } = (0, HO.d)();
-      return MO ? null : (0, IM.jsx)(nD.f, {
+        t: UU
+      } = (0, wU.P)(), {
+        userContext: jU,
+        isUserContextUpdating: eU
+      } = (0, OU.b)();
+      return eU ? null : (0, pe.jsx)(dj.f, {
         padKey: "pauseMenu-profile",
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, RQ.c)(DO)
+          (0, Bq.c)(jU)
         },
-        children: (0, IM.jsxs)("span", {
+        children: (0, pe.jsxs)("span", {
           className: "PauseMenuButtonLabel",
-          children: [(0, IM.jsx)(OM.b, {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "user"
-          }), (0, IM.jsx)("span", {
+          }), (0, pe.jsx)("span", {
             className: "PauseMenuIconName",
-            children: OO("general:profile")
+            children: UU("general:profile")
           })]
         })
       })
     }
 
-    function iQ() {
+    function Iq() {
       const {
-        userContext: OO
-      } = (0, HO.d)(), DO = OO.getPlayerCosmetics().profileEffect, MO = DO ? AQ.f[DO] : void 0;
-      return (0, IM.jsxs)("div", {
+        userContext: UU
+      } = (0, OU.b)(), jU = UU.getPlayerCosmetics().profileEffect, eU = jU ? Eq.f[jU] : void 0;
+      return (0, pe.jsxs)("div", {
         className: "PauseMenuHubBackdrop",
         "aria-hidden": "true",
-        children: [MO && (0, IM.jsx)(MO, {
+        children: [eU && (0, pe.jsx)(eU, {
           simple: !0
-        }), (0, UQ.e)().motion && (0, IM.jsx)(sQ.c, {
+        }), (0, Xq.c)().motion && (0, pe.jsx)(oq.b, {
           className: "PauseMenuHubSnowfall"
         })]
       })
     }
-    var YQ = MO(4461);
+    var Gq = eU(4595);
 
-    function WQ() {
-      return (0, IM.jsx)("span", {
+    function hq() {
+      return (0, pe.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
 
-    function fQ() {
-      const OO = (0, JM.M)(),
+    function Vq() {
+      const UU = (0, Qe.C)(),
         {
-          view: DO
-        } = (0, ES.v)();
+          view: jU
+        } = (0, zF.x)();
       return {
-        shown: (0, ES.p)(DO),
-        badge: null !== OO && void 0 !== OO ? OO : "ready" === (null === DO || void 0 === DO ? void 0 : DO.kind) ? "dot" : null
+        shown: (0, zF.q)(jU),
+        badge: null !== UU && void 0 !== UU ? UU : "ready" === (null === jU || void 0 === jU ? void 0 : jU.kind) ? "dot" : null
       }
     }
 
-    function NQ(OO) {
+    function yq(UU) {
       let {
-        badge: DO
-      } = OO;
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: ["new" === DO && (0, IM.jsx)(WQ, {}), "dot" === DO && (0, IM.jsx)("span", {
+        badge: jU
+      } = UU;
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: ["new" === jU && (0, pe.jsx)(hq, {}), "dot" === jU && (0, pe.jsx)("span", {
           className: "StoreMenuDot"
         })]
       })
     }
-    var lQ = MO(4224),
-      dQ = MO(12521);
+    var iq = eU(4318),
+      gq = eU(12860);
 
-    function qQ() {
+    function Qq() {
       const {
-        gameState: OO
-      } = (0, zO.n)(["gameState"]), DO = (0, uO.i)("lobbyLeaderboardInfo"), MO = (0, uO.i)("lobbyManage");
-      return (0, dQ.d)(OO, {
-        lobbyLeaderboardInfo: DO,
-        lobbyManage: MO
+        gameState: UU
+      } = (0, lU.p)(["gameState"]), jU = (0, KU.h)("lobbyLeaderboardInfo"), eU = (0, KU.h)("lobbyManage");
+      return (0, gq.f)(UU, {
+        lobbyLeaderboardInfo: jU,
+        lobbyManage: eU
       })
     }
 
-    function hQ(OO) {
+    function Cq(UU) {
       let {
-        action: DO
-      } = OO;
+        action: jU
+      } = UU;
       const {
-        isTouchScreen: MO
-      } = (0, zO.n)(["isTouchScreen"]), TO = (0, UO.u)();
-      return MO && !TO ? null : (0, IM.jsx)(lH.c, {
+        isTouchScreen: eU
+      } = (0, lU.p)(["isTouchScreen"]), nU = (0, LU.v)();
+      return eU && !nU ? null : (0, pe.jsx)(yO.d, {
         className: "PauseMenuKey",
-        noaAction: DO,
+        noaAction: jU,
         padHidesKey: !0
       })
     }
 
-    function rQ(OO) {
+    function mq(UU) {
       let {
-        page: DO,
-        icon: MO,
-        Button: TO = nD.f,
-        className: SO,
-        title: HO,
-        analyticsClick: IO,
-        padDefaultFocus: uO,
-        children: kO
-      } = OO;
-      return (0, IM.jsx)(TO, {
-        className: SO,
-        title: HO,
-        analyticsClick: IO,
-        padDefaultFocus: uO,
-        padKey: `pauseMenu-${DO}`,
+        page: jU,
+        icon: eU,
+        Button: nU = dj.f,
+        className: FU,
+        title: OU,
+        analyticsClick: pU,
+        padDefaultFocus: KU,
+        children: TU
+      } = UU;
+      return (0, pe.jsx)(nU, {
+        className: FU,
+        title: OU,
+        analyticsClick: pU,
+        padDefaultFocus: KU,
+        padKey: `pauseMenu-${jU}`,
         touchPressOn: "pointerup",
         onClick: () => {
-          EO.i.openPage(DO)
+          JU.d.openPage(jU)
         },
-        children: (0, IM.jsxs)("span", {
+        children: (0, pe.jsxs)("span", {
           className: "PauseMenuButtonLabel",
-          children: [(0, IM.jsx)(OM.b, {
-            name: MO
-          }), kO]
+          children: [(0, pe.jsx)(Ue.c, {
+            name: eU
+          }), TU]
         })
       })
     }
 
-    function cQ(OO) {
+    function kq(UU) {
       let {
-        icon: DO,
-        name: MO,
-        padKey: TO,
-        className: SO,
-        analyticsClick: HO,
-        onClick: IO,
-        children: uO
-      } = OO;
-      return (0, IM.jsxs)(nD.X, {
-        className: MT()("PauseMenuIconButton", SO),
-        title: MO,
-        analyticsClick: HO,
+        icon: jU,
+        name: eU,
+        padKey: nU,
+        className: FU,
+        analyticsClick: OU,
+        onClick: pU,
+        children: KU
+      } = UU;
+      return (0, pe.jsxs)(dj.Z, {
+        className: en()("PauseMenuIconButton", FU),
+        title: eU,
+        analyticsClick: OU,
         showPress: !0,
         touchPressOn: "pointerup",
-        padKey: TO,
-        onClick: IO,
-        children: [(0, IM.jsx)(OM.b, {
-          name: DO
-        }), MO && (0, IM.jsx)("span", {
+        padKey: nU,
+        onClick: pU,
+        children: [(0, pe.jsx)(Ue.c, {
+          name: jU
+        }), eU && (0, pe.jsx)("span", {
           className: "VisuallyHidden",
-          children: MO
-        }), uO && (0, IM.jsx)("span", {
+          children: eU
+        }), KU && (0, pe.jsx)("span", {
           className: "PauseMenuIconBadges",
-          children: uO
+          children: KU
         })]
       })
     }
 
-    function JQ(OO) {
+    function sq(UU) {
       let {
-        page: DO,
-        labelled: MO = !1,
-        ...TO
-      } = OO;
-      return MO ? (0, IM.jsxs)(rQ, {
-        page: DO,
-        icon: TO.icon,
-        className: TO.className,
-        title: TO.name,
-        analyticsClick: TO.analyticsClick,
-        children: [TO.name && (0, IM.jsx)("span", {
+        page: jU,
+        labelled: eU = !1,
+        ...nU
+      } = UU;
+      return eU ? (0, pe.jsxs)(mq, {
+        page: jU,
+        icon: nU.icon,
+        className: nU.className,
+        title: nU.name,
+        analyticsClick: nU.analyticsClick,
+        children: [nU.name && (0, pe.jsx)("span", {
           className: "PauseMenuIconName",
-          children: TO.name
-        }), TO.children]
-      }) : (0, IM.jsx)(cQ, {
-        ...TO,
-        padKey: `pauseMenu-${DO}`,
+          children: nU.name
+        }), nU.children]
+      }) : (0, pe.jsx)(kq, {
+        ...nU,
+        padKey: `pauseMenu-${jU}`,
         onClick: () => {
-          EO.i.openPage(DO)
+          JU.d.openPage(jU)
         }
       })
     }
 
-    function BQ(OO) {
+    function bq(UU) {
       let {
-        show: DO
-      } = OO;
+        show: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        gameState: TO
-      } = (0, zO.n)(["gameState"]), SO = (0, qI.i)(), HO = fQ(), IO = (0, lQ.x)().length > 0, QO = !!(0, uO.i)("canCustomiseChar"), LO = (0, lQ.w)(), gO = qQ(), PO = (0, lQ.v)(), xO = "inGame" === TO, pO = !xO || QO, wO = aQ && (0, IM.jsx)(JQ, {
-        page: XO.G,
+        t: eU
+      } = (0, wU.P)(), {
+        gameState: nU
+      } = (0, lU.p)(["gameState"]), FU = (0, Qp.l)(), OU = Vq(), pU = (0, iq.u)().length > 0, qU = !!(0, KU.h)("canCustomiseChar"), uU = (0, iq.r)(), AU = Qq(), WU = (0, iq.o)(), aU = "inGame" === nU, fU = !aU || qU, tU = lq && (0, pe.jsx)(sq, {
+        page: zU.z,
         icon: "trophy",
-        labelled: !xO,
-        children: (0, IM.jsx)(aQ.Label, {
-          nameClassName: xO ? "VisuallyHidden" : "PauseMenuIconName"
+        labelled: !aU,
+        children: (0, pe.jsx)(lq.Label, {
+          nameClassName: aU ? "VisuallyHidden" : "PauseMenuIconName"
         })
-      }), CO = wO && aQ && (0, IM.jsx)(aQ.Shown, {
-        children: wO
+      }), HU = tU && lq && (0, pe.jsx)(lq.Shown, {
+        children: tU
       });
-      return (0, IM.jsxs)("div", {
-        className: MT()("PauseMenuScroll", {
-          PauseMenuHub: !xO
+      return (0, pe.jsxs)("div", {
+        className: en()("PauseMenuScroll", {
+          PauseMenuHub: !aU
         }),
-        style: DO ? void 0 : {
+        style: jU ? void 0 : {
           display: "none"
         },
-        children: [!xO && (0, IM.jsx)(iQ, {}), (0, IM.jsxs)("div", {
+        children: [!aU && (0, pe.jsx)(Iq, {}), (0, pe.jsxs)("div", {
           className: "PauseMenu",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "PauseMenuMain",
-            children: [(0, IM.jsxs)("div", {
+            children: [(0, pe.jsxs)("div", {
               className: "PauseMenuHeader",
-              children: [(0, IM.jsxs)("div", {
+              children: [(0, pe.jsxs)("div", {
                 className: "PauseMenuHeaderLogo",
-                children: [(0, IM.jsx)(DM.c, {
+                children: [(0, pe.jsx)(je.e, {
                   showFace: !0,
                   loading: !1
                 }), "bloxd.io"]
-              }), xO && (0, IM.jsx)(ZQ, {
-                canInvite: IO
+              }), aU && (0, pe.jsx)(cq, {
+                canInvite: pU
               })]
-            }), xO && (0, IM.jsx)(nD.m, {
+            }), aU && (0, pe.jsx)(dj.o, {
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
               onClick: () => {
-                EO.i.close(), (0, HQ.p)(HQ.c)
+                JU.d.close(), (0, wq.z)(wq.d)
               },
-              children: (0, IM.jsxs)("span", {
+              children: (0, pe.jsxs)("span", {
                 className: "PauseMenuButtonLabel",
-                children: [(0, IM.jsx)(OM.b, {
+                children: [(0, pe.jsx)(Ue.c, {
                   name: "play"
-                }), MO("general:resume")]
+                }), eU("general:resume")]
               })
-            }), HO.shown && (0, IM.jsxs)(rQ, {
-              page: XO.s.COSMETIC_SHOP,
+            }), OU.shown && (0, pe.jsxs)(mq, {
+              page: zU.q.COSMETIC_SHOP,
               icon: "store",
-              Button: nD.G,
-              children: [MO("store:title"), (0, IM.jsx)(NQ, {
-                badge: HO.badge
+              Button: dj.M,
+              children: [eU("store:title"), (0, pe.jsx)(yq, {
+                badge: OU.badge
               })]
-            }), (0, IM.jsx)(rQ, {
-              page: XO.s.SETTINGS,
+            }), (0, pe.jsx)(mq, {
+              page: zU.q.SETTINGS,
               icon: "gear",
               className: "PauseMenuSettings",
-              padDefaultFocus: !xO,
-              children: MO("general:settings")
-            }), xO && (0, IM.jsx)(QQ.d, {
+              padDefaultFocus: !aU,
+              children: eU("general:settings")
+            }), aU && (0, pe.jsx)(Jq.b, {
               className: "PauseMenuLeave",
               labelClassName: "PauseMenuButtonLabel"
-            }), !xO && (0, IM.jsx)(eQ, {}), !xO && (0, IM.jsx)(jQ, {}), (0, IM.jsxs)("div", {
-              className: MT()("PauseMenuIconRow", {
-                PauseMenuIconRowLabelled: !xO
+            }), !aU && (0, pe.jsx)(rq, {}), !aU && (0, pe.jsx)(Zq, {}), (0, pe.jsxs)("div", {
+              className: en()("PauseMenuIconRow", {
+                PauseMenuIconRowLabelled: !aU
               }),
-              children: [!xO && CO, xO && kO.featureFlags.useSocialFeatures && (0, IM.jsx)(JQ, {
-                page: XO.s.SOCIAL,
+              children: [!aU && HU, aU && TU.featureFlags.useSocialFeatures && (0, pe.jsx)(sq, {
+                page: zU.q.SOCIAL,
                 icon: "user-group",
-                name: MO("socialBar:social"),
+                name: eU("socialBar:social"),
                 analyticsClick: {
                   id: "social.open_menu",
                   value: "menu_tab"
                 },
-                children: (0, IM.jsx)(YQ.c, {})
-              }), SO && (0, IM.jsx)(JQ, {
-                page: XO.s.SEASON_PASS,
+                children: (0, pe.jsx)(Gq.d, {})
+              }), FU && (0, pe.jsx)(sq, {
+                page: zU.q.SEASON_PASS,
                 icon: "ticket-perforated",
-                name: xO ? (0, IQ.G)(MO, SO.seasonId) : MO("seasonPass:title"),
-                className: MT()({
-                  PauseMenuChristmasButton: !xO && (0, UQ.e)().theme
+                name: aU ? (0, qq.N)(eU, FU.seasonId) : eU("seasonPass:title"),
+                className: en()({
+                  PauseMenuChristmasButton: !aU && (0, Xq.c)().theme
                 }),
-                labelled: !xO
-              }), xO && CO, !xO && (0, IM.jsx)(yQ, {}), gO && (0, IM.jsx)(cQ, {
-                icon: lQ.q.icon,
-                name: MO("general:lobby"),
-                padKey: `pauseMenu-${XO.s.LOBBY_LEADERBOARD}`,
-                onClick: lQ.q.open
-              }), xO && LO && (0, IM.jsx)(cQ, {
-                icon: lQ.s.icon,
-                name: MO("general:tasksAndLeaderboards"),
+                labelled: !aU
+              }), aU && HU, !aU && (0, pe.jsx)(Yq, {}), AU && (0, pe.jsx)(kq, {
+                icon: iq.m.icon,
+                name: eU("general:lobby"),
+                padKey: `pauseMenu-${zU.q.LOBBY_LEADERBOARD}`,
+                onClick: iq.m.open
+              }), aU && uU && (0, pe.jsx)(kq, {
+                icon: iq.n.icon,
+                name: eU("general:tasksAndLeaderboards"),
                 padKey: "pauseMenu-tasks",
-                onClick: lQ.s.open
-              }), xO && PO && (0, IM.jsx)(cQ, {
-                icon: PO.icon,
-                name: MO("general:codeEditor"),
+                onClick: iq.n.open
+              }), aU && WU && (0, pe.jsx)(kq, {
+                icon: WU.icon,
+                name: eU("general:codeEditor"),
                 padKey: "pauseMenu-codeEditor",
-                onClick: PO.open
+                onClick: WU.open
               })]
             })]
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "PauseMenuPlayer",
-            children: [DO && (0, IM.jsx)(pQ, {}), pO && (0, IM.jsxs)(rQ, {
-              page: XO.s.CUSTOMISATION,
+            children: [jU && (0, pe.jsx)(Rq, {}), fU && (0, pe.jsxs)(mq, {
+              page: zU.q.CUSTOMISATION,
               icon: "shirt",
-              children: [MO("general:customize"), (0, IM.jsx)(hQ, {
+              children: [eU("general:customize"), (0, pe.jsx)(Cq, {
                 action: "OpenCharacterCustomization"
               })]
             })]
@@ -9334,100 +9334,100 @@ export const modules = {
         })]
       })
     }
-    MO(4610);
-    var mQ = MO(4935),
-      FQ = MO(2042),
-      tQ = MO(4133),
-      oQ = MO(4636),
-      vQ = MO(1943),
-      VQ = MO(4768),
-      bQ = MO(4645),
-      GQ = MO(4991),
-      nQ = MO(3286),
-      OL = MO(5151),
-      DL = MO(3280),
-      ML = MO(7238),
-      TL = MO(888),
-      SL = MO(3096),
-      HL = MO(4654);
-    const IL = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var uL = MO(3208),
-      kL = MO(5147),
-      aL = MO(5167),
-      QL = MO(5113),
-      LL = MO(2056),
-      gL = MO(6553),
-      zL = MO(5981),
-      EL = MO(5543);
+    eU(4739);
+    var Mq = eU(5099),
+      xq = eU(2089),
+      vq = eU(4242),
+      Pq = eU(4763),
+      dq = eU(1982),
+      Uu = eU(4923),
+      ju = eU(4772),
+      eu = eU(5165),
+      nu = eU(3387),
+      Fu = eU(5327),
+      Ou = eU(3380),
+      pu = eU(7410),
+      Ku = eU(966),
+      Tu = eU(3214),
+      wu = eU(4791);
+    const qu = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var uu = eU(3321),
+      Au = eU(5320),
+      lu = eU(5334),
+      Ju = eU(5294),
+      Wu = eU(2105),
+      au = eU(6726),
+      zu = eU(6177),
+      fu = eU(5738);
 
-    function PL(OO) {
+    function tu(UU) {
       let {
-        wearer: DO
-      } = OO;
-      return (0, IM.jsx)(EL.c, {
+        wearer: jU
+      } = UU;
+      return (0, pe.jsx)(fu.c, {
         className: "HyperRankShowcase",
-        wearer: DO,
+        wearer: jU,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var xL = MO(5082),
-      XL = MO(3223);
-    const pL = MO.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var Hu = eU(5273),
+      Du = eU(3332);
+    const Ru = eU.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function wL() {
-      (0, XL.g)(pL, {
+    function Lu() {
+      (0, Du.k)(Ru, {
         lowPriority: !1
       })
     }
 
-    function CL() {
+    function Su() {
       const {
-        t: OO
-      } = (0, aO.E)(), [DO, MO] = (0, TO.useState)("starting"), SO = (0, TO.useRef)(null), HO = (0, YT.b)(), IO = (0, TO.useRef)(null), uO = (0, TO.useCallback)((() => {
-        const OO = SO.current;
-        null !== OO.error && OO.load();
-        const DO = OO.play();
-        IO.current = DO, DO.catch((OO => {
-          (0, gL.b)("Failed to play Super Rank video", OO), HO.current && IO.current === DO && MO("failed")
+        t: UU
+      } = (0, wU.P)(), [jU, eU] = (0, nU.useState)("starting"), FU = (0, nU.useRef)(null), OU = (0, Yn.d)(), pU = (0, nU.useRef)(null), KU = (0, nU.useCallback)((() => {
+        const UU = FU.current;
+        null !== UU.error && UU.load();
+        const jU = UU.play();
+        pU.current = jU, jU.catch((UU => {
+          (0, au.b)("Failed to play Super Rank video", UU), OU.current && pU.current === jU && eU("failed")
         }))
-      }), [HO]);
-      return (0, TO.useEffect)((() => {
-        const OO = SO.current;
-        let DO;
+      }), [OU]);
+      return (0, nU.useEffect)((() => {
+        const UU = FU.current;
+        let jU;
 
-        function MO() {
-          clearTimeout(DO), DO = setTimeout(uO, 3e3)
+        function eU() {
+          clearTimeout(jU), jU = setTimeout(KU, 3e3)
         }
-        return uO(), OO.addEventListener("ended", MO), () => {
-          clearTimeout(DO), OO.removeEventListener("ended", MO)
+        return KU(), UU.addEventListener("ended", eU), () => {
+          clearTimeout(jU), UU.removeEventListener("ended", eU)
         }
-      }), [uO]), (0, IM.jsxs)("div", {
+      }), [KU]), (0, pe.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, IM.jsx)("video", {
-          ref: SO,
-          src: `${HD.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: pL,
+        children: [(0, pe.jsx)("video", {
+          ref: FU,
+          src: `${Oj.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: Ru,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === DO,
+          controls: "playing" === jU,
           onPlaying: () => {
-            MO("playing")
+            eU("playing")
           },
           onError: () => {
-            MO("failed")
+            eU("failed")
           }
-        }), ("failed" === DO || "loading" === DO) && (0, IM.jsx)("div", {
+        }), ("failed" === jU || "loading" === jU) && (0, pe.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, IM.jsx)(nD.f, {
-            ariaLabel: OO("general:play"),
-            loading: "loading" === DO,
+          children: (0, pe.jsx)(dj.f, {
+            ariaLabel: UU("general:play"),
+            loading: "loading" === jU,
             onClick: () => {
-              MO("loading"), uO()
+              eU("loading"), KU()
             },
             touchPressOn: "pointerup",
-            children: (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(Ue.c, {
               name: "play"
             })
           })
@@ -9435,228 +9435,228 @@ export const modules = {
       })
     }
 
-    function ZL(OO) {
+    function cu(UU) {
       let {
-        tierId: DO,
-        wearer: MO,
-        onBack: TO,
-        cta: SO,
-        recipient: HO,
-        afterCta: IO
-      } = OO;
+        tierId: jU,
+        wearer: eU,
+        onBack: nU,
+        cta: FU,
+        recipient: OU,
+        afterCta: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = "hyper" === (0, ZM.m)(DO).look;
-      return (0, IM.jsxs)("div", {
-        className: MT()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: kO
+        t: KU
+      } = (0, wU.P)(), TU = "hyper" === (0, De.j)(jU).look;
+      return (0, pe.jsxs)("div", {
+        className: en()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: TU
         }),
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, IM.jsx)(nD.b, {
+          children: [(0, pe.jsx)(dj.c, {
             className: "StoreDetailBackButton",
-            onClick: TO,
+            onClick: nU,
             padBack: !0,
             showPress: !0,
-            children: uO("general:back")
-          }), (0, IM.jsx)("div", {
+            children: KU("general:back")
+          }), (0, pe.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, IM.jsx)(ZM.g, {
-              tierId: DO
+            children: (0, pe.jsx)(De.c, {
+              tierId: jU
             })
-          }), HO]
-        }), (0, IM.jsxs)("div", {
+          }), OU]
+        }), (0, pe.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [kO && (0, IM.jsx)(PL, {
-            wearer: MO
-          }), !kO && (0, IM.jsx)(CL, {}), (0, IM.jsxs)("div", {
+          children: [TU && (0, pe.jsx)(tu, {
+            wearer: eU
+          }), !TU && (0, pe.jsx)(Su, {}), (0, pe.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [kO && (0, IM.jsx)(xL.d, {}), !kO && (0, IM.jsx)("div", {
+            children: [TU && (0, pe.jsx)(Hu.e, {}), !TU && (0, pe.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, IM.jsx)(zL.e, {
-                tierId: DO
+              children: (0, pe.jsx)(zu.e, {
+                tierId: jU
               })
-            }), (0, IM.jsxs)("div", {
+            }), (0, pe.jsxs)("div", {
               className: "StoreTileActions",
-              children: [SO, IO]
+              children: [FU, pU]
             })]
           })]
         })]
       })
     }
-    const KL = (0, TO.createContext)(!1);
-    var UL = MO(4951);
+    const Nu = (0, nU.createContext)(!1);
+    var Xu = eU(5122);
 
-    function sL() {
+    function ou() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("ul", {
+        t: UU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, IM.jsxs)("li", {
-          children: [(0, IM.jsx)(OM.b, {
+        children: [(0, pe.jsxs)("li", {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), (0, IM.jsx)(QL.e, {
-            text: OO("store:colourfulNames")
+          }), (0, pe.jsx)(Ju.g, {
+            text: UU("store:colourfulNames")
           })]
-        }), (0, IM.jsxs)("li", {
-          children: [(0, IM.jsx)(OM.b, {
+        }), (0, pe.jsxs)("li", {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), OO("store:perkCapes")]
-        }), (0, IM.jsxs)("li", {
-          children: [(0, IM.jsx)(OM.b, {
+          }), UU("store:perkCapes")]
+        }), (0, pe.jsxs)("li", {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), OO("store:perkNoAdverts")]
-        }), (0, IM.jsxs)("li", {
-          children: [(0, IM.jsx)(OM.b, {
+          }), UU("store:perkNoAdverts")]
+        }), (0, pe.jsxs)("li", {
+          children: [(0, pe.jsx)(Ue.c, {
             name: "check"
-          }), OO("store:perkFriends", {
-            count: (0, sM.d)(["super"])
+          }), UU("store:perkFriends", {
+            count: (0, Se.b)(["super"])
           })]
         })]
       })
     }
 
-    function AL(OO, DO) {
-      return 1 === DO ? OO("store:oneDayLeft") : OO("store:daysLeft", {
-        days: DO
+    function Eu(UU, jU) {
+      return 1 === jU ? UU("store:oneDayLeft") : UU("store:daysLeft", {
+        days: jU
       })
     }
 
-    function RL(OO) {
+    function Bu(UU) {
       let {
-        daysLeft: DO,
-        totalDays: MO,
-        urgent: TO
-      } = OO;
+        daysLeft: jU,
+        totalDays: eU,
+        urgent: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), HO = MO > 0 ? Math.min(1, Math.max(.03, DO / MO)) : 1;
-      return (0, IM.jsxs)("div", {
-        className: MT()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: TO
+        t: FU
+      } = (0, wU.P)(), OU = eU > 0 ? Math.min(1, Math.max(.03, jU / eU)) : 1;
+      return (0, pe.jsxs)("div", {
+        className: en()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: nU
         }),
-        children: [(0, IM.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: AL(SO, DO)
-        }), (0, IM.jsx)("div", {
+          children: Eu(FU, jU)
+        }), (0, pe.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, IM.jsx)("i", {
+          children: (0, pe.jsx)("i", {
             style: {
-              width: 100 * HO + "%"
+              width: 100 * OU + "%"
             }
           })
         })]
       })
     }
 
-    function jL(OO) {
-      var DO;
+    function Zu(UU) {
+      var jU;
       let {
-        state: MO,
-        urgent: SO,
-        daysLeft: HO,
-        totalDays: IO,
-        recipientHasSuperRank: uO,
-        busy: kO,
-        highlight: QO,
-        onOpen: LO,
-        onAct: gO,
-        onNeedRecipient: zO,
-        wearer: EO,
-        live: PO,
-        portrait: xO,
-        half: XO = !1
-      } = OO;
+        state: eU,
+        urgent: FU,
+        daysLeft: OU,
+        totalDays: pU,
+        recipientHasSuperRank: KU,
+        busy: TU,
+        highlight: qU,
+        onOpen: uU,
+        onAct: AU,
+        onNeedRecipient: lU,
+        wearer: JU,
+        live: WU,
+        portrait: aU,
+        half: zU = !1
+      } = UU;
       const {
-        t: pO
-      } = (0, aO.E)(), wO = Date.now(), CO = (0, ZM.t)(wO), ZO = "hyper" === CO.look, KO = ZO ? void 0 : wL, UO = (0, QL.l)(MO), sO = (0, ZM.v)(wO), {
-        days: AO
-      } = sO.product, RO = pO("store:recipientHasSuperRank", {
-        giftDays: AO
-      }), jO = null === (DO = GM("subscribed" === MO)) || void 0 === DO ? void 0 : DO.text, eO = ZO && !UO && "subscribed" !== MO && "pending" !== MO && (0, mM.subscriptionsSold)(), [yO, iO] = (0, TO.useState)(!0), YO = (0, TO.useContext)(KL), WO = (0, TO.useRef)(null);
-      return (0, UL.b)(WO), (0, IM.jsx)(ST.b, {
+        t: fU
+      } = (0, wU.P)(), tU = Date.now(), HU = (0, De.n)(tU), DU = "hyper" === HU.look, RU = DU ? void 0 : Lu, LU = (0, Ju.l)(eU), SU = (0, De.q)(tU), {
+        days: cU
+      } = SU.product, NU = fU("store:recipientHasSuperRank", {
+        giftDays: cU
+      }), XU = null === (jU = Pe("subscribed" === eU)) || void 0 === jU ? void 0 : jU.text, oU = DU && !LU && "subscribed" !== eU && "pending" !== eU && (0, me.subscriptionsSold)(), [EU, BU] = (0, nU.useState)(!0), ZU = (0, nU.useContext)(Nu), rU = (0, nU.useRef)(null);
+      return (0, Xu.d)(rU), (0, pe.jsx)(Fn.c, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        className: MT()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: UO,
-          StoreSuperRankTileUrgent: "recharge" === MO && SO,
-          StoreSuperRankTileWithChip: uO,
-          StoreSuperRankTileGiftReady: "gift" === MO,
-          StoreHyperRankTile: ZO,
-          StoreHyperRankTileHalf: XO
+        className: en()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: LU,
+          StoreSuperRankTileUrgent: "recharge" === eU && FU,
+          StoreSuperRankTileWithChip: KU,
+          StoreSuperRankTileGiftReady: "gift" === eU,
+          StoreHyperRankTile: DU,
+          StoreHyperRankTileHalf: zU
         }),
-        ...(0, QL.i)(pO(CO.nameKey)),
+        ...(0, Ju.j)(fU(HU.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: KO,
-        onFocus: KO,
-        onClick: LO,
-        children: (0, IM.jsxs)("div", {
+        onPointerEnter: RU,
+        onFocus: RU,
+        onClick: uU,
+        children: (0, pe.jsxs)("div", {
           className: "StoreTileClip",
-          children: [ZO && (0, IM.jsx)(EL.c, {
+          children: [DU && (0, pe.jsx)(fu.c, {
             className: "StoreHyperRankTileStage",
-            wearer: EO,
-            active: PO && !YO,
+            wearer: JU,
+            active: WU && !ZU,
             turnable: !0
-          }), !ZO && (0, IM.jsx)("div", {
+          }), !DU && (0, pe.jsx)("div", {
             className: "StoreSuperRankArt",
             style: {
-              backgroundImage: `url(${CO.artUrl})`
+              backgroundImage: `url(${HU.artUrl})`
             }
-          }), UO && (0, IM.jsx)("div", {
+          }), LU && (0, pe.jsx)("div", {
             className: "StoreGiftRibbon"
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "StoreTileContent",
-            children: [uO && (0, IM.jsx)("span", {
+            children: [KU && (0, pe.jsx)("span", {
               className: "StoreChip StoreChipGift",
-              title: RO,
-              children: RO
-            }), (0, IM.jsx)("div", {
-              ref: WO,
+              title: NU,
+              children: NU
+            }), (0, pe.jsx)("div", {
+              ref: rU,
               className: "StoreTileTitle StoreSuperRankTitle",
-              children: (0, IM.jsx)(ZM.g, {
-                tierId: (0, KM.i)(wO).id
+              children: (0, pe.jsx)(De.c, {
+                tierId: (0, Re.g)(tU).id
               })
-            }), UO && (0, IM.jsx)("div", {
+            }), LU && (0, pe.jsx)("div", {
               className: "StoreTilePitch",
-              children: pO("store:giftPitch", {
-                days: AO
+              children: fU("store:giftPitch", {
+                days: cU
               })
-            }), "recharge" === MO && (0, IM.jsx)(RL, {
-              daysLeft: HO,
-              totalDays: IO,
-              urgent: SO
-            }), jO && (0, IM.jsx)("div", {
+            }), "recharge" === eU && (0, pe.jsx)(Bu, {
+              daysLeft: OU,
+              totalDays: pU,
+              urgent: FU
+            }), XU && (0, pe.jsx)("div", {
               className: "StoreSuperRankMeterArea",
-              children: (0, IM.jsx)("span", {
+              children: (0, pe.jsx)("span", {
                 className: "StoreSuperRankDaysLeft",
-                children: jO
+                children: XU
               })
-            }), ZO && (0, IM.jsx)(xL.e, {
-              portrait: xO,
-              summary: XO
-            }), !ZO && (0, IM.jsx)(sL, {}), (0, IM.jsxs)("div", {
+            }), DU && (0, pe.jsx)(Hu.f, {
+              portrait: aU,
+              summary: zU
+            }), !DU && (0, pe.jsx)(ou, {}), (0, pe.jsxs)("div", {
               className: "StoreTileActions",
-              children: [eO && (0, IM.jsx)(OT.e, {
-                onOfferedChange: iO
-              }), (0, LL.i)(sO.product.tierId, wO) && (0, IM.jsx)(QL.g, {
-                state: MO,
+              children: [oU && (0, pe.jsx)(Un.c, {
+                onOfferedChange: BU
+              }), (0, Wu.d)(SU.product.tierId, tU) && (0, pe.jsx)(Ju.h, {
+                state: eU,
                 item: "superRank",
-                price: sO.price,
-                busy: kO,
-                highlight: QO,
-                quiet: eO && yO,
-                onAct: gO,
-                onNeedRecipient: zO
-              }), "needsRecipient" === MO && (0, IM.jsx)("span", {
+                price: SU.price,
+                busy: TU,
+                highlight: qU,
+                quiet: oU && EU,
+                onAct: AU,
+                onNeedRecipient: lU
+              }), "needsRecipient" === eU && (0, pe.jsx)("span", {
                 className: "StoreTileNote StoreTileNoteGift",
-                children: pO("store:pickRecipientFirst")
-              }), "recharge" === MO && SO && (0, IM.jsx)("span", {
+                children: fU("store:pickRecipientFirst")
+              }), "recharge" === eU && FU && (0, pe.jsx)("span", {
                 className: "StoreTileNote StoreSuperRankEnding",
-                children: 1 === HO ? pO("store:endsInOneDay") : pO("store:endsInDays", {
-                  days: HO
+                children: 1 === OU ? fU("store:endsInOneDay") : fU("store:endsInDays", {
+                  days: OU
                 })
               })]
             })]
@@ -9664,43 +9664,43 @@ export const modules = {
         })
       })
     }
-    var eL = MO(2037),
-      yL = MO(1366),
-      iL = MO(1955),
-      YL = MO(2048),
-      WL = MO(39046);
+    var ru = eU(2083),
+      Yu = eU(1417),
+      Iu = eU(1988),
+      Gu = eU(2098),
+      hu = eU(39472);
 
-    function fL(OO) {
+    function Vu(UU) {
       let {
-        character: DO,
-        drawn: MO,
-        onDrawn: SO
-      } = OO;
-      const HO = (0, TO.useRef)(null);
-      if ((0, TO.useContext)(KL)) return null;
-      const IO = (0, WL.e)(DO);
-      return (0, IM.jsx)("div", {
-        className: MT()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: MO
+        character: jU,
+        drawn: eU,
+        onDrawn: FU
+      } = UU;
+      const OU = (0, nU.useRef)(null);
+      if ((0, nU.useContext)(Nu)) return null;
+      const pU = (0, hu.b)(jU);
+      return (0, pe.jsx)("div", {
+        className: en()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: eU
         }),
-        children: (0, IM.jsx)(gQ.e, {
-          ref: HO,
+        children: (0, pe.jsx)(aq.b, {
+          ref: OU,
           framing: "store",
-          turntableFromYaw: MO ? IO.yaw : null,
-          loadingCover: MO,
+          turntableFromYaw: eU ? pU.yaw : null,
+          loadingCover: eU,
           onReady: () => {
-            var OO, MO;
-            null === (OO = HO.current) || void 0 === OO || OO.setOrbit(IO), null === (MO = HO.current) || void 0 === MO || MO.setAllCosmetics(YL.e[DO].cosmetics)
+            var UU, eU;
+            null === (UU = OU.current) || void 0 === UU || UU.setOrbit(pU), null === (eU = OU.current) || void 0 === eU || eU.setAllCosmetics(Gu.e[jU].cosmetics)
           },
-          onDrawn: SO
+          onDrawn: FU
         })
       })
     }
-    var NL = MO(4900),
-      lL = MO(4908),
-      dL = MO(4917),
-      qL = MO(5044);
-    const hL = {
+    var yu = eU(5063),
+      iu = eU(5072),
+      gu = eU(5080),
+      Qu = eU(5249);
+    const Cu = {
         common: "StoreCharacterCardCommon",
         uncommon: "StoreCharacterCardUncommon",
         rare: "StoreCharacterCardRare",
@@ -9709,177 +9709,177 @@ export const modules = {
         mythic: "StoreCharacterCardMythic",
         ultra: "StoreCharacterCardUltra"
       },
-      rL = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+      mu = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function cL(OO) {
-      var DO;
+    function ku(UU) {
+      var jU;
       let {
-        tile: MO,
-        seasonPass: SO,
-        canGoLive: HO,
-        live: IO,
-        busy: uO,
-        highlight: kO,
-        onLiveStart: QO,
-        onLiveEnd: LO,
-        onOpen: gO,
-        onAct: zO,
-        onNeedRecipient: EO
-      } = OO;
+        tile: eU,
+        seasonPass: FU,
+        canGoLive: OU,
+        live: pU,
+        busy: KU,
+        highlight: TU,
+        onLiveStart: qU,
+        onLiveEnd: uU,
+        onOpen: AU,
+        onAct: lU,
+        onNeedRecipient: JU
+      } = UU;
       const {
-        t: PO
-      } = (0, aO.E)(), {
-        pack: xO,
-        state: XO
-      } = MO, pO = FQ.c[xO], wO = (0, FQ.e)(xO), CO = (0, uL.n)(xO), ZO = VQ.j[CO], KO = rL.has(CO), {
-        tier: UO
-      } = pO, sO = (0, dL.e)(xO), AO = "legendary" === UO || "mythic" === UO || "ultra" === UO, RO = (0, TO.useRef)(null);
-      (0, iL.b)(RO, "epic" === UO || AO || KO);
-      const [jO, eO] = (0, TO.useState)(!1);
-      return !IO && jO && eO(!1), (0, IM.jsx)(ST.b, {
+        t: WU
+      } = (0, wU.P)(), {
+        pack: aU,
+        state: zU
+      } = eU, fU = xq.b[aU], tU = (0, xq.e)(aU), HU = (0, uu.o)(aU), DU = Uu.h[HU], RU = mu.has(HU), {
+        tier: LU
+      } = fU, SU = (0, gu.f)(aU), cU = "legendary" === LU || "mythic" === LU || "ultra" === LU, NU = (0, nU.useRef)(null);
+      (0, Iu.d)(NU, "epic" === LU || cU || RU);
+      const [XU, oU] = (0, nU.useState)(!1);
+      return !pU && XU && oU(!1), (0, pe.jsx)(Fn.c, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        ref: RO,
-        className: MT()("StoreCharacterCard", hL[UO], {
-          StoreCharacterCardOwned: "owned" === XO || "recipientOwns" === XO,
-          StoreCharacterCardGift: (0, QL.l)(XO),
-          StoreCharacterCardItem: void 0 === wO
+        ref: NU,
+        className: en()("StoreCharacterCard", Cu[LU], {
+          StoreCharacterCardOwned: "owned" === zU || "recipientOwns" === zU,
+          StoreCharacterCardGift: (0, Ju.l)(zU),
+          StoreCharacterCardItem: void 0 === tU
         }),
-        onPointerMove: OO => {
-          "mouse" !== OO.pointerType || 0 === OO.movementX && 0 === OO.movementY || !HO || IO || void 0 === wO || QO()
+        onPointerMove: UU => {
+          "mouse" !== UU.pointerType || 0 === UU.movementX && 0 === UU.movementY || !OU || pU || void 0 === tU || qU()
         },
-        onPointerLeave: LO,
-        children: (0, IM.jsxs)("div", {
+        onPointerLeave: uU,
+        children: (0, pe.jsxs)("div", {
           className: "StoreCharacterCardClip",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "StoreCharacterBackdrop",
-            children: ZO && (0, IM.jsx)(ZO, {
+            children: DU && (0, pe.jsx)(DU, {
               simple: !0
             })
-          }), AO && (0, IM.jsx)("div", {
+          }), cU && (0, pe.jsx)("div", {
             className: "StoreCharacterRays"
-          }), (0, IM.jsxs)(zM.LinkPreserveSearch, {
+          }), (0, pe.jsxs)(le.LinkPreserveSearch, {
             className: "StoreCharacterLink",
-            to: (0, eL.h)({
+            to: (0, ru.e)({
               kind: "pack",
-              pack: xO
+              pack: aU
             }, Date.now()),
-            "data-store-item": xO,
-            onClick: OO => {
-              (0, yL.e)(OO) && (OO.preventDefault(), gO())
+            "data-store-item": aU,
+            onClick: UU => {
+              (0, Yu.d)(UU) && (UU.preventDefault(), AU())
             },
-            children: [(0, IM.jsxs)("div", {
+            children: [(0, pe.jsxs)("div", {
               className: "StoreCharacterStage",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "StoreCharacterHalo"
-              }), (0, IM.jsx)("div", {
-                className: MT()("StoreCharacterFigure", {
-                  StoreCharacterFigureCovered: jO
+              }), (0, pe.jsx)("div", {
+                className: en()("StoreCharacterFigure", {
+                  StoreCharacterFigureCovered: XU
                 }),
                 style: {
-                  backgroundImage: `url(${(0,uL.x)(xO)})`
+                  backgroundImage: `url(${(0,uu.x)(aU)})`
                 }
-              }), IO && void 0 !== wO && (0, IM.jsx)(fL, {
-                character: wO,
-                drawn: jO,
+              }), pU && void 0 !== tU && (0, pe.jsx)(Vu, {
+                character: tU,
+                drawn: XU,
                 onDrawn: () => {
-                  eO(!0)
+                  oU(!0)
                 }
               })]
-            }), (0, IM.jsx)("div", {
+            }), (0, pe.jsx)("div", {
               className: "StoreCharacterName",
-              children: null !== (DO = pO.displayName) && void 0 !== DO ? DO : xO
-            }), (0, IM.jsxs)("div", {
+              children: null !== (jU = fU.displayName) && void 0 !== jU ? jU : aU
+            }), (0, pe.jsxs)("div", {
               className: "StoreCharacterTierLine",
-              children: [(0, IM.jsx)(NL.d, {
-                tier: UO
-              }), sO && (0, IM.jsxs)("span", {
+              children: [(0, pe.jsx)(yu.c, {
+                tier: LU
+              }), SU && (0, pe.jsxs)("span", {
                 className: "StoreTierLabel StoreCharacterAnimated",
-                children: [(0, IM.jsx)(OM.b, {
+                children: [(0, pe.jsx)(Ue.c, {
                   name: "film"
-                }), PO("packPerks:badgeAnimated")]
-              }), null !== SO && (0, IQ.M)(SO, xO) && (0, IM.jsx)("span", {
+                }), WU("packPerks:badgeAnimated")]
+              }), null !== FU && (0, qq.U)(FU, aU) && (0, pe.jsx)("span", {
                 className: "StoreTierLabel StoreCharacterInSeasonPass",
-                children: PO("store:inBlockPass", {
-                  emoji: SO.emoji
+                children: WU("store:inBlockPass", {
+                  emoji: FU.emoji
                 })
               })]
             })]
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "StoreCharacterScrim"
-          }), KO && (0, IM.jsx)("span", {
+          }), RU && (0, pe.jsx)("span", {
             className: "StoreCharacterNew",
-            children: (0, IM.jsx)(WQ, {})
-          }), (0, IM.jsx)(lL.b, {
-            pack: xO,
+            children: (0, pe.jsx)(hq, {})
+          }), (0, pe.jsx)(iu.b, {
+            pack: aU,
             iconOnly: !0,
-            className: MT()({
-              PackAnimatedBadgeBelowOwned: "owned" === XO
+            className: en()({
+              PackAnimatedBadgeBelowOwned: "owned" === zU
             })
-          }), "owned" === XO && (0, IM.jsx)("span", {
+          }), "owned" === zU && (0, pe.jsx)("span", {
             className: "StoreCharacterOwned",
-            title: PO("general:owned"),
-            "aria-label": PO("general:owned"),
-            children: (0, IM.jsx)(OM.b, {
+            title: WU("general:owned"),
+            "aria-label": WU("general:owned"),
+            children: (0, pe.jsx)(Ue.c, {
               name: "check"
             })
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "StoreCharacterPlate",
-            children: (0, IM.jsx)(QL.g, {
-              state: XO,
-              item: xO,
-              price: (0, tQ.f)(xO),
-              busy: uO,
-              highlight: kO,
-              onAct: zO,
-              onNeedRecipient: EO
+            children: (0, pe.jsx)(Ju.h, {
+              state: zU,
+              item: aU,
+              price: (0, vq.e)(aU),
+              busy: KU,
+              highlight: TU,
+              onAct: lU,
+              onNeedRecipient: JU
             })
           })]
         })
       })
     }
 
-    function JL(OO) {
+    function su(UU) {
       let {
-        tiles: DO,
-        busy: MO,
-        highlightItem: SO,
-        onOpen: HO,
-        onAct: IO,
-        onNeedRecipient: uO,
-        livePack: kO,
-        setLivePack: aO
-      } = OO;
-      const [QO] = (0, TO.useState)(SL.k), LO = (0, qL.e)();
-      return (0, IM.jsx)("div", {
+        tiles: jU,
+        busy: eU,
+        highlightItem: FU,
+        onOpen: OU,
+        onAct: pU,
+        onNeedRecipient: KU,
+        livePack: TU,
+        setLivePack: wU
+      } = UU;
+      const [qU] = (0, nU.useState)(Tu.k), uU = (0, Qu.b)();
+      return (0, pe.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: DO.map((OO => (0, IM.jsx)(cL, {
-          tile: OO,
-          seasonPass: LO,
-          canGoLive: !QO,
-          live: kO === OO.pack,
-          busy: MO,
-          highlight: SO === OO.pack,
+        children: jU.map((UU => (0, pe.jsx)(ku, {
+          tile: UU,
+          seasonPass: uU,
+          canGoLive: !qU,
+          live: TU === UU.pack,
+          busy: eU,
+          highlight: FU === UU.pack,
           onLiveStart: () => {
-            aO(OO.pack)
+            wU(UU.pack)
           },
           onLiveEnd: () => {
-            aO((DO => DO === OO.pack ? null : DO))
+            wU((jU => jU === UU.pack ? null : jU))
           },
           onOpen: () => {
-            HO(OO.pack)
+            OU(UU.pack)
           },
           onAct: () => {
-            IO(OO.pack)
+            pU(UU.pack)
           },
-          onNeedRecipient: uO
-        }, OO.pack)))
+          onNeedRecipient: KU
+        }, UU.pack)))
       })
     }
-    const BL = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
-      mL = [
+    const bu = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
+      Mu = [
         ["edgarCharacter", "bubblesCharacter", "yetiCharacter", "camillaCharacter"],
         ["astroVex", "astroNova", "astroRex", "astroZara"],
         ["wildSpiritsKitsune", "wildSpiritsBear"],
@@ -9888,764 +9888,764 @@ export const modules = {
         ["springDaisy", "springHarry", "springGnome", "springPoppy"],
         ["snorklesonCharacter", "robinCharacter", "sableCharacter", "ronCharacter"]
       ].flat();
-    var FL = MO(748);
-    const tL = new URLSearchParams(window.location.search).has("storeFeatured"),
-      oL = tL || "featured" === FL.b.store_featured_v1;
-    var vL = MO(13092),
-      VL = MO(9909);
-    const bL = (0, TO.memo)((function(OO) {
+    var xu = eU(843);
+    const vu = new URLSearchParams(window.location.search).has("storeFeatured"),
+      Pu = vu || "featured" === xu.c.store_featured_v1;
+    var du = eU(13385),
+      UA = eU(10271);
+    const jA = (0, nU.memo)((function(UU) {
       let {
-        offer: DO
-      } = OO;
+        offer: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        data: TO,
-        failed: SO
-      } = (0, QT.g)(), HO = null !== TO || SO, IO = null !== TO && TO.ownedCores > 0, uO = IO ? nD.i : nD.m;
-      return (0, IM.jsx)(ST.b, {
+        t: eU
+      } = (0, wU.P)(), {
+        data: nU,
+        failed: FU
+      } = (0, qn.e)(), OU = null !== nU || FU, pU = null !== nU && nU.ownedCores > 0, KU = pU ? dj.i : dj.o;
+      return (0, pe.jsx)(Fn.c, {
         level: 3,
         size: "medium",
         surface: "content",
         className: "StoreTile StoreMemberCoresTile",
         "data-store-item": "memberCores",
-        children: (0, IM.jsxs)("div", {
+        children: (0, pe.jsxs)("div", {
           className: "StoreTileContent StoreMemberCoresContent",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "StoreMemberCoresHead",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "StoreTilePitch StoreMemberCoresPitch",
-              children: MO("memberCores:storePitch")
-            }), (0, IM.jsx)("div", {
-              className: MT()("StoreTileActions", {
-                StoreMemberCoresUnsettled: !HO
+              children: eU("memberCores:storePitch")
+            }), (0, pe.jsx)("div", {
+              className: en()("StoreTileActions", {
+                StoreMemberCoresUnsettled: !OU
               }),
-              children: (0, IM.jsx)("div", {
+              children: (0, pe.jsx)("div", {
                 className: "StoreCta",
-                children: (0, IM.jsx)(uO, {
-                  to: zT.i,
+                children: (0, pe.jsx)(KU, {
+                  to: Jn.e,
                   analyticsClick: {
                     id: "store.member_cores",
-                    value: IO ? "mine" : "get"
+                    value: pU ? "mine" : "get"
                   },
-                  onClick: EO.e,
-                  children: (0, IM.jsxs)("span", {
+                  onClick: JU.c,
+                  children: (0, pe.jsxs)("span", {
                     className: "StoreCtaLabel",
-                    children: [IO && MO("memberCores:title"), !IO && (0, IM.jsxs)(IM.Fragment, {
-                      children: [(0, IM.jsx)(xT.f, {}), " ", MO("memberCores:fromMonthly", {
-                        price: (0, PT.e)(DO.smallestPlan)
+                    children: [pU && eU("memberCores:title"), !pU && (0, pe.jsxs)(pe.Fragment, {
+                      children: [(0, pe.jsx)(zn.d, {}), " ", eU("memberCores:fromMonthly", {
+                        price: (0, an.f)(jU.smallestPlan)
                       })]
                     })]
                   })
                 })
               })
             })]
-          }), (0, IM.jsx)(VL.d, {
-            games: DO.games,
+          }), (0, pe.jsx)(UA.e, {
+            games: jU.games,
             layout: "card",
             analyticsValue: "game",
-            onClick: EO.e
+            onClick: JU.c
           })]
         })
       })
     }));
-    var GL = MO(39052),
-      nL = MO(4166),
-      Og = MO(39055),
-      Dg = MO(4143),
-      Mg = MO(4158);
+    var eA = eU(39484),
+      nA = eU(4273),
+      FA = eU(39493),
+      OA = eU(4254),
+      pA = eU(4265);
 
-    function Tg() {
-      (0, Mg.f)(), UT()
+    function KA() {
+      (0, pA.i)(), Sn()
     }
 
-    function Sg() {
+    function TA() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)(ST.b, {
+        t: UU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)(Fn.c, {
         level: 3,
         className: "GiftCardStoreTile",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "GiftCardStoreTileCard",
           "aria-hidden": !0,
-          children: [(0, IM.jsx)("img", {
+          children: [(0, pe.jsx)("img", {
             className: "GiftCardStoreTileCardArt",
-            src: Og.f,
+            src: FA.f,
             alt: "",
             draggable: !1
-          }), (0, IM.jsx)(OM.b, {
+          }), (0, pe.jsx)(Ue.c, {
             name: "gift",
             className: "GiftCardStoreTileBow"
           })]
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "GiftCardStoreTileText",
-          children: OO("giftCard:subline")
-        }), (0, IM.jsxs)("div", {
+          children: UU("giftCard:subline")
+        }), (0, pe.jsxs)("div", {
           className: "GiftCardStoreTileButtons",
-          children: [(0, IM.jsxs)(nD.m, {
+          children: [(0, pe.jsxs)(dj.o, {
             className: "GiftCardStoreTileBuy",
-            onClick: Dg.c,
-            ariaLabel: OO("giftCard:storeTileBuyLabel"),
-            children: [OO("general:buy"), " ", (0, IM.jsx)(OM.b, {
+            onClick: OA.c,
+            ariaLabel: UU("giftCard:storeTileBuyLabel"),
+            children: [UU("general:buy"), " ", (0, pe.jsx)(Ue.c, {
               name: "arrow-up-right-from-square"
             })]
-          }), (0, IM.jsx)(nD.X, {
+          }), (0, pe.jsx)(dj.Z, {
             className: "GiftCardStoreTileRedeem",
-            onClick: Tg,
-            children: OO("giftCardRedeem:redeem")
+            onClick: KA,
+            children: UU("giftCardRedeem:redeem")
           })]
         })]
       })
     }
 
-    function Hg() {
+    function wA() {
       const {
-        t: OO
-      } = (0, aO.E)(), DO = (0, XT.g)();
-      return null === DO ? null : (0, IM.jsxs)(IM.Fragment, {
-        children: [(0, IM.jsx)(GL.b, {
-          title: OO("memberCores:planName")
-        }), (0, IM.jsx)(bL, {
-          offer: DO
+        t: UU
+      } = (0, wU.P)(), jU = (0, fn.k)();
+      return null === jU ? null : (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsx)(eA.c, {
+          title: UU("memberCores:planName")
+        }), (0, pe.jsx)(jA, {
+          offer: jU
         })]
       })
     }
 
-    function Ig(OO) {
+    function qA(UU) {
       let {
-        mountAtOnce: DO,
-        children: MO
-      } = OO;
-      const SO = (0, TO.useRef)(null),
-        [HO, IO] = (0, TO.useState)(DO),
-        uO = (0, vL.e)();
-      return (0, TO.useLayoutEffect)((() => {
-        const OO = SO.current;
-        OO && OO.getBoundingClientRect().top < OO.parentElement.getBoundingClientRect().bottom && IO(!0)
-      }), []), HO || uO ? (0, IM.jsx)(IM.Fragment, {
-        children: MO
-      }) : (0, IM.jsx)("div", {
-        ref: SO
+        mountAtOnce: jU,
+        children: eU
+      } = UU;
+      const FU = (0, nU.useRef)(null),
+        [OU, pU] = (0, nU.useState)(jU),
+        KU = (0, du.c)();
+      return (0, nU.useLayoutEffect)((() => {
+        const UU = FU.current;
+        UU && UU.getBoundingClientRect().top < UU.parentElement.getBoundingClientRect().bottom && pU(!0)
+      }), []), OU || KU ? (0, pe.jsx)(pe.Fragment, {
+        children: eU
+      }) : (0, pe.jsx)("div", {
+        ref: FU
       })
     }
 
-    function ug(OO) {
-      const [DO, MO] = (0, TO.useState)(null), [SO, HO] = (0, TO.useState)(OO.hidden);
-      return SO !== OO.hidden && (HO(OO.hidden), OO.hidden || MO(null)), (0, IM.jsx)(KL.Provider, {
-        value: OO.hidden,
-        children: (0, IM.jsx)(kg, {
-          ...OO,
-          livePack: DO,
-          setLivePack: MO
+    function uA(UU) {
+      const [jU, eU] = (0, nU.useState)(null), [FU, OU] = (0, nU.useState)(UU.hidden);
+      return FU !== UU.hidden && (OU(UU.hidden), UU.hidden || eU(null)), (0, pe.jsx)(Nu.Provider, {
+        value: UU.hidden,
+        children: (0, pe.jsx)(AA, {
+          ...UU,
+          livePack: jU,
+          setLivePack: eU
         })
       })
     }
-    const kg = (0, TO.memo)(ag, ((OO, DO) => DO.hidden));
+    const AA = (0, nU.memo)(lA, ((UU, jU) => jU.hidden));
 
-    function ag(OO) {
+    function lA(UU) {
       let {
-        layout: DO,
-        livePack: MO,
-        setLivePack: SO,
-        mountAtOnce: HO,
-        bundleGift: IO,
-        superRankTotalDays: uO,
-        busy: kO,
-        highlightItem: QO,
-        onOpen: LO,
-        onAct: gO,
-        onNeedRecipient: zO,
-        dailyDropTile: EO,
-        dealBanner: PO,
-        rankWearer: xO,
-        portrait: XO,
-        memberCoresShown: pO
-      } = OO;
+        layout: jU,
+        livePack: eU,
+        setLivePack: FU,
+        mountAtOnce: OU,
+        bundleGift: pU,
+        superRankTotalDays: KU,
+        busy: TU,
+        highlightItem: qU,
+        onOpen: uU,
+        onAct: AU,
+        onNeedRecipient: lU,
+        dailyDropTile: JU,
+        dealBanner: WU,
+        rankWearer: aU,
+        portrait: zU,
+        memberCoresShown: fU
+      } = UU;
       const {
-        t: wO
-      } = (0, aO.E)(), CO = (0, nL.k)(), ZO = DO.packs.filter((OO => void 0 === (0, FQ.e)(OO.pack) && !(0, FQ.l)(OO.pack))), KO = DO.packs.filter((OO => void 0 !== (0, FQ.e)(OO.pack))), UO = DO.packs.filter((OO => (0, FQ.l)(OO.pack))), {
-        featured: sO,
-        rest: AO
-      } = oL ? function(OO, DO) {
-        const MO = new Map(OO.map((OO => [OO.pack, OO]))),
-          TO = OO => OO.flatMap((OO => {
-            const DO = MO.get(OO);
-            return DO ? [DO] : []
+        t: tU
+      } = (0, wU.P)(), HU = (0, nA.s)(), DU = jU.packs.filter((UU => void 0 === (0, xq.e)(UU.pack) && !(0, xq.i)(UU.pack))), RU = jU.packs.filter((UU => void 0 !== (0, xq.e)(UU.pack))), LU = jU.packs.filter((UU => (0, xq.i)(UU.pack))), {
+        featured: SU,
+        rest: cU
+      } = Pu ? function(UU, jU) {
+        const eU = new Map(UU.map((UU => [UU.pack, UU]))),
+          nU = UU => UU.flatMap((UU => {
+            const jU = eU.get(UU);
+            return jU ? [jU] : []
           })),
-          SO = TO(BL),
-          HO = DO ? SO.slice(0, SO.length - SO.length % 2) : SO,
-          IO = new Set([...BL, ...mL]),
-          uO = OO.filter((OO => !IO.has(OO.pack)));
+          FU = nU(bu),
+          OU = jU ? FU.slice(0, FU.length - FU.length % 2) : FU,
+          pU = new Set([...bu, ...Mu]),
+          KU = UU.filter((UU => !pU.has(UU.pack)));
         return {
-          featured: HO,
-          rest: [...SO.slice(HO.length), ...TO(mL), ...uO]
+          featured: OU,
+          rest: [...FU.slice(OU.length), ...nU(Mu), ...KU]
         }
-      }(KO, XO) : {
+      }(RU, zU) : {
         featured: [],
-        rest: KO
-      }, RO = sO.length > 0, jO = RO && null !== DO.superRank && "hyper" === (0, ZM.t)(Date.now()).look;
-      (0, TO.useEffect)((() => {
-        !tL && (0, FL.h)("store_featured_v1") && (0, FL.j)("store_featured_v1")
+        rest: RU
+      }, NU = SU.length > 0, XU = NU && null !== jU.superRank && "hyper" === (0, De.n)(Date.now()).look;
+      (0, nU.useEffect)((() => {
+        !vu && (0, xu.f)("store_featured_v1") && (0, xu.g)("store_featured_v1")
       }), []);
-      const eO = null === MO,
-        yO = null !== DO.superRank && (0, IM.jsx)(jL, {
-          state: DO.superRank.state,
-          urgent: DO.superRank.urgent,
-          daysLeft: DO.superRankDaysLeft,
-          totalDays: uO,
-          recipientHasSuperRank: DO.recipientHasSuperRank,
-          wearer: xO,
-          live: eO,
-          portrait: XO,
-          half: jO,
-          busy: kO,
-          highlight: "superRank" === QO,
+      const oU = null === eU,
+        EU = null !== jU.superRank && (0, pe.jsx)(Zu, {
+          state: jU.superRank.state,
+          urgent: jU.superRank.urgent,
+          daysLeft: jU.superRankDaysLeft,
+          totalDays: KU,
+          recipientHasSuperRank: jU.recipientHasSuperRank,
+          wearer: aU,
+          live: oU,
+          portrait: zU,
+          half: XU,
+          busy: TU,
+          highlight: "superRank" === qU,
           onOpen: () => {
-            LO("superRank")
+            uU("superRank")
           },
           onAct: () => {
-            gO("superRank")
+            AU("superRank")
           },
-          onNeedRecipient: zO
+          onNeedRecipient: lU
         });
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [(0, IM.jsx)(PT.c, {
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsx)(an.d, {
           className: "StoreSuperGems",
-          gift: IO,
-          highlightSku: QO,
-          leadingTile: EO,
-          afterLeadingTile: PO
-        }), yO && !jO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(GL.b, {
-            title: wO("store:rank")
-          }), yO]
-        }), RO && (0, IM.jsxs)(IM.Fragment, {
-          children: [(0, IM.jsx)(GL.b, {
-            title: wO("store:featured")
-          }), (0, IM.jsx)("div", {
+          gift: pU,
+          highlightSku: qU,
+          leadingTile: JU,
+          afterLeadingTile: WU
+        }), EU && !XU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(eA.c, {
+            title: tU("store:rank")
+          }), EU]
+        }), NU && (0, pe.jsxs)(pe.Fragment, {
+          children: [(0, pe.jsx)(eA.c, {
+            title: tU("store:featured")
+          }), (0, pe.jsx)("div", {
             className: "StoreFeaturedBand",
-            children: (0, IM.jsxs)("div", {
-              className: MT()("StoreFeaturedBandGrid", {
-                StoreFeaturedBandWithRank: jO
+            children: (0, pe.jsxs)("div", {
+              className: en()("StoreFeaturedBandGrid", {
+                StoreFeaturedBandWithRank: XU
               }),
               style: {
-                "--featuredCount": sO.length
+                "--featuredCount": SU.length
               },
-              children: [jO && yO, (0, IM.jsx)(JL, {
-                tiles: sO,
-                busy: kO,
-                highlightItem: QO,
-                onOpen: LO,
-                onAct: gO,
-                onNeedRecipient: zO,
-                livePack: MO,
-                setLivePack: SO
+              children: [XU && EU, (0, pe.jsx)(su, {
+                tiles: SU,
+                busy: TU,
+                highlightItem: qU,
+                onOpen: uU,
+                onAct: AU,
+                onNeedRecipient: lU,
+                livePack: eU,
+                setLivePack: FU
               })]
             })
           })]
-        }), (0, IM.jsxs)(Ig, {
-          mountAtOnce: HO,
-          children: [ZO.length > 0 && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(GL.b, {
-              title: wO("store:bundles")
-            }), (0, IM.jsx)("div", {
+        }), (0, pe.jsxs)(qA, {
+          mountAtOnce: OU,
+          children: [DU.length > 0 && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(eA.c, {
+              title: tU("store:bundles")
+            }), (0, pe.jsx)("div", {
               className: "StorePackGrid",
-              children: ZO.map((OO => (0, IM.jsx)(QL.d, {
-                pack: OO.pack,
-                state: OO.state,
-                busy: kO,
+              children: DU.map((UU => (0, pe.jsx)(Ju.d, {
+                pack: UU.pack,
+                state: UU.state,
+                busy: TU,
                 onOpen: () => {
-                  LO(OO.pack)
+                  uU(UU.pack)
                 },
                 onAct: () => {
-                  gO(OO.pack)
+                  AU(UU.pack)
                 },
-                onNeedRecipient: zO
-              }, OO.pack)))
+                onNeedRecipient: lU
+              }, UU.pack)))
             })]
-          }), (0, IM.jsxs)(Ig, {
-            mountAtOnce: HO,
-            children: [pO && (0, IM.jsx)(Hg, {}), (0, IM.jsx)(GL.b, {
-              title: wO("store:characters")
-            }), (0, IM.jsx)(JL, {
-              tiles: AO,
-              busy: kO,
-              highlightItem: QO,
-              onOpen: LO,
-              onAct: gO,
-              onNeedRecipient: zO,
-              livePack: MO,
-              setLivePack: SO
-            }), UO.length > 0 && (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)(GL.b, {
-                title: wO("store:premiumItems")
-              }), (0, IM.jsx)(JL, {
-                tiles: UO,
-                busy: kO,
-                highlightItem: QO,
-                onOpen: LO,
-                onAct: gO,
-                onNeedRecipient: zO,
-                livePack: MO,
-                setLivePack: SO
+          }), (0, pe.jsxs)(qA, {
+            mountAtOnce: OU,
+            children: [fU && (0, pe.jsx)(wA, {}), (0, pe.jsx)(eA.c, {
+              title: tU("store:characters")
+            }), (0, pe.jsx)(su, {
+              tiles: cU,
+              busy: TU,
+              highlightItem: qU,
+              onOpen: uU,
+              onAct: AU,
+              onNeedRecipient: lU,
+              livePack: eU,
+              setLivePack: FU
+            }), LU.length > 0 && (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)(eA.c, {
+                title: tU("store:premiumItems")
+              }), (0, pe.jsx)(su, {
+                tiles: LU,
+                busy: TU,
+                highlightItem: qU,
+                onOpen: uU,
+                onAct: AU,
+                onNeedRecipient: lU,
+                livePack: eU,
+                setLivePack: FU
               })]
-            }), CO && (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)(GL.b, {
-                title: wO("giftCard:storeTileTitle")
-              }), (0, IM.jsx)(Sg, {})]
+            }), HU && (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)(eA.c, {
+                title: tU("giftCard:storeTileTitle")
+              }), (0, pe.jsx)(TA, {})]
             })]
           })]
         })]
       })
     }
-    var Qg = MO(38426),
-      Lg = MO(4151);
+    var JA = eU(38839),
+      WA = eU(4257);
 
-    function gg(OO) {
+    function aA(UU) {
       let {
-        giftName: DO,
-        onChooseRecipient: MO
-      } = OO;
+        giftName: jU,
+        onChooseRecipient: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return DO ? (0, IM.jsxs)("span", {
+        t: nU
+      } = (0, wU.P)();
+      return jU ? (0, pe.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: TO("store:giftFor", {
-          name: DO
+        title: nU("store:giftFor", {
+          name: jU
         }),
-        children: [nQ.b, " ", TO("store:giftFor", {
-          name: DO
+        children: [nu.d, " ", nU("store:giftFor", {
+          name: jU
         })]
-      }) : (0, IM.jsxs)("div", {
-        ...(0, nD.kb)(),
+      }) : (0, pe.jsxs)("div", {
+        ...(0, dj.jb)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: MO,
-        children: [nQ.b, " ", TO("store:chooseRecipient")]
+        onClick: eU,
+        children: [nu.d, " ", nU("store:chooseRecipient")]
       })
     }
 
-    function zg(OO) {
-      return (0, KM.e)(Date.now()) ? (0, IM.jsx)(Pg, {
-        ...OO
-      }) : (0, IM.jsx)(Eg, {
-        ...OO
+    function zA(UU) {
+      return (0, Re.b)(Date.now()) ? (0, pe.jsx)(tA, {
+        ...UU
+      }) : (0, pe.jsx)(fA, {
+        ...UU
       })
     }
 
-    function Eg(OO) {
+    function fA(UU) {
       let {
-        state: DO,
-        wearer: MO,
-        mode: TO,
-        giftName: SO,
-        busy: HO,
-        highlight: IO,
-        purchaseError: uO,
-        onBack: kO,
-        onChooseRecipient: QO,
-        onAct: LO
-      } = OO;
+        state: jU,
+        wearer: eU,
+        mode: nU,
+        giftName: FU,
+        busy: OU,
+        highlight: pU,
+        purchaseError: KU,
+        onBack: TU,
+        onChooseRecipient: qU,
+        onAct: uU
+      } = UU;
       const {
-        t: gO
-      } = (0, aO.E)(), zO = GM("gift" !== TO);
-      return (0, IM.jsx)(ZL, {
-        tierId: CM.o.id,
-        wearer: MO,
-        onBack: kO,
-        recipient: "gift" === TO && (0, IM.jsx)(gg, {
-          giftName: SO,
-          onChooseRecipient: QO
+        t: AU
+      } = (0, wU.P)(), lU = Pe("gift" !== nU);
+      return (0, pe.jsx)(cu, {
+        tierId: He.w.id,
+        wearer: eU,
+        onBack: TU,
+        recipient: "gift" === nU && (0, pe.jsx)(aA, {
+          giftName: FU,
+          onChooseRecipient: qU
         }),
-        cta: (0, IM.jsx)(QL.g, {
-          state: DO,
+        cta: (0, pe.jsx)(Ju.h, {
+          state: jU,
           item: "superRank",
-          price: (0, ZM.v)(Date.now()).price,
-          busy: HO,
-          highlight: IO,
-          onAct: LO,
-          onNeedRecipient: QO
+          price: (0, De.q)(Date.now()).price,
+          busy: OU,
+          highlight: pU,
+          onAct: uU,
+          onNeedRecipient: qU
         }),
-        afterCta: (0, IM.jsxs)(IM.Fragment, {
-          children: [zO && (0, IM.jsx)("span", {
+        afterCta: (0, pe.jsxs)(pe.Fragment, {
+          children: [lU && (0, pe.jsx)("span", {
             className: "StoreTileNote",
-            children: zO.text
-          }), (null === zO || void 0 === zO ? void 0 : zO.manageUrl) && (0, IM.jsx)("a", {
+            children: lU.text
+          }), (null === lU || void 0 === lU ? void 0 : lU.manageUrl) && (0, pe.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: zO.manageUrl,
+            href: lU.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            onClick: OO => {
-              (0, Lg.g)(OO, zO.manageUrl)
+            onClick: UU => {
+              (0, WA.c)(UU, lU.manageUrl)
             },
-            children: gO("payments:manageSubscription")
-          }), uO && (0, IM.jsx)("span", {
+            children: AU("payments:manageSubscription")
+          }), KU && (0, pe.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: gO(uO)
+            children: AU(KU)
           })]
         })
       })
     }
 
-    function Pg(OO) {
+    function tA(UU) {
       let {
-        state: DO,
-        daysLeft: MO,
-        wearer: SO,
-        mode: HO,
-        giftName: IO,
-        busy: uO,
-        highlight: kO,
-        purchaseError: QO,
-        onBack: LO,
-        onChooseRecipient: gO,
-        onAct: zO
-      } = OO;
+        state: jU,
+        daysLeft: eU,
+        wearer: FU,
+        mode: OU,
+        giftName: pU,
+        busy: KU,
+        highlight: TU,
+        purchaseError: qU,
+        onBack: uU,
+        onChooseRecipient: AU,
+        onAct: lU
+      } = UU;
       const {
-        t: EO
-      } = (0, aO.E)(), PO = Date.now(), xO = "gift" !== HO, XO = xO && "subscribed" === DO, pO = xO && !XO && "pending" !== DO && (0, mM.subscriptionsSold)(), [wO, CO] = (0, TO.useState)(!0);
-      return (0, IM.jsx)(ZL, {
-        tierId: CM.d.id,
-        wearer: SO,
-        onBack: LO,
-        recipient: !xO && (0, IM.jsx)(gg, {
-          giftName: IO,
-          onChooseRecipient: gO
+        t: JU
+      } = (0, wU.P)(), WU = Date.now(), aU = "gift" !== OU, zU = aU && "subscribed" === jU, fU = aU && !zU && "pending" !== jU && (0, me.subscriptionsSold)(), [tU, HU] = (0, nU.useState)(!0);
+      return (0, pe.jsx)(cu, {
+        tierId: He.h.id,
+        wearer: FU,
+        onBack: uU,
+        recipient: !aU && (0, pe.jsx)(aA, {
+          giftName: pU,
+          onChooseRecipient: AU
         }),
-        cta: (0, IM.jsxs)(IM.Fragment, {
-          children: ["recharge" === DO && MO > 0 && (0, IM.jsx)("span", {
+        cta: (0, pe.jsxs)(pe.Fragment, {
+          children: ["recharge" === jU && eU > 0 && (0, pe.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: AL(EO, MO)
-          }), pO && (0, IM.jsx)(OT.e, {
-            onOfferedChange: CO
-          }), xO && (0, IM.jsx)(cM, {}), !XO && (0, LL.i)(CM.d.id, PO) && (0, IM.jsx)(QL.g, {
-            state: DO,
+            children: Eu(JU, eU)
+          }), fU && (0, pe.jsx)(Un.c, {
+            onOfferedChange: HU
+          }), aU && (0, pe.jsx)(ge, {}), !zU && (0, Wu.d)(He.h.id, WU) && (0, pe.jsx)(Ju.h, {
+            state: jU,
             item: "superRank",
-            price: (0, ZM.v)(PO).price,
-            busy: uO,
-            highlight: kO,
-            quiet: pO && wO,
-            onAct: zO,
-            onNeedRecipient: gO
+            price: (0, De.q)(WU).price,
+            busy: KU,
+            highlight: TU,
+            quiet: fU && tU,
+            onAct: lU,
+            onNeedRecipient: AU
           })]
         }),
-        afterCta: QO && (0, IM.jsx)("span", {
+        afterCta: qU && (0, pe.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: EO(QO)
+          children: JU(qU)
         })
       })
     }
-    var xg = MO(4783);
-    var Xg = MO(4518);
+    var HA = eU(4936);
+    var DA = eU(4666);
 
-    function pg(OO) {
+    function RA(UU) {
       let {
-        state: DO,
-        view: MO,
-        claiming: SO,
-        onOpen: HO
-      } = OO;
+        state: jU,
+        view: eU,
+        claiming: FU,
+        onOpen: OU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), uO = (0, TO.useRef)(null), kO = "ready" === MO.kind;
-      return (0, iL.b)(uO, kO), (0, IM.jsxs)(ST.b, {
+        t: pU
+      } = (0, wU.P)(), KU = (0, nU.useRef)(null), TU = "ready" === eU.kind;
+      return (0, Iu.d)(KU, TU), (0, pe.jsxs)(Fn.c, {
         level: 3,
-        ref: uO,
-        className: MT()("DailyDropTile", {
-          DailyDropTileReady: kO
+        ref: KU,
+        className: en()("DailyDropTile", {
+          DailyDropTileReady: TU
         }),
-        children: [kO && (0, IM.jsx)(Du.c, {
+        children: [TU && (0, pe.jsx)(OK.b, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: IO("dailyDrop:name")
-        }), (0, IM.jsxs)("div", {
+          children: pU("dailyDrop:name")
+        }), (0, pe.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, IM.jsx)(Xg.d, {
+          children: [(0, pe.jsx)(DA.c, {
             className: "DailyDropTileBlock"
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, IM.jsx)("span", {
-              children: IO("dailyDrop:basicItems")
-            }), " ", (0, IM.jsx)("span", {
-              children: IO("dailyDrop:collected", {
-                count: DO.collected.length,
-                total: DO.total
+            children: [(0, pe.jsx)("span", {
+              children: pU("dailyDrop:basicItems")
+            }), " ", (0, pe.jsx)("span", {
+              children: pU("dailyDrop:collected", {
+                count: jU.collected.length,
+                total: jU.total
               })
             })]
           })]
-        }), "ready" === MO.kind && (0, IM.jsx)(nD.m, {
+        }), "ready" === eU.kind && (0, pe.jsx)(dj.o, {
           className: "DailyDropTileOpen",
-          onClick: HO,
-          loading: SO,
-          children: IO("dailyDrop:open")
-        }), "waiting" === MO.kind && (0, IM.jsx)("div", {
+          onClick: OU,
+          loading: FU,
+          children: pU("dailyDrop:open")
+        }), "waiting" === eU.kind && (0, pe.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: IO("dailyDrop:nextIn", {
-            count: MO.hours
+          children: pU("dailyDrop:nextIn", {
+            count: eU.hours
           })
         })]
       })
     }
-    var wg = MO(3269);
-    const Cg = Math.PI / 180;
+    var LA = eU(3368);
+    const SA = Math.PI / 180;
 
-    function Zg(OO) {
-      return OO / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function cA(UU) {
+      return UU / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function Kg(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const TO = (OO / (2 * Math.PI / MO) % MO + MO) % MO;
-      let SO = null,
-        HO = 1 / 0;
-      for (let IO = 0; IO < MO; IO++) {
-        if (!DO[IO]) continue;
-        const OO = Math.abs(IO - TO),
-          uO = Math.min(OO, MO - OO);
-        uO < HO && (SO = IO, HO = uO)
+    function NA(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const nU = (UU / (2 * Math.PI / eU) % eU + eU) % eU;
+      let FU = null,
+        OU = 1 / 0;
+      for (let pU = 0; pU < eU; pU++) {
+        if (!jU[pU]) continue;
+        const UU = Math.abs(pU - nU),
+          KU = Math.min(UU, eU - UU);
+        KU < OU && (FU = pU, OU = KU)
       }
-      return SO
+      return FU
     }
 
-    function Ug(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const TO = Kg(OO, DO, MO);
-      if (null === TO) return OO;
-      const SO = Zg(TO, MO) - OO;
-      return OO + SO - 2 * Math.PI * Math.round(SO / (2 * Math.PI))
+    function XA(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const nU = NA(UU, jU, eU);
+      if (null === nU) return UU;
+      const FU = cA(nU, eU) - UU;
+      return UU + FU - 2 * Math.PI * Math.round(FU / (2 * Math.PI))
     }
-    const sg = 32;
+    const oA = 32;
 
-    function Ag(OO) {
-      if (0 === OO.width || 0 === OO.height) return !0;
-      const DO = document.createElement("canvas");
-      DO.width = sg, DO.height = sg;
-      const MO = DO.getContext("2d", {
+    function EA(UU) {
+      if (0 === UU.width || 0 === UU.height) return !0;
+      const jU = document.createElement("canvas");
+      jU.width = oA, jU.height = oA;
+      const eU = jU.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!MO) return !0;
-      MO.drawImage(OO, 0, 0, sg, sg);
+      if (!eU) return !0;
+      eU.drawImage(UU, 0, 0, oA, oA);
       const {
-        data: TO
-      } = MO.getImageData(0, 0, sg, sg);
-      for (let SO = 3; SO < TO.length; SO += 4)
-        if (TO[SO] > 0) return !1;
+        data: nU
+      } = eU.getImageData(0, 0, oA, oA);
+      for (let FU = 3; FU < nU.length; FU += 4)
+        if (nU[FU] > 0) return !1;
       return !0
     }
 
-    function Rg(OO) {
-      OO.width = 0, OO.height = 0
+    function BA(UU) {
+      UU.width = 0, UU.height = 0
     }
 
-    function jg() {
+    function ZA() {
       return "hidden" === document.visibilityState
     }
-    async function eg(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function rA(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (jg() ? new Promise((OO => {
-          const DO = () => {
-            jg() || (document.removeEventListener("visibilitychange", DO), OO())
+        await (ZA() ? new Promise((UU => {
+          const jU = () => {
+            ZA() || (document.removeEventListener("visibilitychange", jU), UU())
           };
-          document.addEventListener("visibilitychange", DO)
+          document.addEventListener("visibilitychange", jU)
         })) : Promise.resolve());
-        const MO = Math.min(DO(), 1e3);
-        if (MO <= 0) return null;
-        const TO = await OO.captureFrame(MO);
-        if (null !== TO || !jg()) return null !== TO && Ag(TO) ? (Rg(TO), null) : TO
+        const eU = Math.min(jU(), 1e3);
+        if (eU <= 0) return null;
+        const nU = await UU.captureFrame(eU);
+        if (null !== nU || !ZA()) return null !== nU && EA(nU) ? (BA(nU), null) : nU
       }
     }
-    async function yg(OO, DO) {
-      const MO = performance.now();
-      let TO = 0,
-        SO = jg() ? MO : null;
-      const HO = () => {
-          jg() ? SO ??= performance.now() : null !== SO && (TO += performance.now() - SO, SO = null)
+    async function YA(UU, jU) {
+      const eU = performance.now();
+      let nU = 0,
+        FU = ZA() ? eU : null;
+      const OU = () => {
+          ZA() ? FU ??= performance.now() : null !== FU && (nU += performance.now() - FU, FU = null)
         },
-        IO = () => {
-          const OO = performance.now();
-          return 3e3 - (OO - MO - TO - (null === SO ? 0 : OO - SO))
+        pU = () => {
+          const UU = performance.now();
+          return 3e3 - (UU - eU - nU - (null === FU ? 0 : UU - FU))
         };
-      document.addEventListener("visibilitychange", HO);
+      document.addEventListener("visibilitychange", OU);
       try {
-        let MO = await eg(OO);
-        for (; null === MO && DO() && IO() > 0;) MO = await eg(OO, IO);
-        return MO
+        let eU = await rA(UU);
+        for (; null === eU && jU() && pU() > 0;) eU = await rA(UU, pU);
+        return eU
       } finally {
-        document.removeEventListener("visibilitychange", HO)
+        document.removeEventListener("visibilitychange", OU)
       }
     }
 
-    function ig(OO) {
+    function IA(UU) {
       let {
-        cosmetics: DO
-      } = OO;
-      return (0, IM.jsx)("div", {
+        cosmetics: jU
+      } = UU;
+      return (0, pe.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, IM.jsx)(EQ.e, {
-          cosmetics: DO
+        children: (0, pe.jsx)(fq.b, {
+          cosmetics: jU
         })
       })
     }
 
-    function Yg(OO) {
+    function GA(UU) {
       let {
-        worn: DO,
-        lD: MO,
-        dD: SO,
-        prompting: HO,
-        className: IO
-      } = OO;
+        worn: jU,
+        Zj: eU,
+        rj: FU,
+        prompting: OU,
+        className: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = (0, TO.useRef)(null), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(!1), EO = (0, TO.useMemo)((() => ({
-        ...DO,
-        [MO]: SO
-      })), [DO, MO, SO]), PO = (0, TO.useRef)([]), xO = (0, TO.useRef)(null), XO = (0, TO.useRef)(0), pO = (0, TO.useRef)(null), wO = (0, TO.useRef)(!0), CO = (0, TO.useCallback)((() => {
-        const OO = xO.current,
-          DO = PO.current,
-          MO = Kg(XO.current, DO),
-          TO = null === MO ? null : DO[MO],
-          SO = null === OO || void 0 === OO ? void 0 : OO.getContext("2d");
-        OO && TO && SO && (OO.width === TO.width && OO.height === TO.height || (OO.width = TO.width, OO.height = TO.height), SO.clearRect(0, 0, OO.width, OO.height), SO.drawImage(TO, 0, 0))
+        t: KU
+      } = (0, wU.P)(), TU = (0, nU.useRef)(null), [qU, uU] = (0, nU.useState)(null), [AU, lU] = (0, nU.useState)(!1), JU = (0, nU.useMemo)((() => ({
+        ...jU,
+        [eU]: FU
+      })), [jU, eU, FU]), WU = (0, nU.useRef)([]), aU = (0, nU.useRef)(null), zU = (0, nU.useRef)(0), fU = (0, nU.useRef)(null), tU = (0, nU.useRef)(!0), HU = (0, nU.useCallback)((() => {
+        const UU = aU.current,
+          jU = WU.current,
+          eU = NA(zU.current, jU),
+          nU = null === eU ? null : jU[eU],
+          FU = null === UU || void 0 === UU ? void 0 : UU.getContext("2d");
+        UU && nU && FU && (UU.width === nU.width && UU.height === nU.height || (UU.width = nU.width, UU.height = nU.height), FU.clearRect(0, 0, UU.width, UU.height), FU.drawImage(nU, 0, 0))
       }), []);
-      async function ZO(OO, DO) {
-        const MO = performance.now(),
-          TO = () => kO.current === OO;
-        let SO = 0;
-        for (const HO of function() {
-            let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const DO = [],
-              MO = new Set;
-            for (let TO = OO / 2; TO >= 1 && Number.isInteger(TO); TO /= 2)
-              for (let SO = 0; SO < OO; SO += TO) MO.has(SO) || (MO.add(SO), DO.push(SO));
-            for (let TO = 0; TO < OO; TO++) MO.has(TO) || DO.push(TO);
-            return DO
+      async function DU(UU, jU) {
+        const eU = performance.now(),
+          nU = () => TU.current === UU;
+        let FU = 0;
+        for (const OU of function() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const jU = [],
+              eU = new Set;
+            for (let nU = UU / 2; nU >= 1 && Number.isInteger(nU); nU /= 2)
+              for (let FU = 0; FU < UU; FU += nU) eU.has(FU) || (eU.add(FU), jU.push(FU));
+            for (let nU = 0; nU < UU; nU++) eU.has(nU) || jU.push(nU);
+            return jU
           }()) {
-          if (!TO()) break;
-          OO.turnCamera(Zg(HO));
-          const MO = 0 === HO ? await yg(DO, TO) : await eg(DO);
-          if (!TO()) {
-            null !== MO && Rg(MO);
+          if (!nU()) break;
+          UU.turnCamera(cA(OU));
+          const eU = 0 === OU ? await YA(jU, nU) : await rA(jU);
+          if (!nU()) {
+            null !== eU && BA(eU);
             break
           }
-          if (null !== MO) PO.current[HO] = MO, SO++, 0 === HO && LO("stills");
-          else if (0 === HO) break
+          if (null !== eU) WU.current[OU] = eU, FU++, 0 === OU && uU("stills");
+          else if (0 === OU) break
         }
-        SO > 0 && console.info(`Lucky Skin Block's Before: ${SO} stills in ${Math.round(performance.now()-MO)} ms`)
+        FU > 0 && console.info(`Lucky Skin Block's Before: ${FU} stills in ${Math.round(performance.now()-eU)} ms`)
       }
 
-      function KO(OO) {
-        var DO, MO;
-        (null === (DO = pO.current) || void 0 === DO ? void 0 : DO.pointerId) === OO.pointerId && (pO.current = null, wO.current || (XO.current = Ug(XO.current, PO.current), CO(), null === (MO = kO.current) || void 0 === MO || MO.turnCamera(XO.current)))
-      }(0, TO.useEffect)((() => {
-        "stills" === QO && CO()
-      }), [QO, CO]), (0, TO.useEffect)((() => () => {
-        for (const OO of PO.current) OO && Rg(OO);
-        PO.current = []
+      function RU(UU) {
+        var jU, eU;
+        (null === (jU = fU.current) || void 0 === jU ? void 0 : jU.pointerId) === UU.pointerId && (fU.current = null, tU.current || (zU.current = XA(zU.current, WU.current), HU(), null === (eU = TU.current) || void 0 === eU || eU.turnCamera(zU.current)))
+      }(0, nU.useEffect)((() => {
+        "stills" === qU && HU()
+      }), [qU, HU]), (0, nU.useEffect)((() => () => {
+        for (const UU of WU.current) UU && BA(UU);
+        WU.current = []
       }), []);
-      const UO = HO,
-        sO = UO ? {
-          onPointerDown: OO => {
-            null === pO.current && (OO.currentTarget.setPointerCapture(OO.pointerId), pO.current = {
-              pointerId: OO.pointerId,
-              startX: OO.clientX,
-              startTurn: XO.current
+      const LU = OU,
+        SU = LU ? {
+          onPointerDown: UU => {
+            null === fU.current && (UU.currentTarget.setPointerCapture(UU.pointerId), fU.current = {
+              pointerId: UU.pointerId,
+              startX: UU.clientX,
+              startTurn: zU.current
             })
           },
-          onPointerMove: OO => {
-            const DO = pO.current;
-            var MO;
-            null !== DO && DO.pointerId === OO.pointerId && (XO.current = DO.startTurn - (OO.clientX - DO.startX) * Cg, CO(), wO.current || null === (MO = kO.current) || void 0 === MO || MO.turnCamera(XO.current))
+          onPointerMove: UU => {
+            const jU = fU.current;
+            var eU;
+            null !== jU && jU.pointerId === UU.pointerId && (zU.current = jU.startTurn - (UU.clientX - jU.startX) * SA, HU(), tU.current || null === (eU = TU.current) || void 0 === eU || eU.turnCamera(zU.current))
           },
-          onPointerUp: KO,
-          onPointerCancel: KO
+          onPointerUp: RU,
+          onPointerCancel: RU
         } : {};
-      return (0, IM.jsxs)("div", {
-        className: MT()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: UO
-        }, IO),
-        children: [(0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
+        className: en()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: LU
+        }, pU),
+        children: [(0, pe.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, IM.jsxs)(ST.b, {
+          children: [(0, pe.jsxs)(Fn.c, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            ...sO,
-            children: ["stills" === QO && (0, IM.jsx)("canvas", {
-              ref: xO,
+            ...SU,
+            children: ["stills" === qU && (0, pe.jsx)("canvas", {
+              ref: aU,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === QO && (0, IM.jsx)(ig, {
-              cosmetics: DO
-            }), null === QO && (0, IM.jsx)(fI.d, {
-              outfit: DO
+            }), "head" === qU && (0, pe.jsx)(IA, {
+              cosmetics: jU
+            }), null === qU && (0, pe.jsx)(Vp.h, {
+              outfit: jU
             })]
-          }), (0, IM.jsx)("span", {
+          }), (0, pe.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: uO("dailyDrop:before")
+            children: KU("dailyDrop:before")
           })]
-        }), (0, IM.jsx)(OM.b, {
+        }), (0, pe.jsx)(Ue.c, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, IM.jsxs)(ST.b, {
+          children: [(0, pe.jsxs)(Fn.c, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            children: [(0, IM.jsx)("div", {
-              className: MT()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: gO
+            children: [(0, pe.jsx)("div", {
+              className: en()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: AU
               }),
-              children: (0, IM.jsx)(gQ.e, {
-                ref: kO,
+              children: (0, pe.jsx)(aq.b, {
+                ref: TU,
                 loadingCover: !1,
                 onReady: () => {
-                  var OO, MO;
-                  null === (OO = kO.current) || void 0 === OO || OO.resetCamera(), null === (MO = kO.current) || void 0 === MO || MO.setAllCosmetics(DO)
+                  var UU, eU;
+                  null === (UU = TU.current) || void 0 === UU || UU.resetCamera(), null === (eU = TU.current) || void 0 === eU || eU.setAllCosmetics(jU)
                 },
                 onDrawn: () => {
                   requestAnimationFrame((() => {
                     !async function() {
-                      const OO = kO.current;
-                      if (!OO) return;
-                      const DO = OO.getDevTools();
+                      const UU = TU.current;
+                      if (!UU) return;
+                      const jU = UU.getDevTools();
                       try {
-                        DO && await ZO(OO, DO)
-                      } catch (HO) {
-                        console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", HO)
+                        jU && await DU(UU, jU)
+                      } catch (OU) {
+                        console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", OU)
                       } finally {
-                        wO.current = !1
+                        tU.current = !1
                       }
-                      if (kO.current !== OO) return;
-                      PO.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, ES.q)("daily_drop.before_head", "no_front_still"), LO("head")), null === pO.current && (XO.current = Ug(XO.current, PO.current)), OO.turnCamera(XO.current), CO(), OO.updateCosmetic(MO, SO);
-                      const TO = new Promise((OO => {
-                        setTimeout(OO, 1e4)
+                      if (TU.current !== UU) return;
+                      WU.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, zF.s)("daily_drop.before_head", "no_front_still"), uU("head")), null === fU.current && (zU.current = XA(zU.current, WU.current)), UU.turnCamera(zU.current), HU(), UU.updateCosmetic(eU, FU);
+                      const nU = new Promise((UU => {
+                        setTimeout(UU, 1e4)
                       }));
-                      await Promise.race([OO.ensureReadyForCapture(MO), TO]).catch((OO => {
-                        console.error("Failed to draw the Lucky Skin Block's piece on the character preview", OO)
-                      })), kO.current === OO && zO(!0)
+                      await Promise.race([UU.ensureReadyForCapture(eU), nU]).catch((UU => {
+                        console.error("Failed to draw the Lucky Skin Block's piece on the character preview", UU)
+                      })), TU.current === UU && lU(!0)
                     }()
                   }))
                 }
               })
-            }), !gO && (0, IM.jsx)(fI.d, {
-              outfit: EO
-            }), (0, IM.jsx)("div", {
+            }), !AU && (0, pe.jsx)(Vp.h, {
+              outfit: JU
+            }), (0, pe.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...sO
+              ...SU
             })]
-          }), (0, IM.jsx)("span", {
+          }), (0, pe.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: uO("dailyDrop:after")
+            children: KU("dailyDrop:after")
           })]
         })]
       })
     }
-    const Wg = {
+    const hA = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -10653,210 +10653,210 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      fg = {
+      VA = {
         opening: 900,
         shrinking: 700
       };
 
-    function Ng(OO) {
+    function yA(UU) {
       let {
-        drop: DO,
-        onClose: MO
-      } = OO;
+        drop: jU,
+        onClose: eU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), {
-        userContext: IO
-      } = (0, HO.d)(), {
-        state: uO,
-        view: kO
-      } = (0, ES.v)(), [QO, LO] = (0, TO.useState)("closed"), [gO] = (0, TO.useState)((() => ({
-        ...IO.getPlayerCosmetics()
-      }))), [PO] = (0, TO.useState)((() => (0, ES.i)(DO, gO))), [xO, pO] = (0, TO.useState)(!1), [wO, CO] = (0, TO.useState)(!1), [ZO] = (0, TO.useState)((() => null === uO ? Promise.resolve(null) : pS(uO))), [KO, UO] = (0, TO.useState)(null), AO = (0, YT.b)(), {
-        gameState: RO
-      } = (0, zO.n)(["gameState"]);
-      async function jO() {
-        const OO = await ZO;
-        AO.current && (null === OO ? (MO(), async function(OO) {
-          let DO = null;
+        t: FU
+      } = (0, wU.P)(), {
+        userContext: pU
+      } = (0, OU.b)(), {
+        state: KU,
+        view: TU
+      } = (0, zF.x)(), [qU, uU] = (0, nU.useState)("closed"), [AU] = (0, nU.useState)((() => ({
+        ...pU.getPlayerCosmetics()
+      }))), [WU] = (0, nU.useState)((() => (0, zF.j)(jU, AU))), [aU, fU] = (0, nU.useState)(!1), [tU, HU] = (0, nU.useState)(!1), [DU] = (0, nU.useState)((() => null === KU ? Promise.resolve(null) : DF(KU))), [RU, LU] = (0, nU.useState)(null), cU = (0, Yn.d)(), {
+        gameState: NU
+      } = (0, lU.p)(["gameState"]);
+      async function XU() {
+        const UU = await DU;
+        cU.current && (null === UU ? (eU(), async function(UU) {
+          let jU = null;
           try {
-            const MO = await XS();
-            null === OO || OO.remindersOn || null !== sO.g.getItem(MO) || (DO = MO)
-          } catch (TO) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", TO)
+            const eU = await HF();
+            null === UU || UU.remindersOn || null !== SU.g.getItem(eU) || (jU = eU)
+          } catch (nU) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", nU)
           }
-          if (null === DO) return void await (0, PS.j)("dailyDrop");
-          const MO = DO;
-          await (0, PS.j)("dailyDrop", {
+          if (null === jU) return void await (0, fF.j)("dailyDrop");
+          const eU = jU;
+          await (0, fF.j)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              sO.g.setItem(MO, !0), CS(null)
+              SU.g.setItem(eU, !0), LF(null)
             }
           })
-        }(uO)) : ((0, PS.e)(), UO(OO), LO("remind")))
+        }(KU)) : ((0, fF.f)(), LU(UU), uU("remind")))
       }
 
-      function eO(OO) {
-        null !== KO && function(OO, DO) {
-          sO.g.setItem(OO.askedKey, !0), (0, LS.g)(), (0, ES.q)("daily_drop.remind", DO ? "yes" : "no"), DO && CS(OO.requester)
-        }(KO, OO), MO()
-      }(0, TO.useEffect)((() => {
-        (0, ES.q)("daily_drop.reveal_step", QO)
-      }), [QO]), (0, TO.useEffect)((() => {
-        const OO = fg[QO];
-        if (void 0 === OO) return;
-        const DO = setTimeout((() => {
-          LO(Wg[QO])
-        }), OO);
+      function oU(UU) {
+        null !== RU && function(UU, jU) {
+          SU.g.setItem(UU.askedKey, !0), (0, JF.j)(), (0, zF.s)("daily_drop.remind", jU ? "yes" : "no"), jU && LF(UU.requester)
+        }(RU, UU), eU()
+      }(0, nU.useEffect)((() => {
+        (0, zF.s)("daily_drop.reveal_step", qU)
+      }), [qU]), (0, nU.useEffect)((() => {
+        const UU = VA[qU];
+        if (void 0 === UU) return;
+        const jU = setTimeout((() => {
+          uU(hA[qU])
+        }), UU);
         return () => {
-          clearTimeout(DO)
+          clearTimeout(jU)
         }
-      }), [QO]);
-      const yO = SO(`dailyDrop:kind_${PO.lD}`),
-        iO = uO && SO("dailyDrop:collected", {
-          count: uO.collected.length,
-          total: uO.total
+      }), [qU]);
+      const EU = FU(`dailyDrop:kind_${WU.Zj}`),
+        BU = KU && FU("dailyDrop:collected", {
+          count: KU.collected.length,
+          total: KU.total
         }),
-        YO = "revealed" === QO || "shrinking" === QO,
-        WO = "equip" !== QO && "remind" !== QO;
-      return (0, IM.jsx)(mI.b, {
+        ZU = "revealed" === qU || "shrinking" === qU,
+        rU = "equip" !== qU && "remind" !== qU;
+      return (0, pe.jsx)(Mp.d, {
         className: "DailyDropRevealScreen",
-        close: "remind" === QO ? () => {
-          eO(!1)
-        } : MO,
+        close: "remind" === qU ? () => {
+          oU(!1)
+        } : eU,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, IM.jsxs)(ST.b, {
+        children: (0, pe.jsxs)(Fn.c, {
           level: 3,
           size: "large",
           surface: "panel",
-          className: MT()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === QO,
-            DailyDropRevealShrinking: "shrinking" === QO,
-            DailyDropRevealFiguresShown: "shrinking" === QO || "equip" === QO || "remind" === QO
+          className: en()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === qU,
+            DailyDropRevealShrinking: "shrinking" === qU,
+            DailyDropRevealFiguresShown: "shrinking" === qU || "equip" === qU || "remind" === qU
           }),
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, IM.jsx)(Yg, {
+            children: [(0, pe.jsx)(GA, {
               className: "DailyDropRevealStageFigures",
-              worn: gO,
-              lD: PO.lD,
-              dD: PO.dD,
-              prompting: !WO
-            }), ("closed" === QO || "opening" === QO) && (0, IM.jsx)(Xg.d, {
+              worn: AU,
+              Zj: WU.Zj,
+              rj: WU.rj,
+              prompting: !rU
+            }), ("closed" === qU || "opening" === qU) && (0, pe.jsx)(DA.c, {
               className: "DailyDropRevealBlock",
-              open: "opening" === QO
-            }), YO && (0, IM.jsx)("div", {
+              open: "opening" === qU
+            }), ZU && (0, pe.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, IM.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,wg.e)(PO.lD,PO.dD).previewTex}.png`,
-                alt: yO,
+              children: (0, pe.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,LA.l)(WU.Zj,WU.rj).previewTex}.png`,
+                alt: EU,
                 draggable: !1
               })
             })]
-          }), WO && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsxs)("div", {
+          }), rU && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, IM.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: YO ? yO : SO("dailyDrop:name")
-              }), "closed" === QO && (0, IM.jsx)("div", {
+                children: ZU ? EU : FU("dailyDrop:name")
+              }), "closed" === qU && (0, pe.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: SO("dailyDrop:tapToOpen")
-              }), "revealed" === QO && (0, IM.jsx)("div", {
+                children: FU("dailyDrop:tapToOpen")
+              }), "revealed" === qU && (0, pe.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: SO("dailyDrop:tapToContinue")
+                children: FU("dailyDrop:tapToContinue")
               })]
-            }), (0, IM.jsx)("button", {
+            }), (0, pe.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": SO("closed" === QO ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": FU("closed" === qU ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                LO(Wg[QO])
+                uU(hA[qU])
               }
             })]
-          }), "equip" === QO && (0, IM.jsxs)("div", {
+          }), "equip" === qU && (0, pe.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: yO
-            }), (0, IM.jsx)("div", {
+              children: EU
+            }), (0, pe.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: SO("dailyDrop:equipQuestion")
-            }), (0, IM.jsxs)("div", {
+              children: FU("dailyDrop:equipQuestion")
+            }), (0, pe.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, IM.jsx)(nD.f, {
+              children: [(0, pe.jsx)(dj.f, {
                 className: "DailyDropRevealButton",
-                disabled: xO,
+                disabled: aU,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, ES.q)("daily_drop.not_now", DO), jO()
+                  (0, zF.s)("daily_drop.not_now", jU), XU()
                 },
-                children: SO("dailyDrop:notNow")
-              }), (0, IM.jsx)(nD.f, {
+                children: FU("dailyDrop:notNow")
+              }), (0, pe.jsx)(dj.f, {
                 className: "DailyDropRevealButton",
-                loading: xO,
+                loading: aU,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, ES.q)("daily_drop.equip", DO), pO(!0), CO(!1);
+                    (0, zF.s)("daily_drop.equip", jU), fU(!0), HU(!1);
                     try {
-                      await (0, ES.e)(IO, PO.lD, PO.dD)
-                    } catch (OO) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", OO), pO(!1), void CO(!0)
+                      await (0, zF.f)(pU, WU.Zj, WU.rj)
+                    } catch (UU) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", UU), fU(!1), void HU(!0)
                     }
-                    await jO()
+                    await XU()
                   }()
                 },
-                children: SO("dailyDrop:equip")
+                children: FU("dailyDrop:equip")
               })]
-            }), wO && (0, IM.jsx)("div", {
+            }), tU && (0, pe.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: SO("dailyDrop:equipFailed")
-            }), !(0, zO.g)(RO) && (0, IM.jsxs)(CT.b, {
-              disabled: xO,
+              children: FU("dailyDrop:equipFailed")
+            }), !(0, lU.h)(NU) && (0, pe.jsxs)(Dn.e, {
+              disabled: aU,
               onClick: () => {
-                var OO;
-                (0, ES.q)("daily_drop.customise", DO), OO = PO.lD, iS.k.kL(rI, OO), EO.i.openPage(XO.s.CUSTOMISATION), MO()
+                var UU;
+                (0, zF.s)("daily_drop.customise", jU), UU = WU.Zj, YF.m.Au(mp, UU), JU.d.openPage(zU.q.CUSTOMISATION), eU()
               },
-              children: [SO("dailyDrop:customise"), " ", (0, IM.jsx)(OM.b, {
+              children: [FU("dailyDrop:customise"), " ", (0, pe.jsx)(Ue.c, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), iO && (0, IM.jsxs)("div", {
+            }), BU && (0, pe.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [iO, "waiting" === (null === kO || void 0 === kO ? void 0 : kO.kind) && ` \xb7 ${SO("dailyDrop:nextInInline",{count:kO.hours})}`]
+              children: [BU, "waiting" === (null === TU || void 0 === TU ? void 0 : TU.kind) && ` \xb7 ${FU("dailyDrop:nextInInline",{count:TU.hours})}`]
             })]
-          }), "remind" === QO && (0, IM.jsxs)("div", {
+          }), "remind" === qU && (0, pe.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, IM.jsx)("div", {
+            children: [(0, pe.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: SO("dailyDrop:remindTitle")
-            }), (0, IM.jsx)("div", {
+              children: FU("dailyDrop:remindTitle")
+            }), (0, pe.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: SO("dailyDrop:remindSubtitle")
-            }), (0, IM.jsxs)("div", {
+              children: FU("dailyDrop:remindSubtitle")
+            }), (0, pe.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, IM.jsx)(nD.f, {
+              children: [(0, pe.jsx)(dj.f, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  eO(!1)
+                  oU(!1)
                 },
-                children: SO("dailyDrop:remindNo")
-              }), (0, IM.jsx)(nD.m, {
+                children: FU("dailyDrop:remindNo")
+              }), (0, pe.jsx)(dj.o, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  eO(!0)
+                  oU(!0)
                 },
-                children: SO("dailyDrop:remindYes")
+                children: FU("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -10864,947 +10864,955 @@ export const modules = {
       })
     }
 
-    function lg() {
-      return (0, fM.e)(YD.U, null !== ED.appBridge.appHello && null === (0, mM.appHelloStore)())
+    function iA() {
+      return (0, Ye.c)(Zj.P, null !== Jj.appBridge.appHello && null === (0, me.appHelloStore)())
     }
 
-    function dg() {
+    function gA() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return lg() ? (0, IM.jsx)("div", {
+        t: UU
+      } = (0, wU.P)();
+      return iA() ? (0, pe.jsx)("div", {
         className: "StoreAppUpdateLine SmallTextLight",
-        children: OO("dailyDrop:updateAppToBuy")
+        children: UU("dailyDrop:updateAppToBuy")
       }) : null
     }
 
-    function qg(OO, DO) {
+    function QA(UU, jU) {
       const {
-        t: MO
-      } = (0, aO.E)(), SO = function(OO, DO) {
+        t: eU
+      } = (0, wU.P)(), FU = function(UU, jU) {
         const {
-          state: MO,
-          view: SO
-        } = (0, ES.v)(), [HO, IO] = (0, TO.useState)(!1), [uO, kO] = (0, TO.useState)(!1), [aO, QO] = (0, TO.useState)(null), LO = (0, TO.useRef)(null), gO = (0, TO.useRef)(!1), zO = DO && "ready" === (null === SO || void 0 === SO ? void 0 : SO.kind);
-        (0, TO.useEffect)((() => {
-          OO ? zO && !gO.current && (gO.current = !0, (0, ES.q)("daily_drop.shown", "tile")) : gO.current = !1
-        }), [OO, zO]), (0, TO.useEffect)((() => {
-          OO || (wO(), kO(!1))
-        }), [OO]);
-        const PO = OO && null === aO && !(0, ES.p)(SO);
-        (0, TO.useEffect)((() => {
-          PO && EO.i.openPage(XO.s.CUSTOMISATION)
-        }), [PO]);
-        const xO = (0, TO.useRef)(!1),
-          pO = (0, TO.useRef)(OO);
+          state: eU,
+          view: FU
+        } = (0, zF.x)(), [OU, pU] = (0, nU.useState)(!1), [KU, TU] = (0, nU.useState)(!1), [wU, qU] = (0, nU.useState)(null), uU = (0, nU.useRef)(null), AU = (0, nU.useRef)(!1), lU = jU && "ready" === (null === FU || void 0 === FU ? void 0 : FU.kind);
+        (0, nU.useEffect)((() => {
+          UU ? lU && !AU.current && (AU.current = !0, (0, zF.s)("daily_drop.shown", "tile")) : AU.current = !1
+        }), [UU, lU]), (0, nU.useEffect)((() => {
+          UU || (tU(), TU(!1))
+        }), [UU]);
+        const WU = UU && null === wU && !(0, zF.q)(FU);
+        (0, nU.useEffect)((() => {
+          WU && JU.d.openPage(zU.q.CUSTOMISATION)
+        }), [WU]);
+        const aU = (0, nU.useRef)(!1),
+          fU = (0, nU.useRef)(UU);
 
-        function wO() {
-          null !== LO.current && (LO.current = null, QO(null))
+        function tU() {
+          null !== uU.current && (uU.current = null, qU(null))
         }
-        return pO.current = OO, {
-          state: MO,
-          view: SO,
-          claiming: HO,
-          claimFailed: uO,
-          reveal: aO,
+        return fU.current = UU, {
+          state: eU,
+          view: FU,
+          claiming: OU,
+          claimFailed: KU,
+          reveal: wU,
           open: async function() {
-            if (!xO.current) {
-              xO.current = !0, IO(!0), kO(!1);
+            if (!aU.current) {
+              aU.current = !0, pU(!0), TU(!1);
               try {
                 const {
-                  state: OO,
-                  drop: DO
-                } = await (0, ES.c)();
-                if (null === OO || null === DO) return;
-                if (!pO.current) return;
-                (0, ES.q)("daily_drop.open", DO), LO.current = {
-                  state: OO,
-                  drop: DO
-                }, QO(LO.current)
-              } catch (OO) {
-                console.error("Failed to claim the Lucky Skin Block", OO), pO.current && kO(!0)
+                  state: UU,
+                  drop: jU
+                } = await (0, zF.d)();
+                if (null === UU || null === jU) return;
+                if (!fU.current) return;
+                (0, zF.s)("daily_drop.open", jU), uU.current = {
+                  state: UU,
+                  drop: jU
+                }, qU(uU.current)
+              } catch (UU) {
+                console.error("Failed to claim the Lucky Skin Block", UU), fU.current && TU(!0)
               } finally {
-                xO.current = !1, IO(!1)
+                aU.current = !1, pU(!1)
               }
             }
           },
-          closeReveal: wO
+          closeReveal: tU
         }
-      }(OO, DO);
+      }(UU, jU);
       return {
-        shown: (0, ES.p)(SO.view) || null !== SO.reveal,
-        tile: SO.state && SO.view && (0, IM.jsx)(pg, {
-          state: SO.state,
-          view: SO.view,
-          claiming: SO.claiming,
-          onOpen: SO.open
+        shown: (0, zF.q)(FU.view) || null !== FU.reveal,
+        tile: FU.state && FU.view && (0, pe.jsx)(RA, {
+          state: FU.state,
+          view: FU.view,
+          claiming: FU.claiming,
+          onOpen: FU.open
         }),
-        claimFailed: SO.claimFailed && (0, IM.jsx)("div", {
+        claimFailed: FU.claimFailed && (0, pe.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: MO("dailyDrop:claimFailed")
+          children: eU("dailyDrop:claimFailed")
         }),
-        reveal: SO.reveal && (0, IM.jsx)(Ng, {
-          drop: SO.reveal.drop,
-          onClose: SO.closeReveal
+        reveal: FU.reveal && (0, pe.jsx)(yA, {
+          drop: FU.reveal.drop,
+          onClose: FU.closeReveal
         })
       }
     }
 
-    function hg(OO) {
+    function CA(UU) {
       let {
-        show: DO
-      } = OO;
-      const MO = qg(DO, DO);
-      return (0, JM.H)(DO && MO.shown, (0, JM.I)(), (OO => {
-        (0, ES.q)("daily_drop.store_only_open", OO)
-      })), DO && MO.shown ? (0, IM.jsx)(GD.b, {
+        show: jU
+      } = UU;
+      const eU = QA(jU, jU);
+      return (0, Qe.A)(jU && eU.shown, (0, Qe.B)(), (UU => {
+        (0, zF.s)("daily_drop.store_only_open", UU)
+      })), jU && eU.shown ? (0, pe.jsx)(Pj.c, {
         className: "Store",
-        children: (0, IM.jsxs)("div", {
+        children: (0, pe.jsxs)("div", {
           className: "StoreScroller StoreDailyDropOnly",
-          children: [MO.claimFailed, MO.tile && (0, IM.jsxs)("div", {
+          children: [eU.claimFailed, eU.tile && (0, pe.jsxs)("div", {
             className: "StoreDailyDropOnlyTile",
-            children: [MO.tile, (0, IM.jsx)(dg, {})]
-          }), MO.reveal]
+            children: [eU.tile, (0, pe.jsx)(gA, {})]
+          }), eU.reveal]
         })
       }) : null
     }
-    var rg = MO(2096),
-      cg = MO(5338),
-      Jg = MO(6797),
-      Bg = MO(1602);
+    var mA = eU(2166),
+      kA = eU(5515),
+      sA = eU(6948),
+      bA = eU(1662),
+      MA = eU(38922);
 
-    function mg(OO) {
+    function xA(UU) {
       let {
-        close: DO
-      } = OO;
+        close: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), [SO, HO] = (0, TO.useState)(!1), IO = (uO = window.location.origin, kO = MO("giftCard:heading"), {
-        link: `${uO}${rg.f}`,
-        text: kO
+        t: eU
+      } = (0, wU.P)(), [FU, OU] = (0, nU.useState)(!1), pU = (KU = window.location.origin, TU = eU("giftCard:heading"), {
+        link: `${KU}${mA.d}`,
+        text: TU
       });
-      var uO, kO;
-      return (0, IM.jsxs)("div", {
+      var KU, TU;
+      return (0, pe.jsxs)("div", {
         className: "GiftCardExitPrompt",
-        children: [(0, IM.jsx)(Bg.b, {
-          children: MO("giftCardExitPrompt:title")
-        }), (0, IM.jsx)("div", {
+        children: [(0, pe.jsx)(bA.c, {
+          children: eU("giftCardExitPrompt:title")
+        }), (0, pe.jsx)("div", {
           className: "GiftCardExitPromptText",
-          children: MO("giftCardExitPrompt:text")
-        }), (0, IM.jsxs)("div", {
+          children: eU("giftCardExitPrompt:text")
+        }), (0, pe.jsxs)("div", {
           className: "GiftCardExitPromptActions",
-          children: [(0, IM.jsxs)(nD.m, {
+          children: [(0, pe.jsxs)(dj.o, {
             className: "GiftCardExitPromptView",
             padDefaultFocus: !0,
             onClick: () => {
-              (0, Dg.c)(), DO()
+              (0, OA.c)(), jU()
             },
-            children: [MO("giftCardExitPrompt:view"), " ", (0, IM.jsx)(OM.b, {
+            children: [eU("giftCardExitPrompt:view"), " ", (0, pe.jsx)(Ue.c, {
               name: "arrow-up-right-from-square"
             })]
-          }), (0, IM.jsx)(cg.b, {
-            getLink: () => IO.link,
-            shareText: IO.text,
-            label: OO => OO ? (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)(OM.b, {
+          }), (0, pe.jsx)(kA.d, {
+            getLink: () => pU.link,
+            shareText: pU.text,
+            label: UU => UU ? (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)(Ue.c, {
                 name: "up-from-bracket"
-              }), " ", MO("giftCardExitPrompt:share")]
-            }) : (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)(OM.b, {
+              }), " ", eU("giftCardExitPrompt:share")]
+            }) : (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)(Ue.c, {
                 name: "copy"
-              }), " ", MO("giftCardExitPrompt:copyLink")]
+              }), " ", eU("giftCardExitPrompt:copyLink")]
             })
           })]
-        }), (0, IM.jsxs)("label", {
+        }), (0, pe.jsxs)("label", {
           className: "GiftCardExitPromptNever SmallTextLight",
-          children: [(0, IM.jsx)(Jg.c, {
-            checked: SO,
-            onChange: OO => {
-              var DO;
-              DO = OO.target.checked, HO(DO), (0, Mg.h)(DO)
+          children: [(0, pe.jsx)(sA.d, {
+            checked: FU,
+            onChange: UU => {
+              var jU;
+              jU = UU.target.checked, OU(jU), (0, pA.o)(jU)
             }
-          }), MO("giftCardExitPrompt:neverAgain")]
-        }), (0, IM.jsx)(nD.R, {
+          }), eU("giftCardExitPrompt:neverAgain")]
+        }), (0, pe.jsx)(dj.T, {
           className: "GiftCardExitPromptCancel",
-          onClick: DO,
-          children: MO("general:cancel")
+          onClick: jU,
+          children: eU("general:cancel")
         })]
       })
     }
 
-    function Fg(OO) {
-      const DO = (0, nL.k)(),
-        MO = (0, TO.useRef)(null);
-      (0, TO.useEffect)((() => {
-        var TO, SO;
-        if (OO) return void(MO.current = (0, Mg.c)());
-        const HO = MO.current;
-        if (null === HO) return;
-        MO.current = null;
-        const IO = (0, Mg.l)(Date.now());
-        (0, Mg.b)({
-          giftCardsInStore: DO,
-          menuClosed: "pause" === (null !== (TO = null === (SO = (0, PO.z)(zO.e.get("menuStack"))) || void 0 === SO ? void 0 : SO.kind) && void 0 !== TO ? TO : "pause"),
-          inGame: (0, zO.g)(zO.e.get("gameState")),
-          idleVisit: (0, Mg.p)(HO) && "giftCardRedeem" !== (0, JM.i)(),
-          ...(0, Mg.g)(),
-          today: IO
-        }) && ((0, Mg.i)(IO), RM.NotificationProvider.showCustomPopup({
-          body: OO => (0, IM.jsx)(mg, {
-            close: OO
-          }),
-          disableExitButton: !0,
-          unlockPointerKey: "GiftCardExitPrompt"
+    function vA(UU) {
+      const jU = (0, nA.s)(),
+        eU = (0, nU.useRef)(null);
+      (0, nU.useEffect)((() => {
+        const nU = (0, MA.f)();
+        if (UU) return void(eU.current = (0, pA.f)());
+        const FU = eU.current;
+        if (null === FU) return;
+        eU.current = null;
+        const OU = () => {
+            var UU, jU;
+            return !nU && "pause" === (null !== (UU = null === (jU = (0, WU.z)(lU.e.get("menuStack"))) || void 0 === jU ? void 0 : jU.kind) && void 0 !== UU ? UU : "pause")
+          },
+          pU = () => (0, lU.h)(lU.e.get("gameState")),
+          KU = (0, pA.v)(Date.now());
+        (0, pA.c)({
+          giftCardsInStore: jU,
+          menuClosed: OU(),
+          inGame: pU(),
+          idleVisit: (0, pA.y)(FU) && "giftCardRedeem" !== (0, Qe.i)(),
+          ...(0, pA.l)(),
+          today: KU
+        }) && (0, MA.c)((() => {
+          OU() && !pU() && (0, pA.l)().lastShownDay !== KU && ((0, pA.r)(KU), Ne.NotificationProvider.showCustomPopup({
+            body: UU => (0, pe.jsx)(xA, {
+              close: UU
+            }),
+            disableExitButton: !0,
+            unlockPointerKey: "GiftCardExitPrompt"
+          }))
         }))
-      }), [OO])
+      }), [UU])
     }
-    var tg = MO(4529),
-      og = MO(4970),
-      vg = MO(39090),
-      Vg = MO(39098);
+    var PA = eU(4675),
+      dA = eU(5142),
+      Ul = eU(39523),
+      jl = eU(39535);
 
-    function bg(OO) {
+    function el(UU) {
       let {
-        view: DO,
-        highlight: MO,
-        scrollSignal: SO,
-        onScrolledIntoView: HO
-      } = OO;
+        view: jU,
+        highlight: eU,
+        scrollSignal: FU,
+        onScrolledIntoView: OU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), {
-        purchaseUnderWay: uO,
-        notice: kO,
-        needsLogin: QO,
-        buyPack: LO
-      } = (0, Vg.f)("banner");
-      (0, tg.R)(DO.arm, "banner");
-      const gO = (0, TO.useRef)(null);
-      return (0, TO.useEffect)((() => {
-        var OO;
-        SO > 0 && (null === (OO = gO.current) || void 0 === OO || OO.scrollIntoView({
+        t: pU
+      } = (0, wU.P)(), {
+        purchaseUnderWay: KU,
+        notice: TU,
+        needsLogin: qU,
+        buyPack: uU
+      } = (0, jl.c)("banner");
+      (0, PA.K)(jU.arm, "banner");
+      const AU = (0, nU.useRef)(null);
+      return (0, nU.useEffect)((() => {
+        var UU;
+        FU > 0 && (null === (UU = AU.current) || void 0 === UU || UU.scrollIntoView({
           block: "nearest"
-        }), HO())
-      }), [SO]), (0, IM.jsxs)(ST.b, {
+        }), OU())
+      }), [FU]), (0, pe.jsxs)(Fn.c, {
         level: 3,
         size: "medium",
-        ref: gO,
+        ref: AU,
         className: "NewPlayerDealBanner",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: IO("newPlayerDeal:title")
-          }), (0, IM.jsx)(vg.c, {
-            endsAt: DO.endsAt
+            children: pU("newPlayerDeal:title")
+          }), (0, pe.jsx)(Ul.d, {
+            endsAt: jU.endsAt
           })]
-        }), (0, IM.jsx)(vg.f, {
-          view: DO,
-          needsLogin: QO,
-          busy: uO,
-          highlight: MO,
-          onBuy: OO => {
-            LO(DO, OO)
+        }), (0, pe.jsx)(Ul.f, {
+          view: jU,
+          needsLogin: qU,
+          busy: KU,
+          highlight: eU,
+          onBuy: UU => {
+            uU(jU, UU)
           }
-        }), (0, IM.jsx)(og.b, {
-          notice: kO,
+        }), (0, pe.jsx)(dA.e, {
+          notice: TU,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
         })]
       })
     }
-    MO(39094);
-    var Gg = MO(4538);
+    eU(39530);
+    var nl = eU(4677);
 
-    function ng(OO) {
+    function Fl(UU) {
       let {
-        wallet: DO,
-        close: MO
-      } = OO;
+        wallet: jU,
+        close: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, IM.jsx)("span", {
-            children: TO("newPlayerDeal:giftable")
-          }), (0, IM.jsx)(xT.j, {
-            amount: (0, jM.getGiftableBalance)(DO)
-          }), (0, IM.jsx)("span", {
-            children: TO("newPlayerDeal:ungiftable")
-          }), (0, IM.jsx)(xT.j, {
-            amount: DO.ungiftable
+          children: [(0, pe.jsx)("span", {
+            children: nU("newPlayerDeal:giftable")
+          }), (0, pe.jsx)(zn.f, {
+            amount: (0, Xe.getGiftableBalance)(jU)
+          }), (0, pe.jsx)("span", {
+            children: nU("newPlayerDeal:ungiftable")
+          }), (0, pe.jsx)(zn.f, {
+            amount: jU.ungiftable
           })]
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: TO("newPlayerDeal:ungiftableWhy")
-        }), (0, IM.jsx)(nD.m, {
+          children: nU("newPlayerDeal:ungiftableWhy")
+        }), (0, pe.jsx)(dj.o, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: MO,
-          children: TO("general:ok")
+          onClick: eU,
+          children: nU("general:ok")
         })]
       })
     }
 
-    function Oz(OO) {
-      RM.NotificationProvider.showCustomPopup({
-        body: DO => (0, IM.jsx)(ng, {
-          wallet: OO,
-          close: DO
+    function Ol(UU) {
+      Ne.NotificationProvider.showCustomPopup({
+        body: jU => (0, pe.jsx)(Fl, {
+          wallet: UU,
+          close: jU
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const Dz = {
+    const pl = {
         kind: "board"
       },
-      Mz = {
+      Kl = {
         display: "none"
       };
-    let Tz = !1;
-    (0, JM.z)(Qg.prefetchStoreOffers);
-    const Sz = (0, TO.memo)((function(OO) {
-      var DO;
+    let Tl = !1;
+    (0, Qe.w)(JA.prefetchStoreOffers);
+    const wl = (0, nU.memo)((function(UU) {
+      var jU;
       let {
-        show: SO
-      } = OO;
+        show: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), {
-        userContext: uO
-      } = (0, HO.d)(), kO = (0, mM.usePurchasesAllowed)(), QO = uO !== ID.NULL_USER_CONTEXT, LO = (0, OL.k)(uO, SO), [gO, PO] = (0, mQ.b)(), {
-        pageTabs: xO
-      } = (0, TO.useContext)(bD.f), {
-        page: XO,
-        urlMode: pO,
-        goTo: wO
-      } = (0, DL.d)(), CO = function(OO) {
-        return "superRank" === OO.kind ? "superRank" : "pack" === OO.kind ? OO.pack : null
-      }(XO), {
-        gameState: ZO
-      } = (0, zO.n)(["gameState"]), KO = (0, EO.k)(), sO = "landingPage" === ZO;
-      ! function(OO, DO) {
-        const [SO] = (0, TO.useState)(SL.k), [HO, IO] = (0, TO.useState)(!1);
-        SO && DO && !HO && IO(!0);
-        const uO = (0, UO.u)(),
-          kO = SO && HO && OO && !uO;
-        (0, TO.useEffect)((() => {
-          if (!kO) return;
-          let OO = null,
-            DO = null,
-            TO = null;
-          const SO = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, HL.getBillingClient)().purchaseUnderWay,
-            HO = () => {
-              var MO;
-              null === (MO = TO) || void 0 === MO || MO(), TO = null, null !== OO && (clearTimeout(OO), OO = null), null !== DO && (clearTimeout(DO), DO = null)
+        t: pU
+      } = (0, wU.P)(), {
+        userContext: KU
+      } = (0, OU.b)(), TU = (0, me.usePurchasesAllowed)(), qU = KU !== pj.NULL_USER_CONTEXT, uU = (0, Fu.i)(KU, FU), [AU, WU] = (0, Mq.e)(), {
+        pageTabs: aU
+      } = (0, nU.useContext)(vj.f), {
+        page: zU,
+        urlMode: fU,
+        goTo: tU
+      } = (0, Ou.g)(), HU = function(UU) {
+        return "superRank" === UU.kind ? "superRank" : "pack" === UU.kind ? UU.pack : null
+      }(zU), {
+        gameState: DU
+      } = (0, lU.p)(["gameState"]), RU = (0, JU.h)(), SU = "landingPage" === DU;
+      ! function(UU, jU) {
+        const [FU] = (0, nU.useState)(Tu.k), [OU, pU] = (0, nU.useState)(!1);
+        FU && jU && !OU && pU(!0);
+        const KU = (0, LU.v)(),
+          TU = FU && OU && UU && !KU;
+        (0, nU.useEffect)((() => {
+          if (!TU) return;
+          let UU = null,
+            jU = null,
+            nU = null;
+          const FU = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, wu.getBillingClient)().purchaseUnderWay,
+            OU = () => {
+              var eU;
+              null === (eU = nU) || void 0 === eU || eU(), nU = null, null !== UU && (clearTimeout(UU), UU = null), null !== jU && (clearTimeout(jU), jU = null)
             },
-            IO = () => {
-              (0, ML.r)(!1), (0, ML.p)(!1), HO(), OO = setTimeout((() => {
-                OO = null, TO = (0, TL.d)((() => {
-                  TO = null, SO() ? IO() : ((0, ML.r)(!0), DO = setTimeout((() => {
-                    DO = null, TO = (0, TL.d)((() => {
-                      TO = null, SO() ? IO() : (0, ML.p)(!0)
+            pU = () => {
+              (0, pu.n)(!1), (0, pu.j)(!1), OU(), UU = setTimeout((() => {
+                UU = null, nU = (0, Ku.c)((() => {
+                  nU = null, FU() ? pU() : ((0, pu.n)(!0), jU = setTimeout((() => {
+                    jU = null, nU = (0, Ku.c)((() => {
+                      nU = null, FU() ? pU() : (0, pu.j)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => MO(7228))).then((OO => {
-                    OO.startBackgroundGameSetup()
-                  }), (OO => {
-                    console.warn("Background game setup: its chunk failed to load", OO)
+                  }), 3e3), Promise.resolve().then((() => eU(7402))).then((UU => {
+                    UU.startBackgroundGameSetup()
+                  }), (UU => {
+                    console.warn("Background game setup: its chunk failed to load", UU)
                   })))
                 }))
               }), 2e3)
             };
-          for (const MO of IL) window.addEventListener(MO, IO, {
+          for (const eU of qu) window.addEventListener(eU, pU, {
             capture: !0,
             passive: !0
           });
-          return IO(), () => {
-            for (const OO of IL) window.removeEventListener(OO, IO, {
+          return pU(), () => {
+            for (const UU of qu) window.removeEventListener(UU, pU, {
               capture: !0
             });
-            HO(), (0, ML.r)(!1), (0, ML.p)(!1)
+            OU(), (0, pu.n)(!1), (0, pu.j)(!1)
           }
-        }), [kO])
-      }(SO && KO && sO, "pack" === XO.kind), (0, qM.d)(SO), Fg(SO);
-      const AO = (0, nL.k)();
-      (0, TO.useEffect)((() => {
-        KO && (0, Qg.prefetchStoreOffers)(sO)
-      }), [KO, sO]), (0, TO.useEffect)((() => {
-        KO && !SO && sO && (0, uL.z)()
-      }), [KO, SO, sO]);
-      const [RO, jO] = (0, TO.useState)(0), eO = (0, TO.useRef)(0), [yO, iO] = (0, TO.useState)(null), [YO, WO] = (0, TO.useState)(null), [fO, lO] = (0, TO.useState)(null), [dO, qO] = (0, TO.useState)(null), [hO, rO] = (0, TO.useState)(0), cO = (0, TO.useRef)(null), JO = (0, TO.useRef)(null), [BO, mO] = (0, TO.useState)(!1), FO = (0, TO.useRef)(null), tO = (0, TO.useRef)(null), oO = (0, TO.useRef)(null), vO = (0, TO.useRef)(!1), VO = (0, JM.I)(), bO = (0, TO.useRef)(0);
+        }), [TU])
+      }(FU && RU && SU, "pack" === zU.kind), (0, Ve.k)(FU), vA(FU);
+      const cU = (0, nA.s)();
+      (0, nU.useEffect)((() => {
+        RU && (0, JA.prefetchStoreOffers)(SU)
+      }), [RU, SU]), (0, nU.useEffect)((() => {
+        RU && !FU && SU && (0, uu.y)()
+      }), [RU, FU, SU]);
+      const [NU, XU] = (0, nU.useState)(0), oU = (0, nU.useRef)(0), [EU, BU] = (0, nU.useState)(null), [ZU, rU] = (0, nU.useState)(null), [YU, GU] = (0, nU.useState)(null), [hU, VU] = (0, nU.useState)(null), [yU, iU] = (0, nU.useState)(0), gU = (0, nU.useRef)(null), QU = (0, nU.useRef)(null), [CU, mU] = (0, nU.useState)(!1), kU = (0, nU.useRef)(null), sU = (0, nU.useRef)(null), bU = (0, nU.useRef)(null), MU = (0, nU.useRef)(!1), xU = (0, Qe.B)(), vU = (0, nU.useRef)(0);
 
-      function GO() {
-        jO((OO => OO + 1))
-      }(0, TO.useEffect)((() => {
-        if (SO) {
-          if (Tz = !0, (0, JM.o)(), VO && VO.seq !== bO.current) {
-            var OO;
-            bO.current = VO.seq, "loginResume" !== VO.source && (0, JM.E)();
-            const DO = (0, JM.d)(VO);
-            pO || wO(DO), qO(null !== (OO = VO.highlight) && void 0 !== OO ? OO : null);
-            const MO = "newPlayerDeal" === VO.source || "loginResume" === VO.source && void 0 !== VO.highlight && (0, tg.i)(uO).includes(VO.highlight);
-            rO((OO => MO ? OO + 1 : 0)), WO(null), "gift" === VO.mode && VO.giftRecipientName ? LO.choose(VO.giftRecipientName, "prefilled") : LO.clear(), "gift" !== VO.mode || VO.giftRecipientName || GO()
+      function PU() {
+        XU((UU => UU + 1))
+      }(0, nU.useEffect)((() => {
+        if (FU) {
+          if (Tl = !0, (0, Qe.o)(), xU && xU.seq !== vU.current) {
+            var UU;
+            vU.current = xU.seq, "loginResume" !== xU.source && (0, Qe.y)();
+            const jU = (0, Qe.c)(xU);
+            fU || tU(jU), VU(null !== (UU = xU.highlight) && void 0 !== UU ? UU : null);
+            const eU = "newPlayerDeal" === xU.source || "loginResume" === xU.source && void 0 !== xU.highlight && (0, PA.f)(KU).includes(xU.highlight);
+            iU((UU => eU ? UU + 1 : 0)), rU(null), "gift" === xU.mode && xU.giftRecipientName ? uU.choose(xU.giftRecipientName, "prefilled") : uU.clear(), "gift" !== xU.mode || xU.giftRecipientName || PU()
           }
-        } else rO(0)
-      }), [SO, VO]), (0, JM.H)(SO, VO, (OO => {
-        (0, NO.reportAnalyticsClick)({
+        } else iU(0)
+      }), [FU, xU]), (0, Qe.A)(FU, xU, (UU => {
+        (0, IU.reportAnalyticsClick)({
           id: "store.open",
-          value: OO
+          value: UU
         })
       }));
-      const nO = (0, tg.P)(),
-        OD = null !== dO && null === nO && null === (0, tg.l)((0, tg.e)(uO)) && (0, tg.i)(uO).includes(dO);
-      (0, TO.useEffect)((() => {
-        if (!dO) return;
-        const OO = setTimeout((() => {
-          qO(null)
-        }), OD ? 15e3 : 4e3);
+      const dU = (0, PA.I)(),
+        Uj = null !== hU && null === dU && null === (0, PA.i)((0, PA.e)(KU)) && (0, PA.f)(KU).includes(hU);
+      (0, nU.useEffect)((() => {
+        if (!hU) return;
+        const UU = setTimeout((() => {
+          VU(null)
+        }), Uj ? 15e3 : 4e3);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(UU)
         }
-      }), [dO, OD]), (0, TO.useLayoutEffect)((() => {
-        if (!SO) return tO.current = null, void(oO.current = null);
-        var OO, DO;
-        if (CO) return tO.current = CO, void(null === (OO = JO.current) || void 0 === OO || null === (DO = OO.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === DO || DO.focus());
-        const MO = cO.current;
-        if (MO && tO.current) {
-          const OO = oO.current;
-          null !== OO && (MO.scrollTop = OO);
-          const DO = MO.querySelector(`[data-store-item="${tO.current}"]`);
-          if (DO) {
-            const TO = DO.getBoundingClientRect(),
-              SO = MO.getBoundingClientRect();
-            DO.focus({
-              preventScroll: null !== OO && TO.bottom > SO.top && TO.top < SO.bottom
+      }), [hU, Uj]), (0, nU.useLayoutEffect)((() => {
+        if (!FU) return sU.current = null, void(bU.current = null);
+        var UU, jU;
+        if (HU) return sU.current = HU, void(null === (UU = QU.current) || void 0 === UU || null === (jU = UU.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === jU || jU.focus());
+        const eU = gU.current;
+        if (eU && sU.current) {
+          const UU = bU.current;
+          null !== UU && (eU.scrollTop = UU);
+          const jU = eU.querySelector(`[data-store-item="${sU.current}"]`);
+          if (jU) {
+            const nU = jU.getBoundingClientRect(),
+              FU = eU.getBoundingClientRect();
+            jU.focus({
+              preventScroll: null !== UU && nU.bottom > FU.top && nU.top < FU.bottom
             })
           }
-          tO.current = null
+          sU.current = null
         }
-      }), [CO, SO]), (0, TO.useEffect)((() => {
-        WO(null)
-      }), [LO.query, CO]), (0, TO.useEffect)((() => {
-        if (!fO) return;
-        const OO = setTimeout((() => {
-          lO(null)
+      }), [HU, FU]), (0, nU.useEffect)((() => {
+        rU(null)
+      }), [uU.query, HU]), (0, nU.useEffect)((() => {
+        if (!YU) return;
+        const UU = setTimeout((() => {
+          GU(null)
         }), 8e3);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(UU)
         }
-      }), [fO]);
-      const DD = uO.superRankInfo,
-        MD = uO.getOwnedCosmeticPacks(),
-        TD = (0, nQ.q)(LO.query),
-        SD = (0, nQ.d)({
-          mode: TD,
-          playerKnown: QO,
-          superRankInfo: DD,
-          soldTierId: (0, ZM.v)(Date.now()).product.tierId,
+      }), [YU]);
+      const jj = KU.superRankInfo,
+        ej = KU.getOwnedCosmeticPacks(),
+        nj = (0, nu.p)(uU.query),
+        Fj = (0, nu.g)({
+          mode: nj,
+          playerKnown: qU,
+          superRankInfo: jj,
+          soldTierId: (0, De.q)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: MD,
-          packs: FQ.t,
-          recipient: LO.recipient
+          ownedPacks: ej,
+          packs: xq.t,
+          recipient: uU.recipient
         }),
-        HD = uO.isLoggedIn();
-      (0, TO.useEffect)((() => {
-        if (!HD || !SO) return;
-        const OO = (0, tg.i)(uO),
-          DO = (0, JM.E)((DO => !0 !== DO.newPlayerDeal && !OO.includes(DO.item))),
-          MO = DO && (0, nQ.p)(DO, FQ.t);
-        DO && MO && ((0, NO.reportAnalyticsClick)({
+        Oj = KU.isLoggedIn();
+      (0, nU.useEffect)((() => {
+        if (!Oj || !FU) return;
+        const UU = (0, PA.f)(KU),
+          jU = (0, Qe.y)((jU => !0 !== jU.newPlayerDeal && !UU.includes(jU.item))),
+          eU = jU && (0, nu.m)(jU, xq.t);
+        jU && eU && ((0, IU.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: DO.item
-        }), (0, JM.s)(MO))
-      }), [HD, SO]);
-      const uD = SO && "gift" === TD,
-        kD = (0, TO.useRef)(uD);
-      kD.current = uD;
-      const aD = "none" !== LO.recipient.status,
-        QD = (0, TO.useRef)(!1);
-      (0, TO.useEffect)((() => {
-        uD ? aD && !QD.current && (QD.current = !0, async function(OO) {
-          var DO;
-          if ("gift" === (null === (DO = (0, Gg.l)()) || void 0 === DO ? void 0 : DO.show)) return void Oz(Gg.e);
-          const MO = await (0, jM.getPremiumCurrencyWallet)();
-          null !== MO && MO.ungiftable > 0 && OO() && Oz(MO)
-        }((() => kD.current))) : QD.current = !1
-      }), [uD, aD]);
-      const LD = (0, nQ.r)({
-        superRankDaysLeft: SD.superRankDaysLeft,
-        openedThisSession: Tz || SO,
-        seenNewItems: (0, JM.m)()
+          value: jU.item
+        }), (0, Qe.s)(eU))
+      }), [Oj, FU]);
+      const Kj = FU && "gift" === nj,
+        Tj = (0, nU.useRef)(Kj);
+      Tj.current = Kj;
+      const wj = "none" !== uU.recipient.status,
+        qj = (0, nU.useRef)(!1);
+      (0, nU.useEffect)((() => {
+        Kj ? wj && !qj.current && (qj.current = !0, async function(UU) {
+          var jU;
+          if ("gift" === (null === (jU = (0, nl.f)()) || void 0 === jU ? void 0 : jU.show)) return void Ol(nl.b);
+          const eU = await (0, Xe.getPremiumCurrencyWallet)();
+          null !== eU && eU.ungiftable > 0 && UU() && Ol(eU)
+        }((() => Tj.current))) : qj.current = !1
+      }), [Kj, wj]);
+      const uj = (0, nu.q)({
+        superRankDaysLeft: Fj.superRankDaysLeft,
+        openedThisSession: Tl || FU,
+        seenNewItems: (0, Qe.k)()
       });
-      (0, TO.useEffect)((() => {
-        (0, JM.D)(LD)
-      }), [LD]);
-      const gD = "self" === TD,
-        zD = qg(SO, SO && gD && "board" === XO.kind);
-      if (!SO || !kO) return BO && mO(!1), null;
-      const ED = PO > gO,
-        PD = ED && gO <= 700,
-        xD = !PD && PO <= 420,
-        XD = "gift" === TD ? (0, nQ.l)(LO.recipient) : null,
-        pD = null !== yO,
-        wD = "gift" === TD ? {
-          name: XD,
-          cosmetics: LO.recipientCosmetics,
+      (0, nU.useEffect)((() => {
+        (0, Qe.x)(uj)
+      }), [uj]);
+      const Aj = "self" === nj,
+        lj = QA(FU, FU && Aj && "board" === zU.kind);
+      if (!FU || !TU) return CU && mU(!1), null;
+      const Jj = WU > AU,
+        Wj = Jj && AU <= 700,
+        aj = !Wj && WU <= 420,
+        zj = "gift" === nj ? (0, nu.i)(uU.recipient) : null,
+        fj = null !== EU,
+        tj = "gift" === nj ? {
+          name: zj,
+          cosmetics: uU.recipientCosmetics,
           gift: !0
         } : {
-          name: QO && uO.getPlayerName() || null,
-          cosmetics: uO.getPlayerCosmetics(),
+          name: qU && KU.getPlayerName() || null,
+          cosmetics: KU.getPlayerCosmetics(),
           gift: !1
         };
 
-      function CD(OO, DO) {
-        (0, NO.reportAnalyticsClick)({
+      function Hj(UU, jU) {
+        (0, IU.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${DO?"gift":"self"}:${OO}`
-        }), DO && (LO.recordGift(DO.name, OO), ZD(DO))
+          value: `${jU?"gift":"self"}:${UU}`
+        }), jU && (uU.recordGift(jU.name, UU), Dj(jU))
       }
 
-      function ZD(OO) {
-        (0, OL.g)({
-          name: OO.name,
-          cosmetics: OO.cosmetics
-        }), wO(Dz), lO((DO => {
-          var MO;
+      function Dj(UU) {
+        (0, Fu.h)({
+          name: UU.name,
+          cosmetics: UU.cosmetics
+        }), tU(pl), GU((jU => {
+          var eU;
           return {
-            name: OO.name,
-            seq: (null !== (MO = null === DO || void 0 === DO ? void 0 : DO.seq) && void 0 !== MO ? MO : 0) + 1
+            name: UU.name,
+            seq: (null !== (eU = null === jU || void 0 === jU ? void 0 : jU.seq) && void 0 !== eU ? eU : 0) + 1
           }
         }))
       }
-      async function KD(OO) {
-        var DO, MO;
-        if (vO.current) return;
-        WO(null), qO(null);
-        const TO = "gift" === TD ? {
-          name: (0, nQ.l)(LO.recipient),
-          cosmetics: LO.recipientCosmetics
+      async function Rj(UU) {
+        var jU, eU;
+        if (MU.current) return;
+        rU(null), VU(null);
+        const nU = "gift" === nj ? {
+          name: (0, nu.i)(uU.recipient),
+          cosmetics: uU.recipientCosmetics
         } : null;
-        if (TO && !TO.name) return void GO();
-        const SO = "superRank" === OO ? (0, ZM.v)(Date.now()).id : (0, tQ.c)(OO),
-          HO = (0, JM.i)();
-        vO.current = !0;
-        const IO = await (0, bQ.h)(SO, null !== (DO = null === TO || void 0 === TO ? void 0 : TO.name) && void 0 !== DO ? DO : null, gM.g, HO);
-        if (vO.current = !1, !IO) return;
-        iO(OO);
-        const uO = await jM.premiumCurrencyWalletStore.purchase(SO, null !== (MO = null === TO || void 0 === TO ? void 0 : TO.name) && void 0 !== MO ? MO : null, IO, HO);
-        if (iO(null), uO) return uO === oQ.d.rankTierNotSold && (0, qM.b)(SO), void WO(uO);
-        CD(OO, TO), TO ? (0, GQ.j)(IO) : (0, xg.d)(SO)
+        if (nU && !nU.name) return void PU();
+        const FU = "superRank" === UU ? (0, De.q)(Date.now()).id : (0, vq.b)(UU),
+          OU = (0, Qe.i)();
+        MU.current = !0;
+        const pU = await (0, ju.l)(FU, null !== (jU = null === nU || void 0 === nU ? void 0 : nU.name) && void 0 !== jU ? jU : null, Ae.e, OU);
+        if (MU.current = !1, !pU) return;
+        BU(UU);
+        const KU = await Xe.premiumCurrencyWalletStore.purchase(FU, null !== (eU = null === nU || void 0 === nU ? void 0 : nU.name) && void 0 !== eU ? eU : null, pU, OU);
+        if (BU(null), KU) return KU === Pq.g.rankTierNotSold && (0, Ve.e)(FU), void rU(KU);
+        Hj(UU, nU), nU ? (0, eu.g)(pU) : (0, HA.e)(FU)
       }
-      const UD = MT()("Store", {
-        StoreGift: "gift" === TD,
-        StorePortrait: PD,
-        StoreCompact: xD
+      const Lj = en()("Store", {
+        StoreGift: "gift" === nj,
+        StorePortrait: Wj,
+        StoreCompact: aj
       });
-      let sD = null;
-      if ("pack" === XO.kind) {
-        const OO = XO.pack,
-          DO = SD.packs.find((DO => DO.pack === OO)),
-          MO = "error" === LO.recipient.status ? LO.recipient.error : null,
-          TO = null !== YO && void 0 !== YO ? YO : MO;
-        sD = (0, IM.jsx)(GD.b, {
-          ref: JO,
+      let Sj = null;
+      if ("pack" === zU.kind) {
+        const UU = zU.pack,
+          jU = Fj.packs.find((jU => jU.pack === UU)),
+          eU = "error" === uU.recipient.status ? uU.recipient.error : null,
+          nU = null !== ZU && void 0 !== ZU ? ZU : eU;
+        Sj = (0, pe.jsx)(Pj.c, {
+          ref: QU,
           className: "CosmeticShopContainer",
           clearFoot: !0,
-          children: (0, IM.jsx)(VQ.e, {
-            pack: OO,
+          children: (0, pe.jsx)(Uu.c, {
+            pack: UU,
             onBack: () => {
-              wO(Dz)
+              tU(pl)
             },
             onPurchased: () => {
-              CD(OO, null)
+              Hj(UU, null)
             },
-            giftCta: DO && (0, IM.jsx)(QL.g, {
-              state: "gift" === TD ? DO.state : "needsRecipient",
-              item: OO,
-              price: (AD = OO, "superRank" === AD ? (0, ZM.v)(Date.now()).price : (0, tQ.f)(AD)),
-              busy: pD,
+            giftCta: jU && (0, pe.jsx)(Ju.h, {
+              state: "gift" === nj ? jU.state : "needsRecipient",
+              item: UU,
+              price: (cj = UU, "superRank" === cj ? (0, De.q)(Date.now()).price : (0, vq.e)(cj)),
+              busy: fj,
               onAct: () => {
-                KD(OO)
+                Rj(UU)
               },
               onNeedRecipient: () => {
-                FO.current ? FO.current.focus() : (wO(Dz), GO())
+                kU.current ? kU.current.focus() : (tU(pl), PU())
               },
-              highlight: dO === OO
+              highlight: hU === UU
             }),
-            giftNote: TO && IO(TO),
-            recipientInput: (0, IM.jsx)(aL.d, {
+            giftNote: nU && pU(nU),
+            recipientInput: (0, pe.jsx)(lu.b, {
               className: "CosmeticShopGiftRecipientInput",
-              placeholderText: IO("socialBar:enterPlayerName"),
-              giftRecipient: LO,
-              inputRef: FO,
-              text: LO.query
+              placeholderText: pU("socialBar:enterPlayerName"),
+              giftRecipient: uU,
+              inputRef: kU,
+              text: uU.query
             }),
-            onBuyForYourself: LO.clear,
-            ownedPacks: MD,
-            startAsGift: "gift" === TD,
-            highlightCta: dO === OO
-          }, OO)
+            onBuyForYourself: uU.clear,
+            ownedPacks: ej,
+            startAsGift: "gift" === nj,
+            highlightCta: hU === UU
+          }, UU)
         })
       }
-      var AD;
-      "superRank" === XO.kind && null !== SD.superRank && (sD = (0, IM.jsx)(GD.b, {
-        ref: JO,
-        className: MT()(UD, "StoreDetailView"),
+      var cj;
+      "superRank" === zU.kind && null !== Fj.superRank && (Sj = (0, pe.jsx)(Pj.c, {
+        ref: QU,
+        className: en()(Lj, "StoreDetailView"),
         clearFoot: !0,
-        children: (0, IM.jsx)(zg, {
-          state: SD.superRank.state,
-          daysLeft: SD.superRankDaysLeft,
-          wearer: wD,
-          mode: TD,
-          giftName: XD,
-          busy: pD,
-          highlight: "superRank" === dO,
-          purchaseError: YO,
+        children: (0, pe.jsx)(zA, {
+          state: Fj.superRank.state,
+          daysLeft: Fj.superRankDaysLeft,
+          wearer: tj,
+          mode: nj,
+          giftName: zj,
+          busy: fj,
+          highlight: "superRank" === hU,
+          purchaseError: ZU,
           onBack: () => {
-            wO(Dz)
+            tU(pl)
           },
           onChooseRecipient: () => {
-            wO(Dz), GO()
+            tU(pl), PU()
           },
           onAct: () => {
-            KD("superRank")
+            Rj("superRank")
           }
         })
       }));
-      const RD = null === sD;
-      if (RD && !BO && mO(!0), !RD && !BO) return sD;
-      const jD = (0, IM.jsx)(kL.d, {
-        selfName: QO ? uO.getPlayerName() : "",
-        giftRecipient: LO,
-        suggestionsVersion: null !== (DO = null === fO || void 0 === fO ? void 0 : fO.seq) && void 0 !== DO ? DO : 0,
-        pulseSignal: RD ? RO : 0,
-        focusedSignalRef: eO,
-        disabled: pD || !QO,
-        self: AO ? "menu" : "radio",
-        onAskForName: GO
+      const Nj = null === Sj;
+      if (Nj && !CU && mU(!0), !Nj && !CU) return Sj;
+      const Xj = (0, pe.jsx)(Au.c, {
+        selfName: qU ? KU.getPlayerName() : "",
+        giftRecipient: uU,
+        suggestionsVersion: null !== (jU = null === YU || void 0 === YU ? void 0 : YU.seq) && void 0 !== jU ? jU : 0,
+        pulseSignal: Nj ? NU : 0,
+        focusedSignalRef: oU,
+        disabled: fj || !qU,
+        self: cU ? "menu" : "radio",
+        onAskForName: PU
       });
-      return (0, IM.jsxs)(IM.Fragment, {
-        children: [sD, (0, IM.jsx)(GD.b, {
-          className: UD,
-          style: RD ? void 0 : Mz,
-          children: (0, IM.jsxs)("div", {
-            ref: cO,
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [Sj, (0, pe.jsx)(Pj.c, {
+          className: Lj,
+          style: Nj ? void 0 : Kl,
+          children: (0, pe.jsxs)("div", {
+            ref: gU,
             className: "StoreScroller",
-            onScroll: OO => {
-              RD && (oO.current = OO.currentTarget.scrollTop)
+            onScroll: UU => {
+              Nj && (bU.current = UU.currentTarget.scrollTop)
             },
-            children: [(ED || xO) && jD, !ED && !xO && RD && (0, IM.jsx)(bD.e, {
-              children: (0, IM.jsx)("div", {
-                className: MT()("StoreBarControls", {
-                  StoreCompact: xD
+            children: [(Jj || aU) && Xj, !Jj && !aU && Nj && (0, pe.jsx)(vj.e, {
+              children: (0, pe.jsx)("div", {
+                className: en()("StoreBarControls", {
+                  StoreCompact: aj
                 }),
-                children: jD
+                children: Xj
               })
-            }), fO && (0, IM.jsxs)(ST.b, {
+            }), YU && (0, pe.jsxs)(Fn.c, {
               level: 3,
               className: "StoreNotice StoreNoticeGiftSent",
               onClick: () => {
-                lO(null)
+                GU(null)
               },
-              children: [(0, IM.jsx)(vQ.b, {
-                showSignal: fO.seq
-              }), nQ.b, " ", IO("store:giftSent", {
-                name: fO.name
+              children: [(0, pe.jsx)(dq.d, {
+                showSignal: YU.seq
+              }), nu.d, " ", pU("store:giftSent", {
+                name: YU.name
               })]
-            }, fO.seq), !fO && YO && (0, IM.jsx)("div", {
+            }, YU.seq), !YU && ZU && (0, pe.jsx)("div", {
               className: "StoreNotice StoreNoticeError",
-              children: IO(YO)
-            }), gD && zD.claimFailed, (0, IM.jsx)(ug, {
-              layout: SD,
-              hidden: !RD,
-              mountAtOnce: null !== tO.current,
-              bundleGift: "gift" === TD ? {
-                recipientName: XD,
-                lookingUp: "pending" === LO.recipient.status,
-                busy: pD,
-                onNeedRecipient: GO,
-                onSent: OO => {
-                  (0, NO.reportAnalyticsClick)({
+              children: pU(ZU)
+            }), Aj && lj.claimFailed, (0, pe.jsx)(uA, {
+              layout: Fj,
+              hidden: !Nj,
+              mountAtOnce: null !== sU.current,
+              bundleGift: "gift" === nj ? {
+                recipientName: zj,
+                lookingUp: "pending" === uU.recipient.status,
+                busy: fj,
+                onNeedRecipient: PU,
+                onSent: UU => {
+                  (0, IU.reportAnalyticsClick)({
                     id: "store.purchase_done",
                     value: "gift:superGems"
-                  }), ZD({
-                    name: OO,
-                    cosmetics: LO.recipientCosmetics
+                  }), Dj({
+                    name: UU,
+                    cosmetics: uU.recipientCosmetics
                   })
                 }
               } : null,
-              superRankTotalDays: (0, nQ.t)(DD),
-              busy: pD,
-              highlightItem: dO,
-              onOpen: function(OO) {
-                (0, NO.reportAnalyticsClick)({
+              superRankTotalDays: (0, nu.t)(jj),
+              busy: fj,
+              highlightItem: hU,
+              onOpen: function(UU) {
+                (0, IU.reportAnalyticsClick)({
                   id: "store.item_open",
-                  value: OO
-                }), wO((0, JM.e)(OO))
+                  value: UU
+                }), tU((0, Qe.e)(UU))
               },
-              onAct: KD,
-              onNeedRecipient: GO,
-              dailyDropTile: gD && zD.tile,
-              rankWearer: wD,
-              portrait: PD,
-              memberCoresShown: "self" === TD && sO,
-              dealBanner: "self" === TD && null !== nO && (0, IM.jsx)(bg, {
-                view: nO,
-                highlight: dO,
-                scrollSignal: hO,
+              onAct: Rj,
+              onNeedRecipient: PU,
+              dailyDropTile: Aj && lj.tile,
+              rankWearer: tj,
+              portrait: Wj,
+              memberCoresShown: "self" === nj && SU,
+              dealBanner: "self" === nj && null !== dU && (0, pe.jsx)(el, {
+                view: dU,
+                highlight: hU,
+                scrollSignal: yU,
                 onScrolledIntoView: () => {
-                  rO(0)
+                  iU(0)
                 }
               })
-            }), zD.reveal]
+            }), lj.reveal]
           })
         })]
       })
     }));
-    var Hz = MO(12472),
-      Iz = MO(5585),
-      uz = (MO(38475), MO(3075)),
-      kz = MO(1812),
-      az = MO(38480),
-      Qz = MO(5422),
-      Lz = MO(5299),
-      gz = MO(5448),
-      zz = MO(5438),
-      Ez = MO(5507),
-      Pz = MO(5462),
-      xz = MO(5319),
-      Xz = MO(4175),
-      pz = MO(3020),
-      wz = MO(3119),
-      Cz = MO(2665),
-      Zz = MO(5403),
-      Kz = MO(5401),
-      Uz = MO(3185),
-      sz = MO(1224),
-      Az = MO(5512);
+    var ql = eU(12814),
+      ul = eU(5785),
+      Al = (eU(38877), eU(3191)),
+      ll = eU(1863),
+      Jl = eU(38882),
+      Wl = eU(5600),
+      al = eU(5468),
+      zl = eU(5630),
+      fl = eU(5611),
+      tl = eU(5708),
+      Hl = eU(5658),
+      Dl = eU(5492),
+      Rl = eU(4280),
+      Ll = eU(3139),
+      Sl = eU(3241),
+      cl = eU(2754),
+      Nl = eU(5576),
+      Xl = eU(5573),
+      ol = eU(3304),
+      El = eU(1298),
+      Bl = eU(5716);
 
-    function Rz(OO) {
+    function Zl(UU) {
       let {
-        friends: DO,
-        loading: MO,
-        followsLeader: TO,
-        showHiddenLocationWarning: SO
-      } = OO;
+        friends: jU,
+        loading: eU,
+        followsLeader: nU,
+        showHiddenLocationWarning: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, aO.E)(), {
-        userContext: uO
-      } = (0, HO.d)();
-      return (0, IM.jsxs)(Az.b, {
+        t: pU
+      } = (0, wU.P)(), {
+        userContext: KU
+      } = (0, OU.b)();
+      return (0, pe.jsxs)(Bl.b, {
         className: "SocialMenuBox SocialMenuFriends",
-        children: [(0, IM.jsx)(zz.d, {
-          label: (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(OM.b, {
-              name: Cz.c
-            }), " ", IO("socialBar:friends")]
+        children: [(0, pe.jsx)(fl.g, {
+          label: (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(Ue.c, {
+              name: cl.e
+            }), " ", pU("socialBar:friends")]
           }),
-          meta: (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(zz.b, {
-              count: DO.length
-            }), DO.length >= (0, sM.d)(uO.getPlayerRanks()) && (0, IM.jsx)("span", {
+          meta: (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(fl.e, {
+              count: jU.length
+            }), jU.length >= (0, Se.b)(KU.getPlayerRanks()) && (0, pe.jsx)("span", {
               className: "SocialSectionTitleLimit",
-              children: IO("socialBar:limitReached")
+              children: pU("socialBar:limitReached")
             })]
           })
-        }), SO && (0, IM.jsxs)("div", {
+        }), FU && (0, pe.jsxs)("div", {
           className: "SocialMenuHiddenLocationWarning",
-          children: [(0, IM.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningIcon",
-            children: (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(Ue.c, {
               name: "info-circle"
             })
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningText",
-            children: IO("socialBar:locationIsHidden")
+            children: pU("socialBar:locationIsHidden")
           })]
-        }), MO && (0, IM.jsx)("div", {
+        }), eU && (0, pe.jsx)("div", {
           className: "SocialMenuLoading",
-          children: (0, IM.jsx)(DM.c, {})
-        }), !MO && 0 === DO.length && (0, IM.jsx)(Ez.d, {
+          children: (0, pe.jsx)(je.e, {})
+        }), !eU && 0 === jU.length && (0, pe.jsx)(tl.b, {
           icon: "user-plus",
-          children: IO("socialBar:noFriends")
-        }), !MO && DO.length > 0 && (0, IM.jsx)("div", {
+          children: pU("socialBar:noFriends")
+        }), !eU && jU.length > 0 && (0, pe.jsx)("div", {
           className: "PlayerRows",
-          children: (0, IM.jsx)(Fu.b, {
+          children: (0, pe.jsx)(xK.c, {
             lazyLoadedClassName: "SocialMenuFriendsLazy",
-            observerUpdateDeps: [DO],
-            children: DO.map(((OO, MO) => (0, IM.jsx)(Lz.i, {
-              playerSocialPreview: OO,
+            observerUpdateDeps: [jU],
+            children: jU.map(((UU, eU) => (0, pe.jsx)(al.f, {
+              playerSocialPreview: UU,
               isFriend: !0,
               hideFriendBadge: !0,
-              onFriendRemoved: OO => {
-                oM.b.removeFriendFromState(OO)
+              onFriendRemoved: UU => {
+                be.d.removeFriendFromState(UU)
               },
-              zIndex: DO.length - MO,
-              children: (0, IM.jsx)(Lz.e, {
-                friend: OO,
-                followsLeader: TO,
+              zIndex: jU.length - eU,
+              children: (0, pe.jsx)(al.b, {
+                friend: UU,
+                followsLeader: nU,
                 analyticsSurface: "social_menu"
               })
-            }, `${OO.name}_${OO.isError}`)))
+            }, `${UU.name}_${UU.isError}`)))
           })
         })]
       })
     }
-    var jz = MO(5395);
+    var rl = eU(5568);
 
-    function ez(OO) {
+    function Yl(UU) {
       let {
-        show: DO
-      } = OO;
-      return DO ? (0, IM.jsx)(yz, {}) : null
+        show: jU
+      } = UU;
+      return jU ? (0, pe.jsx)(Il, {}) : null
     }
 
-    function yz() {
+    function Il() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        followsLeader: DO,
-        partyInformation: MO
-      } = (0, uz.m)(), {
-        loading: SO,
-        friends: HO,
-        requests: IO,
-        invites: uO,
-        sameNetwork: kO
-      } = (0, oM.l)(), {
-        hideSocialLocationFrom: QO
-      } = (0, zO.n)(["hideSocialLocationFrom"]), LO = sz.k && (0, sM.j)(QO), [gO, EO] = (0, TO.useState)(Uz.l);
-      (0, TO.useEffect)((() => {
-        (0, Uz.c)()
+        t: UU
+      } = (0, wU.P)(), {
+        followsLeader: jU,
+        partyInformation: eU
+      } = (0, Al.m)(), {
+        loading: FU,
+        friends: OU,
+        requests: pU,
+        invites: KU,
+        sameNetwork: TU
+      } = (0, be.i)(), {
+        hideSocialLocationFrom: qU
+      } = (0, lU.p)(["hideSocialLocationFrom"]), uU = El.f && (0, Se.k)(qU), [AU, JU] = (0, nU.useState)(ol.l);
+      (0, nU.useEffect)((() => {
+        (0, ol.e)()
       }), []);
-      const PO = IO.map((OO => OO.name)),
+      const WU = pU.map((UU => UU.name)),
         {
-          state: xO,
-          recentRequesters: XO
-        } = (0, xz.i)(),
-        pO = new Map([...("loaded" === xO.status ? xO.recentPlayers : []).map((OO => [OO.preview.name, OO])), ...XO.map((OO => [OO.name, OO]))]);
-      return (0, IM.jsx)(GD.b, {
-        children: (0, IM.jsxs)("div", {
+          state: aU,
+          recentRequesters: zU
+        } = (0, Dl.l)(),
+        fU = new Map([...("loaded" === aU.status ? aU.recentPlayers : []).map((UU => [UU.preview.name, UU])), ...zU.map((UU => [UU.name, UU]))]);
+      return (0, pe.jsx)(Pj.c, {
+        children: (0, pe.jsxs)("div", {
           className: "SocialMenu",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "SocialMenuSide",
-            children: [(0, IM.jsx)(az.b, {
-              children: !(0, jz.c)() && (0, IM.jsx)(Qz.c, {
-                title: OO("socialBar:inviteFriendsToParty"),
-                players: (0, Qz.e)(HO, MO),
+            children: [(0, pe.jsx)(Jl.b, {
+              children: !(0, rl.b)() && (0, pe.jsx)(Wl.d, {
+                title: UU("socialBar:inviteFriendsToParty"),
+                players: (0, Wl.g)(OU, eU),
                 areFriends: !0,
                 surface: "party_box",
                 shownBeforeMore: 3
               })
-            }), (0, IM.jsxs)(Az.b, {
+            }), (0, pe.jsxs)(Bl.b, {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, IM.jsx)(zz.d, {
-                label: (0, IM.jsxs)(IM.Fragment, {
-                  children: [(0, IM.jsx)(OM.b, {
+              children: [(0, pe.jsx)(fl.g, {
+                label: (0, pe.jsxs)(pe.Fragment, {
+                  children: [(0, pe.jsx)(Ue.c, {
                     name: "user-plus"
-                  }), " ", OO("socialBar:addFriend")]
+                  }), " ", UU("socialBar:addFriend")]
                 })
-              }), (0, IM.jsx)(Kz.b, {
+              }), (0, pe.jsx)(Xl.d, {
                 analyticsValue: "social_menu"
-              }), (0, IM.jsx)(Zz.e, {
+              }), (0, pe.jsx)(Nl.d, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), uO.length > 0 && (0, IM.jsxs)(Az.b, {
+            }), KU.length > 0 && (0, pe.jsxs)(Bl.b, {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, IM.jsx)(zz.d, {
-                label: (0, IM.jsxs)(IM.Fragment, {
-                  children: [(0, IM.jsx)(OM.b, {
+              children: [(0, pe.jsx)(fl.g, {
+                label: (0, pe.jsxs)(pe.Fragment, {
+                  children: [(0, pe.jsx)(Ue.c, {
                     name: "bell"
-                  }), " ", OO("socialBar:invites")]
+                  }), " ", UU("socialBar:invites")]
                 }),
-                meta: (0, IM.jsx)(zz.b, {
-                  count: uO.length
+                meta: (0, pe.jsx)(fl.e, {
+                  count: KU.length
                 })
-              }), uO.map((DO => (0, IM.jsxs)("div", {
+              }), KU.map((jU => (0, pe.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, IM.jsx)("div", {
+                children: [(0, pe.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, IM.jsx)(Xz.c, {
-                    invite: DO
+                  children: (0, pe.jsx)(Rl.b, {
+                    invite: jU
                   })
-                }), (0, IM.jsx)("div", {
+                }), (0, pe.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, IM.jsx)(Xz.d, {
-                    invite: DO
+                  children: (0, pe.jsx)(Rl.e, {
+                    invite: jU
                   })
-                }), (0, IM.jsx)(nD.m, {
+                }), (0, pe.jsx)(dj.o, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, pz.d)(DO)
+                    (0, Ll.i)(jU)
                   },
-                  analyticsClick: (0, pz.f)(DO, !0, "social_menu"),
-                  children: "playRequest" === DO.destination.kind ? OO("general:accept") : OO("general:join")
-                }), (0, IM.jsx)(kz.d, {
-                  tooltipInner: (0, IM.jsx)(IM.Fragment, {
-                    children: OO("general:decline")
+                  analyticsClick: (0, Ll.j)(jU, !0, "social_menu"),
+                  children: "playRequest" === jU.destination.kind ? UU("general:accept") : UU("general:join")
+                }), (0, pe.jsx)(ll.f, {
+                  tooltipInner: (0, pe.jsx)(pe.Fragment, {
+                    children: UU("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, IM.jsx)(nD.i, {
+                  children: (0, pe.jsx)(dj.i, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === gO || void 0 === gO ? void 0 : gO.kind) && gO.inviteId === DO.id,
+                    padDefaultFocus: "invite" === (null === AU || void 0 === AU ? void 0 : AU.kind) && AU.inviteId === jU.id,
                     onClick: () => {
-                      oM.b.declineInvite(DO.id)
+                      be.d.declineInvite(jU.id)
                     },
-                    analyticsClick: (0, pz.f)(DO, !1, "social_menu"),
-                    children: (0, IM.jsx)(OM.b, {
+                    analyticsClick: (0, Ll.j)(jU, !1, "social_menu"),
+                    children: (0, pe.jsx)(Ue.c, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, DO.id)))]
-            }), (0, IM.jsxs)(Az.b, {
+              }, jU.id)))]
+            }), (0, pe.jsxs)(Bl.b, {
               className: "SocialMenuBox SocialMenuRequests",
-              children: [(0, IM.jsx)(zz.d, {
-                label: (0, IM.jsxs)(IM.Fragment, {
-                  children: [(0, IM.jsx)(OM.b, {
-                    name: Cz.f
-                  }), " ", OO("socialBar:requests")]
+              children: [(0, pe.jsx)(fl.g, {
+                label: (0, pe.jsxs)(pe.Fragment, {
+                  children: [(0, pe.jsx)(Ue.c, {
+                    name: cl.f
+                  }), " ", UU("socialBar:requests")]
                 }),
-                meta: (0, IM.jsxs)(IM.Fragment, {
-                  children: [(0, IM.jsx)(zz.b, {
-                    count: IO.length
-                  }), IO.length === sM.o && (0, IM.jsx)("span", {
+                meta: (0, pe.jsxs)(pe.Fragment, {
+                  children: [(0, pe.jsx)(fl.e, {
+                    count: pU.length
+                  }), pU.length === Se.r && (0, pe.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: OO("socialBar:limitReached")
+                    children: UU("socialBar:limitReached")
                   })]
                 })
-              }), SO && (0, IM.jsx)("div", {
+              }), FU && (0, pe.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, IM.jsx)(DM.c, {})
-              }), !SO && 0 === IO.length && (0, IM.jsx)(Ez.d, {
+                children: (0, pe.jsx)(je.e, {})
+              }), !FU && 0 === pU.length && (0, pe.jsx)(tl.b, {
                 icon: "user-check",
-                children: OO("socialBar:noFriendRequests")
-              }), !SO && IO.length > 0 && (0, IM.jsx)("div", {
+                children: UU("socialBar:noFriendRequests")
+              }), !FU && pU.length > 0 && (0, pe.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, IM.jsx)(Fu.b, {
+                children: (0, pe.jsx)(xK.c, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [IO],
-                  children: IO.map(((DO, MO) => {
-                    const TO = pO.get(DO.name);
-                    return (0, IM.jsxs)(Lz.i, {
-                      playerSocialPreview: DO,
-                      zIndex: IO.length - MO,
-                      padDefaultFocus: (0, Uz.h)(gO, DO.name, MO),
-                      status: TO && (0, IM.jsx)(Pz.c, {
-                        gameNameWithVariation: TO.gameNameWithVariation,
-                        isPrivateLobby: TO.isPrivateLobby
+                  observerUpdateDeps: [pU],
+                  children: pU.map(((jU, eU) => {
+                    const nU = fU.get(jU.name);
+                    return (0, pe.jsxs)(al.f, {
+                      playerSocialPreview: jU,
+                      zIndex: pU.length - eU,
+                      padDefaultFocus: (0, ol.k)(AU, jU.name, eU),
+                      status: nU && (0, pe.jsx)(Hl.e, {
+                        gameNameWithVariation: nU.gameNameWithVariation,
+                        isPrivateLobby: nU.isPrivateLobby
                       }),
-                      children: [(0, IM.jsx)(kz.d, {
-                        tooltipInner: (0, IM.jsx)(IM.Fragment, {
-                          children: OO("general:accept")
+                      children: [(0, pe.jsx)(ll.f, {
+                        tooltipInner: (0, pe.jsx)(pe.Fragment, {
+                          children: UU("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, IM.jsx)(nD.f, {
+                        children: (0, pe.jsx)(dj.f, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            EO((0, Uz.d)(PO, MO)), (0, wz.i)(DO.name, !0, {
+                            JU((0, ol.i)(WU, eU)), (0, Sl.c)(jU.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -11813,19 +11821,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, IM.jsx)(OM.b, {
+                          children: (0, pe.jsx)(Ue.c, {
                             name: "check"
                           })
                         })
-                      }), (0, IM.jsx)(kz.d, {
-                        tooltipInner: (0, IM.jsx)(IM.Fragment, {
-                          children: OO("general:decline")
+                      }), (0, pe.jsx)(ll.f, {
+                        tooltipInner: (0, pe.jsx)(pe.Fragment, {
+                          children: UU("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, IM.jsx)(nD.i, {
+                        children: (0, pe.jsx)(dj.i, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            EO((0, Uz.d)(PO, MO)), (0, wz.i)(DO.name, !1, {
+                            JU((0, ol.i)(WU, eU)), (0, Sl.c)(jU.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -11833,2103 +11841,2103 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, IM.jsx)(OM.b, {
+                          children: (0, pe.jsx)(Ue.c, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${DO.name}_${DO.isError}`)
+                    }, `${jU.name}_${jU.isError}`)
                   }))
                 })
               })]
-            }), (0, IM.jsx)(Pz.g, {}), (sz.k || (0, MS.j)()) && !SO && kO.length > 0 && (0, IM.jsxs)(Az.b, {
+            }), (0, pe.jsx)(Hl.h, {}), (El.f || (0, OF.h)()) && !FU && TU.length > 0 && (0, pe.jsxs)(Bl.b, {
               className: "SocialMenuBox SocialMenuSameNetwork",
-              children: [(0, IM.jsx)(zz.d, {
-                label: (0, IM.jsxs)(IM.Fragment, {
-                  children: [(0, IM.jsx)(OM.b, {
+              children: [(0, pe.jsx)(fl.g, {
+                label: (0, pe.jsxs)(pe.Fragment, {
+                  children: [(0, pe.jsx)(Ue.c, {
                     name: "wifi"
-                  }), " ", OO("socialBar:sameNetwork")]
+                  }), " ", UU("socialBar:sameNetwork")]
                 }),
-                meta: (0, IM.jsx)(zz.b, {
-                  count: kO.length
+                meta: (0, pe.jsx)(fl.e, {
+                  count: TU.length
                 })
-              }), (0, IM.jsx)(gz.e, {
-                players: kO,
-                friends: HO,
-                followsLeader: DO
+              }), (0, pe.jsx)(zl.c, {
+                players: TU,
+                friends: OU,
+                followsLeader: jU
               })]
             })]
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "SocialMenuSide",
-            children: (0, IM.jsx)(Rz, {
-              friends: HO,
-              loading: SO,
-              followsLeader: DO,
-              showHiddenLocationWarning: LO
+            children: (0, pe.jsx)(Zl, {
+              friends: OU,
+              loading: FU,
+              followsLeader: jU,
+              showHiddenLocationWarning: uU
             })
           })]
         })
       })
     }
-    var iz = MO(5064),
-      Yz = MO(3190),
-      Wz = MO(5237),
-      fz = MO(2061);
-    let Nz = null,
-      lz = 0;
-    var dz = MO(39102),
-      qz = MO(1150),
-      hz = MO(5036);
+    var Gl = eU(5263),
+      hl = eU(3306),
+      Vl = eU(5400),
+      yl = eU(2113);
+    let il = null,
+      gl = 0;
+    var Ql = eU(39538),
+      Cl = eU(1215),
+      ml = eU(5232);
 
-    function rz(OO) {
+    function kl(UU) {
       let {
-        count: DO,
-        claiming: MO
-      } = OO;
+        count: jU,
+        claiming: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return 0 === DO ? null : (0, IM.jsx)(nD.m, {
+        t: nU
+      } = (0, wU.P)();
+      return 0 === jU ? null : (0, pe.jsx)(dj.o, {
         className: "SeasonPassClaimAllButton",
-        loading: MO,
+        loading: eU,
         onClick: () => {
-          qI.c.claimAll().catch((OO => {
-            console.error("Failed to claim all season pass rewards", OO)
+          Qp.e.claimAll().catch((UU => {
+            console.error("Failed to claim all season pass rewards", UU)
           }))
         },
-        children: TO("seasonPass:claimAll", {
-          count: DO
+        children: nU("seasonPass:claimAll", {
+          count: jU
         })
       })
     }
 
-    function cz(OO) {
+    function sl(UU) {
       let {
-        view: DO,
-        claiming: MO
-      } = OO;
+        view: jU,
+        claiming: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)(), {
-        userContext: SO
-      } = (0, HO.d)(), {
-        config: IO,
-        state: uO,
-        tier: kO,
-        xpIntoTier: QO,
-        xpForNextTier: LO,
-        placeholder: gO
-      } = DO, zO = Date.now(), EO = (0, Wz.p)(DO, zO), PO = kO >= IO.tierCount, xO = !gO && EO && !PO && LO > 0, XO = LO > 0 && !PO ? Math.min(100, QO / LO * 100) : 100, pO = (0, Wz.j)(DO, zO);
-      return (0, IM.jsxs)("header", {
+        t: nU
+      } = (0, wU.P)(), {
+        userContext: FU
+      } = (0, OU.b)(), {
+        config: pU,
+        state: KU,
+        tier: TU,
+        xpIntoTier: qU,
+        xpForNextTier: uU,
+        placeholder: AU
+      } = jU, lU = Date.now(), JU = (0, Vl.p)(jU, lU), WU = TU >= pU.tierCount, aU = !AU && JU && !WU && uU > 0, zU = uU > 0 && !WU ? Math.min(100, qU / uU * 100) : 100, fU = (0, Vl.h)(jU, lU);
+      return (0, pe.jsxs)("header", {
         className: "SeasonPassHeader",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "SeasonPassHeaderTitleRow",
-            children: [(0, IM.jsx)("h1", {
+            children: [(0, pe.jsx)("h1", {
               className: "SeasonPassHeaderTitle",
-              children: TO("seasonPass:titleSeason", {
-                season: (0, IQ.G)(TO, uO.seasonId)
+              children: nU("seasonPass:titleSeason", {
+                season: (0, qq.N)(nU, KU.seasonId)
               })
-            }), (0, IM.jsx)(kz.c, {
+            }), (0, pe.jsx)(ll.c, {
               className: "SeasonPassHeaderInfo",
               icon: "circle-question",
-              hoverInfo: (0, IM.jsxs)("ul", {
+              hoverInfo: (0, pe.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, IM.jsx)("li", {
-                  children: TO("seasonPass:infoEarnXp", {
-                    xp: dz.e
+                children: [(0, pe.jsx)("li", {
+                  children: nU("seasonPass:infoEarnXp", {
+                    xp: Ql.d
                   })
-                }), (0, IM.jsx)("li", {
-                  children: TO("seasonPass:infoTiers", {
-                    xp: IO.xpPerTier,
-                    tiers: IO.tierCount
+                }), (0, pe.jsx)("li", {
+                  children: nU("seasonPass:infoTiers", {
+                    xp: pU.xpPerTier,
+                    tiers: pU.tierCount
                   })
-                }), (0, IM.jsx)("li", {
-                  children: TO("seasonPass:infoTracks")
-                }), (0, IM.jsx)("li", {
-                  children: TO("seasonPass:infoHyperLater")
+                }), (0, pe.jsx)("li", {
+                  children: nU("seasonPass:infoTracks")
+                }), (0, pe.jsx)("li", {
+                  children: nU("seasonPass:infoHyperLater")
                 })]
               })
             })]
-          }), (0, IM.jsxs)("span", {
+          }), (0, pe.jsxs)("span", {
             className: "SeasonPassHeaderTimeLeft",
-            children: [(0, IM.jsx)(OM.b, {
+            children: [(0, pe.jsx)(Ue.c, {
               name: "hourglass"
-            }), " ", EO ? TO("seasonPass:endsIn", {
-              time: (0, hz.c)((DO.endsAtMs - zO) / 6e4)
-            }) : (0, IQ.b)(DO.claimEndsAtMs, TO, zO)]
+            }), " ", JU ? nU("seasonPass:endsIn", {
+              time: (0, ml.c)((jU.endsAtMs - lU) / 6e4)
+            }) : (0, qq.b)(jU.claimEndsAtMs, nU, lU)]
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, IM.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, IM.jsx)("span", {
+            children: [(0, pe.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: TO("seasonPass:tier"),
-              "aria-label": gO ? void 0 : `${TO("seasonPass:tier")} ${kO}`,
-              children: !gO && kO
-            }), (0, IM.jsxs)("div", {
+              title: nU("seasonPass:tier"),
+              "aria-label": AU ? void 0 : `${nU("seasonPass:tier")} ${TU}`,
+              children: !AU && TU
+            }), (0, pe.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": gO ? void 0 : Math.round(XO),
-              "aria-busy": gO,
-              children: [(0, IM.jsx)("div", {
+              "aria-valuenow": AU ? void 0 : Math.round(zU),
+              "aria-busy": AU,
+              children: [(0, pe.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${XO}%`
+                  width: `${zU}%`
                 }
-              }), (0, IM.jsxs)("span", {
+              }), (0, pe.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [!gO && PO && TO("seasonPass:passComplete"), xO && TO("seasonPass:xpProgress", {
-                  xp: QO,
-                  xpForNextTier: LO
+                children: [!AU && WU && nU("seasonPass:passComplete"), aU && nU("seasonPass:xpProgress", {
+                  xp: qU,
+                  xpForNextTier: uU
                 })]
               })]
-            }), xO && (0, IM.jsxs)(IM.Fragment, {
-              children: [(0, IM.jsx)(OM.b, {
+            }), aU && (0, pe.jsxs)(pe.Fragment, {
+              children: [(0, pe.jsx)(Ue.c, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, IM.jsx)("span", {
+              }), (0, pe.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: kO + 1
+                children: TU + 1
               })]
             })]
-          }), (0, IM.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [EO && !PO && pO && (0, IM.jsxs)("span", {
+            children: [JU && !WU && fU && (0, pe.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, IM.jsx)(OM.b, {
+              children: [(0, pe.jsx)(Ue.c, {
                 name: "angles-up"
-              }), " ", TO("seasonPass:xpBoostActive", {
-                multiplier: pO.multiplier,
-                time: (0, hz.c)(Math.ceil((pO.endsAtMs - zO) / 6e4))
+              }), " ", nU("seasonPass:xpBoostActive", {
+                multiplier: fU.multiplier,
+                time: (0, ml.c)(Math.ceil((fU.endsAtMs - lU) / 6e4))
               })]
-            }), EO && !PO && !pO && (0, IM.jsx)("span", {
+            }), JU && !WU && !fU && (0, pe.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: TO("seasonPass:playToEarn")
-            }), SO.type === qz.c.ANONYMOUS && (0, IM.jsx)("span", {
+              children: nU("seasonPass:playToEarn")
+            }), FU.type === Cl.d.ANONYMOUS && (0, pe.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: TO("seasonPass:logInToKeep")
+              children: nU("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, IM.jsx)(rz, {
-          count: DO.claimable.length,
-          claiming: MO
+        }), (0, pe.jsx)(kl, {
+          count: jU.claimable.length,
+          claiming: eU
         })]
       })
     }
-    var Jz = MO(5086),
-      Bz = MO(4968),
-      mz = MO(39106),
-      Fz = MO(39130),
-      tz = MO(39121);
+    var bl = eU(5275),
+      Ml = eU(5134),
+      xl = eU(39542),
+      vl = eU(39560),
+      Pl = eU(39555);
 
-    function oz(OO) {
+    function dl(UU) {
       let {
-        view: DO
-      } = OO;
+        view: jU
+      } = UU;
       const {
-        t: MO,
-        selectedLanguage: SO
-      } = (0, aO.E)(), {
-        config: HO,
-        state: IO
-      } = DO, uO = HO.tierCount, kO = (0, Wz.p)(DO) ? (0, iz.e)(HO, IO.xp, uO) : null, [QO, LO] = (0, TO.useState)(null), gO = (0, TO.useRef)(!0);
-      if ((0, TO.useEffect)((() => (gO.current = !0, () => {
-          gO.current = !1
-        })), []), null === kO && null === QO) return null;
-      return (0, IM.jsx)("div", {
+        t: eU,
+        selectedLanguage: FU
+      } = (0, wU.P)(), {
+        config: OU,
+        state: pU
+      } = jU, KU = OU.tierCount, TU = (0, Vl.p)(jU) ? (0, Gl.j)(OU, pU.xp, KU) : null, [qU, uU] = (0, nU.useState)(null), AU = (0, nU.useRef)(!0);
+      if ((0, nU.useEffect)((() => (AU.current = !0, () => {
+          AU.current = !1
+        })), []), null === TU && null === qU) return null;
+      return (0, pe.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, IM.jsx)(kz.d, {
-          tooltipInner: (0, IM.jsx)("div", {
+        children: (0, pe.jsx)(ll.f, {
+          tooltipInner: (0, pe.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: MO(IO.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: eU(pU.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, IM.jsx)(nD.m, {
-            loading: null !== QO,
+          children: (0, pe.jsx)(dj.o, {
+            loading: null !== qU,
             onClick: () => {
-              null !== kO && null === QO && (async OO => {
-                const DO = (0, iz.d)(HO, {
-                  tier: uO,
-                  track: IO.hasHyperRank ? "hyper" : "free"
+              null !== TU && null === qU && (async UU => {
+                const jU = (0, Gl.i)(OU, {
+                  tier: KU,
+                  track: pU.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await (0, tz.b)(MO, SO.code, DO, uO, OO)) return;
-                LO(OO);
-                const TO = await (0, tz.e)(uO, OO);
-                gO.current && LO(null), null !== TO && xS.g.showMessage({
-                  translationKey: TO
+                if (!await (0, Pl.e)(eU, FU.code, jU, KU, UU)) return;
+                uU(UU);
+                const nU = await (0, Pl.i)(KU, UU);
+                AU.current && uU(null), null !== nU && tF.h.showMessage({
+                  translationKey: nU
                 })
-              })(kO)
+              })(TU)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${uO}:${kO}`
+              value: `${KU}:${TU}`
             },
-            children: (0, IM.jsxs)("span", {
+            children: (0, pe.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [MO("seasonPass:unlockAll"), (0, IM.jsx)("span", {
+              children: [eU("seasonPass:unlockAll"), (0, pe.jsx)("span", {
                 children: "\xb7"
-              }), (0, IM.jsx)(xT.j, {
-                amount: null !== kO && void 0 !== kO ? kO : QO
+              }), (0, pe.jsx)(zn.f, {
+                amount: null !== TU && void 0 !== TU ? TU : qU
               })]
             })
           })
         })
       })
     }
-    var vz = MO(39132),
-      Vz = MO(38746),
-      bz = MO(7150);
-    const Gz = {
+    var UJ = eU(39563),
+      jJ = eU(39168),
+      eJ = eU(7313);
+    const nJ = {
       display: "none"
     };
 
-    function nz(OO) {
-      const [DO, MO] = (0, TO.useState)({
-        show: OO,
+    function FJ(UU) {
+      const [jU, eU] = (0, nU.useState)({
+        show: UU,
         key: 0,
         hiddenKeys: []
       });
-      DO.show !== OO && MO(OO ? {
-        ...DO,
-        show: OO
+      jU.show !== UU && eU(UU ? {
+        ...jU,
+        show: UU
       } : {
-        show: OO,
-        key: DO.key + 1,
-        hiddenKeys: [...DO.hiddenKeys, DO.key]
+        show: UU,
+        key: jU.key + 1,
+        hiddenKeys: [...jU.hiddenKeys, jU.key]
       });
-      const SO = DO.hiddenKeys.length > 0;
-      return (0, TO.useEffect)((() => {
-        if (SO) return (0, TL.d)((() => {
-          MO((OO => ({
-            ...OO,
+      const FU = jU.hiddenKeys.length > 0;
+      return (0, nU.useEffect)((() => {
+        if (FU) return (0, Ku.c)((() => {
+          eU((UU => ({
+            ...UU,
             hiddenKeys: []
           })))
         }), {
           timeoutMs: 2e3
         })
-      }), [SO]), OO ? {
-        keys: [...DO.hiddenKeys, DO.key],
-        shownKey: DO.key
+      }), [FU]), UU ? {
+        keys: [...jU.hiddenKeys, jU.key],
+        shownKey: jU.key
       } : {
-        keys: DO.hiddenKeys,
+        keys: jU.hiddenKeys,
         shownKey: null
       }
     }
-    const OE = {
+    const OJ = {
         left: 1,
         right: 1
       },
-      DE = {
+      pJ = {
         left: 0,
         right: 0
       };
 
-    function ME(OO) {
-      var DO, MO;
+    function KJ(UU) {
+      var jU, eU;
       let {
-        view: SO,
-        claimingKeys: IO,
-        hyperWaitingCount: uO,
-        onClaim: kO,
-        hidden: QO = !1
-      } = OO;
+        view: FU,
+        claimingKeys: pU,
+        hyperWaitingCount: KU,
+        onClaim: TU,
+        hidden: qU = !1
+      } = UU;
       const {
-        t: LO
-      } = (0, aO.E)(), gO = (0, TO.useRef)(null), zO = (0, TO.useRef)(null);
-      (0, iL.b)(zO);
+        t: uU
+      } = (0, wU.P)(), AU = (0, nU.useRef)(null), lU = (0, nU.useRef)(null);
+      (0, Iu.d)(lU);
       const {
-        config: EO,
-        tier: PO,
-        xpIntoTier: xO,
-        xpForNextTier: XO,
-        state: pO
-      } = SO, wO = (0, HO.d)().userContext.getOwnedCosmeticPacks(), CO = (0, Wz.p)(SO), ZO = (0, Fz.h)(pO.hasHyperRank, CO), KO = (0, TO.useRef)(!1);
-      (0, TO.useLayoutEffect)((() => {
-        SO.placeholder || (KO.current = !1)
-      }), [SO.placeholder]);
-      const UO = null !== (DO = null === (MO = SO.claimable[0]) || void 0 === MO ? void 0 : MO.tier) && void 0 !== DO ? DO : Math.min(PO + 1, EO.tierCount),
+        config: JU,
+        tier: WU,
+        xpIntoTier: aU,
+        xpForNextTier: zU,
+        state: fU
+      } = FU, tU = (0, OU.b)().userContext.getOwnedCosmeticPacks(), HU = (0, Vl.p)(FU), DU = (0, vl.i)(fU.hasHyperRank, HU), RU = (0, nU.useRef)(!1);
+      (0, nU.useLayoutEffect)((() => {
+        FU.placeholder || (RU.current = !1)
+      }), [FU.placeholder]);
+      const LU = null !== (jU = null === (eU = FU.claimable[0]) || void 0 === eU ? void 0 : eU.tier) && void 0 !== jU ? jU : Math.min(WU + 1, JU.tierCount),
         {
-          drawn: sO,
-          allDrawn: AO,
-          show: RO,
-          showAll: jO
-        } = (0, bz.h)(EO.tierCount, TE, QO),
-        eO = (0, TO.useRef)(null);
-      (0, TO.useLayoutEffect)((() => {
-        const OO = gO.current;
-        if (!KO.current) {
-          var DO;
-          const MO = OO.querySelector(`[data-tier="${UO}"]`).getBoundingClientRect(),
-            TO = OO.getBoundingClientRect(),
-            SO = !0 === (null === (DO = (0, MS.n)()) || void 0 === DO ? void 0 : DO.blockPassTargetClearOfFinal) ? getComputedStyle(OO) : null,
-            HO = null === SO ? 0 : parseFloat(SO.scrollPaddingRight),
-            IO = null === SO ? 0 : parseFloat(SO.scrollPaddingBottom);
-          OO.scrollLeft += MO.left - TO.left - .3 * (OO.clientWidth - HO), OO.scrollTop += MO.top - TO.top - .3 * (OO.clientHeight - IO), eO.current = {
-            left: OO.scrollLeft,
-            top: OO.scrollTop
+          drawn: SU,
+          allDrawn: cU,
+          show: NU,
+          showAll: XU
+        } = (0, eJ.j)(JU.tierCount, TJ, qU),
+        oU = (0, nU.useRef)(null);
+      (0, nU.useLayoutEffect)((() => {
+        const UU = AU.current;
+        if (!RU.current) {
+          var jU;
+          const eU = UU.querySelector(`[data-tier="${LU}"]`).getBoundingClientRect(),
+            nU = UU.getBoundingClientRect(),
+            FU = !0 === (null === (jU = (0, OF.n)()) || void 0 === jU ? void 0 : jU.blockPassTargetClearOfFinal) ? getComputedStyle(UU) : null,
+            OU = null === FU ? 0 : parseFloat(FU.scrollPaddingRight),
+            pU = null === FU ? 0 : parseFloat(FU.scrollPaddingBottom);
+          UU.scrollLeft += eU.left - nU.left - .3 * (UU.clientWidth - OU), UU.scrollTop += eU.top - nU.top - .3 * (UU.clientHeight - pU), oU.current = {
+            left: UU.scrollLeft,
+            top: UU.scrollTop
           }
         }
-        AO || RO((0, bz.c)(OO, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
-      }), [UO, SO.placeholder]), (0, TO.useLayoutEffect)((() => {
-        if (AO) return;
-        const OO = gO.current;
-        return (0, bz.g)(OO, (() => {
-          RO((0, bz.c)(OO, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+        cU || NU((0, eJ.b)(UU, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+      }), [LU, FU.placeholder]), (0, nU.useLayoutEffect)((() => {
+        if (cU) return;
+        const UU = AU.current;
+        return (0, eJ.f)(UU, (() => {
+          NU((0, eJ.b)(UU, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
         }))
-      }), [AO, RO]), (0, Vz.d)(gO, {
+      }), [cU, NU]), (0, jJ.c)(AU, {
         onWheel: () => {
-          KO.current = !0
+          RU.current = !0
         }
       });
-      const yO = XO > 0 ? xO / XO : 1;
-      return (0, IM.jsxs)("div", {
-        className: MT()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !pO.hasHyperRank
+      const EU = zU > 0 ? aU / zU : 1;
+      return (0, pe.jsxs)("div", {
+        className: en()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !fU.hasHyperRank
         }),
-        style: QO ? Gz : void 0,
-        children: [(0, IM.jsxs)("div", {
+        style: qU ? nJ : void 0,
+        children: [(0, pe.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, IM.jsxs)("div", {
-            className: MT()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !pO.hasHyperRank || ZO
+          children: [(0, pe.jsxs)("div", {
+            className: en()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !fU.hasHyperRank || DU
             }),
-            ref: zO,
-            children: [(0, IM.jsx)(Bz.b, {
+            ref: lU,
+            children: [(0, pe.jsx)(Ml.b, {
               track: "hyper",
-              name: LO("seasonPass:hyperTrack"),
-              locked: !pO.hasHyperRank
-            }), (0, IM.jsx)(Fz.c, {
-              waitingCount: uO,
-              hasHyperRank: pO.hasHyperRank,
-              accruing: CO
+              name: uU("seasonPass:hyperTrack"),
+              locked: !fU.hasHyperRank
+            }), (0, pe.jsx)(vl.e, {
+              waitingCount: KU,
+              hasHyperRank: fU.hasHyperRank,
+              accruing: HU
             })]
-          }), (0, IM.jsx)("div", {
+          }), (0, pe.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, IM.jsx)(Bz.b, {
+            children: (0, pe.jsx)(Ml.b, {
               track: "free",
-              name: LO("seasonPass:freeTrack")
+              name: uU("seasonPass:freeTrack")
             })
           })]
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: gO,
+          ref: AU,
           onPointerDown: () => {
-            KO.current = !0
+            RU.current = !0
           },
-          onScroll: OO => {
-            const DO = eO.current,
+          onScroll: UU => {
+            const jU = oU.current,
               {
-                scrollLeft: MO,
-                scrollTop: TO
-              } = OO.currentTarget;
-            AO || (null === DO || void 0 === DO ? void 0 : DO.left) === MO && DO.top === TO || jO()
+                scrollLeft: eU,
+                scrollTop: nU
+              } = UU.currentTarget;
+            cU || (null === jU || void 0 === jU ? void 0 : jU.left) === eU && jU.top === nU || XU()
           },
-          children: (0, IM.jsxs)("div", {
+          children: (0, pe.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [EO.tiers.map((OO => {
-              const DO = OO.tier,
-                MO = function(OO, DO, MO) {
-                  if (OO <= DO) return "reached";
-                  return MO && OO === DO + 1 ? "earning" : "locked"
-                }(DO, PO, CO),
-                TO = "earning" === MO,
-                HO = DO === EO.tierCount,
-                uO = function(OO, DO, MO, TO, SO) {
-                  const HO = Math.max(0, Math.min(1, SO));
-                  if (OO < DO) return OE;
-                  const IO = TO && DO < MO;
-                  return OO === DO ? IO ? {
+            children: [JU.tiers.map((UU => {
+              const jU = UU.tier,
+                eU = function(UU, jU, eU) {
+                  if (UU <= jU) return "reached";
+                  return eU && UU === jU + 1 ? "earning" : "locked"
+                }(jU, WU, HU),
+                nU = "earning" === eU,
+                OU = jU === JU.tierCount,
+                KU = function(UU, jU, eU, nU, FU) {
+                  const OU = Math.max(0, Math.min(1, FU));
+                  if (UU < jU) return OJ;
+                  const pU = nU && jU < eU;
+                  return UU === jU ? pU ? {
                     left: 1,
-                    right: Math.min(1, 2 * HO)
-                  } : OE : IO && OO === DO + 1 ? {
-                    left: 0 === DO ? HO : Math.max(0, 2 * HO - 1),
+                    right: Math.min(1, 2 * OU)
+                  } : OJ : pU && UU === jU + 1 ? {
+                    left: 0 === jU ? OU : Math.max(0, 2 * OU - 1),
                     right: 0
-                  } : DE
-                }(DO, PO, EO.tierCount, CO, yO);
-              return (0, IM.jsx)(SE, {
-                tierRewards: OO,
-                final: HO,
-                drawTiles: HO || DO >= sO.from && DO <= sO.to,
-                nodeState: MO,
-                roadFillLeft: uO.left,
-                roadFillRight: uO.right,
-                progress: TO ? yO : 0,
-                freeState: SO.tileState({
-                  tier: DO,
+                  } : pJ
+                }(jU, WU, JU.tierCount, HU, EU);
+              return (0, pe.jsx)(wJ, {
+                tierRewards: UU,
+                final: OU,
+                drawTiles: OU || jU >= SU.from && jU <= SU.to,
+                nodeState: eU,
+                roadFillLeft: KU.left,
+                roadFillRight: KU.right,
+                progress: nU ? EU : 0,
+                freeState: FU.tileState({
+                  tier: jU,
                   track: "free"
                 }),
-                hyperState: SO.tileState({
-                  tier: DO,
+                hyperState: FU.tileState({
+                  tier: jU,
                   track: "hyper"
                 }),
-                freeClaiming: IO.has((0, Wz.s)({
-                  tier: DO,
+                freeClaiming: pU.has((0, Vl.u)({
+                  tier: jU,
                   track: "free"
                 })),
-                hyperClaiming: IO.has((0, Wz.s)({
-                  tier: DO,
+                hyperClaiming: pU.has((0, Vl.u)({
+                  tier: jU,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, IQ.i)(EO, {
-                  tier: DO,
+                freeOwnedSuperGems: (0, qq.h)(JU, {
+                  tier: jU,
                   track: "free"
-                }, wO),
-                hyperOwnedSuperGems: (0, IQ.i)(EO, {
-                  tier: DO,
+                }, tU),
+                hyperOwnedSuperGems: (0, qq.h)(JU, {
+                  tier: jU,
                   track: "hyper"
-                }, wO),
-                hasHyperRank: pO.hasHyperRank,
-                onClaim: kO
-              }, DO)
-            })), !SO.placeholder && (0, IM.jsx)(oz, {
-              view: SO
+                }, tU),
+                hasHyperRank: fU.hasHyperRank,
+                onClaim: TU
+              }, jU)
+            })), !FU.placeholder && (0, pe.jsx)(dl, {
+              view: FU
             })]
           })
         })]
       })
     }
-    const TE = 2;
-    const SE = (0, TO.memo)((function(OO) {
+    const TJ = 2;
+    const wJ = (0, nU.memo)((function(UU) {
       let {
-        tierRewards: DO,
-        final: MO,
-        drawTiles: TO,
-        nodeState: SO,
-        roadFillLeft: HO,
-        roadFillRight: IO,
-        progress: uO,
-        freeState: kO,
-        hyperState: aO,
-        freeClaiming: QO,
-        hyperClaiming: LO,
-        freeOwnedSuperGems: gO,
-        hyperOwnedSuperGems: zO,
-        hasHyperRank: EO,
-        onClaim: PO
-      } = OO;
+        tierRewards: jU,
+        final: eU,
+        drawTiles: nU,
+        nodeState: FU,
+        roadFillLeft: OU,
+        roadFillRight: pU,
+        progress: KU,
+        freeState: TU,
+        hyperState: wU,
+        freeClaiming: qU,
+        hyperClaiming: uU,
+        freeOwnedSuperGems: AU,
+        hyperOwnedSuperGems: lU,
+        hasHyperRank: JU,
+        onClaim: WU
+      } = UU;
       const {
-        tier: xO
-      } = DO;
-      return (0, IM.jsxs)("div", {
-        className: MT()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: MO
+        tier: aU
+      } = jU;
+      return (0, pe.jsxs)("div", {
+        className: en()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: eU
         }),
-        "data-tier": xO,
-        children: [(0, IM.jsx)(uE, {
-          tier: xO,
+        "data-tier": aU,
+        children: [(0, pe.jsx)(AJ, {
+          tier: aU,
           track: "hyper",
-          reward: TO ? DO.hyper : null,
-          tileState: aO,
-          claiming: LO,
-          ownedSuperGems: zO,
-          hyperMark: IE(EO, aO),
-          final: MO,
-          onClaim: PO
-        }), (0, IM.jsxs)("div", {
+          reward: nU ? jU.hyper : null,
+          tileState: wU,
+          claiming: uU,
+          ownedSuperGems: lU,
+          hyperMark: uJ(JU, wU),
+          final: eU,
+          onClaim: WU
+        }), (0, pe.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, IM.jsx)(HE, {
+          children: [(0, pe.jsx)(qJ, {
             side: "left",
-            fill: HO
-          }), (0, IM.jsx)(HE, {
+            fill: OU
+          }), (0, pe.jsx)(qJ, {
             side: "right",
-            fill: IO
-          }), (0, IM.jsx)(vz.d, {
-            tier: xO,
-            state: SO,
-            progress: uO
+            fill: pU
+          }), (0, pe.jsx)(UJ.e, {
+            tier: aU,
+            state: FU,
+            progress: KU
           })]
-        }), (0, IM.jsx)(uE, {
-          tier: xO,
+        }), (0, pe.jsx)(AJ, {
+          tier: aU,
           track: "free",
-          reward: TO ? DO.free : null,
-          tileState: kO,
-          claiming: QO,
-          ownedSuperGems: gO,
+          reward: nU ? jU.free : null,
+          tileState: TU,
+          claiming: qU,
+          ownedSuperGems: AU,
           hyperMark: null,
-          final: MO,
-          onClaim: PO
+          final: eU,
+          onClaim: WU
         })]
       })
     }));
 
-    function HE(OO) {
+    function qJ(UU) {
       let {
-        side: DO,
-        fill: MO
-      } = OO;
-      return (0, IM.jsx)("span", {
-        className: MT()("SeasonPassTrackRoadHalf", {
-          SeasonPassTrackRoadLeft: "left" === DO,
-          SeasonPassTrackRoadRight: "right" === DO,
-          SeasonPassTrackRoadFilled: MO >= 1
+        side: jU,
+        fill: eU
+      } = UU;
+      return (0, pe.jsx)("span", {
+        className: en()("SeasonPassTrackRoadHalf", {
+          SeasonPassTrackRoadLeft: "left" === jU,
+          SeasonPassTrackRoadRight: "right" === jU,
+          SeasonPassTrackRoadFilled: eU >= 1
         }),
-        children: MO > 0 && MO < 1 && (0, IM.jsx)("span", {
+        children: eU > 0 && eU < 1 && (0, pe.jsx)("span", {
           className: "SeasonPassTrackRoadProgress",
           style: {
-            "--seasonPassRoadFill": MO
+            "--seasonPassRoadFill": eU
           }
         })
       })
     }
 
-    function IE(OO, DO) {
-      return OO ? null : "claimed" === DO ? "bolt" : "padlock"
+    function uJ(UU, jU) {
+      return UU ? null : "claimed" === jU ? "bolt" : "padlock"
     }
 
-    function uE(OO) {
+    function AJ(UU) {
       let {
-        tier: DO,
-        track: MO,
-        reward: TO,
-        tileState: SO,
-        claiming: HO,
-        ownedSuperGems: IO,
-        hyperMark: uO,
-        final: kO,
-        onClaim: QO
-      } = OO;
+        tier: jU,
+        track: eU,
+        reward: nU,
+        tileState: FU,
+        claiming: OU,
+        ownedSuperGems: pU,
+        hyperMark: KU,
+        final: TU,
+        onClaim: qU
+      } = UU;
       const {
-        t: LO
-      } = (0, aO.E)();
-      return TO ? (0, IM.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${MO}`,
-        children: (0, IM.jsx)(Jz.e, {
-          reward: TO,
-          tileState: SO,
-          track: MO,
+        t: uU
+      } = (0, wU.P)();
+      return nU ? (0, pe.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${eU}`,
+        children: (0, pe.jsx)(bl.g, {
+          reward: nU,
+          tileState: FU,
+          track: eU,
           size: "large",
           onClaim: () => {
-            QO({
-              tier: DO,
-              track: MO
+            qU({
+              tier: jU,
+              track: eU
             })
           },
-          claiming: HO,
-          hyperMark: uO,
-          ownedSuperGems: IO,
+          claiming: OU,
+          hyperMark: KU,
+          ownedSuperGems: pU,
           onPreview: () => {
-            (0, mz.h)(TO, {
-              tier: DO,
-              track: MO
+            (0, xl.j)(nU, {
+              tier: jU,
+              track: eU
             })
           },
-          children: kO && (0, IM.jsx)("span", {
+          children: TU && (0, pe.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: LO("seasonPass:finalReward")
+            children: uU("seasonPass:finalReward")
           })
         })
-      }) : (0, IM.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${MO}`
+      }) : (0, pe.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${eU}`
       })
     }
-    var kE = MO(5254),
-      aE = (MO(39140), MO(7114)),
-      QE = MO(4925);
+    var lJ = eU(5417),
+      JJ = (eU(39565), eU(7286)),
+      WJ = eU(5088);
 
-    function LE(OO, DO) {
-      return null === OO ? {
-        name: DO("seasonPass:giftingUltraCharacter"),
+    function aJ(UU, jU) {
+      return null === UU ? {
+        name: jU("seasonPass:giftingUltraCharacter"),
         previewUrl: null
-      } : gE(OO)
+      } : zJ(UU)
     }
 
-    function gE(OO) {
-      var DO;
+    function zJ(UU) {
+      var jU;
       return {
-        name: null !== (DO = FQ.c[OO].displayName) && void 0 !== DO ? DO : OO,
-        previewUrl: (0, QE.d)(OO)
+        name: null !== (jU = xq.b[UU].displayName) && void 0 !== jU ? jU : UU,
+        previewUrl: (0, WJ.d)(UU)
       }
     }
 
-    function zE(OO) {
+    function fJ(UU) {
       let {
-        className: DO,
-        onBeforeOpen: MO
-      } = OO;
+        className: jU,
+        onBeforeOpen: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, mM.usePurchasesAllowed)() ? (0, IM.jsxs)(nD.m, {
-        className: DO,
+        t: nU
+      } = (0, wU.P)();
+      return (0, me.usePurchasesAllowed)() ? (0, pe.jsxs)(dj.o, {
+        className: jU,
         onClick: () => {
-          null === MO || void 0 === MO || MO(), (0, JM.s)({
+          null === eU || void 0 === eU || eU(), (0, Qe.s)({
             mode: "gift",
             source: "seasonPass"
           })
         },
-        children: [(0, IM.jsx)(OM.b, {
+        children: [(0, pe.jsx)(Ue.c, {
           name: "gift"
-        }), " ", TO("store:sendGift")]
+        }), " ", nU("store:sendGift")]
       }) : null
     }
 
-    function EE(OO, DO, MO) {
-      let TO = null;
-      return null !== MO && (TO = MO.unlocked[DO] ? 0 : OO.superGems - MO.superGems), {
-        pack: OO.pack,
-        earnedBy: (0, IM.jsx)(xT.j, {
-          amount: OO.superGems
+    function tJ(UU, jU, eU) {
+      let nU = null;
+      return null !== eU && (nU = eU.unlocked[jU] ? 0 : UU.superGems - eU.superGems), {
+        pack: UU.pack,
+        earnedBy: (0, pe.jsx)(zn.f, {
+          amount: UU.superGems
         }),
-        toGo: TO
+        toGo: nU
       }
     }
 
-    function PE(OO, DO) {
-      (0, mz.g)((0, IM.jsx)(xE, {
-        prize: OO,
-        accruing: DO
+    function HJ(UU, jU) {
+      (0, xl.i)((0, pe.jsx)(DJ, {
+        prize: UU,
+        accruing: jU
       }))
     }
 
-    function xE(OO) {
+    function DJ(UU) {
       let {
         prize: {
-          pack: DO,
-          earnedBy: MO,
-          toGo: SO,
-          topPlaces: HO
+          pack: jU,
+          earnedBy: eU,
+          toGo: FU,
+          topPlaces: OU
         },
-        accruing: IO
-      } = OO;
+        accruing: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = LE(DO, uO), QO = (0, TO.useMemo)((() => null === DO ? null : (0, IQ.k)(DO)), [DO]), LO = function(OO, DO, MO) {
-        if (null === DO) return null;
-        if (0 === DO) return OO("seasonPass:giftingUnlocked");
-        return MO ? OO("seasonPass:giftingPreviewLocked", {
-          superGems: DO.toLocaleString()
-        }) : OO("seasonPass:seasonOver")
-      }(uO, SO, IO);
-      return (0, IM.jsxs)("div", {
+        t: KU
+      } = (0, wU.P)(), TU = aJ(jU, KU), qU = (0, nU.useMemo)((() => null === jU ? null : (0, qq.j)(jU)), [jU]), uU = function(UU, jU, eU) {
+        if (null === jU) return null;
+        if (0 === jU) return UU("seasonPass:giftingUnlocked");
+        return eU ? UU("seasonPass:giftingPreviewLocked", {
+          superGems: jU.toLocaleString()
+        }) : UU("seasonPass:seasonOver")
+      }(KU, FU, pU);
+      return (0, pe.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, IM.jsx)(Bg.b, {
-          children: kO.name
-        }), (0, IM.jsxs)("div", {
+        children: [(0, pe.jsx)(bA.c, {
+          children: TU.name
+        }), (0, pe.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, IM.jsx)("span", {
+          children: [(0, pe.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: MO
-          }), (0, IM.jsxs)("span", {
+            children: eU
+          }), (0, pe.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: [(0, IM.jsx)(OM.b, {
+            children: [(0, pe.jsx)(Ue.c, {
               name: "gift"
-            }), uO("seasonPass:giftingTab")]
+            }), KU("seasonPass:giftingTab")]
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SeasonPassRewardPreviewStage",
-          children: [null !== QO && (0, IM.jsx)(mz.e, {
-            outfit: QO
-          }), null === QO && (0, IM.jsx)("div", {
+          children: [null !== qU && (0, pe.jsx)(xl.d, {
+            outfit: qU
+          }), null === qU && (0, pe.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, IM.jsxs)("span", {
+            children: (0, pe.jsxs)("span", {
               className: "SeasonPassRewardIcon",
-              children: [null !== kO.previewUrl && (0, IM.jsx)("img", {
+              children: [null !== TU.previewUrl && (0, pe.jsx)("img", {
                 className: "SeasonPassRewardIconPreview",
-                src: kO.previewUrl,
+                src: TU.previewUrl,
                 alt: "",
                 draggable: !1
-              }), null === kO.previewUrl && (0, IM.jsx)(OM.b, {
+              }), null === TU.previewUrl && (0, pe.jsx)(Ue.c, {
                 name: "crown"
               })]
             })
           })]
-        }), null === DO && (0, IM.jsx)("p", {
+        }), null === jU && (0, pe.jsx)("p", {
           className: "SeasonPassRewardPreviewDescription",
-          children: uO("seasonPass:giftingUltraCharacterText")
-        }), null !== DO && void 0 !== HO && (0, IM.jsxs)("p", {
+          children: KU("seasonPass:giftingUltraCharacterText")
+        }), null !== jU && void 0 !== OU && (0, pe.jsxs)("p", {
           className: "SeasonPassRewardPreviewDescription SeasonGiftingPrizeTopPlaces",
-          children: [(0, IM.jsx)(NL.d, {
-            tier: FQ.c[DO].tier
-          }), uO("seasonPass:giftingTopPrizeText", {
-            places: HO
+          children: [(0, pe.jsx)(yu.c, {
+            tier: xq.b[jU].tier
+          }), KU("seasonPass:giftingTopPrizeText", {
+            places: OU
           })]
-        }), null !== LO && (0, IM.jsxs)("div", {
-          className: MT()("SeasonPassRewardPreviewState SmallTextBold", {
-            "SeasonPassRewardPreviewState-claimed": 0 === SO
+        }), null !== uU && (0, pe.jsxs)("div", {
+          className: en()("SeasonPassRewardPreviewState SmallTextBold", {
+            "SeasonPassRewardPreviewState-claimed": 0 === FU
           }),
-          children: [(0, IM.jsx)(OM.b, {
-            name: 0 === SO ? "check" : "lock"
-          }), LO]
-        }), 0 !== SO && IO && (0, IM.jsx)("div", {
+          children: [(0, pe.jsx)(Ue.c, {
+            name: 0 === FU ? "check" : "lock"
+          }), uU]
+        }), 0 !== FU && pU && (0, pe.jsx)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: (0, IM.jsx)(zE, {
-            onBeforeOpen: mz.f
+          children: (0, pe.jsx)(fJ, {
+            onBeforeOpen: xl.f
           })
         })]
       })
     }
-    var XE = MO(5230);
+    var RJ = eU(5387);
 
-    function pE(OO) {
+    function LJ(UU) {
       let {
-        config: DO,
-        own: MO,
-        accruing: TO
-      } = OO;
+        config: jU,
+        own: eU,
+        accruing: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), HO = (0, mM.usePurchasesAllowed)(), IO = (0, XE.h)(TO && HO);
-      return (0, IM.jsxs)(ST.b, {
+        t: FU
+      } = (0, wU.P)(), OU = (0, me.usePurchasesAllowed)(), pU = (0, RJ.g)(nU && OU);
+      return (0, pe.jsxs)(Fn.c, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "aside",
         className: "SeasonGiftingCard SeasonGiftingExplainer",
-        children: [(0, IM.jsxs)("div", {
-          children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "SeasonGiftingExplainerTitleRow",
-            children: [(0, IM.jsx)("h2", {
+            children: [(0, pe.jsx)("h2", {
               className: "SeasonGiftingCardTitle",
-              children: SO("seasonPass:giftingExplainerTitle")
-            }), (0, IM.jsx)(kz.c, {
+              children: FU("seasonPass:giftingExplainerTitle")
+            }), (0, pe.jsx)(ll.c, {
               className: "SeasonGiftingExplainerInfo",
               icon: "circle-question",
-              hoverInfo: (0, IM.jsxs)("ul", {
+              hoverInfo: (0, pe.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, IM.jsx)("li", {
-                  children: SO("seasonPass:giftingUltraCharacterText")
-                }), (0, IM.jsx)("li", {
-                  children: SO("seasonPass:giftingFootnote")
+                children: [(0, pe.jsx)("li", {
+                  children: FU("seasonPass:giftingUltraCharacterText")
+                }), (0, pe.jsx)("li", {
+                  children: FU("seasonPass:giftingFootnote")
                 })]
               })
             })]
-          }), (0, IM.jsx)("p", {
+          }), (0, pe.jsx)("p", {
             className: "SeasonGiftingExplainerText",
-            children: SO("seasonPass:giftingExplainerText")
+            children: FU("seasonPass:giftingExplainerText")
           })]
-        }), (0, IM.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "SeasonGiftingExplainerPrizes",
-          children: [DO.tiers.map(((OO, DO) => (0, IM.jsx)(wE, {
-            prize: EE(OO, DO, MO),
-            accruing: TO
-          }, OO.pack))), (0, IM.jsx)("hr", {
+          children: [jU.tiers.map(((UU, jU) => (0, pe.jsx)(SJ, {
+            prize: tJ(UU, jU, eU),
+            accruing: nU
+          }, UU.pack))), (0, pe.jsx)("hr", {
             className: "SeasonGiftingExplainerDivider"
-          }), DO.topPacks.map(((OO, DO) => {
+          }), jU.topPacks.map(((UU, jU) => {
             let {
-              pack: HO,
-              places: IO
-            } = OO;
-            return (0, IM.jsx)(wE, {
+              pack: OU,
+              places: pU
+            } = UU;
+            return (0, pe.jsx)(SJ, {
               prize: {
-                pack: HO,
-                earnedBy: SO("seasonPass:giftingTopPlaces", {
-                  places: IO
+                pack: OU,
+                earnedBy: FU("seasonPass:giftingTopPlaces", {
+                  places: pU
                 }),
-                toGo: null !== MO && void 0 !== MO && MO.topPacksOwned[DO] ? 0 : null,
-                topPlaces: IO
+                toGo: null !== eU && void 0 !== eU && eU.topPacksOwned[jU] ? 0 : null,
+                topPlaces: pU
               },
-              accruing: TO
-            }, HO)
-          })), (0, IM.jsx)(wE, {
+              accruing: nU
+            }, OU)
+          })), (0, pe.jsx)(SJ, {
             prize: {
               pack: null,
-              earnedBy: SO("seasonPass:giftingFirstPlace"),
+              earnedBy: FU("seasonPass:giftingFirstPlace"),
               toGo: null
             },
-            accruing: TO
+            accruing: nU
           })]
-        }), TO && (0, IM.jsx)(zE, {
+        }), nU && (0, pe.jsx)(fJ, {
           className: "SeasonGiftingExplainerCta"
-        }), IO && (0, IM.jsx)(XE.e, {
+        }), pU && (0, pe.jsx)(RJ.e, {
           className: "SeasonGiftingExplainerCta SeasonGiftingExplainerTierGift",
           source: "seasonGiftingTierGift"
         })]
       })
     }
 
-    function wE(OO) {
+    function SJ(UU) {
       let {
-        prize: DO,
-        accruing: MO
-      } = OO;
+        prize: jU,
+        accruing: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)(), SO = LE(DO.pack, TO);
-      return (0, IM.jsxs)("button", {
+        t: nU
+      } = (0, wU.P)(), FU = aJ(jU.pack, nU);
+      return (0, pe.jsxs)("button", {
         type: "button",
-        className: MT()("SeasonGiftingExplainerPrize", {
-          SeasonGiftingExplainerPrizeUltra: null === DO.pack
+        className: en()("SeasonGiftingExplainerPrize", {
+          SeasonGiftingExplainerPrizeUltra: null === jU.pack
         }),
         onClick: () => {
-          PE(DO, MO)
+          HJ(jU, eU)
         },
-        children: [(0, IM.jsxs)("span", {
+        children: [(0, pe.jsxs)("span", {
           className: "SeasonGiftingExplainerThumb",
-          children: [null !== SO.previewUrl && (0, IM.jsx)("img", {
-            src: SO.previewUrl,
+          children: [null !== FU.previewUrl && (0, pe.jsx)("img", {
+            src: FU.previewUrl,
             alt: "",
             draggable: !1
-          }), null === SO.previewUrl && (0, IM.jsx)(OM.b, {
+          }), null === FU.previewUrl && (0, pe.jsx)(Ue.c, {
             name: "crown"
           })]
-        }), (0, IM.jsx)("span", {
+        }), (0, pe.jsx)("span", {
           className: "SeasonGiftingExplainerPrizeName",
-          children: SO.name
-        }), (0, IM.jsx)("span", {
+          children: FU.name
+        }), (0, pe.jsx)("span", {
           className: "SeasonGiftingExplainerEarnedBy",
-          children: DO.earnedBy
+          children: jU.earnedBy
         })]
       })
     }
-    MO(39148);
-    var CE = MO(7123),
-      ZE = MO(5060),
-      KE = MO(4848);
+    eU(39567);
+    var cJ = eU(7288),
+      NJ = eU(5257),
+      XJ = eU(5005);
 
-    function UE(OO) {
-      var DO, MO;
+    function oJ(UU) {
+      var jU, eU;
       let {
-        leaderboard: TO,
-        config: SO,
-        accruing: IO
-      } = OO;
+        leaderboard: nU,
+        config: FU,
+        accruing: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = (0, aE.h)(TO), QO = (0, QE.d)((0, CE.e)(SO).pack), {
-        userContext: LO
-      } = (0, HO.d)(), gO = (0, CE.g)(SO.tiers, TO.own.superGems, LO.playerHasRank("developer"), !0 === TO.totalsForAll) ? TO.own.superGems : null, zO = SO.tiers.length, EO = void 0 !== TO.around && TO.around.length > 0 ? TO.around : null, PO = null !== EO && EO[0].rank > (null !== (DO = null === (MO = TO.entries.at(-1)) || void 0 === MO ? void 0 : MO.rank) && void 0 !== DO ? DO : 0) + 1;
-      return (0, IM.jsxs)(ST.b, {
+        t: KU
+      } = (0, wU.P)(), TU = (0, JJ.h)(nU), qU = (0, WJ.d)((0, cJ.f)(FU).pack), {
+        userContext: uU
+      } = (0, OU.b)(), AU = (0, cJ.g)(FU.tiers, nU.own.superGems, uU.playerHasRank("developer"), !0 === nU.totalsForAll) ? nU.own.superGems : null, lU = FU.tiers.length, JU = void 0 !== nU.around && nU.around.length > 0 ? nU.around : null, WU = null !== JU && JU[0].rank > (null !== (jU = null === (eU = nU.entries.at(-1)) || void 0 === eU ? void 0 : eU.rank) && void 0 !== jU ? jU : 0) + 1;
+      return (0, pe.jsxs)(Fn.c, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingLeaderboard",
-        children: [(0, IM.jsx)("h2", {
+        children: [(0, pe.jsx)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: uO("seasonPass:giftingLeaderboard")
-        }), 0 === TO.entries.length && (0, IM.jsx)("p", {
+          children: KU("seasonPass:giftingLeaderboard")
+        }), 0 === nU.entries.length && (0, pe.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: uO("seasonPass:giftingEmpty")
-        }), TO.entries.length > 0 && (0, IM.jsx)("ol", {
+          children: KU("seasonPass:giftingEmpty")
+        }), nU.entries.length > 0 && (0, pe.jsx)("ol", {
           className: "SeasonGiftingRows",
-          children: TO.entries.map((OO => (0, IM.jsx)(sE, {
-            entry: OO,
-            totalsForAll: !0 === TO.totalsForAll,
-            config: SO,
-            accruing: IO,
-            topPackUrl: QO,
-            lastTier: zO
-          }, OO.player.name)))
-        }), null !== EO && (0, IM.jsxs)("div", {
-          className: MT()("SeasonGiftingAround", {
-            SeasonGiftingAroundPinned: !0 === TO.totalsForAll
+          children: nU.entries.map((UU => (0, pe.jsx)(EJ, {
+            entry: UU,
+            totalsForAll: !0 === nU.totalsForAll,
+            config: FU,
+            accruing: pU,
+            topPackUrl: qU,
+            lastTier: lU
+          }, UU.player.name)))
+        }), null !== JU && (0, pe.jsxs)("div", {
+          className: en()("SeasonGiftingAround", {
+            SeasonGiftingAroundPinned: !0 === nU.totalsForAll
           }),
-          children: [PO && (0, IM.jsx)("span", {
+          children: [WU && (0, pe.jsx)("span", {
             className: "SeasonGiftingAroundGap",
             "aria-hidden": "true",
-            children: (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(Ue.c, {
               name: "ellipsis"
             })
-          }), (0, IM.jsx)("ol", {
-            className: MT()("SeasonGiftingAroundRows", {
-              SeasonGiftingAroundRowsFirst: !PO
+          }), (0, pe.jsx)("ol", {
+            className: en()("SeasonGiftingAroundRows", {
+              SeasonGiftingAroundRowsFirst: !WU
             }),
             role: "list",
-            children: EO.map((OO => (0, IM.jsx)(sE, {
-              entry: OO,
-              totalsForAll: !0 === TO.totalsForAll,
-              config: SO,
-              accruing: IO,
-              topPackUrl: QO,
-              lastTier: zO
-            }, OO.player.name)))
+            children: JU.map((UU => (0, pe.jsx)(EJ, {
+              entry: UU,
+              totalsForAll: !0 === nU.totalsForAll,
+              config: FU,
+              accruing: pU,
+              topPackUrl: qU,
+              lastTier: lU
+            }, UU.player.name)))
           })]
-        }), null === EO && null !== kO && (0, IM.jsxs)("div", {
-          className: MT()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
-            SeasonGiftingOwnRowPinned: !0 === TO.totalsForAll
+        }), null === JU && null !== TU && (0, pe.jsxs)("div", {
+          className: en()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
+            SeasonGiftingOwnRowPinned: !0 === nU.totalsForAll
           }),
-          children: ["number" === typeof kO && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)("span", {
+          children: ["number" === typeof TU && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: kO.toLocaleString()
-            }), (0, IM.jsx)("span", {
+              children: TU.toLocaleString()
+            }), (0, pe.jsx)("span", {
               className: "SeasonGiftingPlayer",
-              children: uO("seasonPass:giftingYou")
+              children: KU("seasonPass:giftingYou")
             })]
-          }), "unnumbered" === kO && (0, IM.jsx)("span", {
+          }), "unnumbered" === TU && (0, pe.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: uO("seasonPass:giftingYou")
-          }), "unranked" === kO && (0, IM.jsx)("span", {
+            children: KU("seasonPass:giftingYou")
+          }), "unranked" === TU && (0, pe.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: uO("seasonPass:giftingNotRanked", {
-              places: ZE.h.toLocaleString()
+            children: KU("seasonPass:giftingNotRanked", {
+              places: NJ.d.toLocaleString()
             })
-          }), (0, IM.jsx)(jE, {
-            superGems: gO,
-            lastTier: zO
+          }), (0, pe.jsx)(rJ, {
+            superGems: AU,
+            lastTier: lU
           })]
         })]
       })
     }
 
-    function sE(OO) {
+    function EJ(UU) {
       let {
-        entry: DO,
-        totalsForAll: MO,
-        config: TO,
-        accruing: SO,
-        topPackUrl: HO,
-        lastTier: IO
-      } = OO;
+        entry: jU,
+        totalsForAll: eU,
+        config: nU,
+        accruing: FU,
+        topPackUrl: OU,
+        lastTier: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("li", {
-        className: MT()("SeasonGiftingRow", {
-          SeasonGiftingRowOwn: DO.isOwn,
-          SeasonGiftingRowTop: null !== DO.topPlace
+        t: KU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("li", {
+        className: en()("SeasonGiftingRow", {
+          SeasonGiftingRowOwn: jU.isOwn,
+          SeasonGiftingRowTop: null !== jU.topPlace
         }),
-        children: [(0, IM.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "SeasonGiftingRank",
-          children: DO.rank.toLocaleString()
-        }), (0, IM.jsx)("div", {
+          children: jU.rank.toLocaleString()
+        }), (0, pe.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, IM.jsx)(KE.h, {
+          children: (0, pe.jsx)(XJ.f, {
             playerSocialPreview: {
-              ...DO.player,
+              ...jU.player,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1
           })
-        }), MO && (0, IM.jsx)(RE, {
-          topPlace: DO.topPlace,
-          config: TO,
-          accruing: SO
-        }), !MO && (0, IM.jsxs)(IM.Fragment, {
-          children: [1 === DO.topPlace && (0, IM.jsx)("span", {
+        }), eU && (0, pe.jsx)(ZJ, {
+          topPlace: jU.topPlace,
+          config: nU,
+          accruing: FU
+        }), !eU && (0, pe.jsxs)(pe.Fragment, {
+          children: [1 === jU.topPlace && (0, pe.jsx)("span", {
             className: "SeasonGiftingRowCrown",
-            title: uO("seasonPass:giftingWinsCharacter"),
-            "aria-label": uO("seasonPass:giftingWinsCharacter"),
+            title: KU("seasonPass:giftingWinsCharacter"),
+            "aria-label": KU("seasonPass:giftingWinsCharacter"),
             role: "img",
-            children: (0, IM.jsx)(OM.b, {
+            children: (0, pe.jsx)(Ue.c, {
               name: "crown"
             })
-          }), null !== DO.topPlace && null !== HO && (0, IM.jsx)("img", {
+          }), null !== jU.topPlace && null !== OU && (0, pe.jsx)("img", {
             className: "SeasonGiftingRowCape",
-            src: HO,
-            alt: uO("seasonPass:giftingWinsCape"),
-            title: uO("seasonPass:giftingWinsCape"),
+            src: OU,
+            alt: KU("seasonPass:giftingWinsCape"),
+            title: KU("seasonPass:giftingWinsCape"),
             draggable: !1
           })]
-        }), (0, IM.jsx)(jE, {
-          superGems: DO.superGems,
-          lastTier: IO
+        }), (0, pe.jsx)(rJ, {
+          superGems: jU.superGems,
+          lastTier: pU
         })]
       })
     }
-    const AE = {
+    const BJ = {
       seasonGifting1GiftBot: "robot"
     };
 
-    function RE(OO) {
+    function ZJ(UU) {
       let {
-        topPlace: DO,
-        config: MO,
-        accruing: TO
-      } = OO;
+        topPlace: jU,
+        config: eU,
+        accruing: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), IO = (0, HO.d)().userContext.getOwnedCosmeticPacks();
-      if (null === DO) return null;
-      const uO = [];
-      1 === DO && uO.push({
+        t: FU
+      } = (0, wU.P)(), pU = (0, OU.b)().userContext.getOwnedCosmeticPacks();
+      if (null === jU) return null;
+      const KU = [];
+      1 === jU && KU.push({
         key: "ultra",
-        name: SO("seasonPass:giftingUltraCharacter"),
+        name: FU("seasonPass:giftingUltraCharacter"),
         previewUrl: null,
         icon: "crown",
         prize: {
           pack: null,
-          earnedBy: SO("seasonPass:giftingFirstPlace"),
+          earnedBy: FU("seasonPass:giftingFirstPlace"),
           toGo: null
         }
       });
-      const kO = [...MO.topPacks].sort(((OO, DO) => OO.places - DO.places));
+      const TU = [...eU.topPacks].sort(((UU, jU) => UU.places - jU.places));
       for (const {
-          pack: HO,
-          places: aO
+          pack: OU,
+          places: wU
         }
-        of kO)
-        if (DO <= aO) {
-          var QO;
-          const OO = gE(HO);
-          uO.push({
-            key: HO,
-            name: OO.name,
-            previewUrl: OO.previewUrl,
-            icon: null !== (QO = AE[HO]) && void 0 !== QO ? QO : null,
+        of TU)
+        if (jU <= wU) {
+          var qU;
+          const UU = zJ(OU);
+          KU.push({
+            key: OU,
+            name: UU.name,
+            previewUrl: UU.previewUrl,
+            icon: null !== (qU = BJ[OU]) && void 0 !== qU ? qU : null,
             prize: {
-              pack: HO,
-              earnedBy: SO("seasonPass:giftingTopPlaces", {
-                places: aO
+              pack: OU,
+              earnedBy: FU("seasonPass:giftingTopPlaces", {
+                places: wU
               }),
-              toGo: IO.includes(HO) ? 0 : null,
-              topPlaces: aO
+              toGo: pU.includes(OU) ? 0 : null,
+              topPlaces: wU
             }
           })
-        } return (0, IM.jsx)(IM.Fragment, {
-        children: uO.map((OO => {
+        } return (0, pe.jsx)(pe.Fragment, {
+        children: KU.map((UU => {
           let {
-            key: DO,
-            name: MO,
-            previewUrl: SO,
-            icon: HO,
-            prize: IO
-          } = OO;
-          return (0, IM.jsxs)("button", {
+            key: jU,
+            name: eU,
+            previewUrl: FU,
+            icon: OU,
+            prize: pU
+          } = UU;
+          return (0, pe.jsxs)("button", {
             type: "button",
-            className: MT()("SeasonGiftingRowPrize", {
-              SeasonGiftingRowCrown: "crown" === HO
+            className: en()("SeasonGiftingRowPrize", {
+              SeasonGiftingRowCrown: "crown" === OU
             }),
-            title: MO,
-            "aria-label": MO,
+            title: eU,
+            "aria-label": eU,
             onClick: () => {
-              PE(IO, TO)
+              HJ(pU, nU)
             },
-            children: [null !== HO && (0, IM.jsx)(OM.b, {
-              name: HO
-            }), null === HO && null !== SO && (0, IM.jsx)("img", {
+            children: [null !== OU && (0, pe.jsx)(Ue.c, {
+              name: OU
+            }), null === OU && null !== FU && (0, pe.jsx)("img", {
               className: "SeasonGiftingRowCape",
-              src: SO,
+              src: FU,
               alt: "",
               draggable: !1
             })]
-          }, DO)
+          }, jU)
         }))
       })
     }
 
-    function jE(OO) {
+    function rJ(UU) {
       let {
-        superGems: DO,
-        lastTier: MO
-      } = OO;
+        superGems: jU,
+        lastTier: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return null === DO ? (0, IM.jsx)(kz.c, {
+        t: nU
+      } = (0, wU.P)();
+      return null === jU ? (0, pe.jsx)(ll.c, {
         className: "SeasonGiftingRowGemsHidden",
         icon: "circle-question",
-        hoverInfo: TO("seasonPass:giftingTotalsHidden", {
-          tier: MO
+        hoverInfo: nU("seasonPass:giftingTotalsHidden", {
+          tier: eU
         })
-      }) : (0, IM.jsx)(xT.j, {
+      }) : (0, pe.jsx)(zn.f, {
         className: "SeasonGiftingRowGems SmallTextBold",
-        amount: DO
+        amount: jU
       })
     }
 
-    function eE(OO) {
-      var DO, MO;
+    function YJ(UU) {
+      var jU, eU;
       let {
-        config: SO,
-        own: HO,
-        accruing: IO
-      } = OO;
+        config: FU,
+        own: OU,
+        accruing: pU
+      } = UU;
       const {
-        t: uO
-      } = (0, aO.E)(), kO = null !== (DO = null === HO || void 0 === HO ? void 0 : HO.superGems) && void 0 !== DO ? DO : 0, QO = null !== (MO = null === HO || void 0 === HO ? void 0 : HO.unlocked) && void 0 !== MO ? MO : [], LO = SO.tiers[SO.tiers.length - 1], gO = null !== HO && QO.every(Boolean), zO = Math.min((0, CE.d)(SO.tiers, kO), SO.tiers.length - 1);
-      return (0, IM.jsxs)(ST.b, {
+        t: KU
+      } = (0, wU.P)(), TU = null !== (jU = null === OU || void 0 === OU ? void 0 : OU.superGems) && void 0 !== jU ? jU : 0, qU = null !== (eU = null === OU || void 0 === OU ? void 0 : OU.unlocked) && void 0 !== eU ? eU : [], uU = FU.tiers[FU.tiers.length - 1], AU = null !== OU && qU.every(Boolean), lU = Math.min((0, cJ.c)(FU.tiers, TU), FU.tiers.length - 1);
+      return (0, pe.jsxs)(Fn.c, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingRoad",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SeasonGiftingRoadHeader",
-          children: [(0, IM.jsx)("h2", {
+          children: [(0, pe.jsx)("h2", {
             className: "SeasonGiftingCardTitle",
-            children: uO("seasonPass:giftingYourGifts")
-          }), gO && IO && (0, IM.jsx)("span", {
+            children: KU("seasonPass:giftingYourGifts")
+          }), AU && pU && (0, pe.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: uO("seasonPass:giftingAllUnlocked")
-          }), !IO && (0, IM.jsx)("span", {
+            children: KU("seasonPass:giftingAllUnlocked")
+          }), !pU && (0, pe.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: uO("seasonPass:seasonOver")
+            children: KU("seasonPass:seasonOver")
           })]
-        }), null !== HO && (0, IM.jsx)("div", {
+        }), null !== OU && (0, pe.jsx)("div", {
           className: "VisuallyHidden",
           role: "progressbar",
-          "aria-label": uO("seasonPass:giftingYourGifts"),
+          "aria-label": KU("seasonPass:giftingYourGifts"),
           "aria-valuemin": 0,
-          "aria-valuemax": LO.superGems,
-          "aria-valuenow": Math.min(kO, LO.superGems),
-          "aria-valuetext": uO("seasonPass:giftingTotalA11y", {
-            superGems: kO.toLocaleString()
+          "aria-valuemax": uU.superGems,
+          "aria-valuenow": Math.min(TU, uU.superGems),
+          "aria-valuetext": KU("seasonPass:giftingTotalA11y", {
+            superGems: TU.toLocaleString()
           })
-        }), (0, IM.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "SeasonGiftingRoadStops",
-          children: SO.tiers.map(((OO, DO) => {
-            const MO = gE(OO.pack),
-              aO = (0, aE.e)(SO.tiers, DO, kO);
-            return (0, IM.jsxs)(TO.Fragment, {
-              children: [(0, IM.jsxs)("div", {
+          children: FU.tiers.map(((UU, jU) => {
+            const eU = zJ(UU.pack),
+              wU = (0, JJ.d)(FU.tiers, jU, TU);
+            return (0, pe.jsxs)(nU.Fragment, {
+              children: [(0, pe.jsxs)("div", {
                 className: "SeasonGiftingRoadSegment",
-                children: [(0, IM.jsx)("div", {
+                children: [(0, pe.jsx)("div", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadFill",
                   style: {
-                    width: 100 * aO + "%"
+                    width: 100 * wU + "%"
                   }
-                }), null !== HO && DO === zO && (0, IM.jsx)(ST.b, {
+                }), null !== OU && jU === lU && (0, pe.jsx)(Fn.c, {
                   level: 3,
                   surface: "raised",
                   as: "span",
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadTotal SmallTextBold",
                   style: {
-                    "--gifting-fill": aO
+                    "--gifting-fill": wU
                   },
-                  children: (0, IM.jsx)(xT.j, {
-                    amount: kO
+                  children: (0, pe.jsx)(zn.f, {
+                    amount: TU
                   })
                 })]
-              }), (0, IM.jsxs)("button", {
+              }), (0, pe.jsxs)("button", {
                 type: "button",
-                className: MT()("SeasonGiftingRoadPrize", {
-                  SeasonGiftingRoadPrizeUnlocked: QO[DO]
+                className: en()("SeasonGiftingRoadPrize", {
+                  SeasonGiftingRoadPrizeUnlocked: qU[jU]
                 }),
                 onClick: () => {
-                  PE(EE(OO, DO, HO), IO)
+                  HJ(tJ(UU, jU, OU), pU)
                 },
-                children: [(0, IM.jsxs)("span", {
+                children: [(0, pe.jsxs)("span", {
                   className: "SeasonGiftingRoadCard",
-                  children: [(0, IM.jsx)("span", {
+                  children: [(0, pe.jsx)("span", {
                     className: "SeasonGiftingRoadTier SmallTextBold",
-                    children: uO("seasonPass:previewTier", {
-                      tier: DO + 1
+                    children: KU("seasonPass:previewTier", {
+                      tier: jU + 1
                     })
-                  }), null !== MO.previewUrl && (0, IM.jsx)("img", {
-                    src: MO.previewUrl,
+                  }), null !== eU.previewUrl && (0, pe.jsx)("img", {
+                    src: eU.previewUrl,
                     alt: "",
                     draggable: !1
-                  }), QO[DO] && (0, IM.jsx)("span", {
+                  }), qU[jU] && (0, pe.jsx)("span", {
                     className: "SeasonGiftingRoadCheck",
-                    title: uO("seasonPass:giftingUnlocked"),
-                    children: (0, IM.jsx)(OM.b, {
+                    title: KU("seasonPass:giftingUnlocked"),
+                    children: (0, pe.jsx)(Ue.c, {
                       name: "check"
                     })
                   })]
-                }), (0, IM.jsx)("span", {
+                }), (0, pe.jsx)("span", {
                   className: "SeasonGiftingRoadName SmallTextBold",
-                  children: MO.name
-                }), (0, IM.jsx)(xT.j, {
+                  children: eU.name
+                }), (0, pe.jsx)(zn.f, {
                   className: "SeasonGiftingRoadAmount",
-                  amount: OO.superGems
+                  amount: UU.superGems
                 })]
               })]
-            }, OO.pack)
+            }, UU.pack)
           }))
         })]
       })
     }
 
-    function yE(OO) {
+    function IJ(UU) {
       let {
-        message: DO,
-        onRetry: MO
-      } = OO;
+        message: jU,
+        onRetry: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, IM.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)();
+      return (0, pe.jsxs)("div", {
         className: "SeasonPassScreenNotice",
-        children: [(0, IM.jsx)("p", {
+        children: [(0, pe.jsx)("p", {
           className: "SeasonPassScreenMessage",
-          children: DO
-        }), (0, IM.jsx)(nD.f, {
+          children: jU
+        }), (0, pe.jsx)(dj.f, {
           className: "SeasonPassScreenRetry",
-          onClick: MO,
-          children: TO("seasonPass:retry")
+          onClick: eU,
+          children: nU("seasonPass:retry")
         })]
       })
     }
-    var iE = MO(7125);
+    var GJ = eU(7292);
 
-    function YE(OO) {
+    function hJ(UU) {
       let {
-        seasonId: DO,
-        config: MO,
-        accruing: TO
-      } = OO;
+        seasonId: jU,
+        config: eU,
+        accruing: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, aO.E)(), {
-        state: IO,
-        retry: uO
-      } = (0, iE.e)(DO, !0), kO = (0, HO.d)().userContext.getOwnedCosmeticPacks(), QO = "loaded" === IO.status ? {
-        superGems: IO.leaderboard.own.superGems,
-        unlocked: (0, aE.i)(MO.tiers, IO.leaderboard.own.superGems, kO),
-        topPacksOwned: MO.topPacks.map((OO => {
+        t: FU
+      } = (0, wU.P)(), {
+        state: pU,
+        retry: KU
+      } = (0, GJ.b)(jU, !0), TU = (0, OU.b)().userContext.getOwnedCosmeticPacks(), qU = "loaded" === pU.status ? {
+        superGems: pU.leaderboard.own.superGems,
+        unlocked: (0, JJ.l)(eU.tiers, pU.leaderboard.own.superGems, TU),
+        topPacksOwned: eU.topPacks.map((UU => {
           let {
-            pack: DO
-          } = OO;
-          return kO.includes(DO)
+            pack: jU
+          } = UU;
+          return TU.includes(jU)
         }))
       } : null;
-      return (0, IM.jsxs)("div", {
+      return (0, pe.jsxs)("div", {
         className: "SeasonGifting",
-        children: [(0, IM.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "SeasonGiftingMain",
-          children: ["loading" === IO.status && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(eE, {
-              config: MO,
+          children: ["loading" === pU.status && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(YJ, {
+              config: eU,
               own: null,
-              accruing: TO
-            }), (0, IM.jsx)("div", {
+              accruing: nU
+            }), (0, pe.jsx)("div", {
               className: "SeasonGiftingStatus",
-              children: (0, IM.jsx)(DM.c, {})
+              children: (0, pe.jsx)(je.e, {})
             })]
-          }), "error" === IO.status && (0, IM.jsx)("div", {
+          }), "error" === pU.status && (0, pe.jsx)("div", {
             className: "SeasonGiftingStatus",
-            children: (0, IM.jsx)(yE, {
-              message: SO("seasonPass:errorLoadGifting"),
-              onRetry: uO
+            children: (0, pe.jsx)(IJ, {
+              message: FU("seasonPass:errorLoadGifting"),
+              onRetry: KU
             })
-          }), "loaded" === IO.status && null !== QO && (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(eE, {
-              config: MO,
-              own: QO,
-              accruing: TO
-            }), (0, IM.jsx)(UE, {
-              leaderboard: IO.leaderboard,
-              config: MO,
-              accruing: TO
+          }), "loaded" === pU.status && null !== qU && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(YJ, {
+              config: eU,
+              own: qU,
+              accruing: nU
+            }), (0, pe.jsx)(oJ, {
+              leaderboard: pU.leaderboard,
+              config: eU,
+              accruing: nU
             })]
           })]
-        }), (0, IM.jsx)(pE, {
-          config: MO,
-          own: QO,
-          accruing: TO
+        }), (0, pe.jsx)(LJ, {
+          config: eU,
+          own: qU,
+          accruing: nU
         })]
       })
     }
-    var WE = MO(10151);
+    var VJ = eU(10477);
 
-    function fE(OO) {
+    function yJ(UU) {
       let {
-        show: DO
-      } = OO;
+        show: jU
+      } = UU;
       const {
-        keys: MO,
-        shownKey: TO
-      } = nz(DO);
-      return (0, IM.jsx)(IM.Fragment, {
-        children: MO.map((OO => (0, IM.jsx)(NE, {
-          show: OO === TO
-        }, OO)))
+        keys: eU,
+        shownKey: nU
+      } = FJ(jU);
+      return (0, pe.jsx)(pe.Fragment, {
+        children: eU.map((UU => (0, pe.jsx)(iJ, {
+          show: UU === nU
+        }, UU)))
       })
     }
 
-    function NE(OO) {
+    function iJ(UU) {
       let {
-        show: DO
-      } = OO;
+        show: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), SO = (0, qI.g)();
-      (0, TO.useEffect)((() => DO ? mz.f : void 0), [DO]);
-      const [IO, uO] = (0, Yz.e)(DO, (OO => {
-        (0, NO.reportAnalyticsClick)({
+        t: eU
+      } = (0, wU.P)(), FU = (0, Qp.h)();
+      (0, nU.useEffect)((() => jU ? xl.f : void 0), [jU]);
+      const [pU, KU] = (0, hl.f)(jU, (UU => {
+        (0, IU.reportAnalyticsClick)({
           id: "season_pass.open",
-          value: OO
+          value: UU
         })
       })), {
-        userContext: kO
-      } = (0, HO.d)(), QO = "loaded" === SO.status ? SO.view : "noSeason" === SO.status ? null : function(OO) {
-        var DO;
-        let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const TO = (0, qL.t)(MO),
-          SO = (0, fz.i)(TO);
-        if (null === SO) return null;
-        if ((null === (DO = Nz) || void 0 === DO ? void 0 : DO.config) !== SO || Nz.state.hasHyperRank !== OO || lz !== (0, qL.i)()) {
-          lz = (0, qL.i)();
-          const DO = {
-            seasonId: SO.seasonId,
-            seasonNumber: SO.seasonNumber,
+        userContext: TU
+      } = (0, OU.b)(), qU = "loaded" === FU.status ? FU.view : "noSeason" === FU.status ? null : function(UU) {
+        var jU;
+        let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const nU = (0, Qu.A)(eU),
+          FU = (0, yl.g)(nU);
+        if (null === FU) return null;
+        if ((null === (jU = il) || void 0 === jU ? void 0 : jU.config) !== FU || il.state.hasHyperRank !== UU || gl !== (0, Qu.e)()) {
+          gl = (0, Qu.e)();
+          const jU = {
+            seasonId: FU.seasonId,
+            seasonNumber: FU.seasonNumber,
             xp: 0,
-            endsInMs: SO.endsAtMs - TO,
-            claimEndsInMs: SO.endsAtMs + SO.claimGraceMs - TO,
-            hasHyperRank: OO,
+            endsInMs: FU.endsAtMs - nU,
+            claimEndsInMs: FU.endsAtMs + FU.claimGraceMs - nU,
+            hasHyperRank: UU,
             claimedFree: [],
             claimedHyper: [],
             xpBoost: null
           };
-          Nz = {
-            ...(0, Wz.h)(SO, DO, MO),
+          il = {
+            ...(0, Vl.f)(FU, jU, eU),
             claimable: [],
             placeholder: !0
           }
         }
-        return Nz
-      }(kO.getPlayerRanks().includes("hyper"));
-      return (0, IM.jsxs)(GD.b, {
+        return il
+      }(TU.getPlayerRanks().includes("hyper"));
+      return (0, pe.jsxs)(Pj.c, {
         className: "SeasonPassScreen",
-        style: DO ? void 0 : Gz,
+        style: jU ? void 0 : nJ,
         bleed: !0,
-        children: [null === QO && "loading" === SO.status && (0, IM.jsx)(DM.c, {}), null === QO && "error" === SO.status && (0, IM.jsx)(lE, {}), "noSeason" === SO.status && (0, IM.jsx)("div", {
+        children: [null === qU && "loading" === FU.status && (0, pe.jsx)(je.e, {}), null === qU && "error" === FU.status && (0, pe.jsx)(gJ, {}), "noSeason" === FU.status && (0, pe.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, IM.jsx)("p", {
+          children: (0, pe.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, IQ.f)(MO)
+            children: (0, qq.d)(eU)
           })
-        }), null !== QO && (0, IM.jsx)(qE, {
-          show: DO,
-          view: QO,
-          claimingKeys: "loaded" === SO.status ? SO.claimingKeys : dE,
-          loadFailed: "error" === SO.status,
-          tab: IO,
-          onTabChange: uO
+        }), null !== qU && (0, pe.jsx)(CJ, {
+          show: jU,
+          view: qU,
+          claimingKeys: "loaded" === FU.status ? FU.claimingKeys : QJ,
+          loadFailed: "error" === FU.status,
+          tab: pU,
+          onTabChange: KU
         })]
       })
     }
 
-    function lE() {
+    function gJ() {
       const {
-        t: OO
-      } = (0, aO.E)();
-      return (0, IM.jsx)(yE, {
-        message: OO("seasonPass:errorLoad"),
+        t: UU
+      } = (0, wU.P)();
+      return (0, pe.jsx)(IJ, {
+        message: UU("seasonPass:errorLoad"),
         onRetry: () => {
-          qI.c.retry()
+          Qp.e.retry()
         }
       })
     }
-    const dE = new Set;
+    const QJ = new Set;
 
-    function qE(OO) {
+    function CJ(UU) {
       let {
-        show: DO,
-        view: MO,
-        claimingKeys: SO,
-        loadFailed: HO,
-        tab: IO,
-        onTabChange: uO
-      } = OO;
+        show: jU,
+        view: eU,
+        claimingKeys: FU,
+        loadFailed: OU,
+        tab: pU,
+        onTabChange: KU
+      } = UU;
       const {
-        t: kO
-      } = (0, aO.E)(), QO = MO.config.gifting, LO = null !== QO && "gifting" === IO, gO = MO.config.tiers.filter((OO => "needsHyper" === MO.tileState({
-        tier: OO.tier,
+        t: TU
+      } = (0, wU.P)(), qU = eU.config.gifting, uU = null !== qU && "gifting" === pU, AU = eU.config.tiers.filter((UU => "needsHyper" === eU.tileState({
+        tier: UU.tier,
         track: "hyper"
-      }))).length, zO = SO.size > 0, EO = (0, kE.y)(), PO = (0, TO.useRef)({
-        view: MO,
-        itemsEnabled: EO
+      }))).length, lU = FU.size > 0, JU = (0, lJ.z)(), WU = (0, nU.useRef)({
+        view: eU,
+        itemsEnabled: JU
       });
-      PO.current = {
-        view: MO,
-        itemsEnabled: EO
+      WU.current = {
+        view: eU,
+        itemsEnabled: JU
       };
-      const xO = (0, TO.useCallback)((OO => {
+      const aU = (0, nU.useCallback)((UU => {
           const {
-            view: DO,
-            itemsEnabled: MO
-          } = PO.current, TO = (0, iz.d)(DO.config, OO);
-          null !== TO && (0, Wz.r)(TO, DO, MO) ? (0, mz.h)(TO, OO) : function(OO) {
-            qI.c.claim(OO).catch((OO => {
-              console.error("Failed to claim season pass reward", OO)
+            view: jU,
+            itemsEnabled: eU
+          } = WU.current, nU = (0, Gl.i)(jU.config, UU);
+          null !== nU && (0, Vl.r)(nU, jU, eU) ? (0, xl.j)(nU, UU) : function(UU) {
+            Qp.e.claim(UU).catch((UU => {
+              console.error("Failed to claim season pass reward", UU)
             }))
-          }(OO)
+          }(UU)
         }), []),
         {
-          body: XO,
-          pageTabs: pO
-        } = (0, TO.useContext)(bD.f);
-      (0, WE.f)(XO, DO && null !== QO && pO, (OO => {
-        uO(1 === OO ? "gifting" : "pass")
+          body: zU,
+          pageTabs: fU
+        } = (0, nU.useContext)(vj.f);
+      (0, VJ.d)(zU, jU && null !== qU && fU, (UU => {
+        KU(1 === UU ? "gifting" : "pass")
       }));
       const {
-        keys: wO,
-        shownKey: CO
-      } = nz(!LO && !HO);
-      return (0, IM.jsxs)("div", {
-        className: MT()("SeasonPassScreenLoaded", {
-          SeasonPassScreenLoadedGifting: LO,
-          SeasonPassScreenPlaceholder: MO.placeholder
+        keys: tU,
+        shownKey: HU
+      } = FJ(!uU && !OU);
+      return (0, pe.jsxs)("div", {
+        className: en()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: uU,
+          SeasonPassScreenPlaceholder: eU.placeholder
         }),
-        children: [(0, IM.jsx)(cz, {
-          view: MO,
-          claiming: zO
-        }), DO && null !== QO && !pO && (0, IM.jsx)(OQ.b, {
+        children: [(0, pe.jsx)(sl, {
+          view: eU,
+          claiming: lU
+        }), jU && null !== qU && !fU && (0, pe.jsx)(Fq.d, {
           tabs: [{
             value: "pass",
             icon: "ticket-perforated",
-            label: kO("seasonPass:passTab")
+            label: TU("seasonPass:passTab")
           }, {
             value: "gifting",
             icon: "gift",
-            label: kO("seasonPass:giftingTab")
+            label: TU("seasonPass:giftingTab")
           }],
-          value: IO,
-          ariaLabel: kO("seasonPass:title"),
-          onChange: uO,
+          value: pU,
+          ariaLabel: TU("seasonPass:title"),
+          onChange: KU,
           swipeable: !0
-        }), LO && (0, IM.jsx)(YE, {
-          seasonId: MO.state.seasonId,
-          config: QO,
-          accruing: (0, Wz.p)(MO)
-        }, MO.state.seasonId), !LO && HO && (0, IM.jsx)(lE, {}), wO.map((OO => {
-          const HO = !DO || OO !== CO;
-          return (0, IM.jsxs)(TO.Fragment, {
-            children: [(0, IM.jsx)(ME, {
-              view: MO,
-              claimingKeys: SO,
-              hyperWaitingCount: gO,
-              onClaim: xO,
-              hidden: HO
-            }), (0, IM.jsxs)("div", {
+        }), uU && (0, pe.jsx)(hJ, {
+          seasonId: eU.state.seasonId,
+          config: qU,
+          accruing: (0, Vl.p)(eU)
+        }, eU.state.seasonId), !uU && OU && (0, pe.jsx)(gJ, {}), tU.map((UU => {
+          const OU = !jU || UU !== HU;
+          return (0, pe.jsxs)(nU.Fragment, {
+            children: [(0, pe.jsx)(KJ, {
+              view: eU,
+              claimingKeys: FU,
+              hyperWaitingCount: AU,
+              onClaim: aU,
+              hidden: OU
+            }), (0, pe.jsxs)("div", {
               className: "SeasonPassScreenActions",
-              style: HO ? Gz : void 0,
-              children: [(0, IM.jsx)(rz, {
-                count: MO.claimable.length,
-                claiming: zO
-              }), (0, IM.jsx)(Fz.c, {
-                waitingCount: gO,
-                hasHyperRank: MO.state.hasHyperRank,
-                accruing: (0, Wz.p)(MO)
+              style: OU ? nJ : void 0,
+              children: [(0, pe.jsx)(kl, {
+                count: eU.claimable.length,
+                claiming: lU
+              }), (0, pe.jsx)(vl.e, {
+                waitingCount: AU,
+                hasHyperRank: eU.state.hasHyperRank,
+                accruing: (0, Vl.p)(eU)
               })]
             })]
-          }, OO)
+          }, UU)
         }))]
       })
     }
-    var hE = MO(4565);
+    var mJ = eU(4693);
 
-    function rE() {
-      return (0, IM.jsx)(hE.d, {
+    function kJ() {
+      return (0, pe.jsx)(mJ.c, {
         source: "menuWallet",
         className: "MenuBarWallet"
       })
     }
-    var cE = MO(1570);
+    var sJ = eU(1629);
 
-    function JE(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return MO => (0, IM.jsxs)(IM.Fragment, {
-        children: [(0, IM.jsx)("span", {
-          className: MO,
-          children: OO
-        }), DO]
+    function bJ(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return eU => (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsx)("span", {
+          className: eU,
+          children: UU
+        }), jU]
       })
     }
 
-    function BE(OO) {
-      return (0, PO.m)((0, PO.t)(OO))
+    function MJ(UU) {
+      return (0, WU.l)((0, WU.t)(UU))
     }
 
-    function mE() {
+    function xJ() {
       const {
-        t: OO
-      } = (0, aO.E)(), {
-        gameState: DO
-      } = (0, zO.n)(["gameState"]), MO = (0, qI.i)(), TO = fQ(), SO = !!(0, uO.i)("canCustomiseChar"), HO = qQ(), IO = "inGame" === DO, QO = OO => () => {
-        EO.i.openPage(OO)
-      }, LO = [{
-        key: BE(XO.s.SETTINGS),
-        page: XO.s.SETTINGS,
+        t: UU
+      } = (0, wU.P)(), {
+        gameState: jU
+      } = (0, lU.p)(["gameState"]), eU = (0, Qp.l)(), nU = Vq(), FU = !!(0, KU.h)("canCustomiseChar"), OU = Qq(), pU = "inGame" === jU, qU = UU => () => {
+        JU.d.openPage(UU)
+      }, uU = [{
+        key: MJ(zU.q.SETTINGS),
+        page: zU.q.SETTINGS,
         seasonPassTab: null,
         icon: "gear",
-        title: OO("general:settings"),
-        name: JE(OO("general:settings")),
-        open: QO(XO.s.SETTINGS),
+        title: UU("general:settings"),
+        name: bJ(UU("general:settings")),
+        open: qU(zU.q.SETTINGS),
         Shown: null
       }];
-      if (IO && !SO || LO.push({
-          key: BE(XO.s.CUSTOMISATION),
-          page: XO.s.CUSTOMISATION,
+      if (pU && !FU || uU.push({
+          key: MJ(zU.q.CUSTOMISATION),
+          page: zU.q.CUSTOMISATION,
           seasonPassTab: null,
           icon: "shirt",
-          title: OO("general:customize"),
-          name: JE(OO("general:customize")),
-          open: QO(XO.s.CUSTOMISATION),
+          title: UU("general:customize"),
+          name: bJ(UU("general:customize")),
+          open: qU(zU.q.CUSTOMISATION),
           Shown: null
-        }), kO.featureFlags.useSocialFeatures && LO.push({
-          key: BE(XO.s.SOCIAL),
-          page: XO.s.SOCIAL,
+        }), TU.featureFlags.useSocialFeatures && uU.push({
+          key: MJ(zU.q.SOCIAL),
+          page: zU.q.SOCIAL,
           seasonPassTab: null,
           icon: "user-group",
-          title: OO("socialBar:social"),
-          name: JE(OO("socialBar:social"), (0, IM.jsx)(YQ.c, {})),
+          title: UU("socialBar:social"),
+          name: bJ(UU("socialBar:social"), (0, pe.jsx)(Gq.d, {})),
           open: () => {
-            (0, NO.reportAnalyticsClick)({
+            (0, IU.reportAnalyticsClick)({
               id: "social.open_menu",
               value: "menu_tab"
-            }), EO.i.openPage(XO.s.SOCIAL)
+            }), JU.d.openPage(zU.q.SOCIAL)
           },
           Shown: null
-        }), MO) {
-        const DO = null !== MO.gifting;
-        LO.push({
-          key: BE(XO.s.SEASON_PASS),
-          page: XO.s.SEASON_PASS,
-          seasonPassTab: DO ? "pass" : null,
+        }), eU) {
+        const jU = null !== eU.gifting;
+        uU.push({
+          key: MJ(zU.q.SEASON_PASS),
+          page: zU.q.SEASON_PASS,
+          seasonPassTab: jU ? "pass" : null,
           icon: "ticket-perforated",
-          title: OO("seasonPass:title"),
-          name: JE(OO("seasonPass:title")),
+          title: UU("seasonPass:title"),
+          name: bJ(UU("seasonPass:title")),
           open: () => {
-            (0, Yz.c)("menuTab")
+            (0, hl.e)("menuTab")
           },
           Shown: null
-        }), DO && LO.push({
-          key: `${BE(XO.s.SEASON_PASS)}_gifting`,
-          page: XO.s.SEASON_PASS,
+        }), jU && uU.push({
+          key: `${MJ(zU.q.SEASON_PASS)}_gifting`,
+          page: zU.q.SEASON_PASS,
           seasonPassTab: "gifting",
           icon: "gift",
-          title: OO("seasonPass:giftingTab"),
-          name: JE(OO("seasonPass:giftingTab")),
+          title: UU("seasonPass:giftingTab"),
+          name: bJ(UU("seasonPass:giftingTab")),
           open: () => {
-            (0, Yz.c)("menuTab", "gifting")
+            (0, hl.e)("menuTab", "gifting")
           },
           Shown: null
         })
       }
-      if (aQ) {
+      if (lq) {
         const {
-          Label: OO,
-          Shown: DO
-        } = aQ;
-        LO.push({
-          key: BE(XO.G),
-          page: XO.G,
+          Label: UU,
+          Shown: jU
+        } = lq;
+        uU.push({
+          key: MJ(zU.z),
+          page: zU.z,
           seasonPassTab: null,
           icon: "trophy",
           title: null,
-          name: DO => (0, IM.jsx)(OO, {
-            nameClassName: DO
+          name: jU => (0, pe.jsx)(UU, {
+            nameClassName: jU
           }),
-          open: QO(XO.G),
-          Shown: DO
+          open: qU(zU.z),
+          Shown: jU
         })
       }
-      return TO.shown && LO.push({
-        key: BE(XO.s.COSMETIC_SHOP),
-        page: XO.s.COSMETIC_SHOP,
+      return nU.shown && uU.push({
+        key: MJ(zU.q.COSMETIC_SHOP),
+        page: zU.q.COSMETIC_SHOP,
         seasonPassTab: null,
         icon: "store",
-        title: OO("store:title"),
-        name: JE(OO("store:title"), (0, IM.jsx)(NQ, {
-          badge: TO.badge
+        title: UU("store:title"),
+        name: bJ(UU("store:title"), (0, pe.jsx)(yq, {
+          badge: nU.badge
         })),
-        open: QO(XO.s.COSMETIC_SHOP),
+        open: qU(zU.q.COSMETIC_SHOP),
         Shown: null
-      }), HO && LO.push({
-        key: BE(XO.s.LOBBY_LEADERBOARD),
-        page: XO.s.LOBBY_LEADERBOARD,
+      }), OU && uU.push({
+        key: MJ(zU.q.LOBBY_LEADERBOARD),
+        page: zU.q.LOBBY_LEADERBOARD,
         seasonPassTab: null,
-        icon: lQ.q.icon,
-        title: OO("general:lobby"),
-        name: JE(OO("general:lobby")),
-        open: lQ.q.open,
+        icon: iq.m.icon,
+        title: UU("general:lobby"),
+        name: bJ(UU("general:lobby")),
+        open: iq.m.open,
         Shown: null
-      }), LO
+      }), uU
     }
 
-    function FE(OO) {
+    function vJ(UU) {
       let {
-        entry: DO,
-        children: MO
-      } = OO;
+        entry: jU,
+        children: eU
+      } = UU;
       const {
-        Shown: TO
-      } = DO;
-      return null === TO ? (0, IM.jsx)(IM.Fragment, {
-        children: MO
-      }) : (0, IM.jsx)(TO, {
-        children: MO
+        Shown: nU
+      } = jU;
+      return null === nU ? (0, pe.jsx)(pe.Fragment, {
+        children: eU
+      }) : (0, pe.jsx)(nU, {
+        children: eU
       })
     }
 
-    function tE(OO, DO, MO) {
-      return OO.page === DO && (null === OO.seasonPassTab || OO.seasonPassTab === MO)
+    function PJ(UU, jU, eU) {
+      return UU.page === jU && (null === UU.seasonPassTab || UU.seasonPassTab === eU)
     }
-    var oE = MO(1407);
-    const vE = ["full", "named", "compact", "icons"];
+    var dJ = eU(1466);
+    const UW = ["full", "named", "compact", "icons"];
 
-    function VE(OO) {
-      var DO;
+    function jW(UU) {
+      var jU;
       let {
-        entry: MO,
-        open: TO,
-        joined: SO,
-        inGame: HO
-      } = OO;
-      const IO = {
-          ...HO ? {
+        entry: eU,
+        open: nU,
+        joined: FU,
+        inGame: OU
+      } = UU;
+      const pU = {
+          ...OU ? {
             role: "button"
-          } : (0, nD.kb)({
+          } : (0, dj.jb)({
             focusOnClick: !1
           }),
-          ...cE.e
+          ...sJ.e
         },
-        uO = (0, Qa.d)((OO => {
-          (0, nD.cb)(OO.currentTarget), TO || MO.open()
+        KU = (0, lw.h)((UU => {
+          (0, dj.eb)(UU.currentTarget), nU || eU.open()
         }), "pointerup");
-      return (0, IM.jsxs)("div", {
-        ...IO,
-        ...(0, NO.getAnalyticsClickAttributes)({
+      return (0, pe.jsxs)("div", {
+        ...pU,
+        ...(0, IU.getAnalyticsClickAttributes)({
           id: "menu.page_tab",
-          value: MO.key
-        }, TO),
-        onPointerDown: OO => {
-          IO.onPointerDown(OO), uO.onPointerDown(OO)
+          value: eU.key
+        }, nU),
+        onPointerDown: UU => {
+          pU.onPointerDown(UU), KU.onPointerDown(UU)
         },
-        onPointerUp: OO => {
-          IO.onPointerUp(OO), uO.onPointerUp(OO)
+        onPointerUp: UU => {
+          pU.onPointerUp(UU), KU.onPointerUp(UU)
         },
-        onClick: uO.onClick,
-        title: null !== (DO = MO.title) && void 0 !== DO ? DO : void 0,
-        "aria-current": TO ? "page" : void 0,
+        onClick: KU.onClick,
+        title: null !== (jU = eU.title) && void 0 !== jU ? jU : void 0,
+        "aria-current": nU ? "page" : void 0,
         "data-pad-tab": !0,
-        "data-pad-selected": TO ? "true" : void 0,
-        className: MT()("MenuPageTab", {
-          MenuPageTabOpen: TO,
-          MenuPageTabJoined: SO
+        "data-pad-selected": nU ? "true" : void 0,
+        className: en()("MenuPageTab", {
+          MenuPageTabOpen: nU,
+          MenuPageTabJoined: FU
         }),
-        children: [(0, IM.jsx)(OM.b, {
-          name: MO.icon,
+        children: [(0, pe.jsx)(Ue.c, {
+          name: eU.icon,
           fixedWidth: !0
-        }), MO.name("MenuPageTabName")]
+        }), eU.name("MenuPageTabName")]
       })
     }
 
-    function bE(OO) {
+    function eW(UU) {
       let {
-        page: DO
-      } = OO;
+        page: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        gameState: SO
-      } = (0, zO.n)(["gameState"]), HO = mE(), IO = (0, Yz.h)(), [uO, kO] = (0, TO.useState)(null), [QO, LO] = (0, TO.useState)(null);
-      ! function(OO, DO) {
-        (0, TO.useLayoutEffect)((() => {
-          if (!OO || !DO) return;
-          const MO = OO.parentElement,
-            TO = () => DO.offsetWidth <= OO.clientWidth + 1,
-            SO = new ResizeObserver((() => {
-              var OO;
-              if ((0, oE.y)(window.innerWidth, window.innerHeight)) return void(MO.dataset.pageTabs = "dropdown");
-              let DO = vE.indexOf(null !== (OO = MO.dataset.pageTabs) && void 0 !== OO ? OO : "");
-              if (-1 === DO && (DO = void 0 === MO.dataset.pageTabs ? 0 : vE.length - 1, MO.dataset.pageTabs = vE[DO]), TO()) {
-                for (; DO > 0; DO--)
-                  if (MO.dataset.pageTabs = vE[DO - 1], !TO()) return void(MO.dataset.pageTabs = vE[DO])
+        t: eU
+      } = (0, wU.P)(), {
+        gameState: FU
+      } = (0, lU.p)(["gameState"]), OU = xJ(), pU = (0, hl.g)(), [KU, TU] = (0, nU.useState)(null), [qU, uU] = (0, nU.useState)(null);
+      ! function(UU, jU) {
+        (0, nU.useLayoutEffect)((() => {
+          if (!UU || !jU) return;
+          const eU = UU.parentElement,
+            nU = () => jU.offsetWidth <= UU.clientWidth + 1,
+            FU = new ResizeObserver((() => {
+              var UU;
+              if ((0, dJ.s)(window.innerWidth, window.innerHeight)) return void(eU.dataset.pageTabs = "dropdown");
+              let jU = UW.indexOf(null !== (UU = eU.dataset.pageTabs) && void 0 !== UU ? UU : "");
+              if (-1 === jU && (jU = void 0 === eU.dataset.pageTabs ? 0 : UW.length - 1, eU.dataset.pageTabs = UW[jU]), nU()) {
+                for (; jU > 0; jU--)
+                  if (eU.dataset.pageTabs = UW[jU - 1], !nU()) return void(eU.dataset.pageTabs = UW[jU])
               } else {
-                for (DO++; DO < vE.length; DO++)
-                  if (MO.dataset.pageTabs = vE[DO], TO()) return;
-                MO.dataset.pageTabs = "dropdown"
+                for (jU++; jU < UW.length; jU++)
+                  if (eU.dataset.pageTabs = UW[jU], nU()) return;
+                eU.dataset.pageTabs = "dropdown"
               }
             }));
-          SO.observe(MO), SO.observe(OO), SO.observe(DO);
-          for (const DO of MO.children)
-            if (DO !== OO) {
-              SO.observe(DO);
-              for (const OO of DO.children) SO.observe(OO)
+          FU.observe(eU), FU.observe(UU), FU.observe(jU);
+          for (const jU of eU.children)
+            if (jU !== UU) {
+              FU.observe(jU);
+              for (const UU of jU.children) FU.observe(UU)
             } return () => {
-            SO.disconnect(), delete MO.dataset.pageTabs
+            FU.disconnect(), delete eU.dataset.pageTabs
           }
-        }), [OO, DO])
-      }(uO, QO);
-      const gO = "inGame" === SO;
-      return (0, IM.jsx)("div", {
-        ref: kO,
+        }), [UU, jU])
+      }(KU, qU);
+      const AU = "inGame" === FU;
+      return (0, pe.jsx)("div", {
+        ref: TU,
         className: "MenuPageTabs",
-        children: (0, IM.jsx)("div", {
-          ref: LO,
+        children: (0, pe.jsx)("div", {
+          ref: uU,
           className: "MenuPageTabsRow",
           role: "group",
-          "aria-label": MO("settingsMenu:menuPages"),
+          "aria-label": eU("settingsMenu:menuPages"),
           "data-pad-tabs": "1",
-          children: HO.map(((OO, MO) => (0, IM.jsx)(FE, {
-            entry: OO,
-            children: (0, IM.jsx)(VE, {
-              entry: OO,
-              open: tE(OO, DO, IO),
-              joined: MO > 0 && HO[MO - 1].page === OO.page,
-              inGame: gO
+          children: OU.map(((UU, eU) => (0, pe.jsx)(vJ, {
+            entry: UU,
+            children: (0, pe.jsx)(jW, {
+              entry: UU,
+              open: PJ(UU, jU, pU),
+              joined: eU > 0 && OU[eU - 1].page === UU.page,
+              inGame: AU
             })
-          }, OO.key)))
+          }, UU.key)))
         })
       })
     }
-    var GE = MO(2146);
+    var nW = eU(2228);
 
-    function nE(OO) {
+    function FW(UU) {
       let {
-        entryKey: DO,
-        onCount: MO
-      } = OO;
-      return (0, TO.useEffect)((() => (MO(DO, 1), () => {
-        MO(DO, -1)
-      })), [DO, MO]), null
+        entryKey: jU,
+        onCount: eU
+      } = UU;
+      return (0, nU.useEffect)((() => (eU(jU, 1), () => {
+        eU(jU, -1)
+      })), [jU, eU]), null
     }
 
-    function OP(OO) {
+    function OW(UU) {
       let {
-        entry: DO,
-        onTouchPick: MO
-      } = OO;
-      const TO = (0, Qa.d)((() => {
-        MO(DO)
+        entry: jU,
+        onTouchPick: eU
+      } = UU;
+      const nU = (0, lw.h)((() => {
+        eU(jU)
       }), "pointerup");
-      return (0, IM.jsxs)("div", {
-        ...cE.e,
-        onPointerDown: OO => {
-          cE.e.onPointerDown(OO), TO.onPointerDown(OO)
+      return (0, pe.jsxs)("div", {
+        ...sJ.e,
+        onPointerDown: UU => {
+          sJ.e.onPointerDown(UU), nU.onPointerDown(UU)
         },
-        onPointerUp: OO => {
-          cE.e.onPointerUp(OO), TO.onPointerUp(OO)
+        onPointerUp: UU => {
+          sJ.e.onPointerUp(UU), nU.onPointerUp(UU)
         },
         className: "MenuPageTabsDropdownRow",
-        children: [(0, IM.jsx)(OM.b, {
-          name: DO.icon,
+        children: [(0, pe.jsx)(Ue.c, {
+          name: jU.icon,
           fixedWidth: !0
-        }), DO.name("MenuPageTabsDropdownRowName")]
+        }), jU.name("MenuPageTabsDropdownRowName")]
       })
     }
 
-    function DP(OO) {
-      var DO, MO;
+    function pW(UU) {
+      var jU, eU;
       let {
-        page: SO
-      } = OO;
+        page: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, aO.E)(), {
-        gameState: IO
-      } = (0, zO.n)(["gameState"]), uO = mE(), kO = (0, Yz.h)(), QO = (0, TO.useRef)(null), [LO, gO] = (0, TO.useState)((() => new Map)), EO = (0, TO.useCallback)(((OO, DO) => {
-        gO((MO => {
-          var TO;
-          return new Map(MO).set(OO, (null !== (TO = MO.get(OO)) && void 0 !== TO ? TO : 0) + DO)
+        t: OU
+      } = (0, wU.P)(), {
+        gameState: pU
+      } = (0, lU.p)(["gameState"]), KU = xJ(), TU = (0, hl.g)(), qU = (0, nU.useRef)(null), [uU, AU] = (0, nU.useState)((() => new Map)), JU = (0, nU.useCallback)(((UU, jU) => {
+        AU((eU => {
+          var nU;
+          return new Map(eU).set(UU, (null !== (nU = eU.get(UU)) && void 0 !== nU ? nU : 0) + jU)
         }))
       }), []);
-      (0, TO.useEffect)((() => {
-        const OO = QO.current;
-        return (0, GE.c)((() => (0, GE.w)() && (0, oT.g)(OO)))
-      }), []), (0, TO.useEffect)((() => {
-        const OO = QO.current,
-          DO = new ResizeObserver((DO => {
-            let [MO] = DO;
-            0 === MO.contentRect.height && (0, oT.g)(OO)
+      (0, nU.useEffect)((() => {
+        const UU = qU.current;
+        return (0, nW.d)((() => (0, nW.t)() && (0, vn.i)(UU)))
+      }), []), (0, nU.useEffect)((() => {
+        const UU = qU.current,
+          jU = new ResizeObserver((jU => {
+            let [eU] = jU;
+            0 === eU.contentRect.height && (0, vn.i)(UU)
           }));
-        return DO.observe(OO), () => {
-          DO.disconnect()
+        return jU.observe(UU), () => {
+          jU.disconnect()
         }
       }), []);
-      const PO = uO.filter((OO => null !== OO.Shown)),
-        xO = uO.filter((OO => {
-          var DO;
-          return null === OO.Shown || (null !== (DO = LO.get(OO.key)) && void 0 !== DO ? DO : 0) > 0
+      const WU = KU.filter((UU => null !== UU.Shown)),
+        aU = KU.filter((UU => {
+          var jU;
+          return null === UU.Shown || (null !== (jU = uU.get(UU.key)) && void 0 !== jU ? jU : 0) > 0
         })),
-        XO = uO.find((OO => tE(OO, SO, kO))),
-        pO = OO => {
-          OO !== XO && ((0, NO.reportAnalyticsClick)({
+        zU = KU.find((UU => PJ(UU, FU, TU))),
+        fU = UU => {
+          UU !== zU && ((0, IU.reportAnalyticsClick)({
             id: "menu.page_tab",
-            value: OO.key
-          }), OO.open())
+            value: UU.key
+          }), UU.open())
         },
-        wO = OO => {
-          (0, oT.g)(QO.current), pO(OO)
+        tU = UU => {
+          (0, vn.i)(qU.current), fU(UU)
         };
-      return (0, IM.jsxs)("div", {
-        ref: QO,
+      return (0, pe.jsxs)("div", {
+        ref: qU,
         className: "MenuPageTabsDropdown",
-        onPointerDownCapture: OO => {
-          (0, nD.cb)(OO.currentTarget)
+        onPointerDownCapture: UU => {
+          (0, dj.eb)(UU.currentTarget)
         },
-        children: [PO.map((OO => (0, IM.jsx)(FE, {
-          entry: OO,
-          children: (0, IM.jsx)(nE, {
-            entryKey: OO.key,
-            onCount: EO
+        children: [WU.map((UU => (0, pe.jsx)(vJ, {
+          entry: UU,
+          children: (0, pe.jsx)(FW, {
+            entryKey: UU.key,
+            onCount: JU
           })
-        }, OO.key))), (0, IM.jsx)(oT.d, {
-          options: xO.map((OO => ({
-            value: OO.key,
-            label: (0, IM.jsx)(OP, {
-              entry: OO,
-              onTouchPick: wO
+        }, UU.key))), (0, pe.jsx)(vn.e, {
+          options: aU.map((UU => ({
+            value: UU.key,
+            label: (0, pe.jsx)(OW, {
+              entry: UU,
+              onTouchPick: tU
             })
           }))),
-          value: null !== (DO = null === XO || void 0 === XO ? void 0 : XO.key) && void 0 !== DO ? DO : "",
-          label: (0, IM.jsxs)(IM.Fragment, {
-            children: [(0, IM.jsx)(OM.b, {
-              name: null !== (MO = null === XO || void 0 === XO ? void 0 : XO.icon) && void 0 !== MO ? MO : "layer-group",
+          value: null !== (jU = null === zU || void 0 === zU ? void 0 : zU.key) && void 0 !== jU ? jU : "",
+          label: (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)(Ue.c, {
+              name: null !== (eU = null === zU || void 0 === zU ? void 0 : zU.icon) && void 0 !== eU ? eU : "layer-group",
               fixedWidth: !0
-            }), (0, IM.jsxs)("span", {
+            }), (0, pe.jsxs)("span", {
               className: "MenuPageTabsDropdownCurrent",
-              children: [null === XO || void 0 === XO ? void 0 : XO.name("MenuPageTabsDropdownName"), void 0 === XO && (0, IM.jsx)("span", {
+              children: [null === zU || void 0 === zU ? void 0 : zU.name("MenuPageTabsDropdownName"), void 0 === zU && (0, pe.jsx)("span", {
                 className: "MenuPageTabsDropdownName",
-                children: HO("settingsMenu:menuPages")
+                children: OU("settingsMenu:menuPages")
               })]
             })]
           }),
-          keyboard: "inGame" !== IO,
+          keyboard: "inGame" !== pU,
           controlClassName: "MenuPageTabsDropdownControl",
           menuClassName: "MenuPageTabsDropdownMenu",
-          onChange: OO => {
-            const DO = xO.find((DO => DO.key === OO.value));
-            pO(DO)
+          onChange: UU => {
+            const jU = aU.find((jU => jU.key === UU.value));
+            fU(jU)
           }
         })]
       })
     }
-    var MP = MO(4101),
-      TP = MO(39155),
-      SP = MO(39160),
-      HP = MO(5863),
-      IP = MO(39163),
-      uP = MO(1381);
-    const kP = (0, TO.lazy)((() => Promise.all([MO.e(155), MO.e(265), MO.e(266)]).then((() => MO(42218))).then((OO => ({
-      default: OO.CodeEditor
+    var KW = eU(4193),
+      TW = eU(39576),
+      wW = eU(39585),
+      qW = eU(6054),
+      uW = eU(39588),
+      AW = eU(1427);
+    const lW = (0, nU.lazy)((() => Promise.all([eU.e(155), eU.e(265), eU.e(266)]).then((() => eU(42577))).then((UU => ({
+      default: UU.CodeEditor
     })))));
 
-    function aP() {
-      EO.i.openPage(XO.s.WORLD_CODE)
+    function JW() {
+      JU.d.openPage(zU.q.WORLD_CODE)
     }
 
-    function QP() {
-      null === EO.i.topDialog() ? EO.i.close() : EO.i.closePage(XO.s.WORLD_CODE)
+    function WW() {
+      null === JU.d.topDialog() ? JU.d.close() : JU.d.closePage(zU.q.WORLD_CODE)
     }
-    const LP = (0, TO.memo)((function(OO) {
+    const aW = (0, nU.memo)((function(UU) {
         let {
-          show: DO
-        } = OO;
+          show: jU
+        } = UU;
         const {
-          gameState: MO
-        } = (0, zO.n)(["gameState"]);
-        return "inGame" === MO && (0, IM.jsx)(TO.Suspense, {
+          gameState: eU
+        } = (0, lU.p)(["gameState"]);
+        return "inGame" === eU && (0, pe.jsx)(nU.Suspense, {
           fallback: null,
-          children: (0, IM.jsx)(kP, {
-            show: DO,
-            onOpen: aP,
-            onClose: QP,
+          children: (0, pe.jsx)(lW, {
+            show: jU,
+            onOpen: JW,
+            onClose: WW,
             isLobbyCode: !0
           })
         })
       })),
-      gP = (0, uQ.e)() ? (0, TO.lazy)((() => Promise.all([MO.e(275), MO.e(320), MO.e(273), MO.e(324), MO.e(358), MO.e(357)]).then((() => MO(44623))))) : null;
-    let zP = null;
+      zW = (0, uq.d)() ? (0, nU.lazy)((() => Promise.all([eU.e(275), eU.e(320), eU.e(273), eU.e(324), eU.e(358), eU.e(357)]).then((() => eU(44955))))) : null;
+    let fW = null;
 
-    function EP() {
-      return (0, uQ.e)() ? Promise.all([MO.e(275), MO.e(320), MO.e(273), MO.e(324), MO.e(358), MO.e(357)]).then((() => MO(44623))).then((OO => {
-        zP = OO.default
+    function tW() {
+      return (0, uq.d)() ? Promise.all([eU.e(275), eU.e(320), eU.e(273), eU.e(324), eU.e(358), eU.e(357)]).then((() => eU(44955))).then((UU => {
+        fW = UU.default
       })) : Promise.resolve()
     }
-    const PP = (0, TO.memo)((function() {
-      var OO, DO, MO;
+    const HW = (0, nU.memo)((function() {
+      var UU, jU, eU;
       const {
-        t: IO
-      } = (0, aO.E)(), {
-        gameState: uO,
-        crosshairGameView: QO,
-        everythingMenuOverLoadingScreen: LO,
-        worldPanelHud: gO
-      } = (0, zO.n)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen", "worldPanelHud"]), pO = function() {
-        const [OO, DO] = (0, TO.useState)((() => zO.e.get("clientEscMenuOptions").legacyNavigationBar));
-        return (0, xO.f)("appManagerUpdated|clientEscMenuOptions", (OO => {
-          DO(OO.legacyNavigationBar)
-        })), OO
-      }(), CO = (0, EO.n)(), ZO = (0, uP.b)(CO), KO = (0, PO.q)(ZO), UO = (0, PO.j)(ZO), sO = (0, PO.f)(CO), AO = "inGame" === uO, {
-        userContext: RO
-      } = (0, HO.d)(), jO = (0, mM.usePurchasesAllowed)(), [eO, yO] = (0, TO.useState)(null), iO = (0, TO.useRef)(null);
-      (0, TO.useEffect)((() => {
-        KO === XO.s.CUSTOMISATION && (0, NO.reportAnalyticsClick)({
+        t: pU
+      } = (0, wU.P)(), {
+        gameState: KU,
+        crosshairGameView: qU,
+        everythingMenuOverLoadingScreen: uU,
+        worldPanelHud: AU
+      } = (0, lU.p)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen", "worldPanelHud"]), fU = function() {
+        const [UU, jU] = (0, nU.useState)((() => lU.e.get("clientEscMenuOptions").legacyNavigationBar));
+        return (0, aU.f)("appManagerUpdated|clientEscMenuOptions", (UU => {
+          jU(UU.legacyNavigationBar)
+        })), UU
+      }(), HU = (0, JU.i)(), DU = (0, AW.b)(HU), RU = (0, WU.r)(DU), LU = (0, WU.k)(DU), SU = (0, WU.e)(HU), cU = "inGame" === KU, {
+        userContext: NU
+      } = (0, OU.b)(), XU = (0, me.usePurchasesAllowed)(), [oU, EU] = (0, nU.useState)(null), BU = (0, nU.useRef)(null);
+      (0, nU.useEffect)((() => {
+        RU === zU.q.CUSTOMISATION && (0, IU.reportAnalyticsClick)({
           id: "customise.open",
-          value: (0, MP.e)()
+          value: (0, KW.g)()
         })
-      }), [KO]), (0, TO.useEffect)((() => {
-        !sO && zO.e.get("everythingMenuOverLoadingScreen") && zO.e.set({
+      }), [RU]), (0, nU.useEffect)((() => {
+        !SU && lU.e.get("everythingMenuOverLoadingScreen") && lU.e.set({
           everythingMenuOverLoadingScreen: !1
         })
-      }), [sO]);
-      const YO = KO === XO.s.SHOP,
-        WO = null !== (OO = zP) && void 0 !== OO ? OO : gP,
-        fO = (0, TO.useRef)(null),
-        lO = (0, TO.useCallback)((() => null !== fO.current && (0, Hz.f)(fO.current)), []);
-      (0, TO.useEffect)((() => EO.i.registerStepBack(lO)), [lO]);
-      const dO = sO && !QO && null === (0, PO.y)(CO),
-        qO = !(0, kO.isMobileApp)() && (0, HP.i)() && (0, tI.d)(RO.getPlayerRanks()) && (AO || !0 !== (null === (DO = (0, MS.n)()) || void 0 === DO || null === (MO = DO.ads) || void 0 === MO ? void 0 : MO.everyPage)),
-        hO = qO && dO && KO !== XO.s.COSMETIC_SHOP && KO !== XO.s.WORLD_CODE;
-      const rO = !AO,
-        cO = dO && rO;
-      let JO = rO || KO === XO.G ? "1" : "0.85";
-      null !== gO && (JO = "0"), (0, TO.useLayoutEffect)((() => {
-        if (cO) return zO.e.set({
+      }), [SU]);
+      const ZU = RU === zU.q.SHOP,
+        rU = null !== (UU = fW) && void 0 !== UU ? UU : zW,
+        YU = (0, nU.useRef)(null),
+        GU = (0, nU.useCallback)((() => null !== YU.current && (0, ql.i)(YU.current)), []);
+      (0, nU.useEffect)((() => JU.d.registerStepBack(GU)), [GU]);
+      const hU = SU && !qU && null === (0, WU.w)(HU),
+        VU = !(0, TU.isMobileApp)() && (0, qW.h)() && (0, vp.e)(NU.getPlayerRanks()) && (cU || !0 !== (null === (jU = (0, OF.n)()) || void 0 === jU || null === (eU = jU.ads) || void 0 === eU ? void 0 : eU.everyPage)),
+        yU = VU && hU && RU !== zU.q.COSMETIC_SHOP && RU !== zU.q.WORLD_CODE;
+      const iU = !cU,
+        gU = hU && iU;
+      let QU = iU || RU === zU.z ? "1" : "0.85";
+      null !== AU && (QU = "0"), (0, nU.useLayoutEffect)((() => {
+        if (gU) return lU.e.set({
           menuCoversPage: !0
         }), () => {
-          zO.e.set({
+          lU.e.set({
             menuCoversPage: !1
           })
         }
-      }), [cO]), (0, SP.d)("EverythingMenuShown", dO), (0, SP.d)("EverythingMenuCoversPage", cO);
-      const BO = (0, TO.useRef)(null),
-        mO = dO && AO;
-      (0, TP.f)(BO, mO && UO, ".PauseMenuLeave", "leave"), (0, TP.f)(BO, mO, ".EverythingMenuBody", "menu");
-      const FO = null !== KO && !YO,
-        tO = FO && KO !== XO.s.WORLD_CODE && pO,
-        [oO, vO] = (0, TO.useState)(null),
-        [VO, bO] = (0, TO.useState)(null),
-        GO = (0, TO.useMemo)((() => ({
-          page: oO,
-          tabs: VO,
-          body: fO,
-          pageTabs: tO
-        })), [oO, VO, tO]),
-        [nO, OD] = (0, TO.useState)(0),
-        DD = nO > 0;
-      (0, TP.f)(BO, mO && FO, DD ? ".MenuPageLeaveOnTabs" : ".MenuPageLeaveInBar", "pageLeave");
-      const MD = (0, IM.jsx)("div", {
+      }), [gU]), (0, wW.b)("EverythingMenuShown", hU), (0, wW.b)("EverythingMenuCoversPage", gU);
+      const CU = (0, nU.useRef)(null),
+        mU = hU && cU;
+      (0, TW.d)(CU, mU && LU, ".PauseMenuLeave", "leave"), (0, TW.d)(CU, mU, ".EverythingMenuBody", "menu");
+      const kU = null !== RU && !ZU,
+        sU = kU && RU !== zU.q.WORLD_CODE && fU,
+        [bU, MU] = (0, nU.useState)(null),
+        [xU, vU] = (0, nU.useState)(null),
+        PU = (0, nU.useMemo)((() => ({
+          page: bU,
+          tabs: xU,
+          body: YU,
+          pageTabs: sU
+        })), [bU, xU, sU]),
+        [dU, Uj] = (0, nU.useState)(0),
+        jj = dU > 0;
+      (0, TW.d)(CU, mU && kU, jj ? ".MenuPageLeaveOnTabs" : ".MenuPageLeaveInBar", "pageLeave");
+      const ej = (0, pe.jsx)("div", {
           className: "EverythingMenuBarTabs",
-          ref: bO
+          ref: vU
         }),
-        TD = (0, IM.jsx)("div", {
-          className: MT()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== eO,
-            EverythingMenuCloseButtonInBar: FO
+        nj = (0, pe.jsx)("div", {
+          className: en()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== oU,
+            EverythingMenuCloseButtonInBar: kU
           }),
           onClick: function() {
-            var OO;
-            const DO = AO || null === (OO = (0, MS.n)()) || void 0 === OO ? void 0 : OO.closeToHome;
-            if (void 0 !== DO) {
-              if (KO === XO.s.SETTINGS) {
-                EO.i.back();
-                const OO = EO.i.stack();
-                if (OO.length > 0 && !(0, PO.j)(OO)) return
+            var UU;
+            const jU = cU || null === (UU = (0, OF.n)()) || void 0 === UU ? void 0 : UU.closeToHome;
+            if (void 0 !== jU) {
+              if (RU === zU.q.SETTINGS) {
+                JU.d.back();
+                const UU = JU.d.stack();
+                if (UU.length > 0 && !(0, WU.k)(UU)) return
               }
-              DO()
-            } else EO.i.back()
+              jU()
+            } else JU.d.back()
           },
-          children: (0, IM.jsx)(nD.k, {
+          children: (0, pe.jsx)(dj.l, {
             className: "EverythingMenuCloseButton",
-            padBack: null === eO
+            padBack: null === oU
           })
         });
-      return (0, IM.jsx)(BI.b, {
-        showing: sO,
-        globallyUniqueKey: HQ.c,
+      return (0, pe.jsx)(bp.c, {
+        showing: SU,
+        globallyUniqueKey: wq.d,
         alwaysMountChildren: !0,
-        keepsMovement: YO,
-        doGameplayStartStopOnShow: AO && KO !== XO.s.WORLD_CODE,
-        children: (0, IM.jsx)(FI.d, {
-          className: MT()("EverythingMenuContainer", {
-            EverythingMenuOverLoadingScreen: LO,
-            EverythingMenuWorldTouchControl: "touchControls" === gO
+        keepsMovement: ZU,
+        doGameplayStartStopOnShow: cU && RU !== zU.q.WORLD_CODE,
+        children: (0, pe.jsx)(xp.e, {
+          className: en()("EverythingMenuContainer", {
+            EverythingMenuOverLoadingScreen: uU,
+            EverythingMenuWorldTouchControl: "touchControls" === AU
           }),
-          show: dO,
-          children: (0, IM.jsx)(mI.b, {
+          show: hU,
+          children: (0, pe.jsx)(Mp.d, {
             close: () => {
-              EO.i.back()
+              JU.d.back()
             },
-            escDoesExit: KO !== XO.s.WORLD_CODE,
+            escDoesExit: RU !== zU.q.WORLD_CODE,
             togglePointerLock: !1,
-            closeClassnameList: null !== eO ? Ya : void 0,
-            closeOnPressBackground: fa,
-            children: (0, IM.jsxs)("div", {
-              className: MT()("EverythingMenu", {
-                EverythingMenuWithBar: FO && !DD,
-                EverythingMenuWithAd: hO
+            closeClassnameList: null !== oU ? Gw : void 0,
+            closeOnPressBackground: Vw,
+            children: (0, pe.jsxs)("div", {
+              className: en()("EverythingMenu", {
+                EverythingMenuWithBar: kU && !jj,
+                EverythingMenuWithAd: yU
               }),
-              ref: BO,
+              ref: CU,
               style: {
-                "--everythingMenuBodyBackgroundOpacity": JO
+                "--everythingMenuBodyBackgroundOpacity": QU
               },
-              children: [(null !== KO && !FO || UO && !AO) && null === eO && TD, null !== KO && null !== eO && (0, SO.createPortal)(TD, eO), (0, IM.jsx)("div", {
-                ref: fO,
+              children: [(null !== RU && !kU || LU && !cU) && null === oU && nj, null !== RU && null !== oU && (0, FU.createPortal)(nj, oU), (0, pe.jsx)("div", {
+                ref: YU,
                 className: "EverythingMenuBody",
                 "data-pad-initial-area": !0,
                 "data-pad-tab-panel": !0,
-                children: (0, IM.jsx)(bD.f.Provider, {
-                  value: GO,
-                  children: (0, IM.jsxs)(bD.c.Provider, {
-                    value: OD,
-                    children: [CO.some((OO => "pause" === OO.kind)) && (0, IM.jsx)(BQ, {
-                      show: UO
-                    }), (0, IM.jsx)(WI, {
-                      show: KO === XO.s.SETTINGS
-                    }), (0, IM.jsx)(JI, {
-                      show: KO === XO.s.CUSTOMISATION
-                    }), (0, IM.jsx)(Ma.Provider, {
-                      value: yO,
-                      children: (0, IM.jsx)(TO.Suspense, {
+                children: (0, pe.jsx)(vj.f.Provider, {
+                  value: PU,
+                  children: (0, pe.jsxs)(vj.b.Provider, {
+                    value: Uj,
+                    children: [HU.some((UU => "pause" === UU.kind)) && (0, pe.jsx)(bq, {
+                      show: LU
+                    }), (0, pe.jsx)(hp, {
+                      show: RU === zU.q.SETTINGS
+                    }), (0, pe.jsx)(sp, {
+                      show: RU === zU.q.CUSTOMISATION
+                    }), (0, pe.jsx)(Ow.Provider, {
+                      value: EU,
+                      children: (0, pe.jsx)(nU.Suspense, {
                         fallback: null,
-                        children: (0, IM.jsx)(Fa, {
-                          show: YO
+                        children: (0, pe.jsx)(xw, {
+                          show: ZU
                         })
                       })
-                    }), (0, IM.jsx)(TQ, {
-                      show: KO === XO.s.LOBBY_LEADERBOARD
-                    }), jO && (0, IM.jsx)(Sz, {
-                      show: KO === XO.s.COSMETIC_SHOP
-                    }), !jO && (0, IM.jsx)(hg, {
-                      show: KO === XO.s.COSMETIC_SHOP
-                    }), (0, IM.jsx)(ez, {
-                      show: KO === XO.s.SOCIAL
-                    }), (0, IM.jsx)(fE, {
-                      show: KO === XO.s.SEASON_PASS
-                    }), (0, IM.jsx)(LP, {
-                      show: KO === XO.s.WORLD_CODE
-                    }), WO && KO === XO.G && (0, IM.jsx)(TO.Suspense, {
+                    }), (0, pe.jsx)(Kq, {
+                      show: RU === zU.q.LOBBY_LEADERBOARD
+                    }), XU && (0, pe.jsx)(wl, {
+                      show: RU === zU.q.COSMETIC_SHOP
+                    }), !XU && (0, pe.jsx)(CA, {
+                      show: RU === zU.q.COSMETIC_SHOP
+                    }), (0, pe.jsx)(Yl, {
+                      show: RU === zU.q.SOCIAL
+                    }), (0, pe.jsx)(yJ, {
+                      show: RU === zU.q.SEASON_PASS
+                    }), (0, pe.jsx)(aW, {
+                      show: RU === zU.q.WORLD_CODE
+                    }), rU && RU === zU.z && (0, pe.jsx)(nU.Suspense, {
                       fallback: null,
-                      children: (0, IM.jsx)(WO, {})
+                      children: (0, pe.jsx)(rU, {})
                     })]
                   })
                 })
-              }), FO && (0, IM.jsxs)("div", {
-                className: MT()("EverythingMenuBar", {
-                  EverythingMenuBarCornerOnly: DD,
-                  EverythingMenuBarWithPageTabs: tO
+              }), kU && (0, pe.jsxs)("div", {
+                className: en()("EverythingMenuBar", {
+                  EverythingMenuBarCornerOnly: jj,
+                  EverythingMenuBarWithPageTabs: sU
                 }),
-                "data-taps-while-playing": "touchControls" === gO ? "" : void 0,
-                children: [(0, IM.jsxs)("div", {
+                "data-taps-while-playing": "touchControls" === AU ? "" : void 0,
+                children: [(0, pe.jsxs)("div", {
                   className: "EverythingMenuBarStart",
-                  children: [!DD && (0, IM.jsx)(QQ.e, {
+                  children: [!jj && (0, pe.jsx)(Jq.f, {
                     place: "bar"
-                  }), !tO && (0, IM.jsx)(Ga.c, {
-                    page: KO
-                  }), tO && (0, IM.jsx)(DP, {
-                    page: KO
-                  }), tO && MD, (0, IM.jsx)("div", {
+                  }), !sU && (0, pe.jsx)(eq.e, {
+                    page: RU
+                  }), sU && (0, pe.jsx)(pW, {
+                    page: RU
+                  }), sU && ej, (0, pe.jsx)("div", {
                     className: "EverythingMenuBarPage",
-                    ref: vO
+                    ref: MU
                   })]
-                }), !tO && MD, tO && (0, IM.jsx)(bE, {
-                  page: KO
-                }), (0, IM.jsxs)("div", {
+                }), !sU && ej, sU && (0, pe.jsx)(eW, {
+                  page: RU
+                }), (0, pe.jsxs)("div", {
                   className: "EverythingMenuBarControls",
-                  children: [!AO && (0, wO.isDiscordClient)() && (0, IM.jsx)(nD.R, {
+                  children: [!cU && (0, tU.isDiscordClient)() && (0, pe.jsx)(dj.T, {
                     className: "EverythingMenuDiscordExit",
                     onClick: () => {
-                      (0, iT.u)()
+                      (0, rn.u)()
                     },
-                    children: IO("settingsMenu:exitGame")
-                  }), jO && (0, IM.jsx)(rE, {}), null === eO && TD]
+                    children: pU("settingsMenu:exitGame")
+                  }), XU && (0, pe.jsx)(kJ, {}), null === oU && nj]
                 })]
-              }), (0, IM.jsx)(TO.Suspense, {
+              }), (0, pe.jsx)(nU.Suspense, {
                 fallback: null,
-                children: (0, IM.jsx)(IP.b, {})
-              }), qO && (0, IM.jsx)(FI.d, {
-                ref: iO,
-                className: MT()("EverythingMenuBannerDiv", {
-                  EverythingMenuBannerDivShop: YO
+                children: (0, pe.jsx)(uW.e, {})
+              }), VU && (0, pe.jsx)(xp.e, {
+                ref: BU,
+                className: en()("EverythingMenuBannerDiv", {
+                  EverythingMenuBannerDivShop: ZU
                 }),
-                show: hO,
+                show: yU,
                 "data-pad-hint-bar-avoid": !0,
                 "data-pad-no-step-in": !0,
-                children: (0, IM.jsx)(Iz.b, {
+                children: (0, pe.jsx)(ul.b, {
                   info: {
                     adId: 2,
                     adType: "leaderboard",
                     adAlias: "banner_shop"
                   },
                   sizeInfo: {
-                    parentRef: iO
+                    parentRef: BU
                   },
-                  showing: hO,
+                  showing: yU,
                   verticalAlign: "center",
                   noFillShowBloxdAdProbability: 1
                 })
@@ -13940,306 +13948,306 @@ export const modules = {
       })
     }))
   },
-  39055: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => aO,
-      f: () => QO
+  39493: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => wU,
+      f: () => qU
     });
-    const TO = MO.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
-      SO = MO.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
-      HO = MO.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
-      IO = MO.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
-      uO = MO.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
-      kO = new Map([
-        [2100, TO],
-        [5250, HO],
-        [11e3, IO],
-        [22e3, uO]
+    const nU = eU.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
+      FU = eU.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
+      OU = eU.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
+      pU = eU.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
+      KU = eU.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
+      TU = new Map([
+        [2100, nU],
+        [5250, OU],
+        [11e3, pU],
+        [22e3, KU]
       ]);
 
-    function aO(OO) {
-      return kO.get(OO)
+    function wU(UU) {
+      return TU.get(UU)
     }
-    const QO = SO
+    const qU = FU
   },
-  39090: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => PO,
-      f: () => XO
+  39523: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => WU,
+      f: () => zU
     });
-    MO(39094);
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1489),
-      uO = MO(1564),
-      kO = MO(1940),
-      aO = MO(4557),
-      QO = MO(1844),
-      LO = MO(4203),
-      gO = MO(4937),
-      zO = MO(3208),
-      EO = MO(1386);
+    eU(39530);
+    var nU = eU(70),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(1527),
+      KU = eU(1621),
+      TU = eU(1979),
+      wU = eU(4691),
+      qU = eU(1899),
+      uU = eU(4297),
+      AU = eU(5106),
+      lU = eU(3321),
+      JU = eU(1435);
 
-    function PO(OO) {
+    function WU(UU) {
       let {
-        endsAt: DO,
-        className: MO,
-        children: TO
-      } = OO;
-      return (0, EO.jsxs)(uO.b, {
+        endsAt: jU,
+        className: eU,
+        children: nU
+      } = UU;
+      return (0, JU.jsxs)(KU.c, {
         level: 2,
         as: "span",
-        className: HO()("NewPlayerDealClock", MO),
-        children: [(0, EO.jsx)(QO.b, {
+        className: OU()("NewPlayerDealClock", eU),
+        children: [(0, JU.jsx)(qU.c, {
           name: "hourglass"
-        }), (0, EO.jsx)(aO.f, {
-          toTime: DO
-        }), TO]
+        }), (0, JU.jsx)(wU.d, {
+          toTime: jU
+        }), nU]
       })
     }
 
-    function xO(OO) {
+    function aU(UU) {
       let {
-        offered: DO,
-        needsLogin: MO,
-        busy: TO,
-        highlight: SO,
-        lit: aO,
-        onBuy: QO
-      } = OO;
+        offered: jU,
+        needsLogin: eU,
+        busy: nU,
+        highlight: FU,
+        lit: wU,
+        onBuy: qU
+      } = UU;
       const {
-        t: PO
-      } = (0, IO.E)(), {
-        pack: xO
-      } = DO, XO = (0, gO.e)(DO.package), pO = PO("newPlayerDeal:split", {
-        usual: xO.usualGems.toLocaleString(),
-        bonus: (xO.gems - xO.usualGems).toLocaleString()
+        t: WU
+      } = (0, pU.P)(), {
+        pack: aU
+      } = jU, zU = (0, AU.f)(jU.package), fU = WU("newPlayerDeal:split", {
+        usual: aU.usualGems.toLocaleString(),
+        bonus: (aU.gems - aU.usualGems).toLocaleString()
       });
-      return (0, EO.jsxs)(uO.b, {
+      return (0, JU.jsxs)(KU.c, {
         level: 2,
-        className: HO()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: SO
+        className: OU()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: FU
         }),
-        children: [(0, EO.jsxs)("div", {
+        children: [(0, JU.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [aO && (0, EO.jsxs)("span", {
+          children: [wU && (0, JU.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, EO.jsx)("span", {
+            children: [(0, JU.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, EO.jsx)("i", {
+            }), (0, JU.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, EO.jsx)("i", {
+            }), (0, JU.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, EO.jsx)("i", {
+            }), (0, JU.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, EO.jsx)("img", {
-            src: zO.b[DO.tier],
+          }), (0, JU.jsx)("img", {
+            src: lU.e[jU.tier],
             alt: "",
             draggable: !1
-          }), (0, EO.jsx)(uO.b, {
+          }), (0, JU.jsx)(KU.c, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: PO("newPlayerDeal:tag")
+            children: WU("newPlayerDeal:tag")
           })]
-        }), (0, EO.jsxs)("div", {
+        }), (0, JU.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, EO.jsx)(LO.j, {
+          children: [(0, JU.jsx)(uU.f, {
             className: "NewPlayerDealPackAmount",
-            amount: xO.gems
-          }), aO && (0, EO.jsx)(uO.b, {
+            amount: aU.gems
+          }), wU && (0, JU.jsx)(KU.c, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: pO
-          }), !aO && (0, EO.jsx)("span", {
+            children: fU
+          }), !wU && (0, JU.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: pO
+            children: fU
           })]
-        }), (0, EO.jsx)(kO.m, {
+        }), (0, JU.jsx)(TU.o, {
           className: "NewPlayerDealBuy",
-          loading: TO,
-          onClick: QO,
-          ariaLabel: PO("newPlayerDeal:buyLabel", {
-            amount: xO.gems.toLocaleString(),
-            price: XO
+          loading: nU,
+          onClick: qU,
+          ariaLabel: WU("newPlayerDeal:buyLabel", {
+            amount: aU.gems.toLocaleString(),
+            price: zU
           }),
-          children: PO(MO ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: XO
+          children: WU(eU ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: zU
           })
         })]
       })
     }
 
-    function XO(OO) {
+    function zU(UU) {
       let {
-        view: DO,
-        needsLogin: MO,
-        busy: SO,
-        highlight: kO,
-        lit: aO = !1,
-        limitBelow: QO = !0,
-        onBuy: LO
-      } = OO;
+        view: jU,
+        needsLogin: eU,
+        busy: FU,
+        highlight: TU,
+        lit: wU = !1,
+        limitBelow: qU = !0,
+        onBuy: uU
+      } = UU;
       const {
-        t: gO
-      } = (0, IO.E)();
-      return (0, EO.jsxs)("div", {
-        className: HO()("NewPlayerDealPacks", DO.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [DO.packs.map(((OO, DO) => (0, EO.jsxs)(TO.Fragment, {
-          children: [DO > 0 && (0, EO.jsx)("div", {
+        t: AU
+      } = (0, pU.P)();
+      return (0, JU.jsxs)("div", {
+        className: OU()("NewPlayerDealPacks", jU.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [jU.packs.map(((UU, jU) => (0, JU.jsxs)(nU.Fragment, {
+          children: [jU > 0 && (0, JU.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, EO.jsx)("i", {})
-          }), (0, EO.jsx)(xO, {
-            offered: OO,
-            needsLogin: MO,
-            busy: SO,
-            highlight: kO === OO.pack.packageId,
-            lit: aO,
+            children: (0, JU.jsx)("i", {})
+          }), (0, JU.jsx)(aU, {
+            offered: UU,
+            needsLogin: eU,
+            busy: FU,
+            highlight: TU === UU.pack.packageId,
+            lit: wU,
             onBuy: () => {
-              LO(OO)
+              uU(UU)
             }
           })]
-        }, OO.pack.packageId))), QO && (0, EO.jsx)("div", {
+        }, UU.pack.packageId))), qU && (0, JU.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, EO.jsx)(uO.b, {
+          children: (0, JU.jsx)(KU.c, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: gO("newPlayerDeal:limit")
+            children: AU("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  39098: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => UO,
-      f: () => AO
+  39535: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => LU,
+      c: () => cU
     });
-    MO(39094);
-    var TO = MO(4636),
-      SO = MO(1960),
-      HO = MO(4626),
-      IO = MO(4674),
-      uO = MO(4737),
-      kO = MO(4654),
-      aO = MO(1489),
-      QO = MO(1804),
-      LO = MO(1410),
-      gO = MO(1940),
-      zO = MO(1844),
-      EO = MO(4203),
-      PO = MO(4571),
-      xO = MO(4688),
-      XO = MO(4529),
-      pO = MO(4538),
-      wO = MO(4547),
-      CO = MO(1386);
-    const ZO = new uO.c(kO.getBillingClient, kO.addPurchaseRecordListener);
+    eU(39530);
+    var nU = eU(4763),
+      FU = eU(2004),
+      OU = eU(4750),
+      pU = eU(4814),
+      KU = eU(4885),
+      TU = eU(4791),
+      wU = eU(1527),
+      qU = eU(1853),
+      uU = eU(1468),
+      AU = eU(1979),
+      lU = eU(1899),
+      JU = eU(4297),
+      WU = eU(4702),
+      aU = eU(4828),
+      zU = eU(4675),
+      fU = eU(4677),
+      tU = eU(4680),
+      HU = eU(1435);
+    const DU = new KU.b(TU.getBillingClient, TU.addPurchaseRecordListener);
 
-    function KO(OO, DO) {
-      return (null === OO || !(0, XO.r)(OO)) && ((0, SO.reportAnalyticsClick)({
+    function RU(UU, jU) {
+      return (null === UU || !(0, zU.m)(UU)) && ((0, FU.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${DO.pack.packageId}`
-      }), null !== OO && (0, XO.z)(OO), (0, xO.t)() || UO(DO.pack.gems), !0)
+        value: `self:${jU.pack.packageId}`
+      }), null !== UU && (0, zU.q)(UU), (0, aU.s)() || LU(jU.pack.gems), !0)
     }
 
-    function UO(OO) {
-      QO.NotificationProvider.showCustomPopup({
-        body: DO => (0, CO.jsx)(sO, {
-          gems: OO,
-          close: DO
+    function LU(UU) {
+      qU.NotificationProvider.showCustomPopup({
+        body: jU => (0, HU.jsx)(SU, {
+          gems: UU,
+          close: jU
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function sO(OO) {
+    function SU(UU) {
       let {
-        gems: DO,
-        close: MO
-      } = OO;
+        gems: jU,
+        close: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, CO.jsxs)("div", {
+        t: nU
+      } = (0, wU.P)();
+      return (0, HU.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, CO.jsxs)("div", {
+        children: [(0, HU.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, CO.jsx)(zO.b, {
+          children: [(0, HU.jsx)(lU.c, {
             name: "circle-check"
-          }), (0, CO.jsx)(EO.j, {
-            amount: DO
-          }), (0, CO.jsx)("span", {
-            children: TO("newPlayerDeal:added")
+          }), (0, HU.jsx)(JU.f, {
+            amount: jU
+          }), (0, HU.jsx)("span", {
+            children: nU("newPlayerDeal:added")
           })]
-        }), (0, CO.jsx)(gO.m, {
+        }), (0, HU.jsx)(AU.o, {
           className: "NewPlayerDealAddedOk",
-          onClick: MO,
-          children: TO("general:ok")
+          onClick: eU,
+          children: nU("general:ok")
         })]
       })
     }
 
-    function AO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function cU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: MO
-      } = (0, LO.d)(), SO = (OO, MO) => {
-        DO(), (0, HO.d)(OO, MO, {
+        userContext: eU
+      } = (0, uU.b)(), FU = (UU, eU) => {
+        jU(), (0, OU.b)(UU, eU, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: uO,
-        notice: aO,
-        buy: QO
-      } = (0, IO.c)(SO), gO = (0, kO.usePageBillingEligible)(MO), zO = (0, pO.l)(), EO = null === zO ? !gO : zO.guest && !MO.isLoggedIn();
+        purchaseUnderWay: KU,
+        notice: wU,
+        buy: qU
+      } = (0, pU.b)(FU), AU = (0, TU.usePageBillingEligible)(eU), lU = (0, fU.f)(), JU = null === lU ? !AU : lU.guest && !eU.isLoggedIn();
       return {
-        purchaseUnderWay: uO,
-        notice: aO,
-        needsLogin: EO,
-        buyPack: function(DO, HO) {
-          (0, XO.D)("new_player_deal.buy", (0, wO.c)(DO.arm, OO, HO.pack.packageId)), null === zO ? QO(function(OO) {
+        purchaseUnderWay: KU,
+        notice: wU,
+        needsLogin: JU,
+        buyPack: function(jU, OU) {
+          (0, zU.y)("new_player_deal.buy", (0, tU.d)(jU.arm, UU, OU.pack.packageId)), null === lU ? qU(function(UU) {
             return {
-              sku: OO.pack.packageId,
-              tier: OO.tier,
-              amount: OO.pack.gems,
+              sku: UU.pack.packageId,
+              tier: UU.tier,
+              amount: UU.pack.gems,
               bonusPercent: 0,
-              package: OO.package
+              package: UU.package
             }
-          }(HO), null, "newPlayerDeal", {
+          }(OU), null, "newPlayerDeal", {
             followPending: !1
-          }).then((OO => {
-            ! function(OO, DO, MO) {
-              const SO = (0, XO.e)(DO);
-              switch (OO.kind) {
+          }).then((UU => {
+            ! function(UU, jU, eU) {
+              const FU = (0, zU.e)(jU);
+              switch (UU.kind) {
                 case "completed":
-                  KO(SO, MO);
+                  RU(FU, eU);
                   break;
                 case "pending":
                 case "blocked":
-                  ZO.followForPage(OO.intentId, (() => {
-                    PO.premiumCurrencyWalletStore.refresh(), KO(SO, MO)
+                  DU.followForPage(UU.intentId, (() => {
+                    WU.premiumCurrencyWalletStore.refresh(), RU(FU, eU)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, XO.M)(DO, null);
+                  (0, zU.F)(jU, null);
                   break;
                 case "failed":
-                  OO.errorKey === TO.d.newPlayerDealUnavailable && (0, XO.M)(DO, null)
+                  UU.errorKey === nU.g.newPlayerDealUnavailable && (0, zU.F)(jU, null)
               }
-            }(OO, MO, HO)
-          })) : EO ? SO(HO.pack.packageId, null) : KO((0, XO.e)(MO), HO) && (0, xO.t)() && (0, xO.H)({
-            amount: HO.pack.gems,
+            }(UU, eU, OU)
+          })) : JU ? FU(OU.pack.packageId, null) : RU((0, zU.e)(eU), OU) && (0, aU.s)() && (0, aU.y)({
+            amount: OU.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: HO.tier,
+            tier: OU.tier,
             key: null,
             heldInWallet: 0
           })
@@ -14247,353 +14255,353 @@ export const modules = {
       }
     }
   },
-  39163: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => KO,
-      c: () => sO,
-      e: () => UO
+  39588: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => RU,
+      h: () => SU,
+      j: () => LU
     });
-    var TO = MO(63),
-      SO = MO(383),
-      HO = MO(4238),
-      IO = MO(1564),
-      uO = MO(1940),
-      kO = MO(1844),
-      aO = MO(1489),
-      QO = MO(13),
-      LO = MO(1372),
-      gO = MO(39166),
-      zO = MO(39171),
-      EO = MO(39197);
-    const PO = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var nU = eU(70),
+      FU = eU(460),
+      OU = eU(4340),
+      pU = eU(1621),
+      KU = eU(1979),
+      TU = eU(1899),
+      wU = eU(1527),
+      qU = eU(15),
+      uU = eU(1424),
+      AU = eU(39597),
+      lU = eU(39601),
+      JU = eU(39637);
+    const WU = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function xO(OO, DO) {
-      const MO = 0 === OO.kills ? null : DO(1 === OO.kills && OO.finalKill ? "postMatch:potgFinalKill" : PO[Math.min(OO.kills, PO.length - 1)]);
-      if (0 === OO.beds) return null !== MO && void 0 !== MO ? MO : "";
-      if (null === MO) return 1 === OO.beds ? DO("postMatch:potgBedBreak") : DO("postMatch:potgBedBreaks", {
-        count: String(OO.beds)
+    function aU(UU, jU) {
+      const eU = 0 === UU.kills ? null : jU(1 === UU.kills && UU.finalKill ? "postMatch:potgFinalKill" : WU[Math.min(UU.kills, WU.length - 1)]);
+      if (0 === UU.beds) return null !== eU && void 0 !== eU ? eU : "";
+      if (null === eU) return 1 === UU.beds ? jU("postMatch:potgBedBreak") : jU("postMatch:potgBedBreaks", {
+        count: String(UU.beds)
       });
-      const TO = 1 === OO.beds ? DO("postMatch:potgBedBreakJoined") : DO("postMatch:potgBedBreaks", {
-        count: String(OO.beds)
+      const nU = 1 === UU.beds ? jU("postMatch:potgBedBreakJoined") : jU("postMatch:potgBedBreaks", {
+        count: String(UU.beds)
       });
-      return DO("postMatch:potgKillsAndBeds", {
-        kills: MO,
-        beds: TO
+      return jU("postMatch:potgKillsAndBeds", {
+        kills: eU,
+        beds: nU
       })
     }
-    var XO = MO(39203),
-      pO = MO(1386);
-    let wO = null;
-    const CO = new Set;
+    var zU = eU(39640),
+      fU = eU(1435);
+    let tU = null;
+    const HU = new Set;
 
-    function ZO() {
-      const OO = UO(),
-        DO = function() {
-          const [OO, DO] = (0, TO.useState)(wO);
-          return (0, TO.useEffect)((() => {
-            const OO = () => {
-              DO(wO)
+    function DU() {
+      const UU = LU(),
+        jU = function() {
+          const [UU, jU] = (0, nU.useState)(tU);
+          return (0, nU.useEffect)((() => {
+            const UU = () => {
+              jU(tU)
             };
-            return CO.add(OO), OO(), () => {
-              CO.delete(OO)
+            return HU.add(UU), UU(), () => {
+              HU.delete(UU)
             }
-          }), []), OO
+          }), []), UU
         }(),
-        MO = (0, XO.l)(),
-        SO = (0, gO.d)(),
+        eU = (0, zU.g)(),
+        FU = (0, AU.b)(),
         {
-          isUiHidden: HO
-        } = (0, QO.n)(["isUiHidden"]);
-      return null === OO || DO === OO.key || MO || SO || HO ? null : OO
+          isUiHidden: OU
+        } = (0, qU.p)(["isUiHidden"]);
+      return null === UU || jU === UU.key || eU || FU || OU ? null : UU
     }
 
-    function KO() {
-      const OO = ZO(),
-        DO = function() {
+    function RU() {
+      const UU = DU(),
+        jU = function() {
           const {
-            isTouchScreen: OO,
-            menuStack: DO
-          } = (0, QO.n)(["isTouchScreen", "menuStack"]);
-          return !OO && (0, LO.f)(DO) && !(0, LO.i)(DO, SO.s.SHOP) && !(0, LO.i)(DO, SO.s.WORLD_CODE)
+            isTouchScreen: UU,
+            menuStack: jU
+          } = (0, qU.p)(["isTouchScreen", "menuStack"]);
+          return !UU && (0, uU.e)(jU) && !(0, uU.g)(jU, FU.q.SHOP) && !(0, uU.g)(jU, FU.q.WORLD_CODE)
         }(),
         {
-          crosshairGameView: MO
-        } = (0, QO.n)(["crosshairGameView"]);
-      return null === OO || !DO || MO ? null : (0, pO.jsx)("div", {
+          crosshairGameView: eU
+        } = (0, qU.p)(["crosshairGameView"]);
+      return null === UU || !jU || eU ? null : (0, fU.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, pO.jsx)(sO, {
-          offer: OO,
+        children: (0, fU.jsx)(SU, {
+          offer: UU,
           close: () => {
-            ! function(OO) {
-              wO = OO;
-              for (const DO of CO) DO()
-            }(OO.key)
+            ! function(UU) {
+              tU = UU;
+              for (const jU of HU) jU()
+            }(UU.key)
           }
         })
       })
     }
 
-    function UO() {
-      const OO = (0, HO.i)("matchReplay");
-      return null !== OO && (0, zO.d)(OO.key) ? null : OO
+    function LU() {
+      const UU = (0, OU.h)("matchReplay");
+      return null !== UU && (0, lU.b)(UU.key) ? null : UU
     }
 
-    function sO(OO) {
+    function SU(UU) {
       let {
-        offer: DO,
-        close: MO
-      } = OO;
+        offer: jU,
+        close: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, pO.jsxs)(IO.b, {
+        t: nU
+      } = (0, wU.P)();
+      return (0, fU.jsxs)(pU.c, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== DO.play && (0, pO.jsxs)("div", {
+        children: [null !== jU.play && (0, fU.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, pO.jsx)("div", {
+          children: [(0, fU.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: TO("postMatch:playOfTheGame", {
-              name: DO.play.name
+            children: nU("postMatch:playOfTheGame", {
+              name: jU.play.name
             })
-          }), (0, pO.jsx)("div", {
+          }), (0, fU.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: xO(DO.play, TO)
+            children: aU(jU.play, nU)
           })]
-        }), (0, pO.jsxs)(uO.i, {
+        }), (0, fU.jsxs)(KU.i, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var OO, MO;
-            (0, zO.k)(DO.key, null !== (OO = null === (MO = DO.play) || void 0 === MO ? void 0 : MO.playerEntityId) && void 0 !== OO ? OO : null).catch(EO.g)
+            var UU, eU;
+            (0, lU.h)(jU.key, null !== (UU = null === (eU = jU.play) || void 0 === eU ? void 0 : eU.playerEntityId) && void 0 !== UU ? UU : null).catch(JU.d)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, pO.jsx)(kO.b, {
+          children: [(0, fU.jsx)(TU.c, {
             name: "play"
-          }), " ", null !== DO.play ? TO("postMatch:watch") : TO("postMatch:watchMatch")]
-        }), void 0 !== MO && (0, pO.jsx)(uO.k, {
+          }), " ", null !== jU.play ? nU("postMatch:watch") : nU("postMatch:watchMatch")]
+        }), void 0 !== eU && (0, fU.jsx)(KU.l, {
           className: "MatchReplayCardClose",
-          onClick: MO,
+          onClick: eU,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  38781: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => zO
+  39207: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => lU
     });
-    var TO = MO(63),
-      SO = MO(1552),
-      HO = MO(1489),
-      IO = MO(96),
-      uO = MO(38787),
-      kO = MO(1410),
-      aO = MO(1940),
-      QO = MO(2236),
-      LO = MO(1844),
-      gO = MO(1386);
+    var nU = eU(70),
+      FU = eU(1609),
+      OU = eU(1527),
+      pU = eU(113),
+      KU = eU(39211),
+      TU = eU(1468),
+      wU = eU(1979),
+      qU = eU(2351),
+      uU = eU(1899),
+      AU = eU(1435);
 
-    function zO(OO) {
-      var DO;
+    function lU(UU) {
+      var jU;
       let {
-        onRenamed: MO,
-        passEscape: zO = !1,
-        autoFocus: EO = !1
-      } = OO;
+        onRenamed: eU,
+        passEscape: lU = !1,
+        autoFocus: JU = !1
+      } = UU;
       const {
-        t: PO
-      } = (0, HO.E)(), {
-        userContext: xO
-      } = (0, kO.d)(), [XO, pO] = (0, TO.useState)(null !== (DO = xO.getPlayerName()) && void 0 !== DO ? DO : ""), [wO, CO] = (0, TO.useState)(null), [ZO, KO] = (0, TO.useState)(!1), UO = (0, TO.useRef)(null), sO = (0, TO.useRef)(MO);
-      sO.current = MO;
-      const AO = (0, TO.useRef)(!0);
+        t: WU
+      } = (0, OU.P)(), {
+        userContext: aU
+      } = (0, TU.b)(), [zU, fU] = (0, nU.useState)(null !== (jU = aU.getPlayerName()) && void 0 !== jU ? jU : ""), [tU, HU] = (0, nU.useState)(null), [DU, RU] = (0, nU.useState)(!1), LU = (0, nU.useRef)(null), SU = (0, nU.useRef)(eU);
+      SU.current = eU;
+      const cU = (0, nU.useRef)(!0);
 
-      function RO(OO) {
-        OO !== XO && ((0, SO.k)(OO) ? (OO = (0, SO.m)(OO), CO(PO("homePage:nameCharacters"))) : CO(null), UO.current && (UO.current.value = OO), pO(OO))
+      function NU(UU) {
+        UU !== zU && ((0, FU.o)(UU) ? (UU = (0, FU.r)(UU), HU(WU("homePage:nameCharacters"))) : HU(null), LU.current && (LU.current.value = UU), fU(UU))
       }
-      return (0, TO.useEffect)((() => (AO.current = !0, () => {
-        AO.current = !1
-      })), []), (0, TO.useEffect)((() => {
-        var OO;
-        pO(null !== (OO = xO.getPlayerName()) && void 0 !== OO ? OO : "")
-      }), [xO]), (0, TO.useEffect)((() => {
-        var OO;
-        EO && (null === (OO = UO.current) || void 0 === OO || OO.focus())
-      }), []), (0, gO.jsxs)(gO.Fragment, {
-        children: [(0, gO.jsxs)("div", {
+      return (0, nU.useEffect)((() => (cU.current = !0, () => {
+        cU.current = !1
+      })), []), (0, nU.useEffect)((() => {
+        var UU;
+        fU(null !== (UU = aU.getPlayerName()) && void 0 !== UU ? UU : "")
+      }), [aU]), (0, nU.useEffect)((() => {
+        var UU;
+        JU && (null === (UU = LU.current) || void 0 === UU || UU.focus())
+      }), []), (0, AU.jsxs)(AU.Fragment, {
+        children: [(0, AU.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, gO.jsxs)("div", {
+          children: [(0, AU.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [IO.featureFlags.canChangeName && (0, gO.jsx)(QO.b, {
+            children: [pU.featureFlags.canChangeName && (0, AU.jsx)(qU.c, {
               className: "EnterName",
-              placeholderText: PO("homePage:enterName"),
-              maxLength: SO.f,
-              defaultValue: XO,
-              onValueChange: OO => {
-                RO(OO)
+              placeholderText: WU("homePage:enterName"),
+              maxLength: FU.i,
+              defaultValue: zU,
+              onValueChange: UU => {
+                NU(UU)
               },
-              forcedText: ZO || !IO.featureFlags.canChangeName ? XO : null,
+              forcedText: DU || !pU.featureFlags.canChangeName ? zU : null,
               blurOnEnter: !0,
-              passEscape: zO,
-              domRef: UO
-            }), (0, gO.jsx)(aO.f, {
+              passEscape: lU,
+              domRef: LU
+            }), (0, AU.jsx)(wU.f, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                RO((0, SO.e)())
+                NU((0, FU.h)())
               },
-              children: (0, gO.jsx)(LO.b, {
+              children: (0, AU.jsx)(uU.c, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !IO.featureFlags.canChangeName && (0, gO.jsx)("div", {
+            }), !pU.featureFlags.canChangeName && (0, AU.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, SO.c)(XO, !IO.featureFlags.canSeeRealPlayerNames)
+              children: (0, FU.d)(zU, !pU.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, gO.jsx)(aO.f, {
+          }), (0, AU.jsx)(wU.f, {
             className: "ChooseNameButton",
-            disabled: ZO || XO === xO.getPlayerName(),
+            disabled: DU || zU === aU.getPlayerName(),
             onClick: () => {
-              XO.length < SO.h ? CO(PO("homePage:changeNameMinLengthError", {
-                length: SO.h
-              })) : XO.length > SO.f ? CO(PO("homePage:changeNameMaxLengthError", {
-                length: SO.f
-              })) : (KO(!0), CO(null), (0, uO.k)(xO, XO).then((OO => {
-                var DO;
-                "changed" === OO.outcome && (null === (DO = sO.current) || void 0 === DO || DO.call(sO, OO.name));
-                AO.current && (KO(!1), "taken" === OO.outcome ? CO(PO("homePage:nameTaken")) : "refused" === OO.outcome ? CO(OO.message) : "failed" === OO.outcome && CO(PO((0, uO.g)(OO.failure))))
+              zU.length < FU.l ? HU(WU("homePage:changeNameMinLengthError", {
+                length: FU.l
+              })) : zU.length > FU.i ? HU(WU("homePage:changeNameMaxLengthError", {
+                length: FU.i
+              })) : (RU(!0), HU(null), (0, KU.k)(aU, zU).then((UU => {
+                var jU;
+                "changed" === UU.outcome && (null === (jU = SU.current) || void 0 === jU || jU.call(SU, UU.name));
+                cU.current && (RU(!1), "taken" === UU.outcome ? HU(WU("homePage:nameTaken")) : "refused" === UU.outcome ? HU(UU.message) : "failed" === UU.outcome && HU(WU((0, KU.h)(UU.failure))))
               })))
             },
-            children: PO("general:choose")
+            children: WU("general:choose")
           })]
-        }), wO && (0, gO.jsx)("div", {
+        }), tU && (0, AU.jsx)("div", {
           className: "ChooseAccNameError",
-          children: wO
+          children: tU
         })]
       })
     }
   },
-  38970: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO
+  39400: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => AU
     });
-    var TO = MO(1564),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1960),
-      uO = MO(1957),
-      kO = MO(2768),
-      aO = MO(2558),
-      QO = MO(1386);
+    var nU = eU(1621),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(2004),
+      KU = eU(1995),
+      TU = eU(2869),
+      wU = eU(2648),
+      qU = eU(1435);
 
-    function LO(OO) {
-      return Array.isArray(OO) ? OO.map((OO => "object" === typeof OO && "style" in OO && OO.style ? {
-        ...OO,
+    function uU(UU) {
+      return Array.isArray(UU) ? UU.map((UU => "object" === typeof UU && "style" in UU && UU.style ? {
+        ...UU,
         style: {
-          ...OO.style,
+          ...UU.style,
           colour: void 0,
           color: void 0
         }
-      } : OO)) : OO
+      } : UU)) : UU
     }
 
-    function gO(OO) {
-      var DO, MO;
+    function AU(UU) {
+      var jU, eU;
       let {
-        title: SO,
-        buttonText: gO,
-        onClick: zO,
-        analyticsClick: EO,
-        touchPressOn: PO,
-        compact: xO = !1
-      } = OO;
-      return (0, QO.jsxs)(TO.b, {
+        title: FU,
+        buttonText: AU,
+        onClick: lU,
+        analyticsClick: JU,
+        touchPressOn: WU,
+        compact: aU = !1
+      } = UU;
+      return (0, qU.jsxs)(nU.c, {
         level: 2,
-        className: HO()("ShopHyperOffer", {
-          Compact: xO
+        className: OU()("ShopHyperOffer", {
+          Compact: aU
         }),
         "data-pad-focusable": !0,
-        ...(0, IO.getAnalyticsClickAttributes)(EO),
-        ...PO ? (0, uO.d)(zO, PO) : {
-          onClick: zO
+        ...(0, pU.getAnalyticsClickAttributes)(JU),
+        ...WU ? (0, KU.h)(lU, WU) : {
+          onClick: lU
         },
-        children: [(0, QO.jsx)(kO.e, {
+        children: [(0, qU.jsx)(TU.d, {
           className: "ShopHyperOfferLogo"
-        }), (0, QO.jsx)("div", {
+        }), (0, qU.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, QO.jsx)(aO.d, {
-            text: null !== (DO = LO(SO)) && void 0 !== DO ? DO : ""
+          children: (0, qU.jsx)(wU.c, {
+            text: null !== (jU = uU(FU)) && void 0 !== jU ? jU : ""
           })
-        }), !xO && void 0 !== gO && (0, QO.jsx)("div", {
+        }), !aU && void 0 !== AU && (0, qU.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, QO.jsx)(aO.d, {
-            text: null !== (MO = LO(gO)) && void 0 !== MO ? MO : ""
+          children: (0, qU.jsx)(wU.c, {
+            text: null !== (eU = uU(AU)) && void 0 !== eU ? eU : ""
           })
         })]
       })
     }
   },
-  38774: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => LO,
-      d: () => QO
+  39202: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => uU,
+      d: () => qU
     });
-    var TO = MO(1489),
-      SO = MO(96),
-      HO = MO(7224),
-      IO = MO(1410),
-      uO = MO(1940),
-      kO = MO(1844),
-      aO = MO(1386);
+    var nU = eU(1527),
+      FU = eU(113),
+      OU = eU(7394),
+      pU = eU(1468),
+      KU = eU(1979),
+      TU = eU(1899),
+      wU = eU(1435);
 
-    function QO(OO) {
-      return SO.featureFlags.useLogin && (null !== OO.loggedInInfo || OO.isLoggedIn())
+    function qU(UU) {
+      return FU.featureFlags.useLogin && (null !== UU.loggedInInfo || UU.isLoggedIn())
     }
 
-    function LO(OO) {
+    function uU(UU) {
       let {
-        className: DO
-      } = OO;
+        className: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, TO.E)(), {
-        userContext: SO
-      } = (0, IO.d)();
-      return QO(SO) ? (0, aO.jsxs)(uO.R, {
+        t: eU
+      } = (0, nU.P)(), {
+        userContext: FU
+      } = (0, pU.b)();
+      return qU(FU) ? (0, wU.jsxs)(KU.T, {
         onClick: () => {
-          (0, HO.h)(SO.whamm)
+          (0, OU.f)(FU.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: SO.type
+          value: FU.type
         },
-        className: DO,
-        children: [(0, aO.jsx)(kO.b, {
+        className: jU,
+        children: [(0, wU.jsx)(TU.c, {
           name: "right-from-bracket"
-        }), MO("auth:signOut")]
+        }), eU("auth:signOut")]
       }) : null
     }
   },
-  38789: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => XO
+  39217: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => zU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(7081),
-      IO = MO(1489),
-      uO = MO(1844),
-      kO = MO(1940),
-      aO = MO(1989),
-      QO = MO(1804),
-      LO = MO(4389),
-      gO = MO(1564),
-      zO = MO(1386);
-    const EO = {
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(7249),
+      pU = eU(1527),
+      KU = eU(1899),
+      TU = eU(1979),
+      wU = eU(2020),
+      qU = eU(1853),
+      uU = eU(4505),
+      AU = eU(1621),
+      lU = eU(1435);
+    const JU = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -14621,325 +14629,325 @@ export const modules = {
       }
     };
 
-    function PO(OO) {
+    function WU(UU) {
       let {
-        platform: DO
-      } = OO;
-      const MO = "youtube" === DO;
-      return (0, zO.jsxs)("span", {
-        className: SO()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: MO
+        platform: jU
+      } = UU;
+      const eU = "youtube" === jU;
+      return (0, lU.jsxs)("span", {
+        className: FU()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: eU
         }),
-        children: [MO && (0, zO.jsx)(LO.d, {
+        children: [eU && (0, lU.jsx)(uU.b, {
           variant: "white"
-        }), !MO && (0, zO.jsx)(uO.b, {
-          name: EO[DO].icon,
+        }), !eU && (0, lU.jsx)(KU.c, {
+          name: JU[jU].icon,
           kit: "brands"
         })]
       })
     }
 
-    function xO(OO) {
+    function aU(UU) {
       let {
-        platform: DO,
-        link: MO,
-        editable: TO,
-        userContext: SO,
-        onLinksUpdated: LO
-      } = OO;
+        platform: jU,
+        link: eU,
+        editable: nU,
+        userContext: FU,
+        onLinksUpdated: uU
+      } = UU;
       const {
-        t: xO
-      } = (0, IO.E)(), XO = EO[DO];
-      if (!MO && !TO) return null;
+        t: aU
+      } = (0, pU.P)(), zU = JU[jU];
+      if (!eU && !nU) return null;
 
-      function pO() {
-        var OO;
-        if (!SO || !LO) return;
-        QO.NotificationProvider.showInputPopup({
+      function fU() {
+        var UU;
+        if (!FU || !uU) return;
+        qU.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: XO.name
+              platform: zU.name
             }
           },
-          prefixText: HO.v[DO],
+          prefixText: OU.u[jU],
           placeholderText: "playBloxd",
-          initialValue: null !== (OO = null === MO || void 0 === MO ? void 0 : MO.handle) && void 0 !== OO ? OO : "",
+          initialValue: null !== (UU = null === eU || void 0 === eU ? void 0 : eU.handle) && void 0 !== UU ? UU : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: MO ? "general:remove" : void 0
-        }).getResult().then((async OO => {
-          if ("notificationTornDown" !== OO && null !== OO) try {
-            "submit" === OO.type ? await aO.d.setSocialLink(SO, DO, OO.value) : await aO.d.clearSocialLink(SO, DO), LO()
-          } catch (MO) {
-            console.error("Failed to update social link", MO), QO.NotificationProvider.showAlertPopup({
-              title: MO.errorMessageForUser,
+          secondaryButtonText: eU ? "general:remove" : void 0
+        }).getResult().then((async UU => {
+          if ("notificationTornDown" !== UU && null !== UU) try {
+            "submit" === UU.type ? await wU.e.setSocialLink(FU, jU, UU.value) : await wU.e.clearSocialLink(FU, jU), uU()
+          } catch (eU) {
+            console.error("Failed to update social link", eU), qU.NotificationProvider.showAlertPopup({
+              title: eU.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (MO) {
-        const OO = `@${MO.handle}`;
-        return (0, zO.jsxs)(gO.b, {
+      if (eU) {
+        const UU = `@${eU.handle}`;
+        return (0, lU.jsxs)(AU.c, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": XO.color
+            "--boxBackground": zU.color
           },
-          href: MO.profileUrl,
+          href: eU.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, zO.jsxs)("div", {
+          children: [(0, lU.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, zO.jsx)(PO, {
-              platform: DO
-            }), (0, zO.jsx)("span", {
+            children: [(0, lU.jsx)(WU, {
+              platform: jU
+            }), (0, lU.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, zO.jsx)("span", {
+              children: (0, lU.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: OO
+                children: UU
               })
             })]
-          }), TO && (0, zO.jsx)(gO.b, {
+          }), nU && (0, lU.jsx)(AU.c, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, kO.kb)({
+            ...(0, TU.jb)({
               stopPropagation: !0
             }),
-            onClick: OO => {
-              OO.stopPropagation(), OO.preventDefault(), pO()
+            onClick: UU => {
+              UU.stopPropagation(), UU.preventDefault(), fU()
             },
-            children: (0, zO.jsx)(uO.b, {
+            children: (0, lU.jsx)(KU.c, {
               name: "pen-to-square"
             })
-          }), !TO && (0, zO.jsx)("span", {
+          }), !nU && (0, lU.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, zO.jsx)(uO.b, {
+            children: (0, lU.jsx)(KU.c, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, zO.jsxs)(gO.b, {
+      return (0, lU.jsxs)(AU.c, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": XO.color
+          "--boxBackground": zU.color
         },
-        ...(0, kO.kb)(),
+        ...(0, TU.jb)(),
         onClick: () => {
-          pO()
+          fU()
         },
-        children: [(0, zO.jsx)(PO, {
-          platform: DO
-        }), (0, zO.jsxs)("span", {
+        children: [(0, lU.jsx)(WU, {
+          platform: jU
+        }), (0, lU.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, zO.jsx)("span", {
+          children: [(0, lU.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: XO.name
-          }), (0, zO.jsx)("span", {
+            children: zU.name
+          }), (0, lU.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: xO("homePage:profileSocialLinkAdd")
+            children: aU("homePage:profileSocialLinkAdd")
           })]
-        }), (0, zO.jsx)(gO.b, {
+        }), (0, lU.jsx)(AU.c, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, zO.jsx)(uO.b, {
+          children: (0, lU.jsx)(KU.c, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function XO(OO) {
+    function zU(UU) {
       let {
-        socialLinks: DO,
-        editable: MO = !1,
-        userContext: TO,
-        onLinksUpdated: SO
-      } = OO;
-      if (!MO && 0 === DO.length) return null;
-      const IO = new Map(DO.map((OO => [OO.platform, OO]))),
-        uO = MO ? HO.s : DO.map((OO => OO.platform));
-      return (0, zO.jsx)("div", {
+        socialLinks: jU,
+        editable: eU = !1,
+        userContext: nU,
+        onLinksUpdated: FU
+      } = UU;
+      if (!eU && 0 === jU.length) return null;
+      const pU = new Map(jU.map((UU => [UU.platform, UU]))),
+        KU = eU ? OU.r : jU.map((UU => UU.platform));
+      return (0, lU.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, zO.jsx)("div", {
+        children: (0, lU.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: uO.map((OO => (0, zO.jsx)(xO, {
-            platform: OO,
-            link: IO.get(OO),
-            editable: MO,
-            userContext: TO,
-            onLinksUpdated: SO
-          }, OO)))
+          children: KU.map((UU => (0, lU.jsx)(aU, {
+            platform: UU,
+            link: pU.get(UU),
+            editable: eU,
+            userContext: nU,
+            onLinksUpdated: FU
+          }, UU)))
         })
       })
     }
   },
-  39052: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO
+  39484: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU
     });
-    var TO = MO(1386);
+    var nU = eU(1435);
 
-    function SO(OO) {
+    function FU(UU) {
       let {
-        title: DO
-      } = OO;
-      return (0, TO.jsx)("h2", {
+        title: jU
+      } = UU;
+      return (0, nU.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, TO.jsx)("span", {
+        children: (0, nU.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: DO
+          children: jU
         })
       })
     }
   },
-  38426: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      prefetchStoreOffers: () => IO
+  38839: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      prefetchStoreOffers: () => pU
     });
-    var TO = MO(13),
-      SO = MO(4652),
-      HO = MO(9918);
+    var nU = eU(15),
+      FU = eU(4786),
+      OU = eU(10278);
 
-    function IO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "landingPage" === TO.e.get("gameState");
-      (0, SO.m)(), OO && (0, HO.e)()
+    function pU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "landingPage" === nU.e.get("gameState");
+      (0, FU.i)(), UU && (0, OU.c)()
     }
   },
-  39003: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO
+  39433: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => pU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1435);
 
-    function IO(OO) {
+    function pU(UU) {
       let {
-        owned: DO,
-        total: MO
-      } = OO;
-      return MO <= 1 ? null : (0, HO.jsx)("span", {
+        owned: jU,
+        total: eU
+      } = UU;
+      return eU <= 1 ? null : (0, OU.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: MO
-        }, ((OO, MO) => (0, HO.jsx)("span", {
-          className: SO()("TierPip", {
-            Filled: MO < DO
+          length: eU
+        }, ((UU, eU) => (0, OU.jsx)("span", {
+          className: FU()("TierPip", {
+            Filled: eU < jU
           })
-        }, MO)))
+        }, eU)))
       })
     }
   },
-  13092: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  13385: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU
     });
-    var TO = MO(63),
-      SO = MO(2136);
+    var nU = eU(70),
+      FU = eU(2207);
 
-    function HO() {
-      const [OO, DO] = (0, TO.useState)(!1);
-      return (0, TO.useLayoutEffect)((() => {
-        let OO = !0;
-        return (0, SO.d)().then((() => {
-          OO && DO(!0)
+    function OU() {
+      const [UU, jU] = (0, nU.useState)(!1);
+      return (0, nU.useLayoutEffect)((() => {
+        let UU = !0;
+        return (0, FU.h)().then((() => {
+          UU && jU(!0)
         })), () => {
-          OO = !1
+          UU = !1
         }
-      }), []), OO
+      }), []), UU
     }
   },
-  39160: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO
+  39585: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU
     });
-    var TO = MO(63);
+    var nU = eU(70);
 
-    function SO(OO, DO) {
-      (0, TO.useLayoutEffect)((() => {
-        if (!DO) return;
-        const MO = document.documentElement.classList;
-        return MO.add(OO), () => {
-          MO.remove(OO)
+    function FU(UU, jU) {
+      (0, nU.useLayoutEffect)((() => {
+        if (!jU) return;
+        const eU = document.documentElement.classList;
+        return eU.add(UU), () => {
+          eU.remove(UU)
         }
-      }), [OO, DO])
+      }), [UU, jU])
     }
   },
-  39022: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO
+  39454: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => nU
     });
-    const TO = (0, MO(1873).e)((OO => OO.PadLobbyShortcuts))
+    const nU = (0, eU(1921).g)((UU => UU.PadLobbyShortcuts))
   },
-  39008: (OO, DO, MO) => {
-    MO.d(DO, {
-      C: () => QO,
-      F: () => pO,
-      c: () => HO,
-      d: () => SO,
-      e: () => uO,
-      i: () => LO,
-      l: () => aO,
-      m: () => IO,
-      n: () => PO,
-      p: () => xO,
-      t: () => wO,
-      u: () => zO,
-      w: () => gO,
-      y: () => kO
+  39440: (UU, jU, eU) => {
+    eU.d(jU, {
+      C: () => TU,
+      E: () => qU,
+      I: () => fU,
+      c: () => OU,
+      d: () => FU,
+      f: () => KU,
+      g: () => uU,
+      k: () => wU,
+      n: () => pU,
+      q: () => WU,
+      t: () => aU,
+      u: () => tU,
+      y: () => lU,
+      z: () => AU
     });
-    var TO = MO(390);
-    const SO = "bedwarsHud:",
-      HO = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var nU = eU(474);
+    const FU = "bedwarsHud:",
+      OU = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function IO(OO) {
-      if ("" !== OO) return {
-        "--team": (0, TO.$)(OO),
-        "--teamText": (0, TO.ab)(OO)
+    function pU(UU) {
+      if ("" !== UU) return {
+        "--team": (0, nU.V)(UU),
+        "--teamText": (0, nU.W)(UU)
       }
     }
 
-    function uO(OO) {
-      return `${(0,TO._)(OO)} Bed`
+    function KU(UU) {
+      return `${(0,nU.U)(UU)} Bed`
     }
 
-    function kO(OO) {
-      const DO = /^_?(\w+) Bed$/.exec(OO);
-      return DO ? (0, TO.N)(DO[1]) : null
+    function TU(UU) {
+      const jU = /^_?(\w+) Bed$/.exec(UU);
+      return jU ? (0, nU.K)(jU[1]) : null
     }
 
-    function aO(OO, DO) {
-      return OO(`${SO}team_${DO}`)
+    function wU(UU, jU) {
+      return UU(`${FU}team_${jU}`)
     }
 
-    function QO(OO, DO) {
-      return [...OO.filter((OO => {
-        let [MO] = OO;
-        return MO === DO
-      })), ...OO.filter((OO => {
-        let [MO] = OO;
-        return MO !== DO
+    function qU(UU, jU) {
+      return [...UU.filter((UU => {
+        let [eU] = UU;
+        return eU === jU
+      })), ...UU.filter((UU => {
+        let [eU] = UU;
+        return eU !== jU
       }))]
     }
 
-    function LO(OO, DO) {
-      return OO(`${SO}phase_${DO}`)
+    function uU(UU, jU) {
+      return UU(`${FU}phase_${jU}`)
     }
 
-    function gO(OO) {
-      switch (OO) {
+    function AU(UU) {
+      switch (UU) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -14958,244 +14966,244 @@ export const modules = {
       }
     }
 
-    function zO(OO) {
-      return "slowerRespawns" === OO ? "hourglass" : "shield-halved"
+    function lU(UU) {
+      return "slowerRespawns" === UU ? "hourglass" : "shield-halved"
     }
-    const EO = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const JU = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function PO(OO, DO, MO) {
-      return EO.has(DO) ? OO(`${SO}upgrade_${DO}`, {
-        level: (0, TO.R)(MO)
-      }) : OO("alarm" === DO && MO >= 2 ? `${SO}upgrade_recallAlarm` : `${SO}upgrade_${DO}`)
+    function WU(UU, jU, eU) {
+      return JU.has(jU) ? UU(`${FU}upgrade_${jU}`, {
+        level: (0, nU.N)(eU)
+      }) : UU("alarm" === jU && eU >= 2 ? `${FU}upgrade_recallAlarm` : `${FU}upgrade_${jU}`)
     }
 
-    function xO(OO) {
-      return OO.chest ? null : HO.map((DO => {
-        let MO = 0;
-        for (const SO of OO.player) {
-          var TO;
-          if ((null === SO || void 0 === SO ? void 0 : SO.name) === DO) MO += null !== (TO = SO.amount) && void 0 !== TO ? TO : 1
+    function aU(UU) {
+      return UU.chest ? null : OU.map((jU => {
+        let eU = 0;
+        for (const FU of UU.player) {
+          var nU;
+          if ((null === FU || void 0 === FU ? void 0 : FU.name) === jU) eU += null !== (nU = FU.amount) && void 0 !== nU ? nU : 1
         }
-        return MO
+        return eU
       })).join(",")
     }
 
-    function XO(OO) {
-      return OO.split(",").map(Number)
+    function zU(UU) {
+      return UU.split(",").map(Number)
     }
 
-    function pO(OO, DO) {
-      const MO = null === DO ? void 0 : XO(DO);
-      return Object.fromEntries(HO.map(((DO, TO) => {
-        var SO;
-        const HO = OO[DO],
-          IO = null !== (SO = null === HO || void 0 === HO ? void 0 : HO.amount) && void 0 !== SO ? SO : 0,
-          uO = null === HO || void 0 === HO ? void 0 : HO.inventoryAmount;
-        return [DO, MO && void 0 !== uO ? Math.max(0, IO + MO[TO] - uO) : IO]
+    function fU(UU, jU) {
+      const eU = null === jU ? void 0 : zU(jU);
+      return Object.fromEntries(OU.map(((jU, nU) => {
+        var FU;
+        const OU = UU[jU],
+          pU = null !== (FU = null === OU || void 0 === OU ? void 0 : OU.amount) && void 0 !== FU ? FU : 0,
+          KU = null === OU || void 0 === OU ? void 0 : OU.inventoryAmount;
+        return [jU, eU && void 0 !== KU ? Math.max(0, pU + eU[nU] - KU) : pU]
       })))
     }
 
-    function wO(OO, DO) {
-      const MO = XO(DO);
-      return HO.every(((DO, TO) => {
-        var SO;
-        return (null === (SO = OO[DO]) || void 0 === SO ? void 0 : SO.inventoryAmount) === MO[TO]
+    function tU(UU, jU) {
+      const eU = zU(jU);
+      return OU.every(((jU, nU) => {
+        var FU;
+        return (null === (FU = UU[jU]) || void 0 === FU ? void 0 : FU.inventoryAmount) === eU[nU]
       }))
     }
   },
-  38855: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      return OO && !DO
+  39282: (UU, jU, eU) => {
+    function nU(UU, jU) {
+      return UU && !jU
     }
-    MO.d(DO, {
-      c: () => TO
+    eU.d(jU, {
+      e: () => nU
     })
   },
-  38787: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => pO,
-      g: () => aO,
-      k: () => PO,
-      l: () => EO
+  39211: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => fU,
+      h: () => wU,
+      k: () => WU,
+      m: () => JU
     });
-    var TO = MO(662),
-      SO = MO(1552),
-      HO = MO(1501),
-      IO = MO(1415),
-      uO = MO(2332);
-    const kO = {
+    var nU = eU(769),
+      FU = eU(1609),
+      OU = eU(1538),
+      pU = eU(1475),
+      KU = eU(2418);
+    const TU = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function aO(OO) {
-      return kO[OO]
+    function wU(UU) {
+      return TU[UU]
     }
 
-    function QO(OO) {
-      return (0, uO.d)(OO) ? "outdated" : OO instanceof TO.b ? 429 === OO.httpCode ? "busy" : "server" : "offline"
+    function qU(UU) {
+      return (0, KU.c)(UU) ? "outdated" : UU instanceof nU.e ? 429 === UU.httpCode ? "busy" : "server" : "offline"
     }
 
-    function LO(OO, DO, MO) {
-      return (0, IO.postJsonWithMetricsCookiesAndJsonResponse)(`${HO.clientSideServerUrls.indexUrl}${DO}`, MO, {
+    function uU(UU, jU, eU) {
+      return (0, pU.postJsonWithMetricsCookiesAndJsonResponse)(`${OU.clientSideServerUrls.indexUrl}${jU}`, eU, {
         retries: 3
-      }, OO.getMetricsCookies()).catch((OO => (console.error("Bad response from the server when trying to change name:", DO, OO), {
+      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", jU, UU), {
         outcome: "failed",
-        failure: QO(OO)
+        failure: qU(UU)
       })))
     }
 
-    function gO(OO) {
-      return "outcome" in OO && "failed" === OO.outcome
+    function AU(UU) {
+      return "outcome" in UU && "failed" === UU.outcome
     }
 
-    function zO(OO) {
-      return console.error("Error when trying to get with new name from DB", OO), {
+    function lU(UU) {
+      return console.error("Error when trying to get with new name from DB", UU), {
         outcome: "refused",
-        message: OO
+        message: UU
       }
     }
-    async function EO(OO) {
-      const DO = await LO(OO, "/index/name/random", {});
-      return gO(DO) ? DO : "err" in DO ? zO(DO.err) : (OO.setPlayerName(DO.name), {
+    async function JU(UU) {
+      const jU = await uU(UU, "/index/name/random", {});
+      return AU(jU) ? jU : "err" in jU ? lU(jU.err) : (UU.setPlayerName(jU.name), {
         outcome: "changed",
-        name: DO.name
+        name: jU.name
       })
     }
-    async function PO(OO, DO) {
-      const MO = await LO(OO, "/index/name/update", {
-        name: DO
+    async function WU(UU, jU) {
+      const eU = await uU(UU, "/index/name/update", {
+        name: jU
       });
-      return gO(MO) ? MO : "err" in MO ? zO(MO.err) : MO.nameExists ? {
+      return AU(eU) ? eU : "err" in eU ? lU(eU.err) : eU.nameExists ? {
         outcome: "taken"
-      } : (OO.setPlayerName(DO), {
+      } : (UU.setPlayerName(jU), {
         outcome: "changed",
-        name: DO
+        name: jU
       })
     }
 
-    function xO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const TO = 1 === DO ? 1 : 10 ** (DO - 1),
-        HO = String(TO + Math.floor(MO() * (10 ** DO - TO)));
-      return `${OO.slice(0,SO.f-DO)}${HO}`
+    function aU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const nU = 1 === jU ? 1 : 10 ** (jU - 1),
+        OU = String(nU + Math.floor(eU() * (10 ** jU - nU)));
+      return `${UU.slice(0,FU.i-jU)}${OU}`
     }
-    const XO = [1, 2, 3, 4];
-    async function pO(OO, DO) {
-      const MO = await PO(OO, DO);
-      if ("taken" !== MO.outcome) return MO;
-      for (const TO of XO) {
-        const MO = xO(DO, TO),
-          SO = await PO(OO, MO);
-        if ("taken" !== SO.outcome) return SO
+    const zU = [1, 2, 3, 4];
+    async function fU(UU, jU) {
+      const eU = await WU(UU, jU);
+      if ("taken" !== eU.outcome) return eU;
+      for (const nU of zU) {
+        const eU = aU(jU, nU),
+          FU = await WU(UU, eU);
+        if ("taken" !== FU.outcome) return FU
       }
       return {
         outcome: "taken"
       }
     }
   },
-  38882: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      f: () => HO,
-      h: () => IO
+  39306: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => KU,
+      g: () => OU,
+      k: () => pU
     });
-    var TO = MO(38706);
-    let SO = null;
+    var nU = eU(39137);
+    let FU = null;
 
-    function HO(OO) {
-      SO = null === OO ? null : {
-        ...OO
+    function OU(UU) {
+      FU = null === UU ? null : {
+        ...UU
       }
     }
 
-    function IO(OO) {
-      return null === SO ? OO : {
-        horizontal: Math.min(OO.horizontal, SO.horizontal),
-        vertical: Math.min(OO.vertical, SO.vertical)
+    function pU(UU) {
+      return null === FU ? UU : {
+        horizontal: Math.min(UU.horizontal, FU.horizontal),
+        vertical: Math.min(UU.vertical, FU.vertical)
       }
     }
 
-    function uO(OO) {
-      const [DO, MO] = (0, TO.e)(OO);
-      return null === SO ? [DO, MO] : [Math.max(OO[0], Math.min(DO, SO.horizontal)), Math.max(OO[1], Math.min(MO, SO.vertical))]
+    function KU(UU) {
+      const [jU, eU] = (0, nU.e)(UU);
+      return null === FU ? [jU, eU] : [Math.max(UU[0], Math.min(jU, FU.horizontal)), Math.max(UU[1], Math.min(eU, FU.vertical))]
     }
   },
-  38877: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      c: () => kO
+  39300: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU,
+      g: () => TU
     });
-    var TO = MO(13);
-    const SO = 24,
-      HO = "farNametags",
-      IO = 1e5;
+    var nU = eU(15);
+    const FU = 24,
+      OU = "farNametags",
+      pU = 1e5;
 
-    function uO() {
-      var OO;
-      return null === (OO = TO.e.get("showDistantNametags")) || void 0 === OO || OO
+    function KU() {
+      var UU;
+      return null === (UU = nU.e.get("showDistantNametags")) || void 0 === UU || UU
     }
 
-    function kO() {
-      var OO;
-      return null !== (OO = function() {
-        const OO = new URLSearchParams(window.location.search).get(HO),
-          DO = null === OO || "" === OO ? NaN : Number(OO);
-        return Number.isFinite(DO) && DO >= 0 ? Math.min(DO, IO) : null
-      }()) && void 0 !== OO ? OO : uO() ? 0 : SO
+    function TU() {
+      var UU;
+      return null !== (UU = function() {
+        const UU = new URLSearchParams(window.location.search).get(OU),
+          jU = null === UU || "" === UU ? NaN : Number(UU);
+        return Number.isFinite(jU) && jU >= 0 ? Math.min(jU, pU) : null
+      }()) && void 0 !== UU ? UU : KU() ? 0 : FU
     }
   },
-  38891: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO,
-      e: () => QO,
-      i: () => aO
+  39315: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => TU,
+      f: () => qU,
+      i: () => wU
     });
-    var TO = MO(901),
-      SO = MO(96),
-      HO = MO(727),
-      IO = MO(1e3);
-    const uO = new Set;
+    var nU = eU(977),
+      FU = eU(113),
+      OU = eU(832),
+      pU = eU(1070);
+    const KU = new Set;
 
-    function kO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uO;
-      if (IO.g) return;
-      const DO = (0, SO.pageOperatingSystem)();
-      if ("android" !== DO && "windows" !== DO) return;
-      if ("windows" === DO) {
-        if ((0, IO.d)("webgl_default")) return;
-        return OO => "qualcomm" === (0, SO.normaliseGpuVendor)((0, HO.d)(OO).vendor)
+    function TU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KU;
+      if (pU.e) return;
+      const jU = (0, FU.pageOperatingSystem)();
+      if ("android" !== jU && "windows" !== jU) return;
+      if ("windows" === jU) {
+        if ((0, pU.b)("webgl_default")) return;
+        return UU => "qualcomm" === (0, FU.normaliseGpuVendor)((0, OU.b)(UU).vendor)
       }
-      const MO = (0, TO.p)();
-      return null !== MO && OO.has(MO) ? OO => (0, TO.l)((0, HO.d)(OO).vendor, MO) : void 0
+      const eU = (0, nU.u)();
+      return null !== eU && UU.has(eU) ? UU => (0, nU.q)((0, OU.b)(UU).vendor, eU) : void 0
     }
 
-    function aO(OO, DO) {
-      return "override" === OO ? () => !0 : DO()
+    function wU(UU, jU) {
+      return "override" === UU ? () => !0 : jU()
     }
-    async function QO() {
+    async function qU() {
       try {
-        const OO = kO(),
-          DO = navigator.gpu;
-        if (void 0 === OO || void 0 === DO) return !1;
-        const MO = await (0, HO.n)(DO, {
+        const UU = TU(),
+          jU = navigator.gpu;
+        if (void 0 === UU || void 0 === jU) return !1;
+        const eU = await (0, OU.n)(jU, {
           seed: !1,
-          compatibility: OO
+          compatibility: UU
         });
-        return "string" !== typeof MO && MO.compatibility && !(0, HO.h)(MO.adapter)
-      } catch (OO) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", OO), !1
+        return "string" !== typeof eU && eU.compatibility && !(0, OU.g)(eU.adapter)
+      } catch (UU) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", UU), !1
       }
     }
   },
-  39017: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => IO
+  39448: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU,
+      g: () => pU
     });
-    const TO = [{
+    const nU = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -15377,122 +15385,122 @@ export const modules = {
       suffix: "K"
     }];
 
-    function SO(OO) {
-      let DO, MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof OO) {
-        if (!Number.isFinite(OO)) return "0";
-        if (Math.abs(OO) < 100) {
-          const DO = OO < 0 ? "-" : "",
-            MO = Math.abs(OO);
-          return MO >= 10 ? `${DO}${MO.toFixed(1).replace(/\.0$/,"")}` : `${DO}${MO.toFixed(2).replace(/\.?0+$/,"")}`
+    function FU(UU) {
+      let jU, eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof UU) {
+        if (!Number.isFinite(UU)) return "0";
+        if (Math.abs(UU) < 100) {
+          const jU = UU < 0 ? "-" : "",
+            eU = Math.abs(UU);
+          return eU >= 10 ? `${jU}${eU.toFixed(1).replace(/\.0$/,"")}` : `${jU}${eU.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        DO = BigInt(Math.floor(OO))
-      } else DO = OO;
-      const SO = DO < 0n ? -DO : DO,
-        HO = DO < 0n ? "-" : "",
-        IO = SO.toString();
-      if (IO.length <= MO) return `${HO}${IO}`;
-      const uO = 3 * Math.floor((IO.length - 1) / 3);
-      if (uO < 3) return `${HO}${IO}`;
-      if (uO > 3 * TO.length) {
-        const OO = IO[0],
-          DO = IO.slice(1, 3).replace(/0+$/, "");
-        return `${HO}${DO?`${OO}.${DO}`:OO}e${IO.length-1}`
+        jU = BigInt(Math.floor(UU))
+      } else jU = UU;
+      const FU = jU < 0n ? -jU : jU,
+        OU = jU < 0n ? "-" : "",
+        pU = FU.toString();
+      if (pU.length <= eU) return `${OU}${pU}`;
+      const KU = 3 * Math.floor((pU.length - 1) / 3);
+      if (KU < 3) return `${OU}${pU}`;
+      if (KU > 3 * nU.length) {
+        const UU = pU[0],
+          jU = pU.slice(1, 3).replace(/0+$/, "");
+        return `${OU}${jU?`${UU}.${jU}`:UU}e${pU.length-1}`
       }
       const {
-        threshold: kO,
-        suffix: aO
-      } = TO[TO.length - uO / 3], QO = SO / kO, LO = Number(1000n * (SO % kO) / kO), gO = Number(QO) + LO / 1e3;
-      let zO;
-      return zO = gO >= 100 ? Math.floor(gO).toString() : gO >= 10 ? gO.toFixed(1).replace(/\.0$/, "") : gO.toFixed(2).replace(/\.?0+$/, ""), `${HO}${zO}${aO}`
+        threshold: TU,
+        suffix: wU
+      } = nU[nU.length - KU / 3], qU = FU / TU, uU = Number(1000n * (FU % TU) / TU), AU = Number(qU) + uU / 1e3;
+      let lU;
+      return lU = AU >= 100 ? Math.floor(AU).toString() : AU >= 10 ? AU.toFixed(1).replace(/\.0$/, "") : AU.toFixed(2).replace(/\.?0+$/, ""), `${OU}${lU}${wU}`
     }
-    const HO = TO.map((OO => {
+    const OU = nU.map((UU => {
       let {
-        threshold: DO,
-        suffix: MO
-      } = OO;
+        threshold: jU,
+        suffix: eU
+      } = UU;
       return {
-        threshold: Number(DO),
-        suffix: MO
+        threshold: Number(jU),
+        suffix: eU
       }
-    })).filter((OO => {
+    })).filter((UU => {
       let {
-        threshold: DO
-      } = OO;
-      return Number.isFinite(DO)
+        threshold: jU
+      } = UU;
+      return Number.isFinite(jU)
     }));
 
-    function IO(OO) {
-      const DO = Math.abs(OO),
-        MO = OO < 0 ? "-" : "";
+    function pU(UU) {
+      const jU = Math.abs(UU),
+        eU = UU < 0 ? "-" : "";
       for (const {
-          threshold: TO,
-          suffix: SO
+          threshold: nU,
+          suffix: FU
         }
-        of HO)
-        if (DO >= TO) {
-          const OO = DO / TO;
-          if (OO >= 1e3) return `${MO}${DO.toExponential(2).replace("e+","e")}`;
-          let HO;
-          return HO = OO >= 100 ? Math.floor(OO).toString() : OO >= 10 ? OO.toFixed(1).replace(/\.0$/, "") : OO.toFixed(2).replace(/\.?0+$/, ""), `${MO}${HO}${SO}`
-        } return `${MO}${DO}`
+        of OU)
+        if (jU >= nU) {
+          const UU = jU / nU;
+          if (UU >= 1e3) return `${eU}${jU.toExponential(2).replace("e+","e")}`;
+          let OU;
+          return OU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${eU}${OU}${FU}`
+        } return `${eU}${jU}`
     }
   },
-  38706: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  39137: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU
     });
-    var TO = MO(861);
+    var nU = eU(938);
 
-    function SO(OO) {
-      return [Math.max(TO.g.maxChunkHorizAddDistance, OO[0]), Math.max(TO.g.maxChunkVertAddDistance, OO[1])]
+    function FU(UU) {
+      return [Math.max(nU.g.maxChunkHorizAddDistance, UU[0]), Math.max(nU.g.maxChunkVertAddDistance, UU[1])]
     }
   },
-  39102: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  39538: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => nU
     });
-    const TO = 10
+    const nU = 10
   },
-  38715: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      f: () => SO,
-      i: () => uO,
-      j: () => HO,
-      l: () => IO
+  39148: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => nU,
+      f: () => FU,
+      j: () => KU,
+      k: () => OU,
+      o: () => pU
     });
-    const TO = 4194304,
-      SO = 16777216,
-      HO = 25,
-      IO = 4096,
-      uO = 8192
+    const nU = 4194304,
+      FU = 16777216,
+      OU = 25,
+      pU = 4096,
+      KU = 8192
   },
-  38713: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      g: () => kO,
-      h: () => SO,
-      l: () => uO,
-      p: () => IO,
-      q: () => QO,
-      r: () => aO,
-      v: () => LO
+  39143: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      h: () => TU,
+      k: () => FU,
+      m: () => KU,
+      o: () => pU,
+      p: () => qU,
+      r: () => wU,
+      s: () => uU
     });
-    var TO = MO(38715);
-    const SO = "/v1/part",
-      HO = "/v1/finish",
-      IO = "/v1/release",
-      uO = "/v1/relay",
-      kO = TO.b,
-      aO = 6e4,
-      QO = 15e3;
+    var nU = eU(39148);
+    const FU = "/v1/part",
+      OU = "/v1/finish",
+      pU = "/v1/release",
+      KU = "/v1/relay",
+      TU = nU.e,
+      wU = 6e4,
+      qU = 15e3;
 
-    function LO(OO) {
-      return Math.ceil(OO / 16384 * 1e3)
+    function uU(UU) {
+      return Math.ceil(UU / 16384 * 1e3)
     }
   },
-  39094: () => {}
+  39530: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

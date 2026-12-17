@@ -1,58 +1,58 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  9925: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => XO
+  10286: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => zU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(2712),
-      uO = MO(685),
-      kO = MO(2034),
-      aO = MO(9867),
-      QO = MO(1489),
-      LO = MO(1804),
-      gO = MO(2005),
-      zO = MO(7848),
-      EO = MO(1940),
-      PO = MO(9931),
-      xO = MO(1386);
-    const XO = (0, HO.memo)((function(OO) {
-      var DO;
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(70),
+      pU = eU(2807),
+      KU = eU(789),
+      TU = eU(2076),
+      wU = eU(10236),
+      qU = eU(1527),
+      uU = eU(1853),
+      AU = eU(2037),
+      lU = eU(8109),
+      JU = eU(1979),
+      WU = eU(10291),
+      aU = eU(1435);
+    const zU = (0, OU.memo)((function(UU) {
+      var jU;
       let {
-        delegation: MO,
-        compact: TO = !1
-      } = OO;
+        delegation: eU,
+        compact: nU = !1
+      } = UU;
       const {
-        t: XO,
-        selectedLanguage: pO
-      } = (0, QO.E)(), [wO, CO] = (0, HO.useState)(!1), [ZO, KO] = (0, HO.useState)(null), {
-        delegationId: UO,
-        game: sO,
-        membershipName: AO,
-        cores: RO,
-        lockedUntil: jO,
-        unlocked: eO
-      } = MO, yO = null !== (DO = null === sO || void 0 === sO ? void 0 : sO.name) && void 0 !== DO ? DO : XO("memberCores:unavailableGame"), iO = (0, IO.q)(RO), YO = eO || Date.now() >= jO, WO = OO => XO("memberCores:lockedUntil", {
-        date: (0, PO.c)(pO.code, "memberCores:lockedUntil", OO)
-      }), fO = async () => {
-        var OO;
-        if (await async function(OO, DO, MO) {
-            return !0 === await LO.NotificationProvider.showPromptPopup({
-              title: null === DO ? "memberCores:endTitle" : "memberCores:endTitleInGame",
+        t: zU,
+        selectedLanguage: fU
+      } = (0, qU.P)(), [tU, HU] = (0, OU.useState)(!1), [DU, RU] = (0, OU.useState)(null), {
+        delegationId: LU,
+        game: SU,
+        membershipName: cU,
+        cores: NU,
+        lockedUntil: XU,
+        unlocked: oU
+      } = eU, EU = null !== (jU = null === SU || void 0 === SU ? void 0 : SU.name) && void 0 !== jU ? jU : zU("memberCores:unavailableGame"), BU = (0, pU.n)(NU), ZU = oU || Date.now() >= XU, rU = UU => zU("memberCores:lockedUntil", {
+        date: (0, WU.e)(fU.code, "memberCores:lockedUntil", UU)
+      }), YU = async () => {
+        var UU;
+        if (await async function(UU, jU, eU) {
+            return !0 === await uU.NotificationProvider.showPromptPopup({
+              title: null === jU ? "memberCores:endTitle" : "memberCores:endTitleInGame",
               subtitle: "memberCores:endSubtitle",
               textOpts: {
                 title: {
-                  membership: OO,
-                  game: DO
+                  membership: UU,
+                  game: jU
                 },
                 subtitle: {
-                  cores: MO
+                  cores: eU
                 },
                 cancelText: {
-                  membership: OO
+                  membership: UU
                 }
               },
               confirmText: "memberCores:end",
@@ -62,291 +62,291 @@ export const modules = {
               tone: "destructive",
               unlockPointerKey: "memberCoreEnd"
             }).getResult()
-          }(AO, null !== (OO = null === sO || void 0 === sO ? void 0 : sO.name) && void 0 !== OO ? OO : null, iO)) {
-          CO(!0), KO(null);
+          }(cU, null !== (UU = null === SU || void 0 === SU ? void 0 : SU.name) && void 0 !== UU ? UU : null, BU)) {
+          HU(!0), RU(null);
           try {
-            const OO = await aO.e.end(UO);
-            "locked" === OO.outcome && KO(WO(OO.lockedUntil))
-          } catch (DO) {
-            console.error("MemberCores: ending a delegation failed:", DO), KO(XO("memberCores:endFailed"))
+            const UU = await wU.c.end(LU);
+            "locked" === UU.outcome && RU(rU(UU.lockedUntil))
+          } catch (jU) {
+            console.error("MemberCores: ending a delegation failed:", jU), RU(zU("memberCores:endFailed"))
           } finally {
-            CO(!1)
+            HU(!1)
           }
         }
       };
-      return (0, xO.jsxs)("div", {
-        className: SO()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: TO
+      return (0, aU.jsxs)("div", {
+        className: FU()("MemberCoreDelegation", {
+          MemberCoreDelegationCompact: nU
         }),
-        children: [!TO && null !== sO && (0, xO.jsx)(gO.LinkPreserveSearch, {
-          "aria-label": sO.name,
-          to: (0, kO.A)((0, uO.A)(sO.schematicId), null === sO.urlId ? null : {
-            urlId: sO.urlId,
-            name: sO.name
+        children: [!nU && null !== SU && (0, aU.jsx)(AU.LinkPreserveSearch, {
+          "aria-label": SU.name,
+          to: (0, TU.y)((0, KU.B)(SU.schematicId), null === SU.urlId ? null : {
+            urlId: SU.urlId,
+            name: SU.name
           }),
-          children: (0, xO.jsx)("div", {
+          children: (0, aU.jsx)("div", {
             className: "MemberCoreDelegationImage",
-            children: (0, xO.jsx)(zO.e, {
-              game: sO
+            children: (0, aU.jsx)(lU.d, {
+              game: SU
             })
           })
-        }), !TO && null === sO && (0, xO.jsx)("div", {
+        }), !nU && null === SU && (0, aU.jsx)("div", {
           className: "MemberCoreDelegationImage"
-        }), (0, xO.jsxs)("div", {
+        }), (0, aU.jsxs)("div", {
           className: "MemberCoreDelegationText",
-          children: [(0, xO.jsx)("div", {
+          children: [(0, aU.jsx)("div", {
             className: "MemberCoreDelegationName",
-            children: AO
-          }), (0, xO.jsx)("div", {
+            children: cU
+          }), (0, aU.jsx)("div", {
             className: "MemberCoreDelegationGameName",
-            children: yO
-          }), (0, xO.jsx)("div", {
+            children: EU
+          }), (0, aU.jsx)("div", {
             className: "MemberCoreDelegationStatus",
-            children: YO ? iO : `${iO} \xb7 ${WO(jO)}`
-          }), null !== ZO && (0, xO.jsx)("div", {
+            children: ZU ? BU : `${BU} \xb7 ${rU(XU)}`
+          }), null !== DU && (0, aU.jsx)("div", {
             className: "MemberCoreDelegationError",
-            children: ZO
+            children: DU
           })]
-        }), (0, xO.jsxs)("div", {
+        }), (0, aU.jsxs)("div", {
           className: "MemberCoreDelegationActions",
-          children: [YO && (0, xO.jsx)(EO.R, {
+          children: [ZU && (0, aU.jsx)(JU.T, {
             className: "MemberCoreDelegationButton",
-            loading: wO,
+            loading: tU,
             padDestructive: !0,
             onClick: () => {
-              fO()
+              YU()
             },
-            children: XO("memberCores:end")
+            children: zU("memberCores:end")
           }), !1]
         })]
       })
     }))
   },
-  9899: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO
+  10259: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU
     });
-    var TO = MO(1489),
-      SO = MO(9904),
-      HO = MO(1386);
-    const IO = {
+    var nU = eU(1527),
+      FU = eU(10267),
+      OU = eU(1435);
+    const pU = {
       keepsUntil: "memberCores:cancelKeepsUntil",
       endsNow: "memberCores:cancelEndsNow"
     };
 
-    function uO(OO) {
+    function KU(UU) {
       let {
-        management: DO,
-        backsMemberships: MO
-      } = OO;
+        management: jU,
+        backsMemberships: eU
+      } = UU;
       const {
-        t: uO
-      } = (0, TO.E)();
-      return (0, HO.jsx)(SO.e, {
-        management: DO,
-        name: uO("memberCores:planName"),
-        cancelSubtitleKeys: MO ? IO : void 0
+        t: KU
+      } = (0, nU.P)();
+      return (0, OU.jsx)(FU.c, {
+        management: jU,
+        name: KU("memberCores:planName"),
+        cancelSubtitleKeys: eU ? pU : void 0
       })
     }
   },
-  9931: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO
+  10291: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU
     });
-    var TO = MO(1489);
+    var nU = eU(1527);
 
-    function SO(OO, DO, MO) {
-      return (0, TO.g)(OO, DO, function(OO) {
-        return 6e4 * Math.ceil(OO / 6e4)
-      }(MO), {
+    function FU(UU, jU, eU) {
+      return (0, nU.h)(UU, jU, function(UU) {
+        return 6e4 * Math.ceil(UU / 6e4)
+      }(eU), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  9909: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => zO
+  10271: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => lU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(685),
-      uO = MO(2034),
-      kO = MO(1960),
-      aO = MO(2005),
-      QO = MO(7848),
-      LO = MO(1386);
-    const gO = (0, HO.memo)((function(OO) {
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(70),
+      pU = eU(789),
+      KU = eU(2076),
+      TU = eU(2004),
+      wU = eU(2037),
+      qU = eU(8109),
+      uU = eU(1435);
+    const AU = (0, OU.memo)((function(UU) {
       let {
-        game: DO,
-        analyticsValue: MO,
-        onClick: TO
-      } = OO;
+        game: jU,
+        analyticsValue: eU,
+        onClick: nU
+      } = UU;
       const {
-        schematicId: SO,
-        name: HO
-      } = DO;
-      return (0, LO.jsx)("li", {
+        schematicId: FU,
+        name: OU
+      } = jU;
+      return (0, uU.jsx)("li", {
         className: "MemberCoresGameTile",
-        children: (0, LO.jsxs)(aO.LinkPreserveSearch, {
+        children: (0, uU.jsxs)(wU.LinkPreserveSearch, {
           className: "MemberCoresGameTileLink",
-          to: (0, uO.A)((0, IO.A)(SO), DO),
+          to: (0, KU.y)((0, pU.B)(FU), jU),
           showPress: !0,
-          title: HO,
-          ...(0, kO.getAnalyticsClickAttributes)({
+          title: OU,
+          ...(0, TU.getAnalyticsClickAttributes)({
             id: "store.member_cores",
-            value: MO
+            value: eU
           }),
-          onClick: TO,
-          children: [(0, LO.jsx)("span", {
+          onClick: nU,
+          children: [(0, uU.jsx)("span", {
             className: "MemberCoresGameTileImage",
-            children: (0, LO.jsx)(QO.e, {
-              game: DO
+            children: (0, uU.jsx)(qU.d, {
+              game: jU
             })
-          }), (0, LO.jsx)("span", {
+          }), (0, uU.jsx)("span", {
             className: "MemberCoresGameTileName",
-            children: HO
+            children: OU
           })]
         })
       })
     }));
 
-    function zO(OO) {
+    function lU(UU) {
       let {
-        games: DO,
-        layout: MO,
-        analyticsValue: TO,
-        onClick: HO
-      } = OO;
-      return (0, LO.jsx)("ul", {
-        className: SO()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === MO
+        games: jU,
+        layout: eU,
+        analyticsValue: nU,
+        onClick: OU
+      } = UU;
+      return (0, uU.jsx)("ul", {
+        className: FU()("MemberCoresGameTiles", {
+          MemberCoresGameTilesPage: "page" === eU
         }),
-        children: DO.map((OO => (0, LO.jsx)(gO, {
-          game: OO,
-          analyticsValue: TO,
-          onClick: HO
-        }, OO.schematicId)))
+        children: jU.map((UU => (0, uU.jsx)(AU, {
+          game: UU,
+          analyticsValue: nU,
+          onClick: OU
+        }, UU.schematicId)))
       })
     }
   },
-  9904: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => XO
+  10267: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => zU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(2685),
-      IO = MO(9890),
-      uO = MO(1489),
-      kO = MO(1804),
-      aO = MO(4151),
-      QO = MO(4937),
-      LO = MO(1844),
-      gO = MO(1940),
-      zO = MO(2918),
-      EO = MO(1386);
-    const PO = {
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(2776),
+      pU = eU(10255),
+      KU = eU(1527),
+      TU = eU(1853),
+      wU = eU(4257),
+      qU = eU(5106),
+      uU = eU(1899),
+      AU = eU(1979),
+      lU = eU(3039),
+      JU = eU(1435);
+    const WU = {
         year: "numeric",
         month: "short",
         day: "numeric"
       },
-      xO = {
+      aU = {
         keepsUntil: "store:cancelKeepsUntil",
         endsNow: "store:cancelEndsNow"
       };
 
-    function XO(OO) {
-      var DO;
+    function zU(UU) {
+      var jU;
       let {
-        management: MO,
-        name: TO,
-        cancelSubtitleKeys: XO = xO,
-        className: pO
-      } = OO;
+        management: eU,
+        name: nU,
+        cancelSubtitleKeys: zU = aU,
+        className: fU
+      } = UU;
       const {
-        t: wO,
-        selectedLanguage: CO
-      } = (0, uO.E)(), {
-        subscription: ZO,
-        loadFailed: KO,
-        busy: UO,
-        errorKey: sO,
-        change: AO,
-        openManagePage: RO
-      } = MO;
-      if (KO) return (0, EO.jsx)("div", {
-        className: SO()("SubscriptionManage SmallTextBold SubscriptionManageError", pO),
-        children: wO("store:subscriptionLoadFailed")
+        t: tU,
+        selectedLanguage: HU
+      } = (0, KU.P)(), {
+        subscription: DU,
+        loadFailed: RU,
+        busy: LU,
+        errorKey: SU,
+        change: cU,
+        openManagePage: NU
+      } = eU;
+      if (RU) return (0, JU.jsx)("div", {
+        className: FU()("SubscriptionManage SmallTextBold SubscriptionManageError", fU),
+        children: tU("store:subscriptionLoadFailed")
       });
-      if (null === ZO) return null;
+      if (null === DU) return null;
       const {
-        date: jO,
-        info: eO,
-        actions: yO,
-        pkg: iO,
-        storePage: YO
-      } = ZO, WO = jO.renews ? "store:renewsOn" : "store:endsOn", fO = (0, uO.g)(CO.code, WO, jO.at, PO), NO = null !== eO.billingIssueDetectedAt, lO = null === YO ? null : wO("store:manageInStore", {
-        store: IO.l[YO.store]
-      }), dO = null !== (DO = null === YO || void 0 === YO ? void 0 : YO.url) && void 0 !== DO ? DO : null;
-      return (0, EO.jsxs)("div", {
-        className: SO()("SubscriptionManage", pO),
-        children: [(0, EO.jsxs)("div", {
+        date: XU,
+        info: oU,
+        actions: EU,
+        pkg: BU,
+        storePage: ZU
+      } = DU, rU = XU.renews ? "store:renewsOn" : "store:endsOn", YU = (0, KU.h)(HU.code, rU, XU.at, WU), IU = null !== oU.billingIssueDetectedAt, GU = null === ZU ? null : tU("store:manageInStore", {
+        store: pU.m[ZU.store]
+      }), hU = null !== (jU = null === ZU || void 0 === ZU ? void 0 : ZU.url) && void 0 !== jU ? jU : null;
+      return (0, JU.jsxs)("div", {
+        className: FU()("SubscriptionManage", fU),
+        children: [(0, JU.jsxs)("div", {
           className: "SubscriptionManageStatus SmallTextBold",
-          children: [wO(WO, {
-            date: fO
-          }), jO.renews && null !== iO && (0, HO.subscriptionsSold)() && (0, EO.jsxs)(EO.Fragment, {
-            children: [" \xb7 ", wO("store:pricePerMonth", {
-              price: (0, QO.e)(iO)
+          children: [tU(rU, {
+            date: YU
+          }), XU.renews && null !== BU && (0, OU.subscriptionsSold)() && (0, JU.jsxs)(JU.Fragment, {
+            children: [" \xb7 ", tU("store:pricePerMonth", {
+              price: (0, qU.f)(BU)
             })]
           })]
-        }), NO && (0, EO.jsxs)("div", {
+        }), IU && (0, JU.jsxs)("div", {
           className: "SubscriptionManageWarning SmallTextBold",
-          children: [(0, EO.jsx)(LO.b, {
+          children: [(0, JU.jsx)(uU.c, {
             name: "triangle-exclamation"
-          }), " ", wO("store:paymentFailing", {
-            name: TO
+          }), " ", tU("store:paymentFailing", {
+            name: nU
           })]
-        }), null !== lO && null === dO && (0, EO.jsx)("div", {
+        }), null !== GU && null === hU && (0, JU.jsx)("div", {
           className: "SubscriptionManageStatus SmallTextBold",
-          children: lO
-        }), (0, EO.jsxs)("div", {
+          children: GU
+        }), (0, JU.jsxs)("div", {
           className: "SubscriptionManageActions",
-          children: [null !== dO && (0, EO.jsx)(gO.i, {
+          children: [null !== hU && (0, JU.jsx)(AU.i, {
             onClick: () => {
-              (0, aO.k)(dO).catch((() => {}))
+              (0, wU.f)(hU).catch((() => {}))
             },
-            children: lO
-          }), yO.manage && (0, EO.jsx)(gO.i, {
-            disabled: UO,
+            children: GU
+          }), EU.manage && (0, JU.jsx)(AU.i, {
+            disabled: LU,
             onClick: () => {
-              RO()
+              NU()
             },
-            children: wO(NO ? "store:updatePayment" : "payments:manageSubscription")
-          }), yO.resume && (0, EO.jsx)(gO.f, {
-            loading: UO,
+            children: tU(IU ? "store:updatePayment" : "payments:manageSubscription")
+          }), EU.resume && (0, JU.jsx)(AU.f, {
+            loading: LU,
             onClick: () => {
-              AO("resume")
+              cU("resume")
             },
-            children: wO("store:resumeSubscription")
-          }), yO.cancel && (0, EO.jsx)(zO.b, {
+            children: tU("store:resumeSubscription")
+          }), EU.cancel && (0, JU.jsx)(lU.e, {
             className: "SubscriptionManageCancel",
-            disabled: UO,
+            disabled: LU,
             padDestructive: !0,
             onClick: () => {
-              AO("cancel", (() => async function(OO, DO, MO, TO) {
-                const SO = Date.now() >= OO.info.currentPeriodEnd;
-                return !0 === await kO.NotificationProvider.showPromptPopup({
+              cU("cancel", (() => async function(UU, jU, eU, nU) {
+                const FU = Date.now() >= UU.info.currentPeriodEnd;
+                return !0 === await TU.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: SO ? TO.endsNow : TO.keepsUntil,
+                  subtitle: FU ? nU.endsNow : nU.keepsUntil,
                   textOpts: {
                     title: {
-                      name: DO
+                      name: jU
                     },
                     subtitle: {
-                      name: DO,
-                      date: MO
+                      name: jU,
+                      date: eU
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -356,323 +356,323 @@ export const modules = {
                   tone: "destructive",
                   unlockPointerKey: "subscriptionCancel"
                 }).getResult()
-              }(ZO, TO, (0, uO.g)(CO.code, XO.keepsUntil, eO.currentPeriodEnd, PO), XO)))
+              }(DU, nU, (0, KU.h)(HU.code, zU.keepsUntil, oU.currentPeriodEnd, WU), zU)))
             },
-            children: wO("store:cancelSubscription")
+            children: tU("store:cancelSubscription")
           })]
-        }), null !== sO && (0, EO.jsx)("div", {
+        }), null !== SU && (0, JU.jsx)("div", {
           className: "SubscriptionManageError SmallTextBold",
-          children: wO(sO)
+          children: tU(SU)
         })]
       })
     }
   },
-  9918: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => EO,
-      f: () => XO,
-      g: () => xO
+  10278: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => JU,
+      g: () => zU,
+      k: () => aU
     });
-    var TO = MO(63),
-      SO = MO(2712),
-      HO = MO(2685),
-      IO = MO(9867),
-      uO = MO(9873),
-      kO = MO(4652),
-      aO = MO(1989),
-      QO = MO(1415),
-      LO = MO(2710);
+    var nU = eU(70),
+      FU = eU(2807),
+      OU = eU(2776),
+      pU = eU(10236),
+      KU = eU(10242),
+      TU = eU(4786),
+      wU = eU(2020),
+      qU = eU(1475),
+      uU = eU(2799);
 
-    function gO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = OO.settledGames) && void 0 !== MO ? MO : null;
-      if (null === TO) return null;
-      if (!DO) return OO.gamesOnly ??= {
-        games: TO,
+    function AU(UU, jU) {
+      var eU;
+      const nU = null !== (eU = UU.settledGames) && void 0 !== eU ? eU : null;
+      if (null === nU) return null;
+      if (!jU) return UU.gamesOnly ??= {
+        games: nU,
         plans: []
-      }, OO.gamesOnly;
-      const SO = OO.settledPlans;
-      return void 0 === SO ? null : (OO.withPlans ??= {
-        games: TO,
-        plans: SO
-      }, OO.withPlans)
+      }, UU.gamesOnly;
+      const FU = UU.settledPlans;
+      return void 0 === FU ? null : (UU.withPlans ??= {
+        games: nU,
+        plans: FU
+      }, UU.withPlans)
     }
-    const zO = new class {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = OO, this.fetchPlans = DO, this.now = MO, this.current = null
+    const lU = new class {
+      constructor(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = UU, this.fetchPlans = jU, this.now = eU, this.current = null
       }
-      peek(OO) {
-        const DO = this.fresh();
-        return null === DO ? null : gO(DO, OO)
+      peek(UU) {
+        const jU = this.fresh();
+        return null === jU ? null : AU(jU, UU)
       }
-      async load(OO) {
-        var DO;
-        const MO = null !== (DO = this.fresh()) && void 0 !== DO ? DO : this.start();
-        return OO && (MO.plans ??= this.fetchPlans().then((OO => (MO.settledPlans = OO, OO)))), await Promise.all([MO.games, OO ? MO.plans : null]), gO(MO, OO)
+      async load(UU) {
+        var jU;
+        const eU = null !== (jU = this.fresh()) && void 0 !== jU ? jU : this.start();
+        return UU && (eU.plans ??= this.fetchPlans().then((UU => (eU.settledPlans = UU, UU)))), await Promise.all([eU.games, UU ? eU.plans : null]), AU(eU, UU)
       }
       fresh() {
         return null !== this.current && this.now() < this.current.staleAt ? this.current : null
       }
       start() {
-        const OO = {
-          staleAt: this.now() + LO.c,
-          games: this.fetchGames().then((DO => {
+        const UU = {
+          staleAt: this.now() + uU.b,
+          games: this.fetchGames().then((jU => {
             let {
-              games: MO
-            } = DO;
-            return OO.settledGames = MO, MO
-          }), (DO => (console.error("MemberCores: loading the games to spend MemberCores in failed:", DO), OO.settledGames = null, OO.staleAt = this.now() + 6e4, null)))
+              games: eU
+            } = jU;
+            return UU.settledGames = eU, eU
+          }), (jU => (console.error("MemberCores: loading the games to spend MemberCores in failed:", jU), UU.settledGames = null, UU.staleAt = this.now() + 6e4, null)))
         };
-        return this.current = OO, OO
+        return this.current = UU, UU
       }
-    }((async () => await aO.d.makeSocialApiRequest("/social/membercore-games", await QO.userContextManager.getCurrentUserContext(), {}, {
+    }((async () => await wU.e.makeSocialApiRequest("/social/membercore-games", await qU.userContextManager.getCurrentUserContext(), {}, {
       retries: 1,
       minTimeout: 3e3
-    })), (async () => (0, uO.j)(await (0, kO.j)(SO.s))));
+    })), (async () => (0, KU.h)(await (0, TU.h)(FU.p))));
 
-    function EO() {
-      if (!(0, HO.memberCorePlansSold)()) return;
-      zO.load(!0);
+    function JU() {
+      if (!(0, OU.memberCorePlansSold)()) return;
+      lU.load(!0);
       const {
-        data: OO,
-        failed: DO
-      } = IO.e.getState();
-      null !== OO || DO || IO.e.refreshUnlessFetching()
+        data: UU,
+        failed: jU
+      } = pU.c.getState();
+      null !== UU || jU || pU.c.refreshUnlessFetching()
     }
 
-    function PO(OO, DO) {
-      const [MO, SO] = (0, TO.useState)((() => OO ? zO.peek(DO) : null));
-      return (0, TO.useEffect)((() => {
-        if (!OO) return;
-        let MO = !1;
-        return zO.load(DO).then((OO => {
-          MO || SO(OO)
+    function WU(UU, jU) {
+      const [eU, FU] = (0, nU.useState)((() => UU ? lU.peek(jU) : null));
+      return (0, nU.useEffect)((() => {
+        if (!UU) return;
+        let eU = !1;
+        return lU.load(jU).then((UU => {
+          eU || FU(UU)
         })), () => {
-          MO = !0
+          eU = !0
         }
-      }), [OO, DO]), OO ? MO : null
+      }), [UU, jU]), UU ? eU : null
     }
 
-    function xO() {
-      let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const DO = (0, HO.useMemberCorePlansSold)(),
-        MO = PO(OO && DO, !0);
-      return (0, TO.useMemo)((() => null === MO ? null : function(OO, DO) {
-        const [MO] = DO;
-        return 0 === OO.length || void 0 === MO ? null : {
-          games: OO,
-          smallestPlan: MO.pkg
+    function aU() {
+      let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const jU = (0, OU.useMemberCorePlansSold)(),
+        eU = WU(UU && jU, !0);
+      return (0, nU.useMemo)((() => null === eU ? null : function(UU, jU) {
+        const [eU] = jU;
+        return 0 === UU.length || void 0 === eU ? null : {
+          games: UU,
+          smallestPlan: eU.pkg
         }
-      }(MO.games, MO.plans)), [MO])
+      }(eU.games, eU.plans)), [eU])
     }
 
-    function XO() {
-      var OO, DO;
-      return null !== (OO = null === (DO = PO(!0, !1)) || void 0 === DO ? void 0 : DO.games) && void 0 !== OO ? OO : null
+    function zU() {
+      var UU, jU;
+      return null !== (UU = null === (jU = WU(!0, !1)) || void 0 === jU ? void 0 : jU.games) && void 0 !== UU ? UU : null
     }
   },
-  9867: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      f: () => gO,
-      g: () => LO
+  10236: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => qU,
+      d: () => AU,
+      e: () => uU
     });
-    var TO = MO(63),
-      SO = MO(4575),
-      HO = MO(1989),
-      IO = MO(2153),
-      uO = MO(1410),
-      kO = MO(1415);
-    class aO extends SO.c {
+    var nU = eU(70),
+      FU = eU(4710),
+      OU = eU(2020),
+      pU = eU(2240),
+      KU = eU(1468),
+      TU = eU(1475);
+    class wU extends FU.e {
       constructor() {
-        super("MemberCore delegations", ((OO, DO) => HO.d.makeSocialApiRequest("/social/membercores/mine", OO, {}, {
-          retries: DO ? 0 : 1,
+        super("MemberCore delegations", ((UU, jU) => OU.e.makeSocialApiRequest("/social/membercores/mine", UU, {}, {
+          retries: jU ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(IO.b, "memberships")
+        return this.watchAccount(), this.refreshOnPush(pU.d, "memberships")
       }
-      async end(OO) {
-        const DO = {
-            delegationId: OO
+      async end(UU) {
+        const jU = {
+            delegationId: UU
           },
-          MO = await this.send("/social/membercores/end", DO);
-        return "ended" === MO.outcome && this.refresh(), MO
+          eU = await this.send("/social/membercores/end", jU);
+        return "ended" === eU.outcome && this.refresh(), eU
       }
-      async endLockNow(OO) {
-        const DO = {
-          delegationId: OO
+      async endLockNow(UU) {
+        const jU = {
+          delegationId: UU
         };
-        await this.send("/social/membercores/end-lock-now", DO), this.refresh()
+        await this.send("/social/membercores/end-lock-now", jU), this.refresh()
       }
-      async send(OO, DO) {
-        return await HO.d.makeSocialApiRequest(OO, await kO.userContextManager.getCurrentUserContext(), DO, {
+      async send(UU, jU) {
+        return await OU.e.makeSocialApiRequest(UU, await TU.userContextManager.getCurrentUserContext(), jU, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const QO = new aO;
+    const qU = new wU;
 
-    function LO() {
+    function uU() {
       const {
-        userContext: OO
-      } = (0, uO.d)();
-      (0, TO.useEffect)((() => QO.refetchWhileShown()), []);
-      const DO = (0, SO.f)(QO, !0);
-      return DO.accountId === OO.whamm ? DO : {
-        ...DO,
+        userContext: UU
+      } = (0, KU.b)();
+      (0, nU.useEffect)((() => qU.refetchWhileShown()), []);
+      const jU = (0, FU.j)(qU, !0);
+      return jU.accountId === UU.whamm ? jU : {
+        ...jU,
         data: null
       }
     }
 
-    function gO(OO, DO) {
-      return null !== OO && 0 === OO.ownedCores && DO.loaded && null === DO.subscription
+    function AU(UU, jU) {
+      return null !== UU && 0 === UU.ownedCores && jU.loaded && null === jU.subscription
     }
   },
-  9873: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      g: () => kO,
-      j: () => HO,
-      n: () => IO,
-      o: () => SO
+  10242: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU,
+      e: () => TU,
+      h: () => OU,
+      j: () => pU,
+      l: () => FU
     });
-    var TO = MO(2712);
+    var nU = eU(2807);
 
-    function SO(OO, DO) {
-      var MO;
-      return null !== (MO = OO.find((OO => OO.cores >= DO))) && void 0 !== MO ? MO : null
+    function FU(UU, jU) {
+      var eU;
+      return null !== (eU = UU.find((UU => UU.cores >= jU))) && void 0 !== eU ? eU : null
     }
 
-    function HO(OO) {
-      return OO.flatMap((OO => {
-        const DO = (0, TO.r)(OO.productId);
-        return null === DO ? (console.warn(`Billing: the MemberCores placement sells ${OO.productId}, which is no MemberCore plan`), []) : [{
-          cores: DO,
-          pkg: OO
+    function OU(UU) {
+      return UU.flatMap((UU => {
+        const jU = (0, nU.o)(UU.productId);
+        return null === jU ? (console.warn(`Billing: the MemberCores placement sells ${UU.productId}, which is no MemberCore plan`), []) : [{
+          cores: jU,
+          pkg: UU
         }]
-      })).sort(((OO, DO) => OO.cores - DO.cores))
+      })).sort(((UU, jU) => UU.cores - jU.cores))
     }
-    const IO = {
-      entitlementId: TO.n,
-      placementId: TO.s
+    const pU = {
+      entitlementId: nU.l,
+      placementId: nU.p
     };
 
-    function uO(OO) {
-      return OO.flatMap((OO => {
-        const DO = (0, TO.r)(OO);
-        return null === DO ? (console.warn(`Billing: a MemberCore subscription can change to ${OO}, which is no MemberCore plan`), []) : [DO]
+    function KU(UU) {
+      return UU.flatMap((UU => {
+        const jU = (0, nU.o)(UU);
+        return null === jU ? (console.warn(`Billing: a MemberCore subscription can change to ${UU}, which is no MemberCore plan`), []) : [jU]
       }))
     }
 
-    function kO(OO, DO) {
-      return OO.filter((OO => DO.includes(OO.cores)))
+    function TU(UU, jU) {
+      return UU.filter((UU => jU.includes(UU.cores)))
     }
   },
-  9890: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => LO,
-      g: () => QO,
-      i: () => aO,
-      l: () => uO
+  10255: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => uU,
+      f: () => qU,
+      j: () => wU,
+      m: () => KU
     });
-    var TO = MO(4663),
-      SO = MO(2705),
-      HO = MO(1093),
-      IO = MO(4654);
-    const uO = {
+    var nU = eU(4798),
+      FU = eU(2789),
+      OU = eU(1167),
+      pU = eU(4791);
+    const KU = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function kO(OO, DO) {
-      return null !== DO && void 0 !== DO ? DO : TO.p[OO]
+    function TU(UU, jU) {
+      return null !== jU && void 0 !== jU ? jU : nU.p[UU]
     }
 
-    function aO(OO, DO) {
-      const MO = Object.values(OO.subscriptions).find((OO => OO.store === DO && !(0, TO.l)(OO.status)));
-      return void 0 === MO ? null : kO(DO, MO.managementUrl)
+    function wU(UU, jU) {
+      const eU = Object.values(UU.subscriptions).find((UU => UU.store === jU && !(0, nU.m)(UU.status)));
+      return void 0 === eU ? null : TU(jU, eU.managementUrl)
     }
 
-    function QO(OO, DO) {
+    function qU(UU, jU) {
       let {
-        store: MO,
-        managementUrl: HO
-      } = OO;
-      if (!(0, TO.i)(MO)) return null;
+        store: eU,
+        managementUrl: OU
+      } = UU;
+      if (!(0, nU.j)(eU)) return null;
       return {
-        store: MO,
-        url: MO === DO || !(0, SO.c)(DO) ? kO(MO, HO) : null
+        store: eU,
+        url: eU === jU || !(0, FU.c)(jU) ? TU(eU, OU) : null
       }
     }
-    async function LO() {
+    async function uU() {
       try {
-        return function(OO) {
-          const DO = new Map;
+        return function(UU) {
+          const jU = new Map;
           for (const {
-              store: MO,
-              status: SO,
-              autoRenewStatus: HO,
-              managementUrl: IO
+              store: eU,
+              status: FU,
+              autoRenewStatus: OU,
+              managementUrl: pU
             }
-            of Object.values(OO.subscriptions)) !(0, TO.i)(MO) || (0, TO.l)(SO) || "willNotRenew" === HO || DO.has(MO) || DO.set(MO, kO(MO, IO));
-          return Array.from(DO, (OO => {
-            let [DO, MO] = OO;
+            of Object.values(UU.subscriptions)) !(0, nU.j)(eU) || (0, nU.m)(FU) || "willNotRenew" === OU || jU.has(eU) || jU.set(eU, TU(eU, pU));
+          return Array.from(jU, (UU => {
+            let [jU, eU] = UU;
             return {
-              store: DO,
-              managementUrl: MO
+              store: jU,
+              managementUrl: eU
             }
           }))
-        }(await (0, HO.k)((0, IO.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (OO) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", OO), null
+        }(await (0, OU.j)((0, pU.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (UU) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", UU), null
       }
     }
   },
-  9895: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  10257: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU
     });
-    var TO = MO(4663),
-      SO = MO(115);
+    var nU = eU(4798),
+      FU = eU(144);
 
-    function HO(OO, DO, MO) {
-      const HO = (0, SO.e)(OO.entitlements, DO);
-      return void 0 === HO || null === HO.expiresAt || (0, TO.f)(HO) <= MO ? null : HO.willRenew && null === HO.billingIssueDetectedAt ? {
+    function OU(UU, jU, eU) {
+      const OU = (0, FU.c)(UU.entitlements, jU);
+      return void 0 === OU || null === OU.expiresAt || (0, nU.g)(OU) <= eU ? null : OU.willRenew && null === OU.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(HO.expiresAt, MO)
+        at: Math.max(OU.expiresAt, eU)
       } : {
         renews: !1,
-        at: (0, TO.f)(HO)
+        at: (0, nU.g)(OU)
       }
     }
   },
-  9883: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => KO
+  10252: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => RU
     });
-    var TO = MO(63),
-      SO = MO(4665),
-      HO = MO(4663),
-      IO = MO(115),
-      uO = MO(2895),
-      kO = MO(1410),
-      aO = MO(2153),
-      QO = MO(761),
-      LO = MO(1540),
-      gO = MO(4151),
-      zO = MO(2685),
-      EO = MO(4696),
-      PO = MO(4709),
-      xO = MO(9890),
-      XO = MO(9895),
-      pO = MO(4652),
-      wO = MO(4654);
-    const CO = {
+    var nU = eU(70),
+      FU = eU(4805),
+      OU = eU(4798),
+      pU = eU(144),
+      KU = eU(3025),
+      TU = eU(1468),
+      wU = eU(2240),
+      qU = eU(858),
+      uU = eU(1586),
+      AU = eU(4257),
+      lU = eU(2776),
+      JU = eU(4834),
+      WU = eU(4848),
+      aU = eU(10255),
+      zU = eU(10257),
+      fU = eU(4786),
+      tU = eU(4791);
+    const HU = {
       cancel: !1,
       resume: !1,
       manage: !1,
@@ -681,136 +681,136 @@ export const modules = {
       cancelChangeAtRenewal: !1
     };
 
-    function ZO() {
-      (0, uO.f)({
+    function DU() {
+      (0, KU.h)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
 
-    function KO(OO, DO) {
-      var MO;
+    function RU(UU, jU) {
+      var eU;
       const {
-        userContext: uO
-      } = (0, kO.d)(), KO = (0, zO.usePurchasesAllowed)(), UO = DO && KO, sO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.placementId) && void 0 !== MO ? MO : null, [AO, RO] = (0, TO.useState)(null), [jO, eO] = (0, TO.useState)(!1), [yO, iO] = (0, TO.useState)(!1), [YO, WO] = (0, TO.useState)(null), [fO, NO] = (0, TO.useState)(0);
-      (0, TO.useEffect)((() => {
-        if (!UO) return;
-        let OO = !1;
-        const DO = () => {
-          Promise.all([(0, wO.getBillingClient)().getSubscriptions(), null === sO ? [] : (0, pO.j)(sO)]).then((DO => {
-            let [MO, TO] = DO;
-            OO || (RO({
-              for: uO,
-              answer: MO,
-              packages: TO
-            }), eO(!1))
-          }), (DO => {
-            console.error("Billing: loading the player's subscriptions failed:", DO), OO || eO(!0)
+        userContext: KU
+      } = (0, TU.b)(), RU = (0, lU.usePurchasesAllowed)(), LU = jU && RU, SU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.placementId) && void 0 !== eU ? eU : null, [cU, NU] = (0, nU.useState)(null), [XU, oU] = (0, nU.useState)(!1), [EU, BU] = (0, nU.useState)(!1), [ZU, rU] = (0, nU.useState)(null), [YU, IU] = (0, nU.useState)(0);
+      (0, nU.useEffect)((() => {
+        if (!LU) return;
+        let UU = !1;
+        const jU = () => {
+          Promise.all([(0, tU.getBillingClient)().getSubscriptions(), null === SU ? [] : (0, fU.h)(SU)]).then((jU => {
+            let [eU, nU] = jU;
+            UU || (NU({
+              for: KU,
+              answer: eU,
+              packages: nU
+            }), oU(!1))
+          }), (jU => {
+            console.error("Billing: loading the player's subscriptions failed:", jU), UU || oU(!0)
           }))
         };
-        DO();
-        const MO = aO.b.addRefetchListener("billing", DO);
+        jU();
+        const eU = wU.d.addRefetchListener("billing", jU);
         return () => {
-          OO = !0, MO()
+          UU = !0, eU()
         }
-      }), [UO, uO, sO, fO]);
-      const lO = UO && null !== OO && null !== AO && AO.for === uO,
-        dO = lO ? function(OO, DO, MO, TO) {
-          var SO, uO, kO;
+      }), [LU, KU, SU, YU]);
+      const GU = LU && null !== UU && null !== cU && cU.for === KU,
+        hU = GU ? function(UU, jU, eU, nU) {
+          var FU, KU, TU;
           const {
-            customerInfo: aO,
-            actions: QO
-          } = OO, LO = (0, IO.e)(aO.entitlements, DO), gO = (0, XO.e)(aO, DO, TO);
-          if (void 0 === LO || null === gO) return null;
-          const EO = Object.entries(aO.subscriptions).find((OO => {
-            let [, DO] = OO;
-            return DO.productId === LO.productId && DO.store === LO.store && !(0, HO.l)(DO.status)
+            customerInfo: wU,
+            actions: qU
+          } = UU, uU = (0, pU.c)(wU.entitlements, jU), AU = (0, zU.c)(wU, jU, nU);
+          if (void 0 === uU || null === AU) return null;
+          const JU = Object.entries(wU.subscriptions).find((UU => {
+            let [, jU] = UU;
+            return jU.productId === uU.productId && jU.store === uU.store && !(0, OU.m)(jU.status)
           }));
-          if (void 0 === EO) return null;
-          const [PO, pO] = EO, wO = (0, zO.getBillingStore)(), ZO = null !== (SO = pO.pendingProductId) && void 0 !== SO ? SO : pO.productId, KO = pO.store === wO && null !== (uO = MO.find((OO => OO.productId === ZO))) && void 0 !== uO ? uO : null;
+          if (void 0 === JU) return null;
+          const [WU, fU] = JU, tU = (0, lU.getBillingStore)(), DU = null !== (FU = fU.pendingProductId) && void 0 !== FU ? FU : fU.productId, RU = fU.store === tU && null !== (KU = eU.find((UU => UU.productId === DU))) && void 0 !== KU ? KU : null;
           return {
-            key: PO,
-            info: pO,
-            actions: null !== (kO = (0, IO.e)(QO, PO)) && void 0 !== kO ? kO : CO,
-            date: gO,
-            pkg: KO,
-            storePage: (0, xO.g)(pO, wO)
+            key: WU,
+            info: fU,
+            actions: null !== (TU = (0, pU.c)(qU, WU)) && void 0 !== TU ? TU : HU,
+            date: AU,
+            pkg: RU,
+            storePage: (0, aU.f)(fU, tU)
           }
-        }(AO.answer, OO.entitlementId, AO.packages, Date.now()) : null;
+        }(cU.answer, UU.entitlementId, cU.packages, Date.now()) : null;
 
-      function qO() {
-        return !(0, zO.sessionActsForAccount)(uO) && (ZO(), !0)
+      function VU() {
+        return !(0, lU.sessionActsForAccount)(KU) && (DU(), !0)
       }
 
-      function hO(OO) {
-        OO instanceof SO.e && "loginRequired" === OO.code ? ZO() : WO(function(OO) {
-          if (!(OO instanceof SO.e)) return console.error("Billing: changing a subscription failed:", OO), "store:subscriptionChangeFailed";
-          switch (OO.code) {
+      function yU(UU) {
+        UU instanceof FU.e && "loginRequired" === UU.code ? DU() : rU(function(UU) {
+          if (!(UU instanceof FU.e)) return console.error("Billing: changing a subscription failed:", UU), "store:subscriptionChangeFailed";
+          switch (UU.code) {
             case "storeUnavailable":
-              return console.warn("Billing: the store didn't take a subscription change:", OO), "store:subscriptionStoreUnavailable";
+              return console.warn("Billing: the store didn't take a subscription change:", UU), "store:subscriptionStoreUnavailable";
             case "subscriptionActionUnavailable":
-              return console.warn("Billing: a subscription action billing no longer offers:", OO), "store:subscriptionActionUnavailable";
+              return console.warn("Billing: a subscription action billing no longer offers:", UU), "store:subscriptionActionUnavailable";
             default: {
-              const DO = (0, EO.m)(OO);
-              return null === DO && console.error("Billing: changing a subscription failed:", OO), null !== DO && void 0 !== DO ? DO : "store:subscriptionChangeFailed"
+              const jU = (0, JU.n)(UU);
+              return null === jU && console.error("Billing: changing a subscription failed:", UU), null !== jU && void 0 !== jU ? jU : "store:subscriptionChangeFailed"
             }
           }
-        }(OO))
+        }(UU))
       }
-      const rO = UO && null !== OO && jO;
+      const iU = LU && null !== UU && XU;
       return {
-        subscription: dO,
-        loaded: lO,
-        loading: UO && null !== OO && !lO && !rO,
-        loadFailed: rO,
-        busy: yO,
-        errorKey: YO,
-        change: async function(OO, DO) {
-          if (null === dO || yO || qO()) return !1;
-          if (void 0 !== DO && !await DO()) return !1;
-          iO(!0), WO(null);
+        subscription: hU,
+        loaded: GU,
+        loading: LU && null !== UU && !GU && !iU,
+        loadFailed: iU,
+        busy: EU,
+        errorKey: ZU,
+        change: async function(UU, jU) {
+          if (null === hU || EU || VU()) return !1;
+          if (void 0 !== jU && !await jU()) return !1;
+          BU(!0), rU(null);
           try {
-            const DO = await
-            function(OO, DO) {
-              const MO = (0, wO.getBillingClient)();
-              switch (DO) {
+            const jU = await
+            function(UU, jU) {
+              const eU = (0, tU.getBillingClient)();
+              switch (jU) {
                 case "cancel":
-                  return MO.cancelSubscription(OO);
+                  return eU.cancelSubscription(UU);
                 case "resume":
-                  return MO.resumeSubscription(OO);
+                  return eU.resumeSubscription(UU);
                 default:
-                  return MO.changeSubscriptionAtRenewal(OO, DO.changeAtRenewalTo)
+                  return eU.changeSubscriptionAtRenewal(UU, jU.changeAtRenewalTo)
               }
-            }(dO.key, OO);
-            return RO((OO => null === OO ? null : {
-              ...OO,
-              for: uO,
-              answer: DO
-            })), (0, PO.f)(), !1
-          } catch (MO) {
-            return hO(MO), !0
+            }(hU.key, UU);
+            return NU((UU => null === UU ? null : {
+              ...UU,
+              for: KU,
+              answer: jU
+            })), (0, WU.g)(), !1
+          } catch (eU) {
+            return yU(eU), !0
           } finally {
-            iO(!1)
+            BU(!1)
           }
         },
         openManagePage: async function() {
-          if (null === dO || yO || qO()) return;
-          const OO = (0, QO.isDiscordClient)() ? null : window.open("", "_blank");
-          iO(!0), WO(null);
+          if (null === hU || EU || VU()) return;
+          const UU = (0, qU.isDiscordClient)() ? null : window.open("", "_blank");
+          BU(!0), rU(null);
           try {
-            const DO = await (0, wO.getBillingClient)().subscriptionManagementUrl(dO.key, LO.d.get().getCurrentLanguageCode());
-            null === OO ? await (0, gO.k)(DO) : (OO.opener = null, OO.location.href = DO)
-          } catch (DO) {
-            null === OO || void 0 === OO || OO.close(), hO(DO)
+            const jU = await (0, tU.getBillingClient)().subscriptionManagementUrl(hU.key, uU.h.get().getCurrentLanguageCode());
+            null === UU ? await (0, AU.f)(jU) : (UU.opener = null, UU.location.href = jU)
+          } catch (jU) {
+            null === UU || void 0 === UU || UU.close(), yU(jU)
           } finally {
-            iO(!1)
+            BU(!1)
           }
         },
         reload: function() {
-          eO(!1), NO((OO => OO + 1))
+          oU(!1), IU((UU => UU + 1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,16 +1,16 @@
 export const id = 207;
 export const ids = [207];
 export const modules = {
-  10156: (OO, DO, MO) => {
-    MO.d(DO, {
-      encodeBinaryMessageWithMetricsCookies: () => SO
+  10481: (UU, jU, eU) => {
+    eU.d(jU, {
+      encodeBinaryMessageWithMetricsCookies: () => FU
     });
-    var TO = MO(3411);
+    var nU = eU(3536);
 
-    function SO(OO) {
-      return TO.h.toBuffer(OO)
+    function FU(UU) {
+      return nU.j.toBuffer(UU)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

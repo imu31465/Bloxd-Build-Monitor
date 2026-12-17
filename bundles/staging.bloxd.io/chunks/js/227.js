@@ -1,260 +1,260 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  38906: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => XO
+  39336: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => zU
     });
-    MO(38915);
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(38900);
+    eU(39341);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(70),
+      pU = eU(39330);
 
-    function uO(OO, DO) {
-      return Math.max(1, Math.round(OO * DO))
+    function KU(UU, jU) {
+      return Math.max(1, Math.round(UU * jU))
     }
 
-    function kO(OO, DO) {
-      const MO = DO * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        TO = function(OO, DO) {
-          if (OO.lines) return uO(OO.lineThickness, DO) % 2;
-          if (OO.dot) return uO(OO.dotSize, DO) % 2;
-          return aO(OO, DO) % 2
-        }(OO, DO),
-        SO = QO(OO.lineThickness * MO, TO),
-        HO = uO(OO.lineLength, MO),
-        IO = Math.round(OO.gap * MO),
-        kO = OO.outline > 0 ? uO(OO.outline, MO) : 0,
-        gO = [];
-      if (OO.lines && (gO.push({
-          x: SO + IO,
+    function TU(UU, jU) {
+      const eU = jU * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        nU = function(UU, jU) {
+          if (UU.lines) return KU(UU.lineThickness, jU) % 2;
+          if (UU.dot) return KU(UU.dotSize, jU) % 2;
+          return wU(UU, jU) % 2
+        }(UU, jU),
+        FU = qU(UU.lineThickness * eU, nU),
+        OU = KU(UU.lineLength, eU),
+        pU = Math.round(UU.gap * eU),
+        TU = UU.outline > 0 ? KU(UU.outline, eU) : 0,
+        AU = [];
+      if (UU.lines && (AU.push({
+          x: FU + pU,
           y: 0,
-          w: HO,
-          h: SO,
+          w: OU,
+          h: FU,
           arm: "right"
-        }), gO.push({
-          x: -IO - HO,
+        }), AU.push({
+          x: -pU - OU,
           y: 0,
-          w: HO,
-          h: SO,
+          w: OU,
+          h: FU,
           arm: "left"
-        }), gO.push({
+        }), AU.push({
           x: 0,
-          y: SO + IO,
-          w: SO,
-          h: HO,
+          y: FU + pU,
+          w: FU,
+          h: OU,
           arm: "down"
-        }), OO.tStyle || gO.push({
+        }), UU.tStyle || AU.push({
           x: 0,
-          y: -IO - HO,
-          w: SO,
-          h: HO,
+          y: -pU - OU,
+          w: FU,
+          h: OU,
           arm: "up"
-        }), 0 === IO && gO.push({
+        }), 0 === pU && AU.push({
           x: 0,
           y: 0,
-          w: SO,
-          h: SO
-        })), OO.dot) {
-        const DO = QO(OO.dotSize * MO, TO),
-          HO = OO.lines && 0 === IO && OO.dotSize > OO.lineThickness ? Math.max(DO, SO + 2) : DO,
-          uO = (SO - HO) / 2;
-        gO.push({
-          x: uO,
-          y: uO,
-          w: HO,
-          h: HO
+          w: FU,
+          h: FU
+        })), UU.dot) {
+        const jU = qU(UU.dotSize * eU, nU),
+          OU = UU.lines && 0 === pU && UU.dotSize > UU.lineThickness ? Math.max(jU, FU + 2) : jU,
+          KU = (FU - OU) / 2;
+        AU.push({
+          x: KU,
+          y: KU,
+          w: OU,
+          h: OU
         })
       }
-      const zO = gO.map((OO => ({
-        ...OO,
-        x: OO.x - kO,
-        y: OO.y - kO,
-        w: OO.w + 2 * kO,
-        h: OO.h + 2 * kO
+      const lU = AU.map((UU => ({
+        ...UU,
+        x: UU.x - TU,
+        y: UU.y - TU,
+        w: UU.w + 2 * TU,
+        h: UU.h + 2 * TU
       })));
-      let EO = null,
-        PO = null;
-      if (OO.circle) {
-        const DO = uO(OO.circleThickness, MO),
-          HO = function(OO, DO) {
-            return OO + (OO % 2 === DO ? 0 : 1)
-          }(aO(OO, MO), TO),
-          IO = (SO - HO) / 2;
-        EO = LO(IO, HO, DO), kO > 0 && (PO = LO(IO - kO, HO + 2 * kO, DO + 2 * kO))
+      let JU = null,
+        WU = null;
+      if (UU.circle) {
+        const jU = KU(UU.circleThickness, eU),
+          OU = function(UU, jU) {
+            return UU + (UU % 2 === jU ? 0 : 1)
+          }(wU(UU, eU), nU),
+          pU = (FU - OU) / 2;
+        JU = uU(pU, OU, jU), TU > 0 && (WU = uU(pU - TU, OU + 2 * TU, jU + 2 * TU))
       }
       return {
-        cell: SO,
-        fills: gO,
-        outlines: kO > 0 ? zO : [],
-        ring: EO,
-        ringOutline: PO
+        cell: FU,
+        fills: AU,
+        outlines: TU > 0 ? lU : [],
+        ring: JU,
+        ringOutline: WU
       }
     }
 
-    function aO(OO, DO) {
-      return Math.round(OO.circleRadius * DO * 2 + uO(OO.circleThickness, DO))
+    function wU(UU, jU) {
+      return Math.round(UU.circleRadius * jU * 2 + KU(UU.circleThickness, jU))
     }
 
-    function QO(OO, DO) {
-      return Math.max(2 - DO, 2 * Math.round((OO - DO) / 2) + DO)
+    function qU(UU, jU) {
+      return Math.max(2 - jU, 2 * Math.round((UU - jU) / 2) + jU)
     }
 
-    function LO(OO, DO, MO) {
-      const TO = 2 * MO >= DO - 1;
+    function uU(UU, jU, eU) {
+      const nU = 2 * eU >= jU - 1;
       return {
-        x: OO,
-        y: OO,
-        size: DO,
-        border: Math.min(MO, Math.floor(DO / 2)),
-        filled: TO
+        x: UU,
+        y: UU,
+        size: jU,
+        border: Math.min(eU, Math.floor(jU / 2)),
+        filled: nU
       }
     }
-    var gO = MO(1386);
-    const zO = 1.4,
-      EO = .999,
-      PO = .001;
+    var AU = eU(1435);
+    const lU = 1.4,
+      JU = .999,
+      WU = .001;
 
-    function xO(OO) {
-      return String(OO ? EO : PO)
+    function aU(UU) {
+      return String(UU ? JU : WU)
     }
 
-    function XO(OO) {
-      return "classic" === OO.settings.style ? (0, gO.jsx)(CO, {
-        ...OO
-      }) : (0, gO.jsx)(jO, {
-        ...OO
+    function zU(UU) {
+      return "classic" === UU.settings.style ? (0, AU.jsx)(HU, {
+        ...UU
+      }) : (0, AU.jsx)(XU, {
+        ...UU
       })
     }
-    const pO = .125;
+    const fU = .125;
 
-    function wO(OO, DO) {
-      const MO = {};
-      if (OO.color !== IO.c.color && (MO.color = (0, IO.g)(OO.color)), OO.opacity !== IO.c.opacity && (MO.opacity = OO.opacity / 100), OO.outline !== IO.c.outline || OO.outlineColor !== IO.c.outlineColor) {
-        const DO = OO.outline,
-          TO = (0, IO.g)(OO.outlineColor);
-        MO.textShadow = DO > 0 ? `-${DO}px 0 ${TO}, 0 ${DO}px ${TO}, ${DO}px 0 ${TO}, 0 -${DO}px ${TO}` : "none"
+    function tU(UU, jU) {
+      const eU = {};
+      if (UU.color !== pU.g.color && (eU.color = (0, pU.n)(UU.color)), UU.opacity !== pU.g.opacity && (eU.opacity = UU.opacity / 100), UU.outline !== pU.g.outline || UU.outlineColor !== pU.g.outlineColor) {
+        const jU = UU.outline,
+          nU = (0, pU.n)(UU.outlineColor);
+        eU.textShadow = jU > 0 ? `-${jU}px 0 ${nU}, 0 ${jU}px ${nU}, ${jU}px 0 ${nU}, 0 -${jU}px ${nU}` : "none"
       }
-      if (OO.size !== IO.c.size) {
-        const TO = OO.size / 100;
-        MO.fontSize = DO ? `calc(max(1.3rem, 18px) * ${TO})` : `calc(1.3rem * ${TO})`, MO.marginTop = `-${pO}em`, MO.transformOrigin = `50% calc(50% + ${pO}em)`
+      if (UU.size !== pU.g.size) {
+        const nU = UU.size / 100;
+        eU.fontSize = jU ? `calc(max(1.3rem, 18px) * ${nU})` : `calc(1.3rem * ${nU})`, eU.marginTop = `-${fU}em`, eU.transformOrigin = `50% calc(50% + ${fU}em)`
       }
-      return MO
+      return eU
     }
 
-    function CO(OO) {
+    function HU(UU) {
       let {
-        settings: DO,
-        touch: MO,
-        inPreview: TO,
-        inEditor: IO,
-        pressed: uO = !1,
-        pressRef: kO
-      } = OO;
-      const aO = (0, HO.useRef)(null),
-        QO = (0, HO.useRef)(null),
-        LO = void 0 !== kO && DO.growOnClick;
-      (0, HO.useLayoutEffect)((() => {
-        if (kO && LO) return kO.current = OO => {
-          aO.current && QO.current && (aO.current.style.opacity = xO(!OO), QO.current.style.opacity = xO(OO))
+        settings: jU,
+        touch: eU,
+        inPreview: nU,
+        inEditor: pU,
+        pressed: KU = !1,
+        pressRef: TU
+      } = UU;
+      const wU = (0, OU.useRef)(null),
+        qU = (0, OU.useRef)(null),
+        uU = void 0 !== TU && jU.growOnClick;
+      (0, OU.useLayoutEffect)((() => {
+        if (TU && uU) return TU.current = UU => {
+          wU.current && qU.current && (wU.current.style.opacity = aU(!UU), qU.current.style.opacity = aU(UU))
         }, () => {
-          kO.current = null
+          TU.current = null
         }
-      }), [kO, LO]);
-      const EO = OO => (0, gO.jsx)("div", {
-        className: SO()("Crosshair", {
-          Touch: MO,
-          CrosshairInPreview: TO,
-          CrosshairInEditor: IO || TO
+      }), [TU, uU]);
+      const JU = UU => (0, AU.jsx)("div", {
+        className: FU()("Crosshair", {
+          Touch: eU,
+          CrosshairInPreview: nU,
+          CrosshairInEditor: pU || nU
         }),
         style: {
-          transform: OO ? `scale(${zO})` : "scale(1)",
-          ...wO(DO, MO)
+          transform: UU ? `scale(${lU})` : "scale(1)",
+          ...tU(jU, eU)
         },
         children: "+"
       });
-      return LO ? (0, gO.jsxs)(gO.Fragment, {
-        children: [(0, gO.jsx)("div", {
+      return uU ? (0, AU.jsxs)(AU.Fragment, {
+        children: [(0, AU.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: aO,
+          ref: wU,
           style: {
-            opacity: xO(!uO)
+            opacity: aU(!KU)
           },
-          children: EO(!1)
-        }), (0, gO.jsx)("div", {
+          children: JU(!1)
+        }), (0, AU.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: QO,
+          ref: qU,
           style: {
-            opacity: xO(uO)
+            opacity: aU(KU)
           },
-          children: EO(!0)
+          children: JU(!0)
         })]
-      }) : EO(uO && DO.growOnClick)
+      }) : JU(KU && jU.growOnClick)
     }
 
-    function ZO(OO, DO) {
-      return OO / DO + "px"
+    function DU(UU, jU) {
+      return UU / jU + "px"
     }
 
-    function KO(OO, DO, MO, TO) {
+    function RU(UU, jU, eU, nU) {
       return {
-        ...AO(OO, DO, MO),
-        width: ZO(OO.w, MO),
-        height: ZO(OO.h, MO),
-        background: TO
+        ...cU(UU, jU, eU),
+        width: DU(UU.w, eU),
+        height: DU(UU.h, eU),
+        background: nU
       }
     }
 
-    function UO(OO, DO, MO) {
+    function LU(UU, jU, eU) {
       return {
-        left: ZO(OO.x, DO),
-        top: ZO(OO.y, DO),
-        width: ZO(OO.size, DO),
-        height: ZO(OO.size, DO),
-        borderWidth: ZO(OO.border, DO),
-        borderColor: MO,
-        background: OO.filled ? MO : void 0
+        left: DU(UU.x, jU),
+        top: DU(UU.y, jU),
+        width: DU(UU.size, jU),
+        height: DU(UU.size, jU),
+        borderWidth: DU(UU.border, jU),
+        borderColor: eU,
+        background: UU.filled ? eU : void 0
       }
     }
-    const sO = {
+    const SU = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function AO(OO, DO, MO) {
-      const [TO, SO] = OO.arm ? sO[OO.arm] : [0, 0], HO = Math.round(DO * MO);
+    function cU(UU, jU, eU) {
+      const [nU, FU] = UU.arm ? SU[UU.arm] : [0, 0], OU = Math.round(jU * eU);
       return {
-        left: ZO(OO.x + TO * HO, MO),
-        top: ZO(OO.y + SO * HO, MO)
+        left: DU(UU.x + nU * OU, eU),
+        top: DU(UU.y + FU * OU, eU)
       }
     }
 
-    function RO(OO) {
-      return OO.arm ? {
-        "data-arm": OO.arm,
-        "data-x": OO.x,
-        "data-y": OO.y
+    function NU(UU) {
+      return UU.arm ? {
+        "data-arm": UU.arm,
+        "data-x": UU.x,
+        "data-y": UU.y
       } : {}
     }
 
-    function jO(OO) {
+    function XU(UU) {
       let {
-        settings: DO,
-        inPreview: MO,
-        inEditor: TO,
-        pressed: uO = !1,
-        spread: aO,
-        spreadRef: QO
-      } = OO;
-      const LO = (0, HO.useRef)(null),
+        settings: jU,
+        inPreview: eU,
+        inEditor: nU,
+        pressed: KU = !1,
+        spread: wU,
+        spreadRef: qU
+      } = UU;
+      const uU = (0, OU.useRef)(null),
         {
-          box: EO,
-          dpr: PO
-        } = function(OO) {
-          const [DO, MO] = (0, HO.useState)({
+          box: JU,
+          dpr: WU
+        } = function(UU) {
+          const [jU, eU] = (0, OU.useState)({
             box: {
               left: 0,
               top: 0,
@@ -263,200 +263,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, HO.useLayoutEffect)((() => {
-            const DO = OO.current;
-            if (!DO) return;
-            const TO = () => {
-              const OO = DO.getBoundingClientRect(),
-                TO = window.devicePixelRatio || 1;
-              MO((DO => DO.dpr === TO && DO.box.left === OO.left && DO.box.top === OO.top && DO.box.width === OO.width && DO.box.height === OO.height ? DO : {
+          return (0, OU.useLayoutEffect)((() => {
+            const jU = UU.current;
+            if (!jU) return;
+            const nU = () => {
+              const UU = jU.getBoundingClientRect(),
+                nU = window.devicePixelRatio || 1;
+              eU((jU => jU.dpr === nU && jU.box.left === UU.left && jU.box.top === UU.top && jU.box.width === UU.width && jU.box.height === UU.height ? jU : {
                 box: {
-                  left: OO.left,
-                  top: OO.top,
-                  width: OO.width,
-                  height: OO.height
+                  left: UU.left,
+                  top: UU.top,
+                  width: UU.width,
+                  height: UU.height
                 },
-                dpr: TO
+                dpr: nU
               }))
             };
-            TO();
-            const SO = new ResizeObserver(TO);
-            return SO.observe(DO), window.addEventListener("resize", TO), window.addEventListener("scroll", TO, !0), () => {
-              SO.disconnect(), window.removeEventListener("resize", TO), window.removeEventListener("scroll", TO, !0)
+            nU();
+            const FU = new ResizeObserver(nU);
+            return FU.observe(jU), window.addEventListener("resize", nU), window.addEventListener("scroll", nU, !0), () => {
+              FU.disconnect(), window.removeEventListener("resize", nU), window.removeEventListener("scroll", nU, !0)
             }
-          }), [OO]), DO
-        }(LO),
-        xO = (0, HO.useRef)(PO);
-      xO.current = PO;
-      const XO = kO(DO, PO, uO && DO.growOnClick ? zO : 1),
-        pO = function(OO, DO, MO) {
-          const TO = Math.round((OO.left + OO.width / 2) * MO - DO / 2),
-            SO = Math.round((OO.top + OO.height / 2) * MO - DO / 2);
+          }), [UU]), jU
+        }(uU),
+        aU = (0, OU.useRef)(WU);
+      aU.current = WU;
+      const zU = TU(jU, WU, KU && jU.growOnClick ? lU : 1),
+        fU = function(UU, jU, eU) {
+          const nU = Math.round((UU.left + UU.width / 2) * eU - jU / 2),
+            FU = Math.round((UU.top + UU.height / 2) * eU - jU / 2);
           return {
-            x: TO / MO - OO.left,
-            y: SO / MO - OO.top
+            x: nU / eU - UU.left,
+            y: FU / eU - UU.top
           }
-        }(EO, XO.cell, PO),
-        wO = (0, IO.g)(DO.color),
-        CO = (0, IO.g)(DO.outlineColor),
-        ZO = (0, HO.useRef)(0);
-      (0, HO.useLayoutEffect)((() => {
-        if (QO) return QO.current = OO => {
-          var DO;
-          ZO.current = OO, null === (DO = LO.current) || void 0 === DO || DO.querySelectorAll("[data-arm]").forEach((DO => {
-            Object.assign(DO.style, AO(function(OO) {
+        }(JU, zU.cell, WU),
+        tU = (0, pU.n)(jU.color),
+        HU = (0, pU.n)(jU.outlineColor),
+        DU = (0, OU.useRef)(0);
+      (0, OU.useLayoutEffect)((() => {
+        if (qU) return qU.current = UU => {
+          var jU;
+          DU.current = UU, null === (jU = uU.current) || void 0 === jU || jU.querySelectorAll("[data-arm]").forEach((jU => {
+            Object.assign(jU.style, cU(function(UU) {
               return {
-                x: Number(OO.dataset.x),
-                y: Number(OO.dataset.y),
-                arm: OO.dataset.arm
+                x: Number(UU.dataset.x),
+                y: Number(UU.dataset.y),
+                arm: UU.dataset.arm
               }
-            }(DO), OO, xO.current))
+            }(jU), UU, aU.current))
           }))
         }, () => {
-          QO.current = null
+          qU.current = null
         }
-      }), [QO]);
-      const sO = null !== aO && void 0 !== aO ? aO : ZO.current;
-      return (0, gO.jsx)("div", {
-        ref: LO,
-        className: SO()("CrosshairShapes", {
-          CrosshairInPreview: MO,
-          CrosshairInEditor: TO || MO,
-          CrosshairSpreads: void 0 !== QO
+      }), [qU]);
+      const SU = null !== wU && void 0 !== wU ? wU : DU.current;
+      return (0, AU.jsx)("div", {
+        ref: uU,
+        className: FU()("CrosshairShapes", {
+          CrosshairInPreview: eU,
+          CrosshairInEditor: nU || eU,
+          CrosshairSpreads: void 0 !== qU
         }),
-        children: (0, gO.jsx)("div", {
+        children: (0, AU.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: pO.x,
-            top: pO.y,
-            opacity: DO.opacity / 100
+            left: fU.x,
+            top: fU.y,
+            opacity: jU.opacity / 100
           },
-          children: (0, gO.jsxs)("div", {
+          children: (0, AU.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [XO.ringOutline && (0, gO.jsx)("div", {
+            children: [zU.ringOutline && (0, AU.jsx)("div", {
               className: "CrosshairRing",
-              style: UO(XO.ringOutline, PO, CO)
-            }), XO.outlines.map(((OO, DO) => (0, gO.jsx)("div", {
+              style: LU(zU.ringOutline, WU, HU)
+            }), zU.outlines.map(((UU, jU) => (0, AU.jsx)("div", {
               className: "CrosshairPart",
-              ...RO(OO),
-              style: KO(OO, sO, PO, CO)
-            }, `o${DO}`))), XO.ring && (0, gO.jsx)("div", {
+              ...NU(UU),
+              style: RU(UU, SU, WU, HU)
+            }, `o${jU}`))), zU.ring && (0, AU.jsx)("div", {
               className: "CrosshairRing",
-              style: UO(XO.ring, PO, wO)
-            }), XO.fills.map(((OO, DO) => (0, gO.jsx)("div", {
+              style: LU(zU.ring, WU, tU)
+            }), zU.fills.map(((UU, jU) => (0, AU.jsx)("div", {
               className: "CrosshairPart",
-              ...RO(OO),
-              style: KO(OO, sO, PO, wO)
-            }, `f${DO}`)))]
+              ...NU(UU),
+              style: RU(UU, SU, WU, tU)
+            }, `f${jU}`)))]
           })
         })
       })
     }
   },
-  38917: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      i: () => xO,
-      l: () => PO
+  39345: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => qU,
+      g: () => aU,
+      h: () => WU
     });
-    var TO = MO(38900);
-    const SO = "XH1-",
-      HO = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      IO = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      uO = ["color", "outlineColor"],
-      kO = 1 + 3 * uO.length + IO.length + 1,
-      aO = Math.ceil(8 * kO / Math.log2(62)),
-      QO = SO.length + aO;
+    var nU = eU(39330);
+    const FU = "XH1-",
+      OU = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      pU = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      KU = ["color", "outlineColor"],
+      TU = 1 + 3 * KU.length + pU.length + 1,
+      wU = Math.ceil(8 * TU / Math.log2(62)),
+      qU = FU.length + wU;
 
-    function LO(OO) {
-      let DO = 90;
-      for (const MO of OO) DO = 31 * DO + MO & 255;
-      return DO
+    function uU(UU) {
+      let jU = 90;
+      for (const eU of UU) jU = 31 * jU + eU & 255;
+      return jU
     }
-    const gO = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      zO = BigInt(gO.length);
+    const AU = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      lU = BigInt(AU.length);
 
-    function EO(OO, DO) {
-      let MO = 0n;
-      for (const SO of OO) {
-        const OO = gO.indexOf(SO);
-        if (OO < 0) return null;
-        MO = MO * zO + BigInt(OO)
+    function JU(UU, jU) {
+      let eU = 0n;
+      for (const FU of UU) {
+        const UU = AU.indexOf(FU);
+        if (UU < 0) return null;
+        eU = eU * lU + BigInt(UU)
       }
-      if (MO >> BigInt(8 * DO) !== 0n) return null;
-      const TO = [];
-      for (let SO = 0; SO < DO; SO++) TO.unshift(Number(0xffn & MO)), MO >>= 8n;
-      return TO
+      if (eU >> BigInt(8 * jU) !== 0n) return null;
+      const nU = [];
+      for (let FU = 0; FU < jU; FU++) nU.unshift(Number(0xffn & eU)), eU >>= 8n;
+      return nU
     }
 
-    function PO(OO) {
-      let DO = "shapes" === OO.style ? 1 : 0;
-      HO.forEach(((MO, TO) => {
-        OO[MO] && (DO |= 1 << TO + 1)
+    function WU(UU) {
+      let jU = "shapes" === UU.style ? 1 : 0;
+      OU.forEach(((eU, nU) => {
+        UU[eU] && (jU |= 1 << nU + 1)
       }));
-      const MO = [DO];
-      for (const SO of uO) {
-        const DO = (0, TO.e)(SO, OO[SO]);
-        MO.push(DO >> 16 & 255, DO >> 8 & 255, 255 & DO)
+      const eU = [jU];
+      for (const FU of KU) {
+        const jU = (0, nU.j)(FU, UU[FU]);
+        eU.push(jU >> 16 & 255, jU >> 8 & 255, 255 & jU)
       }
-      for (const SO of IO) {
+      for (const FU of pU) {
         const {
-          min: DO,
-          step: HO
-        } = TO.b[SO];
-        MO.push(Math.round(((0, TO.e)(SO, OO[SO]) - DO) / HO))
+          min: jU,
+          step: OU
+        } = nU.e[FU];
+        eU.push(Math.round(((0, nU.j)(FU, UU[FU]) - jU) / OU))
       }
-      return MO.push(LO(MO)), SO + function(OO, DO) {
-        let MO = 0n;
-        for (const SO of OO) MO = MO << 8n | BigInt(SO);
-        let TO = "";
-        for (let SO = 0; SO < DO; SO++) TO = gO[Number(MO % zO)] + TO, MO /= zO;
-        return TO
-      }(MO, aO)
+      return eU.push(uU(eU)), FU + function(UU, jU) {
+        let eU = 0n;
+        for (const FU of UU) eU = eU << 8n | BigInt(FU);
+        let nU = "";
+        for (let FU = 0; FU < jU; FU++) nU = AU[Number(eU % lU)] + nU, eU /= lU;
+        return nU
+      }(eU, wU)
     }
 
-    function xO(OO) {
-      for (const DO of OO.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${aO}})`, "gi"))) {
-        const OO = XO(EO(DO[1], kO));
-        if (OO) return OO
+    function aU(UU) {
+      for (const jU of UU.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${wU}})`, "gi"))) {
+        const UU = zU(JU(jU[1], TU));
+        if (UU) return UU
       }
       return null
     }
 
-    function XO(OO) {
-      if (!OO || OO.length !== kO || LO(OO.slice(0, -1)) !== OO[OO.length - 1]) return null;
-      const DO = OO[0],
-        MO = {
-          ...TO.c,
-          style: 1 & DO ? "shapes" : "classic"
+    function zU(UU) {
+      if (!UU || UU.length !== TU || uU(UU.slice(0, -1)) !== UU[UU.length - 1]) return null;
+      const jU = UU[0],
+        eU = {
+          ...nU.g,
+          style: 1 & jU ? "shapes" : "classic"
         };
-      HO.forEach(((OO, TO) => {
-        MO[OO] = 0 !== (DO & 1 << TO + 1)
+      OU.forEach(((UU, nU) => {
+        eU[UU] = 0 !== (jU & 1 << nU + 1)
       }));
-      let SO = 1;
-      for (const TO of uO) MO[TO] = OO[SO] << 16 | OO[SO + 1] << 8 | OO[SO + 2], SO += 3;
-      for (const HO of IO) {
+      let FU = 1;
+      for (const nU of KU) eU[nU] = UU[FU] << 16 | UU[FU + 1] << 8 | UU[FU + 2], FU += 3;
+      for (const OU of pU) {
         const {
-          min: DO,
-          step: IO
-        } = TO.b[HO];
-        MO[HO] = (0, TO.e)(HO, DO + OO[SO] * IO), SO++
+          min: jU,
+          step: pU
+        } = nU.e[OU];
+        eU[OU] = (0, nU.j)(OU, jU + UU[FU] * pU), FU++
       }
-      return MO
+      return eU
     }
   },
-  38900: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => SO,
-      e: () => HO,
-      g: () => aO,
-      k: () => kO,
-      o: () => QO,
-      s: () => uO,
-      t: () => IO
+  39330: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => nU,
+      g: () => FU,
+      j: () => OU,
+      n: () => wU,
+      q: () => TU,
+      s: () => qU,
+      t: () => KU,
+      u: () => pU
     });
-    const TO = {
+    const nU = {
         opacity: {
           min: 5,
           max: 100,
@@ -513,7 +513,7 @@ export const modules = {
           step: 1
         }
       },
-      SO = Object.freeze({
+      FU = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -534,140 +534,140 @@ export const modules = {
         forGuns: !1
       });
 
-    function HO(OO, DO) {
-      var MO;
+    function OU(UU, jU) {
+      var eU;
       const {
-        min: HO,
-        max: IO,
-        step: uO
-      } = TO[OO];
-      if (!Number.isFinite(DO)) return SO[OO];
-      const kO = (null !== (MO = String(uO).split(".")[1]) && void 0 !== MO ? MO : "").length,
-        aO = Number((Math.round(DO / uO) * uO).toFixed(kO));
-      return Math.min(IO, Math.max(HO, aO))
+        min: OU,
+        max: pU,
+        step: KU
+      } = nU[UU];
+      if (!Number.isFinite(jU)) return FU[UU];
+      const TU = (null !== (eU = String(KU).split(".")[1]) && void 0 !== eU ? eU : "").length,
+        wU = Number((Math.round(jU / KU) * KU).toFixed(TU));
+      return Math.min(pU, Math.max(OU, wU))
     }
 
-    function IO(OO, DO, MO) {
-      const TO = "number" === typeof MO ? HO(DO, MO) : MO;
+    function pU(UU, jU, eU) {
+      const nU = "number" === typeof eU ? OU(jU, eU) : eU;
       return {
-        ...OO,
-        [DO]: TO
+        ...UU,
+        [jU]: nU
       }
     }
 
-    function uO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(SO).every((TO => MO.includes(TO) || OO[TO] === DO[TO]))
+    function KU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(FU).every((nU => eU.includes(nU) || UU[nU] === jU[nU]))
     }
 
-    function kO(OO) {
-      return uO(OO, SO)
+    function TU(UU) {
+      return KU(UU, FU)
     }
 
-    function aO(OO) {
-      return `#${OO.toString(16).padStart(6,"0")}`
+    function wU(UU) {
+      return `#${UU.toString(16).padStart(6,"0")}`
     }
 
-    function QO(OO) {
-      const DO = /^#?([0-9a-f]{6})$/i.exec(OO.trim());
-      return DO ? parseInt(DO[1], 16) : null
+    function qU(UU) {
+      const jU = /^#?([0-9a-f]{6})$/i.exec(UU.trim());
+      return jU ? parseInt(jU[1], 16) : null
     }
   },
-  38926: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => QO,
-      d: () => LO,
-      f: () => gO,
-      i: () => zO
+  39350: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => qU,
+      f: () => uU,
+      j: () => AU,
+      l: () => lU
     });
-    var TO = MO(63),
-      SO = MO(27),
-      HO = MO(38917),
-      IO = MO(38900);
-    const uO = "crosshairCode";
-    let kO = null;
-    const aO = new Set;
+    var nU = eU(70),
+      FU = eU(32),
+      OU = eU(39345),
+      pU = eU(39330);
+    const KU = "crosshairCode";
+    let TU = null;
+    const wU = new Set;
 
-    function QO() {
-      if (null === kO) {
-        var OO;
-        const DO = SO.g.getItem(uO);
-        kO = null !== (OO = "string" === typeof DO ? (0, HO.i)(DO) : null) && void 0 !== OO ? OO : IO.c
+    function qU() {
+      if (null === TU) {
+        var UU;
+        const jU = FU.g.getItem(KU);
+        TU = null !== (UU = "string" === typeof jU ? (0, OU.g)(jU) : null) && void 0 !== UU ? UU : pU.g
       }
-      return kO
+      return TU
     }
 
-    function LO(OO) {
-      kO = OO, (0, IO.k)(OO) ? SO.g.removeItem(uO) : SO.g.setItem(uO, (0, HO.l)(OO));
-      for (const DO of aO) DO()
+    function uU(UU) {
+      TU = UU, (0, pU.q)(UU) ? FU.g.removeItem(KU) : FU.g.setItem(KU, (0, OU.h)(UU));
+      for (const jU of wU) jU()
     }
 
-    function gO(OO) {
-      return aO.add(OO), () => {
-        aO.delete(OO)
+    function AU(UU) {
+      return wU.add(UU), () => {
+        wU.delete(UU)
       }
     }
 
-    function zO() {
-      const [OO, DO] = (0, TO.useState)(QO);
-      return (0, TO.useEffect)((() => {
-        const OO = () => {
-          DO(QO())
+    function lU() {
+      const [UU, jU] = (0, nU.useState)(qU);
+      return (0, nU.useEffect)((() => {
+        const UU = () => {
+          jU(qU())
         };
-        return OO(), gO(OO)
-      }), []), OO
+        return UU(), AU(UU)
+      }), []), UU
     }
   },
-  38897: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      g: () => SO
+  39323: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => OU,
+      e: () => FU
     });
-    var TO = MO(13);
+    var nU = eU(15);
 
-    function SO(OO, DO) {
-      return OO && !DO
+    function FU(UU, jU) {
+      return UU && !jU
     }
 
-    function HO() {
-      return SO(TO.e.get("isTouchScreen"), TO.e.get("clientEscMenuOptions").touchActionButtons)
+    function OU() {
+      return FU(nU.e.get("isTouchScreen"), nU.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  12768: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      d: () => IO,
-      e: () => uO,
-      g: () => kO
+  13095: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU,
+      g: () => pU,
+      k: () => KU,
+      m: () => TU
     });
-    var TO = MO(18);
-    const SO = "touchSprintChanged";
-    let HO = !0;
+    var nU = eU(22);
+    const FU = "touchSprintChanged";
+    let OU = !0;
 
-    function IO() {
-      return HO
+    function pU() {
+      return OU
     }
 
-    function uO(OO) {
-      OO !== HO && (HO = OO, TO.k.kL(SO, OO))
+    function KU(UU) {
+      UU !== OU && (OU = UU, nU.m.Au(FU, UU))
     }
 
-    function kO(OO, DO) {
-      return null !== OO && null !== DO && OO > DO
+    function TU(UU, jU) {
+      return null !== UU && null !== jU && UU > jU
     }
   },
-  39032: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  39458: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU
     });
-    var TO = MO(115);
-    const SO = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var nU = eU(144);
+    const FU = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function HO(OO) {
-      return (0, TO.e)(SO, OO)
+    function OU(UU) {
+      return (0, nU.c)(FU, UU)
     }
   },
-  38915: () => {}
+  39341: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,229 +1,229 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  41220: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      rasterNametag: () => IO
+  41662: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      rasterNametag: () => pU
     });
-    var TO = MO(41223),
-      SO = MO(41225),
-      HO = MO(41316);
-    async function IO(OO) {
-      var DO;
-      await HO.l.load();
-      const MO = {
-          name: OO.name,
+    var nU = eU(41664),
+      FU = eU(41670),
+      OU = eU(41756);
+    async function pU(UU) {
+      var jU;
+      await OU.l.load();
+      const eU = {
+          name: UU.name,
           info: null,
-          colour: null !== (DO = OO.nameColour) && void 0 !== DO ? DO : "default",
-          ranks: OO.ranks,
+          colour: null !== (jU = UU.nameColour) && void 0 !== jU ? jU : "default",
+          ranks: UU.ranks,
           effects: [],
           health: null,
-          KQ: null,
+          Xq: null,
           hideNameSeed: null,
-          player: !OO.isYou && void 0 === OO.relation
+          player: !UU.isYou && void 0 === UU.relation
         },
-        IO = document.createElement("canvas");
-      IO.getContext("2d", {
+        pU = document.createElement("canvas");
+      pU.getContext("2d", {
         willReadFrequently: !0
       });
-      const [uO, kO] = (0, SO.c)((0, SO.g)(TO.c.Nametag, MO), IO, !0);
-      return 0 === uO || 0 === kO ? null : {
-        src: IO.toDataURL("image/png"),
-        width: uO,
-        height: kO
+      const [KU, TU] = (0, FU.d)((0, FU.e)(nU.c.Nametag, eU), pU, !0);
+      return 0 === KU || 0 === TU ? null : {
+        src: pU.toDataURL("image/png"),
+        width: KU,
+        height: TU
       }
     }
   },
-  41190: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      capturePreviewPicture: () => jO,
-      holdPreviewsLow: () => HO.f,
-      openLiveFigure: () => RO,
-      pageRenderBackend: () => CO.C,
-      rasterNametag: () => wO.rasterNametag,
-      yoursOnly: () => ZO
+  41618: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      capturePreviewPicture: () => XU,
+      holdPreviewsLow: () => OU.e,
+      openLiveFigure: () => NU,
+      pageRenderBackend: () => HU.N,
+      rasterNametag: () => tU.rasterNametag,
+      yoursOnly: () => DU
     });
-    var TO = MO(4811),
-      SO = MO(39046),
-      HO = MO(41194),
-      IO = MO(41196),
-      uO = MO(5547),
-      kO = MO(6402);
-    var aO = MO(41204),
-      QO = MO(41211);
-    const LO = 16,
-      gO = 40;
-    let zO = null;
+    var nU = eU(4964),
+      FU = eU(39472),
+      OU = eU(41626),
+      pU = eU(41631),
+      KU = eU(5745),
+      TU = eU(6614);
+    var wU = eU(41639),
+      qU = eU(41648);
+    const uU = 16,
+      AU = 40;
+    let lU = null;
 
-    function EO(OO, DO) {
+    function JU(UU, jU) {
       let {
-        canvas: MO,
-        x: TO,
-        width: SO
-      } = OO;
-      if (0 === SO || 0 === MO.height) return null;
-      if (zO ??= document.createElement("canvas").getContext("2d", {
+        canvas: eU,
+        x: nU,
+        width: FU
+      } = UU;
+      if (0 === FU || 0 === eU.height) return null;
+      if (lU ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === zO) return null;
-      const HO = zO.canvas;
-      HO.height = Math.min(MO.height, DO), HO.width = Math.max(1, Math.round(SO * HO.height / MO.height));
-      const IO = zO;
-      return IO.imageSmoothingQuality = "high", IO.drawImage(MO, TO, 0, SO, MO.height, 0, 0, HO.width, HO.height), {
-        cols: HO.width,
-        rows: HO.height,
-        pixels: IO.getImageData(0, 0, HO.width, HO.height).data
+        }), null === lU) return null;
+      const OU = lU.canvas;
+      OU.height = Math.min(eU.height, jU), OU.width = Math.max(1, Math.round(FU * OU.height / eU.height));
+      const pU = lU;
+      return pU.imageSmoothingQuality = "high", pU.drawImage(eU, nU, 0, FU, eU.height, 0, 0, OU.width, OU.height), {
+        cols: OU.width,
+        rows: OU.height,
+        pixels: pU.getImageData(0, 0, OU.width, OU.height).data
       }
     }
-    var PO = MO(706),
-      xO = MO(4513);
-    const XO = 30,
-      pO = 1e4;
-    var wO = MO(41220),
-      CO = MO(41369);
-    const ZO = !1,
-      KO = (UO = {
-        joinedAt: HO.B,
-        playable: HO.E
+    var WU = eU(811),
+      aU = eU(4660);
+    const zU = 30,
+      fU = 1e4;
+    var tU = eU(41662),
+      HU = eU(41801);
+    const DU = !1,
+      RU = (LU = {
+        joinedAt: OU.D,
+        playable: OU.E
       }, {
         minGapMs: () => {
-          const OO = UO.joinedAt();
-          return null !== OO && sO() - OO >= 1500 && !UO.playable() ? 1e3 : 250
+          const UU = LU.joinedAt();
+          return null !== UU && SU() - UU >= 1500 && !LU.playable() ? 1e3 : 250
         },
-        now: sO = () => performance.now()
+        now: SU = () => performance.now()
       });
-    var UO, sO;
-    const AO = IO.b * kO.c / kO.b;
+    var LU, SU;
+    const cU = pU.b * TU.g / TU.e;
 
-    function RO(OO, DO, MO, kO) {
-      const zO = SO.i.openCharacter(OO, "player");
-      let wO = !1,
-        CO = !1,
-        ZO = null,
-        UO = {
-          alpha: TO.e.player.yaw,
-          beta: TO.e.player.pitch
+    function NU(UU, jU, eU, TU) {
+      const lU = FU.g.openCharacter(UU, "player");
+      let tU = !1,
+        HU = !1,
+        DU = null,
+        LU = {
+          alpha: nU.b.player.yaw,
+          beta: nU.b.player.pitch
         };
-      let sO = null,
-        RO = null;
-      const jO = async () => {
-        const OO = zO.dev.canvas(),
-          DO = await (TO = () => OO.isConnected && function(OO) {
-            const DO = EO((0, aO.d)(OO), LO);
-            return null !== DO && (0, QO.d)(DO.pixels)
-          }(OO), SO = HO.d, IO = () => !wO && zO.isReady(), uO = KO, new Promise((OO => {
-            let DO = Number.NEGATIVE_INFINITY;
-            const MO = () => {
-              SO((() => {
+      let SU = null,
+        NU = null;
+      const XU = async () => {
+        const UU = lU.dev.canvas(),
+          jU = await (nU = () => UU.isConnected && function(UU) {
+            const jU = JU((0, wU.d)(UU), uU);
+            return null !== jU && (0, qU.b)(jU.pixels)
+          }(UU), FU = OU.d, pU = () => !tU && lU.isReady(), KU = RU, new Promise((UU => {
+            let jU = Number.NEGATIVE_INFINITY;
+            const eU = () => {
+              FU((() => {
                 try {
-                  if (!IO()) return void OO(!1);
-                  const SO = uO.now(),
-                    HO = "function" === typeof uO.minGapMs ? uO.minGapMs() : uO.minGapMs;
-                  if (SO - DO >= HO && (DO = SO, TO())) return void OO(!0);
-                  MO()
-                } catch (SO) {
-                  console.warn("[loading-character] couldn't read a figure's frame", SO), OO(!1)
+                  if (!pU()) return void UU(!1);
+                  const FU = KU.now(),
+                    OU = "function" === typeof KU.minGapMs ? KU.minGapMs() : KU.minGapMs;
+                  if (FU - jU >= OU && (jU = FU, nU())) return void UU(!0);
+                  eU()
+                } catch (FU) {
+                  console.warn("[loading-character] couldn't read a figure's frame", FU), UU(!1)
                 }
               }))
             };
-            MO()
+            eU()
           })));
-        var TO, SO, IO, uO;
-        return !DO || wO || CO || (CO = !0, MO(!0)), DO
+        var nU, FU, pU, KU;
+        return !jU || tU || HU || (HU = !0, eU(!0)), jU
       };
-      return zO.ready.then((() => !wO && function(OO, DO, MO) {
-        for (const IO of PO.s) {
-          var TO;
-          OO.setCosmetic(IO, null !== (TO = DO.cosmetics[IO]) && void 0 !== TO ? TO : (0, xO.e)(IO))
+      return lU.ready.then((() => !tU && function(UU, jU, eU) {
+        for (const pU of WU.o) {
+          var nU;
+          UU.setCosmetic(pU, null !== (nU = jU.cosmetics[pU]) && void 0 !== nU ? nU : (0, aU.d)(pU))
         }
-        const SO = Promise.all(PO.s.map((DO => OO.untilDrawn(DO)))).then((() => !0)),
-          HO = new Promise((OO => {
+        const FU = Promise.all(WU.o.map((jU => UU.untilDrawn(jU)))).then((() => !0)),
+          OU = new Promise((UU => {
             setTimeout((() => {
-              MO((() => {
-                OO(!1)
+              eU((() => {
+                UU(!1)
               }))
-            }), pO)
+            }), fU)
           }));
-        return Promise.race([SO, HO])
-      }(zO, DO, HO.d))).then((async OO => {
-        if (!wO && zO.isReady() && await jO() && OO) return (0, aO.f)(zO.dev.canvas(), (() => !wO && zO.isReady()), kO, XO)
-      })).catch((OO => {
-        console.warn("[loading-character] a figure couldn't draw", OO)
+        return Promise.race([FU, OU])
+      }(lU, jU, OU.d))).then((async UU => {
+        if (!tU && lU.isReady() && await XU() && UU) return (0, wU.f)(lU.dev.canvas(), (() => !tU && lU.isReady()), TU, zU)
+      })).catch((UU => {
+        console.warn("[loading-character] a figure couldn't draw", UU)
       })), {
-        resize: (OO, DO) => {
-          const TO = (0, IO.c)(OO, DO, window.devicePixelRatio, void 0, AO),
-            SO = null !== ZO && (ZO[0] !== TO[0] || ZO[1] !== TO[1]);
-          ZO = TO, zO.resize(OO, DO, AO), SO && CO && (CO = !1, MO(!1), jO())
+        resize: (UU, jU) => {
+          const nU = (0, pU.c)(UU, jU, window.devicePixelRatio, void 0, cU),
+            FU = null !== DU && (DU[0] !== nU[0] || DU[1] !== nU[1]);
+          DU = nU, lU.resize(UU, jU, cU), FU && HU && (HU = !1, eU(!1), XU())
         },
-        turn: (OO, DO) => {
-          !wO && zO.isReady() && ((OO, DO) => {
-            UO = (0, uO.l)(UO, OO, DO), zO.setOrbit({
-              yaw: UO.alpha,
-              pitch: UO.beta
+        turn: (UU, jU) => {
+          !tU && lU.isReady() && ((UU, jU) => {
+            LU = (0, KU.i)(LU, UU, jU), lU.setOrbit({
+              yaw: LU.alpha,
+              pitch: LU.beta
             })
-          })(OO, DO)
+          })(UU, jU)
         },
         readHitMask: () => {
-          var OO;
-          null === (OO = RO) || void 0 === OO || OO();
-          const DO = OO => {
-            RO = (0, HO.d)((() => {
-              RO = null;
-              const MO = zO.dev.canvas(),
-                TO = !wO && zO.isReady() && MO.isConnected ? function(OO) {
-                  const DO = EO({
-                    canvas: OO,
+          var UU;
+          null === (UU = NU) || void 0 === UU || UU();
+          const jU = UU => {
+            NU = (0, OU.d)((() => {
+              NU = null;
+              const eU = lU.dev.canvas(),
+                nU = !tU && lU.isReady() && eU.isConnected ? function(UU) {
+                  const jU = JU({
+                    canvas: UU,
                     x: 0,
-                    width: OO.width
-                  }, gO);
-                  if (null === DO || !(0, QO.d)(DO.pixels)) return null;
-                  const MO = new Uint8Array(DO.cols * DO.rows);
-                  for (let TO = 0; TO < MO.length; TO++) MO[TO] = 0 !== DO.pixels[4 * TO + 3] ? 1 : 0;
+                    width: UU.width
+                  }, AU);
+                  if (null === jU || !(0, qU.b)(jU.pixels)) return null;
+                  const eU = new Uint8Array(jU.cols * jU.rows);
+                  for (let nU = 0; nU < eU.length; nU++) eU[nU] = 0 !== jU.pixels[4 * nU + 3] ? 1 : 0;
                   return {
-                    cols: DO.cols,
-                    rows: DO.rows,
-                    drawn: MO
+                    cols: jU.cols,
+                    rows: jU.rows,
+                    drawn: eU
                   }
-                }(MO) : null;
-              null !== TO ? sO = TO : OO > 1 && !wO && DO(OO - 1)
+                }(eU) : null;
+              null !== nU ? SU = nU : UU > 1 && !tU && jU(UU - 1)
             }))
           };
-          DO(XO)
+          jU(zU)
         },
-        hitMask: () => sO,
+        hitMask: () => SU,
         close: () => {
-          var OO;
-          wO = !0, null === (OO = RO) || void 0 === OO || OO(), zO.close()
+          var UU;
+          tU = !0, null === (UU = NU) || void 0 === UU || UU(), lU.close()
         }
       }
     }
 
-    function jO(OO, DO) {
-      return new Promise((MO => {
-        const TO = SO => {
-          (0, HO.d)((() => {
-            if (!DO()) return void MO(null);
-            const HO = OO.isConnected ? (0, aO.g)((0, aO.d)(OO)) : null;
-            null !== HO || SO <= 1 || !OO.isConnected ? MO(HO) : TO(SO - 1)
+    function XU(UU, jU) {
+      return new Promise((eU => {
+        const nU = FU => {
+          (0, OU.d)((() => {
+            if (!jU()) return void eU(null);
+            const OU = UU.isConnected ? (0, wU.i)((0, wU.d)(UU)) : null;
+            null !== OU || FU <= 1 || !UU.isConnected ? eU(OU) : nU(FU - 1)
           }))
         };
-        TO(XO)
+        nU(zU)
       }))
     }
   },
-  41196: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO
+  41631: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU,
+      c: () => OU
     });
-    const TO = 4e5,
-      SO = 2;
+    const nU = 4e5,
+      FU = 2;
 
-    function HO(OO, DO, MO) {
-      let [HO, IO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, DO], uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TO, kO = Math.min(Number.isFinite(MO) && MO > 0 ? MO : 1, SO);
-      const aO = Math.max(0, HO, OO) * Math.max(0, IO, DO) * kO * kO;
-      return aO > uO && (kO *= Math.sqrt(uO / aO)), [Math.max(1, Math.floor(Math.max(0, OO) * kO)), Math.max(1, Math.floor(Math.max(0, DO) * kO))]
+    function OU(UU, jU, eU) {
+      let [OU, pU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, jU], KU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU, TU = Math.min(Number.isFinite(eU) && eU > 0 ? eU : 1, FU);
+      const wU = Math.max(0, OU, UU) * Math.max(0, pU, jU) * TU * TU;
+      return wU > KU && (TU *= Math.sqrt(KU / wU)), [Math.max(1, Math.floor(Math.max(0, UU) * TU)), Math.max(1, Math.floor(Math.max(0, jU) * TU))]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

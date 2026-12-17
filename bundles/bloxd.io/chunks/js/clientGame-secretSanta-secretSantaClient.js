@@ -1,112 +1,112 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  38945: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  39368: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU
     });
-    var TO = MO(6977),
-      SO = MO(6963);
+    var nU = eU(7148),
+      FU = eU(7132);
 
-    function HO(OO) {
+    function OU(UU) {
       let {
-        children: DO,
-        showing: MO,
-        globallyUniqueKey: HO,
-        alwaysMountChildren: IO = !1,
-        doGameplayStartStopOnShow: uO = !0,
-        keepsMovement: kO = !1
-      } = OO;
-      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
+        children: jU,
+        showing: eU,
+        globallyUniqueKey: OU,
+        alwaysMountChildren: pU = !1,
+        doGameplayStartStopOnShow: KU = !0,
+        keepsMovement: TU = !1
+      } = UU;
+      return (0, FU.c)(!0, eU, OU, TU), (0, nU.b)(KU, eU), eU || pU ? jU : null
     }
   },
-  12715: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      d: () => kO,
-      e: () => uO
+  13037: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => pU,
+      h: () => TU,
+      l: () => KU
     });
-    MO(18);
-    var TO = MO(2593),
-      SO = MO(1873),
-      HO = MO(1856);
-    const IO = OO => {
-        var DO, MO;
-        return (0, HO.m)() && null !== (DO = null === (MO = (0, SO.d)()) || void 0 === MO ? void 0 : MO.getGlyphForNoaAction(OO)) && void 0 !== DO ? DO : null
+    eU(22);
+    var nU = eU(2686),
+      FU = eU(1921),
+      OU = eU(1908);
+    const pU = UU => {
+        var jU, eU;
+        return (0, OU.m)() && null !== (jU = null === (eU = (0, FU.f)()) || void 0 === eU ? void 0 : eU.getGlyphForNoaAction(UU)) && void 0 !== jU ? jU : null
       },
-      uO = "controllerGlyph:",
-      kO = OO => OO.startsWith(uO);
-    HO.d, TO.h, TO.d
+      KU = "controllerGlyph:",
+      TU = UU => UU.startsWith(KU);
+    OU.d, nU.d, nU.c
   },
-  12540: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => SO
+  12883: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      f: () => FU
     });
-    let TO = null;
-    const SO = function(OO) {
-        const DO = {
-          cycle: OO,
+    let nU = null;
+    const FU = function(UU) {
+        const jU = {
+          cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return TO = DO, () => {
-          TO === DO && (TO = null)
+        return nU = jU, () => {
+          nU === jU && (nU = null)
         }
       },
-      HO = () => {
-        var OO;
-        return null !== (OO = TO) && void 0 !== OO && OO.canCycle() ? TO.cycle : null
+      OU = () => {
+        var UU;
+        return null !== (UU = nU) && void 0 !== UU && UU.canCycle() ? nU.cycle : null
       }
   },
-  67054: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => VM
+  67073: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => xe
     });
-    const TO = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var SO = MO(63),
-      HO = MO(4260),
-      IO = MO(1348),
-      uO = MO.n(IO),
-      kO = MO(13),
-      aO = MO(1856),
-      QO = MO(27),
-      LO = MO(1489),
-      gO = MO(41851),
-      zO = MO(1926),
-      EO = MO(18);
-    var PO = MO(67061),
-      xO = MO(67066);
-    const XO = 2 * Math.PI * 17;
+    const nU = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var FU = eU(70),
+      OU = eU(4375),
+      pU = eU(1406),
+      KU = eU.n(pU),
+      TU = eU(15),
+      wU = eU(1908),
+      qU = eU(32),
+      uU = eU(1527),
+      AU = eU(42248),
+      lU = eU(1970),
+      JU = eU(22);
+    var WU = eU(67076),
+      aU = eU(67083);
+    const zU = 2 * Math.PI * 17;
 
-    function pO(OO, DO, MO) {
+    function fU(UU, jU, eU) {
       const {
-        santaMarketMinX: TO,
-        santaMarketMinZ: SO,
-        santaMarketSize: HO
-      } = OO;
-      return (0, xO.d)(DO, MO, {
-        mapMinX: TO,
-        mapMaxX: TO + HO,
-        mapMinZ: SO,
-        mapMaxZ: SO + HO
+        santaMarketMinX: nU,
+        santaMarketMinZ: FU,
+        santaMarketSize: OU
+      } = UU;
+      return (0, aU.c)(jU, eU, {
+        mapMinX: nU,
+        mapMaxX: nU + OU,
+        mapMinZ: FU,
+        mapMaxZ: FU + OU
       })
     }
 
-    function wO(OO) {
-      const DO = 100 / 3;
-      return [OO % 3 * DO, Math.floor(OO / 3) * DO]
+    function tU(UU) {
+      const jU = 100 / 3;
+      return [UU % 3 * jU, Math.floor(UU / 3) * jU]
     }
 
-    function CO(OO, DO, MO) {
-      return function(OO, DO, MO, TO, SO) {
-        const HO = MO / 3,
-          IO = OO => Math.min(2, Math.max(0, Math.floor(OO / HO)));
-        return 3 * IO(SO - DO) + 2 - IO(TO - OO)
-      }(OO.santaMarketMinX, OO.santaMarketMinZ, OO.santaMarketSize, DO, MO)
+    function HU(UU, jU, eU) {
+      return function(UU, jU, eU, nU, FU) {
+        const OU = eU / 3,
+          pU = UU => Math.min(2, Math.max(0, Math.floor(UU / OU)));
+        return 3 * pU(FU - jU) + 2 - pU(nU - UU)
+      }(UU.santaMarketMinX, UU.santaMarketMinZ, UU.santaMarketSize, jU, eU)
     }
-    const ZO = "secretSantaDistrictEntered",
-      KO = "data-here";
-    class UO {
+    const DU = "secretSantaDistrictEntered",
+      RU = "data-here";
+    class LU {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -119,64 +119,64 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(OO, DO, MO, TO, SO) {
-        const HO = performance.now(),
-          IO = 100 / OO.santaMarketSize,
-          uO = 4 + .008 * Math.min(1e3, HO - this.lastAt),
-          kO = Math.hypot(DO - this.lastLeft, MO - this.lastTop) > uO * IO;
-        this.lastLeft = DO, this.lastTop = MO, this.lastAt = HO;
-        const aO = kO ? -1 : this.here,
-          QO = function(OO, DO, MO, TO, SO) {
-            if (OO >= 0) {
-              const DO = 100 / 3,
-                [HO, IO] = wO(OO);
-              if (MO >= HO - SO && MO <= HO + DO + SO && TO >= IO - SO && TO <= IO + DO + SO) return OO
+      update(UU, jU, eU, nU, FU) {
+        const OU = performance.now(),
+          pU = 100 / UU.santaMarketSize,
+          KU = 4 + .008 * Math.min(1e3, OU - this.lastAt),
+          TU = Math.hypot(jU - this.lastLeft, eU - this.lastTop) > KU * pU;
+        this.lastLeft = jU, this.lastTop = eU, this.lastAt = OU;
+        const wU = TU ? -1 : this.here,
+          qU = function(UU, jU, eU, nU, FU) {
+            if (UU >= 0) {
+              const jU = 100 / 3,
+                [OU, pU] = tU(UU);
+              if (eU >= OU - FU && eU <= OU + jU + FU && nU >= pU - FU && nU <= pU + jU + FU) return UU
             }
-            return DO
-          }(aO, TO, DO, MO, 1.5 * IO);
-        if (QO !== this.here) {
-          var LO, gO, zO;
-          this.here = QO;
-          const DO = OO.santaMarketDistricts[QO];
-          aO >= 0 && HO - (null !== (LO = this.bannerAt[QO]) && void 0 !== LO ? LO : -1 / 0) >= 8e3 ? (this.bannerAt[QO] = HO, this.bannerSeq++, this.setBanner({
-            key: DO,
+            return jU
+          }(wU, nU, jU, eU, 1.5 * pU);
+        if (qU !== this.here) {
+          var uU, AU, lU;
+          this.here = qU;
+          const jU = UU.santaMarketDistricts[qU];
+          wU >= 0 && OU - (null !== (uU = this.bannerAt[qU]) && void 0 !== uU ? uU : -1 / 0) >= 8e3 ? (this.bannerAt[qU] = OU, this.bannerSeq++, this.setBanner({
+            key: jU,
             seq: this.bannerSeq,
-            at: HO
-          })) : (null !== (gO = null === (zO = this.getBanner()) || void 0 === zO ? void 0 : zO.key) && void 0 !== gO ? gO : DO) !== DO && this.setBanner(null)
+            at: OU
+          })) : (null !== (AU = null === (lU = this.getBanner()) || void 0 === lU ? void 0 : lU.key) && void 0 !== AU ? AU : jU) !== jU && this.setBanner(null)
         }
-        var EO, PO;
-        this.here !== this.drawnHere && (null === (EO = this.drawnCell) || void 0 === EO || EO.removeAttribute(KO), this.drawnCell = SO.querySelector(`[data-district="${this.here}"]`), null === (PO = this.drawnCell) || void 0 === PO || PO.setAttribute(KO, ""), this.drawnHere = this.here)
+        var JU, WU;
+        this.here !== this.drawnHere && (null === (JU = this.drawnCell) || void 0 === JU || JU.removeAttribute(RU), this.drawnCell = FU.querySelector(`[data-district="${this.here}"]`), null === (WU = this.drawnCell) || void 0 === WU || WU.setAttribute(RU, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(OO) {
-        null === OO && null === this.banner || (this.banner = OO, EO.k.kL(ZO, OO))
+      setBanner(UU) {
+        null === UU && null === this.banner || (this.banner = UU, JU.m.Au(DU, UU))
       }
     }
 
-    function sO(OO, DO) {
-      if (!OO || "none" === OO.santaHintState || null === OO.santaHintTargetName) return {
+    function SU(UU, jU) {
+      if (!UU || "none" === UU.santaHintState || null === UU.santaHintTargetName) return {
         kind: "noGiftee"
       };
-      if ("lost" === OO.santaHintState) return {
+      if ("lost" === UU.santaHintState) return {
         kind: "lost"
       };
-      var MO;
-      if (null !== OO.santaHintScarf) return {
+      var eU;
+      if (null !== UU.santaHintScarf) return {
         kind: "look",
-        scarf: OO.santaHintScarf,
-        hat: null !== (MO = OO.santaHintHat) && void 0 !== MO ? MO : null
+        scarf: UU.santaHintScarf,
+        hat: null !== (eU = UU.santaHintHat) && void 0 !== eU ? eU : null
       };
-      const TO = null === DO || void 0 === DO ? void 0 : DO.santaMarketDistricts[OO.santaHintDistrict];
-      return TO ? {
+      const nU = null === jU || void 0 === jU ? void 0 : jU.santaMarketDistricts[UU.santaHintDistrict];
+      return nU ? {
         kind: "district",
-        district: TO
+        district: nU
       } : {
         kind: "hunting"
       }
     }
-    const AO = {
+    const cU = {
         blend: "person-walking",
         clues: "magnifying-glass",
         bells: "bells",
@@ -187,155 +187,155 @@ export const modules = {
         give: "gift",
         naughty: "ban"
       },
-      RO = ["blend", "clues", "bells", "tree", "coal"],
-      jO = "secretSantaGiftedTipNext";
-    const eO = "secretSantaTipChanged";
-    class yO {
+      NU = ["blend", "clues", "bells", "tree", "coal"],
+      XU = "secretSantaGiftedTipNext";
+    const oU = "secretSantaTipChanged";
+    class EU {
       constructor() {
-        this.shown = null, this.count = 0, this.LM = null, this.hideTimer = null
+        this.shown = null, this.count = 0, this.pe = null, this.hideTimer = null
       }
-      iL(OO) {
-        this.clearTimers(), this.LM = setTimeout((() => {
-          var DO;
-          this.LM = null;
+      Gu(UU) {
+        this.clearTimers(), this.pe = setTimeout((() => {
+          var jU;
+          this.pe = null;
           const {
-            tip: MO,
-            next: TO
-          } = function(OO, DO) {
-            if ("caught" === OO || "coaled" === OO) return {
-              tip: OO,
-              next: DO
+            tip: eU,
+            next: nU
+          } = function(UU, jU) {
+            if ("caught" === UU || "coaled" === UU) return {
+              tip: UU,
+              next: jU
             };
-            const MO = DO % RO.length;
+            const eU = jU % NU.length;
             return {
-              tip: RO[MO],
-              next: MO + 1
+              tip: NU[eU],
+              next: eU + 1
             }
-          }(OO, null !== (DO = QO.g.getItem(jO)) && void 0 !== DO ? DO : 0);
-          "gifted" === OO && QO.g.setItem(jO, TO), this.showNow({
-            tip: MO,
+          }(UU, null !== (jU = qU.g.getItem(XU)) && void 0 !== jU ? jU : 0);
+          "gifted" === UU && qU.g.setItem(XU, nU), this.showNow({
+            tip: eU,
             id: ++this.count
           })
         }), 700)
       }
-      show(OO) {
+      show(UU) {
         this.clearTimers(), this.showNow({
-          tip: OO,
+          tip: UU,
           id: ++this.count
         })
       }
-      showNaughty(OO, DO) {
+      showNaughty(UU, jU) {
         this.clearTimers(), this.showNow({
           tip: "naughty",
           id: ++this.count,
-          clue: sO(OO, DO)
+          clue: SU(UU, jU)
         })
       }
       clear() {
         this.clearTimers(), this.set(null)
       }
-      showNow(OO) {
-        this.set(OO), this.hideTimer = setTimeout((() => {
+      showNow(UU) {
+        this.set(UU), this.hideTimer = setTimeout((() => {
           this.hideTimer = null, this.set(null)
         }), 6e3)
       }
       getShown() {
         return this.shown
       }
-      set(OO) {
-        OO !== this.shown && (this.shown = OO, EO.k.kL(eO, OO))
+      set(UU) {
+        UU !== this.shown && (this.shown = UU, JU.m.Au(oU, UU))
       }
       clearTimers() {
-        this.LM && (clearTimeout(this.LM), this.LM = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+        this.pe && (clearTimeout(this.pe), this.pe = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    class iO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = OO, this.minSpanMs = DO, this.element = null, this.animation = null
+    class BU {
+      constructor(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = UU, this.minSpanMs = jU, this.element = null, this.animation = null
       }
-      bind(OO, DO, MO) {
-        this.element = OO, this.run(DO, MO)
+      bind(UU, jU, eU) {
+        this.element = UU, this.run(jU, eU)
       }
-      run(OO) {
-        var DO;
-        let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (DO = this.animation) || void 0 === DO || DO.cancel(), this.animation = null, !this.element || null === OO) return;
-        const TO = Math.max(1, MO, this.minSpanMs),
-          SO = TO - MO,
-          HO = OO => Math.max(0, Math.min(1, OO / TO));
-        this.animation = this.element.animate([this.at(HO(Math.max(0, OO) + SO)), this.at(HO(SO))], {
-          duration: Math.max(1, OO),
+      run(UU) {
+        var jU;
+        let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (jU = this.animation) || void 0 === jU || jU.cancel(), this.animation = null, !this.element || null === UU) return;
+        const nU = Math.max(1, eU, this.minSpanMs),
+          FU = nU - eU,
+          OU = UU => Math.max(0, Math.min(1, UU / nU));
+        this.animation = this.element.animate([this.at(OU(Math.max(0, UU) + FU)), this.at(OU(FU))], {
+          duration: Math.max(1, UU),
           fill: "forwards"
         })
       }
     }
 
-    function YO() {
-      return new iO((OO => ({
-        opacity: .5 + .5 * OO
+    function ZU() {
+      return new BU((UU => ({
+        opacity: .5 + .5 * UU
       })), 5e3)
     }
-    class WO {
+    class rU {
       constructor() {
         this.state = "idle", this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(OO, DO, MO) {
-        var TO, SO;
-        this.forgetOldRoundTrips(OO);
-        const HO = OO - this.lastPressAt;
-        if (this.lastPressAt = OO, HO < this.quietMs() || this.awaitingTimedOut(OO) || "idle" !== this.state || MO || OO < this.cooldownUntil || null === DO) return 0;
-        const IO = Math.max(0, DO.awaySpeed) * ((null !== (TO = this.averageRoundTrip) && void 0 !== TO ? TO : 300) / 1e3);
-        return DO.distance + IO > 5 ? 0 : (this.state = "predicted", this.predictedAt = OO, 500 + (null !== (SO = this.averageRoundTrip) && void 0 !== SO ? SO : 0))
+      press(UU, jU, eU) {
+        var nU, FU;
+        this.forgetOldRoundTrips(UU);
+        const OU = UU - this.lastPressAt;
+        if (this.lastPressAt = UU, OU < this.quietMs() || this.awaitingTimedOut(UU) || "idle" !== this.state || eU || UU < this.cooldownUntil || null === jU) return 0;
+        const pU = Math.max(0, jU.awaySpeed) * ((null !== (nU = this.averageRoundTrip) && void 0 !== nU ? nU : 300) / 1e3);
+        return jU.distance + pU > 5 ? 0 : (this.state = "predicted", this.predictedAt = UU, 500 + (null !== (FU = this.averageRoundTrip) && void 0 !== FU ? FU : 0))
       }
-      iL(OO, DO, MO) {
-        const TO = DO > 0 || !MO,
-          SO = "predicted" === this.state;
-        return MO && (this.cooldownUntil = OO + 1e3), TO && SO ? this.learnRoundTrip(OO, OO - this.predictedAt) : TO && this.awaitingTimedOut(OO) && (this.timedOutPressAt = null), DO > 0 ? (this.state = "confirmed", SO ? null : {
+      Gu(UU, jU, eU) {
+        const nU = jU > 0 || !eU,
+          FU = "predicted" === this.state;
+        return eU && (this.cooldownUntil = UU + 1e3), nU && FU ? this.learnRoundTrip(UU, UU - this.predictedAt) : nU && this.awaitingTimedOut(UU) && (this.timedOutPressAt = null), jU > 0 ? (this.state = "confirmed", FU ? null : {
           kind: "start",
-          ms: DO
+          ms: jU
         }) : "idle" === this.state ? null : (this.state = "idle", {
           kind: "end",
-          done: MO
+          done: eU
         })
       }
-      expired(OO) {
-        var DO;
-        return !("predicted" !== this.state || OO - this.predictedAt < 1200 + (null !== (DO = this.averageRoundTrip) && void 0 !== DO ? DO : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(OO, OO - this.predictedAt), !0)
+      expired(UU) {
+        var jU;
+        return !("predicted" !== this.state || UU - this.predictedAt < 1200 + (null !== (jU = this.averageRoundTrip) && void 0 !== jU ? jU : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(UU, UU - this.predictedAt), !0)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var OO;
-        const DO = this.recentRoundTrips.reduce(((OO, DO) => {
+        var UU;
+        const jU = this.recentRoundTrips.reduce(((UU, jU) => {
           let {
-            ms: MO
-          } = DO;
-          return Math.max(OO, MO)
-        }), null !== (OO = this.averageRoundTrip) && void 0 !== OO ? OO : 0);
-        return Math.max(300, DO > 0 ? 1.5 * DO + 300 : 1e3)
+            ms: eU
+          } = jU;
+          return Math.max(UU, eU)
+        }), null !== (UU = this.averageRoundTrip) && void 0 !== UU ? UU : 0);
+        return Math.max(300, jU > 0 ? 1.5 * jU + 300 : 1e3)
       }
-      awaitingTimedOut(OO) {
-        return null !== this.timedOutPressAt && OO - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(UU) {
+        return null !== this.timedOutPressAt && UU - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(OO) {
-        for (; this.recentRoundTrips.length > 0 && OO - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(UU) {
+        for (; this.recentRoundTrips.length > 0 && UU - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(OO, DO) {
-        const MO = Math.min(2e3, Math.max(0, DO));
-        this.averageRoundTrip = null === this.averageRoundTrip ? MO : this.averageRoundTrip + .3 * (MO - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: OO,
-          ms: MO
+      learnRoundTrip(UU, jU) {
+        const eU = Math.min(2e3, Math.max(0, jU));
+        this.averageRoundTrip = null === this.averageRoundTrip ? eU : this.averageRoundTrip + .3 * (eU - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: UU,
+          ms: eU
         })
       }
     }
-    const fO = "secretSantaHudChanged",
-      NO = "SecretSantaHudShown",
-      lO = "SecretSantaMatchOrFinish",
-      dO = "SecretSantaNaughtyLock",
-      qO = ["Wrapping", "Naughty", "Cancelled"],
-      hO = {
+    const YU = "secretSantaHudChanged",
+      IU = "SecretSantaHudShown",
+      GU = "SecretSantaMatchOrFinish",
+      hU = "SecretSantaNaughtyLock",
+      VU = ["Wrapping", "Naughty", "Cancelled"],
+      yU = {
         shown: !1,
         market: null,
         hint: null,
@@ -349,37 +349,37 @@ export const modules = {
         rush: !1,
         rushBannerAt: 0
       };
-    class rO {
-      constructor(OO) {
-        this.onWrapStart = OO, this.view = hO, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new iO((OO => ({
-          strokeDashoffset: 1 - OO
-        }))), this.targetGlow = YO(), this.circleFade = YO(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new WO, this.district = new UO, this.tips = new yO, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = OO => {
-          this.map = OO, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = OO => {
-          this.arrow = OO, this.drawnArrow = ""
-        }, this.bindCountdown = OO => {
-          this.countdown.bind(OO, this.hintMsLeft())
-        }, this.bindTargetGlow = OO => {
-          this.targetGlow.bind(OO, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = OO => {
-          this.circleFade.bind(OO, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = OO => {
-          var DO;
-          this.stopRing(), this.ring = OO, this.ringFill = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".SecretSantaRingFill")) && void 0 !== DO ? DO : null;
-          const MO = this.view.naughtyEndsAt - performance.now();
-          OO && MO > 0 && this.runRing("Naughty", MO)
-        }, this.bindFlash = OO => {
-          var DO;
-          null === (DO = this.flashAnimation) || void 0 === DO || DO.cancel(), this.flashAnimation = null, this.flash = OO
+    class iU {
+      constructor(UU) {
+        this.onWrapStart = UU, this.view = yU, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new BU((UU => ({
+          strokeDashoffset: 1 - UU
+        }))), this.targetGlow = ZU(), this.circleFade = ZU(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new rU, this.district = new LU, this.tips = new EU, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = UU => {
+          this.map = UU, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = UU => {
+          this.arrow = UU, this.drawnArrow = ""
+        }, this.bindCountdown = UU => {
+          this.countdown.bind(UU, this.hintMsLeft())
+        }, this.bindTargetGlow = UU => {
+          this.targetGlow.bind(UU, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = UU => {
+          this.circleFade.bind(UU, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = UU => {
+          var jU;
+          this.stopRing(), this.ring = UU, this.ringFill = null !== (jU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".SecretSantaRingFill")) && void 0 !== jU ? jU : null;
+          const eU = this.view.naughtyEndsAt - performance.now();
+          UU && eU > 0 && this.runRing("Naughty", eU)
+        }, this.bindFlash = UU => {
+          var jU;
+          null === (jU = this.flashAnimation) || void 0 === jU || jU.cancel(), this.flashAnimation = null, this.flash = UU
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(OO) {
-        this.district.reset(), this.tips.clear(), this.kL({
+      receiveMarket(UU) {
+        this.district.reset(), this.tips.clear(), this.Au({
           ...this.view,
-          market: OO,
+          market: UU,
           hint: null,
           nextHintAt: 0,
           bells: 0,
@@ -387,59 +387,59 @@ export const modules = {
           rushBannerAt: 0
         })
       }
-      receiveBells(OO) {
-        OO !== this.view.bells && this.kL({
+      receiveBells(UU) {
+        UU !== this.view.bells && this.Au({
           ...this.view,
-          bells: OO
+          bells: UU
         })
       }
-      receiveHint(OO) {
-        const DO = this.view.hint,
-          MO = cO(this.view.nextHintAt, performance.now() + OO.santaHintNextInMs, 1e3),
-          TO = MO > this.view.nextHintAt,
-          SO = !DO || DO.santaHintContract !== OO.santaHintContract || DO.santaHintDistrict !== OO.santaHintDistrict || DO.santaHintCircleX !== OO.santaHintCircleX || DO.santaHintCircleZ !== OO.santaHintCircleZ,
-          HO = "hunting" === OO.santaHintState && (TO || SO) ? this.view.pulse + 1 : this.view.pulse;
-        HO !== this.view.pulse && (this.targetFreshAt = performance.now()), this.kL({
+      receiveHint(UU) {
+        const jU = this.view.hint,
+          eU = gU(this.view.nextHintAt, performance.now() + UU.santaHintNextInMs, 1e3),
+          nU = eU > this.view.nextHintAt,
+          FU = !jU || jU.santaHintContract !== UU.santaHintContract || jU.santaHintDistrict !== UU.santaHintDistrict || jU.santaHintCircleX !== UU.santaHintCircleX || jU.santaHintCircleZ !== UU.santaHintCircleZ,
+          OU = "hunting" === UU.santaHintState && (nU || FU) ? this.view.pulse + 1 : this.view.pulse;
+        OU !== this.view.pulse && (this.targetFreshAt = performance.now()), this.Au({
           ...this.view,
-          hint: OO,
-          nextHintAt: MO,
-          pulse: HO
+          hint: UU,
+          nextHintAt: eU,
+          pulse: OU
         }), this.restartCountdown()
       }
-      receiveStatus(OO) {
-        var DO, MO;
-        const TO = performance.now(),
-          SO = cO(this.view.endsAt, TO + OO.santaStatusMsLeft),
-          HO = OO.santaStatusNaughtyMs > 0 ? cO(this.view.naughtyEndsAt, TO + OO.santaStatusNaughtyMs) : 0,
-          IO = 0 !== HO && 0 === this.view.naughtyEndsAt,
-          uO = null !== (DO = OO.santaStatusTreeLitInMs) && void 0 !== DO ? DO : null,
-          kO = null === uO ? 0 : cO(this.view.treeLitAt, TO + uO),
-          aO = !0 === OO.santaStatusRush,
-          QO = aO && 0 === this.view.rushBannerAt ? TO : this.view.rushBannerAt;
-        this.kL({
+      receiveStatus(UU) {
+        var jU, eU;
+        const nU = performance.now(),
+          FU = gU(this.view.endsAt, nU + UU.santaStatusMsLeft),
+          OU = UU.santaStatusNaughtyMs > 0 ? gU(this.view.naughtyEndsAt, nU + UU.santaStatusNaughtyMs) : 0,
+          pU = 0 !== OU && 0 === this.view.naughtyEndsAt,
+          KU = null !== (jU = UU.santaStatusTreeLitInMs) && void 0 !== jU ? jU : null,
+          TU = null === KU ? 0 : gU(this.view.treeLitAt, nU + KU),
+          wU = !0 === UU.santaStatusRush,
+          qU = wU && 0 === this.view.rushBannerAt ? nU : this.view.rushBannerAt;
+        this.Au({
           ...this.view,
-          status: OO,
-          endsAt: SO,
-          naughtyEndsAt: HO,
-          treeLitAt: kO,
-          rush: aO,
-          rushBannerAt: QO,
-          shown: OO.santaStatusMsLeft > 0
-        }), this.scheduleEnd(SO - TO), IO ? (this.runRing("Naughty", OO.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === HO && null !== (MO = this.ring) && void 0 !== MO && MO.classList.contains("Naughty") && this.stopRing()
+          status: UU,
+          endsAt: FU,
+          naughtyEndsAt: OU,
+          treeLitAt: TU,
+          rush: wU,
+          rushBannerAt: qU,
+          shown: UU.santaStatusMsLeft > 0
+        }), this.scheduleEnd(FU - nU), pU ? (this.runRing("Naughty", UU.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === OU && null !== (eU = this.ring) && void 0 !== eU && eU.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(OO, DO) {
+      pressGift(UU, jU) {
         if (!this.view.shown) return;
-        const MO = this.wrap.press(OO, DO, this.view.naughtyEndsAt > OO);
-        MO > 0 && this.startWrapRing(Math.max(1, MO - (performance.now() - OO)))
+        const eU = this.wrap.press(UU, jU, this.view.naughtyEndsAt > UU);
+        eU > 0 && this.startWrapRing(Math.max(1, eU - (performance.now() - UU)))
       }
-      receiveWrap(OO, DO) {
-        const MO = this.wrap.iL(performance.now(), OO, DO);
-        "start" === (null === MO || void 0 === MO ? void 0 : MO.kind) ? this.startWrapRing(MO.ms): "end" === (null === MO || void 0 === MO ? void 0 : MO.kind) && this.endWrapRing(MO.done)
+      receiveWrap(UU, jU) {
+        const eU = this.wrap.Gu(performance.now(), UU, jU);
+        "start" === (null === eU || void 0 === eU ? void 0 : eU.kind) ? this.startWrapRing(eU.ms): "end" === (null === eU || void 0 === eU ? void 0 : eU.kind) && this.endWrapRing(eU.done)
       }
       snowBlink() {
-        var OO, DO, MO;
-        null === (OO = this.flashAnimation) || void 0 === OO || OO.cancel();
-        this.flashAnimation = null !== (DO = null === (MO = this.flash) || void 0 === MO ? void 0 : MO.animate([{
+        var UU, jU, eU;
+        null === (UU = this.flashAnimation) || void 0 === UU || UU.cancel();
+        this.flashAnimation = null !== (jU = null === (eU = this.flash) || void 0 === eU ? void 0 : eU.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -449,41 +449,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== DO ? DO : null
+        })) && void 0 !== jU ? jU : null
       }
-      frame(OO, DO) {
+      frame(UU, jU) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: MO,
-          hint: TO
+          market: eU,
+          hint: nU
         } = this.view;
-        if (!this.view.shown || !MO || !DO || !this.arrow || !this.map) return;
-        const [SO, HO] = pO(MO, DO[0], DO[2]), IO = Math.min(100, Math.max(0, SO)), uO = Math.min(100, Math.max(0, HO)), kO = Math.min(95, Math.max(5, IO)), aO = Math.min(95, Math.max(5, uO)), QO = Math.round(180 * function(OO) {
-          return OO - PO.c
-        }(OO) / Math.PI), LO = `${kO.toFixed(1)}% ${aO.toFixed(1)}% ${QO}`;
-        LO !== this.drawnArrow && (this.drawnArrow = LO, this.arrow.style.left = `${kO.toFixed(1)}%`, this.arrow.style.top = `${aO.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${QO}deg)`), this.district.update(MO, IO, uO, CO(MO, DO[0], DO[2]), this.map);
-        const gO = "hunting" === (null === TO || void 0 === TO ? void 0 : TO.santaHintState) ? TO : null,
-          zO = null !== gO && function(OO, DO) {
-            let [MO, , TO] = DO;
+        if (!this.view.shown || !eU || !jU || !this.arrow || !this.map) return;
+        const [FU, OU] = fU(eU, jU[0], jU[2]), pU = Math.min(100, Math.max(0, FU)), KU = Math.min(100, Math.max(0, OU)), TU = Math.min(95, Math.max(5, pU)), wU = Math.min(95, Math.max(5, KU)), qU = Math.round(180 * function(UU) {
+          return UU - WU.e
+        }(UU) / Math.PI), uU = `${TU.toFixed(1)}% ${wU.toFixed(1)}% ${qU}`;
+        uU !== this.drawnArrow && (this.drawnArrow = uU, this.arrow.style.left = `${TU.toFixed(1)}%`, this.arrow.style.top = `${wU.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${qU}deg)`), this.district.update(eU, pU, KU, HU(eU, jU[0], jU[2]), this.map);
+        const AU = "hunting" === (null === nU || void 0 === nU ? void 0 : nU.santaHintState) ? nU : null,
+          lU = null !== AU && function(UU, jU) {
+            let [eU, , nU] = jU;
             const {
-              santaHintCircleX: SO,
-              santaHintCircleZ: HO,
-              santaHintCircleR: IO
-            } = OO;
-            return null !== SO && null !== HO && IO > 0 && Math.hypot(MO - SO, TO - HO) <= IO
-          }(gO, DO);
-        zO !== this.drawnInCircle && (this.drawnInCircle = zO, this.map.toggleAttribute("data-in-circle", zO))
+              santaHintCircleX: FU,
+              santaHintCircleZ: OU,
+              santaHintCircleR: pU
+            } = UU;
+            return null !== FU && null !== OU && pU > 0 && Math.hypot(eU - FU, nU - OU) <= pU
+          }(AU, jU);
+        lU !== this.drawnInCircle && (this.drawnInCircle = lU, this.map.toggleAttribute("data-in-circle", lU))
       }
       dispose() {
-        var OO;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(lO), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (OO = this.flashAnimation) || void 0 === OO || OO.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(NO, dO), this.view = hO
+        var UU;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(GU), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (UU = this.flashAnimation) || void 0 === UU || UU.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(IU, hU), this.view = yU
       }
-      kL(OO) {
-        this.view = OO, document.body.classList.toggle(NO, OO.shown), document.body.classList.toggle(dO, OO.shown && 0 !== OO.naughtyEndsAt), OO.shown && (this.clearFinishEnd(), document.body.classList.add(lO)), EO.k.kL(fO, OO, !0)
+      Au(UU) {
+        this.view = UU, document.body.classList.toggle(IU, UU.shown), document.body.classList.toggle(hU, UU.shown && 0 !== UU.naughtyEndsAt), UU.shown && (this.clearFinishEnd(), document.body.classList.add(GU)), JU.m.Au(YU, UU, !0)
       }
-      scheduleEnd(OO) {
+      scheduleEnd(UU) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.kL({
+          this.endTimer = null, this.wrap.stop(), this.Au({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -492,9 +492,9 @@ export const modules = {
             bells: 0,
             rush: !1
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(lO)
+            this.finishEndTimer = null, document.body.classList.remove(GU)
           }), 13e3)
-        }), OO)
+        }), UU)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -503,340 +503,340 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var OO;
-        return "hunting" === (null === (OO = this.view.hint) || void 0 === OO ? void 0 : OO.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var UU;
+        return "hunting" === (null === (UU = this.view.hint) || void 0 === UU ? void 0 : UU.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const OO = this.hintMsLeft();
-        this.countdown.run(OO), this.targetGlow.run(OO, this.targetFadeMs()), this.circleFade.run(OO, this.targetFadeMs())
+        const UU = this.hintMsLeft();
+        this.countdown.run(UU), this.targetGlow.run(UU, this.targetFadeMs()), this.circleFade.run(UU, this.targetFadeMs())
       }
-      runRing(OO, DO) {
+      runRing(UU, jU) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(OO);
-        const [MO, TO] = "Wrapping" === OO ? [XO, 0] : [0, XO], SO = [{
-          strokeDashoffset: MO
+        this.ring.classList.add(UU);
+        const [eU, nU] = "Wrapping" === UU ? [zU, 0] : [0, zU], FU = [{
+          strokeDashoffset: eU
         }, {
-          strokeDashoffset: TO
-        }], HO = this.ringFill.animate(SO, {
-          duration: DO,
+          strokeDashoffset: nU
+        }], OU = this.ringFill.animate(FU, {
+          duration: jU,
           fill: "forwards"
         });
-        this.ringAnimation = HO, "Naughty" === OO && (HO.onfinish = () => {
-          this.ringAnimation === HO && this.stopRing()
+        this.ringAnimation = OU, "Naughty" === UU && (OU.onfinish = () => {
+          this.ringAnimation === OU && this.stopRing()
         })
       }
-      startWrapRing(OO) {
-        this.runRing("Wrapping", OO), this.onWrapStart()
+      startWrapRing(UU) {
+        this.runRing("Wrapping", UU), this.onWrapStart()
       }
-      endWrapRing(OO) {
-        const DO = this.ring;
-        if (null === DO || void 0 === DO || !DO.classList.contains("Wrapping")) return;
-        var MO, TO;
-        OO ? null === (MO = this.ringAnimation) || void 0 === MO || MO.finish() : null === (TO = this.ringAnimation) || void 0 === TO || TO.pause();
-        DO.classList.toggle("Cancelled", !OO);
-        const SO = DO.animate([{
+      endWrapRing(UU) {
+        const jU = this.ring;
+        if (null === jU || void 0 === jU || !jU.classList.contains("Wrapping")) return;
+        var eU, nU;
+        UU ? null === (eU = this.ringAnimation) || void 0 === eU || eU.finish() : null === (nU = this.ringAnimation) || void 0 === nU || nU.pause();
+        jU.classList.toggle("Cancelled", !UU);
+        const FU = jU.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: OO ? 1.6 : .8
+          scale: UU ? 1.6 : .8
         }], {
-          duration: OO ? 350 : 300,
-          easing: OO ? "ease-out" : "ease-in",
+          duration: UU ? 350 : 300,
+          easing: UU ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = SO, SO.onfinish = () => {
-          this.ringEndAnimation === SO && this.stopRing()
+        this.ringEndAnimation = FU, FU.onfinish = () => {
+          this.ringEndAnimation === FU && this.stopRing()
         }
       }
       stopRing() {
-        var OO, DO, MO;
-        null === (OO = this.ringAnimation) || void 0 === OO || OO.cancel(), null === (DO = this.ringEndAnimation) || void 0 === DO || DO.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (MO = this.ring) || void 0 === MO || MO.classList.remove(...qO)
+        var UU, jU, eU;
+        null === (UU = this.ringAnimation) || void 0 === UU || UU.cancel(), null === (jU = this.ringEndAnimation) || void 0 === jU || jU.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (eU = this.ring) || void 0 === eU || eU.classList.remove(...VU)
       }
     }
 
-    function cO(OO, DO) {
-      return 0 === OO || DO - OO > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? DO : Math.min(OO, DO)
+    function gU(UU, jU) {
+      return 0 === UU || jU - UU > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? jU : Math.min(UU, jU)
     }
-    var JO = MO(1386);
-    const BO = "secretSantaControlsShown",
-      mO = (0, SO.memo)((function(OO) {
+    var QU = eU(1435);
+    const CU = "secretSantaControlsShown",
+      mU = (0, FU.memo)((function(UU) {
         let {
-          controller: DO
-        } = OO;
+          controller: jU
+        } = UU;
         const {
-          isTouchScreen: MO
-        } = (0, kO.n)(["isTouchScreen"]), TO = (0, aO.u)(), {
-          t: HO
-        } = (0, LO.E)(), IO = (0, zO.g)(fO, DO.getView()).shown, EO = (0, gO.n)(), [PO] = (0, SO.useState)((() => {
-          var OO;
-          return null !== (OO = QO.g.getItem(BO)) && void 0 !== OO ? OO : 0
-        })), [xO, XO] = (0, SO.useState)(PO >= 2), [pO, wO] = (0, SO.useState)(!1), CO = (0, SO.useRef)(!1), ZO = MO && !TO, KO = !xO && pO && IO && !ZO;
-        return (0, SO.useEffect)((() => {
-          if (!IO || pO || xO) return;
-          const OO = setTimeout((() => {
-            wO(!0)
+          isTouchScreen: eU
+        } = (0, TU.p)(["isTouchScreen"]), nU = (0, wU.v)(), {
+          t: OU
+        } = (0, uU.P)(), pU = (0, lU.i)(YU, jU.getView()).shown, JU = (0, AU.o)(), [WU] = (0, FU.useState)((() => {
+          var UU;
+          return null !== (UU = qU.g.getItem(CU)) && void 0 !== UU ? UU : 0
+        })), [aU, zU] = (0, FU.useState)(WU >= 2), [fU, tU] = (0, FU.useState)(!1), HU = (0, FU.useRef)(!1), DU = eU && !nU, RU = !aU && fU && pU && !DU;
+        return (0, FU.useEffect)((() => {
+          if (!pU || fU || aU) return;
+          const UU = setTimeout((() => {
+            tU(!0)
           }), 16500);
           return () => {
-            clearTimeout(OO)
+            clearTimeout(UU)
           }
-        }), [IO, pO, xO]), (0, SO.useEffect)((() => {
-          !KO || EO || CO.current || (CO.current = !0, QO.g.setItem(BO, PO + 1))
-        }), [KO, EO, PO]), (0, SO.useEffect)((() => {
-          !xO && pO && IO && ZO && (DO.tips.show("give"), QO.g.setItem(BO, PO + 1), XO(!0))
-        }), [xO, pO, IO, ZO, DO, PO]), (0, gO.q)(KO ? "secretSanta" : null, EO, (() => {
-          XO(!0)
-        })), KO ? (0, JO.jsxs)("div", {
-          className: uO()("ControlsTutorialDiv", {
-            Covered: EO
+        }), [pU, fU, aU]), (0, FU.useEffect)((() => {
+          !RU || JU || HU.current || (HU.current = !0, qU.g.setItem(CU, WU + 1))
+        }), [RU, JU, WU]), (0, FU.useEffect)((() => {
+          !aU && fU && pU && DU && (jU.tips.show("give"), qU.g.setItem(CU, WU + 1), zU(!0))
+        }), [aU, fU, pU, DU, jU, WU]), (0, AU.q)(RU ? "secretSanta" : null, JU, (() => {
+          zU(!0)
+        })), RU ? (0, QU.jsxs)("div", {
+          className: KU()("ControlsTutorialDiv", {
+            Covered: JU
           }),
-          children: [(0, JO.jsx)(gO.j, {}), (0, JO.jsx)(gO.d, {
+          children: [(0, QU.jsx)(AU.k, {}), (0, QU.jsx)(AU.e, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, JO.jsx)(gO.d, {
-            header: HO("secretSantaHud:givePresent"),
+          }), (0, QU.jsx)(AU.e, {
+            header: OU("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), TO && (0, JO.jsx)(gO.d, {
-            header: HO("controller:tutorialPause"),
+          }), nU && (0, QU.jsx)(AU.e, {
+            header: OU("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var FO = MO(80),
-      tO = MO(1844),
-      oO = MO(42044),
-      vO = MO(6329);
+    var kU = eU(91),
+      sU = eU(1899),
+      bU = eU(42424),
+      MU = eU(6554);
 
-    function VO() {
+    function xU() {
       return document.querySelector(".TouchComponentsButtons")
     }
-    const bO = (0, SO.memo)((function(OO) {
+    const vU = (0, FU.memo)((function(UU) {
       let {
-        controller: DO,
-        aim: MO
-      } = OO;
-      const TO = (0, zO.g)(fO, DO.getView()).shown,
+        controller: jU,
+        aim: eU
+      } = UU;
+      const nU = (0, lU.i)(YU, jU.getView()).shown,
         {
-          clientEscMenuOptions: HO
-        } = (0, kO.n)(["clientEscMenuOptions"]),
-        IO = HO.touchActionButtons ? oO.c.Context : oO.c.Primary,
-        [uO, aO] = (0, SO.useState)(VO);
-      return (0, zO.f)(vO.e, (() => {
-        aO(VO())
-      })), TO && null !== uO && void 0 !== uO && uO.isConnected ? (0, FO.createPortal)((0, JO.jsx)(GO, {
-        aim: MO,
-        slot: IO
-      }, IO), uO) : null
+          clientEscMenuOptions: OU
+        } = (0, TU.p)(["clientEscMenuOptions"]),
+        pU = OU.touchActionButtons ? bU.d.Context : bU.d.Primary,
+        [KU, wU] = (0, FU.useState)(xU);
+      return (0, lU.f)(MU.b, (() => {
+        wU(xU())
+      })), nU && null !== KU && void 0 !== KU && KU.isConnected ? (0, kU.createPortal)((0, QU.jsx)(PU, {
+        aim: eU,
+        slot: pU
+      }, pU), KU) : null
     }));
 
-    function GO(OO) {
+    function PU(UU) {
       let {
-        aim: DO,
-        slot: MO
-      } = OO;
+        aim: jU,
+        slot: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return (0, JO.jsx)(oO.b, {
-        ref: DO.bindKey,
-        slot: MO,
+        t: nU
+      } = (0, uU.P)();
+      return (0, QU.jsx)(bU.c, {
+        ref: jU.bindKey,
+        slot: eU,
         className: "SecretSantaGiveKey",
-        label: TO("secretSantaHud:giveKey"),
-        ...(0, oO.f)((OO => {
-          OO && DO.press()
+        label: nU("secretSantaHud:giveKey"),
+        ...(0, bU.g)((UU => {
+          UU && jU.press()
         })),
-        children: (0, JO.jsx)(tO.b, {
+        children: (0, QU.jsx)(sU.c, {
           name: "gift"
         })
       })
     }
-    var nO = MO(861);
+    var dU = eU(938);
 
-    function OD(OO, DO, MO) {
-      const TO = MO[0] - OO[0],
-        SO = MO[2] - OO[2],
-        HO = Math.hypot(DO[0], DO[2]);
-      let IO = OO[1];
-      const uO = HO > 0 ? (TO * DO[0] + SO * DO[2]) / HO : 0;
-      uO > 0 && (IO += DO[1] / HO * uO), IO = Math.max(MO[1], Math.min(MO[1] + 1.8, IO));
-      const kO = [TO, IO - OO[1], SO],
-        aO = Math.hypot(kO[0], kO[1], kO[2]),
-        QO = Math.hypot(DO[0], DO[1], DO[2]);
-      if (0 === aO || 0 === QO) return 0;
-      const LO = (kO[0] * DO[0] + kO[1] * DO[1] + kO[2] * DO[2]) / (aO * QO);
-      return 180 * Math.acos(Math.max(-1, Math.min(1, LO))) / Math.PI
+    function Uj(UU, jU, eU) {
+      const nU = eU[0] - UU[0],
+        FU = eU[2] - UU[2],
+        OU = Math.hypot(jU[0], jU[2]);
+      let pU = UU[1];
+      const KU = OU > 0 ? (nU * jU[0] + FU * jU[2]) / OU : 0;
+      KU > 0 && (pU += jU[1] / OU * KU), pU = Math.max(eU[1], Math.min(eU[1] + 1.8, pU));
+      const TU = [nU, pU - UU[1], FU],
+        wU = Math.hypot(TU[0], TU[1], TU[2]),
+        qU = Math.hypot(jU[0], jU[1], jU[2]);
+      if (0 === wU || 0 === qU) return 0;
+      const uU = (TU[0] * jU[0] + TU[1] * jU[1] + TU[2] * jU[2]) / (wU * qU);
+      return 180 * Math.acos(Math.max(-1, Math.min(1, uU))) / Math.PI
     }
-    const DD = [1, .82, .3],
-      MD = nO.g.mg * nO.g.playerEyeToHeightRatio;
-    class TD {
-      constructor(OO, DO) {
-        this.api = OO, this.give = DO, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = OO => {
-          this.key = OO, this.shownCheckedAt = -1 / 0, OO || (this.setShown(!1), this.setPicked(null))
+    const jj = [1, .82, .3],
+      ej = dU.g.Tl * dU.g.playerEyeToHeightRatio;
+    class nj {
+      constructor(UU, jU) {
+        this.api = UU, this.give = jU, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = UU => {
+          this.key = UU, this.shownCheckedAt = -1 / 0, UU || (this.setShown(!1), this.setPicked(null))
         }
       }
-      frame(OO, DO, MO) {
+      frame(UU, jU, eU) {
         this.refreshShown();
-        const TO = this.shown && DO && !MO ? this.bg(OO, DO) : null;
-        this.setPicked(TO), null !== TO && this.drawRing(TO)
+        const nU = this.shown && jU && !eU ? this.Jl(UU, jU) : null;
+        this.setPicked(nU), null !== nU && this.drawRing(nU)
       }
       press() {
-        const OO = performance.now();
-        null === this.picked || OO - this.lastSentAt < 300 || (this.lastSentAt = OO, this.give(this.picked))
+        const UU = performance.now();
+        null === this.picked || UU - this.lastSentAt < 300 || (this.lastSentAt = UU, this.give(this.picked))
       }
       dispose() {
         this.setShown(!1), this.setPicked(null), 0 !== this.ring && (this.api.disposeGameMesh(this.ring), this.ring = 0), this.key = null
       }
       refreshShown() {
-        const OO = performance.now();
-        if (OO - this.shownCheckedAt >= 250) {
-          this.shownCheckedAt = OO;
-          const DO = this.key;
-          this.setShown(null !== DO && null !== DO.offsetParent && "visible" === getComputedStyle(DO).visibility)
+        const UU = performance.now();
+        if (UU - this.shownCheckedAt >= 250) {
+          this.shownCheckedAt = UU;
+          const jU = this.key;
+          this.setShown(null !== jU && null !== jU.offsetParent && "visible" === getComputedStyle(jU).visibility)
         }
       }
-      setShown(OO) {
-        OO !== this.shown && (this.shown = OO, document.body.classList.toggle("SecretSantaGiveKeyOn", OO))
+      setShown(UU) {
+        UU !== this.shown && (this.shown = UU, document.body.classList.toggle("SecretSantaGiveKeyOn", UU))
       }
-      bg(OO, DO) {
+      Jl(UU, jU) {
         const {
-          api: MO,
-          drawn: TO,
-          eye: SO
+          api: eU,
+          drawn: nU,
+          eye: FU
         } = this;
-        return SO[0] = DO[0], SO[1] = DO[1] + MD, SO[2] = DO[2], this.candidates.length = 0, MO.forEachEntity((HO => {
-            if (MO.isLocalPlayer(HO) || !MO.isEntityInteractable(HO) || !MO.isEntityDrawn(HO) || !MO.readDrawnPosition(HO, TO)) return;
-            const IO = Math.hypot(TO[0] - DO[0], TO[1] - DO[1], TO[2] - DO[2]);
-            if (IO > 5 || OD(SO, OO.cameraDirection, TO) > 90) return;
-            const uO = this.feet[this.candidates.length] ??= [0, 0, 0];
-            uO[0] = TO[0], uO[1] = TO[1], uO[2] = TO[2], this.candidates.push({
-              id: HO,
-              feet: uO,
-              distance: IO
+        return FU[0] = jU[0], FU[1] = jU[1] + ej, FU[2] = jU[2], this.candidates.length = 0, eU.forEachEntity((OU => {
+            if (eU.isLocalPlayer(OU) || !eU.isEntityInteractable(OU) || !eU.isEntityDrawn(OU) || !eU.readDrawnPosition(OU, nU)) return;
+            const pU = Math.hypot(nU[0] - jU[0], nU[1] - jU[1], nU[2] - jU[2]);
+            if (pU > 5 || Uj(FU, UU.cameraDirection, nU) > 90) return;
+            const KU = this.feet[this.candidates.length] ??= [0, 0, 0];
+            KU[0] = nU[0], KU[1] = nU[1], KU[2] = nU[2], this.candidates.push({
+              id: OU,
+              feet: KU,
+              distance: pU
             })
           })),
-          function(OO, DO, MO, TO) {
-            var SO, HO;
-            let IO = null,
-              uO = 1 / 0;
-            for (const kO of MO) {
-              const MO = OD(OO, DO, kO.feet);
-              MO > 20 || (MO < uO || MO === uO && null !== IO && kO.distance < IO.distance) && TO(kO) && (IO = kO, uO = MO)
+          function(UU, jU, eU, nU) {
+            var FU, OU;
+            let pU = null,
+              KU = 1 / 0;
+            for (const TU of eU) {
+              const eU = Uj(UU, jU, TU.feet);
+              eU > 20 || (eU < KU || eU === KU && null !== pU && TU.distance < pU.distance) && nU(TU) && (pU = TU, KU = eU)
             }
-            return null !== (SO = null === (HO = IO) || void 0 === HO ? void 0 : HO.id) && void 0 !== SO ? SO : null
-          }(OO.cameraPosition, OO.cameraDirection, this.candidates, (OO => this.canSee(SO, OO.feet)))
+            return null !== (FU = null === (OU = pU) || void 0 === OU ? void 0 : OU.id) && void 0 !== FU ? FU : null
+          }(UU.cameraPosition, UU.cameraDirection, this.candidates, (UU => this.canSee(FU, UU.feet)))
       }
-      canSee(OO, DO) {
+      canSee(UU, jU) {
         const {
-          api: MO
-        } = this, TO = DO[0] - OO[0], SO = DO[1] + 1.2 - OO[1], HO = DO[2] - OO[2], IO = Math.ceil(Math.hypot(TO, SO, HO) / .25);
-        for (let uO = 1; uO < IO; uO++) {
-          const DO = uO / IO;
-          if (MO.isSolidToPlayerBlockId(MO.getBlockId(Math.floor(OO[0] + TO * DO), Math.floor(OO[1] + SO * DO), Math.floor(OO[2] + HO * DO)))) return !1
+          api: eU
+        } = this, nU = jU[0] - UU[0], FU = jU[1] + 1.2 - UU[1], OU = jU[2] - UU[2], pU = Math.ceil(Math.hypot(nU, FU, OU) / .25);
+        for (let KU = 1; KU < pU; KU++) {
+          const jU = KU / pU;
+          if (eU.isSolidToPlayerBlockId(eU.getBlockId(Math.floor(UU[0] + nU * jU), Math.floor(UU[1] + FU * jU), Math.floor(UU[2] + OU * jU)))) return !1
         }
         return !0
       }
-      setPicked(OO) {
-        var DO, MO;
-        OO !== this.picked && (this.picked = OO, null === (DO = this.key) || void 0 === DO || null === (MO = DO.firstElementChild) || void 0 === MO || MO.classList.toggle("Lit", null !== OO), null === OO && 0 !== this.ring && this.api.setGameMesh(this.ring, {
+      setPicked(UU) {
+        var jU, eU;
+        UU !== this.picked && (this.picked = UU, null === (jU = this.key) || void 0 === jU || null === (eU = jU.firstElementChild) || void 0 === eU || eU.classList.toggle("Lit", null !== UU), null === UU && 0 !== this.ring && this.api.setGameMesh(this.ring, {
           visible: !1
         }))
       }
-      drawRing(OO) {
+      drawRing(UU) {
         const {
-          anchor: DO
+          anchor: jU
         } = this;
-        if (!this.api.readDrawnPosition(OO, DO)) return;
-        DO[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
-          const OO = [],
-            DO = [];
-          for (let MO = 0; MO < 40; MO++) {
-            const TO = MO / 40 * Math.PI * 2,
-              [SO, HO] = [Math.cos(TO), Math.sin(TO)];
-            OO.push(.48 * SO, 0, .48 * HO, .66 * SO, 0, .66 * HO);
-            const [IO, uO] = [2 * MO, 2 * MO + 1], [kO, aO] = [(MO + 1) % 40 * 2, (MO + 1) % 40 * 2 + 1];
-            DO.push(IO, uO, aO, IO, aO, kO, IO, aO, uO, IO, kO, aO)
+        if (!this.api.readDrawnPosition(UU, jU)) return;
+        jU[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
+          const UU = [],
+            jU = [];
+          for (let eU = 0; eU < 40; eU++) {
+            const nU = eU / 40 * Math.PI * 2,
+              [FU, OU] = [Math.cos(nU), Math.sin(nU)];
+            UU.push(.48 * FU, 0, .48 * OU, .66 * FU, 0, .66 * OU);
+            const [pU, KU] = [2 * eU, 2 * eU + 1], [TU, wU] = [(eU + 1) % 40 * 2, (eU + 1) % 40 * 2 + 1];
+            jU.push(pU, KU, wU, pU, wU, TU, pU, wU, KU, pU, TU, wU)
           }
           return {
-            positions: OO,
-            indices: DO
+            positions: UU,
+            indices: jU
           }
         }(), {
-          rgb: DD,
+          rgb: jj,
           alpha: .9
-        }, DO));
-        const MO = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
-        this.ringScale[0] = MO, this.ringScale[2] = MO, this.api.setGameMesh(this.ring, {
-          anchor: DO,
+        }, jU));
+        const eU = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
+        this.ringScale[0] = eU, this.ringScale[2] = eU, this.api.setGameMesh(this.ring, {
+          anchor: jU,
           visible: !0,
           scale: this.ringScale
         })
       }
     }
-    var SD = MO(42057),
-      HD = MO(42099),
-      ID = MO(1407),
-      uD = MO(1564),
-      kD = MO(42081);
-    const aD = (0, SO.memo)((function(OO) {
+    var Fj = eU(42433),
+      Oj = eU(42487),
+      pj = eU(1466),
+      Kj = eU(1621),
+      Tj = eU(42466);
+    const wj = (0, FU.memo)((function(UU) {
       let {
-        controller: DO,
-        naughtyEndsAt: MO
-      } = OO;
-      return (0, JO.jsxs)("div", {
-        ref: DO.bindRing,
+        controller: jU,
+        naughtyEndsAt: eU
+      } = UU;
+      return (0, QU.jsxs)("div", {
+        ref: jU.bindRing,
         className: "SecretSantaRing",
-        children: [(0, JO.jsxs)("svg", {
+        children: [(0, QU.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, JO.jsx)("circle", {
+          children: [(0, QU.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, JO.jsx)("circle", {
+          }), (0, QU.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: XO,
-              strokeDashoffset: XO
+              strokeDasharray: zU,
+              strokeDashoffset: zU
             }
           })]
-        }), MO > 0 && (0, JO.jsx)(QD, {
-          endsAt: MO
+        }), eU > 0 && (0, QU.jsx)(qj, {
+          endsAt: eU
         })]
       })
     }));
 
-    function QD(OO) {
+    function qj(UU) {
       let {
-        endsAt: DO
-      } = OO;
+        endsAt: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, LO.E)(), TO = (0, kD.i)(DO);
-      return TO <= 0 ? null : (0, JO.jsxs)(uD.b, {
+        t: eU
+      } = (0, uU.P)(), nU = (0, Tj.g)(jU);
+      return nU <= 0 ? null : (0, QU.jsxs)(Kj.c, {
         level: 3,
         surface: "hud",
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, JO.jsxs)("span", {
+        children: [(0, QU.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, JO.jsx)(tO.b, {
+          children: [(0, QU.jsx)(sU.c, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", MO("secretSantaHud:naughty")]
-        }), (0, JO.jsx)("span", {
-          children: MO("secretSantaHud:naughtyWait", {
-            seconds: TO
+          }), " ", eU("secretSantaHud:naughty")]
+        }), (0, QU.jsx)("span", {
+          children: eU("secretSantaHud:naughtyWait", {
+            seconds: nU
           })
         })]
       })
     }
-    const LD = "user-magnifying-glass",
-      gD = "eyes",
-      zD = "tree-christmas",
-      ED = {
+    const uj = "user-magnifying-glass",
+      Aj = "eyes",
+      lj = "tree-christmas",
+      Jj = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -848,288 +848,288 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function PD(OO) {
-      return OO && ED[OO] || "snowflake"
+    function Wj(UU) {
+      return UU && Jj[UU] || "snowflake"
     }
-    const xD = "SecretSantaDistrictBanner",
-      XD = {
+    const aj = "SecretSantaDistrictBanner",
+      zj = {
         animationDuration: "2200ms"
       },
-      pD = (0, SO.memo)((function(OO) {
+      fj = (0, FU.memo)((function(UU) {
         let {
-          controller: DO
-        } = OO;
+          controller: jU
+        } = UU;
         const {
-          t: MO
-        } = (0, LO.E)(), TO = (0, zO.g)(ZO, DO.district.getBanner()), [HO, IO] = (0, SO.useState)(null), kO = function(OO) {
-          const [DO, MO] = (0, SO.useState)(-1);
-          return (0, SO.useEffect)((() => {
-            if (!OO) return;
+          t: eU
+        } = (0, uU.P)(), nU = (0, lU.i)(DU, jU.district.getBanner()), [OU, pU] = (0, FU.useState)(null), TU = function(UU) {
+          const [jU, eU] = (0, FU.useState)(-1);
+          return (0, FU.useEffect)((() => {
+            if (!UU) return;
             const {
-              seq: DO,
-              element: TO
-            } = OO, SO = () => {
-              const OO = null === TO.nextElementSibling;
-              return OO && MO(DO), OO
+              seq: jU,
+              element: nU
+            } = UU, FU = () => {
+              const UU = null === nU.nextElementSibling;
+              return UU && eU(jU), UU
             };
-            if (SO() || !TO.parentElement) return;
-            const HO = new MutationObserver((() => {
-              SO() && HO.disconnect()
+            if (FU() || !nU.parentElement) return;
+            const OU = new MutationObserver((() => {
+              FU() && OU.disconnect()
             }));
-            return HO.observe(TO.parentElement, {
+            return OU.observe(nU.parentElement, {
               childList: !0
             }), () => {
-              HO.disconnect()
+              OU.disconnect()
             }
-          }), [OO]), DO
-        }(HO);
-        return TO && TO.seq !== kO ? (0, JO.jsxs)(uD.b, {
+          }), [UU]), jU
+        }(OU);
+        return nU && nU.seq !== TU ? (0, QU.jsxs)(Kj.c, {
           level: 3,
           surface: "hud",
-          className: uO()(xD, `District-${TO.key}`),
-          style: XD,
-          onAnimationEnd: OO => {
-            OO.target === OO.currentTarget && IO({
-              seq: TO.seq,
-              element: OO.currentTarget
+          className: KU()(aj, `District-${nU.key}`),
+          style: zj,
+          onAnimationEnd: UU => {
+            UU.target === UU.currentTarget && pU({
+              seq: nU.seq,
+              element: UU.currentTarget
             })
           },
-          children: [(0, JO.jsx)(uD.b, {
+          children: [(0, QU.jsx)(Kj.c, {
             as: "span",
             level: 2,
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, JO.jsx)(tO.b, {
-              name: PD(TO.key)
+            children: (0, QU.jsx)(sU.c, {
+              name: Wj(nU.key)
             })
-          }), MO(`secretSantaHud:district_${TO.key}`)]
-        }, TO.seq) : null
+          }), eU(`secretSantaHud:district_${nU.key}`)]
+        }, nU.seq) : null
       }));
-    var wD = MO(2654),
-      CD = MO(1548);
-    const ZD = "\x01",
-      KD = "\x02";
+    var tj = eU(2742),
+      Hj = eU(1600);
+    const Dj = "\x01",
+      Rj = "\x02";
 
-    function UD(OO) {
+    function Lj(UU) {
       let {
-        scarf: DO,
-        className: MO
-      } = OO;
+        scarf: jU,
+        className: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaScarf", `Scarf-${DO}`, MO),
-        children: [(0, JO.jsx)("span", {
+        t: nU
+      } = (0, uU.P)();
+      return (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaScarf", `Scarf-${jU}`, eU),
+        children: [(0, QU.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), TO(`secretSantaHud:scarfName_${DO}`)]
+        }), nU(`secretSantaHud:scarfName_${jU}`)]
       })
     }
-    const sD = {
+    const Sj = {
       santa: "data:image/png;base64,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",
       elf: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAk8SURBVHic7Z1Nb9vIAYbf4YclU4zpRLFjbeKVYzh11zHQ7B6qukAXbQ7r+rC3bPsL+h/aX9D/sJcCBXrLPdhDN4cAXaTApls08TbobgI32cSxE9tSLIWSSE4PHiYkTUnUx3y41gsEgWjSM5qH83Jm+JoExpIqIrsC/ciyrJJpmlcJIauU0k8AlAA8p5TeIoT8rVqtfi27jv1KeQC2ba/our4CoEIIWaOUXgJQjuyyBWAfwD1K6c1arXZLYnX7liG7Akk5jnMWwCKl9ANCyC8ArIcNTilNO6Qc/pwQsu04zs5J6glKAEixlhVCSDnDoVFdA1CjlH4LYAygl9KshVKaqdGdoo65BRNzCya++8bFD9+3wx99TAj5N4CbAFyuX2BEEgZgAGuJaW7BRGnBRLFkwDqjvd1eLBlRAACwbtv24uHh4SaXLzJiCQHgOM4NABUAn2W1FuuMhmLJQImd6Z1ULOkwTAKv/RZimfWsMQAcNf7vAWwA+LjnvhFrcYp69jLOa3j13I9uqjAbUl5cATiOc4NSukwI6dj4naylH50r6UkA67Zt/+kk2BDvHlAhhPwquiGrtWRR4AOUHtnQf+I/mj8pNsQbQGzS9OEvLcz/aGKoX+i1KZpvArRbAfw2BdEAwyQoxnvB9EmxocH6fHbNRT9M2v0XRwOg5QY4PPCw96KF6ss23LoPn110wwHUudKxa8a6bdsrg1ddjJSYiCUV+EDL9dFuUbTcoPvO9Ohfmg1pmnZZdRvi3QMyy2tT1Gs+Dl62sb/TQr3m9278iEIbimgawEc86jpKSQPQy1r6+l3sEOd83IY0TVu3LKs0qjrzkFAAgU/h1n283j9q9Nf7HppvAtDsJ3q6mA0lrwOU0kuGYSjdC3gD2I5+ePHfdt/W0o/yFkHBiX2lsuo2xBUApTR2Adx54nEs6+j/C+/HxxWq2xDvHnCP3TABANRrAZqN/j0+k7rYkGmaV/kUOry4AvA87x4h5Gl0W/WV3/mAESjNhgghq1wLHUJcATQajeeU0q+i2/a2+QEIbah4vBd8wpbDlZOIUdBdAAfhh1fbfnTpeLTqAADAShAESs6KuQPwfX8TwJPoNp69ABQoOBryVixvUCaEKDka4g6ALQl/Ed0mwoaSF2NCyIaKNiRqIibchpLDUVVtSAiANBuqvuIzGQM625Cu68v8Ch1MQgAwGxI+GkqZE1QA5LkVPICErQVRSu9EP/O+ECNlcQ7AuuM4Sk3KhAEghHwbnRV7bYpXnCGEiYmIypTSD/gV2r+EAahWqw9kjIaScwKWSVLGhkQuR7tCbYgp7ValSjYk9H5Amg1xWxuinW0IwGU+hfYvoQCYDUlfG2KJCSUk+pakC+DL6AauF2KmqfPHvqYyiQnh94SDINiM2lCzQVGvcZqURWwooTC4JV3CAWiatpmMivC8U4bOiQklbEg4gGq1uk8pjf0ZEU8bUj24JSWWQim9p4INseCWVEkBkGZD1ZccF+cUDm5JAcBsKDYcFZGYUDG4JTOaqERiQnZwSxqAtMQE7zmBisEtaQAajcbzIAhii3OnMbglOx2thA3JDG5JBTAObkkGMA5uybcgCE9MpE/KpCUmpAMQHtyCWsEt6QBOe3BLOgCmUxvcUgKAKvlRTdNOJ4A0G+KZnOuyRH1ddGJCCQBMd6MfRAS3UkZDa6ITEyoBeCw6uOWclx/cUgbAaQ1uKQPgtAa3VAIgNj/aJbgl0oaUApBmQzWOi3M9bEiIlAIAwCWExEZDIoJbKTa0JioxoRoA+L7/UHRiwjmenBMW3FIOwGkLbikFwLbtFUrpz5P3CP6fg1tSn5jlOM4igEX2yOIKgLXEg7mBiA0VpjicL12euCXiwX9CAViWVdJ1fZEtel0PGzzLk3P3tn0+AJhkPfiPK4CwwXVdX46c4fPsy2VSIW9itTyLhfdtPI0vmI5MlAKEHH/+KCFkzbKsUqPReM6l4FEDSHk+9BqAeUpp5gYHgMryRVwtz2C1PIPLc+8O/XzzJWqtN6Os8pHou7Wh2GZKr5qm+YXjOF9RSu+wieKjarW6P6qih3qBQ9jg7E9+Or1goadWyzNYXZh92+iddPuHTXy9+3iYKncU0Y5a4x+3XdSrHYe9W4SQp2yQcJctIA4FpF8Aedu2F1mq+CNN09YHafDLc9NYLc/gp8sXuzZ4UjtvavjzwzsZ9hxA5AjCs+89PPpXK+tRW4SQpyxgdi8IgseHh4eP+nl0fiYAlmWVDMO4QQjZALAyaIMfneGzKOQHf2Tx55tf8rEh1gtyXh7WyyLub+3i8fZBhqNi2gKwSSm95XnezSzXjp4Apqamlgghf2AZymtZajE7XWBn+HtDN3hSvG1o3i7iN4s/AwDU3Tbub+3g7w+f4f7WLnYO6ll/1TfsnTZ/rNVq33XbsetFmGUmN3o1ftjgoYfPTheyVrRvzdvnuAFIjoYLeROV5YuoLF8EAOwc1HF/axcPtnZ7AQnbasOyrK49oSsATdPOMtuJNX44NLxankFl+T2uDZ7UkjOHnG6g6XNYnugxHZmdLuD6dAHXf7IAMCB3Hz5jQHZQd2Nv8rhGCNnQNO2vAAYGMMU8HwAwPzOF3/36Q/z4UhGmkf0FC6PWkjOHB3tPM+w5gPpIw8xOF/Bp5Qo+rVxB3W3hn49e4C+37+PZ3mG4ywprw47qBSAffbFO3jRwtpDDi/1DEEKQmzCQN3XkTEMokCvOBW4AzpiTmfaruy3UGk3U6i5qjSY8PwABYOjx4K+maV1vbw48EaOUwm224TaPup2ua8iZBnIMSKIiI9WobWjJuYB5u4glZw7ORDqAZttDrd5EteGiVm+i2R5N2SObCft+gIbfQoONgHkD+e3SGpp+O8Oe3TU7OYWcfnyUxqvBk+K2FpQEYhr6OyATBjQy3FsUZye7Wmvf8vwgZil1N/NkbCgJWw1tez7ano9DNoeKApnMjW6e0I/2Xr8R3uBJSbsfkASSMw3kJt5ZFg+FZ3iV/a+ClHmFSbPtxXw2ZxqYzBlDjbDCkUp4pqsoZQAkFQWSdcibNjRUXcoCiCo55A2BTE4YaLht7L1unJgGT+pEAEgqCuTJblV2dYaSUqmI06gxAMkaA5CsMQDJGgOQrDEAyRoDkKwxAMkaA5CsMQDJGgOQrDEAyfofoqWWANz8mskAAAAASUVORK5CYII=",
       bobble: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAhiSURBVHic7Z3NbyLnHce/z/AywOKOQX6RnY3Xa4fNhjarKk262kpppV62p16r/gu99FJVzanKIWqUW9VjLr30Rcqtp+6lVTdqV5us0qrakmbdOAY7JDEE+xlgYICZpwdmyDDGhoFhnsH7fC6rNQw8+n2Yhy/M8/ADBFwhvAcwKYqiZADsALgO4DYh5A5j7BkAIIR8yhh7AOAhgE8A7FNKT3iPeRLCLCCRTqd3JEm6DuAlQsgdAHkA18YcVwRQsIR8YJrmJ41GYx9AO6BxeyJUAtLpdH6Kgo9jlJCCT0OeGa4CFEXZAbBDCPkGY+w2gDs+FHwcRQAPCCEPGWOPrelqf87PeS6BCkilUhuRSGRHkqQ8gO9PU3Aluoprch7PJvK4JucBAEW9gMN2AUW9ANqreB1WEcADAH8xTbNgGMa+pmmfeX2QaZmrALvgkUjkeccr/FkAy5M+RkK6gi05j63EC9iS81iPb194/y86ByjpBZTaH6KkF9A2m16GfArg0D5DDMP4aN5CfBVgJxXG2AuEkFenKTgA3Ei+MnHBx+EU8qT1vtfDB0IYY+8SQj70O2HNJOCcaHjV67SyZU0n/Vd6fpYhjaXULqCk96erUtvze3GREHLkZ+T1KmAoGkqSdHeagq/Ht7El53Ej+fLcCz6OUruAJ61HKOkFfNE58Hp4kRByZJrmvWkj7zgB02bxIeyC29NKQrri5fDAaJvNofePaYR4/QxyRoAf0dBOKrnUy6Eu+DhsIXvao5kS1kWRd0iAoii/AvDjWaOhEl31OtCFgPYqfkTeP1BKX7P/MBCgKMrfAHx3kkdxRsMbyVcubcHHQXsVPGm9P03kvU8p/R5sAdYr/xfn3dtrFn9a8fgZ5E1K6Wu2gAP3tBNkNLysjIm8RUrpti2AOW/5ycZvEJNkxIiMmCQHOeZLh2ao0Hp1NA0Vv6++PnQbpZRERx3UNTvomh0AdRBCBiJikowoiQU19oWkbWj9oluFN9C78P4jBThhjKHD2uiY/SjrFBKXkoiQiH+jX0C6po5672TigrsZK8CNU0gTFBKJDE1Xl11I19ShGSqaRh1aT0WX6TM9nmcBbkxmQDc06NAAYCBElhKISTIIpFmfgisGM6AZav9V7kPB3cwswM1AiNEXEpFiiBMZMSm+EELsgmu9/jzeNrW5Pp/vAtwYZhctdNEy+v+3hcStMyQMaIaKevckkIK7mbsAN18JaQDA4MwIMvI6o6FmqIE853kELsCNM/ICGJwZfkZeZzSs98K1WoW7ADcdc3Tk9SLEaxbnSegEOHF/Bjkv8vodDYMk1ALcjIq8tc7nC1VwN+HOhGMwmbHQxceiC7gMCAGcEQI4IwRwRgjgjBDAGSGAM0IAZ4QAzggBnBECOCMEcMYWUHT+sW7U+IzmEqOZZ668FWF/HW3t+hgsTfxj9Q0sRbLYiO9iI7aLjfguliLZgIe82GimimrvENXup6j2Ds8IIIQcAUAEAGRZXgGQc+7l6rAWvuyVUdQfYytfxrfvtBC70oIkmejqcTAzHOt/eF/TtYlEe7iSPYXyzOdYv7mPA+MR3iv/E9SojPrK/ADA73Rd/3sU/TWKbymK8i3rxpFLn+OpFlZ3i1jd7c9WLbqERjWLZiWLRjUDs/t0LVmMRHtILqtIZihSGRVyeuKl6QcA3qOUvgXnFTFK6Y8URfk5IeSHk+z7Sip1JJX6QEijmkWzmkGjkkWzejmnq5RdcOtfj9gb/P5kFx/uS5LWmfA2IeSnjLFfenn09EoN6ZUa1m9+DDiE0PIa2vRrXgcbCuR0E+nV2rQFH4IQ8lvG2K/dOyrPXBOmlJ4sL3va1jsSpxCjG7WEZNGoZEIrRE43kcqoSC73pxUp6u9qilHbWQO5KB+J9aBsHEPZOAaAISG0vIaulgxiGGeIJXSkV2tzK/gkcFkV4RSy+eJ/0dGSaFQz1hmSnZuQWEIfFDuZoYgl+F/QD8WylHiqhexWC9mtMgAMhKjl9ZkSlp1U0qu10BTcTSgEuHELmTTyzhANuRFKAW7ckbdFl6B+ttaPvFq/4OnV2kIU3M1CCHBjC1m/+THildniIW/Et6GcEQI4IwRwRgjgjBDAGSGAM0IAZ4QAzggBnBECOCMEcEYI4IwQwBkhgDNCAGeEAM4IAZwRAjgjBHBGCOCMEMAZIYAz5wk4dW5b2iuf4OFHZbT08P70V1jQuwYeFys4rAxtHClaNT3DyHVBVreHdwD8DAD2yjXslfv7xq6uLCG3mcVzGxnkNrNIygu5tMg39K6BUkXFYUVFqari+HTkz16+Y9X0DOdVb58QUmCM3Xc3dTiq1nFUreOv/+6fILaQF7dXkdu8nBsz3JQqKv5XPrmo4E7uW7Uc2a3v3CY+y8vL32SM/QDAqwC+M2kvsNxmFrnNDJ7bzAQi5DCAlXGliorDar3/Kq9MvCftFMA/ALxLCPnz6enpv0bd6cIuSlZDn5cA3AZwd5qmbLeurw2mq6srS14OnYh5CDg+1VCq9qeVvbLn3xm1m7/ds3qNfXBRr8qJ+4j50ZYwKUeH3j/8EOKHAGfBSxUVetfwcvhM7Q+n7qTnR2POpBzFre21wbSVXfK+MWMaAVTTrWLXsVeueS04/GwA6lsvST/6j2WXkshZ7x2TCplEgLPghxUVVPO8UWNuLXDn1k3Vj+bMk0TeUQImjIYXEVgT6KD6CfvSEtEp5Nb1NcAhYK984nfBA2mDzqujdkJRlK/P2oU1t5mF3u15iYY2Z7qiUkr/w6PvfCh6yvvVFvcCfG9D6xehEODGh8gbeGfsaQmlADcjhNwdcXYUAdwLe8HdLIQAN4qi7DDG1iRJSgCAaZptQsixX9FQIBAIBALBU8D/AWYl8SKImmzgAAAAAElFTkSuQmCC",
       antlers: "data:image/png;base64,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"
     };
 
-    function AD(OO) {
+    function cj(UU) {
       let {
-        hat: DO,
-        className: MO
-      } = OO;
+        hat: jU,
+        className: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaHat", `Hat-${DO}`, MO),
-        children: [(0, JO.jsx)("img", {
+        t: nU
+      } = (0, uU.P)();
+      return (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaHat", `Hat-${jU}`, eU),
+        children: [(0, QU.jsx)("img", {
           className: "SecretSantaHatIcon",
-          src: sD[DO],
+          src: Sj[jU],
           alt: "",
           draggable: !1
-        }), TO(`secretSantaHud:hatName_${DO}`)]
+        }), nU(`secretSantaHud:hatName_${jU}`)]
       })
     }
 
-    function RD(OO) {
+    function Nj(UU) {
       let {
-        district: DO,
-        className: MO
-      } = OO;
+        district: jU,
+        className: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaDistrictName", void 0 !== DO && `District-${DO}`, MO),
-        children: [(0, JO.jsx)(tO.b, {
-          name: PD(DO)
-        }), " ", void 0 !== DO ? TO(`secretSantaHud:district_${DO}`) : "?"]
+        t: nU
+      } = (0, uU.P)();
+      return (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaDistrictName", void 0 !== jU && `District-${jU}`, eU),
+        children: [(0, QU.jsx)(sU.c, {
+          name: Wj(jU)
+        }), " ", void 0 !== jU ? nU(`secretSantaHud:district_${jU}`) : "?"]
       })
     }
 
-    function jD(OO) {
+    function Xj(UU) {
       let {
-        scarf: DO,
-        hat: MO
-      } = OO;
+        scarf: jU,
+        hat: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return (0, JO.jsx)(JO.Fragment, {
-        children: eD(TO("secretSantaHud:lookName", {
-          scarf: ZD,
-          hat: KD
-        }), (0, JO.jsx)(UD, {
-          scarf: DO
-        }), (0, JO.jsx)(AD, {
-          hat: MO
+        t: nU
+      } = (0, uU.P)();
+      return (0, QU.jsx)(QU.Fragment, {
+        children: oj(nU("secretSantaHud:lookName", {
+          scarf: Dj,
+          hat: Rj
+        }), (0, QU.jsx)(Lj, {
+          scarf: jU
+        }), (0, QU.jsx)(cj, {
+          hat: eU
         }))
       })
     }
 
-    function eD(OO) {
-      for (var DO = arguments.length, MO = new Array(DO > 1 ? DO - 1 : 0), TO = 1; TO < DO; TO++) MO[TO - 1] = arguments[TO];
-      const HO = [];
-      return OO.split(ZD).forEach(((OO, DO) => {
-        DO > 0 && HO.push(MO[0]), OO.split(KD).forEach(((OO, DO) => {
-          DO > 0 && HO.push(MO[1]), HO.push(OO)
+    function oj(UU) {
+      for (var jU = arguments.length, eU = new Array(jU > 1 ? jU - 1 : 0), nU = 1; nU < jU; nU++) eU[nU - 1] = arguments[nU];
+      const OU = [];
+      return UU.split(Dj).forEach(((UU, jU) => {
+        jU > 0 && OU.push(eU[0]), UU.split(Rj).forEach(((UU, jU) => {
+          jU > 0 && OU.push(eU[1]), OU.push(UU)
         }))
-      })), HO.map(((OO, DO) => (0, JO.jsx)(SO.Fragment, {
-        children: OO
-      }, DO)))
+      })), OU.map(((UU, jU) => (0, QU.jsx)(FU.Fragment, {
+        children: UU
+      }, jU)))
     }
-    const yD = {
+    const Ej = {
         circle: {
-          icon: LD,
+          icon: uj,
           text: "secretSantaHud:circleNote"
         },
         catchUp: {
-          icon: LD,
+          icon: uj,
           text: "secretSantaHud:catchUpNote"
         },
         lit: {
-          icon: zD,
+          icon: lj,
           text: "secretSantaHud:targetLit"
         }
       },
-      iD = (0, SO.memo)((function(OO) {
-        var DO, MO, TO;
+      Bj = (0, FU.memo)((function(UU) {
+        var jU, eU, nU;
         let {
-          controller: HO,
-          market: IO,
-          hint: kO,
-          nextHintAt: aO,
-          pulse: QO,
-          rush: gO
-        } = OO;
+          controller: OU,
+          market: pU,
+          hint: TU,
+          nextHintAt: wU,
+          pulse: qU,
+          rush: AU
+        } = UU;
         const {
-          t: zO
-        } = (0, LO.E)(), EO = (0, wD.i)("hiddenPlayerNames"), PO = null !== (DO = null === kO || void 0 === kO ? void 0 : kO.santaHintState) && void 0 !== DO ? DO : "none", xO = null !== (MO = null === kO || void 0 === kO ? void 0 : kO.santaHintTargetName) && void 0 !== MO ? MO : null, XO = null !== xO && (0, JO.jsx)("span", {
+          t: lU
+        } = (0, uU.P)(), JU = (0, tj.j)("hiddenPlayerNames"), WU = null !== (jU = null === TU || void 0 === TU ? void 0 : TU.santaHintState) && void 0 !== jU ? jU : "none", aU = null !== (eU = null === TU || void 0 === TU ? void 0 : TU.santaHintTargetName) && void 0 !== eU ? eU : null, zU = null !== aU && (0, QU.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, CD.h)(xO, EO)
-        }), pO = "hunting" === PO && null !== kO, wO = pO && !0 === kO.santaHintTreeLit, CO = function(OO, DO) {
-          const [MO, TO] = (0, SO.useState)(null);
-          DO && (null === MO || void 0 === MO ? void 0 : MO.contract) !== OO && TO({
-            contract: OO,
+          children: (0, Hj.d)(aU, JU)
+        }), fU = "hunting" === WU && null !== TU, tU = fU && !0 === TU.santaHintTreeLit, HU = function(UU, jU) {
+          const [eU, nU] = (0, FU.useState)(null);
+          jU && (null === eU || void 0 === eU ? void 0 : eU.contract) !== UU && nU({
+            contract: UU,
             until: performance.now() + 1e4
           });
-          const HO = (null === MO || void 0 === MO ? void 0 : MO.contract) === OO ? MO.until : 0,
-            IO = (0, kD.i)(HO);
-          0 !== HO && 0 === IO && TO({
-            contract: OO,
+          const OU = (null === eU || void 0 === eU ? void 0 : eU.contract) === UU ? eU.until : 0,
+            pU = (0, Tj.g)(OU);
+          0 !== OU && 0 === pU && nU({
+            contract: UU,
             until: 0
           });
-          return DO && IO > 0
-        }(null !== (TO = null === kO || void 0 === kO ? void 0 : kO.santaHintContract) && void 0 !== TO ? TO : 0, pO && kO.santaHintCircleR > 0 && !wO && !gO), ZO = pO && !0 === kO.santaHintCatchUp, KO = sO(kO, IO);
-        let UO, AO = `${PO}-${null!==xO&&void 0!==xO?xO:""}`;
-        if ("noGiftee" === KO.kind) UO = zO("secretSantaHud:finding");
-        else if ("lost" === KO.kind) UO = (0, JO.jsxs)(JO.Fragment, {
-          children: [(0, JO.jsx)(tO.b, {
+          return jU && pU > 0
+        }(null !== (nU = null === TU || void 0 === TU ? void 0 : TU.santaHintContract) && void 0 !== nU ? nU : 0, fU && TU.santaHintCircleR > 0 && !tU && !AU), DU = fU && !0 === TU.santaHintCatchUp, RU = SU(TU, pU);
+        let LU, cU = `${WU}-${null!==aU&&void 0!==aU?aU:""}`;
+        if ("noGiftee" === RU.kind) LU = lU("secretSantaHud:finding");
+        else if ("lost" === RU.kind) LU = (0, QU.jsxs)(QU.Fragment, {
+          children: [(0, QU.jsx)(sU.c, {
             name: "snowflake",
             className: "SecretSantaLostLineIcon"
-          }), " ", eD(zO("secretSantaHud:lostLine", {
-            name: ZD
-          }), XO)]
+          }), " ", oj(lU("secretSantaHud:lostLine", {
+            name: Dj
+          }), zU)]
         });
-        else if ("look" === KO.kind) {
-          var RO;
-          AO += `-scarf-${KO.scarf}-${null!==(RO=KO.hat)&&void 0!==RO?RO:""}`, UO = eD(zO("secretSantaHud:lookingFor", {
-            name: ZD,
-            clue: KD
-          }), XO, (0, JO.jsx)(WD, {
-            scarf: KO.scarf,
-            hat: KO.hat
+        else if ("look" === RU.kind) {
+          var NU;
+          cU += `-scarf-${RU.scarf}-${null!==(NU=RU.hat)&&void 0!==NU?NU:""}`, LU = oj(lU("secretSantaHud:lookingFor", {
+            name: Dj,
+            clue: Rj
+          }), zU, (0, QU.jsx)(rj, {
+            scarf: RU.scarf,
+            hat: RU.hat
           }))
         } else {
-          const OO = "district" === KO.kind ? KO.district : void 0;
-          AO += `-district-${null!==OO&&void 0!==OO?OO:"?"}`, UO = eD(zO("secretSantaHud:findIn", {
-            name: ZD,
-            district: KD
-          }), XO, (0, JO.jsx)(RD, {
-            district: OO,
+          const UU = "district" === RU.kind ? RU.district : void 0;
+          cU += `-district-${null!==UU&&void 0!==UU?UU:"?"}`, LU = oj(lU("secretSantaHud:findIn", {
+            name: Dj,
+            district: Rj
+          }), zU, (0, QU.jsx)(Nj, {
+            district: UU,
             className: "SecretSantaClueChip"
           }))
         }
-        const [jO, eO] = (0, SO.useState)({
-          key: AO,
-          pulse: QO
+        const [XU, oU] = (0, FU.useState)({
+          key: cU,
+          pulse: qU
         });
-        jO.key !== AO && eO({
-          key: AO,
-          pulse: QO
+        XU.key !== cU && oU({
+          key: cU,
+          pulse: qU
         });
-        const yO = jO.key === AO && QO !== jO.pulse;
-        return (0, JO.jsxs)(uD.b, {
+        const EU = XU.key === cU && qU !== XU.pulse;
+        return (0, QU.jsxs)(Kj.c, {
           level: 3,
           surface: "hud",
-          className: uO()("SecretSantaTarget", `State-${PO}`),
-          children: [UO, "hunting" === PO && (0, JO.jsxs)(JO.Fragment, {
-            children: [(0, JO.jsx)(YD, {
-              controller: HO,
-              nextHintAt: aO,
-              note: wO ? "lit" : CO ? ZO ? "catchUp" : "circle" : null
-            }), yO && (0, JO.jsx)("div", {
+          className: KU()("SecretSantaTarget", `State-${WU}`),
+          children: [LU, "hunting" === WU && (0, QU.jsxs)(QU.Fragment, {
+            children: [(0, QU.jsx)(Zj, {
+              controller: OU,
+              nextHintAt: wU,
+              note: tU ? "lit" : HU ? DU ? "catchUp" : "circle" : null
+            }), EU && (0, QU.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, QO)]
+            }, qU)]
           })]
-        }, AO)
+        }, cU)
       }));
 
-    function YD(OO) {
+    function Zj(UU) {
       let {
-        controller: DO,
-        nextHintAt: MO,
-        note: TO
-      } = OO;
+        controller: jU,
+        nextHintAt: eU,
+        note: nU
+      } = UU;
       const {
-        t: HO
-      } = (0, LO.E)(), IO = (0, kD.i)(MO), [uO, kO] = (0, SO.useState)(null), [aO, QO] = (0, SO.useState)(null);
-      (0, SO.useLayoutEffect)((() => {
-        if (!uO) return;
-        const OO = () => {
-          const OO = uO.offsetWidth,
-            DO = uO.offsetHeight;
-          QO((MO => MO && MO.width === OO && MO.height === DO ? MO : {
-            width: OO,
-            height: DO
+        t: OU
+      } = (0, uU.P)(), pU = (0, Tj.g)(eU), [KU, TU] = (0, FU.useState)(null), [wU, qU] = (0, FU.useState)(null);
+      (0, FU.useLayoutEffect)((() => {
+        if (!KU) return;
+        const UU = () => {
+          const UU = KU.offsetWidth,
+            jU = KU.offsetHeight;
+          qU((eU => eU && eU.width === UU && eU.height === jU ? eU : {
+            width: UU,
+            height: jU
           }))
         };
-        OO();
-        const DO = new ResizeObserver(OO);
-        return DO.observe(uO), () => {
-          DO.disconnect()
+        UU();
+        const jU = new ResizeObserver(UU);
+        return jU.observe(KU), () => {
+          jU.disconnect()
         }
-      }), [uO]);
-      return (0, JO.jsxs)(JO.Fragment, {
-        children: [(0, JO.jsx)("div", {
-          ref: kO,
+      }), [KU]);
+      return (0, QU.jsxs)(QU.Fragment, {
+        children: [(0, QU.jsx)("div", {
+          ref: TU,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: aO && aO.width > 8 && aO.height > 8 && (0, JO.jsx)("svg", {
-            viewBox: `0 0 ${aO.width} ${aO.height}`,
-            children: (0, JO.jsx)("path", {
-              ref: DO.bindCountdown,
-              d: `M${aO.width/2} 2H${aO.width-2}V${aO.height-2}H2V2Z`,
+          children: wU && wU.width > 8 && wU.height > 8 && (0, QU.jsx)("svg", {
+            viewBox: `0 0 ${wU.width} ${wU.height}`,
+            children: (0, QU.jsx)("path", {
+              ref: jU.bindCountdown,
+              d: `M${wU.width/2} 2H${wU.width-2}V${wU.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -1138,298 +1138,298 @@ export const modules = {
               }
             })
           })
-        }), null === TO ? (0, JO.jsxs)("div", {
+        }), null === nU ? (0, QU.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, JO.jsx)(tO.b, {
+          children: [(0, QU.jsx)(sU.c, {
             name: "arrows-rotate"
-          }), " ", HO("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, IO)
+          }), " ", OU("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, pU)
           })]
-        }) : (0, JO.jsx)(fD, {
-          kind: TO
-        }, TO)]
+        }) : (0, QU.jsx)(Yj, {
+          kind: nU
+        }, nU)]
       })
     }
 
-    function WD(OO) {
+    function rj(UU) {
       let {
-        scarf: DO,
-        hat: MO
-      } = OO;
-      return (0, JO.jsxs)(JO.Fragment, {
-        children: [(0, JO.jsx)(UD, {
-          scarf: DO,
+        scarf: jU,
+        hat: eU
+      } = UU;
+      return (0, QU.jsxs)(QU.Fragment, {
+        children: [(0, QU.jsx)(Lj, {
+          scarf: jU,
           className: "SecretSantaClueChip"
-        }), null !== MO && (0, JO.jsxs)(JO.Fragment, {
-          children: [(0, JO.jsx)("span", {
+        }), null !== eU && (0, QU.jsxs)(QU.Fragment, {
+          children: [(0, QU.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, JO.jsx)(AD, {
-            hat: MO,
+          }), (0, QU.jsx)(cj, {
+            hat: eU,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function fD(OO) {
+    function Yj(UU) {
       let {
-        kind: DO
-      } = OO;
+        kind: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, LO.E)(), {
-        icon: TO,
-        text: SO
-      } = yD[DO];
-      return (0, JO.jsxs)("div", {
-        className: uO()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${DO}`),
-        children: [(0, JO.jsx)("span", {
+        t: eU
+      } = (0, uU.P)(), {
+        icon: nU,
+        text: FU
+      } = Ej[jU];
+      return (0, QU.jsxs)("div", {
+        className: KU()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${jU}`),
+        children: [(0, QU.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, JO.jsx)(tO.b, {
-            name: TO
+          children: (0, QU.jsx)(sU.c, {
+            name: nU
           })
-        }), " ", MO(SO)]
+        }), " ", eU(FU)]
       })
     }
-    const ND = "SecretSantaTip",
-      lD = (0, SO.memo)((function(OO) {
+    const Ij = "SecretSantaTip",
+      Gj = (0, FU.memo)((function(UU) {
         let {
-          controller: DO
-        } = OO;
+          controller: jU
+        } = UU;
         const {
-          t: MO
-        } = (0, LO.E)(), TO = (0, zO.g)(eO, DO.tips.getShown());
-        return TO ? (0, JO.jsxs)(uD.b, {
+          t: eU
+        } = (0, uU.P)(), nU = (0, lU.i)(oU, jU.tips.getShown());
+        return nU ? (0, QU.jsxs)(Kj.c, {
           level: 3,
           surface: "panel",
-          className: uO()(ND, {
-            Naughty: "naughty" === TO.tip
+          className: KU()(Ij, {
+            Naughty: "naughty" === nU.tip
           }),
           style: {
             animationDuration: "6000ms"
           },
-          children: [(0, JO.jsx)(uD.b, {
+          children: [(0, QU.jsx)(Kj.c, {
             as: "span",
             level: 2,
             className: "SecretSantaTipIcon",
-            children: (0, JO.jsx)(tO.b, {
-              name: AO[TO.tip]
+            children: (0, QU.jsx)(sU.c, {
+              name: cU[nU.tip]
             })
-          }), (0, JO.jsx)("span", {
+          }), (0, QU.jsx)("span", {
             className: "SecretSantaTipText",
-            children: "naughty" === TO.tip ? (0, JO.jsxs)(JO.Fragment, {
-              children: [(0, JO.jsx)("span", {
+            children: "naughty" === nU.tip ? (0, QU.jsxs)(QU.Fragment, {
+              children: [(0, QU.jsx)("span", {
                 className: "SecretSantaTipTitle",
-                children: MO("secretSantaHud:naughty")
-              }), (0, JO.jsx)("span", {
+                children: eU("secretSantaHud:naughty")
+              }), (0, QU.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: (0, JO.jsx)(dD, {
-                  clue: TO.clue
+                children: (0, QU.jsx)(hj, {
+                  clue: nU.clue
                 })
-              }), (0, JO.jsx)("span", {
+              }), (0, QU.jsx)("span", {
                 className: "SecretSantaTipRule",
-                children: MO("secretSantaHud:naughtyRule")
+                children: eU("secretSantaHud:naughtyRule")
               })]
-            }) : (0, JO.jsxs)(JO.Fragment, {
-              children: [(0, JO.jsxs)("span", {
+            }) : (0, QU.jsxs)(QU.Fragment, {
+              children: [(0, QU.jsxs)("span", {
                 className: "SecretSantaTipTitle",
-                children: [(0, JO.jsx)(tO.b, {
+                children: [(0, QU.jsx)(sU.c, {
                   name: "lightbulb"
-                }), " ", MO("secretSantaHud:tipTitle")]
-              }), (0, JO.jsx)("span", {
+                }), " ", eU("secretSantaHud:tipTitle")]
+              }), (0, QU.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: MO(`secretSantaHud:tip_${TO.tip}`)
+                children: eU(`secretSantaHud:tip_${nU.tip}`)
               })]
             })
           })]
-        }, TO.id) : null
+        }, nU.id) : null
       }));
 
-    function dD(OO) {
+    function hj(UU) {
       let {
-        clue: DO
-      } = OO;
+        clue: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, LO.E)();
-      switch (DO.kind) {
+        t: eU
+      } = (0, uU.P)();
+      switch (jU.kind) {
         case "look":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: eD(MO("secretSantaHud:naughtyLook", {
-              clue: ZD
-            }), null === DO.hat ? (0, JO.jsx)(UD, {
-              scarf: DO.scarf
-            }) : (0, JO.jsx)(jD, {
-              scarf: DO.scarf,
-              hat: DO.hat
+          return (0, QU.jsx)(QU.Fragment, {
+            children: oj(eU("secretSantaHud:naughtyLook", {
+              clue: Dj
+            }), null === jU.hat ? (0, QU.jsx)(Lj, {
+              scarf: jU.scarf
+            }) : (0, QU.jsx)(Xj, {
+              scarf: jU.scarf,
+              hat: jU.hat
             }))
           });
         case "district":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: eD(MO("secretSantaHud:naughtyDistrict", {
-              district: ZD
-            }), (0, JO.jsx)(RD, {
-              district: DO.district
+          return (0, QU.jsx)(QU.Fragment, {
+            children: oj(eU("secretSantaHud:naughtyDistrict", {
+              district: Dj
+            }), (0, QU.jsx)(Nj, {
+              district: jU.district
             }))
           });
         case "hunting":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:naughtyHunting")
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:naughtyHunting")
           });
         case "lost":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:naughtyLost")
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:naughtyLost")
           });
         case "noGiftee":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:naughtyNoGiftee")
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:naughtyNoGiftee")
           });
         default:
-          return DO
+          return jU
       }
     }
-    var qD = MO(2564);
-    const hD = "SecretSantaNextStep",
-      rD = (0, SO.memo)((function(OO) {
+    var Vj = eU(2650);
+    const yj = "SecretSantaNextStep",
+      ij = (0, FU.memo)((function(UU) {
         let {
-          controller: DO
-        } = OO;
+          controller: jU
+        } = UU;
         const {
-          status: MO,
-          hint: TO,
-          market: SO,
-          bells: HO
-        } = (0, zO.g)(fO, DO.getView()), IO = function(OO, DO, MO, TO) {
-          if (!0 !== (null === OO || void 0 === OO ? void 0 : OO.santaStatusFirstMatch)) return null;
-          if (0 !== TO) return {
+          status: eU,
+          hint: nU,
+          market: FU,
+          bells: OU
+        } = (0, lU.i)(YU, jU.getView()), pU = function(UU, jU, eU, nU) {
+          if (!0 !== (null === UU || void 0 === UU ? void 0 : UU.santaStatusFirstMatch)) return null;
+          if (0 !== nU) return {
             kind: "santaClose"
           };
-          if ("lost" === (null === DO || void 0 === DO ? void 0 : DO.santaHintState)) return {
+          if ("lost" === (null === jU || void 0 === jU ? void 0 : jU.santaHintState)) return {
             kind: "lost"
           };
-          if (!DO || "hunting" !== DO.santaHintState || null === DO.santaHintTargetName) return {
+          if (!jU || "hunting" !== jU.santaHintState || null === jU.santaHintTargetName) return {
             kind: "blend"
           };
-          if (null !== DO.santaHintScarf) return {
+          if (null !== jU.santaHintScarf) return {
             kind: "look",
-            scarf: DO.santaHintScarf
+            scarf: jU.santaHintScarf
           };
-          const SO = null === MO || void 0 === MO ? void 0 : MO.santaMarketDistricts[DO.santaHintDistrict];
-          return SO ? {
+          const FU = null === eU || void 0 === eU ? void 0 : eU.santaMarketDistricts[jU.santaHintDistrict];
+          return FU ? {
             kind: "district",
-            district: SO
+            district: FU
           } : {
             kind: "blend"
           }
-        }(MO, TO, SO, HO);
-        return IO ? (0, JO.jsxs)(uD.b, {
+        }(eU, nU, FU, OU);
+        return pU ? (0, QU.jsxs)(Kj.c, {
           level: 3,
           surface: "hud",
-          className: uO()(hD, {
-            Danger: "santaClose" === IO.kind
+          className: KU()(yj, {
+            Danger: "santaClose" === pU.kind
           }),
-          children: [(0, JO.jsx)(tO.b, {
-            name: "santaClose" === IO.kind ? "bells" : "arrow-right",
+          children: [(0, QU.jsx)(sU.c, {
+            name: "santaClose" === pU.kind ? "bells" : "arrow-right",
             className: "SecretSantaNextStepIcon",
             "aria-hidden": "true"
-          }), (0, JO.jsx)("span", {
+          }), (0, QU.jsx)("span", {
             className: "SecretSantaNextStepText",
-            children: (0, JO.jsx)(cD, {
-              step: IO
+            children: (0, QU.jsx)(gj, {
+              step: pU
             })
           })]
         }) : null
       }));
 
-    function cD(OO) {
+    function gj(UU) {
       let {
-        step: DO
-      } = OO;
+        step: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, LO.E)(), {
-        isTouchScreen: TO
-      } = (0, kO.n)(["isTouchScreen"]), SO = (0, aO.u)();
-      switch (DO.kind) {
+        t: eU
+      } = (0, uU.P)(), {
+        isTouchScreen: nU
+      } = (0, TU.p)(["isTouchScreen"]), FU = (0, wU.v)();
+      switch (jU.kind) {
         case "santaClose":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:stepSantaClose", {
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:stepSantaClose", {
               points: 100
             })
           });
         case "lost":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:stepLost")
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:stepLost")
           });
         case "district":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: eD(MO("secretSantaHud:stepDistrict", {
-              district: ZD
-            }), (0, JO.jsxs)("span", {
-              className: uO()("SecretSantaDistrictName", `District-${DO.district}`),
-              children: [(0, JO.jsx)(tO.b, {
-                name: PD(DO.district)
-              }), " ", MO(`secretSantaHud:district_${DO.district}`)]
+          return (0, QU.jsx)(QU.Fragment, {
+            children: oj(eU("secretSantaHud:stepDistrict", {
+              district: Dj
+            }), (0, QU.jsxs)("span", {
+              className: KU()("SecretSantaDistrictName", `District-${jU.district}`),
+              children: [(0, QU.jsx)(sU.c, {
+                name: Wj(jU.district)
+              }), " ", eU(`secretSantaHud:district_${jU.district}`)]
             }))
           });
         case "look":
-          return TO && !SO ? (0, JO.jsx)(JO.Fragment, {
-            children: eD(MO("secretSantaHud:stepLookTouch", {
-              clue: ZD,
-              give: MO("secretSantaHud:giveKey")
-            }), (0, JO.jsx)(UD, {
-              scarf: DO.scarf
+          return nU && !FU ? (0, QU.jsx)(QU.Fragment, {
+            children: oj(eU("secretSantaHud:stepLookTouch", {
+              clue: Dj,
+              give: eU("secretSantaHud:giveKey")
+            }), (0, QU.jsx)(Lj, {
+              scarf: jU.scarf
             }))
-          }) : (0, JO.jsx)(JO.Fragment, {
-            children: eD(MO("secretSantaHud:stepLookKey", {
-              clue: ZD,
-              key: KD
-            }), (0, JO.jsx)(UD, {
-              scarf: DO.scarf
-            }), (0, JO.jsx)(qD.c, {
+          }) : (0, QU.jsx)(QU.Fragment, {
+            children: oj(eU("secretSantaHud:stepLookKey", {
+              clue: Dj,
+              key: Rj
+            }), (0, QU.jsx)(Lj, {
+              scarf: jU.scarf
+            }), (0, QU.jsx)(Vj.d, {
               noaAction: "alt-fire",
               className: "SecretSantaNextStepKey"
             }))
           });
         case "blend":
-          return (0, JO.jsx)(JO.Fragment, {
-            children: MO("secretSantaHud:stepBlend")
+          return (0, QU.jsx)(QU.Fragment, {
+            children: eU("secretSantaHud:stepBlend")
           });
         default:
-          return DO
+          return jU
       }
     }
-    const JD = "SecretSantaRushBanner",
-      BD = {
+    const Qj = "SecretSantaRushBanner",
+      Cj = {
         animationDuration: "4500ms"
       },
-      mD = (0, SO.memo)((function(OO) {
+      mj = (0, FU.memo)((function(UU) {
         let {
-          shownAt: DO
-        } = OO;
+          shownAt: jU
+        } = UU;
         const {
-          t: MO
-        } = (0, LO.E)(), TO = (0, kD.i)(0 === DO ? 0 : DO + 4500);
-        return 0 === DO || 0 === TO ? null : (0, JO.jsxs)(uD.b, {
+          t: eU
+        } = (0, uU.P)(), nU = (0, Tj.g)(0 === jU ? 0 : jU + 4500);
+        return 0 === jU || 0 === nU ? null : (0, QU.jsxs)(Kj.c, {
           level: 3,
-          className: JD,
-          style: BD,
-          children: [(0, JO.jsx)(uD.b, {
+          className: Qj,
+          style: Cj,
+          children: [(0, QU.jsx)(Kj.c, {
             as: "span",
             level: 2,
             className: "SecretSantaRushIcon",
-            children: (0, JO.jsx)(tO.b, {
+            children: (0, QU.jsx)(sU.c, {
               name: "bells"
             })
-          }), (0, JO.jsxs)("span", {
+          }), (0, QU.jsxs)("span", {
             className: "SecretSantaRushText",
-            children: [(0, JO.jsx)("span", {
+            children: [(0, QU.jsx)("span", {
               className: "SecretSantaRushTitle",
-              children: MO("secretSantaHud:rushTitle")
-            }), (0, JO.jsx)("span", {
+              children: eU("secretSantaHud:rushTitle")
+            }), (0, QU.jsx)("span", {
               className: "SecretSantaRushLine",
-              children: MO("secretSantaHud:rushLine", {
+              children: eU("secretSantaHud:rushLine", {
                 points: 150
               })
             })]
@@ -1437,162 +1437,162 @@ export const modules = {
         })
       }));
 
-    function FD(OO) {
+    function kj(UU) {
       let {
-        litAt: DO,
-        hunters: MO
-      } = OO;
+        litAt: jU,
+        hunters: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, LO.E)(), SO = (0, kD.i)(DO);
-      return (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: SO <= 0
+        t: nU
+      } = (0, uU.P)(), FU = (0, Tj.g)(jU);
+      return (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: FU <= 0
         }),
-        children: [(0, JO.jsx)("span", {
+        children: [(0, QU.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, JO.jsx)(tO.b, {
-            name: zD
+          children: (0, QU.jsx)(sU.c, {
+            name: lj
           })
-        }), " ", SO > 0 ? TO("secretSantaHud:treeLightsOn", {
-          seconds: SO
-        }) : TO(MO > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", FU > 0 ? nU("secretSantaHud:treeLightsOn", {
+          seconds: FU
+        }) : nU(eU > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function tD(OO) {
+    function sj(UU) {
       let {
-        on: DO
-      } = OO;
-      return (0, JO.jsx)("span", {
-        className: uO()("SecretSantaTreeLightString", {
-          On: DO
+        on: jU
+      } = UU;
+      return (0, QU.jsx)("span", {
+        className: KU()("SecretSantaTreeLightString", {
+          On: jU
         }),
         "aria-hidden": "true"
       })
     }
-    const oD = (0, SO.memo)((function(OO) {
-      var DO, MO;
+    const bj = (0, FU.memo)((function(UU) {
+      var jU, eU;
       let {
-        controller: SO,
-        market: HO,
-        hint: IO,
-        pulse: kO,
-        treeLightsOn: aO,
-        santaDistricts: QO
-      } = OO;
+        controller: FU,
+        market: OU,
+        hint: pU,
+        pulse: TU,
+        treeLightsOn: wU,
+        santaDistricts: qU
+      } = UU;
       const {
-        t: gO
-      } = (0, LO.E)(), zO = null !== (DO = null === IO || void 0 === IO ? void 0 : IO.santaHintState) && void 0 !== DO ? DO : "none", EO = "hunting" === zO && IO ? IO.santaHintDistrict : -1, PO = null !== (MO = null === HO || void 0 === HO ? void 0 : HO.santaMarketDistricts) && void 0 !== MO ? MO : TO, xO = "hunting" === zO && HO && IO ? function(OO, DO) {
+        t: AU
+      } = (0, uU.P)(), lU = null !== (jU = null === pU || void 0 === pU ? void 0 : pU.santaHintState) && void 0 !== jU ? jU : "none", JU = "hunting" === lU && pU ? pU.santaHintDistrict : -1, WU = null !== (eU = null === OU || void 0 === OU ? void 0 : OU.santaMarketDistricts) && void 0 !== eU ? eU : nU, aU = "hunting" === lU && OU && pU ? function(UU, jU) {
         const {
-          santaHintCircleX: MO,
-          santaHintCircleZ: TO,
-          santaHintCircleR: SO,
-          santaHintContract: HO
-        } = DO;
-        if (null === MO || null === TO || SO <= 0) return null;
-        const [IO, uO] = pO(OO, MO, TO), kO = 200 * SO / OO.santaMarketSize, aO = VD(IO), QO = Math.sqrt(Math.max(0, (kO / 2) ** 2 - (aO - IO) ** 2)), LO = VD(uO - QO >= 9 ? uO - QO : uO + QO);
+          santaHintCircleX: eU,
+          santaHintCircleZ: nU,
+          santaHintCircleR: FU,
+          santaHintContract: OU
+        } = jU;
+        if (null === eU || null === nU || FU <= 0) return null;
+        const [pU, KU] = fU(UU, eU, nU), TU = 200 * FU / UU.santaMarketSize, wU = xj(pU), qU = Math.sqrt(Math.max(0, (TU / 2) ** 2 - (wU - pU) ** 2)), uU = xj(KU - qU >= 9 ? KU - qU : KU + qU);
         return {
-          left: IO,
-          top: uO,
-          size: kO,
-          contract: HO,
-          badgeLeft: aO,
-          badgeTop: LO
+          left: pU,
+          top: KU,
+          size: TU,
+          contract: OU,
+          badgeLeft: wU,
+          badgeTop: uU
         }
-      }(HO, IO) : null;
-      return (0, JO.jsxs)(uD.b, {
+      }(OU, pU) : null;
+      return (0, QU.jsxs)(Kj.c, {
         level: 3,
-        ref: SO.bindMap,
-        className: uO()("SecretSantaMinimap", `State-${zO}`, {
-          WithCircle: null !== xO
+        ref: FU.bindMap,
+        className: KU()("SecretSantaMinimap", `State-${lU}`, {
+          WithCircle: null !== aU
         }),
-        children: [(0, JO.jsx)("img", {
+        children: [(0, QU.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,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",
           alt: "",
           draggable: !1
-        }), (0, JO.jsx)("div", {
+        }), (0, QU.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: PO.map(((OO, DO) => (0, JO.jsxs)("div", {
-            className: uO()("SecretSantaDistrict", `District-${OO}`, {
-              Target: DO === EO
+          children: WU.map(((UU, jU) => (0, QU.jsxs)("div", {
+            className: KU()("SecretSantaDistrict", `District-${UU}`, {
+              Target: jU === JU
             }),
-            "data-district": DO,
-            children: [(0, JO.jsx)(uD.b, {
+            "data-district": jU,
+            children: [(0, QU.jsx)(Kj.c, {
               as: "span",
               level: 2,
               className: "SecretSantaDistrictIcon",
-              children: (0, JO.jsx)(tO.b, {
-                name: PD(OO)
+              children: (0, QU.jsx)(sU.c, {
+                name: Wj(UU)
               })
-            }), (0, JO.jsx)("span", {
+            }), (0, QU.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: gO(`secretSantaHud:district_${OO}`)
-            }), "greatTree" === OO && (0, JO.jsx)(tD, {
-              on: aO
+              children: AU(`secretSantaHud:district_${UU}`)
+            }), "greatTree" === UU && (0, QU.jsx)(sj, {
+              on: wU
             })]
-          }, OO)))
-        }), EO >= 0 && (0, JO.jsxs)("div", {
+          }, UU)))
+        }), JU >= 0 && (0, QU.jsxs)("div", {
           className: "SecretSantaTargetCell",
-          style: vD(EO),
-          children: [(0, JO.jsx)("div", {
-            ref: SO.bindTargetGlow,
+          style: Mj(JU),
+          children: [(0, QU.jsx)("div", {
+            ref: FU.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, JO.jsx)("div", {
+          }), (0, QU.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, kO)]
-        }), QO.map((OO => (0, JO.jsx)("div", {
+          }, TU)]
+        }), qU.map((UU => (0, QU.jsx)("div", {
           className: "SecretSantaSantaCell",
-          style: vD(OO),
-          "aria-label": gO("secretSantaHud:santaArea"),
-          children: (0, JO.jsx)(uD.b, {
+          style: Mj(UU),
+          "aria-label": AU("secretSantaHud:santaArea"),
+          children: (0, QU.jsx)(Kj.c, {
             as: "span",
             level: 2,
             className: "SecretSantaSantaBadge",
-            children: (0, JO.jsx)(tO.b, {
-              name: gD
+            children: (0, QU.jsx)(sU.c, {
+              name: Aj
             })
           })
-        }, OO))), xO && (0, JO.jsxs)("div", {
-          ref: SO.bindCircleFade,
+        }, UU))), aU && (0, QU.jsxs)("div", {
+          ref: FU.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, JO.jsx)("div", {
+          children: [(0, QU.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${xO.left}%`,
-              top: `${xO.top}%`,
-              width: `${xO.size}%`,
-              height: `${xO.size}%`
+              left: `${aU.left}%`,
+              top: `${aU.top}%`,
+              width: `${aU.size}%`,
+              height: `${aU.size}%`
             }
-          }, xO.contract), (0, JO.jsx)(uD.b, {
+          }, aU.contract), (0, QU.jsx)(Kj.c, {
             as: "span",
             level: 2,
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${xO.badgeLeft}%`,
-              top: `${xO.badgeTop}%`
+              left: `${aU.badgeLeft}%`,
+              top: `${aU.badgeTop}%`
             },
-            children: (0, JO.jsx)(tO.b, {
-              name: LD
+            children: (0, QU.jsx)(sU.c, {
+              name: uj
             })
-          }, `badge-${xO.contract}`)]
-        }), (0, JO.jsx)("div", {
+          }, `badge-${aU.contract}`)]
+        }), (0, QU.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, JO.jsx)("div", {
-            ref: SO.bindArrow,
+          children: (0, QU.jsx)("div", {
+            ref: FU.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, JO.jsxs)("svg", {
+            children: (0, QU.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, JO.jsx)("path", {
+              children: [(0, QU.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, JO.jsx)("circle", {
+              }), (0, QU.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, JO.jsx)("circle", {
+              }), (0, QU.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -1600,445 +1600,445 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === zO && (0, JO.jsxs)("div", {
+        }), "lost" === lU && (0, QU.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, JO.jsx)("span", {
+          children: [(0, QU.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, JO.jsx)(tO.b, {
+            children: (0, QU.jsx)(sU.c, {
               name: "snowflake"
             })
-          }), (0, JO.jsx)("span", {
+          }), (0, QU.jsx)("span", {
             className: "SmallTextBold",
-            children: gO("secretSantaHud:lost")
+            children: AU("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function vD(OO) {
-      const [DO, MO] = wO(OO);
+    function Mj(UU) {
+      const [jU, eU] = tU(UU);
       return {
-        left: `${DO}%`,
-        top: `${MO}%`
+        left: `${jU}%`,
+        top: `${eU}%`
       }
     }
 
-    function VD(OO) {
-      return Math.min(91, Math.max(9, OO))
+    function xj(UU) {
+      return Math.min(91, Math.max(9, UU))
     }
 
-    function bD(OO) {
+    function vj(UU) {
       let {
-        bells: DO
-      } = OO;
-      return (0, JO.jsx)("div", {
-        className: uO()("SecretSantaFrost", `Bells-${DO}`),
+        bells: jU
+      } = UU;
+      return (0, QU.jsx)("div", {
+        className: KU()("SecretSantaFrost", `Bells-${jU}`),
         "aria-hidden": "true",
-        children: (0, JO.jsx)("div", {
+        children: (0, QU.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function GD(OO) {
+    function Pj(UU) {
       let {
-        bells: DO
-      } = OO;
+        bells: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, LO.E)();
-      return (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${DO}`),
-        children: [(0, JO.jsx)("span", {
+        t: eU
+      } = (0, uU.P)();
+      return (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${jU}`),
+        children: [(0, QU.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, JO.jsx)(tO.b, {
+          children: (0, QU.jsx)(sU.c, {
             name: "bell"
           })
-        }), " ", MO(2 === DO ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", eU(2 === jU ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
-    const nD = [],
-      OM = [xD, JD, ND, hD];
+    const dj = [],
+      Ue = [aj, Qj, Ij, yj];
 
-    function DM(OO) {
-      var DO, MO;
+    function je(UU) {
+      var jU, eU;
       let {
-        controller: TO
-      } = OO;
-      const SO = (0, zO.g)(fO, TO.getView());
-      return (0, JO.jsxs)(JO.Fragment, {
-        children: [SO.shown && (0, JO.jsx)(bD, {
-          bells: SO.bells
-        }), (0, JO.jsx)("div", {
-          ref: TO.bindFlash,
+        controller: nU
+      } = UU;
+      const FU = (0, lU.i)(YU, nU.getView());
+      return (0, QU.jsxs)(QU.Fragment, {
+        children: [FU.shown && (0, QU.jsx)(vj, {
+          bells: FU.bells
+        }), (0, QU.jsx)("div", {
+          ref: nU.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, JO.jsx)(aD, {
-          controller: TO,
-          naughtyEndsAt: SO.naughtyEndsAt
-        }), SO.shown && (0, JO.jsxs)(JO.Fragment, {
-          children: [(0, JO.jsx)(uM, {
-            controller: TO,
-            status: SO.status,
-            endsAt: SO.endsAt,
-            bells: SO.bells,
-            treeLitAt: SO.treeLitAt,
-            rush: SO.rush,
-            rushBannerAt: SO.rushBannerAt
-          }), (0, JO.jsx)(MM, {
-            controller: TO,
-            market: SO.market,
-            hint: SO.hint,
-            pulse: SO.pulse,
-            treeLightsOn: 0 !== SO.treeLitAt,
-            rush: SO.rush,
-            santaDistricts: null !== (DO = null === (MO = SO.status) || void 0 === MO ? void 0 : MO.santaStatusSantaDistricts) && void 0 !== DO ? DO : nD
-          }), (0, JO.jsx)(SD.h, {
-            children: (0, JO.jsx)(iD, {
-              controller: TO,
-              market: SO.market,
-              hint: SO.hint,
-              nextHintAt: SO.nextHintAt,
-              pulse: SO.pulse,
-              rush: SO.rush
+        }), (0, QU.jsx)(wj, {
+          controller: nU,
+          naughtyEndsAt: FU.naughtyEndsAt
+        }), FU.shown && (0, QU.jsxs)(QU.Fragment, {
+          children: [(0, QU.jsx)(Ke, {
+            controller: nU,
+            status: FU.status,
+            endsAt: FU.endsAt,
+            bells: FU.bells,
+            treeLitAt: FU.treeLitAt,
+            rush: FU.rush,
+            rushBannerAt: FU.rushBannerAt
+          }), (0, QU.jsx)(ee, {
+            controller: nU,
+            market: FU.market,
+            hint: FU.hint,
+            pulse: FU.pulse,
+            treeLightsOn: 0 !== FU.treeLitAt,
+            rush: FU.rush,
+            santaDistricts: null !== (jU = null === (eU = FU.status) || void 0 === eU ? void 0 : eU.santaStatusSantaDistricts) && void 0 !== jU ? jU : dj
+          }), (0, QU.jsx)(Fj.g, {
+            children: (0, QU.jsx)(Bj, {
+              controller: nU,
+              market: FU.market,
+              hint: FU.hint,
+              nextHintAt: FU.nextHintAt,
+              pulse: FU.pulse,
+              rush: FU.rush
             })
           })]
         })]
       })
     }
 
-    function MM(OO) {
+    function ee(UU) {
       let {
-        controller: DO,
-        market: MO,
-        hint: TO,
-        pulse: HO,
-        treeLightsOn: IO,
-        rush: kO,
-        santaDistricts: aO
-      } = OO;
+        controller: jU,
+        market: eU,
+        hint: nU,
+        pulse: OU,
+        treeLightsOn: pU,
+        rush: TU,
+        santaDistricts: wU
+      } = UU;
       const {
-        t: QO
-      } = (0, LO.E)(), [gO, zO] = (0, SO.useState)(null);
-      (0, vO.s)(gO, TM);
-      const EO = kO ? aO : nD;
-      return (0, JO.jsx)("div", {
-        ref: zO,
-        className: uO()("SecretSantaMapPanel", {
-          WithLegendRoom: kO
+        t: qU
+      } = (0, uU.P)(), [AU, lU] = (0, FU.useState)(null);
+      (0, MU.p)(AU, ne);
+      const JU = TU ? wU : dj;
+      return (0, QU.jsx)("div", {
+        ref: lU,
+        className: KU()("SecretSantaMapPanel", {
+          WithLegendRoom: TU
         }),
-        children: (0, JO.jsxs)("div", {
+        children: (0, QU.jsxs)("div", {
           className: "SecretSantaMapStack",
-          children: [(0, JO.jsx)(oD, {
-            controller: DO,
-            market: MO,
-            hint: TO,
-            pulse: HO,
-            treeLightsOn: IO,
-            santaDistricts: EO
-          }), kO && (0, JO.jsxs)(uD.b, {
+          children: [(0, QU.jsx)(bj, {
+            controller: jU,
+            market: eU,
+            hint: nU,
+            pulse: OU,
+            treeLightsOn: pU,
+            santaDistricts: JU
+          }), TU && (0, QU.jsxs)(Kj.c, {
             level: 3,
             surface: "hud",
-            className: uO()("SecretSantaMapLegend", {
-              Empty: 0 === EO.length
+            className: KU()("SecretSantaMapLegend", {
+              Empty: 0 === JU.length
             }),
-            children: [(0, JO.jsx)("span", {
+            children: [(0, QU.jsx)("span", {
               className: "SecretSantaMapLegendSwatch",
               "aria-hidden": "true",
-              children: (0, JO.jsx)(tO.b, {
-                name: gD
+              children: (0, QU.jsx)(sU.c, {
+                name: Aj
               })
-            }), (0, JO.jsx)("span", {
-              children: QO("secretSantaHud:santaArea")
+            }), (0, QU.jsx)("span", {
+              children: qU("secretSantaHud:santaArea")
             })]
           })]
         })
       })
     }
 
-    function TM(OO) {
-      const DO = () => {
-        const DO = OO.getBoundingClientRect();
-        let MO = 0;
-        for (const OO of IM()) OO.left < DO.right && OO.right > DO.left && (MO = Math.max(MO, OO.bottom));
-        const TO = (0, vO.o)(DO.left, DO.right, MO);
-        SM(OO, "--ss-map-top", MO + 6), SM(OO, "--ss-map-bottom", null === TO ? null : (0, vO.l)(OO) - TO + 6)
+    function ne(UU) {
+      const jU = () => {
+        const jU = UU.getBoundingClientRect();
+        let eU = 0;
+        for (const UU of pe()) UU.left < jU.right && UU.right > jU.left && (eU = Math.max(eU, UU.bottom));
+        const nU = (0, MU.j)(jU.left, jU.right, eU);
+        Fe(UU, "--ss-map-top", eU + 6), Fe(UU, "--ss-map-bottom", null === nU ? null : (0, MU.f)(UU) - nU + 6)
       };
-      DO();
-      const MO = HM(DO);
+      jU();
+      const eU = Oe(jU);
       return {
-        layout: DO,
+        layout: jU,
         clear: () => {
-          MO(), OO.style.removeProperty("--ss-map-top"), OO.style.removeProperty("--ss-map-bottom")
+          eU(), UU.style.removeProperty("--ss-map-top"), UU.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function SM(OO, DO, MO) {
-      const TO = null === MO ? "" : `${Math.ceil(MO)}px`;
-      OO.style.getPropertyValue(DO) !== TO && OO.style.setProperty(DO, TO)
+    function Fe(UU, jU, eU) {
+      const nU = null === eU ? "" : `${Math.ceil(eU)}px`;
+      UU.style.getPropertyValue(jU) !== nU && UU.style.setProperty(jU, nU)
     }
 
-    function HM(OO) {
-      const DO = document.querySelector(`.${HD.o}`),
-        MO = new ResizeObserver(OO);
-      for (const HO of [document.querySelector(`.${HD.n}`), DO]) HO && MO.observe(HO);
-      const TO = new MutationObserver(OO),
-        SO = null === DO || void 0 === DO ? void 0 : DO.querySelector(".TopRightElementsRight");
-      return SO && TO.observe(SO, {
+    function Oe(UU) {
+      const jU = document.querySelector(`.${Oj.t}`),
+        eU = new ResizeObserver(UU);
+      for (const OU of [document.querySelector(`.${Oj.s}`), jU]) OU && eU.observe(OU);
+      const nU = new MutationObserver(UU),
+        FU = null === jU || void 0 === jU ? void 0 : jU.querySelector(".TopRightElementsRight");
+      return FU && nU.observe(FU, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        MO.disconnect(), TO.disconnect()
+        eU.disconnect(), nU.disconnect()
       }
     }
 
-    function IM() {
-      const OO = `.${HD.o}`,
-        DO = document.querySelectorAll(`.${HD.n}, ${OO} .TopRightIcon, ${OO} .CondensedSocialBarInner`);
-      return Array.from(DO, (OO => OO.getBoundingClientRect())).filter((OO => OO.width > 0 && OO.height > 0))
+    function pe() {
+      const UU = `.${Oj.t}`,
+        jU = document.querySelectorAll(`.${Oj.s}, ${UU} .TopRightIcon, ${UU} .CondensedSocialBarInner`);
+      return Array.from(jU, (UU => UU.getBoundingClientRect())).filter((UU => UU.width > 0 && UU.height > 0))
     }
-    const uM = (0, SO.memo)((function(OO) {
+    const Ke = (0, FU.memo)((function(UU) {
       let {
-        controller: DO,
-        status: MO,
-        endsAt: TO,
-        bells: HO,
-        treeLitAt: IO,
-        rush: uO,
-        rushBannerAt: kO
-      } = OO;
+        controller: jU,
+        status: eU,
+        endsAt: nU,
+        bells: OU,
+        treeLitAt: pU,
+        rush: KU,
+        rushBannerAt: TU
+      } = UU;
       const {
-        t: aO
-      } = (0, LO.E)(), [QO, gO] = (0, SO.useState)(null);
-      return function(OO) {
-        (0, SO.useLayoutEffect)((() => {
-          if (!OO) return;
-          const DO = document.documentElement;
-          let MO = 0,
-            TO = window.innerWidth;
-          const SO = () => {
-              OO.style.removeProperty("top");
-              const TO = IM(),
-                SO = Array.from(OO.children).filter((OO => OO instanceof HTMLElement && !OM.some((DO => OO.classList.contains(DO))))),
-                HO = OO.getBoundingClientRect(),
-                IO = OO => {
-                  const DO = HO.left + OO.offsetLeft,
-                    MO = HO.top + OO.offsetTop;
+        t: wU
+      } = (0, uU.P)(), [qU, AU] = (0, FU.useState)(null);
+      return function(UU) {
+        (0, FU.useLayoutEffect)((() => {
+          if (!UU) return;
+          const jU = document.documentElement;
+          let eU = 0,
+            nU = window.innerWidth;
+          const FU = () => {
+              UU.style.removeProperty("top");
+              const nU = pe(),
+                FU = Array.from(UU.children).filter((UU => UU instanceof HTMLElement && !Ue.some((jU => UU.classList.contains(jU))))),
+                OU = UU.getBoundingClientRect(),
+                pU = UU => {
+                  const jU = OU.left + UU.offsetLeft,
+                    eU = OU.top + UU.offsetTop;
                   return {
-                    left: DO,
-                    right: DO + OO.offsetWidth,
-                    top: MO,
-                    bottom: MO + OO.offsetHeight
+                    left: jU,
+                    right: jU + UU.offsetWidth,
+                    top: eU,
+                    bottom: eU + UU.offsetHeight
                   }
                 },
-                uO = SO.map(IO);
-              let kO = 0;
-              for (let OO = 0; OO < TO.length; OO++) {
-                let OO = kO;
-                for (const DO of uO)
-                  for (const MO of TO) {
-                    DO.left < MO.right + HD.l && DO.right > MO.left - HD.l && DO.top + kO < MO.bottom + 4 && DO.bottom + kO > MO.top && (OO = Math.max(OO, Math.ceil(MO.bottom + 4 - DO.top)))
+                KU = FU.map(pU);
+              let TU = 0;
+              for (let UU = 0; UU < nU.length; UU++) {
+                let UU = TU;
+                for (const jU of KU)
+                  for (const eU of nU) {
+                    jU.left < eU.right + Oj.o && jU.right > eU.left - Oj.o && jU.top + TU < eU.bottom + 4 && jU.bottom + TU > eU.top && (UU = Math.max(UU, Math.ceil(eU.bottom + 4 - jU.top)))
                   }
-                if (OO === kO) break;
-                kO = OO
+                if (UU === TU) break;
+                TU = UU
               }
-              kO > 0 && (OO.style.top = `${OO.getBoundingClientRect().top+kO}px`);
-              const aO = OO.querySelector(`:scope > .${hD}`),
-                QO = Math.max(0, ...[...uO, ...aO ? [IO(aO)] : []].map((OO => OO.bottom - HO.top)));
-              (0, ID.y)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (MO = Math.max(MO, Math.ceil(OO.getBoundingClientRect().top + QO)), DO.style.setProperty("--ss-top-bar-bottom", `${MO}px`))
+              TU > 0 && (UU.style.top = `${UU.getBoundingClientRect().top+TU}px`);
+              const wU = UU.querySelector(`:scope > .${yj}`),
+                qU = Math.max(0, ...[...KU, ...wU ? [pU(wU)] : []].map((UU => UU.bottom - OU.top)));
+              (0, pj.s)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (eU = Math.max(eU, Math.ceil(UU.getBoundingClientRect().top + qU)), jU.style.setProperty("--ss-top-bar-bottom", `${eU}px`))
             },
-            HO = () => {
-              window.innerWidth !== TO && (TO = window.innerWidth, MO = 0), SO()
+            OU = () => {
+              window.innerWidth !== nU && (nU = window.innerWidth, eU = 0), FU()
             };
-          SO();
-          const IO = new ResizeObserver(SO);
-          IO.observe(OO);
-          const uO = HM(SO),
-            kO = new MutationObserver((OO => {
-              OO.some((OO => {
-                const DO = OO.target instanceof Element ? OO.target : OO.target.parentElement;
-                return !(null !== DO && void 0 !== DO && DO.closest(".SecretSantaClock"))
-              })) && SO()
+          FU();
+          const pU = new ResizeObserver(FU);
+          pU.observe(UU);
+          const KU = Oe(FU),
+            TU = new MutationObserver((UU => {
+              UU.some((UU => {
+                const jU = UU.target instanceof Element ? UU.target : UU.target.parentElement;
+                return !(null !== jU && void 0 !== jU && jU.closest(".SecretSantaClock"))
+              })) && FU()
             }));
-          kO.observe(OO, {
+          TU.observe(UU, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const aO = new MutationObserver((OO => {
-              OO.some((OO => OO.target instanceof Element && OO.target.classList.contains("Chat"))) && SO()
+          const wU = new MutationObserver((UU => {
+              UU.some((UU => UU.target instanceof Element && UU.target.classList.contains("Chat"))) && FU()
             })),
-            QO = document.querySelector(".TopLeftElements");
-          return QO && aO.observe(QO, {
+            qU = document.querySelector(".TopLeftElements");
+          return qU && wU.observe(qU, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", HO), () => {
-            IO.disconnect(), uO(), kO.disconnect(), aO.disconnect(), window.removeEventListener("resize", HO), DO.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", OU), () => {
+            pU.disconnect(), KU(), TU.disconnect(), wU.disconnect(), window.removeEventListener("resize", OU), jU.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [OO])
-      }(QO), (0, JO.jsxs)("div", {
-        ref: gO,
+        }), [UU])
+      }(qU), (0, QU.jsxs)("div", {
+        ref: AU,
         className: "SecretSantaTop",
-        children: [(0, JO.jsxs)(uD.b, {
+        children: [(0, QU.jsxs)(Kj.c, {
           level: 3,
           surface: "hud",
           className: "SecretSantaTopBar",
-          children: [(0, JO.jsx)(kM, {
-            endsAt: TO,
-            rush: uO
-          }), MO && (0, JO.jsxs)("span", {
+          children: [(0, QU.jsx)(Te, {
+            endsAt: nU,
+            rush: KU
+          }), eU && (0, QU.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, JO.jsxs)("span", {
+            children: [(0, QU.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, JO.jsx)(tO.b, {
+              children: [(0, QU.jsx)(sU.c, {
                 name: "star"
-              }), " ", MO.santaStatusPoints]
-            }, MO.santaStatusPoints), (0, JO.jsx)("span", {
+              }), " ", eU.santaStatusPoints]
+            }, eU.santaStatusPoints), (0, QU.jsx)("span", {
               className: "SecretSantaRank",
-              children: aO("secretSantaHud:rank", {
-                rank: MO.santaStatusRank,
-                players: MO.santaStatusPlayers
+              children: wU("secretSantaHud:rank", {
+                rank: eU.santaStatusRank,
+                players: eU.santaStatusPlayers
               })
             })]
           })]
-        }), MO && (0, JO.jsx)(aM, {
-          status: MO,
-          bells: HO,
-          treeLitAt: IO
-        }), (0, JO.jsx)(rD, {
-          controller: DO
-        }), (0, JO.jsx)(pD, {
-          controller: DO
-        }), (0, JO.jsx)(mD, {
-          shownAt: kO
-        }), (0, JO.jsx)(lD, {
-          controller: DO
+        }), eU && (0, QU.jsx)(we, {
+          status: eU,
+          bells: OU,
+          treeLitAt: pU
+        }), (0, QU.jsx)(ij, {
+          controller: jU
+        }), (0, QU.jsx)(fj, {
+          controller: jU
+        }), (0, QU.jsx)(mj, {
+          shownAt: TU
+        }), (0, QU.jsx)(Gj, {
+          controller: jU
         })]
       })
     }));
 
-    function kM(OO) {
+    function Te(UU) {
       let {
-        endsAt: DO,
-        rush: MO
-      } = OO;
-      const TO = (0, kD.i)(DO);
-      return 0 === DO ? (0, JO.jsx)("span", {
+        endsAt: jU,
+        rush: eU
+      } = UU;
+      const nU = (0, Tj.g)(jU);
+      return 0 === jU ? (0, QU.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, JO.jsxs)("span", {
-        className: uO()("SecretSantaClock", {
-          Rush: MO,
-          Urgent: TO <= 30
+      }) : (0, QU.jsxs)("span", {
+        className: KU()("SecretSantaClock", {
+          Rush: eU,
+          Urgent: nU <= 30
         }),
-        children: [(0, JO.jsx)(tO.b, {
+        children: [(0, QU.jsx)(sU.c, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, JO.jsx)("span", {
+        }), (0, QU.jsx)("span", {
           className: "SecretSantaClockBeat",
-          children: (0, kD.d)(TO)
-        }, MO ? TO : void 0)]
+          children: (0, Tj.b)(nU)
+        }, eU ? nU : void 0)]
       })
     }
-    const aM = (0, SO.memo)((function(OO) {
+    const we = (0, FU.memo)((function(UU) {
       let {
-        status: DO,
-        bells: MO,
-        treeLitAt: TO
-      } = OO;
+        status: jU,
+        bells: eU,
+        treeLitAt: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, LO.E)(), HO = Math.min(2, Math.max(0, DO.santaStatusHunters)), IO = DO.santaStatusScarf, uO = (0, JO.jsx)(jD, {
-        scarf: IO,
-        hat: DO.santaStatusHat
+        t: FU
+      } = (0, uU.P)(), OU = Math.min(2, Math.max(0, jU.santaStatusHunters)), pU = jU.santaStatusScarf, KU = (0, QU.jsx)(Xj, {
+        scarf: pU,
+        hat: jU.santaStatusHat
       });
-      let kO = (0, JO.jsx)("span", {
-        children: eD(SO("secretSantaHud:youWearLook", {
-          look: ZD
-        }), uO)
+      let TU = (0, QU.jsx)("span", {
+        children: oj(FU("secretSantaHud:youWearLook", {
+          look: Dj
+        }), KU)
       });
-      if (DO.santaStatusKnown) {
-        const OO = DO.santaStatusHatKnown ? eD(SO("secretSantaHud:spottedLook", {
-          look: ZD
-        }), uO) : eD(SO("secretSantaHud:spottedScarf", {
-          scarf: ZD
-        }), (0, JO.jsx)(UD, {
-          scarf: IO
+      if (jU.santaStatusKnown) {
+        const UU = jU.santaStatusHatKnown ? oj(FU("secretSantaHud:spottedLook", {
+          look: Dj
+        }), KU) : oj(FU("secretSantaHud:spottedScarf", {
+          scarf: Dj
+        }), (0, QU.jsx)(Lj, {
+          scarf: pU
         }));
-        kO = (0, JO.jsxs)("span", {
+        TU = (0, QU.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, JO.jsx)(tO.b, {
+          children: [(0, QU.jsx)(sU.c, {
             name: "eye"
-          }), " ", OO]
+          }), " ", UU]
         })
       }
-      let aO = null;
-      return 0 !== TO ? aO = (0, JO.jsx)(FD, {
-        litAt: TO,
-        hunters: HO
-      }) : 0 !== MO ? aO = (0, JO.jsx)(GD, {
-        bells: MO
-      }) : HO > 0 && (aO = (0, JO.jsxs)("span", {
+      let wU = null;
+      return 0 !== nU ? wU = (0, QU.jsx)(kj, {
+        litAt: nU,
+        hunters: OU
+      }) : 0 !== eU ? wU = (0, QU.jsx)(Pj, {
+        bells: eU
+      }) : OU > 0 && (wU = (0, QU.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, JO.jsx)(tO.b, {
+        children: [(0, QU.jsx)(sU.c, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", SO(1 === HO ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, JO.jsxs)(uD.b, {
+        }), " ", FU(1 === OU ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, QU.jsxs)(Kj.c, {
         level: 3,
         surface: "hud",
         className: "SecretSantaYouTab",
-        children: [aO, kO]
-      }, HO)
+        children: [wU, TU]
+      }, OU)
     }));
-    var QM = MO(3911);
-    const LM = [226, 36, 52],
-      gM = [246, 250, 255],
-      zM = [168, 214, 255],
-      EM = [24, 24, 28],
-      PM = [44, 44, 50],
-      xM = [112, 112, 122],
-      XM = [255, 112, 36];
+    var qe = eU(4005);
+    const ue = [226, 36, 52],
+      Ae = [246, 250, 255],
+      le = [168, 214, 255],
+      Je = [24, 24, 28],
+      We = [44, 44, 50],
+      ae = [112, 112, 122],
+      ze = [255, 112, 36];
 
-    function pM(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function fe(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [OO[0], OO[1], OO[2], MO],
-        maxColor: [DO[0], DO[1], DO[2], MO]
+        minColor: [UU[0], UU[1], UU[2], eU],
+        maxColor: [jU[0], jU[1], jU[2], eU]
       }, {
         timeFraction: 1,
-        minColor: [OO[0], OO[1], OO[2], 0],
-        maxColor: [DO[0], DO[1], DO[2], 0]
+        minColor: [UU[0], UU[1], UU[2], 0],
+        maxColor: [jU[0], jU[1], jU[2], 0]
       }]
     }
 
-    function wM(OO, DO, MO) {
-      let [TO, SO, HO] = OO;
+    function te(UU, jU, eU) {
+      let [nU, FU, OU] = UU;
       return {
-        pos1: [TO - DO, SO, HO - DO],
-        pos2: [TO + DO, SO + MO, HO + DO]
+        pos1: [nU - jU, FU, OU - jU],
+        pos2: [nU + jU, FU + eU, OU + jU]
       }
     }
 
-    function CM(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const MO = .45 * DO;
+    function He(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const eU = .45 * jU;
       return [{
         texture: "square_particle",
-        ...wM(OO, MO, 1.4 * DO),
+        ...te(UU, eU, 1.4 * jU),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * DO,
-        maxSize: .34 * DO,
-        manualEmitCount: Math.round(26 * DO),
+        minSize: .18 * jU,
+        maxSize: .34 * jU,
+        manualEmitCount: Math.round(26 * jU),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2049,12 +2049,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: pM(PM, xM, .95),
+        colorGradients: fe(We, ae, .95),
         hideDist: 48,
-        blendMode: QM.h.Standard
+        blendMode: qe.h.Standard
       }, {
         texture: "square_particle",
-        ...wM(OO, .6 * MO, 1.2 * DO),
+        ...te(UU, .6 * eU, 1.2 * jU),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -2063,7 +2063,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * DO),
+        manualEmitCount: Math.round(14 * jU),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2072,18 +2072,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [EM[0], EM[1], EM[2], 1],
+          minColor: [Je[0], Je[1], Je[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [EM[0], EM[1], EM[2], 1],
+          minColor: [Je[0], Je[1], Je[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: QM.h.Standard
+        blendMode: qe.h.Standard
       }, {
         texture: "glint",
-        ...wM(OO, .7 * MO, 1.2 * DO),
+        ...te(UU, .7 * eU, 1.2 * jU),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -2092,23 +2092,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * DO),
+        manualEmitCount: Math.round(6 * jU),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: pM(XM, LM),
+        colorGradients: fe(ze, ue),
         hideDist: 48,
-        blendMode: QM.h.Add
+        blendMode: qe.h.Add
       }]
     }
 
-    function ZM(OO, DO) {
+    function De(UU, jU) {
       return {
         texture: "glint",
-        ...wM(OO, .9, 1.9),
+        ...te(UU, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -2117,41 +2117,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: DO,
+        manualEmitCount: jU,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: pM(gM, zM),
+        colorGradients: fe(Ae, le),
         hideDist: 16,
-        blendMode: QM.h.Add
+        blendMode: qe.h.Add
       }
     }
-    var KM = MO(96);
-    const UM = "harp_pling",
-      sM = "cloth1",
-      AM = [
+    var Re = eU(113);
+    const Le = "harp_pling",
+      Se = "cloth1",
+      ce = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      RM = [
+      Ne = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      jM = [
+      Xe = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      eM = [
+      oe = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      yM = "keysJingle",
-      iM = [
+      Ee = "keysJingle",
+      Be = [
         [],
         [
           [.45, 1]
@@ -2161,8 +2161,8 @@ export const modules = {
           [.4, 1.6]
         ]
       ],
-      YM = [.6, 1.35],
-      WM = [
+      Ze = [.6, 1.35],
+      re = [
         [0, .5, 1],
         [70, .5, 1.26],
         [140, .5, 1.5],
@@ -2170,15 +2170,15 @@ export const modules = {
         [280, .45, 2.52]
       ];
 
-    function fM(OO, DO) {
-      return 1 === DO ? OO : {
-        ...OO,
-        manualEmitCount: Math.max(1, Math.round(OO.manualEmitCount * DO))
+    function Ye(UU, jU) {
+      return 1 === jU ? UU : {
+        ...UU,
+        manualEmitCount: Math.max(1, Math.round(UU.manualEmitCount * jU))
       }
     }
-    class NM {
-      constructor(OO, DO) {
-        this.api = OO, this.localPlayerId = DO, this.layers = [{
+    class Ie {
+      constructor(UU, jU) {
+        this.api = UU, this.localPlayerId = jU, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -2188,200 +2188,200 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, KM.isMobile)() ? .6 : 1, OO.preloadSounds([UM, yM, sM])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, Re.isMobile)() ? .6 : 1, UU.preloadSounds([Le, Ee, Se])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.rush = !1, this.setBells(0)
       }
-      receiveHint(OO) {
-        const DO = this.hint;
-        this.hint = OO, "none" !== OO.santaHintState && (DO && DO.santaHintContract === OO.santaHintContract ? null === DO.santaHintScarf && null !== OO.santaHintScarf ? this.play(RM) : null === DO.santaHintHat && null !== OO.santaHintHat && this.play(jM) : this.play(AM))
+      receiveHint(UU) {
+        const jU = this.hint;
+        this.hint = UU, "none" !== UU.santaHintState && (jU && jU.santaHintContract === UU.santaHintContract ? null === jU.santaHintScarf && null !== UU.santaHintScarf ? this.play(Ne) : null === jU.santaHintHat && null !== UU.santaHintHat && this.play(Xe) : this.play(ce))
       }
-      receiveStatus(OO) {
-        (OO.santaStatusKnown && !this.spotted || OO.santaStatusHatKnown && !this.hatSpotted) && this.play(eM), this.spotted = OO.santaStatusKnown, this.hatSpotted = OO.santaStatusHatKnown;
-        const DO = !0 === OO.santaStatusRush;
-        if (DO !== this.rush) {
-          if (this.rush = DO, DO) {
-            const [OO, DO] = YM;
-            this.api.playSound(this.localPlayerId, yM, OO, DO), this.play(WM)
+      receiveStatus(UU) {
+        (UU.santaStatusKnown && !this.spotted || UU.santaStatusHatKnown && !this.hatSpotted) && this.play(oe), this.spotted = UU.santaStatusKnown, this.hatSpotted = UU.santaStatusHatKnown;
+        const jU = !0 === UU.santaStatusRush;
+        if (jU !== this.rush) {
+          if (this.rush = jU, jU) {
+            const [UU, jU] = Ze;
+            this.api.playSound(this.localPlayerId, Ee, UU, jU), this.play(re)
           }
           this.setBells(this.bells)
         }
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, sM, .5, 1.2)
+        this.api.playSound(this.localPlayerId, Se, .5, 1.2)
       }
-      setBells(OO) {
-        this.bells = OO;
-        const DO = iM[OO],
-          [MO, TO] = this.rush ? [1.25, 1.2] : [1, 1];
-        this.layers.forEach(((OO, SO) => {
-          var HO;
-          const [IO, uO] = null !== (HO = DO[SO]) && void 0 !== HO ? HO : [0, 1], kO = Math.min(1, IO * MO), aO = uO * TO;
-          var QO;
-          (0 === kO && OO.target > 0 && OO.sound && this.stopLater(OO), OO.target = kO, kO > 0 && aO !== OO.rate) && (OO.rate = aO, null === (QO = OO.sound) || void 0 === QO || QO.rate(aO))
+      setBells(UU) {
+        this.bells = UU;
+        const jU = Be[UU],
+          [eU, nU] = this.rush ? [1.25, 1.2] : [1, 1];
+        this.layers.forEach(((UU, FU) => {
+          var OU;
+          const [pU, KU] = null !== (OU = jU[FU]) && void 0 !== OU ? OU : [0, 1], TU = Math.min(1, pU * eU), wU = KU * nU;
+          var qU;
+          (0 === TU && UU.target > 0 && UU.sound && this.stopLater(UU), UU.target = TU, TU > 0 && wU !== UU.rate) && (UU.rate = wU, null === (qU = UU.sound) || void 0 === qU || qU.rate(wU))
         }))
       }
-      receiveFx(OO) {
+      receiveFx(UU) {
         let {
-          santaFxKind: DO,
-          santaFxAt: MO
-        } = OO;
+          santaFxKind: jU,
+          santaFxAt: eU
+        } = UU;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === DO) MO && this.burst(CM(MO));
-          else if ("toTunnel" === DO) this.later(300, (() => {
-          const [OO, DO, MO] = this.ahead();
-          this.burst([ZM([OO, DO - 1, MO], 36)])
+          if ("caughtSanta" === jU) eU && this.burst(He(eU));
+          else if ("toTunnel" === jU) this.later(300, (() => {
+          const [UU, jU, eU] = this.ahead();
+          this.burst([De([UU, jU - 1, eU], 36)])
         }));
         else {
-          const [OO, DO, MO] = this.ahead();
-          this.burst(CM([OO, DO - .6, MO], .8))
+          const [UU, jU, eU] = this.ahead();
+          this.burst(He([UU, jU - .6, eU], .8))
         }
       }
-      frame(OO) {
+      frame(UU) {
         const {
-          cameraPosition: DO,
-          cameraDirection: MO
-        } = OO;
-        this.camera[0] = DO[0], this.camera[1] = DO[1], this.camera[2] = DO[2], this.look[0] = MO[0], this.look[1] = MO[1], this.look[2] = MO[2];
-        const TO = performance.now(),
-          SO = Math.min(.1, (TO - (this.lastFrameAt || TO)) / 1e3);
-        this.lastFrameAt = TO;
-        for (const IO of this.layers) {
-          if (0 === IO.volume && 0 === IO.target && !IO.sound) continue;
-          IO.target > 0 && !IO.sound && (IO.sound = this.api.playSound(this.localPlayerId, yM, 0, IO.rate, void 0, !0));
-          const OO = (IO.target > IO.volume ? 3 : 1.2) * SO;
-          var HO;
-          if (IO.volume = IO.target > IO.volume ? Math.min(IO.target, IO.volume + OO) : Math.max(IO.target, IO.volume - OO), IO.volume <= 0 && 0 === IO.target) this.silence(IO);
-          else null === (HO = IO.sound) || void 0 === HO || HO.setRelativeVolume(IO.volume)
+          cameraPosition: jU,
+          cameraDirection: eU
+        } = UU;
+        this.camera[0] = jU[0], this.camera[1] = jU[1], this.camera[2] = jU[2], this.look[0] = eU[0], this.look[1] = eU[1], this.look[2] = eU[2];
+        const nU = performance.now(),
+          FU = Math.min(.1, (nU - (this.lastFrameAt || nU)) / 1e3);
+        this.lastFrameAt = nU;
+        for (const pU of this.layers) {
+          if (0 === pU.volume && 0 === pU.target && !pU.sound) continue;
+          pU.target > 0 && !pU.sound && (pU.sound = this.api.playSound(this.localPlayerId, Ee, 0, pU.rate, void 0, !0));
+          const UU = (pU.target > pU.volume ? 3 : 1.2) * FU;
+          var OU;
+          if (pU.volume = pU.target > pU.volume ? Math.min(pU.target, pU.volume + UU) : Math.max(pU.target, pU.volume - UU), pU.volume <= 0 && 0 === pU.target) this.silence(pU);
+          else null === (OU = pU.sound) || void 0 === OU || OU.setRelativeVolume(pU.volume)
         }
       }
       dispose() {
-        for (const OO of this.timers) window.clearTimeout(OO);
+        for (const UU of this.timers) window.clearTimeout(UU);
         this.timers.clear();
-        for (const OO of this.layers) OO.target = 0, this.silence(OO)
+        for (const UU of this.layers) UU.target = 0, this.silence(UU)
       }
-      silence(OO) {
-        var DO;
-        null === (DO = OO.sound) || void 0 === DO || DO.stop(), OO.sound = null, OO.volume = 0
+      silence(UU) {
+        var jU;
+        null === (jU = UU.sound) || void 0 === jU || jU.stop(), UU.sound = null, UU.volume = 0
       }
-      stopLater(OO) {
-        const DO = OO.sound,
-          MO = window.setTimeout((() => {
-            this.timers.delete(MO), OO.sound === DO && 0 === OO.target && this.silence(OO)
-          }), OO.volume / 1.2 * 1e3 + 150);
-        this.timers.add(MO)
+      stopLater(UU) {
+        const jU = UU.sound,
+          eU = window.setTimeout((() => {
+            this.timers.delete(eU), UU.sound === jU && 0 === UU.target && this.silence(UU)
+          }), UU.volume / 1.2 * 1e3 + 150);
+        this.timers.add(eU)
       }
       ahead() {
-        const [OO, DO, MO] = this.camera, [TO, SO, HO] = this.look;
-        return [OO + 1.8 * TO, DO + 1.8 * SO - .35, MO + 1.8 * HO]
+        const [UU, jU, eU] = this.camera, [nU, FU, OU] = this.look;
+        return [UU + 1.8 * nU, jU + 1.8 * FU - .35, eU + 1.8 * OU]
       }
-      later(OO, DO) {
-        const MO = window.setTimeout((() => {
-          this.timers.delete(MO), DO()
-        }), OO);
-        this.timers.add(MO)
+      later(UU, jU) {
+        const eU = window.setTimeout((() => {
+          this.timers.delete(eU), jU()
+        }), UU);
+        this.timers.add(eU)
       }
-      play(OO) {
-        for (const [DO, MO, TO] of OO) 0 === DO ? this.api.playSound(this.localPlayerId, UM, MO, TO) : this.later(DO, (() => {
-          this.api.playSound(this.localPlayerId, UM, MO, TO)
+      play(UU) {
+        for (const [jU, eU, nU] of UU) 0 === jU ? this.api.playSound(this.localPlayerId, Le, eU, nU) : this.later(jU, (() => {
+          this.api.playSound(this.localPlayerId, Le, eU, nU)
         }))
       }
-      burst(OO) {
-        for (const DO of OO) this.api.playParticleEffect(fM(DO, this.particleShare))
+      burst(UU) {
+        for (const jU of UU) this.api.playParticleEffect(Ye(jU, this.particleShare))
       }
     }
-    class lM {
-      constructor(OO) {
-        this.api = OO, this.wait = null
+    class Ge {
+      constructor(UU) {
+        this.api = UU, this.wait = null
       }
-      iL(OO) {
-        const DO = performance.now();
+      Gu(UU) {
+        const jU = performance.now();
         this.wait = {
-          min: OO.santaFlyoverMin,
-          max: OO.santaFlyoverMax,
-          start: OO.santaFlyoverStart,
-          until: DO + OO.santaFlyoverWaitMs,
+          min: UU.santaFlyoverMin,
+          max: UU.santaFlyoverMax,
+          start: UU.santaFlyoverStart,
+          until: jU + UU.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: DO
+          lastFrameAt: jU
         }
       }
-      frame(OO) {
-        const DO = this.wait;
-        if (!DO) return;
-        const MO = performance.now(),
-          TO = MO - DO.lastFrameAt;
-        DO.lastFrameAt = MO, MO > DO.until ? this.wait = null : null !== DO.loadedAt ? (DO.settledFrames = TO <= 60 ? DO.settledFrames + 1 : 0, DO.settledFrames >= 6 && MO - DO.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : OO && this.isLoaded(DO, OO) && (DO.loadedAt = MO)
+      frame(UU) {
+        const jU = this.wait;
+        if (!jU) return;
+        const eU = performance.now(),
+          nU = eU - jU.lastFrameAt;
+        jU.lastFrameAt = eU, eU > jU.until ? this.wait = null : null !== jU.loadedAt ? (jU.settledFrames = nU <= 60 ? jU.settledFrames + 1 : 0, jU.settledFrames >= 6 && eU - jU.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : UU && this.isLoaded(jU, UU) && (jU.loadedAt = eU)
       }
-      isLoaded(OO, DO) {
+      isLoaded(UU, jU) {
         let {
-          min: MO,
-          max: TO,
-          start: SO
-        } = OO;
-        if (DO[0] < MO[0] || DO[0] > TO[0] || DO[2] < MO[2] || DO[2] > TO[2]) return !1;
-        const HO = nO.g.UL,
-          IO = OO => OO.map((OO => Math.floor(OO / HO))),
-          uO = [IO(DO), IO(SO)],
-          [kO, aO] = [IO(MO), IO(TO)];
-        for (let QO = kO[0]; QO <= aO[0]; QO++)
-          for (let OO = kO[1]; OO <= aO[1]; OO++)
-            for (let DO = kO[2]; DO <= aO[2]; DO++) {
-              if (uO.some((MO => {
-                  let [TO, SO, HO] = MO;
-                  return (QO - TO) ** 2 + (OO - SO) ** 2 + (DO - HO) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(QO * HO, OO * HO, DO * HO)) return !1
+          min: eU,
+          max: nU,
+          start: FU
+        } = UU;
+        if (jU[0] < eU[0] || jU[0] > nU[0] || jU[2] < eU[2] || jU[2] > nU[2]) return !1;
+        const OU = dU.g.ou,
+          pU = UU => UU.map((UU => Math.floor(UU / OU))),
+          KU = [pU(jU), pU(FU)],
+          [TU, wU] = [pU(eU), pU(nU)];
+        for (let qU = TU[0]; qU <= wU[0]; qU++)
+          for (let UU = TU[1]; UU <= wU[1]; UU++)
+            for (let jU = TU[2]; jU <= wU[2]; jU++) {
+              if (KU.some((eU => {
+                  let [nU, FU, OU] = eU;
+                  return (qU - nU) ** 2 + (UU - FU) ** 2 + (jU - OU) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(qU * OU, UU * OU, jU * OU)) return !1
             }
         return !0
       }
     }
-    var dM = MO(1624);
-    class qM {
-      constructor(OO) {
-        this.api = OO, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
-          this.xL()
+    var he = eU(1679);
+    class Ve {
+      constructor(UU) {
+        this.api = UU, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.Hu()
         }), 5e3), this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
-            this.timer = null, this.xL()
+            this.timer = null, this.Hu()
           }), 400)
-        }, window.addEventListener("resize", this.resized), this.xL()
+        }, window.addEventListener("resize", this.resized), this.Hu()
       }
       resend() {
-        this.sent = null, this.xL()
+        this.sent = null, this.Hu()
       }
       dispose() {
         window.removeEventListener("resize", this.resized), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
-      xL() {
-        var OO, DO, MO;
-        const TO = (0, dM.fb)().gameRender(),
-          SO = null !== (OO = null === TO || void 0 === TO ? void 0 : TO.backing) && void 0 !== OO ? OO : null === TO || void 0 === TO ? void 0 : TO.canvas,
-          HO = null !== (DO = null === SO || void 0 === SO ? void 0 : SO.width) && void 0 !== DO ? DO : 0,
-          IO = null !== (MO = null === SO || void 0 === SO ? void 0 : SO.height) && void 0 !== MO ? MO : 0;
-        if (HO <= 0 || IO <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const uO = window.innerWidth / window.innerHeight,
-          kO = function(OO, DO) {
-            const MO = Math.max(OO, DO);
-            return MO < 1400 ? Math.pow(1400 / MO, .45) : 1
-          }(HO, IO),
-          aO = this.sent;
-        if (aO && Math.abs(uO / aO.aspect - 1) < .02 && Math.abs(kO / aO.tagScale - 1) < .02) return;
+      Hu() {
+        var UU, jU, eU;
+        const nU = (0, he._)().gameRender(),
+          FU = null !== (UU = null === nU || void 0 === nU ? void 0 : nU.backing) && void 0 !== UU ? UU : null === nU || void 0 === nU ? void 0 : nU.canvas,
+          OU = null !== (jU = null === FU || void 0 === FU ? void 0 : FU.width) && void 0 !== jU ? jU : 0,
+          pU = null !== (eU = null === FU || void 0 === FU ? void 0 : FU.height) && void 0 !== eU ? eU : 0;
+        if (OU <= 0 || pU <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const KU = window.innerWidth / window.innerHeight,
+          TU = function(UU, jU) {
+            const eU = Math.max(UU, jU);
+            return eU < 1400 ? Math.pow(1400 / eU, .45) : 1
+          }(OU, pU),
+          wU = this.sent;
+        if (wU && Math.abs(KU / wU.aspect - 1) < .02 && Math.abs(TU / wU.tagScale - 1) < .02) return;
         this.sent = {
-          aspect: uO,
-          tagScale: kO
+          aspect: KU,
+          tagScale: TU
         };
-        const QO = {
-          santaViewAspect: uO,
-          santaTagScale: kO
+        const qU = {
+          santaViewAspect: KU,
+          santaTagScale: TU
         };
-        this.api.sendMessageToServer("secretSantaView", QO)
+        this.api.sendMessageToServer("secretSantaView", qU)
       }
     }
-    var hM = MO(66928),
-      rM = MO(66937),
-      cM = MO(41918);
-    const JM = [{
+    var ye = eU(66919),
+      ie = eU(66922),
+      ge = eU(42298);
+    const Qe = [{
         icon: "user-secret",
         title: "secretSantaHud:introHideTitle",
         line: "secretSantaHud:introHide"
@@ -2395,488 +2395,488 @@ export const modules = {
         line: "secretSantaHud:introWatch",
         points: 100
       }],
-      BM = (0, SO.memo)((function() {
+      Ce = (0, FU.memo)((function() {
         const {
-          t: OO
-        } = (0, LO.E)();
-        return (0, JO.jsxs)("div", {
+          t: UU
+        } = (0, uU.P)();
+        return (0, QU.jsxs)("div", {
           className: "SecretSantaIntroSteps",
-          children: [JM.map((DO => {
+          children: [Qe.map((jU => {
             let {
-              icon: MO,
-              title: TO,
-              line: SO,
-              points: HO
-            } = DO;
-            return (0, JO.jsxs)("div", {
+              icon: eU,
+              title: nU,
+              line: FU,
+              points: OU
+            } = jU;
+            return (0, QU.jsxs)("div", {
               className: "SecretSantaIntroStep",
-              children: [(0, JO.jsx)(uD.b, {
+              children: [(0, QU.jsx)(Kj.c, {
                 as: "span",
                 level: 2,
                 className: "SecretSantaIntroBadge",
-                children: (0, JO.jsx)(tO.b, {
-                  name: MO
+                children: (0, QU.jsx)(sU.c, {
+                  name: eU
                 })
-              }), (0, JO.jsxs)("span", {
+              }), (0, QU.jsxs)("span", {
                 className: "SecretSantaIntroText",
-                children: [(0, JO.jsx)("span", {
+                children: [(0, QU.jsx)("span", {
                   className: "SecretSantaIntroTitle",
-                  children: OO(TO)
-                }), (0, JO.jsx)("span", {
+                  children: UU(nU)
+                }), (0, QU.jsx)("span", {
                   className: "SecretSantaIntroLine",
-                  children: OO(SO, {
-                    points: HO
+                  children: UU(FU, {
+                    points: OU
                   })
                 })]
               })]
-            }, TO)
-          })), (0, JO.jsxs)("div", {
+            }, nU)
+          })), (0, QU.jsxs)("div", {
             className: "SecretSantaIntroCoal",
-            children: [(0, JO.jsx)(tO.b, {
+            children: [(0, QU.jsx)(sU.c, {
               name: "coins",
               fixedWidth: !0
-            }), (0, JO.jsx)("span", {
-              children: OO("secretSantaHud:introCoal")
+            }), (0, QU.jsx)("span", {
+              children: UU("secretSantaHud:introCoal")
             })]
           })]
         })
       })),
-      mM = "secretSantaIntroShown";
-    class FM {
+      me = "secretSantaIntroShown";
+    class ke {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = OO => {
-          this.element = OO, this.drawn = -1, this.drawnClosable = !1
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = UU => {
+          this.element = UU, this.drawn = -1, this.drawnClosable = !1
         }
       }
       isFirstMatches() {
         return this.introCount() < 3
       }
-      receiveFlyover(OO) {
-        this.armedUntil = performance.now() + OO + 3e3
+      receiveFlyover(UU) {
+        this.armedUntil = performance.now() + UU + 3e3
       }
       close() {
-        const OO = performance.now();
-        this.closable(OO) && this.fadeOut(OO, 1)
+        const UU = performance.now();
+        this.closable(UU) && this.fadeOut(UU, 1)
       }
-      frame(OO) {
-        const DO = performance.now(),
-          MO = this.snowAlpha(DO);
+      frame(UU) {
+        const jU = performance.now(),
+          eU = this.snowAlpha(jU);
         if ("off" === this.stage) {
-          if (!(MO >= 1 && (!OO || DO < this.armedUntil))) return void this.draw(0);
-          this.setStage("hold", DO)
+          if (!(eU >= 1 && (!UU || jU < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", jU)
         }
-        const TO = Math.min(1, (DO - this.stageAt) / 300);
+        const nU = Math.min(1, (jU - this.stageAt) / 300);
         if ("hold" === this.stage) {
-          if (MO >= 1) return void this.draw(TO);
-          if (!(DO < this.armedUntil)) return MO > 0 ? void this.draw(TO * MO) : (this.setStage("off", DO), void this.draw(0));
-          this.armedUntil = 0, this.startIntro(DO, TO)
+          if (eU >= 1) return void this.draw(nU);
+          if (!(jU < this.armedUntil)) return eU > 0 ? void this.draw(nU * eU) : (this.setStage("off", jU), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(jU, nU)
         }
         if ("intro" === this.stage) {
-          if (this.drawClosable(this.closable(DO)), this.snowCleared ||= MO <= 0, !(DO >= this.introUntil || this.snowCleared && MO > 0)) return void this.draw(TO);
-          this.fadeOut(DO, this.drawn)
+          if (this.drawClosable(this.closable(jU)), this.snowCleared ||= eU <= 0, !(jU >= this.introUntil || this.snowCleared && eU > 0)) return void this.draw(nU);
+          this.fadeOut(jU, this.drawn)
         }
-        const SO = this.outFrom * (1 - (DO - this.stageAt) / 200);
-        SO <= 0 && this.setStage("off", DO), this.draw(Math.max(0, SO))
+        const FU = this.outFrom * (1 - (jU - this.stageAt) / 200);
+        FU <= 0 && this.setStage("off", jU), this.draw(Math.max(0, FU))
       }
-      closable(OO) {
-        return "intro" === this.stage && OO - this.stageAt >= 1e3
+      closable(UU) {
+        return "intro" === this.stage && UU - this.stageAt >= 1e3
       }
-      setStage(OO, DO) {
-        this.stage = OO, this.stageAt = DO, this.drawClosable(!1)
+      setStage(UU, jU) {
+        this.stage = UU, this.stageAt = jU, this.drawClosable(!1)
       }
-      startIntro(OO, DO) {
-        const MO = this.introCount();
-        QO.g.setItem(mM, MO + 1), this.introUntil = OO + (MO < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", OO), this.stageAt = OO - 300 * DO
+      startIntro(UU, jU) {
+        const eU = this.introCount();
+        qU.g.setItem(me, eU + 1), this.introUntil = UU + (eU < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", UU), this.stageAt = UU - 300 * jU
       }
-      fadeOut(OO, DO) {
-        this.outFrom = Math.max(0, DO), this.setStage("out", OO)
+      fadeOut(UU, jU) {
+        this.outFrom = Math.max(0, jU), this.setStage("out", UU)
       }
       introCount() {
-        var OO;
-        return null !== (OO = QO.g.getItem(mM)) && void 0 !== OO ? OO : 0
+        var UU;
+        return null !== (UU = qU.g.getItem(me)) && void 0 !== UU ? UU : 0
       }
-      snowAlpha(OO) {
-        var DO, MO, TO, SO;
-        (null === (DO = this.fade) || void 0 === DO || !DO.isConnected) && OO - this.fadeLookedAt >= 250 && (this.fadeLookedAt = OO, this.fade = document.querySelector(`[${cM.d}]`));
-        const HO = null === (MO = this.fade) || void 0 === MO ? void 0 : MO.style;
-        if (!HO || "none" === HO.display) return 0;
-        const IO = null !== (TO = null === (SO = HO.backgroundColor.match(/\d+/g)) || void 0 === SO ? void 0 : SO.slice(0, 3).map(Number)) && void 0 !== TO ? TO : [];
-        return 3 === IO.length && IO.every((OO => OO >= 200)) && Number(HO.opacity) || 0
+      snowAlpha(UU) {
+        var jU, eU, nU, FU;
+        (null === (jU = this.fade) || void 0 === jU || !jU.isConnected) && UU - this.fadeLookedAt >= 250 && (this.fadeLookedAt = UU, this.fade = document.querySelector(`[${ge.e}]`));
+        const OU = null === (eU = this.fade) || void 0 === eU ? void 0 : eU.style;
+        if (!OU || "none" === OU.display) return 0;
+        const pU = null !== (nU = null === (FU = OU.backgroundColor.match(/\d+/g)) || void 0 === FU ? void 0 : FU.slice(0, 3).map(Number)) && void 0 !== nU ? nU : [];
+        return 3 === pU.length && pU.every((UU => UU >= 200)) && Number(OU.opacity) || 0
       }
-      draw(OO) {
-        const DO = Math.round(100 * OO) / 100;
-        this.element && DO !== this.drawn && (this.drawn = DO, this.element.style.opacity = String(DO), this.element.style.display = DO > 0 ? "flex" : "none")
+      draw(UU) {
+        const jU = Math.round(100 * UU) / 100;
+        this.element && jU !== this.drawn && (this.drawn = jU, this.element.style.opacity = String(jU), this.element.style.display = jU > 0 ? "flex" : "none")
       }
-      drawClosable(OO) {
-        this.element && OO !== this.drawnClosable && (this.drawnClosable = OO, this.element.classList.toggle("Closable", OO))
+      drawClosable(UU) {
+        this.element && UU !== this.drawnClosable && (this.drawnClosable = UU, this.element.classList.toggle("Closable", UU))
       }
     }
-    const tM = (0, SO.memo)((function(OO) {
+    const se = (0, FU.memo)((function(UU) {
         let {
-          controller: DO
-        } = OO;
+          controller: jU
+        } = UU;
         const {
-          t: MO
-        } = (0, LO.E)(), {
-          isTouchScreen: TO
-        } = (0, kO.n)(["isTouchScreen"]), HO = (0, aO.u)();
-        return (0, SO.useEffect)((() => {
-          const OO = () => {
-            DO.close()
+          t: eU
+        } = (0, uU.P)(), {
+          isTouchScreen: nU
+        } = (0, TU.p)(["isTouchScreen"]), OU = (0, wU.v)();
+        return (0, FU.useEffect)((() => {
+          const UU = () => {
+            jU.close()
           };
-          return window.addEventListener("pointerdown", OO, !0), () => {
-            window.removeEventListener("pointerdown", OO, !0)
+          return window.addEventListener("pointerdown", UU, !0), () => {
+            window.removeEventListener("pointerdown", UU, !0)
           }
-        }), [DO]), (0, JO.jsx)("div", {
-          ref: DO.bind,
+        }), [jU]), (0, QU.jsx)("div", {
+          ref: jU.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, JO.jsxs)(uD.b, {
+          children: (0, QU.jsxs)(Kj.c, {
             level: 3,
             surface: "panel",
             className: "SecretSantaSnowTitleCard",
-            children: [(0, JO.jsxs)("div", {
+            children: [(0, QU.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, JO.jsx)(tO.b, {
+              children: [(0, QU.jsx)(sU.c, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), MO("secretSantaHud:titleName")]
-            }), (0, JO.jsx)(BM, {}), !HO && (0, JO.jsxs)("div", {
+              }), eU("secretSantaHud:titleName")]
+            }), (0, QU.jsx)(Ce, {}), !OU && (0, QU.jsxs)("div", {
               className: "SecretSantaSnowTitleClose",
-              children: [(0, JO.jsx)(tO.b, {
-                name: TO ? "hand-back-point-up" : "computer-mouse"
-              }), MO(TO ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+              children: [(0, QU.jsx)(sU.c, {
+                name: nU ? "hand-back-point-up" : "computer-mouse"
+              }), eU(nU ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
             })]
           })
         })
       })),
-      oM = "SecretSantaMode";
+      be = "SecretSantaMode";
 
-    function vM(OO) {
-      document.body.classList.toggle("SecretSantaPodium", OO)
+    function Me(UU) {
+      document.body.classList.toggle("SecretSantaPodium", UU)
     }
-    const VM = function(OO, DO, MO, TO) {
+    const xe = function(UU, jU, eU, nU) {
       let {
-        localPlayerId: IO
-      } = TO;
-      const uO = new rO((() => {
-          var OO;
-          null === (OO = gO) || void 0 === OO || OO.wrapStarted()
+        localPlayerId: pU
+      } = nU;
+      const KU = new iU((() => {
+          var UU;
+          null === (UU = AU) || void 0 === UU || UU.wrapStarted()
         })),
-        kO = new FM,
-        aO = [0, 0, 0];
-      let QO = null,
-        LO = null,
-        gO = null,
-        zO = null,
-        EO = null,
-        PO = null,
-        xO = null,
-        XO = null;
-      const pO = OO => {
-          QO && null !== OO && OO !== IO && !XO && (XO = {
-            target: OO,
+        TU = new ke,
+        wU = [0, 0, 0];
+      let qU = null,
+        uU = null,
+        AU = null,
+        lU = null,
+        JU = null,
+        WU = null,
+        aU = null,
+        zU = null;
+      const fU = UU => {
+          qU && null !== UU && UU !== pU && !zU && (zU = {
+            target: UU,
             at: performance.now(),
             first: null
           })
         },
-        wO = (OO, DO) => {
-          XO = null, uO.pressGift(OO.at, DO)
+        tU = (UU, jU) => {
+          zU = null, KU.pressGift(UU.at, jU)
         },
-        CO = (OO, DO, MO) => {
-          const TO = [0, 0, 0];
-          MO && OO.readDrawnPosition(DO.target, TO) ? DO.first ? wO(DO, function(OO, DO, MO, TO) {
-            const SO = MO[0] - OO[0],
-              HO = MO[1] - OO[1],
-              IO = MO[2] - OO[2],
-              uO = Math.hypot(SO, HO, IO);
-            return 0 === uO || TO <= 0 ? {
-              distance: uO,
+        HU = (UU, jU, eU) => {
+          const nU = [0, 0, 0];
+          eU && UU.readDrawnPosition(jU.target, nU) ? jU.first ? tU(jU, function(UU, jU, eU, nU) {
+            const FU = eU[0] - UU[0],
+              OU = eU[1] - UU[1],
+              pU = eU[2] - UU[2],
+              KU = Math.hypot(FU, OU, pU);
+            return 0 === KU || nU <= 0 ? {
+              distance: KU,
               awaySpeed: 0
             } : {
-              distance: uO,
-              awaySpeed: (SO * (MO[0] - DO[0]) + HO * (MO[1] - DO[1]) + IO * (MO[2] - DO[2])) / uO / TO
+              distance: KU,
+              awaySpeed: (FU * (eU[0] - jU[0]) + OU * (eU[1] - jU[1]) + pU * (eU[2] - jU[2])) / KU / nU
             }
-          }(MO, DO.first.pos, TO, (performance.now() - DO.first.at) / 1e3)) : DO.first = {
-            pos: TO,
+          }(eU, jU.first.pos, nU, (performance.now() - jU.first.at) / 1e3)) : jU.first = {
+            pos: nU,
             at: performance.now()
-          } : wO(DO, null)
+          } : tU(jU, null)
         };
       return {
-        onCreate: OO => {
-          QO = OO, document.body.classList.add(oM), gO = new NM(OO, IO), zO = new hM.b(OO, rM.f), EO = new lM(OO), PO = new qM(OO);
-          const DO = new TD(OO, (DO => {
-            const MO = {
-              santaGiveTarget: DO
+        onCreate: UU => {
+          qU = UU, document.body.classList.add(be), AU = new Ie(UU, pU), lU = new ye.b(UU, ie.e), JU = new Ge(UU), WU = new Ve(UU);
+          const jU = new nj(UU, (jU => {
+            const eU = {
+              santaGiveTarget: jU
             };
-            OO.sendMessageToServer("secretSantaGive", MO), pO(DO)
+            UU.sendMessageToServer("secretSantaGive", eU), fU(jU)
           }));
-          xO = DO, LO = (0, HO.P)((0, SO.createElement)(SO.Fragment, null, (0, SO.createElement)(DM, {
-            controller: uO
-          }), (0, SO.createElement)(bO, {
-            controller: uO,
-            aim: DO
-          }), (0, SO.createElement)(mO, {
-            controller: uO
-          }), (0, SO.createElement)(tM, {
-            controller: kO
+          aU = jU, uU = (0, OU.K)((0, FU.createElement)(FU.Fragment, null, (0, FU.createElement)(je, {
+            controller: KU
+          }), (0, FU.createElement)(vU, {
+            controller: KU,
+            aim: jU
+          }), (0, FU.createElement)(mU, {
+            controller: KU
+          }), (0, FU.createElement)(se, {
+            controller: TU
           })))
         },
         onClose: () => {
-          var OO, DO, MO, TO, SO;
-          document.body.classList.remove(oM), vM(!1), null === (OO = LO) || void 0 === OO || OO(), LO = null, uO.dispose(), null === (DO = gO) || void 0 === DO || DO.dispose(), gO = null, null === (MO = zO) || void 0 === MO || MO.dispose(), zO = null, EO = null, null === (TO = PO) || void 0 === TO || TO.dispose(), PO = null, null === (SO = xO) || void 0 === SO || SO.dispose(), xO = null, QO = null
+          var UU, jU, eU, nU, FU;
+          document.body.classList.remove(be), Me(!1), null === (UU = uU) || void 0 === UU || UU(), uU = null, KU.dispose(), null === (jU = AU) || void 0 === jU || jU.dispose(), AU = null, null === (eU = lU) || void 0 === eU || eU.dispose(), lU = null, JU = null, null === (nU = WU) || void 0 === nU || nU.dispose(), WU = null, null === (FU = aU) || void 0 === FU || FU.dispose(), aU = null, qU = null
         },
-        onPlayerAltAction: (OO, DO, MO, TO, SO, HO) => {
-          pO(HO)
+        onPlayerAltAction: (UU, jU, eU, nU, FU, OU) => {
+          fU(OU)
         },
-        onPlayerAttackEntity: (OO, DO) => {
-          pO(DO)
+        onPlayerAttackEntity: (UU, jU) => {
+          fU(jU)
         },
-        onAfterRender: (OO, DO) => {
-          var MO, TO, SO, HO, LO;
-          const PO = null !== (MO = QO) && void 0 !== MO && MO.readDrawnPosition(IO, aO) ? aO : null;
-          XO && QO && CO(QO, XO, PO), null === (TO = xO) || void 0 === TO || TO.frame(DO, PO, uO.getView().naughtyEndsAt > performance.now()), uO.frame(DO.cameraHeading, PO), null === (SO = gO) || void 0 === SO || SO.frame(DO), null === (HO = zO) || void 0 === HO || HO.onAfterRender(DO.cameraPosition), null === (LO = EO) || void 0 === LO || LO.frame(PO), kO.frame(uO.getView().shown)
+        onAfterRender: (UU, jU) => {
+          var eU, nU, FU, OU, uU;
+          const WU = null !== (eU = qU) && void 0 !== eU && eU.readDrawnPosition(pU, wU) ? wU : null;
+          zU && qU && HU(qU, zU, WU), null === (nU = aU) || void 0 === nU || nU.frame(jU, WU, KU.getView().naughtyEndsAt > performance.now()), KU.frame(jU.cameraHeading, WU), null === (FU = AU) || void 0 === FU || FU.frame(jU), null === (OU = lU) || void 0 === OU || OU.onAfterRender(jU.cameraPosition), null === (uU = JU) || void 0 === uU || uU.frame(WU), TU.frame(KU.getView().shown)
         },
-        onReceivedMessageFromServer: (OO, DO) => {
-          var MO;
-          if ("secretSantaHint" === OO) uO.receiveHint(DO), null === (MO = gO) || void 0 === MO || MO.receiveHint(DO);
-          else if ("secretSantaStatus" === OO) {
-            var TO;
-            uO.receiveStatus(DO), null === (TO = gO) || void 0 === TO || TO.receiveStatus(DO)
-          } else if ("secretSantaWrap" === OO) {
-            XO && wO(XO, null);
+        onReceivedMessageFromServer: (UU, jU) => {
+          var eU;
+          if ("secretSantaHint" === UU) KU.receiveHint(jU), null === (eU = AU) || void 0 === eU || eU.receiveHint(jU);
+          else if ("secretSantaStatus" === UU) {
+            var nU;
+            KU.receiveStatus(jU), null === (nU = AU) || void 0 === nU || nU.receiveStatus(jU)
+          } else if ("secretSantaWrap" === UU) {
+            zU && tU(zU, null);
             const {
-              santaWrapMs: OO,
-              santaWrapDone: MO
-            } = DO;
-            uO.receiveWrap(OO, MO)
-          } else if ("secretSantaMarket" === OO) {
-            var SO;
-            null === (SO = gO) || void 0 === SO || SO.reset(), uO.receiveMarket(DO)
-          } else if ("secretSantaBells" === OO) {
-            var HO;
+              santaWrapMs: UU,
+              santaWrapDone: eU
+            } = jU;
+            KU.receiveWrap(UU, eU)
+          } else if ("secretSantaMarket" === UU) {
+            var FU;
+            null === (FU = AU) || void 0 === FU || FU.reset(), KU.receiveMarket(jU)
+          } else if ("secretSantaBells" === UU) {
+            var OU;
             const {
-              santaBellsLevel: OO
-            } = DO;
-            uO.receiveBells(OO), null === (HO = gO) || void 0 === HO || HO.setBells(OO)
-          } else if ("secretSantaFx" === OO) {
-            var IO;
-            const OO = DO;
-            "toTunnel" === OO.santaFxKind && uO.snowBlink(), null === (IO = gO) || void 0 === IO || IO.receiveFx(OO)
-          } else if ("secretSantaTip" === OO) uO.tips.iL(DO.santaTipMoment);
-          else if ("secretSantaFlyover" === OO) {
-            var aO, LO;
-            if (null === (aO = EO) || void 0 === aO || aO.iL(DO), kO.receiveFlyover(DO.santaFlyoverWaitMs), kO.isFirstMatches()) null === (LO = QO) || void 0 === LO || LO.sendMessageToServer("secretSantaLongIntro", null)
-          } else if ("secretSantaPodium" === OO) {
+              santaBellsLevel: UU
+            } = jU;
+            KU.receiveBells(UU), null === (OU = AU) || void 0 === OU || OU.setBells(UU)
+          } else if ("secretSantaFx" === UU) {
+            var pU;
+            const UU = jU;
+            "toTunnel" === UU.santaFxKind && KU.snowBlink(), null === (pU = AU) || void 0 === pU || pU.receiveFx(UU)
+          } else if ("secretSantaTip" === UU) KU.tips.Gu(jU.santaTipMoment);
+          else if ("secretSantaFlyover" === UU) {
+            var wU, uU;
+            if (null === (wU = JU) || void 0 === wU || wU.Gu(jU), TU.receiveFlyover(jU.santaFlyoverWaitMs), TU.isFirstMatches()) null === (uU = qU) || void 0 === uU || uU.sendMessageToServer("secretSantaLongIntro", null)
+          } else if ("secretSantaPodium" === UU) {
             const {
-              santaPodiumShown: OO
-            } = DO;
-            var zO;
-            if (vM(OO), !OO) null === (zO = PO) || void 0 === zO || zO.resend()
+              santaPodiumShown: UU
+            } = jU;
+            var lU;
+            if (Me(UU), !UU) null === (lU = WU) || void 0 === lU || lU.resend()
           }
         }
       }
     }
   },
-  67061: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      c: () => SO
+  67076: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => OU,
+      e: () => FU
     });
-    var TO = MO(390);
-    const SO = (0, TO.Jb)([0, 0, -1]),
-      HO = [{
+    var nU = eU(474);
+    const FU = (0, nU.Ab)([0, 0, -1]),
+      OU = [{
         name: "S",
-        bearing: (0, TO.Jb)([0, 0, 1])
+        bearing: (0, nU.Ab)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, TO.Jb)([-1, 0, 0])
+        bearing: (0, nU.Ab)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: SO
+        bearing: FU
       }, {
         name: "W",
-        bearing: (0, TO.Jb)([1, 0, 0])
+        bearing: (0, nU.Ab)([1, 0, 0])
       }]
   },
-  67066: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      e: () => HO
+  67083: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      g: () => OU
     });
-    var TO = MO(67061);
+    var nU = eU(67076);
 
-    function SO(OO, DO, MO) {
-      return [100 * (MO.mapMaxX - OO) / (MO.mapMaxX - MO.mapMinX), 100 * (DO - MO.mapMinZ) / (MO.mapMaxZ - MO.mapMinZ)]
+    function FU(UU, jU, eU) {
+      return [100 * (eU.mapMaxX - UU) / (eU.mapMaxX - eU.mapMinX), 100 * (jU - eU.mapMinZ) / (eU.mapMaxZ - eU.mapMinZ)]
     }
 
-    function HO(OO, DO, MO, HO) {
-      const [IO, uO] = SO(OO, DO, HO), kO = TO.c - MO;
+    function OU(UU, jU, eU, OU) {
+      const [pU, KU] = FU(UU, jU, OU), TU = nU.e - eU;
       return {
-        rotation: kO,
-        transform: `rotate(${kO}rad) translate(-${IO}%, -${uO}%)`
+        rotation: TU,
+        transform: `rotate(${TU}rad) translate(-${pU}%, -${KU}%)`
       }
     }
   },
-  66430: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      d: () => HO
+  66381: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU,
+      g: () => OU
     });
-    const TO = 1 / .6,
-      SO = {
+    const nU = 1 / .6,
+      FU = {
         kind: "smokePuff"
       };
-    class HO {
-      constructor(OO, DO, MO) {
-        this.style = OO, this.capacity = DO, this.half = MO, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class OU {
+      constructor(UU, jU, eU) {
+        this.style = UU, this.capacity = jU, this.half = eU, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(OO, DO, MO) {
-        var TO;
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (MO === this.lastFrame) return !1;
-        if (this.lastFrame = MO, this.hidden) return !0;
+      emit(UU, jU, eU) {
+        var nU;
+        let FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (eU === this.lastFrame) return !1;
+        if (this.lastFrame = eU, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const HO = null !== (TO = this.particles) && void 0 !== TO ? TO : this.make(OO, DO, MO);
-        return HO && (HO.moveTo(DO, this.half), HO.emit(SO)), !0
+        const OU = null !== (nU = this.particles) && void 0 !== nU ? nU : this.make(UU, jU, eU);
+        return OU && (OU.moveTo(jU, this.half), OU.emit(FU)), !0
       }
-      make(OO, DO, MO) {
-        if (MO - this.failedFrame < this.retryFrames && MO >= this.failedFrame) return null;
-        const HO = OO.createParticles(function(OO, DO) {
-          var MO;
+      make(UU, jU, eU) {
+        if (eU - this.failedFrame < this.retryFrames && eU >= this.failedFrame) return null;
+        const OU = UU.createParticles(function(UU, jU) {
+          var eU;
           const [
-            [HO, IO, uO],
-            [kO, aO, QO]
-          ] = OO.colours, [LO, gO] = "number" === typeof OO.alpha ? [OO.alpha, OO.alpha] : OO.alpha, zO = {
-            minColor: [HO, IO, uO, LO],
-            maxColor: [kO, aO, QO, gO]
-          }, EO = [{
+            [OU, pU, KU],
+            [TU, wU, qU]
+          ] = UU.colours, [uU, AU] = "number" === typeof UU.alpha ? [UU.alpha, UU.alpha] : UU.alpha, lU = {
+            minColor: [OU, pU, KU, uU],
+            maxColor: [TU, wU, qU, AU]
+          }, JU = [{
             timeFraction: 0,
-            ...zO
+            ...lU
           }];
-          return OO.hold && EO.push({
-            timeFraction: OO.hold,
-            ...zO
-          }), EO.push({
+          return UU.hold && JU.push({
+            timeFraction: UU.hold,
+            ...lU
+          }), JU.push({
             timeFraction: 1,
-            minColor: [HO, IO, uO, 0],
-            maxColor: [kO, aO, QO, 0]
+            minColor: [OU, pU, KU, 0],
+            maxColor: [TU, wU, qU, 0]
           }), {
-            texture: null !== (MO = OO.texture) && void 0 !== MO ? MO : OO.soft ? SO : "square_particle",
-            capacity: DO,
-            minLifeTime: OO.life[0] / TO,
-            maxLifeTime: OO.life[1] / TO,
-            minEmitPower: OO.power[0] * TO,
-            maxEmitPower: OO.power[1] * TO,
-            minSize: OO.size[0],
-            maxSize: OO.size[1],
+            texture: null !== (eU = UU.texture) && void 0 !== eU ? eU : UU.soft ? FU : "square_particle",
+            capacity: jU,
+            minLifeTime: UU.life[0] / nU,
+            maxLifeTime: UU.life[1] / nU,
+            minEmitPower: UU.power[0] * nU,
+            maxEmitPower: UU.power[1] * nU,
+            minSize: UU.size[0],
+            maxSize: UU.size[1],
             emitRate: 0,
-            gravity: [0, OO.lift * TO * TO, 0],
-            dir1: [-OO.spread, 1, -OO.spread],
-            dir2: [OO.spread, 1, OO.spread],
-            colorGradients: EO,
-            blendMode: OO.blendMode
+            gravity: [0, UU.lift * nU * nU, 0],
+            dir1: [-UU.spread, 1, -UU.spread],
+            dir2: [UU.spread, 1, UU.spread],
+            colorGradients: JU,
+            blendMode: UU.blendMode
           }
         }(this.style, this.capacity), {
-          pos: DO,
+          pos: jU,
           half: this.half
         });
-        return HO.isLive() ? (this.retryFrames = 0, this.particles = HO, HO) : (HO.dispose(), this.failedFrame = MO, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return OU.isLive() ? (this.retryFrames = 0, this.particles = OU, OU) : (OU.dispose(), this.failedFrame = eU, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var OO;
-        null === (OO = this.particles) || void 0 === OO || OO.stop(), this.particles = null, this.retryFrames = 0
+        var UU;
+        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  66928: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO
+  66919: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU
     });
-    var TO = MO(96);
-    class SO {
-      constructor(OO, DO) {
-        this.api = OO, this.style = DO, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, TO.isMobile)() ? DO.touch : DO.desktop;
+    var nU = eU(113);
+    class FU {
+      constructor(UU, jU) {
+        this.api = UU, this.style = jU, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, nU.isMobile)() ? jU.touch : jU.desktop;
         const {
-          half: MO,
-          low: SO,
-          high: HO
-        } = DO.box;
-        this.boxHalfExtents = [MO, (HO - SO) / 2, MO]
+          half: eU,
+          low: FU,
+          high: OU
+        } = jU.box;
+        this.boxHalfExtents = [eU, (OU - FU) / 2, eU]
       }
-      onAfterRender(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const MO = performance.now(),
-          TO = 0 === this.lastMs ? 0 : Math.min(MO - this.lastMs, 250) / 1e3;
-        this.lastMs = MO;
+      onAfterRender(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const eU = performance.now(),
+          nU = 0 === this.lastMs ? 0 : Math.min(eU - this.lastMs, 250) / 1e3;
+        this.lastMs = eU;
         const {
-          half: SO,
-          low: HO,
-          high: IO
-        } = this.style.box, uO = Math.hypot(OO[0] - this.last[0], OO[1] - this.last[1], OO[2] - this.last[2]) > SO;
-        if (this.last[0] = OO[0], this.last[1] = OO[1], this.last[2] = OO[2], uO && this.dispose(), (uO || MO >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = MO + 250, this.roofed = this.hasRoof(OO)), !this.api.particlesEnabled()) return void this.dispose();
-        const kO = this.tier.perS * DO;
-        if (this.roofed || kO <= 0) return void(this.budget = 0);
-        const aO = this.at;
-        let QO;
-        aO[0] = OO[0], aO[1] = OO[1] + (HO + IO) / 2, aO[2] = OO[2], this.system ? (this.budget = Math.min(this.budget + kO * TO, kO / 4), QO = Math.floor(this.budget), this.budget -= QO) : (this.system = this.api.createParticles({
+          half: FU,
+          low: OU,
+          high: pU
+        } = this.style.box, KU = Math.hypot(UU[0] - this.last[0], UU[1] - this.last[1], UU[2] - this.last[2]) > FU;
+        if (this.last[0] = UU[0], this.last[1] = UU[1], this.last[2] = UU[2], KU && this.dispose(), (KU || eU >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = eU + 250, this.roofed = this.hasRoof(UU)), !this.api.particlesEnabled()) return void this.dispose();
+        const TU = this.tier.perS * jU;
+        if (this.roofed || TU <= 0) return void(this.budget = 0);
+        const wU = this.at;
+        let qU;
+        wU[0] = UU[0], wU[1] = UU[1] + (OU + pU) / 2, wU[2] = UU[2], this.system ? (this.budget = Math.min(this.budget + TU * nU, TU / 4), qU = Math.floor(this.budget), this.budget -= qU) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: aO,
+          pos: wU,
           half: this.boxHalfExtents
-        }), QO = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), QO > 0 && (this.system.moveTo(aO, this.boxHalfExtents), this.system.emit(QO))
+        }), qU = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), qU > 0 && (this.system.moveTo(wU, this.boxHalfExtents), this.system.emit(qU))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var OO;
-        null === (OO = this.system) || void 0 === OO || OO.dispose(), this.system = null
+        var UU;
+        null === (UU = this.system) || void 0 === UU || UU.dispose(), this.system = null
       }
-      hasRoof(OO) {
-        let [DO, MO, TO] = OO;
-        const SO = Math.floor(DO),
-          HO = Math.floor(TO);
-        let IO = 0;
-        for (let uO = Math.floor(MO) + 1; uO <= Math.floor(MO) + this.style.box.high; uO++)
-          if (IO = this.api.isSolidToPlayerBlockId(this.api.getBlockId(SO, uO, HO)) ? IO + 1 : 0, IO >= this.style.roofThickness) return !0;
+      hasRoof(UU) {
+        let [jU, eU, nU] = UU;
+        const FU = Math.floor(jU),
+          OU = Math.floor(nU);
+        let pU = 0;
+        for (let KU = Math.floor(eU) + 1; KU <= Math.floor(eU) + this.style.box.high; KU++)
+          if (pU = this.api.isSolidToPlayerBlockId(this.api.getBlockId(FU, KU, OU)) ? pU + 1 : 0, pU >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  66937: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO,
-      f: () => kO
+  66922: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => uU,
+      e: () => TU
     });
-    var TO = MO(3911),
-      SO = MO(66430);
+    var nU = eU(4005),
+      FU = eU(66381);
 
-    function HO(OO, DO, MO, TO) {
-      let [SO, HO, IO] = OO;
+    function OU(UU, jU, eU, nU) {
+      let [FU, OU, pU] = UU;
       return [{
         timeFraction: 0,
-        minColor: [SO, HO, IO, 0]
+        minColor: [FU, OU, pU, 0]
       }, {
-        timeFraction: MO,
-        minColor: [SO, HO, IO, DO]
+        timeFraction: eU,
+        minColor: [FU, OU, pU, jU]
       }, {
-        timeFraction: TO,
-        minColor: [SO, HO, IO, DO]
+        timeFraction: nU,
+        minColor: [FU, OU, pU, jU]
       }, {
         timeFraction: 1,
-        minColor: [SO, HO, IO, 0]
+        minColor: [FU, OU, pU, 0]
       }]
     }
-    const IO = [8, 12],
-      uO = .3,
-      kO = {
+    const pU = [8, 12],
+      KU = .3,
+      TU = {
         box: {
           half: 20,
           low: -2,
@@ -2894,24 +2894,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: IO[0] / SO.c,
-          maxLifeTime: IO[1] / SO.c,
-          minEmitPower: 1.1 * SO.c * .8,
-          maxEmitPower: 1.1 * SO.c * 1.2,
+          minLifeTime: pU[0] / FU.c,
+          maxLifeTime: pU[1] / FU.c,
+          minEmitPower: 1.1 * FU.c * .8,
+          maxEmitPower: 1.1 * FU.c * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [uO, -1, uO],
-          colorGradients: HO([245, 250, 255], .9, .12, .85),
-          blendMode: TO.h.Standard
+          dir2: [KU, -1, KU],
+          colorGradients: OU([245, 250, 255], .9, .12, .85),
+          blendMode: nU.h.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      aO = [.9, 1.2],
-      QO = [.04, .1],
-      LO = {
+      wU = [.9, 1.2],
+      qU = [.04, .1],
+      uU = {
         box: {
           half: 16,
           low: -2,
@@ -2927,17 +2927,17 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: aO[0] / SO.c,
-          maxLifeTime: aO[1] / SO.c,
-          minEmitPower: 14 * SO.c * .9,
-          maxEmitPower: 14 * SO.c * 1.1,
+          minLifeTime: wU[0] / FU.c,
+          maxLifeTime: wU[1] / FU.c,
+          minEmitPower: 14 * FU.c * .9,
+          maxEmitPower: 14 * FU.c * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [QO[0], -1, QO[0]],
-          dir2: [QO[1], -1, QO[1]],
-          colorGradients: HO([190, 210, 235], .6, .08, .9),
-          blendMode: TO.h.Standard
+          dir1: [qU[0], -1, qU[0]],
+          dir2: [qU[1], -1, qU[1]],
+          colorGradients: OU([190, 210, 235], .6, .08, .9),
+          blendMode: nU.h.Standard
         },
         prefill: !1,
         roofThickness: 1
@@ -2945,4 +2945,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

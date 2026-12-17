@@ -1,418 +1,418 @@
 export const id = 303;
 export const ids = [302, 303];
 export const modules = {
-  41646: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xO,
-      g: () => zO,
-      k: () => PO
+  42039: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => aU,
+      h: () => lU,
+      k: () => WU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(4406),
-      IO = MO(38497),
-      uO = MO(41661),
-      kO = MO(1489),
-      aO = MO(38485),
-      QO = MO(41655),
-      LO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(4534),
+      pU = eU(38894),
+      KU = eU(42054),
+      TU = eU(1527),
+      wU = eU(38888),
+      qU = eU(42045),
+      uU = eU(1435);
 
-    function gO(OO) {
+    function AU(UU) {
       let {
-        achievementKey: DO,
-        unlockedAt: MO
-      } = OO;
+        achievementKey: jU,
+        unlockedAt: eU
+      } = UU;
       const {
-        t: TO,
-        selectedLanguage: SO
-      } = (0, kO.E)(), uO = (0, HO.m)(DO), gO = IO.d.getDefinition(DO);
-      if (!uO || !gO) return null;
-      const zO = null === MO ? gO.title : `${gO.title}\n${TO("achievements:unlockedOn",{date:(0,QO.e)(SO.code,MO)})}`;
-      return (0, LO.jsx)("span", {
+        t: nU,
+        selectedLanguage: FU
+      } = (0, TU.P)(), KU = (0, OU.h)(jU), AU = pU.h.getDefinition(jU);
+      if (!KU || !AU) return null;
+      const lU = null === eU ? AU.title : `${AU.title}\n${nU("achievements:unlockedOn",{date:(0,qU.b)(FU.code,eU)})}`;
+      return (0, uU.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: zO,
-        children: (0, LO.jsx)(aO.c, {
-          scope: uO.scope,
-          id: uO.name,
+        title: lU,
+        children: (0, uU.jsx)(wU.c, {
+          scope: KU.scope,
+          id: KU.name,
           locked: !1
         })
       })
     }
 
-    function zO(OO) {
-      var DO;
+    function lU(UU) {
+      var jU;
       let {
-        unlock: MO,
-        onPick: TO
-      } = OO;
+        unlock: eU,
+        onPick: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, kO.E)(), HO = null === MO.achKey ? null : IO.d.getDefinition(MO.achKey);
-      if (null !== MO.achKey && !HO) return null;
-      const uO = null !== MO.achKey ? (0, LO.jsx)(gO, {
-        achievementKey: MO.achKey,
-        unlockedAt: MO.achUnlockedAt
-      }) : (0, LO.jsx)("span", {
+        t: FU
+      } = (0, TU.P)(), OU = null === eU.achKey ? null : pU.h.getDefinition(eU.achKey);
+      if (null !== eU.achKey && !OU) return null;
+      const KU = null !== eU.achKey ? (0, uU.jsx)(AU, {
+        achievementKey: eU.achKey,
+        unlockedAt: eU.achUnlockedAt
+      }) : (0, uU.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: SO("achievements:secretTitle"),
-        children: (0, LO.jsx)(EO, {
-          scope: MO.achScope
+        title: FU("achievements:secretTitle"),
+        children: (0, uU.jsx)(JU, {
+          scope: eU.achScope
         })
       });
-      return TO ? (0, LO.jsx)("button", {
+      return nU ? (0, uU.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (DO = null === HO || void 0 === HO ? void 0 : HO.title) && void 0 !== DO ? DO : SO("achievements:secretTitle"),
-        onClick: TO,
-        children: uO
-      }) : uO
+        "aria-label": null !== (jU = null === OU || void 0 === OU ? void 0 : OU.title) && void 0 !== jU ? jU : FU("achievements:secretTitle"),
+        onClick: nU,
+        children: KU
+      }) : KU
     }
 
-    function EO(OO) {
+    function JU(UU) {
       let {
-        scope: DO
-      } = OO;
-      return (0, LO.jsx)(aO.c, {
-        scope: DO,
+        scope: jU
+      } = UU;
+      return (0, uU.jsx)(wU.c, {
+        scope: jU,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function PO(OO) {
-      return IO.d.getKnownKeys(OO)
+    function WU(UU) {
+      return pU.h.getKnownKeys(UU)
     }
 
-    function xO(OO) {
+    function aU(UU) {
       let {
-        showcase: DO,
-        compact: MO = !1,
-        showsEmptySlots: TO = !1,
-        onPick: HO
-      } = OO;
-      const kO = PO(DO);
-      return (0, LO.jsx)("div", {
-        className: SO()("AchievementShowcaseBanner", {
-          Compact: MO
+        showcase: jU,
+        compact: eU = !1,
+        showsEmptySlots: nU = !1,
+        onPick: OU
+      } = UU;
+      const TU = WU(jU);
+      return (0, uU.jsx)("div", {
+        className: FU()("AchievementShowcaseBanner", {
+          Compact: eU
         }),
         children: Array.from({
-          length: TO ? uO.d : kO.length
-        }, ((OO, DO) => {
-          const TO = DO < kO.length ? kO[DO] : null,
-            uO = null === TO ? null : IO.d.getDefinition(TO),
-            aO = (0, LO.jsxs)(LO.Fragment, {
-              children: [null !== TO && (0, LO.jsx)(gO, {
-                achievementKey: TO,
+          length: nU ? KU.f : TU.length
+        }, ((UU, jU) => {
+          const nU = jU < TU.length ? TU[jU] : null,
+            KU = null === nU ? null : pU.h.getDefinition(nU),
+            wU = (0, uU.jsxs)(uU.Fragment, {
+              children: [null !== nU && (0, uU.jsx)(AU, {
+                achievementKey: nU,
                 unlockedAt: null
-              }), !MO && uO && (0, LO.jsx)("span", {
+              }), !eU && KU && (0, uU.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: uO.title
+                children: KU.title
               })]
             });
-          return HO && null !== TO && uO ? (0, LO.jsx)("button", {
+          return OU && null !== nU && KU ? (0, uU.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": uO.title,
+            "aria-label": KU.title,
             onClick: () => {
-              HO(TO)
+              OU(nU)
             },
-            children: aO
-          }, TO) : (0, LO.jsx)("div", {
-            className: SO()("AchievementShowcaseSlot", {
-              Empty: null === uO
+            children: wU
+          }, nU) : (0, uU.jsx)("div", {
+            className: FU()("AchievementShowcaseSlot", {
+              Empty: null === KU
             }),
-            children: aO
-          }, null !== TO && void 0 !== TO ? TO : `empty${DO}`)
+            children: wU
+          }, null !== nU && void 0 !== nU ? nU : `empty${jU}`)
         }))
       })
     }
   },
-  41630: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      ProfileCardAchievements: () => gO,
-      default: () => LO
+  42028: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      ProfileCardAchievements: () => AU,
+      default: () => uU
     });
-    MO(41639);
-    var TO = MO(41257),
-      SO = MO(1489),
-      HO = MO(1844),
-      IO = MO(41646),
-      uO = MO(41655),
-      kO = MO(41666),
-      aO = MO(41669),
-      QO = MO(1386);
+    eU(42035);
+    var nU = eU(41697),
+      FU = eU(1527),
+      OU = eU(1899),
+      pU = eU(42039),
+      KU = eU(42045),
+      TU = eU(42059),
+      wU = eU(42063),
+      qU = eU(1435);
 
-    function LO(OO) {
+    function uU(UU) {
       let {
-        player: DO
-      } = OO;
-      const MO = (0, kO.j)((0, kO.d)(DO));
-      return "loaded" === MO.status && null !== MO.response.achView && (0, aO.r)(MO.response.achView, !1) ? (0, QO.jsx)(gO, {
-        view: MO.response.achView
+        player: jU
+      } = UU;
+      const eU = (0, TU.g)((0, TU.c)(jU));
+      return "loaded" === eU.status && null !== eU.response.achView && (0, wU.r)(eU.response.achView, !1) ? (0, qU.jsx)(AU, {
+        view: eU.response.achView
       }) : null
     }
 
-    function gO(OO) {
-      var DO;
+    function AU(UU) {
+      var jU;
       let {
-        view: MO
-      } = OO;
+        view: eU
+      } = UU;
       const {
-        t: kO,
-        selectedLanguage: aO
-      } = (0, SO.E)();
-      if (!TO.b && 0 === MO.achShowcase.length) return null;
-      const LO = (0, TO.k)(null !== (DO = MO.achXp) && void 0 !== DO ? DO : 0);
-      return (0, QO.jsxs)("div", {
+        t: TU,
+        selectedLanguage: wU
+      } = (0, FU.P)();
+      if (!nU.c && 0 === eU.achShowcase.length) return null;
+      const uU = (0, nU.j)(null !== (jU = eU.achXp) && void 0 !== jU ? jU : 0);
+      return (0, qU.jsxs)("div", {
         className: "ProfileCardAchievements",
-        children: [TO.b && (0, QO.jsxs)("span", {
+        children: [nU.c && (0, qU.jsxs)("span", {
           className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, uO.Z)(kO, aO.code, LO),
+          title: (0, KU.Q)(TU, wU.code, uU),
           style: {
-            color: (0, TO.i)(LO.level)
+            color: (0, nU.i)(uU.level)
           },
-          children: [(0, QO.jsx)(HO.b, {
+          children: [(0, qU.jsx)(OU.c, {
             name: "trophy"
-          }), kO("achievements:accountLevel", {
-            level: LO.level.toLocaleString(aO.code)
+          }), TU("achievements:accountLevel", {
+            level: uU.level.toLocaleString(wU.code)
           })]
-        }), (0, QO.jsx)(IO.d, {
-          showcase: MO.achShowcase,
+        }), (0, qU.jsx)(pU.d, {
+          showcase: eU.achShowcase,
           compact: !0
         })]
       })
     }
   },
-  41666: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => ZO,
-      g: () => PO,
-      j: () => KO
+  42059: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => DU,
+      e: () => WU,
+      g: () => RU
     });
-    var TO = MO(63),
-      SO = MO(2176),
-      HO = MO.n(SO),
-      IO = MO(662),
-      uO = MO(675),
-      kO = MO(2386),
-      aO = MO(1989),
-      QO = MO(2194),
-      LO = MO(2186),
-      gO = MO(1410);
-    const zO = new(HO())({
+    var nU = eU(70),
+      FU = eU(2276),
+      OU = eU.n(FU),
+      pU = eU(769),
+      KU = eU(783),
+      TU = eU(2471),
+      wU = eU(2020),
+      qU = eU(2298),
+      uU = eU(2293),
+      AU = eU(1468);
+    const lU = new(OU())({
         ttl: 6e4,
         max: 100
       }),
-      EO = new Set;
+      JU = new Set;
 
-    function PO() {
-      zO.clear();
-      for (const OO of EO) OO()
+    function WU() {
+      lU.clear();
+      for (const UU of JU) UU()
     }
 
-    function xO(OO) {
-      var DO, MO, TO;
-      return `${null!==(DO=OO.playerUrlId)&&void 0!==DO?DO:""}|${null!==(MO=OO.playerLowerCaseName)&&void 0!==MO?MO:""}|${null!==(TO=OO.achScope)&&void 0!==TO?TO:""}|${!0===OO.achAll}`
+    function aU(UU) {
+      var jU, eU, nU;
+      return `${null!==(jU=UU.playerUrlId)&&void 0!==jU?jU:""}|${null!==(eU=UU.playerLowerCaseName)&&void 0!==eU?eU:""}|${null!==(nU=UU.achScope)&&void 0!==nU?nU:""}|${!0===UU.achAll}`
     }
-    const XO = new Set([420, 435]),
-      pO = new WeakSet;
-    const wO = 1500;
+    const zU = new Set([420, 435]),
+      fU = new WeakSet;
+    const tU = 1500;
 
-    function CO(OO, DO) {
-      const MO = xO(DO),
-        TO = zO.get(MO);
-      if ((null === TO || void 0 === TO ? void 0 : TO.userContext) === OO) return TO.response;
-      const SO = async function(OO, DO) {
+    function HU(UU, jU) {
+      const eU = aU(jU),
+        nU = lU.get(eU);
+      if ((null === nU || void 0 === nU ? void 0 : nU.userContext) === UU) return nU.response;
+      const FU = async function(UU, jU) {
         try {
-          return await OO()
-        } catch (TO) {
-          var MO;
-          if (!(TO instanceof IO.b) || 429 !== TO.httpCode) throw TO;
-          if (await (0, uO.G)((0, QO.h)(Math.max(wO, null !== (MO = TO.retryAfterMs) && void 0 !== MO ? MO : 0))), !DO()) throw pO.add(TO), TO;
-          return OO()
+          return await UU()
+        } catch (nU) {
+          var eU;
+          if (!(nU instanceof pU.e) || 429 !== nU.httpCode) throw nU;
+          if (await (0, KU.L)((0, qU.h)(Math.max(tU, null !== (eU = nU.retryAfterMs) && void 0 !== eU ? eU : 0))), !jU()) throw fU.add(nU), nU;
+          return UU()
         }
-      }((() => aO.d.makeSocialApiRequest("/social/get-player-achievements", OO, DO)), (() => {
-        var OO;
-        return (null === (OO = zO.get(MO)) || void 0 === OO ? void 0 : OO.response) === SO
-      })).then((OO => function(OO) {
-        var DO, MO;
-        return null === OO.achView ? OO : {
-          ...OO,
-          achReleasedScopes: null !== (DO = OO.achReleasedScopes) && void 0 !== DO ? DO : [],
-          achOwnAll: null !== (MO = OO.achOwnAll) && void 0 !== MO ? MO : null
+      }((() => wU.e.makeSocialApiRequest("/social/get-player-achievements", UU, jU)), (() => {
+        var UU;
+        return (null === (UU = lU.get(eU)) || void 0 === UU ? void 0 : UU.response) === FU
+      })).then((UU => function(UU) {
+        var jU, eU;
+        return null === UU.achView ? UU : {
+          ...UU,
+          achReleasedScopes: null !== (jU = UU.achReleasedScopes) && void 0 !== jU ? jU : [],
+          achOwnAll: null !== (eU = UU.achOwnAll) && void 0 !== eU ? eU : null
         }
-      }(OO)));
-      return zO.set(MO, {
-        userContext: OO,
-        response: SO
-      }), SO.catch((OO => {
-        var DO;
-        ! function(OO) {
-          OO instanceof IO.b && XO.has(OO.httpCode) || OO instanceof Error && pO.has(OO) || (0, kO.reportClientError)("uncaught", OO, `achievements_${(0,LO.g)(OO)}`)
-        }(OO), (null === (DO = zO.get(MO)) || void 0 === DO ? void 0 : DO.response) === SO && zO.delete(MO)
-      })), SO
+      }(UU)));
+      return lU.set(eU, {
+        userContext: UU,
+        response: FU
+      }), FU.catch((UU => {
+        var jU;
+        ! function(UU) {
+          UU instanceof pU.e && zU.has(UU.httpCode) || UU instanceof Error && fU.has(UU) || (0, TU.reportClientError)("uncaught", UU, `achievements_${(0,uU.h)(UU)}`)
+        }(UU), (null === (jU = lU.get(eU)) || void 0 === jU ? void 0 : jU.response) === FU && lU.delete(eU)
+      })), FU
     }
 
-    function ZO(OO) {
-      return OO.urlId ? {
-        playerUrlId: OO.urlId
+    function DU(UU) {
+      return UU.urlId ? {
+        playerUrlId: UU.urlId
       } : {
-        playerLowerCaseName: OO.name.toLowerCase()
+        playerLowerCaseName: UU.name.toLowerCase()
       }
     }
 
-    function KO(OO) {
+    function RU(UU) {
       const {
-        userContext: DO,
-        isUserContextUpdating: MO
-      } = (0, gO.d)(), SO = null === OO || void 0 === OO ? void 0 : OO.playerUrlId, HO = null === OO || void 0 === OO ? void 0 : OO.playerLowerCaseName, IO = null === OO || void 0 === OO ? void 0 : OO.achScope, uO = null === OO || void 0 === OO ? void 0 : OO.achAll, kO = OO && xO(OO), [aO, QO] = (0, TO.useState)({
+        userContext: jU,
+        isUserContextUpdating: eU
+      } = (0, AU.b)(), FU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, OU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, pU = null === UU || void 0 === UU ? void 0 : UU.achScope, KU = null === UU || void 0 === UU ? void 0 : UU.achAll, TU = UU && aU(UU), [wU, qU] = (0, nU.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [LO, zO] = (0, TO.useState)(0);
-      return (0, TO.useEffect)((() => {
-        const OO = () => {
-          zO((OO => OO + 1))
+      }), [uU, lU] = (0, nU.useState)(0);
+      return (0, nU.useEffect)((() => {
+        const UU = () => {
+          lU((UU => UU + 1))
         };
-        return EO.add(OO), () => {
-          EO.delete(OO)
+        return JU.add(UU), () => {
+          JU.delete(UU)
         }
-      }), []), (0, TO.useEffect)((() => {
-        if (null === kO || MO) return;
-        let OO = !0;
-        return QO((OO => OO.key === kO && OO.userContext === DO && "loaded" === OO.state.status ? OO : {
-          key: kO,
-          userContext: DO,
+      }), []), (0, nU.useEffect)((() => {
+        if (null === TU || eU) return;
+        let UU = !0;
+        return qU((UU => UU.key === TU && UU.userContext === jU && "loaded" === UU.state.status ? UU : {
+          key: TU,
+          userContext: jU,
           state: {
             status: "loading"
           }
-        })), CO(DO, {
-          playerUrlId: SO,
-          playerLowerCaseName: HO,
-          achScope: IO,
-          achAll: uO
-        }).then((MO => {
-          OO && QO({
-            key: kO,
-            userContext: DO,
+        })), HU(jU, {
+          playerUrlId: FU,
+          playerLowerCaseName: OU,
+          achScope: pU,
+          achAll: KU
+        }).then((eU => {
+          UU && qU({
+            key: TU,
+            userContext: jU,
             state: {
               status: "loaded",
-              response: MO
+              response: eU
             }
           })
-        })).catch((MO => {
-          console.error("Failed to load player achievements", MO), OO && QO({
-            key: kO,
-            userContext: DO,
+        })).catch((eU => {
+          console.error("Failed to load player achievements", eU), UU && qU({
+            key: TU,
+            userContext: jU,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          OO = !1
+          UU = !1
         }
-      }), [kO, MO, DO, LO]), aO.key === kO ? aO.state : {
+      }), [TU, eU, jU, uU]), wU.key === TU ? wU.state : {
         status: "loading"
       }
     }
   },
-  41669: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => gO,
-      f: () => kO,
-      i: () => LO,
-      l: () => aO,
-      n: () => IO,
-      r: () => uO
+  42063: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => AU,
+      f: () => TU,
+      j: () => uU,
+      k: () => wU,
+      o: () => pU,
+      r: () => KU
     });
-    var TO = MO(38497),
-      SO = MO(4412),
-      HO = MO(4406);
+    var nU = eU(38894),
+      FU = eU(4538),
+      OU = eU(4534);
 
-    function IO(OO) {
-      return OO.achRecent.length > 0 || OO.achSets.some((OO => OO.achUnlocked > 0))
+    function pU(UU) {
+      return UU.achRecent.length > 0 || UU.achSets.some((UU => UU.achUnlocked > 0))
     }
 
-    function uO(OO, DO) {
-      var MO;
-      return DO || (null !== (MO = OO.achXp) && void 0 !== MO ? MO : 0) > 0 || IO(OO)
+    function KU(UU, jU) {
+      var eU;
+      return jU || (null !== (eU = UU.achXp) && void 0 !== eU ? eU : 0) > 0 || pU(UU)
     }
 
-    function kO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : TO.d;
-      const IO = [],
-        uO = [];
-      let kO = 0;
-      for (const TO of OO) {
-        const OO = MO.getDefinition(TO);
-        OO && MO.givesClaimAt(TO, DO) && (MO.isClaimableIn(TO, []) ? (IO.push(TO), kO += (0, SO.Y)(OO)) : uO.push((0, HO.m)(TO).scope))
+    function TU(UU, jU) {
+      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : nU.h;
+      const pU = [],
+        KU = [];
+      let TU = 0;
+      for (const nU of UU) {
+        const UU = eU.getDefinition(nU);
+        UU && eU.givesClaimAt(nU, jU) && (eU.isClaimableIn(nU, []) ? (pU.push(nU), TU += (0, FU.gb)(UU)) : KU.push((0, OU.h)(nU).scope))
       }
-      if (0 === IO.length && 0 === uO.length) return null;
-      const aO = new Set(uO);
+      if (0 === pU.length && 0 === KU.length) return null;
+      const wU = new Set(KU);
       return {
-        keys: IO,
-        xp: kO,
-        inGames: uO.length,
-        inGameScope: 1 === aO.size ? [...aO][0] : null
+        keys: pU,
+        xp: TU,
+        inGames: KU.length,
+        inGameScope: 1 === wU.size ? [...wU][0] : null
       }
     }
 
-    function aO(OO) {
-      return OO.achSets.filter((OO => OO.achScope !== SO.ab && OO.achUnlocked > 0)).sort(((OO, DO) => DO.achUnlocked - OO.achUnlocked || DO.achUnlocked / DO.achTotal - OO.achUnlocked / OO.achTotal))
+    function wU(UU) {
+      return UU.achSets.filter((UU => UU.achScope !== FU.nb && UU.achUnlocked > 0)).sort(((UU, jU) => jU.achUnlocked - UU.achUnlocked || jU.achUnlocked / jU.achTotal - UU.achUnlocked / UU.achTotal))
     }
-    const QO = 4;
+    const qU = 4;
 
-    function LO(OO) {
-      return OO > QO + 1 ? QO : OO
+    function uU(UU) {
+      return UU > qU + 1 ? qU : UU
     }
 
-    function gO(OO) {
-      return OO.achRecent.filter((DO => null === DO.achKey || !OO.achShowcase.includes(DO.achKey)))
+    function AU(UU) {
+      return UU.achRecent.filter((jU => null === jU.achKey || !UU.achShowcase.includes(jU.achKey)))
     }
   },
-  41257: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => PO,
-      i: () => EO,
-      k: () => LO
+  41697: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      e: () => WU,
+      i: () => JU,
+      j: () => uU
     });
-    var TO = MO(39102);
-    const SO = !1,
-      HO = 12e3,
-      IO = 101,
-      uO = TO.e,
-      kO = (() => {
-        const OO = (HO / 1e3) ** (1 / (IO - 2)),
-          DO = 1e3 / uO,
-          MO = [0, 0];
-        for (let TO = 2; TO <= IO; TO++) MO.push(MO[TO - 1] + Math.round(DO * OO ** (TO - 2)) * uO);
-        return MO
+    var nU = eU(39538);
+    const FU = !1,
+      OU = 12e3,
+      pU = 101,
+      KU = nU.d,
+      TU = (() => {
+        const UU = (OU / 1e3) ** (1 / (pU - 2)),
+          jU = 1e3 / KU,
+          eU = [0, 0];
+        for (let nU = 2; nU <= pU; nU++) eU.push(eU[nU - 1] + Math.round(jU * UU ** (nU - 2)) * KU);
+        return eU
       })();
 
-    function aO(OO) {
-      return OO < IO ? kO[OO + 1] - kO[OO] : HO
+    function wU(UU) {
+      return UU < pU ? TU[UU + 1] - TU[UU] : OU
     }
 
-    function QO(OO) {
-      return OO <= IO ? kO[Math.max(OO, 1)] : kO[IO] + (OO - IO) * HO
+    function qU(UU) {
+      return UU <= pU ? TU[Math.max(UU, 1)] : TU[pU] + (UU - pU) * OU
     }
 
-    function LO(OO) {
-      let DO;
-      if (OO >= kO[IO]) DO = IO + Math.floor((OO - kO[IO]) / HO);
+    function uU(UU) {
+      let jU;
+      if (UU >= TU[pU]) jU = pU + Math.floor((UU - TU[pU]) / OU);
       else
-        for (DO = 1; kO[DO + 1] <= OO;) DO++;
+        for (jU = 1; TU[jU + 1] <= UU;) jU++;
       return {
-        level: DO,
-        xpIntoLevel: OO - QO(DO),
-        xpForNextLevel: aO(DO)
+        level: jU,
+        xpIntoLevel: UU - qU(jU),
+        xpForNextLevel: wU(jU)
       }
     }
-    const gO = [
+    const AU = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -422,7 +422,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      zO = {
+      lU = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -433,68 +433,68 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function EO(OO) {
-      return zO[function(OO) {
-        var DO;
-        return (null !== (DO = gO.findLast((DO => {
-          let [, MO] = DO;
-          return OO >= MO
-        }))) && void 0 !== DO ? DO : gO[0])[0]
-      }(OO)]
+    function JU(UU) {
+      return lU[function(UU) {
+        var jU;
+        return (null !== (jU = AU.findLast((jU => {
+          let [, eU] = jU;
+          return UU >= eU
+        }))) && void 0 !== jU ? jU : AU[0])[0]
+      }(UU)]
     }
-    const PO = "trophy"
+    const WU = "trophy"
   },
-  41661: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO,
-      d: () => uO,
-      h: () => gO,
-      j: () => aO,
-      n: () => zO
+  42054: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => TU,
+      f: () => KU,
+      j: () => AU,
+      l: () => wU,
+      n: () => lU
     });
-    var TO = MO(115),
-      SO = MO(4406),
-      HO = MO(4412),
-      IO = MO(4400);
-    const uO = 3,
-      kO = 64,
-      aO = 20,
-      QO = 64,
-      LO = 1;
+    var nU = eU(144),
+      FU = eU(4534),
+      OU = eU(4538),
+      pU = eU(4526);
+    const KU = 3,
+      TU = 64,
+      wU = 20,
+      qU = 64,
+      uU = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function gO() {
+    function AU() {
       return {
-        unlocks: (0, TO.h)(),
-        claims: (0, TO.h)(),
-        counters: (0, TO.h)(),
+        unlocks: (0, nU.h)(),
+        claims: (0, nU.h)(),
+        counters: (0, nU.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, TO.h)(),
-        companions: (0, TO.h)(),
+        seeds: (0, nU.h)(),
+        companions: (0, nU.h)(),
         announcedOutOfGame: [],
-        schema: LO,
-        unknownFields: (0, TO.h)()
+        schema: uU,
+        unknownFields: (0, nU.h)()
       }
     }
 
-    function zO(OO) {
-      const DO = new Set(OO.filter((OO => {
-          var DO;
-          return "string" === typeof OO && (null === (DO = (0, SO.m)(OO)) || void 0 === DO ? void 0 : DO.scope) === HO.ab
+    function lU(UU) {
+      const jU = new Set(UU.filter((UU => {
+          var jU;
+          return "string" === typeof UU && (null === (jU = (0, FU.h)(UU)) || void 0 === jU ? void 0 : jU.scope) === OU.nb
         }))),
-        MO = IO.e.filter((OO => DO.has(OO)));
-      return [...new Set([...MO, ...DO])].slice(0, QO)
+        eU = pU.g.filter((UU => jU.has(UU)));
+      return [...new Set([...eU, ...jU])].slice(0, qU)
     }
   },
-  39102: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  39538: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => nU
     });
-    const TO = 10
+    const nU = 10
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

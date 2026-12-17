@@ -1,24 +1,24 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  38615: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      FORMER_BLOCK_IMAGE_NAMES: () => TO,
-      textureAnimationData: () => SO.s,
-      textureNameToIndex: () => SO.u
+  39050: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      FORMER_BLOCK_IMAGE_NAMES: () => nU,
+      textureAnimationData: () => FU.t,
+      textureNameToIndex: () => FU.w
     });
-    const TO = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((OO => [OO, `${OO}_block`])));
-    var SO = MO(9579)
+    const nU = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((UU => [UU, `${UU}_block`])));
+    var FU = eU(9945)
   },
-  9713: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => HO
+  10072: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => FU,
+      d: () => OU
     });
-    var TO = MO(9620);
-    const SO = "Air",
-      HO = Object.freeze(new TO.h(SO, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var nU = eU(9986);
+    const FU = "Air",
+      OU = Object.freeze(new nU.f(FU, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

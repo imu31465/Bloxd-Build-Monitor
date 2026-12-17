@@ -1,17 +1,17 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  66655: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      f: () => IO,
-      h: () => uO
+  66627: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      e: () => pU,
+      h: () => KU
     });
-    var TO = MO(66659),
-      SO = MO(18);
-    const HO = "smp2OnboardingView",
-      IO = 5e3;
-    class uO {
+    var nU = eU(66630),
+      FU = eU(22);
+    const OU = "smp2OnboardingView",
+      pU = 5e3;
+    class KU {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(OO) {
-        let [DO, MO, SO] = OO;
-        const HO = TO.f[DO];
-        if (void 0 === HO) return;
+      receivePath(UU) {
+        let [jU, eU, FU] = UU;
+        const OU = nU.g[jU];
+        if (void 0 === OU) return;
         const {
-          title: IO,
-          steps: uO
-        } = TO.c[HO];
-        this.kL({
+          title: pU,
+          steps: KU
+        } = nU.e[OU];
+        this.Au({
           ...this.view,
-          path: MO < uO.length ? {
-            title: IO,
-            steps: uO,
-            step: MO,
-            progress: SO
+          path: eU < KU.length ? {
+            title: pU,
+            steps: KU,
+            step: eU,
+            progress: FU
           } : null
         })
       }
-      receiveReward(OO) {
-        let [DO, MO] = OO;
-        const SO = TO.h[DO];
-        if (void 0 !== SO && !this.seenRewardIds.has(MO)) {
-          var HO;
-          if (this.seenRewardIds.add(MO), this.queued.push({
-              ...SO,
-              id: MO
-            }), null === this.view.reward) this.kL({
+      receiveReward(UU) {
+        let [jU, eU] = UU;
+        const FU = nU.j[jU];
+        if (void 0 !== FU && !this.seenRewardIds.has(eU)) {
+          var OU;
+          if (this.seenRewardIds.add(eU), this.queued.push({
+              ...FU,
+              id: eU
+            }), null === this.view.reward) this.Au({
             ...this.view,
-            reward: null !== (HO = this.queued.shift()) && void 0 !== HO ? HO : null
+            reward: null !== (OU = this.queued.shift()) && void 0 !== OU ? OU : null
           });
           this.runTimers()
         }
       }
-      setShowing(OO) {
-        this.showing = OO, this.runTimers()
+      setShowing(UU) {
+        this.showing = UU, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var OO;
-          this.rewardTimer = null, this.kL({
+          var UU;
+          this.rewardTimer = null, this.Au({
             ...this.view,
-            reward: null !== (OO = this.queued.shift()) && void 0 !== OO ? OO : null
+            reward: null !== (UU = this.queued.shift()) && void 0 !== UU ? UU : null
           }), this.runTimers()
-        }), IO)) : this.clearTimers()
+        }), pU)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      kL(OO) {
-        this.view = OO, SO.k.kL(HO, OO)
+      Au(UU) {
+        this.view = UU, FU.m.Au(OU, UU)
       }
     }
   },
-  66647: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      makeSmp2ClientGame: () => LO
+  66620: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      makeSmp2ClientGame: () => uU
     });
-    var TO = MO(63);
-    const SO = "smp2FirstSpawn",
-      HO = "smp2Path",
-      IO = "smp2Reward";
-    var uO = MO(2218),
-      kO = MO(4832),
-      aO = MO(4260),
-      QO = MO(66655);
+    var nU = eU(70);
+    const FU = "smp2FirstSpawn",
+      OU = "smp2Path",
+      pU = "smp2Reward";
+    var KU = eU(2323),
+      TU = eU(4995),
+      wU = eU(4375),
+      qU = eU(66627);
 
-    function LO() {
-      let OO = !1,
-        DO = !1,
-        LO = "loading",
-        gO = !1;
-      const zO = () => {
-          !OO || DO || gO || "loading" === LO || (DO = !0, (0, uO.e)({
+    function uU() {
+      let UU = !1,
+        jU = !1,
+        uU = "loading",
+        AU = !1;
+      const lU = () => {
+          !UU || jU || AU || "loading" === uU || (jU = !0, (0, KU.e)({
             id: "smp2.first_spawn",
-            value: LO
+            value: uU
           }))
         },
-        EO = new QO.h;
-      let PO = null;
+        JU = new qU.h;
+      let WU = null;
       return {
         onCreate: () => {
-          MO.e(223).then((() => MO(68962))).then((OO => {
+          eU.e(223).then((() => eU(69085))).then((UU => {
             let {
-              Smp2OnboardingUi: DO
-            } = OO;
-            gO || (PO = (0, aO.P)((0, TO.createElement)(DO, {
-              store: EO
-            })), LO = "cards")
-          })).catch((OO => {
-            gO || (LO = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, kO.g)(OO) ? " (chunk load failed)" : ""), OO))
-          })).finally(zO)
+              Smp2OnboardingUi: jU
+            } = UU;
+            AU || (WU = (0, wU.K)((0, nU.createElement)(jU, {
+              store: JU
+            })), uU = "cards")
+          })).catch((UU => {
+            AU || (uU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, TU.g)(UU) ? " (chunk load failed)" : ""), UU))
+          })).finally(lU)
         },
         onClose: () => {
-          var OO;
-          "loading" === LO && (LO = "no_cards"), zO(), gO = !0, null === (OO = PO) || void 0 === OO || OO(), EO.dispose()
+          var UU;
+          "loading" === uU && (uU = "no_cards"), lU(), AU = !0, null === (UU = WU) || void 0 === UU || UU(), JU.dispose()
         },
-        onReceivedMessageFromServer: (DO, MO) => {
-          DO === SO ? (OO = !0, zO()) : DO === HO ? EO.receivePath(MO) : DO === IO && EO.receiveReward(MO)
+        onReceivedMessageFromServer: (jU, eU) => {
+          jU === FU ? (UU = !0, lU()) : jU === OU ? JU.receivePath(eU) : jU === pU && JU.receiveReward(eU)
         }
       }
     }
   },
-  66659: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => TO,
-      h: () => uO,
-      l: () => IO
+  66630: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      g: () => nU,
+      j: () => KU,
+      m: () => pU
     });
-    const TO = ["starter_path", "portal_first"],
-      SO = "Iron Pickaxe",
-      HO = {
+    const nU = ["starter_path", "portal_first"],
+      FU = "Iron Pickaxe",
+      OU = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function IO(OO) {
-      return "logs" === OO.goal ? OO.amount : 1
+    function pU(UU) {
+      return "logs" === UU.goal ? UU.amount : 1
     }
-    const uO = [{
+    const KU = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${SO} is waiting for you`,
-      icon: SO
+      text: `A free ${FU} is waiting for you`,
+      icon: FU
     }, {
       title: "Welcome back!",
-      text: `Here's your ${SO}`,
-      icon: SO
+      text: `Here's your ${FU}`,
+      icon: FU
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    TO.flatMap((OO => [...HO[OO].steps.map((DO => `${OO}:${DO.key}`)), `${OO}:done`]))
+    nU.flatMap((UU => [...OU[UU].steps.map((jU => `${UU}:${jU.key}`)), `${UU}:done`]))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

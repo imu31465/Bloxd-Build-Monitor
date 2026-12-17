@@ -1,26 +1,26 @@
 export const id = 49;
 export const ids = [49];
 export const modules = {
-  38459: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      applyHomeDesignFoundation: () => IO
+  38862: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      applyHomeDesignFoundation: () => pU
     });
-    const TO = 400;
-    let SO = 0;
+    const nU = 400;
+    let FU = 0;
 
-    function HO(OO) {
-      let DO = OO.state.location.pathname;
-      OO.subscribe((OO => {
-        OO.location.pathname !== DO && (DO = OO.location.pathname, SO = performance.now() + TO)
-      })), document.addEventListener("click", (OO => {
-        performance.now() < SO && (OO.preventDefault(), OO.stopPropagation())
+    function OU(UU) {
+      let jU = UU.state.location.pathname;
+      UU.subscribe((UU => {
+        UU.location.pathname !== jU && (jU = UU.location.pathname, FU = performance.now() + nU)
+      })), document.addEventListener("click", (UU => {
+        performance.now() < FU && (UU.preventDefault(), UU.stopPropagation())
       }), !0)
     }
 
-    function IO(OO, DO, MO) {
-      document.documentElement.classList.add("HomeDesign", `HomeDesign-${OO}`, "phone" === DO ? "HomeDevicePhone" : "HomeDeviceTablet"), HO(MO)
+    function pU(UU, jU, eU) {
+      document.documentElement.classList.add("HomeDesign", `HomeDesign-${UU}`, "phone" === jU ? "HomeDevicePhone" : "HomeDeviceTablet"), OU(eU)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

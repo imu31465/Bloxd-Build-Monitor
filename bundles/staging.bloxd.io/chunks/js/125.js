@@ -1,62 +1,62 @@
 export const id = 125;
 export const ids = [125, 126];
 export const modules = {
-  7740: (OO, DO, MO) => {
-    MO.d(DO, {
-      $: () => xO,
-      $b: () => BO,
-      D: () => uO,
-      Db: () => dO,
-      Eb: () => rO,
-      G: () => TO,
-      Gb: () => qO,
-      K: () => HO,
-      Kb: () => XO,
-      L: () => KO,
-      M: () => OD,
-      Nb: () => pO,
-      O: () => gO,
-      Ob: () => iO,
-      Qb: () => yO,
-      S: () => zO,
-      U: () => LO,
-      Ub: () => hO,
-      W: () => QO,
-      Wb: () => tO,
-      X: () => kO,
-      Z: () => UO,
-      _: () => aO,
-      _b: () => cO,
-      ac: () => mO,
-      b: () => CO,
-      bb: () => PO,
-      bc: () => jO,
-      cc: () => eO,
-      dc: () => vO,
-      ec: () => SO,
-      f: () => wO,
-      fb: () => YO,
-      h: () => GO,
-      hb: () => fO,
-      i: () => ZO,
-      ic: () => nO,
-      j: () => bO,
-      kb: () => NO,
-      lb: () => WO,
-      m: () => EO,
-      n: () => RO,
-      pb: () => lO,
-      r: () => VO,
-      t: () => AO,
-      tb: () => oO,
-      w: () => sO,
-      xb: () => FO,
-      z: () => IO,
-      zb: () => JO
+  7970: (UU, jU, eU) => {
+    eU.d(jU, {
+      $b: () => CU,
+      Ab: () => kU,
+      B: () => pU,
+      Bb: () => QU,
+      Db: () => hU,
+      F: () => KU,
+      Fb: () => iU,
+      Ib: () => VU,
+      J: () => nU,
+      Kb: () => zU,
+      Lb: () => fU,
+      N: () => OU,
+      Nb: () => BU,
+      O: () => RU,
+      P: () => Uj,
+      Rb: () => EU,
+      S: () => AU,
+      Sb: () => yU,
+      W: () => lU,
+      Wb: () => sU,
+      X: () => uU,
+      Y: () => qU,
+      Zb: () => gU,
+      _: () => TU,
+      ab: () => LU,
+      bb: () => wU,
+      cc: () => mU,
+      d: () => HU,
+      dc: () => XU,
+      f: () => tU,
+      fb: () => aU,
+      gb: () => WU,
+      gc: () => oU,
+      ic: () => MU,
+      j: () => PU,
+      jb: () => ZU,
+      k: () => DU,
+      kb: () => YU,
+      mc: () => FU,
+      n: () => vU,
+      nb: () => IU,
+      oc: () => dU,
+      p: () => JU,
+      qb: () => rU,
+      t: () => NU,
+      ub: () => GU,
+      w: () => xU,
+      xb: () => bU,
+      y: () => cU,
+      z: () => SU
     });
-    const TO = 32,
-      SO = 33.333333333333336,
-      HO = {
+    const nU = 32,
+      FU = 33.333333333333336,
+      OU = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -90,30 +90,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      IO = {
+      pU = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      uO = {
+      KU = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      kO = {
+      TU = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      aO = {
+      wU = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      QO = {
+      qU = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -122,12 +122,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      LO = {
+      uU = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      gO = 14,
-      zO = {
+      AU = 14,
+      lU = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -143,14 +143,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      EO = {
+      JU = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      PO = 8,
-      xO = 1,
-      XO = {
+      WU = 8,
+      aU = 1,
+      zU = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -161,22 +161,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      pO = {
+      fU = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      wO = 6,
-      CO = 1,
-      ZO = {
+      tU = 6,
+      HU = 1,
+      DU = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      KO = {
+      RU = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -204,12 +204,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      UO = {
+      LU = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      sO = {
+      SU = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -263,7 +263,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      AO = {
+      cU = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -273,10 +273,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      RO = 4,
-      jO = 4,
-      eO = 65535,
-      yO = {
+      NU = 4,
+      XU = 4,
+      oU = 65535,
+      EU = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -289,7 +289,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      iO = {
+      BU = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -297,12 +297,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      YO = 88,
-      WO = 0,
-      fO = 24,
-      NO = 48,
-      lO = 80,
-      dO = {
+      ZU = 88,
+      rU = 0,
+      YU = 24,
+      IU = 48,
+      GU = 80,
+      hU = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -313,18 +313,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      qO = {
+      VU = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      hO = {
+      yU = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      rO = {
+      iU = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -342,34 +342,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      cO = {
+      gU = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      JO = 65535,
-      BO = {
+      QU = 65535,
+      CU = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      mO = {
+      mU = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      FO = 2,
-      tO = {
+      kU = 2,
+      sU = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      oO = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      vO = {
+      bU = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      MU = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -383,7 +383,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      VO = {
+      xU = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -410,7 +410,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      bO = {
+      vU = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -568,8 +568,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      GO = 8,
-      nO = {
+      PU = 8,
+      dU = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -595,131 +595,131 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      OD = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Uj = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  7734: (OO, DO, MO) => {
-    MO.d(DO, {
-      $: () => TO.D,
-      $b: () => TO.Z,
-      Ab: () => TO.O,
-      Ad: () => XO,
-      D: () => xD,
-      Dc: () => TO.zb,
-      E: () => GO,
-      Eb: () => MD,
-      Ed: () => QD,
-      Fd: () => rO,
-      Gb: () => SD,
-      Hc: () => XD,
-      I: () => TO.j,
-      Ib: () => TO.S,
-      Jd: () => JO,
-      K: () => aO,
-      Kb: () => gD,
-      Lc: () => zD,
-      Mc: () => ID,
-      Md: () => hO,
-      N: () => TO.m,
-      Nb: () => TO.X,
-      Ob: () => SO.f,
-      Pc: () => TO.Db,
-      Qd: () => FO,
-      R: () => OD,
-      S: () => TO.n,
-      Sb: () => AO,
-      Tc: () => TO.Eb,
-      Vc: () => TO.Gb,
-      Vd: () => BO,
-      W: () => VO,
-      Wb: () => qO,
-      Wc: () => nO,
-      Wd: () => oO,
-      Xb: () => iO,
-      Y: () => TO.w,
-      Z: () => TO.z,
-      Zb: () => eO,
-      Zc: () => TO.Ob,
-      Zd: () => tO,
-      _c: () => TO.Qb,
-      ab: () => LO,
-      ad: () => TO.Ub,
-      ae: () => aD,
-      bc: () => YO,
-      be: () => pD,
-      cb: () => wO,
-      ce: () => ZO,
-      d: () => TD,
-      db: () => TO.G,
-      dc: () => KO,
-      ec: () => kD,
-      ed: () => TO._b,
-      f: () => xO,
-      fc: () => CO,
-      fe: () => vO,
-      gb: () => TO.K,
-      ge: () => lO,
-      h: () => PO,
-      hc: () => ED,
-      ic: () => SO.k,
-      id: () => TO.$b,
-      jd: () => TO.ac,
-      kb: () => cO,
-      ke: () => NO,
-      l: () => LD,
-      m: () => RO,
-      mb: () => uD,
-      mc: () => pO,
-      nc: () => HD,
-      nd: () => gO,
-      ne: () => fO,
-      o: () => sO,
-      pb: () => QO,
-      pc: () => TO.fb,
-      pe: () => kO,
-      qd: () => jO,
-      r: () => TO.h,
-      rb: () => TO.L,
-      re: () => dO,
-      sd: () => TO.bc,
-      tc: () => TO.hb,
-      ub: () => mO,
-      uc: () => TO.kb,
-      ue: () => wD,
-      v: () => PD,
-      vb: () => DD,
-      vc: () => TO.lb,
-      vd: () => TO.cc,
-      w: () => yO,
-      y: () => IO,
-      yb: () => bO,
-      yd: () => TO.ec,
-      ye: () => EO,
-      z: () => WO,
-      zc: () => TO.pb,
-      zd: () => HO
+  7964: (UU, jU, eU) => {
+    eU.d(jU, {
+      Ae: () => YU,
+      Bc: () => Jj,
+      Bd: () => XU,
+      C: () => EU,
+      Cb: () => nU.O,
+      Cc: () => FU.k,
+      D: () => pU,
+      E: () => rU,
+      Ee: () => TU,
+      Fb: () => mU,
+      Fc: () => fU,
+      Fd: () => nU.dc,
+      Ge: () => hU,
+      H: () => aj,
+      Jb: () => jj,
+      Jc: () => Oj,
+      Jd: () => nU.gc,
+      Je: () => tj,
+      Kd: () => nU.mc,
+      L: () => PU,
+      M: () => nU.n,
+      Mb: () => vU,
+      Me: () => JU,
+      Nb: () => nU.S,
+      Nc: () => nU.jb,
+      Nd: () => OU,
+      Pb: () => ej,
+      Pc: () => nU.kb,
+      Q: () => wU,
+      Qc: () => nU.nb,
+      Qd: () => zU,
+      R: () => nU.p,
+      Sc: () => nU.qb,
+      Tb: () => Fj,
+      Tc: () => nU.ub,
+      Td: () => qj,
+      U: () => Uj,
+      Uc: () => nU.Bb,
+      Ud: () => iU,
+      Vc: () => zj,
+      Vd: () => QU,
+      Wd: () => yU,
+      Xb: () => nU.W,
+      Y: () => nU.t,
+      Yc: () => lj,
+      Z: () => xU,
+      Zb: () => Aj,
+      Zd: () => kU,
+      _: () => nU.z,
+      ad: () => pj,
+      bc: () => nU._,
+      cb: () => nU.B,
+      cc: () => FU.h,
+      cd: () => nU.Db,
+      e: () => nj,
+      ec: () => cU,
+      fb: () => nU.F,
+      fd: () => nU.Fb,
+      fe: () => CU,
+      h: () => aU,
+      hc: () => VU,
+      hd: () => nU.Ib,
+      ib: () => uU,
+      jc: () => BU,
+      jd: () => dU,
+      je: () => bU,
+      k: () => WU,
+      kc: () => oU,
+      lb: () => tU,
+      mb: () => nU.J,
+      mc: () => nU.ab,
+      md: () => nU.Nb,
+      me: () => sU,
+      ne: () => wj,
+      o: () => uj,
+      ob: () => nU.N,
+      oc: () => ZU,
+      oe: () => fj,
+      pd: () => nU.Rb,
+      pe: () => DU,
+      q: () => NU,
+      qe: () => MU,
+      rd: () => nU.Sb,
+      sb: () => gU,
+      sc: () => RU,
+      sd: () => nU.Zb,
+      t: () => SU,
+      td: () => nU.$b,
+      ue: () => GU,
+      vc: () => Tj,
+      vd: () => nU.cc,
+      w: () => nU.j,
+      wb: () => Kj,
+      we: () => IU,
+      xc: () => HU,
+      y: () => Wj,
+      yd: () => AU,
+      zb: () => qU
     });
-    var TO = MO(7740),
-      SO = MO(4205);
-    const HO = Math.round(1e3 / TO.ec),
-      IO = 4,
-      uO = 2;
+    var nU = eU(7970),
+      FU = eU(4301);
+    const OU = Math.round(1e3 / nU.mc),
+      pU = 4,
+      KU = 2;
 
-    function kO() {
-      return crypto.getRandomValues(new Uint32Array(uO))
+    function TU() {
+      return crypto.getRandomValues(new Uint32Array(KU))
     }
-    const aO = {
+    const wU = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      QO = 16,
-      LO = {
+      qU = 16,
+      uU = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      gO = 3,
-      zO = {
+      AU = 3,
+      lU = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -727,17 +727,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function EO(OO) {
-      return (OO.nametagsHidden ? UO.NametagsHidden : 0) | (OO.crouchToggle ? UO.CrouchToggle : 0) | (OO.bhopDisabled ? UO.BhopDisabled : 0) | (OO.disableBobbing ? UO.DisableBobbing : 0) | (OO.ezTowering ? UO.EzTowering | UO.EzTowerJump : 0) | (OO.ezBridging ? UO.EzBridging : 0) | (OO.showChunkBorders ? UO.ShowChunkBorders : 0) | (OO.touchWalk ? UO.TouchWalk : 0) | (OO.edgeGuard ? UO.EdgeGuard : 0) | (OO.plainOthers ? UO.PlainOthers : 0)
+    function JU(UU) {
+      return (UU.nametagsHidden ? LU.NametagsHidden : 0) | (UU.crouchToggle ? LU.CrouchToggle : 0) | (UU.bhopDisabled ? LU.BhopDisabled : 0) | (UU.disableBobbing ? LU.DisableBobbing : 0) | (UU.ezTowering ? LU.EzTowering | LU.EzTowerJump : 0) | (UU.ezBridging ? LU.EzBridging : 0) | (UU.showChunkBorders ? LU.ShowChunkBorders : 0) | (UU.touchWalk ? LU.TouchWalk : 0) | (UU.edgeGuard ? LU.EdgeGuard : 0) | (UU.plainOthers ? LU.PlainOthers : 0)
     }
-    const PO = {
+    const WU = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      xO = {
+      aU = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -745,7 +745,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      XO = {
+      zU = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -754,7 +754,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      pO = {
+      fU = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -763,25 +763,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      wO = 5,
-      CO = 4294967295;
+      tU = 5,
+      HU = 4294967295;
 
-    function ZO(OO) {
-      const DO = {
+    function DU(UU) {
+      const jU = {
         off: 0,
-        lit: zO.CellLight,
-        all: zO.CellLight | zO.CellLightUnlit
-      } [OO.cellLight];
-      return (OO.showFog ? zO.ShowFog : 0) | (OO.lighting ? zO.Lighting : 0) | (OO.chunkFade ? zO.ChunkFade : 0) | DO
+        lit: lU.CellLight,
+        all: lU.CellLight | lU.CellLightUnlit
+      } [UU.cellLight];
+      return (UU.showFog ? lU.ShowFog : 0) | (UU.lighting ? lU.Lighting : 0) | (UU.chunkFade ? lU.ChunkFade : 0) | jU
     }
-    const KO = {
+    const RU = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      UO = {
+      LU = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -796,50 +796,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      sO = {
+      SU = {
         Release: 1,
         KeepTouches: 2
       },
-      AO = {
+      cU = {
         Point: 1,
         Stamped: 2
       },
-      RO = {
+      NU = {
         Add: 1,
         Clear: 2
       },
-      jO = 1,
-      eO = 8,
-      yO = 16777215,
-      iO = 4,
-      YO = {
+      XU = 1,
+      oU = 8,
+      EU = 16777215,
+      BU = 4,
+      ZU = {
         Resume: 1
       },
-      WO = {
+      rU = {
         Held: 1
       };
 
-    function fO(OO, DO) {
-      return (OO | DO << 8) >>> 0
+    function YU(UU, jU) {
+      return (UU | jU << 8) >>> 0
     }
 
-    function NO(OO) {
-      return 255 & OO
+    function IU(UU) {
+      return 255 & UU
     }
 
-    function lO(OO) {
-      return OO >>> 8
+    function GU(UU) {
+      return UU >>> 8
     }
 
-    function dO(OO) {
-      return OO + 3 & -4
+    function hU(UU) {
+      return UU + 3 & -4
     }
-    const qO = 16777216,
-      hO = 20;
-    const rO = 8,
-      cO = 8,
-      JO = 16777216,
-      BO = {
+    const VU = 16777216,
+      yU = 20;
+    const iU = 8,
+      gU = 8,
+      QU = 16777216,
+      CU = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -847,19 +847,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      mO = {
+      mU = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      FO = 16,
-      tO = {
+      kU = 16,
+      sU = {
         Lost: 0,
         Gone: 1
       },
-      oO = {
+      bU = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -867,18 +867,18 @@ export const modules = {
         Retire: 5
       };
 
-    function vO(OO) {
-      return OO === oO.WorldgenSeed || OO === oO.Generate
+    function MU(UU) {
+      return UU === bU.WorldgenSeed || UU === bU.Generate
     }
-    const VO = 4,
-      bO = 99,
-      GO = {
+    const xU = 4,
+      vU = 99,
+      PU = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      nO = {
+      dU = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -887,7 +887,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      OD = {
+      Uj = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -897,7 +897,7 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      DD = {
+      jj = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -905,45 +905,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      MD = 12,
-      TD = 16,
-      SD = 4,
-      HD = 12,
-      ID = {
+      ej = 12,
+      nj = 16,
+      Fj = 4,
+      Oj = 12,
+      pj = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      uD = 4,
-      kD = 8,
-      aD = 8,
-      QD = {
+      Kj = 4,
+      Tj = 8,
+      wj = 8,
+      qj = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      LD = {
+      uj = {
         Crit: 1,
         HitSelf: 2
       },
-      gD = {
+      Aj = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      zD = {
+      lj = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      ED = {
+      Jj = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      PD = 12,
-      xD = {
+      Wj = 12,
+      aj = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -952,56 +952,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      XD = 67108864;
+      zj = 67108864;
 
-    function pD(OO) {
-      for (const [DO, MO] of Object.entries(TO.j))
-        if (MO === OO) return DO;
-      return `Unknown${OO}`
+    function fj(UU) {
+      for (const [jU, eU] of Object.entries(nU.n))
+        if (eU === UU) return jU;
+      return `Unknown${UU}`
     }
 
-    function wD(OO) {
+    function tj(UU) {
       return {
-        status: OO[TO.K.Status],
-        lastError: OO[TO.K.LastError],
-        lastErrorDetail: OO[TO.K.LastErrorDetail],
-        errorCount: OO[TO.K.ErrorCount],
-        frameIndex: OO[TO.K.FrameIndex],
-        tickIndex: OO[TO.K.TickIndex],
-        renderPending: OO[TO.K.RenderPending],
-        firstView: OO[TO.K.FirstView],
-        chunksCancelled: OO[TO.K.ChunksCancelled]
+        status: UU[nU.N.Status],
+        lastError: UU[nU.N.LastError],
+        lastErrorDetail: UU[nU.N.LastErrorDetail],
+        errorCount: UU[nU.N.ErrorCount],
+        frameIndex: UU[nU.N.FrameIndex],
+        tickIndex: UU[nU.N.TickIndex],
+        renderPending: UU[nU.N.RenderPending],
+        firstView: UU[nU.N.FirstView],
+        chunksCancelled: UU[nU.N.ChunksCancelled]
       }
     }
   },
-  7729: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      e: () => HO,
-      h: () => SO
+  7955: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => pU,
+      e: () => OU,
+      i: () => FU
     });
-    var TO = MO(7734);
+    var nU = eU(7964);
 
-    function SO(OO) {
-      return "none" !== OO
+    function FU(UU) {
+      return "none" !== UU
     }
 
-    function HO(OO, DO) {
-      if (!OO) return "none";
-      switch (DO) {
-        case TO.$.Drawn:
+    function OU(UU, jU) {
+      if (!UU) return "none";
+      switch (jU) {
+        case nU.fb.Drawn:
           return "drawn";
-        case TO.$.Paced:
+        case nU.fb.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function IO(OO) {
-      return "drawn" === OO
+    function pU(UU) {
+      return "drawn" === UU
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

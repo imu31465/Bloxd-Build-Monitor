@@ -1,96 +1,96 @@
 export const id = 132;
 export const ids = [132, 302, 321];
 export const modules = {
-  41360: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      f: () => IO
+  41795: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU,
+      g: () => pU
     });
-    var TO = MO(6207);
-    let SO = null,
-      HO = null;
+    var nU = eU(6434);
+    let FU = null,
+      OU = null;
 
-    function IO() {
-      return HO ??= MO.e(316).then((() => MO(41182))).then((OO => {
+    function pU() {
+      return OU ??= eU.e(316).then((() => eU(41614))).then((UU => {
         let {
-          ITEM_SPRITES: DO,
-          ITEM_SPRITES_WITHOUT_FILE: MO,
-          ITEM_FILES_WITHOUT_SPRITE: HO
-        } = OO;
-        SO = function(OO, DO, MO) {
-          const SO = new Set,
-            HO = (0, TO.B)(DO);
-          let IO = 0;
-          for (const [TO, uO] of OO.entries()) TO === HO[IO] ? IO++ : SO.add(uO);
-          if ("" !== MO)
-            for (const uO of MO.split(TO.t)) SO.add(uO);
-          return SO
-        }(DO.split(TO.t), MO, HO)
-      }), (OO => {
-        throw HO = null, OO
-      })), HO
+          ITEM_SPRITES: jU,
+          ITEM_SPRITES_WITHOUT_FILE: eU,
+          ITEM_FILES_WITHOUT_SPRITE: OU
+        } = UU;
+        FU = function(UU, jU, eU) {
+          const FU = new Set,
+            OU = (0, nU.r)(jU);
+          let pU = 0;
+          for (const [nU, KU] of UU.entries()) nU === OU[pU] ? pU++ : FU.add(KU);
+          if ("" !== eU)
+            for (const KU of eU.split(nU.n)) FU.add(KU);
+          return FU
+        }(jU.split(nU.n), eU, OU)
+      }), (UU => {
+        throw OU = null, UU
+      })), OU
     }
 
-    function uO(OO) {
-      var DO, MO;
-      return null !== (DO = null === (MO = SO) || void 0 === MO ? void 0 : MO.has(OO)) && void 0 !== DO && DO
+    function KU(UU) {
+      var jU, eU;
+      return null !== (jU = null === (eU = FU) || void 0 === eU ? void 0 : eU.has(UU)) && void 0 !== jU && jU
     }
   },
-  41268: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => KO,
-      h: () => jO,
-      l: () => eO,
-      m: () => yO
+  41710: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => RU,
+      f: () => XU,
+      j: () => oU,
+      n: () => EU
     });
-    var TO = MO(41275),
-      SO = MO(10445),
-      HO = MO(10535),
-      IO = MO(41281),
-      uO = MO(41289),
-      kO = MO(41298),
-      aO = MO(10884),
-      QO = MO(11019),
-      LO = MO(41302),
-      gO = MO(11241),
-      zO = MO(10270),
-      EO = MO(11524),
-      PO = MO(41304),
-      xO = MO(41306),
-      XO = MO(11550),
-      pO = MO(41309),
-      wO = MO(41311),
-      CO = MO(390);
-    const ZO = {
-        redTeam: HO.f,
-        blueTeam: xO.f,
-        greenTeam: wO.i,
-        yellowTeam: XO.h,
-        cyanTeam: kO.h,
-        whiteTeam: zO.faPlus,
-        pinkTeam: QO.f,
-        grayTeam: LO.h,
-        blackTeam: PO.h,
-        orangeTeam: pO.e,
-        lilacTeam: IO.f,
-        purpleTeam: gO.f,
-        magentaTeam: uO.h,
-        brownTeam: TO.e,
-        limeTeam: SO.faBolt,
-        lightGrayTeam: aO.d,
-        lightBlueTeam: EO.c
+    var nU = eU(41712),
+      FU = eU(10743),
+      OU = eU(10826),
+      pU = eU(41717),
+      KU = eU(41719),
+      TU = eU(41722),
+      wU = eU(11212),
+      qU = eU(11331),
+      uU = eU(41726),
+      AU = eU(11550),
+      lU = eU(10607),
+      JU = eU(11809),
+      WU = eU(41735),
+      aU = eU(41743),
+      zU = eU(11842),
+      fU = eU(41745),
+      tU = eU(41747),
+      HU = eU(474);
+    const DU = {
+        redTeam: OU.f,
+        blueTeam: aU.f,
+        greenTeam: tU.f,
+        yellowTeam: zU.h,
+        cyanTeam: TU.i,
+        whiteTeam: lU.faPlus,
+        pinkTeam: qU.f,
+        grayTeam: uU.f,
+        blackTeam: WU.f,
+        orangeTeam: fU.h,
+        lilacTeam: pU.e,
+        purpleTeam: AU.h,
+        magentaTeam: KU.f,
+        brownTeam: nU.g,
+        limeTeam: FU.faBolt,
+        lightGrayTeam: wU.f,
+        lightBlueTeam: JU.e
       },
-      KO = Object.fromEntries(Object.values(ZO).map((OO => [UO(OO), OO])));
+      RU = Object.fromEntries(Object.values(DU).map((UU => [LU(UU), UU])));
 
-    function UO(OO) {
-      return `team-${OO.iconName}`
+    function LU(UU) {
+      return `team-${UU.iconName}`
     }
-    const sO = new Map;
-    for (const [iO, YO] of Object.entries(ZO)) {
-      const OO = UO(YO),
-        DO = CO.H[iO];
-      DO && sO.set(DO.toLowerCase(), {
-        icon: OO,
+    const SU = new Map;
+    for (const [BU, ZU] of Object.entries(DU)) {
+      const UU = LU(ZU),
+        jU = HU.B[BU];
+      jU && SU.set(jU.toLowerCase(), {
+        icon: UU,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -100,142 +100,142 @@ export const modules = {
         visible: !0
       })
     }
-    let AO = !1;
-    const RO = new Set;
+    let cU = !1;
+    const NU = new Set;
 
-    function jO(OO) {
-      if (OO !== AO) {
-        AO = OO;
-        for (const OO of RO) OO()
+    function XU(UU) {
+      if (UU !== cU) {
+        cU = UU;
+        for (const UU of NU) UU()
       }
     }
 
-    function eO(OO) {
-      var DO;
-      return "string" === typeof OO && AO && null !== (DO = sO.get(OO.toLowerCase())) && void 0 !== DO ? DO : null
+    function oU(UU) {
+      var jU;
+      return "string" === typeof UU && cU && null !== (jU = SU.get(UU.toLowerCase())) && void 0 !== jU ? jU : null
     }
 
-    function yO(OO) {
-      return RO.add(OO), () => {
-        RO.delete(OO)
+    function EU(UU) {
+      return NU.add(UU), () => {
+        NU.delete(UU)
       }
     }
   },
-  41249: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      c: () => aO,
-      e: () => gO,
-      i: () => LO,
-      m: () => zO
+  41688: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => KU,
+      e: () => wU,
+      h: () => AU,
+      l: () => uU,
+      o: () => lU
     });
-    var TO = MO(11640),
-      SO = MO(9561),
-      HO = MO(41257),
-      IO = MO(1853);
+    var nU = eU(11936),
+      FU = eU(9931),
+      OU = eU(41697),
+      pU = eU(1906);
 
-    function uO(OO) {
-      const [DO, MO, , , TO] = OO.icon;
+    function KU(UU) {
+      const [jU, eU, , , nU] = UU.icon;
       return {
-        width: DO,
-        height: MO,
-        path: "string" === typeof TO ? TO : TO.join(" ")
+        width: jU,
+        height: eU,
+        path: "string" === typeof nU ? nU : nU.join(" ")
       }
     }
-    const kO = new Map([
-      ["trophy", uO(TO.f)]
+    const TU = new Map([
+      ["trophy", KU(nU.h)]
     ]);
 
-    function aO(OO) {
-      var DO;
-      return null !== (DO = kO.get(OO)) && void 0 !== DO ? DO : null
+    function wU(UU) {
+      var jU;
+      return null !== (jU = TU.get(UU)) && void 0 !== jU ? jU : null
     }
-    const QO = new Set(SO.b.filter((OO => OO !== HO.f)));
+    const qU = new Set(FU.c.filter((UU => UU !== OU.e)));
 
-    function LO(OO, DO) {
-      return QO.has(OO) && !DO(OO)
-    }
-
-    function gO() {
-      return void 0 !== (0, IO.i)("brands") && void 0 !== (0, IO.i)("solid")
+    function uU(UU, jU) {
+      return qU.has(UU) && !jU(UU)
     }
 
-    function zO(OO) {
-      const DO = (0, IO.g)(OO, (0, IO.m)(OO));
-      return DO ? uO(DO) : null
+    function AU() {
+      return void 0 !== (0, pU.i)("brands") && void 0 !== (0, pU.i)("solid")
+    }
+
+    function lU(UU) {
+      const jU = (0, pU.e)(UU, (0, pU.j)(UU));
+      return jU ? KU(jU) : null
     }
   },
-  41321: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      i: () => kO,
-      k: () => uO,
-      o: () => aO
+  41762: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => qU,
+      h: () => TU,
+      j: () => KU,
+      n: () => wU
     });
-    var TO = MO(2612);
-    let SO = null,
-      HO = 0;
-    const IO = new Set;
+    var nU = eU(2700);
+    let FU = null,
+      OU = 0;
+    const pU = new Set;
 
-    function uO() {
-      return SO
+    function KU() {
+      return FU
     }
 
-    function kO() {
-      return HO
+    function TU() {
+      return OU
     }
 
-    function aO(OO) {
-      SO = OO, HO++, (0, TO.b)();
-      for (const DO of IO) DO()
+    function wU(UU) {
+      FU = UU, OU++, (0, nU.e)();
+      for (const jU of pU) jU()
     }
 
-    function QO(OO) {
-      IO.add(OO)
+    function qU(UU) {
+      pU.add(UU)
     }
   },
-  41351: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      f: () => uO
+  41789: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => pU,
+      g: () => KU
     });
-    var TO = MO(41360);
-    let SO = null,
-      HO = null;
+    var nU = eU(41795);
+    let FU = null,
+      OU = null;
 
-    function IO() {
-      return SO ??= MO.e(89).then((() => MO(45762))).catch((OO => {
-        throw SO = null, OO
-      })), SO
+    function pU() {
+      return FU ??= eU.e(89).then((() => eU(46054))).catch((UU => {
+        throw FU = null, UU
+      })), FU
     }
 
-    function uO() {
-      return HO ??= Promise.all([IO(), (0, TO.f)()]).then((OO => {
-        let [DO] = OO;
-        return DO
-      }), (OO => {
-        throw HO = null, OO
-      })), HO
+    function KU() {
+      return OU ??= Promise.all([pU(), (0, nU.g)()]).then((UU => {
+        let [jU] = UU;
+        return jU
+      }), (UU => {
+        throw OU = null, UU
+      })), OU
     }
   },
-  41266: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => AO
+  41705: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => cU
     });
-    var TO = MO(7769),
-      SO = MO(1552),
-      HO = MO(654),
-      IO = MO(2783),
-      uO = MO(2777);
-    const kO = "#22283b",
-      aO = "#1a1e2d",
-      QO = 10,
-      LO = 3,
-      gO = 3;
-    var zO = MO(2665),
-      EO = MO(41268),
-      PO = MO(41241);
-    const xO = [{
+    var nU = eU(8010),
+      FU = eU(1609),
+      OU = eU(763),
+      pU = eU(2888),
+      KU = eU(2884);
+    const TU = "#22283b",
+      wU = "#1a1e2d",
+      qU = 10,
+      uU = 3,
+      AU = 3;
+    var lU = eU(2754),
+      JU = eU(41710),
+      WU = eU(41685);
+    const aU = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -245,207 +245,207 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      XO = 64,
-      pO = 69;
+      zU = 64,
+      fU = 69;
 
-    function wO(OO) {
-      return "object" !== typeof OO || null === OO || Array.isArray(OO) ? void 0 : OO
+    function tU(UU) {
+      return "object" !== typeof UU || null === UU || Array.isArray(UU) ? void 0 : UU
     }
-    const CO = new Set(TO.d);
+    const HU = new Set(nU.c);
 
-    function ZO(OO, DO) {
-      return "string" === typeof OO ? (0, PO.s)(OO, DO) : DO
-    }
-
-    function KO(OO) {
-      return ZO(OO.width, LO)
+    function DU(UU, jU) {
+      return "string" === typeof UU ? (0, WU.l)(UU, jU) : jU
     }
 
-    function UO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = OO.applyTo) && void 0 !== MO ? MO : "both";
-      return "both" === TO || TO === DO
+    function RU(UU) {
+      return DU(UU.width, uU)
     }
 
-    function sO(OO) {
-      const DO = KO(OO);
-      return "glow" === OO.style ? DO * gO : Math.ceil(DO / 2) + 1
+    function LU(UU, jU) {
+      var eU;
+      const nU = null !== (eU = UU.applyTo) && void 0 !== eU ? eU : "both";
+      return "both" === nU || nU === jU
     }
 
-    function AO(OO, DO, MO) {
-      var TO, LO;
-      const AO = null !== (TO = wO(OO.info)) && void 0 !== TO ? TO : {},
-        RO = "string" === typeof OO.name ? OO.name : "",
-        jO = AO.subtitle;
-      if (Array.isArray(AO.content) && 0 === AO.content.length && !(Array.isArray(jO) && jO.length > 0)) return null;
-      const eO = "number" === typeof OO.hideNameSeed ? OO.hideNameSeed : null,
-        yO = "" === RO || !0 === OO.mesh ? RO : (0, SO.c)(RO, !MO.canSeeRealPlayerNames, eO);
-      if (!yO && !AO.content) return null;
-      const iO = "string" === typeof OO.colour ? OO.colour : "default",
-        YO = Object.hasOwn(HO.x, iO) ? HO.x[iO] : void 0,
-        WO = AO.content ? (0, PO.k)(AO.content, PO.e.DEFAULT_FONT_SIZE, MO, YO) : [{
+    function SU(UU) {
+      const jU = RU(UU);
+      return "glow" === UU.style ? jU * AU : Math.ceil(jU / 2) + 1
+    }
+
+    function cU(UU, jU, eU) {
+      var nU, uU;
+      const cU = null !== (nU = tU(UU.info)) && void 0 !== nU ? nU : {},
+        NU = "string" === typeof UU.name ? UU.name : "",
+        XU = cU.subtitle;
+      if (Array.isArray(cU.content) && 0 === cU.content.length && !(Array.isArray(XU) && XU.length > 0)) return null;
+      const oU = "number" === typeof UU.hideNameSeed ? UU.hideNameSeed : null,
+        EU = "" === NU || !0 === UU.mesh ? NU : (0, FU.d)(NU, !eU.canSeeRealPlayerNames, oU);
+      if (!EU && !cU.content) return null;
+      const BU = "string" === typeof UU.colour ? UU.colour : "default",
+        ZU = Object.hasOwn(OU.y, BU) ? OU.y[BU] : void 0,
+        rU = cU.content ? (0, WU.h)(cU.content, WU.d.DEFAULT_FONT_SIZE, eU, ZU) : [{
           kind: "text",
-          text: yO,
-          size: PO.e.DEFAULT_FONT_SIZE,
-          colour: YO
+          text: EU,
+          size: WU.d.DEFAULT_FONT_SIZE,
+          colour: ZU
         }],
-        fO = [],
-        NO = "boolean" === typeof OO.player ? OO.player : Array.isArray(OO.ranks),
-        lO = NO ? (0, EO.l)(AO.backgroundColor) : null;
-      lO && fO.push({
+        YU = [],
+        IU = "boolean" === typeof UU.player ? UU.player : Array.isArray(UU.ranks),
+        GU = IU ? (0, JU.j)(cU.backgroundColor) : null;
+      GU && YU.push({
         kind: "rank",
-        rank: lO
+        rank: GU
       });
-      for (const SO of Array.isArray(OO.ranks) ? OO.ranks : []) {
-        const OO = (0, PO.u)(SO);
-        null !== OO && void 0 !== OO && OO.nameTag && OO.visible && fO.push({
+      for (const FU of Array.isArray(UU.ranks) ? UU.ranks : []) {
+        const UU = (0, WU.m)(FU);
+        null !== UU && void 0 !== UU && UU.nameTag && UU.visible && YU.push({
           kind: "rank",
-          rank: OO
+          rank: UU
         })
       }
-      fO.push(...WO);
-      const dO = NO && "" !== RO ? MO.socialBadge(RO) : null;
-      null !== dO && fO.push({
+      YU.push(...rU);
+      const hU = IU && "" !== NU ? eU.socialBadge(NU) : null;
+      null !== hU && YU.push({
         kind: "rank",
-        rank: zO.h[dO]
-      }), "number" === typeof OO.KQ && fO.push({
+        rank: lU.g[hU]
+      }), "number" === typeof UU.Xq && YU.push({
         kind: "text",
-        text: ` ${OO.KQ}m`,
-        size: PO.e.DEFAULT_FONT_SIZE,
+        text: ` ${UU.Xq}m`,
+        size: WU.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const qO = jO ? (0, PO.k)(jO, PO.e.DEFAULT_SUBTITLE_FONT_SIZE, MO) : null,
-        hO = wO(AO.healthbar),
-        rO = wO(AO.border),
-        cO = Array.isArray(OO.effects) ? OO.effects.filter((OO => "string" === typeof OO && CO.has(OO))) : [],
-        JO = "number" === typeof OO.health ? Math.max(0, Math.min(1, OO.health)) : null,
-        BO = (0, PO.h)(fO, DO, MO),
-        mO = (0, PO.h)(null !== qO && void 0 !== qO ? qO : [], DO, MO),
-        FO = {
-          width: PO.e.EFFECT_ICON_SIZE * cO.length,
-          height: cO.length > 0 ? PO.e.EFFECT_ICON_SIZE : 0
+      const VU = XU ? (0, WU.h)(XU, WU.d.DEFAULT_SUBTITLE_FONT_SIZE, eU) : null,
+        yU = tU(cU.healthbar),
+        iU = tU(cU.border),
+        gU = Array.isArray(UU.effects) ? UU.effects.filter((UU => "string" === typeof UU && HU.has(UU))) : [],
+        QU = "number" === typeof UU.health ? Math.max(0, Math.min(1, UU.health)) : null,
+        CU = (0, WU.f)(YU, jU, eU),
+        mU = (0, WU.f)(null !== VU && void 0 !== VU ? VU : [], jU, eU),
+        kU = {
+          width: WU.d.EFFECT_ICON_SIZE * gU.length,
+          height: gU.length > 0 ? WU.d.EFFECT_ICON_SIZE : 0
         },
-        tO = rO && UO(rO, "nametag") ? sO(rO) : 0,
-        oO = ZO(null === hO || void 0 === hO ? void 0 : hO.height, QO),
-        vO = rO && UO(rO, "healthbar") ? sO(rO) : 0,
-        VO = "never" === (null !== (LO = null === hO || void 0 === hO ? void 0 : hO.display) && void 0 !== LO ? LO : "onDamage") ? 0 : oO + vO,
-        bO = Math.max(FO.height, tO),
-        GO = Math.max(PO.e.VERTICAL_PADDING, VO, tO);
-      let nO = Math.max(BO.width, mO.width, FO.width);
-      if (rO) {
-        const OO = sO(rO) + PO.e.HORIZONTAL_PADDING / 2;
-        nO = Math.max(nO, Math.max(BO.width, mO.width) + PO.e.HORIZONTAL_PADDING + 2 * OO)
+        sU = iU && LU(iU, "nametag") ? SU(iU) : 0,
+        bU = DU(null === yU || void 0 === yU ? void 0 : yU.height, qU),
+        MU = iU && LU(iU, "healthbar") ? SU(iU) : 0,
+        xU = "never" === (null !== (uU = null === yU || void 0 === yU ? void 0 : yU.display) && void 0 !== uU ? uU : "onDamage") ? 0 : bU + MU,
+        vU = Math.max(kU.height, sU),
+        PU = Math.max(WU.d.VERTICAL_PADDING, xU, sU);
+      let dU = Math.max(CU.width, mU.width, kU.width);
+      if (iU) {
+        const UU = SU(iU) + WU.d.HORIZONTAL_PADDING / 2;
+        dU = Math.max(dU, Math.max(CU.width, mU.width) + WU.d.HORIZONTAL_PADDING + 2 * UU)
       }
-      const OD = BO.height + mO.height + bO + GO,
-        DD = BO.width + PO.e.HORIZONTAL_PADDING,
-        MD = mO.width + PO.e.HORIZONTAL_PADDING,
-        TD = Math.max(DD, MD),
-        SD = (nO - TD) / 2,
-        HD = Math.max(FO.height, tO);
+      const Uj = CU.height + mU.height + vU + PU,
+        jj = CU.width + WU.d.HORIZONTAL_PADDING,
+        ej = mU.width + WU.d.HORIZONTAL_PADDING,
+        nj = Math.max(jj, ej),
+        Fj = (dU - nj) / 2,
+        Oj = Math.max(kU.height, sU);
       return {
-        width: nO,
-        height: OD,
-        draw: OO => {
-          const DO = [],
-            TO = {
-              x: SD,
-              y: HD,
-              width: TD,
-              height: BO.height
+        width: dU,
+        height: Uj,
+        draw: UU => {
+          const jU = [],
+            nU = {
+              x: Fj,
+              y: Oj,
+              width: nj,
+              height: CU.height
             };
-          if ((0, uO.s)(OO, AO.backgroundColor, TO, kO), (0, PO.q)(fO, (nO - DD) / 2 + PO.e.HORIZONTAL_PADDING / 2, HD, BO.height, OO, MO, DO), qO) {
-            const TO = HD + BO.height,
-              SO = {
-                x: SD,
-                y: TO,
-                width: TD,
-                height: mO.height
+          if ((0, KU.v)(UU, cU.backgroundColor, nU, TU), (0, WU.k)(YU, (dU - jj) / 2 + WU.d.HORIZONTAL_PADDING / 2, Oj, CU.height, UU, eU, jU), VU) {
+            const nU = Oj + CU.height,
+              FU = {
+                x: Fj,
+                y: nU,
+                width: nj,
+                height: mU.height
               };
-            (0, uO.s)(OO, AO.subtitleBackgroundColor, SO, aO), (0, PO.q)(qO, (nO - MD) / 2 + PO.e.HORIZONTAL_PADDING / 2, TO, mO.height, OO, MO, DO)
+            (0, KU.v)(UU, cU.subtitleBackgroundColor, FU, wU), (0, WU.k)(VU, (dU - ej) / 2 + WU.d.HORIZONTAL_PADDING / 2, nU, mU.height, UU, eU, jU)
           }
-          let SO = null;
-          if (null !== JO) {
-            const DO = OD - oO - vO;
-            null !== hO && void 0 !== hO && hO.backgroundColour && (OO.fillStyle = hO.backgroundColour, OO.fillRect(SD, DO, TD, oO)), OO.fillStyle = function(OO, DO) {
-              const MO = null === OO || void 0 === OO ? void 0 : OO.foregroundColour;
-              if ("string" === typeof MO) return MO;
-              const TO = [...Array.isArray(MO) && MO.length > 0 ? MO : xO].sort(((OO, DO) => OO.healthFraction - DO.healthFraction)),
-                SO = TO.find((OO => DO <= OO.healthFraction));
-              return (null !== SO && void 0 !== SO ? SO : TO[TO.length - 1]).colour
-            }(hO, JO), OO.fillRect(SD, DO, Math.round(TD * JO), oO), SO = {
-              x: SD,
-              y: DO,
-              width: TD,
-              height: oO
+          let FU = null;
+          if (null !== QU) {
+            const jU = Uj - bU - MU;
+            null !== yU && void 0 !== yU && yU.backgroundColour && (UU.fillStyle = yU.backgroundColour, UU.fillRect(Fj, jU, nj, bU)), UU.fillStyle = function(UU, jU) {
+              const eU = null === UU || void 0 === UU ? void 0 : UU.foregroundColour;
+              if ("string" === typeof eU) return eU;
+              const nU = [...Array.isArray(eU) && eU.length > 0 ? eU : aU].sort(((UU, jU) => UU.healthFraction - jU.healthFraction)),
+                FU = nU.find((UU => jU <= UU.healthFraction));
+              return (null !== FU && void 0 !== FU ? FU : nU[nU.length - 1]).colour
+            }(yU, QU), UU.fillRect(Fj, jU, Math.round(nj * QU), bU), FU = {
+              x: Fj,
+              y: jU,
+              width: nj,
+              height: bU
             }
           }
-          if (rO) {
-            const DO = [];
-            UO(rO, "nametag") && DO.push({
-              x: SD,
-              y: HD,
-              width: TD,
-              height: BO.height + (qO ? mO.height : 0)
-            }), SO && UO(rO, "healthbar") && DO.push(SO), DO.length > 0 && function(OO, DO, MO) {
-              const TO = KO(DO),
-                SO = TO / 2,
-                HO = OO => OO.width > 0 && OO.height > 0,
-                kO = MO.map((OO => ({
-                  x: OO.x + SO,
-                  y: OO.y + SO,
-                  width: OO.width - TO,
-                  height: OO.height - TO
-                }))).filter(HO);
-              if (0 === kO.length) return;
-              const aO = DO => {
-                const MO = DO.filter(HO);
-                if (0 !== MO.length) {
-                  OO.beginPath();
-                  for (const DO of MO) OO.rect(DO.x, DO.y, DO.width, DO.height);
-                  OO.stroke()
+          if (iU) {
+            const jU = [];
+            LU(iU, "nametag") && jU.push({
+              x: Fj,
+              y: Oj,
+              width: nj,
+              height: CU.height + (VU ? mU.height : 0)
+            }), FU && LU(iU, "healthbar") && jU.push(FU), jU.length > 0 && function(UU, jU, eU) {
+              const nU = RU(jU),
+                FU = nU / 2,
+                OU = UU => UU.width > 0 && UU.height > 0,
+                TU = eU.map((UU => ({
+                  x: UU.x + FU,
+                  y: UU.y + FU,
+                  width: UU.width - nU,
+                  height: UU.height - nU
+                }))).filter(OU);
+              if (0 === TU.length) return;
+              const wU = jU => {
+                const eU = jU.filter(OU);
+                if (0 !== eU.length) {
+                  UU.beginPath();
+                  for (const jU of eU) UU.rect(jU.x, jU.y, jU.width, jU.height);
+                  UU.stroke()
                 }
               };
-              if (OO.save(), (0, uO.v)(OO, "strokeStyle", (0, uO.l)(OO, DO.colour, (0, uO.h)(kO), "black"), "black"), OO.lineWidth = TO, OO.lineJoin = "round", "glow" === DO.style) {
-                var QO;
-                (0, uO.v)(OO, "shadowColor", null !== (QO = (0, IO.d)(DO.colour)) && void 0 !== QO ? QO : "black", "black"), OO.shadowBlur = TO * gO, aO(kO), aO(kO)
-              } else if ("double" === DO.style) {
-                aO(kO);
-                const OO = TO + 2;
-                aO(kO.map((DO => ({
-                  x: DO.x + OO,
-                  y: DO.y + OO,
-                  width: DO.width - 2 * OO,
-                  height: DO.height - 2 * OO
+              if (UU.save(), (0, KU.A)(UU, "strokeStyle", (0, KU.l)(UU, jU.colour, (0, KU.e)(TU), "black"), "black"), UU.lineWidth = nU, UU.lineJoin = "round", "glow" === jU.style) {
+                var qU;
+                (0, KU.A)(UU, "shadowColor", null !== (qU = (0, pU.g)(jU.colour)) && void 0 !== qU ? qU : "black", "black"), UU.shadowBlur = nU * AU, wU(TU), wU(TU)
+              } else if ("double" === jU.style) {
+                wU(TU);
+                const UU = nU + 2;
+                wU(TU.map((jU => ({
+                  x: jU.x + UU,
+                  y: jU.y + UU,
+                  width: jU.width - 2 * UU,
+                  height: jU.height - 2 * UU
                 }))))
-              } else aO(kO);
-              OO.restore()
-            }(OO, rO, DO)
-          }(0, PO.l)(DO, OO);
-          for (let HO = 0; HO < cO.length; HO++) {
-            const DO = MO.effectImage(cO[HO]);
-            DO && (OO.imageSmoothingEnabled = !1, OO.drawImage(DO, 5 + pO * HO, 5, XO, XO))
+              } else wU(TU);
+              UU.restore()
+            }(UU, iU, jU)
+          }(0, WU.i)(jU, UU);
+          for (let OU = 0; OU < gU.length; OU++) {
+            const jU = eU.effectImage(gU[OU]);
+            jU && (UU.imageSmoothingEnabled = !1, UU.drawImage(jU, 5 + fU * OU, 5, zU, zU))
           }
         }
       }
     }
   },
-  41241: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => kO,
-      h: () => ZO,
-      k: () => xO,
-      l: () => sO,
-      n: () => UO,
-      q: () => KO,
-      s: () => gO,
-      u: () => EO
+  41685: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => TU,
+      f: () => DU,
+      h: () => aU,
+      i: () => SU,
+      j: () => LU,
+      k: () => RU,
+      l: () => AU,
+      m: () => JU
     });
-    var TO = MO(654),
-      SO = MO(383),
-      HO = MO(2777),
-      IO = MO(2771),
-      uO = MO(41249);
-    const kO = {
+    var nU = eU(763),
+      FU = eU(460),
+      OU = eU(2884),
+      pU = eU(2876),
+      KU = eU(41688);
+    const TU = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -454,581 +454,581 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      aO = 41;
+      wU = 41;
 
-    function QO(OO) {
-      return (0, HO.m)(OO.size, OO.face)
+    function qU(UU) {
+      return (0, OU.p)(UU.size, UU.face)
     }
 
-    function LO(OO) {
-      return "object" === typeof OO && null !== OO
+    function uU(UU) {
+      return "object" === typeof UU && null !== UU
     }
 
-    function gO(OO, DO) {
-      const MO = "number" === typeof OO ? OO : "string" === typeof OO ? Number(OO.replace("px", "")) : NaN;
-      return Number.isFinite(MO) && MO > 0 ? MO : DO
+    function AU(UU, jU) {
+      const eU = "number" === typeof UU ? UU : "string" === typeof UU ? Number(UU.replace("px", "")) : NaN;
+      return Number.isFinite(eU) && eU > 0 ? eU : jU
     }
 
-    function zO(OO) {
-      return LO(OO) ? OO : void 0
+    function lU(UU) {
+      return uU(UU) ? UU : void 0
     }
 
-    function EO(OO) {
-      const DO = "number" === typeof OO ? TO.y[OO] : OO;
-      return "string" === typeof DO && Object.hasOwn(TO.n, DO) ? TO.n[DO] : void 0
+    function JU(UU) {
+      const jU = "number" === typeof UU ? nU.B[UU] : UU;
+      return "string" === typeof jU && Object.hasOwn(nU.k, jU) ? nU.k[jU] : void 0
     }
 
-    function PO(OO, DO) {
-      return "string" === typeof OO ? OO : LO(OO) ? "string" === typeof OO.translationKey ? DO.translate(OO.translationKey, OO.params).map((OO => "string" === typeof OO ? OO : OO.icon)).join("") : "string" === typeof OO.entityName ? DO.shownPlayerName(OO.entityName) : "" : void 0 === OO || null === OO ? "" : String(OO)
+    function WU(UU, jU) {
+      return "string" === typeof UU ? UU : uU(UU) ? "string" === typeof UU.translationKey ? jU.translate(UU.translationKey, UU.params).map((UU => "string" === typeof UU ? UU : UU.icon)).join("") : "string" === typeof UU.entityName ? jU.shownPlayerName(UU.entityName) : "" : void 0 === UU || null === UU ? "" : String(UU)
     }
 
-    function xO(OO, DO, MO, TO) {
-      if (!Array.isArray(OO)) return [];
-      const IO = [];
-      for (const XO of OO) {
-        var uO, aO, QO, EO, xO;
-        if (LO(XO) && "chatTag" in XO) {
-          IO.push({
+    function aU(UU, jU, eU, nU) {
+      if (!Array.isArray(UU)) return [];
+      const pU = [];
+      for (const zU of UU) {
+        var KU, wU, qU, JU, aU;
+        if (uU(zU) && "chatTag" in zU) {
+          pU.push({
             kind: "rank",
-            rank: XO
+            rank: zU
           });
           continue
         }
-        if (LO(XO) && "icon" in XO && !("mainRGB" in XO)) {
-          const OO = zO(XO.style);
-          IO.push({
+        if (uU(zU) && "icon" in zU && !("mainRGB" in zU)) {
+          const UU = lU(zU.style);
+          pU.push({
             kind: "icon",
-            icon: String(XO.icon),
-            size: gO(null === OO || void 0 === OO ? void 0 : OO.fontSize, kO.DEFAULT_FONT_SIZE),
-            colour: (0, SO.sc)(OO),
-            opacity: (0, HO.j)(null === OO || void 0 === OO ? void 0 : OO.opacity)
+            icon: String(zU.icon),
+            size: AU(null === UU || void 0 === UU ? void 0 : UU.fontSize, TU.DEFAULT_FONT_SIZE),
+            colour: (0, FU.kc)(UU),
+            opacity: (0, OU.h)(null === UU || void 0 === UU ? void 0 : UU.opacity)
           });
           continue
         }
-        if (LO(XO) && (0, SO.Rb)(XO)) {
-          const OO = XO;
-          IO.push({
+        if (uU(zU) && (0, FU.Eb)(zU)) {
+          const UU = zU;
+          pU.push({
             kind: "bar",
-            bar: OO,
-            ...(0, HO.t)(OO, DO)
+            bar: UU,
+            ...(0, OU.y)(UU, jU)
           });
           continue
         }
-        let OO, pO;
-        LO(XO) && (0, SO.Nb)(XO) ? (OO = MO.keyBindingText(String(XO.action)), pO = zO(XO.style)) : LO(XO) && "str" in XO ? (OO = XO.str, pO = zO(XO.style)) : (OO = XO, pO = LO(XO) && "entityName" in XO ? {
-          color: (0, SO.sc)(zO(XO.style))
+        let UU, fU;
+        uU(zU) && (0, FU.Bb)(zU) ? (UU = eU.keyBindingText(String(zU.action)), fU = lU(zU.style)) : uU(zU) && "str" in zU ? (UU = zU.str, fU = lU(zU.style)) : (UU = zU, fU = uU(zU) && "entityName" in zU ? {
+          color: (0, FU.kc)(lU(zU.style))
         } : void 0);
-        const wO = gO(null === (uO = pO) || void 0 === uO ? void 0 : uO.fontSize, DO),
-          CO = null !== (aO = (0, SO.sc)(pO)) && void 0 !== aO ? aO : TO,
-          ZO = {
-            fontWeight: null === (QO = pO) || void 0 === QO ? void 0 : QO.fontWeight,
-            fontStyle: null === (EO = pO) || void 0 === EO ? void 0 : EO.fontStyle
+        const tU = AU(null === (KU = fU) || void 0 === KU ? void 0 : KU.fontSize, jU),
+          HU = null !== (wU = (0, FU.kc)(fU)) && void 0 !== wU ? wU : nU,
+          DU = {
+            fontWeight: null === (qU = fU) || void 0 === qU ? void 0 : qU.fontWeight,
+            fontStyle: null === (JU = fU) || void 0 === JU ? void 0 : JU.fontStyle
           },
-          KO = (0, HO.j)(null === (xO = pO) || void 0 === xO ? void 0 : xO.opacity);
-        if (LO(OO) && "string" === typeof OO.translationKey) {
-          const DO = MO.translate(OO.translationKey, OO.params);
-          if (DO.some((OO => "string" !== typeof OO))) {
-            for (const OO of DO) IO.push("string" === typeof OO ? {
+          RU = (0, OU.h)(null === (aU = fU) || void 0 === aU ? void 0 : aU.opacity);
+        if (uU(UU) && "string" === typeof UU.translationKey) {
+          const jU = eU.translate(UU.translationKey, UU.params);
+          if (jU.some((UU => "string" !== typeof UU))) {
+            for (const UU of jU) pU.push("string" === typeof UU ? {
               kind: "text",
-              text: OO,
-              size: wO,
-              colour: CO,
-              face: ZO,
-              opacity: KO
+              text: UU,
+              size: tU,
+              colour: HU,
+              face: DU,
+              opacity: RU
             } : {
               kind: "icon",
-              icon: OO.icon,
-              size: wO,
-              opacity: KO
+              icon: UU.icon,
+              size: tU,
+              opacity: RU
             });
             continue
           }
         }
-        IO.push({
+        pU.push({
           kind: "text",
-          text: PO(OO, MO),
-          size: wO,
-          colour: CO,
-          face: ZO,
-          opacity: KO
+          text: WU(UU, eU),
+          size: tU,
+          colour: HU,
+          face: DU,
+          opacity: RU
         })
       }
-      return IO
+      return pU
     }
 
-    function XO(OO) {
-      return void 0 !== OO && "rank" !== OO.kind
+    function zU(UU) {
+      return void 0 !== UU && "rank" !== UU.kind
     }
 
-    function pO(OO, DO) {
-      const MO = XO(OO),
-        TO = XO(DO);
-      return void 0 === OO && !TO || !MO && void 0 === DO ? 0 : MO !== TO ? .5 * kO.HORIZONTAL_PADDING : 0
+    function fU(UU, jU) {
+      const eU = zU(UU),
+        nU = zU(jU);
+      return void 0 === UU && !nU || !eU && void 0 === jU ? 0 : eU !== nU ? .5 * TU.HORIZONTAL_PADDING : 0
     }
 
-    function wO(OO) {
-      return "bar" === OO.kind ? OO.height : "rank" === OO.kind ? kO.DEFAULT_FONT_SIZE : OO.size
+    function tU(UU) {
+      return "bar" === UU.kind ? UU.height : "rank" === UU.kind ? TU.DEFAULT_FONT_SIZE : UU.size
     }
 
-    function CO(OO, DO, MO) {
-      return "icon" === OO.kind ? OO.size : "bar" === OO.kind ? OO.width : "rank" === OO.kind ? OO.rank.icon === TO.o ? IO.e + kO.HORIZONTAL_PADDING : function(OO, DO) {
-        const MO = DO.rankIcon(OO.rank.icon);
-        return MO ? aO * (MO.width / MO.height) : aO
-      }(OO, MO) + kO.HORIZONTAL_PADDING : (MO.glyphsShown(OO.text), DO.font = QO(OO), DO.measureText(OO.text).width)
+    function HU(UU, jU, eU) {
+      return "icon" === UU.kind ? UU.size : "bar" === UU.kind ? UU.width : "rank" === UU.kind ? UU.rank.icon === nU.o ? pU.b + TU.HORIZONTAL_PADDING : function(UU, jU) {
+        const eU = jU.rankIcon(UU.rank.icon);
+        return eU ? wU * (eU.width / eU.height) : wU
+      }(UU, eU) + TU.HORIZONTAL_PADDING : (eU.glyphsShown(UU.text), jU.font = qU(UU), jU.measureText(UU.text).width)
     }
 
-    function ZO(OO, DO, MO) {
-      if (0 === OO.length) return {
+    function DU(UU, jU, eU) {
+      if (0 === UU.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let TO = 0;
-      for (const IO of OO) TO = Math.max(TO, wO(IO));
-      const SO = [];
-      let HO = pO(void 0, OO[0]);
-      for (let IO = 0; IO < OO.length; IO++) {
-        const TO = HO;
-        HO += CO(OO[IO], DO, MO), HO += pO(OO[IO], OO[IO + 1]), SO.push({
-          x: TO,
-          width: HO - TO
+      let nU = 0;
+      for (const pU of UU) nU = Math.max(nU, tU(pU));
+      const FU = [];
+      let OU = fU(void 0, UU[0]);
+      for (let pU = 0; pU < UU.length; pU++) {
+        const nU = OU;
+        OU += HU(UU[pU], jU, eU), OU += fU(UU[pU], UU[pU + 1]), FU.push({
+          x: nU,
+          width: OU - nU
         })
       }
       return {
-        width: HO,
-        height: TO + kO.VERTICAL_PADDING,
-        sizes: SO
+        width: OU,
+        height: nU + TU.VERTICAL_PADDING,
+        sizes: FU
       }
     }
 
-    function KO(OO, DO, MO, TO, SO, HO, IO) {
-      DO += pO(void 0, OO[0]);
-      for (let uO = 0; uO < OO.length; uO++) {
-        const kO = UO(OO[uO], DO, MO, TO, SO, HO, IO);
-        DO += 0 === kO ? 0 : kO + pO(OO[uO], OO[uO + 1])
+    function RU(UU, jU, eU, nU, FU, OU, pU) {
+      jU += fU(void 0, UU[0]);
+      for (let KU = 0; KU < UU.length; KU++) {
+        const TU = LU(UU[KU], jU, eU, nU, FU, OU, pU);
+        jU += 0 === TU ? 0 : TU + fU(UU[KU], UU[KU + 1])
       }
     }
 
-    function UO(OO, DO, MO, SO, LO, gO, zO, EO) {
-      var PO;
-      if ("icon" === OO.kind) {
-        var xO;
-        const TO = MO + kO.VERTICAL_PADDING / 2,
-          SO = null !== (xO = OO.opacity) && void 0 !== xO ? xO : 1,
-          HO = (0, uO.c)(OO.icon);
-        var XO;
-        if (HO) return AO(HO, DO, TO, OO.size, null !== (XO = OO.colour) && void 0 !== XO ? XO : "white", SO, LO), OO.size;
-        if ((0, uO.i)(OO.icon, gO.isItemName)) {
-          const MO = gO.rankIcon(OO.icon);
-          var pO;
-          if (MO) AO(MO, DO, TO, OO.size, null !== (pO = OO.colour) && void 0 !== pO ? pO : "white", SO, LO);
-          return OO.size
+    function LU(UU, jU, eU, FU, uU, AU, lU, JU) {
+      var WU;
+      if ("icon" === UU.kind) {
+        var aU;
+        const nU = eU + TU.VERTICAL_PADDING / 2,
+          FU = null !== (aU = UU.opacity) && void 0 !== aU ? aU : 1,
+          OU = (0, KU.e)(UU.icon);
+        var zU;
+        if (OU) return cU(OU, jU, nU, UU.size, null !== (zU = UU.colour) && void 0 !== zU ? zU : "white", FU, uU), UU.size;
+        if ((0, KU.l)(UU.icon, AU.isItemName)) {
+          const eU = AU.rankIcon(UU.icon);
+          var fU;
+          if (eU) cU(eU, jU, nU, UU.size, null !== (fU = UU.colour) && void 0 !== fU ? fU : "white", FU, uU);
+          return UU.size
         }
-        const IO = gO.iconImage(OO.icon);
-        return IO && zO.push({
-          image: IO,
-          x: DO,
-          y: TO,
-          size: OO.size,
-          opacity: SO
-        }), OO.size
+        const pU = AU.iconImage(UU.icon);
+        return pU && lU.push({
+          image: pU,
+          x: jU,
+          y: nU,
+          size: UU.size,
+          opacity: FU
+        }), UU.size
       }
-      if ("bar" === OO.kind) return (0, HO.o)(LO, OO.bar, {
-        x: DO,
-        y: MO + (SO - OO.height) / 2,
-        width: OO.width,
-        height: OO.height
-      }), OO.width;
-      if ("rank" === OO.kind) {
-        const HO = null !== EO && void 0 !== EO ? EO : CO(OO, LO, gO);
-        return function(OO, DO, MO, SO, HO, uO, kO) {
-          var QO, LO;
+      if ("bar" === UU.kind) return (0, OU.r)(uU, UU.bar, {
+        x: jU,
+        y: eU + (FU - UU.height) / 2,
+        width: UU.width,
+        height: UU.height
+      }), UU.width;
+      if ("rank" === UU.kind) {
+        const OU = null !== JU && void 0 !== JU ? JU : HU(UU, uU, AU);
+        return function(UU, jU, eU, FU, OU, KU, TU) {
+          var qU, uU;
           const {
-            rank: gO
-          } = OO;
-          if (gO.icon === TO.o) return void(0, IO.i)(uO, DO, MO, SO, HO, ((OO, DO, MO, TO, SO, HO) => {
-            RO(uO, OO, DO, MO, TO, SO, HO)
+            rank: AU
+          } = UU;
+          if (AU.icon === nU.o) return void(0, pU.e)(KU, jU, eU, FU, OU, ((UU, jU, eU, nU, FU, OU) => {
+            NU(KU, UU, jU, eU, nU, FU, OU)
           }));
-          uO.fillStyle = gO.mainRGB, uO.fillRect(DO, MO, SO, HO);
-          const zO = kO.rankIcon(gO.icon);
-          if (!zO) return;
-          const EO = aO / zO.height,
-            PO = DO + (SO - zO.width * EO) / 2,
-            xO = MO + (HO - aO) / 2;
-          RO(uO, new Path2D(zO.path), PO, xO, EO, (null === (QO = gO.nameTag) || void 0 === QO ? void 0 : QO.iconRGB) || "white", (null === (LO = gO.nameTag) || void 0 === LO ? void 0 : LO.iconShadowRGB) || "black")
-        }(OO, DO, MO, HO, SO, LO, gO), HO
+          KU.fillStyle = AU.mainRGB, KU.fillRect(jU, eU, FU, OU);
+          const lU = TU.rankIcon(AU.icon);
+          if (!lU) return;
+          const JU = wU / lU.height,
+            WU = jU + (FU - lU.width * JU) / 2,
+            aU = eU + (OU - wU) / 2;
+          NU(KU, new Path2D(lU.path), WU, aU, JU, (null === (qU = AU.nameTag) || void 0 === qU ? void 0 : qU.iconRGB) || "white", (null === (uU = AU.nameTag) || void 0 === uU ? void 0 : uU.iconShadowRGB) || "black")
+        }(UU, jU, eU, OU, FU, uU, AU), OU
       }
-      if (0 === OO.text.length) return 0;
-      const wO = QO(OO);
-      LO.font = wO;
-      const ZO = null !== EO && void 0 !== EO ? EO : LO.measureText(OO.text).width;
-      return (0, HO.w)(LO, null !== (PO = OO.opacity) && void 0 !== PO ? PO : 1, (() => {
-        var TO;
-        ! function(OO, DO, MO, TO, SO, HO) {
-          const IO = kO.TEXT_SHADOW_WIDTH;
-          HO.font = TO, HO.fillStyle = "black";
-          for (const uO of [-1, 1])
-            for (const TO of [-1, 1]) HO.fillText(OO, DO + IO * uO, MO + IO * TO);
-          HO.fillStyle = SO, HO.fillText(OO, DO, MO)
-        }(OO.text, DO, MO + SO - kO.VERTICAL_PADDING + 5, wO, null !== (TO = OO.colour) && void 0 !== TO ? TO : "white", LO)
-      })), ZO
+      if (0 === UU.text.length) return 0;
+      const tU = qU(UU);
+      uU.font = tU;
+      const DU = null !== JU && void 0 !== JU ? JU : uU.measureText(UU.text).width;
+      return (0, OU.C)(uU, null !== (WU = UU.opacity) && void 0 !== WU ? WU : 1, (() => {
+        var nU;
+        ! function(UU, jU, eU, nU, FU, OU) {
+          const pU = TU.TEXT_SHADOW_WIDTH;
+          OU.font = nU, OU.fillStyle = "black";
+          for (const KU of [-1, 1])
+            for (const nU of [-1, 1]) OU.fillText(UU, jU + pU * KU, eU + pU * nU);
+          OU.fillStyle = FU, OU.fillText(UU, jU, eU)
+        }(UU.text, jU, eU + FU - TU.VERTICAL_PADDING + 5, tU, null !== (nU = UU.colour) && void 0 !== nU ? nU : "white", uU)
+      })), DU
     }
 
-    function sO(OO, DO) {
+    function SU(UU, jU) {
       for (const {
-          image: MO,
-          x: TO,
-          y: SO,
-          size: IO,
-          opacity: uO
+          image: eU,
+          x: nU,
+          y: FU,
+          size: pU,
+          opacity: KU
         }
-        of OO) DO.imageSmoothingEnabled = !1, (0, HO.w)(DO, uO, (() => {
-        DO.drawImage(MO, TO, SO, IO, IO)
+        of UU) jU.imageSmoothingEnabled = !1, (0, OU.C)(jU, KU, (() => {
+        jU.drawImage(eU, nU, FU, pU, pU)
       }))
     }
 
-    function AO(OO, DO, MO, TO, SO, IO, uO) {
-      const kO = TO / Math.max(OO.width, OO.height);
-      (0, HO.w)(uO, IO, (() => {
-        RO(uO, new Path2D(OO.path), DO + (TO - OO.width * kO) / 2, MO + (TO - OO.height * kO) / 2, kO, SO, "black")
+    function cU(UU, jU, eU, nU, FU, pU, KU) {
+      const TU = nU / Math.max(UU.width, UU.height);
+      (0, OU.C)(KU, pU, (() => {
+        NU(KU, new Path2D(UU.path), jU + (nU - UU.width * TU) / 2, eU + (nU - UU.height * TU) / 2, TU, FU, "black")
       }))
     }
 
-    function RO(OO, DO, MO, TO, SO, HO, IO) {
-      const uO = kO.TEXT_SHADOW_WIDTH;
-      for (const kO of [-1, 1])
-        for (const HO of [-1, 1]) jO(OO, DO, MO + uO * kO, TO + uO * HO, SO, IO);
-      jO(OO, DO, MO, TO, SO, HO)
+    function NU(UU, jU, eU, nU, FU, OU, pU) {
+      const KU = TU.TEXT_SHADOW_WIDTH;
+      for (const TU of [-1, 1])
+        for (const OU of [-1, 1]) XU(UU, jU, eU + KU * TU, nU + KU * OU, FU, pU);
+      XU(UU, jU, eU, nU, FU, OU)
     }
 
-    function jO(OO, DO, MO, TO, SO, HO) {
-      OO.save(), OO.translate(MO, TO), OO.scale(SO, SO), OO.fillStyle = HO, OO.fill(DO), OO.restore()
+    function XU(UU, jU, eU, nU, FU, OU) {
+      UU.save(), UU.translate(eU, nU), UU.scale(FU, FU), UU.fillStyle = OU, UU.fill(jU), UU.restore()
     }
   },
-  41316: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => DD,
-      g: () => uD,
-      k: () => VO,
-      l: () => GO,
-      n: () => nO,
-      o: () => OD,
-      q: () => QD,
-      t: () => bO,
-      u: () => oO
+  41756: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => jj,
+      g: () => Kj,
+      h: () => xU,
+      l: () => PU,
+      p: () => dU,
+      r: () => Uj,
+      t: () => qj,
+      v: () => vU,
+      y: () => bU
     });
-    var TO = MO(7769),
-      SO = MO(9569),
-      HO = MO(38979),
-      IO = MO(6199),
-      uO = MO(6191),
-      kO = MO(1853),
-      aO = MO(41232),
-      QO = MO(96),
-      LO = MO(1548),
-      gO = MO(41268),
-      zO = MO(41321),
-      EO = MO(390),
-      PO = MO(41329);
-    const xO = "Jetbrains Mono",
-      XO = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      pO = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var nU = eU(8010),
+      FU = eU(9933),
+      OU = eU(39407),
+      pU = eU(6426),
+      KU = eU(6417),
+      TU = eU(1906),
+      wU = eU(41676),
+      qU = eU(113),
+      uU = eU(1600),
+      AU = eU(41710),
+      lU = eU(41762),
+      JU = eU(474),
+      WU = eU(41764);
+    const aU = "Jetbrains Mono",
+      zU = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      fU = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function wO(OO) {
-      return OO.split(",").map((OO => {
-        const [DO, MO = DO] = OO.slice(2).split("-");
-        return [parseInt(DO, 16), parseInt(MO, 16)]
+    function tU(UU) {
+      return UU.split(",").map((UU => {
+        const [jU, eU = jU] = UU.slice(2).split("-");
+        return [parseInt(jU, 16), parseInt(eU, 16)]
       }))
     }
-    const CO = {
-        latin: wO(XO),
-        rest: wO(pO)
+    const HU = {
+        latin: tU(zU),
+        rest: tU(fU)
       },
-      ZO = new RegExp(`[${CO.rest.map((OO=>{let[DO,MO]=OO;return`\\u{${DO.toString(16)}}-\\u{${MO.toString(16)}}`})).join("")}]`, "u");
+      DU = new RegExp(`[${HU.rest.map((UU=>{let[jU,eU]=UU;return`\\u{${jU.toString(16)}}-\\u{${eU.toString(16)}}`})).join("")}]`, "u");
 
-    function KO(OO) {
-      return DO => {
-        console.warn(`[bloxd-wasm-client] the text font's ${OO} file did not load`, DO)
+    function RU(UU) {
+      return jU => {
+        console.warn(`[bloxd-wasm-client] the text font's ${UU} file did not load`, jU)
       }
     }
-    const UO = ["latin", "rest"];
-    const sO = new Set,
-      AO = new Set;
-    let RO = !1;
-    var jO = MO(41351),
-      eO = MO(11930),
-      yO = MO(11342),
-      iO = MO(11536),
-      YO = MO(11664),
-      WO = MO(11781),
-      fO = MO(11797),
-      NO = MO(11814),
-      lO = MO(41249);
-    const dO = {
-        youtube: eO.e,
-        "person-military-pointing": yO.g,
-        sparkle: iO.f,
-        user: YO.f,
-        wifi: WO.faWifi,
-        wrench: fO.e,
-        zap: NO.g,
-        ...gO.d
+    const LU = ["latin", "rest"];
+    const SU = new Set,
+      cU = new Set;
+    let NU = !1;
+    var XU = eU(41789),
+      oU = eU(12250),
+      EU = eU(11647),
+      BU = eU(11822),
+      ZU = eU(11958),
+      rU = eU(12099),
+      YU = eU(12112),
+      IU = eU(12125),
+      GU = eU(41688);
+    const hU = {
+        youtube: oU.f,
+        "person-military-pointing": EU.f,
+        sparkle: BU.e,
+        user: ZU.e,
+        wifi: rU.faWifi,
+        wrench: YU.f,
+        zap: IU.h,
+        ...AU.c
       },
-      qO = new Map(Object.entries(dO).map((OO => {
-        let [DO, MO] = OO;
-        return [DO, (0, lO.b)(MO)]
+      VU = new Map(Object.entries(hU).map((UU => {
+        let [jU, eU] = UU;
+        return [jU, (0, GU.d)(eU)]
       })));
-    let hO = !1;
-    const rO = new Set;
-    const cO = 397,
-      JO = 1,
-      BO = {
-        translate: OO => [OO],
-        keyBindingText: OO => OO,
+    let yU = !1;
+    const iU = new Set;
+    const gU = 397,
+      QU = 1,
+      CU = {
+        translate: UU => [UU],
+        keyBindingText: UU => UU,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let mO = null,
-      FO = 0,
-      tO = "none";
+    let mU = null,
+      kU = 0,
+      sU = "none";
 
-    function oO() {
-      return FO
+    function bU() {
+      return kU
     }
-    const vO = new Set;
+    const MU = new Set;
 
-    function VO(OO) {
-      return vO.add(OO), () => {
-        vO.delete(OO)
+    function xU(UU) {
+      return MU.add(UU), () => {
+        MU.delete(UU)
       }
     }
 
-    function bO() {
-      FO++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (sO.clear(), AO.clear(), RO = !1, tO = "all") : "none" === tO && (tO = "notBoards");
-      for (const OO of vO) OO()
-    }(0, gO.m)((() => {
-      bO(!1)
-    })), (0, kO.u)((() => {
+    function vU() {
+      kU++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (SU.clear(), cU.clear(), NU = !1, sU = "all") : "none" === sU && (sU = "notBoards");
+      for (const UU of MU) UU()
+    }(0, AU.n)((() => {
+      vU(!1)
+    })), (0, TU.r)((() => {
       (function() {
-        const OO = hO;
-        return hO = !1, OO
-      })() && bO(!1)
+        const UU = yU;
+        return yU = !1, UU
+      })() && vU(!1)
     }));
-    const GO = new class {
-      constructor(OO) {
-        this.loaded = OO, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const PU = new class {
+      constructor(UU) {
+        this.loaded = UU, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(xO, `url(${(0,PO.c)()}) format("woff2")`, {
-            unicodeRange: XO
-          }).load().then((OO => {
-            document.fonts.add(OO), this.land("latin")
-          }), KO("Latin"));
-          const OO = new FontFace(xO, `url(${(0,PO.d)()}) format("woff2")`, {
-            unicodeRange: pO,
+          this.latin = new FontFace(aU, `url(${(0,WU.e)()}) format("woff2")`, {
+            unicodeRange: zU
+          }).load().then((UU => {
+            document.fonts.add(UU), this.land("latin")
+          }), RU("Latin"));
+          const UU = new FontFace(aU, `url(${(0,WU.f)()}) format("woff2")`, {
+            unicodeRange: fU,
             display: "swap"
           });
-          document.fonts.add(OO), OO.loaded.then((() => {
+          document.fonts.add(UU), UU.loaded.then((() => {
             this.land("rest")
-          }), KO("rest")), this.rest = OO, this.restWanted && OO.load()
+          }), RU("rest")), this.rest = UU, this.restWanted && UU.load()
         }
         return this.latin
       }
-      land(OO) {
-        this.landed.add(OO), this.loaded(OO)
+      land(UU) {
+        this.landed.add(UU), this.loaded(UU)
       }
-      drawsWithout(OO, DO) {
-        return !this.landed.has(OO) && ("latin" === OO || ZO.test(DO) || DO.includes("\\u"))
+      drawsWithout(UU, jU) {
+        return !this.landed.has(UU) && ("latin" === UU || DU.test(jU) || jU.includes("\\u"))
       }
       loadRest() {
-        var OO;
-        this.restWanted || (this.restWanted = !0, null === (OO = this.rest) || void 0 === OO || OO.load())
+        var UU;
+        this.restWanted || (this.restWanted = !0, null === (UU = this.rest) || void 0 === UU || UU.load())
       }
-      async untilLoadedFor(OO) {
-        await this.load(), this.loadFor(OO), await document.fonts.load(`16px '${xO}'`, OO).catch((DO => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", OO, DO)
+      async untilLoadedFor(UU) {
+        await this.load(), this.loadFor(UU), await document.fonts.load(`16px '${aU}'`, UU).catch((jU => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", UU, jU)
         }))
       }
-      loadFor(OO) {
-        !this.restWanted && ZO.test(OO) && this.loadRest()
+      loadFor(UU) {
+        !this.restWanted && DU.test(UU) && this.loadRest()
       }
-    }((OO => {
-      bO(function(OO) {
-        return sO.has(OO)
-      }(OO))
+    }((UU => {
+      vU(function(UU) {
+        return SU.has(UU)
+      }(UU))
     }));
 
-    function nO(OO) {
-      Object.assign(BO, OO), BO.loadsFontRest && GO.loadRest(), bO(!1)
+    function dU(UU) {
+      Object.assign(CU, UU), CU.loadsFontRest && PU.loadRest(), vU(!1)
     }
 
-    function OD(OO) {
-      if (OO === mO) return;
-      const DO = mO;
-      mO = OO,
-        function(OO) {
-          if (RO) return !0;
-          const DO = OO.flatMap((OO => null === OO ? [] : [(0, EO.zc)(OO)]));
-          for (const MO of AO)
-            for (const OO of DO)
-              if (MO.includes(OO)) return !0;
+    function Uj(UU) {
+      if (UU === mU) return;
+      const jU = mU;
+      mU = UU,
+        function(UU) {
+          if (NU) return !0;
+          const jU = UU.flatMap((UU => null === UU ? [] : [(0, JU.nc)(UU)]));
+          for (const eU of cU)
+            for (const UU of jU)
+              if (eU.includes(UU)) return !0;
           return !1
-        }([DO, OO]) && bO()
+        }([jU, UU]) && vU()
     }
 
-    function DD(OO) {
-      if ("none" === tO || null === OO) return;
-      OO(cO, "all" === tO ? 0 : JO, new Uint8Array(0)) && (tO = "none")
+    function jj(UU) {
+      if ("none" === sU || null === UU) return;
+      UU(gU, "all" === sU ? 0 : QU, new Uint8Array(0)) && (sU = "none")
     }
-    const MD = new Map,
-      TD = new Map;
+    const ej = new Map,
+      nj = new Map;
 
-    function SD(OO, DO, MO) {
-      var TO;
-      const SO = MO ? `${OO}#${MO.join(",")}` : OO,
-        HO = MD.get(SO);
-      if (HO) return HO.image;
-      const IO = {
-        image: null !== (TO = TD.get(SO)) && void 0 !== TO ? TO : null
+    function Fj(UU, jU, eU) {
+      var nU;
+      const FU = eU ? `${UU}#${eU.join(",")}` : UU,
+        OU = ej.get(FU);
+      if (OU) return OU.image;
+      const pU = {
+        image: null !== (nU = nj.get(FU)) && void 0 !== nU ? nU : null
       };
-      return MD.set(SO, IO), DO().then((async OO => {
-        if (null === OO) return null;
-        const DO = new Image;
-        DO.crossOrigin = "anonymous", DO.src = OO, await DO.decode();
-        const TO = await createImageBitmap(DO);
-        if (!MO) return TO;
+      return ej.set(FU, pU), jU().then((async UU => {
+        if (null === UU) return null;
+        const jU = new Image;
+        jU.crossOrigin = "anonymous", jU.src = UU, await jU.decode();
+        const nU = await createImageBitmap(jU);
+        if (!eU) return nU;
         try {
-          return function(OO, DO) {
-            let [MO, TO, SO] = DO;
-            const HO = (0, aO.c)(OO.width, OO.height),
+          return function(UU, jU) {
+            let [eU, nU, FU] = jU;
+            const OU = (0, wU.g)(UU.width, UU.height),
               {
-                canvas: IO
-              } = HO;
-            return HO.drawImage(OO, 0, 0), HO.globalCompositeOperation = "multiply", HO.fillStyle = `rgb(${MO}, ${TO}, ${SO})`, HO.fillRect(0, 0, IO.width, IO.height), HO.globalCompositeOperation = "destination-in", HO.drawImage(OO, 0, 0), IO
-          }(TO, MO)
+                canvas: pU
+              } = OU;
+            return OU.drawImage(UU, 0, 0), OU.globalCompositeOperation = "multiply", OU.fillStyle = `rgb(${eU}, ${nU}, ${FU})`, OU.fillRect(0, 0, pU.width, pU.height), OU.globalCompositeOperation = "destination-in", OU.drawImage(UU, 0, 0), pU
+          }(nU, eU)
         } finally {
-          TO.close()
+          nU.close()
         }
-      })).then((OO => {
-        MD.get(SO) === IO && TD.delete(SO), OO !== IO.image && (IO.image = OO, bO(!1))
-      }), (DO => {
-        console.warn(`[bloxd-wasm-client] text icon ${OO} did not load`, DO), MD.get(SO) === IO && (MD.delete(SO), TD.delete(SO), null !== IO.image && bO(!1))
-      })), IO.image
-    }(0, zO.e)((() => {
-      TD.clear();
-      for (const [OO, {
-          image: DO
-        }] of MD) null !== DO && TD.set(OO, DO);
-      MD.clear(), bO(!1)
+      })).then((UU => {
+        ej.get(FU) === pU && nj.delete(FU), UU !== pU.image && (pU.image = UU, vU(!1))
+      }), (jU => {
+        console.warn(`[bloxd-wasm-client] text icon ${UU} did not load`, jU), ej.get(FU) === pU && (ej.delete(FU), nj.delete(FU), null !== pU.image && vU(!1))
+      })), pU.image
+    }(0, lU.e)((() => {
+      nj.clear();
+      for (const [UU, {
+          image: jU
+        }] of ej) null !== jU && nj.set(UU, jU);
+      ej.clear(), vU(!1)
     }));
-    const HD = new Set(TO.d),
-      ID = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const Oj = new Set(nU.c),
+      pj = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function uD() {
-      (0, jO.f)().catch((() => {}))
+    function Kj() {
+      (0, XU.g)().catch((() => {}))
     }
 
-    function kD(OO) {
-      return HD.has(OO) ? SD(`icon:${OO}`, (async () => {
-        var DO, MO;
-        return null !== (DO = null === (MO = (0, zO.k)()) || void 0 === MO ? void 0 : MO.textureUrl(OO)) && void 0 !== DO ? DO : (await (0, jO.d)()).ingameIconUrl(OO)
+    function Tj(UU) {
+      return Oj.has(UU) ? Fj(`icon:${UU}`, (async () => {
+        var jU, eU;
+        return null !== (jU = null === (eU = (0, lU.j)()) || void 0 === eU ? void 0 : eU.textureUrl(UU)) && void 0 !== jU ? jU : (await (0, XU.e)()).ingameIconUrl(UU)
       })) : null
     }
-    let aD = "unasked";
-    const QD = {
+    let wj = "unasked";
+    const qj = {
       get canSeeRealPlayerNames() {
-        return QO.featureFlags.canSeeRealPlayerNames
+        return qU.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return QO.featureFlags.canSeePlayerWrittenText
+        return qU.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return mO
+        return mU
       },
-      shownPlayerName: OO => (0, LO.h)(OO, BO.hiddenNames),
-      translate: (OO, DO) => {
-        const MO = "object" === typeof DO && null !== DO ? DO : void 0;
-        return BO.translate(OO, (0, LO.j)(MO, BO.hiddenNames))
+      shownPlayerName: UU => (0, uU.d)(UU, CU.hiddenNames),
+      translate: (UU, jU) => {
+        const eU = "object" === typeof jU && null !== jU ? jU : void 0;
+        return CU.translate(UU, (0, uU.f)(eU, CU.hiddenNames))
       },
-      keyBindingText: OO => BO.keyBindingText(OO),
-      socialBadge: OO => BO.socialBadge(OO, BO.hiddenNames),
-      iconImage: function(OO) {
-        if (HD.has(OO)) return kD(OO);
-        if ("unasked" === aD && (aD = "loading", (0, uO.f)().then((() => {
-            aD = "in", bO(!1)
-          }), (OO => {
-            aD = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", OO)
-          }))), "in" !== aD) return null;
-        const DO = (0, IO.e)(OO),
-          MO = void 0 === DO ? void 0 : (0, HO.itemTypeNameOf)(DO);
-        if ("Gun" === MO) return null;
-        const TO = (0, uO.b)(OO),
-          kO = void 0 !== MO && ID.has(MO);
-        if (kO && void 0 === TO) return null;
-        const aO = void 0 !== DO && "GrayscaleArmour" === (0, HO.itemTypeOf)(DO) || Object.hasOwn(SO.d, OO),
-          QO = null !== TO && void 0 !== TO ? TO : OO;
-        return SD(kO ? `block:${QO}` : `item:${QO}`, (async () => {
-          var OO, DO;
-          const MO = (0, zO.k)(),
-            TO = await (0, jO.f)();
-          return null !== (OO = null !== (DO = null === MO || void 0 === MO ? void 0 : MO.textureUrl(QO)) && void 0 !== DO ? DO : TO.itemSpriteUrl(QO)) && void 0 !== OO ? OO : kO ? null : TO.notFoundUrl()
-        }), aO ? (0, SO.f)(OO) : void 0)
+      keyBindingText: UU => CU.keyBindingText(UU),
+      socialBadge: UU => CU.socialBadge(UU, CU.hiddenNames),
+      iconImage: function(UU) {
+        if (Oj.has(UU)) return Tj(UU);
+        if ("unasked" === wj && (wj = "loading", (0, KU.e)().then((() => {
+            wj = "in", vU(!1)
+          }), (UU => {
+            wj = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", UU)
+          }))), "in" !== wj) return null;
+        const jU = (0, pU.d)(UU),
+          eU = void 0 === jU ? void 0 : (0, OU.itemTypeNameOf)(jU);
+        if ("Gun" === eU) return null;
+        const nU = (0, KU.b)(UU),
+          TU = void 0 !== eU && pj.has(eU);
+        if (TU && void 0 === nU) return null;
+        const wU = void 0 !== jU && "GrayscaleArmour" === (0, OU.itemTypeOf)(jU) || Object.hasOwn(FU.d, UU),
+          qU = null !== nU && void 0 !== nU ? nU : UU;
+        return Fj(TU ? `block:${qU}` : `item:${qU}`, (async () => {
+          var UU, jU;
+          const eU = (0, lU.j)(),
+            nU = await (0, XU.g)();
+          return null !== (UU = null !== (jU = null === eU || void 0 === eU ? void 0 : eU.textureUrl(qU)) && void 0 !== jU ? jU : nU.itemSpriteUrl(qU)) && void 0 !== UU ? UU : TU ? null : nU.notFoundUrl()
+        }), wU ? (0, FU.e)(UU) : void 0)
       },
-      effectImage: kD,
-      rankIcon: function(OO) {
-        const DO = qO.get(OO);
-        if (DO) return DO;
-        const MO = (0, lO.m)(OO);
-        return MO ? (qO.set(OO, MO), MO) : ((0, lO.e)() ? rO.has(OO) || (rO.add(OO), console.warn(`[bloxd-wasm-client] unknown rank icon "${OO}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : hO = !0, null)
+      effectImage: Tj,
+      rankIcon: function(UU) {
+        const jU = VU.get(UU);
+        if (jU) return jU;
+        const eU = (0, GU.o)(UU);
+        return eU ? (VU.set(UU, eU), eU) : ((0, GU.h)() ? iU.has(UU) || (iU.add(UU), console.warn(`[bloxd-wasm-client] unknown rank icon "${UU}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : yU = !0, null)
       },
-      isItemName: OO => void 0 !== (0, IO.e)(OO),
-      glyphsShown: OO => {
-        GO.loadFor(OO)
+      isItemName: UU => void 0 !== (0, pU.d)(UU),
+      glyphsShown: UU => {
+        PU.loadFor(UU)
       },
-      boardDrawn: (OO, DO) => {
-        ! function(OO, DO, MO) {
-          for (const TO of UO) MO.drawsWithout(TO, OO) && sO.add(TO);
-          !DO || RO || AO.has(OO) || (AO.add(OO), AO.size > 64 && (AO.clear(), RO = !0))
-        }(OO, DO, GO)
+      boardDrawn: (UU, jU) => {
+        ! function(UU, jU, eU) {
+          for (const nU of LU) eU.drawsWithout(nU, UU) && SU.add(nU);
+          !jU || NU || cU.has(UU) || (cU.add(UU), cU.size > 64 && (cU.clear(), NU = !0))
+        }(UU, jU, PU)
       }
     }
   },
-  41329: (OO, DO, MO) => {
-    function TO() {
-      return MO(41336)
+  41764: (UU, jU, eU) => {
+    function nU() {
+      return eU(41773)
     }
 
-    function SO() {
-      return MO(41342)
+    function FU() {
+      return eU(41780)
     }
 
-    function HO(OO) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(OO)
+    function OU(UU) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(UU)
     }
-    MO.d(DO, {
-      b: () => HO,
-      c: () => TO,
-      d: () => SO
+    eU.d(jU, {
+      d: () => OU,
+      e: () => nU,
+      f: () => FU
     })
   },
-  9569: (OO, DO, MO) => {
-    function TO(OO) {
-      let DO = HO[OO];
-      const MO = OO.split(" ");
-      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
-        const OO = MO.join(" "),
-          TO = SO[OO];
-        TO && (DO = TO)
+  9933: (UU, jU, eU) => {
+    function nU(UU) {
+      let jU = OU[UU];
+      const eU = UU.split(" ");
+      if (eU.splice(eU.length - 2, 2), eU.length > 0) {
+        const UU = eU.join(" "),
+          nU = FU[UU];
+        nU && (jU = nU)
       }
-      return DO
+      return jU
     }
-    MO.d(DO, {
-      d: () => HO,
-      f: () => TO
+    eU.d(jU, {
+      d: () => OU,
+      e: () => nU
     });
-    const SO = {
+    const FU = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1046,7 +1046,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      HO = {
+      OU = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1054,46 +1054,46 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41257: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => PO,
-      i: () => EO,
-      k: () => LO
+  41697: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      e: () => WU,
+      i: () => JU,
+      j: () => uU
     });
-    var TO = MO(39102);
-    const SO = !1,
-      HO = 12e3,
-      IO = 101,
-      uO = TO.e,
-      kO = (() => {
-        const OO = (HO / 1e3) ** (1 / (IO - 2)),
-          DO = 1e3 / uO,
-          MO = [0, 0];
-        for (let TO = 2; TO <= IO; TO++) MO.push(MO[TO - 1] + Math.round(DO * OO ** (TO - 2)) * uO);
-        return MO
+    var nU = eU(39538);
+    const FU = !1,
+      OU = 12e3,
+      pU = 101,
+      KU = nU.d,
+      TU = (() => {
+        const UU = (OU / 1e3) ** (1 / (pU - 2)),
+          jU = 1e3 / KU,
+          eU = [0, 0];
+        for (let nU = 2; nU <= pU; nU++) eU.push(eU[nU - 1] + Math.round(jU * UU ** (nU - 2)) * KU);
+        return eU
       })();
 
-    function aO(OO) {
-      return OO < IO ? kO[OO + 1] - kO[OO] : HO
+    function wU(UU) {
+      return UU < pU ? TU[UU + 1] - TU[UU] : OU
     }
 
-    function QO(OO) {
-      return OO <= IO ? kO[Math.max(OO, 1)] : kO[IO] + (OO - IO) * HO
+    function qU(UU) {
+      return UU <= pU ? TU[Math.max(UU, 1)] : TU[pU] + (UU - pU) * OU
     }
 
-    function LO(OO) {
-      let DO;
-      if (OO >= kO[IO]) DO = IO + Math.floor((OO - kO[IO]) / HO);
+    function uU(UU) {
+      let jU;
+      if (UU >= TU[pU]) jU = pU + Math.floor((UU - TU[pU]) / OU);
       else
-        for (DO = 1; kO[DO + 1] <= OO;) DO++;
+        for (jU = 1; TU[jU + 1] <= UU;) jU++;
       return {
-        level: DO,
-        xpIntoLevel: OO - QO(DO),
-        xpForNextLevel: aO(DO)
+        level: jU,
+        xpIntoLevel: UU - qU(jU),
+        xpForNextLevel: wU(jU)
       }
     }
-    const gO = [
+    const AU = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1103,7 +1103,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      zO = {
+      lU = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1114,43 +1114,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function EO(OO) {
-      return zO[function(OO) {
-        var DO;
-        return (null !== (DO = gO.findLast((DO => {
-          let [, MO] = DO;
-          return OO >= MO
-        }))) && void 0 !== DO ? DO : gO[0])[0]
-      }(OO)]
+    function JU(UU) {
+      return lU[function(UU) {
+        var jU;
+        return (null !== (jU = AU.findLast((jU => {
+          let [, eU] = jU;
+          return UU >= eU
+        }))) && void 0 !== jU ? jU : AU[0])[0]
+      }(UU)]
     }
-    const PO = "trophy"
+    const WU = "trophy"
   },
-  9561: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => SO
+  9931: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU,
+      e: () => FU
     });
-    const TO = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      SO = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const nU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      FU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  39102: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  39538: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => nU
     });
-    const TO = 10
+    const nU = 10
   },
-  7769: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO
+  8010: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU
     });
-    const TO = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const nU = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41336: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41773: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41342: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41780: (UU, jU, eU) => {
+    UU.exports = eU.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

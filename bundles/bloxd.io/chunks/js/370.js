@@ -1,26 +1,26 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55562: (OO, DO, MO) => {
-    function TO() {
-      return TO = Object.assign ? Object.assign.bind() : function(OO) {
-        for (var DO = 1; DO < arguments.length; DO++) {
-          var MO = arguments[DO];
-          for (var TO in MO)({}).hasOwnProperty.call(MO, TO) && (OO[TO] = MO[TO])
+  55833: (UU, jU, eU) => {
+    function nU() {
+      return nU = Object.assign ? Object.assign.bind() : function(UU) {
+        for (var jU = 1; jU < arguments.length; jU++) {
+          var eU = arguments[jU];
+          for (var nU in eU)({}).hasOwnProperty.call(eU, nU) && (UU[nU] = eU[nU])
         }
-        return OO
-      }, TO.apply(null, arguments)
+        return UU
+      }, nU.apply(null, arguments)
     }
-    MO.d(DO, {
-      b: () => gO,
-      d: () => uO
+    eU.d(jU, {
+      d: () => AU,
+      g: () => KU
     });
-    var SO = !1;
+    var FU = !1;
     try {
-      SO = "undefined" !== typeof localStorage
-    } catch (EO) {}
-    var HO = "undefined" !== typeof process,
-      IO = SO && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || HO && {
+      FU = "undefined" !== typeof localStorage
+    } catch (JU) {}
+    var OU = "undefined" !== typeof process,
+      pU = FU && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || OU && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(OO) {
+      }.DEBUG ? console.log : function(UU) {
         return ""
       };
 
-    function uO(OO, DO, MO, SO, HO) {
-      void 0 === SO && (SO = {});
-      var IO = TO({}, QO(MO), SO),
-        uO = function(OO, DO, MO, SO, HO) {
-          var IO = [].concat(DO),
-            uO = zO(OO, MO, SO),
-            kO = uO.compilerHost,
-            aO = uO.updateFile,
-            QO = uO.deleteFile,
-            LO = new Map,
-            gO = 0,
-            EO = TO({}, kO, {
+    function KU(UU, jU, eU, FU, OU) {
+      void 0 === FU && (FU = {});
+      var pU = nU({}, qU(eU), FU),
+        KU = function(UU, jU, eU, FU, OU) {
+          var pU = [].concat(jU),
+            KU = lU(UU, eU, FU),
+            TU = KU.compilerHost,
+            wU = KU.updateFile,
+            qU = KU.deleteFile,
+            uU = new Map,
+            AU = 0,
+            JU = nU({}, TU, {
               getProjectVersion: function() {
-                return gO.toString()
+                return AU.toString()
               },
               getCompilationSettings: function() {
-                return MO
+                return eU
               },
               getCustomTransformers: function() {
-                return HO
+                return OU
               },
               getScriptFileNames: function() {
-                return IO.slice()
+                return pU.slice()
               },
-              getScriptSnapshot: function(DO) {
-                var MO = OO.readFile(DO);
-                if (MO && "string" === typeof MO) return SO.ScriptSnapshot.fromString(MO)
+              getScriptSnapshot: function(jU) {
+                var eU = UU.readFile(jU);
+                if (eU && "string" === typeof eU) return FU.ScriptSnapshot.fromString(eU)
               },
-              getScriptVersion: function(OO) {
-                return LO.get(OO) || "0"
+              getScriptVersion: function(UU) {
+                return uU.get(UU) || "0"
               },
-              writeFile: OO.writeFile
+              writeFile: UU.writeFile
             }),
-            PO = {
-              languageServiceHost: EO,
-              updateFile: function(OO) {
-                gO++, LO.set(OO.fileName, gO.toString()), IO.includes(OO.fileName) || IO.push(OO.fileName), aO(OO)
+            WU = {
+              languageServiceHost: JU,
+              updateFile: function(UU) {
+                AU++, uU.set(UU.fileName, AU.toString()), pU.includes(UU.fileName) || pU.push(UU.fileName), wU(UU)
               },
-              deleteFile: function(OO) {
-                gO++, LO.set(OO.fileName, gO.toString());
-                var DO = IO.indexOf(OO.fileName); - 1 !== DO && IO.splice(DO, 1), QO(OO)
+              deleteFile: function(UU) {
+                AU++, uU.set(UU.fileName, AU.toString());
+                var jU = pU.indexOf(UU.fileName); - 1 !== jU && pU.splice(jU, 1), qU(UU)
               }
             };
-          return PO
-        }(OO, DO, IO, MO, HO),
-        kO = uO.languageServiceHost,
-        aO = uO.updateFile,
-        LO = uO.deleteFile,
-        gO = MO.createLanguageService(kO),
-        EO = gO.getCompilerOptionsDiagnostics();
-      if (EO.length) {
-        var PO = zO(OO, SO, MO);
-        throw new Error(MO.formatDiagnostics(EO, PO.compilerHost))
+          return WU
+        }(UU, jU, pU, eU, OU),
+        TU = KU.languageServiceHost,
+        wU = KU.updateFile,
+        uU = KU.deleteFile,
+        AU = eU.createLanguageService(TU),
+        JU = AU.getCompilerOptionsDiagnostics();
+      if (JU.length) {
+        var WU = lU(UU, FU, eU);
+        throw new Error(eU.formatDiagnostics(JU, WU.compilerHost))
       }
       return {
         name: "vfs",
-        sys: OO,
-        languageService: gO,
-        getSourceFile: function(OO) {
-          var DO;
-          return null == (DO = gO.getProgram()) ? void 0 : DO.getSourceFile(OO)
+        sys: UU,
+        languageService: AU,
+        getSourceFile: function(UU) {
+          var jU;
+          return null == (jU = AU.getProgram()) ? void 0 : jU.getSourceFile(UU)
         },
-        createFile: function(OO, DO) {
-          aO(MO.createSourceFile(OO, DO, IO.target, !1))
+        createFile: function(UU, jU) {
+          wU(eU.createSourceFile(UU, jU, pU.target, !1))
         },
-        updateFile: function(OO, DO, TO) {
-          var SO = gO.getProgram().getSourceFile(OO);
-          if (!SO) throw new Error("Did not find a source file for " + OO);
-          var HO = SO.text,
-            IO = null != TO ? TO : MO.createTextSpan(0, HO.length),
-            uO = HO.slice(0, IO.start) + DO + HO.slice(IO.start + IO.length),
-            kO = MO.updateSourceFile(SO, uO, {
-              span: IO,
-              newLength: DO.length
+        updateFile: function(UU, jU, nU) {
+          var FU = AU.getProgram().getSourceFile(UU);
+          if (!FU) throw new Error("Did not find a source file for " + UU);
+          var OU = FU.text,
+            pU = null != nU ? nU : eU.createTextSpan(0, OU.length),
+            KU = OU.slice(0, pU.start) + jU + OU.slice(pU.start + pU.length),
+            TU = eU.updateSourceFile(FU, KU, {
+              span: pU,
+              newLength: jU.length
             });
-          aO(kO)
+          wU(TU)
         },
-        deleteFile: function(OO) {
-          var DO = gO.getProgram().getSourceFile(OO);
-          DO && LO(DO)
+        deleteFile: function(UU) {
+          var jU = AU.getProgram().getSourceFile(UU);
+          jU && uU(jU)
         }
       }
     }
 
-    function kO(OO) {
-      throw new Error("Method '" + OO + "' is not implemented.")
+    function TU(UU) {
+      throw new Error("Method '" + UU + "' is not implemented.")
     }
 
-    function aO(OO, DO) {
+    function wU(UU, jU) {
       return function() {
-        for (var MO = arguments.length, TO = new Array(MO), SO = 0; SO < MO; SO++) TO[SO] = arguments[SO];
-        var HO = DO.apply(void 0, TO),
-          uO = "string" === typeof HO ? HO.slice(0, 80) + "..." : HO;
-        return IO.apply(void 0, ["> " + OO].concat(TO)), IO("< " + uO), HO
+        for (var eU = arguments.length, nU = new Array(eU), FU = 0; FU < eU; FU++) nU[FU] = arguments[FU];
+        var OU = jU.apply(void 0, nU),
+          KU = "string" === typeof OU ? OU.slice(0, 80) + "..." : OU;
+        return pU.apply(void 0, ["> " + UU].concat(nU)), pU("< " + KU), OU
       }
     }
-    var QO = function(OO) {
-        return TO({}, OO.getDefaultCompilerOptions(), {
-          jsx: OO.JsxEmit.React,
+    var qU = function(UU) {
+        return nU({}, UU.getDefaultCompilerOptions(), {
+          jsx: UU.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: OO.ModuleKind.ESNext,
+          module: UU.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, OO.versionMajorMinor && Number(OO.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, UU.versionMajorMinor && Number(UU.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: OO.ModuleResolutionKind.NodeJs
+          moduleResolution: UU.ModuleResolutionKind.NodeJs
         })
       },
-      LO = function(OO) {
-        return OO.replace("/", "/lib.").toLowerCase()
+      uU = function(UU) {
+        return UU.replace("/", "/lib.").toLowerCase()
       };
 
-    function gO(OO) {
+    function AU(UU) {
       return {
         args: [],
         createDirectory: function() {
-          return kO("createDirectory")
+          return TU("createDirectory")
         },
-        directoryExists: aO("directoryExists", (function(DO) {
-          return Array.from(OO.keys()).some((function(OO) {
-            return OO.startsWith(DO)
+        directoryExists: wU("directoryExists", (function(jU) {
+          return Array.from(UU.keys()).some((function(UU) {
+            return UU.startsWith(jU)
           }))
         })),
         exit: function() {
-          return kO("exit")
+          return TU("exit")
         },
-        fileExists: aO("fileExists", (function(DO) {
-          return OO.has(DO) || OO.has(LO(DO))
+        fileExists: wU("fileExists", (function(jU) {
+          return UU.has(jU) || UU.has(uU(jU))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return kO("getExecutingFilePath")
+          return TU("getExecutingFilePath")
         },
-        readDirectory: aO("readDirectory", (function(DO) {
-          return "/" === DO ? Array.from(OO.keys()) : []
+        readDirectory: wU("readDirectory", (function(jU) {
+          return "/" === jU ? Array.from(UU.keys()) : []
         })),
-        readFile: aO("readFile", (function(DO) {
-          var MO;
-          return null != (MO = OO.get(DO)) ? MO : OO.get(LO(DO))
+        readFile: wU("readFile", (function(jU) {
+          var eU;
+          return null != (eU = UU.get(jU)) ? eU : UU.get(uU(jU))
         })),
-        resolvePath: function(OO) {
-          return OO
+        resolvePath: function(UU) {
+          return UU
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return kO("write")
+          return TU("write")
         },
-        writeFile: function(DO, MO) {
-          OO.set(DO, MO)
+        writeFile: function(jU, eU) {
+          UU.set(jU, eU)
         },
-        deleteFile: function(DO) {
-          OO.delete(DO)
+        deleteFile: function(jU) {
+          UU.delete(jU)
         }
       }
     }
 
-    function zO(OO, DO, MO) {
-      var SO = new Map;
+    function lU(UU, jU, eU) {
+      var FU = new Map;
       return {
-        compilerHost: TO({}, OO, {
-          getCanonicalFileName: function(OO) {
-            return OO
+        compilerHost: nU({}, UU, {
+          getCanonicalFileName: function(UU) {
+            return UU
           },
           getDefaultLibFileName: function() {
-            return "/" + MO.getDefaultLibFileName(DO)
+            return "/" + eU.getDefaultLibFileName(jU)
           },
           getNewLine: function() {
-            return OO.newLine
+            return UU.newLine
           },
-          getSourceFile: function(TO, HO) {
-            var IO, uO;
-            return SO.get(TO) || (uO = MO.createSourceFile(TO, OO.readFile(TO), null != (IO = null != HO ? HO : DO.target) ? IO : QO(MO).target, !1), SO.set(uO.fileName, uO), uO)
+          getSourceFile: function(nU, OU) {
+            var pU, KU;
+            return FU.get(nU) || (KU = eU.createSourceFile(nU, UU.readFile(nU), null != (pU = null != OU ? OU : jU.target) ? pU : qU(eU).target, !1), FU.set(KU.fileName, KU), KU)
           },
           useCaseSensitiveFileNames: function() {
-            return OO.useCaseSensitiveFileNames
+            return UU.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(DO) {
-          var MO = SO.has(DO.fileName);
-          return OO.writeFile(DO.fileName, DO.text), SO.set(DO.fileName, DO), MO
+        updateFile: function(jU) {
+          var eU = FU.has(jU.fileName);
+          return UU.writeFile(jU.fileName, jU.text), FU.set(jU.fileName, jU), eU
         },
-        deleteFile: function(DO) {
-          var MO = SO.has(DO.fileName);
-          return SO.delete(DO.fileName), OO.deleteFile(DO.fileName), MO
+        deleteFile: function(jU) {
+          var eU = FU.has(jU.fileName);
+          return FU.delete(jU.fileName), UU.deleteFile(jU.fileName), eU
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

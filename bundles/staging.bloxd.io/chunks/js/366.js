@@ -1,67 +1,67 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  55472: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => TT
+  55741: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => nn
     });
-    var TO = MO(55478),
-      SO = MO(55528),
-      HO = MO(55532),
-      IO = MO(63),
-      uO = MO(80),
-      kO = MO(55542),
-      aO = MO(55551),
-      QO = MO(7698),
-      LO = MO(55554),
-      gO = MO(2558),
-      zO = MO(55562),
-      EO = MO(55583),
-      PO = MO.n(EO),
-      xO = MO(55536),
-      XO = MO(55538),
-      pO = MO(1951),
-      wO = MO(42248),
-      CO = MO(706),
-      ZO = MO(4232),
-      KO = MO(41313),
-      UO = MO(1926),
-      sO = MO(675),
-      AO = MO(1538),
-      RO = MO(55628),
-      jO = MO(55481),
-      eO = MO(55489),
-      yO = MO(2601),
-      iO = MO(3411),
-      YO = MO(18),
-      WO = MO(1415),
-      fO = MO(42326);
-    const NO = 1e4,
-      lO = 250,
-      dO = 250;
-    var qO = MO(55507);
-    const hO = 50,
-      rO = 100;
-    const cO = 2e3,
-      JO = jO.y.define(),
-      BO = jO.y.define(),
-      mO = jO.y.define();
-    class FO extends eO.t {
-      constructor(OO, DO, MO) {
-        super(), this.colour = OO, this.playerName = DO, this.showName = MO
+    var nU = eU(55746),
+      FU = eU(55796),
+      OU = eU(55800),
+      pU = eU(70),
+      KU = eU(91),
+      TU = eU(55814),
+      wU = eU(55821),
+      qU = eU(7931),
+      uU = eU(55825),
+      AU = eU(2648),
+      lU = eU(55833),
+      JU = eU(55847),
+      WU = eU.n(JU),
+      aU = eU(55806),
+      zU = eU(55812),
+      fU = eU(1985),
+      tU = eU(42601),
+      HU = eU(811),
+      DU = eU(4335),
+      RU = eU(41751),
+      LU = eU(1970),
+      SU = eU(783),
+      cU = eU(1580),
+      NU = eU(55891),
+      XU = eU(55755),
+      oU = eU(55757),
+      EU = eU(2690),
+      BU = eU(3536),
+      ZU = eU(22),
+      rU = eU(1475),
+      YU = eU(42692);
+    const IU = 1e4,
+      GU = 250,
+      hU = 250;
+    var VU = eU(55778);
+    const yU = 50,
+      iU = 100;
+    const gU = 2e3,
+      QU = XU.A.define(),
+      CU = XU.A.define(),
+      mU = XU.A.define();
+    class kU extends oU.m {
+      constructor(UU, jU, eU) {
+        super(), this.colour = UU, this.playerName = jU, this.showName = eU
       }
       toDOM() {
-        const OO = document.createElement("span");
-        OO.className = "cm-remote-cursor-wrapper", OO.style.borderLeftColor = this.colour;
-        const DO = document.createElement("span");
-        if (DO.className = "cm-remote-cursor", DO.style.borderLeftColor = this.colour, OO.appendChild(DO), this.showName) {
-          const DO = document.createElement("span");
-          DO.className = "cm-remote-cursor-name", DO.style.backgroundColor = this.colour, DO.textContent = this.playerName, OO.appendChild(DO)
+        const UU = document.createElement("span");
+        UU.className = "cm-remote-cursor-wrapper", UU.style.borderLeftColor = this.colour;
+        const jU = document.createElement("span");
+        if (jU.className = "cm-remote-cursor", jU.style.borderLeftColor = this.colour, UU.appendChild(jU), this.showName) {
+          const jU = document.createElement("span");
+          jU.className = "cm-remote-cursor-name", jU.style.backgroundColor = this.colour, jU.textContent = this.playerName, UU.appendChild(jU)
         }
-        return OO
+        return UU
       }
-      eq(OO) {
-        return this.colour === OO.colour && this.playerName === OO.playerName && this.showName === OO.showName
+      eq(UU) {
+        return this.colour === UU.colour && this.playerName === UU.playerName && this.showName === UU.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function tO(OO, DO) {
-      const MO = [],
-        TO = [];
-      for (const [, IO] of OO) {
-        const OO = DO - IO.lastMoved < cO;
-        if (MO.push({
-            pos: IO.head,
-            decoration: eO.b.widget({
-              widget: new FO(IO.colour, IO.playerName, OO),
+    function sU(UU, jU) {
+      const eU = [],
+        nU = [];
+      for (const [, pU] of UU) {
+        const UU = jU - pU.lastMoved < gU;
+        if (eU.push({
+            pos: pU.head,
+            decoration: oU.c.widget({
+              widget: new kU(pU.colour, pU.playerName, UU),
               side: 1
             })
-          }), IO.anchor !== IO.head) {
-          const OO = Math.min(IO.anchor, IO.head),
-            DO = Math.max(IO.anchor, IO.head);
-          TO.push({
-            from: OO,
-            to: DO,
-            decoration: eO.b.mark({
+          }), pU.anchor !== pU.head) {
+          const UU = Math.min(pU.anchor, pU.head),
+            jU = Math.max(pU.anchor, pU.head);
+          nU.push({
+            from: UU,
+            to: jU,
+            decoration: oU.c.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${IO.colour}33`
+                style: `background-color: ${pU.colour}33`
               }
             })
           })
         }
       }
-      const SO = new jO.r,
-        HO = [];
-      for (const IO of MO) HO.push({
+      const FU = new XU.w,
+        OU = [];
+      for (const pU of eU) OU.push({
         bias: 1,
-        deco: IO.decoration,
-        from: IO.pos,
-        to: IO.pos
+        deco: pU.decoration,
+        from: pU.pos,
+        to: pU.pos
       });
-      for (const IO of TO) HO.push({
+      for (const pU of nU) OU.push({
         bias: 0,
-        deco: IO.decoration,
-        from: IO.from,
-        to: IO.to
+        deco: pU.decoration,
+        from: pU.from,
+        to: pU.to
       });
-      HO.sort(((OO, DO) => OO.from - DO.from || OO.deco.startSide - DO.deco.startSide || OO.bias - DO.bias));
-      for (const IO of HO) SO.add(IO.from, IO.to, IO.deco);
-      return SO.finish()
+      OU.sort(((UU, jU) => UU.from - jU.from || UU.deco.startSide - jU.deco.startSide || UU.bias - jU.bias));
+      for (const pU of OU) FU.add(pU.from, pU.to, pU.deco);
+      return FU.finish()
     }
-    const oO = jO.A.define({
+    const bU = XU.B.define({
       create: () => ({
         cursors: new Map,
-        eS: eO.b.none
+        ZF: oU.c.none
       }),
-      update(OO, DO) {
-        let MO = OO.cursors,
-          TO = !1;
-        if (DO.docChanged) {
-          const OO = new Map;
-          for (const [TO, SO] of MO) OO.set(TO, {
-            ...SO,
-            anchor: DO.changes.mapPos(SO.anchor, 1),
-            head: DO.changes.mapPos(SO.head, 1)
+      update(UU, jU) {
+        let eU = UU.cursors,
+          nU = !1;
+        if (jU.docChanged) {
+          const UU = new Map;
+          for (const [nU, FU] of eU) UU.set(nU, {
+            ...FU,
+            anchor: jU.changes.mapPos(FU.anchor, 1),
+            head: jU.changes.mapPos(FU.head, 1)
           });
-          MO = OO, TO = !0
+          eU = UU, nU = !0
         }
-        for (const SO of DO.effects)
-          if (SO.is(JO)) {
-            if (!Number.isInteger(SO.value.anchor) || !Number.isInteger(SO.value.head)) {
-              console.warn(`Code Editor: ignored player ${SO.value.playerId}'s cursor at ${SO.value.anchor}-${SO.value.head}`);
+        for (const FU of jU.effects)
+          if (FU.is(QU)) {
+            if (!Number.isInteger(FU.value.anchor) || !Number.isInteger(FU.value.head)) {
+              console.warn(`Code Editor: ignored player ${FU.value.playerId}'s cursor at ${FU.value.anchor}-${FU.value.head}`);
               continue
             }
-            const HO = DO.state.doc.length,
-              IO = {
-                ...SO.value,
-                anchor: Math.min(SO.value.anchor, HO),
-                head: Math.min(SO.value.head, HO)
+            const OU = jU.state.doc.length,
+              pU = {
+                ...FU.value,
+                anchor: Math.min(FU.value.anchor, OU),
+                head: Math.min(FU.value.head, OU)
               };
-            MO === OO.cursors && (MO = new Map(MO)), MO.set(IO.playerId, IO), TO = !0
-          } else SO.is(BO) ? MO.has(SO.value) && (MO === OO.cursors && (MO = new Map(MO)), MO.delete(SO.value), TO = !0) : SO.is(mO) && (TO = !0);
-        return TO ? {
-          cursors: MO,
-          eS: tO(MO, Date.now())
-        } : OO
+            eU === UU.cursors && (eU = new Map(eU)), eU.set(pU.playerId, pU), nU = !0
+          } else FU.is(CU) ? eU.has(FU.value) && (eU === UU.cursors && (eU = new Map(eU)), eU.delete(FU.value), nU = !0) : FU.is(mU) && (nU = !0);
+        return nU ? {
+          cursors: eU,
+          ZF: sU(eU, Date.now())
+        } : UU
       },
-      provide: OO => eO.j.eS.from(OO, (OO => OO.eS))
+      provide: UU => oU.i.ZF.from(UU, (UU => UU.ZF))
     });
-    const vO = jO.y.define(),
-      VO = eO.b.mark({
+    const MU = XU.A.define(),
+      xU = oU.c.mark({
         class: "CodeInsertFlash"
       }),
-      bO = jO.A.define({
-        create: () => eO.b.none,
-        update(OO, DO) {
-          let MO = OO.map(DO.changes);
-          for (const TO of DO.effects) TO.is(vO) && (MO = TO.value ? eO.b.set(VO.range(TO.value.from, TO.value.to)) : eO.b.none);
-          return MO
+      vU = XU.B.define({
+        create: () => oU.c.none,
+        update(UU, jU) {
+          let eU = UU.map(jU.changes);
+          for (const nU of jU.effects) nU.is(MU) && (eU = nU.value ? oU.c.set(xU.range(nU.value.from, nU.value.to)) : oU.c.none);
+          return eU
         },
-        provide: OO => eO.j.eS.from(OO)
+        provide: UU => oU.i.ZF.from(UU)
       }),
-      GO = jO.A.define({
+      PU = XU.B.define({
         create: () => !1,
-        update: (OO, DO) => OO || void 0 !== DO.annotation(jO.C.userEvent) && !DO.annotation(jO.C.remote)
+        update: (UU, jU) => UU || void 0 !== jU.annotation(XU.H.userEvent) && !jU.annotation(XU.H.remote)
       }),
-      nO = [bO, GO];
+      dU = [vU, PU];
 
-    function OD(OO) {
-      return OO.field(GO)
+    function Uj(UU) {
+      return UU.field(PU)
     }
-    const DD = jO.y.define(),
-      MD = ["CodeLineFlash", "CodeLineFlashAgain"].map((OO => eO.b.line({
+    const jj = XU.A.define(),
+      ej = ["CodeLineFlash", "CodeLineFlashAgain"].map((UU => oU.c.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${OO} 1500ms ease-out`
+          style: `animation: ${UU} 1500ms ease-out`
         }
       }))),
-      TD = [jO.A.define({
-        create: () => eO.b.none,
-        update(OO, DO) {
-          let MO = OO.map(DO.changes);
-          for (const TO of DO.effects)
-            if (TO.is(DD)) {
-              const OO = MD[MO.iter().value === MD[0] ? 1 : 0];
-              MO = null === TO.value ? eO.b.none : eO.b.set(OO.range(TO.value))
-            } return MO
+      nj = [XU.B.define({
+        create: () => oU.c.none,
+        update(UU, jU) {
+          let eU = UU.map(jU.changes);
+          for (const nU of jU.effects)
+            if (nU.is(jj)) {
+              const UU = ej[eU.iter().value === ej[0] ? 1 : 0];
+              eU = null === nU.value ? oU.c.none : oU.c.set(UU.range(nU.value))
+            } return eU
         },
-        provide: OO => eO.j.eS.from(OO)
-      }), eO.q.fromClass(class {
-        constructor(OO) {
-          this.view = OO, this.timer = void 0
+        provide: UU => oU.i.ZF.from(UU)
+      }), oU.k.fromClass(class {
+        constructor(UU) {
+          this.view = UU, this.timer = void 0
         }
-        update(OO) {
-          OO.transactions.some((OO => OO.effects.some((OO => OO.is(DD) && null !== OO.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(UU) {
+          UU.transactions.some((UU => UU.effects.some((UU => UU.is(jj) && null !== UU.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: DD.of(null)
+              effects: jj.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      SD = 3e4;
+      Fj = 3e4;
 
-    function HD(OO, DO) {
-      const MO = (0, IO.useRef)(null);
-      (0, IO.useEffect)((() => {
-        var OO;
-        (null === (OO = MO.current) || void 0 === OO ? void 0 : OO.path) !== DO && (MO.current = null)
-      }), [DO]);
-      const TO = OO => {
-        var TO;
-        const SO = MO.current;
-        if (null === OO || void 0 === OO || !OO.dom.isConnected || !SO || SO.path !== DO) return;
-        MO.current = null;
+    function Oj(UU, jU) {
+      const eU = (0, pU.useRef)(null);
+      (0, pU.useEffect)((() => {
+        var UU;
+        (null === (UU = eU.current) || void 0 === UU ? void 0 : UU.path) !== jU && (eU.current = null)
+      }), [jU]);
+      const nU = UU => {
+        var nU;
+        const FU = eU.current;
+        if (null === UU || void 0 === UU || !UU.dom.isConnected || !FU || FU.path !== jU) return;
+        eU.current = null;
         const {
-          LL: IO
-        } = SO;
-        if (IO && null !== IO.text && performance.now() - IO.at < SD) {
-          const DO = function(OO, DO) {
-            if (OO === DO) return null;
-            const MO = Math.min(OO.length, DO.length);
-            let TO = 0;
-            for (; TO < MO && OO[TO] === DO[TO];) TO++;
-            let SO = 0;
-            for (; SO < MO - TO && OO[OO.length - 1 - SO] === DO[DO.length - 1 - SO];) SO++;
+          Wu: pU
+        } = FU;
+        if (pU && null !== pU.text && performance.now() - pU.at < Fj) {
+          const jU = function(UU, jU) {
+            if (UU === jU) return null;
+            const eU = Math.min(UU.length, jU.length);
+            let nU = 0;
+            for (; nU < eU && UU[nU] === jU[nU];) nU++;
+            let FU = 0;
+            for (; FU < eU - nU && UU[UU.length - 1 - FU] === jU[jU.length - 1 - FU];) FU++;
             return {
-              from: TO,
-              to: OO.length - SO,
-              insert: DO.slice(TO, DO.length - SO)
+              from: nU,
+              to: UU.length - FU,
+              insert: jU.slice(nU, jU.length - FU)
             }
-          }(OO.state.doc.toString(), IO.text);
-          null !== DO && OO.dispatch({
-            changes: DO,
-            userEvent: IO.placed ? "input" : void 0
+          }(UU.state.doc.toString(), pU.text);
+          null !== jU && UU.dispatch({
+            changes: jU,
+            userEvent: pU.placed ? "input" : void 0
           })
         }
         const {
-          doc: uO
-        } = OO.state, kO = uO.line(Math.min(Math.max(SO.line, 1), uO.lines)), aO = kO.from + Math.min(null !== (TO = SO.column) && void 0 !== TO ? TO : 0, kO.length), QO = [HO.d.scrollIntoView(aO, {
+          doc: KU
+        } = UU.state, TU = KU.line(Math.min(Math.max(FU.line, 1), KU.lines)), wU = TU.from + Math.min(null !== (nU = FU.column) && void 0 !== nU ? nU : 0, TU.length), qU = [OU.d.scrollIntoView(wU, {
           y: "center"
-        }), ...IO ? [] : [DD.of(kO.from)]];
-        OO.dispatch({
+        }), ...pU ? [] : [jj.of(TU.from)]];
+        UU.dispatch({
           selection: {
-            anchor: aO
+            anchor: wU
           },
-          effects: QO,
-          userEvent: null !== IO && void 0 !== IO && IO.placed ? "select" : void 0
-        }), !1 !== (null === IO || void 0 === IO ? void 0 : IO.focused) && OO.focus()
+          effects: qU,
+          userEvent: null !== pU && void 0 !== pU && pU.placed ? "select" : void 0
+        }), !1 !== (null === pU || void 0 === pU ? void 0 : pU.focused) && UU.focus()
       };
-      return (0, UO.f)("CodeEditorGoToLine", (DO => {
-        MO.current = DO, TO(OO.current)
-      })), (0, UO.f)("CodeEditorKeepEdits", (() => {
-        const TO = OO.current;
-        if (null === TO || !TO.dom.isConnected || null === DO) return;
+      return (0, LU.f)("CodeEditorGoToLine", (jU => {
+        eU.current = jU, nU(UU.current)
+      })), (0, LU.f)("CodeEditorKeepEdits", (() => {
+        const nU = UU.current;
+        if (null === nU || !nU.dom.isConnected || null === jU) return;
         const {
-          doc: SO,
-          selection: HO
-        } = TO.state, {
-          head: IO
-        } = HO.main, uO = SO.lineAt(IO), kO = {
-          text: (0, RO.k)(TO.state).length > 0 ? SO.toString() : null,
+          doc: FU,
+          selection: OU
+        } = nU.state, {
+          head: pU
+        } = OU.main, KU = FU.lineAt(pU), TU = {
+          text: (0, NU.e)(nU.state).length > 0 ? FU.toString() : null,
           at: performance.now(),
-          focused: TO.hasFocus,
-          placed: OD(TO.state)
+          focused: nU.hasFocus,
+          placed: Uj(nU.state)
         };
-        MO.current = {
-          path: DO,
-          line: uO.number,
-          column: IO - uO.from,
-          LL: kO
+        eU.current = {
+          path: jU,
+          line: KU.number,
+          column: pU - KU.from,
+          Wu: TU
         }
-      })), OO => {
-        var SO;
-        const HO = MO.current;
-        !1 === (null === HO || void 0 === HO || null === (SO = HO.LL) || void 0 === SO ? void 0 : SO.focused) && HO.path === DO || OO.focus(), TO(OO)
+      })), UU => {
+        var FU;
+        const OU = eU.current;
+        !1 === (null === OU || void 0 === OU || null === (FU = OU.Wu) || void 0 === FU ? void 0 : FU.focused) && OU.path === jU || UU.focus(), nU(UU)
       }
     }
-    var ID = MO(5307),
-      uD = MO(1489);
+    var pj = eU(5479),
+      Kj = eU(1527);
 
-    function kD(OO, DO) {
+    function Tj(UU, jU) {
       const {
-        t: MO
-      } = (0, uD.E)();
-      (0, UO.f)("CodeEditorInsertText", (TO => {
+        t: eU
+      } = (0, Kj.P)();
+      (0, LU.f)("CodeEditorInsertText", (nU => {
         let {
-          text: SO,
-          focus: HO
-        } = TO;
-        const IO = OO.current,
-          uO = null !== IO && void 0 !== IO && IO.dom.isConnected ? function(OO, DO) {
-            if (!OD(OO)) return null;
+          text: FU,
+          focus: OU
+        } = nU;
+        const pU = UU.current,
+          KU = null !== pU && void 0 !== pU && pU.dom.isConnected ? function(UU, jU) {
+            if (!Uj(UU)) return null;
             const {
-              from: MO,
-              to: TO
-            } = OO.selection.main, SO = MO + DO.length;
+              from: eU,
+              to: nU
+            } = UU.selection.main, FU = eU + jU.length;
             return {
               changes: {
-                from: MO,
-                to: TO,
-                insert: DO
+                from: eU,
+                to: nU,
+                insert: jU
               },
               selection: {
-                anchor: SO
+                anchor: FU
               },
-              effects: [eO.j.scrollIntoView(SO, {
+              effects: [oU.i.scrollIntoView(FU, {
                 y: "center"
-              }), vO.of({
-                from: MO,
-                to: SO
+              }), MU.of({
+                from: eU,
+                to: FU
               })],
               userEvent: "input"
             }
-          }(IO.state, SO) : null;
-        null !== IO && null !== uO ? (IO.dispatch(uO), HO && IO.focus(), setTimeout((() => {
-          IO.dom.isConnected && IO.dispatch({
-            effects: vO.of(null)
+          }(pU.state, FU) : null;
+        null !== pU && null !== KU ? (pU.dispatch(KU), OU && pU.focus(), setTimeout((() => {
+          pU.dom.isConnected && pU.dispatch({
+            effects: MU.of(null)
           })
-        }), 1500)) : (0, ID.l)(SO).then((() => {
-          DO({
-            message: MO("codeEditorWorld:pickCopied", {
-              coords: SO
+        }), 1500)) : (0, pj.i)(FU).then((() => {
+          jU({
+            message: eU("codeEditorWorld:pickCopied", {
+              coords: FU
             }),
             type: "success"
           })
-        }), (OO => {
-          console.error("Pick could not copy the coordinates", OO), DO({
-            message: MO("codeEditorWorld:pickPlaceCursor", {
-              coords: SO
+        }), (UU => {
+          console.error("Pick could not copy the coordinates", UU), jU({
+            message: eU("codeEditorWorld:pickPlaceCursor", {
+              coords: FU
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var aD = MO(42324);
+    var wj = eU(42684);
 
-    function QD(OO, DO) {
-      var MO;
-      if ("ExportDeclaration" === OO.name) {
-        var TO;
-        const MO = null !== (TO = OO.getChild("FunctionDeclaration")) && void 0 !== TO ? TO : OO.getChild("VariableDeclaration");
-        return MO ? QD(MO, DO) : []
+    function qj(UU, jU) {
+      var eU;
+      if ("ExportDeclaration" === UU.name) {
+        var nU;
+        const eU = null !== (nU = UU.getChild("FunctionDeclaration")) && void 0 !== nU ? nU : UU.getChild("VariableDeclaration");
+        return eU ? qj(eU, jU) : []
       }
-      if ("FunctionDeclaration" === OO.name || "VariableDeclaration" === OO.name) return OO.getChildren("VariableDefinition");
-      const SO = "ExpressionStatement" === OO.name ? null === (MO = OO.getChild("AssignmentExpression")) || void 0 === MO ? void 0 : MO.firstChild : null;
-      return "VariableName" === (null === SO || void 0 === SO ? void 0 : SO.name) ? [SO] : "MemberExpression" === (null === SO || void 0 === SO ? void 0 : SO.name) && "globalThis." === DO(SO.from, SO.from + 11) && SO.lastChild ? [SO.lastChild] : []
+      if ("FunctionDeclaration" === UU.name || "VariableDeclaration" === UU.name) return UU.getChildren("VariableDefinition");
+      const FU = "ExpressionStatement" === UU.name ? null === (eU = UU.getChild("AssignmentExpression")) || void 0 === eU ? void 0 : eU.firstChild : null;
+      return "VariableName" === (null === FU || void 0 === FU ? void 0 : FU.name) ? [FU] : "MemberExpression" === (null === FU || void 0 === FU ? void 0 : FU.name) && "globalThis." === jU(FU.from, FU.from + 11) && FU.lastChild ? [FU.lastChild] : []
     }
-    var LD = MO(42234);
-    const gD = 3e3;
+    var uj = eU(42588);
+    const Aj = 3e3;
 
-    function zD(OO) {
-      return OO >= 10 ? 5 * Math.round(OO / 5) : Math.max(1, Math.round(OO))
-    }
-
-    function ED(OO) {
-      return OO < 10 ? Math.round(10 * OO) / 10 : OO < 1e3 ? Math.round(OO) : 100 * Math.round(OO / 100)
+    function lj(UU) {
+      return UU >= 10 ? 5 * Math.round(UU / 5) : Math.max(1, Math.round(UU))
     }
 
-    function PD(OO) {
-      const DO = Math.floor(OO / 1e3);
-      return DO < 60 ? {
+    function Jj(UU) {
+      return UU < 10 ? Math.round(10 * UU) / 10 : UU < 1e3 ? Math.round(UU) : 100 * Math.round(UU / 100)
+    }
+
+    function Wj(UU) {
+      const jU = Math.floor(UU / 1e3);
+      return jU < 60 ? {
         unit: "s",
-        count: DO
+        count: jU
       } : {
         unit: "min",
-        count: Math.floor(DO / 60)
+        count: Math.floor(jU / 60)
       }
     }
-    var xD = MO(9432),
-      XD = MO(1540);
+    var aj = eU(9779),
+      zj = eU(1586);
 
-    function pD(OO, DO) {
-      return (0, uD.z)(XD.d.get().getCurrentLanguageCode(), OO, DO)
+    function fj(UU, jU) {
+      return (0, Kj.H)(zj.h.get().getCurrentLanguageCode(), UU, jU)
     }
 
-    function wD() {
-      return XD.d.get().getCurrentLanguageCode() === XD.b.ENGLISH ? xD.q : new Map
+    function tj() {
+      return zj.h.get().getCurrentLanguageCode() === zj.e.ENGLISH ? aj.k : new Map
     }
 
-    function CD(OO, DO) {
+    function Hj(UU, jU) {
       let {
-        agoMs: MO
-      } = OO;
-      if (null === MO || MO < 1e3) return DO("codeEditorWhatRan:justNow");
+        agoMs: eU
+      } = UU;
+      if (null === eU || eU < 1e3) return jU("codeEditorWhatRan:justNow");
       const {
-        unit: TO,
-        count: SO
-      } = PD(MO);
-      return DO("s" === TO ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(SO)
+        unit: nU,
+        count: FU
+      } = Wj(eU);
+      return jU("s" === nU ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(FU)
       })
     }
 
-    function ZD(OO, DO) {
+    function Dj(UU, jU) {
       let {
-        errors: MO
-      } = OO;
-      return 1 === MO ? DO("codeEditorConsole:activityErrorsOne") : DO("codeEditorConsole:activityErrors", {
-        count: String(MO)
+        errors: eU
+      } = UU;
+      return 1 === eU ? jU("codeEditorConsole:activityErrorsOne") : jU("codeEditorConsole:activityErrors", {
+        count: String(eU)
       })
     }
 
-    function KD(OO, DO) {
+    function Rj(UU, jU) {
       let {
-        ms: MO
-      } = OO;
-      const TO = ED(MO);
-      return TO < 1e3 ? DO("codeEditorWhatRan:msTotal", {
-        ms: String(TO)
-      }) : DO("codeEditorWhatRan:secondsTotal", {
-        seconds: (TO / 1e3).toFixed(1)
+        ms: eU
+      } = UU;
+      const nU = Jj(eU);
+      return nU < 1e3 ? jU("codeEditorWhatRan:msTotal", {
+        ms: String(nU)
+      }) : jU("codeEditorWhatRan:secondsTotal", {
+        seconds: (nU / 1e3).toFixed(1)
       })
     }
 
-    function UD(OO, DO) {
-      let MO;
-      return "waiting" === OO.state ? DO("codeEditorWhatRan:notYet") : (MO = "running" === OO.state ? DO("codeEditorWhatRan:running", {
-        count: String(zD(OO.perSecond))
-      }) : 1 === OO.runs ? DO("codeEditorWhatRan:ranOnce", {
-        ago: CD(OO, DO)
-      }) : DO("codeEditorWhatRan:ranTimes", {
-        count: String(OO.runs),
-        ago: CD(OO, DO)
-      }), MO = DO("codeEditorWhatRan:withTotal", {
-        label: MO,
-        total: KD(OO, DO)
-      }), OO.errors > 0 ? DO("codeEditorWhatRan:withErrors", {
-        label: MO,
-        errors: ZD(OO, DO)
-      }) : MO)
+    function Lj(UU, jU) {
+      let eU;
+      return "waiting" === UU.state ? jU("codeEditorWhatRan:notYet") : (eU = "running" === UU.state ? jU("codeEditorWhatRan:running", {
+        count: String(lj(UU.perSecond))
+      }) : 1 === UU.runs ? jU("codeEditorWhatRan:ranOnce", {
+        ago: Hj(UU, jU)
+      }) : jU("codeEditorWhatRan:ranTimes", {
+        count: String(UU.runs),
+        ago: Hj(UU, jU)
+      }), eU = jU("codeEditorWhatRan:withTotal", {
+        label: eU,
+        total: Rj(UU, jU)
+      }), UU.errors > 0 ? jU("codeEditorWhatRan:withErrors", {
+        label: eU,
+        errors: Dj(UU, jU)
+      }) : eU)
     }
 
-    function sD(OO, DO, MO) {
-      const TO = MO.get(OO);
-      return void 0 === TO ? DO("codeEditorWhatRan:waitsForUnknown") : DO("codeEditorWhatRan:waitsFor", {
-        when: TO
+    function Sj(UU, jU, eU) {
+      const nU = eU.get(UU);
+      return void 0 === nU ? jU("codeEditorWhatRan:waitsForUnknown") : jU("codeEditorWhatRan:waitsFor", {
+        when: nU
       })
     }
-    const AD = 1e3,
-      RD = 3e3,
-      jD = jO.y.define(),
-      eD = jO.A.define({
+    const cj = 1e3,
+      Nj = 3e3,
+      Xj = XU.A.define(),
+      oj = XU.B.define({
         create: () => null,
-        update(OO, DO) {
-          for (const MO of DO.effects) MO.is(jD) && (OO = MO.value);
-          return OO
+        update(UU, jU) {
+          for (const eU of jU.effects) eU.is(Xj) && (UU = eU.value);
+          return UU
         }
       });
 
-    function yD(OO) {
-      var DO;
-      return JSON.stringify(null !== (DO = null === OO || void 0 === OO ? void 0 : OO.map((OO => {
+    function Ej(UU) {
+      var jU;
+      return JSON.stringify(null !== (jU = null === UU || void 0 === UU ? void 0 : UU.map((UU => {
         let {
-          callback: DO,
-          state: MO,
-          runs: TO,
-          errors: SO,
-          ms: HO,
-          fresh: IO,
-          perSecond: uO,
-          agoMs: kO
-        } = OO;
-        return [DO, MO, TO, SO, ED(HO), IO, zD(uO), null === kO ? null : PD(kO)]
-      }))) && void 0 !== DO ? DO : null)
+          callback: jU,
+          state: eU,
+          runs: nU,
+          errors: FU,
+          ms: OU,
+          fresh: pU,
+          perSecond: KU,
+          agoMs: TU
+        } = UU;
+        return [jU, eU, nU, FU, Jj(OU), pU, lj(KU), null === TU ? null : Wj(TU)]
+      }))) && void 0 !== jU ? jU : null)
     }
 
-    function iD(OO) {
-      var DO;
+    function Bj(UU) {
+      var jU;
       let {
-        source: MO,
-        now: TO
-      } = OO;
+        source: eU,
+        now: nU
+      } = UU;
       const {
-        activity: SO,
-        runs: HO
-      } = MO.getState();
-      return null === SO || "notStarted" === (null === (DO = (0, aD.g)(HO)) || void 0 === DO ? void 0 : DO.verdict) ? null : function(OO, DO) {
-        const MO = Math.max(1, OO.windowMs / 1e3);
-        return OO.callbacks.filter((OO => {
+        activity: FU,
+        runs: OU
+      } = eU.getState();
+      return null === FU || "notStarted" === (null === (jU = (0, wj.i)(OU)) || void 0 === jU ? void 0 : jU.verdict) ? null : function(UU, jU) {
+        const eU = Math.max(1, UU.windowMs / 1e3);
+        return UU.callbacks.filter((UU => {
           let {
-            callback: DO
-          } = OO;
-          return DO !== LD.i
-        })).map((OO => {
+            callback: jU
+          } = UU;
+          return jU !== uj.j
+        })).map((UU => {
           let {
-            callback: TO,
-            runs: SO,
-            recentRuns: HO,
-            errors: IO,
-            ms: uO,
-            lastRanAt: kO
-          } = OO;
-          const aO = null === kO ? null : Math.max(0, DO - kO),
-            QO = HO / MO;
-          let LO = "waiting";
-          return null !== aO && (LO = QO > 1 ? "running" : "ran"), {
-            callback: TO,
-            state: LO,
-            runs: SO,
-            errors: IO,
-            ms: uO,
-            fresh: null !== aO && aO <= gD,
-            perSecond: QO,
-            agoMs: aO
+            callback: nU,
+            runs: FU,
+            recentRuns: OU,
+            errors: pU,
+            ms: KU,
+            lastRanAt: TU
+          } = UU;
+          const wU = null === TU ? null : Math.max(0, jU - TU),
+            qU = OU / eU;
+          let uU = "waiting";
+          return null !== wU && (uU = qU > 1 ? "running" : "ran"), {
+            callback: nU,
+            state: uU,
+            runs: FU,
+            errors: pU,
+            ms: KU,
+            fresh: null !== wU && wU <= Aj,
+            perSecond: qU,
+            agoMs: wU
           }
         }))
-      }(SO, TO())
+      }(FU, nU())
     }
 
-    function YD(OO) {
-      return eO.q.fromClass(class {
-        constructor(DO) {
-          this.view = DO, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = yD(DO.state.field(eD)), this.unsubscribe = OO.source.subscribe((() => {
+    function Zj(UU) {
+      return oU.k.fromClass(class {
+        constructor(jU) {
+          this.view = jU, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Ej(jU.state.field(oj)), this.unsubscribe = UU.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), AD)
+          }), cj)
         }
         refresh() {
-          let DO = iD(OO);
-          const MO = this.view.state.field(eD);
-          null === DO && null !== MO ? (this.clearedAt ??= OO.now(), OO.now() - this.clearedAt < RD && (DO = MO)) : this.clearedAt = null;
-          const TO = yD(DO);
-          TO !== this.shown && (this.shown = TO, this.view.dispatch({
-            effects: jD.of(DO)
+          let jU = Bj(UU);
+          const eU = this.view.state.field(oj);
+          null === jU && null !== eU ? (this.clearedAt ??= UU.now(), UU.now() - this.clearedAt < Nj && (jU = eU)) : this.clearedAt = null;
+          const nU = Ej(jU);
+          nU !== this.shown && (this.shown = nU, this.view.dispatch({
+            effects: Xj.of(jU)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class WD extends eO.t {
-      constructor(OO, DO) {
-        super(), this.text = OO, this.className = DO
+    class rj extends oU.m {
+      constructor(UU, jU) {
+        super(), this.text = UU, this.className = jU
       }
-      eq(OO) {
-        return OO.text === this.text && OO.className === this.className
+      eq(UU) {
+        return UU.text === this.text && UU.className === this.className
       }
       toDOM() {
-        const OO = document.createElement("span");
-        return OO.className = this.className, OO.textContent = this.text, OO
+        const UU = document.createElement("span");
+        return UU.className = this.className, UU.textContent = this.text, UU
       }
     }
-    class fD extends eO.t {
-      constructor(OO, DO) {
-        super(), this.title = OO, this.text = DO
+    class Yj extends oU.m {
+      constructor(UU, jU) {
+        super(), this.title = UU, this.text = jU
       }
-      eq(OO) {
-        return OO.title === this.title && OO.text === this.text
+      eq(UU) {
+        return UU.title === this.title && UU.text === this.text
       }
       toDOM() {
-        const OO = document.createElement("div");
-        OO.className = "WhatRanWaitingBox";
-        const DO = document.createElement("strong");
-        return DO.textContent = this.title, OO.append(DO, ` ${this.text}`), OO
+        const UU = document.createElement("div");
+        UU.className = "WhatRanWaitingBox";
+        const jU = document.createElement("strong");
+        return jU.textContent = this.title, UU.append(jU, ` ${this.text}`), UU
       }
     }
 
-    function ND(OO) {
+    function Ij(UU) {
       let {
-        state: DO,
-        fresh: MO,
-        errors: TO
-      } = OO;
-      return `WhatRan-${DO}${MO?" WhatRanFresh":""}${TO>0?" WhatRanErrors":""}`
+        state: jU,
+        fresh: eU,
+        errors: nU
+      } = UU;
+      return `WhatRan-${jU}${eU?" WhatRanFresh":""}${nU>0?" WhatRanErrors":""}`
     }
 
-    function lD(OO, DO) {
+    function Gj(UU, jU) {
       let {
-        translate: MO,
-        plainWords: TO
-      } = DO;
-      const SO = OO.field(eD);
-      if (null === SO) return eO.b.none;
-      const HO = new Map(SO.map((OO => [OO.callback, OO]))),
-        IO = (DO, MO) => OO.sliceDoc(DO, MO),
-        uO = TO(),
-        kO = [];
+        translate: eU,
+        plainWords: nU
+      } = jU;
+      const FU = UU.field(oj);
+      if (null === FU) return oU.c.none;
+      const OU = new Map(FU.map((UU => [UU.callback, UU]))),
+        pU = (jU, eU) => UU.sliceDoc(jU, eU),
+        KU = nU(),
+        TU = [];
       for (const {
-          callback: aO,
-          from: QO,
-          to: LO
+          callback: wU,
+          from: qU,
+          to: uU
         }
         of
-        function(OO, DO, MO) {
-          const TO = new Map;
-          for (let SO = OO.topNode.firstChild; null !== SO; SO = SO.nextSibling)
-            for (const OO of QD(SO, DO)) {
-              const HO = DO(OO.from, OO.to);
-              MO.has(HO) && (TO.delete(HO), TO.set(HO, {
-                callback: HO,
-                from: SO.from,
-                to: SO.to
+        function(UU, jU, eU) {
+          const nU = new Map;
+          for (let FU = UU.topNode.firstChild; null !== FU; FU = FU.nextSibling)
+            for (const UU of qj(FU, jU)) {
+              const OU = jU(UU.from, UU.to);
+              eU.has(OU) && (nU.delete(OU), nU.set(OU, {
+                callback: OU,
+                from: FU.from,
+                to: FU.to
               }))
             }
-          return [...TO.values()]
-        }((0, qO.eb)(OO), IO, new Set(HO.keys()))) {
-        const DO = HO.get(aO),
-          TO = ND(DO),
-          SO = eO.b.line({
-            class: `WhatRanLine ${TO}`
+          return [...nU.values()]
+        }((0, VU.fb)(UU), pU, new Set(OU.keys()))) {
+        const jU = OU.get(wU),
+          nU = Ij(jU),
+          FU = oU.c.line({
+            class: `WhatRanLine ${nU}`
           }),
-          IO = OO.doc.lineAt(QO),
-          gO = OO.doc.lineAt(LO);
-        for (let MO = IO.number; MO <= gO.number; MO++) kO.push(SO.range(OO.doc.line(MO).from));
-        const zO = new WD(UD(DO, MO), `WhatRanLabel ${TO}`);
-        if (kO.push(eO.b.widget({
-            widget: zO,
+          pU = UU.doc.lineAt(qU),
+          AU = UU.doc.lineAt(uU);
+        for (let eU = pU.number; eU <= AU.number; eU++) TU.push(FU.range(UU.doc.line(eU).from));
+        const lU = new rj(Lj(jU, eU), `WhatRanLabel ${nU}`);
+        if (TU.push(oU.c.widget({
+            widget: lU,
             side: 1
-          }).range(IO.to)), "waiting" === DO.state) {
-          const OO = new fD(MO("codeEditorWhatRan:waitingTitle"), sD(aO, MO, uO));
-          kO.push(eO.b.widget({
-            widget: OO,
+          }).range(pU.to)), "waiting" === jU.state) {
+          const UU = new Yj(eU("codeEditorWhatRan:waitingTitle"), Sj(wU, eU, KU));
+          TU.push(oU.c.widget({
+            widget: UU,
             block: !0,
             side: 2
-          }).range(IO.to))
+          }).range(pU.to))
         }
       }
-      return eO.b.set(kO, !0)
+      return oU.c.set(TU, !0)
     }
 
-    function dD(OO) {
-      return jO.A.define({
-        create: DO => lD(DO, OO),
-        update: (DO, MO) => MO.state.field(eD) !== MO.startState.field(eD, !1) || MO.docChanged || (0, qO.eb)(MO.state) !== (0, qO.eb)(MO.startState) ? lD(MO.state, OO) : DO,
-        provide: OO => eO.j.eS.from(OO)
+    function hj(UU) {
+      return XU.B.define({
+        create: jU => Gj(jU, UU),
+        update: (jU, eU) => eU.state.field(oj) !== eU.startState.field(oj, !1) || eU.docChanged || (0, VU.fb)(eU.state) !== (0, VU.fb)(eU.startState) ? Gj(eU.state, UU) : jU,
+        provide: UU => oU.i.ZF.from(UU)
       })
     }
-    var qD = MO(55519);
-    const hD = "#e45649",
-      rD = "#383a42",
-      cD = "#696c77",
-      JD = "#986801",
-      BD = "#e5e5e6",
-      mD = "#fafafa",
-      FD = "#eaeaeb",
-      tD = "#526fff",
-      oD = eO.j.theme({
+    var Vj = eU(55790);
+    const yj = "#e45649",
+      ij = "#383a42",
+      gj = "#696c77",
+      Qj = "#986801",
+      Cj = "#e5e5e6",
+      mj = "#fafafa",
+      kj = "#eaeaeb",
+      sj = "#526fff",
+      bj = oU.i.theme({
         "&": {
-          color: rD,
-          backgroundColor: mD
+          color: ij,
+          backgroundColor: mj
         },
         ".cm-content": {
-          caretColor: tD
+          caretColor: sj
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: tD
+          borderLeftColor: sj
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: rD
+          color: ij
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: mD,
-          color: cD,
+          backgroundColor: mj,
+          color: gj,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: BD
+          backgroundColor: Cj
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: FD
+          backgroundColor: kj
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: FD,
-          borderBottomColor: FD
+          borderTopColor: kj,
+          borderBottomColor: kj
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: BD,
-            color: rD
+            backgroundColor: Cj,
+            color: ij
           }
         }
       }, {
         dark: !1
       }),
-      vD = qO.b.define([{
-        tag: qD.n.keyword,
+      Mj = VU.d.define([{
+        tag: Vj.h.keyword,
         color: "#a626a4"
       }, {
-        tag: [qD.n.name, qD.n.deleted, qD.n.character, qD.n.propertyName, qD.n.macroName],
-        color: hD
+        tag: [Vj.h.name, Vj.h.deleted, Vj.h.character, Vj.h.propertyName, Vj.h.macroName],
+        color: yj
       }, {
-        tag: [qD.n.function(qD.n.variableName), qD.n.labelName],
+        tag: [Vj.h.function(Vj.h.variableName), Vj.h.labelName],
         color: "#4078f2"
       }, {
-        tag: [qD.n.color, qD.n.constant(qD.n.name), qD.n.standard(qD.n.name)],
-        color: JD
+        tag: [Vj.h.color, Vj.h.constant(Vj.h.name), Vj.h.standard(Vj.h.name)],
+        color: Qj
       }, {
-        tag: [qD.n.definition(qD.n.name), qD.n.separator],
-        color: rD
+        tag: [Vj.h.definition(Vj.h.name), Vj.h.separator],
+        color: ij
       }, {
-        tag: [qD.n.typeName, qD.n.className, qD.n.number, qD.n.changed, qD.n.annotation, qD.n.modifier, qD.n.self, qD.n.namespace],
+        tag: [Vj.h.typeName, Vj.h.className, Vj.h.number, Vj.h.changed, Vj.h.annotation, Vj.h.modifier, Vj.h.self, Vj.h.namespace],
         color: "#c18401"
       }, {
-        tag: [qD.n.operator, qD.n.operatorKeyword, qD.n.url, qD.n.escape, qD.n.regexp, qD.n.link, qD.n.special(qD.n.string)],
+        tag: [Vj.h.operator, Vj.h.operatorKeyword, Vj.h.url, Vj.h.escape, Vj.h.regexp, Vj.h.link, Vj.h.special(Vj.h.string)],
         color: "#0184bc"
       }, {
-        tag: [qD.n.meta, qD.n.comment],
-        color: cD
+        tag: [Vj.h.meta, Vj.h.comment],
+        color: gj
       }, {
-        tag: qD.n.strong,
+        tag: Vj.h.strong,
         fontWeight: "bold"
       }, {
-        tag: qD.n.emphasis,
+        tag: Vj.h.emphasis,
         fontStyle: "italic"
       }, {
-        tag: qD.n.strikethrough,
+        tag: Vj.h.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: qD.n.link,
-        color: cD,
+        tag: Vj.h.link,
+        color: gj,
         textDecoration: "underline"
       }, {
-        tag: qD.n.heading,
+        tag: Vj.h.heading,
         fontWeight: "bold",
-        color: hD
+        color: yj
       }, {
-        tag: [qD.n.atom, qD.n.bool, qD.n.special(qD.n.variableName)],
-        color: JD
+        tag: [Vj.h.atom, Vj.h.bool, Vj.h.special(Vj.h.variableName)],
+        color: Qj
       }, {
-        tag: [qD.n.processingInstruction, qD.n.string, qD.n.inserted],
+        tag: [Vj.h.processingInstruction, Vj.h.string, Vj.h.inserted],
         color: "#50a14f"
       }, {
-        tag: qD.n.invalid,
+        tag: Vj.h.invalid,
         color: "#000000"
       }]),
-      VD = [oD, (0, qO.$)(vD)];
-    var bD = MO(42350),
-      GD = MO(55636);
-    const nD = HO.k.define(),
-      OM = HO.o.define({
+      xj = [bj, (0, VU.ab)(Mj)];
+    var vj = eU(42713),
+      Pj = eU(55894);
+    const dj = OU.j.define(),
+      Ue = OU.k.define({
         create: () => !1,
-        update(OO, DO) {
-          for (const MO of DO.effects) MO.is(nD) && (OO = MO.value);
-          return OO
+        update(UU, jU) {
+          for (const eU of jU.effects) eU.is(dj) && (UU = eU.value);
+          return UU
         }
       }),
-      DM = [{
+      je = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function MM(OO, DO) {
-      return [OM, HO.q.fromClass(class {
-        constructor(OO) {
-          this.view = OO, this.onDown = OO => {
-            const DO = OO.target instanceof Element && null !== OO.target.closest(".cm-tooltip");
-            0 !== OO.button || DO || this.view.state.field(OM) || this.view.dispatch({
-              effects: nD.of(!0)
+    function ee(UU, jU) {
+      return [Ue, OU.l.fromClass(class {
+        constructor(UU) {
+          this.view = UU, this.onDown = UU => {
+            const jU = UU.target instanceof Element && null !== UU.target.closest(".cm-tooltip");
+            0 !== UU.button || jU || this.view.state.field(Ue) || this.view.dispatch({
+              effects: dj.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(OM) && this.view.dispatch({
-              effects: nD.of(!1)
+            this.view.state.field(Ue) && this.view.dispatch({
+              effects: dj.of(!1)
             })
-          }, OO.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, UU.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), HO.w.compute(["selection", OM], (MO => function(OO, DO, MO) {
-        const TO = OO.selection.main;
-        return TO.empty || OO.field(OM) || OO.sliceDoc(TO.from, TO.to).trim().length < 2 ? null : {
-          pos: TO.from,
+      }), OU.w.compute(["selection", Ue], (eU => function(UU, jU, eU) {
+        const nU = UU.selection.main;
+        return nU.empty || UU.field(Ue) || UU.sliceDoc(nU.from, nU.to).trim().length < 2 ? null : {
+          pos: nU.from,
           above: !0,
-          create: OO => {
-            const TO = document.createElement("div");
-            TO.className = "CodeSelectionActions", TO.setAttribute("role", "toolbar"), TO.setAttribute("aria-label", "AI Helper: picked code");
+          create: UU => {
+            const nU = document.createElement("div");
+            nU.className = "CodeSelectionActions", nU.setAttribute("role", "toolbar"), nU.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: SO,
-                label: HO
+                action: FU,
+                label: OU
               }
-              of DM) {
-              if (!MO && "explain" !== SO) continue;
-              const IO = document.createElement("button");
-              IO.type = "button", IO.textContent = HO, "change" !== SO && (IO.title = GD.e, IO.dataset.asksAi = "true"), IO.addEventListener("mousedown", (OO => {
-                OO.preventDefault()
-              })), IO.addEventListener("click", (() => {
-                const MO = OO.state.selection.main;
-                if (MO.empty) return;
-                const TO = {
-                  action: SO,
-                  path: DO,
-                  fromLine: OO.state.doc.lineAt(MO.from).number,
-                  toLine: OO.state.doc.lineAt(MO.to > MO.from && OO.state.doc.lineAt(MO.to).from === MO.to ? MO.to - 1 : MO.to).number,
-                  text: OO.state.sliceDoc(MO.from, MO.to)
+              of je) {
+              if (!eU && "explain" !== FU) continue;
+              const pU = document.createElement("button");
+              pU.type = "button", pU.textContent = OU, "change" !== FU && (pU.title = Pj.c, pU.dataset.asksAi = "true"), pU.addEventListener("mousedown", (UU => {
+                UU.preventDefault()
+              })), pU.addEventListener("click", (() => {
+                const eU = UU.state.selection.main;
+                if (eU.empty) return;
+                const nU = {
+                  action: FU,
+                  path: jU,
+                  fromLine: UU.state.doc.lineAt(eU.from).number,
+                  toLine: UU.state.doc.lineAt(eU.to > eU.from && UU.state.doc.lineAt(eU.to).from === eU.to ? eU.to - 1 : eU.to).number,
+                  text: UU.state.sliceDoc(eU.from, eU.to)
                 };
-                YO.k.kL("WorldCodeAiSelection", TO), OO.dispatch({
+                ZU.m.Au("WorldCodeAiSelection", nU), UU.dispatch({
                   selection: {
-                    anchor: MO.to
+                    anchor: eU.to
                   }
                 })
-              })), TO.appendChild(IO)
+              })), nU.appendChild(pU)
             }
             return {
-              dom: TO
+              dom: nU
             }
           }
         }
-      }(MO, OO, DO)))]
+      }(eU, UU, jU)))]
     }
-    var TM = MO(42320);
-    const SM = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      HM = {
+    var ne = eU(42677);
+    const Fe = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      Oe = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function IM(OO, DO) {
-      const MO = OO[DO];
-      let TO = "",
-        SO = !1,
-        HO = DO + 1;
-      for (; HO < OO.length && OO[HO] !== MO && ("`" === MO || "\n" !== OO[HO]);)
-        if ("\\" !== OO[HO]) "`" === MO && "$" === OO[HO] && "{" === OO[HO + 1] && (SO = !0), SO || (TO += OO[HO]), HO++;
+    function pe(UU, jU) {
+      const eU = UU[jU];
+      let nU = "",
+        FU = !1,
+        OU = jU + 1;
+      for (; OU < UU.length && UU[OU] !== eU && ("`" === eU || "\n" !== UU[OU]);)
+        if ("\\" !== UU[OU]) "`" === eU && "$" === UU[OU] && "{" === UU[OU + 1] && (FU = !0), FU || (nU += UU[OU]), OU++;
         else {
-          var IO;
-          const DO = null !== (IO = OO[HO + 1]) && void 0 !== IO ? IO : "";
-          var uO;
-          SO || (TO += null !== (uO = HM[DO]) && void 0 !== uO ? uO : DO), HO += 2
+          var pU;
+          const jU = null !== (pU = UU[OU + 1]) && void 0 !== pU ? pU : "";
+          var KU;
+          FU || (nU += null !== (KU = Oe[jU]) && void 0 !== KU ? KU : jU), OU += 2
         } return {
-        end: HO + 1,
-        text: TO,
-        dynamic: SO
+        end: OU + 1,
+        text: nU,
+        dynamic: FU
       }
     }
 
-    function uM(OO) {
-      const DO = [],
-        MO = new Map,
-        TO = [];
-      let SO = 1,
-        HO = 0;
-      for (; HO < OO.length;) {
-        const uO = OO[HO];
-        if ("\n" === uO) SO++, HO++;
-        else if ("/" === uO && "/" === OO[HO + 1]) HO = OO.indexOf("\n", HO), HO = -1 === HO ? OO.length : HO;
-        else if ("/" === uO && "*" === OO[HO + 1]) {
-          const DO = OO.indexOf("*/", HO + 2),
-            MO = -1 === DO ? OO.length : DO + 2;
-          SO += OO.slice(HO, MO).split("\n").length - 1, HO = MO
-        } else if ("'" === uO || '"' === uO || "`" === uO) {
+    function Ke(UU) {
+      const jU = [],
+        eU = new Map,
+        nU = [];
+      let FU = 1,
+        OU = 0;
+      for (; OU < UU.length;) {
+        const KU = UU[OU];
+        if ("\n" === KU) FU++, OU++;
+        else if ("/" === KU && "/" === UU[OU + 1]) OU = UU.indexOf("\n", OU), OU = -1 === OU ? UU.length : OU;
+        else if ("/" === KU && "*" === UU[OU + 1]) {
+          const jU = UU.indexOf("*/", OU + 2),
+            eU = -1 === jU ? UU.length : jU + 2;
+          FU += UU.slice(OU, eU).split("\n").length - 1, OU = eU
+        } else if ("'" === KU || '"' === KU || "`" === KU) {
           const {
-            end: DO
-          } = IM(OO, HO);
-          SO += OO.slice(HO, DO).split("\n").length - 1, HO = DO
-        } else if ("{" === uO) TO.push(HO++);
-        else if ("}" === uO) {
-          const OO = TO.pop();
-          void 0 !== OO && MO.set(OO, HO), HO++
+            end: jU
+          } = pe(UU, OU);
+          FU += UU.slice(OU, jU).split("\n").length - 1, OU = jU
+        } else if ("{" === KU) nU.push(OU++);
+        else if ("}" === KU) {
+          const UU = nU.pop();
+          void 0 !== UU && eU.set(UU, OU), OU++
         } else {
-          var IO;
-          SM.lastIndex = HO;
-          if (!(/[\w$.]/.test(null !== (IO = OO[HO - 1]) && void 0 !== IO ? IO : "") ? null : SM.exec(OO))) {
-            HO++;
+          var pU;
+          Fe.lastIndex = OU;
+          if (!(/[\w$.]/.test(null !== (pU = UU[OU - 1]) && void 0 !== pU ? pU : "") ? null : Fe.exec(UU))) {
+            OU++;
             continue
           }
-          const MO = SM.lastIndex,
-            TO = OO[MO],
-            uO = "'" === TO || '"' === TO || "`" === TO ? IM(OO, MO).text : "";
-          DO.push({
-            pos: HO,
-            line: SO,
-            literal: "" === uO ? null : uO
-          }), HO = MO
+          const eU = Fe.lastIndex,
+            nU = UU[eU],
+            KU = "'" === nU || '"' === nU || "`" === nU ? pe(UU, eU).text : "";
+          jU.push({
+            pos: OU,
+            line: FU,
+            literal: "" === KU ? null : KU
+          }), OU = eU
         }
       }
       return {
-        code: OO,
-        logCalls: DO,
-        closingBrace: MO
+        code: UU,
+        logCalls: jU,
+        closingBrace: eU
       }
     }
 
-    function kM(OO, DO) {
-      const MO = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${TO=DO,TO.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var TO;
-      const SO = [...OO.matchAll(MO)];
-      if (1 !== SO.length) return;
+    function Te(UU, jU) {
+      const eU = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${nU=jU,nU.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var nU;
+      const FU = [...UU.matchAll(eU)];
+      if (1 !== FU.length) return;
       const {
-        index: HO
-      } = SO[0];
+        index: OU
+      } = FU[0];
       return {
-        line: OO.slice(0, HO).split("\n").length,
-        index: HO,
-        end: HO + SO[0][0].length
+        line: UU.slice(0, OU).split("\n").length,
+        index: OU,
+        end: OU + FU[0][0].length
       }
     }
 
-    function aM(OO, DO) {
-      var MO;
-      return null === (MO = kM(OO, DO)) || void 0 === MO ? void 0 : MO.line
+    function we(UU, jU) {
+      var eU;
+      return null === (eU = Te(UU, jU)) || void 0 === eU ? void 0 : eU.line
     }
 
-    function QM(OO, DO) {
-      const MO = kM(OO.code, DO);
-      if (!MO) return;
-      const TO = OO.code.indexOf("\n", OO.code.indexOf("\n", MO.end) + 1),
-        SO = -1 === TO ? OO.code.length : TO;
-      for (const [HO, IO] of OO.closingBrace)
-        if (HO >= MO.end && HO < SO) return {
-          from: HO,
-          to: IO
+    function qe(UU, jU) {
+      const eU = Te(UU.code, jU);
+      if (!eU) return;
+      const nU = UU.code.indexOf("\n", UU.code.indexOf("\n", eU.end) + 1),
+        FU = -1 === nU ? UU.code.length : nU;
+      for (const [OU, pU] of UU.closingBrace)
+        if (OU >= eU.end && OU < FU) return {
+          from: OU,
+          to: pU
         }
     }
 
-    function LM(OO, DO, MO, TO) {
-      const SO = new Map;
-      for (const IO of new Set([...TO, MO])) {
-        const DO = QM(OO, IO);
-        DO && SO.set(IO, DO)
+    function ue(UU, jU, eU, nU) {
+      const FU = new Map;
+      for (const pU of new Set([...nU, eU])) {
+        const jU = qe(UU, pU);
+        jU && FU.set(pU, jU)
       }
-      if (MO !== LD.i && !SO.has(MO)) return;
-      const HO = OO.logCalls.filter((OO => {
-        if (null !== OO.literal && !DO.startsWith(`"${OO.literal}`)) return !1;
-        for (const [DO, TO] of SO)
-          if (DO !== MO && OO.pos > TO.from && OO.pos < TO.to) return !1;
+      if (eU !== uj.j && !FU.has(eU)) return;
+      const OU = UU.logCalls.filter((UU => {
+        if (null !== UU.literal && !jU.startsWith(`"${UU.literal}`)) return !1;
+        for (const [jU, nU] of FU)
+          if (jU !== eU && UU.pos > nU.from && UU.pos < nU.to) return !1;
         return !0
       }));
-      return 1 === HO.length ? HO[0].line : void 0
+      return 1 === OU.length ? OU[0].line : void 0
     }
 
-    function gM(OO) {
-      var DO;
-      const MO = OO.runs.at(-1);
-      return "pending" === (null === MO || void 0 === MO ? void 0 : MO.verdict) ? null : null !== (DO = null === MO || void 0 === MO ? void 0 : MO.id) && void 0 !== DO ? DO : 0
+    function Ae(UU) {
+      var jU;
+      const eU = UU.runs.at(-1);
+      return "pending" === (null === eU || void 0 === eU ? void 0 : eU.verdict) ? null : null !== (jU = null === eU || void 0 === eU ? void 0 : eU.id) && void 0 !== jU ? jU : 0
     }
 
-    function zM(OO, DO) {
-      return "notStarted" === OO.kind || "notStarted" !== (null === DO || void 0 === DO ? void 0 : DO.verdict) && ("error" === OO.kind || "log" === OO.kind)
+    function le(UU, jU) {
+      return "notStarted" === UU.kind || "notStarted" !== (null === jU || void 0 === jU ? void 0 : jU.verdict) && ("error" === UU.kind || "log" === UU.kind)
     }
 
-    function EM(OO, DO, MO) {
-      const TO = (0, LD.n)(OO.kind);
+    function Je(UU, jU, eU) {
+      const nU = (0, uj.n)(UU.kind);
       return {
-        line: DO,
-        kind: TO ? "error" : "log",
-        anchor: MO,
-        ...void 0 !== OO.callback ? {
-          callback: OO.callback
+        line: jU,
+        kind: nU ? "error" : "log",
+        anchor: eU,
+        ...void 0 !== UU.callback ? {
+          callback: UU.callback
         } : {},
-        text: TO ? (0, TM.c)(OO.text).text : OO.text,
-        raw: OO.text,
-        count: OO.count,
-        lastAt: OO.lastAt,
-        emptyValue: TO && /\b(?:undefined|null)\b/.test(OO.text),
-        entryIds: [OO.id]
+        text: nU ? (0, ne.b)(UU.text).text : UU.text,
+        raw: UU.text,
+        count: UU.count,
+        lastAt: UU.lastAt,
+        emptyValue: nU && /\b(?:undefined|null)\b/.test(UU.text),
+        entryIds: [UU.id]
       }
     }
 
-    function PM(OO) {
-      return ("error" === OO.kind ? 2 : 0) + ("line" === OO.anchor ? 1 : 0)
+    function We(UU) {
+      return ("error" === UU.kind ? 2 : 0) + ("line" === UU.anchor ? 1 : 0)
     }
 
-    function xM(OO, DO, MO, TO) {
-      var SO;
-      const HO = OO.runs.at(-1),
-        IO = null !== (SO = null === HO || void 0 === HO ? void 0 : HO.callbacks) && void 0 !== SO ? SO : [],
-        uO = new Map,
-        kO = OO => {
-          const DO = uO.get(OO.line);
-          uO.set(OO.line, DO ? function(OO, DO) {
-            const [MO, TO] = PM(DO) > PM(OO) || PM(DO) === PM(OO) && DO.lastAt >= OO.lastAt ? [DO, OO] : [OO, DO];
+    function ae(UU, jU, eU, nU) {
+      var FU;
+      const OU = UU.runs.at(-1),
+        pU = null !== (FU = null === OU || void 0 === OU ? void 0 : OU.callbacks) && void 0 !== FU ? FU : [],
+        KU = new Map,
+        TU = UU => {
+          const jU = KU.get(UU.line);
+          KU.set(UU.line, jU ? function(UU, jU) {
+            const [eU, nU] = We(jU) > We(UU) || We(jU) === We(UU) && jU.lastAt >= UU.lastAt ? [jU, UU] : [UU, jU];
             return {
-              ...MO,
-              count: MO.kind === TO.kind ? MO.count + TO.count : MO.count,
-              lastAt: Math.max(MO.lastAt, TO.lastAt),
-              entryIds: [...MO.entryIds, ...TO.entryIds]
+              ...eU,
+              count: eU.kind === nU.kind ? eU.count + nU.count : eU.count,
+              lastAt: Math.max(eU.lastAt, nU.lastAt),
+              entryIds: [...eU.entryIds, ...nU.entryIds]
             }
-          }(DO, OO) : OO)
+          }(jU, UU) : UU)
         };
-      let aO;
-      for (const QO of function(OO) {
-          const DO = gM(OO);
-          return OO.entries.filter((OO => OO.runId === DO))
-        }(OO)) {
-        if (!zM(QO, HO) || !((0, LD.n)(QO.kind) ? TO.errors : TO.logs)) continue;
-        if (QO.location) {
-          QO.location.path === DO && kO(EM(QO, QO.location.line, "line"));
+      let wU;
+      for (const qU of function(UU) {
+          const jU = Ae(UU);
+          return UU.entries.filter((UU => UU.runId === jU))
+        }(UU)) {
+        if (!le(qU, OU) || !((0, uj.n)(qU.kind) ? nU.errors : nU.logs)) continue;
+        if (qU.location) {
+          qU.location.path === jU && TU(Je(qU, qU.location.line, "line"));
           continue
         }
-        const OO = QO.codeBlock && DO === bD.c ? LD.i : QO.callback;
-        if (void 0 === OO) continue;
-        if ("log" === QO.kind) {
-          aO ??= uM(MO);
-          const DO = LM(aO, QO.text, OO, IO);
-          void 0 !== DO && kO(EM(QO, DO, "line"));
+        const UU = qU.codeBlock && jU === vj.e ? uj.j : qU.callback;
+        if (void 0 === UU) continue;
+        if ("log" === qU.kind) {
+          wU ??= Ke(eU);
+          const jU = ue(wU, qU.text, UU, pU);
+          void 0 !== jU && TU(Je(qU, jU, "line"));
           continue
         }
-        const SO = OO === LD.i ? void 0 : aM(MO, OO);
-        void 0 !== SO && kO(EM(QO, SO, "callback"))
+        const FU = UU === uj.j ? void 0 : we(eU, UU);
+        void 0 !== FU && TU(Je(qU, FU, "callback"))
       }
-      return [...uO.values()].sort(((OO, DO) => OO.line - DO.line))
+      return [...KU.values()].sort(((UU, jU) => UU.line - jU.line))
     }
 
-    function XM(OO, DO) {
-      return (0, uD.z)(XD.d.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${OO}`, DO)
+    function ze(UU, jU) {
+      return (0, Kj.H)(zj.h.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${UU}`, jU)
     }
 
-    function pM(OO, DO, MO) {
-      const TO = document.createElement(OO);
-      return TO.className = DO, MO.appendChild(TO), TO
+    function fe(UU, jU, eU) {
+      const nU = document.createElement(UU);
+      return nU.className = jU, eU.appendChild(nU), nU
     }
-    class wM {
-      constructor(OO) {
+    class te {
+      constructor(UU) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const DO = pM("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = pM("strong", "cm-codeNotePopoverTitle", DO);
-        const MO = pM("button", "cm-codeNotePopoverClose", DO);
-        MO.type = "button", MO.textContent = "\xd7", MO.setAttribute("aria-label", XM("close")), MO.addEventListener("mousedown", (OO => {
-          OO.preventDefault()
-        })), MO.addEventListener("click", OO), this.value = pM("pre", "cm-codeNotePopoverValue", this.dom), this.count = pM("div", "cm-codeNotePopoverCount", this.dom), this.where = pM("div", "cm-codeNotePopoverWhere", this.dom), this.stale = pM("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = XM("stale"), this.raw = pM("details", "cm-codeNotePopoverRaw", this.dom), pM("summary", "", this.raw).textContent = XM("raw"), this.rawText = pM("pre", "", this.raw)
+        const jU = fe("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = fe("strong", "cm-codeNotePopoverTitle", jU);
+        const eU = fe("button", "cm-codeNotePopoverClose", jU);
+        eU.type = "button", eU.textContent = "\xd7", eU.setAttribute("aria-label", ze("close")), eU.addEventListener("mousedown", (UU => {
+          UU.preventDefault()
+        })), eU.addEventListener("click", UU), this.value = fe("pre", "cm-codeNotePopoverValue", this.dom), this.count = fe("div", "cm-codeNotePopoverCount", this.dom), this.where = fe("div", "cm-codeNotePopoverWhere", this.dom), this.stale = fe("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = ze("stale"), this.raw = fe("details", "cm-codeNotePopoverRaw", this.dom), fe("summary", "", this.raw).textContent = ze("raw"), this.rawText = fe("pre", "", this.raw)
       }
-      show(OO) {
-        var DO;
-        const MO = "error" === OO.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", MO), this.title.textContent = MO ? OO.text : XM("logTitle"), this.value.hidden = MO, this.value.textContent = MO ? "" : OO.text, this.count.hidden = OO.count < 2, this.count.textContent = XM(MO ? "happened" : "printed", {
-          count: String(OO.count)
-        }), this.where.textContent = XM(function(OO) {
-          return "log" === OO.kind ? "whereLog" : "callback" === OO.anchor ? "whereCallback" : OO.emptyValue ? "whereEmpty" : "whereLine"
-        }(OO), {
-          callback: null !== (DO = OO.callback) && void 0 !== DO ? DO : ""
-        }), this.stale.hidden = !OO.stale, this.raw.hidden = !MO || OO.raw === OO.text, this.rawText.textContent = OO.raw
+      show(UU) {
+        var jU;
+        const eU = "error" === UU.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", eU), this.title.textContent = eU ? UU.text : ze("logTitle"), this.value.hidden = eU, this.value.textContent = eU ? "" : UU.text, this.count.hidden = UU.count < 2, this.count.textContent = ze(eU ? "happened" : "printed", {
+          count: String(UU.count)
+        }), this.where.textContent = ze(function(UU) {
+          return "log" === UU.kind ? "whereLog" : "callback" === UU.anchor ? "whereCallback" : UU.emptyValue ? "whereEmpty" : "whereLine"
+        }(UU), {
+          callback: null !== (jU = UU.callback) && void 0 !== jU ? jU : ""
+        }), this.stale.hidden = !UU.stale, this.raw.hidden = !eU || UU.raw === UU.text, this.rawText.textContent = UU.raw
       }
     }
-    const CM = 3,
-      ZM = 250,
-      KM = new WeakMap,
-      UM = jO.y.define(),
-      sM = jO.y.define();
+    const He = 3,
+      De = 250,
+      Re = new WeakMap,
+      Le = XU.A.define(),
+      Se = XU.A.define();
 
-    function AM(OO, DO, MO) {
-      return DO.notes.flatMap((TO => {
-        const SO = function(OO, DO, MO) {
-          if (MO < 1 || MO > OO.lines) return null;
+    function ce(UU, jU, eU) {
+      return jU.notes.flatMap((nU => {
+        const FU = function(UU, jU, eU) {
+          if (eU < 1 || eU > UU.lines) return null;
           const {
-            from: TO,
-            to: SO
-          } = OO.line(MO);
+            from: nU,
+            to: FU
+          } = UU.line(eU);
           return {
-            pos: DO.mapPos(TO, 1),
-            stale: !1 !== DO.touchesRange(TO, SO)
+            pos: jU.mapPos(nU, 1),
+            stale: !1 !== jU.touchesRange(nU, FU)
           }
-        }(DO.ran, DO.changes, TO.line);
-        return SO ? [{
-          ...TO,
-          path: OO,
-          lineNow: MO.lineAt(SO.pos).number,
-          stale: SO.stale || DO.lostEdits
+        }(jU.ran, jU.changes, nU.line);
+        return FU ? [{
+          ...nU,
+          path: UU,
+          lineNow: eU.lineAt(FU.pos).number,
+          stale: FU.stale || jU.lostEdits
         }] : []
       }))
     }
 
-    function RM(OO) {
-      return JSON.stringify(OO.map((OO => {
+    function Ne(UU) {
+      return JSON.stringify(UU.map((UU => {
         let {
-          line: DO,
-          kind: MO,
-          anchor: TO,
-          count: SO,
-          text: HO
-        } = OO;
-        return [DO, MO, TO, SO, HO]
+          line: jU,
+          kind: eU,
+          anchor: nU,
+          count: FU,
+          text: OU
+        } = UU;
+        return [jU, eU, nU, FU, OU]
       })))
     }
-    class jM extends eO.t {
-      constructor(OO, DO) {
-        super(), this.note = OO, this.toggle = DO
+    class Xe extends oU.m {
+      constructor(UU, jU) {
+        super(), this.note = UU, this.toggle = jU
       }
-      eq(OO) {
-        const [DO, MO] = [this.note, OO.note];
-        return DO.line === MO.line && DO.kind === MO.kind && DO.anchor === MO.anchor && DO.text === MO.text && DO.count === MO.count && DO.stale === MO.stale
+      eq(UU) {
+        const [jU, eU] = [this.note, UU.note];
+        return jU.line === eU.line && jU.kind === eU.kind && jU.anchor === eU.anchor && jU.text === eU.text && jU.count === eU.count && jU.stale === eU.stale
       }
       toDOM() {
         const {
-          note: OO
-        } = this, DO = document.createElement("span");
-        DO.className = `cm-codeNoteChip cm-codeNote-${OO.kind}`, DO.classList.toggle("cm-codeNoteSomewhere", "callback" === OO.anchor), DO.classList.toggle("cm-codeNoteStale", OO.stale), DO.setAttribute("role", "button"), DO.title = OO.text;
-        const MO = document.createElement("span");
-        if (MO.className = "cm-codeNoteChipText", MO.textContent = function(OO) {
-            return "log" === OO.kind ? OO.text : (0, TM.c)(OO.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(OO), DO.appendChild(MO), OO.count > 1) {
-          const MO = document.createElement("span");
-          MO.className = "cm-codeNoteChipCount", MO.textContent = `\xd7${OO.count}`, DO.appendChild(MO)
+          note: UU
+        } = this, jU = document.createElement("span");
+        jU.className = `cm-codeNoteChip cm-codeNote-${UU.kind}`, jU.classList.toggle("cm-codeNoteSomewhere", "callback" === UU.anchor), jU.classList.toggle("cm-codeNoteStale", UU.stale), jU.setAttribute("role", "button"), jU.title = UU.text;
+        const eU = document.createElement("span");
+        if (eU.className = "cm-codeNoteChipText", eU.textContent = function(UU) {
+            return "log" === UU.kind ? UU.text : (0, ne.b)(UU.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(UU), jU.appendChild(eU), UU.count > 1) {
+          const eU = document.createElement("span");
+          eU.className = "cm-codeNoteChipCount", eU.textContent = `\xd7${UU.count}`, jU.appendChild(eU)
         }
-        return DO.addEventListener("mousedown", (OO => {
-          OO.preventDefault()
-        })), DO.addEventListener("click", (() => {
-          this.toggle(OO.line)
-        })), DO
+        return jU.addEventListener("mousedown", (UU => {
+          UU.preventDefault()
+        })), jU.addEventListener("click", (() => {
+          this.toggle(UU.line)
+        })), jU
       }
     }
-    class eM extends eO.m {
-      constructor(OO) {
-        super(), this.note = OO
+    class oe extends oU.j {
+      constructor(UU) {
+        super(), this.note = UU
       }
-      eq(OO) {
-        var DO, MO, TO, SO, HO, IO;
-        return (null === (DO = this.note) || void 0 === DO ? void 0 : DO.kind) === (null === (MO = OO.note) || void 0 === MO ? void 0 : MO.kind) && (null === (TO = this.note) || void 0 === TO ? void 0 : TO.anchor) === (null === (SO = OO.note) || void 0 === SO ? void 0 : SO.anchor) && (null === (HO = this.note) || void 0 === HO ? void 0 : HO.stale) === (null === (IO = OO.note) || void 0 === IO ? void 0 : IO.stale)
+      eq(UU) {
+        var jU, eU, nU, FU, OU, pU;
+        return (null === (jU = this.note) || void 0 === jU ? void 0 : jU.kind) === (null === (eU = UU.note) || void 0 === eU ? void 0 : eU.kind) && (null === (nU = this.note) || void 0 === nU ? void 0 : nU.anchor) === (null === (FU = UU.note) || void 0 === FU ? void 0 : FU.anchor) && (null === (OU = this.note) || void 0 === OU ? void 0 : OU.stale) === (null === (pU = UU.note) || void 0 === pU ? void 0 : pU.stale)
       }
       toDOM() {
-        const OO = document.createElement("span"),
+        const UU = document.createElement("span"),
           {
-            note: DO
+            note: jU
           } = this;
-        return OO.className = DO ? `cm-codeNoteDot cm-codeNote-${DO.kind}` : "cm-codeNoteDot", OO.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === DO || void 0 === DO ? void 0 : DO.anchor)), OO.classList.toggle("cm-codeNoteStale", !0 === (null === DO || void 0 === DO ? void 0 : DO.stale)), OO
+        return UU.className = jU ? `cm-codeNoteDot cm-codeNote-${jU.kind}` : "cm-codeNoteDot", UU.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === jU || void 0 === jU ? void 0 : jU.anchor)), UU.classList.toggle("cm-codeNoteStale", !0 === (null === jU || void 0 === jU ? void 0 : jU.stale)), UU
       }
     }
 
-    function yM(OO, DO, MO) {
-      var TO;
-      if (!DO.errors && !DO.logs) return [];
-      const SO = null !== (TO = KM.get(MO)) && void 0 !== TO ? TO : new Map;
-      KM.set(MO, SO);
-      const HO = jO.A.define({
-          create(TO) {
-            const HO = MO.getState(),
-              IO = gM(HO),
-              uO = SO.get(OO),
-              kO = {
-                ran: TO.doc,
-                changes: jO.ChangeSet.empty(TO.doc.length),
+    function Ee(UU, jU, eU) {
+      var nU;
+      if (!jU.errors && !jU.logs) return [];
+      const FU = null !== (nU = Re.get(eU)) && void 0 !== nU ? nU : new Map;
+      Re.set(eU, FU);
+      const OU = XU.B.define({
+          create(nU) {
+            const OU = eU.getState(),
+              pU = Ae(OU),
+              KU = FU.get(UU),
+              TU = {
+                ran: nU.doc,
+                changes: XU.ChangeSet.empty(nU.doc.length),
                 lostEdits: !1
               };
-            let aO = kO;
-            uO && uO.runKey === IO && (aO = uO.changes.apply(uO.ran).eq(TO.doc) ? uO : {
-              ...kO,
+            let wU = TU;
+            KU && KU.runKey === pU && (wU = KU.changes.apply(KU.ran).eq(nU.doc) ? KU : {
+              ...TU,
               lostEdits: !0
             });
-            const QO = null === IO ? [] : xM(HO, OO, aO.ran.toString(), DO),
-              LO = {
-                runKey: IO,
-                ran: aO.ran,
-                changes: aO.changes,
-                lostEdits: aO.lostEdits,
-                notes: QO,
+            const qU = null === pU ? [] : ae(OU, UU, wU.ran.toString(), jU),
+              uU = {
+                runKey: pU,
+                ran: wU.ran,
+                changes: wU.changes,
+                lostEdits: wU.lostEdits,
+                notes: qU,
                 openLine: null
               };
             return {
-              ...LO,
-              placed: AM(OO, LO, TO.doc)
+              ...uU,
+              placed: ce(UU, uU, nU.doc)
             }
           },
-          update(DO, MO) {
-            let TO = DO;
-            MO.docChanged && (TO = {
-              ...TO,
-              changes: TO.changes.compose(MO.changes)
+          update(jU, eU) {
+            let nU = jU;
+            eU.docChanged && (nU = {
+              ...nU,
+              changes: nU.changes.compose(eU.changes)
             });
-            for (const OO of MO.effects)
-              if (OO.is(UM)) {
+            for (const UU of eU.effects)
+              if (UU.is(Le)) {
                 const {
-                  runKey: DO,
-                  notes: SO
-                } = OO.value, HO = DO !== TO.runKey;
-                HO && null !== TO.runKey && (TO = {
-                  ...TO,
-                  ran: MO.state.doc,
-                  changes: jO.ChangeSet.empty(MO.state.doc.length),
+                  runKey: jU,
+                  notes: FU
+                } = UU.value, OU = jU !== nU.runKey;
+                OU && null !== nU.runKey && (nU = {
+                  ...nU,
+                  ran: eU.state.doc,
+                  changes: XU.ChangeSet.empty(eU.state.doc.length),
                   lostEdits: !1
-                }), TO = {
-                  ...TO,
-                  runKey: DO,
-                  notes: SO,
-                  openLine: HO ? null : TO.openLine
+                }), nU = {
+                  ...nU,
+                  runKey: jU,
+                  notes: FU,
+                  openLine: OU ? null : nU.openLine
                 }
-              } else OO.is(sM) && (TO = {
-                ...TO,
-                openLine: OO.value
+              } else UU.is(Se) && (nU = {
+                ...nU,
+                openLine: UU.value
               });
-            return TO === DO ? DO : {
-              ...TO,
-              placed: AM(OO, TO, MO.state.doc)
+            return nU === jU ? jU : {
+              ...nU,
+              placed: ce(UU, nU, eU.state.doc)
             }
           },
-          provide: OO => eO.qb.compute([OO], (DO => {
+          provide: UU => oU.gb.compute([UU], (jU => {
             const {
-              openLine: MO,
-              placed: TO
-            } = DO.field(OO), SO = TO.find((OO => OO.line === MO));
-            return SO ? {
-              pos: DO.doc.line(SO.lineNow).to,
+              openLine: eU,
+              placed: nU
+            } = jU.field(UU), FU = nU.find((UU => UU.line === eU));
+            return FU ? {
+              pos: jU.doc.line(FU.lineNow).to,
               above: !1,
-              create: uO(SO.line)
+              create: KU(FU.line)
             } : null
           }))
         }),
-        IO = new Map;
+        pU = new Map;
 
-      function uO(OO) {
-        let DO = IO.get(OO);
-        return DO || (DO = DO => {
-          const MO = new wM((() => {
-              DO.dispatch({
-                effects: sM.of(null)
+      function KU(UU) {
+        let jU = pU.get(UU);
+        return jU || (jU = jU => {
+          const eU = new te((() => {
+              jU.dispatch({
+                effects: Se.of(null)
               })
             })),
-            TO = DO => {
-              const TO = DO.field(HO).placed.find((DO => DO.line === OO));
-              TO && MO.show(TO)
+            nU = jU => {
+              const nU = jU.field(OU).placed.find((jU => jU.line === UU));
+              nU && eU.show(nU)
             };
-          return TO(DO.state), {
-            dom: MO.dom,
-            update: OO => {
-              TO(OO.state)
+          return nU(jU.state), {
+            dom: eU.dom,
+            update: UU => {
+              nU(UU.state)
             }
           }
-        }, IO.set(OO, DO)), DO
+        }, pU.set(UU, jU)), jU
       }
-      const kO = eO.q.fromClass(class {
-        constructor(OO) {
-          this.view = OO, this.eS = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = OO => {
-            const DO = this.view.state.field(HO).openLine;
+      const TU = oU.k.fromClass(class {
+        constructor(UU) {
+          this.view = UU, this.ZF = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = UU => {
+            const jU = this.view.state.field(OU).openLine;
             this.view.dispatch({
-              effects: sM.of(DO === OO ? null : OO)
+              effects: Se.of(jU === UU ? null : UU)
             })
-          }, this.eS = this.chips(), this.unsubscribe = MO.subscribe((() => {
+          }, this.ZF = this.chips(), this.unsubscribe = eU.subscribe((() => {
             this.schedule()
           }))
         }
-        update(DO) {
-          const MO = DO.state.field(HO);
-          (DO.docChanged || DO.viewportChanged || DO.startState.field(HO) !== MO) && (this.eS = this.chips()), DO.docChanged && this.schedule(), SO.set(OO, MO)
+        update(jU) {
+          const eU = jU.state.field(OU);
+          (jU.docChanged || jU.viewportChanged || jU.startState.field(OU) !== eU) && (this.ZF = this.chips()), jU.docChanged && this.schedule(), FU.set(UU, eU)
         }
         destroy() {
-          var OO;
-          window.clearTimeout(null !== (OO = this.timer) && void 0 !== OO ? OO : void 0), this.unsubscribe()
+          var UU;
+          window.clearTimeout(null !== (UU = this.timer) && void 0 !== UU ? UU : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: OO
-          } = this.view, DO = [... function(OO, DO, MO) {
-            const TO = OO.filter(DO).sort(((OO, DO) => PM(DO) - PM(OO) || OO.line - DO.line));
-            return new Set(TO.slice(0, MO))
-          }(OO.field(HO).placed, (DO => {
+            state: UU
+          } = this.view, jU = [... function(UU, jU, eU) {
+            const nU = UU.filter(jU).sort(((UU, jU) => We(jU) - We(UU) || UU.line - jU.line));
+            return new Set(nU.slice(0, eU))
+          }(UU.field(OU).placed, (jU => {
             const {
-              from: MO,
-              to: TO
-            } = OO.doc.line(DO.lineNow);
-            return this.view.HMO.some((OO => OO.from <= TO && OO.to >= MO))
-          }), CM)].map((DO => eO.b.widget({
-            widget: new jM(DO, this.toggle),
+              from: eU,
+              to: nU
+            } = UU.doc.line(jU.lineNow);
+            return this.view.zeU.some((UU => UU.from <= nU && UU.to >= eU))
+          }), He)].map((jU => oU.c.widget({
+            widget: new Xe(jU, this.toggle),
             side: 1
-          }).range(OO.doc.line(DO.lineNow).to)));
-          return eO.b.set(DO, !0)
+          }).range(UU.doc.line(jU.lineNow).to)));
+          return oU.c.set(jU, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), ZM))
+          }), De))
         }
         refresh() {
-          const TO = MO.getState(),
-            SO = gM(TO),
-            IO = this.view.state.field(HO),
-            uO = SO !== IO.runKey && null !== IO.runKey ? this.view.state.doc : IO.ran,
-            kO = null === SO ? [] : xM(TO, OO, uO.toString(), DO);
-          SO === IO.runKey && RM(kO) === RM(IO.notes) || this.view.dispatch({
-            effects: UM.of({
-              runKey: SO,
-              notes: kO
+          const nU = eU.getState(),
+            FU = Ae(nU),
+            pU = this.view.state.field(OU),
+            KU = FU !== pU.runKey && null !== pU.runKey ? this.view.state.doc : pU.ran,
+            TU = null === FU ? [] : ae(nU, UU, KU.toString(), jU);
+          FU === pU.runKey && Ne(TU) === Ne(pU.notes) || this.view.dispatch({
+            effects: Le.of({
+              runKey: FU,
+              notes: TU
             })
           })
         }
       }, {
-        provide: OO => eO.j.eS.of((DO => {
-          var MO, TO;
-          return null !== (MO = null === (TO = DO.plugin(OO)) || void 0 === TO ? void 0 : TO.eS) && void 0 !== MO ? MO : eO.b.none
+        provide: UU => oU.i.ZF.of((jU => {
+          var eU, nU;
+          return null !== (eU = null === (nU = jU.plugin(UU)) || void 0 === nU ? void 0 : nU.ZF) && void 0 !== eU ? eU : oU.c.none
         }))
       });
-      return [HO, kO, (0, eO.F)({
+      return [OU, TU, (0, oU.C)({
         class: "cm-codeNotesGutter",
-        markers: OO => {
+        markers: UU => {
           const {
-            doc: DO
-          } = OO.state, MO = OO.state.field(HO).placed.map((OO => new eM(OO).range(DO.line(OO.lineNow).from)));
-          return jO.u.of(MO, !0)
+            doc: jU
+          } = UU.state, eU = UU.state.field(OU).placed.map((UU => new oe(UU).range(jU.line(UU.lineNow).from)));
+          return XU.y.of(eU, !0)
         },
-        initialSpacer: () => new eM(null),
+        initialSpacer: () => new oe(null),
         domEventHandlers: {
-          mousedown: (OO, DO, MO) => {
-            const TO = ((OO, DO) => {
+          mousedown: (UU, jU, eU) => {
+            const nU = ((UU, jU) => {
               const {
-                placed: MO,
-                openLine: TO
-              } = OO.state.field(HO), SO = MO.find((OO => OO.lineNow === DO));
-              return !!SO && (OO.dispatch({
-                effects: sM.of(TO === SO.line ? null : SO.line)
+                placed: eU,
+                openLine: nU
+              } = UU.state.field(OU), FU = eU.find((UU => UU.lineNow === jU));
+              return !!FU && (UU.dispatch({
+                effects: Se.of(nU === FU.line ? null : FU.line)
               }), !0)
-            })(OO, OO.state.doc.lineAt(DO.from).number);
-            return TO && MO.preventDefault(), TO
+            })(UU, UU.state.doc.lineAt(jU.from).number);
+            return nU && eU.preventDefault(), nU
           }
         }
       })]
     }
-    var iM = MO(42293);
+    var Be = eU(42655);
 
-    function YM(OO, DO, MO) {
-      const TO = MO || "\n",
-        SO = OO.getSourceFile(DO);
-      (null === SO || void 0 === SO ? void 0 : SO.text) !== TO && (SO && OO.deleteFile(DO), OO.createFile(DO, TO))
+    function Ze(UU, jU, eU) {
+      const nU = eU || "\n",
+        FU = UU.getSourceFile(jU);
+      (null === FU || void 0 === FU ? void 0 : FU.text) !== nU && (FU && UU.deleteFile(jU), UU.createFile(jU, nU))
     }
-    const WM = new WeakMap;
+    const re = new WeakMap;
 
-    function fM(OO, DO) {
-      let MO;
-      const TO = new Map;
-      return SO => {
-        var HO, IO, uO;
-        null === (HO = MO) || void 0 === HO || HO.disconnect(), MO = new lM;
-        const kO = MO.whenVisible,
-          aO = OO.languageService.getCompletionsAtPosition(DO, SO.pos, {}),
-          QO = OO.getSourceFile(DO);
-        if (!aO) return {
-          from: SO.pos,
+    function Ye(UU, jU) {
+      let eU;
+      const nU = new Map;
+      return FU => {
+        var OU, pU, KU;
+        null === (OU = eU) || void 0 === OU || OU.disconnect(), eU = new Ge;
+        const TU = eU.whenVisible,
+          wU = UU.languageService.getCompletionsAtPosition(jU, FU.pos, {}),
+          qU = UU.getSourceFile(jU);
+        if (!wU) return {
+          from: FU.pos,
           options: []
         };
-        let LO = null !== (IO = null === (uO = aO.optionalReplacementSpan) || void 0 === uO ? void 0 : uO.start) && void 0 !== IO ? IO : SO.pos;
-        if (!aO.optionalReplacementSpan) {
-          const OO = SO.state.doc.sliceString(0, SO.pos);
-          for (; LO > 0 && /[\w$]/.test(OO[LO - 1]);) LO--
+        let uU = null !== (pU = null === (KU = wU.optionalReplacementSpan) || void 0 === KU ? void 0 : KU.start) && void 0 !== pU ? pU : FU.pos;
+        if (!wU.optionalReplacementSpan) {
+          const UU = FU.state.doc.sliceString(0, FU.pos);
+          for (; uU > 0 && /[\w$]/.test(UU[uU - 1]);) uU--
         }
-        const gO = aO.entries.filter((OO => OO.kind !== PO().ScriptElementKind.warning));
+        const AU = wU.entries.filter((UU => UU.kind !== WU().ScriptElementKind.warning));
         return {
-          from: LO,
-          options: gO.map((MO => {
-            var HO, IO, uO, aO;
-            const gO = null !== (HO = null === (IO = MO.replacementSpan) || void 0 === IO ? void 0 : IO.start) && void 0 !== HO ? HO : LO,
-              zO = MO.replacementSpan ? MO.replacementSpan.start + MO.replacementSpan.length : SO.pos,
-              EO = null !== (uO = MO.insertText) && void 0 !== uO ? uO : MO.name;
-            let xO;
-            const XO = () => (xO || OO.getSourceFile(DO) !== QO || (xO = OO.languageService.getCompletionEntryDetails(DO, SO.pos, MO.name, {}, MO.source, {}, MO.data)), xO),
-              pO = {
-                label: MO.name,
+          from: uU,
+          options: AU.map((eU => {
+            var OU, pU, KU, wU;
+            const AU = null !== (OU = null === (pU = eU.replacementSpan) || void 0 === pU ? void 0 : pU.start) && void 0 !== OU ? OU : uU,
+              lU = eU.replacementSpan ? eU.replacementSpan.start + eU.replacementSpan.length : FU.pos,
+              JU = null !== (KU = eU.insertText) && void 0 !== KU ? KU : eU.name;
+            let aU;
+            const zU = () => (aU || UU.getSourceFile(jU) !== qU || (aU = UU.languageService.getCompletionEntryDetails(jU, FU.pos, eU.name, {}, eU.source, {}, eU.data)), aU),
+              fU = {
+                label: eU.name,
                 info: () => {
-                  var OO;
-                  const DO = PO().displayPartsToString(null === (OO = XO()) || void 0 === OO ? void 0 : OO.documentation);
-                  return DO ? document.createTextNode(DO) : null
+                  var UU;
+                  const jU = WU().displayPartsToString(null === (UU = zU()) || void 0 === UU ? void 0 : UU.documentation);
+                  return jU ? document.createTextNode(jU) : null
                 },
-                apply: OO => {
-                  OO.dispatch({
+                apply: UU => {
+                  UU.dispatch({
                     changes: {
-                      from: gO,
-                      to: zO,
-                      insert: EO
+                      from: AU,
+                      to: lU,
+                      insert: JU
                     },
                     selection: {
-                      anchor: gO + EO.length
+                      anchor: AU + JU.length
                     }
                   })
                 }
               };
-            return WM.set(pO, {
-              details: XO,
-              whenVisible: kO,
-              knownType: TO,
-              typeKey: `${MO.name}\0${null!==(aO=MO.source)&&void 0!==aO?aO:""}`
-            }), pO
+            return re.set(fU, {
+              details: zU,
+              whenVisible: TU,
+              knownType: nU,
+              typeKey: `${eU.name}\0${null!==(wU=eU.source)&&void 0!==wU?wU:""}`
+            }), fU
           }))
         }
       }
     }
-    const NM = {
+    const Ie = {
       position: 80,
-      render(OO) {
-        const DO = WM.get(OO);
-        if (!DO) return null;
-        const MO = document.createElement("span");
-        return MO.className = "cm-completionDetail", MO.textContent = DO.knownType.get(DO.typeKey) || "\xa0", DO.whenVisible(MO, (() => {
-          const OO = DO.details();
-          if (OO) {
-            const TO = PO().displayPartsToString(OO.displayParts);
-            DO.knownType.set(DO.typeKey, TO), MO.textContent = TO || "\xa0"
+      render(UU) {
+        const jU = re.get(UU);
+        if (!jU) return null;
+        const eU = document.createElement("span");
+        return eU.className = "cm-completionDetail", eU.textContent = jU.knownType.get(jU.typeKey) || "\xa0", jU.whenVisible(eU, (() => {
+          const UU = jU.details();
+          if (UU) {
+            const nU = WU().displayPartsToString(UU.displayParts);
+            jU.knownType.set(jU.typeKey, nU), eU.textContent = nU || "\xa0"
           }
-        })), MO
+        })), eU
       }
     };
-    class lM {
+    class Ge {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((OO => {
-          for (const TO of OO) {
-            var DO, MO;
-            if (TO.isIntersecting) null === (DO = this.observer) || void 0 === DO || DO.unobserve(TO.target), null === (MO = this.callbacks.get(TO.target)) || void 0 === MO || MO()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((UU => {
+          for (const nU of UU) {
+            var jU, eU;
+            if (nU.isIntersecting) null === (jU = this.observer) || void 0 === jU || jU.unobserve(nU.target), null === (eU = this.callbacks.get(nU.target)) || void 0 === eU || eU()
           }
-        })), this.whenVisible = (OO, DO) => {
-          this.observer ? (this.callbacks.set(OO, DO), this.observer.observe(OO)) : DO()
+        })), this.whenVisible = (UU, jU) => {
+          this.observer ? (this.callbacks.set(UU, jU), this.observer.observe(UU)) : jU()
         }
       }
       disconnect() {
-        var OO;
-        null === (OO = this.observer) || void 0 === OO || OO.disconnect()
+        var UU;
+        null === (UU = this.observer) || void 0 === UU || UU.disconnect()
       }
     }
-    var dM = MO(1386);
-    const qM = new Set(["(", "{", "[", "<"]),
-      hM = new Set([")", "}", "]", ">"]),
-      rM = {
+    var he = eU(1435);
+    const Ve = new Set(["(", "{", "[", "<"]),
+      ye = new Set([")", "}", "]", ">"]),
+      ie = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function cM(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function ge(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function MO(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const TO = [];
-        for (const SO of OO) {
-          let OO;
-          OO = "punctuation" === SO.kind ? rM.text : "parameterName" === SO.kind ? rM.parameterName : DO, TO.push({
-            str: SO.text,
+      function eU(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const nU = [];
+        for (const FU of UU) {
+          let UU;
+          UU = "punctuation" === FU.kind ? ie.text : "parameterName" === FU.kind ? ie.parameterName : jU, nU.push({
+            str: FU.text,
             style: {
-              color: OO,
-              opacity: MO ? .5 : void 0
+              color: UU,
+              opacity: eU ? .5 : void 0
             }
           })
         }
-        return TO
+        return nU
       }
-      const TO = [];
-      if (TO.push(...MO(OO.prefixDisplayParts, rM.text)), OO.parameters.length > 0) {
-        TO.push("\n");
-        for (let SO = 0; SO < OO.parameters.length; SO++) {
-          const HO = OO.parameters[SO];
-          TO.push("\t"), TO.push(...MO(HO.displayParts, rM.parameter, null !== DO && SO !== DO)), TO.push("\n")
+      const nU = [];
+      if (nU.push(...eU(UU.prefixDisplayParts, ie.text)), UU.parameters.length > 0) {
+        nU.push("\n");
+        for (let FU = 0; FU < UU.parameters.length; FU++) {
+          const OU = UU.parameters[FU];
+          nU.push("\t"), nU.push(...eU(OU.displayParts, ie.parameter, null !== jU && FU !== jU)), nU.push("\n")
         }
       }
-      return TO.push(...MO(OO.suffixDisplayParts, rM.suffix)), OO.documentation && (TO.push("\n\n"), TO.push(...MO(OO.documentation, rM.docs))), TO
+      return nU.push(...eU(UU.suffixDisplayParts, ie.suffix)), UU.documentation && (nU.push("\n\n"), nU.push(...eU(UU.documentation, ie.docs))), nU
     }
-    var JM = function(OO) {
-      return OO[OO.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", OO[OO.DuplicateIdentifier = 2300] = "DuplicateIdentifier", OO
-    }(JM || {});
-    const BM = new Set([JM.DuplicateIdentifier]),
-      mM = new Set([JM.VariableDefinedElsewhere]),
-      FM = new Set([]),
-      tM = "/index.js";
+    var Qe = function(UU) {
+      return UU[UU.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", UU[UU.DuplicateIdentifier = 2300] = "DuplicateIdentifier", UU
+    }(Qe || {});
+    const Ce = new Set([Qe.DuplicateIdentifier]),
+      me = new Set([Qe.VariableDefinedElsewhere]),
+      ke = new Set([]),
+      se = "/index.js";
 
-    function oM(OO) {
-      return "/" + OO
-    }
-
-    function vM(OO) {
-      return !!OO && ((0, ZO.r)(OO) || (0, ZO.n)(OO))
+    function be(UU) {
+      return "/" + UU
     }
 
-    function VM(OO, DO, MO) {
+    function Me(UU) {
+      return !!UU && ((0, DU.p)(UU) || (0, DU.n)(UU))
+    }
+
+    function xe(UU, jU, eU) {
       return () => {
-        let TO = [...DO.languageService.getSemanticDiagnostics(MO), ...DO.languageService.getSyntacticDiagnostics(MO)];
-        return TO = TO.filter((OO => !(0, sO.B)(OO.start) && !(0, sO.B)(OO.length) && !BM.has(OO.code))), OO || (TO = TO.filter((OO => !mM.has(OO.code)))), TO.map((OO => ({
-          from: OO.start,
-          to: OO.start + OO.length,
-          message: "string" === typeof OO.messageText ? OO.messageText : OO.messageText.messageText,
-          severity: FM.has(OO.code) ? "warning" : "error"
+        let nU = [...jU.languageService.getSemanticDiagnostics(eU), ...jU.languageService.getSyntacticDiagnostics(eU)];
+        return nU = nU.filter((UU => !(0, SU.I)(UU.start) && !(0, SU.I)(UU.length) && !Ce.has(UU.code))), UU || (nU = nU.filter((UU => !me.has(UU.code)))), nU.map((UU => ({
+          from: UU.start,
+          to: UU.start + UU.length,
+          message: "string" === typeof UU.messageText ? UU.messageText : UU.messageText.messageText,
+          severity: ke.has(UU.code) ? "warning" : "error"
         })))
       }
     }
 
-    function bM(OO) {
-      return DO => {
-        const MO = document.createElement("div");
-        MO.className = "CodeEditorTooltip";
-        let TO = !1;
+    function ve(UU) {
+      return jU => {
+        const eU = document.createElement("div");
+        eU.className = "CodeEditorTooltip";
+        let nU = !1;
         return queueMicrotask((() => {
-          TO || (uO.render((0, dM.jsx)(gO.d, {
-            text: OO
-          }), MO), DO.requestMeasure())
+          nU || (KU.render((0, he.jsx)(AU.c, {
+            text: UU
+          }), eU), jU.requestMeasure())
         })), {
-          dom: MO,
+          dom: eU,
           destroy() {
-            TO = !0, queueMicrotask((() => {
-              uO.unmountComponentAtNode(MO)
+            nU = !0, queueMicrotask((() => {
+              KU.unmountComponentAtNode(eU)
             }))
           }
         }
       }
     }
 
-    function GM(OO, DO, MO) {
-      return TO => {
-        var SO;
-        if (!DO) return [];
-        const HO = null === (SO = TO.selection.nL[0]) || void 0 === SO ? void 0 : SO.head;
-        if (void 0 === HO) return [];
-        const IO = OO.languageService.getSignatureHelpItems(MO, HO, {});
-        if (!IO || !IO.items.length) return [];
-        const uO = IO.applicableSpan.start - IO.items[0].prefixDisplayParts.map((OO => OO.text)).join("").length,
-          kO = IO.applicableSpan.start,
-          aO = TO.doc.lineAt(HO),
-          QO = aO.from,
-          LO = Math.min(aO.to, HO);
-        let gO, zO;
-        return uO < QO ? (gO = QO, zO = LO) : (gO = uO, zO = kO), [{
-          pos: gO,
-          end: zO,
+    function Pe(UU, jU, eU) {
+      return nU => {
+        var FU;
+        if (!jU) return [];
+        const OU = null === (FU = nU.selection.pA[0]) || void 0 === FU ? void 0 : FU.head;
+        if (void 0 === OU) return [];
+        const pU = UU.languageService.getSignatureHelpItems(eU, OU, {});
+        if (!pU || !pU.items.length) return [];
+        const KU = pU.applicableSpan.start - pU.items[0].prefixDisplayParts.map((UU => UU.text)).join("").length,
+          TU = pU.applicableSpan.start,
+          wU = nU.doc.lineAt(OU),
+          qU = wU.from,
+          uU = Math.min(wU.to, OU);
+        let AU, lU;
+        return KU < qU ? (AU = qU, lU = uU) : (AU = KU, lU = TU), [{
+          pos: AU,
+          end: lU,
           above: !1,
-          create: bM(cM(IO.items[0], IO.argumentIndex))
+          create: ve(ge(pU.items[0], pU.argumentIndex))
         }]
       }
     }
 
-    function nM(OO, DO) {
-      return (MO, TO, SO) => {
-        const HO = OO.languageService.getQuickInfoAtPosition(DO, TO);
-        if (!HO) return [];
-        const IO = HO.textSpan.start,
-          uO = HO.textSpan.start + HO.textSpan.length;
-        if (TO < IO || TO >= uO) return [];
-        if (HO.kind === PO().ScriptElementKind.memberFunctionElement || HO.kind === PO().ScriptElementKind.variableElement && "declare" === HO.kindModifiers) {
-          const OO = HO.displayParts.findIndex((OO => "space" === OO.kind)); - 1 !== OO && (HO.displayParts = HO.displayParts.slice(OO));
-          const DO = {
+    function de(UU, jU) {
+      return (eU, nU, FU) => {
+        const OU = UU.languageService.getQuickInfoAtPosition(jU, nU);
+        if (!OU) return [];
+        const pU = OU.textSpan.start,
+          KU = OU.textSpan.start + OU.textSpan.length;
+        if (nU < pU || nU >= KU) return [];
+        if (OU.kind === WU().ScriptElementKind.memberFunctionElement || OU.kind === WU().ScriptElementKind.variableElement && "declare" === OU.kindModifiers) {
+          const UU = OU.displayParts.findIndex((UU => "space" === UU.kind)); - 1 !== UU && (OU.displayParts = OU.displayParts.slice(UU));
+          const jU = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            MO = HO.displayParts.findIndex((OO => "punctuation" === OO.kind && "(" === OO.text)); - 1 !== MO && (DO.prefixDisplayParts = HO.displayParts.slice(0, MO + 1), HO.displayParts = HO.displayParts.slice(MO + 1));
-          const TO = HO.displayParts.findLastIndex((OO => "punctuation" === OO.kind && ")" === OO.text)); - 1 !== TO && (DO.suffixDisplayParts = HO.displayParts.slice(TO), HO.displayParts = HO.displayParts.slice(0, TO));
-          let SO = 0,
-            kO = [];
-          for (const IO of HO.displayParts)
-            if (qM.has(IO.text) ? SO++ : hM.has(IO.text) && SO--, "lineBreak" !== IO.kind) {
-              if ("space" === IO.kind) {
-                if (0 === kO.length) continue;
-                kO.push({
+            eU = OU.displayParts.findIndex((UU => "punctuation" === UU.kind && "(" === UU.text)); - 1 !== eU && (jU.prefixDisplayParts = OU.displayParts.slice(0, eU + 1), OU.displayParts = OU.displayParts.slice(eU + 1));
+          const nU = OU.displayParts.findLastIndex((UU => "punctuation" === UU.kind && ")" === UU.text)); - 1 !== nU && (jU.suffixDisplayParts = OU.displayParts.slice(nU), OU.displayParts = OU.displayParts.slice(0, nU));
+          let FU = 0,
+            TU = [];
+          for (const pU of OU.displayParts)
+            if (Ve.has(pU.text) ? FU++ : ye.has(pU.text) && FU--, "lineBreak" !== pU.kind) {
+              if ("space" === pU.kind) {
+                if (0 === TU.length) continue;
+                TU.push({
                   kind: "space",
                   text: " "
                 })
-              } else kO.push(IO);
-              0 === SO && "," === IO.text && (DO.parameters.push({
-                displayParts: kO
-              }), kO = [])
-            } return kO.length > 0 && DO.parameters.push({
-            displayParts: kO
-          }), DO.documentation = HO.documentation, [{
-            pos: IO,
-            end: uO,
+              } else TU.push(pU);
+              0 === FU && "," === pU.text && (jU.parameters.push({
+                displayParts: TU
+              }), TU = [])
+            } return TU.length > 0 && jU.parameters.push({
+            displayParts: TU
+          }), jU.documentation = OU.documentation, [{
+            pos: pU,
+            end: KU,
             above: !0,
-            create: bM(cM(DO))
+            create: ve(ge(jU))
           }]
         }
-        const kO = [];
-        for (const OO of HO.displayParts) kO.push({
-          str: OO.text,
+        const TU = [];
+        for (const UU of OU.displayParts) TU.push({
+          str: UU.text,
           style: {
-            color: rM.text
+            color: ie.text
           }
         });
-        if (HO.documentation) {
-          kO.push("\n\n");
-          for (const OO of HO.documentation) kO.push({
-            str: OO.text,
+        if (OU.documentation) {
+          TU.push("\n\n");
+          for (const UU of OU.documentation) TU.push({
+            str: UU.text,
             style: {
-              color: rM.docs
+              color: ie.docs
             }
           })
         }
         return [{
-          pos: IO,
-          end: uO,
+          pos: pU,
+          end: KU,
           above: !0,
-          create: bM(kO)
+          create: ve(TU)
         }]
       }
     }
-    const OT = {
+    const Un = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: PO().SemicolonPreference.Insert
+      semicolons: WU().SemicolonPreference.Insert
     };
-    const DT = HO.k.define(),
-      MT = {
+    const jn = OU.j.define(),
+      en = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function TT(OO) {
+    function nn(UU) {
       let {
-        isLobbyCode: DO,
-        code: MO,
-        onChange: uO,
-        canEditCode: gO,
-        setTemporaryMessage: EO,
-        onEscape: sO,
-        showTooltips: FO,
-        lightMode: tO,
-        collabState: vO,
-        onRemoteDocChange: VO,
-        files: bO,
-        activePath: GO,
-        pluginName: OD,
-        pluginFile: DD,
-        pluginSource: MD,
-        setActiveDocReplacer: SD,
-        showAiHints: ID,
-        canAiChangeCode: uD = gO,
-        consoleStore: aD
-      } = OO;
-      const [QD, LD] = (0, IO.useState)(null), gD = null === vO || void 0 === vO ? void 0 : vO.version, zD = null === vO || void 0 === vO ? void 0 : vO.clientID, ED = (0, IO.useRef)({
-        isLobbyCode: DO,
-        files: bO,
-        code: MO,
-        activePath: GO
-      }), PD = (0, IO.useRef)(VO);
-      PD.current = VO;
-      const xD = (0, IO.useRef)(null),
-        XD = (0, IO.useRef)(vO);
-      XD.current = vO;
-      const CD = (0, IO.useRef)(null),
-        ZD = (0, IO.useRef)(null),
-        KD = (0, IO.useRef)(null),
-        UD = (0, IO.useRef)(sO);
-      UD.current = sO;
-      const sD = (0, IO.useRef)(MO);
-      sD.current = MO;
-      const AD = (0, IO.useRef)(MD);
-      AD.current = MD;
-      const [RD] = (0, iM.t)(iM.k), [jD] = (0, iM.t)(iM.o), [yD] = (0, iM.t)(iM.s), WD = function(OO, DO, MO, TO) {
-        return MO ? `/plugin-preview/${MO}/${null!==TO&&void 0!==TO?TO:"index.ts"}` : OO ? oM(null !== DO && void 0 !== DO ? DO : CO.d) : tM
-      }(DO, GO, OD, DD);
-      (0, IO.useEffect)((() => {
+        isLobbyCode: jU,
+        code: eU,
+        onChange: KU,
+        canEditCode: AU,
+        setTemporaryMessage: JU,
+        onEscape: SU,
+        showTooltips: kU,
+        lightMode: sU,
+        collabState: MU,
+        onRemoteDocChange: xU,
+        files: vU,
+        activePath: PU,
+        pluginName: Uj,
+        pluginFile: jj,
+        pluginSource: ej,
+        setActiveDocReplacer: Fj,
+        showAiHints: pj,
+        canAiChangeCode: Kj = AU,
+        consoleStore: wj
+      } = UU;
+      const [qj, uj] = (0, pU.useState)(null), Aj = null === MU || void 0 === MU ? void 0 : MU.version, lj = null === MU || void 0 === MU ? void 0 : MU.clientID, Jj = (0, pU.useRef)({
+        isLobbyCode: jU,
+        files: vU,
+        code: eU,
+        activePath: PU
+      }), Wj = (0, pU.useRef)(xU);
+      Wj.current = xU;
+      const aj = (0, pU.useRef)(null),
+        zj = (0, pU.useRef)(MU);
+      zj.current = MU;
+      const Hj = (0, pU.useRef)(null),
+        Dj = (0, pU.useRef)(null),
+        Rj = (0, pU.useRef)(null),
+        Lj = (0, pU.useRef)(SU);
+      Lj.current = SU;
+      const Sj = (0, pU.useRef)(eU);
+      Sj.current = eU;
+      const cj = (0, pU.useRef)(ej);
+      cj.current = ej;
+      const [Nj] = (0, Be.u)(Be.m), [Xj] = (0, Be.u)(Be.r), [Ej] = (0, Be.u)(Be.s), rj = function(UU, jU, eU, nU) {
+        return eU ? `/plugin-preview/${eU}/${null!==nU&&void 0!==nU?nU:"index.ts"}` : UU ? be(null !== jU && void 0 !== jU ? jU : HU.f) : se
+      }(jU, PU, Uj, jj);
+      (0, pU.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: OO,
-            files: DO,
-            code: MO,
-            activePath: TO
-          } = ED.current, SO = {
+            isLobbyCode: UU,
+            files: jU,
+            code: eU,
+            activePath: nU
+          } = Jj.current, FU = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: PO().ModuleKind.ESNext,
-            moduleResolution: PO().ModuleResolutionKind.Bundler,
-            target: PO().ScriptTarget.ES2015,
+            module: WU().ModuleKind.ESNext,
+            moduleResolution: WU().ModuleResolutionKind.Bundler,
+            target: WU().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(wO.e).map((OO => [OO.specifier, [OO.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(tU.d).map((UU => [UU.specifier, [UU.typesVfsPath]])))
             }
-          }, HO = new Map, IO = [];
-          if (OO) {
-            const OO = null !== DO && void 0 !== DO ? DO : {
-              [CO.d]: MO || "\n"
+          }, OU = new Map, pU = [];
+          if (UU) {
+            const UU = null !== jU && void 0 !== jU ? jU : {
+              [HU.f]: eU || "\n"
             };
-            for (const [DO, MO] of Object.entries(OO)) {
-              const OO = oM(DO);
-              HO.set(OO, MO || "\n"), IO.push(OO)
+            for (const [jU, eU] of Object.entries(UU)) {
+              const UU = be(jU);
+              OU.set(UU, eU || "\n"), pU.push(UU)
             }
-            const SO = oM(null !== TO && void 0 !== TO ? TO : CO.d);
-            HO.has(SO) ? HO.set(SO, MO || "\n") : (HO.set(SO, MO || "\n"), IO.push(SO)), HO.set("/node_modules/@bloxd/index.d.ts", QO.default), IO.push("/node_modules/@bloxd/index.d.ts");
-            for (const DO of Object.values(wO.e)) {
-              HO.set(DO.typesVfsPath, DO.types), IO.push(DO.typesVfsPath);
-              for (const [OO, MO] of Object.entries(DO.files)) {
-                const TO = `/plugin-preview/${DO.name}/${OO}`;
-                HO.set(TO, MO || "\n"), IO.push(TO)
+            const FU = be(null !== nU && void 0 !== nU ? nU : HU.f);
+            OU.has(FU) ? OU.set(FU, eU || "\n") : (OU.set(FU, eU || "\n"), pU.push(FU)), OU.set("/node_modules/@bloxd/index.d.ts", qU.default), pU.push("/node_modules/@bloxd/index.d.ts");
+            for (const jU of Object.values(tU.d)) {
+              OU.set(jU.typesVfsPath, jU.types), pU.push(jU.typesVfsPath);
+              for (const [UU, eU] of Object.entries(jU.files)) {
+                const nU = `/plugin-preview/${jU.name}/${UU}`;
+                OU.set(nU, eU || "\n"), pU.push(nU)
               }
             }
-          } else HO.set(tM, MO || "\n"), IO.push(tM);
-          HO.set("/globals.d.ts", OO ? aO.d : kO.b), HO.set("/lib.d.ts", LO.b), IO.push("/globals.d.ts", "/lib.d.ts");
-          const uO = zO.b(HO),
-            gO = zO.d(uO, IO, PO(), SO);
-          LD({
-            RL: gO,
-            fsMap: HO
+          } else OU.set(se, eU || "\n"), pU.push(se);
+          OU.set("/globals.d.ts", UU ? wU.e : TU.b), OU.set("/lib.d.ts", uU.e), pU.push("/globals.d.ts", "/lib.d.ts");
+          const KU = lU.d(OU),
+            AU = lU.g(KU, pU, WU(), FU);
+          uj({
+            Zu: AU,
+            fsMap: OU
           })
         }()
-      }), []), (0, IO.useEffect)((() => {
-        var OO, TO;
-        if (!QD || !DO) return;
+      }), []), (0, pU.useEffect)((() => {
+        var UU, nU;
+        if (!qj || !jU) return;
         const {
-          RL: SO,
-          fsMap: HO
-        } = QD;
-        if (function(OO, DO, MO) {
-            const TO = new Set;
-            for (const [SO, HO] of Object.entries(MO)) {
-              const MO = oM(SO);
-              TO.add(MO);
-              const IO = HO || "\n";
-              DO.get(MO) !== IO && (DO.set(MO, IO), YM(OO, MO, IO))
+          Zu: FU,
+          fsMap: OU
+        } = qj;
+        if (function(UU, jU, eU) {
+            const nU = new Set;
+            for (const [FU, OU] of Object.entries(eU)) {
+              const eU = be(FU);
+              nU.add(eU);
+              const pU = OU || "\n";
+              jU.get(eU) !== pU && (jU.set(eU, pU), Ze(UU, eU, pU))
             }
-            for (const SO of [...DO.keys()]) "/globals.d.ts" === SO || "/lib.d.ts" === SO || SO.startsWith("/node_modules/") || SO.startsWith("/plugin-preview/") || TO.has(SO) || (DO.delete(SO), OO.getSourceFile(SO) && OO.deleteFile(SO))
-          }(SO, HO, null !== bO && void 0 !== bO ? bO : {
-            [CO.d]: MO || "\n"
-          }), OD) return void YM(SO, WD, MD || "\n");
-        const IO = null !== (OO = null === (TO = xD.current) || void 0 === TO ? void 0 : TO.state.doc.toString()) && void 0 !== OO ? OO : MO;
-        YM(SO, WD, IO || "\n")
-      }), [bO, GO, QD, OD, MD, WD, MO, DO]), (0, IO.useEffect)((() => {
-        if (!QD) return;
+            for (const FU of [...jU.keys()]) "/globals.d.ts" === FU || "/lib.d.ts" === FU || FU.startsWith("/node_modules/") || FU.startsWith("/plugin-preview/") || nU.has(FU) || (jU.delete(FU), UU.getSourceFile(FU) && UU.deleteFile(FU))
+          }(FU, OU, null !== vU && void 0 !== vU ? vU : {
+            [HU.f]: eU || "\n"
+          }), Uj) return void Ze(FU, rj, ej || "\n");
+        const pU = null !== (UU = null === (nU = aj.current) || void 0 === nU ? void 0 : nU.state.doc.toString()) && void 0 !== UU ? UU : eU;
+        Ze(FU, rj, pU || "\n")
+      }), [vU, PU, qj, Uj, ej, rj, eU, jU]), (0, pU.useEffect)((() => {
+        if (!qj) return;
         const {
-          RL: OO
-        } = QD;
-        YM(OO, WD, (OD ? MD : MO) || "\n")
-      }), [MO, OD, MD, WD, QD]), (0, IO.useEffect)((() => () => {
-        ZD.current && (ZD.current(), ZD.current = null)
-      }), []), (0, IO.useEffect)((() => (SD(((OO, DO) => {
-        if (OD) return !1;
-        const MO = xD.current,
-          TO = XD.current,
-          SO = TO ? (0, ZO.z)(TO.docKey) : null;
-        if (!MO || !TO || CD.current !== TO.clientID || OO !== SO) return !1;
-        const HO = MO.state.doc.toString();
-        return HO !== DO && MO.dispatch({
+          Zu: UU
+        } = qj;
+        Ze(UU, rj, (Uj ? ej : eU) || "\n")
+      }), [eU, Uj, ej, rj, qj]), (0, pU.useEffect)((() => () => {
+        Dj.current && (Dj.current(), Dj.current = null)
+      }), []), (0, pU.useEffect)((() => (Fj(((UU, jU) => {
+        if (Uj) return !1;
+        const eU = aj.current,
+          nU = zj.current,
+          FU = nU ? (0, DU.x)(nU.docKey) : null;
+        if (!eU || !nU || Hj.current !== nU.clientID || UU !== FU) return !1;
+        const OU = eU.state.doc.toString();
+        return OU !== jU && eU.dispatch({
           changes: {
             from: 0,
-            to: HO.length,
-            insert: DO
+            to: OU.length,
+            insert: jU
           }
         }), !0
       })), () => {
-        xD.current = null, CD.current = null, SD(null)
-      })), [SD, OD]);
-      const fD = DO ? OD ? null : null !== GO && void 0 !== GO ? GO : CO.d : bD.c,
-        ND = HD(xD, fD);
-      kD(xD, EO), (0, UO.f)("FormatCode", (() => {
-        if (!QD || !xD.current || OD) return;
+        aj.current = null, Hj.current = null, Fj(null)
+      })), [Fj, Uj]);
+      const Yj = jU ? Uj ? null : null !== PU && void 0 !== PU ? PU : HU.f : vj.e,
+        Ij = Oj(aj, Yj);
+      Tj(aj, JU), (0, LU.f)("FormatCode", (() => {
+        if (!qj || !aj.current || Uj) return;
         const {
-          RL: OO,
-          fsMap: MO
-        } = QD, TO = OO.getSourceFile(WD).getFullText();
-        let SO = 0;
-        if (DO && bO)
-          for (const [DO, uO] of Object.entries(bO)) DO !== (null !== GO && void 0 !== GO ? GO : CO.d) && (SO += uO.length);
-        const HO = function(OO, DO, MO, TO, SO) {
-          const HO = OO.languageService.getFormattingEditsForDocument(TO, OT);
-          if (!HO.length) return AO.d.error("Code is already formatted.");
-          HO.sort(((OO, DO) => DO.span.start - OO.span.start));
-          let IO = OO.getSourceFile(TO).getFullText();
-          for (const uO of HO) IO = IO.slice(0, uO.span.start) + uO.Hu + IO.slice(uO.span.start + uO.span.length);
-          return IO !== (MO ? (0, KO.o)(IO, SO) : (0, KO.m)(IO)) ? AO.d.error("Formatting the code will go beyond the character limit.") : AO.d.value(IO)
-        }(OO, 0, DO, WD, SO);
-        if (HO.isError()) return void EO({
-          message: HO.asError().message,
+          Zu: UU,
+          fsMap: eU
+        } = qj, nU = UU.getSourceFile(rj).getFullText();
+        let FU = 0;
+        if (jU && vU)
+          for (const [jU, KU] of Object.entries(vU)) jU !== (null !== PU && void 0 !== PU ? PU : HU.f) && (FU += KU.length);
+        const OU = function(UU, jU, eU, nU, FU) {
+          const OU = UU.languageService.getFormattingEditsForDocument(nU, Un);
+          if (!OU.length) return cU.e.error("Code is already formatted.");
+          OU.sort(((UU, jU) => jU.span.start - UU.span.start));
+          let pU = UU.getSourceFile(nU).getFullText();
+          for (const KU of OU) pU = pU.slice(0, KU.span.start) + KU.qK + pU.slice(KU.span.start + KU.span.length);
+          return pU !== (eU ? (0, RU.o)(pU, FU) : (0, RU.l)(pU)) ? cU.e.error("Formatting the code will go beyond the character limit.") : cU.e.value(pU)
+        }(UU, 0, jU, rj, FU);
+        if (OU.isError()) return void JU({
+          message: OU.asError().message,
           type: "warning"
         });
-        const IO = HO.getValue();
-        IO && (xD.current.dispatch({
+        const pU = OU.getValue();
+        pU && (aj.current.dispatch({
           changes: {
             from: 0,
-            to: TO.length,
-            insert: IO
+            to: nU.length,
+            insert: pU
           },
           selection: {
-            anchor: IO.length
+            anchor: pU.length
           }
-        }), YM(OO, WD, IO), uO(IO))
+        }), Ze(UU, rj, pU), KU(pU))
       }));
-      const lD = (0, IO.useMemo)((() => {
-        if (!QD) return [];
+      const Gj = (0, pU.useMemo)((() => {
+        if (!qj) return [];
         const {
-          RL: OO,
-          fsMap: MO
-        } = QD;
-        ! function(OO, DO, MO, TO) {
-          if (OO.getSourceFile(MO)) return;
-          const SO = TO || "\n";
-          DO.set(MO, SO), OO.createFile(MO, SO)
-        }(OO, MO, WD, (OD ? AD.current : sD.current) || "\n");
-        const IO = DO && vM(OD ? null !== DD && void 0 !== DD ? DD : "index.ts" : GO),
-          uO = [(0, SO.c)({
+          Zu: UU,
+          fsMap: eU
+        } = qj;
+        ! function(UU, jU, eU, nU) {
+          if (UU.getSourceFile(eU)) return;
+          const FU = nU || "\n";
+          jU.set(eU, FU), UU.createFile(eU, FU)
+        }(UU, eU, rj, (Uj ? cj.current : Sj.current) || "\n");
+        const pU = jU && Me(Uj ? null !== jj && void 0 !== jj ? jj : "index.ts" : PU),
+          KU = [(0, FU.e)({
             jsx: !1,
-            typescript: IO
-          }), HO.h.highest(HO.d.domEventHandlers({
-            keydown: OO => (OO.stopPropagation(), !1)
-          })), HO.h.lowest(HO.d.domEventHandlers({
-            keydown: OO => "Escape" === OO.key && (UD.current(), !0)
-          })), (0, TO.d)({
-            override: [fM(OO, WD)],
-            addToOptions: [NM]
-          }), eO.q.fromClass(class {
-            constructor(OO) {
-              this.view = OO, this.timeout = null, this.scheduleParse()
+            typescript: pU
+          }), OU.g.highest(OU.d.domEventHandlers({
+            keydown: UU => (UU.stopPropagation(), !1)
+          })), OU.g.lowest(OU.d.domEventHandlers({
+            keydown: UU => "Escape" === UU.key && (Lj.current(), !0)
+          })), (0, nU.e)({
+            override: [Ye(UU, rj)],
+            addToOptions: [Ie]
+          }), oU.k.fromClass(class {
+            constructor(UU) {
+              this.view = UU, this.timeout = null, this.scheduleParse()
             }
-            update(OO) {
-              (OO.docChanged || OO.viewportChanged) && this.scheduleParse()
+            update(UU) {
+              (UU.docChanged || UU.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const OO = this.view.viewport.to;
-                (0, qO.bb)(this.view.state, OO) || (0, qO.K)(this.view, OO, hO) || this.scheduleParse()
-              }), rO))
+                const UU = this.view.viewport.to;
+                (0, VU.bb)(this.view.state, UU) || (0, VU.L)(this.view, UU, yU) || this.scheduleParse()
+              }), iU))
             }
-          }), ...nO, ...TD, HO.d.lineWrapping, HO.o.define({
-            create: GM(OO, FO, WD),
-            update(DO, MO) {
-              const TO = MO.effects.some((OO => OO.is(DT)));
-              return MO.docChanged || MO.selection || TO ? (YM(OO, WD, MO.state.doc.toString()), GM(OO, FO, WD)(MO.state)) : DO
+          }), ...dU, ...nj, OU.d.lineWrapping, OU.k.define({
+            create: Pe(UU, kU, rj),
+            update(jU, eU) {
+              const nU = eU.effects.some((UU => UU.is(jn)));
+              return eU.docChanged || eU.selection || nU ? (Ze(UU, rj, eU.state.doc.toString()), Pe(UU, kU, rj)(eU.state)) : jU
             },
-            provide: OO => HO.w.computeN([OO], (DO => DO.field(OO)))
-          }), (0, HO.u)(nM(OO, WD)), (0, XO.f)(VM(DO, OO, WD)), HO.q.fromClass(class {
-            constructor(OO) {
-              this.view = OO, this.searchPanel = null
+            provide: UU => OU.w.computeN([UU], (jU => jU.field(UU)))
+          }), (0, OU.s)(de(UU, rj)), (0, zU.f)(xe(jU, UU, rj)), OU.l.fromClass(class {
+            constructor(UU) {
+              this.view = UU, this.searchPanel = null
             }
-            update(OO) {
-              const DO = OO.view.dom.querySelector(".cm-search");
-              if (DO !== this.searchPanel) {
-                if (this.searchPanel = DO, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (OO => {
-                  "Escape" === OO.key && (0, xO.c)(this.view), OO.stopPropagation()
+            update(UU) {
+              const jU = UU.view.dom.querySelector(".cm-search");
+              if (jU !== this.searchPanel) {
+                if (this.searchPanel = jU, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (UU => {
+                  "Escape" === UU.key && (0, aU.d)(this.view), UU.stopPropagation()
                 }))
               }
             }
           })];
-        var kO;
-        DO && !OD && yD && uO.push((kO = {
-          source: fO.f,
+        var TU;
+        jU && !Uj && Ej && KU.push((TU = {
+          source: YU.e,
           now: Date.now,
-          translate: pD,
-          plainWords: wD
-        }, [eD.init((() => iD(kO))), YD(kO), dD(kO)])), ID && !OD && uO.push(MM(DO ? null !== GO && void 0 !== GO ? GO : CO.d : bD.c, uD)), aD && !OD && uO.push(yM(DO ? null !== GO && void 0 !== GO ? GO : CO.d : bD.c, {
-          errors: RD,
-          logs: jD
-        }, aD));
-        const aO = XD.current;
-        if (aO && !OD) {
-          uO.push(... function(OO, DO, MO, TO, SO) {
-            let HO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const IO = (0, ZO.z)(MO),
-              uO = eO.q.fromClass(class {
-                constructor(OO) {
-                  this.view = OO, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = YO.k.subscribe("codeCollab", (OO => {
-                    OO.docKey === IO && OO.type === ZO.h.Updates && (OO.updates ? this.applyUpdates(OO.updates) : this.pull())
-                  })), this.runToken = YO.k.subscribe("codeCollabRun", (OO => {
-                    OO.docKey === IO && (this.queuedRuns.push({
-                      runId: OO.runId,
+          translate: fj,
+          plainWords: tj
+        }, [oj.init((() => Bj(TU))), Zj(TU), hj(TU)])), pj && !Uj && KU.push(ee(jU ? null !== PU && void 0 !== PU ? PU : HU.f : vj.e, Kj)), wj && !Uj && KU.push(Ee(jU ? null !== PU && void 0 !== PU ? PU : HU.f : vj.e, {
+          errors: Nj,
+          logs: Xj
+        }, wj));
+        const wU = zj.current;
+        if (wU && !Uj) {
+          KU.push(... function(UU, jU, eU, nU, FU) {
+            let OU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const pU = (0, DU.x)(eU),
+              KU = oU.k.fromClass(class {
+                constructor(UU) {
+                  this.view = UU, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = ZU.m.subscribe("codeCollab", (UU => {
+                    UU.docKey === pU && UU.type === DU.h.Updates && (UU.updates ? this.applyUpdates(UU.updates) : this.pull())
+                  })), this.runToken = ZU.m.subscribe("codeCollabRun", (UU => {
+                    UU.docKey === pU && (this.queuedRuns.push({
+                      runId: UU.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, RO.k)(this.view.state).length > 0) return;
-                  const OO = Date.now() - fO.e / 2;
+                  if ((0, NU.e)(this.view.state).length > 0) return;
+                  const UU = Date.now() - YU.c / 2;
                   for (const {
-                      runId: DO,
-                      queuedAt: MO
+                      runId: jU,
+                      queuedAt: eU
                     }
-                    of this.queuedRuns) MO >= OO && yO.gameBridge.send("sendCodeCollab", {
-                    sT: ZO.d.Run,
-                    AT: IO,
-                    RT: DO
+                    of this.queuedRuns) eU >= UU && EU.gameBridge.send("sendCodeCollab", {
+                    Zn: DU.e.Run,
+                    rn: pU,
+                    Yn: jU
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(OO) {
-                  const DO = JSON.parse(OO).map((OO => ({
-                    clientID: OO.clientID,
-                    changes: jO.ChangeSet.fromJSON(OO.changes)
+                applyUpdates(UU) {
+                  const jU = JSON.parse(UU).map((UU => ({
+                    clientID: UU.clientID,
+                    changes: XU.ChangeSet.fromJSON(UU.changes)
                   })));
-                  DO.length > 0 && (this.view.dispatch((0, RO.g)(this.view.state, DO)), SO && SO(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  jU.length > 0 && (this.view.dispatch((0, NU.d)(this.view.state, jU)), FU && FU(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(OO) {
-                  HO && (OO.docChanged && this.push(), this.sendCursor())
+                update(UU) {
+                  OU && (UU.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const OO = (0, RO.k)(this.view.state);
-                  if (this.pushing || !OO.length) return;
-                  const DO = Date.now() - this.lastPushTime;
-                  if (DO < dO) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const UU = (0, NU.e)(this.view.state);
+                  if (this.pushing || !UU.length) return;
+                  const jU = Date.now() - this.lastPushTime;
+                  if (jU < hU) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), dO - DO)));
+                  }), hU - jU)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), NO);
-                  const MO = (0, RO.f)(this.view.state),
-                    SO = OO.map((OO => ({
-                      clientID: OO.clientID,
-                      changes: OO.changes.toJSON()
+                  }), IU);
+                  const eU = (0, NU.c)(this.view.state),
+                    FU = UU.map((UU => ({
+                      clientID: UU.clientID,
+                      changes: UU.changes.toJSON()
                     }))),
-                    HO = JSON.stringify(SO);
-                  HO.length <= ZO.i ? yO.gameBridge.send("sendCodeCollab", {
-                    sT: ZO.d.Push,
-                    AT: IO,
-                    RT: MO,
-                    yT: HO
-                  }) : (0, WO.postJsonWithMetricsCookiesAndJsonResponse)(`${TO.gsUrl}/code/collab-push`, iO.k["collab-push"].toBuffer({
-                    gameNameWithVariation: TO.gameNameWithVariation,
-                    lobbyName: TO.lobbyName,
-                    docKey: IO,
-                    version: MO,
-                    updates: HO
+                    OU = JSON.stringify(FU);
+                  OU.length <= DU.j ? EU.gameBridge.send("sendCodeCollab", {
+                    Zn: DU.e.Push,
+                    rn: pU,
+                    Yn: eU,
+                    Vn: OU
+                  }) : (0, rU.postJsonWithMetricsCookiesAndJsonResponse)(`${nU.gsUrl}/code/collab-push`, BU.m["collab-push"].toBuffer({
+                    gameNameWithVariation: nU.gameNameWithVariation,
+                    lobbyName: nU.lobbyName,
+                    docKey: pU,
+                    version: eU,
+                    updates: OU
                   }), {
                     retries: 0
-                  }).catch((OO => {
-                    console.error("[CodeCollab] HTTP push failed", OO)
+                  }).catch((UU => {
+                    console.error("[CodeCollab] HTTP push failed", UU)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const OO = (0, RO.f)(this.view.state);
-                  (0, WO.postJsonWithMetricsCookiesAndJsonResponse)(`${TO.gsUrl}/code/collab-pull`, iO.k["collab-pull"].toBuffer({
-                    gameNameWithVariation: TO.gameNameWithVariation,
-                    lobbyName: TO.lobbyName,
-                    docKey: IO,
-                    fromVersion: OO
+                  const UU = (0, NU.c)(this.view.state);
+                  (0, rU.postJsonWithMetricsCookiesAndJsonResponse)(`${nU.gsUrl}/code/collab-pull`, BU.m["collab-pull"].toBuffer({
+                    gameNameWithVariation: nU.gameNameWithVariation,
+                    lobbyName: nU.lobbyName,
+                    docKey: pU,
+                    fromVersion: UU
                   }), {
                     retries: 1
-                  }).then((OO => {
-                    this.destroyed || (OO.fullDoc ? YO.k.kL("codeCollabRejoin", {
-                      docKey: IO,
-                      doc: OO.fullDoc,
-                      version: OO.version
-                    }) : this.applyUpdates(OO.updates))
-                  })).catch((OO => {
-                    console.error("[CodeCollab] Pull failed", OO)
+                  }).then((UU => {
+                    this.destroyed || (UU.fullDoc ? ZU.m.Au("codeCollabRejoin", {
+                      docKey: pU,
+                      doc: UU.fullDoc,
+                      version: UU.version
+                    }) : this.applyUpdates(UU.updates))
+                  })).catch((UU => {
+                    console.error("[CodeCollab] Pull failed", UU)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const OO = Date.now();
-                  if (OO - this.lastCursorSent < lO) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const UU = Date.now();
+                  if (UU - this.lastCursorSent < GU) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), lO)));
-                  this.lastCursorSent = OO;
-                  const DO = this.view.state.selection.main;
-                  yO.gameBridge.send("sendCodeCollab", {
-                    sT: ZO.d.Cursor,
-                    AT: IO,
-                    fT: DO.anchor,
-                    NT: DO.head
+                  }), GU)));
+                  this.lastCursorSent = UU;
+                  const jU = this.view.state.selection.main;
+                  EU.gameBridge.send("sendCodeCollab", {
+                    Zn: DU.e.Cursor,
+                    rn: pU,
+                    Cn: jU.anchor,
+                    mn: jU.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, YO.k.unsubscribe(this.subToken), YO.k.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, ZU.m.unsubscribe(this.subToken), ZU.m.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, RO.d)({
-              startVersion: OO,
-              clientID: DO
-            }), uO]
-          }(gD, zD, aO.docKey, aO.httpConfig, (OO => {
-            var DO;
-            null === (DO = PD.current) || void 0 === DO || DO.call(PD, OO)
-          }), gO));
-          const OO = function(OO, DO) {
-            const MO = (0, ZO.z)(OO);
+            return [(0, NU.b)({
+              startVersion: UU,
+              clientID: jU
+            }), KU]
+          }(Aj, lj, wU.docKey, wU.httpConfig, (UU => {
+            var jU;
+            null === (jU = Wj.current) || void 0 === jU || jU.call(Wj, UU)
+          }), AU));
+          const UU = function(UU, jU) {
+            const eU = (0, DU.x)(UU);
             return {
-              extensions: [oO],
-              connect(OO) {
-                if (DO) {
-                  const MO = DO.map((OO => JO.of({
-                    playerId: OO.playerId,
-                    playerName: OO.playerName,
-                    colour: OO.colour,
-                    anchor: OO.anchor,
-                    head: OO.head,
+              extensions: [bU],
+              connect(UU) {
+                if (jU) {
+                  const eU = jU.map((UU => QU.of({
+                    playerId: UU.playerId,
+                    playerName: UU.playerName,
+                    colour: UU.colour,
+                    anchor: UU.anchor,
+                    head: UU.head,
                     lastMoved: Date.now()
                   })));
-                  MO.length > 0 && OO.dispatch({
-                    effects: MO
+                  eU.length > 0 && UU.dispatch({
+                    effects: eU
                   })
                 }
-                const TO = YO.k.subscribe("codeCollab", (DO => {
-                    if (DO.docKey === MO)
-                      if (DO.type === ZO.h.RemoteCursor) OO.dispatch({
-                        effects: JO.of({
-                          playerId: DO.playerId,
-                          playerName: DO.playerName,
-                          colour: DO.colour,
-                          anchor: DO.anchor,
-                          head: DO.head,
+                const nU = ZU.m.subscribe("codeCollab", (jU => {
+                    if (jU.docKey === eU)
+                      if (jU.type === DU.h.RemoteCursor) UU.dispatch({
+                        effects: QU.of({
+                          playerId: jU.playerId,
+                          playerName: jU.playerName,
+                          colour: jU.colour,
+                          anchor: jU.anchor,
+                          head: jU.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (DO.type === ZO.h.Presence) {
-                      const MO = JSON.parse(DO.peers),
-                        TO = new Set(MO.map((OO => OO.playerId))),
-                        SO = OO.state.field(oO),
-                        HO = [];
-                      for (const [OO] of SO.cursors) TO.has(OO) || HO.push(BO.of(OO));
-                      HO.length > 0 && OO.dispatch({
-                        effects: HO
+                      else if (jU.type === DU.h.Presence) {
+                      const eU = JSON.parse(jU.peers),
+                        nU = new Set(eU.map((UU => UU.playerId))),
+                        FU = UU.state.field(bU),
+                        OU = [];
+                      for (const [UU] of FU.cursors) nU.has(UU) || OU.push(CU.of(UU));
+                      OU.length > 0 && UU.dispatch({
+                        effects: OU
                       })
                     }
                   })),
-                  SO = setInterval((() => {
-                    OO.dom.isConnected ? OO.dispatch({
-                      effects: mO.of(Date.now())
-                    }) : clearInterval(SO)
-                  }), cO);
+                  FU = setInterval((() => {
+                    UU.dom.isConnected ? UU.dispatch({
+                      effects: mU.of(Date.now())
+                    }) : clearInterval(FU)
+                  }), gU);
                 return () => {
-                  YO.k.unsubscribe(TO), clearInterval(SO)
+                  ZU.m.unsubscribe(nU), clearInterval(FU)
                 }
               }
             }
-          }(aO.docKey, aO.existingCursors);
-          uO.push(...OO.extensions), KD.current = OO.connect
-        } else KD.current = null;
-        return uO
-      }), [DO, QD, FO, gD, zD, WD, GO, OD, DD, gO, ID, uD, RD, jD, yD, aD]);
-      if (!QD || !vO && !OD) return (0, dM.jsx)("div", {
+          }(wU.docKey, wU.existingCursors);
+          KU.push(...UU.extensions), Rj.current = UU.connect
+        } else Rj.current = null;
+        return KU
+      }), [jU, qj, kU, Aj, lj, rj, PU, Uj, jj, AU, pj, Kj, Nj, Xj, Ej, wj]);
+      if (!qj || !MU && !Uj) return (0, he.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, dM.jsx)(pO.c, {})
+        children: (0, he.jsx)(fU.e, {})
       });
-      const qD = OD ? `plugin-${OD}-${null!==DD&&void 0!==DD?DD:"index.ts"}` : vO ? `collab-${vO.clientID}` : `local-${DO}`;
-      return (0, dM.jsx)(HO.r, {
-        value: OD ? null !== MD && void 0 !== MD ? MD : "" : MO,
-        onChange: uO,
-        extensions: lD,
+      const Vj = Uj ? `plugin-${Uj}-${null!==jj&&void 0!==jj?jj:"index.ts"}` : MU ? `collab-${MU.clientID}` : `local-${jU}`;
+      return (0, he.jsx)(OU.o, {
+        value: Uj ? null !== ej && void 0 !== ej ? ej : "" : eU,
+        onChange: KU,
+        extensions: Gj,
         className: "CodeEditorContent",
-        theme: tO ? VD : "dark",
-        editable: gO && !OD,
-        basicSetup: MT,
-        onCreateEditor: OO => {
-          var DO;
-          xD.current = OO, CD.current = null !== (DO = null === vO || void 0 === vO ? void 0 : vO.clientID) && void 0 !== DO ? DO : null, ND(OO), ZD.current && ZD.current(), KD.current && (ZD.current = KD.current(OO))
+        theme: sU ? xj : "dark",
+        editable: AU && !Uj,
+        basicSetup: en,
+        onCreateEditor: UU => {
+          var jU;
+          aj.current = UU, Hj.current = null !== (jU = null === MU || void 0 === MU ? void 0 : MU.clientID) && void 0 !== jU ? jU : null, Ij(UU), Dj.current && Dj.current(), Rj.current && (Dj.current = Rj.current(UU))
         }
-      }, qD)
+      }, Vj)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

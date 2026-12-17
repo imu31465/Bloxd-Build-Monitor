@@ -1,249 +1,249 @@
 export const id = 154;
 export const ids = [154];
 export const modules = {
-  38970: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO
+  39400: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => AU
     });
-    var TO = MO(1564),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1960),
-      uO = MO(1957),
-      kO = MO(2768),
-      aO = MO(2558),
-      QO = MO(1386);
+    var nU = eU(1621),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(2004),
+      KU = eU(1995),
+      TU = eU(2869),
+      wU = eU(2648),
+      qU = eU(1435);
 
-    function LO(OO) {
-      return Array.isArray(OO) ? OO.map((OO => "object" === typeof OO && "style" in OO && OO.style ? {
-        ...OO,
+    function uU(UU) {
+      return Array.isArray(UU) ? UU.map((UU => "object" === typeof UU && "style" in UU && UU.style ? {
+        ...UU,
         style: {
-          ...OO.style,
+          ...UU.style,
           colour: void 0,
           color: void 0
         }
-      } : OO)) : OO
+      } : UU)) : UU
     }
 
-    function gO(OO) {
-      var DO, MO;
+    function AU(UU) {
+      var jU, eU;
       let {
-        title: SO,
-        buttonText: gO,
-        onClick: zO,
-        analyticsClick: EO,
-        touchPressOn: PO,
-        compact: xO = !1
-      } = OO;
-      return (0, QO.jsxs)(TO.b, {
+        title: FU,
+        buttonText: AU,
+        onClick: lU,
+        analyticsClick: JU,
+        touchPressOn: WU,
+        compact: aU = !1
+      } = UU;
+      return (0, qU.jsxs)(nU.c, {
         level: 2,
-        className: HO()("ShopHyperOffer", {
-          Compact: xO
+        className: OU()("ShopHyperOffer", {
+          Compact: aU
         }),
         "data-pad-focusable": !0,
-        ...(0, IO.getAnalyticsClickAttributes)(EO),
-        ...PO ? (0, uO.d)(zO, PO) : {
-          onClick: zO
+        ...(0, pU.getAnalyticsClickAttributes)(JU),
+        ...WU ? (0, KU.h)(lU, WU) : {
+          onClick: lU
         },
-        children: [(0, QO.jsx)(kO.e, {
+        children: [(0, qU.jsx)(TU.d, {
           className: "ShopHyperOfferLogo"
-        }), (0, QO.jsx)("div", {
+        }), (0, qU.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, QO.jsx)(aO.d, {
-            text: null !== (DO = LO(SO)) && void 0 !== DO ? DO : ""
+          children: (0, qU.jsx)(wU.c, {
+            text: null !== (jU = uU(FU)) && void 0 !== jU ? jU : ""
           })
-        }), !xO && void 0 !== gO && (0, QO.jsx)("div", {
+        }), !aU && void 0 !== AU && (0, qU.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, QO.jsx)(aO.d, {
-            text: null !== (MO = LO(gO)) && void 0 !== MO ? MO : ""
+          children: (0, qU.jsx)(wU.c, {
+            text: null !== (eU = uU(AU)) && void 0 !== eU ? eU : ""
           })
         })]
       })
     }
   },
-  7851: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO
+  8114: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1386);
+    var nU = eU(70),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(1435);
 
-    function uO(OO) {
+    function KU(UU) {
       let {
-        columns: DO,
-        rows: MO,
-        getRowKey: SO,
-        renderRow: uO,
-        className: kO
-      } = OO;
-      return (0, IO.jsxs)("table", {
-        className: HO()("Table", kO),
-        children: [(0, IO.jsx)("thead", {
-          children: (0, IO.jsx)("tr", {
-            children: DO.map((OO => (0, IO.jsx)("th", {
-              children: OO.header
-            }, OO.key)))
+        columns: jU,
+        rows: eU,
+        getRowKey: FU,
+        renderRow: KU,
+        className: TU
+      } = UU;
+      return (0, pU.jsxs)("table", {
+        className: OU()("Table", TU),
+        children: [(0, pU.jsx)("thead", {
+          children: (0, pU.jsx)("tr", {
+            children: jU.map((UU => (0, pU.jsx)("th", {
+              children: UU.header
+            }, UU.key)))
           })
-        }), (0, IO.jsx)("tbody", {
-          children: MO.map(((OO, DO) => (0, IO.jsx)(TO.Fragment, {
-            children: uO(OO, DO)
-          }, SO(OO))))
+        }), (0, pU.jsx)("tbody", {
+          children: eU.map(((UU, jU) => (0, pU.jsx)(nU.Fragment, {
+            children: KU(UU, jU)
+          }, FU(UU))))
         })]
       })
     }
   },
-  41864: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => QO,
-      e: () => HO,
-      i: () => gO,
-      m: () => uO,
-      p: () => kO,
-      r: () => zO,
-      t: () => aO
+  42257: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => qU,
+      f: () => OU,
+      i: () => AU,
+      k: () => KU,
+      l: () => TU,
+      o: () => lU,
+      q: () => wU
     });
-    var TO = MO(18),
-      SO = MO(1779);
-    const HO = "clientGameKillfeedChanged";
-    let IO = null;
+    var nU = eU(22),
+      FU = eU(1827);
+    const OU = "clientGameKillfeedChanged";
+    let pU = null;
 
-    function uO() {
-      return (0, SO.c)() ? null : IO
+    function KU() {
+      return (0, FU.f)() ? null : pU
     }
 
-    function kO() {
-      TO.k.kL(HO)
+    function TU() {
+      nU.m.Au(OU)
     }
 
-    function aO(OO) {
-      return IO = OO, kO(), () => {
-        IO === OO && (IO = null, kO())
+    function wU(UU) {
+      return pU = UU, TU(), () => {
+        pU === UU && (pU = null, TU())
       }
     }
-    const QO = "clientGameHeldItemLabelChanged";
-    let LO = null;
+    const qU = "clientGameHeldItemLabelChanged";
+    let uU = null;
 
-    function gO() {
-      return (0, SO.c)() ? null : LO
+    function AU() {
+      return (0, FU.f)() ? null : uU
     }
 
-    function zO(OO) {
-      return LO = OO, TO.k.kL(QO), () => {
-        LO === OO && (LO = null, TO.k.kL(QO))
+    function lU(UU) {
+      return uU = UU, nU.m.Au(qU), () => {
+        uU === UU && (uU = null, nU.m.Au(qU))
       }
     }
   },
-  66511: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      e: () => IO
+  66457: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      h: () => pU
     });
-    var TO = MO(18),
-      SO = MO(1864);
-    class HO {
-      constructor(OO, DO) {
-        this.sliceEvent = OO, this.slices = DO, this.seq = 0
+    var nU = eU(22),
+      FU = eU(1911);
+    class OU {
+      constructor(UU, jU) {
+        this.sliceEvent = UU, this.slices = jU, this.seq = 0
       }
-      get(OO) {
-        return this.slices[OO]
+      get(UU) {
+        return this.slices[UU]
       }
-      set(OO, DO) {
-        this.slices[OO] = DO, TO.k.kL(this.sliceEvent(OO), DO, !0)
+      set(UU, jU) {
+        this.slices[UU] = jU, nU.m.Au(this.sliceEvent(UU), jU, !0)
       }
-      entry(OO) {
+      entry(UU) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: OO
+          wire: UU
         }
       }
     }
 
-    function IO(OO, DO) {
-      return (0, SO.c)(OO.sliceEvent(DO), (() => OO.get(DO)))
+    function pU(UU, jU) {
+      return (0, FU.b)(UU.sliceEvent(jU), (() => UU.get(jU)))
     }
   },
-  66562: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO
+  66514: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => KU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(42057),
-      IO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(42433),
+      pU = eU(1435);
 
-    function uO(OO) {
+    function KU(UU) {
       let {
-        place: DO,
-        hidden: MO = !1,
-        children: TO
-      } = OO;
-      return "OverHotbar" !== DO ? (0, IO.jsx)("div", {
-        className: SO()("ClientGameCentreSlot", DO, {
-          Hidden: MO
+        place: jU,
+        hidden: eU = !1,
+        children: nU
+      } = UU;
+      return "OverHotbar" !== jU ? (0, pU.jsx)("div", {
+        className: FU()("ClientGameCentreSlot", jU, {
+          Hidden: eU
         }),
-        children: TO
-      }) : (0, IO.jsx)(HO.h, {
-        children: (0, IO.jsx)("div", {
+        children: nU
+      }) : (0, pU.jsx)(OU.g, {
+        children: (0, pU.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, IO.jsx)("div", {
+          children: (0, pU.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: TO
+            children: nU
           })
         })
       })
     }
   },
-  66484: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      c: () => kO
+  66436: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => pU,
+      f: () => TU
     });
-    var TO = MO(66493),
-      SO = MO(46444),
-      HO = MO(18);
-    const IO = "clientGame:mapVote";
-    class uO {
-      constructor(OO, DO) {
-        this.kL = OO, this.api = DO, this.view = {
+    var nU = eU(66441),
+      FU = eU(46763),
+      OU = eU(22);
+    const pU = "clientGame:mapVote";
+    class KU {
+      constructor(UU, jU) {
+        this.Au = UU, this.api = jU, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = OO => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = UU => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: OO
+            pending: UU
           }), this.flush()
-        }, this.addMap = (OO, DO) => {
-          this.api.sendMessageToServer(TO.f, {
-            lobbyMapKey: OO,
-            shownPrice: DO
+        }, this.addMap = (UU, jU) => {
+          this.api.sendMessageToServer(nU.e, {
+            lobbyMapKey: UU,
+            shownPrice: jU
           })
-        }, this.showAddMap = OO => {
-          this.api.sendMessageToServer(TO.j, {
-            shown: OO
+        }, this.showAddMap = UU => {
+          this.api.sendMessageToServer(nU.g, {
+            shown: UU
           })
-        }, this.setHidden = OO => {
+        }, this.setHidden = UU => {
           this.set({
             ...this.view,
-            hidden: OO
+            hidden: UU
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(OO) {
-        const DO = OO.map((OO => OO[0])).join("\n");
-        if (DO !== this.cardsKey) return this.cardsKey = DO, this.unsent = !1, void this.set({
+      onCards(UU) {
+        const jU = UU.map((UU => UU[0])).join("\n");
+        if (jU !== this.cardsKey) return this.cardsKey = jU, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const MO = this.view.pending;
-        if (null === MO) return;
-        const TO = OO.find((OO => OO[0] === MO));
-        (!TO || TO[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const eU = this.view.pending;
+        if (null === eU) return;
+        const nU = UU.find((UU => UU[0] === eU));
+        (!nU || nU[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -252,436 +252,436 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const OO = this.view.pending;
-        this.unsent && null !== OO && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(TO.n, {
-          lobbyMapKey: OO
+        const UU = this.view.pending;
+        this.unsent && null !== UU && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(nU.h, {
+          lobbyMapKey: UU
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== OO || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== UU || this.set({
             ...this.view,
             pending: null
           })
-        }), SO.d))
+        }), FU.c))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(OO) {
-        this.view = OO, this.kL(OO)
+      set(UU) {
+        this.view = UU, this.Au(UU)
       }
     }
 
-    function kO(OO) {
-      return new uO((OO => {
-        HO.k.kL(IO, OO, !0)
-      }), OO)
+    function TU(UU) {
+      return new KU((UU => {
+        OU.m.Au(pU, UU, !0)
+      }), UU)
     }
   },
-  66554: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TD
+  66497: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nj
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(66493),
-      uO = MO(42057),
-      kO = MO(1844),
-      aO = MO(38970),
-      QO = MO(2680),
-      LO = MO(2669),
-      gO = MO(7848),
-      zO = MO(1564),
-      EO = MO(4189),
-      PO = MO(2564),
-      xO = MO(6963),
-      XO = MO(5266),
-      pO = MO(1926),
-      wO = MO(1609),
-      CO = MO(1624),
-      ZO = MO(13),
-      KO = MO(1357),
-      UO = MO(2654),
-      sO = MO(1489),
-      AO = MO(1957),
-      RO = MO(66484),
-      jO = MO(937),
-      eO = MO(115);
-    const yO = {
-      [IO.d]: {
+    var nU = eU(70),
+      FU = eU(1406),
+      OU = eU.n(FU),
+      pU = eU(66441),
+      KU = eU(42433),
+      TU = eU(1899),
+      wU = eU(39400),
+      qU = eU(2767),
+      uU = eU(2757),
+      AU = eU(8109),
+      lU = eU(1621),
+      JU = eU(4290),
+      WU = eU(2650),
+      aU = eU(7132),
+      zU = eU(5438),
+      fU = eU(1970),
+      tU = eU(1666),
+      HU = eU(1679),
+      DU = eU(15),
+      RU = eU(1414),
+      LU = eU(2742),
+      SU = eU(1527),
+      cU = eU(1995),
+      NU = eU(66436),
+      XU = eU(1010),
+      oU = eU(144);
+    const EU = {
+      [pU.b]: {
         price: 150,
         games: ["bedwars", "shooting"],
-        liveFlag: jO.C
+        liveFlag: XU.y
       }
     };
     new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function iO(OO) {
-      var DO;
-      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yO;
-      return null !== (DO = (0, eO.e)(MO, OO)) && void 0 !== DO ? DO : null
+    function BU(UU) {
+      var jU;
+      let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EU;
+      return null !== (jU = (0, oU.c)(eU, UU)) && void 0 !== jU ? jU : null
     }
-    var YO = MO(46444),
-      WO = MO(2218),
-      fO = MO(4645);
-    var NO = MO(4203),
-      lO = MO(2601),
-      dO = MO(1748),
-      qO = MO(1548),
-      hO = MO(4571),
-      rO = MO(1386);
-    const cO = 1e4,
-      JO = 6e4;
-    let BO = null;
+    var ZU = eU(46763),
+      rU = eU(2323),
+      YU = eU(4772);
+    var IU = eU(4297),
+      GU = eU(2690),
+      hU = eU(1780),
+      VU = eU(1600),
+      yU = eU(4702),
+      iU = eU(1435);
+    const gU = 1e4,
+      QU = 6e4;
+    let CU = null;
 
-    function mO() {
-      var OO, DO;
-      return null !== (OO = null === (DO = iO(IO.d)) || void 0 === DO ? void 0 : DO.price) && void 0 !== OO ? OO : null
+    function mU() {
+      var UU, jU;
+      return null !== (UU = null === (jU = BU(pU.b)) || void 0 === jU ? void 0 : jU.price) && void 0 !== UU ? UU : null
     }
 
-    function FO(OO, DO, MO, SO) {
+    function kU(UU, jU, eU, FU) {
       const {
-        t: HO
-      } = (0, sO.E)(), [uO, kO] = (0, TO.useState)(!1), [aO, QO] = (0, TO.useState)(!1), LO = SO && "open" === (null === OO || void 0 === OO ? void 0 : OO[0]) ? OO[1] : null, gO = SO && "pending" === (null === OO || void 0 === OO ? void 0 : OO[0]);
-      (0, TO.useEffect)((() => {
-        if (!SO) return;
-        DO.showAddMap(!0);
-        const OO = setInterval((() => {
-          DO.showAddMap(!0)
-        }), cO);
+        t: OU
+      } = (0, SU.P)(), [KU, TU] = (0, nU.useState)(!1), [wU, qU] = (0, nU.useState)(!1), uU = FU && "open" === (null === UU || void 0 === UU ? void 0 : UU[0]) ? UU[1] : null, AU = FU && "pending" === (null === UU || void 0 === UU ? void 0 : UU[0]);
+      (0, nU.useEffect)((() => {
+        if (!FU) return;
+        jU.showAddMap(!0);
+        const UU = setInterval((() => {
+          jU.showAddMap(!0)
+        }), gU);
         return () => {
-          clearInterval(OO), DO.showAddMap(!1)
+          clearInterval(UU), jU.showAddMap(!1)
         }
-      }), [SO, DO]), (0, TO.useEffect)((() => {
-        if (!aO) return;
-        const OO = setTimeout((() => {
-          QO(!1)
-        }), YO.d);
+      }), [FU, jU]), (0, nU.useEffect)((() => {
+        if (!wU) return;
+        const UU = setTimeout((() => {
+          qU(!1)
+        }), ZU.c);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(UU)
         }
-      }), [aO, OO]);
-      const zO = gO || void 0 !== OO && null !== OO && "open" !== OO[0];
-      (0, TO.useEffect)((() => {
-        zO && aO && QO(!1)
-      }), [zO, aO]), (0, TO.useEffect)((() => {
-        null === LO && kO(!1)
-      }), [LO]);
+      }), [wU, UU]);
+      const lU = AU || void 0 !== UU && null !== UU && "open" !== UU[0];
+      (0, nU.useEffect)((() => {
+        lU && wU && qU(!1)
+      }), [lU, wU]), (0, nU.useEffect)((() => {
+        null === uU && TU(!1)
+      }), [uU]);
       return {
-        maps: LO,
-        adding: gO || aO,
-        pickerOpen: uO && null !== LO,
+        maps: uU,
+        adding: AU || wU,
+        pickerOpen: KU && null !== uU,
         pressAdd: () => {
-          (0, WO.e)({
+          (0, rU.e)({
             id: "map_vote.add_map"
-          }), kO(!0)
+          }), TU(!0)
         },
         pressBack: () => {
-          (0, WO.e)({
+          (0, rU.e)({
             id: "map_vote.add_map_back"
-          }), kO(!1)
+          }), TU(!1)
         },
-        buy: OO => {
-          const [TO, SO, uO] = OO;
-          (0, WO.e)({
+        buy: UU => {
+          const [nU, FU, KU] = UU;
+          (0, rU.e)({
             id: "map_vote.add_map_pick",
-            value: TO
+            value: nU
           });
-          const aO = function() {
-            var OO, DO;
-            const MO = null !== (OO = null === (DO = hO.premiumCurrencyWalletStore.getState().data) || void 0 === DO ? void 0 : DO.balance) && void 0 !== OO ? OO : null,
-              TO = mO();
-            if (null === MO || null === TO) return null;
-            return MO < TO ? "short" : "decline"
+          const wU = function() {
+            var UU, jU;
+            const eU = null !== (UU = null === (jU = yU.premiumCurrencyWalletStore.getState().data) || void 0 === jU ? void 0 : jU.balance) && void 0 !== UU ? UU : null,
+              nU = mU();
+            if (null === eU || null === nU) return null;
+            return eU < nU ? "short" : "decline"
           }();
-          (async function(OO, DO, MO) {
-            const TO = iO(OO);
-            return null === TO ? null : await (0, fO.j)(DO, MO, TO.price, `inGameItem:${OO}`) ? TO.price : null
-          })(IO.d, HO("mapPick:confirmTitle", {
-            map: SO
-          }), (0, rO.jsx)(tO, {
-            name: SO,
-            src: `/textures/games/${MO}/${uO}`
-          })).then((OO => {
-            (0, WO.e)({
+          (async function(UU, jU, eU) {
+            const nU = BU(UU);
+            return null === nU ? null : await (0, YU.n)(jU, eU, nU.price, `inGameItem:${UU}`) ? nU.price : null
+          })(pU.b, OU("mapPick:confirmTitle", {
+            map: FU
+          }), (0, iU.jsx)(sU, {
+            name: FU,
+            src: `/textures/games/${eU}/${KU}`
+          })).then((UU => {
+            (0, rU.e)({
               id: "map_vote.add_map_confirm",
-              value: null !== OO ? "buy" : null !== aO && void 0 !== aO ? aO : "unknown"
-            }), null !== OO && (kO(!1), QO(!0), DO.addMap(TO, OO))
+              value: null !== UU ? "buy" : null !== wU && void 0 !== wU ? wU : "unknown"
+            }), null !== UU && (TU(!1), qU(!0), jU.addMap(nU, UU))
           }))
         }
       }
     }
 
-    function tO(OO) {
+    function sU(UU) {
       let {
-        name: DO,
-        src: MO
-      } = OO;
+        name: jU,
+        src: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, sO.E)();
-      return (0, rO.jsxs)("div", {
+        t: nU
+      } = (0, SU.P)();
+      return (0, iU.jsxs)("div", {
         className: "MapAddConfirmCard",
-        children: [(0, rO.jsx)("img", {
+        children: [(0, iU.jsx)("img", {
           alt: "",
-          src: MO
-        }), (0, rO.jsx)("div", {
+          src: eU
+        }), (0, iU.jsx)("div", {
           className: "MapAddConfirmName",
-          children: DO
-        }), (0, rO.jsx)("div", {
+          children: jU
+        }), (0, iU.jsx)("div", {
           className: "MapAddConfirmText",
-          children: TO("mapPick:confirmText")
+          children: nU("mapPick:confirmText")
         })]
       })
     }
 
-    function oO(OO) {
+    function bU(UU) {
       let {
-        price: DO
-      } = OO;
-      return (0, rO.jsxs)("span", {
+        price: jU
+      } = UU;
+      return (0, iU.jsxs)("span", {
         className: "MapAddPrice",
-        children: [(0, rO.jsx)(NO.k, {}), DO]
+        children: [(0, iU.jsx)(IU.h, {}), jU]
       })
     }
 
-    function vO(OO) {
+    function MU(UU) {
       let {
-        adding: DO,
-        price: MO,
-        onOpen: TO
-      } = OO;
+        adding: jU,
+        price: eU,
+        onOpen: nU
+      } = UU;
       const {
-        t: SO
-      } = (0, sO.E)();
-      return (0, rO.jsxs)("button", {
+        t: FU
+      } = (0, SU.P)();
+      return (0, iU.jsxs)("button", {
         type: "button",
         className: "MapAddHeaderButton",
-        disabled: DO,
-        ...(0, AO.d)(TO, "pointerup"),
-        children: [(0, rO.jsx)(kO.b, {
+        disabled: jU,
+        ...(0, cU.h)(nU, "pointerup"),
+        children: [(0, iU.jsx)(TU.c, {
           name: "plus"
-        }), SO(DO ? "mapPick:adding" : "mapPick:addMapShort"), !DO && (0, rO.jsx)(oO, {
-          price: MO
+        }), FU(jU ? "mapPick:adding" : "mapPick:addMapShort"), !jU && (0, iU.jsx)(bU, {
+          price: eU
         })]
       })
     }
 
-    function VO(OO) {
+    function xU(UU) {
       let {
-        maps: DO,
-        imageDir: MO,
-        onPick: TO,
-        onBack: SO
-      } = OO;
+        maps: jU,
+        imageDir: eU,
+        onPick: nU,
+        onBack: FU
+      } = UU;
       const {
-        t: HO
-      } = (0, sO.E)();
-      return (0, rO.jsxs)("div", {
+        t: OU
+      } = (0, SU.P)();
+      return (0, iU.jsxs)("div", {
         className: "MapAddPicker",
-        children: [(0, rO.jsxs)("div", {
+        children: [(0, iU.jsxs)("div", {
           className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, rO.jsx)("span", {
+          children: [(0, iU.jsx)("span", {
             className: "MapVoteTitle",
-            children: HO("mapPick:pickTitle")
-          }), (0, rO.jsxs)("button", {
+            children: OU("mapPick:pickTitle")
+          }), (0, iU.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, AO.d)(SO, "pointerup"),
-            children: [(0, rO.jsx)(kO.b, {
+            ...(0, cU.h)(FU, "pointerup"),
+            children: [(0, iU.jsx)(TU.c, {
               name: "arrow-left"
-            }), HO("mapPick:back")]
+            }), OU("mapPick:back")]
           })]
-        }), (0, rO.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "MapAddPickerMaps",
-          children: DO.map((OO => {
-            const [DO, SO, HO] = OO;
-            return (0, rO.jsx)(bO, {
-              name: SO,
-              src: `/textures/games/${MO}/${HO}`,
+          children: jU.map((UU => {
+            const [jU, FU, OU] = UU;
+            return (0, iU.jsx)(vU, {
+              name: FU,
+              src: `/textures/games/${eU}/${OU}`,
               onPick: () => {
-                TO(OO)
+                nU(UU)
               }
-            }, DO)
+            }, jU)
           }))
         })]
       })
     }
 
-    function bO(OO) {
+    function vU(UU) {
       let {
-        name: DO,
-        src: MO,
-        onPick: SO
-      } = OO;
-      const [HO, IO] = (0, TO.useState)(!1);
-      return (0, rO.jsxs)(zO.b, {
+        name: jU,
+        src: eU,
+        onPick: FU
+      } = UU;
+      const [OU, pU] = (0, nU.useState)(!1);
+      return (0, iU.jsxs)(lU.c, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
         className: "MapAddPickerMap",
-        ...(0, AO.d)(SO, "pointerup"),
-        children: [(0, rO.jsx)("span", {
+        ...(0, cU.h)(FU, "pointerup"),
+        children: [(0, iU.jsx)("span", {
           className: "MapAddPickerMapImage",
-          children: !HO && (0, rO.jsx)("img", {
+          children: !OU && (0, iU.jsx)("img", {
             alt: "",
-            src: MO,
+            src: eU,
             onError: () => {
-              IO(!0)
+              pU(!0)
             }
           })
-        }), (0, rO.jsx)("span", {
+        }), (0, iU.jsx)("span", {
           className: "MapAddPickerMapName",
-          children: DO
+          children: jU
         })]
       })
     }
 
-    function GO(OO) {
-      var DO;
+    function PU(UU) {
+      var jU;
       let {
-        addedBy: MO
-      } = OO;
+        addedBy: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, sO.E)(), SO = null === (DO = (0, UO.i)("players").byId[MO]) || void 0 === DO ? void 0 : DO.name, HO = SO ? TO("mapPick:addedBy", {
-        player: (0, qO.h)(SO, lO.gameBridge.latest("hiddenPlayerNames"))
-      }) : TO("mapPick:addedTag");
-      return (0, rO.jsxs)("span", {
+        t: nU
+      } = (0, SU.P)(), FU = null === (jU = (0, LU.j)("players").byId[eU]) || void 0 === jU ? void 0 : jU.name, OU = FU ? nU("mapPick:addedBy", {
+        player: (0, VU.d)(FU, GU.gameBridge.latest("hiddenPlayerNames"))
+      }) : nU("mapPick:addedTag");
+      return (0, iU.jsxs)("span", {
         className: "MapVoteCardAdded",
-        children: [(0, rO.jsx)(kO.b, {
+        children: [(0, iU.jsx)(TU.c, {
           name: "plus"
-        }), (0, rO.jsx)("span", {
+        }), (0, iU.jsx)("span", {
           className: "MapVoteCardAddedText",
-          children: HO
+          children: OU
         })]
       })
     }
-    var nO = MO(66546);
-    const OD = "mapVoteStrip",
-      DD = 8;
+    var dU = eU(66495);
+    const Uj = "mapVoteStrip",
+      jj = 8;
 
-    function MD() {
-      const OO = (0, wO.o)();
-      return 1 === OO.length && OO[0] === OD && ((0, wO.p)(OD), !0)
+    function ej() {
+      const UU = (0, tU.w)();
+      return 1 === UU.length && UU[0] === Uj && ((0, tU.z)(Uj), !0)
     }
 
-    function TD(OO) {
-      var DO, MO, SO, gO, EO;
+    function nj(UU) {
+      var jU, eU, FU, AU, JU;
       let {
-        maps: wO,
-        myVoteWeight: UO,
-        votes: eO,
-        imageDir: yO,
-        mutationLabel: iO,
-        className: YO,
-        mapAdd: fO
-      } = OO;
+        maps: tU,
+        myVoteWeight: LU,
+        votes: oU,
+        imageDir: EU,
+        mutationLabel: BU,
+        className: ZU,
+        mapAdd: YU
+      } = UU;
       const {
-        t: NO
-      } = (0, sO.E)(), lO = UO > 1, qO = (0, QO.f)(), hO = !lO && qO, [cO, tO] = (0, TO.useState)(null), oO = (0, pO.g)(RO.b, eO.getView()), {
-        isTouchScreen: bO,
-        loadingOverlayVisible: GO
-      } = (0, ZO.n)(["isTouchScreen", "loadingOverlayVisible"]), DD = (0, KO.n)().length > 0, TD = (0, nO.f)(cO, bO), HD = function() {
-        const OO = !1,
-          [DO, MO] = (0, TO.useState)(!0 === BO);
-        return (0, TO.useEffect)((() => {
-          let OO = !0;
-          return (0, dO.l)(jO.C, {
-            maxAgeMs: JO
-          }).catch((() => null)).then((DO => {
-            BO = null !== DO && void 0 !== DO ? DO : BO, OO && MO(!0 === BO)
+        t: IU
+      } = (0, SU.P)(), GU = LU > 1, VU = (0, qU.c)(), yU = !GU && VU, [gU, sU] = (0, nU.useState)(null), bU = (0, fU.i)(NU.e, oU.getView()), {
+        isTouchScreen: vU,
+        loadingOverlayVisible: PU
+      } = (0, DU.p)(["isTouchScreen", "loadingOverlayVisible"]), jj = (0, RU.i)().length > 0, nj = (0, dU.f)(gU, vU), Oj = function() {
+        const UU = !1,
+          [jU, eU] = (0, nU.useState)(!0 === CU);
+        return (0, nU.useEffect)((() => {
+          let UU = !0;
+          return (0, hU.l)(XU.y, {
+            maxAgeMs: QU
+          }).catch((() => null)).then((jU => {
+            CU = null !== jU && void 0 !== jU ? jU : CU, UU && eU(!0 === CU)
           })), () => {
-            OO = !1
+            UU = !1
           }
-        }), [OO]), DO
-      }(), ID = FO(fO, eO, yO, HD), uD = mO(), kD = HD && null !== uD && (null !== ID.maps || ID.adding);
-      ! function(OO) {
-        const DO = (0, TO.useRef)(!1);
-        (0, TO.useEffect)((() => {
-          OO && !DO.current && (DO.current = !0, (0, WO.e)({
+        }), [UU]), jU
+      }(), pj = kU(YU, oU, EU, Oj), Kj = mU(), Tj = Oj && null !== Kj && (null !== pj.maps || pj.adding);
+      ! function(UU) {
+        const jU = (0, nU.useRef)(!1);
+        (0, nU.useEffect)((() => {
+          UU && !jU.current && (jU.current = !0, (0, rU.e)({
             id: "map_vote.add_map_shown"
           }))
-        }), [OO])
-      }(kD && !ID.adding && !oO.hidden && !GO && !DD);
-      const aD = (0, XO.c)(),
-        QD = !bO && !oO.hidden && !DD && !aD;
-      (0, xO.e)(!0, QD, OD, !0);
-      const LD = QD && !GO;
-      (0, TO.useEffect)((() => {
-        if (!LD) return;
-        const OO = OO => {
-          var DO;
-          OO.isTrusted && "mouse" === OO.pointerType && OO.target === (null === (DO = (0, CO.fb)().gameRender()) || void 0 === DO ? void 0 : DO.canvas) && MD() && eO.setHidden(!0)
+        }), [UU])
+      }(Tj && !pj.adding && !bU.hidden && !PU && !jj);
+      const wj = (0, zU.e)(),
+        qj = !vU && !bU.hidden && !jj && !wj;
+      (0, aU.c)(!0, qj, Uj, !0);
+      const uj = qj && !PU;
+      (0, nU.useEffect)((() => {
+        if (!uj) return;
+        const UU = UU => {
+          var jU;
+          UU.isTrusted && "mouse" === UU.pointerType && UU.target === (null === (jU = (0, HU._)().gameRender()) || void 0 === jU ? void 0 : jU.canvas) && ej() && oU.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", OO, {
+        return window.addEventListener("pointerdown", UU, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", OO, {
+          window.removeEventListener("pointerdown", UU, {
             capture: !0
           })
         }
-      }), [LD, eO]);
-      const gD = hO && !GO;
-      (0, TO.useEffect)((() => {
-        gD && (0, LO.h)()
-      }), [gD]);
-      const zD = null !== (DO = null !== (MO = oO.pending) && void 0 !== MO ? MO : null === (SO = wO.find((OO => OO[6]))) || void 0 === SO ? void 0 : SO[0]) && void 0 !== DO ? DO : null,
-        ED = null !== (gO = null === (EO = wO.find((OO => OO[0] === zD))) || void 0 === EO ? void 0 : EO[1]) && void 0 !== gO ? gO : null;
-      return GO ? null : oO.hidden ? (0, rO.jsx)(uO.h, {
-        children: (0, rO.jsxs)(zO.b, {
+      }), [uj, oU]);
+      const Aj = yU && !PU;
+      (0, nU.useEffect)((() => {
+        Aj && (0, uU.c)()
+      }), [Aj]);
+      const lj = null !== (jU = null !== (eU = bU.pending) && void 0 !== eU ? eU : null === (FU = tU.find((UU => UU[6]))) || void 0 === FU ? void 0 : FU[0]) && void 0 !== jU ? jU : null,
+        Jj = null !== (AU = null === (JU = tU.find((UU => UU[0] === lj))) || void 0 === JU ? void 0 : JU[1]) && void 0 !== AU ? AU : null;
+      return PU ? null : bU.hidden ? (0, iU.jsx)(KU.g, {
+        children: (0, iU.jsxs)(lU.c, {
           as: "button",
           level: 3,
           surface: "hud",
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, AO.d)((() => {
-            eO.setHidden(!1)
+          ...(0, cU.h)((() => {
+            oU.setHidden(!1)
           }), "pointerup"),
-          children: [(0, rO.jsx)("span", {
+          children: [(0, iU.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: NO("clientGameLobby:mapVote")
-          }), (0, rO.jsx)("span", {
+            children: IU("clientGameLobby:mapVote")
+          }), (0, iU.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== ED && void 0 !== ED ? ED : NO("clientGameLobby:notVoted")
-          }), !bO && (0, rO.jsxs)("span", {
+            children: null !== Jj && void 0 !== Jj ? Jj : IU("clientGameLobby:notVoted")
+          }), !vU && (0, iU.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [NO("clientGameLobby:voteInShop"), (0, rO.jsx)(PO.c, {
+            children: [IU("clientGameLobby:voteInShop"), (0, iU.jsx)(WU.d, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, rO.jsx)(kO.b, {
+          }), (0, iU.jsx)(TU.c, {
             name: "angle-up"
           })]
         })
-      }) : (0, rO.jsx)("div", {
-        className: HO()("MapVoteOverlay", {
-          Touch: bO
+      }) : (0, iU.jsx)("div", {
+        className: OU()("MapVoteOverlay", {
+          Touch: vU
         }),
-        style: null === TD ? void 0 : {
-          top: TD.top,
-          height: TD.bottom - TD.top
+        style: null === nj ? void 0 : {
+          top: nj.top,
+          height: nj.bottom - nj.top
         },
-        children: (0, rO.jsxs)(zO.b, {
+        children: (0, iU.jsxs)(lU.c, {
           level: 3,
           surface: "hud",
-          ref: tO,
-          className: HO()("MapVoteStrip", YO, {
-            Touch: bO
+          ref: sU,
+          className: OU()("MapVoteStrip", ZU, {
+            Touch: vU
           }),
-          children: [(0, rO.jsxs)("div", {
+          children: [(0, iU.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, rO.jsx)("span", {
+            children: [(0, iU.jsx)("span", {
               className: "MapVoteTitle",
-              children: NO("clientGameLobby:voteTitle")
-            }), (0, rO.jsx)("span", {
+              children: IU("clientGameLobby:voteTitle")
+            }), (0, iU.jsx)("span", {
               className: "MapVoteHint",
-              children: NO("clientGameLobby:voteHint")
-            }), hO && (0, rO.jsx)(aO.e, {
-              title: NO("hyperMapVote:popupTitle"),
+              children: IU("clientGameLobby:voteHint")
+            }), yU && (0, iU.jsx)(wU.c, {
+              title: IU("hyperMapVote:popupTitle"),
               compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
@@ -689,481 +689,481 @@ export const modules = {
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, LO.e)("voteStrip")
+                (0, uU.b)("voteStrip")
               }
-            }), kD && (0, rO.jsx)(vO, {
-              adding: ID.adding,
-              price: uD,
+            }), Tj && (0, iU.jsx)(MU, {
+              adding: pj.adding,
+              price: Kj,
               onOpen: () => {
-                ID.adding || ID.pressAdd()
+                pj.adding || pj.pressAdd()
               }
-            }), (0, rO.jsxs)("button", {
+            }), (0, iU.jsxs)("button", {
               type: "button",
               className: "MapVoteHide",
-              ...(0, AO.d)((() => {
-                eO.setHidden(!0)
+              ...(0, cU.h)((() => {
+                oU.setHidden(!0)
               }), "pointerup"),
-              children: [NO("clientGameLobby:hide"), (0, rO.jsx)(kO.b, {
+              children: [IU("clientGameLobby:hide"), (0, iU.jsx)(TU.c, {
                 name: "angle-down"
               })]
             })]
-          }), lO && (0, rO.jsx)("div", {
+          }), GU && (0, iU.jsx)("div", {
             className: "MapVoteHyperLine",
-            children: NO("hyperMapVote:yourVoteCounts")
-          }), ID.pickerOpen && null !== ID.maps && (0, rO.jsx)(VO, {
-            maps: ID.maps,
-            imageDir: yO,
-            onPick: ID.buy,
-            onBack: ID.pressBack
-          }), (0, rO.jsx)("div", {
+            children: IU("hyperMapVote:yourVoteCounts")
+          }), pj.pickerOpen && null !== pj.maps && (0, iU.jsx)(xU, {
+            maps: pj.maps,
+            imageDir: EU,
+            onPick: pj.buy,
+            onBack: pj.pressBack
+          }), (0, iU.jsx)("div", {
             className: "MapVoteCards",
-            hidden: ID.pickerOpen,
+            hidden: pj.pickerOpen,
             style: {
-              "--map-cards": wO.length
+              "--map-cards": tU.length
             },
-            children: wO.map(((OO, DO) => (0, rO.jsx)(SD, {
-              map: OO,
-              chance: (0, IO.r)(wO, DO),
-              mine: zD === OO[0],
-              onVote: OO => {
-                eO.vote(OO), MD()
+            children: tU.map(((UU, jU) => (0, iU.jsx)(Fj, {
+              map: UU,
+              chance: (0, pU.k)(tU, jU),
+              mine: lj === UU[0],
+              onVote: UU => {
+                oU.vote(UU), ej()
               },
-              showHeads: !bO,
-              imageDir: yO,
-              mutationLabel: iO(OO[3]),
-              addShown: HD
-            }, OO[0])))
+              showHeads: !vU,
+              imageDir: EU,
+              mutationLabel: BU(UU[3]),
+              addShown: Oj
+            }, UU[0])))
           })]
         })
       })
     }
 
-    function SD(OO) {
+    function Fj(UU) {
       let {
-        map: DO,
-        chance: MO,
-        mine: SO,
-        onVote: IO,
-        showHeads: uO,
-        imageDir: aO,
-        mutationLabel: QO,
-        addShown: LO
-      } = OO;
+        map: jU,
+        chance: eU,
+        mine: FU,
+        onVote: pU,
+        showHeads: KU,
+        imageDir: wU,
+        mutationLabel: qU,
+        addShown: uU
+      } = UU;
       const {
-        t: EO
-      } = (0, sO.E)(), [PO, xO, XO, , pO, , , wO, CO, ZO] = DO, [KO, UO] = (0, TO.useState)(!1);
-      return (0, rO.jsxs)(zO.b, {
+        t: JU
+      } = (0, SU.P)(), [WU, aU, zU, , fU, , , tU, HU, DU] = jU, [RU, LU] = (0, nU.useState)(!1);
+      return (0, iU.jsxs)(lU.c, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
-        className: HO()("MapVoteCard", {
-          Mine: SO
+        className: OU()("MapVoteCard", {
+          Mine: FU
         }),
-        "aria-pressed": SO,
-        ...(0, AO.d)((() => {
-          SO || IO(PO)
+        "aria-pressed": FU,
+        ...(0, cU.h)((() => {
+          FU || pU(WU)
         }), "pointerup"),
-        children: [(0, rO.jsxs)("div", {
+        children: [(0, iU.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== CO && (0, rO.jsx)(gO.e, {
+          children: [null !== HU && (0, iU.jsx)(AU.d, {
             game: {
-              schematicId: CO
+              schematicId: HU
             }
-          }), null === CO && !KO && (0, rO.jsx)("img", {
+          }), null === HU && !RU && (0, iU.jsx)("img", {
             alt: "",
-            src: `/textures/games/${aO}/${XO}`,
+            src: `/textures/games/${wU}/${zU}`,
             onError: () => {
-              UO(!0)
+              LU(!0)
             }
-          }), pO && (0, rO.jsx)("span", {
+          }), fU && (0, iU.jsx)("span", {
             className: "MapVoteCardNew",
-            children: EO("clientGameLobby:new")
-          }), ZO && LO && (0, rO.jsx)(GO, {
-            addedBy: ZO
-          }), null !== QO && (0, rO.jsx)("span", {
+            children: JU("clientGameLobby:new")
+          }), DU && uU && (0, iU.jsx)(PU, {
+            addedBy: DU
+          }), null !== qU && (0, iU.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: QO
-          }), !SO && (0, rO.jsx)("span", {
+            children: qU
+          }), !FU && (0, iU.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: EO("clientGameLobby:vote")
-          }), SO && (0, rO.jsx)("span", {
+            children: JU("clientGameLobby:vote")
+          }), FU && (0, iU.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, rO.jsx)(kO.b, {
+            children: (0, iU.jsx)(TU.c, {
               name: "check"
             })
           })]
-        }), (0, rO.jsxs)("div", {
+        }), (0, iU.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, rO.jsx)("span", {
+          children: [(0, iU.jsx)("span", {
             className: "MapVoteCardName",
-            children: xO
-          }), (0, rO.jsxs)("span", {
+            children: aU
+          }), (0, iU.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [wO.length, (0, rO.jsx)(kO.b, {
+            children: [tU.length, (0, iU.jsx)(TU.c, {
               name: "user"
             })]
           })]
-        }), (0, rO.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, rO.jsx)("i", {
+          children: (0, iU.jsx)("i", {
             style: {
-              width: `${MO}%`
+              width: `${eU}%`
             }
           })
-        }), (0, rO.jsxs)("div", {
+        }), (0, iU.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [uO && (0, rO.jsx)(HD, {
-            voters: wO
-          }), (0, rO.jsx)("span", {
+          children: [KU && (0, iU.jsx)(Oj, {
+            voters: tU
+          }), (0, iU.jsx)("span", {
             className: "MapVoteCardChance",
-            children: EO("clientGameLobby:chance", {
-              percent: MO
+            children: JU("clientGameLobby:chance", {
+              percent: eU
             })
           })]
         })]
       })
     }
 
-    function HD(OO) {
+    function Oj(UU) {
       let {
-        voters: DO
-      } = OO;
-      const MO = (0, UO.i)("players");
-      return (0, rO.jsx)("span", {
+        voters: jU
+      } = UU;
+      const eU = (0, LU.j)("players");
+      return (0, iU.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: DO.slice(0, DD).map((OO => {
-          var DO;
-          const TO = null === (DO = MO.byId[OO]) || void 0 === DO ? void 0 : DO.cosmetics;
-          return TO && (0, rO.jsx)(EO.e, {
-            cosmetics: TO
-          }, OO)
+        children: jU.slice(0, jj).map((UU => {
+          var jU;
+          const nU = null === (jU = eU.byId[UU]) || void 0 === jU ? void 0 : jU.cosmetics;
+          return nU && (0, iU.jsx)(JU.b, {
+            cosmetics: nU
+          }, UU)
         }))
       })
     }
   },
-  66500: (OO, DO, MO) => {
-    MO.d(DO, {
-      j: () => zO,
-      e: () => PO,
-      g: () => EO
+  66445: (UU, jU, eU) => {
+    eU.d(jU, {
+      g: () => lU,
+      e: () => WU,
+      f: () => JU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1844),
-      IO = MO(1564),
-      uO = MO(1940),
-      kO = MO(6974),
-      aO = MO(7851),
-      QO = MO(4260),
-      LO = MO(66509),
-      gO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1899),
+      pU = eU(1621),
+      KU = eU(1979),
+      TU = eU(7146),
+      wU = eU(8114),
+      qU = eU(4375),
+      uU = eU(66451),
+      AU = eU(1435);
 
-    function zO(OO) {
+    function lU(UU) {
       let {
-        titleId: DO,
-        title: MO,
-        meta: TO,
-        leading: aO,
-        className: LO,
-        children: zO,
-        footer: EO
-      } = OO;
-      return (0, gO.jsx)(kO.b, {
-        close: QO.o,
+        titleId: jU,
+        title: eU,
+        meta: nU,
+        leading: wU,
+        className: uU,
+        children: lU,
+        footer: JU
+      } = UU;
+      return (0, AU.jsx)(TU.d, {
+        close: qU.n,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, gO.jsxs)(IO.b, {
+        children: (0, AU.jsxs)(pU.c, {
           as: "section",
           level: 3,
           surface: "page",
-          className: SO()("MatchBoard", LO),
+          className: FU()("MatchBoard", uU),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": DO,
-          children: [(0, gO.jsxs)("header", {
+          "aria-labelledby": jU,
+          children: [(0, AU.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [aO, (0, gO.jsxs)("h2", {
-              id: DO,
+            children: [wU, (0, AU.jsxs)("h2", {
+              id: jU,
               className: "SmallTextBold",
-              children: [(0, gO.jsx)(HO.b, {
+              children: [(0, AU.jsx)(OU.c, {
                 name: "list"
-              }), MO]
-            }), (0, gO.jsx)("div", {
+              }), eU]
+            }), (0, AU.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: TO
-            }), (0, gO.jsx)(uO.k, {
+              children: nU
+            }), (0, AU.jsx)(KU.l, {
               className: "MatchBoardClose",
-              onClick: QO.o
+              onClick: qU.n
             })]
-          }), (0, gO.jsx)("div", {
+          }), (0, AU.jsx)("div", {
             className: "MatchBoardColumns",
-            children: zO
-          }), EO && (0, gO.jsx)("footer", {
+            children: lU
+          }), JU && (0, AU.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: EO
+            children: JU
           })]
         })
       })
     }
 
-    function EO(OO) {
+    function JU(UU) {
       let {
-        columns: DO,
-        teamStyle: MO,
-        rows: TO,
-        getRowKey: HO,
-        renderRow: uO,
-        className: kO,
-        card: QO = !1
-      } = OO;
-      const LO = (0, gO.jsx)(aO.b, {
-        className: SO()("MatchBoardTable", {
-          Team: void 0 !== MO
+        columns: jU,
+        teamStyle: eU,
+        rows: nU,
+        getRowKey: OU,
+        renderRow: KU,
+        className: TU,
+        card: qU = !1
+      } = UU;
+      const uU = (0, AU.jsx)(wU.b, {
+        className: FU()("MatchBoardTable", {
+          Team: void 0 !== eU
         }),
-        columns: DO,
-        rows: TO,
-        getRowKey: HO,
-        renderRow: uO
+        columns: jU,
+        rows: nU,
+        getRowKey: OU,
+        renderRow: KU
       });
-      return QO ? (0, gO.jsx)(IO.b, {
+      return qU ? (0, AU.jsx)(pU.c, {
         level: 2,
         surface: "content",
-        className: SO()("MatchBoardColumn", kO),
-        style: MO,
-        children: LO
-      }) : (0, gO.jsx)("div", {
-        className: SO()("MatchBoardColumn", kO),
-        style: MO,
-        children: LO
+        className: FU()("MatchBoardColumn", TU),
+        style: eU,
+        children: uU
+      }) : (0, AU.jsx)("div", {
+        className: FU()("MatchBoardColumn", TU),
+        style: eU,
+        children: uU
       })
     }
 
-    function PO(OO) {
+    function WU(UU) {
       let {
-        playerId: DO,
-        name: MO,
-        mine: TO,
-        dead: HO,
-        values: IO,
-        lead: uO,
-        note: kO,
-        style: aO
-      } = OO;
-      return (0, gO.jsxs)("tr", {
-        className: SO()({
-          Mine: TO,
-          Dead: HO
+        playerId: jU,
+        name: eU,
+        mine: nU,
+        dead: OU,
+        values: pU,
+        lead: KU,
+        note: TU,
+        style: wU
+      } = UU;
+      return (0, AU.jsxs)("tr", {
+        className: FU()({
+          Mine: nU,
+          Dead: OU
         }),
-        style: aO,
-        children: [(0, gO.jsx)("td", {
-          children: (0, gO.jsxs)("span", {
+        style: wU,
+        children: [(0, AU.jsx)("td", {
+          children: (0, AU.jsxs)("span", {
             className: "MatchBoardName",
-            children: [uO, (0, gO.jsx)(LO.e, {
-              playerId: DO
-            }), (0, gO.jsx)("span", {
+            children: [KU, (0, AU.jsx)(uU.e, {
+              playerId: jU
+            }), (0, AU.jsx)("span", {
               className: "MatchBoardNameText",
-              children: MO
-            }), kO && (0, gO.jsx)("small", {
+              children: eU
+            }), TU && (0, AU.jsx)("small", {
               className: "MatchBoardNote",
-              children: kO
+              children: TU
             })]
           })
-        }), IO.map(((OO, DO) => (0, gO.jsx)("td", {
-          children: OO
-        }, DO)))]
+        }), pU.map(((UU, jU) => (0, AU.jsx)("td", {
+          children: UU
+        }, jU)))]
       })
     }
   },
-  66583: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO
+  66542: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => wU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1844),
-      IO = MO(1386);
-    const uO = 19,
-      kO = 2 * Math.PI * uO;
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1899),
+      pU = eU(1435);
+    const KU = 19,
+      TU = 2 * Math.PI * KU;
 
-    function aO(OO) {
+    function wU(UU) {
       let {
-        secondsLeft: DO,
-        totalSeconds: MO,
-        done: TO,
-        className: aO
-      } = OO;
-      const QO = MO > 0 ? Math.min(1, DO / MO) : 0;
-      return (0, IO.jsxs)("div", {
-        className: SO()("MatchCountdownRing", aO),
-        children: [(0, IO.jsxs)("svg", {
+        secondsLeft: jU,
+        totalSeconds: eU,
+        done: nU,
+        className: wU
+      } = UU;
+      const qU = eU > 0 ? Math.min(1, jU / eU) : 0;
+      return (0, pU.jsxs)("div", {
+        className: FU()("MatchCountdownRing", wU),
+        children: [(0, pU.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, IO.jsx)("circle", {
+          children: [(0, pU.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: uO
-          }), (0, IO.jsx)("circle", {
+            r: KU
+          }), (0, pU.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: uO,
-            strokeDasharray: kO,
-            strokeDashoffset: kO * (1 - (TO ? 0 : QO))
+            r: KU,
+            strokeDasharray: TU,
+            strokeDashoffset: TU * (1 - (nU ? 0 : qU))
           })]
-        }), (0, IO.jsxs)("b", {
+        }), (0, pU.jsxs)("b", {
           className: "FullyFancyText",
-          children: [TO && (0, IO.jsx)(HO.b, {
+          children: [nU && (0, pU.jsx)(OU.c, {
             name: "check"
-          }), !TO && DO]
+          }), !nU && jU]
         })]
       })
     }
   },
-  66580: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO
+  66538: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => TU
     });
-    var TO = MO(1844),
-      SO = MO(1564),
-      HO = MO(66583),
-      IO = MO(66509),
-      uO = MO(1386);
+    var nU = eU(1899),
+      FU = eU(1621),
+      OU = eU(66542),
+      pU = eU(66451),
+      KU = eU(1435);
 
-    function kO(OO) {
+    function TU(UU) {
       let {
-        killerId: DO,
-        eyebrow: MO,
-        title: kO,
-        detail: aO,
-        state: QO
-      } = OO;
-      return (0, uO.jsxs)(SO.b, {
+        killerId: jU,
+        eyebrow: eU,
+        title: TU,
+        detail: wU,
+        state: qU
+      } = UU;
+      return (0, KU.jsxs)(FU.c, {
         level: 3,
         surface: "panel",
         className: "MatchDeathKiller",
-        children: [null !== DO && (0, uO.jsx)("div", {
+        children: [null !== jU && (0, KU.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, uO.jsx)(IO.e, {
-            playerId: DO
+          children: (0, KU.jsx)(pU.e, {
+            playerId: jU
           })
-        }), null === DO && (0, uO.jsx)("div", {
+        }), null === jU && (0, KU.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, uO.jsx)(TO.b, {
+          children: (0, KU.jsx)(nU.c, {
             name: "skull"
           })
-        }), (0, uO.jsxs)("div", {
+        }), (0, KU.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [MO && (0, uO.jsx)("div", {
+          children: [eU && (0, KU.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: MO
-          }), (0, uO.jsx)("div", {
+            children: eU
+          }), (0, KU.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: kO
-          }), aO && (0, uO.jsx)("div", {
+            children: TU
+          }), wU && (0, KU.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: aO
+            children: wU
           })]
-        }), (0, uO.jsx)(HO.b, {
-          secondsLeft: QO.secondsLeft,
-          totalSeconds: QO.totalSeconds,
-          done: QO.alive || QO.secondsLeft <= 0
+        }), (0, KU.jsx)(OU.d, {
+          secondsLeft: qU.secondsLeft,
+          totalSeconds: qU.totalSeconds,
+          done: qU.alive || qU.secondsLeft <= 0
         })]
       })
     }
   },
-  66572: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  66532: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU
     });
-    var TO = MO(63),
-      SO = MO(4260);
+    var nU = eU(70),
+      FU = eU(4375);
 
-    function HO(OO) {
-      (0, TO.useEffect)((() => {
-        if (!OO) return;
-        const DO = (0, SO.G)(SO.D);
+    function OU(UU) {
+      (0, nU.useEffect)((() => {
+        if (!UU) return;
+        const jU = (0, FU.E)(FU.A);
         return () => {
-          DO(), (0, SO.l)()
+          jU(), (0, FU.m)()
         }
-      }), [OO])
+      }), [UU])
     }
   },
-  66570: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      f: () => IO
+  66528: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => OU,
+      h: () => pU
     });
-    var TO = MO(63);
-    const SO = 3e3;
+    var nU = eU(70);
+    const FU = 3e3;
 
-    function HO(OO, DO) {
-      return OO >= DO - SO
+    function OU(UU, jU) {
+      return UU >= jU - FU
     }
 
-    function IO(OO, DO) {
-      var MO;
-      const SO = (0, TO.useRef)(performance.now()),
-        IO = (0, TO.useRef)(DO);
-      !DO && IO.current && (SO.current = performance.now()), IO.current = DO;
-      const uO = (0, TO.useRef)(null);
-      return OO && HO(OO.at, SO.current) && (uO.current = {
-        diedAt: SO.current,
-        wire: OO.wire
-      }), (null === (MO = uO.current) || void 0 === MO ? void 0 : MO.diedAt) === SO.current ? uO.current.wire : null
+    function pU(UU, jU) {
+      var eU;
+      const FU = (0, nU.useRef)(performance.now()),
+        pU = (0, nU.useRef)(jU);
+      !jU && pU.current && (FU.current = performance.now()), pU.current = jU;
+      const KU = (0, nU.useRef)(null);
+      return UU && OU(UU.at, FU.current) && (KU.current = {
+        diedAt: FU.current,
+        wire: UU.wire
+      }), (null === (eU = KU.current) || void 0 === eU ? void 0 : eU.diedAt) === FU.current ? KU.current.wire : null
     }
   },
-  66558: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  66505: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU
     });
-    var TO = MO(66537);
-    const SO = {
+    var nU = eU(66486);
+    const FU = {
       offsetVar: "--clientGameKillfeedOffset",
       gapRem: .3,
       find: () => document.querySelector(".InGameUi .Killfeed")
     };
 
-    function HO(OO, DO) {
-      (0, TO.b)(null === DO ? null : OO, DO, SO)
+    function OU(UU, jU) {
+      (0, nU.c)(null === jU ? null : UU, jU, FU)
     }
   },
-  66568: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO
+  66520: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => FU
     });
-    var TO = MO(63);
+    var nU = eU(70);
 
-    function SO(OO) {
-      const [DO, MO] = (0, TO.useReducer)((OO => OO + 1), 0);
-      (0, TO.useEffect)((() => {
-        const DO = OO - performance.now();
-        if (0 === OO || DO <= 0) return;
-        const TO = window.setTimeout(MO, Math.ceil(DO));
+    function FU(UU) {
+      const [jU, eU] = (0, nU.useReducer)((UU => UU + 1), 0);
+      (0, nU.useEffect)((() => {
+        const jU = UU - performance.now();
+        if (0 === UU || jU <= 0) return;
+        const nU = window.setTimeout(eU, Math.ceil(jU));
         return () => {
-          window.clearTimeout(TO)
+          window.clearTimeout(nU)
         }
-      }), [OO, DO])
+      }), [UU, jU])
     }
   },
-  66493: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      f: () => HO,
-      j: () => IO,
-      n: () => TO,
-      r: () => SO
+  66441: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU,
+      e: () => OU,
+      g: () => pU,
+      h: () => nU,
+      k: () => FU
     });
-    const TO = "lobbyMapVote";
+    const nU = "lobbyMapVote";
 
-    function SO(OO, DO) {
-      const MO = OO.reduce(((OO, DO) => OO + DO[5]), 0);
-      return 0 === MO ? 0 === OO.length ? 0 : Math.round(100 / OO.length) : Math.round(OO[DO][5] / MO * 100)
+    function FU(UU, jU) {
+      const eU = UU.reduce(((UU, jU) => UU + jU[5]), 0);
+      return 0 === eU ? 0 === UU.length ? 0 : Math.round(100 / UU.length) : Math.round(UU[jU][5] / eU * 100)
     }
-    const HO = "lobbyMapAdd",
-      IO = "lobbyMapAddShown",
-      uO = "addMapToVote"
+    const OU = "lobbyMapAdd",
+      pU = "lobbyMapAddShown",
+      KU = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

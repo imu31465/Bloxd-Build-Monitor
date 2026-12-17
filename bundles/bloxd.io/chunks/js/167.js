@@ -1,673 +1,673 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-    9441: (OO, DO, MO) => {
-      MO.d(DO, {
-        d: () => NO,
-        f: () => aO,
-        j: () => gO,
-        k: () => RO,
-        l: () => rO,
-        m: () => XO,
-        n: () => LO,
-        p: () => kO,
-        r: () => PO,
-        t: () => iO
+    9791: (UU, jU, eU) => {
+      eU.d(jU, {
+        c: () => IU,
+        g: () => wU,
+        j: () => AU,
+        l: () => NU,
+        n: () => iU,
+        p: () => zU,
+        q: () => uU,
+        r: () => TU,
+        u: () => WU,
+        v: () => BU
       });
-      var TO = MO(9408),
-        SO = MO(9448);
-      const HO = {
+      var nU = eU(9742),
+        FU = eU(9793);
+      const OU = {
           sendMessage: 1,
           broadcastMessage: 0,
           sendFlyingMiddleMessage: 1,
           sendTopRightHelper: 2
         },
-        IO = new Set(["giveItem", "applyEffect"]);
+        pU = new Set(["giveItem", "applyEffect"]);
 
-      function uO(OO) {
-        return OO.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
+      function KU(UU) {
+        return UU.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
 
-      function kO(OO, DO) {
-        const MO = [];
-        let TO = 0,
-          SO = null,
-          HO = DO;
-        for (let IO = DO; IO < OO.length; IO++) {
-          const DO = OO[IO];
-          if (null !== SO) "\\" === DO ? IO++ : DO === SO && (SO = null);
-          else if ('"' === DO || "'" === DO || "`" === DO) SO = DO;
-          else if ("([{".includes(DO)) TO++;
-          else if (")]}".includes(DO)) {
-            if (0 === TO) return MO.push(OO.slice(HO, IO).trim()), MO;
-            TO--
-          } else "," === DO && 0 === TO && (MO.push(OO.slice(HO, IO).trim()), HO = IO + 1)
+      function TU(UU, jU) {
+        const eU = [];
+        let nU = 0,
+          FU = null,
+          OU = jU;
+        for (let pU = jU; pU < UU.length; pU++) {
+          const jU = UU[pU];
+          if (null !== FU) "\\" === jU ? pU++ : jU === FU && (FU = null);
+          else if ('"' === jU || "'" === jU || "`" === jU) FU = jU;
+          else if ("([{".includes(jU)) nU++;
+          else if (")]}".includes(jU)) {
+            if (0 === nU) return eU.push(UU.slice(OU, pU).trim()), eU;
+            nU--
+          } else "," === jU && 0 === nU && (eU.push(UU.slice(OU, pU).trim()), OU = pU + 1)
         }
         return null
       }
 
-      function aO(OO, DO) {
-        var MO, TO, SO, HO;
-        const IO = null !== (MO = null !== (TO = null === (SO = /^\[\s*(.*?)\s*\]$/.exec(null !== OO && void 0 !== OO ? OO : "")) || void 0 === SO ? void 0 : SO[1]) && void 0 !== TO ? TO : OO) && void 0 !== MO ? MO : "",
-          uO = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(IO);
-        return null !== uO ? uO[2] : null !== (HO = DO.get(IO)) && void 0 !== HO ? HO : null
+      function wU(UU, jU) {
+        var eU, nU, FU, OU;
+        const pU = null !== (eU = null !== (nU = null === (FU = /^\[\s*(.*?)\s*\]$/.exec(null !== UU && void 0 !== UU ? UU : "")) || void 0 === FU ? void 0 : FU[1]) && void 0 !== nU ? nU : UU) && void 0 !== eU ? eU : "",
+          KU = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(pU);
+        return null !== KU ? KU[2] : null !== (OU = jU.get(pU)) && void 0 !== OU ? OU : null
       }
 
-      function QO(OO) {
-        const DO = /\bapi\.\w+\s*\(/.exec(OO);
-        return null === DO ? null : kO(OO, DO.index + DO[0].length)
+      function qU(UU) {
+        const jU = /\bapi\.\w+\s*\(/.exec(UU);
+        return null === jU ? null : TU(UU, jU.index + jU[0].length)
       }
 
-      function LO(OO, DO, MO, TO) {
-        var SO, HO;
-        const IO = null === (SO = QO(DO)) || void 0 === SO ? void 0 : SO[0];
-        if (void 0 === OO || void 0 === IO) return !1;
-        if (OO.replace(/\s+/g, "") === IO.replace(/\s+/g, "")) return !0;
-        const uO = null === (HO = TO.callbacks.find((OO => {
+      function uU(UU, jU, eU, nU) {
+        var FU, OU;
+        const pU = null === (FU = qU(jU)) || void 0 === FU ? void 0 : FU[0];
+        if (void 0 === UU || void 0 === pU) return !1;
+        if (UU.replace(/\s+/g, "") === pU.replace(/\s+/g, "")) return !0;
+        const KU = null === (OU = nU.callbacks.find((UU => {
             let {
-              name: DO
-            } = OO;
-            return DO === MO
-          }))) || void 0 === HO ? void 0 : HO.params,
-          kO = (null !== uO && void 0 !== uO ? uO : []).filter((OO => null !== OO && /player|id$|^p$/i.test(OO)));
-        return void 0 !== uO && 1 === kO.length
+              name: jU
+            } = UU;
+            return jU === eU
+          }))) || void 0 === OU ? void 0 : OU.params,
+          TU = (null !== KU && void 0 !== KU ? KU : []).filter((UU => null !== UU && /player|id$|^p$/i.test(UU)));
+        return void 0 !== KU && 1 === TU.length
       }
 
-      function gO(OO, DO, MO) {
-        let QO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === OO || null === DO || null === MO || void 0 === MO || OO.length > TO.x || /\breplace\b/i.test(DO)) return null;
-        const gO = new Set(MO.callbacks.map((OO => {
+      function AU(UU, jU, eU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === UU || null === jU || null === eU || void 0 === eU || UU.length > nU.p || /\breplace\b/i.test(jU)) return null;
+        const AU = new Set(eU.callbacks.map((UU => {
             let {
-              name: DO
-            } = OO;
-            return DO
+              name: jU
+            } = UU;
+            return jU
           }))),
-          zO = [...DO.matchAll(SO.g)].map((OO => {
-            let [DO] = OO;
-            return DO
-          })).filter((OO => gO.has(OO)));
-        if (1 !== new Set(zO).size) return null;
-        const EO = zO[0],
-          PO = cO(MO.constants);
-        for (const TO of OO.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var xO;
-          const DO = TO[1],
-            gO = kO(OO, TO.index + TO[0].length);
-          if (null === gO) continue;
-          const zO = Object.hasOwn(HO, DO) ? HO[DO] : void 0;
-          if (void 0 !== zO) {
-            var XO;
-            const OO = aO(gO[zO], PO),
-              TO = null === OO ? void 0 : (null !== (XO = MO.messages) && void 0 !== XO ? XO : []).find((MO => {
-                var TO;
-                const HO = void 0 === MO.line || null === (TO = /\bapi\.(\w+)/.exec(MO.line)) || void 0 === TO ? void 0 : TO[1];
-                return (0, SO.j)(MO.where) === EO && !MO.text.includes("\u2026") && uO(MO.text) === uO(OO) && (void 0 === HO || HO === DO)
+          lU = [...jU.matchAll(FU.e)].map((UU => {
+            let [jU] = UU;
+            return jU
+          })).filter((UU => AU.has(UU)));
+        if (1 !== new Set(lU).size) return null;
+        const JU = lU[0],
+          WU = gU(eU.constants);
+        for (const nU of UU.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var aU;
+          const jU = nU[1],
+            AU = TU(UU, nU.index + nU[0].length);
+          if (null === AU) continue;
+          const lU = Object.hasOwn(OU, jU) ? OU[jU] : void 0;
+          if (void 0 !== lU) {
+            var zU;
+            const UU = wU(AU[lU], WU),
+              nU = null === UU ? void 0 : (null !== (zU = eU.messages) && void 0 !== zU ? zU : []).find((eU => {
+                var nU;
+                const OU = void 0 === eU.line || null === (nU = /\bapi\.(\w+)/.exec(eU.line)) || void 0 === nU ? void 0 : nU[1];
+                return (0, FU.g)(eU.where) === JU && !eU.text.includes("\u2026") && KU(eU.text) === KU(UU) && (void 0 === OU || OU === jU)
               }));
-            var pO;
-            if (void 0 !== TO) return {
-              where: TO.where,
-              line: null !== (pO = TO.line) && void 0 !== pO ? pO : null,
-              text: TO.text
+            var fU;
+            if (void 0 !== nU) return {
+              where: nU.where,
+              line: null !== (fU = nU.line) && void 0 !== fU ? fU : null,
+              text: nU.text
             };
             continue
           }
-          if (!IO.has(DO)) continue;
-          const ZO = gO.flatMap((OO => {
-              const DO = aO(OO, PO);
-              return null === DO ? [] : [DO]
+          if (!pU.has(jU)) continue;
+          const DU = AU.flatMap((UU => {
+              const jU = wU(UU, WU);
+              return null === jU ? [] : [jU]
             })),
-            KO = 0 === ZO.length ? void 0 : (null !== (xO = MO.calls) && void 0 !== xO ? xO : []).find((OO => OO.name === DO && (0, SO.j)(OO.where) === EO && OO.strings.join("\n") === ZO.join("\n") && (void 0 === OO.line || LO(gO[0], OO.line, EO, MO)) && (QO || void 0 === OO.line || CO(gO, OO.line, PO, !0))));
-          var wO;
-          if (void 0 !== KO) return {
-            where: KO.where,
-            line: null !== (wO = KO.line) && void 0 !== wO ? wO : null,
-            text: KO.strings.join(", ")
+            RU = 0 === DU.length ? void 0 : (null !== (aU = eU.calls) && void 0 !== aU ? aU : []).find((UU => UU.name === jU && (0, FU.g)(UU.where) === JU && UU.strings.join("\n") === DU.join("\n") && (void 0 === UU.line || uU(AU[0], UU.line, JU, eU)) && (qU || void 0 === UU.line || HU(AU, UU.line, WU, !0))));
+          var tU;
+          if (void 0 !== RU) return {
+            where: RU.where,
+            line: null !== (tU = RU.line) && void 0 !== tU ? tU : null,
+            text: RU.strings.join(", ")
           }
         }
         return null
       }
-      const zO = /^\s*api\.\w+\s*\(/,
-        EO = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+      const lU = /^\s*api\.\w+\s*\(/,
+        JU = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-      function PO(OO, DO, MO) {
-        if (null === OO || OO.length > TO.x) return null;
-        const SO = OO.split("\n"),
-          HO = [],
-          IO = [];
-        let uO = "";
-        for (const TO of SO) {
-          const OO = xO(TO) && !pO(uO) ? gO(TO, DO, MO) : null;
-          null !== OO && wO(TO, OO, MO) ? HO.push({
-            line: TO.trim(),
-            done: OO
-          }) : IO.push(TO), "" === TO.trim() || /^\s*\/\//.test(TO) || (uO = TO)
+      function WU(UU, jU, eU) {
+        if (null === UU || UU.length > nU.p) return null;
+        const FU = UU.split("\n"),
+          OU = [],
+          pU = [];
+        let KU = "";
+        for (const nU of FU) {
+          const UU = aU(nU) && !fU(KU) ? AU(nU, jU, eU) : null;
+          null !== UU && tU(nU, UU, eU) ? OU.push({
+            line: nU.trim(),
+            done: UU
+          }) : pU.push(nU), "" === nU.trim() || /^\s*\/\//.test(nU) || (KU = nU)
         }
-        const kO = IO.join("\n").trim(),
-          aO = kO.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          QO = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(aO);
-        return 0 !== HO.length && QO ? {
-          code: kO,
-          leftOut: HO
+        const TU = pU.join("\n").trim(),
+          wU = TU.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          qU = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(wU);
+        return 0 !== OU.length && qU ? {
+          code: TU,
+          leftOut: OU
         } : null
       }
 
-      function xO(OO) {
-        const DO = zO.exec(OO);
-        if (null === DO) return !1;
-        const MO = XO(OO, DO[0].length);
-        return null !== MO && /^\s*;?\s*(?:\/\/.*)?$/.test(OO.slice(MO + 1))
+      function aU(UU) {
+        const jU = lU.exec(UU);
+        if (null === jU) return !1;
+        const eU = zU(UU, jU[0].length);
+        return null !== eU && /^\s*;?\s*(?:\/\/.*)?$/.test(UU.slice(eU + 1))
       }
 
-      function XO(OO, DO) {
-        let MO = 0,
-          TO = null;
-        for (let SO = DO; SO < OO.length; SO++) {
-          const DO = OO[SO];
-          if (null !== TO) "\\" === DO ? SO++ : DO === TO && (TO = null);
-          else if ('"' === DO || "'" === DO || "`" === DO) TO = DO;
-          else if ("([{".includes(DO)) MO++;
-          else if (")]}".includes(DO)) {
-            if (0 === MO) return SO;
-            MO--
+      function zU(UU, jU) {
+        let eU = 0,
+          nU = null;
+        for (let FU = jU; FU < UU.length; FU++) {
+          const jU = UU[FU];
+          if (null !== nU) "\\" === jU ? FU++ : jU === nU && (nU = null);
+          else if ('"' === jU || "'" === jU || "`" === jU) nU = jU;
+          else if ("([{".includes(jU)) eU++;
+          else if (")]}".includes(jU)) {
+            if (0 === eU) return FU;
+            eU--
           }
         }
         return null
       }
 
-      function pO(OO) {
-        const DO = OO.replace(/\/\/.*$/, "").trim();
-        return EO.test(DO) && !/[{;]$/.test(DO)
+      function fU(UU) {
+        const jU = UU.replace(/\/\/.*$/, "").trim();
+        return JU.test(jU) && !/[{;]$/.test(jU)
       }
 
-      function wO(OO, DO, MO) {
-        var TO, SO;
-        if (!IO.has(null !== (TO = lO(OO)) && void 0 !== TO ? TO : "") || null === DO.line) return !0;
-        const HO = QO(OO),
-          uO = cO(null !== (SO = null === MO || void 0 === MO ? void 0 : MO.constants) && void 0 !== SO ? SO : []);
-        return null !== HO && CO(HO, DO.line, uO)
+      function tU(UU, jU, eU) {
+        var nU, FU;
+        if (!pU.has(null !== (nU = GU(UU)) && void 0 !== nU ? nU : "") || null === jU.line) return !0;
+        const OU = qU(UU),
+          KU = gU(null !== (FU = null === eU || void 0 === eU ? void 0 : eU.constants) && void 0 !== FU ? FU : []);
+        return null !== OU && HU(OU, jU.line, KU)
       }
 
-      function CO(OO, DO, MO) {
-        var TO, SO;
-        let HO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const IO = QO(DO);
-        if (null === IO) return !1;
-        const uO = null !== (TO = ZO[null !== (SO = lO(DO)) && void 0 !== SO ? SO : ""]) && void 0 !== TO ? TO : [],
-          kO = OO => {
-            var DO;
-            return null !== (DO = aO(OO, MO)) && void 0 !== DO ? DO : OO.replace(/\s+/g, "").replace(/'/g, '"')
+      function HU(UU, jU, eU) {
+        var nU, FU;
+        let OU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const pU = qU(jU);
+        if (null === pU) return !1;
+        const KU = null !== (nU = DU[null !== (FU = GU(jU)) && void 0 !== FU ? FU : ""]) && void 0 !== nU ? nU : [],
+          TU = UU => {
+            var jU;
+            return null !== (jU = wU(UU, eU)) && void 0 !== jU ? jU : UU.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        for (let QO = 1; QO < Math.max(OO.length, IO.length); QO++) {
-          var LO, gO;
-          const DO = null !== (LO = OO[QO]) && void 0 !== LO ? LO : uO[QO],
-            TO = null !== (gO = IO[QO]) && void 0 !== gO ? gO : uO[QO];
-          if (void 0 === DO || void 0 === TO) return !1;
-          if ((!HO || null === aO(DO, MO)) && kO(DO) !== kO(TO)) return !1
+        for (let qU = 1; qU < Math.max(UU.length, pU.length); qU++) {
+          var uU, AU;
+          const jU = null !== (uU = UU[qU]) && void 0 !== uU ? uU : KU[qU],
+            nU = null !== (AU = pU[qU]) && void 0 !== AU ? AU : KU[qU];
+          if (void 0 === jU || void 0 === nU) return !1;
+          if ((!OU || null === wU(jU, eU)) && TU(jU) !== TU(nU)) return !1
         }
         return !0
       }
-      const ZO = {
+      const DU = {
           giveItem: [void 0, void 0, "1"]
         },
-        KO = {
+        RU = {
           giveItem: 1,
           applyEffect: 1
         },
-        UO = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        sO = /`([^`\n]+)`/g,
-        AO = 1e3;
+        LU = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        SU = /`([^`\n]+)`/g,
+        cU = 1e3;
 
-      function RO(OO, DO) {
-        if (null === DO || void 0 === DO || OO.length > AO || !OO.includes("api.")) return null;
-        const MO = new Set([...OO.matchAll(SO.g)].map((OO => {
-          let [DO] = OO;
-          return DO
+      function NU(UU, jU) {
+        if (null === jU || void 0 === jU || UU.length > cU || !UU.includes("api.")) return null;
+        const eU = new Set([...UU.matchAll(FU.e)].map((UU => {
+          let [jU] = UU;
+          return jU
         })));
-        if (MO.size > 1 || 0 === MO.size && !UO.test(OO)) return null;
-        const TO = 1 === MO.size ? [...MO][0] : "onPlayerJoin",
-          HO = cO(DO.constants);
-        for (const [, QO] of OO.matchAll(sO))
-          for (const OO of QO.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var IO;
-            const MO = OO[1],
-              LO = Object.hasOwn(KO, MO) ? KO[MO] : void 0,
-              gO = void 0 === LO ? null : kO(QO, OO.index + OO[0].length),
-              zO = null === gO || void 0 === LO ? null : aO(gO[LO], HO);
-            if (null === zO) continue;
-            const EO = (null !== (IO = DO.calls) && void 0 !== IO ? IO : []).find((OO => {
-              var DO;
-              return OO.name === MO && (0, SO.j)(OO.where) === TO && (null === (DO = OO.strings[0]) || void 0 === DO ? void 0 : DO.trim().toLowerCase()) === zO.trim().toLowerCase()
+        if (eU.size > 1 || 0 === eU.size && !LU.test(UU)) return null;
+        const nU = 1 === eU.size ? [...eU][0] : "onPlayerJoin",
+          OU = gU(jU.constants);
+        for (const [, qU] of UU.matchAll(SU))
+          for (const UU of qU.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var pU;
+            const eU = UU[1],
+              uU = Object.hasOwn(RU, eU) ? RU[eU] : void 0,
+              AU = void 0 === uU ? null : TU(qU, UU.index + UU[0].length),
+              lU = null === AU || void 0 === uU ? null : wU(AU[uU], OU);
+            if (null === lU) continue;
+            const JU = (null !== (pU = jU.calls) && void 0 !== pU ? pU : []).find((UU => {
+              var jU;
+              return UU.name === eU && (0, FU.g)(UU.where) === nU && (null === (jU = UU.strings[0]) || void 0 === jU ? void 0 : jU.trim().toLowerCase()) === lU.trim().toLowerCase()
             }));
-            var uO;
-            if (void 0 !== EO) return {
-              where: EO.where,
-              line: null !== (uO = EO.line) && void 0 !== uO ? uO : null,
-              text: EO.strings[0]
+            var KU;
+            if (void 0 !== JU) return {
+              where: JU.where,
+              line: null !== (KU = JU.line) && void 0 !== KU ? KU : null,
+              text: JU.strings[0]
             }
           }
         return null
       }
-      const jO = 4,
-        eO = 2,
-        yO = 50;
+      const XU = 4,
+        oU = 2,
+        EU = 50;
 
-      function iO(OO) {
-        var DO, MO;
-        if (null === OO || void 0 === OO) return null;
-        const TO = (null !== (DO = OO.calls) && void 0 !== DO ? DO : []).flatMap((OO => {
+      function BU(UU) {
+        var jU, eU;
+        if (null === UU || void 0 === UU) return null;
+        const nU = (null !== (jU = UU.calls) && void 0 !== jU ? jU : []).flatMap((UU => {
             let {
-              name: DO,
-              strings: MO,
-              where: TO
-            } = OO;
-            return "onPlayerJoin" !== (0, SO.j)(TO) || void 0 === MO[0] ? [] : "giveItem" === DO ? [MO[0]] : "applyEffect" === DO ? [`the ${MO[0]} effect`] : []
+              name: jU,
+              strings: eU,
+              where: nU
+            } = UU;
+            return "onPlayerJoin" !== (0, FU.g)(nU) || void 0 === eU[0] ? [] : "giveItem" === jU ? [eU[0]] : "applyEffect" === jU ? [`the ${eU[0]} effect`] : []
           })),
-          HO = (null !== (MO = OO.messages) && void 0 !== MO ? MO : []).filter((OO => {
+          OU = (null !== (eU = UU.messages) && void 0 !== eU ? eU : []).filter((UU => {
             let {
-              where: DO
-            } = OO;
-            return "onPlayerJoin" === (0, SO.j)(DO)
-          })).slice(0, eO).map((OO => {
+              where: jU
+            } = UU;
+            return "onPlayerJoin" === (0, FU.g)(jU)
+          })).slice(0, oU).map((UU => {
             let {
-              text: DO
-            } = OO;
-            return JSON.stringify(DO.length > yO ? `${DO.slice(0,yO-1).trimEnd()}\u2026` : DO)
+              text: jU
+            } = UU;
+            return JSON.stringify(jU.length > EU ? `${jU.slice(0,EU-1).trimEnd()}\u2026` : jU)
           })),
-          IO = [...new Set(TO)].slice(0, jO),
-          uO = [...0 === IO.length ? [] : [`gives ${YO(IO)}`], ...0 === HO.length ? [] : [`says ${YO(HO)}`]];
-        return 0 === uO.length ? null : uO.join(", and ")
+          pU = [...new Set(nU)].slice(0, XU),
+          KU = [...0 === pU.length ? [] : [`gives ${ZU(pU)}`], ...0 === OU.length ? [] : [`says ${ZU(OU)}`]];
+        return 0 === KU.length ? null : KU.join(", and ")
       }
 
-      function YO(OO) {
-        var DO;
-        return OO.length <= 1 ? null !== (DO = OO[0]) && void 0 !== DO ? DO : "" : `${OO.slice(0,-1).join(", ")} and ${OO[OO.length-1]}`
+      function ZU(UU) {
+        var jU;
+        return UU.length <= 1 ? null !== (jU = UU[0]) && void 0 !== jU ? jU : "" : `${UU.slice(0,-1).join(", ")} and ${UU[UU.length-1]}`
       }
-      const WO = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+      const rU = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-      function fO(OO) {
-        return new Set(OO.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((OO => "" === OO || WO.has(OO) ? [] : /^(?:minutes?|mins?)$/.test(OO) ? ["min"] : /^(?:seconds?|secs?)$/.test(OO) ? ["sec"] : [OO.length > 3 && OO.endsWith("s") && !OO.endsWith("ss") ? OO.slice(0, -1) : OO])))
-      }
-
-      function NO(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const TO = fO(OO),
-          SO = fO(DO);
-        return TO.size >= 2 && TO.size >= MO * SO.size && [...TO].every((OO => SO.has(OO)))
+      function YU(UU) {
+        return new Set(UU.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((UU => "" === UU || rU.has(UU) ? [] : /^(?:minutes?|mins?)$/.test(UU) ? ["min"] : /^(?:seconds?|secs?)$/.test(UU) ? ["sec"] : [UU.length > 3 && UU.endsWith("s") && !UU.endsWith("ss") ? UU.slice(0, -1) : UU])))
       }
 
-      function lO(OO) {
-        var DO, MO;
-        return void 0 === OO ? null : null !== (DO = null === (MO = /\bapi\.(\w+)/.exec(OO)) || void 0 === MO ? void 0 : MO[1]) && void 0 !== DO ? DO : null
+      function IU(UU, jU) {
+        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const nU = YU(UU),
+          FU = YU(jU);
+        return nU.size >= 2 && nU.size >= eU * FU.size && [...nU].every((UU => FU.has(UU)))
       }
-      const dO = .7,
-        qO = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        hO = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
 
-      function rO(OO, DO, MO, IO, QO) {
-        var LO, zO;
-        if (null === OO || null === DO || null === QO || void 0 === QO || OO.length > TO.x) return null;
-        const EO = (null !== (LO = QO.messages) && void 0 !== LO ? LO : []).filter((OO => !OO.text.includes("\u2026"))),
-          PO = cO(QO.constants),
-          xO = [];
-        for (const TO of OO.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const DO = TO[1],
-            MO = Object.hasOwn(HO, DO) ? HO[DO] : void 0,
-            SO = void 0 === MO ? null : kO(OO, TO.index + TO[0].length),
-            IO = null === SO || void 0 === MO ? null : aO(SO[MO], PO);
-          null !== IO && xO.push({
-            name: DO,
-            text: IO
+      function GU(UU) {
+        var jU, eU;
+        return void 0 === UU ? null : null !== (jU = null === (eU = /\bapi\.(\w+)/.exec(UU)) || void 0 === eU ? void 0 : eU[1]) && void 0 !== jU ? jU : null
+      }
+      const hU = .7,
+        VU = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        yU = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function iU(UU, jU, eU, pU, qU) {
+        var uU, lU;
+        if (null === UU || null === jU || null === qU || void 0 === qU || UU.length > nU.p) return null;
+        const JU = (null !== (uU = qU.messages) && void 0 !== uU ? uU : []).filter((UU => !UU.text.includes("\u2026"))),
+          WU = gU(qU.constants),
+          aU = [];
+        for (const nU of UU.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const jU = nU[1],
+            eU = Object.hasOwn(OU, jU) ? OU[jU] : void 0,
+            FU = void 0 === eU ? null : TU(UU, nU.index + nU[0].length),
+            pU = null === FU || void 0 === eU ? null : wU(FU[eU], WU);
+          null !== pU && aU.push({
+            name: jU,
+            text: pU
           })
         }
-        if (/\breplace\b/i.test(DO)) {
-          var XO, pO, wO;
-          const OO = null === (XO = /`([^`\n]+)`/.exec(DO)) || void 0 === XO || null === (pO = XO[1]) || void 0 === pO ? void 0 : pO.replace(/\s+/g, " ").trim(),
-            MO = void 0 === OO ? void 0 : EO.find((DO => void 0 !== DO.line && DO.line.replace(/\s+/g, " ").trim() === OO));
-          return void 0 !== MO && 1 === xO.length && lO(MO.line) === xO[0].name && NO(xO[0].text, MO.text, dO) && uO(xO[0].text) !== uO(MO.text) ? {
+        if (/\breplace\b/i.test(jU)) {
+          var zU, fU, tU;
+          const UU = null === (zU = /`([^`\n]+)`/.exec(jU)) || void 0 === zU || null === (fU = zU[1]) || void 0 === fU ? void 0 : fU.replace(/\s+/g, " ").trim(),
+            eU = void 0 === UU ? void 0 : JU.find((jU => void 0 !== jU.line && jU.line.replace(/\s+/g, " ").trim() === UU));
+          return void 0 !== eU && 1 === aU.length && GU(eU.line) === aU[0].name && IU(aU[0].text, eU.text, hU) && KU(aU[0].text) !== KU(eU.text) ? {
             kind: "sameWords",
-            where: MO.where,
-            line: null !== (wO = MO.line) && void 0 !== wO ? wO : null,
-            text: MO.text
+            where: eU.where,
+            line: null !== (tU = eU.line) && void 0 !== tU ? tU : null,
+            text: eU.text
           } : null
         }
-        const CO = new Set(QO.callbacks.map((OO => {
+        const HU = new Set(qU.callbacks.map((UU => {
             let {
-              name: DO
-            } = OO;
-            return DO
+              name: jU
+            } = UU;
+            return jU
           }))),
-          ZO = new Set([...DO.matchAll(SO.g)].map((OO => {
-            let [DO] = OO;
-            return DO
-          })).filter((OO => CO.has(OO))));
-        if (1 !== ZO.size) return null;
-        const KO = [...ZO][0],
-          UO = EO.filter((OO => (0, SO.j)(OO.where) === KO));
+          DU = new Set([...jU.matchAll(FU.e)].map((UU => {
+            let [jU] = UU;
+            return jU
+          })).filter((UU => HU.has(UU))));
+        if (1 !== DU.size) return null;
+        const RU = [...DU][0],
+          LU = JU.filter((UU => (0, FU.g)(UU.where) === RU));
         for (const {
-            name: TO,
-            text: SO
+            name: nU,
+            text: FU
           }
-          of xO) {
-          const OO = UO.find((OO => lO(OO.line) === TO && NO(SO, OO.text) && uO(SO) !== uO(OO.text)));
-          var sO;
-          if (void 0 !== OO) return {
+          of aU) {
+          const UU = LU.find((UU => GU(UU.line) === nU && IU(FU, UU.text) && KU(FU) !== KU(UU.text)));
+          var SU;
+          if (void 0 !== UU) return {
             kind: "sameWords",
-            where: OO.where,
-            line: null !== (sO = OO.line) && void 0 !== sO ? sO : null,
-            text: OO.text
+            where: UU.where,
+            line: null !== (SU = UU.line) && void 0 !== SU ? SU : null,
+            text: UU.text
           }
         }
-        const AO = UO.find((OO => void 0 !== OO.line && /\bapi\.sendMessage\b/.test(OO.line))),
-          RO = qO.test(`${null!==MO&&void 0!==MO?MO:""}\n${IO}`);
-        var jO;
-        if ("onPlayerJoin" === KO && void 0 !== AO && RO && xO.some((OO => {
+        const cU = LU.find((UU => void 0 !== UU.line && /\bapi\.sendMessage\b/.test(UU.line))),
+          NU = VU.test(`${null!==eU&&void 0!==eU?eU:""}\n${pU}`);
+        var XU;
+        if ("onPlayerJoin" === RU && void 0 !== cU && NU && aU.some((UU => {
             let {
-              name: DO
-            } = OO;
-            return "sendMessage" === DO
+              name: jU
+            } = UU;
+            return "sendMessage" === jU
           }))) return {
           kind: "secondMessage",
-          where: AO.where,
-          line: null !== (jO = AO.line) && void 0 !== jO ? jO : null,
-          text: AO.text
+          where: cU.where,
+          line: null !== (XU = cU.line) && void 0 !== XU ? XU : null,
+          text: cU.text
         };
-        const eO = (null !== (zO = QO.calls) && void 0 !== zO ? zO : []).filter((OO => "giveItem" === OO.name && (0, SO.j)(OO.where) === KO && void 0 !== OO.strings[0]));
-        return hO.test(null !== MO && void 0 !== MO ? MO : "") && OO.split("\n").some((OO => /\bapi\.giveItem\s*\(/.test(OO) && null !== gO(OO, DO, QO, !0))) && eO.length > 0 ? {
+        const oU = (null !== (lU = qU.calls) && void 0 !== lU ? lU : []).filter((UU => "giveItem" === UU.name && (0, FU.g)(UU.where) === RU && void 0 !== UU.strings[0]));
+        return yU.test(null !== eU && void 0 !== eU ? eU : "") && UU.split("\n").some((UU => /\bapi\.giveItem\s*\(/.test(UU) && null !== AU(UU, jU, qU, !0))) && oU.length > 0 ? {
           kind: "gives",
-          where: KO,
-          items: [...new Set(eO.map((OO => OO.strings[0])))]
+          where: RU,
+          items: [...new Set(oU.map((UU => UU.strings[0])))]
         } : null
       }
 
-      function cO(OO) {
-        return new Map(OO.flatMap((OO => {
-          var DO;
+      function gU(UU) {
+        return new Map(UU.flatMap((UU => {
+          var jU;
           let {
-            name: MO,
-            value: TO
-          } = OO;
-          const SO = null === (DO = /^(["'`])(.*)\1$/.exec(TO)) || void 0 === DO ? void 0 : DO[2];
-          return void 0 === SO ? [] : [
-            [MO, SO]
+            name: eU,
+            value: nU
+          } = UU;
+          const FU = null === (jU = /^(["'`])(.*)\1$/.exec(nU)) || void 0 === jU ? void 0 : jU[2];
+          return void 0 === FU ? [] : [
+            [eU, FU]
           ]
         })))
       }
     },
-    9448: (OO, DO, MO) => {
-      MO.d(DO, {
-        c: () => SO,
-        g: () => TO,
-        j: () => HO,
-        k: () => IO,
-        l: () => uO
+    9793: (UU, jU, eU) => {
+      eU.d(jU, {
+        b: () => FU,
+        e: () => nU,
+        g: () => OU,
+        h: () => pU,
+        l: () => KU
       });
-      const TO = /\b(?:on[A-Z]\w*|tick)\b/g,
-        SO = /tick|loop|update/i;
+      const nU = /\b(?:on[A-Z]\w*|tick)\b/g,
+        FU = /tick|loop|update/i;
 
-      function HO(OO) {
-        return OO.split(" > ")[0].trim()
+      function OU(UU) {
+        return UU.split(" > ")[0].trim()
       }
 
-      function IO(OO) {
-        return OO.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((OO => OO.split(">").map((OO => OO.trim()))))
+      function pU(UU) {
+        return UU.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((UU => UU.split(">").map((UU => UU.trim()))))
       }
 
-      function uO(OO) {
-        var DO;
-        const MO = OO.trim(),
-          TO = null === (DO = /^\((.*)\)$/.exec(MO)) || void 0 === DO ? void 0 : DO[1];
-        if (void 0 === TO) return MO;
-        let SO = 0;
-        for (const HO of TO)
-          if (SO += "(" === HO ? 1 : ")" === HO ? -1 : 0, SO < 0) return MO;
-        return TO.trim()
+      function KU(UU) {
+        var jU;
+        const eU = UU.trim(),
+          nU = null === (jU = /^\((.*)\)$/.exec(eU)) || void 0 === jU ? void 0 : jU[1];
+        if (void 0 === nU) return eU;
+        let FU = 0;
+        for (const OU of nU)
+          if (FU += "(" === OU ? 1 : ")" === OU ? -1 : 0, FU < 0) return eU;
+        return nU.trim()
       }
     },
-    9437: (OO, DO, MO) => {
-      MO.d(DO, {
-        e: () => AO,
-        i: () => RO
+    9785: (UU, jU, eU) => {
+      eU.d(jU, {
+        d: () => cU,
+        f: () => NU
       });
-      var TO = MO(9408),
-        SO = MO(7812);
-      const HO = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        IO = /(<=|>=|<|>)\s*$/,
-        uO = /^\s*(<=|>=|<|>)(?![<>=])/,
-        kO = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        aO = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        QO = 50,
-        LO = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+      var nU = eU(9742),
+        FU = eU(8063);
+      const OU = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        pU = /(<=|>=|<|>)\s*$/,
+        KU = /^\s*(<=|>=|<|>)(?![<>=])/,
+        TU = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        wU = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        qU = 50,
+        uU = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
 
-      function gO(OO) {
-        return HO.test(OO.split(".").pop())
+      function AU(UU) {
+        return OU.test(UU.split(".").pop())
       }
 
-      function zO(OO, DO, MO) {
-        let TO = 0,
-          SO = DO;
-        for (; SO >= 0 && SO < OO.length; SO += MO) {
-          const DO = OO[SO],
-            HO = 1 === MO ? ")]}" : "([{";
-          if ((1 === MO ? "([{" : ")]}").includes(DO)) TO++;
-          else if (HO.includes(DO)) {
-            if (0 === TO) break;
-            TO--
-          } else if (0 === TO) {
-            const TO = 1 === MO ? OO.slice(SO, SO + 2) : OO.slice(SO - 1, SO + 1),
-              HO = ">" === DO && "=" === OO[SO - 1];
-            if ("&&" === TO || "||" === TO || "?:,;".includes(DO) || "=" === DO && "<=" !== TO && ">=" !== TO || HO) break;
-            if ("!" === DO && -1 === MO && "=" !== OO[SO + 1]) return null
+      function lU(UU, jU, eU) {
+        let nU = 0,
+          FU = jU;
+        for (; FU >= 0 && FU < UU.length; FU += eU) {
+          const jU = UU[FU],
+            OU = 1 === eU ? ")]}" : "([{";
+          if ((1 === eU ? "([{" : ")]}").includes(jU)) nU++;
+          else if (OU.includes(jU)) {
+            if (0 === nU) break;
+            nU--
+          } else if (0 === nU) {
+            const nU = 1 === eU ? UU.slice(FU, FU + 2) : UU.slice(FU - 1, FU + 1),
+              OU = ">" === jU && "=" === UU[FU - 1];
+            if ("&&" === nU || "||" === nU || "?:,;".includes(jU) || "=" === jU && "<=" !== nU && ">=" !== nU || OU) break;
+            if ("!" === jU && -1 === eU && "=" !== UU[FU + 1]) return null
           }
         }
-        const HO = (1 === MO ? OO.slice(DO, SO) : OO.slice(SO + 1, DO + 1)).trim();
-        return "" === HO || HO.includes("\u2026") || 0 !== TO ? null : HO
+        const OU = (1 === eU ? UU.slice(jU, FU) : UU.slice(FU + 1, jU + 1)).trim();
+        return "" === OU || OU.includes("\u2026") || 0 !== nU ? null : OU
       }
-      const EO = {
+      const JU = {
           bigger: "bigger = lasts longer",
           smaller: "smaller = ends sooner"
         },
-        PO = {
+        WU = {
           bigger: "bigger = waits longer",
           smaller: "smaller = waits less"
         },
-        xO = {
+        aU = {
           bigger: "bigger = happens more often",
           smaller: "smaller = happens less often"
         },
-        XO = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+        zU = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
 
-      function pO(OO) {
-        return OO.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      function fU(UU) {
+        return UU.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
       }
 
-      function wO(OO) {
-        const DO = pO(OO);
-        return /^(?:cost|price)$/.test(DO.at(-1)) ? {
+      function tU(UU) {
+        const jU = fU(UU);
+        return /^(?:cost|price)$/.test(jU.at(-1)) ? {
           bigger: "bigger = costs more",
           smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(DO[0]) || /^(?:needed|required)$/.test(DO.at(-1)) ? {
+        } : /^(?:need|needed|required)$/.test(jU[0]) || /^(?:needed|required)$/.test(jU.at(-1)) ? {
           bigger: "bigger = players need more",
           smaller: "smaller = players need less"
         } : null
       }
-      const CO = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const ZO = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        KO = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+      const HU = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const DU = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        RU = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
 
-      function UO(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          IO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (DO.length > QO) return null;
-        if (TO) return {
-          hint: `a bigger ${OO} makes \`${DO}\` true later, so it lasts longer`,
-          ...EO
+      function LU(UU, jU, eU) {
+        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          OU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          pU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (jU.length > qU) return null;
+        if (nU) return {
+          hint: `a bigger ${UU} makes \`${jU}\` true later, so it lasts longer`,
+          ...JU
         };
-        const uO = `a bigger ${OO} makes \`${DO}\` true ${MO?"more":"less"} often`,
-          kO = function(OO, DO, MO, TO) {
-            var SO, HO;
-            if (null === DO || ! function(OO) {
-                const DO = pO(OO);
-                return DO.includes("void") || DO.includes("height") || "y" === DO.at(-1) && DO.some((OO => KO.test(OO)))
-              }(OO) || !ZO.test(DO)) return null;
-            const [IO, uO] = TO ? ["sooner", "later"] : ["later", "sooner"], kO = null !== MO && /^-?\d+(?:\.\d+)?$/.test(MO.trim()) ? Number(MO) : null, aO = null !== (SO = null === MO || void 0 === MO || null === (HO = MO.trim().split(".")[1]) || void 0 === HO ? void 0 : HO.length) && void 0 !== SO ? SO : 0, QO = OO => Number(((null !== kO && void 0 !== kO ? kO : 0) + OO).toFixed(aO)), LO = null === kO ? "" : ` (${QO(3)} ${IO} than ${kO}, ${QO(-3)} ${uO})`;
+        const KU = `a bigger ${UU} makes \`${jU}\` true ${eU?"more":"less"} often`,
+          TU = function(UU, jU, eU, nU) {
+            var FU, OU;
+            if (null === jU || ! function(UU) {
+                const jU = fU(UU);
+                return jU.includes("void") || jU.includes("height") || "y" === jU.at(-1) && jU.some((UU => RU.test(UU)))
+              }(UU) || !DU.test(jU)) return null;
+            const [pU, KU] = nU ? ["sooner", "later"] : ["later", "sooner"], TU = null !== eU && /^-?\d+(?:\.\d+)?$/.test(eU.trim()) ? Number(eU) : null, wU = null !== (FU = null === eU || void 0 === eU || null === (OU = eU.trim().split(".")[1]) || void 0 === OU ? void 0 : OU.length) && void 0 !== FU ? FU : 0, qU = UU => Number(((null !== TU && void 0 !== TU ? TU : 0) + UU).toFixed(wU)), uU = null === TU ? "" : ` (${qU(3)} ${pU} than ${TU}, ${qU(-3)} ${KU})`;
             return {
-              bigger: `higher = players are caught ${IO}`,
-              smaller: `lower = players are caught ${uO}`,
-              example: LO
+              bigger: `higher = players are caught ${pU}`,
+              smaller: `lower = players are caught ${KU}`,
+              example: uU
             }
-          }(OO, SO, HO, MO !== IO);
-        var aO;
-        return null === kO ? MO && null !== SO && XO.test(SO) ? {
-          hint: uO,
-          ...xO
+          }(UU, FU, OU, eU !== pU);
+        var wU;
+        return null === TU ? eU && null !== FU && zU.test(FU) ? {
+          hint: KU,
+          ...aU
         } : {
-          hint: uO,
-          ...null !== (aO = wO(OO)) && void 0 !== aO ? aO : {
+          hint: KU,
+          ...null !== (wU = tU(UU)) && void 0 !== wU ? wU : {
             bigger: null,
             smaller: null
           }
         } : {
-          hint: `${uO}: ${kO.bigger}${kO.example}`,
-          bigger: kO.bigger,
-          smaller: kO.smaller
+          hint: `${KU}: ${TU.bigger}${TU.example}`,
+          bigger: TU.bigger,
+          smaller: TU.smaller
         }
       }
 
-      function sO(OO, DO) {
-        const MO = (0, TO.g)(OO);
-        if (function(OO, DO) {
-            const MO = new RegExp(`^\\s*${(0,TO.g)(OO)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...DO.matchAll(/\bsetTimeout\s*\(/g)].some((OO => {
-              const TO = function(OO, DO) {
-                let MO = 0,
-                  TO = null,
-                  SO = -1;
-                for (let HO = DO; HO < OO.length; HO++) {
-                  const DO = OO[HO];
-                  if (null !== TO) "\\" === DO ? HO++ : DO === TO && (TO = null);
-                  else if ('"' === DO || "'" === DO || "`" === DO) TO = DO;
-                  else if ("([{".includes(DO)) MO++;
-                  else if (")]}".includes(DO)) {
-                    if (0 === MO) return -1 === SO ? null : OO.slice(SO + 1, HO);
-                    MO--
-                  } else "," === DO && 0 === MO && (SO = HO)
+      function SU(UU, jU) {
+        const eU = (0, nU.h)(UU);
+        if (function(UU, jU) {
+            const eU = new RegExp(`^\\s*${(0,nU.h)(UU)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...jU.matchAll(/\bsetTimeout\s*\(/g)].some((UU => {
+              const nU = function(UU, jU) {
+                let eU = 0,
+                  nU = null,
+                  FU = -1;
+                for (let OU = jU; OU < UU.length; OU++) {
+                  const jU = UU[OU];
+                  if (null !== nU) "\\" === jU ? OU++ : jU === nU && (nU = null);
+                  else if ('"' === jU || "'" === jU || "`" === jU) nU = jU;
+                  else if ("([{".includes(jU)) eU++;
+                  else if (")]}".includes(jU)) {
+                    if (0 === eU) return -1 === FU ? null : UU.slice(FU + 1, OU);
+                    eU--
+                  } else "," === jU && 0 === eU && (FU = OU)
                 }
                 return null
-              }(DO, OO.index + OO[0].length);
-              return null !== TO && MO.test(TO)
+              }(jU, UU.index + UU[0].length);
+              return null !== nU && eU.test(nU)
             }))
-          }(OO, DO)) return {
-          hint: `a bigger ${OO} makes the wait before it runs longer`,
-          ...PO
+          }(UU, jU)) return {
+          hint: `a bigger ${UU} makes the wait before it runs longer`,
+          ...WU
         };
-        const SO = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${MO}(?![\\w$])(?!\\s*[/-])`);
-        return gO(OO) && SO.test(DO) ? {
-          hint: `a bigger ${OO} makes it last longer`,
-          ...EO
+        const FU = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${eU}(?![\\w$])(?!\\s*[/-])`);
+        return AU(UU) && FU.test(jU) ? {
+          hint: `a bigger ${UU} makes it last longer`,
+          ...JU
         } : null
       }
 
-      function AO(OO, DO) {
-        var MO;
-        return null !== (MO = function(OO, DO, MO) {
-          const HO = `${(0,TO.g)(OO)}(?![\\w$])`,
-            QO = OO => (0, SO.d)(OO, new RegExp(HO), SO.l).length > 0;
-          for (const TO of (0, SO.d)(DO, new RegExp(HO, "g"), SO.l)) {
-            const HO = DO.slice(0, TO.index),
-              EO = DO.slice(TO.index + OO.length),
-              PO = (0, SO.d)(HO, IO, (0, SO.k)("<>=!"))[0];
-            if (void 0 !== PO && kO.test(EO)) {
-              const TO = PO[1],
-                SO = zO(DO, HO.length - PO[0].length - 1, -1);
-              if (null !== SO && !QO(SO)) {
-                const DO = TO.startsWith(">") && gO(OO) && LO.test(SO);
-                return UO(OO, `${SO} ${TO} ${OO}`, TO.startsWith("<"), DO, SO, MO, CO.test(EO))
+      function cU(UU, jU) {
+        var eU;
+        return null !== (eU = function(UU, jU, eU) {
+          const OU = `${(0,nU.h)(UU)}(?![\\w$])`,
+            qU = UU => (0, FU.g)(UU, new RegExp(OU), FU.m).length > 0;
+          for (const nU of (0, FU.g)(jU, new RegExp(OU, "g"), FU.m)) {
+            const OU = jU.slice(0, nU.index),
+              JU = jU.slice(nU.index + UU.length),
+              WU = (0, FU.g)(OU, pU, (0, FU.k)("<>=!"))[0];
+            if (void 0 !== WU && TU.test(JU)) {
+              const nU = WU[1],
+                FU = lU(jU, OU.length - WU[0].length - 1, -1);
+              if (null !== FU && !qU(FU)) {
+                const jU = nU.startsWith(">") && AU(UU) && uU.test(FU);
+                return LU(UU, `${FU} ${nU} ${UU}`, nU.startsWith("<"), jU, FU, eU, HU.test(JU))
               }
             }
-            const xO = uO.exec(EO);
-            if (null !== xO && aO.test(HO)) {
-              const SO = xO[1],
-                HO = zO(DO, TO.index + OO.length + xO[0].length, 1);
-              if (null !== HO && !QO(HO)) return UO(OO, `${OO} ${SO} ${HO}`, SO.startsWith(">"), !1, HO, MO, CO.test(EO))
+            const aU = KU.exec(JU);
+            if (null !== aU && wU.test(OU)) {
+              const FU = aU[1],
+                OU = lU(jU, nU.index + UU.length + aU[0].length, 1);
+              if (null !== OU && !qU(OU)) return LU(UU, `${UU} ${FU} ${OU}`, FU.startsWith(">"), !1, OU, eU, HU.test(JU))
             }
           }
           return null
-        }(OO, DO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== MO ? MO : sO(OO, DO)
+        }(UU, jU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== eU ? eU : SU(UU, jU)
       }
 
-      function RO(OO, DO) {
-        var MO, TO;
-        return null !== (MO = null === (TO = AO(OO, DO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === TO ? void 0 : TO.hint) && void 0 !== MO ? MO : null
+      function NU(UU, jU) {
+        var eU, nU;
+        return null !== (eU = null === (nU = cU(UU, jU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === nU ? void 0 : nU.hint) && void 0 !== eU ? eU : null
       }
     },
-    9432: (OO, DO, MO) => {
-        MO.d(DO, {
-          A: () => PO,
-          C: () => xO,
-          D: () => BO,
-          F: () => pO,
-          c: () => EO,
-          g: () => QO,
-          j: () => cO,
-          l: () => dO,
-          p: () => kO,
-          q: () => yO,
-          r: () => YO,
-          u: () => KO,
-          v: () => bO,
-          x: () => NO
+    9779: (UU, jU, eU) => {
+        eU.d(jU, {
+          C: () => aU,
+          F: () => CU,
+          G: () => fU,
+          b: () => JU,
+          c: () => qU,
+          e: () => gU,
+          h: () => hU,
+          i: () => TU,
+          k: () => EU,
+          o: () => ZU,
+          r: () => RU,
+          u: () => vU,
+          w: () => IU,
+          y: () => WU
         });
-        var TO = MO(9437),
-          SO = MO(9441),
-          HO = MO(9452);
-        const IO = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          uO = /[\u0000-\u001f\u007f-\u009f]/g;
+        var nU = eU(9785),
+          FU = eU(9791),
+          OU = eU(9799);
+        const pU = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          KU = /[\u0000-\u001f\u007f-\u009f]/g;
 
-        function kO(OO, DO) {
-          const MO = OO.replace(IO, "").replace(uO, " ").replace(/\s+/g, " ").trim();
-          return MO.length > DO ? `${aO(MO,DO-1).trimEnd()}\u2026` : MO
+        function TU(UU, jU) {
+          const eU = UU.replace(pU, "").replace(KU, " ").replace(/\s+/g, " ").trim();
+          return eU.length > jU ? `${wU(eU,jU-1).trimEnd()}\u2026` : eU
         }
 
-        function aO(OO, DO) {
-          const MO = OO.charCodeAt(DO - 1);
-          return OO.slice(0, MO >= 55296 && MO <= 56319 ? DO - 1 : DO)
+        function wU(UU, jU) {
+          const eU = UU.charCodeAt(jU - 1);
+          return UU.slice(0, eU >= 55296 && eU <= 56319 ? jU - 1 : jU)
         }
 
-        function QO(OO, DO) {
-          return OO.length <= DO ? OO : `${aO(OO,Math.max(0,DO-1))}\u2026`
+        function qU(UU, jU) {
+          return UU.length <= jU ? UU : `${wU(UU,Math.max(0,jU-1))}\u2026`
         }
-        const LO = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          gO = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          zO = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+        const uU = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          AU = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          lU = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-        function EO(OO) {
-          var DO, MO, TO, SO;
-          const HO = kO(OO, 1 / 0);
-          if ("" === HO) return "empty";
-          const IO = null !== (DO = null === (MO = HO.match(LO)) || void 0 === MO ? void 0 : MO.length) && void 0 !== DO ? DO : 0,
-            uO = null !== (TO = null === (SO = HO.match(zO)) || void 0 === SO ? void 0 : SO.length) && void 0 !== TO ? TO : 0;
-          return IO > 0 && (gO.test(HO) ? IO >= uO : IO >= 2 && IO > uO) ? "updateNotes" : "description"
-        }
-
-        function PO(OO) {
-          return `game-text-${OO}`
+        function JU(UU) {
+          var jU, eU, nU, FU;
+          const OU = TU(UU, 1 / 0);
+          if ("" === OU) return "empty";
+          const pU = null !== (jU = null === (eU = OU.match(uU)) || void 0 === eU ? void 0 : eU.length) && void 0 !== jU ? jU : 0,
+            KU = null !== (nU = null === (FU = OU.match(lU)) || void 0 === FU ? void 0 : FU.length) && void 0 !== nU ? nU : 0;
+          return pU > 0 && (AU.test(OU) ? pU >= KU : pU >= 2 && pU > KU) ? "updateNotes" : "description"
         }
 
-        function xO() {
+        function WU(UU) {
+          return `game-text-${UU}`
+        }
+
+        function aU() {
           return Array.from({
             length: 6
           }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
         }
-        const XO = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+        const zU = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-        function pO(OO, DO) {
-          let MO = DO;
-          for (let TO = ""; MO !== TO;) TO = MO, MO = MO.replace(XO, "");
-          return `<${OO}>\n${MO}\n</${OO}>`
+        function fU(UU, jU) {
+          let eU = jU;
+          for (let nU = ""; eU !== nU;) nU = eU, eU = eU.replace(zU, "");
+          return `<${UU}>\n${eU}\n</${UU}>`
         }
-        const wO = {
+        const tU = {
             sources: .08,
             events: .38,
             codeOnlyEvents: .08,
@@ -676,249 +676,249 @@ export const modules = {
             constants: .1,
             notes: .04
           },
-          CO = .15,
-          ZO = 100,
-          KO = "Messages my game sends";
+          HU = .15,
+          DU = 100,
+          RU = "Messages my game sends";
 
-        function UO(OO) {
-          return OO.map((OO => {
+        function LU(UU) {
+          return UU.map((UU => {
                 let {
-                  text: DO,
-                  where: MO,
-                  line: TO
-                } = OO;
-                return void 0 === TO ? `- ${MO}: ${JSON.stringify(QO(DO,ZO))}` : `- ${MO}, current line ${SO=TO,SO.includes("`")?`\`\` ${SO} \`\``: `\`${SO}\``
+                  text: jU,
+                  where: eU,
+                  line: nU
+                } = UU;
+                return void 0 === nU ? `- ${eU}: ${JSON.stringify(qU(jU,DU))}` : `- ${eU}, current line ${FU=nU,FU.includes("`")?`\`\` ${FU} \`\``: `\`${FU}\``
               }
-              `;var SO}))}const sO=/[<>*/%+]|-\s*[\w(]|[!=]==?/,AO=.2;function RO(OO){return OO>=1e3?Math.round(OO/100)/10+"k":String(OO)}function jO(OO,DO){return OO.length>DO?`
+              `;var FU}))}const SU=/[<>*/%+]|-\s*[\w(]|[!=]==?/,cU=.2;function NU(UU){return UU>=1e3?Math.round(UU/100)/10+"k":String(UU)}function XU(UU,jU){return UU.length>jU?`
               $ {
-                aO(OO, DO - 2)
+                wU(UU, jU - 2)
               }
               \u2026.
-              `:OO}function eO(OO,DO,MO){const TO=[];let SO=0;for(const[HO,IO]of OO.entries()){const uO=OO.length-HO-1,kO=uO>0?MO(uO).length+1:0;if(SO+IO.length+1+kO>DO){const SO=OO.length-HO;return 0===TO.length&&MO(SO).length>DO?[]:[...TO,MO(SO)]}TO.push(IO),SO+=IO.length+1}return TO}const yO=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),iO=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],YO=Object.fromEntries(iO.map((OO=>{let{callback:DO,params:MO}=OO;return[DO,MO]}))),WO=2;function fO(OO,DO){const MO=[];for(const TO of(null!==DO&&void 0!==DO?DO:[]).slice(0,WO)){if(null===TO)break;MO.push(TO)}return 0===MO.length?OO:`
+              `:UU}function oU(UU,jU,eU){const nU=[];let FU=0;for(const[OU,pU]of UU.entries()){const KU=UU.length-OU-1,TU=KU>0?eU(KU).length+1:0;if(FU+pU.length+1+TU>jU){const FU=UU.length-OU;return 0===nU.length&&eU(FU).length>jU?[]:[...nU,eU(FU)]}nU.push(pU),FU+=pU.length+1}return nU}const EU=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),BU=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],ZU=Object.fromEntries(BU.map((UU=>{let{callback:jU,params:eU}=UU;return[jU,eU]}))),rU=2;function YU(UU,jU){const eU=[];for(const nU of(null!==jU&&void 0!==jU?jU:[]).slice(0,rU)){if(null===nU)break;eU.push(nU)}return 0===eU.length?UU:`
               $ {
-                OO
+                UU
               }($ {
-                MO.join(", ")
-              })`}function NO(OO,DO){let MO=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const TO=new Map(OO.callbacks.map((OO=>{let{name:DO,params:MO}=OO;return[DO,MO]}))),SO=[...DO,...TO.keys()].join(" "),HO=iO.filter((OO=>{let{callback:DO,pattern:HO,isOnlyDefined:IO}=OO;return(!MO||"tick"!==DO)&&(TO.has(DO)||!0!==IO&&(void 0===HO||HO.test(SO)))})),IO=dO(OO),uO=HO.map((OO=>{let{callback:DO,action:MO,params:SO}=OO;const HO=TO.has(DO),uO=TO.get(DO),kO=fO(DO,HO?uO:SO),aO=HO&&0===(null===uO||void 0===uO?void 0:uO.length)&&SO.length>0?`, add its parameter$ {
-                1 === SO.length ? "" : "s"
+                eU.join(", ")
+              })`}function IU(UU,jU){let eU=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const nU=new Map(UU.callbacks.map((UU=>{let{name:jU,params:eU}=UU;return[jU,eU]}))),FU=[...jU,...nU.keys()].join(" "),OU=BU.filter((UU=>{let{callback:jU,pattern:OU,isOnlyDefined:pU}=UU;return(!eU||"tick"!==jU)&&(nU.has(jU)||!0!==pU&&(void 0===OU||OU.test(FU)))})),pU=hU(UU),KU=OU.map((UU=>{let{callback:jU,action:eU,params:FU}=UU;const OU=nU.has(jU),KU=nU.get(jU),TU=YU(jU,OU?KU:FU),wU=OU&&0===(null===KU||void 0===KU?void 0:KU.length)&&FU.length>0?`, add its parameter$ {
+                1 === FU.length ? "" : "s"
               }
               $ {
-                SO.join(", ")
+                FU.join(", ")
               }
               `:"";return`
               $ {
-                kO
+                TU
               }($ {
-                  MO
+                  eU
                 }
                 $ {
-                  HO || IO ? "" : ", not in my code yet"
+                  OU || pU ? "" : ", not in my code yet"
                 }
                 $ {
-                  aO
-                })`})),kO=MO?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+                  wU
+                })`})),TU=eU?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
               Code goes in the callback
               for what it does, naming its parameters as here: $ {
-                uO.join(", ")
+                KU.join(", ")
               }.$ {
-                kO
+                TU
               }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const lO=/past \d+k characters|don'
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const GU=/past \d+k characters|don'
               t parse / ;
 
-              function dO(OO) {
-                return OO.omitted.some((OO => lO.test(OO)))
+              function hU(UU) {
+                return UU.omitted.some((UU => GU.test(UU)))
               }
-              const qO = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), hO = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, rO = /snapshot|balance|heartbeat|periodic|autosave/i;
+              const VU = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), yU = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, iU = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-              function cO(OO, DO, MO) {
-                var TO;
-                const SO = (null !== (TO = null === MO || void 0 === MO ? void 0 : MO.events) && void 0 !== TO ? TO : []).filter((DO => DO.isLiteralType && DO.eventType.toLowerCase() === OO.toLowerCase()));
-                return SO.length > 0 && SO.every((OO => {
+              function gU(UU, jU, eU) {
+                var nU;
+                const FU = (null !== (nU = null === eU || void 0 === eU ? void 0 : eU.events) && void 0 !== nU ? nU : []).filter((jU => jU.isLiteralType && jU.eventType.toLowerCase() === UU.toLowerCase()));
+                return FU.length > 0 && FU.every((UU => {
                   let {
-                    where: DO,
-                    guard: MO
-                  } = OO;
-                  const TO = DO.split(" > ")[0];
-                  return qO.has(TO) || "tick" === DO && (null === MO || hO.test(MO))
-                })) ? "timed" : rO.test(OO) || rO.test(DO) ? "named" : null
+                    where: jU,
+                    guard: eU
+                  } = UU;
+                  const nU = jU.split(" > ")[0];
+                  return VU.has(nU) || "tick" === jU && (null === eU || yU.test(eU))
+                })) ? "timed" : iU.test(UU) || iU.test(jU) ? "named" : null
               }
 
-              function JO(OO) {
-                return `fires when: ${OO.where}${null===OO.guard?"":` if ${OO.guard}`}`
+              function QU(UU) {
+                return `fires when: ${UU.where}${null===UU.guard?"":` if ${UU.guard}`}`
               }
 
-              function BO(OO, DO, MO) {
-                var SO;
-                let IO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DO.length;
-                const uO = OO => Math.floor(MO * wO[OO]),
-                  kO = [],
-                  aO = OO.sources.map((OO => `${OO.name} (${RO(OO.chars)} characters)`)),
-                  LO = `Code: ${RO(OO.totalChars)} characters, ${OO.codeBlockCount} code block${1===OO.codeBlockCount?"":"s"}, ${OO.style}. Largest: ${aO.join(", ")}.`;
-                kO.push(jO(LO, uO("sources")));
-                const gO = new Map;
-                for (const TO of OO.events) {
-                  var zO;
-                  const OO = TO.isLiteralType ? TO.eventType : `(${TO.eventType})`;
-                  gO.set(OO, [...null !== (zO = gO.get(OO)) && void 0 !== zO ? zO : [], TO])
+              function CU(UU, jU, eU) {
+                var FU;
+                let pU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jU.length;
+                const KU = UU => Math.floor(eU * tU[UU]),
+                  TU = [],
+                  wU = UU.sources.map((UU => `${UU.name} (${NU(UU.chars)} characters)`)),
+                  uU = `Code: ${NU(UU.totalChars)} characters, ${UU.codeBlockCount} code block${1===UU.codeBlockCount?"":"s"}, ${UU.style}. Largest: ${wU.join(", ")}.`;
+                TU.push(XU(uU, KU("sources")));
+                const AU = new Map;
+                for (const nU of UU.events) {
+                  var lU;
+                  const UU = nU.isLiteralType ? nU.eventType : `(${nU.eventType})`;
+                  AU.set(UU, [...null !== (lU = AU.get(UU)) && void 0 !== lU ? lU : [], nU])
                 }
-                const EO = new Map([...gO].map((OO => {
-                    let [DO, MO] = OO;
-                    return [DO.toLowerCase(), {
-                      eventType: DO,
-                      events: MO
+                const JU = new Map([...AU].map((UU => {
+                    let [jU, eU] = UU;
+                    return [jU.toLowerCase(), {
+                      eventType: jU,
+                      events: eU
                     }]
                   }))),
-                  PO = new Set;
-                let xO = !1;
-                const XO = OO => {
-                    const DO = gO.has(OO) ? {
-                      eventType: OO,
-                      events: gO.get(OO)
-                    } : EO.get(OO.toLowerCase());
-                    return void 0 === DO ? xO = !0 : PO.add(DO.eventType), DO
+                  WU = new Set;
+                let aU = !1;
+                const zU = UU => {
+                    const jU = AU.has(UU) ? {
+                      eventType: UU,
+                      events: AU.get(UU)
+                    } : JU.get(UU.toLowerCase());
+                    return void 0 === jU ? aU = !0 : WU.add(jU.eventType), jU
                   },
-                  pO = DO.slice(0, IO).map((OO => {
+                  fU = jU.slice(0, pU).map((UU => {
                     let {
-                      eventType: DO
-                    } = OO;
-                    const MO = XO(DO);
-                    return void 0 === MO ? `- ${DO}: not in the current code` : `- ${DO}: ${function(OO){const DO=OO.map(JO),MO=[...new Set(OO.flatMap((OO=>null===OO.numberExpression?[]:[OO.numberExpression])))],TO=[...new Set(OO.flatMap((OO=>null===OO.valueExpression?[]:[OO.valueExpression])))];return[...DO,...TO.length>0?[`value = ${TO.join(" or ")}`]:[],...MO.length>0?[`number = ${MO.join(" or ")}`]:[],...OO.some((OO=>!OO.hasPosition))?[]:["with a position"]].join("; ")}(MO.events)}`
+                      eventType: jU
+                    } = UU;
+                    const eU = zU(jU);
+                    return void 0 === eU ? `- ${jU}: not in the current code` : `- ${jU}: ${function(UU){const jU=UU.map(QU),eU=[...new Set(UU.flatMap((UU=>null===UU.numberExpression?[]:[UU.numberExpression])))],nU=[...new Set(UU.flatMap((UU=>null===UU.valueExpression?[]:[UU.valueExpression])))];return[...jU,...nU.length>0?[`value = ${nU.join(" or ")}`]:[],...eU.length>0?[`number = ${eU.join(" or ")}`]:[],...UU.some((UU=>!UU.hasPosition))?[]:["with a position"]].join("; ")}(eU.events)}`
                   }));
                 for (const {
-                    eventType: TO
+                    eventType: nU
                   }
-                  of DO.slice(IO)) XO(TO);
-                pO.length > 0 && kO.push("Events in my data, and where my code sends them:", ...eO(pO, uO("events"), (OO => `- and ${OO} more`)));
-                const iO = [...gO.keys()].filter((OO => !PO.has(OO) && (!xO || gO.get(OO).some((OO => OO.isLiteralType)))));
-                if (iO.length > 0) {
-                  const OO = `Events my code already sends that my data doesn't show yet, so they are built already: ${iO.join(", ")}.`;
-                  kO.push(jO(OO, uO("codeOnlyEvents")))
+                  of jU.slice(pU)) zU(nU);
+                fU.length > 0 && TU.push("Events in my data, and where my code sends them:", ...oU(fU, KU("events"), (UU => `- and ${UU} more`)));
+                const BU = [...AU.keys()].filter((UU => !WU.has(UU) && (!aU || AU.get(UU).some((UU => UU.isLiteralType)))));
+                if (BU.length > 0) {
+                  const UU = `Events my code already sends that my data doesn't show yet, so they are built already: ${BU.join(", ")}.`;
+                  TU.push(XU(UU, KU("codeOnlyEvents")))
                 }
-                if (OO.analyticsHelpers.length > 0 && kO.push(`My code sends events through its own function${1===OO.analyticsHelpers.length?"":"s"} ${OO.analyticsHelpers.join(", ")}.`), kO.push(OO.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), OO.callbacks.length > 0) {
-                  const DO = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${OO.callbacks.map((OO=>{const DO=[yO.get(OO.name),OO.chars>0?`${RO(OO.chars)} characters`:void 0].filter((OO=>void 0!==OO)),MO=fO(OO.name,OO.params);return DO.length>0?`${MO} (${DO.join(", ")})`:MO})).join(", ")}.`;
-                  kO.push(jO(DO, uO("callbacks")))
-                } else kO.push("My code defines no game callbacks.");
-                const YO = null !== (SO = OO.messages) && void 0 !== SO ? SO : [];
-                let WO = uO("playerText");
-                if (YO.length > 0) {
-                  const OO = [`${KO} players, with where and its current line if known:`, ...eO(UO(YO), Math.floor(MO * CO), (OO => `- and ${OO} more`))];
-                  kO.push(...OO), WO -= OO.join("\n").length + 1
+                if (UU.analyticsHelpers.length > 0 && TU.push(`My code sends events through its own function${1===UU.analyticsHelpers.length?"":"s"} ${UU.analyticsHelpers.join(", ")}.`), TU.push(UU.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), UU.callbacks.length > 0) {
+                  const jU = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${UU.callbacks.map((UU=>{const jU=[EU.get(UU.name),UU.chars>0?`${NU(UU.chars)} characters`:void 0].filter((UU=>void 0!==UU)),eU=YU(UU.name,UU.params);return jU.length>0?`${eU} (${jU.join(", ")})`:eU})).join(", ")}.`;
+                  TU.push(XU(jU, KU("callbacks")))
+                } else TU.push("My code defines no game callbacks.");
+                const ZU = null !== (FU = UU.messages) && void 0 !== FU ? FU : [];
+                let rU = KU("playerText");
+                if (ZU.length > 0) {
+                  const UU = [`${RU} players, with where and its current line if known:`, ...oU(LU(ZU), Math.floor(eU * HU), (UU => `- and ${UU} more`))];
+                  TU.push(...UU), rU -= UU.join("\n").length + 1
                 }
-                const NO = YO.map((OO => {
+                const IU = ZU.map((UU => {
                     let {
-                      text: DO
-                    } = OO;
-                    return DO.toLowerCase()
+                      text: jU
+                    } = UU;
+                    return jU.toLowerCase()
                   })),
-                  lO = OO.playerText.filter((OO => {
-                    const DO = OO.toLowerCase().trim();
-                    return !NO.some((OO => OO.includes(DO)))
-                  })).map((OO => `- ${JSON.stringify(QO(OO,ZO))}`)),
-                  dO = YO.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                lO.length > 0 && WO > dO.length && kO.push(dO, ...eO(lO, WO, (OO => `- and ${OO} more`)));
-                const qO = 0 === OO.omitted.length ? null : jO(`Left out of this summary of my code: ${OO.omitted.join("; ")}.`, uO("notes")),
-                  hO = MO - kO.join("\n").length - 1 - (null === qO ? 0 : qO.length + 1);
-                return kO.push(... function(OO, DO) {
-                  let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DO;
-                  const SO = OO.map((OO => {
+                  GU = UU.playerText.filter((UU => {
+                    const jU = UU.toLowerCase().trim();
+                    return !IU.some((UU => UU.includes(jU)))
+                  })).map((UU => `- ${JSON.stringify(qU(UU,DU))}`)),
+                  hU = ZU.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                GU.length > 0 && rU > hU.length && TU.push(hU, ...oU(GU, rU, (UU => `- and ${UU} more`)));
+                const VU = 0 === UU.omitted.length ? null : XU(`Left out of this summary of my code: ${UU.omitted.join("; ")}.`, KU("notes")),
+                  yU = eU - TU.join("\n").length - 1 - (null === VU ? 0 : VU.length + 1);
+                return TU.push(... function(UU, jU) {
+                  let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jU;
+                  const FU = UU.map((UU => {
                       let {
-                        name: DO,
-                        value: MO,
-                        declaredWith: TO
-                      } = OO;
-                      const SO = (0, HO.m)(DO);
-                      return null !== SO ? `${SO.object} { ${SO.key}: ${MO} }` : `${void 0===TO?"":`${TO} `}${DO} = ${MO}`
+                        name: jU,
+                        value: eU,
+                        declaredWith: nU
+                      } = UU;
+                      const FU = (0, OU.g)(jU);
+                      return null !== FU ? `${FU.object} { ${FU.key}: ${eU} }` : `${void 0===nU?"":`${nU} `}${jU} = ${eU}`
                     })),
-                    IO = OO.map((OO => void 0 === OO.usedIn ? null : (0, TO.i)(OO.name, OO.usedIn, OO.value))),
-                    uO = DO => null !== IO[DO] ? 2 : Number(sO.test(OO[DO].usedIn)),
-                    kO = OO.map(((OO, DO) => ({
-                      index: DO,
-                      usedIn: OO.usedIn
-                    }))).filter((OO => {
+                    pU = UU.map((UU => void 0 === UU.usedIn ? null : (0, nU.f)(UU.name, UU.usedIn, UU.value))),
+                    KU = jU => null !== pU[jU] ? 2 : Number(SU.test(UU[jU].usedIn)),
+                    TU = UU.map(((UU, jU) => ({
+                      index: jU,
+                      usedIn: UU.usedIn
+                    }))).filter((UU => {
                       let {
-                        usedIn: DO
-                      } = OO;
-                      return void 0 !== DO
-                    })).sort(((OO, DO) => uO(OO.index) - uO(DO.index) || DO.index - OO.index)),
-                    aO = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let TO = 0; TO < kO.length; TO++) {
-                    const MO = new Set(kO.slice(0, TO).map((OO => {
+                        usedIn: jU
+                      } = UU;
+                      return void 0 !== jU
+                    })).sort(((UU, jU) => KU(UU.index) - KU(jU.index) || jU.index - UU.index)),
+                    wU = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let nU = 0; nU < TU.length; nU++) {
+                    const eU = new Set(TU.slice(0, nU).map((UU => {
                         let {
-                          index: DO
-                        } = OO;
-                        return DO
+                          index: jU
+                        } = UU;
+                        return jU
                       }))),
-                      HO = OO.map(((OO, DO) => {
-                        if (void 0 === OO.usedIn || MO.has(DO)) return `- ${SO[DO]}`;
-                        const TO = IO[DO];
-                        return null === TO ? `- ${SO[DO]}, used in: ${OO.usedIn}` : `- ${SO[DO]}, used in: ${OO.usedIn.replace(/;$/,"")}. So ${TO}`
+                      OU = UU.map(((UU, jU) => {
+                        if (void 0 === UU.usedIn || eU.has(jU)) return `- ${FU[jU]}`;
+                        const nU = pU[jU];
+                        return null === nU ? `- ${FU[jU]}, used in: ${UU.usedIn}` : `- ${FU[jU]}, used in: ${UU.usedIn.replace(/;$/,"")}. So ${nU}`
                       }));
-                    if ([aO, ...HO].join("\n").length <= DO) return [aO, ...HO]
+                    if ([wU, ...OU].join("\n").length <= jU) return [wU, ...OU]
                   }
-                  const QO = eO(SO, Math.min(DO, MO) - 40, (OO => `and ${OO} more`));
-                  return 0 === QO.length ? [] : [`Constants my code is tuned by: ${FO(QO).join("; ")}.`]
-                }(OO.constants, Math.max(uO("constants"), Math.min(hO, Math.floor(MO * AO))), uO("constants"))), null !== qO && kO.push(qO), kO
+                  const qU = oU(FU, Math.min(jU, eU) - 40, (UU => `and ${UU} more`));
+                  return 0 === qU.length ? [] : [`Constants my code is tuned by: ${kU(qU).join("; ")}.`]
+                }(UU.constants, Math.max(KU("constants"), Math.min(yU, Math.floor(eU * cU))), KU("constants"))), null !== VU && TU.push(VU), TU
               }
-              const mO = /^(.+?) \{ (.*) \}$/;
+              const mU = /^(.+?) \{ (.*) \}$/;
 
-              function FO(OO) {
-                const DO = [];
-                let MO = null;
-                for (const SO of OO) {
-                  var TO;
-                  const OO = mO.exec(SO);
-                  null === OO || (null === (TO = MO) || void 0 === TO ? void 0 : TO.object) !== OO[1] ? (MO = null === OO ? null : {
-                    object: OO[1],
-                    properties: [OO[2]]
-                  }, DO.push(SO)) : (MO.properties.push(OO[2]), DO[DO.length - 1] = `${MO.object} { ${MO.properties.join(", ")} }`)
+              function kU(UU) {
+                const jU = [];
+                let eU = null;
+                for (const FU of UU) {
+                  var nU;
+                  const UU = mU.exec(FU);
+                  null === UU || (null === (nU = eU) || void 0 === nU ? void 0 : nU.object) !== UU[1] ? (eU = null === UU ? null : {
+                    object: UU[1],
+                    properties: [UU[2]]
+                  }, jU.push(FU)) : (eU.properties.push(UU[2]), jU[jU.length - 1] = `${eU.object} { ${eU.properties.join(", ")} }`)
                 }
-                return DO
+                return jU
               }
-              const tO = 8, oO = 4, vO = 4, VO = 60;
+              const sU = 8, bU = 4, MU = 4, xU = 60;
 
-              function bO(OO, DO) {
-                var MO, TO, HO;
-                const IO = [],
-                  uO = DO.slice(0, tO).map((OO => {
+              function vU(UU, jU) {
+                var eU, nU, OU;
+                const pU = [],
+                  KU = jU.slice(0, sU).map((UU => {
                     let {
-                      eventType: DO,
-                      values: MO
-                    } = OO;
-                    const TO = (null !== MO && void 0 !== MO ? MO : []).filter((OO => "" !== OO)),
-                      SO = TO.slice(0, oO).join(", ");
-                    return 0 === TO.length ? DO : `${DO} (${SO}${TO.length>oO?", \u2026":""})`
+                      eventType: jU,
+                      values: eU
+                    } = UU;
+                    const nU = (null !== eU && void 0 !== eU ? eU : []).filter((UU => "" !== UU)),
+                      FU = nU.slice(0, bU).join(", ");
+                    return 0 === nU.length ? jU : `${jU} (${FU}${nU.length>bU?", \u2026":""})`
                   })),
-                  kO = new Set(DO.map((OO => {
+                  TU = new Set(jU.map((UU => {
                     let {
-                      eventType: DO
-                    } = OO;
-                    return DO.toLowerCase()
+                      eventType: jU
+                    } = UU;
+                    return jU.toLowerCase()
                   }))),
-                  aO = (null !== (MO = null === OO || void 0 === OO ? void 0 : OO.events) && void 0 !== MO ? MO : []).filter((OO => OO.isLiteralType && !kO.has(OO.eventType.toLowerCase()))).map((OO => OO.eventType)),
-                  LO = [...uO, ...new Set(aO)].slice(0, tO + 2);
-                LO.length > 0 && IO.push(`- Logs these custom events: ${LO.join(", ")}.`);
-                const gO = (0, SO.t)(OO);
-                if (null !== gO && IO.push(`- When a player joins (onPlayerJoin), my code already ${gO}.`), null !== OO && 0 === (null !== (TO = null === (HO = OO.messages) || void 0 === HO ? void 0 : HO.length) && void 0 !== TO ? TO : 0)) {
-                  const DO = OO.playerText.slice(0, vO).map((OO => JSON.stringify(QO(OO, VO))));
-                  DO.length > 0 && IO.push(`- Already shows players messages like ${DO.join(", ")}: an idea can change one, rather than add it again.`)
+                  wU = (null !== (eU = null === UU || void 0 === UU ? void 0 : UU.events) && void 0 !== eU ? eU : []).filter((UU => UU.isLiteralType && !TU.has(UU.eventType.toLowerCase()))).map((UU => UU.eventType)),
+                  uU = [...KU, ...new Set(wU)].slice(0, sU + 2);
+                uU.length > 0 && pU.push(`- Logs these custom events: ${uU.join(", ")}.`);
+                const AU = (0, FU.v)(UU);
+                if (null !== AU && pU.push(`- When a player joins (onPlayerJoin), my code already ${AU}.`), null !== UU && 0 === (null !== (nU = null === (OU = UU.messages) || void 0 === OU ? void 0 : OU.length) && void 0 !== nU ? nU : 0)) {
+                  const jU = UU.playerText.slice(0, MU).map((UU => JSON.stringify(qU(UU, xU))));
+                  jU.length > 0 && pU.push(`- Already shows players messages like ${jU.join(", ")}: an idea can change one, rather than add it again.`)
                 }
-                return IO
+                return pU
               }
-            }, 9452: (OO, DO, MO) => {
-              MO.d(DO, {
-                b: () => kO,
-                e: () => KO,
-                i: () => xO,
-                m: () => uO,
-                p: () => SO,
-                r: () => IO,
-                s: () => zO,
-                t: () => QO,
-                w: () => gO,
-                z: () => aO
+            }, 9799: (UU, jU, eU) => {
+              eU.d(jU, {
+                c: () => TU,
+                e: () => RU,
+                f: () => aU,
+                g: () => KU,
+                h: () => FU,
+                l: () => pU,
+                o: () => lU,
+                p: () => qU,
+                r: () => AU,
+                s: () => wU
               });
-              const TO = [{
+              const nU = [{
                   call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
                   does: "chat to one player"
                 }, {
@@ -946,248 +946,248 @@ export const modules = {
                   call: "api.getPlayerIds()",
                   does: "all players, for tick"
                 }],
-                SO = new Set(TO.map((OO => {
+                FU = new Set(nU.map((UU => {
                   let {
-                    call: DO
-                  } = OO;
-                  return /^api\.(\w+)/.exec(DO)[1]
+                    call: jU
+                  } = UU;
+                  return /^api\.(\w+)/.exec(jU)[1]
                 }))),
-                HO = "Game API calls";
+                OU = "Game API calls";
 
-              function IO() {
-                return [`${HO}, the only ones your code may use (playerId: the player, as my callback names it):`, ...TO.map((OO => {
+              function pU() {
+                return [`${OU}, the only ones your code may use (playerId: the player, as my callback names it):`, ...nU.map((UU => {
                   let {
-                    call: DO,
-                    does: MO
-                  } = OO;
-                  return `- \`${DO}\`: ${MO}`
+                    call: jU,
+                    does: eU
+                  } = UU;
+                  return `- \`${jU}\`: ${eU}`
                 }))]
               }
 
-              function uO(OO) {
-                const DO = OO.lastIndexOf(".");
-                return -1 === DO ? null : {
-                  object: OO.slice(0, DO),
-                  key: OO.slice(DO + 1)
+              function KU(UU) {
+                const jU = UU.lastIndexOf(".");
+                return -1 === jU ? null : {
+                  object: UU.slice(0, jU),
+                  key: UU.slice(jU + 1)
                 }
               }
 
-              function kO(OO) {
-                const DO = new Map;
+              function TU(UU) {
+                const jU = new Map;
                 for (const {
-                    name: HO
+                    name: OU
                   }
-                  of OO) {
-                  var MO, TO, SO;
-                  const OO = null !== (MO = null === (TO = uO(HO)) || void 0 === TO ? void 0 : TO.key) && void 0 !== MO ? MO : HO;
-                  DO.set(OO, (null !== (SO = DO.get(OO)) && void 0 !== SO ? SO : 0) + 1)
+                  of UU) {
+                  var eU, nU, FU;
+                  const UU = null !== (eU = null === (nU = KU(OU)) || void 0 === nU ? void 0 : nU.key) && void 0 !== eU ? eU : OU;
+                  jU.set(UU, (null !== (FU = jU.get(UU)) && void 0 !== FU ? FU : 0) + 1)
                 }
-                return DO
+                return jU
               }
 
-              function aO(OO, DO) {
-                var MO;
-                const TO = null === (MO = uO(OO)) || void 0 === MO ? void 0 : MO.key;
-                return void 0 !== TO && 1 === DO.get(TO) ? TO : null
+              function wU(UU, jU) {
+                var eU;
+                const nU = null === (eU = KU(UU)) || void 0 === eU ? void 0 : eU.key;
+                return void 0 !== nU && 1 === jU.get(nU) ? nU : null
               }
 
-              function QO(OO) {
-                const DO = OO.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(DO) ? Number(DO.replace(/_/g, "")) : null
+              function qU(UU) {
+                const jU = UU.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(jU) ? Number(jU.replace(/_/g, "")) : null
               }
 
-              function LO(OO) {
+              function uU(UU) {
                 const {
-                  name: DO,
-                  value: MO,
-                  declaredWith: TO,
-                  isOwnLine: SO
-                } = OO;
-                if (void 0 === TO || !0 !== SO || MO.includes("\u2026") || /^["'`]/.test(MO)) return null;
-                const HO = uO(DO);
-                return null === HO ? `${TO} ${DO} = ${MO}` : `${HO.key}: ${MO},`
+                  name: jU,
+                  value: eU,
+                  declaredWith: nU,
+                  isOwnLine: FU
+                } = UU;
+                if (void 0 === nU || !0 !== FU || eU.includes("\u2026") || /^["'`]/.test(eU)) return null;
+                const OU = KU(jU);
+                return null === OU ? `${nU} ${jU} = ${eU}` : `${OU.key}: ${eU},`
               }
 
-              function gO(OO) {
-                return null === OO || void 0 === OO ? null : new Map(OO.constants.flatMap((OO => {
-                  const DO = LO(OO);
-                  return null === DO ? [] : [
-                    [OO.name, DO]
+              function AU(UU) {
+                return null === UU || void 0 === UU ? null : new Map(UU.constants.flatMap((UU => {
+                  const jU = uU(UU);
+                  return null === jU ? [] : [
+                    [UU.name, jU]
                   ]
                 })))
               }
 
-              function zO(OO) {
-                const DO = LO(OO);
-                if (null === DO) return null;
-                const MO = uO(OO.name);
-                return `current line \`${DO}\`${null===MO?"":` inside \`${MO.object}\``}`
+              function lU(UU) {
+                const jU = uU(UU);
+                if (null === jU) return null;
+                const eU = KU(UU.name);
+                return `current line \`${jU}\`${null===eU?"":` inside \`${eU.object}\``}`
               }
-              const EO = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                PO = 200;
+              const JU = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                WU = 200;
 
-              function xO(OO) {
-                const DO = OO.length > PO ? null : EO.exec(OO.trim());
-                return null === DO ? null : {
-                  path: DO[2],
-                  value: DO[3].trim()
+              function aU(UU) {
+                const jU = UU.length > WU ? null : JU.exec(UU.trim());
+                return null === jU ? null : {
+                  path: jU[2],
+                  value: jU[3].trim()
                 }
               }
-              const XO = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                pO = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                wO = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                CO = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                ZO = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+              const zU = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                fU = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                tU = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                HU = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                DU = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-              function KO(OO, DO, MO, TO) {
-                var SO, HO, IO;
-                let kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const aO = OO.split("\n").filter((OO => "" !== OO.trim())),
-                  QO = 1 === aO.length ? aO[0].trim() : "",
-                  LO = QO.length > PO ? null : EO.exec(QO);
-                if (null === LO) return {
-                  code: OO,
-                  where: DO
+              function RU(UU, jU, eU, nU) {
+                var FU, OU, pU;
+                let TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const wU = UU.split("\n").filter((UU => "" !== UU.trim())),
+                  qU = 1 === wU.length ? wU[0].trim() : "",
+                  uU = qU.length > WU ? null : JU.exec(qU);
+                if (null === uU) return {
+                  code: UU,
+                  where: jU
                 };
-                const [, gO, zO, xO] = LO, KO = uO(zO), sO = null !== (SO = null === KO || void 0 === KO ? void 0 : KO.key) && void 0 !== SO ? SO : zO, AO = `${sO}: ${xO.trim()},`, RO = null === DO || null === (HO = wO.exec(DO)) || void 0 === HO ? void 0 : HO[1];
-                if (null !== KO && void 0 !== RO && !UO(RO, KO.object)) return {
-                  code: OO,
-                  where: DO
+                const [, AU, lU, aU] = uU, RU = KU(lU), SU = null !== (FU = null === RU || void 0 === RU ? void 0 : RU.key) && void 0 !== FU ? FU : lU, cU = `${SU}: ${aU.trim()},`, NU = null === jU || null === (OU = tU.exec(jU)) || void 0 === OU ? void 0 : OU[1];
+                if (null !== RU && void 0 !== NU && !LU(NU, RU.object)) return {
+                  code: UU,
+                  where: jU
                 };
-                if (null !== DO && (null === (IO = XO.exec(DO)) || void 0 === IO ? void 0 : IO[1]) === sO) return {
-                  code: AO,
-                  where: DO
+                if (null !== jU && (null === (pU = zU.exec(jU)) || void 0 === pU ? void 0 : pU[1]) === SU) return {
+                  code: cU,
+                  where: jU
                 };
-                const jO = null === DO ? null : pO.exec(DO);
-                if (null === KO && void 0 === gO && (null === jO || void 0 === jO ? void 0 : jO[2]) === zO) return {
-                  code: `${jO[1]} ${zO} = ${xO.trim()}`,
-                  where: DO
+                const XU = null === jU ? null : fU.exec(jU);
+                if (null === RU && void 0 === AU && (null === XU || void 0 === XU ? void 0 : XU[2]) === lU) return {
+                  code: `${XU[1]} ${lU} = ${aU.trim()}`,
+                  where: jU
                 };
-                if (null === KO || !0 !== (null === MO || void 0 === MO ? void 0 : MO.has(zO))) return {
-                  code: OO,
-                  where: DO
+                if (null === RU || !0 !== (null === eU || void 0 === eU ? void 0 : eU.has(lU))) return {
+                  code: UU,
+                  where: jU
                 };
-                if (!(null === DO || /\breplace the line\b/i.test(DO) || [...DO.matchAll(ZO)].some((OO => {
-                    let [DO] = OO;
-                    return UO(DO, KO.object)
+                if (!(null === jU || /\breplace the line\b/i.test(jU) || [...jU.matchAll(DU)].some((UU => {
+                    let [jU] = UU;
+                    return LU(jU, RU.object)
                   })))) return {
-                  code: OO,
-                  where: DO
+                  code: UU,
+                  where: jU
                 };
-                const eO = null === kO || void 0 === kO ? void 0 : kO.get(zO),
-                  yO = null === DO ? null : CO.exec(DO),
-                  iO = void 0 !== eO && eO.startsWith(`${sO}:`) ? eO : null !== yO && yO[1] === zO ? `${sO}: ${yO[2].trim()},` : null;
-                return null !== iO ? {
-                  code: AO,
-                  where: `${TO("Replace the line")} \`${iO}\` ${TO("inside")} \`${KO.object}\``
+                const oU = null === TU || void 0 === TU ? void 0 : TU.get(lU),
+                  EU = null === jU ? null : HU.exec(jU),
+                  BU = void 0 !== oU && oU.startsWith(`${SU}:`) ? oU : null !== EU && EU[1] === lU ? `${SU}: ${EU[2].trim()},` : null;
+                return null !== BU ? {
+                  code: cU,
+                  where: `${nU("Replace the line")} \`${BU}\` ${nU("inside")} \`${RU.object}\``
                 } : {
-                  code: AO,
-                  where: void 0 === RO ? `${TO("Replace the line starting")} \`${sO}:\` ${TO("inside")} \`${KO.object}\`` : DO
+                  code: cU,
+                  where: void 0 === NU ? `${nU("Replace the line starting")} \`${SU}:\` ${nU("inside")} \`${RU.object}\`` : jU
                 }
               }
 
-              function UO(OO, DO) {
-                return OO === DO || DO.startsWith(`${OO}.`)
+              function LU(UU, jU) {
+                return UU === jU || jU.startsWith(`${UU}.`)
               }
-            }, 9408: (OO, DO, MO) => {
-              MO.d(DO, {
-                D: () => KO,
-                F: () => xO,
-                G: () => wO,
-                I: () => ZO,
-                J: () => pO,
-                M: () => LO,
-                Q: () => aO,
-                R: () => zO,
-                d: () => EO,
-                e: () => uO,
-                g: () => IO,
-                k: () => PO,
-                o: () => gO,
-                q: () => QO,
-                u: () => HO,
-                x: () => SO,
-                z: () => CO
+            }, 9742: (UU, jU, eU) => {
+              eU.d(jU, {
+                B: () => fU,
+                C: () => uU,
+                D: () => wU,
+                F: () => lU,
+                c: () => JU,
+                e: () => KU,
+                h: () => pU,
+                j: () => WU,
+                l: () => AU,
+                m: () => qU,
+                o: () => OU,
+                p: () => FU,
+                q: () => HU,
+                r: () => RU,
+                v: () => aU,
+                w: () => tU,
+                z: () => DU
               });
-              var TO = MO(7812);
-              const SO = 2e3,
-                HO = 2e4;
+              var nU = eU(8063);
+              const FU = 2e3,
+                OU = 2e4;
 
-              function IO(OO) {
-                return OO.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              function pU(UU) {
+                return UU.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
               }
 
-              function uO(OO) {
-                return OO.replace(/\$/g, "\\$")
+              function KU(UU) {
+                return UU.replace(/\$/g, "\\$")
               }
-              const kO = /[.!?](?=\s|\*|_|$)|\n|$/g;
+              const TU = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-              function aO(OO, DO) {
-                kO.lastIndex = DO;
-                const MO = kO.exec(OO);
-                return MO.index + MO[0].length
-              }
-
-              function QO(OO) {
-                return (0, TO.s)(OO, /\s+/g, (0, TO.n)(".!?")).flatMap((OO => OO.split("\n")))
+              function wU(UU, jU) {
+                TU.lastIndex = jU;
+                const eU = TU.exec(UU);
+                return eU.index + eU[0].length
               }
 
-              function LO(OO, DO) {
-                let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DO;
-                const TO = [...OO.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((OO => OO.index)),
-                  SO = TO.filter((OO => OO < DO)),
-                  HO = TO.find((OO => OO >= MO));
-                return [0 === SO.length ? 0 : SO.at(-1) + 1, void 0 === HO ? OO.length : HO + 1]
+              function qU(UU) {
+                return (0, nU.s)(UU, /\s+/g, (0, nU.p)(".!?")).flatMap((UU => UU.split("\n")))
               }
 
-              function gO(OO, DO) {
-                const MO = OO.charCodeAt(DO - 1);
-                return OO.slice(0, DO > 0 && DO < OO.length && MO >= 55296 && MO <= 56319 ? DO - 1 : DO)
+              function uU(UU, jU) {
+                let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jU;
+                const nU = [...UU.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((UU => UU.index)),
+                  FU = nU.filter((UU => UU < jU)),
+                  OU = nU.find((UU => UU >= eU));
+                return [0 === FU.length ? 0 : FU.at(-1) + 1, void 0 === OU ? UU.length : OU + 1]
               }
 
-              function zO(OO, DO) {
-                return `${DO}${OO.replace(/\\/g,"\\\\").split(DO).join(`\\${DO}`)}${DO}`
+              function AU(UU, jU) {
+                const eU = UU.charCodeAt(jU - 1);
+                return UU.slice(0, jU > 0 && jU < UU.length && eU >= 55296 && eU <= 56319 ? jU - 1 : jU)
               }
 
-              function EO(OO) {
-                return OO.charAt(0).toUpperCase() + OO.slice(1)
+              function lU(UU, jU) {
+                return `${jU}${UU.replace(/\\/g,"\\\\").split(jU).join(`\\${jU}`)}${jU}`
               }
 
-              function PO(OO) {
-                return Math.round(OO).toLocaleString("en-US")
+              function JU(UU) {
+                return UU.charAt(0).toUpperCase() + UU.slice(1)
               }
 
-              function xO(OO) {
-                return OO.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((OO => "" !== OO))
-              }
-              const XO = 3;
-
-              function pO(OO, DO) {
-                return xO(OO).filter((OO => OO.length >= XO && !/\d/.test(OO))).map((OO => `${OO} ${DO}`))
+              function WU(UU) {
+                return Math.round(UU).toLocaleString("en-US")
               }
 
-              function wO(OO) {
-                return OO.split(/[\s:_]+/).filter((OO => "" !== OO)).map(IO).join("[`:_\\s]+")
+              function aU(UU) {
+                return UU.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((UU => "" !== UU))
+              }
+              const zU = 3;
+
+              function fU(UU, jU) {
+                return aU(UU).filter((UU => UU.length >= zU && !/\d/.test(UU))).map((UU => `${UU} ${jU}`))
               }
 
-              function CO(OO) {
-                return xO(OO.split(".").pop())
+              function tU(UU) {
+                return UU.split(/[\s:_]+/).filter((UU => "" !== UU)).map(pU).join("[`:_\\s]+")
               }
 
-              function ZO(OO) {
-                return OO.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              function HU(UU) {
+                return aU(UU.split(".").pop())
               }
 
-              function KO(OO) {
-                let DO = null;
+              function DU(UU) {
+                return UU.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function RU(UU) {
+                let jU = null;
                 return () => {
-                  const MO = DO ??= OO();
-                  return MO.catch((() => {
-                    DO === MO && (DO = null)
-                  })), MO
+                  const eU = jU ??= UU();
+                  return eU.catch((() => {
+                    jU === eU && (jU = null)
+                  })), eU
                 }
               }
             }
           };
           Object.freeze(modules);
-          for (const OO in modules) Object.freeze(modules[OO]);
+          for (const UU in modules) Object.freeze(modules[UU]);

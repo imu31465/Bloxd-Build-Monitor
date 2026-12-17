@@ -1,206 +1,206 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  44623: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      AchievementsMenuBody: () => RO,
-      AchievementsTabLabel: () => CO,
-      AchievementsTabShown: () => sO,
-      default: () => KO
+  44955: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      AchievementsMenuBody: () => NU,
+      AchievementsTabLabel: () => HU,
+      AchievementsTabShown: () => SU,
+      default: () => RU
     });
-    MO(41639);
-    var TO = MO(63),
-      SO = MO(383),
-      HO = MO(1357),
-      IO = MO(1489),
-      uO = MO(1960),
-      kO = MO(44265),
-      aO = MO(44258),
-      QO = MO(44630),
-      LO = MO(44636),
-      gO = MO(44670),
-      zO = MO(44643),
-      EO = MO(44673),
-      PO = MO(41666),
-      xO = MO(44691),
-      XO = MO(38727),
-      pO = MO(1386);
-    const wO = 9;
+    eU(42035);
+    var nU = eU(70),
+      FU = eU(460),
+      OU = eU(1414),
+      pU = eU(1527),
+      KU = eU(2004),
+      TU = eU(44560),
+      wU = eU(44558),
+      qU = eU(44963),
+      uU = eU(44973),
+      AU = eU(45008),
+      lU = eU(44982),
+      JU = eU(45015),
+      WU = eU(42059),
+      aU = eU(45039),
+      zU = eU(39160),
+      fU = eU(1435);
+    const tU = 9;
 
-    function CO(OO) {
-      var DO, MO;
+    function HU(UU) {
+      var jU, eU;
       let {
-        nameClassName: TO
-      } = OO;
+        nameClassName: nU
+      } = UU;
       const {
-        t: SO,
-        selectedLanguage: HO
-      } = (0, IO.E)(), {
-        claimable: uO
-      } = (0, aO.f)(), kO = (0, aO.j)(), QO = (0, PO.j)(kO ? null : EO.i), LO = (0, EO.m)("loaded" === QO.status ? QO.response : null, null), gO = kO ? uO.length : null !== (DO = null === (MO = LO.snapshot) || void 0 === MO ? void 0 : MO.claimable.length) && void 0 !== DO ? DO : 0, zO = HO.code;
-      return (0, pO.jsxs)(pO.Fragment, {
-        children: [(0, pO.jsx)("span", {
-          className: TO,
-          children: SO("achievements:tab")
-        }), gO > 0 && (0, pO.jsx)("span", {
+        t: FU,
+        selectedLanguage: OU
+      } = (0, pU.P)(), {
+        claimable: KU
+      } = (0, wU.h)(), TU = (0, wU.l)(), qU = (0, WU.g)(TU ? null : JU.h), uU = (0, JU.k)("loaded" === qU.status ? qU.response : null, null), AU = TU ? KU.length : null !== (jU = null === (eU = uU.snapshot) || void 0 === eU ? void 0 : eU.claimable.length) && void 0 !== jU ? jU : 0, lU = OU.code;
+      return (0, fU.jsxs)(fU.Fragment, {
+        children: [(0, fU.jsx)("span", {
+          className: nU,
+          children: FU("achievements:tab")
+        }), AU > 0 && (0, fU.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": SO("achievements:toClaim", {
-            count: gO.toLocaleString(zO)
+          "aria-label": FU("achievements:toClaim", {
+            count: AU.toLocaleString(lU)
           }),
-          children: gO > wO ? `${wO.toLocaleString(zO)}+` : gO.toLocaleString(zO)
+          children: AU > tU ? `${tU.toLocaleString(lU)}+` : AU.toLocaleString(lU)
         })]
       })
     }
-    const ZO = {
-      claim: async OO => {
-        if (!kO.achievementClientState.claim(OO)) throw new Error("The claim request wasn't sent");
-        (0, PO.g)()
+    const DU = {
+      claim: async UU => {
+        if (!TU.achievementClientState.claim(UU)) throw new Error("The claim request wasn't sent");
+        (0, WU.e)()
       },
       claimAll: async () => {
-        if (!kO.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, PO.g)()
+        if (!TU.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, WU.e)()
       }
     };
 
-    function KO() {
-      const OO = (0, aO.f)(),
-        DO = !0 === OO.hidden;
-      (0, TO.useEffect)((() => {
-        DO && HO.i.openPage(SO.s.SETTINGS)
-      }), [DO]);
-      const MO = (0, aO.j)(),
-        IO = (0, zO.e)(),
-        [kO] = (0, TO.useState)(xO.g);
-      (0, TO.useEffect)((() => {
-        (0, uO.reportAnalyticsClick)({
+    function RU() {
+      const UU = (0, wU.h)(),
+        jU = !0 === UU.hidden;
+      (0, nU.useEffect)((() => {
+        jU && OU.d.openPage(FU.q.SETTINGS)
+      }), [jU]);
+      const eU = (0, wU.l)(),
+        pU = (0, lU.h)(),
+        [TU] = (0, nU.useState)(aU.c);
+      (0, nU.useEffect)((() => {
+        (0, KU.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, xO.d)()
+        }), (0, aU.b)()
       }), []);
-      const QO = (0, PO.j)(MO ? null : EO.i),
-        LO = (0, EO.m)("loaded" === QO.status ? QO.response : null, EO.e);
-      return MO || null !== LO.snapshot ? (0, pO.jsx)(RO, {
-        snapshot: MO ? OO : LO.snapshot,
-        canChange: MO,
-        saveShowcase: MO ? AO : LO.saveShowcase,
-        claims: MO ? ZO : LO.claims,
-        friends: IO,
-        openOnKey: kO
-      }) : (0, pO.jsx)(UO, {
-        failed: "loading" !== QO.status
+      const qU = (0, WU.g)(eU ? null : JU.h),
+        uU = (0, JU.k)("loaded" === qU.status ? qU.response : null, JU.d);
+      return eU || null !== uU.snapshot ? (0, fU.jsx)(NU, {
+        snapshot: eU ? UU : uU.snapshot,
+        canChange: eU,
+        saveShowcase: eU ? cU : uU.saveShowcase,
+        claims: eU ? DU : uU.claims,
+        friends: pU,
+        openOnKey: TU
+      }) : (0, fU.jsx)(LU, {
+        failed: "loading" !== qU.status
       })
     }
 
-    function UO(OO) {
+    function LU(UU) {
       let {
-        failed: DO
-      } = OO;
+        failed: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, IO.E)();
-      return (0, pO.jsx)(XO.b, {
+        t: eU
+      } = (0, pU.P)();
+      return (0, fU.jsx)(zU.c, {
         className: "AchievementsMenu",
-        children: (0, pO.jsx)("div", {
+        children: (0, fU.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, pO.jsx)("div", {
+          children: (0, fU.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: DO && (0, pO.jsx)("span", {
+            children: jU && (0, fU.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: MO("achievements:loadFailed")
+              children: eU("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function sO(OO) {
+    function SU(UU) {
       let {
-        children: DO
-      } = OO;
+        children: jU
+      } = UU;
       const {
-        hidden: MO
-      } = (0, aO.f)();
-      return !0 === MO ? null : (0, pO.jsx)(pO.Fragment, {
-        children: DO
+        hidden: eU
+      } = (0, wU.h)();
+      return !0 === eU ? null : (0, fU.jsx)(fU.Fragment, {
+        children: jU
       })
     }
-    async function AO(OO) {
-      if (!kO.achievementClientState.setShowcase(OO)) throw new Error("The showcase request wasn't sent")
+    async function cU(UU) {
+      if (!TU.achievementClientState.setShowcase(UU)) throw new Error("The showcase request wasn't sent")
     }
 
-    function RO(OO) {
+    function NU(UU) {
       let {
-        snapshot: DO,
-        canChange: MO,
-        saveShowcase: TO = (MO ? AO : null),
-        claims: SO = (MO ? ZO : null),
-        friends: HO,
-        openOnKey: uO = null,
-        tabsInMenuBar: kO = !0
-      } = OO;
+        snapshot: jU,
+        canChange: eU,
+        saveShowcase: nU = (eU ? cU : null),
+        claims: FU = (eU ? DU : null),
+        friends: OU,
+        openOnKey: KU = null,
+        tabsInMenuBar: TU = !0
+      } = UU;
       const {
-        t: zO
-      } = (0, IO.E)(), EO = {
-        claims: SO,
-        saveShowcase: TO,
-        rarities: (0, aO.d)(),
-        friends: HO
+        t: lU
+      } = (0, pU.P)(), JU = {
+        claims: FU,
+        saveShowcase: nU,
+        rarities: (0, wU.d)(),
+        friends: OU
       };
-      return (0, pO.jsx)(XO.b, {
+      return (0, fU.jsx)(zU.c, {
         className: "AchievementsMenu",
-        children: (0, pO.jsxs)("div", {
+        children: (0, fU.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, pO.jsxs)("div", {
+          children: [(0, fU.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, pO.jsx)(gO.d, {
-              level: DO.level,
+            children: [(0, fU.jsx)(AU.b, {
+              level: jU.level,
               wide: !0
-            }), SO && (0, pO.jsx)(LO.b, {
-              snapshot: DO,
-              claims: SO,
+            }), FU && (0, fU.jsx)(uU.e, {
+              snapshot: jU,
+              claims: FU,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !DO.hasRecord && (0, pO.jsx)("span", {
+            }), !jU.hasRecord && (0, fU.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: zO("achievements:noRecordYet")
-            }), !MO && 0 === DO.claimable.length && DO.unclaimed.length > 0 && (0, pO.jsx)("span", {
+              children: lU("achievements:noRecordYet")
+            }), !eU && 0 === jU.claimable.length && jU.unclaimed.length > 0 && (0, fU.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: zO("achievements:readOnly")
+              children: lU("achievements:readOnly")
             })]
-          }), (0, pO.jsx)(QO.d, {
-            snapshot: DO,
-            context: EO,
-            openOnKey: uO,
-            tabsInMenuBar: kO
+          }), (0, fU.jsx)(qU.d, {
+            snapshot: jU,
+            context: JU,
+            openOnKey: KU,
+            tabsInMenuBar: TU
           })]
         })
       })
     }
   },
-  44691: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      g: () => IO,
-      h: () => HO
+  45039: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU,
+      c: () => pU,
+      d: () => OU
     });
-    const TO = 5e3;
-    let SO = null;
+    const nU = 5e3;
+    let FU = null;
 
-    function HO(OO) {
-      SO = {
-        key: OO,
+    function OU(UU) {
+      FU = {
+        key: UU,
         atMs: performance.now()
       }
     }
 
-    function IO() {
-      return SO && performance.now() - SO.atMs < TO ? SO.key : null
+    function pU() {
+      return FU && performance.now() - FU.atMs < nU ? FU.key : null
     }
 
-    function uO() {
-      SO = null
+    function KU() {
+      FU = null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

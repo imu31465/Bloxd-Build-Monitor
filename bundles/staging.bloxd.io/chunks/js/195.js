@@ -1,280 +1,280 @@
 export const id = 195;
 export const ids = [195];
 export const modules = {
-  10125: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => XO,
-      e: () => UO,
-      g: () => pO,
-      k: () => KO
+  10450: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => zU,
+      g: () => LU,
+      i: () => fU,
+      l: () => RU
     });
-    var TO = MO(63),
-      SO = MO(10128),
-      HO = MO(6797),
-      IO = MO(1812),
-      uO = MO(4987),
-      kO = MO(1348),
-      aO = MO.n(kO),
-      QO = MO(13),
-      LO = MO(2146),
-      gO = MO(1804),
-      zO = MO(2341),
-      EO = MO(10116),
-      PO = MO(10151),
-      xO = MO(1386);
+    var nU = eU(70),
+      FU = eU(10456),
+      OU = eU(6948),
+      pU = eU(1863),
+      KU = eU(5158),
+      TU = eU(1406),
+      wU = eU.n(TU),
+      qU = eU(15),
+      uU = eU(2228),
+      AU = eU(1853),
+      lU = eU(2427),
+      JU = eU(10441),
+      WU = eU(10477),
+      aU = eU(1435);
 
-    function XO(OO) {
+    function zU(UU) {
       let {
-        label: DO,
-        onClick: MO,
-        checked: TO,
-        circleInfoText: SO,
-        className: uO,
-        disabled: kO,
-        note: QO
-      } = OO;
-      return (0, xO.jsxs)("div", {
-        "aria-disabled": kO || void 0,
+        label: jU,
+        onClick: eU,
+        checked: nU,
+        circleInfoText: FU,
+        className: KU,
+        disabled: TU,
+        note: qU
+      } = UU;
+      return (0, aU.jsxs)("div", {
+        "aria-disabled": TU || void 0,
         "data-pad-focusable": !0,
-        className: aO()("SettingBox CheckboxContainer", {
-          [uO]: uO,
-          SettingBoxDisabled: kO
+        className: wU()("SettingBox CheckboxContainer", {
+          [KU]: KU,
+          SettingBoxDisabled: TU
         }),
         onClick: () => {
-          kO || MO(!TO)
+          TU || eU(!nU)
         },
-        children: [(0, xO.jsxs)("div", {
+        children: [(0, aU.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, xO.jsx)("label", {
+          children: [(0, aU.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, xO.jsx)(HO.c, {
+            children: (0, aU.jsx)(OU.d, {
               className: "SettingsCheckbox",
-              checked: TO,
-              disabled: kO,
+              checked: nU,
+              disabled: TU,
               onChange: () => {}
             })
-          }), (0, xO.jsxs)("div", {
+          }), (0, aU.jsxs)("div", {
             className: "CheckboxText",
-            children: [DO, SO && (0, xO.jsx)("span", {
-              onClick: OO => OO.stopPropagation(),
-              children: (0, xO.jsx)(IO.c, {
+            children: [jU, FU && (0, aU.jsx)("span", {
+              onClick: UU => UU.stopPropagation(),
+              children: (0, aU.jsx)(pU.c, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: SO
+                hoverInfo: FU
               })
             })]
           })]
-        }), QO && (0, xO.jsx)("div", {
+        }), qU && (0, aU.jsx)("div", {
           className: "SettingNote",
-          children: QO
+          children: qU
         })]
       })
     }
 
-    function pO(OO) {
+    function fU(UU) {
       let {
-        name: DO,
-        onChange: MO,
-        min: SO,
-        max: HO,
-        step: uO,
-        initValue: kO,
-        circleInfoText: QO,
-        format: LO,
-        formatLabel: gO = LO,
-        className: zO,
-        padStep: EO,
-        disabled: PO = !1,
-        selectableMax: XO,
-        cappedNote: pO,
-        cappedNoteOnPush: wO = !1,
-        note: CO,
-        onChangeComplete: KO,
-        labelAction: UO
-      } = OO;
-      const [sO, AO] = (0, TO.useState)(kO), RO = (0, TO.useRef)(kO), [jO, eO] = (0, TO.useState)(!1);
-      (0, TO.useEffect)((() => {
-        kO !== RO.current && eO(!1), RO.current = kO, AO(kO)
-      }), [kO]), (0, TO.useEffect)((() => {
-        eO(!1)
-      }), [XO]);
-      const yO = void 0 !== XO && XO < HO,
-        iO = yO ? {
-          "--slider-selectable": (XO - SO) / (HO - SO)
+        name: jU,
+        onChange: eU,
+        min: FU,
+        max: OU,
+        step: KU,
+        initValue: TU,
+        circleInfoText: qU,
+        format: uU,
+        formatLabel: AU = uU,
+        className: lU,
+        padStep: JU,
+        disabled: WU = !1,
+        selectableMax: zU,
+        cappedNote: fU,
+        cappedNoteOnPush: tU = !1,
+        note: HU,
+        onChangeComplete: RU,
+        labelAction: LU
+      } = UU;
+      const [SU, cU] = (0, nU.useState)(TU), NU = (0, nU.useRef)(TU), [XU, oU] = (0, nU.useState)(!1);
+      (0, nU.useEffect)((() => {
+        TU !== NU.current && oU(!1), NU.current = TU, cU(TU)
+      }), [TU]), (0, nU.useEffect)((() => {
+        oU(!1)
+      }), [zU]);
+      const EU = void 0 !== zU && zU < OU,
+        BU = EU ? {
+          "--slider-selectable": (zU - FU) / (OU - FU)
         } : void 0,
-        YO = yO && pO && (!wO || jO) ? pO : CO,
-        WO = (0, xO.jsxs)("div", {
+        ZU = EU && fU && (!tU || XU) ? fU : HU,
+        rU = (0, aU.jsxs)("div", {
           className: "SliderText",
-          children: [`${DO}: ${gO?gO(sO):sO}`, QO && (0, xO.jsx)(IO.c, {
+          children: [`${jU}: ${AU?AU(SU):SU}`, qU && (0, aU.jsx)(pU.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: QO
+            hoverInfo: qU
           })]
         });
-      return (0, xO.jsxs)("div", {
-        className: aO()("SettingBox SettingsSliderDiv", {
-          [zO]: zO,
-          SettingBoxDisabled: PO,
-          SliderCapped: yO
+      return (0, aU.jsxs)("div", {
+        className: wU()("SettingBox SettingsSliderDiv", {
+          [lU]: lU,
+          SettingBoxDisabled: WU,
+          SliderCapped: EU
         }),
-        style: iO,
-        children: [void 0 === UO && WO, void 0 !== UO && (0, xO.jsxs)("div", {
+        style: BU,
+        children: [void 0 === LU && rU, void 0 !== LU && (0, aU.jsxs)("div", {
           className: "SliderHeader",
-          children: [WO, UO]
-        }), (0, xO.jsx)("div", {
+          children: [rU, LU]
+        }), (0, aU.jsx)("div", {
           className: "SliderDiv",
-          children: (0, xO.jsx)(ZO, {
-            value: sO,
-            min: SO,
-            max: HO,
-            step: uO,
-            onChange: OO => {
-              if (yO && OO > XO && eO(!0), yO && OO >= XO && sO === XO) return;
-              const DO = yO ? Math.min(OO, XO) : OO;
-              yO && DO < XO && eO(!1), RO.current = DO, AO(DO), MO(DO)
+          children: (0, aU.jsx)(DU, {
+            value: SU,
+            min: FU,
+            max: OU,
+            step: KU,
+            onChange: UU => {
+              if (EU && UU > zU && oU(!0), EU && UU >= zU && SU === zU) return;
+              const jU = EU ? Math.min(UU, zU) : UU;
+              EU && jU < zU && oU(!1), NU.current = jU, cU(jU), eU(jU)
             },
-            onChangeComplete: KO && (() => {
-              KO(RO.current)
+            onChangeComplete: RU && (() => {
+              RU(NU.current)
             }),
-            format: LO,
-            padStep: EO,
-            disabled: PO
+            format: uU,
+            padStep: JU,
+            disabled: WU
           })
-        }), YO && (0, xO.jsx)("div", {
+        }), ZU && (0, aU.jsx)("div", {
           className: "SettingNote",
-          children: YO
+          children: ZU
         })]
       })
     }
-    const wO = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const tU = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function CO(OO) {
-      var DO;
-      return (null !== (DO = String(OO).split(".")[1]) && void 0 !== DO ? DO : "").length
+    function HU(UU) {
+      var jU;
+      return (null !== (jU = String(UU).split(".")[1]) && void 0 !== jU ? jU : "").length
     }
 
-    function ZO(OO) {
+    function DU(UU) {
       let {
-        value: DO,
-        min: MO,
-        max: HO,
-        step: IO,
-        onChange: uO,
-        orientation: kO,
-        reverse: aO,
-        setIsChanging: QO,
-        tooltip: LO,
-        labels: gO,
-        handleLabel: zO,
-        format: XO,
-        onChangeStart: pO,
-        onChangeComplete: ZO,
-        padStep: KO,
-        disabled: UO = !1
-      } = OO;
-      const sO = (0, TO.useRef)(null),
-        AO = (0, TO.useRef)(null);
-      (0, TO.useLayoutEffect)((() => {
-        var OO, DO, MO;
-        const TO = null !== (OO = null === (DO = sO.current) || void 0 === DO ? void 0 : DO.querySelector(".rangeslider")) && void 0 !== OO ? OO : null;
-        null === TO || void 0 === TO || TO.setAttribute("data-pad-slider", ""), null === TO || void 0 === TO || TO.setAttribute("data-pad-focusable", ""), null === TO || void 0 === TO || null === (MO = TO.querySelector(".rangeslider__handle")) || void 0 === MO || MO.setAttribute("data-pad-slider-handle", ""), AO.current = TO
-      }), []), (0, TO.useLayoutEffect)((() => {
-        var OO, DO;
-        UO ? null === (OO = AO.current) || void 0 === OO || OO.setAttribute("aria-disabled", "true") : null === (DO = AO.current) || void 0 === DO || DO.removeAttribute("aria-disabled")
-      }), [UO]);
-      const RO = Math.max(CO(IO), CO(MO)),
-        jO = OO => {
-          if (OO >= HO) return HO;
-          if (OO <= MO) return MO;
-          const DO = Number((Math.round((OO - MO) / IO) * IO + MO).toFixed(RO));
-          return Math.min(HO, Math.max(MO, DO))
+        value: jU,
+        min: eU,
+        max: OU,
+        step: pU,
+        onChange: KU,
+        orientation: TU,
+        reverse: wU,
+        setIsChanging: qU,
+        tooltip: uU,
+        labels: AU,
+        handleLabel: lU,
+        format: zU,
+        onChangeStart: fU,
+        onChangeComplete: DU,
+        padStep: RU,
+        disabled: LU = !1
+      } = UU;
+      const SU = (0, nU.useRef)(null),
+        cU = (0, nU.useRef)(null);
+      (0, nU.useLayoutEffect)((() => {
+        var UU, jU, eU;
+        const nU = null !== (UU = null === (jU = SU.current) || void 0 === jU ? void 0 : jU.querySelector(".rangeslider")) && void 0 !== UU ? UU : null;
+        null === nU || void 0 === nU || nU.setAttribute("data-pad-slider", ""), null === nU || void 0 === nU || nU.setAttribute("data-pad-focusable", ""), null === nU || void 0 === nU || null === (eU = nU.querySelector(".rangeslider__handle")) || void 0 === eU || eU.setAttribute("data-pad-slider-handle", ""), cU.current = nU
+      }), []), (0, nU.useLayoutEffect)((() => {
+        var UU, jU;
+        LU ? null === (UU = cU.current) || void 0 === UU || UU.setAttribute("aria-disabled", "true") : null === (jU = cU.current) || void 0 === jU || jU.removeAttribute("aria-disabled")
+      }), [LU]);
+      const NU = Math.max(HU(pU), HU(eU)),
+        XU = UU => {
+          if (UU >= OU) return OU;
+          if (UU <= eU) return eU;
+          const jU = Number((Math.round((UU - eU) / pU) * pU + eU).toFixed(NU));
+          return Math.min(OU, Math.max(eU, jU))
         },
-        eO = (0, TO.useRef)(ZO);
-      eO.current = ZO, (0, TO.useEffect)((() => {
-        const OO = sO.current;
-        if (!OO) return;
-        const DO = OO => {
-          var DO;
-          wO.has(OO.key) && (null === (DO = eO.current) || void 0 === DO || DO.call(eO))
+        oU = (0, nU.useRef)(DU);
+      oU.current = DU, (0, nU.useEffect)((() => {
+        const UU = SU.current;
+        if (!UU) return;
+        const jU = UU => {
+          var jU;
+          tU.has(UU.key) && (null === (jU = oU.current) || void 0 === jU || jU.call(oU))
         };
-        return OO.addEventListener("keyup", DO), () => {
-          OO.removeEventListener("keyup", DO)
+        return UU.addEventListener("keyup", jU), () => {
+          UU.removeEventListener("keyup", jU)
         }
       }), []);
-      const yO = (0, TO.useRef)(null),
-        iO = (0, TO.useRef)((() => {}));
-      iO.current = () => {
-        null === QO || void 0 === QO || QO(!1), null === ZO || void 0 === ZO || ZO()
-      }, (0, TO.useLayoutEffect)((() => {
-        const OO = yO.current,
-          DO = sO.current;
-        let MO = !1;
-        const TO = () => {
-            OO.state.active && OO.handleEnd()
+      const EU = (0, nU.useRef)(null),
+        BU = (0, nU.useRef)((() => {}));
+      BU.current = () => {
+        null === qU || void 0 === qU || qU(!1), null === DU || void 0 === DU || DU()
+      }, (0, nU.useLayoutEffect)((() => {
+        const UU = EU.current,
+          jU = SU.current;
+        let eU = !1;
+        const nU = () => {
+            UU.state.active && UU.handleEnd()
           },
-          SO = OO => {
-            MO = Array.from(OO.touches).some((OO => OO.target instanceof Node && DO.contains(OO.target))), "touchcancel" !== OO.type || MO || TO()
+          FU = UU => {
+            eU = Array.from(UU.touches).some((UU => UU.target instanceof Node && jU.contains(UU.target))), "touchcancel" !== UU.type || eU || nU()
           },
-          HO = () => {
-            MO || document.hasFocus() || TO()
+          OU = () => {
+            eU || document.hasFocus() || nU()
           },
-          IO = OO => {
-            MO || OO.buttons !== 1 << [0, 2, 1][OO.button] || TO()
+          pU = UU => {
+            eU || UU.buttons !== 1 << [0, 2, 1][UU.button] || nU()
           };
-        return DO.addEventListener("touchstart", SO, !0), DO.addEventListener("touchend", SO, !0), DO.addEventListener("touchcancel", SO, !0), window.addEventListener("blur", HO), document.addEventListener("mousedown", IO, !0), () => {
-          DO.removeEventListener("touchstart", SO, !0), DO.removeEventListener("touchend", SO, !0), DO.removeEventListener("touchcancel", SO, !0), window.removeEventListener("blur", HO), document.removeEventListener("mousedown", IO, !0), document.removeEventListener("mousemove", OO.handleDrag), document.removeEventListener("mouseup", OO.handleEnd), OO.state.active && iO.current()
+        return jU.addEventListener("touchstart", FU, !0), jU.addEventListener("touchend", FU, !0), jU.addEventListener("touchcancel", FU, !0), window.addEventListener("blur", OU), document.addEventListener("mousedown", pU, !0), () => {
+          jU.removeEventListener("touchstart", FU, !0), jU.removeEventListener("touchend", FU, !0), jU.removeEventListener("touchcancel", FU, !0), window.removeEventListener("blur", OU), document.removeEventListener("mousedown", pU, !0), document.removeEventListener("mousemove", UU.handleDrag), document.removeEventListener("mouseup", UU.handleEnd), UU.state.active && BU.current()
         }
       }), []);
-      const YO = (0, TO.useRef)(!1);
-      return (0, EO.h)(AO, {
-        adjust: OO => {
-          if (UO) return;
-          const TO = null !== KO && void 0 !== KO ? KO : Math.max(IO, Math.round((HO - MO) / 20 / IO) * IO),
-            SO = jO(DO + OO * TO * (aO ? -1 : 1));
-          SO !== DO && (null === pO || void 0 === pO || pO(), uO(SO), null === ZO || void 0 === ZO || ZO())
+      const ZU = (0, nU.useRef)(!1);
+      return (0, JU.h)(cU, {
+        adjust: UU => {
+          if (LU) return;
+          const nU = null !== RU && void 0 !== RU ? RU : Math.max(pU, Math.round((OU - eU) / 20 / pU) * pU),
+            FU = XU(jU + UU * nU * (wU ? -1 : 1));
+          FU !== jU && (null === fU || void 0 === fU || fU(), KU(FU), null === DU || void 0 === DU || DU())
         },
-        setFraction: OO => {
-          if (UO) return;
-          const TO = jO(MO + (aO ? 1 - OO : OO) * (HO - MO));
-          TO !== DO && (YO.current || (YO.current = !0, null === pO || void 0 === pO || pO()), uO(TO))
+        setFraction: UU => {
+          if (LU) return;
+          const nU = XU(eU + (wU ? 1 - UU : UU) * (OU - eU));
+          nU !== jU && (ZU.current || (ZU.current = !0, null === fU || void 0 === fU || fU()), KU(nU))
         },
         endDrag: () => {
-          YO.current && (YO.current = !1, null === ZO || void 0 === ZO || ZO())
+          ZU.current && (ZU.current = !1, null === DU || void 0 === DU || DU())
         }
-      }), (0, xO.jsx)("div", {
-        ref: sO,
+      }), (0, aU.jsx)("div", {
+        ref: SU,
         style: {
           display: "contents"
         },
-        ...PO.d,
-        children: (0, xO.jsx)(SO.e, {
-          ref: yO,
-          value: DO,
-          min: MO,
-          max: HO,
-          step: IO,
-          onChange: (OO, DO) => {
-            if ("keydown" !== DO.type) {
-              if ("mousemove" === DO.type && 0 === DO.buttons) return void yO.current.handleEnd();
-              if (yO.current.state.limit <= 0) return
+        ...WU.b,
+        children: (0, aU.jsx)(FU.d, {
+          ref: EU,
+          value: jU,
+          min: eU,
+          max: OU,
+          step: pU,
+          onChange: (UU, jU) => {
+            if ("keydown" !== jU.type) {
+              if ("mousemove" === jU.type && 0 === jU.buttons) return void EU.current.handleEnd();
+              if (EU.current.state.limit <= 0) return
             }
-            uO(jO(OO))
+            KU(XU(UU))
           },
-          orientation: kO,
-          reverse: aO,
-          tooltip: LO,
-          labels: gO,
-          handleLabel: zO,
-          format: XO,
+          orientation: TU,
+          reverse: wU,
+          tooltip: uU,
+          labels: AU,
+          handleLabel: lU,
+          format: zU,
           onChangeStart: () => {
-            null === pO || void 0 === pO || pO(), null === QO || void 0 === QO || QO(!0)
+            null === fU || void 0 === fU || fU(), null === qU || void 0 === qU || qU(!0)
           },
           onChangeComplete: () => {
-            iO.current()
+            BU.current()
           }
         })
       })
     }
-    async function KO() {
-      const OO = gO.NotificationProvider.showPromptPopup({
+    async function RU() {
+      const UU = AU.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -282,466 +282,466 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== QO.e.get("gameState") || (0, LO.v)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== qU.e.get("gameState") || (0, uU.s)() ? "confirm" : "cancel"
       });
-      !0 === await OO.getResult() && (0, zO.reloadBloxd)()
+      !0 === await UU.getResult() && (0, lU.reloadBloxd)()
     }
 
-    function UO(OO) {
+    function LU(UU) {
       let {
-        label: DO,
-        options: MO,
-        value: TO,
-        onChange: SO,
-        circleInfoText: HO
-      } = OO;
-      return (0, xO.jsxs)("div", {
+        label: jU,
+        options: eU,
+        value: nU,
+        onChange: FU,
+        circleInfoText: OU
+      } = UU;
+      return (0, aU.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, xO.jsxs)("div", {
+        children: [(0, aU.jsxs)("div", {
           className: "SliderText",
-          children: [DO, HO && (0, xO.jsx)(IO.c, {
+          children: [jU, OU && (0, aU.jsx)(pU.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: HO
+            hoverInfo: OU
           })]
-        }), (0, xO.jsx)(uO.c, {
-          ariaLabel: DO,
-          options: MO,
-          value: TO,
-          onChange: SO
+        }), (0, aU.jsx)(KU.b, {
+          ariaLabel: jU,
+          options: eU,
+          value: nU,
+          onChange: FU
         })]
       })
     }
   },
-  10106: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => OD
+  10435: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      default: () => Uj
     });
-    var TO = MO(63),
-      SO = MO(2014),
-      HO = MO(7822),
-      IO = MO(372),
-      uO = MO(390),
-      kO = MO(2034),
-      aO = MO(1951),
-      QO = MO(2005),
-      LO = MO(1940),
-      gO = MO(6557),
-      zO = MO(1812),
-      EO = MO(2116),
-      PO = MO(4848),
-      xO = MO(5462),
-      XO = MO(7008),
-      pO = MO(1410),
-      wO = MO(1989),
-      CO = MO(96),
-      ZO = MO(1489);
-    const KO = MO.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var UO = MO(1348),
-      sO = MO.n(UO),
-      AO = MO(1844),
-      RO = MO(1804),
-      jO = MO(7815),
-      eO = MO(1386);
-    const yO = (0, TO.lazy)((() => Promise.all([MO.e(158), MO.e(110), MO.e(196), MO.e(197), MO.e(165), MO.e(727)]).then((() => MO(10039))).then((OO => ({
-      default: OO.ShaderPackPublishForm
+    var nU = eU(70),
+      FU = eU(2051),
+      OU = eU(8079),
+      pU = eU(448),
+      KU = eU(474),
+      TU = eU(2076),
+      wU = eU(1985),
+      qU = eU(2037),
+      uU = eU(1979),
+      AU = eU(6735),
+      lU = eU(1863),
+      JU = eU(2183),
+      WU = eU(5005),
+      aU = eU(5658),
+      zU = eU(7170),
+      fU = eU(1468),
+      tU = eU(2020),
+      HU = eU(113),
+      DU = eU(1527);
+    const RU = eU.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var LU = eU(1406),
+      SU = eU.n(LU),
+      cU = eU(1899),
+      NU = eU(1853),
+      XU = eU(8070),
+      oU = eU(1435);
+    const EU = (0, nU.lazy)((() => Promise.all([eU.e(158), eU.e(110), eU.e(196), eU.e(197), eU.e(165), eU.e(727)]).then((() => eU(10361))).then((UU => ({
+      default: UU.ShaderPackPublishForm
     })))));
 
-    function iO(OO) {
+    function BU(UU) {
       let {
-        details: DO,
-        owner: MO,
-        onChanged: SO
-      } = OO;
+        details: jU,
+        owner: eU,
+        onChanged: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, ZO.E)(), uO = (0, QO.useNavigatePreserveSearch)(), {
-        userContext: kO
-      } = (0, pO.d)(), [gO, zO] = (0, TO.useState)(!1), [EO, PO] = (0, TO.useState)(null), [xO, XO] = (0, TO.useState)(!1), {
-        packId: CO,
-        name: KO,
-        description: UO,
-        live: iO
-      } = DO;
-      async function YO(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO;
-        zO(!0), PO(null);
+        t: pU
+      } = (0, DU.P)(), KU = (0, qU.useNavigatePreserveSearch)(), {
+        userContext: TU
+      } = (0, fU.b)(), [AU, lU] = (0, nU.useState)(!1), [JU, WU] = (0, nU.useState)(null), [aU, zU] = (0, nU.useState)(!1), {
+        packId: HU,
+        name: RU,
+        description: LU,
+        live: BU
+      } = jU;
+      async function ZU(UU) {
+        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FU;
+        lU(!0), WU(null);
         try {
-          await OO(), DO()
-        } catch (MO) {
-          console.error("Failed to change a shader pack", MO), PO((0, jO.y)(MO, IO, "shaderPackListing:ownerActionFailed"))
+          await UU(), jU()
+        } catch (eU) {
+          console.error("Failed to change a shader pack", eU), WU((0, XU.z)(eU, pU, "shaderPackListing:ownerActionFailed"))
         } finally {
-          zO(!1)
+          lU(!1)
         }
       }
-      const WO = (0, jO.t)(kO);
-      return (0, eO.jsxs)("section", {
+      const rU = (0, XU.r)(TU);
+      return (0, oU.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, eO.jsx)("h2", {
+        children: [(0, oU.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: IO("general:manage")
-        }), (0, jO.Y)(MO, !(null === iO || void 0 === iO || !iO.renderId), Date.now(), IO).map((OO => (0, eO.jsxs)("div", {
-          className: sO()("ShaderPackOwnerNotice", {
-            Warning: "warning" === OO.tone
+          children: pU("general:manage")
+        }), (0, XU.U)(eU, !(null === BU || void 0 === BU || !BU.renderId), Date.now(), pU).map((UU => (0, oU.jsxs)("div", {
+          className: SU()("ShaderPackOwnerNotice", {
+            Warning: "warning" === UU.tone
           }),
-          children: [(0, eO.jsx)(AO.b, {
-            name: "warning" === OO.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, eO.jsxs)("div", {
-            children: [OO.text, OO.detail && (0, eO.jsx)("pre", {
+          children: [(0, oU.jsx)(cU.c, {
+            name: "warning" === UU.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, oU.jsxs)("div", {
+            children: [UU.text, UU.detail && (0, oU.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: OO.detail
+              children: UU.detail
             })]
           })]
-        }, OO.text))), DO.ban && (0, eO.jsxs)("div", {
+        }, UU.text))), jU.ban && (0, oU.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, eO.jsx)(AO.b, {
+          children: [(0, oU.jsx)(cU.c, {
             name: "ban"
-          }), (0, eO.jsxs)("div", {
-            children: ["Banned by ", DO.ban.byName, " on ", new Date(DO.ban.at).toLocaleString()]
+          }), (0, oU.jsxs)("div", {
+            children: ["Banned by ", jU.ban.byName, " on ", new Date(jU.ban.at).toLocaleString()]
           })]
-        }), EO && (0, eO.jsx)("div", {
+        }), JU && (0, oU.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: EO
-        }), (0, eO.jsxs)("div", {
+          children: JU
+        }), (0, oU.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, eO.jsxs)(LO.X, {
-            disabled: gO,
+          children: [(0, oU.jsxs)(uU.Z, {
+            disabled: AU,
             onClick: () => {
               !async function() {
-                const OO = await RO.NotificationProvider.showInputPopup({
+                const UU = await NU.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: KO,
-                  maxLength: HO.D,
+                  initialValue: RU,
+                  maxLength: OU.x,
                   submitText: "general:save",
-                  validate: OO => OO.trim().length < HO.F ? IO("shaderPackListing:nameTooShort", {
-                    min: String(HO.F)
+                  validate: UU => UU.trim().length < OU.A ? pU("shaderPackListing:nameTooShort", {
+                    min: String(OU.A)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== OO && "submit" === (null === OO || void 0 === OO ? void 0 : OO.type) && OO.value.trim() !== KO && await YO((() => wO.d.updateShaderPack(kO, {
-                  packId: CO,
-                  name: OO.value.trim()
+                "notificationTornDown" !== UU && "submit" === (null === UU || void 0 === UU ? void 0 : UU.type) && UU.value.trim() !== RU && await ZU((() => tU.e.updateShaderPack(TU, {
+                  packId: HU,
+                  name: UU.value.trim()
                 })))
               }()
             },
-            children: [(0, eO.jsx)(AO.b, {
+            children: [(0, oU.jsx)(cU.c, {
               name: "pen"
-            }), " ", IO("shaderPackListing:rename")]
-          }), (0, eO.jsxs)(LO.X, {
-            disabled: gO,
+            }), " ", pU("shaderPackListing:rename")]
+          }), (0, oU.jsxs)(uU.Z, {
+            disabled: AU,
             onClick: () => {
               !async function() {
-                const OO = await RO.NotificationProvider.showInputPopup({
+                const UU = await NU.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: UO,
-                  maxLength: HO.w,
+                  initialValue: LU,
+                  maxLength: OU.p,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== OO && "submit" === (null === OO || void 0 === OO ? void 0 : OO.type) && OO.value.trim() !== UO && await YO((() => wO.d.updateShaderPack(kO, {
-                  packId: CO,
-                  description: OO.value.trim()
+                "notificationTornDown" !== UU && "submit" === (null === UU || void 0 === UU ? void 0 : UU.type) && UU.value.trim() !== LU && await ZU((() => tU.e.updateShaderPack(TU, {
+                  packId: HU,
+                  description: UU.value.trim()
                 })))
               }()
             },
-            children: [(0, eO.jsx)(AO.b, {
+            children: [(0, oU.jsx)(cU.c, {
               name: "file-lines"
-            }), " ", IO("shaderPackListing:editDescription")]
-          }), (0, eO.jsxs)(LO.X, {
-            disabled: gO || MO.isBanned && !MO.listed,
+            }), " ", pU("shaderPackListing:editDescription")]
+          }), (0, oU.jsxs)(uU.Z, {
+            disabled: AU || eU.isBanned && !eU.listed,
             onClick: () => {
-              YO((() => wO.d.updateShaderPack(kO, {
-                packId: CO,
-                listed: !MO.listed
+              ZU((() => tU.e.updateShaderPack(TU, {
+                packId: HU,
+                listed: !eU.listed
               })))
             },
-            children: [(0, eO.jsx)(AO.b, {
-              name: MO.listed ? "eye-slash" : "eye"
-            }), " ", IO(MO.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !MO.isBanned && (0, eO.jsxs)(LO.f, {
-            disabled: gO,
+            children: [(0, oU.jsx)(cU.c, {
+              name: eU.listed ? "eye-slash" : "eye"
+            }), " ", pU(eU.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !eU.isBanned && (0, oU.jsxs)(uU.f, {
+            disabled: AU,
             onClick: () => {
-              XO(!xO)
+              zU(!aU)
             },
-            children: [(0, eO.jsx)(AO.b, {
+            children: [(0, oU.jsx)(cU.c, {
               name: "upload"
-            }), " ", IO("shaderPackListing:uploadVersion")]
-          }), (0, eO.jsxs)(LO.U, {
-            disabled: gO || MO.isBanned,
+            }), " ", pU("shaderPackListing:uploadVersion")]
+          }), (0, oU.jsxs)(uU.V, {
+            disabled: AU || eU.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await RO.NotificationProvider.showPromptPopup({
+                !0 === await NU.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   tone: "destructive"
-                }).getResult() && await YO((() => wO.d.deleteShaderPack(kO, CO)), (() => {
-                  uO(`${jO.V}?section=mine`, {
+                }).getResult() && await ZU((() => tU.e.deleteShaderPack(TU, HU)), (() => {
+                  KU(`${XU.T}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, eO.jsx)(AO.b, {
+            children: [(0, oU.jsx)(cU.c, {
               name: "trash-can"
-            }), " ", IO("general:delete")]
-          }), WO && (0, eO.jsxs)(LO.U, {
-            disabled: gO,
+            }), " ", pU("general:delete")]
+          }), rU && (0, oU.jsxs)(uU.V, {
+            disabled: AU,
             onClick: () => {
-              YO((() => wO.d.setShaderPackBanned(kO, CO, !MO.isBanned)))
+              ZU((() => tU.e.setShaderPackBanned(TU, HU, !eU.isBanned)))
             },
-            children: [(0, eO.jsx)(AO.b, {
-              name: MO.isBanned ? "circle-check" : "ban"
-            }), " ", MO.isBanned ? "Unban" : "Ban"]
+            children: [(0, oU.jsx)(cU.c, {
+              name: eU.isBanned ? "circle-check" : "ban"
+            }), " ", eU.isBanned ? "Unban" : "Ban"]
           })]
-        }), xO && (0, eO.jsx)(TO.Suspense, {
-          fallback: (0, eO.jsx)(aO.c, {}),
-          children: (0, eO.jsx)(yO, {
+        }), aU && (0, oU.jsx)(nU.Suspense, {
+          fallback: (0, oU.jsx)(wU.e, {}),
+          children: (0, oU.jsx)(EU, {
             existing: {
-              packId: CO,
-              name: KO,
-              description: UO
+              packId: HU,
+              name: RU,
+              description: LU
             },
             onPublished: () => {
-              XO(!1), SO()
+              zU(!1), FU()
             }
           })
         })]
       })
     }
-    var YO = MO(80),
-      WO = MO(2555),
-      fO = MO(1579),
-      NO = MO(10116),
-      lO = MO(1501),
-      dO = MO(10015),
-      qO = MO(10007),
-      hO = MO(10029),
-      rO = MO(1564);
+    var ZU = eU(91),
+      rU = eU(2641),
+      YU = eU(1637),
+      IU = eU(10441),
+      GU = eU(1538),
+      hU = eU(10348),
+      VU = eU(10343),
+      yU = eU(10357),
+      iU = eU(1621);
 
-    function cO(OO) {
+    function gU(UU) {
       let {
-        item: DO
-      } = OO;
+        item: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, ZO.E)(), [SO] = (0, dO.h)(), [IO, uO] = (0, TO.useState)(SO), [kO, aO] = (0, TO.useState)(!1), [QO, LO] = (0, TO.useState)(!1), {
-        s3Url: gO
-      } = lO.clientSideServerUrls, {
-        width: zO,
-        height: EO
-      } = HO.y.large, PO = (0, HO.A)(gO, DO, IO, "large"), {
-        renderVersion: xO
-      } = DO;
-      return (0, eO.jsxs)("div", {
+        t: eU
+      } = (0, DU.P)(), [FU] = (0, hU.e)(), [pU, KU] = (0, nU.useState)(FU), [TU, wU] = (0, nU.useState)(!1), [qU, uU] = (0, nU.useState)(!1), {
+        s3Url: AU
+      } = GU.clientSideServerUrls, {
+        width: lU,
+        height: JU
+      } = OU.s.large, WU = (0, OU.u)(AU, jU, pU, "large"), {
+        renderVersion: aU
+      } = jU;
+      return (0, oU.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, eO.jsx)(hO.c, {
-          selected: IO,
-          onSelect: OO => {
-            uO(OO), aO(!1)
+        children: [(0, oU.jsx)(yU.d, {
+          selected: pU,
+          onSelect: UU => {
+            KU(UU), wU(!1)
           },
-          imageUrl: OO => (0, HO.A)(gO, DO, OO, "thumb")
-        }), (0, eO.jsxs)("div", {
+          imageUrl: UU => (0, OU.u)(AU, jU, UU, "thumb")
+        }), (0, oU.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!kO && (0, eO.jsxs)(rO.b, {
+          children: [!TU && (0, oU.jsxs)(iU.c, {
             as: "button",
             level: 3,
             surface: "raised",
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === xO ? void 0 : MO("shaderPackListing:fullSize"),
-            disabled: null === xO,
+            title: null === aU ? void 0 : eU("shaderPackListing:fullSize"),
+            disabled: null === aU,
             onClick: () => {
-              LO(!0)
+              uU(!0)
             },
-            children: [(0, eO.jsx)("img", {
-              src: PO,
-              width: zO,
-              height: EO,
-              alt: MO(jO.gb[IO]),
+            children: [(0, oU.jsx)("img", {
+              src: WU,
+              width: lU,
+              height: JU,
+              alt: eU(XU.cb[pU]),
               draggable: !1
-            }), (0, eO.jsx)(qO.d, {
-              item: DO
+            }), (0, oU.jsx)(VU.b, {
+              item: jU
             })]
-          }), !kO && null !== xO && (0, eO.jsxs)(FO, {
+          }), !TU && null !== aU && (0, oU.jsxs)(kU, {
             side: "Right",
             onClick: () => {
-              aO(!0)
+              wU(!0)
             },
-            children: [(0, eO.jsx)(AO.b, {
+            children: [(0, oU.jsx)(cU.c, {
               name: "arrows-left-right"
-            }), " ", MO("shaderPackListing:compare")]
-          }), kO && null !== xO && (0, eO.jsx)(mO, {
-            item: DO,
-            packUrl: PO,
-            baselineUrl: (0, HO.s)(gO, xO, IO, "large")
-          }), kO && (0, eO.jsx)(FO, {
+            }), " ", eU("shaderPackListing:compare")]
+          }), TU && null !== aU && (0, oU.jsx)(mU, {
+            item: jU,
+            packUrl: WU,
+            baselineUrl: (0, OU.n)(AU, aU, pU, "large")
+          }), TU && (0, oU.jsx)(kU, {
             side: "Left",
             onClick: () => {
-              aO(!1)
+              wU(!1)
             },
-            children: MO("shaderPackListing:withPack")
-          }), kO && (0, eO.jsx)(FO, {
+            children: eU("shaderPackListing:withPack")
+          }), TU && (0, oU.jsx)(kU, {
             side: "Right",
             onClick: () => {
-              aO(!1)
+              wU(!1)
             },
-            children: MO("shaderPackListing:withoutPack")
+            children: eU("shaderPackListing:withoutPack")
           })]
-        }), QO && (0, eO.jsx)(JO, {
-          fullUrl: (0, HO.A)(gO, DO, IO, "full"),
-          largeUrl: PO,
-          alt: MO(jO.gb[IO]),
+        }), qU && (0, oU.jsx)(QU, {
+          fullUrl: (0, OU.u)(AU, jU, pU, "full"),
+          largeUrl: WU,
+          alt: eU(XU.cb[pU]),
           onClose: () => {
-            LO(!1)
+            uU(!1)
           }
         })]
       })
     }
 
-    function JO(OO) {
+    function QU(UU) {
       let {
-        fullUrl: DO,
-        largeUrl: MO,
-        alt: SO,
-        onClose: HO
-      } = OO;
-      const IO = (0, TO.useRef)(null);
-      return (0, fO.r)("popup", IO, HO), (0, TO.useEffect)((() => {
-        function OO(OO) {
-          "Escape" === OO.key && (OO.stopPropagation(), HO())
+        fullUrl: jU,
+        largeUrl: eU,
+        alt: FU,
+        onClose: OU
+      } = UU;
+      const pU = (0, nU.useRef)(null);
+      return (0, YU.r)("popup", pU, OU), (0, nU.useEffect)((() => {
+        function UU(UU) {
+          "Escape" === UU.key && (UU.stopPropagation(), OU())
         }
-        return window.addEventListener("keydown", OO, !0), () => {
-          window.removeEventListener("keydown", OO, !0)
+        return window.addEventListener("keydown", UU, !0), () => {
+          window.removeEventListener("keydown", UU, !0)
         }
-      }), [HO]), (0, YO.createPortal)((0, eO.jsxs)("div", {
-        ref: IO,
+      }), [OU]), (0, ZU.createPortal)((0, oU.jsxs)("div", {
+        ref: pU,
         className: "ShaderPackFullSize",
-        onClick: HO,
-        children: [(0, eO.jsx)("img", {
+        onClick: OU,
+        children: [(0, oU.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: DO,
-          alt: SO,
+          src: jU,
+          alt: FU,
           draggable: !1,
           style: {
-            backgroundImage: `url(${MO})`
+            backgroundImage: `url(${eU})`
           }
-        }), (0, eO.jsx)(LO.k, {
+        }), (0, oU.jsx)(uU.l, {
           className: "ShaderPackFullSizeClose",
-          onClick: HO
+          onClick: OU
         })]
       }), document.body)
     }
-    const BO = 5;
+    const CU = 5;
 
-    function mO(OO) {
+    function mU(UU) {
       let {
-        item: DO,
-        packUrl: MO,
-        baselineUrl: SO
-      } = OO;
+        item: jU,
+        packUrl: eU,
+        baselineUrl: FU
+      } = UU;
       const {
-        t: IO
-      } = (0, ZO.E)(), [uO, kO] = (0, TO.useState)(50), aO = (0, TO.useRef)(!1), QO = (0, TO.useRef)(null), {
-        width: LO,
-        height: gO
-      } = HO.y.large;
+        t: pU
+      } = (0, DU.P)(), [KU, TU] = (0, nU.useState)(50), wU = (0, nU.useRef)(!1), qU = (0, nU.useRef)(null), {
+        width: uU,
+        height: AU
+      } = OU.s.large;
 
-      function zO(OO) {
-        kO((DO => (0, WO.e)(DO + OO, 0, 100)))
+      function lU(UU) {
+        TU((jU => (0, rU.d)(jU + UU, 0, 100)))
       }
 
-      function EO(OO) {
-        const DO = OO.currentTarget.getBoundingClientRect();
-        kO((0, WO.e)((OO.clientX - DO.left) / DO.width * 100, 0, 100))
+      function JU(UU) {
+        const jU = UU.currentTarget.getBoundingClientRect();
+        TU((0, rU.d)((UU.clientX - jU.left) / jU.width * 100, 0, 100))
       }
-      return (0, NO.h)(QO, {
-        adjust: OO => {
-          zO(OO * BO)
+      return (0, IU.h)(qU, {
+        adjust: UU => {
+          lU(UU * CU)
         },
-        setFraction: OO => {
-          kO(100 * OO)
+        setFraction: UU => {
+          TU(100 * UU)
         },
         endDrag: () => {}
-      }), (0, eO.jsxs)(rO.b, {
+      }), (0, oU.jsxs)(iU.c, {
         level: 3,
         surface: "raised",
-        ref: QO,
+        ref: qU,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": IO("shaderPackListing:compare"),
+        "aria-label": pU("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(uO),
+        "aria-valuenow": Math.round(KU),
         style: {
-          "--split": `${uO}%`
+          "--split": `${KU}%`
         },
-        onKeyDown: function(OO) {
-          const DO = "ArrowLeft" === OO.key ? -BO : "ArrowRight" === OO.key ? BO : 0;
-          0 !== DO && (OO.preventDefault(), zO(DO))
+        onKeyDown: function(UU) {
+          const jU = "ArrowLeft" === UU.key ? -CU : "ArrowRight" === UU.key ? CU : 0;
+          0 !== jU && (UU.preventDefault(), lU(jU))
         },
-        onPointerDown: OO => {
-          aO.current = !0, OO.currentTarget.setPointerCapture(OO.pointerId), EO(OO)
+        onPointerDown: UU => {
+          wU.current = !0, UU.currentTarget.setPointerCapture(UU.pointerId), JU(UU)
         },
-        onPointerMove: OO => {
-          aO.current && EO(OO)
+        onPointerMove: UU => {
+          wU.current && JU(UU)
         },
         onPointerUp: () => {
-          aO.current = !1
+          wU.current = !1
         },
         onPointerCancel: () => {
-          aO.current = !1
+          wU.current = !1
         },
-        children: [(0, eO.jsx)("img", {
+        children: [(0, oU.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: SO,
-          width: LO,
-          height: gO,
+          src: FU,
+          width: uU,
+          height: AU,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${MO})`
+            backgroundImage: `url(${eU})`
           }
-        }), (0, eO.jsx)("div", {
+        }), (0, oU.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, eO.jsx)("img", {
+        }), (0, oU.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: MO,
-          width: LO,
-          height: gO,
+          src: eU,
+          width: uU,
+          height: AU,
           alt: "",
           draggable: !1
-        }), (0, eO.jsx)(qO.d, {
-          item: DO,
+        }), (0, oU.jsx)(VU.b, {
+          item: jU,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function FO(OO) {
+    function kU(UU) {
       let {
-        side: DO,
-        onClick: MO,
-        children: TO
-      } = OO;
-      return (0, eO.jsx)("button", {
+        side: jU,
+        onClick: eU,
+        children: nU
+      } = UU;
+      return (0, oU.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${DO}`,
-        onClick: MO,
-        children: (0, eO.jsx)("span", {
+        className: `ShaderPackStageButton ${jU}`,
+        onClick: eU,
+        children: (0, oU.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: TO
+          children: nU
         })
       })
     }
-    var tO = MO(10125),
-      oO = MO(964),
-      vO = MO(1035),
-      VO = MO(5689);
-    const bO = {
+    var sU = eU(10450),
+      bU = eU(1032),
+      MU = eU(1109),
+      xU = eU(5877);
+    const vU = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -750,472 +750,472 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function GO(OO) {
+    function PU(UU) {
       const {
-        userContext: DO
-      } = (0, pO.d)(), [SO, HO] = (0, TO.useState)(null), [IO, uO] = (0, TO.useState)(!1), [kO, aO] = (0, TO.useState)(!1), [QO, LO] = (0, TO.useState)(null), gO = null === OO || void 0 === OO ? void 0 : OO.packId, zO = null === OO || void 0 === OO ? void 0 : OO.sourceHash;
-      return (0, TO.useEffect)((() => {
-        if (uO(!1), LO(null), void 0 === gO) return;
-        let OO = !1;
-        return Promise.all([(0, CO.hasUsableWebGpuAdapter)(), (0, VO.f)()]).then((DO => {
-          let [MO, TO] = DO;
-          var SO;
-          OO || (HO(MO), uO((null === TO || void 0 === TO || null === (SO = TO.listing) || void 0 === SO ? void 0 : SO.packId) === gO && TO.listing.sourceHash === zO))
-        })).catch((DO => {
-          console.error("Failed to check whether this shader pack can be used", DO), OO || HO(!1)
+        userContext: jU
+      } = (0, fU.b)(), [FU, OU] = (0, nU.useState)(null), [pU, KU] = (0, nU.useState)(!1), [TU, wU] = (0, nU.useState)(!1), [qU, uU] = (0, nU.useState)(null), AU = null === UU || void 0 === UU ? void 0 : UU.packId, lU = null === UU || void 0 === UU ? void 0 : UU.sourceHash;
+      return (0, nU.useEffect)((() => {
+        if (KU(!1), uU(null), void 0 === AU) return;
+        let UU = !1;
+        return Promise.all([(0, HU.hasUsableWebGpuAdapter)(), (0, xU.e)()]).then((jU => {
+          let [eU, nU] = jU;
+          var FU;
+          UU || (OU(eU), KU((null === nU || void 0 === nU || null === (FU = nU.listing) || void 0 === FU ? void 0 : FU.packId) === AU && nU.listing.sourceHash === lU))
+        })).catch((jU => {
+          console.error("Failed to check whether this shader pack can be used", jU), UU || OU(!1)
         })), () => {
-          OO = !0
+          UU = !0
         }
-      }), [gO, zO]), {
-        webGpuUsable: SO,
-        inUse: IO,
-        busy: kO,
-        errorKey: QO,
+      }), [AU, lU]), {
+        webGpuUsable: FU,
+        inUse: pU,
+        busy: TU,
+        errorKey: qU,
         use: () => {
-          null !== OO && async function(OO) {
-            aO(!0), LO(null);
+          null !== UU && async function(UU) {
+            wU(!0), uU(null);
             try {
               const {
-                installListedShaderPack: TO
-              } = await Promise.all([MO.e(110), MO.e(196), MO.e(197), MO.e(203)]).then((() => MO(43720))), SO = await TO({
-                packId: OO.packId,
-                sourceHash: OO.sourceHash,
-                name: OO.name,
-                ownerName: OO.ownerName,
-                description: OO.description
+                installListedShaderPack: nU
+              } = await Promise.all([eU.e(110), eU.e(196), eU.e(197), eU.e(203)]).then((() => eU(44079))), FU = await nU({
+                packId: UU.packId,
+                sourceHash: UU.sourceHash,
+                name: UU.name,
+                ownerName: UU.ownerName,
+                description: UU.description
               });
-              if ("failed" === SO.kind) return void LO(bO[SO.reason]);
-              uO(!0), wO.d.recordShaderPackDownload(DO, OO.packId).catch((OO => {
-                console.error("Failed to count a shader pack's download", OO)
-              })), (0, tO.k)()
-            } catch (TO) {
-              console.error("Failed to use the shader pack", TO), LO("shaderPack:unexpectedError")
+              if ("failed" === FU.kind) return void uU(vU[FU.reason]);
+              KU(!0), tU.e.recordShaderPackDownload(jU, UU.packId).catch((UU => {
+                console.error("Failed to count a shader pack's download", UU)
+              })), (0, sU.l)()
+            } catch (nU) {
+              console.error("Failed to use the shader pack", nU), uU("shaderPack:unexpectedError")
             } finally {
-              aO(!1)
+              wU(!1)
             }
-          }(OO)
+          }(UU)
         }
       }
     }
 
-    function nO(OO) {
+    function dU(UU) {
       let {
-        packUse: DO
-      } = OO;
+        packUse: jU
+      } = UU;
       const {
-        t: MO
-      } = (0, ZO.E)(), {
-        webGpuUsable: TO,
-        inUse: SO,
-        busy: HO,
-        errorKey: IO,
-        use: uO
-      } = DO, kO = (0, vO.e)(), aO = SO && !kO;
-      return (0, eO.jsxs)("div", {
+        t: eU
+      } = (0, DU.P)(), {
+        webGpuUsable: nU,
+        inUse: FU,
+        busy: OU,
+        errorKey: pU,
+        use: KU
+      } = jU, TU = (0, MU.c)(), wU = FU && !TU;
+      return (0, oU.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, eO.jsxs)(LO.m, {
-          disabled: !0 !== TO || SO || kO,
-          loading: HO,
-          onClick: uO,
-          children: [(0, eO.jsx)(AO.b, {
-            name: aO ? "check" : "download"
-          }), " ", MO(aO ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), kO && (0, eO.jsx)("div", {
+        children: [(0, oU.jsxs)(uU.o, {
+          disabled: !0 !== nU || FU || TU,
+          loading: OU,
+          onClick: KU,
+          children: [(0, oU.jsx)(cU.c, {
+            name: wU ? "check" : "download"
+          }), " ", eU(wU ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), TU && (0, oU.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: MO("shaderPack:pausedOnIos")
-        }), !kO && !1 === TO && (0, eO.jsx)("div", {
+          children: eU("shaderPack:pausedOnIos")
+        }), !TU && !1 === nU && (0, oU.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: MO((0, oO.l)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), IO && (0, eO.jsx)("div", {
+          children: eU((0, bU.k)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), pU && (0, oU.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: MO(IO)
+          children: eU(pU)
         })]
       })
     }
 
-    function OD() {
-      var OO;
+    function Uj() {
+      var UU;
       const {
-        t: DO
-      } = (0, ZO.E)(), MO = (0, QO.useNavigatePreserveSearch)(), {
-        packId: HO
-      } = (0, SO.z)(), {
-        userContext: IO,
-        isUserContextUpdating: uO
-      } = (0, pO.d)(), [zO, PO] = (0, TO.useState)(null), [xO, CO] = (0, TO.useState)(null), [KO, UO] = (0, TO.useState)(0), sO = (0, TO.useRef)(0);
+        t: jU
+      } = (0, DU.P)(), eU = (0, qU.useNavigatePreserveSearch)(), {
+        packId: OU
+      } = (0, FU.A)(), {
+        userContext: pU,
+        isUserContextUpdating: KU
+      } = (0, fU.b)(), [lU, WU] = (0, nU.useState)(null), [aU, HU] = (0, nU.useState)(null), [RU, LU] = (0, nU.useState)(0), SU = (0, nU.useRef)(0);
 
-      function AO() {
-        var OO;
-        null !== (OO = (0, QO.getPreviousLocation)()) && void 0 !== OO && OO.startsWith(jO.V) ? MO(-1) : MO(jO.V)
-      }(0, XO.e)(AO), (0, dO.b)(), (0, TO.useEffect)((() => {
-        if (uO || void 0 === HO) return;
-        const OO = ++sO.current;
-        CO(null), wO.d.getShaderPack(IO, HO).then((DO => {
-          sO.current === OO && PO(DO)
-        })).catch((DO => {
-          sO.current === OO && (console.error("Failed to get the shader pack", DO), PO(null), CO({
-            error: DO
+      function cU() {
+        var UU;
+        null !== (UU = (0, qU.getPreviousLocation)()) && void 0 !== UU && UU.startsWith(XU.T) ? eU(-1) : eU(XU.T)
+      }(0, zU.c)(cU), (0, hU.b)(), (0, nU.useEffect)((() => {
+        if (KU || void 0 === OU) return;
+        const UU = ++SU.current;
+        HU(null), tU.e.getShaderPack(pU, OU).then((jU => {
+          SU.current === UU && WU(jU)
+        })).catch((jU => {
+          SU.current === UU && (console.error("Failed to get the shader pack", jU), WU(null), HU({
+            error: jU
           }))
         }))
-      }), [HO, IO, uO, KO]);
-      const RO = () => {
-          UO((OO => OO + 1))
+      }), [OU, pU, KU, RU]);
+      const NU = () => {
+          LU((UU => UU + 1))
         },
-        yO = (null === zO || void 0 === zO ? void 0 : zO.packId) === HO ? zO : null,
-        YO = (0, dO.j)(),
-        WO = GO(null !== (OO = null === yO || void 0 === yO ? void 0 : yO.live) && void 0 !== OO ? OO : null),
-        fO = null !== yO && void 0 !== yO && yO.live ? (0, eO.jsx)(DD, {
-          item: yO.live,
-          favourites: YO,
-          packUse: WO
+        EU = (null === lU || void 0 === lU ? void 0 : lU.packId) === OU ? lU : null,
+        ZU = (0, hU.i)(),
+        rU = PU(null !== (UU = null === EU || void 0 === EU ? void 0 : EU.live) && void 0 !== UU ? UU : null),
+        YU = null !== EU && void 0 !== EU && EU.live ? (0, oU.jsx)(jj, {
+          item: EU.live,
+          favourites: ZU,
+          packUse: rU
         }) : null;
-      return (0, eO.jsxs)("article", {
+      return (0, oU.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== yO && (0, eO.jsx)(EO.c, {
-          meta: (0, kO.R)(yO.name)
-        }), (0, eO.jsx)(gO.d, {
-          onClick: AO,
-          children: DO("shaderPackListing:backToPacks")
-        }), null === yO && null === xO && (0, eO.jsx)("div", {
+        children: [null !== EU && (0, oU.jsx)(JU.d, {
+          meta: (0, TU._)(EU.name)
+        }), (0, oU.jsx)(AU.d, {
+          onClick: cU,
+          children: jU("shaderPackListing:backToPacks")
+        }), null === EU && null === aU && (0, oU.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, eO.jsx)(aO.c, {})
-        }), null !== xO && (0, eO.jsxs)("div", {
+          children: (0, oU.jsx)(wU.e, {})
+        }), null !== aU && (0, oU.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, jO.y)(xO.error, DO, "shaderPackListing:loadPackFailed"), (0, eO.jsx)(LO.f, {
-            onClick: RO,
-            children: DO("general:tryAgain")
+          children: [(0, XU.z)(aU.error, jU, "shaderPackListing:loadPackFailed"), (0, oU.jsx)(uU.f, {
+            onClick: NU,
+            children: jU("general:tryAgain")
           })]
-        }), null !== yO && null === xO && (0, eO.jsxs)("div", {
+        }), null !== EU && null === aU && (0, oU.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, eO.jsxs)("header", {
+          children: [(0, oU.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, eO.jsx)("h1", {
+            children: [(0, oU.jsx)("h1", {
               className: "FullyFancyText",
-              children: yO.name
-            }), fO]
-          }), yO.live && (0, eO.jsx)(cO, {
-            item: yO.live
-          }), yO.live && (0, eO.jsx)(MD, {
-            item: yO.live,
-            ownerPreview: yO.ownerPreview,
-            bloxdhubSlug: yO.bloxdhubSlug,
-            actions: fO
-          }), yO.owner && (0, eO.jsx)(iO, {
-            details: yO,
-            owner: yO.owner,
-            onChanged: RO
+              children: EU.name
+            }), YU]
+          }), EU.live && (0, oU.jsx)(gU, {
+            item: EU.live
+          }), EU.live && (0, oU.jsx)(ej, {
+            item: EU.live,
+            ownerPreview: EU.ownerPreview,
+            bloxdhubSlug: EU.bloxdhubSlug,
+            actions: YU
+          }), EU.owner && (0, oU.jsx)(BU, {
+            details: EU,
+            owner: EU.owner,
+            onChanged: NU
           })]
         })]
       })
     }
 
-    function DD(OO) {
+    function jj(UU) {
       let {
-        item: DO,
-        favourites: MO,
-        packUse: TO
-      } = OO;
-      const SO = MO.isFavourite(DO.packId);
-      return (0, eO.jsxs)("div", {
+        item: jU,
+        favourites: eU,
+        packUse: nU
+      } = UU;
+      const FU = eU.isFavourite(jU.packId);
+      return (0, oU.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [CO.featureFlags.settings.canUseShaderPacks && (0, eO.jsx)(nO, {
-          packUse: TO
-        }), (0, eO.jsx)(LO.y, {
+        children: [HU.featureFlags.settings.canUseShaderPacks && (0, oU.jsx)(dU, {
+          packUse: nU
+        }), (0, oU.jsx)(uU.A, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            MO.toggle(DO.packId)
+            eU.toggle(jU.packId)
           },
-          isLiked: !0 === SO,
-          isLoading: null === SO
+          isLiked: !0 === FU,
+          isLoading: null === FU
         })]
       })
     }
 
-    function MD(OO) {
+    function ej(UU) {
       let {
-        item: DO,
-        ownerPreview: MO,
-        bloxdhubSlug: TO,
-        actions: SO
-      } = OO;
+        item: jU,
+        ownerPreview: eU,
+        bloxdhubSlug: nU,
+        actions: FU
+      } = UU;
       const {
-        t: uO
-      } = (0, ZO.E)(), kO = (0, xO.p)(), aO = null === TO ? null : (0, HO.i)(TO);
-      return (0, eO.jsxs)("div", {
+        t: KU
+      } = (0, DU.P)(), TU = (0, aU.q)(), wU = null === nU ? null : (0, OU.d)(nU);
+      return (0, oU.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [DO.description && (0, eO.jsx)("p", {
+        children: [jU.description && (0, oU.jsx)("p", {
           className: "ShaderPackDescription",
-          children: DO.description
-        }), (0, eO.jsxs)("div", {
+          children: jU.description
+        }), (0, oU.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== MO || null !== aO) && (0, eO.jsx)("div", {
+          children: [(null !== eU || null !== wU) && (0, oU.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== MO ? (0, eO.jsxs)(eO.Fragment, {
-              children: [(0, eO.jsx)(PO.h, {
-                playerSocialPreview: MO,
+            children: null !== eU ? (0, oU.jsxs)(oU.Fragment, {
+              children: [(0, oU.jsx)(WU.f, {
+                playerSocialPreview: eU,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== aO && (0, eO.jsx)("a", {
+              }), null !== wU && (0, oU.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: aO,
+                href: wU,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, eO.jsx)("img", {
-                  src: KO,
-                  alt: HO.e
+                children: (0, oU.jsx)("img", {
+                  src: RU,
+                  alt: OU.b
                 })
               })]
-            }) : (0, eO.jsxs)("a", {
+            }) : (0, oU.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: aO,
+              href: wU,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [HO.e, (0, eO.jsx)("img", {
-                src: KO,
+              children: [OU.b, (0, oU.jsx)("img", {
+                src: RU,
                 alt: ""
               })]
             })
-          }), jO.C.filter((OO => DO.features.includes(OO))).map((OO => (0, eO.jsx)(QO.LinkPreserveSearch, {
+          }), XU.A.filter((UU => jU.features.includes(UU))).map((UU => (0, oU.jsx)(qU.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, jO.O)(OO),
-            children: uO(jO.P[OO])
-          }, OO)))]
-        }), SO, (0, eO.jsxs)("dl", {
+            to: (0, XU.J)(UU),
+            children: KU(XU.N[UU])
+          }, UU)))]
+        }), FU, (0, oU.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, eO.jsxs)("div", {
-            children: [(0, eO.jsx)("dt", {
-              children: uO("shaderPackListing:downloads")
-            }), (0, eO.jsx)("dd", {
-              children: (0, IO.M)(DO.downloads)
+          children: [(0, oU.jsxs)("div", {
+            children: [(0, oU.jsx)("dt", {
+              children: KU("shaderPackListing:downloads")
+            }), (0, oU.jsx)("dd", {
+              children: (0, pU.H)(jU.downloads)
             })]
-          }), (0, eO.jsx)(TD, {
-            label: uO("shaderPackListing:updated"),
-            time: DO.listedUpdatedAt,
-            now: kO
-          }), (0, eO.jsx)(TD, {
-            label: uO("shaderPackListing:created"),
-            time: DO.publishedAt,
-            now: kO
-          }), null !== DO.gpuCost && (0, eO.jsxs)("div", {
-            children: [(0, eO.jsx)("dt", {
-              children: uO("shaderPackListing:lag")
-            }), (0, eO.jsx)("dd", {
-              children: uO("shaderPackListing:lagPercent", {
-                percent: String((0, jO.U)(DO.gpuCost))
+          }), (0, oU.jsx)(nj, {
+            label: KU("shaderPackListing:updated"),
+            time: jU.listedUpdatedAt,
+            now: TU
+          }), (0, oU.jsx)(nj, {
+            label: KU("shaderPackListing:created"),
+            time: jU.publishedAt,
+            now: TU
+          }), null !== jU.gpuCost && (0, oU.jsxs)("div", {
+            children: [(0, oU.jsx)("dt", {
+              children: KU("shaderPackListing:lag")
+            }), (0, oU.jsx)("dd", {
+              children: KU("shaderPackListing:lagPercent", {
+                percent: String((0, XU.S)(jU.gpuCost))
               })
             })]
-          }), (0, eO.jsxs)("div", {
-            children: [(0, eO.jsx)("dt", {
-              children: uO("shaderPackListing:size")
-            }), (0, eO.jsx)("dd", {
-              children: uO("shaderPackListing:sizeValue", {
-                kilobytes: String((0, jO.R)(DO.sourceBytes))
+          }), (0, oU.jsxs)("div", {
+            children: [(0, oU.jsx)("dt", {
+              children: KU("shaderPackListing:size")
+            }), (0, oU.jsx)("dd", {
+              children: KU("shaderPackListing:sizeValue", {
+                kilobytes: String((0, XU.Q)(jU.sourceBytes))
               })
             })]
-          }), (0, eO.jsxs)("div", {
-            children: [(0, eO.jsx)("dt", {
-              children: uO("shaderPackListing:files")
-            }), (0, eO.jsx)("dd", {
-              children: DO.fileCount
+          }), (0, oU.jsxs)("div", {
+            children: [(0, oU.jsx)("dt", {
+              children: KU("shaderPackListing:files")
+            }), (0, oU.jsx)("dd", {
+              children: jU.fileCount
             })]
           })]
         })]
       })
     }
 
-    function TD(OO) {
+    function nj(UU) {
       let {
-        label: DO,
-        time: MO,
-        now: TO
-      } = OO;
+        label: jU,
+        time: eU,
+        now: nU
+      } = UU;
       const {
-        t: SO,
-        selectedLanguage: HO
-      } = (0, ZO.E)(), IO = new Date(MO);
-      let kO = IO.toLocaleDateString();
-      if (TO - MO <= 30 * uO.l) {
-        const OO = (0, ZO.q)(HO.code, "shaderPackListing:timeAgo");
-        kO = SO("shaderPackListing:timeAgo", {
-          time: (0, uO.ib)(OO, MO, TO)
+        t: FU,
+        selectedLanguage: OU
+      } = (0, DU.P)(), pU = new Date(eU);
+      let TU = pU.toLocaleDateString();
+      if (nU - eU <= 30 * KU.i) {
+        const UU = (0, DU.t)(OU.code, "shaderPackListing:timeAgo");
+        TU = FU("shaderPackListing:timeAgo", {
+          time: (0, KU.$)(UU, eU, nU)
         })
       }
-      return (0, eO.jsx)(zO.d, {
-        tooltipInner: IO.toLocaleString(),
-        children: (0, eO.jsxs)("div", {
-          children: [(0, eO.jsx)("dt", {
-            children: DO
-          }), (0, eO.jsx)("dd", {
-            children: kO
+      return (0, oU.jsx)(lU.f, {
+        tooltipInner: pU.toLocaleString(),
+        children: (0, oU.jsxs)("div", {
+          children: [(0, oU.jsx)("dt", {
+            children: jU
+          }), (0, oU.jsx)("dd", {
+            children: TU
           })]
         })
       })
     }
   },
-  10007: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO
+  10343: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => KU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1489),
-      IO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(1527),
+      pU = eU(1435);
 
-    function uO(OO) {
+    function KU(UU) {
       let {
-        item: DO,
-        className: MO
-      } = OO;
+        item: jU,
+        className: eU
+      } = UU;
       const {
-        t: TO
-      } = (0, HO.E)();
-      return null === DO.renderId || DO.previewsOutdated ? (0, IO.jsx)("div", {
-        className: SO()("ShaderPackPreviewsNotice", MO),
-        children: (0, IO.jsx)("span", {
-          children: TO(null === DO.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: nU
+      } = (0, OU.P)();
+      return null === jU.renderId || jU.previewsOutdated ? (0, pU.jsx)("div", {
+        className: FU()("ShaderPackPreviewsNotice", eU),
+        children: (0, pU.jsx)("span", {
+          children: nU(null === jU.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  10029: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO
+  10357: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => wU
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(7822),
-      IO = MO(1489),
-      uO = MO(7815),
-      kO = MO(1386);
+    var nU = eU(1406),
+      FU = eU.n(nU),
+      OU = eU(8079),
+      pU = eU(1527),
+      KU = eU(8070),
+      TU = eU(1435);
 
-    function aO(OO) {
+    function wU(UU) {
       let {
-        selected: DO,
-        onSelect: MO,
-        imageUrl: TO
-      } = OO;
+        selected: jU,
+        onSelect: eU,
+        imageUrl: nU
+      } = UU;
       const {
-        t: aO
-      } = (0, IO.E)();
-      return (0, kO.jsx)("div", {
+        t: wU
+      } = (0, pU.P)();
+      return (0, TU.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: HO.G.map((OO => {
-          const HO = TO(OO);
-          return (0, kO.jsxs)("button", {
+        children: OU.D.map((UU => {
+          const OU = nU(UU);
+          return (0, TU.jsxs)("button", {
             type: "button",
-            "aria-pressed": OO === DO,
-            className: SO()("ShaderPackViewOption", {
-              Selected: OO === DO
+            "aria-pressed": UU === jU,
+            className: FU()("ShaderPackViewOption", {
+              Selected: UU === jU
             }),
             onClick: () => {
-              MO(OO)
+              eU(UU)
             },
-            children: [null !== HO && (0, kO.jsx)("img", {
-              src: HO,
+            children: [null !== OU && (0, TU.jsx)("img", {
+              src: OU,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, kO.jsx)("span", {
+            }), (0, TU.jsx)("span", {
               className: "SmallTextBold",
-              children: aO(uO.gb[OO])
+              children: wU(KU.cb[UU])
             })]
-          }, OO)
+          }, UU)
         }))
       })
     }
   },
-  10151: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      f: () => LO
+  10477: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => OU,
+      d: () => uU
     });
-    var TO = MO(63);
-    const SO = "data-tab-swipe-ignore",
-      HO = {
-        [SO]: ""
+    var nU = eU(70);
+    const FU = "data-tab-swipe-ignore",
+      OU = {
+        [FU]: ""
       },
-      IO = 60,
-      uO = 2.5,
-      kO = 700,
-      aO = 24,
-      QO = `input, textarea, select, [contenteditable], [${SO}]`;
+      pU = 60,
+      KU = 2.5,
+      TU = 700,
+      wU = 24,
+      qU = `input, textarea, select, [contenteditable], [${FU}]`;
 
-    function LO(OO, DO, MO) {
-      const SO = (0, TO.useRef)(MO);
-      SO.current = MO, (0, TO.useEffect)((() => {
-        const MO = OO.current;
-        if (!DO || null === MO) return;
-        let TO = null;
-        const HO = OO => {
-            TO = null;
-            const DO = OO.touches[0];
-            1 !== OO.touches.length || !(OO.target instanceof Element) || DO.clientX < aO || DO.clientX > window.innerWidth - aO || null !== OO.target.closest(QO) || (TO = {
-              x: DO.clientX,
-              y: DO.clientY,
-              time: OO.timeStamp,
-              target: OO.target
+    function uU(UU, jU, eU) {
+      const FU = (0, nU.useRef)(eU);
+      FU.current = eU, (0, nU.useEffect)((() => {
+        const eU = UU.current;
+        if (!jU || null === eU) return;
+        let nU = null;
+        const OU = UU => {
+            nU = null;
+            const jU = UU.touches[0];
+            1 !== UU.touches.length || !(UU.target instanceof Element) || jU.clientX < wU || jU.clientX > window.innerWidth - wU || null !== UU.target.closest(qU) || (nU = {
+              x: jU.clientX,
+              y: jU.clientY,
+              time: UU.timeStamp,
+              target: UU.target
             })
           },
-          LO = OO => {
-            const DO = TO;
-            if (TO = null, null === DO || OO.touches.length > 0 || OO.timeStamp - DO.time > kO) return;
-            const HO = OO.changedTouches[0],
-              aO = HO.clientX - DO.x,
-              QO = HO.clientY - DO.y;
-            Math.abs(aO) >= IO && Math.abs(aO) >= uO * Math.abs(QO) && ! function(OO, DO) {
-              for (let MO = OO; null !== MO && MO !== DO; MO = MO.parentElement)
-                if (MO.scrollWidth > MO.clientWidth + 1) {
-                  const OO = getComputedStyle(MO).overflowX;
-                  if ("auto" === OO || "scroll" === OO) return !0
+          uU = UU => {
+            const jU = nU;
+            if (nU = null, null === jU || UU.touches.length > 0 || UU.timeStamp - jU.time > TU) return;
+            const OU = UU.changedTouches[0],
+              wU = OU.clientX - jU.x,
+              qU = OU.clientY - jU.y;
+            Math.abs(wU) >= pU && Math.abs(wU) >= KU * Math.abs(qU) && ! function(UU, jU) {
+              for (let eU = UU; null !== eU && eU !== jU; eU = eU.parentElement)
+                if (eU.scrollWidth > eU.clientWidth + 1) {
+                  const UU = getComputedStyle(eU).overflowX;
+                  if ("auto" === UU || "scroll" === UU) return !0
                 } return !1
-            }(DO.target, MO) && SO.current(aO < 0 ? 1 : -1)
+            }(jU.target, eU) && FU.current(wU < 0 ? 1 : -1)
           },
-          gO = () => {
-            TO = null
+          AU = () => {
+            nU = null
           };
-        return MO.addEventListener("touchstart", HO, {
+        return eU.addEventListener("touchstart", OU, {
           passive: !0
-        }), MO.addEventListener("touchend", LO, {
+        }), eU.addEventListener("touchend", uU, {
           passive: !0
-        }), MO.addEventListener("touchcancel", gO, {
+        }), eU.addEventListener("touchcancel", AU, {
           passive: !0
         }), () => {
-          MO.removeEventListener("touchstart", HO), MO.removeEventListener("touchend", LO), MO.removeEventListener("touchcancel", gO)
+          eU.removeEventListener("touchstart", OU), eU.removeEventListener("touchend", uU), eU.removeEventListener("touchcancel", AU)
         }
-      }), [OO, DO])
+      }), [UU, jU])
     }
   },
-  10116: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      h: () => IO
+  10441: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => OU,
+      h: () => pU
     });
-    var TO = MO(63);
-    const SO = new WeakMap,
-      HO = OO => {
-        var DO;
-        const MO = OO.closest("[data-pad-slider]");
-        return MO && null !== (DO = SO.get(MO)) && void 0 !== DO ? DO : null
+    var nU = eU(70);
+    const FU = new WeakMap,
+      OU = UU => {
+        var jU;
+        const eU = UU.closest("[data-pad-slider]");
+        return eU && null !== (jU = FU.get(eU)) && void 0 !== jU ? jU : null
       },
-      IO = (OO, DO) => {
-        const MO = (0, TO.useRef)(DO);
-        MO.current = DO, (0, TO.useEffect)((() => {
-          if (OO.current) return ((OO, DO) => (SO.set(OO, DO), () => {
-            SO.get(OO) === DO && SO.delete(OO)
-          }))(OO.current, {
-            adjust: OO => {
-              MO.current.adjust(OO)
+      pU = (UU, jU) => {
+        const eU = (0, nU.useRef)(jU);
+        eU.current = jU, (0, nU.useEffect)((() => {
+          if (UU.current) return ((UU, jU) => (FU.set(UU, jU), () => {
+            FU.get(UU) === jU && FU.delete(UU)
+          }))(UU.current, {
+            adjust: UU => {
+              eU.current.adjust(UU)
             },
-            setFraction: OO => {
-              MO.current.setFraction(OO)
+            setFraction: UU => {
+              eU.current.setFraction(UU)
             },
             endDrag: () => {
-              MO.current.endDrag()
+              eU.current.endDrag()
             }
           })
-        }), [OO])
+        }), [UU])
       }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

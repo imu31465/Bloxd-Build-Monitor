@@ -1,291 +1,291 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  38593: function(OO) {
-    var DO;
-    "undefined" !== typeof self && self, DO = function() {
-      return function(OO) {
-        var DO = {};
+  39005: function(UU) {
+    var jU;
+    "undefined" !== typeof self && self, jU = function() {
+      return function(UU) {
+        var jU = {};
 
-        function MO(TO) {
-          if (DO[TO]) return DO[TO].exports;
-          var SO = DO[TO] = {
-            i: TO,
+        function eU(nU) {
+          if (jU[nU]) return jU[nU].exports;
+          var FU = jU[nU] = {
+            i: nU,
             l: !1,
             exports: {}
           };
-          return OO[TO].call(SO.exports, SO, SO.exports, MO), SO.l = !0, SO.exports
+          return UU[nU].call(FU.exports, FU, FU.exports, eU), FU.l = !0, FU.exports
         }
-        return MO.m = OO, MO.c = DO, MO.d = function(OO, DO, TO) {
-          MO.o(OO, DO) || Object.defineProperty(OO, DO, {
+        return eU.m = UU, eU.c = jU, eU.d = function(UU, jU, nU) {
+          eU.o(UU, jU) || Object.defineProperty(UU, jU, {
             configurable: !1,
             enumerable: !0,
-            get: TO
+            get: nU
           })
-        }, MO.n = function(OO) {
-          var DO = OO && OO.__esModule ? function() {
-            return OO.default
+        }, eU.n = function(UU) {
+          var jU = UU && UU.__esModule ? function() {
+            return UU.default
           } : function() {
-            return OO
+            return UU
           };
-          return MO.d(DO, "a", DO), DO
-        }, MO.o = function(OO, DO) {
-          return Object.prototype.hasOwnProperty.call(OO, DO)
-        }, MO.p = "", MO(MO.s = 3)
-      }([function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+          return eU.d(jU, "a", jU), jU
+        }, eU.o = function(UU, jU) {
+          return Object.prototype.hasOwnProperty.call(UU, jU)
+        }, eU.p = "", eU(eU.s = 3)
+      }([function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = function() {
-          function OO(OO, DO) {
-            this.width = DO, this.height = OO.length / DO, this.data = OO
+        var nU = function() {
+          function UU(UU, jU) {
+            this.width = jU, this.height = UU.length / jU, this.data = UU
           }
-          return OO.createEmpty = function(DO, MO) {
-            return new OO(new Uint8ClampedArray(DO * MO), DO)
-          }, OO.prototype.get = function(OO, DO) {
-            return !(OO < 0 || OO >= this.width || DO < 0 || DO >= this.height) && !!this.data[DO * this.width + OO]
-          }, OO.prototype.set = function(OO, DO, MO) {
-            this.data[DO * this.width + OO] = MO ? 1 : 0
-          }, OO.prototype.setRegion = function(OO, DO, MO, TO, SO) {
-            for (var HO = DO; HO < DO + TO; HO++)
-              for (var IO = OO; IO < OO + MO; IO++) this.set(IO, HO, !!SO)
-          }, OO
+          return UU.createEmpty = function(jU, eU) {
+            return new UU(new Uint8ClampedArray(jU * eU), jU)
+          }, UU.prototype.get = function(UU, jU) {
+            return !(UU < 0 || UU >= this.width || jU < 0 || jU >= this.height) && !!this.data[jU * this.width + UU]
+          }, UU.prototype.set = function(UU, jU, eU) {
+            this.data[jU * this.width + UU] = eU ? 1 : 0
+          }, UU.prototype.setRegion = function(UU, jU, eU, nU, FU) {
+            for (var OU = jU; OU < jU + nU; OU++)
+              for (var pU = UU; pU < UU + eU; pU++) this.set(pU, OU, !!FU)
+          }, UU
         }();
-        DO.BitMatrix = TO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        jU.BitMatrix = nU
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(2);
-        DO.addOrSubtractGF = function(OO, DO) {
-          return OO ^ DO
+        var nU = eU(2);
+        jU.addOrSubtractGF = function(UU, jU) {
+          return UU ^ jU
         };
-        var SO = function() {
-          function OO(OO, DO, MO) {
-            this.primitive = OO, this.size = DO, this.generatorBase = MO, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var SO = 1, HO = 0; HO < this.size; HO++) this.expTable[HO] = SO, (SO *= 2) >= this.size && (SO = (SO ^ this.primitive) & this.size - 1);
-            for (HO = 0; HO < this.size - 1; HO++) this.logTable[this.expTable[HO]] = HO;
-            this.zero = new TO.default(this, Uint8ClampedArray.from([0])), this.one = new TO.default(this, Uint8ClampedArray.from([1]))
+        var FU = function() {
+          function UU(UU, jU, eU) {
+            this.primitive = UU, this.size = jU, this.generatorBase = eU, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var FU = 1, OU = 0; OU < this.size; OU++) this.expTable[OU] = FU, (FU *= 2) >= this.size && (FU = (FU ^ this.primitive) & this.size - 1);
+            for (OU = 0; OU < this.size - 1; OU++) this.logTable[this.expTable[OU]] = OU;
+            this.zero = new nU.default(this, Uint8ClampedArray.from([0])), this.one = new nU.default(this, Uint8ClampedArray.from([1]))
           }
-          return OO.prototype.multiply = function(OO, DO) {
-            return 0 === OO || 0 === DO ? 0 : this.expTable[(this.logTable[OO] + this.logTable[DO]) % (this.size - 1)]
-          }, OO.prototype.inverse = function(OO) {
-            if (0 === OO) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[OO] - 1]
-          }, OO.prototype.buildMonomial = function(OO, DO) {
-            if (OO < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === DO) return this.zero;
-            var MO = new Uint8ClampedArray(OO + 1);
-            return MO[0] = DO, new TO.default(this, MO)
-          }, OO.prototype.log = function(OO) {
-            if (0 === OO) throw new Error("Can't take log(0)");
-            return this.logTable[OO]
-          }, OO.prototype.exp = function(OO) {
-            return this.expTable[OO]
-          }, OO
+          return UU.prototype.multiply = function(UU, jU) {
+            return 0 === UU || 0 === jU ? 0 : this.expTable[(this.logTable[UU] + this.logTable[jU]) % (this.size - 1)]
+          }, UU.prototype.inverse = function(UU) {
+            if (0 === UU) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[UU] - 1]
+          }, UU.prototype.buildMonomial = function(UU, jU) {
+            if (UU < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === jU) return this.zero;
+            var eU = new Uint8ClampedArray(UU + 1);
+            return eU[0] = jU, new nU.default(this, eU)
+          }, UU.prototype.log = function(UU) {
+            if (0 === UU) throw new Error("Can't take log(0)");
+            return this.logTable[UU]
+          }, UU.prototype.exp = function(UU) {
+            return this.expTable[UU]
+          }, UU
         }();
-        DO.default = SO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        jU.default = FU
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(1),
-          SO = function() {
-            function OO(OO, DO) {
-              if (0 === DO.length) throw new Error("No coefficients.");
-              this.field = OO;
-              var MO = DO.length;
-              if (MO > 1 && 0 === DO[0]) {
-                for (var TO = 1; TO < MO && 0 === DO[TO];) TO++;
-                if (TO === MO) this.coefficients = OO.zero.coefficients;
+        var nU = eU(1),
+          FU = function() {
+            function UU(UU, jU) {
+              if (0 === jU.length) throw new Error("No coefficients.");
+              this.field = UU;
+              var eU = jU.length;
+              if (eU > 1 && 0 === jU[0]) {
+                for (var nU = 1; nU < eU && 0 === jU[nU];) nU++;
+                if (nU === eU) this.coefficients = UU.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(MO - TO);
-                  for (var SO = 0; SO < this.coefficients.length; SO++) this.coefficients[SO] = DO[TO + SO]
+                  this.coefficients = new Uint8ClampedArray(eU - nU);
+                  for (var FU = 0; FU < this.coefficients.length; FU++) this.coefficients[FU] = jU[nU + FU]
                 }
-              } else this.coefficients = DO
+              } else this.coefficients = jU
             }
-            return OO.prototype.degree = function() {
+            return UU.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, OO.prototype.isZero = function() {
+            }, UU.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, OO.prototype.getCoefficient = function(OO) {
-              return this.coefficients[this.coefficients.length - 1 - OO]
-            }, OO.prototype.addOrSubtract = function(DO) {
-              var MO;
-              if (this.isZero()) return DO;
-              if (DO.isZero()) return this;
-              var SO = this.coefficients,
-                HO = DO.coefficients;
-              SO.length > HO.length && (SO = (MO = [HO, SO])[0], HO = MO[1]);
-              for (var IO = new Uint8ClampedArray(HO.length), uO = HO.length - SO.length, kO = 0; kO < uO; kO++) IO[kO] = HO[kO];
-              for (kO = uO; kO < HO.length; kO++) IO[kO] = TO.addOrSubtractGF(SO[kO - uO], HO[kO]);
-              return new OO(this.field, IO)
-            }, OO.prototype.multiply = function(DO) {
-              if (0 === DO) return this.field.zero;
-              if (1 === DO) return this;
-              for (var MO = this.coefficients.length, TO = new Uint8ClampedArray(MO), SO = 0; SO < MO; SO++) TO[SO] = this.field.multiply(this.coefficients[SO], DO);
-              return new OO(this.field, TO)
-            }, OO.prototype.multiplyPoly = function(DO) {
-              if (this.isZero() || DO.isZero()) return this.field.zero;
-              for (var MO = this.coefficients, SO = MO.length, HO = DO.coefficients, IO = HO.length, uO = new Uint8ClampedArray(SO + IO - 1), kO = 0; kO < SO; kO++)
-                for (var aO = MO[kO], QO = 0; QO < IO; QO++) uO[kO + QO] = TO.addOrSubtractGF(uO[kO + QO], this.field.multiply(aO, HO[QO]));
-              return new OO(this.field, uO)
-            }, OO.prototype.multiplyByMonomial = function(DO, MO) {
-              if (DO < 0) throw new Error("Invalid degree less than 0");
-              if (0 === MO) return this.field.zero;
-              for (var TO = this.coefficients.length, SO = new Uint8ClampedArray(TO + DO), HO = 0; HO < TO; HO++) SO[HO] = this.field.multiply(this.coefficients[HO], MO);
-              return new OO(this.field, SO)
-            }, OO.prototype.evaluateAt = function(OO) {
-              var DO = 0;
-              if (0 === OO) return this.getCoefficient(0);
-              var MO = this.coefficients.length;
-              if (1 === OO) return this.coefficients.forEach((function(OO) {
-                DO = TO.addOrSubtractGF(DO, OO)
-              })), DO;
-              DO = this.coefficients[0];
-              for (var SO = 1; SO < MO; SO++) DO = TO.addOrSubtractGF(this.field.multiply(OO, DO), this.coefficients[SO]);
-              return DO
-            }, OO
+            }, UU.prototype.getCoefficient = function(UU) {
+              return this.coefficients[this.coefficients.length - 1 - UU]
+            }, UU.prototype.addOrSubtract = function(jU) {
+              var eU;
+              if (this.isZero()) return jU;
+              if (jU.isZero()) return this;
+              var FU = this.coefficients,
+                OU = jU.coefficients;
+              FU.length > OU.length && (FU = (eU = [OU, FU])[0], OU = eU[1]);
+              for (var pU = new Uint8ClampedArray(OU.length), KU = OU.length - FU.length, TU = 0; TU < KU; TU++) pU[TU] = OU[TU];
+              for (TU = KU; TU < OU.length; TU++) pU[TU] = nU.addOrSubtractGF(FU[TU - KU], OU[TU]);
+              return new UU(this.field, pU)
+            }, UU.prototype.multiply = function(jU) {
+              if (0 === jU) return this.field.zero;
+              if (1 === jU) return this;
+              for (var eU = this.coefficients.length, nU = new Uint8ClampedArray(eU), FU = 0; FU < eU; FU++) nU[FU] = this.field.multiply(this.coefficients[FU], jU);
+              return new UU(this.field, nU)
+            }, UU.prototype.multiplyPoly = function(jU) {
+              if (this.isZero() || jU.isZero()) return this.field.zero;
+              for (var eU = this.coefficients, FU = eU.length, OU = jU.coefficients, pU = OU.length, KU = new Uint8ClampedArray(FU + pU - 1), TU = 0; TU < FU; TU++)
+                for (var wU = eU[TU], qU = 0; qU < pU; qU++) KU[TU + qU] = nU.addOrSubtractGF(KU[TU + qU], this.field.multiply(wU, OU[qU]));
+              return new UU(this.field, KU)
+            }, UU.prototype.multiplyByMonomial = function(jU, eU) {
+              if (jU < 0) throw new Error("Invalid degree less than 0");
+              if (0 === eU) return this.field.zero;
+              for (var nU = this.coefficients.length, FU = new Uint8ClampedArray(nU + jU), OU = 0; OU < nU; OU++) FU[OU] = this.field.multiply(this.coefficients[OU], eU);
+              return new UU(this.field, FU)
+            }, UU.prototype.evaluateAt = function(UU) {
+              var jU = 0;
+              if (0 === UU) return this.getCoefficient(0);
+              var eU = this.coefficients.length;
+              if (1 === UU) return this.coefficients.forEach((function(UU) {
+                jU = nU.addOrSubtractGF(jU, UU)
+              })), jU;
+              jU = this.coefficients[0];
+              for (var FU = 1; FU < eU; FU++) jU = nU.addOrSubtractGF(this.field.multiply(UU, jU), this.coefficients[FU]);
+              return jU
+            }, UU
           }();
-        DO.default = SO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        jU.default = FU
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(4),
-          SO = MO(5),
-          HO = MO(11),
-          IO = MO(12);
+        var nU = eU(4),
+          FU = eU(5),
+          OU = eU(11),
+          pU = eU(12);
 
-        function uO(OO) {
-          var DO = IO.locate(OO);
-          if (!DO) return null;
-          for (var MO = 0, TO = DO; MO < TO.length; MO++) {
-            var uO = TO[MO],
-              kO = HO.extract(OO, uO),
-              aO = SO.decode(kO.matrix);
-            if (aO) return {
-              binaryData: aO.bytes,
-              data: aO.text,
-              chunks: aO.chunks,
-              version: aO.version,
+        function KU(UU) {
+          var jU = pU.locate(UU);
+          if (!jU) return null;
+          for (var eU = 0, nU = jU; eU < nU.length; eU++) {
+            var KU = nU[eU],
+              TU = OU.extract(UU, KU),
+              wU = FU.decode(TU.matrix);
+            if (wU) return {
+              binaryData: wU.bytes,
+              data: wU.text,
+              chunks: wU.chunks,
+              version: wU.version,
               location: {
-                topRightCorner: kO.mappingFunction(uO.dimension, 0),
-                topLeftCorner: kO.mappingFunction(0, 0),
-                bottomRightCorner: kO.mappingFunction(uO.dimension, uO.dimension),
-                bottomLeftCorner: kO.mappingFunction(0, uO.dimension),
-                topRightFinderPattern: uO.topRight,
-                topLeftFinderPattern: uO.topLeft,
-                bottomLeftFinderPattern: uO.bottomLeft,
-                bottomRightAlignmentPattern: uO.alignmentPattern
+                topRightCorner: TU.mappingFunction(KU.dimension, 0),
+                topLeftCorner: TU.mappingFunction(0, 0),
+                bottomRightCorner: TU.mappingFunction(KU.dimension, KU.dimension),
+                bottomLeftCorner: TU.mappingFunction(0, KU.dimension),
+                topRightFinderPattern: KU.topRight,
+                topLeftFinderPattern: KU.topLeft,
+                bottomLeftFinderPattern: KU.bottomLeft,
+                bottomRightAlignmentPattern: KU.alignmentPattern
               }
             }
           }
           return null
         }
-        var kO = {
+        var TU = {
           inversionAttempts: "attemptBoth"
         };
 
-        function aO(OO, DO, MO, SO) {
-          void 0 === SO && (SO = {});
-          var HO = kO;
-          Object.keys(HO || {}).forEach((function(OO) {
-            HO[OO] = SO[OO] || HO[OO]
+        function wU(UU, jU, eU, FU) {
+          void 0 === FU && (FU = {});
+          var OU = TU;
+          Object.keys(OU || {}).forEach((function(UU) {
+            OU[UU] = FU[UU] || OU[UU]
           }));
-          var IO = "attemptBoth" === HO.inversionAttempts || "invertFirst" === HO.inversionAttempts,
-            aO = "onlyInvert" === HO.inversionAttempts || "invertFirst" === HO.inversionAttempts,
-            QO = TO.binarize(OO, DO, MO, IO),
-            LO = QO.binarized,
-            gO = QO.inverted,
-            zO = uO(aO ? gO : LO);
-          return zO || "attemptBoth" !== HO.inversionAttempts && "invertFirst" !== HO.inversionAttempts || (zO = uO(aO ? LO : gO)), zO
+          var pU = "attemptBoth" === OU.inversionAttempts || "invertFirst" === OU.inversionAttempts,
+            wU = "onlyInvert" === OU.inversionAttempts || "invertFirst" === OU.inversionAttempts,
+            qU = nU.binarize(UU, jU, eU, pU),
+            uU = qU.binarized,
+            AU = qU.inverted,
+            lU = KU(wU ? AU : uU);
+          return lU || "attemptBoth" !== OU.inversionAttempts && "invertFirst" !== OU.inversionAttempts || (lU = KU(wU ? uU : AU)), lU
         }
-        aO.default = aO, DO.default = aO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        wU.default = wU, jU.default = wU
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(0);
+        var nU = eU(0);
 
-        function SO(OO, DO, MO) {
-          return OO < DO ? DO : OO > MO ? MO : OO
+        function FU(UU, jU, eU) {
+          return UU < jU ? jU : UU > eU ? eU : UU
         }
-        var HO = function() {
-          function OO(OO, DO) {
-            this.width = OO, this.data = new Uint8ClampedArray(OO * DO)
+        var OU = function() {
+          function UU(UU, jU) {
+            this.width = UU, this.data = new Uint8ClampedArray(UU * jU)
           }
-          return OO.prototype.get = function(OO, DO) {
-            return this.data[DO * this.width + OO]
-          }, OO.prototype.set = function(OO, DO, MO) {
-            this.data[DO * this.width + OO] = MO
-          }, OO
+          return UU.prototype.get = function(UU, jU) {
+            return this.data[jU * this.width + UU]
+          }, UU.prototype.set = function(UU, jU, eU) {
+            this.data[jU * this.width + UU] = eU
+          }, UU
         }();
-        DO.binarize = function(OO, DO, MO, IO) {
-          if (OO.length !== DO * MO * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var uO = new HO(DO, MO), kO = 0; kO < DO; kO++)
-            for (var aO = 0; aO < MO; aO++) {
-              var QO = OO[4 * (aO * DO + kO) + 0],
-                LO = OO[4 * (aO * DO + kO) + 1],
-                gO = OO[4 * (aO * DO + kO) + 2];
-              uO.set(kO, aO, .2126 * QO + .7152 * LO + .0722 * gO)
+        jU.binarize = function(UU, jU, eU, pU) {
+          if (UU.length !== jU * eU * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var KU = new OU(jU, eU), TU = 0; TU < jU; TU++)
+            for (var wU = 0; wU < eU; wU++) {
+              var qU = UU[4 * (wU * jU + TU) + 0],
+                uU = UU[4 * (wU * jU + TU) + 1],
+                AU = UU[4 * (wU * jU + TU) + 2];
+              KU.set(TU, wU, .2126 * qU + .7152 * uU + .0722 * AU)
             }
-          for (var zO = Math.ceil(DO / 8), EO = Math.ceil(MO / 8), PO = new HO(zO, EO), xO = 0; xO < EO; xO++)
-            for (var XO = 0; XO < zO; XO++) {
-              var pO = 0,
-                wO = 1 / 0,
-                CO = 0;
-              for (aO = 0; aO < 8; aO++)
-                for (kO = 0; kO < 8; kO++) {
-                  var ZO = uO.get(8 * XO + kO, 8 * xO + aO);
-                  pO += ZO, wO = Math.min(wO, ZO), CO = Math.max(CO, ZO)
+          for (var lU = Math.ceil(jU / 8), JU = Math.ceil(eU / 8), WU = new OU(lU, JU), aU = 0; aU < JU; aU++)
+            for (var zU = 0; zU < lU; zU++) {
+              var fU = 0,
+                tU = 1 / 0,
+                HU = 0;
+              for (wU = 0; wU < 8; wU++)
+                for (TU = 0; TU < 8; TU++) {
+                  var DU = KU.get(8 * zU + TU, 8 * aU + wU);
+                  fU += DU, tU = Math.min(tU, DU), HU = Math.max(HU, DU)
                 }
-              var KO = pO / Math.pow(8, 2);
-              if (CO - wO <= 24 && (KO = wO / 2, xO > 0 && XO > 0)) {
-                var UO = (PO.get(XO, xO - 1) + 2 * PO.get(XO - 1, xO) + PO.get(XO - 1, xO - 1)) / 4;
-                wO < UO && (KO = UO)
+              var RU = fU / Math.pow(8, 2);
+              if (HU - tU <= 24 && (RU = tU / 2, aU > 0 && zU > 0)) {
+                var LU = (WU.get(zU, aU - 1) + 2 * WU.get(zU - 1, aU) + WU.get(zU - 1, aU - 1)) / 4;
+                tU < LU && (RU = LU)
               }
-              PO.set(XO, xO, KO)
+              WU.set(zU, aU, RU)
             }
-          var sO = TO.BitMatrix.createEmpty(DO, MO),
-            AO = null;
-          for (IO && (AO = TO.BitMatrix.createEmpty(DO, MO)), xO = 0; xO < EO; xO++)
-            for (XO = 0; XO < zO; XO++) {
-              for (var RO = SO(XO, 2, zO - 3), jO = SO(xO, 2, EO - 3), eO = (pO = 0, -2); eO <= 2; eO++)
-                for (var yO = -2; yO <= 2; yO++) pO += PO.get(RO + eO, jO + yO);
-              var iO = pO / 25;
-              for (eO = 0; eO < 8; eO++)
-                for (yO = 0; yO < 8; yO++) {
-                  kO = 8 * XO + eO, aO = 8 * xO + yO;
-                  var YO = uO.get(kO, aO);
-                  sO.set(kO, aO, YO <= iO), IO && AO.set(kO, aO, !(YO <= iO))
+          var SU = nU.BitMatrix.createEmpty(jU, eU),
+            cU = null;
+          for (pU && (cU = nU.BitMatrix.createEmpty(jU, eU)), aU = 0; aU < JU; aU++)
+            for (zU = 0; zU < lU; zU++) {
+              for (var NU = FU(zU, 2, lU - 3), XU = FU(aU, 2, JU - 3), oU = (fU = 0, -2); oU <= 2; oU++)
+                for (var EU = -2; EU <= 2; EU++) fU += WU.get(NU + oU, XU + EU);
+              var BU = fU / 25;
+              for (oU = 0; oU < 8; oU++)
+                for (EU = 0; EU < 8; EU++) {
+                  TU = 8 * zU + oU, wU = 8 * aU + EU;
+                  var ZU = KU.get(TU, wU);
+                  SU.set(TU, wU, ZU <= BU), pU && cU.set(TU, wU, !(ZU <= BU))
                 }
             }
-          return IO ? {
-            binarized: sO,
-            inverted: AO
+          return pU ? {
+            binarized: SU,
+            inverted: cU
           } : {
-            binarized: sO
+            binarized: SU
           }
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(0),
-          SO = MO(6),
-          HO = MO(9),
-          IO = MO(10);
+        var nU = eU(0),
+          FU = eU(6),
+          OU = eU(9),
+          pU = eU(10);
 
-        function uO(OO, DO) {
-          for (var MO = OO ^ DO, TO = 0; MO;) TO++, MO &= MO - 1;
-          return TO
+        function KU(UU, jU) {
+          for (var eU = UU ^ jU, nU = 0; eU;) nU++, eU &= eU - 1;
+          return nU
         }
 
-        function kO(OO, DO) {
-          return DO << 1 | OO
+        function TU(UU, jU) {
+          return jU << 1 | UU
         }
-        var aO = [{
+        var wU = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          QO = [function(OO) {
-            return (OO.y + OO.x) % 2 === 0
-          }, function(OO) {
-            return OO.y % 2 === 0
-          }, function(OO) {
-            return OO.x % 3 === 0
-          }, function(OO) {
-            return (OO.y + OO.x) % 3 === 0
-          }, function(OO) {
-            return (Math.floor(OO.y / 2) + Math.floor(OO.x / 3)) % 2 === 0
-          }, function(OO) {
-            return OO.x * OO.y % 2 + OO.x * OO.y % 3 === 0
-          }, function(OO) {
-            return (OO.y * OO.x % 2 + OO.y * OO.x % 3) % 2 === 0
-          }, function(OO) {
-            return ((OO.y + OO.x) % 2 + OO.y * OO.x % 3) % 2 === 0
+          qU = [function(UU) {
+            return (UU.y + UU.x) % 2 === 0
+          }, function(UU) {
+            return UU.y % 2 === 0
+          }, function(UU) {
+            return UU.x % 3 === 0
+          }, function(UU) {
+            return (UU.y + UU.x) % 3 === 0
+          }, function(UU) {
+            return (Math.floor(UU.y / 2) + Math.floor(UU.x / 3)) % 2 === 0
+          }, function(UU) {
+            return UU.x * UU.y % 2 + UU.x * UU.y % 3 === 0
+          }, function(UU) {
+            return (UU.y * UU.x % 2 + UU.y * UU.x % 3) % 2 === 0
+          }, function(UU) {
+            return ((UU.y + UU.x) % 2 + UU.y * UU.x % 3) % 2 === 0
           }];
 
-        function LO(OO, DO, MO) {
-          for (var SO = QO[MO.dataMask], HO = OO.height, IO = function(OO) {
-              var DO = 17 + 4 * OO.versionNumber,
-                MO = TO.BitMatrix.createEmpty(DO, DO);
-              MO.setRegion(0, 0, 9, 9, !0), MO.setRegion(DO - 8, 0, 8, 9, !0), MO.setRegion(0, DO - 8, 9, 8, !0);
-              for (var SO = 0, HO = OO.alignmentPatternCenters; SO < HO.length; SO++)
-                for (var IO = HO[SO], uO = 0, kO = OO.alignmentPatternCenters; uO < kO.length; uO++) {
-                  var aO = kO[uO];
-                  6 === IO && 6 === aO || 6 === IO && aO === DO - 7 || IO === DO - 7 && 6 === aO || MO.setRegion(IO - 2, aO - 2, 5, 5, !0)
+        function uU(UU, jU, eU) {
+          for (var FU = qU[eU.dataMask], OU = UU.height, pU = function(UU) {
+              var jU = 17 + 4 * UU.versionNumber,
+                eU = nU.BitMatrix.createEmpty(jU, jU);
+              eU.setRegion(0, 0, 9, 9, !0), eU.setRegion(jU - 8, 0, 8, 9, !0), eU.setRegion(0, jU - 8, 9, 8, !0);
+              for (var FU = 0, OU = UU.alignmentPatternCenters; FU < OU.length; FU++)
+                for (var pU = OU[FU], KU = 0, TU = UU.alignmentPatternCenters; KU < TU.length; KU++) {
+                  var wU = TU[KU];
+                  6 === pU && 6 === wU || 6 === pU && wU === jU - 7 || pU === jU - 7 && 6 === wU || eU.setRegion(pU - 2, wU - 2, 5, 5, !0)
                 }
-              return MO.setRegion(6, 9, 1, DO - 17, !0), MO.setRegion(9, 6, DO - 17, 1, !0), OO.versionNumber > 6 && (MO.setRegion(DO - 11, 0, 3, 6, !0), MO.setRegion(0, DO - 11, 6, 3, !0)), MO
-            }(DO), uO = [], aO = 0, LO = 0, gO = !0, zO = HO - 1; zO > 0; zO -= 2) {
-            6 === zO && zO--;
-            for (var EO = 0; EO < HO; EO++)
-              for (var PO = gO ? HO - 1 - EO : EO, xO = 0; xO < 2; xO++) {
-                var XO = zO - xO;
-                if (!IO.get(XO, PO)) {
-                  LO++;
-                  var pO = OO.get(XO, PO);
-                  SO({
-                    y: PO,
-                    x: XO
-                  }) && (pO = !pO), aO = kO(pO, aO), 8 === LO && (uO.push(aO), LO = 0, aO = 0)
+              return eU.setRegion(6, 9, 1, jU - 17, !0), eU.setRegion(9, 6, jU - 17, 1, !0), UU.versionNumber > 6 && (eU.setRegion(jU - 11, 0, 3, 6, !0), eU.setRegion(0, jU - 11, 6, 3, !0)), eU
+            }(jU), KU = [], wU = 0, uU = 0, AU = !0, lU = OU - 1; lU > 0; lU -= 2) {
+            6 === lU && lU--;
+            for (var JU = 0; JU < OU; JU++)
+              for (var WU = AU ? OU - 1 - JU : JU, aU = 0; aU < 2; aU++) {
+                var zU = lU - aU;
+                if (!pU.get(zU, WU)) {
+                  uU++;
+                  var fU = UU.get(zU, WU);
+                  FU({
+                    y: WU,
+                    x: zU
+                  }) && (fU = !fU), wU = TU(fU, wU), 8 === uU && (KU.push(wU), uU = 0, wU = 0)
                 }
               }
-            gO = !gO
+            AU = !AU
           }
-          return uO
+          return KU
         }
 
-        function gO(OO) {
-          var DO = function(OO) {
-            var DO = OO.height,
-              MO = Math.floor((DO - 17) / 4);
-            if (MO <= 6) return IO.VERSIONS[MO - 1];
-            for (var TO = 0, SO = 5; SO >= 0; SO--)
-              for (var HO = DO - 9; HO >= DO - 11; HO--) TO = kO(OO.get(HO, SO), TO);
-            var aO = 0;
-            for (HO = 5; HO >= 0; HO--)
-              for (SO = DO - 9; SO >= DO - 11; SO--) aO = kO(OO.get(HO, SO), aO);
-            for (var QO, LO = 1 / 0, gO = 0, zO = IO.VERSIONS; gO < zO.length; gO++) {
-              var EO = zO[gO];
-              if (EO.infoBits === TO || EO.infoBits === aO) return EO;
-              var PO = uO(TO, EO.infoBits);
-              PO < LO && (QO = EO, LO = PO), (PO = uO(aO, EO.infoBits)) < LO && (QO = EO, LO = PO)
+        function AU(UU) {
+          var jU = function(UU) {
+            var jU = UU.height,
+              eU = Math.floor((jU - 17) / 4);
+            if (eU <= 6) return pU.VERSIONS[eU - 1];
+            for (var nU = 0, FU = 5; FU >= 0; FU--)
+              for (var OU = jU - 9; OU >= jU - 11; OU--) nU = TU(UU.get(OU, FU), nU);
+            var wU = 0;
+            for (OU = 5; OU >= 0; OU--)
+              for (FU = jU - 9; FU >= jU - 11; FU--) wU = TU(UU.get(OU, FU), wU);
+            for (var qU, uU = 1 / 0, AU = 0, lU = pU.VERSIONS; AU < lU.length; AU++) {
+              var JU = lU[AU];
+              if (JU.infoBits === nU || JU.infoBits === wU) return JU;
+              var WU = KU(nU, JU.infoBits);
+              WU < uU && (qU = JU, uU = WU), (WU = KU(wU, JU.infoBits)) < uU && (qU = JU, uU = WU)
             }
-            return LO <= 3 ? QO : void 0
-          }(OO);
-          if (!DO) return null;
-          var MO = function(OO) {
-            for (var DO = 0, MO = 0; MO <= 8; MO++) 6 !== MO && (DO = kO(OO.get(MO, 8), DO));
-            for (var TO = 7; TO >= 0; TO--) 6 !== TO && (DO = kO(OO.get(8, TO), DO));
-            var SO = OO.height,
-              HO = 0;
-            for (TO = SO - 1; TO >= SO - 7; TO--) HO = kO(OO.get(8, TO), HO);
-            for (MO = SO - 8; MO < SO; MO++) HO = kO(OO.get(MO, 8), HO);
-            for (var IO = 1 / 0, QO = null, LO = 0, gO = aO; LO < gO.length; LO++) {
-              var zO = gO[LO],
-                EO = zO.bits,
-                PO = zO.formatInfo;
-              if (EO === DO || EO === HO) return PO;
-              var xO = uO(DO, EO);
-              xO < IO && (QO = PO, IO = xO), DO !== HO && (xO = uO(HO, EO)) < IO && (QO = PO, IO = xO)
+            return uU <= 3 ? qU : void 0
+          }(UU);
+          if (!jU) return null;
+          var eU = function(UU) {
+            for (var jU = 0, eU = 0; eU <= 8; eU++) 6 !== eU && (jU = TU(UU.get(eU, 8), jU));
+            for (var nU = 7; nU >= 0; nU--) 6 !== nU && (jU = TU(UU.get(8, nU), jU));
+            var FU = UU.height,
+              OU = 0;
+            for (nU = FU - 1; nU >= FU - 7; nU--) OU = TU(UU.get(8, nU), OU);
+            for (eU = FU - 8; eU < FU; eU++) OU = TU(UU.get(eU, 8), OU);
+            for (var pU = 1 / 0, qU = null, uU = 0, AU = wU; uU < AU.length; uU++) {
+              var lU = AU[uU],
+                JU = lU.bits,
+                WU = lU.formatInfo;
+              if (JU === jU || JU === OU) return WU;
+              var aU = KU(jU, JU);
+              aU < pU && (qU = WU, pU = aU), jU !== OU && (aU = KU(OU, JU)) < pU && (qU = WU, pU = aU)
             }
-            return IO <= 3 ? QO : null
-          }(OO);
-          if (!MO) return null;
-          var TO = function(OO, DO, MO) {
-            var TO = DO.errorCorrectionLevels[MO],
-              SO = [],
-              HO = 0;
-            if (TO.ecBlocks.forEach((function(OO) {
-                for (var DO = 0; DO < OO.numBlocks; DO++) SO.push({
-                  numDataCodewords: OO.dataCodewordsPerBlock,
+            return pU <= 3 ? qU : null
+          }(UU);
+          if (!eU) return null;
+          var nU = function(UU, jU, eU) {
+            var nU = jU.errorCorrectionLevels[eU],
+              FU = [],
+              OU = 0;
+            if (nU.ecBlocks.forEach((function(UU) {
+                for (var jU = 0; jU < UU.numBlocks; jU++) FU.push({
+                  numDataCodewords: UU.dataCodewordsPerBlock,
                   codewords: []
-                }), HO += OO.dataCodewordsPerBlock + TO.ecCodewordsPerBlock
-              })), OO.length < HO) return null;
-            OO = OO.slice(0, HO);
-            for (var IO = TO.ecBlocks[0].dataCodewordsPerBlock, uO = 0; uO < IO; uO++)
-              for (var kO = 0, aO = SO; kO < aO.length; kO++) aO[kO].codewords.push(OO.shift());
-            if (TO.ecBlocks.length > 1) {
-              var QO = TO.ecBlocks[0].numBlocks,
-                LO = TO.ecBlocks[1].numBlocks;
-              for (uO = 0; uO < LO; uO++) SO[QO + uO].codewords.push(OO.shift())
+                }), OU += UU.dataCodewordsPerBlock + nU.ecCodewordsPerBlock
+              })), UU.length < OU) return null;
+            UU = UU.slice(0, OU);
+            for (var pU = nU.ecBlocks[0].dataCodewordsPerBlock, KU = 0; KU < pU; KU++)
+              for (var TU = 0, wU = FU; TU < wU.length; TU++) wU[TU].codewords.push(UU.shift());
+            if (nU.ecBlocks.length > 1) {
+              var qU = nU.ecBlocks[0].numBlocks,
+                uU = nU.ecBlocks[1].numBlocks;
+              for (KU = 0; KU < uU; KU++) FU[qU + KU].codewords.push(UU.shift())
             }
-            for (; OO.length > 0;)
-              for (var gO = 0, zO = SO; gO < zO.length; gO++) zO[gO].codewords.push(OO.shift());
-            return SO
-          }(LO(OO, DO, MO), DO, MO.errorCorrectionLevel);
-          if (!TO) return null;
-          for (var QO = TO.reduce((function(OO, DO) {
-              return OO + DO.numDataCodewords
-            }), 0), gO = new Uint8ClampedArray(QO), zO = 0, EO = 0, PO = TO; EO < PO.length; EO++) {
-            var xO = PO[EO],
-              XO = HO.decode(xO.codewords, xO.codewords.length - xO.numDataCodewords);
-            if (!XO) return null;
-            for (var pO = 0; pO < xO.numDataCodewords; pO++) gO[zO++] = XO[pO]
+            for (; UU.length > 0;)
+              for (var AU = 0, lU = FU; AU < lU.length; AU++) lU[AU].codewords.push(UU.shift());
+            return FU
+          }(uU(UU, jU, eU), jU, eU.errorCorrectionLevel);
+          if (!nU) return null;
+          for (var qU = nU.reduce((function(UU, jU) {
+              return UU + jU.numDataCodewords
+            }), 0), AU = new Uint8ClampedArray(qU), lU = 0, JU = 0, WU = nU; JU < WU.length; JU++) {
+            var aU = WU[JU],
+              zU = OU.decode(aU.codewords, aU.codewords.length - aU.numDataCodewords);
+            if (!zU) return null;
+            for (var fU = 0; fU < aU.numDataCodewords; fU++) AU[lU++] = zU[fU]
           }
           try {
-            return SO.decode(gO, DO.versionNumber)
-          } catch (wO) {
+            return FU.decode(AU, jU.versionNumber)
+          } catch (tU) {
             return null
           }
         }
-        DO.decode = function(OO) {
-          if (null == OO) return null;
-          var DO = gO(OO);
-          if (DO) return DO;
-          for (var MO = 0; MO < OO.width; MO++)
-            for (var TO = MO + 1; TO < OO.height; TO++) OO.get(MO, TO) !== OO.get(TO, MO) && (OO.set(MO, TO, !OO.get(MO, TO)), OO.set(TO, MO, !OO.get(TO, MO)));
-          return gO(OO)
+        jU.decode = function(UU) {
+          if (null == UU) return null;
+          var jU = AU(UU);
+          if (jU) return jU;
+          for (var eU = 0; eU < UU.width; eU++)
+            for (var nU = eU + 1; nU < UU.height; nU++) UU.get(eU, nU) !== UU.get(nU, eU) && (UU.set(eU, nU, !UU.get(eU, nU)), UU.set(nU, eU, !UU.get(nU, eU)));
+          return AU(UU)
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO, SO, HO = MO(7),
-          IO = MO(8);
+        var nU, FU, OU = eU(7),
+          pU = eU(8);
 
-        function uO(OO, DO) {
-          for (var MO = [], TO = "", SO = [10, 12, 14][DO], HO = OO.readBits(SO); HO >= 3;) {
-            if ((aO = OO.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var IO = Math.floor(aO / 100),
-              uO = Math.floor(aO / 10) % 10,
-              kO = aO % 10;
-            MO.push(48 + IO, 48 + uO, 48 + kO), TO += IO.toString() + uO.toString() + kO.toString(), HO -= 3
+        function KU(UU, jU) {
+          for (var eU = [], nU = "", FU = [10, 12, 14][jU], OU = UU.readBits(FU); OU >= 3;) {
+            if ((wU = UU.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var pU = Math.floor(wU / 100),
+              KU = Math.floor(wU / 10) % 10,
+              TU = wU % 10;
+            eU.push(48 + pU, 48 + KU, 48 + TU), nU += pU.toString() + KU.toString() + TU.toString(), OU -= 3
           }
-          if (2 === HO) {
-            if ((aO = OO.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            IO = Math.floor(aO / 10), uO = aO % 10, MO.push(48 + IO, 48 + uO), TO += IO.toString() + uO.toString()
-          } else if (1 === HO) {
-            var aO;
-            if ((aO = OO.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            MO.push(48 + aO), TO += aO.toString()
+          if (2 === OU) {
+            if ((wU = UU.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            pU = Math.floor(wU / 10), KU = wU % 10, eU.push(48 + pU, 48 + KU), nU += pU.toString() + KU.toString()
+          } else if (1 === OU) {
+            var wU;
+            if ((wU = UU.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            eU.push(48 + wU), nU += wU.toString()
           }
           return {
-            bytes: MO,
-            text: TO
+            bytes: eU,
+            text: nU
           }
-        }! function(OO) {
-          OO.Numeric = "numeric", OO.Alphanumeric = "alphanumeric", OO.Byte = "byte", OO.Kanji = "kanji", OO.ECI = "eci"
-        }(TO = DO.Mode || (DO.Mode = {})),
-        function(OO) {
-          OO[OO.Terminator = 0] = "Terminator", OO[OO.Numeric = 1] = "Numeric", OO[OO.Alphanumeric = 2] = "Alphanumeric", OO[OO.Byte = 4] = "Byte", OO[OO.Kanji = 8] = "Kanji", OO[OO.ECI = 7] = "ECI"
-        }(SO || (SO = {}));
-        var kO = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(UU) {
+          UU.Numeric = "numeric", UU.Alphanumeric = "alphanumeric", UU.Byte = "byte", UU.Kanji = "kanji", UU.ECI = "eci"
+        }(nU = jU.Mode || (jU.Mode = {})),
+        function(UU) {
+          UU[UU.Terminator = 0] = "Terminator", UU[UU.Numeric = 1] = "Numeric", UU[UU.Alphanumeric = 2] = "Alphanumeric", UU[UU.Byte = 4] = "Byte", UU[UU.Kanji = 8] = "Kanji", UU[UU.ECI = 7] = "ECI"
+        }(FU || (FU = {}));
+        var TU = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function aO(OO, DO) {
-          for (var MO = [], TO = "", SO = [9, 11, 13][DO], HO = OO.readBits(SO); HO >= 2;) {
-            var IO = OO.readBits(11),
-              uO = Math.floor(IO / 45),
-              aO = IO % 45;
-            MO.push(kO[uO].charCodeAt(0), kO[aO].charCodeAt(0)), TO += kO[uO] + kO[aO], HO -= 2
+        function wU(UU, jU) {
+          for (var eU = [], nU = "", FU = [9, 11, 13][jU], OU = UU.readBits(FU); OU >= 2;) {
+            var pU = UU.readBits(11),
+              KU = Math.floor(pU / 45),
+              wU = pU % 45;
+            eU.push(TU[KU].charCodeAt(0), TU[wU].charCodeAt(0)), nU += TU[KU] + TU[wU], OU -= 2
           }
-          return 1 === HO && (uO = OO.readBits(6), MO.push(kO[uO].charCodeAt(0)), TO += kO[uO]), {
-            bytes: MO,
-            text: TO
+          return 1 === OU && (KU = UU.readBits(6), eU.push(TU[KU].charCodeAt(0)), nU += TU[KU]), {
+            bytes: eU,
+            text: nU
           }
         }
 
-        function QO(OO, DO) {
-          for (var MO = [], TO = "", SO = [8, 16, 16][DO], HO = OO.readBits(SO), IO = 0; IO < HO; IO++) {
-            var uO = OO.readBits(8);
-            MO.push(uO)
+        function qU(UU, jU) {
+          for (var eU = [], nU = "", FU = [8, 16, 16][jU], OU = UU.readBits(FU), pU = 0; pU < OU; pU++) {
+            var KU = UU.readBits(8);
+            eU.push(KU)
           }
           try {
-            TO += decodeURIComponent(MO.map((function(OO) {
-              return "%" + ("0" + OO.toString(16)).substr(-2)
+            nU += decodeURIComponent(eU.map((function(UU) {
+              return "%" + ("0" + UU.toString(16)).substr(-2)
             })).join(""))
-          } catch (kO) {}
+          } catch (TU) {}
           return {
-            bytes: MO,
-            text: TO
+            bytes: eU,
+            text: nU
           }
         }
 
-        function LO(OO, DO) {
-          for (var MO = [], TO = "", SO = [8, 10, 12][DO], HO = OO.readBits(SO), uO = 0; uO < HO; uO++) {
-            var kO = OO.readBits(13),
-              aO = Math.floor(kO / 192) << 8 | kO % 192;
-            aO += aO < 7936 ? 33088 : 49472, MO.push(aO >> 8, 255 & aO), TO += String.fromCharCode(IO.shiftJISTable[aO])
+        function uU(UU, jU) {
+          for (var eU = [], nU = "", FU = [8, 10, 12][jU], OU = UU.readBits(FU), KU = 0; KU < OU; KU++) {
+            var TU = UU.readBits(13),
+              wU = Math.floor(TU / 192) << 8 | TU % 192;
+            wU += wU < 7936 ? 33088 : 49472, eU.push(wU >> 8, 255 & wU), nU += String.fromCharCode(pU.shiftJISTable[wU])
           }
           return {
-            bytes: MO,
-            text: TO
+            bytes: eU,
+            text: nU
           }
         }
-        DO.decode = function(OO, DO) {
-          for (var MO, IO, kO, gO, zO = new HO.BitStream(OO), EO = DO <= 9 ? 0 : DO <= 26 ? 1 : 2, PO = {
+        jU.decode = function(UU, jU) {
+          for (var eU, pU, TU, AU, lU = new OU.BitStream(UU), JU = jU <= 9 ? 0 : jU <= 26 ? 1 : 2, WU = {
               text: "",
               bytes: [],
               chunks: [],
-              version: DO
-            }; zO.available() >= 4;) {
-            var xO = zO.readBits(4);
-            if (xO === SO.Terminator) return PO;
-            if (xO === SO.ECI) 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(7)
-            }) : 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(14)
-            }) : 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(21)
-            }) : PO.chunks.push({
-              type: TO.ECI,
+              version: jU
+            }; lU.available() >= 4;) {
+            var aU = lU.readBits(4);
+            if (aU === FU.Terminator) return WU;
+            if (aU === FU.ECI) 0 === lU.readBits(1) ? WU.chunks.push({
+              type: nU.ECI,
+              assignmentNumber: lU.readBits(7)
+            }) : 0 === lU.readBits(1) ? WU.chunks.push({
+              type: nU.ECI,
+              assignmentNumber: lU.readBits(14)
+            }) : 0 === lU.readBits(1) ? WU.chunks.push({
+              type: nU.ECI,
+              assignmentNumber: lU.readBits(21)
+            }) : WU.chunks.push({
+              type: nU.ECI,
               assignmentNumber: -1
             });
-            else if (xO === SO.Numeric) {
-              var XO = uO(zO, EO);
-              PO.text += XO.text, (MO = PO.bytes).push.apply(MO, XO.bytes), PO.chunks.push({
-                type: TO.Numeric,
-                text: XO.text
+            else if (aU === FU.Numeric) {
+              var zU = KU(lU, JU);
+              WU.text += zU.text, (eU = WU.bytes).push.apply(eU, zU.bytes), WU.chunks.push({
+                type: nU.Numeric,
+                text: zU.text
               })
-            } else if (xO === SO.Alphanumeric) {
-              var pO = aO(zO, EO);
-              PO.text += pO.text, (IO = PO.bytes).push.apply(IO, pO.bytes), PO.chunks.push({
-                type: TO.Alphanumeric,
-                text: pO.text
+            } else if (aU === FU.Alphanumeric) {
+              var fU = wU(lU, JU);
+              WU.text += fU.text, (pU = WU.bytes).push.apply(pU, fU.bytes), WU.chunks.push({
+                type: nU.Alphanumeric,
+                text: fU.text
               })
-            } else if (xO === SO.Byte) {
-              var wO = QO(zO, EO);
-              PO.text += wO.text, (kO = PO.bytes).push.apply(kO, wO.bytes), PO.chunks.push({
-                type: TO.Byte,
-                bytes: wO.bytes,
-                text: wO.text
+            } else if (aU === FU.Byte) {
+              var tU = qU(lU, JU);
+              WU.text += tU.text, (TU = WU.bytes).push.apply(TU, tU.bytes), WU.chunks.push({
+                type: nU.Byte,
+                bytes: tU.bytes,
+                text: tU.text
               })
-            } else if (xO === SO.Kanji) {
-              var CO = LO(zO, EO);
-              PO.text += CO.text, (gO = PO.bytes).push.apply(gO, CO.bytes), PO.chunks.push({
-                type: TO.Kanji,
-                bytes: CO.bytes,
-                text: CO.text
+            } else if (aU === FU.Kanji) {
+              var HU = uU(lU, JU);
+              WU.text += HU.text, (AU = WU.bytes).push.apply(AU, HU.bytes), WU.chunks.push({
+                type: nU.Kanji,
+                bytes: HU.bytes,
+                text: HU.text
               })
             }
           }
-          if (0 === zO.available() || 0 === zO.readBits(zO.available())) return PO
+          if (0 === lU.available() || 0 === lU.readBits(lU.available())) return WU
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = function() {
-          function OO(OO) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = OO
+        var nU = function() {
+          function UU(UU) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = UU
           }
-          return OO.prototype.readBits = function(OO) {
-            if (OO < 1 || OO > 32 || OO > this.available()) throw new Error("Cannot read " + OO.toString() + " bits");
-            var DO = 0;
+          return UU.prototype.readBits = function(UU) {
+            if (UU < 1 || UU > 32 || UU > this.available()) throw new Error("Cannot read " + UU.toString() + " bits");
+            var jU = 0;
             if (this.bitOffset > 0) {
-              var MO = 8 - this.bitOffset,
-                TO = OO < MO ? OO : MO,
-                SO = 255 >> 8 - TO << (HO = MO - TO);
-              DO = (this.bytes[this.byteOffset] & SO) >> HO, OO -= TO, this.bitOffset += TO, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var eU = 8 - this.bitOffset,
+                nU = UU < eU ? UU : eU,
+                FU = 255 >> 8 - nU << (OU = eU - nU);
+              jU = (this.bytes[this.byteOffset] & FU) >> OU, UU -= nU, this.bitOffset += nU, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (OO > 0) {
-              for (; OO >= 8;) DO = DO << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, OO -= 8;
-              var HO;
-              if (OO > 0) SO = 255 >> (HO = 8 - OO) << HO, DO = DO << OO | (this.bytes[this.byteOffset] & SO) >> HO, this.bitOffset += OO
+            if (UU > 0) {
+              for (; UU >= 8;) jU = jU << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, UU -= 8;
+              var OU;
+              if (UU > 0) FU = 255 >> (OU = 8 - UU) << OU, jU = jU << UU | (this.bytes[this.byteOffset] & FU) >> OU, this.bitOffset += UU
             }
-            return DO
-          }, OO.prototype.available = function() {
+            return jU
+          }, UU.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, OO
+          }, UU
         }();
-        DO.BitStream = TO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        jU.BitStream = nU
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
-        }), DO.shiftJISTable = {
+        }), jU.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(1),
-          SO = MO(2);
-        DO.decode = function(OO, DO) {
-          var MO = new Uint8ClampedArray(OO.length);
-          MO.set(OO);
-          for (var HO = new TO.default(285, 256, 0), IO = new SO.default(HO, MO), uO = new Uint8ClampedArray(DO), kO = !1, aO = 0; aO < DO; aO++) {
-            var QO = IO.evaluateAt(HO.exp(aO + HO.generatorBase));
-            uO[uO.length - 1 - aO] = QO, 0 !== QO && (kO = !0)
+        var nU = eU(1),
+          FU = eU(2);
+        jU.decode = function(UU, jU) {
+          var eU = new Uint8ClampedArray(UU.length);
+          eU.set(UU);
+          for (var OU = new nU.default(285, 256, 0), pU = new FU.default(OU, eU), KU = new Uint8ClampedArray(jU), TU = !1, wU = 0; wU < jU; wU++) {
+            var qU = pU.evaluateAt(OU.exp(wU + OU.generatorBase));
+            KU[KU.length - 1 - wU] = qU, 0 !== qU && (TU = !0)
           }
-          if (!kO) return MO;
-          var LO = new SO.default(HO, uO),
-            gO = function(OO, DO, MO, TO) {
-              var SO;
-              DO.degree() < MO.degree() && (DO = (SO = [MO, DO])[0], MO = SO[1]);
-              for (var HO = DO, IO = MO, uO = OO.zero, kO = OO.one; IO.degree() >= TO / 2;) {
-                var aO = HO,
-                  QO = uO;
-                if (uO = kO, (HO = IO).isZero()) return null;
-                IO = aO;
-                for (var LO = OO.zero, gO = HO.getCoefficient(HO.degree()), zO = OO.inverse(gO); IO.degree() >= HO.degree() && !IO.isZero();) {
-                  var EO = IO.degree() - HO.degree(),
-                    PO = OO.multiply(IO.getCoefficient(IO.degree()), zO);
-                  LO = LO.addOrSubtract(OO.buildMonomial(EO, PO)), IO = IO.addOrSubtract(HO.multiplyByMonomial(EO, PO))
+          if (!TU) return eU;
+          var uU = new FU.default(OU, KU),
+            AU = function(UU, jU, eU, nU) {
+              var FU;
+              jU.degree() < eU.degree() && (jU = (FU = [eU, jU])[0], eU = FU[1]);
+              for (var OU = jU, pU = eU, KU = UU.zero, TU = UU.one; pU.degree() >= nU / 2;) {
+                var wU = OU,
+                  qU = KU;
+                if (KU = TU, (OU = pU).isZero()) return null;
+                pU = wU;
+                for (var uU = UU.zero, AU = OU.getCoefficient(OU.degree()), lU = UU.inverse(AU); pU.degree() >= OU.degree() && !pU.isZero();) {
+                  var JU = pU.degree() - OU.degree(),
+                    WU = UU.multiply(pU.getCoefficient(pU.degree()), lU);
+                  uU = uU.addOrSubtract(UU.buildMonomial(JU, WU)), pU = pU.addOrSubtract(OU.multiplyByMonomial(JU, WU))
                 }
-                if (kO = LO.multiplyPoly(uO).addOrSubtract(QO), IO.degree() >= HO.degree()) return null
+                if (TU = uU.multiplyPoly(KU).addOrSubtract(qU), pU.degree() >= OU.degree()) return null
               }
-              var xO = kO.getCoefficient(0);
-              if (0 === xO) return null;
-              var XO = OO.inverse(xO);
-              return [kO.multiply(XO), IO.multiply(XO)]
-            }(HO, HO.buildMonomial(DO, 1), LO, DO);
-          if (null === gO) return null;
-          var zO = function(OO, DO) {
-            var MO = DO.degree();
-            if (1 === MO) return [DO.getCoefficient(1)];
-            for (var TO = new Array(MO), SO = 0, HO = 1; HO < OO.size && SO < MO; HO++) 0 === DO.evaluateAt(HO) && (TO[SO] = OO.inverse(HO), SO++);
-            return SO !== MO ? null : TO
-          }(HO, gO[0]);
-          if (null == zO) return null;
-          for (var EO = function(OO, DO, MO) {
-              for (var SO = MO.length, HO = new Array(SO), IO = 0; IO < SO; IO++) {
-                for (var uO = OO.inverse(MO[IO]), kO = 1, aO = 0; aO < SO; aO++) IO !== aO && (kO = OO.multiply(kO, TO.addOrSubtractGF(1, OO.multiply(MO[aO], uO))));
-                HO[IO] = OO.multiply(DO.evaluateAt(uO), OO.inverse(kO)), 0 !== OO.generatorBase && (HO[IO] = OO.multiply(HO[IO], uO))
+              var aU = TU.getCoefficient(0);
+              if (0 === aU) return null;
+              var zU = UU.inverse(aU);
+              return [TU.multiply(zU), pU.multiply(zU)]
+            }(OU, OU.buildMonomial(jU, 1), uU, jU);
+          if (null === AU) return null;
+          var lU = function(UU, jU) {
+            var eU = jU.degree();
+            if (1 === eU) return [jU.getCoefficient(1)];
+            for (var nU = new Array(eU), FU = 0, OU = 1; OU < UU.size && FU < eU; OU++) 0 === jU.evaluateAt(OU) && (nU[FU] = UU.inverse(OU), FU++);
+            return FU !== eU ? null : nU
+          }(OU, AU[0]);
+          if (null == lU) return null;
+          for (var JU = function(UU, jU, eU) {
+              for (var FU = eU.length, OU = new Array(FU), pU = 0; pU < FU; pU++) {
+                for (var KU = UU.inverse(eU[pU]), TU = 1, wU = 0; wU < FU; wU++) pU !== wU && (TU = UU.multiply(TU, nU.addOrSubtractGF(1, UU.multiply(eU[wU], KU))));
+                OU[pU] = UU.multiply(jU.evaluateAt(KU), UU.inverse(TU)), 0 !== UU.generatorBase && (OU[pU] = UU.multiply(OU[pU], KU))
               }
-              return HO
-            }(HO, gO[1], zO), PO = 0; PO < zO.length; PO++) {
-            var xO = MO.length - 1 - HO.log(zO[PO]);
-            if (xO < 0) return null;
-            MO[xO] = TO.addOrSubtractGF(MO[xO], EO[PO])
+              return OU
+            }(OU, AU[1], lU), WU = 0; WU < lU.length; WU++) {
+            var aU = eU.length - 1 - OU.log(lU[WU]);
+            if (aU < 0) return null;
+            eU[aU] = nU.addOrSubtractGF(eU[aU], JU[WU])
           }
-          return MO
+          return eU
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
-        }), DO.VERSIONS = [{
+        }), jU.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = MO(0);
+        var nU = eU(0);
 
-        function SO(OO, DO, MO, TO) {
-          var SO = OO.x - DO.x + MO.x - TO.x,
-            HO = OO.y - DO.y + MO.y - TO.y;
-          if (0 === SO && 0 === HO) return {
-            a11: DO.x - OO.x,
-            a12: DO.y - OO.y,
+        function FU(UU, jU, eU, nU) {
+          var FU = UU.x - jU.x + eU.x - nU.x,
+            OU = UU.y - jU.y + eU.y - nU.y;
+          if (0 === FU && 0 === OU) return {
+            a11: jU.x - UU.x,
+            a12: jU.y - UU.y,
             a13: 0,
-            a21: MO.x - DO.x,
-            a22: MO.y - DO.y,
+            a21: eU.x - jU.x,
+            a22: eU.y - jU.y,
             a23: 0,
-            a31: OO.x,
-            a32: OO.y,
+            a31: UU.x,
+            a32: UU.y,
             a33: 1
           };
-          var IO = DO.x - MO.x,
-            uO = TO.x - MO.x,
-            kO = DO.y - MO.y,
-            aO = TO.y - MO.y,
-            QO = IO * aO - uO * kO,
-            LO = (SO * aO - uO * HO) / QO,
-            gO = (IO * HO - SO * kO) / QO;
+          var pU = jU.x - eU.x,
+            KU = nU.x - eU.x,
+            TU = jU.y - eU.y,
+            wU = nU.y - eU.y,
+            qU = pU * wU - KU * TU,
+            uU = (FU * wU - KU * OU) / qU,
+            AU = (pU * OU - FU * TU) / qU;
           return {
-            a11: DO.x - OO.x + LO * DO.x,
-            a12: DO.y - OO.y + LO * DO.y,
-            a13: LO,
-            a21: TO.x - OO.x + gO * TO.x,
-            a22: TO.y - OO.y + gO * TO.y,
-            a23: gO,
-            a31: OO.x,
-            a32: OO.y,
+            a11: jU.x - UU.x + uU * jU.x,
+            a12: jU.y - UU.y + uU * jU.y,
+            a13: uU,
+            a21: nU.x - UU.x + AU * nU.x,
+            a22: nU.y - UU.y + AU * nU.y,
+            a23: AU,
+            a31: UU.x,
+            a32: UU.y,
             a33: 1
           }
         }
-        DO.extract = function(OO, DO) {
-          for (var MO, HO, IO = function(OO, DO, MO, TO) {
-              var HO = SO(OO, DO, MO, TO);
+        jU.extract = function(UU, jU) {
+          for (var eU, OU, pU = function(UU, jU, eU, nU) {
+              var OU = FU(UU, jU, eU, nU);
               return {
-                a11: HO.a22 * HO.a33 - HO.a23 * HO.a32,
-                a12: HO.a13 * HO.a32 - HO.a12 * HO.a33,
-                a13: HO.a12 * HO.a23 - HO.a13 * HO.a22,
-                a21: HO.a23 * HO.a31 - HO.a21 * HO.a33,
-                a22: HO.a11 * HO.a33 - HO.a13 * HO.a31,
-                a23: HO.a13 * HO.a21 - HO.a11 * HO.a23,
-                a31: HO.a21 * HO.a32 - HO.a22 * HO.a31,
-                a32: HO.a12 * HO.a31 - HO.a11 * HO.a32,
-                a33: HO.a11 * HO.a22 - HO.a12 * HO.a21
+                a11: OU.a22 * OU.a33 - OU.a23 * OU.a32,
+                a12: OU.a13 * OU.a32 - OU.a12 * OU.a33,
+                a13: OU.a12 * OU.a23 - OU.a13 * OU.a22,
+                a21: OU.a23 * OU.a31 - OU.a21 * OU.a33,
+                a22: OU.a11 * OU.a33 - OU.a13 * OU.a31,
+                a23: OU.a13 * OU.a21 - OU.a11 * OU.a23,
+                a31: OU.a21 * OU.a32 - OU.a22 * OU.a31,
+                a32: OU.a12 * OU.a31 - OU.a11 * OU.a32,
+                a33: OU.a11 * OU.a22 - OU.a12 * OU.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: DO.dimension - 3.5,
+              x: jU.dimension - 3.5,
               y: 3.5
             }, {
-              x: DO.dimension - 6.5,
-              y: DO.dimension - 6.5
+              x: jU.dimension - 6.5,
+              y: jU.dimension - 6.5
             }, {
               x: 3.5,
-              y: DO.dimension - 3.5
-            }), uO = SO(DO.topLeft, DO.topRight, DO.alignmentPattern, DO.bottomLeft), kO = (HO = IO, {
-              a11: (MO = uO).a11 * HO.a11 + MO.a21 * HO.a12 + MO.a31 * HO.a13,
-              a12: MO.a12 * HO.a11 + MO.a22 * HO.a12 + MO.a32 * HO.a13,
-              a13: MO.a13 * HO.a11 + MO.a23 * HO.a12 + MO.a33 * HO.a13,
-              a21: MO.a11 * HO.a21 + MO.a21 * HO.a22 + MO.a31 * HO.a23,
-              a22: MO.a12 * HO.a21 + MO.a22 * HO.a22 + MO.a32 * HO.a23,
-              a23: MO.a13 * HO.a21 + MO.a23 * HO.a22 + MO.a33 * HO.a23,
-              a31: MO.a11 * HO.a31 + MO.a21 * HO.a32 + MO.a31 * HO.a33,
-              a32: MO.a12 * HO.a31 + MO.a22 * HO.a32 + MO.a32 * HO.a33,
-              a33: MO.a13 * HO.a31 + MO.a23 * HO.a32 + MO.a33 * HO.a33
-            }), aO = TO.BitMatrix.createEmpty(DO.dimension, DO.dimension), QO = function(OO, DO) {
-              var MO = kO.a13 * OO + kO.a23 * DO + kO.a33;
+              y: jU.dimension - 3.5
+            }), KU = FU(jU.topLeft, jU.topRight, jU.alignmentPattern, jU.bottomLeft), TU = (OU = pU, {
+              a11: (eU = KU).a11 * OU.a11 + eU.a21 * OU.a12 + eU.a31 * OU.a13,
+              a12: eU.a12 * OU.a11 + eU.a22 * OU.a12 + eU.a32 * OU.a13,
+              a13: eU.a13 * OU.a11 + eU.a23 * OU.a12 + eU.a33 * OU.a13,
+              a21: eU.a11 * OU.a21 + eU.a21 * OU.a22 + eU.a31 * OU.a23,
+              a22: eU.a12 * OU.a21 + eU.a22 * OU.a22 + eU.a32 * OU.a23,
+              a23: eU.a13 * OU.a21 + eU.a23 * OU.a22 + eU.a33 * OU.a23,
+              a31: eU.a11 * OU.a31 + eU.a21 * OU.a32 + eU.a31 * OU.a33,
+              a32: eU.a12 * OU.a31 + eU.a22 * OU.a32 + eU.a32 * OU.a33,
+              a33: eU.a13 * OU.a31 + eU.a23 * OU.a32 + eU.a33 * OU.a33
+            }), wU = nU.BitMatrix.createEmpty(jU.dimension, jU.dimension), qU = function(UU, jU) {
+              var eU = TU.a13 * UU + TU.a23 * jU + TU.a33;
               return {
-                x: (kO.a11 * OO + kO.a21 * DO + kO.a31) / MO,
-                y: (kO.a12 * OO + kO.a22 * DO + kO.a32) / MO
+                x: (TU.a11 * UU + TU.a21 * jU + TU.a31) / eU,
+                y: (TU.a12 * UU + TU.a22 * jU + TU.a32) / eU
               }
-            }, LO = 0; LO < DO.dimension; LO++)
-            for (var gO = 0; gO < DO.dimension; gO++) {
-              var zO = QO(gO + .5, LO + .5);
-              aO.set(gO, LO, OO.get(Math.floor(zO.x), Math.floor(zO.y)))
+            }, uU = 0; uU < jU.dimension; uU++)
+            for (var AU = 0; AU < jU.dimension; AU++) {
+              var lU = qU(AU + .5, uU + .5);
+              wU.set(AU, uU, UU.get(Math.floor(lU.x), Math.floor(lU.y)))
             }
           return {
-            matrix: aO,
-            mappingFunction: QO
+            matrix: wU,
+            mappingFunction: qU
           }
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(UU, jU, eU) {
+        Object.defineProperty(jU, "__esModule", {
           value: !0
         });
-        var TO = function(OO, DO) {
-          return Math.sqrt(Math.pow(DO.x - OO.x, 2) + Math.pow(DO.y - OO.y, 2))
+        var nU = function(UU, jU) {
+          return Math.sqrt(Math.pow(jU.x - UU.x, 2) + Math.pow(jU.y - UU.y, 2))
         };
 
-        function SO(OO) {
-          return OO.reduce((function(OO, DO) {
-            return OO + DO
+        function FU(UU) {
+          return UU.reduce((function(UU, jU) {
+            return UU + jU
           }))
         }
 
-        function HO(OO, DO, MO, SO) {
-          var HO, IO, uO, kO, aO = [{
-              x: Math.floor(OO.x),
-              y: Math.floor(OO.y)
+        function OU(UU, jU, eU, FU) {
+          var OU, pU, KU, TU, wU = [{
+              x: Math.floor(UU.x),
+              y: Math.floor(UU.y)
             }],
-            QO = Math.abs(DO.y - OO.y) > Math.abs(DO.x - OO.x);
-          QO ? (HO = Math.floor(OO.y), IO = Math.floor(OO.x), uO = Math.floor(DO.y), kO = Math.floor(DO.x)) : (HO = Math.floor(OO.x), IO = Math.floor(OO.y), uO = Math.floor(DO.x), kO = Math.floor(DO.y));
-          for (var LO = Math.abs(uO - HO), gO = Math.abs(kO - IO), zO = Math.floor(-LO / 2), EO = HO < uO ? 1 : -1, PO = IO < kO ? 1 : -1, xO = !0, XO = HO, pO = IO; XO !== uO + EO; XO += EO) {
-            var wO = QO ? pO : XO,
-              CO = QO ? XO : pO;
-            if (MO.get(wO, CO) !== xO && (xO = !xO, aO.push({
-                x: wO,
-                y: CO
-              }), aO.length === SO + 1)) break;
-            if ((zO += gO) > 0) {
-              if (pO === kO) break;
-              pO += PO, zO -= LO
+            qU = Math.abs(jU.y - UU.y) > Math.abs(jU.x - UU.x);
+          qU ? (OU = Math.floor(UU.y), pU = Math.floor(UU.x), KU = Math.floor(jU.y), TU = Math.floor(jU.x)) : (OU = Math.floor(UU.x), pU = Math.floor(UU.y), KU = Math.floor(jU.x), TU = Math.floor(jU.y));
+          for (var uU = Math.abs(KU - OU), AU = Math.abs(TU - pU), lU = Math.floor(-uU / 2), JU = OU < KU ? 1 : -1, WU = pU < TU ? 1 : -1, aU = !0, zU = OU, fU = pU; zU !== KU + JU; zU += JU) {
+            var tU = qU ? fU : zU,
+              HU = qU ? zU : fU;
+            if (eU.get(tU, HU) !== aU && (aU = !aU, wU.push({
+                x: tU,
+                y: HU
+              }), wU.length === FU + 1)) break;
+            if ((lU += AU) > 0) {
+              if (fU === TU) break;
+              fU += WU, lU -= uU
             }
           }
-          for (var ZO = [], KO = 0; KO < SO; KO++) aO[KO] && aO[KO + 1] ? ZO.push(TO(aO[KO], aO[KO + 1])) : ZO.push(0);
-          return ZO
+          for (var DU = [], RU = 0; RU < FU; RU++) wU[RU] && wU[RU + 1] ? DU.push(nU(wU[RU], wU[RU + 1])) : DU.push(0);
+          return DU
         }
 
-        function IO(OO, DO, MO, TO) {
-          var SO, IO = DO.y - OO.y,
-            uO = DO.x - OO.x,
-            kO = HO(OO, DO, MO, Math.ceil(TO / 2)),
-            aO = HO(OO, {
-              x: OO.x - uO,
-              y: OO.y - IO
-            }, MO, Math.ceil(TO / 2)),
-            QO = kO.shift() + aO.shift() - 1;
-          return (SO = aO.concat(QO)).concat.apply(SO, kO)
+        function pU(UU, jU, eU, nU) {
+          var FU, pU = jU.y - UU.y,
+            KU = jU.x - UU.x,
+            TU = OU(UU, jU, eU, Math.ceil(nU / 2)),
+            wU = OU(UU, {
+              x: UU.x - KU,
+              y: UU.y - pU
+            }, eU, Math.ceil(nU / 2)),
+            qU = TU.shift() + wU.shift() - 1;
+          return (FU = wU.concat(qU)).concat.apply(FU, TU)
         }
 
-        function uO(OO, DO) {
-          var MO = SO(OO) / SO(DO),
-            TO = 0;
-          return DO.forEach((function(DO, SO) {
-            TO += Math.pow(OO[SO] - DO * MO, 2)
+        function KU(UU, jU) {
+          var eU = FU(UU) / FU(jU),
+            nU = 0;
+          return jU.forEach((function(jU, FU) {
+            nU += Math.pow(UU[FU] - jU * eU, 2)
           })), {
-            averageSize: MO,
-            error: TO
+            averageSize: eU,
+            error: nU
           }
         }
 
-        function kO(OO, DO, MO) {
+        function TU(UU, jU, eU) {
           try {
-            var TO = IO(OO, {
+            var nU = pU(UU, {
                 x: -1,
-                y: OO.y
-              }, MO, DO.length),
-              SO = IO(OO, {
-                x: OO.x,
+                y: UU.y
+              }, eU, jU.length),
+              FU = pU(UU, {
+                x: UU.x,
                 y: -1
-              }, MO, DO.length),
-              HO = IO(OO, {
-                x: Math.max(0, OO.x - OO.y) - 1,
-                y: Math.max(0, OO.y - OO.x) - 1
-              }, MO, DO.length),
-              kO = IO(OO, {
-                x: Math.min(MO.width, OO.x + OO.y) + 1,
-                y: Math.min(MO.height, OO.y + OO.x) + 1
-              }, MO, DO.length),
-              aO = uO(TO, DO),
-              QO = uO(SO, DO),
-              LO = uO(HO, DO),
-              gO = uO(kO, DO),
-              zO = Math.sqrt(aO.error * aO.error + QO.error * QO.error + LO.error * LO.error + gO.error * gO.error),
-              EO = (aO.averageSize + QO.averageSize + LO.averageSize + gO.averageSize) / 4;
-            return zO + (Math.pow(aO.averageSize - EO, 2) + Math.pow(QO.averageSize - EO, 2) + Math.pow(LO.averageSize - EO, 2) + Math.pow(gO.averageSize - EO, 2)) / EO
-          } catch (PO) {
+              }, eU, jU.length),
+              OU = pU(UU, {
+                x: Math.max(0, UU.x - UU.y) - 1,
+                y: Math.max(0, UU.y - UU.x) - 1
+              }, eU, jU.length),
+              TU = pU(UU, {
+                x: Math.min(eU.width, UU.x + UU.y) + 1,
+                y: Math.min(eU.height, UU.y + UU.x) + 1
+              }, eU, jU.length),
+              wU = KU(nU, jU),
+              qU = KU(FU, jU),
+              uU = KU(OU, jU),
+              AU = KU(TU, jU),
+              lU = Math.sqrt(wU.error * wU.error + qU.error * qU.error + uU.error * uU.error + AU.error * AU.error),
+              JU = (wU.averageSize + qU.averageSize + uU.averageSize + AU.averageSize) / 4;
+            return lU + (Math.pow(wU.averageSize - JU, 2) + Math.pow(qU.averageSize - JU, 2) + Math.pow(uU.averageSize - JU, 2) + Math.pow(AU.averageSize - JU, 2)) / JU
+          } catch (WU) {
             return 1 / 0
           }
         }
 
-        function aO(OO, DO) {
-          for (var MO = Math.round(DO.x); OO.get(MO, Math.round(DO.y));) MO--;
-          for (var TO = Math.round(DO.x); OO.get(TO, Math.round(DO.y));) TO++;
-          for (var SO = (MO + TO) / 2, HO = Math.round(DO.y); OO.get(Math.round(SO), HO);) HO--;
-          for (var IO = Math.round(DO.y); OO.get(Math.round(SO), IO);) IO++;
+        function wU(UU, jU) {
+          for (var eU = Math.round(jU.x); UU.get(eU, Math.round(jU.y));) eU--;
+          for (var nU = Math.round(jU.x); UU.get(nU, Math.round(jU.y));) nU++;
+          for (var FU = (eU + nU) / 2, OU = Math.round(jU.y); UU.get(Math.round(FU), OU);) OU--;
+          for (var pU = Math.round(jU.y); UU.get(Math.round(FU), pU);) pU++;
           return {
-            x: SO,
-            y: (HO + IO) / 2
+            x: FU,
+            y: (OU + pU) / 2
           }
         }
 
-        function QO(OO, DO, MO, HO, uO) {
-          var aO, QO, LO;
+        function qU(UU, jU, eU, OU, KU) {
+          var wU, qU, uU;
           try {
-            aO = function(OO, DO, MO, HO) {
-              var uO = (SO(IO(OO, MO, HO, 5)) / 7 + SO(IO(OO, DO, HO, 5)) / 7 + SO(IO(MO, OO, HO, 5)) / 7 + SO(IO(DO, OO, HO, 5)) / 7) / 4;
-              if (uO < 1) throw new Error("Invalid module size");
-              var kO = Math.round(TO(OO, DO) / uO),
-                aO = Math.round(TO(OO, MO) / uO),
-                QO = Math.floor((kO + aO) / 2) + 7;
-              switch (QO % 4) {
+            wU = function(UU, jU, eU, OU) {
+              var KU = (FU(pU(UU, eU, OU, 5)) / 7 + FU(pU(UU, jU, OU, 5)) / 7 + FU(pU(eU, UU, OU, 5)) / 7 + FU(pU(jU, UU, OU, 5)) / 7) / 4;
+              if (KU < 1) throw new Error("Invalid module size");
+              var TU = Math.round(nU(UU, jU) / KU),
+                wU = Math.round(nU(UU, eU) / KU),
+                qU = Math.floor((TU + wU) / 2) + 7;
+              switch (qU % 4) {
                 case 0:
-                  QO++;
+                  qU++;
                   break;
                 case 2:
-                  QO--
+                  qU--
               }
               return {
-                dimension: QO,
-                moduleSize: uO
+                dimension: qU,
+                moduleSize: KU
               }
-            }(HO, MO, uO, OO), QO = aO.dimension, LO = aO.moduleSize
-          } catch (pO) {
+            }(OU, eU, KU, UU), qU = wU.dimension, uU = wU.moduleSize
+          } catch (fU) {
             return null
           }
-          var gO = MO.x - HO.x + uO.x,
-            zO = MO.y - HO.y + uO.y,
-            EO = (TO(HO, uO) + TO(HO, MO)) / 2 / LO,
-            PO = 1 - 3 / EO,
-            xO = {
-              x: HO.x + PO * (gO - HO.x),
-              y: HO.y + PO * (zO - HO.y)
+          var AU = eU.x - OU.x + KU.x,
+            lU = eU.y - OU.y + KU.y,
+            JU = (nU(OU, KU) + nU(OU, eU)) / 2 / uU,
+            WU = 1 - 3 / JU,
+            aU = {
+              x: OU.x + WU * (AU - OU.x),
+              y: OU.y + WU * (lU - OU.y)
             },
-            XO = DO.map((function(DO) {
-              var MO = (DO.top.startX + DO.top.endX + DO.bottom.startX + DO.bottom.endX) / 4,
-                HO = (DO.top.y + DO.bottom.y + 1) / 2;
-              if (OO.get(Math.floor(MO), Math.floor(HO))) {
-                var IO = [DO.top.endX - DO.top.startX, DO.bottom.endX - DO.bottom.startX, DO.bottom.y - DO.top.y + 1];
-                return SO(IO), {
-                  x: MO,
-                  y: HO,
-                  score: kO({
-                    x: Math.floor(MO),
-                    y: Math.floor(HO)
-                  }, [1, 1, 1], OO) + TO({
-                    x: MO,
-                    y: HO
-                  }, xO)
+            zU = jU.map((function(jU) {
+              var eU = (jU.top.startX + jU.top.endX + jU.bottom.startX + jU.bottom.endX) / 4,
+                OU = (jU.top.y + jU.bottom.y + 1) / 2;
+              if (UU.get(Math.floor(eU), Math.floor(OU))) {
+                var pU = [jU.top.endX - jU.top.startX, jU.bottom.endX - jU.bottom.startX, jU.bottom.y - jU.top.y + 1];
+                return FU(pU), {
+                  x: eU,
+                  y: OU,
+                  score: TU({
+                    x: Math.floor(eU),
+                    y: Math.floor(OU)
+                  }, [1, 1, 1], UU) + nU({
+                    x: eU,
+                    y: OU
+                  }, aU)
                 }
               }
-            })).filter((function(OO) {
-              return !!OO
-            })).sort((function(OO, DO) {
-              return OO.score - DO.score
+            })).filter((function(UU) {
+              return !!UU
+            })).sort((function(UU, jU) {
+              return UU.score - jU.score
             }));
           return {
-            alignmentPattern: EO >= 15 && XO.length ? XO[0] : xO,
-            dimension: QO
+            alignmentPattern: JU >= 15 && zU.length ? zU[0] : aU,
+            dimension: qU
           }
         }
-        DO.locate = function(OO) {
-          for (var DO = [], MO = [], HO = [], IO = [], uO = function(TO) {
-              for (var uO = 0, kO = !1, aO = [0, 0, 0, 0, 0], QO = function(DO) {
-                  var HO = OO.get(DO, TO);
-                  if (HO === kO) uO++;
+        jU.locate = function(UU) {
+          for (var jU = [], eU = [], OU = [], pU = [], KU = function(nU) {
+              for (var KU = 0, TU = !1, wU = [0, 0, 0, 0, 0], qU = function(jU) {
+                  var OU = UU.get(jU, nU);
+                  if (OU === TU) KU++;
                   else {
-                    aO = [aO[1], aO[2], aO[3], aO[4], uO], uO = 1, kO = HO;
-                    var QO = SO(aO) / 7,
-                      LO = Math.abs(aO[0] - QO) < QO && Math.abs(aO[1] - QO) < QO && Math.abs(aO[2] - 3 * QO) < 3 * QO && Math.abs(aO[3] - QO) < QO && Math.abs(aO[4] - QO) < QO && !HO,
-                      gO = SO(aO.slice(-3)) / 3,
-                      zO = Math.abs(aO[2] - gO) < gO && Math.abs(aO[3] - gO) < gO && Math.abs(aO[4] - gO) < gO && HO;
-                    if (LO) {
-                      var EO = DO - aO[3] - aO[4],
-                        PO = EO - aO[2],
-                        xO = {
-                          startX: PO,
-                          endX: EO,
-                          y: TO
+                    wU = [wU[1], wU[2], wU[3], wU[4], KU], KU = 1, TU = OU;
+                    var qU = FU(wU) / 7,
+                      uU = Math.abs(wU[0] - qU) < qU && Math.abs(wU[1] - qU) < qU && Math.abs(wU[2] - 3 * qU) < 3 * qU && Math.abs(wU[3] - qU) < qU && Math.abs(wU[4] - qU) < qU && !OU,
+                      AU = FU(wU.slice(-3)) / 3,
+                      lU = Math.abs(wU[2] - AU) < AU && Math.abs(wU[3] - AU) < AU && Math.abs(wU[4] - AU) < AU && OU;
+                    if (uU) {
+                      var JU = jU - wU[3] - wU[4],
+                        WU = JU - wU[2],
+                        aU = {
+                          startX: WU,
+                          endX: JU,
+                          y: nU
                         };
-                      (XO = MO.filter((function(OO) {
-                        return PO >= OO.bottom.startX && PO <= OO.bottom.endX || EO >= OO.bottom.startX && PO <= OO.bottom.endX || PO <= OO.bottom.startX && EO >= OO.bottom.endX && aO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && aO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
-                      }))).length > 0 ? XO[0].bottom = xO : MO.push({
-                        top: xO,
-                        bottom: xO
+                      (zU = eU.filter((function(UU) {
+                        return WU >= UU.bottom.startX && WU <= UU.bottom.endX || JU >= UU.bottom.startX && WU <= UU.bottom.endX || WU <= UU.bottom.startX && JU >= UU.bottom.endX && wU[2] / (UU.bottom.endX - UU.bottom.startX) < 1.5 && wU[2] / (UU.bottom.endX - UU.bottom.startX) > .5
+                      }))).length > 0 ? zU[0].bottom = aU : eU.push({
+                        top: aU,
+                        bottom: aU
                       })
                     }
-                    if (zO) {
-                      var XO, pO = DO - aO[4],
-                        wO = pO - aO[3];
-                      xO = {
-                        startX: wO,
-                        y: TO,
-                        endX: pO
-                      }, (XO = IO.filter((function(OO) {
-                        return wO >= OO.bottom.startX && wO <= OO.bottom.endX || pO >= OO.bottom.startX && wO <= OO.bottom.endX || wO <= OO.bottom.startX && pO >= OO.bottom.endX && aO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && aO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
-                      }))).length > 0 ? XO[0].bottom = xO : IO.push({
-                        top: xO,
-                        bottom: xO
+                    if (lU) {
+                      var zU, fU = jU - wU[4],
+                        tU = fU - wU[3];
+                      aU = {
+                        startX: tU,
+                        y: nU,
+                        endX: fU
+                      }, (zU = pU.filter((function(UU) {
+                        return tU >= UU.bottom.startX && tU <= UU.bottom.endX || fU >= UU.bottom.startX && tU <= UU.bottom.endX || tU <= UU.bottom.startX && fU >= UU.bottom.endX && wU[2] / (UU.bottom.endX - UU.bottom.startX) < 1.5 && wU[2] / (UU.bottom.endX - UU.bottom.startX) > .5
+                      }))).length > 0 ? zU[0].bottom = aU : pU.push({
+                        top: aU,
+                        bottom: aU
                       })
                     }
                   }
-                }, LO = -1; LO <= OO.width; LO++) QO(LO);
-              DO.push.apply(DO, MO.filter((function(OO) {
-                return OO.bottom.y !== TO && OO.bottom.y - OO.top.y >= 2
-              }))), MO = MO.filter((function(OO) {
-                return OO.bottom.y === TO
-              })), HO.push.apply(HO, IO.filter((function(OO) {
-                return OO.bottom.y !== TO
-              }))), IO = IO.filter((function(OO) {
-                return OO.bottom.y === TO
+                }, uU = -1; uU <= UU.width; uU++) qU(uU);
+              jU.push.apply(jU, eU.filter((function(UU) {
+                return UU.bottom.y !== nU && UU.bottom.y - UU.top.y >= 2
+              }))), eU = eU.filter((function(UU) {
+                return UU.bottom.y === nU
+              })), OU.push.apply(OU, pU.filter((function(UU) {
+                return UU.bottom.y !== nU
+              }))), pU = pU.filter((function(UU) {
+                return UU.bottom.y === nU
               }))
-            }, LO = 0; LO <= OO.height; LO++) uO(LO);
-          DO.push.apply(DO, MO.filter((function(OO) {
-            return OO.bottom.y - OO.top.y >= 2
-          }))), HO.push.apply(HO, IO);
-          var gO = DO.filter((function(OO) {
-            return OO.bottom.y - OO.top.y >= 2
-          })).map((function(DO) {
-            var MO = (DO.top.startX + DO.top.endX + DO.bottom.startX + DO.bottom.endX) / 4,
-              TO = (DO.top.y + DO.bottom.y + 1) / 2;
-            if (OO.get(Math.round(MO), Math.round(TO))) {
-              var HO = [DO.top.endX - DO.top.startX, DO.bottom.endX - DO.bottom.startX, DO.bottom.y - DO.top.y + 1],
-                IO = SO(HO) / HO.length;
+            }, uU = 0; uU <= UU.height; uU++) KU(uU);
+          jU.push.apply(jU, eU.filter((function(UU) {
+            return UU.bottom.y - UU.top.y >= 2
+          }))), OU.push.apply(OU, pU);
+          var AU = jU.filter((function(UU) {
+            return UU.bottom.y - UU.top.y >= 2
+          })).map((function(jU) {
+            var eU = (jU.top.startX + jU.top.endX + jU.bottom.startX + jU.bottom.endX) / 4,
+              nU = (jU.top.y + jU.bottom.y + 1) / 2;
+            if (UU.get(Math.round(eU), Math.round(nU))) {
+              var OU = [jU.top.endX - jU.top.startX, jU.bottom.endX - jU.bottom.startX, jU.bottom.y - jU.top.y + 1],
+                pU = FU(OU) / OU.length;
               return {
-                score: kO({
-                  x: Math.round(MO),
-                  y: Math.round(TO)
-                }, [1, 1, 3, 1, 1], OO),
-                x: MO,
-                y: TO,
-                size: IO
+                score: TU({
+                  x: Math.round(eU),
+                  y: Math.round(nU)
+                }, [1, 1, 3, 1, 1], UU),
+                x: eU,
+                y: nU,
+                size: pU
               }
             }
-          })).filter((function(OO) {
-            return !!OO
-          })).sort((function(OO, DO) {
-            return OO.score - DO.score
-          })).map((function(OO, DO, MO) {
-            if (DO > 4) return null;
-            var TO = MO.filter((function(OO, MO) {
-              return DO !== MO
-            })).map((function(DO) {
+          })).filter((function(UU) {
+            return !!UU
+          })).sort((function(UU, jU) {
+            return UU.score - jU.score
+          })).map((function(UU, jU, eU) {
+            if (jU > 4) return null;
+            var nU = eU.filter((function(UU, eU) {
+              return jU !== eU
+            })).map((function(jU) {
               return {
-                x: DO.x,
-                y: DO.y,
-                score: DO.score + Math.pow(DO.size - OO.size, 2) / OO.size,
-                size: DO.size
+                x: jU.x,
+                y: jU.y,
+                score: jU.score + Math.pow(jU.size - UU.size, 2) / UU.size,
+                size: jU.size
               }
-            })).sort((function(OO, DO) {
-              return OO.score - DO.score
+            })).sort((function(UU, jU) {
+              return UU.score - jU.score
             }));
-            if (TO.length < 2) return null;
-            var SO = OO.score + TO[0].score + TO[1].score;
+            if (nU.length < 2) return null;
+            var FU = UU.score + nU[0].score + nU[1].score;
             return {
-              points: [OO].concat(TO.slice(0, 2)),
-              score: SO
+              points: [UU].concat(nU.slice(0, 2)),
+              score: FU
             }
-          })).filter((function(OO) {
-            return !!OO
-          })).sort((function(OO, DO) {
-            return OO.score - DO.score
+          })).filter((function(UU) {
+            return !!UU
+          })).sort((function(UU, jU) {
+            return UU.score - jU.score
           }));
-          if (0 === gO.length) return null;
-          var zO = function(OO, DO, MO) {
-              var SO, HO, IO, uO, kO, aO, QO, LO = TO(OO, DO),
-                gO = TO(DO, MO),
-                zO = TO(OO, MO);
-              return gO >= LO && gO >= zO ? (kO = (SO = [DO, OO, MO])[0], aO = SO[1], QO = SO[2]) : zO >= gO && zO >= LO ? (kO = (HO = [OO, DO, MO])[0], aO = HO[1], QO = HO[2]) : (kO = (IO = [OO, MO, DO])[0], aO = IO[1], QO = IO[2]), (QO.x - aO.x) * (kO.y - aO.y) - (QO.y - aO.y) * (kO.x - aO.x) < 0 && (kO = (uO = [QO, kO])[0], QO = uO[1]), {
-                bottomLeft: kO,
-                topLeft: aO,
-                topRight: QO
+          if (0 === AU.length) return null;
+          var lU = function(UU, jU, eU) {
+              var FU, OU, pU, KU, TU, wU, qU, uU = nU(UU, jU),
+                AU = nU(jU, eU),
+                lU = nU(UU, eU);
+              return AU >= uU && AU >= lU ? (TU = (FU = [jU, UU, eU])[0], wU = FU[1], qU = FU[2]) : lU >= AU && lU >= uU ? (TU = (OU = [UU, jU, eU])[0], wU = OU[1], qU = OU[2]) : (TU = (pU = [UU, eU, jU])[0], wU = pU[1], qU = pU[2]), (qU.x - wU.x) * (TU.y - wU.y) - (qU.y - wU.y) * (TU.x - wU.x) < 0 && (TU = (KU = [qU, TU])[0], qU = KU[1]), {
+                bottomLeft: TU,
+                topLeft: wU,
+                topRight: qU
               }
-            }(gO[0].points[0], gO[0].points[1], gO[0].points[2]),
-            EO = zO.topRight,
-            PO = zO.topLeft,
-            xO = zO.bottomLeft,
-            XO = QO(OO, HO, EO, PO, xO),
-            pO = [];
-          XO && pO.push({
+            }(AU[0].points[0], AU[0].points[1], AU[0].points[2]),
+            JU = lU.topRight,
+            WU = lU.topLeft,
+            aU = lU.bottomLeft,
+            zU = qU(UU, OU, JU, WU, aU),
+            fU = [];
+          zU && fU.push({
             alignmentPattern: {
-              x: XO.alignmentPattern.x,
-              y: XO.alignmentPattern.y
+              x: zU.alignmentPattern.x,
+              y: zU.alignmentPattern.y
             },
             bottomLeft: {
-              x: xO.x,
-              y: xO.y
+              x: aU.x,
+              y: aU.y
             },
-            dimension: XO.dimension,
+            dimension: zU.dimension,
             topLeft: {
-              x: PO.x,
-              y: PO.y
+              x: WU.x,
+              y: WU.y
             },
             topRight: {
-              x: EO.x,
-              y: EO.y
+              x: JU.x,
+              y: JU.y
             }
           });
-          var wO = aO(OO, EO),
-            CO = aO(OO, PO),
-            ZO = aO(OO, xO),
-            KO = QO(OO, HO, wO, CO, ZO);
-          return KO && pO.push({
+          var tU = wU(UU, JU),
+            HU = wU(UU, WU),
+            DU = wU(UU, aU),
+            RU = qU(UU, OU, tU, HU, DU);
+          return RU && fU.push({
             alignmentPattern: {
-              x: KO.alignmentPattern.x,
-              y: KO.alignmentPattern.y
+              x: RU.alignmentPattern.x,
+              y: RU.alignmentPattern.y
             },
             bottomLeft: {
-              x: ZO.x,
-              y: ZO.y
+              x: DU.x,
+              y: DU.y
             },
             topLeft: {
-              x: CO.x,
-              y: CO.y
+              x: HU.x,
+              y: HU.y
             },
             topRight: {
-              x: wO.x,
-              y: wO.y
+              x: tU.x,
+              y: tU.y
             },
-            dimension: KO.dimension
-          }), 0 === pO.length ? null : pO
+            dimension: RU.dimension
+          }), 0 === fU.length ? null : fU
         }
       }]).default
-    }, OO.exports = DO()
+    }, UU.exports = jU()
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

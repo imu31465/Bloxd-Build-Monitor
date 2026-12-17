@@ -1,80 +1,48 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  45744: (OO, DO, MO) => {
-    var TO = {
-      "./cape_cow_cream.png": 31837,
-      "./cape_cow_normal.png": 31841,
-      "./cape_creator_level1.png": 31845,
-      "./cape_creator_level2.png": 31854,
-      "./cape_creator_level3.png": 31861,
-      "./cape_gift.png": 31863,
-      "./cape_none.png": 31865,
-      "./cape_pig.png": 31874,
-      "./cape_sheep.png": 31881,
-      "./cape_super.png": 31885,
-      "./cape_super_inverted.png": 31890,
-      "./cape_youtuber.png": 31898
-    };
-
-    function SO(OO) {
-      var DO = HO(OO);
-      return MO(DO)
+  46026: (UU, jU, eU) => {
+    function nU(UU) {
+      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
     }
 
-    function HO(OO) {
-      if (!MO.o(TO, OO)) {
-        var DO = new Error("Cannot find module '" + OO + "'");
-        throw DO.code = "MODULE_NOT_FOUND", DO
-      }
-      return TO[OO]
-    }
-    SO.keys = function() {
-      return Object.keys(TO)
-    }, SO.resolve = HO, OO.exports = SO, SO.id = 45744
-  },
-  45730: (OO, DO, MO) => {
-    function TO(OO) {
-      return void 0 === OO ? void 0 : [OO[0], OO[1], OO[2]]
-    }
-
-    function SO(OO) {
-      const DO = OO.particles;
+    function FU(UU) {
+      const jU = UU.particles;
       return {
         opts: {
-          texture: DO.texture,
-          capacity: DO.capacity,
-          minLifeTime: DO.minLifeTime,
-          maxLifeTime: DO.maxLifeTime,
-          minSize: DO.minSize,
-          maxSize: DO.maxSize,
-          minEmitPower: DO.minEmitPower,
-          maxEmitPower: DO.maxEmitPower,
-          emitRate: DO.emitRate,
-          gravity: TO(DO.gravity),
-          dir1: TO(DO.dir1),
-          dir2: TO(DO.dir2),
-          colorGradients: DO.colorGradients,
-          blendMode: DO.blendMode
+          texture: jU.texture,
+          capacity: jU.capacity,
+          minLifeTime: jU.minLifeTime,
+          maxLifeTime: jU.maxLifeTime,
+          minSize: jU.minSize,
+          maxSize: jU.maxSize,
+          minEmitPower: jU.minEmitPower,
+          maxEmitPower: jU.maxEmitPower,
+          emitRate: jU.emitRate,
+          gravity: nU(jU.gravity),
+          dir1: nU(jU.dir1),
+          dir2: nU(jU.dir2),
+          colorGradients: jU.colorGradients,
+          blendMode: jU.blendMode
         },
-        half: [DO.width / 2, DO.height / 2, DO.depth / 2]
+        half: [jU.width / 2, jU.height / 2, jU.depth / 2]
       }
     }
-    MO.d(DO, {
-      b: () => SO
+    eU.d(jU, {
+      e: () => FU
     })
   },
-  45727: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO,
-      e: () => QO,
-      i: () => aO,
-      j: () => gO
+  46024: (UU, jU, eU) => {
+    eU.d(jU, {
+      e: () => TU,
+      f: () => qU,
+      h: () => wU,
+      k: () => AU
     });
-    var TO = MO(115),
-      SO = MO(3269),
-      HO = MO(4820);
-    const IO = {
+    var nU = eU(144),
+      FU = eU(3368),
+      OU = eU(4978);
+    const pU = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -198,666 +166,698 @@ export const modules = {
           head_21_4: 131
         }
       },
-      uO = ["hat", "head"];
-    class kO {
+      KU = ["hat", "head"];
+    class TU {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = OO, this.pose = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = UU, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Tx = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.xW = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(OO) {
-        var DO;
+      step(UU) {
+        var jU;
         const {
-          feet: MO,
-          heading: TO,
-          tuning: SO
-        } = OO, HO = Math.min(Math.max(OO.dt, 0), .1), {
-          pose: IO,
-          Tx: uO,
-          target: kO
+          feet: eU,
+          heading: nU,
+          tuning: FU
+        } = UU, OU = Math.min(Math.max(UU.dt, 0), .1), {
+          pose: pU,
+          xW: KU,
+          target: TU
         } = this;
-        if (this.started && HO > 0) {
-          const OO = Math.hypot(MO[0] - this.lastFeet[0], MO[1] - this.lastFeet[1], MO[2] - this.lastFeet[2]);
-          this.speed += (OO / HO - this.speed) * Math.min(HO / .15, 1)
+        if (this.started && OU > 0) {
+          const UU = Math.hypot(eU[0] - this.lastFeet[0], eU[1] - this.lastFeet[1], eU[2] - this.lastFeet[2]);
+          this.speed += (UU / OU - this.speed) * Math.min(OU / .15, 1)
         }
-        this.lastFeet[0] = MO[0], this.lastFeet[1] = MO[1], this.lastFeet[2] = MO[2];
-        const QO = this.speed > .3;
-        this.stillS = QO ? 0 : this.stillS + HO;
-        const LO = this.stillS >= .6 && !this.tricking(SO) ? "perched" : "flying";
-        "flying" === LO && "perched" === IO.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += HO, this.stepTrick(SO, "flying" === LO && QO && this.sinceTakeOffS >= .4, HO), IO.mode = LO, IO.moving = QO;
-        const zO = Math.sin(TO),
-          EO = Math.cos(TO);
-        "perched" === LO ? (gO(kO, MO, SO.perchOffset, zO, EO), kO[1] += OO.headTopY - MO[1]) : (gO(kO, MO, SO.followOffset, zO, EO), kO[1] += aO(SO, OO.timeS));
+        this.lastFeet[0] = eU[0], this.lastFeet[1] = eU[1], this.lastFeet[2] = eU[2];
+        const qU = this.speed > .3;
+        this.stillS = qU ? 0 : this.stillS + OU;
+        const uU = this.stillS >= .6 && !this.tricking(FU) ? "perched" : "flying";
+        "flying" === uU && "perched" === pU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += OU, this.stepTrick(FU, "flying" === uU && qU && this.sinceTakeOffS >= .4, OU), pU.mode = uU, pU.moving = qU;
+        const lU = Math.sin(nU),
+          JU = Math.cos(nU);
+        "perched" === uU ? (AU(TU, eU, FU.perchOffset, lU, JU), TU[1] += UU.headTopY - eU[1]) : (AU(TU, eU, FU.followOffset, lU, JU), TU[1] += wU(FU, UU.timeS));
         const {
-          pos: PO
-        } = IO, xO = Math.hypot(kO[0] - PO[0], kO[1] - PO[1], kO[2] - PO[2]);
-        if (!this.started || xO > 8 || "perched" === LO && (this.perchLocked || xO < .05)) this.perchLocked = this.started && "perched" === LO, PO[0] = kO[0], PO[1] = kO[1], PO[2] = kO[2], uO[0] = uO[1] = uO[2] = 0;
+          pos: WU
+        } = pU, aU = Math.hypot(TU[0] - WU[0], TU[1] - WU[1], TU[2] - WU[2]);
+        if (!this.started || aU > 8 || "perched" === uU && (this.perchLocked || aU < .05)) this.perchLocked = this.started && "perched" === uU, WU[0] = TU[0], WU[1] = TU[1], WU[2] = TU[2], KU[0] = KU[1] = KU[2] = 0;
         else {
-          const OO = SO.followStiffness;
-          for (let DO = 0; DO < 3; DO++) uO[DO] += (OO * OO * (kO[DO] - PO[DO]) - 2 * OO * uO[DO]) * HO, PO[DO] += uO[DO] * HO
+          const UU = FU.followStiffness;
+          for (let jU = 0; jU < 3; jU++) KU[jU] += (UU * UU * (TU[jU] - WU[jU]) - 2 * UU * KU[jU]) * OU, WU[jU] += KU[jU] * OU
         }
-        const XO = TO + SO.yawOffset;
-        var pO;
-        return this.started ? IO.yaw += ((pO = XO - IO.yaw) - 2 * Math.PI * Math.round(pO / (2 * Math.PI))) * Math.min(8 * HO, 1) : IO.yaw = XO, this.started = !0, IO.seated = "perched" === LO && this.perchLocked, IO.clip = null === (DO = SO.clips) || void 0 === DO ? void 0 : DO[this.ST(LO, SO)], IO
+        const zU = nU + FU.yawOffset;
+        var fU;
+        return this.started ? pU.yaw += ((fU = zU - pU.yaw) - 2 * Math.PI * Math.round(fU / (2 * Math.PI))) * Math.min(8 * OU, 1) : pU.yaw = zU, this.started = !0, pU.seated = "perched" === uU && this.perchLocked, pU.clip = null === (jU = FU.clips) || void 0 === jU ? void 0 : jU[this.Tn(uU, FU)], pU
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(OO) {
-        return void 0 !== OO.trick && this.trickS < OO.trick.lengthS
+      tricking(UU) {
+        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
       }
-      stepTrick(OO, DO, MO) {
-        var TO;
-        this.trickS += MO;
+      stepTrick(UU, jU, eU) {
+        var nU;
+        this.trickS += eU;
         const {
-          trick: SO
-        } = OO;
-        SO && void 0 !== (null === (TO = OO.clips) || void 0 === TO ? void 0 : TO.trick) && DO && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(SO)), this.untilTrickS -= MO, this.untilTrickS <= 0 && !this.tricking(OO) && (this.trickS = 0, this.untilTrickS = this.trickGap(SO)))
+          trick: FU
+        } = UU;
+        FU && void 0 !== (null === (nU = UU.clips) || void 0 === nU ? void 0 : nU.trick) && jU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(FU)), this.untilTrickS -= eU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(FU)))
       }
-      trickGap(OO) {
+      trickGap(UU) {
         let {
-          minGapS: DO,
-          maxGapS: MO
-        } = OO;
-        return DO + (MO - DO) * this.random()
+          minGapS: jU,
+          maxGapS: eU
+        } = UU;
+        return jU + (eU - jU) * this.random()
       }
-      ST(OO, DO) {
-        return "perched" === OO ? this.perchLocked ? "perch" : "land" : this.tricking(DO) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Tn(UU, jU) {
+        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(jU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function aO(OO, DO) {
-      return OO.bobAmplitude * Math.sin(2 * Math.PI * OO.bobHz * DO)
+    function wU(UU, jU) {
+      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * jU)
     }
 
-    function QO(OO, DO) {
-      let MO = HO.g;
-      for (const HO of uO) {
-        const uO = OO[HO];
-        if (void 0 === uO) continue;
-        const kO = (0, TO.e)(IO[HO], uO);
-        void 0 !== kO && kO > MO && !LO((0, TO.e)(SO.c[HO], uO), DO) && (MO = kO)
+    function qU(UU, jU) {
+      let eU = OU.h;
+      for (const OU of KU) {
+        const KU = UU[OU];
+        if (void 0 === KU) continue;
+        const TU = (0, nU.c)(pU[OU], KU);
+        void 0 !== TU && TU > eU && !uU((0, nU.c)(FU.g[OU], KU), jU) && (eU = TU)
       }
-      return (MO - HO.g) / 64
+      return (eU - OU.h) / 64
     }
 
-    function LO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.attachments) && void 0 !== MO ? MO : [];
-      return TO.length > 0 && TO.every((OO => {
-        var MO, TO;
-        return null !== (MO = null === (TO = OO.hideOnArmourPartsEquip) || void 0 === TO ? void 0 : TO.some(DO)) && void 0 !== MO && MO
+    function uU(UU, jU) {
+      var eU;
+      const nU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== eU ? eU : [];
+      return nU.length > 0 && nU.every((UU => {
+        var eU, nU;
+        return null !== (eU = null === (nU = UU.hideOnArmourPartsEquip) || void 0 === nU ? void 0 : nU.some(jU)) && void 0 !== eU && eU
       }))
     }
 
-    function gO(OO, DO, MO, TO, SO) {
-      const [HO, IO, uO] = MO;
-      OO[0] = DO[0] + HO * SO + uO * TO, OO[1] = DO[1] + IO, OO[2] = DO[2] - HO * TO + uO * SO
+    function AU(UU, jU, eU, nU, FU) {
+      const [OU, pU, KU] = eU;
+      UU[0] = jU[0] + OU * FU + KU * nU, UU[1] = jU[1] + pU, UU[2] = jU[2] - OU * nU + KU * FU
     }
   },
-  44186: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => IO
+  44498: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => FU,
+      e: () => pU
     });
-    var TO = MO(7769);
-    const SO = "particle-",
-      HO = new Set(TO.d);
+    var nU = eU(8010);
+    const FU = "particle-",
+      OU = new Set(nU.c);
 
-    function IO(OO) {
-      return HO.has(OO)
+    function pU(UU) {
+      return OU.has(UU)
     }
   },
-  12715: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      d: () => kO,
-      e: () => uO
+  13037: (UU, jU, eU) => {
+    eU.d(jU, {
+      d: () => pU,
+      h: () => TU,
+      l: () => KU
     });
-    MO(18);
-    var TO = MO(2593),
-      SO = MO(1873),
-      HO = MO(1856);
-    const IO = OO => {
-        var DO, MO;
-        return (0, HO.m)() && null !== (DO = null === (MO = (0, SO.d)()) || void 0 === MO ? void 0 : MO.getGlyphForNoaAction(OO)) && void 0 !== DO ? DO : null
+    eU(22);
+    var nU = eU(2686),
+      FU = eU(1921),
+      OU = eU(1908);
+    const pU = UU => {
+        var jU, eU;
+        return (0, OU.m)() && null !== (jU = null === (eU = (0, FU.f)()) || void 0 === eU ? void 0 : eU.getGlyphForNoaAction(UU)) && void 0 !== jU ? jU : null
       },
-      uO = "controllerGlyph:",
-      kO = OO => OO.startsWith(uO);
-    HO.d, TO.h, TO.d
+      KU = "controllerGlyph:",
+      TU = UU => UU.startsWith(KU);
+    OU.d, nU.d, nU.c
   },
-  45725: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      openCharacterPreview: () => eD
+  46021: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      openCharacterPreview: () => oj
     });
-    var TO = MO(44777),
-      SO = MO(3320),
-      HO = MO(654),
-      IO = MO(41754),
-      uO = MO(3271),
-      kO = MO(41766),
-      aO = MO(43017),
-      QO = MO(43310),
-      LO = MO(44728),
-      gO = MO(43627),
-      zO = MO(43497),
-      EO = MO(43621),
-      PO = MO(43514),
-      xO = MO(45680),
-      XO = MO(44742),
-      pO = MO(45646),
-      wO = MO(44733),
-      CO = MO(44891);
-    MO(5626), MO(5629);
+    var nU = eU(45122),
+      FU = eU(3454),
+      OU = eU(763),
+      pU = eU(42146),
+      KU = eU(3373),
+      TU = eU(42159),
+      wU = eU(43370),
+      qU = eU(43657),
+      uU = eU(45072),
+      AU = eU(43966),
+      lU = eU(43845),
+      JU = eU(43960),
+      WU = eU(43856),
+      aU = eU(45975),
+      zU = eU(45088),
+      fU = eU(45943),
+      tU = eU(45085),
+      HU = eU(45219);
+    eU(5817), eU(5820);
     new Set;
-    MO(13), MO(6899), MO(5782);
-    MO(102), MO(96), MO(27), MO(957), MO(720);
+    eU(15), eU(7073), eU(5974);
+    eU(123), eU(113), eU(32), eU(1028), eU(823);
 
-    function ZO() {
-      return Promise.all([MO.e(342), MO.e(406), MO.e(0)]).then((() => MO(66340)))
+    function DU() {
+      return Promise.all([eU.e(342), eU.e(406), eU.e(0)]).then((() => eU(66289)))
     }
-    var KO = MO(44901),
-      UO = MO(45727),
-      sO = MO(45730),
-      AO = MO(45196);
-    var RO = MO(6065),
-      jO = MO(45076);
-    const eO = [0, 1, 0];
-    class yO {
-      constructor(OO) {
-        this.node = OO, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const DO of OO.getChildTransformNodes()) this.nodesByName.set(DO.name, DO), this.rests.set(DO.name, (0, jO.g)(DO))
+    var RU = eU(45227),
+      LU = eU(46024),
+      SU = eU(46026),
+      cU = eU(45540);
+    var NU = eU(6252),
+      XU = eU(45404);
+    const oU = [0, 1, 0];
+    class EU {
+      constructor(UU) {
+        this.node = UU, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const jU of UU.getChildTransformNodes()) this.nodesByName.set(jU.name, jU), this.rests.set(jU.name, (0, XU.f)(jU))
       }
-      play(OO, DO) {
-        const MO = this.clip(OO);
-        MO && (MO.pose.pose(DO), (0, jO.m)(MO.pose, MO.nodes))
+      play(UU, jU) {
+        const eU = this.clip(UU);
+        eU && (eU.pose.pose(jU), (0, XU.k)(eU.pose, eU.nodes))
       }
-      clip(OO) {
-        let DO = this.clips.get(OO);
-        if (void 0 === DO) {
-          const MO = (0, jO.h)(OO, (OO => {
-            var DO;
-            return null !== (DO = this.rests.get(OO)) && void 0 !== DO ? DO : null
+      clip(UU) {
+        let jU = this.clips.get(UU);
+        if (void 0 === jU) {
+          const eU = (0, XU.i)(UU, (UU => {
+            var jU;
+            return null !== (jU = this.rests.get(UU)) && void 0 !== jU ? jU : null
           }));
-          DO = MO && {
-            pose: MO,
-            nodes: MO.boneNames.map((OO => this.nodesByName.get(OO)))
-          }, this.clips.set(OO, DO)
+          jU = eU && {
+            pose: eU,
+            nodes: eU.boneNames.map((UU => this.nodesByName.get(UU)))
+          }, this.clips.set(UU, jU)
         }
-        return DO
+        return jU
       }
     }
 
-    function iO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new gO.k(OO[0] * DO, OO[1] * DO, OO[2] * DO)
+    function BU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new AU.h(UU[0] * jU, UU[1] * jU, UU[2] * jU)
     }
-    class YO {
-      constructor(OO, DO) {
-        this.TO = OO, this.scale = DO, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class ZU {
+      constructor(UU, jU) {
+        this.OF = UU, this.scale = jU, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(OO) {
-        var DO;
-        this.petName = OO, null === (DO = this.shownPet) || void 0 === DO || DO.node.eZ(!1), this.shownPet = null;
-        const MO = (0, KO.h)(OO);
-        if (!MO) return;
-        let TO;
+      async setPet(UU) {
+        var jU;
+        this.petName = UU, null === (jU = this.shownPet) || void 0 === jU || jU.node.iL(!1), this.shownPet = null;
+        const eU = (0, RU.h)(UU);
+        if (!eU) return;
+        let nU;
         try {
-          TO = await this.petNode(MO.model)
+          nU = await this.petNode(eU.model)
         } catch {
           return
         }
-        this.petName === OO && (TO.node.eZ(!0), this.shownPet = TO)
+        this.petName === UU && (nU.node.iL(!0), this.shownPet = nU)
       }
-      setAura(OO) {
-        const DO = (0, KO.d)(OO);
-        return OO === this.auraName && DO === this.auraTuning || (this.auraName = OO, this.auraTuning = DO, this.auraDrawn = this.showAura(OO, DO)), this.auraDrawn
+      setAura(UU) {
+        const jU = (0, RU.f)(UU);
+        return UU === this.auraName && jU === this.auraTuning || (this.auraName = UU, this.auraTuning = jU, this.auraDrawn = this.showAura(UU, jU)), this.auraDrawn
       }
-      async showAura(OO, DO) {
-        var MO, TO, SO;
-        const HO = ++this.auraSeq;
-        if (null === (MO = this.aura) || void 0 === MO || MO.dispose(!1), this.aura = null, !DO) return;
-        const IO = await async function() {
-          return (await ZO()).createSceneParticleSystem
-        }().catch((DO => (console.error(`Couldn't load the preview's particles for ${OO}:`, DO), null)));
-        if (!IO || HO !== this.auraSeq) return;
+      async showAura(UU, jU) {
+        var eU, nU, FU;
+        const OU = ++this.auraSeq;
+        if (null === (eU = this.aura) || void 0 === eU || eU.dispose(!1), this.aura = null, !jU) return;
+        const pU = await async function() {
+          return (await DU()).createSceneParticleSystem
+        }().catch((jU => (console.error(`Couldn't load the preview's particles for ${UU}:`, jU), null)));
+        if (!pU || OU !== this.auraSeq) return;
         const {
-          scale: uO
+          scale: KU
         } = this, {
-          opts: kO,
-          half: aO
-        } = (0, sO.b)(DO), QO = IO(this.TO, `aura|${OO}`, kO.capacity), LO = this.particleTexture(DO.particles.texture);
-        QO.texture = LO,
-          function(OO, DO) {
-            var MO;
-            OO.blendMode = DO.blendMode, OO.minLifeTime = DO.minLifeTime, OO.maxLifeTime = DO.maxLifeTime, OO.minSize = DO.minSize, OO.maxSize = DO.maxSize, OO.minEmitPower = DO.minEmitPower, OO.maxEmitPower = DO.maxEmitPower;
-            const TO = null !== (MO = DO.gravity) && void 0 !== MO ? MO : [0, 0, 0];
-            OO.gravity = new gO.k(TO[0], TO[1], TO[2]);
-            for (const SO of DO.colorGradients) OO.addColorGradient(SO.timeFraction, (0, AO.h)(SO.minColor), SO.maxColor ? (0, AO.h)(SO.maxColor) : void 0)
-          }(QO, {
-            ...kO,
-            minSize: kO.minSize * uO,
-            maxSize: kO.maxSize * uO,
-            minEmitPower: kO.minEmitPower * uO,
-            maxEmitPower: kO.maxEmitPower * uO,
-            gravity: kO.gravity && [kO.gravity[0] * uO, kO.gravity[1] * uO, kO.gravity[2] * uO]
-          }), QO.emitRate = kO.emitRate, QO.createBoxEmitter(iO(null !== (TO = kO.dir1) && void 0 !== TO ? TO : eO), iO(null !== (SO = kO.dir2) && void 0 !== SO ? SO : eO), iO(aO, -uO), iO(aO, uO));
-        const [zO, EO, PO] = DO.offset;
-        QO.emitter = new gO.k(zO * uO, (EO - 1) * uO, PO * uO), QO.start(), this.aura = QO;
-        const xO = LO.mirror;
-        xO.isReady() || xO.loadingError || await new Promise((DO => {
-          xO.onLoadObservable.addOnce((() => {
-            DO()
-          })), xO.getInternalTexture().onErrorObservable.addOnce((MO => {
+          opts: TU,
+          half: wU
+        } = (0, SU.e)(jU), qU = pU(this.OF, `aura|${UU}`, TU.capacity), uU = this.particleTexture(jU.particles.texture);
+        qU.texture = uU,
+          function(UU, jU) {
+            var eU;
+            UU.blendMode = jU.blendMode, UU.minLifeTime = jU.minLifeTime, UU.maxLifeTime = jU.maxLifeTime, UU.minSize = jU.minSize, UU.maxSize = jU.maxSize, UU.minEmitPower = jU.minEmitPower, UU.maxEmitPower = jU.maxEmitPower;
+            const nU = null !== (eU = jU.gravity) && void 0 !== eU ? eU : [0, 0, 0];
+            UU.gravity = new AU.h(nU[0], nU[1], nU[2]);
+            for (const FU of jU.colorGradients) UU.addColorGradient(FU.timeFraction, (0, cU.j)(FU.minColor), FU.maxColor ? (0, cU.j)(FU.maxColor) : void 0)
+          }(qU, {
+            ...TU,
+            minSize: TU.minSize * KU,
+            maxSize: TU.maxSize * KU,
+            minEmitPower: TU.minEmitPower * KU,
+            maxEmitPower: TU.maxEmitPower * KU,
+            gravity: TU.gravity && [TU.gravity[0] * KU, TU.gravity[1] * KU, TU.gravity[2] * KU]
+          }), qU.emitRate = TU.emitRate, qU.createBoxEmitter(BU(null !== (nU = TU.dir1) && void 0 !== nU ? nU : oU), BU(null !== (FU = TU.dir2) && void 0 !== FU ? FU : oU), BU(wU, -KU), BU(wU, KU));
+        const [lU, JU, WU] = jU.offset;
+        qU.emitter = new AU.h(lU * KU, (JU - 1) * KU, WU * KU), qU.start(), this.aura = qU;
+        const aU = uU.mirror;
+        aU.isReady() || aU.loadingError || await new Promise((jU => {
+          aU.onLoadObservable.addOnce((() => {
+            jU()
+          })), aU.getInternalTexture().onErrorObservable.addOnce((eU => {
             let {
-              message: TO
-            } = MO;
-            console.error(`Preview aura ${OO}'s texture failed to load: ${TO}`), DO()
+              message: nU
+            } = eU;
+            console.error(`Preview aura ${UU}'s texture failed to load: ${nU}`), jU()
           }))
         }))
       }
-      writePose(OO) {
-        var DO;
+      writePose(UU) {
+        var jU;
         if (!this.shownPet) return;
-        const MO = (0, KO.h)(this.petName),
+        const eU = (0, RU.h)(this.petName),
           {
-            scale: TO
+            scale: nU
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, MO);
-        const [SO, HO, IO] = MO.followOffset, {
-          node: uO
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, eU);
+        const [FU, OU, pU] = eU.followOffset, {
+          node: KU
         } = this.shownPet;
-        uO.position.set(SO * TO, (HO + (0, UO.i)(MO, OO) - 1) * TO, IO * TO), uO.rotation.y = MO.yawOffset, uO.yL.Qv(MO.scale * TO), null !== (DO = MO.clips) && void 0 !== DO && DO.fly && this.shownPet.play(MO.clips.fly, OO)
+        KU.position.set(FU * nU, (OU + (0, LU.h)(eU, UU) - 1) * nU, pU * nU), KU.rotation.y = eU.yawOffset, KU.Iu.RP(eU.scale * nU), null !== (jU = eU.clips) && void 0 !== jU && jU.fly && this.shownPet.play(eU.clips.fly, UU)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(OO, DO) {
-        var MO, TO, SO;
+      writeIsolatedPose(UU, jU) {
+        var eU, nU, FU;
         const {
-          node: HO
-        } = OO;
-        HO.position.Qv(0), HO.rotation.y = DO.yawOffset, HO.yL.Qv(1);
-        const IO = null !== (MO = null === (TO = DO.clips) || void 0 === TO ? void 0 : TO.perch) && void 0 !== MO ? MO : null === (SO = DO.clips) || void 0 === SO ? void 0 : SO.fly;
-        IO && OO.play(IO, 0);
+          node: OU
+        } = UU;
+        OU.position.RP(0), OU.rotation.y = jU.yawOffset, OU.Iu.RP(1);
+        const pU = null !== (eU = null === (nU = jU.clips) || void 0 === nU ? void 0 : nU.perch) && void 0 !== eU ? eU : null === (FU = jU.clips) || void 0 === FU ? void 0 : FU.fly;
+        pU && UU.play(pU, 0);
         const {
-          min: uO,
-          max: kO
-        } = HO.getHierarchyBoundingVectors(!0), aO = 2 * this.scale / (kO.y - uO.y);
-        HO.yL.Qv(aO), HO.position.set(-(uO.x + kO.x) / 2 * aO, -(uO.y + kO.y) / 2 * aO, -(uO.z + kO.z) / 2 * aO)
+          min: KU,
+          max: TU
+        } = OU.getHierarchyBoundingVectors(!0), wU = 2 * this.scale / (TU.y - KU.y);
+        OU.Iu.RP(wU), OU.position.set(-(KU.x + TU.x) / 2 * wU, -(KU.y + TU.y) / 2 * wU, -(KU.z + TU.z) / 2 * wU)
       }
-      petNode(OO) {
-        let DO = this.petNodes.get(OO);
-        return DO || (DO = (0, pO.h)(this.TO, OO, void 0, {
+      petNode(UU) {
+        let jU = this.petNodes.get(UU);
+        return jU || (jU = (0, fU.h)(this.OF, UU, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((DO => {
-          const MO = new wO.d(`pet|${OO}`, this.TO);
-          MO.eZ(!1);
-          for (const OO of DO.rootNodes) OO.parent = MO, (0, pO.o)(OO, !0);
-          return new yO(MO)
-        }), (DO => {
-          throw this.petNodes.delete(OO), console.error(`Failed to load preview pet ${OO}:`, DO), DO
-        })), this.petNodes.set(OO, DO)), DO
+        }).then((jU => {
+          const eU = new tU.b(`pet|${UU}`, this.OF);
+          eU.iL(!1);
+          for (const UU of jU.rootNodes) UU.parent = eU, (0, fU.l)(UU, !0);
+          return new EU(eU)
+        }), (jU => {
+          throw this.petNodes.delete(UU), console.error(`Failed to load preview pet ${UU}:`, jU), jU
+        })), this.petNodes.set(UU, jU)), jU
       }
-      particleTexture(OO) {
-        let DO = this.particleTextures.get(OO);
-        return DO || (DO = (0, CO.k)(this.TO, (0, RO.c)(OO)), this.particleTextures.set(OO, DO)), DO
+      particleTexture(UU) {
+        let jU = this.particleTextures.get(UU);
+        return jU || (jU = (0, HU.i)(this.OF, (0, NU.h)(UU)), this.particleTextures.set(UU, jU)), jU
       }
     }
-    var WO = MO(43635),
-      fO = MO(43647),
-      NO = MO(43667);
+    var rU = eU(43974),
+      YU = eU(43990),
+      IU = eU(44015);
 
-    function lO(OO) {
-      const DO = [],
-        MO = [],
-        TO = [],
-        SO = [],
-        HO = void 0 !== OO.width ? OO.width : void 0 !== OO.size ? OO.size : 1,
-        IO = void 0 !== OO.height ? OO.height : void 0 !== OO.size ? OO.size : 1,
-        uO = 0 === OO.sideOrientation ? 0 : OO.sideOrientation || fO.b.DEFAULTSIDE,
-        kO = HO / 2,
-        aO = IO / 2;
-      MO.push(-kO, -aO, 0), TO.push(0, 0, -1), SO.push(0, NO.e ? 1 : 0), MO.push(kO, -aO, 0), TO.push(0, 0, -1), SO.push(1, NO.e ? 1 : 0), MO.push(kO, aO, 0), TO.push(0, 0, -1), SO.push(1, NO.e ? 0 : 1), MO.push(-kO, aO, 0), TO.push(0, 0, -1), SO.push(0, NO.e ? 0 : 1), DO.push(0), DO.push(1), DO.push(2), DO.push(0), DO.push(2), DO.push(3), fO.b._ComputeSides(uO, MO, DO, TO, SO, OO.frontUVs, OO.backUVs);
-      const QO = new fO.b;
-      return QO.indices = DO, QO.positions = MO, QO.normals = TO, QO.uvs = SO, QO
+    function GU(UU) {
+      const jU = [],
+        eU = [],
+        nU = [],
+        FU = [],
+        OU = void 0 !== UU.width ? UU.width : void 0 !== UU.size ? UU.size : 1,
+        pU = void 0 !== UU.height ? UU.height : void 0 !== UU.size ? UU.size : 1,
+        KU = 0 === UU.sideOrientation ? 0 : UU.sideOrientation || YU.e.DEFAULTSIDE,
+        TU = OU / 2,
+        wU = pU / 2;
+      eU.push(-TU, -wU, 0), nU.push(0, 0, -1), FU.push(0, IU.c ? 1 : 0), eU.push(TU, -wU, 0), nU.push(0, 0, -1), FU.push(1, IU.c ? 1 : 0), eU.push(TU, wU, 0), nU.push(0, 0, -1), FU.push(1, IU.c ? 0 : 1), eU.push(-TU, wU, 0), nU.push(0, 0, -1), FU.push(0, IU.c ? 0 : 1), jU.push(0), jU.push(1), jU.push(2), jU.push(0), jU.push(2), jU.push(3), YU.e._ComputeSides(KU, eU, jU, nU, FU, UU.frontUVs, UU.backUVs);
+      const qU = new YU.e;
+      return qU.indices = jU, qU.positions = eU, qU.normals = nU, qU.uvs = FU, qU
     }
 
-    function dO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = new WO.d(OO, MO);
-      DO.sideOrientation = WO.d._GetDefaultSideOrientation(DO.sideOrientation), TO._originalBuilderSideOrientation = DO.sideOrientation;
-      return lO(DO).applyToMesh(TO, DO.updatable), DO.sourcePlane && (TO.translate(DO.sourcePlane.normal, -DO.sourcePlane.d), TO.setDirection(DO.sourcePlane.normal.scale(-1))), TO
+    function hU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nU = new rU.c(UU, eU);
+      jU.sideOrientation = rU.c._GetDefaultSideOrientation(jU.sideOrientation), nU._originalBuilderSideOrientation = jU.sideOrientation;
+      return GU(jU).applyToMesh(nU, jU.updatable), jU.sourcePlane && (nU.translate(jU.sourcePlane.normal, -jU.sourcePlane.d), nU.setDirection(jU.sourcePlane.normal.scale(-1))), nU
     }
-    let qO = !1;
-    qO || (qO = !0, fO.b.CreatePlane = lO, WO.d.CreatePlane = (OO, DO, MO, TO, SO) => dO(OO, {
-      size: DO,
-      width: DO,
-      height: DO,
-      sideOrientation: SO,
-      updatable: TO
-    }, MO));
-    var hO = MO(45717),
-      rO = MO(45706),
-      cO = MO(41232),
-      JO = MO(41266),
-      BO = MO(41316);
-    MO(1489), MO(1540), MO(2771), MO(2777), MO(398);
+    let VU = !1;
+    VU || (VU = !0, YU.e.CreatePlane = GU, rU.c.CreatePlane = (UU, jU, eU, nU, FU) => hU(UU, {
+      size: jU,
+      width: jU,
+      height: jU,
+      sideOrientation: FU,
+      updatable: nU
+    }, eU));
+    var yU = eU(46008),
+      iU = eU(45997),
+      gU = eU(41676),
+      QU = eU(41705),
+      CU = eU(41756);
+    eU(1527), eU(1586), eU(2876), eU(2884), eU(486);
     new WeakMap;
-    MO(45348), MO(45722);
-    MO(44870), MO(1548), MO(2605), MO(6067), MO(2573), MO(12715);
-    MO(44186);
-    MO(41249), MO(41268);
+    eU(45669), eU(46014);
+    eU(45203), eU(1600), eU(2698), eU(6260), eU(2656), eU(13037);
+    eU(44498);
+    eU(41688), eU(41710);
     Object.create(null), Object.create(null);
-    const mO = .2 / 64;
-    var FO = MO(6437);
-    class tO {
-      constructor(OO, DO) {
-        this.scale = DO, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new hO.d("previewNametag", this.canvas, OO, !1, xO.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const MO = new PO.c("previewNametag", OO);
-        MO.diffuseTexture = this.texture, MO.useAlphaFromDiffuseTexture = !0, MO.emissiveColor = EO.d.White(), MO.disableLighting = !0, this.plane = dO("previewNametag", {
+    const mU = .2 / 64;
+    var kU = eU(6637);
+    class sU {
+      constructor(UU, jU) {
+        this.scale = jU, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new yU.d("previewNametag", this.canvas, UU, !1, aU.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const eU = new WU.d("previewNametag", UU);
+        eU.diffuseTexture = this.texture, eU.useAlphaFromDiffuseTexture = !0, eU.emissiveColor = JU.c.White(), eU.disableLighting = !0, this.plane = hU("previewNametag", {
           size: 1
-        }, OO), this.plane.material = MO, this.plane.billboardMode = rO.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.dW = !1, this.plane.eZ(!1)
+        }, UU), this.plane.material = eU, this.plane.billboardMode = iU.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.xG = !1, this.plane.iL(!1)
       }
-      set(OO) {
-        var DO;
-        if (OO !== this.shown) {
-          if (this.shown = OO, null === (DO = this.stopRedrawing) || void 0 === DO || DO.call(this), this.stopRedrawing = null, null === OO || void 0 === OO || !OO.name) return this.heightPx = 0, void this.plane.eZ(!1);
-          BO.l.untilLoadedFor(OO.name).then((() => {
-            this.shown === OO && (this.draw(OO), this.stopRedrawing = (0, BO.k)((() => {
-              this.draw(OO)
+      set(UU) {
+        var jU;
+        if (UU !== this.shown) {
+          if (this.shown = UU, null === (jU = this.stopRedrawing) || void 0 === jU || jU.call(this), this.stopRedrawing = null, null === UU || void 0 === UU || !UU.name) return this.heightPx = 0, void this.plane.iL(!1);
+          CU.l.untilLoadedFor(UU.name).then((() => {
+            this.shown === UU && (this.draw(UU), this.stopRedrawing = (0, CU.h)((() => {
+              this.draw(UU)
             })))
           }))
         }
       }
-      update(OO, DO) {
+      update(UU, jU) {
         if (0 === this.heightPx) return;
-        const MO = -this.scale,
-          TO = FO.d + DO,
-          SO = TO * this.scale + MO,
-          HO = OO.position,
-          IO = Math.hypot(HO.x, HO.y - SO, HO.z) / this.scale,
-          uO = 2 * IO * Math.tan(OO.fov / 2) * OO.Dp().getAspectRatio(OO),
-          kO = Math.min((0, FO.g)(IO), .9 * uO / (mO * this.widthPx)),
-          aO = kO * mO * this.heightPx;
-        this.plane.position.set(0, MO + (TO + .5 * aO - .05) * this.scale, 0);
-        const QO = kO * mO * this.scale;
-        this.plane.yL.set(QO * this.widthPx, QO * this.heightPx, 1)
+        const eU = -this.scale,
+          nU = kU.c + jU,
+          FU = nU * this.scale + eU,
+          OU = UU.position,
+          pU = Math.hypot(OU.x, OU.y - FU, OU.z) / this.scale,
+          KU = 2 * pU * Math.tan(UU.fov / 2) * UU.ZH().getAspectRatio(UU),
+          TU = Math.min((0, kU.d)(pU), .9 * KU / (mU * this.widthPx)),
+          wU = TU * mU * this.heightPx;
+        this.plane.position.set(0, eU + (nU + .5 * wU - .05) * this.scale, 0);
+        const qU = TU * mU * this.scale;
+        this.plane.Iu.set(qU * this.widthPx, qU * this.heightPx, 1)
       }
-      draw(OO) {
-        const DO = (0, cO.b)(this.canvas),
-          MO = (0, JO.d)({
-            name: OO.name,
-            ranks: OO.ranks,
-            colour: OO.nameColour,
+      draw(UU) {
+        const jU = (0, gU.c)(this.canvas),
+          eU = (0, QU.e)({
+            name: UU.name,
+            ranks: UU.ranks,
+            colour: UU.nameColour,
             mesh: !0
-          }, DO, BO.q);
-        if (null === MO) return this.heightPx = 0, void this.plane.eZ(!1);
-        this.texture.scaleTo(Math.ceil(2 * MO.width), Math.ceil(2 * MO.height)), DO.scale(2, 2), MO.draw(DO), this.texture.update(), this.widthPx = MO.width, this.heightPx = MO.height, this.plane.eZ(!0)
+          }, jU, CU.t);
+        if (null === eU) return this.heightPx = 0, void this.plane.iL(!1);
+        this.texture.scaleTo(Math.ceil(2 * eU.width), Math.ceil(2 * eU.height)), jU.scale(2, 2), eU.draw(jU), this.texture.update(), this.widthPx = eU.width, this.heightPx = eU.height, this.plane.iL(!0)
       }
     }
-    var oO = MO(6430),
-      vO = MO(45626);
-    const VO = (bO = 4, GO = vO.o, bO / (8 * GO));
-    var bO, GO;
-    class nO {
-      constructor(OO, DO) {
-        this.animator = OO, this.attachments = DO, this.walk = null, this.cycle = 0, this.shown = !1
+    var bU = eU(6635),
+      MU = eU(45930);
+    const xU = (vU = 4, PU = MU.t, vU / (8 * PU));
+    var vU, PU;
+    class dU {
+      constructor(UU, jU) {
+        this.animator = UU, this.attachments = jU, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(OO) {
-        OO !== this.walk && (this.release(), this.walk = OO, this.cycle = 0)
+      set(UU) {
+        UU !== this.walk && (this.release(), this.walk = UU, this.cycle = 0)
       }
-      write(OO) {
+      write(UU) {
         const {
-          walk: DO,
-          animator: MO
+          walk: jU,
+          animator: eU
         } = this;
-        null !== DO && (MO.isAnimationPlaying(kO.d.Emote) ? this.release() : (this.cycle = (this.cycle + OO * VO) % 1, DO.bodyPose(MO).apply(MO, DO.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(DO, this.cycle, 1), this.shown = !0))
+        null !== jU && (eU.isAnimationPlaying(TU.e.Emote) ? this.release() : (this.cycle = (this.cycle + UU * xU) % 1, jU.bodyPose(eU).apply(eU, jU.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(jU, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var OD = MO(45220),
-      DD = MO(45637),
-      MD = (MO(45655), MO(43692), MO(45663), MO(4811)),
-      TD = MO(41196),
-      SD = MO(45736);
-    let HD, ID, uD, kD, aD, QD, LD, gD, zD, ED, PD, xD, XD, pD;
-    const wD = 8.33,
-      CD = document.createElement("canvas");
-    async function ZD() {
-      await new Promise((OO => {
+    var Uj = eU(45565),
+      jj = eU(45941),
+      ej = (eU(45951), eU(44035), eU(45953), eU(4964)),
+      nj = eU(41631),
+      Fj = eU(46033);
+    let Oj, pj, Kj, Tj, wj, qj, uj, Aj, lj, Jj, Wj, aj, zj, fj;
+    const tj = 8.33,
+      Hj = document.createElement("canvas");
+    async function Dj() {
+      await new Promise((UU => {
         setTimeout((() => {
-          OO()
+          UU()
         }), 100)
       }))
     }
-    CD.classList.add("CharCustomisationPreviewCanvas");
-    const KD = {};
+    Hj.classList.add("CharCustomisationPreviewCanvas");
+    const Rj = {};
 
-    function UD(OO, DO) {
-      if (!kD) return;
-      const IO = (0, SO.f)();
-      if (IO.EY(!1), TO.e.Player.meshApi.updatePlayerCosmetic(IO.wW, LD, OO, DO, !0), xD.wear(OO, DO), "cape" === OO)
-        if (DO === HO.f) aD.eZ(!1);
+    function Lj(UU, jU) {
+      if (!Tj) return;
+      const pU = (0, FU.h)();
+      if (pU.ZY(!1), nU.c.Player.meshApi.updatePlayerCosmetic(pU.rG, uj, UU, jU, !0), aj.wear(UU, jU), "cape" === UU)
+        if (jU === OU.f) wj.iL(!1);
         else {
-          aD.eZ(!0);
-          aD.material.diffuseTexture = new xO.e(MO(45744)(`./cape_${DO}.png`), aD.iG(), {
+          wj.iL(!0);
+          wj.material.diffuseTexture = new aU.e(eU(46042)(`./cape_${jU}.png`), wj.j_(), {
             invertY: !1,
-            samplingMode: xO.e.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: aU.e.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== OO ? "pet" === OO ? KD.pet = ED.setPet(DO) : "aura" === OO ? KD.aura = ED.setAura(DO) : KD[OO] = zD.update(OO, DO) : pD.set((0, OD.e)(DO))
+      "walk" !== UU ? "pet" === UU ? Rj.pet = Jj.setPet(jU) : "aura" === UU ? Rj.aura = Jj.setAura(jU) : Rj[UU] = lj.update(UU, jU) : fj.set((0, Uj.e)(jU))
     }
 
-    function sD(OO, DO) {
-      const [MO, TO] = (0, TD.c)(OO, DO, window.devicePixelRatio);
-      HD.setSize(Math.max(MO, Math.floor(OO)), Math.max(TO, Math.floor(DO)))
+    function Sj(UU, jU) {
+      const [eU, nU] = (0, nj.c)(UU, jU, window.devicePixelRatio);
+      Oj.setSize(Math.max(eU, Math.floor(UU)), Math.max(nU, Math.floor(jU)))
     }
-    let AD = 0;
-    class RD {
-      constructor(OO, DO) {
-        var MO;
-        this.framing = DO, this.ready = XD, this.dev = {
-          canvas: () => CD,
-          captureFrame: OO => (0, SD.d)((() => this.closed ? null : CD), (OO => {
-            const DO = uD.onAfterRenderObservable.addOnce(OO);
+    let cj = 0;
+    class Nj {
+      constructor(UU, jU) {
+        var eU;
+        this.framing = jU, this.ready = zj, this.dev = {
+          canvas: () => Hj,
+          captureFrame: UU => (0, Fj.c)((() => this.closed ? null : Hj), (UU => {
+            const jU = Kj.onAfterRenderObservable.addOnce(UU);
             return () => {
-              uD.onAfterRenderObservable.remove(DO)
+              Kj.onAfterRenderObservable.remove(jU)
             }
-          }), OO),
-          isolateHead(OO) {
-            const DO = QD.getNodeNames(LD);
-            for (let MO = 0; MO < DO.length; MO++) "HeadMesh" !== DO[MO] && "__root__" !== DO[MO] && "TorsoNode" !== DO[MO] && QD.setNodeEnabled(LD, MO, !1);
-            if (OO) {
-              const OO = QD.getNamedNode(LD, "HeadMesh");
-              QD.setNodeDisableColorWrite(LD, OO, !0, (OO => {
-                const DO = new PO.c(`${OO.name}_depthOnly`, OO.iG());
-                return DO.disableColorWrite = !0, DO
+          }), UU),
+          isolateHead(UU) {
+            const jU = qj.getNodeNames(uj);
+            for (let eU = 0; eU < jU.length; eU++) "HeadMesh" !== jU[eU] && "__root__" !== jU[eU] && "TorsoNode" !== jU[eU] && qj.setNodeEnabled(uj, eU, !1);
+            if (UU) {
+              const UU = qj.getNamedNode(uj, "HeadMesh");
+              qj.setNodeDisableColorWrite(uj, UU, !0, (UU => {
+                const jU = new WU.d(`${UU.name}_depthOnly`, UU.j_());
+                return jU.disableColorWrite = !0, jU
               }))
             }
-            QD.setPosition(LD, 0, -12, 0), PD.set(null), UD("pet", "pet_none"), UD("aura", "aura_none"), UD("walk", "walk_none")
+            qj.setPosition(uj, 0, -12, 0), Wj.set(null), Lj("pet", "pet_none"), Lj("aura", "aura_none"), Lj("walk", "walk_none")
           },
-          fitOutfit: OO => {
-            xD.setFits(OO && "player" === this.framing)
+          fitOutfit: UU => {
+            aj.setFits(UU && "player" === this.framing)
           },
           drawAt() {
             console.warn("drawAt: the wasm client's character preview only")
           },
           isolatePet() {
-            const OO = QD.getNodeNames(LD).length;
-            for (let DO = 0; DO < OO; DO++) QD.setNodeEnabled(LD, DO, !1);
-            aD.eZ(!1), UD("aura", "aura_none"), PD.set(null), ED.isolatePet()
+            const UU = qj.getNodeNames(uj).length;
+            for (let jU = 0; jU < UU; jU++) qj.setNodeEnabled(uj, jU, !1);
+            wj.iL(!1), Lj("aura", "aura_none"), Wj.set(null), Jj.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (MO = PD) || void 0 === MO || MO.set(null);
-        const TO = OO.getBoundingClientRect();
-        sD(TO.width, TO.height), AD++, HD.stopRenderLoop(), HD.runRenderLoop((() => {
-          var OO, DO, MO, TO, SO;
-          const HO = HD.getDeltaTime();
-          null === (OO = pD) || void 0 === OO || OO.write(HO), null === (DO = gD) || void 0 === DO || DO.render(HO);
-          const IO = performance.now() / 1e3;
-          null === (MO = zD) || void 0 === MO || MO.writePoses(IO), null === (TO = ED) || void 0 === TO || TO.writePose(IO), null === (SO = PD) || void 0 === SO || SO.update(ID, xD.rise), uD.render()
+        }, this.closed = !1, this.resetCamera(), null === (eU = Wj) || void 0 === eU || eU.set(null);
+        const nU = UU.getBoundingClientRect();
+        Sj(nU.width, nU.height), cj++, Oj.stopRenderLoop(), Oj.runRenderLoop((() => {
+          var UU, jU, eU, nU, FU;
+          const OU = Oj.getDeltaTime();
+          null === (UU = fj) || void 0 === UU || UU.write(OU), null === (jU = Aj) || void 0 === jU || jU.render(OU);
+          const pU = performance.now() / 1e3;
+          null === (eU = lj) || void 0 === eU || eU.writePoses(pU), null === (nU = Jj) || void 0 === nU || nU.writePose(pU), null === (FU = Wj) || void 0 === FU || FU.update(pj, aj.rise), Kj.render()
         }))
       }
       isReady() {
-        return !!kD
+        return !!Tj
       }
-      setCosmetic(OO, DO) {
-        UD(OO, DO)
+      setCosmetic(UU, jU) {
+        Lj(UU, jU)
       }
-      setArmour(OO) {}
-      setParked(OO) {}
-      setStill(OO) {}
-      setNametag(OO) {
-        var DO;
-        null === (DO = PD) || void 0 === DO || DO.set(OO)
+      setArmour(UU) {}
+      setParked(UU) {}
+      setStill(UU) {}
+      setNametag(UU) {
+        var jU;
+        null === (jU = Wj) || void 0 === jU || jU.set(UU)
       }
-      playEmote(OO) {
-        if (!gD) return;
-        if (!OO) return void gD.stopAnimation(kO.d.Emote);
-        const DO = (0, IO.g)((0, uO.i)(OO).animation);
-        gD.startAnimation(DO, kO.d.Emote, 0, uO.d)
+      playEmote(UU) {
+        if (!Aj) return;
+        if (!UU) return void Aj.stopAnimation(TU.e.Emote);
+        const jU = (0, pU.f)((0, KU.h)(UU).animation);
+        Aj.startAnimation(jU, TU.e.Emote, 0, KU.b)
       }
-      async untilDrawn(OO) {
-        if (await ZD(), "cape" === OO && aD) {
-          const OO = aD.material,
-            DO = null === OO || void 0 === OO ? void 0 : OO.diffuseTexture;
-          DO && !DO.isReady() && (await new Promise((OO => {
-            DO.onLoadObservable.addOnce((() => {
-              OO()
+      async untilDrawn(UU) {
+        if (await Dj(), "cape" === UU && wj) {
+          const UU = wj.material,
+            jU = null === UU || void 0 === UU ? void 0 : UU.diffuseTexture;
+          jU && !jU.isReady() && (await new Promise((UU => {
+            jU.onLoadObservable.addOnce((() => {
+              UU()
             }))
-          })), await ZD())
+          })), await Dj())
         }
-        KD[OO] && (await KD[OO], await ZD()), await uD.whenReadyAsync(), await new Promise((OO => {
-          uD.onAfterRenderObservable.addOnce((() => {
-            OO()
+        Rj[UU] && (await Rj[UU], await Dj()), await Kj.whenReadyAsync(), await new Promise((UU => {
+          Kj.onAfterRenderObservable.addOnce((() => {
+            UU()
           }))
         }))
       }
-      setOrbit(OO) {
-        jD(OO)
+      setOrbit(UU) {
+        Xj(UU)
       }
       resetCamera() {
-        ID.inertialAlphaOffset = 0, ID.inertialBetaOffset = 0, ID.inertialRadiusOffset = 0, this.setZoom(null), xD.setFits("player" === this.framing), jD(MD.e[this.framing])
+        pj.inertialAlphaOffset = 0, pj.inertialBetaOffset = 0, pj.inertialRadiusOffset = 0, this.setZoom(null), aj.setFits("player" === this.framing), Xj(ej.b[this.framing])
       }
-      setZoom(OO) {
-        var DO, MO;
-        ID.lowerRadiusLimit = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.min) && void 0 !== DO ? DO : null, ID.upperRadiusLimit = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.max) && void 0 !== MO ? MO : null, null !== OO && jD({
-          yaw: ID.alpha,
-          pitch: ID.beta,
-          radius: OO.radius
+      setZoom(UU) {
+        var jU, eU;
+        pj.lowerRadiusLimit = null !== (jU = null === UU || void 0 === UU ? void 0 : UU.min) && void 0 !== jU ? jU : null, pj.upperRadiusLimit = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.max) && void 0 !== eU ? eU : null, null !== UU && Xj({
+          yaw: pj.alpha,
+          pitch: pj.beta,
+          radius: UU.radius
         })
       }
-      resize(OO, DO) {
-        sD(OO, DO)
+      resize(UU, jU) {
+        Sj(UU, jU)
       }
       close() {
-        var OO;
-        this.closed || (this.closed = !0, AD--, 0 === AD && (HD.stopRenderLoop(), null === (OO = PD) || void 0 === OO || OO.set(null)))
+        var UU;
+        this.closed || (this.closed = !0, cj--, 0 === cj && (Oj.stopRenderLoop(), null === (UU = Wj) || void 0 === UU || UU.set(null)))
       }
     }
 
-    function jD(OO) {
+    function Xj(UU) {
       let {
-        yaw: DO,
-        pitch: MO,
-        radius: TO,
-        target: SO
-      } = OO;
-      xD.orbit((() => {
-        ID.alpha = DO, ID.beta = MO, TO && (ID.radius = TO), SO && ID.target.set(SO[0], SO[1], SO[2])
+        yaw: jU,
+        pitch: eU,
+        radius: nU,
+        target: FU
+      } = UU;
+      aj.orbit((() => {
+        pj.alpha = jU, pj.beta = eU, nU && (pj.radius = nU), FU && pj.target.set(FU[0], FU[1], FU[2])
       }))
     }
 
-    function eD(OO, DO) {
-      return OO.appendChild(CD), HD || function() {
-        HD = new aO.d(CD, !0, {
+    function oj(UU, jU) {
+      return UU.appendChild(Hj), Oj || function() {
+        Oj = new wU.b(Hj, !0, {
           preserveDrawingBuffer: !0
         });
-        const OO = (0, SO.f)();
-        HD.YF = OO.YL.engine.YF, uD = new QO.e(HD), uD.clearColor = new EO.e(0, 0, 0, 0), uD.ambientColor = new EO.d(1, 1, 1), ID = new LO.d("lg", 0, 0, 1, gO.k.Zero(), uD), ID.attachControl(CD, !0), ID.panningSensibility = 0, xD = new oO.d(ID, wD, MD.e.player.pitch), XD = (0, TO.l)("Player", uD, !0).then((DO => {
-          kD = DO.meshApi, aD = DO.capeMesh, QD = OO.YL.jF, LD = (0, TO.f)("Player", wD, !0, !0), QD.setPosition(LD, 0, -wD, 0);
-          const MO = QD.getNamedNode(LD, "BodyMesh");
-          QD.attachTransformNode(aD, LD, MO), QD.set(LD, "aOpacity", 1), QD.vG(LD, "aOpacity", 1), zD = new pO.e(uD, QD, LD), ED = new YO(uD, wD), PD = new tO(uD, wD), gD = new XO.e, gD.yg = OO, gD.thinInstMgr = QD, gD.kF = LD, gD.dF = QD.fW(LD, 0), gD.modelLifeformType = "Player", gD.nodeNameAliases = (0, DD.c)("Player").nodeNameAliases, pD = new nO(gD, zD);
-          const SO = aD.YG().boundingBox;
-          aD.position.y = ((24 - SO.maximum.y + SO.minimum.y) / 2 - 1 / 32) / wD, aD.position.z = -1 / wD, aD.rotationQuaternion = null;
-          const HO = Math.PI / 18,
-            IO = SO.maximum.y / wD;
-          aD.rotation.x = HO;
-          const uO = Math.cos(HO),
-            kO = Math.sin(HO);
-          aD.position.y += IO * (1 - uO) + 0 * kO, aD.position.z -= IO * kO + 0 * (1 - uO);
-          const aO = new PO.c("capeMaterial", aD.iG());
-          aD.material = aO;
-          const QO = new EO.d(1, 1, 1);
-          aO.diffuseColor = new EO.d, aO.specularColor = new EO.d, aO.emissiveColor = new EO.d, aO.ambientColor = new EO.d, QO.scaleToRef(.43, aO.diffuseColor), QO.scaleToRef(1.75, aO.ambientColor), aO.freeze();
-          const LO = new zO.c("light", new gO.k(-.1, 1, -.3), uD);
-          LO.diffuse = new EO.d(1, 1, 1), LO.specular = new EO.d(1, 1, 1), LO.groundColor = new EO.d(.5, .5, .5)
+        const UU = (0, FU.h)();
+        Oj.Kx = UU.hu.engine.Kx, Kj = new qU.c(Oj), Kj.clearColor = new JU.e(0, 0, 0, 0), Kj.ambientColor = new JU.c(1, 1, 1), pj = new uU.b("jl", 0, 0, 1, AU.h.Zero(), Kj), pj.attachControl(Hj, !0), pj.panningSensibility = 0, aj = new bU.c(pj, tj, ej.b.player.pitch), zj = (0, nU.k)("Player", Kj, !0).then((jU => {
+          Tj = jU.meshApi, wj = jU.capeMesh, qj = UU.hu.YM, uj = (0, nU.d)("Player", tj, !0, !0), qj.setPosition(uj, 0, -tj, 0);
+          const eU = qj.getNamedNode(uj, "BodyMesh");
+          qj.attachTransformNode(wj, uj, eU), qj.set(uj, "aOpacity", 1), qj.J_(uj, "aOpacity", 1), lj = new fU.d(Kj, qj, uj), Jj = new ZU(Kj, tj), Wj = new sU(Kj, tj), Aj = new zU.d, Aj.sA = UU, Aj.thinInstMgr = qj, Aj.rM = uj, Aj.Cx = qj.sG(uj, 0), Aj.modelLifeformType = "Player", Aj.nodeNameAliases = (0, jj.d)("Player").nodeNameAliases, fj = new dU(Aj, lj);
+          const FU = wj.e_().boundingBox;
+          wj.position.y = ((24 - FU.maximum.y + FU.minimum.y) / 2 - 1 / 32) / tj, wj.position.z = -1 / tj, wj.rotationQuaternion = null;
+          const OU = Math.PI / 18,
+            pU = FU.maximum.y / tj;
+          wj.rotation.x = OU;
+          const KU = Math.cos(OU),
+            TU = Math.sin(OU);
+          wj.position.y += pU * (1 - KU) + 0 * TU, wj.position.z -= pU * TU + 0 * (1 - KU);
+          const wU = new WU.d("capeMaterial", wj.j_());
+          wj.material = wU;
+          const qU = new JU.c(1, 1, 1);
+          wU.diffuseColor = new JU.c, wU.specularColor = new JU.c, wU.emissiveColor = new JU.c, wU.ambientColor = new JU.c, qU.scaleToRef(.43, wU.diffuseColor), qU.scaleToRef(1.75, wU.ambientColor), wU.freeze();
+          const uU = new lU.b("light", new AU.h(-.1, 1, -.3), Kj);
+          uU.diffuse = new JU.c(1, 1, 1), uU.specular = new JU.c(1, 1, 1), uU.groundColor = new JU.c(.5, .5, .5)
         }))
-      }(), new RD(OO, DO)
+      }(), new Nj(UU, jU)
     }
   },
-  41232: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, DO).getContext("2d", MO);
-      const TO = document.createElement("canvas");
-      return TO.width = OO, TO.height = DO, TO.getContext("2d", MO)
+  41676: (UU, jU, eU) => {
+    function nU(UU, jU, eU) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(UU, jU).getContext("2d", eU);
+      const nU = document.createElement("canvas");
+      return nU.width = UU, nU.height = jU, nU.getContext("2d", eU)
     }
 
-    function SO(OO, DO) {
-      return OO.getContext("2d", DO)
+    function FU(UU, jU) {
+      return UU.getContext("2d", jU)
     }
-    MO.d(DO, {
-      b: () => SO,
-      c: () => TO
+    eU.d(jU, {
+      c: () => FU,
+      g: () => nU
     })
   },
-  45736: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      return new Promise((TO => {
-        const SO = setTimeout((() => {
-            HO(), TO(null)
-          }), MO),
-          HO = DO((() => {
-            clearTimeout(SO);
-            const DO = OO();
-            TO(null === DO ? null : function(OO) {
-              if (0 === OO.width || 0 === OO.height) return null;
-              const DO = document.createElement("canvas");
-              DO.width = OO.width, DO.height = OO.height;
-              const MO = DO.getContext("2d");
-              return MO ? (MO.drawImage(OO, 0, 0), DO) : null
-            }(DO))
+  46033: (UU, jU, eU) => {
+    function nU(UU, jU, eU) {
+      return new Promise((nU => {
+        const FU = setTimeout((() => {
+            OU(), nU(null)
+          }), eU),
+          OU = jU((() => {
+            clearTimeout(FU);
+            const jU = UU();
+            nU(null === jU ? null : function(UU) {
+              if (0 === UU.width || 0 === UU.height) return null;
+              const jU = document.createElement("canvas");
+              jU.width = UU.width, jU.height = UU.height;
+              const eU = jU.getContext("2d");
+              return eU ? (eU.drawImage(UU, 0, 0), jU) : null
+            }(jU))
           }))
       }))
     }
-    MO.d(DO, {
-      d: () => TO
+    eU.d(jU, {
+      c: () => nU
     })
   },
-  41196: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO
+  41631: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU,
+      c: () => OU
     });
-    const TO = 4e5,
-      SO = 2;
+    const nU = 4e5,
+      FU = 2;
 
-    function HO(OO, DO, MO) {
-      let [HO, IO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, DO], uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TO, kO = Math.min(Number.isFinite(MO) && MO > 0 ? MO : 1, SO);
-      const aO = Math.max(0, HO, OO) * Math.max(0, IO, DO) * kO * kO;
-      return aO > uO && (kO *= Math.sqrt(uO / aO)), [Math.max(1, Math.floor(Math.max(0, OO) * kO)), Math.max(1, Math.floor(Math.max(0, DO) * kO))]
+    function OU(UU, jU, eU) {
+      let [OU, pU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, jU], KU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU, TU = Math.min(Number.isFinite(eU) && eU > 0 ? eU : 1, FU);
+      const wU = Math.max(0, OU, UU) * Math.max(0, pU, jU) * TU * TU;
+      return wU > KU && (TU *= Math.sqrt(KU / wU)), [Math.max(1, Math.floor(Math.max(0, UU) * TU)), Math.max(1, Math.floor(Math.max(0, jU) * TU))]
     }
+  },
+  46042: (UU, jU, eU) => {
+    var nU = {
+      "./cape_cow_cream.png": 32116,
+      "./cape_cow_normal.png": 32120,
+      "./cape_creator_level1.png": 32124,
+      "./cape_creator_level2.png": 32130,
+      "./cape_creator_level3.png": 32137,
+      "./cape_gift.png": 32143,
+      "./cape_none.png": 32150,
+      "./cape_pig.png": 32155,
+      "./cape_sheep.png": 32162,
+      "./cape_super.png": 32165,
+      "./cape_super_inverted.png": 32174,
+      "./cape_youtuber.png": 32178
+    };
+
+    function FU(UU) {
+      var jU = OU(UU);
+      return eU(jU)
+    }
+
+    function OU(UU) {
+      if (!eU.o(nU, UU)) {
+        var jU = new Error("Cannot find module '" + UU + "'");
+        throw jU.code = "MODULE_NOT_FOUND", jU
+      }
+      return nU[UU]
+    }
+    FU.keys = function() {
+      return Object.keys(nU)
+    }, FU.resolve = OU, UU.exports = FU, FU.id = 46042
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

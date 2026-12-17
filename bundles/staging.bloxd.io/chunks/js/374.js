@@ -1,34 +1,34 @@
 export const id = 374;
 export const ids = [374];
 export const modules = {
-  55865: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      openSeasonPassRewardsCreditedPopup: () => IO
+  56110: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      openSeasonPassRewardsCreditedPopup: () => pU
     });
-    var TO = MO(1804),
-      SO = MO(1809),
-      HO = MO(1386);
+    var nU = eU(1853),
+      FU = eU(1858),
+      OU = eU(1435);
 
-    function IO(OO) {
-      TO.NotificationProvider.showCustomPopup({
-        body: DO => (0, HO.jsx)(SO.h, {
+    function pU(UU) {
+      nU.NotificationProvider.showCustomPopup({
+        body: jU => (0, OU.jsx)(FU.n, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: DO
+            onClick: jU
           },
-          children: (0, HO.jsx)("ul", {
+          children: (0, OU.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: OO.map((OO => {
+            children: UU.map((UU => {
               let {
-                name: DO,
-                amount: MO
-              } = OO;
-              return (0, HO.jsx)("li", {
-                children: `+${MO.toLocaleString()} ${DO}`
-              }, DO)
+                name: jU,
+                amount: eU
+              } = UU;
+              return (0, OU.jsx)("li", {
+                children: `+${eU.toLocaleString()} ${jU}`
+              }, jU)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

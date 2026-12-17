@@ -1,130 +1,130 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  43932: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      reportLowDroppedToClassic: () => zO,
-      reportShaderPackCouldntRun: () => LO,
-      reportShaderPackFailedInGame: () => gO,
-      reportShaderPackSession: () => EO
+  44277: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      reportLowDroppedToClassic: () => lU,
+      reportShaderPackCouldntRun: () => uU,
+      reportShaderPackFailedInGame: () => AU,
+      reportShaderPackSession: () => JU
     });
-    var TO = MO(662),
-      SO = MO(854),
-      HO = MO(1972),
-      IO = MO(2386),
-      uO = MO(1989),
-      kO = MO(41803),
-      aO = MO(1173),
-      QO = MO(5637);
+    var nU = eU(769),
+      FU = eU(926),
+      OU = eU(2011),
+      pU = eU(2471),
+      KU = eU(2020),
+      TU = eU(42199),
+      wU = eU(1246),
+      qU = eU(5825);
 
-    function LO(OO) {
-      (0, IO.reportClientError)("matchmake_failed", OO, TO.l[TO.l.SHADER_PACK])
+    function uU(UU) {
+      (0, pU.reportClientError)("matchmake_failed", UU, nU.n[nU.n.SHADER_PACK])
     }
 
-    function gO() {
-      LO("shaderPack:failedToCompile"), QO.shaderPackPage.loadActivePreset().then((async OO => {
-        if (null !== OO && void 0 !== OO && OO.presetCopy) {
+    function AU() {
+      uU("shaderPack:failedToCompile"), qU.shaderPackPage.loadActivePreset().then((async UU => {
+        if (null !== UU && void 0 !== UU && UU.presetCopy) {
           const {
-            turnOffFailedPreset: DO
-          } = await MO.e(196).then((() => MO(10088)));
-          await DO(OO.presetCopy)
-        } else if (null !== OO && void 0 !== OO && OO.fromTestArm) {
+            turnOffFailedPreset: jU
+          } = await eU.e(196).then((() => eU(10417)));
+          await jU(UU.presetCopy)
+        } else if (null !== UU && void 0 !== UU && UU.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: OO
-          } = await Promise.resolve().then((() => MO(5711)));
-          OO()
+            noteShaderPackPresetV2LowFailed: UU
+          } = await Promise.resolve().then((() => eU(5894)));
+          UU()
         }
-      })).catch((OO => {
-        console.error("Failed to turn off the shader pack preset", OO)
+      })).catch((UU => {
+        console.error("Failed to turn off the shader pack preset", UU)
       }))
     }
 
-    function zO() {
-      LO("shaderPack:lowDroppedToClassic"), QO.shaderPackPage.loadActivePreset().then((async OO => {
-        if (null !== OO && void 0 !== OO && OO.presetCopy) {
+    function lU() {
+      uU("shaderPack:lowDroppedToClassic"), qU.shaderPackPage.loadActivePreset().then((async UU => {
+        if (null !== UU && void 0 !== UU && UU.presetCopy) {
           const {
-            turnOffFailedPreset: DO
-          } = await MO.e(196).then((() => MO(10088)));
-          await DO(OO.presetCopy)
-        } else if (null !== OO && void 0 !== OO && OO.fromTestArm) {
+            turnOffFailedPreset: jU
+          } = await eU.e(196).then((() => eU(10417)));
+          await jU(UU.presetCopy)
+        } else if (null !== UU && void 0 !== UU && UU.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: OO
-          } = await Promise.resolve().then((() => MO(5711)));
-          OO()
+            noteShaderPackPresetV2LowDroppedOnGl: UU
+          } = await Promise.resolve().then((() => eU(5894)));
+          UU()
         }
-      })).catch((OO => {
-        console.error("Failed to turn off the Low WebGL2 dropped", OO)
+      })).catch((UU => {
+        console.error("Failed to turn off the Low WebGL2 dropped", UU)
       }))
     }
-    async function EO(OO, DO) {
-      var MO;
-      const TO = null === (MO = await QO.shaderPackPage.preload()) || void 0 === MO ? void 0 : MO.listing,
-        IO = (0, kO.d)();
-      TO && null !== IO && await uO.d.reportShaderPackSession(OO, {
-        packId: TO.packId,
-        sourceHash: TO.sourceHash,
-        game: (0, HO.f)(DO, SO.L, "other"),
-        playSessionId: IO,
-        visitSessionId: (0, aO.getVisitSessionId)()
+    async function JU(UU, jU) {
+      var eU;
+      const nU = null === (eU = await qU.shaderPackPage.preload()) || void 0 === eU ? void 0 : eU.listing,
+        pU = (0, TU.c)();
+      nU && null !== pU && await KU.e.reportShaderPackSession(UU, {
+        packId: nU.packId,
+        sourceHash: nU.sourceHash,
+        game: (0, OU.e)(jU, FU.z, "other"),
+        playSessionId: pU,
+        visitSessionId: (0, wU.getVisitSessionId)()
       })
     }
   },
-  41803: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => gO,
-      g: () => QO,
-      j: () => zO,
-      m: () => LO
+  42199: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => AU,
+      f: () => qU,
+      j: () => lU,
+      l: () => uU
     });
-    var TO = MO(390),
-      SO = MO(1086),
-      HO = MO(1178),
-      IO = MO(27);
-    const uO = {
+    var nU = eU(474),
+      FU = eU(1162),
+      OU = eU(1252),
+      pU = eU(32);
+    const KU = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      kO = "playSessionGameNameWithVariation",
-      aO = "wasMatchmakePlayer";
+      TU = "playSessionGameNameWithVariation",
+      wU = "wasMatchmakePlayer";
 
-    function QO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i;
-      (0, HO.h)(OO, uO)
+    function qU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.h;
+      (0, OU.g)(UU, KU)
     }
 
-    function LO() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).setItem(aO, !0)
+    function uU() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.h).setItem(wU, !0)
     }
 
-    function gO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i;
-      return (0, HO.c)(OO, uO)
+    function AU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.h;
+      return (0, OU.e)(UU, KU)
     }
 
-    function zO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IO.i;
-      const MO = (0, HO.c)(DO, uO),
-        QO = function(OO) {
-          const DO = OO.getItem(kO);
-          return "string" !== typeof DO ? null : DO
-        }(DO),
-        LO = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).getItem(aO)
-        }(DO);
-      let gO;
-      return gO = null !== MO && null !== QO && (0, HO.g)(DO, uO) && function(OO, DO, MO) {
-          const SO = (0, TO.Xb)(OO),
-            HO = (0, TO.Xb)(DO),
-            IO = (0, TO.Rb)(OO),
-            uO = (0, TO.Rb)(DO);
-          return !(SO !== HO || !MO) || SO === HO && IO === uO
-        }(QO, OO, LO) ? MO : (0, SO.d)(), (0, HO.i)(DO, uO, gO), DO.setItem(kO, OO),
+    function lU(UU) {
+      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU.h;
+      const eU = (0, OU.e)(jU, KU),
+        qU = function(UU) {
+          const jU = UU.getItem(TU);
+          return "string" !== typeof jU ? null : jU
+        }(jU),
+        uU = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.h).getItem(wU)
+        }(jU);
+      let AU;
+      return AU = null !== eU && null !== qU && (0, OU.f)(jU, KU) && function(UU, jU, eU) {
+          const FU = (0, nU.Nb)(UU),
+            OU = (0, nU.Nb)(jU),
+            pU = (0, nU.Ib)(UU),
+            KU = (0, nU.Ib)(jU);
+          return !(FU !== OU || !eU) || FU === OU && pU === KU
+        }(qU, UU, uU) ? eU : (0, FU.d)(), (0, OU.k)(jU, KU, AU), jU.setItem(TU, UU),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).removeItem(aO)
-        }(DO), gO
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.h).removeItem(wU)
+        }(jU), AU
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

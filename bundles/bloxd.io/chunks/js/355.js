@@ -1,72 +1,72 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  44206: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      iconPackKib: () => gO,
-      loadIconPack: () => kO,
-      packedBlockTexture: () => QO,
-      packedItemSprite: () => LO
+  44514: (UU, jU, eU) => {
+    eU.r(jU), eU.d(jU, {
+      iconPackKib: () => AU,
+      loadIconPack: () => TU,
+      packedBlockTexture: () => qU,
+      packedItemSprite: () => uU
     });
-    let TO = null,
-      SO = null,
-      HO = null;
-    const IO = new Map,
-      uO = new Set;
+    let nU = null,
+      FU = null,
+      OU = null;
+    const pU = new Map,
+      KU = new Set;
 
-    function kO() {
-      const OO = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return HO ??= (async () => {
-        const DO = await fetch(`${MO.p}${OO}`, {
+    function TU() {
+      const UU = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return OU ??= (async () => {
+        const jU = await fetch(`${eU.p}${UU}`, {
           priority: "low"
         });
-        if (!DO.ok) throw new Error(`HTTP ${DO.status}`);
-        const HO = await DO.blob(),
-          IO = new DataView(await HO.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          uO = JSON.parse(await HO.slice(4, 4 + IO).text());
-        let kO = 4 + IO;
-        const aO = OO => {
-            const DO = new Map;
-            for (const [MO, TO] of OO) DO.set(MO, {
-              start: kO,
-              end: kO + TO
-            }), kO += TO;
-            return DO
+        if (!jU.ok) throw new Error(`HTTP ${jU.status}`);
+        const OU = await jU.blob(),
+          pU = new DataView(await OU.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          KU = JSON.parse(await OU.slice(4, 4 + pU).text());
+        let TU = 4 + pU;
+        const wU = UU => {
+            const jU = new Map;
+            for (const [eU, nU] of UU) jU.set(eU, {
+              start: TU,
+              end: TU + nU
+            }), TU += nU;
+            return jU
           },
-          QO = aO(uO.blocks),
-          LO = aO(uO.items);
-        if (kO !== HO.size) throw new Error(`its header lists ${kO} bytes of its ${HO.size}`);
-        return TO = HO, SO = {
-          blocks: QO,
-          items: LO
+          qU = wU(KU.blocks),
+          uU = wU(KU.items);
+        if (TU !== OU.size) throw new Error(`its header lists ${TU} bytes of its ${OU.size}`);
+        return nU = OU, FU = {
+          blocks: qU,
+          items: uU
         }, !0
-      })().catch((OO => (HO = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", OO), !1))), HO
+      })().catch((UU => (OU = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", UU), !1))), OU
     }
 
-    function aO(OO, DO, MO) {
-      if (null === MO) return null;
-      const HO = `${OO}/${DO}`;
-      if (null === TO || null === SO) return uO.add(HO), MO;
-      const kO = IO.get(HO);
-      if (void 0 !== kO) return kO;
-      const aO = SO[OO].get(DO);
-      if (void 0 === aO || uO.has(HO)) return MO;
-      const QO = URL.createObjectURL(TO.slice(aO.start, aO.end, "image/png"));
-      return IO.set(HO, QO), QO
+    function wU(UU, jU, eU) {
+      if (null === eU) return null;
+      const OU = `${UU}/${jU}`;
+      if (null === nU || null === FU) return KU.add(OU), eU;
+      const TU = pU.get(OU);
+      if (void 0 !== TU) return TU;
+      const wU = FU[UU].get(jU);
+      if (void 0 === wU || KU.has(OU)) return eU;
+      const qU = URL.createObjectURL(nU.slice(wU.start, wU.end, "image/png"));
+      return pU.set(OU, qU), qU
     }
 
-    function QO(OO, DO) {
-      return aO("blocks", OO, DO)
+    function qU(UU, jU) {
+      return wU("blocks", UU, jU)
     }
 
-    function LO(OO, DO) {
-      return aO("items", OO, DO)
+    function uU(UU, jU) {
+      return wU("items", UU, jU)
     }
 
-    function gO() {
-      return null === TO ? 0 : Math.round(TO.size / 1024)
+    function AU() {
+      return null === nU ? 0 : Math.round(nU.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);

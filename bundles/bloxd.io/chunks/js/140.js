@@ -1,29 +1,29 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  55574: OO => {
-    function DO(OO) {
-      var DO = new Error("Cannot find module '" + OO + "'");
-      throw DO.code = "MODULE_NOT_FOUND", DO
+  55843: UU => {
+    function jU(UU) {
+      var jU = new Error("Cannot find module '" + UU + "'");
+      throw jU.code = "MODULE_NOT_FOUND", jU
     }
-    DO.keys = () => [], DO.resolve = DO, DO.id = 55574, OO.exports = DO
+    jU.keys = () => [], jU.resolve = jU, jU.id = 55843, UU.exports = jU
   },
-  55636: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO,
-      i: () => SO
+  55894: (UU, jU, eU) => {
+    eU.d(jU, {
+      c: () => nU,
+      g: () => FU
     });
-    const TO = "Sends one question to the AI",
-      SO = {
-        title: TO,
+    const nU = "Sends one question to the AI",
+      FU = {
+        title: nU,
         "data-asks-ai": !0
       }
   },
-  55542: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO
+  55814: (UU, jU, eU) => {
+    eU.d(jU, {
+      b: () => nU
     });
-    const TO = String.raw`
+    const nU = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4431,106 +4431,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  7812: (OO, DO, MO) => {
-    function TO(OO) {
+  8063: (UU, jU, eU) => {
+    function nU(UU) {
       return {
-        notAfter: OO
+        notAfter: UU
       }
     }
-    MO.d(DO, {
-      c: () => kO,
-      d: () => aO,
-      h: () => uO,
-      k: () => TO,
-      l: () => SO,
-      m: () => HO,
-      n: () => IO,
-      r: () => QO,
-      s: () => LO
+    eU.d(jU, {
+      e: () => TU,
+      g: () => wU,
+      h: () => KU,
+      k: () => nU,
+      m: () => FU,
+      o: () => OU,
+      p: () => pU,
+      r: () => qU,
+      s: () => uU
     });
-    const SO = TO("\\w$."),
-      HO = TO("\\w.,");
+    const FU = nU("\\w$."),
+      OU = nU("\\w.,");
 
-    function IO(OO) {
-      return DO => kO(DO, OO)
+    function pU(UU) {
+      return jU => TU(jU, UU)
     }
 
-    function uO(OO) {
-      return DO => !OO.test(DO.input.slice(0, DO.index))
+    function KU(UU) {
+      return jU => !UU.test(jU.input.slice(0, jU.index))
     }
 
-    function kO(OO, DO) {
-      return OO.index > 0 && new RegExp(`[${DO}]`).test(OO.input[OO.index - 1])
+    function TU(UU, jU) {
+      return UU.index > 0 && new RegExp(`[${jU}]`).test(UU.input[UU.index - 1])
     }
 
-    function aO(OO, DO, MO) {
-      return function(OO) {
-        return void 0 !== OO && "function" !== typeof OO
-      }(MO) ? function(OO, DO, MO) {
-        const TO = DO.flags.replace(/[gy]/g, ""),
-          SO = new RegExp(`[^${MO}](?:${DO.source})`, `${TO}g`),
-          HO = [],
-          IO = MO => {
-            const TO = MO.index + MO[0].length;
-            return ("" === MO[0] ? gO(OO, DO, TO) : TO) - 1
+    function wU(UU, jU, eU) {
+      return function(UU) {
+        return void 0 !== UU && "function" !== typeof UU
+      }(eU) ? function(UU, jU, eU) {
+        const nU = jU.flags.replace(/[gy]/g, ""),
+          FU = new RegExp(`[^${eU}](?:${jU.source})`, `${nU}g`),
+          OU = [],
+          pU = eU => {
+            const nU = eU.index + eU[0].length;
+            return ("" === eU[0] ? AU(UU, jU, nU) : nU) - 1
           },
-          uO = new RegExp(`(?:${DO.source})`, `${TO}y`).exec(OO);
-        if (uO) {
-          if (HO.push(uO), !DO.global) return HO;
-          SO.lastIndex = IO(uO)
+          KU = new RegExp(`(?:${jU.source})`, `${nU}y`).exec(UU);
+        if (KU) {
+          if (OU.push(KU), !jU.global) return OU;
+          FU.lastIndex = pU(KU)
         }
-        for (let kO = SO.exec(OO); kO; kO = SO.exec(OO)) {
-          const MO = gO(OO, DO, kO.index) - kO.index;
-          if (kO[0] = kO[0].slice(MO), kO.index += MO, HO.push(kO), !DO.global) break;
-          SO.lastIndex = IO(kO)
+        for (let TU = FU.exec(UU); TU; TU = FU.exec(UU)) {
+          const eU = AU(UU, jU, TU.index) - TU.index;
+          if (TU[0] = TU[0].slice(eU), TU.index += eU, OU.push(TU), !jU.global) break;
+          FU.lastIndex = pU(TU)
         }
-        return HO
-      }(OO, DO, MO.notAfter) : function(OO, DO, MO) {
-        const TO = new RegExp(DO.source, `${DO.flags.replace(/[gy]/g,"")}g`),
-          SO = [];
-        for (let HO = TO.exec(OO); HO; HO = TO.exec(OO))
-          if (!MO || MO(HO)) {
-            if (SO.push(HO), !DO.global) break;
-            "" === HO[0] && (TO.lastIndex = gO(OO, DO, TO.lastIndex))
-          } else TO.lastIndex = gO(OO, DO, HO.index);
-        return SO
-      }(OO, DO, MO)
+        return OU
+      }(UU, jU, eU.notAfter) : function(UU, jU, eU) {
+        const nU = new RegExp(jU.source, `${jU.flags.replace(/[gy]/g,"")}g`),
+          FU = [];
+        for (let OU = nU.exec(UU); OU; OU = nU.exec(UU))
+          if (!eU || eU(OU)) {
+            if (FU.push(OU), !jU.global) break;
+            "" === OU[0] && (nU.lastIndex = AU(UU, jU, nU.lastIndex))
+          } else nU.lastIndex = AU(UU, jU, OU.index);
+        return FU
+      }(UU, jU, eU)
     }
 
-    function QO(OO, DO, MO, TO) {
-      let SO = "",
-        HO = 0;
-      for (const IO of aO(OO, DO, MO)) SO += OO.slice(HO, IO.index) + TO(IO), HO = IO.index + IO[0].length;
-      return SO + OO.slice(HO)
+    function qU(UU, jU, eU, nU) {
+      let FU = "",
+        OU = 0;
+      for (const pU of wU(UU, jU, eU)) FU += UU.slice(OU, pU.index) + nU(pU), OU = pU.index + pU[0].length;
+      return FU + UU.slice(OU)
     }
 
-    function LO(OO, DO, MO) {
-      const TO = [];
-      let SO = 0;
-      for (const HO of aO(OO, DO, MO)) TO.push(OO.slice(SO, HO.index)), SO = HO.index + HO[0].length;
-      return [...TO, OO.slice(SO)]
+    function uU(UU, jU, eU) {
+      const nU = [];
+      let FU = 0;
+      for (const OU of wU(UU, jU, eU)) nU.push(UU.slice(FU, OU.index)), FU = OU.index + OU[0].length;
+      return [...nU, UU.slice(FU)]
     }
 
-    function gO(OO, DO, MO) {
-      var TO;
-      return MO + (DO.unicode && (null !== (TO = OO.codePointAt(MO)) && void 0 !== TO ? TO : 0) > 65535 ? 2 : 1)
+    function AU(UU, jU, eU) {
+      var nU;
+      return eU + (jU.unicode && (null !== (nU = UU.codePointAt(eU)) && void 0 !== nU ? nU : 0) > 65535 ? 2 : 1)
     }
   },
-  55618: OO => {
-    function DO(OO) {
-      var DO = new Error("Cannot find module '" + OO + "'");
-      throw DO.code = "MODULE_NOT_FOUND", DO
+  55881: UU => {
+    function jU(UU) {
+      var jU = new Error("Cannot find module '" + UU + "'");
+      throw jU.code = "MODULE_NOT_FOUND", jU
     }
-    DO.keys = () => [], DO.resolve = DO, DO.id = 55618, OO.exports = DO
+    jU.keys = () => [], jU.resolve = jU, jU.id = 55881, UU.exports = jU
   },
-  55565: () => {},
-  55609: () => {},
-  55597: () => {},
-  55620: () => {},
-  55603: () => {},
-  55600: () => {},
-  55590: () => {},
-  55615: () => {}
+  55838: () => {},
+  55868: () => {},
+  55858: () => {},
+  55885: () => {},
+  55863: () => {},
+  55861: () => {},
+  55856: () => {},
+  55872: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const UU in modules) Object.freeze(modules[UU]);
