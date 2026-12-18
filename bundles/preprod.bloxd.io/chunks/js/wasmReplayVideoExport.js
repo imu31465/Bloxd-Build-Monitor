@@ -1,106 +1,106 @@
 export const id = 96;
 export const ids = [88, 96, 134];
 export const modules = {
-  38938: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => IO,
-      h: () => kO,
-      k: () => aO,
-      m: () => uO
+  38880: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      f: () => Ye,
+      g: () => le,
+      i: () => se,
+      j: () => te
     });
-    var TO = MO(96),
-      SO = MO(2349);
-    const HO = ".bloxdreplay",
-      IO = "application/octet-stream";
+    var Me = Ne(99),
+      qe = Ne(2408);
+    const ye = ".bloxdreplay",
+      Ye = "application/octet-stream";
 
-    function uO() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${HO}`
+    function te() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${ye}`
     }
 
-    function kO() {
-      return !(0, TO.isMobileApp)()
+    function le() {
+      return !(0, Me.isMobileApp)()
     }
 
-    function aO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uO();
-      return (0, SO.d)(new Blob([OO], {
-        type: IO
-      }), DO), DO
+    function se(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : te();
+      return (0, qe.b)(new Blob([ee], {
+        type: Ye
+      }), Pe), Pe
     }
   },
-  42394: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => LO,
-      d: () => gO
+  42333: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => xe,
+      e: () => Re
     });
-    var TO = MO(675),
-      SO = MO(27),
-      HO = MO(12899);
-    const IO = "replayFileKeptForReload",
-      uO = "replayFileKeptForReloadAt",
-      kO = "replayFileKeptForReloadTab",
-      aO = 3e5,
-      QO = 5e3;
-    async function LO(OO, DO) {
-      const MO = Date.now(),
-        HO = {
-          at: MO,
-          bytes: OO,
-          source: DO
+    var Me = Ne(755),
+      qe = Ne(37),
+      ye = Ne(12995);
+    const Ye = "replayFileKeptForReload",
+      te = "replayFileKeptForReloadAt",
+      le = "replayFileKeptForReloadTab",
+      se = 3e5,
+      Qe = 5e3;
+    async function xe(ee, Pe) {
+      const Ne = Date.now(),
+        ye = {
+          at: Ne,
+          bytes: ee,
+          source: Pe
         },
-        aO = await Promise.race([(async () => await SO.f.setItem(uO, MO) && SO.f.setItem(IO, HO))(), (0, TO.G)(QO).then((() => !1))]);
-      aO || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
-      const LO = {
-        at: MO,
-        LL: aO
+        se = await Promise.race([(async () => await qe.i.setItem(te, Ne) && qe.i.setItem(Ye, ye))(), (0, Me.E)(Qe).then((() => !1))]);
+      se || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
+      const xe = {
+        at: Ne,
+        Ax: se
       };
-      SO.i.setItem(kO, LO)
+      qe.n.setItem(le, xe)
     }
-    async function gO() {
-      var OO;
-      const DO = SO.i.getItem(kO);
-      null !== DO && SO.i.removeItem(kO);
-      const MO = Date.now(),
-        TO = await SO.f.getItem(uO),
-        QO = null !== DO && MO - DO.at <= aO,
-        LO = null !== DO && TO === DO.at;
-      let gO = null;
-      if (null !== TO && (LO || ("number" !== typeof TO || MO - TO > aO)) && (gO = QO && LO && DO.LL ? await SO.f.getItem(IO) : null, await Promise.all([SO.f.removeItem(uO), SO.f.removeItem(IO)])), !QO) return null;
-      if ((null === (OO = gO) || void 0 === OO ? void 0 : OO.at) !== DO.at) throw new Error(HO.e.replayNotKept.text);
+    async function Re() {
+      var ee;
+      const Pe = qe.n.getItem(le);
+      null !== Pe && qe.n.removeItem(le);
+      const Ne = Date.now(),
+        Me = await qe.i.getItem(te),
+        Qe = null !== Pe && Ne - Pe.at <= se,
+        xe = null !== Pe && Me === Pe.at;
+      let Re = null;
+      if (null !== Me && (xe || ("number" !== typeof Me || Ne - Me > se)) && (Re = Qe && xe && Pe.Ax ? await qe.i.getItem(Ye) : null, await Promise.all([qe.i.removeItem(te), qe.i.removeItem(Ye)])), !Qe) return null;
+      if ((null === (ee = Re) || void 0 === ee ? void 0 : ee.at) !== Pe.at) throw new Error(ye.e.replayNotKept.text);
       return {
-        bytes: gO.bytes,
-        source: gO.source
+        bytes: Re.bytes,
+        source: Re.source
       }
     }
   },
-  42387: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO,
-      e: () => HO,
-      h: () => SO
+  42326: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me,
+      h: () => ye,
+      k: () => qe
     });
-    const TO = [9];
+    const Me = [9];
 
-    function SO(OO) {
-      return TO.includes(OO)
+    function qe(ee) {
+      return Me.includes(ee)
     }
 
-    function HO(OO) {
-      return null !== OO && OO >= 3 && OO < TO[0]
+    function ye(ee) {
+      return null !== ee && ee >= 3 && ee < Me[0]
     }
   },
-  12899: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => aO,
-      l: () => QO,
-      p: () => kO
+  12995: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      g: () => se,
+      k: () => Qe,
+      m: () => le
     });
-    var TO = MO(18);
-    const SO = 1500,
-      HO = 1e3,
-      IO = {
+    var Me = Ne(29);
+    const qe = 1500,
+      ye = 1e3,
+      Ye = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -209,232 +209,232 @@ export const modules = {
           type: "Error"
         }
       },
-      uO = new Set(Object.values(IO).filter((OO => "Error" === OO.type)).map((OO => OO.text)));
+      te = new Set(Object.values(Ye).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
 
-    function kO(OO) {
-      return OO instanceof Error && uO.has(OO.message) ? OO.message : void 0
+    function le(ee) {
+      return ee instanceof Error && te.has(ee.message) ? ee.message : void 0
     }
 
-    function aO(OO) {
-      TO.k.kL("hideBottomMessage", OO.text)
+    function se(ee) {
+      Me.l.Dx("hideBottomMessage", ee.text)
     }
 
-    function QO(OO) {
-      var DO;
-      const MO = null !== (DO = OO.timeoutMs) && void 0 !== DO ? DO : "Error" === OO.type ? SO : HO;
-      TO.k.kL("showBottomMessage", {
-        message: OO.text,
-        timeoutLength: MO,
-        type: OO.type
+    function Qe(ee) {
+      var Pe;
+      const Ne = null !== (Pe = ee.timeoutMs) && void 0 !== Pe ? Pe : "Error" === ee.type ? qe : ye;
+      Me.l.Dx("showBottomMessage", {
+        message: ee.text,
+        timeoutLength: Ne,
+        type: ee.type
       })
     }
   },
-  7799: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      Howl: () => SO.Howl,
-      Howler: () => SO.Howler,
-      howlerOutput: () => kO,
-      howlerResumed: () => UO,
-      musicOutput: () => CO,
-      readyAudioContext: () => AO,
-      resumeHowler: () => KO,
-      whenAudioOutput: () => xO
+  7918: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      Howl: () => qe.Howl,
+      Howler: () => qe.Howler,
+      howlerOutput: () => le,
+      howlerResumed: () => Ze,
+      musicOutput: () => Ve,
+      readyAudioContext: () => Ke,
+      resumeHowler: () => Se,
+      whenAudioOutput: () => ue
     });
-    var TO, SO = MO(7805),
-      HO = MO(2136),
-      IO = MO(7203);
-    const uO = SO.Howler,
-      kO = uO;
+    var Me, qe = Ne(7924),
+      ye = Ne(2187),
+      Ye = Ne(7276);
+    const te = qe.Howler,
+      le = te;
 
-    function aO() {
-      var OO, DO;
-      if (uO.ctx || !uO.usingWebAudio || "undefined" === typeof AudioContext || !(0, IO.m)()) return;
-      const MO = navigator.audioSession;
-      let TO;
-      "auto" === (null === MO || void 0 === MO ? void 0 : MO.type) && (MO.type = "ambient");
+    function se() {
+      var ee, Pe;
+      if (te.ctx || !te.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ye.k)()) return;
+      const Ne = navigator.audioSession;
+      let Me;
+      "auto" === (null === Ne || void 0 === Ne ? void 0 : Ne.type) && (Ne.type = "ambient");
       try {
-        TO = new AudioContext({
+        Me = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const SO = TO.createGain();
-      SO.gain.setValueAtTime(uO._muted ? 0 : null !== (OO = uO._volume) && void 0 !== OO ? OO : 1, TO.currentTime), SO.connect(TO.destination), uO.ctx = TO, uO.masterGain = SO, null === (DO = uO._setup) || void 0 === DO || DO.call(uO)
+      const qe = Me.createGain();
+      qe.gain.setValueAtTime(te._muted ? 0 : null !== (ee = te._volume) && void 0 !== ee ? ee : 1, Me.currentTime), qe.connect(Me.destination), te.ctx = Me, te.masterGain = qe, null === (Pe = te._setup) || void 0 === Pe || Pe.call(te)
     }
-    uO._mobileUnloaded = !0;
-    const QO = uO.volume.bind(SO.Howler);
-    uO.volume = function() {
-      return aO(), QO(...arguments)
+    te._mobileUnloaded = !0;
+    const Qe = te.volume.bind(qe.Howler);
+    te.volume = function() {
+      return se(), Qe(...arguments)
     };
-    const LO = uO.mute.bind(SO.Howler);
-    uO.mute = OO => (aO(), LO(OO));
-    const gO = SO.Howl.prototype,
-      zO = gO.init;
-    gO.init = function(OO) {
-      return aO(), zO.call(this, OO)
+    const xe = te.mute.bind(qe.Howler);
+    te.mute = ee => (se(), xe(ee));
+    const Re = qe.Howl.prototype,
+      Le = Re.init;
+    Re.init = function(ee) {
+      return se(), Le.call(this, ee)
     };
-    let EO = [];
-    const PO = uO._setup;
+    let me = [];
+    const he = te._setup;
 
-    function xO(OO) {
-      uO.ctx && uO.masterGain ? OO() : EO.push(OO)
+    function ue(ee) {
+      te.ctx && te.masterGain ? ee() : me.push(ee)
     }
 
-    function XO() {
-      for (; uO._html5AudioPool.length < uO.html5PoolSize;) {
-        const OO = new Audio;
-        OO._unlocked = !0, uO._releaseHtml5Audio(OO)
+    function He() {
+      for (; te._html5AudioPool.length < te.html5PoolSize;) {
+        const ee = new Audio;
+        ee._unlocked = !0, te._releaseHtml5Audio(ee)
       }
-      for (const DO of uO._howls)
-        if (!DO._webAudio)
-          for (const MO of DO._getSoundIds()) {
-            var OO;
-            const TO = null === (OO = DO._soundById(MO)) || void 0 === OO ? void 0 : OO._node;
-            TO && !TO._unlocked && (TO._unlocked = !0, TO.load())
+      for (const Pe of te._howls)
+        if (!Pe._webAudio)
+          for (const Ne of Pe._getSoundIds()) {
+            var ee;
+            const Me = null === (ee = Pe._soundById(Ne)) || void 0 === ee ? void 0 : ee._node;
+            Me && !Me._unlocked && (Me._unlocked = !0, Me.load())
           }
     }
-    uO._setup = function() {
-      if (null === PO || void 0 === PO || PO.call(this), uO.ctx && uO.masterGain && EO.length > 0) {
-        const DO = EO;
-        EO = [];
-        for (const MO of DO) try {
-          MO()
-        } catch (OO) {
-          console.error("Audio output waiter failed", OO)
+    te._setup = function() {
+      if (null === he || void 0 === he || he.call(this), te.ctx && te.masterGain && me.length > 0) {
+        const Pe = me;
+        me = [];
+        for (const Ne of Pe) try {
+          Ne()
+        } catch (ee) {
+          console.error("Audio output waiter failed", ee)
         }
       }
-    }, (0, IO.m)() && (uO._unlockAudio = () => {
-      const OO = uO.ctx;
-      if (uO._audioUnlocked || !OO) return;
-      uO.autoUnlock = !1;
-      const DO = OO.createBuffer(1, 1, 22050);
-      uO._scratchBuffer = DO;
-      const MO = new AbortController;
-      let TO = "afterPaint";
-      const SO = () => {
-          var TO;
-          if (uO._audioUnlocked) return;
-          null === (TO = uO._autoResume) || void 0 === TO || TO.call(uO);
-          const SO = OO.createBufferSource();
-          SO.buffer = DO, SO.connect(OO.destination), SO.start(0), OO.resume().catch((() => {})), SO.onended = () => {
-            SO.disconnect(0), uO._audioUnlocked = !0, MO.abort();
-            for (const OO of uO._howls) OO._emit("unlock")
+    }, (0, Ye.k)() && (te._unlockAudio = () => {
+      const ee = te.ctx;
+      if (te._audioUnlocked || !ee) return;
+      te.autoUnlock = !1;
+      const Pe = ee.createBuffer(1, 1, 22050);
+      te._scratchBuffer = Pe;
+      const Ne = new AbortController;
+      let Me = "afterPaint";
+      const qe = () => {
+          var Me;
+          if (te._audioUnlocked) return;
+          null === (Me = te._autoResume) || void 0 === Me || Me.call(te);
+          const qe = ee.createBufferSource();
+          qe.buffer = Pe, qe.connect(ee.destination), qe.start(0), ee.resume().catch((() => {})), qe.onended = () => {
+            qe.disconnect(0), te._audioUnlocked = !0, Ne.abort();
+            for (const ee of te._howls) ee._emit("unlock")
           }
         },
-        kO = () => {
-          XO(), SO()
+        le = () => {
+          He(), qe()
         },
-        aO = DO => {
-          if (XO(), "inTap" === TO) {
-            if ("running" === OO.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), SO()
-          } else "afterPaint" === TO && (TO = "queued", (0, HO.c)(DO.timeStamp, (() => {
-            TO = "inTap", SO()
+        se = Pe => {
+          if (He(), "inTap" === Me) {
+            if ("running" === ee.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), qe()
+          } else "afterPaint" === Me && (Me = "queued", (0, ye.d)(Pe.timeStamp, (() => {
+            Me = "inTap", qe()
           })))
         };
-      for (const HO of ["touchstart", "touchend"]) document.addEventListener(HO, kO, {
+      for (const ye of ["touchstart", "touchend"]) document.addEventListener(ye, le, {
         capture: !0,
-        signal: MO.signal
+        signal: Ne.signal
       });
-      for (const HO of IO.e) document.addEventListener(HO, aO, {
+      for (const ye of Ye.e) document.addEventListener(ye, se, {
         capture: !0,
-        signal: MO.signal
+        signal: Ne.signal
       })
     });
-    let pO = 0;
-    const wO = null === (TO = uO._autoSuspend) || void 0 === TO ? void 0 : TO.bind(SO.Howler);
+    let Xe = 0;
+    const de = null === (Me = te._autoSuspend) || void 0 === Me ? void 0 : Me.bind(qe.Howler);
 
-    function CO() {
-      AO();
+    function Ve() {
+      Ke();
       const {
-        ctx: OO,
-        masterGain: DO
-      } = uO;
-      return OO && DO ? {
-        ctx: OO,
-        destination: DO,
-        holdAwake: OO => {
-          var DO, MO;
-          (pO += OO ? 1 : -1, OO) ? null === (DO = uO._autoResume) || void 0 === DO || DO.call(uO): null === (MO = uO._autoSuspend) || void 0 === MO || MO.call(uO)
+        ctx: ee,
+        masterGain: Pe
+      } = te;
+      return ee && Pe ? {
+        ctx: ee,
+        destination: Pe,
+        holdAwake: ee => {
+          var Pe, Ne;
+          (Xe += ee ? 1 : -1, ee) ? null === (Pe = te._autoResume) || void 0 === Pe || Pe.call(te): null === (Ne = te._autoSuspend) || void 0 === Ne || Ne.call(te)
         },
         sleep: () => {
-          var DO;
-          if (pO > 0 || "suspending" === uO.state || "running" !== OO.state) return;
-          ZO(), null === (DO = uO._autoSuspend) || void 0 === DO || DO.call(uO);
-          const MO = uO._suspendTimer;
-          if (null === MO || void 0 === MO) return;
-          clearTimeout(MO), uO._suspendTimer = null, uO.state = "suspending";
-          const TO = () => {
-            var OO, DO;
-            (uO.state = "suspended", uO._resumeAfterSuspend) && (delete uO._resumeAfterSuspend, null === (OO = uO._autoResume) || void 0 === OO || OO.call(uO), null === (DO = uO._autoSuspend) || void 0 === DO || DO.call(uO))
+          var Pe;
+          if (Xe > 0 || "suspending" === te.state || "running" !== ee.state) return;
+          Fe(), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te);
+          const Ne = te._suspendTimer;
+          if (null === Ne || void 0 === Ne) return;
+          clearTimeout(Ne), te._suspendTimer = null, te.state = "suspending";
+          const Me = () => {
+            var ee, Pe;
+            (te.state = "suspended", te._resumeAfterSuspend) && (delete te._resumeAfterSuspend, null === (ee = te._autoResume) || void 0 === ee || ee.call(te), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te))
           };
-          OO.suspend().then(TO, TO)
+          ee.suspend().then(Me, Me)
         },
-        wake: KO
+        wake: Se
       } : null
     }
 
-    function ZO() {
-      uO._suspendTimer && (clearTimeout(uO._suspendTimer), uO._suspendTimer = null)
+    function Fe() {
+      te._suspendTimer && (clearTimeout(te._suspendTimer), te._suspendTimer = null)
     }
 
-    function KO() {
-      const OO = uO.ctx;
-      if (OO && "running" !== OO.state) {
-        if ("suspending" === uO.state) return uO._resumeAfterSuspend = !0, void OO.resume().catch((() => {}));
-        ZO(), OO.resume().then(sO, (() => {}))
+    function Se() {
+      const ee = te.ctx;
+      if (ee && "running" !== ee.state) {
+        if ("suspending" === te.state) return te._resumeAfterSuspend = !0, void ee.resume().catch((() => {}));
+        Fe(), ee.resume().then(je, (() => {}))
       }
     }
 
-    function UO() {
-      "suspending" !== uO.state ? sO() : uO._resumeAfterSuspend = !0
+    function Ze() {
+      "suspending" !== te.state ? je() : te._resumeAfterSuspend = !0
     }
 
-    function sO() {
-      var OO;
-      uO.state = "running";
-      for (const DO of uO._howls) DO._emit("resume");
-      null === (OO = uO._autoSuspend) || void 0 === OO || OO.call(uO)
+    function je() {
+      var ee;
+      te.state = "running";
+      for (const Pe of te._howls) Pe._emit("resume");
+      null === (ee = te._autoSuspend) || void 0 === ee || ee.call(te)
     }
 
-    function AO() {
-      var OO;
-      (uO.volume(), uO.ctx && uO.autoUnlock) && (null === (OO = uO._unlockAudio) || void 0 === OO || OO.call(uO))
+    function Ke() {
+      var ee;
+      (te.volume(), te.ctx && te.autoUnlock) && (null === (ee = te._unlockAudio) || void 0 === ee || ee.call(te))
     }
-    wO && (uO._autoSuspend = () => pO > 0 ? SO.Howler : wO()), Promise.all([MO.e(262), MO.e(261)]).then((() => MO(13250))).catch((OO => {
-      console.error("Button click sound failed to load", OO)
+    de && (te._autoSuspend = () => Xe > 0 ? qe.Howler : de()), Promise.all([Ne.e(260), Ne.e(259)]).then((() => Ne(13342))).catch((ee => {
+      console.error("Button click sound failed to load", ee)
     }))
   },
-  55411: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO,
-      e: () => SO
+  54975: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      h: () => qe
     });
-    const TO = ["recording", "freecam", "keyframe"];
+    const Me = ["recording", "freecam", "keyframe"];
 
-    function SO() {
-      const OO = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(OO[1]) << 32n | BigInt(OO[0])
+    function qe() {
+      const ee = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(ee[1]) << 32n | BigInt(ee[0])
     }
   },
-  66290: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      HOLD_TIMEOUT_MS: () => aO,
-      ReplayViewer: () => LO
+  65722: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      HOLD_TIMEOUT_MS: () => se,
+      ReplayViewer: () => xe
     });
-    var TO = MO(12899),
-      SO = MO(42394),
-      HO = MO(42387),
-      IO = MO(7215),
-      uO = MO(7734),
-      kO = MO(55411);
-    const aO = 1e4,
-      QO = new Set(["Xg"]);
-    class LO {
-      constructor(OO) {
-        var DO;
-        this.deps = OO, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (DO = OO.now) && void 0 !== DO ? DO : () => performance.now()
+    var Me = Ne(12995),
+      qe = Ne(42333),
+      ye = Ne(42326),
+      Ye = Ne(7286),
+      te = Ne(7847),
+      le = Ne(54975);
+    const se = 1e4,
+      Qe = new Set(["fR"]);
+    class xe {
+      constructor(ee) {
+        var Pe;
+        this.deps = ee, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (Pe = ee.now) && void 0 !== Pe ? Pe : () => performance.now()
       }
       get inPlayback() {
         return this.playback
@@ -443,7 +443,7 @@ export const modules = {
         return this.lastView
       }
       get isOpen() {
-        return null !== this.lastView && this.lastView.state !== uO.jd.None
+        return null !== this.lastView && this.lastView.state !== te.qd.None
       }
       get keyframes() {
         return this.deps.client.keyframes()
@@ -455,112 +455,112 @@ export const modules = {
         return null !== this.pendingSave
       }
       get saveRefusal() {
-        return this.cropping ? TO.e.cropBusy.text : null
+        return this.cropping ? Me.e.cropBusy.text : null
       }
       get cropping() {
         return this.cropAsked || this.cropRunning
       }
-      async open(OO, DO) {
-        var MO, HO, IO, kO;
+      async open(ee, Pe) {
+        var Ne, ye, Ye, le;
         const {
-          client: aO
+          client: se
         } = this.deps;
         if (!this.playback) {
-          if (!aO.setPlayback(!0)) throw new Error(TO.e.cantOpen.text);
+          if (!se.setPlayback(!0)) throw new Error(Me.e.cantOpen.text);
           this.playback = !0, this.deps.onChange()
         }
         this.hold("opening"), this.loadingOpens++;
-        const QO = this.epoch;
-        let LO;
+        const Qe = this.epoch;
+        let xe;
         try {
-          var gO;
-          LO = await aO.open(OO, (() => (0, SO.c)(OO, DO)), null !== (gO = DO.followEntityId) && void 0 !== gO ? gO : null)
+          var Re;
+          xe = await se.open(ee, (() => (0, qe.b)(ee, Pe)), null !== (Re = Pe.followEntityId) && void 0 !== Re ? Re : null)
         } finally {
           this.loadingOpens--
         }
-        if (QO !== this.epoch && "reloading" !== LO) throw new Error(TO.e.coreStopped.text);
-        if ("opening" !== LO) {
+        if (Qe !== this.epoch && "reloading" !== xe) throw new Error(Me.e.coreStopped.text);
+        if ("opening" !== xe) {
           this.opening || 0 !== this.loadingOpens || this.release("opening");
-          const OO = function(OO) {
-            switch (OO) {
+          const ee = function(ee) {
+            switch (ee) {
               case "reloading":
                 return null;
               case "stopped":
-              case uO._c.ModuleTrap:
-                return TO.e.coreStopped;
-              case uO._c.ModuleLoad:
-                return TO.e.viewerLoadFailed;
-              case uO._c.TooLarge:
-                return TO.e.cantOpen
+              case te.id.ModuleTrap:
+                return Me.e.coreStopped;
+              case te.id.ModuleLoad:
+                return Me.e.viewerLoadFailed;
+              case te.id.TooLarge:
+                return Me.e.cantOpen
             }
-          }(LO);
-          if (null === OO) return;
-          throw new Error(OO.text)
+          }(xe);
+          if (null === ee) return;
+          throw new Error(ee.text)
         }
-        return this.rejectSave(new Error(TO.e.saveClosed.text)), this.fileName = null !== (MO = null !== (HO = DO.fileName) && void 0 !== HO ? HO : null === (IO = DO.fileHandle) || void 0 === IO ? void 0 : IO.name) && void 0 !== MO ? MO : null, this.fileHandle = null !== (kO = DO.fileHandle) && void 0 !== kO ? kO : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((OO, DO) => {
+        return this.rejectSave(new Error(Me.e.saveClosed.text)), this.fileName = null !== (Ne = null !== (ye = Pe.fileName) && void 0 !== ye ? ye : null === (Ye = Pe.fileHandle) || void 0 === Ye ? void 0 : Ye.name) && void 0 !== Ne ? Ne : null, this.fileHandle = null !== (le = Pe.fileHandle) && void 0 !== le ? le : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((ee, Pe) => {
           this.pendingOpen = {
-            resolve: OO,
-            reject: DO
+            resolve: ee,
+            reject: Pe
           }
         }))
       }
       play() {
-        this.holds.has("Xg") || this.deps.client.play()
+        this.holds.has("fR") || this.deps.client.play()
       }
       pause() {
         this.deps.client.pause()
       }
       holdForShaderPackFailure() {
-        this.isOpen && this.pause(), this.hold("Xg")
+        this.isOpen && this.pause(), this.hold("fR")
       }
-      seek(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const MO = this.lastView;
-        null !== MO && (DO || OO < MO.fL) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(OO, DO)
+      seek(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Ne = this.lastView;
+        null !== Ne && (Pe || ee < Ne.tR) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(ee, Pe)
       }
-      setSpeed(OO) {
-        this.deps.client.setSpeed(OO)
+      setSpeed(ee) {
+        this.deps.client.setSpeed(ee)
       }
-      setCameraMode(OO) {
-        this.deps.client.setCameraMode(OO)
+      setCameraMode(ee) {
+        this.deps.client.setCameraMode(ee)
       }
       cycleCameraMode() {
-        const OO = this.lastView;
-        null !== OO && OO.state !== uO.jd.None && this.setCameraMode(kO.d[(kO.d.indexOf(OO.cameraMode) + 1) % kO.d.length])
+        const ee = this.lastView;
+        null !== ee && ee.state !== te.qd.None && this.setCameraMode(le.e[(le.e.indexOf(ee.cameraMode) + 1) % le.e.length])
       }
       addKeyframe() {
         this.edited(this.deps.client.addKeyframe())
       }
-      setKeyframe(OO) {
-        this.edited(this.deps.client.setKeyframe(OO))
+      setKeyframe(ee) {
+        this.edited(this.deps.client.setKeyframe(ee))
       }
-      moveKeyframe(OO, DO) {
-        this.edited(this.deps.client.moveKeyframe(OO, DO))
+      moveKeyframe(ee, Pe) {
+        this.edited(this.deps.client.moveKeyframe(ee, Pe))
       }
-      deleteKeyframes(OO, DO) {
-        this.edited(this.deps.client.deleteKeyframes(OO, DO))
+      deleteKeyframes(ee, Pe) {
+        this.edited(this.deps.client.deleteKeyframes(ee, Pe))
       }
-      setMark(OO) {
-        this.edited(this.deps.client.setMark(OO))
+      setMark(ee) {
+        this.edited(this.deps.client.setMark(ee))
       }
-      crop(OO, DO) {
-        return !(DO <= OO) && (null !== this.pendingSave ? (this.deps.notify(TO.e.saveBusy), !1) : !!this.deps.client.crop(OO, DO) && (this.cropAsked = !0, this.hold("crop"), !0))
+      crop(ee, Pe) {
+        return !(Pe <= ee) && (null !== this.pendingSave ? (this.deps.notify(Me.e.saveBusy), !1) : !!this.deps.client.crop(ee, Pe) && (this.cropAsked = !0, this.hold("crop"), !0))
       }
       save() {
-        return null !== this.pendingSave ? Promise.reject(new Error(TO.e.saveBusy.text)) : new Promise(((OO, DO) => {
-          const MO = {
-            resolve: OO,
-            reject: DO
+        return null !== this.pendingSave ? Promise.reject(new Error(Me.e.saveBusy.text)) : new Promise(((ee, Pe) => {
+          const Ne = {
+            resolve: ee,
+            reject: Pe
           };
-          this.pendingSave = MO, this.editsAtSave = this.edits, this.deps.client.save((0, kO.e)()).then((OO => {
-            this.pendingSave === MO && this.saveStarted(OO)
-          }), (OO => {
-            this.pendingSave === MO && this.rejectSave(OO instanceof Error ? OO : new Error(String(OO)))
+          this.pendingSave = Ne, this.editsAtSave = this.edits, this.deps.client.save((0, le.h)()).then((ee => {
+            this.pendingSave === Ne && this.saveStarted(ee)
+          }), (ee => {
+            this.pendingSave === Ne && this.rejectSave(ee instanceof Error ? ee : new Error(String(ee)))
           }))
         }))
       }
-      saveStarted(OO) {
-        switch (OO) {
+      saveStarted(ee) {
+        switch (ee) {
           case "sealing":
             return;
           case "busy":
@@ -571,40 +571,40 @@ export const modules = {
             return void this.saveFailed(!1)
         }
       }
-      markSaved(OO, DO) {
-        var MO, TO;
-        this.fileHandle = OO, this.fileName = null !== (MO = null !== (TO = null === OO || void 0 === OO ? void 0 : OO.name) && void 0 !== TO ? TO : DO) && void 0 !== MO ? MO : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
+      markSaved(ee, Pe) {
+        var Ne, Me;
+        this.fileHandle = ee, this.fileName = null !== (Ne = null !== (Me = null === ee || void 0 === ee ? void 0 : ee.name) && void 0 !== Me ? Me : Pe) && void 0 !== Ne ? Ne : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
       }
       end() {
-        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(TO.e.coreStopped.text)), this.rejectSave(new Error(TO.e.saveClosed.text)), this.lastView = null, this.deps.onChange()
+        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(Me.e.coreStopped.text)), this.rejectSave(new Error(Me.e.saveClosed.text)), this.lastView = null, this.deps.onChange()
       }
       afterFrame() {
-        var OO, DO, MO;
-        const TO = this.deps.client.view(),
-          SO = TO !== this.lastView;
-        this.lastView = TO, this.opening && null !== TO && TO.state !== uO.jd.None && TO.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, IO.f)()), this.cropAsked ? (this.cropAsked = !1, null !== TO && TO.state === uO.jd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== TO && TO.state !== uO.jd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
-        const HO = 0 === this.settleFrames && 0 === (null !== (OO = null === (DO = (MO = this.deps).meshPending) || void 0 === DO ? void 0 : DO.call(MO)) && void 0 !== OO ? OO : 0);
-        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && HO && this.release("opening"), this.holds.has("seek") && HO && this.release("seek"), this.holds.has("crop") && !this.cropRunning && HO && this.release("crop");
-        const kO = this.now();
-        for (const [IO, uO] of this.holds) !QO.has(IO) && kO - uO >= aO && this.release(IO);
-        this.saveRefused && !this.cropping && this.saveFailed(!1), SO && this.deps.onChange()
+        var ee, Pe, Ne;
+        const Me = this.deps.client.view(),
+          qe = Me !== this.lastView;
+        this.lastView = Me, this.opening && null !== Me && Me.state !== te.qd.None && Me.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, Ye.e)()), this.cropAsked ? (this.cropAsked = !1, null !== Me && Me.state === te.qd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== Me && Me.state !== te.qd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
+        const ye = 0 === this.settleFrames && 0 === (null !== (ee = null === (Pe = (Ne = this.deps).meshPending) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : 0);
+        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && ye && this.release("opening"), this.holds.has("seek") && ye && this.release("seek"), this.holds.has("crop") && !this.cropRunning && ye && this.release("crop");
+        const le = this.now();
+        for (const [Ye, te] of this.holds) !Qe.has(Ye) && le - te >= se && this.release(Ye);
+        this.saveRefused && !this.cropping && this.saveFailed(!1), qe && this.deps.onChange()
       }
       cropped() {
-        (0, IO.f)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
+        (0, Ye.e)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
       }
-      onFailed(OO) {
-        switch (OO.reason) {
-          case uO._c.TooLarge:
+      onFailed(ee) {
+        switch (ee.reason) {
+          case te.id.TooLarge:
             break;
-          case uO._c.Open:
-          case uO._c.NothingStaged: {
+          case te.id.Open:
+          case te.id.NothingStaged: {
             this.opening = !1, this.release("opening");
-            const DO = (0, HO.e)(OO.version) ? TO.e.replayTooOld : TO.e.cantOpen;
-            null === this.pendingOpen && this.deps.notify(DO), this.settleOpen(new Error(DO.text));
+            const Pe = (0, ye.h)(ee.version) ? Me.e.replayTooOld : Me.e.cantOpen;
+            null === this.pendingOpen && this.deps.notify(Pe), this.settleOpen(new Error(Pe.text));
             break
           }
-          case uO._c.Crop:
-            if (OO.code === uO.Zc.Busy) {
+          case te.id.Crop:
+            if (ee.code === te.fd.Busy) {
               this.cropBusy();
               break
             }
@@ -612,93 +612,93 @@ export const modules = {
               this.saveFailed(!1);
               break
             }
-            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(TO.e.cropFailed);
+            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(Me.e.cropFailed);
             break;
-          case uO._c.ModuleTrap:
-          case uO._c.ModuleLoad:
-          case uO._c.Port:
-            this.moduleEnded(OO.reason === uO._c.ModuleTrap ? TO.e.coreStopped : TO.e.cantOpen);
+          case te.id.ModuleTrap:
+          case te.id.ModuleLoad:
+          case te.id.Port:
+            this.moduleEnded(ee.reason === te.id.ModuleTrap ? Me.e.coreStopped : Me.e.cantOpen);
             break;
-          case uO._c.NotLive:
+          case te.id.NotLive:
             console.warn("[bloxd-wasm-client] the core refused a recorder command in playback");
             break;
           default:
-            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${OO.reason})`), this.seekAsked = !1, this.release("seek")
+            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${ee.reason})`), this.seekAsked = !1, this.release("seek")
         }
         this.deps.onChange()
       }
-      moduleEnded(OO) {
-        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(OO), this.settleOpen(new Error(OO.text))
+      moduleEnded(ee) {
+        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(ee), this.settleOpen(new Error(ee.text))
       }
-      saveDone(OO) {
-        const DO = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === DO || void 0 === DO || DO.resolve(OO)
+      saveDone(ee) {
+        const Pe = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Pe || void 0 === Pe || Pe.resolve(ee)
       }
-      saveFailed(OO) {
-        this.rejectSave(new Error(OO ? TO.e.saveBusy.text : "The replay couldn't be saved"))
+      saveFailed(ee) {
+        this.rejectSave(new Error(ee ? Me.e.saveBusy.text : "The replay couldn't be saved"))
       }
-      edited(OO) {
-        OO && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
+      edited(ee) {
+        ee && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
       }
       cropBusy() {
-        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(TO.e.cropBusy.text)) : this.deps.notify(TO.e.cropBusy)
+        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(Me.e.cropBusy.text)) : this.deps.notify(Me.e.cropBusy)
       }
       resetInFlight() {
         this.opening = !1, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0
       }
-      settleOpen(OO) {
-        const DO = this.pendingOpen;
-        this.pendingOpen = null, null === OO ? null === DO || void 0 === DO || DO.resolve() : null === DO || void 0 === DO || DO.reject(OO)
+      settleOpen(ee) {
+        const Pe = this.pendingOpen;
+        this.pendingOpen = null, null === ee ? null === Pe || void 0 === Pe || Pe.resolve() : null === Pe || void 0 === Pe || Pe.reject(ee)
       }
-      rejectSave(OO) {
-        const DO = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === DO || void 0 === DO || DO.reject(OO)
+      rejectSave(ee) {
+        const Pe = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Pe || void 0 === Pe || Pe.reject(ee)
       }
-      hold(OO) {
-        const DO = 0 === this.holds.size;
-        this.holds.set(OO, this.now()), DO && this.deps.setHoldDraws(!0)
+      hold(ee) {
+        const Pe = 0 === this.holds.size;
+        this.holds.set(ee, this.now()), Pe && this.deps.setHoldDraws(!0)
       }
-      release(OO) {
-        this.holds.delete(OO) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
+      release(ee) {
+        this.holds.delete(ee) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
       }
       releaseAll() {
         this.holds.size > 0 && (this.holds.clear(), this.deps.setHoldDraws(!1))
       }
     }
   },
-  66284: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      MESH_TAIL_MS: () => rO,
-      PLAY_START_TIMEOUT_MS: () => qO,
-      startWasmReplayVideoExport: () => JO
+  65714: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      MESH_TAIL_MS: () => oe,
+      PLAY_START_TIMEOUT_MS: () => Ee,
+      startWasmReplayVideoExport: () => Ge
     });
-    var TO = MO(2349),
-      SO = MO(1804),
-      HO = MO(63),
-      IO = MO(1348),
-      uO = MO.n(IO),
-      kO = MO(1940),
-      aO = MO(1602),
-      QO = MO(96);
-    const LO = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
-      gO = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
+    var Me = Ne(2408),
+      qe = Ne(1834),
+      ye = Ne(64),
+      Ye = Ne(1373),
+      te = Ne.n(Ye),
+      le = Ne(1974),
+      se = Ne(1658),
+      Qe = Ne(99);
+    const xe = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
+      Re = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
 
-    function zO(OO) {
-      return "webm" === OO ? LO : gO
+    function Le(ee) {
+      return "webm" === ee ? xe : Re
     }
 
-    function EO(OO) {
-      for (const DO of OO)
-        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(DO)) return DO;
+    function me(ee) {
+      for (const Pe of ee)
+        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(Pe)) return Pe;
       return null
     }
 
-    function PO(OO) {
-      return null !== EO(zO(OO))
+    function he(ee) {
+      return null !== me(Le(ee))
     }
-    var xO = MO(1564),
-      XO = MO(1386);
-    const pO = [{
+    var ue = Ne(1623),
+      He = Ne(1411);
+    const Xe = [{
       id: "webm",
       label: "WebM",
       description: "Usually less screen tearing, but may not play in all media players."
@@ -708,179 +708,179 @@ export const modules = {
       description: "Works in more players, but may show graphical glitches on some devices."
     }];
 
-    function wO() {
-      return PO("webm") ? "webm" : PO("mp4") ? "mp4" : "webm"
+    function de() {
+      return he("webm") ? "webm" : he("mp4") ? "mp4" : "webm"
     }
 
-    function CO(OO) {
+    function Ve(ee) {
       let {
-        cards: DO
-      } = OO;
-      return (0, XO.jsx)("div", {
+        cards: Pe
+      } = ee;
+      return (0, He.jsx)("div", {
         className: "ReplayVideoExportOptionCards",
-        children: DO.map((OO => (0, XO.jsxs)("div", {
+        children: Pe.map((ee => (0, He.jsxs)("div", {
           className: "ReplayVideoExportOptionColumn",
-          children: [(0, XO.jsx)(xO.b, {
+          children: [(0, He.jsx)(ue.e, {
             level: 2,
-            className: uO()("ReplayVideoExportOptionCard", {
-              Selected: OO.selected,
-              Disabled: OO.disabled
+            className: te()("ReplayVideoExportOptionCard", {
+              Selected: ee.selected,
+              Disabled: ee.disabled
             }),
             onClick: () => {
-              OO.disabled || OO.onSelect()
+              ee.disabled || ee.onSelect()
             },
-            children: (0, XO.jsxs)("div", {
+            children: (0, He.jsxs)("div", {
               className: "ReplayVideoExportOptionCardBody",
-              children: [(0, XO.jsx)("div", {
+              children: [(0, He.jsx)("div", {
                 className: "ReplayVideoExportOptionCardLabel",
-                children: OO.label
-              }), (0, XO.jsx)("div", {
+                children: ee.label
+              }), (0, He.jsx)("div", {
                 className: "ReplayVideoExportOptionCardDescription",
-                children: OO.description
+                children: ee.description
               })]
             })
-          }), OO.disabled && OO.disabledReason && (0, XO.jsx)(xO.b, {
+          }), ee.disabled && ee.disabledReason && (0, He.jsx)(ue.e, {
             level: 2,
             className: "ReplayVideoExportOptionError SmallTextLight",
-            children: OO.disabledReason
+            children: ee.disabledReason
           })]
-        }, OO.id)))
+        }, ee.id)))
       })
     }
-    const ZO = (0, HO.memo)((function(OO) {
+    const Fe = (0, ye.memo)((function(ee) {
       let {
-        hasPlaybackMark: DO,
-        canIncludeUi: MO,
-        includeUiDisabledReason: TO,
-        selectionRef: SO,
-        closePopup: IO
-      } = OO;
-      const uO = PO("webm") || PO("mp4"),
-        [LO, gO] = (0, HO.useState)(wO),
-        [zO, EO] = (0, HO.useState)(MO),
-        xO = uO && PO(LO);
-      if (!uO) {
-        const OO = (0, QO.isMobile)() ? "screen recording" : "OBS";
-        return (0, XO.jsxs)("div", {
+        hasPlaybackMark: Pe,
+        canIncludeUi: Ne,
+        includeUiDisabledReason: Me,
+        selectionRef: qe,
+        closePopup: Ye
+      } = ee;
+      const te = he("webm") || he("mp4"),
+        [xe, Re] = (0, ye.useState)(de),
+        [Le, me] = (0, ye.useState)(Ne),
+        ue = te && he(xe);
+      if (!te) {
+        const ee = (0, Qe.isMobile)() ? "screen recording" : "OBS";
+        return (0, He.jsxs)("div", {
           className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-          children: [(0, XO.jsx)(aO.b, {
+          children: [(0, He.jsx)(se.b, {
             children: "Can't export video"
-          }), (0, XO.jsx)("div", {
+          }), (0, He.jsx)("div", {
             className: "PromptGenericPopupSubtitle SmallTextLight",
-            children: `Your device does not support exporting. Try recording with an external software like ${OO}.`
-          }), (0, XO.jsx)("div", {
+            children: `Your device does not support exporting. Try recording with an external software like ${ee}.`
+          }), (0, He.jsx)("div", {
             className: "PromptGenericPopupBody",
-            children: (0, XO.jsx)(kO.R, {
+            children: (0, He.jsx)(le.R, {
               className: "PromptGenericPopupBodyButton",
               onClick: () => {
-                SO.options = null, IO()
+                qe.options = null, Ye()
               },
               children: "Close"
             })
           })]
         })
       }
-      const ZO = DO ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
-        KO = [{
+      const Fe = Pe ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
+        Se = [{
           id: "withoutUi",
           label: "Without UI",
           description: "Usually cleaner and sharper.",
-          selected: !zO,
+          selected: !Le,
           disabled: !1,
           disabledReason: null,
           onSelect: () => {
-            EO(!1)
+            me(!1)
           }
         }, {
           id: "withUi",
           label: "With UI",
           description: "Includes HUD elements. May look worse on some devices.",
-          selected: zO,
-          disabled: !MO,
-          disabledReason: TO,
+          selected: Le,
+          disabled: !Ne,
+          disabledReason: Me,
           onSelect: () => {
-            EO(!0)
+            me(!0)
           }
         }],
-        UO = pO.map((OO => {
-          const DO = PO(OO.id);
+        Ze = Xe.map((ee => {
+          const Pe = he(ee.id);
           return {
-            id: OO.id,
-            label: OO.label,
-            description: OO.description,
-            selected: LO === OO.id,
-            disabled: !DO,
+            id: ee.id,
+            label: ee.label,
+            description: ee.description,
+            selected: xe === ee.id,
+            disabled: !Pe,
             disabledReason: "Your device doesn't support this format",
             onSelect: () => {
-              gO(OO.id)
+              Re(ee.id)
             }
           }
         }));
-      return (0, XO.jsxs)("div", {
+      return (0, He.jsxs)("div", {
         className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-        children: [(0, XO.jsx)(aO.b, {
+        children: [(0, He.jsx)(se.b, {
           children: "Export video?"
-        }), (0, XO.jsx)("div", {
+        }), (0, He.jsx)("div", {
           className: "PromptGenericPopupSubtitle SmallTextLight",
-          children: ZO
-        }), (0, XO.jsxs)("div", {
+          children: Fe
+        }), (0, He.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, XO.jsx)("div", {
+          children: [(0, He.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "UI"
-          }), (0, XO.jsx)(CO, {
-            cards: KO
+          }), (0, He.jsx)(Ve, {
+            cards: Se
           })]
-        }), (0, XO.jsxs)("div", {
+        }), (0, He.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, XO.jsx)("div", {
+          children: [(0, He.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "Format"
-          }), (0, XO.jsx)(CO, {
-            cards: UO
+          }), (0, He.jsx)(Ve, {
+            cards: Ze
           })]
-        }), (0, XO.jsxs)("div", {
+        }), (0, He.jsxs)("div", {
           className: "PromptGenericPopupBody",
-          children: [(0, XO.jsx)(kO.m, {
+          children: [(0, He.jsx)(le.m, {
             className: "PromptGenericPopupBodyButton PromptGenericPopupBodyPrimaryButton",
-            disabled: !xO,
+            disabled: !ue,
             onClick: () => {
-              SO.options = {
-                format: LO,
-                includeUi: MO && zO
-              }, IO()
+              qe.options = {
+                format: xe,
+                includeUi: Ne && Le
+              }, Ye()
             },
             children: "Export"
-          }), (0, XO.jsx)(kO.R, {
+          }), (0, He.jsx)(le.R, {
             className: "PromptGenericPopupBodyButton",
             onClick: () => {
-              SO.options = null, IO()
+              qe.options = null, Ye()
             },
             children: "Cancel"
           })]
         })]
       })
     }));
-    var KO = MO(38938),
-      UO = MO(12899),
-      sO = MO(7799),
-      AO = MO(7221),
-      RO = MO(7215);
-    let jO = null;
+    var Se = Ne(38880),
+      Ze = Ne(12995),
+      je = Ne(7918),
+      Ke = Ne(7295),
+      ze = Ne(7286);
+    let We = null;
 
-    function eO() {
+    function ke() {
       return function() {
-        const OO = (0, RO.b)();
+        const ee = (0, ze.c)();
         for (const {
-            group: DO,
-            dataAttr: MO
+            group: Pe,
+            dataAttr: Ne
           }
-          of AO.f)
-          if (MO && OO[DO]) return !0;
+          of Ke.h)
+          if (Ne && ee[Pe]) return !0;
         return !1
       }() ? function() {
-        var OO;
-        return "function" === typeof(null === (OO = navigator.mediaDevices) || void 0 === OO ? void 0 : OO.getDisplayMedia)
+        var ee;
+        return "function" === typeof(null === (ee = navigator.mediaDevices) || void 0 === ee ? void 0 : ee.getDisplayMedia)
       }() ? {
         canIncludeUi: !0,
         includeUiDisabledReason: null
@@ -892,298 +892,298 @@ export const modules = {
         includeUiDisabledReason: "No UI to include"
       }
     }
-    async function yO(OO, DO, MO) {
-      return OO ? async function() {
-        const OO = await navigator.mediaDevices.getDisplayMedia({
+    async function De(ee, Pe, Ne) {
+      return ee ? async function() {
+        const ee = await navigator.mediaDevices.getDisplayMedia({
           video: !0,
           audio: !1,
           preferCurrentTab: !0,
           selfBrowserSurface: "include"
         });
-        for (const DO of OO.getAudioTracks()) DO.stop(), OO.removeTrack(DO);
-        return OO
-      }(): DO().captureStream(Math.max(1, Math.round(MO)))
+        for (const Pe of ee.getAudioTracks()) Pe.stop(), ee.removeTrack(Pe);
+        return ee
+      }(): Pe().captureStream(Math.max(1, Math.round(Ne)))
     }
-    var iO = MO(43923);
-    let YO = !1;
+    var Je = Ne(43830);
+    let ve = !1;
 
-    function WO(OO) {
-      OO.holdInput(!1), (0, iO.g)(!1)
+    function pe(ee) {
+      ee.holdInput(!1), (0, Je.h)(!1)
     }
-    async function fO(OO) {
-      var DO, MO;
-      if ((0, iO.d)() || YO) return;
-      const HO = OO();
-      if (!HO) return;
-      if (!(0, KO.h)()) return void SO.NotificationProvider.showAlertPopup({
+    async function Ae(ee) {
+      var Pe, Ne;
+      if ((0, Je.e)() || ve) return;
+      const ye = ee();
+      if (!ye) return;
+      if (!(0, Se.g)()) return void qe.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: UO.e.appCantSave.text,
+        subtitle: Ze.e.appCantSave.text,
         confirmText: "OK"
       });
-      YO = !0;
-      let IO = null;
-      const uO = HO.playbackMarkInTick,
+      ve = !0;
+      let Ye = null;
+      const te = ye.playbackMarkInTick,
         {
-          canIncludeUi: kO,
-          includeUiDisabledReason: aO
-        } = eO();
+          canIncludeUi: le,
+          includeUiDisabledReason: se
+        } = ke();
       try {
-        IO = await async function(OO) {
+        Ye = await async function(ee) {
           let {
-            hasPlaybackMark: DO,
-            canIncludeUi: MO,
-            includeUiDisabledReason: TO
-          } = OO;
-          const HO = {
+            hasPlaybackMark: Pe,
+            canIncludeUi: Ne,
+            includeUiDisabledReason: Me
+          } = ee;
+          const ye = {
               options: null
             },
-            IO = SO.NotificationProvider.showCustomPopup({
-              body: OO => (0, XO.jsx)(ZO, {
-                hasPlaybackMark: DO,
-                canIncludeUi: MO,
-                includeUiDisabledReason: TO,
-                selectionRef: HO,
-                closePopup: OO
+            Ye = qe.NotificationProvider.showCustomPopup({
+              body: ee => (0, He.jsx)(Fe, {
+                hasPlaybackMark: Pe,
+                canIncludeUi: Ne,
+                includeUiDisabledReason: Me,
+                selectionRef: ye,
+                closePopup: ee
               }),
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "replayVideoExportOptions"
             });
-          return "notificationTornDown" === await IO.getResult() ? null : HO.options
+          return "notificationTornDown" === await Ye.getResult() ? null : ye.options
         }({
-          hasPlaybackMark: null !== uO,
-          canIncludeUi: kO,
-          includeUiDisabledReason: aO
+          hasPlaybackMark: null !== te,
+          canIncludeUi: le,
+          includeUiDisabledReason: se
         })
       } finally {
-        YO = !1
+        ve = !1
       }
-      if (!IO) return;
-      const QO = null !== (DO = null === (MO = HO.startFailure) || void 0 === MO ? void 0 : MO.call(HO)) && void 0 !== DO ? DO : null;
-      if (null !== QO) return void SO.NotificationProvider.showAlertPopup({
+      if (!Ye) return;
+      const Qe = null !== (Pe = null === (Ne = ye.startFailure) || void 0 === Ne ? void 0 : Ne.call(ye)) && void 0 !== Pe ? Pe : null;
+      if (null !== Qe) return void qe.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: QO
+        subtitle: Qe
       });
-      if (! function(OO) {
-          return !(0, iO.d)() && ((0, iO.g)(!0), OO.holdInput(!0), !0)
-        }(HO)) return;
-      let LO = null;
+      if (! function(ee) {
+          return !(0, Je.e)() && ((0, Je.h)(!0), ee.holdInput(!0), !0)
+        }(ye)) return;
+      let xe = null;
       try {
-        LO = await yO(IO.includeUi, (() => HO.canvas()), HO.Sg)
-      } catch (RO) {
-        return console.error("Failed to create video stream for export", RO), WO(HO), void SO.NotificationProvider.showAlertPopup({
+        xe = await De(Ye.includeUi, (() => ye.canvas()), ye.zR)
+      } catch (ze) {
+        return console.error("Failed to create video stream for export", ze), pe(ye), void qe.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: RO instanceof Error ? RO.message : "Could not start capture."
+          subtitle: ze instanceof Error ? ze.message : "Could not start capture."
         })
       }
-      let gO = null;
-      const PO = [];
-      let xO = null,
-        pO = null;
+      let Re = null;
+      const he = [];
+      let ue = null,
+        Xe = null;
       try {
-        var wO, CO, AO;
-        gO = HO.playbackSpeed(), HO.closeViewer(), HO.setPlaybackSpeed(1), HO.pause(), HO.seekToTick(null !== uO && void 0 !== uO ? uO : 0);
-        const OO = await async function() {
-          const OO = sO.Howler.masterGain;
-          if (!sO.Howler.ctx || !OO) return null;
-          await sO.Howler.ctx.resume();
-          const DO = sO.Howler.ctx.createMediaStreamDestination();
-          OO.connect(DO), jO = DO;
-          const [MO] = DO.stream.getAudioTracks();
-          return null !== MO && void 0 !== MO ? MO : null
+        var de, Ve, Ke;
+        Re = ye.playbackSpeed(), ye.closeViewer(), ye.setPlaybackSpeed(1), ye.pause(), ye.seekToTick(null !== te && void 0 !== te ? te : 0);
+        const ee = await async function() {
+          const ee = je.Howler.masterGain;
+          if (!je.Howler.ctx || !ee) return null;
+          await je.Howler.ctx.resume();
+          const Pe = je.Howler.ctx.createMediaStreamDestination();
+          ee.connect(Pe), We = Pe;
+          const [Ne] = Pe.stream.getAudioTracks();
+          return null !== Ne && void 0 !== Ne ? Ne : null
         }();
-        pO = new MediaStream;
-        for (const TO of LO.getVideoTracks()) pO.addTrack(TO);
-        OO && pO.addTrack(OO);
-        const DO = function(OO) {
-          const DO = EO(zO(OO));
-          if (!DO) throw new Error(`No MediaRecorder mime type available for ${OO}`);
-          return DO
-        }(IO.format);
-        xO = new MediaRecorder(pO, {
-          mimeType: DO,
+        Xe = new MediaStream;
+        for (const Me of xe.getVideoTracks()) Xe.addTrack(Me);
+        ee && Xe.addTrack(ee);
+        const Pe = function(ee) {
+          const Pe = me(Le(ee));
+          if (!Pe) throw new Error(`No MediaRecorder mime type available for ${ee}`);
+          return Pe
+        }(Ye.format);
+        ue = new MediaRecorder(Xe, {
+          mimeType: Pe,
           videoBitsPerSecond: 8e6
-        }), xO.ondataavailable = OO => {
-          OO.data.size > 0 && PO.push(OO.data)
+        }), ue.ondataavailable = ee => {
+          ee.data.size > 0 && he.push(ee.data)
         };
-        const MO = new Promise((OO => {
-          xO.onstop = () => {
-            OO()
+        const Ne = new Promise((ee => {
+          ue.onstop = () => {
+            ee()
           }
         }));
-        await (null === (wO = HO.seekSettled) || void 0 === wO ? void 0 : wO.call(HO));
-        const [kO] = LO.getVideoTracks();
-        xO.start(250), HO.play();
-        const aO = await
-        function(OO, DO, MO) {
-          return new Promise((TO => {
-            let SO = !1;
-            const HO = OO => {
-                SO || (SO = !0, uO(), DO.removeEventListener("ended", IO), TO(OO))
+        await (null === (de = ye.seekSettled) || void 0 === de ? void 0 : de.call(ye));
+        const [le] = xe.getVideoTracks();
+        ue.start(250), ye.play();
+        const se = await
+        function(ee, Pe, Ne) {
+          return new Promise((Me => {
+            let qe = !1;
+            const ye = ee => {
+                qe || (qe = !0, te(), Pe.removeEventListener("ended", Ye), Me(ee))
               },
-              IO = () => {
-                HO("captureLost")
+              Ye = () => {
+                ye("captureLost")
               },
-              uO = OO.watchPlayback((() => {
-                OO.isPlaying() || HO("completed")
+              te = ee.watchPlayback((() => {
+                ee.isPlaying() || ye("completed")
               }));
-            DO.addEventListener("ended", IO), MO.onerror = () => {
-              HO("recorderError")
-            }, "ended" !== DO.readyState ? OO.isPlaying() || HO("completed") : HO("captureLost")
+            Pe.addEventListener("ended", Ye), Ne.onerror = () => {
+              ye("recorderError")
+            }, "ended" !== Pe.readyState ? ee.isPlaying() || ye("completed") : ye("captureLost")
           }))
-        }(HO, kO, xO);
-        if (HO.pause(), "inactive" !== xO.state && xO.stop(), await MO, "captureLost" === aO) return void SO.NotificationProvider.showAlertPopup({
+        }(ye, le, ue);
+        if (ye.pause(), "inactive" !== ue.state && ue.stop(), await Ne, "captureLost" === se) return void qe.NotificationProvider.showAlertPopup({
           title: "Video export stopped",
           subtitle: "Screen sharing ended before the replay finished. Nothing was saved."
         });
-        if ("recorderError" === aO) return void SO.NotificationProvider.showAlertPopup({
+        if ("recorderError" === se) return void qe.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "The recorder encountered an error. Nothing was saved."
         });
-        const QO = null !== (CO = null === (AO = HO.playbackFailure) || void 0 === AO ? void 0 : AO.call(HO)) && void 0 !== CO ? CO : null;
-        if (null !== QO) return void SO.NotificationProvider.showAlertPopup({
+        const Qe = null !== (Ve = null === (Ke = ye.playbackFailure) || void 0 === Ke ? void 0 : Ke.call(ye)) && void 0 !== Ve ? Ve : null;
+        if (null !== Qe) return void qe.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: `${QO} Nothing was saved.`
+          subtitle: `${Qe} Nothing was saved.`
         });
-        const XO = new Blob(PO, {
-          type: DO
+        const He = new Blob(he, {
+          type: Pe
         });
-        XO.size > 0 ? (0, TO.d)(XO, function(OO, DO) {
-          const MO = function(OO) {
-            return "mp4" === OO ? "mp4" : "webm"
-          }(DO);
-          if (OO) return `${OO.replace(/\.bloxdreplay$/i,"")}.${MO}`;
-          return `bloxd-replay-${Date.now()}.${MO}`
-        }(HO.fileName(), IO.format)) : SO.NotificationProvider.showAlertPopup({
+        He.size > 0 ? (0, Me.b)(He, function(ee, Pe) {
+          const Ne = function(ee) {
+            return "mp4" === ee ? "mp4" : "webm"
+          }(Pe);
+          if (ee) return `${ee.replace(/\.bloxdreplay$/i,"")}.${Ne}`;
+          return `bloxd-replay-${Date.now()}.${Ne}`
+        }(ye.fileName(), Ye.format)) : qe.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "No video data was captured. Try again."
         })
-      } catch (RO) {
-        console.error("Replay video export failed", RO), SO.NotificationProvider.showAlertPopup({
+      } catch (ze) {
+        console.error("Replay video export failed", ze), qe.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: RO instanceof Error ? RO.message : "Something went wrong while exporting."
+          subtitle: ze instanceof Error ? ze.message : "Something went wrong while exporting."
         })
       } finally {
-        if (xO && "inactive" !== xO.state) try {
-          xO.stop()
-        } catch (RO) {
-          console.error("Failed to stop MediaRecorder", RO)
+        if (ue && "inactive" !== ue.state) try {
+          ue.stop()
+        } catch (ze) {
+          console.error("Failed to stop MediaRecorder", ze)
         }! function() {
-          const OO = sO.Howler.masterGain;
-          if (jO && OO) {
+          const ee = je.Howler.masterGain;
+          if (We && ee) {
             try {
-              OO.disconnect(jO)
-            } catch (RO) {
-              console.error("Failed to disconnect Howler export tee", RO)
+              ee.disconnect(We)
+            } catch (ze) {
+              console.error("Failed to disconnect Howler export tee", ze)
             }
-            jO = null
-          } else jO = null
+            We = null
+          } else We = null
         }();
-        for (const OO of LO.getTracks()) OO.stop();
-        if (pO)
-          for (const OO of pO.getTracks()) OO.stop();
-        null !== gO && HO.setPlaybackSpeed(gO), HO.pause(), WO(HO), HO.reopenViewer()
+        for (const ee of xe.getTracks()) ee.stop();
+        if (Xe)
+          for (const ee of Xe.getTracks()) ee.stop();
+        null !== Re && ye.setPlaybackSpeed(Re), ye.pause(), pe(ye), ye.reopenViewer()
       }
     }
-    var NO = MO(66290),
-      lO = MO(7734),
-      dO = MO(4215);
-    const qO = NO.HOLD_TIMEOUT_MS + 5e3,
-      hO = 50,
-      rO = 200;
+    var ne = Ne(65722),
+      Ue = Ne(7847),
+      we = Ne(4238);
+    const Ee = ne.HOLD_TIMEOUT_MS + 5e3,
+      Te = 50,
+      oe = 200;
 
-    function cO(OO) {
-      var DO;
-      return (null === (DO = OO.view) || void 0 === DO ? void 0 : DO.state) === lO.jd.Cropping || OO.held.includes("crop")
+    function ge(ee) {
+      var Pe;
+      return (null === (Pe = ee.view) || void 0 === Pe ? void 0 : Pe.state) === Ue.qd.Cropping || ee.held.includes("crop")
     }
 
-    function JO(OO) {
-      return fO((() => function(OO) {
-        var DO, MO, TO, SO, HO, IO;
-        const uO = OO.viewer(),
-          kO = null !== (DO = null === uO || void 0 === uO ? void 0 : uO.view) && void 0 !== DO ? DO : null,
-          aO = OO.canvas();
-        if (!uO || !kO || kO.state === lO.jd.None || 0 === kO.totalTicks || !aO || cO(uO)) return null;
-        const QO = null !== (MO = OO.now) && void 0 !== MO ? MO : () => performance.now(),
-          LO = uO.id,
-          gO = () => {
-            const DO = OO.viewer();
-            return DO === uO && DO.id === LO && DO.isOpen ? DO : null
+    function Ge(ee) {
+      return Ae((() => function(ee) {
+        var Pe, Ne, Me, qe, ye, Ye;
+        const te = ee.viewer(),
+          le = null !== (Pe = null === te || void 0 === te ? void 0 : te.view) && void 0 !== Pe ? Pe : null,
+          se = ee.canvas();
+        if (!te || !le || le.state === Ue.qd.None || 0 === le.totalTicks || !se || ge(te)) return null;
+        const Qe = null !== (Ne = ee.now) && void 0 !== Ne ? Ne : () => performance.now(),
+          xe = te.id,
+          Re = () => {
+            const Pe = ee.viewer();
+            return Pe === te && Pe.id === xe && Pe.isOpen ? Pe : null
           },
-          zO = Math.min(null !== (TO = null === (SO = kO.mark) || void 0 === SO ? void 0 : SO.outTick) && void 0 !== TO ? TO : 1 / 0, kO.totalTicks - 1);
-        let EO = null,
-          PO = !1;
-        const xO = () => {
-          var OO, DO;
-          return (null === (OO = gO()) || void 0 === OO || null === (DO = OO.view) || void 0 === DO ? void 0 : DO.state) === lO.jd.Playing
+          Le = Math.min(null !== (Me = null === (qe = le.mark) || void 0 === qe ? void 0 : qe.outTick) && void 0 !== Me ? Me : 1 / 0, le.totalTicks - 1);
+        let me = null,
+          he = !1;
+        const ue = () => {
+          var ee, Pe;
+          return (null === (ee = Re()) || void 0 === ee || null === (Pe = ee.view) || void 0 === Pe ? void 0 : Pe.state) === Ue.qd.Playing
         };
         return {
-          Sg: lO.zd,
-          playbackMarkInTick: null !== (HO = null === (IO = kO.mark) || void 0 === IO ? void 0 : IO.inTick) && void 0 !== HO ? HO : null,
+          zR: Ue.Dd,
+          playbackMarkInTick: null !== (ye = null === (Ye = le.mark) || void 0 === Ye ? void 0 : Ye.inTick) && void 0 !== ye ? ye : null,
           startFailure: () => {
-            const OO = gO();
-            return null === OO ? "Another replay opened. Export it again from there." : cO(OO) ? "Wait for the crop to finish, then export again." : null
+            const ee = Re();
+            return null === ee ? "Another replay opened. Export it again from there." : ge(ee) ? "Wait for the crop to finish, then export again." : null
           },
           fileName: () => {
-            var OO, DO;
-            return null !== (OO = null === (DO = gO()) || void 0 === DO ? void 0 : DO.fileName) && void 0 !== OO ? OO : null
+            var ee, Pe;
+            return null !== (ee = null === (Pe = Re()) || void 0 === Pe ? void 0 : Pe.fileName) && void 0 !== ee ? ee : null
           },
           playbackSpeed: () => {
-            var OO, DO, MO;
-            return null !== (OO = null === (DO = gO()) || void 0 === DO || null === (MO = DO.view) || void 0 === MO ? void 0 : MO.speed) && void 0 !== OO ? OO : 1
+            var ee, Pe, Ne;
+            return null !== (ee = null === (Pe = Re()) || void 0 === Pe || null === (Ne = Pe.view) || void 0 === Ne ? void 0 : Ne.speed) && void 0 !== ee ? ee : 1
           },
-          setPlaybackSpeed: OO => {
-            var DO;
-            null === (DO = gO()) || void 0 === DO || DO.setSpeed(OO)
+          setPlaybackSpeed: ee => {
+            var Pe;
+            null === (Pe = Re()) || void 0 === Pe || Pe.setSpeed(ee)
           },
           play: () => {
-            var OO;
-            PO = !1, EO = QO(), null === (OO = gO()) || void 0 === OO || OO.play()
+            var ee;
+            he = !1, me = Qe(), null === (ee = Re()) || void 0 === ee || ee.play()
           },
           pause: () => {
-            var OO;
-            null === (OO = gO()) || void 0 === OO || OO.pause()
+            var ee;
+            null === (ee = Re()) || void 0 === ee || ee.pause()
           },
-          seekToTick: OO => {
-            var DO;
-            null === (DO = gO()) || void 0 === DO || DO.seek(OO, !0)
+          seekToTick: ee => {
+            var Pe;
+            null === (Pe = Re()) || void 0 === Pe || Pe.seek(ee, !0)
           },
-          seekSettled: () => new Promise((OO => {
-            const DO = setInterval((() => {
-              const MO = gO();
-              null === MO ? (clearInterval(DO), OO()) : MO.held.includes("seek") || (clearInterval(DO), setTimeout(OO, rO))
-            }), hO)
+          seekSettled: () => new Promise((ee => {
+            const Pe = setInterval((() => {
+              const Ne = Re();
+              null === Ne ? (clearInterval(Pe), ee()) : Ne.held.includes("seek") || (clearInterval(Pe), setTimeout(ee, oe))
+            }), Te)
           })),
           isPlaying: () => {
-            var OO, DO, MO;
-            return null !== EO && null !== gO() && (!!xO() || !PO && (null !== (OO = null === (DO = gO()) || void 0 === DO || null === (MO = DO.view) || void 0 === MO ? void 0 : MO.fL) && void 0 !== OO ? OO : 0) < zO && QO() - EO < qO)
+            var ee, Pe, Ne;
+            return null !== me && null !== Re() && (!!ue() || !he && (null !== (ee = null === (Pe = Re()) || void 0 === Pe || null === (Ne = Pe.view) || void 0 === Ne ? void 0 : Ne.tR) && void 0 !== ee ? ee : 0) < Le && Qe() - me < Ee)
           },
-          watchPlayback: DO => {
-            const MO = OO.watchViewer((() => {
-                PO ||= null !== EO && xO(), DO()
+          watchPlayback: Pe => {
+            const Ne = ee.watchViewer((() => {
+                he ||= null !== me && ue(), Pe()
               })),
-              TO = setTimeout(DO, qO + 1);
+              Me = setTimeout(Pe, Ee + 1);
             return () => {
-              clearTimeout(TO), MO()
+              clearTimeout(Me), Ne()
             }
           },
           playbackFailure: () => {
-            var OO, DO;
-            const MO = gO();
-            return null === MO ? "The replay closed before the video finished." : (null !== (OO = null === (DO = MO.view) || void 0 === DO ? void 0 : DO.fL) && void 0 !== OO ? OO : 0) >= zO ? null : PO ? "The replay stopped before the video finished." : "The replay didn't start playing."
+            var ee, Pe;
+            const Ne = Re();
+            return null === Ne ? "The replay closed before the video finished." : (null !== (ee = null === (Pe = Ne.view) || void 0 === Pe ? void 0 : Pe.tR) && void 0 !== ee ? ee : 0) >= Le ? null : he ? "The replay stopped before the video finished." : "The replay didn't start playing."
           },
-          canvas: () => aO,
+          canvas: () => se,
           closeViewer: () => {
-            OO.requestViewer("close")
+            ee.requestViewer("close")
           },
           reopenViewer: () => {
-            OO.requestViewer("open")
+            ee.requestViewer("open")
           },
-          holdInput: dO.d
+          holdInput: we.d
         }
-      }(OO)))
+      }(ee)))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

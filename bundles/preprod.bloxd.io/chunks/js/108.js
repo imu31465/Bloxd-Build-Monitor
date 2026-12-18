@@ -1,40 +1,40 @@
 export const id = 108;
 export const ids = [108];
 export const modules = {
-  9768: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => kO,
-      i: () => SO,
-      k: () => TO,
-      l: () => aO,
-      m: () => QO,
-      p: () => HO,
-      q: () => IO
+  9936: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => le,
+      d: () => qe,
+      f: () => Me,
+      i: () => se,
+      l: () => Qe,
+      p: () => ye,
+      s: () => Ye
     });
-    const TO = 57 == MO.j ? [0, -.55, .15] : null,
-      SO = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
+    const Me = 57 == Ne.j ? [0, -.55, .15] : null,
+      qe = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
 
-    function HO(OO) {
-      return `Car Dash ${OO} Silhouette`
+    function ye(ee) {
+      return `Car Dash ${ee} Silhouette`
     }
 
-    function IO(OO) {
-      return uO(HO(OO))
+    function Ye(ee) {
+      return te(ye(ee))
     }
 
-    function uO(OO) {
-      return `INTERNAL_MESH_Dash ${OO.replace(/^Car Dash /,"")}`
+    function te(ee) {
+      return `INTERNAL_MESH_Dash ${ee.replace(/^Car Dash /,"")}`
     }
-    const kO = 5;
+    const le = 5;
 
-    function aO(OO) {
-      return `Car Dash Driver ${OO}`
+    function se(ee) {
+      return `Car Dash Driver ${ee}`
     }
 
-    function QO(OO) {
-      return uO(aO(OO))
+    function Qe(ee) {
+      return te(se(ee))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,11 +1,11 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  7698: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => TO
+  7814: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => Me
     });
-    const TO = String.raw`export interface GameApi {
+    const Me = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -4596,6 +4596,8 @@ export type ClientOptions = {
 		airAccScale: number
 		/** Whether to allow players to strafe and conserve momentum while airborne */
 		airMomentumConservation: boolean
+		/** Whether a player leaving a moving surface (a conveyor) keeps moving with it until they land */
+		airKeepsSurfaceVelocity: boolean
 		/** Multiplier applied to gravity during normal movement */
 		gravityMultiplier: number
 		/** How much the player bounces off of solid blocks */
@@ -4679,4 +4681,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

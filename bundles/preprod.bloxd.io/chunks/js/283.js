@@ -1,291 +1,291 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  38593: function(OO) {
-    var DO;
-    "undefined" !== typeof self && self, DO = function() {
-      return function(OO) {
-        var DO = {};
+  38549: function(ee) {
+    var Pe;
+    "undefined" !== typeof self && self, Pe = function() {
+      return function(ee) {
+        var Pe = {};
 
-        function MO(TO) {
-          if (DO[TO]) return DO[TO].exports;
-          var SO = DO[TO] = {
-            i: TO,
+        function Ne(Me) {
+          if (Pe[Me]) return Pe[Me].exports;
+          var qe = Pe[Me] = {
+            i: Me,
             l: !1,
             exports: {}
           };
-          return OO[TO].call(SO.exports, SO, SO.exports, MO), SO.l = !0, SO.exports
+          return ee[Me].call(qe.exports, qe, qe.exports, Ne), qe.l = !0, qe.exports
         }
-        return MO.m = OO, MO.c = DO, MO.d = function(OO, DO, TO) {
-          MO.o(OO, DO) || Object.defineProperty(OO, DO, {
+        return Ne.m = ee, Ne.c = Pe, Ne.d = function(ee, Pe, Me) {
+          Ne.o(ee, Pe) || Object.defineProperty(ee, Pe, {
             configurable: !1,
             enumerable: !0,
-            get: TO
+            get: Me
           })
-        }, MO.n = function(OO) {
-          var DO = OO && OO.__esModule ? function() {
-            return OO.default
+        }, Ne.n = function(ee) {
+          var Pe = ee && ee.__esModule ? function() {
+            return ee.default
           } : function() {
-            return OO
+            return ee
           };
-          return MO.d(DO, "a", DO), DO
-        }, MO.o = function(OO, DO) {
-          return Object.prototype.hasOwnProperty.call(OO, DO)
-        }, MO.p = "", MO(MO.s = 3)
-      }([function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+          return Ne.d(Pe, "a", Pe), Pe
+        }, Ne.o = function(ee, Pe) {
+          return Object.prototype.hasOwnProperty.call(ee, Pe)
+        }, Ne.p = "", Ne(Ne.s = 3)
+      }([function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = function() {
-          function OO(OO, DO) {
-            this.width = DO, this.height = OO.length / DO, this.data = OO
+        var Me = function() {
+          function ee(ee, Pe) {
+            this.width = Pe, this.height = ee.length / Pe, this.data = ee
           }
-          return OO.createEmpty = function(DO, MO) {
-            return new OO(new Uint8ClampedArray(DO * MO), DO)
-          }, OO.prototype.get = function(OO, DO) {
-            return !(OO < 0 || OO >= this.width || DO < 0 || DO >= this.height) && !!this.data[DO * this.width + OO]
-          }, OO.prototype.set = function(OO, DO, MO) {
-            this.data[DO * this.width + OO] = MO ? 1 : 0
-          }, OO.prototype.setRegion = function(OO, DO, MO, TO, SO) {
-            for (var HO = DO; HO < DO + TO; HO++)
-              for (var IO = OO; IO < OO + MO; IO++) this.set(IO, HO, !!SO)
-          }, OO
+          return ee.createEmpty = function(Pe, Ne) {
+            return new ee(new Uint8ClampedArray(Pe * Ne), Pe)
+          }, ee.prototype.get = function(ee, Pe) {
+            return !(ee < 0 || ee >= this.width || Pe < 0 || Pe >= this.height) && !!this.data[Pe * this.width + ee]
+          }, ee.prototype.set = function(ee, Pe, Ne) {
+            this.data[Pe * this.width + ee] = Ne ? 1 : 0
+          }, ee.prototype.setRegion = function(ee, Pe, Ne, Me, qe) {
+            for (var ye = Pe; ye < Pe + Me; ye++)
+              for (var Ye = ee; Ye < ee + Ne; Ye++) this.set(Ye, ye, !!qe)
+          }, ee
         }();
-        DO.BitMatrix = TO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        Pe.BitMatrix = Me
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(2);
-        DO.addOrSubtractGF = function(OO, DO) {
-          return OO ^ DO
+        var Me = Ne(2);
+        Pe.addOrSubtractGF = function(ee, Pe) {
+          return ee ^ Pe
         };
-        var SO = function() {
-          function OO(OO, DO, MO) {
-            this.primitive = OO, this.size = DO, this.generatorBase = MO, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var SO = 1, HO = 0; HO < this.size; HO++) this.expTable[HO] = SO, (SO *= 2) >= this.size && (SO = (SO ^ this.primitive) & this.size - 1);
-            for (HO = 0; HO < this.size - 1; HO++) this.logTable[this.expTable[HO]] = HO;
-            this.zero = new TO.default(this, Uint8ClampedArray.from([0])), this.one = new TO.default(this, Uint8ClampedArray.from([1]))
+        var qe = function() {
+          function ee(ee, Pe, Ne) {
+            this.primitive = ee, this.size = Pe, this.generatorBase = Ne, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var qe = 1, ye = 0; ye < this.size; ye++) this.expTable[ye] = qe, (qe *= 2) >= this.size && (qe = (qe ^ this.primitive) & this.size - 1);
+            for (ye = 0; ye < this.size - 1; ye++) this.logTable[this.expTable[ye]] = ye;
+            this.zero = new Me.default(this, Uint8ClampedArray.from([0])), this.one = new Me.default(this, Uint8ClampedArray.from([1]))
           }
-          return OO.prototype.multiply = function(OO, DO) {
-            return 0 === OO || 0 === DO ? 0 : this.expTable[(this.logTable[OO] + this.logTable[DO]) % (this.size - 1)]
-          }, OO.prototype.inverse = function(OO) {
-            if (0 === OO) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[OO] - 1]
-          }, OO.prototype.buildMonomial = function(OO, DO) {
-            if (OO < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === DO) return this.zero;
-            var MO = new Uint8ClampedArray(OO + 1);
-            return MO[0] = DO, new TO.default(this, MO)
-          }, OO.prototype.log = function(OO) {
-            if (0 === OO) throw new Error("Can't take log(0)");
-            return this.logTable[OO]
-          }, OO.prototype.exp = function(OO) {
-            return this.expTable[OO]
-          }, OO
+          return ee.prototype.multiply = function(ee, Pe) {
+            return 0 === ee || 0 === Pe ? 0 : this.expTable[(this.logTable[ee] + this.logTable[Pe]) % (this.size - 1)]
+          }, ee.prototype.inverse = function(ee) {
+            if (0 === ee) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[ee] - 1]
+          }, ee.prototype.buildMonomial = function(ee, Pe) {
+            if (ee < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === Pe) return this.zero;
+            var Ne = new Uint8ClampedArray(ee + 1);
+            return Ne[0] = Pe, new Me.default(this, Ne)
+          }, ee.prototype.log = function(ee) {
+            if (0 === ee) throw new Error("Can't take log(0)");
+            return this.logTable[ee]
+          }, ee.prototype.exp = function(ee) {
+            return this.expTable[ee]
+          }, ee
         }();
-        DO.default = SO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        Pe.default = qe
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(1),
-          SO = function() {
-            function OO(OO, DO) {
-              if (0 === DO.length) throw new Error("No coefficients.");
-              this.field = OO;
-              var MO = DO.length;
-              if (MO > 1 && 0 === DO[0]) {
-                for (var TO = 1; TO < MO && 0 === DO[TO];) TO++;
-                if (TO === MO) this.coefficients = OO.zero.coefficients;
+        var Me = Ne(1),
+          qe = function() {
+            function ee(ee, Pe) {
+              if (0 === Pe.length) throw new Error("No coefficients.");
+              this.field = ee;
+              var Ne = Pe.length;
+              if (Ne > 1 && 0 === Pe[0]) {
+                for (var Me = 1; Me < Ne && 0 === Pe[Me];) Me++;
+                if (Me === Ne) this.coefficients = ee.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(MO - TO);
-                  for (var SO = 0; SO < this.coefficients.length; SO++) this.coefficients[SO] = DO[TO + SO]
+                  this.coefficients = new Uint8ClampedArray(Ne - Me);
+                  for (var qe = 0; qe < this.coefficients.length; qe++) this.coefficients[qe] = Pe[Me + qe]
                 }
-              } else this.coefficients = DO
+              } else this.coefficients = Pe
             }
-            return OO.prototype.degree = function() {
+            return ee.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, OO.prototype.isZero = function() {
+            }, ee.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, OO.prototype.getCoefficient = function(OO) {
-              return this.coefficients[this.coefficients.length - 1 - OO]
-            }, OO.prototype.addOrSubtract = function(DO) {
-              var MO;
-              if (this.isZero()) return DO;
-              if (DO.isZero()) return this;
-              var SO = this.coefficients,
-                HO = DO.coefficients;
-              SO.length > HO.length && (SO = (MO = [HO, SO])[0], HO = MO[1]);
-              for (var IO = new Uint8ClampedArray(HO.length), uO = HO.length - SO.length, kO = 0; kO < uO; kO++) IO[kO] = HO[kO];
-              for (kO = uO; kO < HO.length; kO++) IO[kO] = TO.addOrSubtractGF(SO[kO - uO], HO[kO]);
-              return new OO(this.field, IO)
-            }, OO.prototype.multiply = function(DO) {
-              if (0 === DO) return this.field.zero;
-              if (1 === DO) return this;
-              for (var MO = this.coefficients.length, TO = new Uint8ClampedArray(MO), SO = 0; SO < MO; SO++) TO[SO] = this.field.multiply(this.coefficients[SO], DO);
-              return new OO(this.field, TO)
-            }, OO.prototype.multiplyPoly = function(DO) {
-              if (this.isZero() || DO.isZero()) return this.field.zero;
-              for (var MO = this.coefficients, SO = MO.length, HO = DO.coefficients, IO = HO.length, uO = new Uint8ClampedArray(SO + IO - 1), kO = 0; kO < SO; kO++)
-                for (var aO = MO[kO], QO = 0; QO < IO; QO++) uO[kO + QO] = TO.addOrSubtractGF(uO[kO + QO], this.field.multiply(aO, HO[QO]));
-              return new OO(this.field, uO)
-            }, OO.prototype.multiplyByMonomial = function(DO, MO) {
-              if (DO < 0) throw new Error("Invalid degree less than 0");
-              if (0 === MO) return this.field.zero;
-              for (var TO = this.coefficients.length, SO = new Uint8ClampedArray(TO + DO), HO = 0; HO < TO; HO++) SO[HO] = this.field.multiply(this.coefficients[HO], MO);
-              return new OO(this.field, SO)
-            }, OO.prototype.evaluateAt = function(OO) {
-              var DO = 0;
-              if (0 === OO) return this.getCoefficient(0);
-              var MO = this.coefficients.length;
-              if (1 === OO) return this.coefficients.forEach((function(OO) {
-                DO = TO.addOrSubtractGF(DO, OO)
-              })), DO;
-              DO = this.coefficients[0];
-              for (var SO = 1; SO < MO; SO++) DO = TO.addOrSubtractGF(this.field.multiply(OO, DO), this.coefficients[SO]);
-              return DO
-            }, OO
+            }, ee.prototype.getCoefficient = function(ee) {
+              return this.coefficients[this.coefficients.length - 1 - ee]
+            }, ee.prototype.addOrSubtract = function(Pe) {
+              var Ne;
+              if (this.isZero()) return Pe;
+              if (Pe.isZero()) return this;
+              var qe = this.coefficients,
+                ye = Pe.coefficients;
+              qe.length > ye.length && (qe = (Ne = [ye, qe])[0], ye = Ne[1]);
+              for (var Ye = new Uint8ClampedArray(ye.length), te = ye.length - qe.length, le = 0; le < te; le++) Ye[le] = ye[le];
+              for (le = te; le < ye.length; le++) Ye[le] = Me.addOrSubtractGF(qe[le - te], ye[le]);
+              return new ee(this.field, Ye)
+            }, ee.prototype.multiply = function(Pe) {
+              if (0 === Pe) return this.field.zero;
+              if (1 === Pe) return this;
+              for (var Ne = this.coefficients.length, Me = new Uint8ClampedArray(Ne), qe = 0; qe < Ne; qe++) Me[qe] = this.field.multiply(this.coefficients[qe], Pe);
+              return new ee(this.field, Me)
+            }, ee.prototype.multiplyPoly = function(Pe) {
+              if (this.isZero() || Pe.isZero()) return this.field.zero;
+              for (var Ne = this.coefficients, qe = Ne.length, ye = Pe.coefficients, Ye = ye.length, te = new Uint8ClampedArray(qe + Ye - 1), le = 0; le < qe; le++)
+                for (var se = Ne[le], Qe = 0; Qe < Ye; Qe++) te[le + Qe] = Me.addOrSubtractGF(te[le + Qe], this.field.multiply(se, ye[Qe]));
+              return new ee(this.field, te)
+            }, ee.prototype.multiplyByMonomial = function(Pe, Ne) {
+              if (Pe < 0) throw new Error("Invalid degree less than 0");
+              if (0 === Ne) return this.field.zero;
+              for (var Me = this.coefficients.length, qe = new Uint8ClampedArray(Me + Pe), ye = 0; ye < Me; ye++) qe[ye] = this.field.multiply(this.coefficients[ye], Ne);
+              return new ee(this.field, qe)
+            }, ee.prototype.evaluateAt = function(ee) {
+              var Pe = 0;
+              if (0 === ee) return this.getCoefficient(0);
+              var Ne = this.coefficients.length;
+              if (1 === ee) return this.coefficients.forEach((function(ee) {
+                Pe = Me.addOrSubtractGF(Pe, ee)
+              })), Pe;
+              Pe = this.coefficients[0];
+              for (var qe = 1; qe < Ne; qe++) Pe = Me.addOrSubtractGF(this.field.multiply(ee, Pe), this.coefficients[qe]);
+              return Pe
+            }, ee
           }();
-        DO.default = SO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        Pe.default = qe
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(4),
-          SO = MO(5),
-          HO = MO(11),
-          IO = MO(12);
+        var Me = Ne(4),
+          qe = Ne(5),
+          ye = Ne(11),
+          Ye = Ne(12);
 
-        function uO(OO) {
-          var DO = IO.locate(OO);
-          if (!DO) return null;
-          for (var MO = 0, TO = DO; MO < TO.length; MO++) {
-            var uO = TO[MO],
-              kO = HO.extract(OO, uO),
-              aO = SO.decode(kO.matrix);
-            if (aO) return {
-              binaryData: aO.bytes,
-              data: aO.text,
-              chunks: aO.chunks,
-              version: aO.version,
+        function te(ee) {
+          var Pe = Ye.locate(ee);
+          if (!Pe) return null;
+          for (var Ne = 0, Me = Pe; Ne < Me.length; Ne++) {
+            var te = Me[Ne],
+              le = ye.extract(ee, te),
+              se = qe.decode(le.matrix);
+            if (se) return {
+              binaryData: se.bytes,
+              data: se.text,
+              chunks: se.chunks,
+              version: se.version,
               location: {
-                topRightCorner: kO.mappingFunction(uO.dimension, 0),
-                topLeftCorner: kO.mappingFunction(0, 0),
-                bottomRightCorner: kO.mappingFunction(uO.dimension, uO.dimension),
-                bottomLeftCorner: kO.mappingFunction(0, uO.dimension),
-                topRightFinderPattern: uO.topRight,
-                topLeftFinderPattern: uO.topLeft,
-                bottomLeftFinderPattern: uO.bottomLeft,
-                bottomRightAlignmentPattern: uO.alignmentPattern
+                topRightCorner: le.mappingFunction(te.dimension, 0),
+                topLeftCorner: le.mappingFunction(0, 0),
+                bottomRightCorner: le.mappingFunction(te.dimension, te.dimension),
+                bottomLeftCorner: le.mappingFunction(0, te.dimension),
+                topRightFinderPattern: te.topRight,
+                topLeftFinderPattern: te.topLeft,
+                bottomLeftFinderPattern: te.bottomLeft,
+                bottomRightAlignmentPattern: te.alignmentPattern
               }
             }
           }
           return null
         }
-        var kO = {
+        var le = {
           inversionAttempts: "attemptBoth"
         };
 
-        function aO(OO, DO, MO, SO) {
-          void 0 === SO && (SO = {});
-          var HO = kO;
-          Object.keys(HO || {}).forEach((function(OO) {
-            HO[OO] = SO[OO] || HO[OO]
+        function se(ee, Pe, Ne, qe) {
+          void 0 === qe && (qe = {});
+          var ye = le;
+          Object.keys(ye || {}).forEach((function(ee) {
+            ye[ee] = qe[ee] || ye[ee]
           }));
-          var IO = "attemptBoth" === HO.inversionAttempts || "invertFirst" === HO.inversionAttempts,
-            aO = "onlyInvert" === HO.inversionAttempts || "invertFirst" === HO.inversionAttempts,
-            QO = TO.binarize(OO, DO, MO, IO),
-            LO = QO.binarized,
-            gO = QO.inverted,
-            zO = uO(aO ? gO : LO);
-          return zO || "attemptBoth" !== HO.inversionAttempts && "invertFirst" !== HO.inversionAttempts || (zO = uO(aO ? LO : gO)), zO
+          var Ye = "attemptBoth" === ye.inversionAttempts || "invertFirst" === ye.inversionAttempts,
+            se = "onlyInvert" === ye.inversionAttempts || "invertFirst" === ye.inversionAttempts,
+            Qe = Me.binarize(ee, Pe, Ne, Ye),
+            xe = Qe.binarized,
+            Re = Qe.inverted,
+            Le = te(se ? Re : xe);
+          return Le || "attemptBoth" !== ye.inversionAttempts && "invertFirst" !== ye.inversionAttempts || (Le = te(se ? xe : Re)), Le
         }
-        aO.default = aO, DO.default = aO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        se.default = se, Pe.default = se
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(0);
+        var Me = Ne(0);
 
-        function SO(OO, DO, MO) {
-          return OO < DO ? DO : OO > MO ? MO : OO
+        function qe(ee, Pe, Ne) {
+          return ee < Pe ? Pe : ee > Ne ? Ne : ee
         }
-        var HO = function() {
-          function OO(OO, DO) {
-            this.width = OO, this.data = new Uint8ClampedArray(OO * DO)
+        var ye = function() {
+          function ee(ee, Pe) {
+            this.width = ee, this.data = new Uint8ClampedArray(ee * Pe)
           }
-          return OO.prototype.get = function(OO, DO) {
-            return this.data[DO * this.width + OO]
-          }, OO.prototype.set = function(OO, DO, MO) {
-            this.data[DO * this.width + OO] = MO
-          }, OO
+          return ee.prototype.get = function(ee, Pe) {
+            return this.data[Pe * this.width + ee]
+          }, ee.prototype.set = function(ee, Pe, Ne) {
+            this.data[Pe * this.width + ee] = Ne
+          }, ee
         }();
-        DO.binarize = function(OO, DO, MO, IO) {
-          if (OO.length !== DO * MO * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var uO = new HO(DO, MO), kO = 0; kO < DO; kO++)
-            for (var aO = 0; aO < MO; aO++) {
-              var QO = OO[4 * (aO * DO + kO) + 0],
-                LO = OO[4 * (aO * DO + kO) + 1],
-                gO = OO[4 * (aO * DO + kO) + 2];
-              uO.set(kO, aO, .2126 * QO + .7152 * LO + .0722 * gO)
+        Pe.binarize = function(ee, Pe, Ne, Ye) {
+          if (ee.length !== Pe * Ne * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var te = new ye(Pe, Ne), le = 0; le < Pe; le++)
+            for (var se = 0; se < Ne; se++) {
+              var Qe = ee[4 * (se * Pe + le) + 0],
+                xe = ee[4 * (se * Pe + le) + 1],
+                Re = ee[4 * (se * Pe + le) + 2];
+              te.set(le, se, .2126 * Qe + .7152 * xe + .0722 * Re)
             }
-          for (var zO = Math.ceil(DO / 8), EO = Math.ceil(MO / 8), PO = new HO(zO, EO), xO = 0; xO < EO; xO++)
-            for (var XO = 0; XO < zO; XO++) {
-              var pO = 0,
-                wO = 1 / 0,
-                CO = 0;
-              for (aO = 0; aO < 8; aO++)
-                for (kO = 0; kO < 8; kO++) {
-                  var ZO = uO.get(8 * XO + kO, 8 * xO + aO);
-                  pO += ZO, wO = Math.min(wO, ZO), CO = Math.max(CO, ZO)
+          for (var Le = Math.ceil(Pe / 8), me = Math.ceil(Ne / 8), he = new ye(Le, me), ue = 0; ue < me; ue++)
+            for (var He = 0; He < Le; He++) {
+              var Xe = 0,
+                de = 1 / 0,
+                Ve = 0;
+              for (se = 0; se < 8; se++)
+                for (le = 0; le < 8; le++) {
+                  var Fe = te.get(8 * He + le, 8 * ue + se);
+                  Xe += Fe, de = Math.min(de, Fe), Ve = Math.max(Ve, Fe)
                 }
-              var KO = pO / Math.pow(8, 2);
-              if (CO - wO <= 24 && (KO = wO / 2, xO > 0 && XO > 0)) {
-                var UO = (PO.get(XO, xO - 1) + 2 * PO.get(XO - 1, xO) + PO.get(XO - 1, xO - 1)) / 4;
-                wO < UO && (KO = UO)
+              var Se = Xe / Math.pow(8, 2);
+              if (Ve - de <= 24 && (Se = de / 2, ue > 0 && He > 0)) {
+                var Ze = (he.get(He, ue - 1) + 2 * he.get(He - 1, ue) + he.get(He - 1, ue - 1)) / 4;
+                de < Ze && (Se = Ze)
               }
-              PO.set(XO, xO, KO)
+              he.set(He, ue, Se)
             }
-          var sO = TO.BitMatrix.createEmpty(DO, MO),
-            AO = null;
-          for (IO && (AO = TO.BitMatrix.createEmpty(DO, MO)), xO = 0; xO < EO; xO++)
-            for (XO = 0; XO < zO; XO++) {
-              for (var RO = SO(XO, 2, zO - 3), jO = SO(xO, 2, EO - 3), eO = (pO = 0, -2); eO <= 2; eO++)
-                for (var yO = -2; yO <= 2; yO++) pO += PO.get(RO + eO, jO + yO);
-              var iO = pO / 25;
-              for (eO = 0; eO < 8; eO++)
-                for (yO = 0; yO < 8; yO++) {
-                  kO = 8 * XO + eO, aO = 8 * xO + yO;
-                  var YO = uO.get(kO, aO);
-                  sO.set(kO, aO, YO <= iO), IO && AO.set(kO, aO, !(YO <= iO))
+          var je = Me.BitMatrix.createEmpty(Pe, Ne),
+            Ke = null;
+          for (Ye && (Ke = Me.BitMatrix.createEmpty(Pe, Ne)), ue = 0; ue < me; ue++)
+            for (He = 0; He < Le; He++) {
+              for (var ze = qe(He, 2, Le - 3), We = qe(ue, 2, me - 3), ke = (Xe = 0, -2); ke <= 2; ke++)
+                for (var De = -2; De <= 2; De++) Xe += he.get(ze + ke, We + De);
+              var Je = Xe / 25;
+              for (ke = 0; ke < 8; ke++)
+                for (De = 0; De < 8; De++) {
+                  le = 8 * He + ke, se = 8 * ue + De;
+                  var ve = te.get(le, se);
+                  je.set(le, se, ve <= Je), Ye && Ke.set(le, se, !(ve <= Je))
                 }
             }
-          return IO ? {
-            binarized: sO,
-            inverted: AO
+          return Ye ? {
+            binarized: je,
+            inverted: Ke
           } : {
-            binarized: sO
+            binarized: je
           }
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(0),
-          SO = MO(6),
-          HO = MO(9),
-          IO = MO(10);
+        var Me = Ne(0),
+          qe = Ne(6),
+          ye = Ne(9),
+          Ye = Ne(10);
 
-        function uO(OO, DO) {
-          for (var MO = OO ^ DO, TO = 0; MO;) TO++, MO &= MO - 1;
-          return TO
+        function te(ee, Pe) {
+          for (var Ne = ee ^ Pe, Me = 0; Ne;) Me++, Ne &= Ne - 1;
+          return Me
         }
 
-        function kO(OO, DO) {
-          return DO << 1 | OO
+        function le(ee, Pe) {
+          return Pe << 1 | ee
         }
-        var aO = [{
+        var se = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          QO = [function(OO) {
-            return (OO.y + OO.x) % 2 === 0
-          }, function(OO) {
-            return OO.y % 2 === 0
-          }, function(OO) {
-            return OO.x % 3 === 0
-          }, function(OO) {
-            return (OO.y + OO.x) % 3 === 0
-          }, function(OO) {
-            return (Math.floor(OO.y / 2) + Math.floor(OO.x / 3)) % 2 === 0
-          }, function(OO) {
-            return OO.x * OO.y % 2 + OO.x * OO.y % 3 === 0
-          }, function(OO) {
-            return (OO.y * OO.x % 2 + OO.y * OO.x % 3) % 2 === 0
-          }, function(OO) {
-            return ((OO.y + OO.x) % 2 + OO.y * OO.x % 3) % 2 === 0
+          Qe = [function(ee) {
+            return (ee.y + ee.x) % 2 === 0
+          }, function(ee) {
+            return ee.y % 2 === 0
+          }, function(ee) {
+            return ee.x % 3 === 0
+          }, function(ee) {
+            return (ee.y + ee.x) % 3 === 0
+          }, function(ee) {
+            return (Math.floor(ee.y / 2) + Math.floor(ee.x / 3)) % 2 === 0
+          }, function(ee) {
+            return ee.x * ee.y % 2 + ee.x * ee.y % 3 === 0
+          }, function(ee) {
+            return (ee.y * ee.x % 2 + ee.y * ee.x % 3) % 2 === 0
+          }, function(ee) {
+            return ((ee.y + ee.x) % 2 + ee.y * ee.x % 3) % 2 === 0
           }];
 
-        function LO(OO, DO, MO) {
-          for (var SO = QO[MO.dataMask], HO = OO.height, IO = function(OO) {
-              var DO = 17 + 4 * OO.versionNumber,
-                MO = TO.BitMatrix.createEmpty(DO, DO);
-              MO.setRegion(0, 0, 9, 9, !0), MO.setRegion(DO - 8, 0, 8, 9, !0), MO.setRegion(0, DO - 8, 9, 8, !0);
-              for (var SO = 0, HO = OO.alignmentPatternCenters; SO < HO.length; SO++)
-                for (var IO = HO[SO], uO = 0, kO = OO.alignmentPatternCenters; uO < kO.length; uO++) {
-                  var aO = kO[uO];
-                  6 === IO && 6 === aO || 6 === IO && aO === DO - 7 || IO === DO - 7 && 6 === aO || MO.setRegion(IO - 2, aO - 2, 5, 5, !0)
+        function xe(ee, Pe, Ne) {
+          for (var qe = Qe[Ne.dataMask], ye = ee.height, Ye = function(ee) {
+              var Pe = 17 + 4 * ee.versionNumber,
+                Ne = Me.BitMatrix.createEmpty(Pe, Pe);
+              Ne.setRegion(0, 0, 9, 9, !0), Ne.setRegion(Pe - 8, 0, 8, 9, !0), Ne.setRegion(0, Pe - 8, 9, 8, !0);
+              for (var qe = 0, ye = ee.alignmentPatternCenters; qe < ye.length; qe++)
+                for (var Ye = ye[qe], te = 0, le = ee.alignmentPatternCenters; te < le.length; te++) {
+                  var se = le[te];
+                  6 === Ye && 6 === se || 6 === Ye && se === Pe - 7 || Ye === Pe - 7 && 6 === se || Ne.setRegion(Ye - 2, se - 2, 5, 5, !0)
                 }
-              return MO.setRegion(6, 9, 1, DO - 17, !0), MO.setRegion(9, 6, DO - 17, 1, !0), OO.versionNumber > 6 && (MO.setRegion(DO - 11, 0, 3, 6, !0), MO.setRegion(0, DO - 11, 6, 3, !0)), MO
-            }(DO), uO = [], aO = 0, LO = 0, gO = !0, zO = HO - 1; zO > 0; zO -= 2) {
-            6 === zO && zO--;
-            for (var EO = 0; EO < HO; EO++)
-              for (var PO = gO ? HO - 1 - EO : EO, xO = 0; xO < 2; xO++) {
-                var XO = zO - xO;
-                if (!IO.get(XO, PO)) {
-                  LO++;
-                  var pO = OO.get(XO, PO);
-                  SO({
-                    y: PO,
-                    x: XO
-                  }) && (pO = !pO), aO = kO(pO, aO), 8 === LO && (uO.push(aO), LO = 0, aO = 0)
+              return Ne.setRegion(6, 9, 1, Pe - 17, !0), Ne.setRegion(9, 6, Pe - 17, 1, !0), ee.versionNumber > 6 && (Ne.setRegion(Pe - 11, 0, 3, 6, !0), Ne.setRegion(0, Pe - 11, 6, 3, !0)), Ne
+            }(Pe), te = [], se = 0, xe = 0, Re = !0, Le = ye - 1; Le > 0; Le -= 2) {
+            6 === Le && Le--;
+            for (var me = 0; me < ye; me++)
+              for (var he = Re ? ye - 1 - me : me, ue = 0; ue < 2; ue++) {
+                var He = Le - ue;
+                if (!Ye.get(He, he)) {
+                  xe++;
+                  var Xe = ee.get(He, he);
+                  qe({
+                    y: he,
+                    x: He
+                  }) && (Xe = !Xe), se = le(Xe, se), 8 === xe && (te.push(se), xe = 0, se = 0)
                 }
               }
-            gO = !gO
+            Re = !Re
           }
-          return uO
+          return te
         }
 
-        function gO(OO) {
-          var DO = function(OO) {
-            var DO = OO.height,
-              MO = Math.floor((DO - 17) / 4);
-            if (MO <= 6) return IO.VERSIONS[MO - 1];
-            for (var TO = 0, SO = 5; SO >= 0; SO--)
-              for (var HO = DO - 9; HO >= DO - 11; HO--) TO = kO(OO.get(HO, SO), TO);
-            var aO = 0;
-            for (HO = 5; HO >= 0; HO--)
-              for (SO = DO - 9; SO >= DO - 11; SO--) aO = kO(OO.get(HO, SO), aO);
-            for (var QO, LO = 1 / 0, gO = 0, zO = IO.VERSIONS; gO < zO.length; gO++) {
-              var EO = zO[gO];
-              if (EO.infoBits === TO || EO.infoBits === aO) return EO;
-              var PO = uO(TO, EO.infoBits);
-              PO < LO && (QO = EO, LO = PO), (PO = uO(aO, EO.infoBits)) < LO && (QO = EO, LO = PO)
+        function Re(ee) {
+          var Pe = function(ee) {
+            var Pe = ee.height,
+              Ne = Math.floor((Pe - 17) / 4);
+            if (Ne <= 6) return Ye.VERSIONS[Ne - 1];
+            for (var Me = 0, qe = 5; qe >= 0; qe--)
+              for (var ye = Pe - 9; ye >= Pe - 11; ye--) Me = le(ee.get(ye, qe), Me);
+            var se = 0;
+            for (ye = 5; ye >= 0; ye--)
+              for (qe = Pe - 9; qe >= Pe - 11; qe--) se = le(ee.get(ye, qe), se);
+            for (var Qe, xe = 1 / 0, Re = 0, Le = Ye.VERSIONS; Re < Le.length; Re++) {
+              var me = Le[Re];
+              if (me.infoBits === Me || me.infoBits === se) return me;
+              var he = te(Me, me.infoBits);
+              he < xe && (Qe = me, xe = he), (he = te(se, me.infoBits)) < xe && (Qe = me, xe = he)
             }
-            return LO <= 3 ? QO : void 0
-          }(OO);
-          if (!DO) return null;
-          var MO = function(OO) {
-            for (var DO = 0, MO = 0; MO <= 8; MO++) 6 !== MO && (DO = kO(OO.get(MO, 8), DO));
-            for (var TO = 7; TO >= 0; TO--) 6 !== TO && (DO = kO(OO.get(8, TO), DO));
-            var SO = OO.height,
-              HO = 0;
-            for (TO = SO - 1; TO >= SO - 7; TO--) HO = kO(OO.get(8, TO), HO);
-            for (MO = SO - 8; MO < SO; MO++) HO = kO(OO.get(MO, 8), HO);
-            for (var IO = 1 / 0, QO = null, LO = 0, gO = aO; LO < gO.length; LO++) {
-              var zO = gO[LO],
-                EO = zO.bits,
-                PO = zO.formatInfo;
-              if (EO === DO || EO === HO) return PO;
-              var xO = uO(DO, EO);
-              xO < IO && (QO = PO, IO = xO), DO !== HO && (xO = uO(HO, EO)) < IO && (QO = PO, IO = xO)
+            return xe <= 3 ? Qe : void 0
+          }(ee);
+          if (!Pe) return null;
+          var Ne = function(ee) {
+            for (var Pe = 0, Ne = 0; Ne <= 8; Ne++) 6 !== Ne && (Pe = le(ee.get(Ne, 8), Pe));
+            for (var Me = 7; Me >= 0; Me--) 6 !== Me && (Pe = le(ee.get(8, Me), Pe));
+            var qe = ee.height,
+              ye = 0;
+            for (Me = qe - 1; Me >= qe - 7; Me--) ye = le(ee.get(8, Me), ye);
+            for (Ne = qe - 8; Ne < qe; Ne++) ye = le(ee.get(Ne, 8), ye);
+            for (var Ye = 1 / 0, Qe = null, xe = 0, Re = se; xe < Re.length; xe++) {
+              var Le = Re[xe],
+                me = Le.bits,
+                he = Le.formatInfo;
+              if (me === Pe || me === ye) return he;
+              var ue = te(Pe, me);
+              ue < Ye && (Qe = he, Ye = ue), Pe !== ye && (ue = te(ye, me)) < Ye && (Qe = he, Ye = ue)
             }
-            return IO <= 3 ? QO : null
-          }(OO);
-          if (!MO) return null;
-          var TO = function(OO, DO, MO) {
-            var TO = DO.errorCorrectionLevels[MO],
-              SO = [],
-              HO = 0;
-            if (TO.ecBlocks.forEach((function(OO) {
-                for (var DO = 0; DO < OO.numBlocks; DO++) SO.push({
-                  numDataCodewords: OO.dataCodewordsPerBlock,
+            return Ye <= 3 ? Qe : null
+          }(ee);
+          if (!Ne) return null;
+          var Me = function(ee, Pe, Ne) {
+            var Me = Pe.errorCorrectionLevels[Ne],
+              qe = [],
+              ye = 0;
+            if (Me.ecBlocks.forEach((function(ee) {
+                for (var Pe = 0; Pe < ee.numBlocks; Pe++) qe.push({
+                  numDataCodewords: ee.dataCodewordsPerBlock,
                   codewords: []
-                }), HO += OO.dataCodewordsPerBlock + TO.ecCodewordsPerBlock
-              })), OO.length < HO) return null;
-            OO = OO.slice(0, HO);
-            for (var IO = TO.ecBlocks[0].dataCodewordsPerBlock, uO = 0; uO < IO; uO++)
-              for (var kO = 0, aO = SO; kO < aO.length; kO++) aO[kO].codewords.push(OO.shift());
-            if (TO.ecBlocks.length > 1) {
-              var QO = TO.ecBlocks[0].numBlocks,
-                LO = TO.ecBlocks[1].numBlocks;
-              for (uO = 0; uO < LO; uO++) SO[QO + uO].codewords.push(OO.shift())
+                }), ye += ee.dataCodewordsPerBlock + Me.ecCodewordsPerBlock
+              })), ee.length < ye) return null;
+            ee = ee.slice(0, ye);
+            for (var Ye = Me.ecBlocks[0].dataCodewordsPerBlock, te = 0; te < Ye; te++)
+              for (var le = 0, se = qe; le < se.length; le++) se[le].codewords.push(ee.shift());
+            if (Me.ecBlocks.length > 1) {
+              var Qe = Me.ecBlocks[0].numBlocks,
+                xe = Me.ecBlocks[1].numBlocks;
+              for (te = 0; te < xe; te++) qe[Qe + te].codewords.push(ee.shift())
             }
-            for (; OO.length > 0;)
-              for (var gO = 0, zO = SO; gO < zO.length; gO++) zO[gO].codewords.push(OO.shift());
-            return SO
-          }(LO(OO, DO, MO), DO, MO.errorCorrectionLevel);
-          if (!TO) return null;
-          for (var QO = TO.reduce((function(OO, DO) {
-              return OO + DO.numDataCodewords
-            }), 0), gO = new Uint8ClampedArray(QO), zO = 0, EO = 0, PO = TO; EO < PO.length; EO++) {
-            var xO = PO[EO],
-              XO = HO.decode(xO.codewords, xO.codewords.length - xO.numDataCodewords);
-            if (!XO) return null;
-            for (var pO = 0; pO < xO.numDataCodewords; pO++) gO[zO++] = XO[pO]
+            for (; ee.length > 0;)
+              for (var Re = 0, Le = qe; Re < Le.length; Re++) Le[Re].codewords.push(ee.shift());
+            return qe
+          }(xe(ee, Pe, Ne), Pe, Ne.errorCorrectionLevel);
+          if (!Me) return null;
+          for (var Qe = Me.reduce((function(ee, Pe) {
+              return ee + Pe.numDataCodewords
+            }), 0), Re = new Uint8ClampedArray(Qe), Le = 0, me = 0, he = Me; me < he.length; me++) {
+            var ue = he[me],
+              He = ye.decode(ue.codewords, ue.codewords.length - ue.numDataCodewords);
+            if (!He) return null;
+            for (var Xe = 0; Xe < ue.numDataCodewords; Xe++) Re[Le++] = He[Xe]
           }
           try {
-            return SO.decode(gO, DO.versionNumber)
-          } catch (wO) {
+            return qe.decode(Re, Pe.versionNumber)
+          } catch (de) {
             return null
           }
         }
-        DO.decode = function(OO) {
-          if (null == OO) return null;
-          var DO = gO(OO);
-          if (DO) return DO;
-          for (var MO = 0; MO < OO.width; MO++)
-            for (var TO = MO + 1; TO < OO.height; TO++) OO.get(MO, TO) !== OO.get(TO, MO) && (OO.set(MO, TO, !OO.get(MO, TO)), OO.set(TO, MO, !OO.get(TO, MO)));
-          return gO(OO)
+        Pe.decode = function(ee) {
+          if (null == ee) return null;
+          var Pe = Re(ee);
+          if (Pe) return Pe;
+          for (var Ne = 0; Ne < ee.width; Ne++)
+            for (var Me = Ne + 1; Me < ee.height; Me++) ee.get(Ne, Me) !== ee.get(Me, Ne) && (ee.set(Ne, Me, !ee.get(Ne, Me)), ee.set(Me, Ne, !ee.get(Me, Ne)));
+          return Re(ee)
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO, SO, HO = MO(7),
-          IO = MO(8);
+        var Me, qe, ye = Ne(7),
+          Ye = Ne(8);
 
-        function uO(OO, DO) {
-          for (var MO = [], TO = "", SO = [10, 12, 14][DO], HO = OO.readBits(SO); HO >= 3;) {
-            if ((aO = OO.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var IO = Math.floor(aO / 100),
-              uO = Math.floor(aO / 10) % 10,
-              kO = aO % 10;
-            MO.push(48 + IO, 48 + uO, 48 + kO), TO += IO.toString() + uO.toString() + kO.toString(), HO -= 3
+        function te(ee, Pe) {
+          for (var Ne = [], Me = "", qe = [10, 12, 14][Pe], ye = ee.readBits(qe); ye >= 3;) {
+            if ((se = ee.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var Ye = Math.floor(se / 100),
+              te = Math.floor(se / 10) % 10,
+              le = se % 10;
+            Ne.push(48 + Ye, 48 + te, 48 + le), Me += Ye.toString() + te.toString() + le.toString(), ye -= 3
           }
-          if (2 === HO) {
-            if ((aO = OO.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            IO = Math.floor(aO / 10), uO = aO % 10, MO.push(48 + IO, 48 + uO), TO += IO.toString() + uO.toString()
-          } else if (1 === HO) {
-            var aO;
-            if ((aO = OO.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            MO.push(48 + aO), TO += aO.toString()
+          if (2 === ye) {
+            if ((se = ee.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            Ye = Math.floor(se / 10), te = se % 10, Ne.push(48 + Ye, 48 + te), Me += Ye.toString() + te.toString()
+          } else if (1 === ye) {
+            var se;
+            if ((se = ee.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            Ne.push(48 + se), Me += se.toString()
           }
           return {
-            bytes: MO,
-            text: TO
+            bytes: Ne,
+            text: Me
           }
-        }! function(OO) {
-          OO.Numeric = "numeric", OO.Alphanumeric = "alphanumeric", OO.Byte = "byte", OO.Kanji = "kanji", OO.ECI = "eci"
-        }(TO = DO.Mode || (DO.Mode = {})),
-        function(OO) {
-          OO[OO.Terminator = 0] = "Terminator", OO[OO.Numeric = 1] = "Numeric", OO[OO.Alphanumeric = 2] = "Alphanumeric", OO[OO.Byte = 4] = "Byte", OO[OO.Kanji = 8] = "Kanji", OO[OO.ECI = 7] = "ECI"
-        }(SO || (SO = {}));
-        var kO = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(ee) {
+          ee.Numeric = "numeric", ee.Alphanumeric = "alphanumeric", ee.Byte = "byte", ee.Kanji = "kanji", ee.ECI = "eci"
+        }(Me = Pe.Mode || (Pe.Mode = {})),
+        function(ee) {
+          ee[ee.Terminator = 0] = "Terminator", ee[ee.Numeric = 1] = "Numeric", ee[ee.Alphanumeric = 2] = "Alphanumeric", ee[ee.Byte = 4] = "Byte", ee[ee.Kanji = 8] = "Kanji", ee[ee.ECI = 7] = "ECI"
+        }(qe || (qe = {}));
+        var le = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function aO(OO, DO) {
-          for (var MO = [], TO = "", SO = [9, 11, 13][DO], HO = OO.readBits(SO); HO >= 2;) {
-            var IO = OO.readBits(11),
-              uO = Math.floor(IO / 45),
-              aO = IO % 45;
-            MO.push(kO[uO].charCodeAt(0), kO[aO].charCodeAt(0)), TO += kO[uO] + kO[aO], HO -= 2
+        function se(ee, Pe) {
+          for (var Ne = [], Me = "", qe = [9, 11, 13][Pe], ye = ee.readBits(qe); ye >= 2;) {
+            var Ye = ee.readBits(11),
+              te = Math.floor(Ye / 45),
+              se = Ye % 45;
+            Ne.push(le[te].charCodeAt(0), le[se].charCodeAt(0)), Me += le[te] + le[se], ye -= 2
           }
-          return 1 === HO && (uO = OO.readBits(6), MO.push(kO[uO].charCodeAt(0)), TO += kO[uO]), {
-            bytes: MO,
-            text: TO
+          return 1 === ye && (te = ee.readBits(6), Ne.push(le[te].charCodeAt(0)), Me += le[te]), {
+            bytes: Ne,
+            text: Me
           }
         }
 
-        function QO(OO, DO) {
-          for (var MO = [], TO = "", SO = [8, 16, 16][DO], HO = OO.readBits(SO), IO = 0; IO < HO; IO++) {
-            var uO = OO.readBits(8);
-            MO.push(uO)
+        function Qe(ee, Pe) {
+          for (var Ne = [], Me = "", qe = [8, 16, 16][Pe], ye = ee.readBits(qe), Ye = 0; Ye < ye; Ye++) {
+            var te = ee.readBits(8);
+            Ne.push(te)
           }
           try {
-            TO += decodeURIComponent(MO.map((function(OO) {
-              return "%" + ("0" + OO.toString(16)).substr(-2)
+            Me += decodeURIComponent(Ne.map((function(ee) {
+              return "%" + ("0" + ee.toString(16)).substr(-2)
             })).join(""))
-          } catch (kO) {}
+          } catch (le) {}
           return {
-            bytes: MO,
-            text: TO
+            bytes: Ne,
+            text: Me
           }
         }
 
-        function LO(OO, DO) {
-          for (var MO = [], TO = "", SO = [8, 10, 12][DO], HO = OO.readBits(SO), uO = 0; uO < HO; uO++) {
-            var kO = OO.readBits(13),
-              aO = Math.floor(kO / 192) << 8 | kO % 192;
-            aO += aO < 7936 ? 33088 : 49472, MO.push(aO >> 8, 255 & aO), TO += String.fromCharCode(IO.shiftJISTable[aO])
+        function xe(ee, Pe) {
+          for (var Ne = [], Me = "", qe = [8, 10, 12][Pe], ye = ee.readBits(qe), te = 0; te < ye; te++) {
+            var le = ee.readBits(13),
+              se = Math.floor(le / 192) << 8 | le % 192;
+            se += se < 7936 ? 33088 : 49472, Ne.push(se >> 8, 255 & se), Me += String.fromCharCode(Ye.shiftJISTable[se])
           }
           return {
-            bytes: MO,
-            text: TO
+            bytes: Ne,
+            text: Me
           }
         }
-        DO.decode = function(OO, DO) {
-          for (var MO, IO, kO, gO, zO = new HO.BitStream(OO), EO = DO <= 9 ? 0 : DO <= 26 ? 1 : 2, PO = {
+        Pe.decode = function(ee, Pe) {
+          for (var Ne, Ye, le, Re, Le = new ye.BitStream(ee), me = Pe <= 9 ? 0 : Pe <= 26 ? 1 : 2, he = {
               text: "",
               bytes: [],
               chunks: [],
-              version: DO
-            }; zO.available() >= 4;) {
-            var xO = zO.readBits(4);
-            if (xO === SO.Terminator) return PO;
-            if (xO === SO.ECI) 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(7)
-            }) : 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(14)
-            }) : 0 === zO.readBits(1) ? PO.chunks.push({
-              type: TO.ECI,
-              assignmentNumber: zO.readBits(21)
-            }) : PO.chunks.push({
-              type: TO.ECI,
+              version: Pe
+            }; Le.available() >= 4;) {
+            var ue = Le.readBits(4);
+            if (ue === qe.Terminator) return he;
+            if (ue === qe.ECI) 0 === Le.readBits(1) ? he.chunks.push({
+              type: Me.ECI,
+              assignmentNumber: Le.readBits(7)
+            }) : 0 === Le.readBits(1) ? he.chunks.push({
+              type: Me.ECI,
+              assignmentNumber: Le.readBits(14)
+            }) : 0 === Le.readBits(1) ? he.chunks.push({
+              type: Me.ECI,
+              assignmentNumber: Le.readBits(21)
+            }) : he.chunks.push({
+              type: Me.ECI,
               assignmentNumber: -1
             });
-            else if (xO === SO.Numeric) {
-              var XO = uO(zO, EO);
-              PO.text += XO.text, (MO = PO.bytes).push.apply(MO, XO.bytes), PO.chunks.push({
-                type: TO.Numeric,
-                text: XO.text
+            else if (ue === qe.Numeric) {
+              var He = te(Le, me);
+              he.text += He.text, (Ne = he.bytes).push.apply(Ne, He.bytes), he.chunks.push({
+                type: Me.Numeric,
+                text: He.text
               })
-            } else if (xO === SO.Alphanumeric) {
-              var pO = aO(zO, EO);
-              PO.text += pO.text, (IO = PO.bytes).push.apply(IO, pO.bytes), PO.chunks.push({
-                type: TO.Alphanumeric,
-                text: pO.text
+            } else if (ue === qe.Alphanumeric) {
+              var Xe = se(Le, me);
+              he.text += Xe.text, (Ye = he.bytes).push.apply(Ye, Xe.bytes), he.chunks.push({
+                type: Me.Alphanumeric,
+                text: Xe.text
               })
-            } else if (xO === SO.Byte) {
-              var wO = QO(zO, EO);
-              PO.text += wO.text, (kO = PO.bytes).push.apply(kO, wO.bytes), PO.chunks.push({
-                type: TO.Byte,
-                bytes: wO.bytes,
-                text: wO.text
+            } else if (ue === qe.Byte) {
+              var de = Qe(Le, me);
+              he.text += de.text, (le = he.bytes).push.apply(le, de.bytes), he.chunks.push({
+                type: Me.Byte,
+                bytes: de.bytes,
+                text: de.text
               })
-            } else if (xO === SO.Kanji) {
-              var CO = LO(zO, EO);
-              PO.text += CO.text, (gO = PO.bytes).push.apply(gO, CO.bytes), PO.chunks.push({
-                type: TO.Kanji,
-                bytes: CO.bytes,
-                text: CO.text
+            } else if (ue === qe.Kanji) {
+              var Ve = xe(Le, me);
+              he.text += Ve.text, (Re = he.bytes).push.apply(Re, Ve.bytes), he.chunks.push({
+                type: Me.Kanji,
+                bytes: Ve.bytes,
+                text: Ve.text
               })
             }
           }
-          if (0 === zO.available() || 0 === zO.readBits(zO.available())) return PO
+          if (0 === Le.available() || 0 === Le.readBits(Le.available())) return he
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = function() {
-          function OO(OO) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = OO
+        var Me = function() {
+          function ee(ee) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = ee
           }
-          return OO.prototype.readBits = function(OO) {
-            if (OO < 1 || OO > 32 || OO > this.available()) throw new Error("Cannot read " + OO.toString() + " bits");
-            var DO = 0;
+          return ee.prototype.readBits = function(ee) {
+            if (ee < 1 || ee > 32 || ee > this.available()) throw new Error("Cannot read " + ee.toString() + " bits");
+            var Pe = 0;
             if (this.bitOffset > 0) {
-              var MO = 8 - this.bitOffset,
-                TO = OO < MO ? OO : MO,
-                SO = 255 >> 8 - TO << (HO = MO - TO);
-              DO = (this.bytes[this.byteOffset] & SO) >> HO, OO -= TO, this.bitOffset += TO, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var Ne = 8 - this.bitOffset,
+                Me = ee < Ne ? ee : Ne,
+                qe = 255 >> 8 - Me << (ye = Ne - Me);
+              Pe = (this.bytes[this.byteOffset] & qe) >> ye, ee -= Me, this.bitOffset += Me, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (OO > 0) {
-              for (; OO >= 8;) DO = DO << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, OO -= 8;
-              var HO;
-              if (OO > 0) SO = 255 >> (HO = 8 - OO) << HO, DO = DO << OO | (this.bytes[this.byteOffset] & SO) >> HO, this.bitOffset += OO
+            if (ee > 0) {
+              for (; ee >= 8;) Pe = Pe << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, ee -= 8;
+              var ye;
+              if (ee > 0) qe = 255 >> (ye = 8 - ee) << ye, Pe = Pe << ee | (this.bytes[this.byteOffset] & qe) >> ye, this.bitOffset += ee
             }
-            return DO
-          }, OO.prototype.available = function() {
+            return Pe
+          }, ee.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, OO
+          }, ee
         }();
-        DO.BitStream = TO
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+        Pe.BitStream = Me
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
-        }), DO.shiftJISTable = {
+        }), Pe.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(1),
-          SO = MO(2);
-        DO.decode = function(OO, DO) {
-          var MO = new Uint8ClampedArray(OO.length);
-          MO.set(OO);
-          for (var HO = new TO.default(285, 256, 0), IO = new SO.default(HO, MO), uO = new Uint8ClampedArray(DO), kO = !1, aO = 0; aO < DO; aO++) {
-            var QO = IO.evaluateAt(HO.exp(aO + HO.generatorBase));
-            uO[uO.length - 1 - aO] = QO, 0 !== QO && (kO = !0)
+        var Me = Ne(1),
+          qe = Ne(2);
+        Pe.decode = function(ee, Pe) {
+          var Ne = new Uint8ClampedArray(ee.length);
+          Ne.set(ee);
+          for (var ye = new Me.default(285, 256, 0), Ye = new qe.default(ye, Ne), te = new Uint8ClampedArray(Pe), le = !1, se = 0; se < Pe; se++) {
+            var Qe = Ye.evaluateAt(ye.exp(se + ye.generatorBase));
+            te[te.length - 1 - se] = Qe, 0 !== Qe && (le = !0)
           }
-          if (!kO) return MO;
-          var LO = new SO.default(HO, uO),
-            gO = function(OO, DO, MO, TO) {
-              var SO;
-              DO.degree() < MO.degree() && (DO = (SO = [MO, DO])[0], MO = SO[1]);
-              for (var HO = DO, IO = MO, uO = OO.zero, kO = OO.one; IO.degree() >= TO / 2;) {
-                var aO = HO,
-                  QO = uO;
-                if (uO = kO, (HO = IO).isZero()) return null;
-                IO = aO;
-                for (var LO = OO.zero, gO = HO.getCoefficient(HO.degree()), zO = OO.inverse(gO); IO.degree() >= HO.degree() && !IO.isZero();) {
-                  var EO = IO.degree() - HO.degree(),
-                    PO = OO.multiply(IO.getCoefficient(IO.degree()), zO);
-                  LO = LO.addOrSubtract(OO.buildMonomial(EO, PO)), IO = IO.addOrSubtract(HO.multiplyByMonomial(EO, PO))
+          if (!le) return Ne;
+          var xe = new qe.default(ye, te),
+            Re = function(ee, Pe, Ne, Me) {
+              var qe;
+              Pe.degree() < Ne.degree() && (Pe = (qe = [Ne, Pe])[0], Ne = qe[1]);
+              for (var ye = Pe, Ye = Ne, te = ee.zero, le = ee.one; Ye.degree() >= Me / 2;) {
+                var se = ye,
+                  Qe = te;
+                if (te = le, (ye = Ye).isZero()) return null;
+                Ye = se;
+                for (var xe = ee.zero, Re = ye.getCoefficient(ye.degree()), Le = ee.inverse(Re); Ye.degree() >= ye.degree() && !Ye.isZero();) {
+                  var me = Ye.degree() - ye.degree(),
+                    he = ee.multiply(Ye.getCoefficient(Ye.degree()), Le);
+                  xe = xe.addOrSubtract(ee.buildMonomial(me, he)), Ye = Ye.addOrSubtract(ye.multiplyByMonomial(me, he))
                 }
-                if (kO = LO.multiplyPoly(uO).addOrSubtract(QO), IO.degree() >= HO.degree()) return null
+                if (le = xe.multiplyPoly(te).addOrSubtract(Qe), Ye.degree() >= ye.degree()) return null
               }
-              var xO = kO.getCoefficient(0);
-              if (0 === xO) return null;
-              var XO = OO.inverse(xO);
-              return [kO.multiply(XO), IO.multiply(XO)]
-            }(HO, HO.buildMonomial(DO, 1), LO, DO);
-          if (null === gO) return null;
-          var zO = function(OO, DO) {
-            var MO = DO.degree();
-            if (1 === MO) return [DO.getCoefficient(1)];
-            for (var TO = new Array(MO), SO = 0, HO = 1; HO < OO.size && SO < MO; HO++) 0 === DO.evaluateAt(HO) && (TO[SO] = OO.inverse(HO), SO++);
-            return SO !== MO ? null : TO
-          }(HO, gO[0]);
-          if (null == zO) return null;
-          for (var EO = function(OO, DO, MO) {
-              for (var SO = MO.length, HO = new Array(SO), IO = 0; IO < SO; IO++) {
-                for (var uO = OO.inverse(MO[IO]), kO = 1, aO = 0; aO < SO; aO++) IO !== aO && (kO = OO.multiply(kO, TO.addOrSubtractGF(1, OO.multiply(MO[aO], uO))));
-                HO[IO] = OO.multiply(DO.evaluateAt(uO), OO.inverse(kO)), 0 !== OO.generatorBase && (HO[IO] = OO.multiply(HO[IO], uO))
+              var ue = le.getCoefficient(0);
+              if (0 === ue) return null;
+              var He = ee.inverse(ue);
+              return [le.multiply(He), Ye.multiply(He)]
+            }(ye, ye.buildMonomial(Pe, 1), xe, Pe);
+          if (null === Re) return null;
+          var Le = function(ee, Pe) {
+            var Ne = Pe.degree();
+            if (1 === Ne) return [Pe.getCoefficient(1)];
+            for (var Me = new Array(Ne), qe = 0, ye = 1; ye < ee.size && qe < Ne; ye++) 0 === Pe.evaluateAt(ye) && (Me[qe] = ee.inverse(ye), qe++);
+            return qe !== Ne ? null : Me
+          }(ye, Re[0]);
+          if (null == Le) return null;
+          for (var me = function(ee, Pe, Ne) {
+              for (var qe = Ne.length, ye = new Array(qe), Ye = 0; Ye < qe; Ye++) {
+                for (var te = ee.inverse(Ne[Ye]), le = 1, se = 0; se < qe; se++) Ye !== se && (le = ee.multiply(le, Me.addOrSubtractGF(1, ee.multiply(Ne[se], te))));
+                ye[Ye] = ee.multiply(Pe.evaluateAt(te), ee.inverse(le)), 0 !== ee.generatorBase && (ye[Ye] = ee.multiply(ye[Ye], te))
               }
-              return HO
-            }(HO, gO[1], zO), PO = 0; PO < zO.length; PO++) {
-            var xO = MO.length - 1 - HO.log(zO[PO]);
-            if (xO < 0) return null;
-            MO[xO] = TO.addOrSubtractGF(MO[xO], EO[PO])
+              return ye
+            }(ye, Re[1], Le), he = 0; he < Le.length; he++) {
+            var ue = Ne.length - 1 - ye.log(Le[he]);
+            if (ue < 0) return null;
+            Ne[ue] = Me.addOrSubtractGF(Ne[ue], me[he])
           }
-          return MO
+          return Ne
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
-        }), DO.VERSIONS = [{
+        }), Pe.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = MO(0);
+        var Me = Ne(0);
 
-        function SO(OO, DO, MO, TO) {
-          var SO = OO.x - DO.x + MO.x - TO.x,
-            HO = OO.y - DO.y + MO.y - TO.y;
-          if (0 === SO && 0 === HO) return {
-            a11: DO.x - OO.x,
-            a12: DO.y - OO.y,
+        function qe(ee, Pe, Ne, Me) {
+          var qe = ee.x - Pe.x + Ne.x - Me.x,
+            ye = ee.y - Pe.y + Ne.y - Me.y;
+          if (0 === qe && 0 === ye) return {
+            a11: Pe.x - ee.x,
+            a12: Pe.y - ee.y,
             a13: 0,
-            a21: MO.x - DO.x,
-            a22: MO.y - DO.y,
+            a21: Ne.x - Pe.x,
+            a22: Ne.y - Pe.y,
             a23: 0,
-            a31: OO.x,
-            a32: OO.y,
+            a31: ee.x,
+            a32: ee.y,
             a33: 1
           };
-          var IO = DO.x - MO.x,
-            uO = TO.x - MO.x,
-            kO = DO.y - MO.y,
-            aO = TO.y - MO.y,
-            QO = IO * aO - uO * kO,
-            LO = (SO * aO - uO * HO) / QO,
-            gO = (IO * HO - SO * kO) / QO;
+          var Ye = Pe.x - Ne.x,
+            te = Me.x - Ne.x,
+            le = Pe.y - Ne.y,
+            se = Me.y - Ne.y,
+            Qe = Ye * se - te * le,
+            xe = (qe * se - te * ye) / Qe,
+            Re = (Ye * ye - qe * le) / Qe;
           return {
-            a11: DO.x - OO.x + LO * DO.x,
-            a12: DO.y - OO.y + LO * DO.y,
-            a13: LO,
-            a21: TO.x - OO.x + gO * TO.x,
-            a22: TO.y - OO.y + gO * TO.y,
-            a23: gO,
-            a31: OO.x,
-            a32: OO.y,
+            a11: Pe.x - ee.x + xe * Pe.x,
+            a12: Pe.y - ee.y + xe * Pe.y,
+            a13: xe,
+            a21: Me.x - ee.x + Re * Me.x,
+            a22: Me.y - ee.y + Re * Me.y,
+            a23: Re,
+            a31: ee.x,
+            a32: ee.y,
             a33: 1
           }
         }
-        DO.extract = function(OO, DO) {
-          for (var MO, HO, IO = function(OO, DO, MO, TO) {
-              var HO = SO(OO, DO, MO, TO);
+        Pe.extract = function(ee, Pe) {
+          for (var Ne, ye, Ye = function(ee, Pe, Ne, Me) {
+              var ye = qe(ee, Pe, Ne, Me);
               return {
-                a11: HO.a22 * HO.a33 - HO.a23 * HO.a32,
-                a12: HO.a13 * HO.a32 - HO.a12 * HO.a33,
-                a13: HO.a12 * HO.a23 - HO.a13 * HO.a22,
-                a21: HO.a23 * HO.a31 - HO.a21 * HO.a33,
-                a22: HO.a11 * HO.a33 - HO.a13 * HO.a31,
-                a23: HO.a13 * HO.a21 - HO.a11 * HO.a23,
-                a31: HO.a21 * HO.a32 - HO.a22 * HO.a31,
-                a32: HO.a12 * HO.a31 - HO.a11 * HO.a32,
-                a33: HO.a11 * HO.a22 - HO.a12 * HO.a21
+                a11: ye.a22 * ye.a33 - ye.a23 * ye.a32,
+                a12: ye.a13 * ye.a32 - ye.a12 * ye.a33,
+                a13: ye.a12 * ye.a23 - ye.a13 * ye.a22,
+                a21: ye.a23 * ye.a31 - ye.a21 * ye.a33,
+                a22: ye.a11 * ye.a33 - ye.a13 * ye.a31,
+                a23: ye.a13 * ye.a21 - ye.a11 * ye.a23,
+                a31: ye.a21 * ye.a32 - ye.a22 * ye.a31,
+                a32: ye.a12 * ye.a31 - ye.a11 * ye.a32,
+                a33: ye.a11 * ye.a22 - ye.a12 * ye.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: DO.dimension - 3.5,
+              x: Pe.dimension - 3.5,
               y: 3.5
             }, {
-              x: DO.dimension - 6.5,
-              y: DO.dimension - 6.5
+              x: Pe.dimension - 6.5,
+              y: Pe.dimension - 6.5
             }, {
               x: 3.5,
-              y: DO.dimension - 3.5
-            }), uO = SO(DO.topLeft, DO.topRight, DO.alignmentPattern, DO.bottomLeft), kO = (HO = IO, {
-              a11: (MO = uO).a11 * HO.a11 + MO.a21 * HO.a12 + MO.a31 * HO.a13,
-              a12: MO.a12 * HO.a11 + MO.a22 * HO.a12 + MO.a32 * HO.a13,
-              a13: MO.a13 * HO.a11 + MO.a23 * HO.a12 + MO.a33 * HO.a13,
-              a21: MO.a11 * HO.a21 + MO.a21 * HO.a22 + MO.a31 * HO.a23,
-              a22: MO.a12 * HO.a21 + MO.a22 * HO.a22 + MO.a32 * HO.a23,
-              a23: MO.a13 * HO.a21 + MO.a23 * HO.a22 + MO.a33 * HO.a23,
-              a31: MO.a11 * HO.a31 + MO.a21 * HO.a32 + MO.a31 * HO.a33,
-              a32: MO.a12 * HO.a31 + MO.a22 * HO.a32 + MO.a32 * HO.a33,
-              a33: MO.a13 * HO.a31 + MO.a23 * HO.a32 + MO.a33 * HO.a33
-            }), aO = TO.BitMatrix.createEmpty(DO.dimension, DO.dimension), QO = function(OO, DO) {
-              var MO = kO.a13 * OO + kO.a23 * DO + kO.a33;
+              y: Pe.dimension - 3.5
+            }), te = qe(Pe.topLeft, Pe.topRight, Pe.alignmentPattern, Pe.bottomLeft), le = (ye = Ye, {
+              a11: (Ne = te).a11 * ye.a11 + Ne.a21 * ye.a12 + Ne.a31 * ye.a13,
+              a12: Ne.a12 * ye.a11 + Ne.a22 * ye.a12 + Ne.a32 * ye.a13,
+              a13: Ne.a13 * ye.a11 + Ne.a23 * ye.a12 + Ne.a33 * ye.a13,
+              a21: Ne.a11 * ye.a21 + Ne.a21 * ye.a22 + Ne.a31 * ye.a23,
+              a22: Ne.a12 * ye.a21 + Ne.a22 * ye.a22 + Ne.a32 * ye.a23,
+              a23: Ne.a13 * ye.a21 + Ne.a23 * ye.a22 + Ne.a33 * ye.a23,
+              a31: Ne.a11 * ye.a31 + Ne.a21 * ye.a32 + Ne.a31 * ye.a33,
+              a32: Ne.a12 * ye.a31 + Ne.a22 * ye.a32 + Ne.a32 * ye.a33,
+              a33: Ne.a13 * ye.a31 + Ne.a23 * ye.a32 + Ne.a33 * ye.a33
+            }), se = Me.BitMatrix.createEmpty(Pe.dimension, Pe.dimension), Qe = function(ee, Pe) {
+              var Ne = le.a13 * ee + le.a23 * Pe + le.a33;
               return {
-                x: (kO.a11 * OO + kO.a21 * DO + kO.a31) / MO,
-                y: (kO.a12 * OO + kO.a22 * DO + kO.a32) / MO
+                x: (le.a11 * ee + le.a21 * Pe + le.a31) / Ne,
+                y: (le.a12 * ee + le.a22 * Pe + le.a32) / Ne
               }
-            }, LO = 0; LO < DO.dimension; LO++)
-            for (var gO = 0; gO < DO.dimension; gO++) {
-              var zO = QO(gO + .5, LO + .5);
-              aO.set(gO, LO, OO.get(Math.floor(zO.x), Math.floor(zO.y)))
+            }, xe = 0; xe < Pe.dimension; xe++)
+            for (var Re = 0; Re < Pe.dimension; Re++) {
+              var Le = Qe(Re + .5, xe + .5);
+              se.set(Re, xe, ee.get(Math.floor(Le.x), Math.floor(Le.y)))
             }
           return {
-            matrix: aO,
-            mappingFunction: QO
+            matrix: se,
+            mappingFunction: Qe
           }
         }
-      }, function(OO, DO, MO) {
-        Object.defineProperty(DO, "__esModule", {
+      }, function(ee, Pe, Ne) {
+        Object.defineProperty(Pe, "__esModule", {
           value: !0
         });
-        var TO = function(OO, DO) {
-          return Math.sqrt(Math.pow(DO.x - OO.x, 2) + Math.pow(DO.y - OO.y, 2))
+        var Me = function(ee, Pe) {
+          return Math.sqrt(Math.pow(Pe.x - ee.x, 2) + Math.pow(Pe.y - ee.y, 2))
         };
 
-        function SO(OO) {
-          return OO.reduce((function(OO, DO) {
-            return OO + DO
+        function qe(ee) {
+          return ee.reduce((function(ee, Pe) {
+            return ee + Pe
           }))
         }
 
-        function HO(OO, DO, MO, SO) {
-          var HO, IO, uO, kO, aO = [{
-              x: Math.floor(OO.x),
-              y: Math.floor(OO.y)
+        function ye(ee, Pe, Ne, qe) {
+          var ye, Ye, te, le, se = [{
+              x: Math.floor(ee.x),
+              y: Math.floor(ee.y)
             }],
-            QO = Math.abs(DO.y - OO.y) > Math.abs(DO.x - OO.x);
-          QO ? (HO = Math.floor(OO.y), IO = Math.floor(OO.x), uO = Math.floor(DO.y), kO = Math.floor(DO.x)) : (HO = Math.floor(OO.x), IO = Math.floor(OO.y), uO = Math.floor(DO.x), kO = Math.floor(DO.y));
-          for (var LO = Math.abs(uO - HO), gO = Math.abs(kO - IO), zO = Math.floor(-LO / 2), EO = HO < uO ? 1 : -1, PO = IO < kO ? 1 : -1, xO = !0, XO = HO, pO = IO; XO !== uO + EO; XO += EO) {
-            var wO = QO ? pO : XO,
-              CO = QO ? XO : pO;
-            if (MO.get(wO, CO) !== xO && (xO = !xO, aO.push({
-                x: wO,
-                y: CO
-              }), aO.length === SO + 1)) break;
-            if ((zO += gO) > 0) {
-              if (pO === kO) break;
-              pO += PO, zO -= LO
+            Qe = Math.abs(Pe.y - ee.y) > Math.abs(Pe.x - ee.x);
+          Qe ? (ye = Math.floor(ee.y), Ye = Math.floor(ee.x), te = Math.floor(Pe.y), le = Math.floor(Pe.x)) : (ye = Math.floor(ee.x), Ye = Math.floor(ee.y), te = Math.floor(Pe.x), le = Math.floor(Pe.y));
+          for (var xe = Math.abs(te - ye), Re = Math.abs(le - Ye), Le = Math.floor(-xe / 2), me = ye < te ? 1 : -1, he = Ye < le ? 1 : -1, ue = !0, He = ye, Xe = Ye; He !== te + me; He += me) {
+            var de = Qe ? Xe : He,
+              Ve = Qe ? He : Xe;
+            if (Ne.get(de, Ve) !== ue && (ue = !ue, se.push({
+                x: de,
+                y: Ve
+              }), se.length === qe + 1)) break;
+            if ((Le += Re) > 0) {
+              if (Xe === le) break;
+              Xe += he, Le -= xe
             }
           }
-          for (var ZO = [], KO = 0; KO < SO; KO++) aO[KO] && aO[KO + 1] ? ZO.push(TO(aO[KO], aO[KO + 1])) : ZO.push(0);
-          return ZO
+          for (var Fe = [], Se = 0; Se < qe; Se++) se[Se] && se[Se + 1] ? Fe.push(Me(se[Se], se[Se + 1])) : Fe.push(0);
+          return Fe
         }
 
-        function IO(OO, DO, MO, TO) {
-          var SO, IO = DO.y - OO.y,
-            uO = DO.x - OO.x,
-            kO = HO(OO, DO, MO, Math.ceil(TO / 2)),
-            aO = HO(OO, {
-              x: OO.x - uO,
-              y: OO.y - IO
-            }, MO, Math.ceil(TO / 2)),
-            QO = kO.shift() + aO.shift() - 1;
-          return (SO = aO.concat(QO)).concat.apply(SO, kO)
+        function Ye(ee, Pe, Ne, Me) {
+          var qe, Ye = Pe.y - ee.y,
+            te = Pe.x - ee.x,
+            le = ye(ee, Pe, Ne, Math.ceil(Me / 2)),
+            se = ye(ee, {
+              x: ee.x - te,
+              y: ee.y - Ye
+            }, Ne, Math.ceil(Me / 2)),
+            Qe = le.shift() + se.shift() - 1;
+          return (qe = se.concat(Qe)).concat.apply(qe, le)
         }
 
-        function uO(OO, DO) {
-          var MO = SO(OO) / SO(DO),
-            TO = 0;
-          return DO.forEach((function(DO, SO) {
-            TO += Math.pow(OO[SO] - DO * MO, 2)
+        function te(ee, Pe) {
+          var Ne = qe(ee) / qe(Pe),
+            Me = 0;
+          return Pe.forEach((function(Pe, qe) {
+            Me += Math.pow(ee[qe] - Pe * Ne, 2)
           })), {
-            averageSize: MO,
-            error: TO
+            averageSize: Ne,
+            error: Me
           }
         }
 
-        function kO(OO, DO, MO) {
+        function le(ee, Pe, Ne) {
           try {
-            var TO = IO(OO, {
+            var Me = Ye(ee, {
                 x: -1,
-                y: OO.y
-              }, MO, DO.length),
-              SO = IO(OO, {
-                x: OO.x,
+                y: ee.y
+              }, Ne, Pe.length),
+              qe = Ye(ee, {
+                x: ee.x,
                 y: -1
-              }, MO, DO.length),
-              HO = IO(OO, {
-                x: Math.max(0, OO.x - OO.y) - 1,
-                y: Math.max(0, OO.y - OO.x) - 1
-              }, MO, DO.length),
-              kO = IO(OO, {
-                x: Math.min(MO.width, OO.x + OO.y) + 1,
-                y: Math.min(MO.height, OO.y + OO.x) + 1
-              }, MO, DO.length),
-              aO = uO(TO, DO),
-              QO = uO(SO, DO),
-              LO = uO(HO, DO),
-              gO = uO(kO, DO),
-              zO = Math.sqrt(aO.error * aO.error + QO.error * QO.error + LO.error * LO.error + gO.error * gO.error),
-              EO = (aO.averageSize + QO.averageSize + LO.averageSize + gO.averageSize) / 4;
-            return zO + (Math.pow(aO.averageSize - EO, 2) + Math.pow(QO.averageSize - EO, 2) + Math.pow(LO.averageSize - EO, 2) + Math.pow(gO.averageSize - EO, 2)) / EO
-          } catch (PO) {
+              }, Ne, Pe.length),
+              ye = Ye(ee, {
+                x: Math.max(0, ee.x - ee.y) - 1,
+                y: Math.max(0, ee.y - ee.x) - 1
+              }, Ne, Pe.length),
+              le = Ye(ee, {
+                x: Math.min(Ne.width, ee.x + ee.y) + 1,
+                y: Math.min(Ne.height, ee.y + ee.x) + 1
+              }, Ne, Pe.length),
+              se = te(Me, Pe),
+              Qe = te(qe, Pe),
+              xe = te(ye, Pe),
+              Re = te(le, Pe),
+              Le = Math.sqrt(se.error * se.error + Qe.error * Qe.error + xe.error * xe.error + Re.error * Re.error),
+              me = (se.averageSize + Qe.averageSize + xe.averageSize + Re.averageSize) / 4;
+            return Le + (Math.pow(se.averageSize - me, 2) + Math.pow(Qe.averageSize - me, 2) + Math.pow(xe.averageSize - me, 2) + Math.pow(Re.averageSize - me, 2)) / me
+          } catch (he) {
             return 1 / 0
           }
         }
 
-        function aO(OO, DO) {
-          for (var MO = Math.round(DO.x); OO.get(MO, Math.round(DO.y));) MO--;
-          for (var TO = Math.round(DO.x); OO.get(TO, Math.round(DO.y));) TO++;
-          for (var SO = (MO + TO) / 2, HO = Math.round(DO.y); OO.get(Math.round(SO), HO);) HO--;
-          for (var IO = Math.round(DO.y); OO.get(Math.round(SO), IO);) IO++;
+        function se(ee, Pe) {
+          for (var Ne = Math.round(Pe.x); ee.get(Ne, Math.round(Pe.y));) Ne--;
+          for (var Me = Math.round(Pe.x); ee.get(Me, Math.round(Pe.y));) Me++;
+          for (var qe = (Ne + Me) / 2, ye = Math.round(Pe.y); ee.get(Math.round(qe), ye);) ye--;
+          for (var Ye = Math.round(Pe.y); ee.get(Math.round(qe), Ye);) Ye++;
           return {
-            x: SO,
-            y: (HO + IO) / 2
+            x: qe,
+            y: (ye + Ye) / 2
           }
         }
 
-        function QO(OO, DO, MO, HO, uO) {
-          var aO, QO, LO;
+        function Qe(ee, Pe, Ne, ye, te) {
+          var se, Qe, xe;
           try {
-            aO = function(OO, DO, MO, HO) {
-              var uO = (SO(IO(OO, MO, HO, 5)) / 7 + SO(IO(OO, DO, HO, 5)) / 7 + SO(IO(MO, OO, HO, 5)) / 7 + SO(IO(DO, OO, HO, 5)) / 7) / 4;
-              if (uO < 1) throw new Error("Invalid module size");
-              var kO = Math.round(TO(OO, DO) / uO),
-                aO = Math.round(TO(OO, MO) / uO),
-                QO = Math.floor((kO + aO) / 2) + 7;
-              switch (QO % 4) {
+            se = function(ee, Pe, Ne, ye) {
+              var te = (qe(Ye(ee, Ne, ye, 5)) / 7 + qe(Ye(ee, Pe, ye, 5)) / 7 + qe(Ye(Ne, ee, ye, 5)) / 7 + qe(Ye(Pe, ee, ye, 5)) / 7) / 4;
+              if (te < 1) throw new Error("Invalid module size");
+              var le = Math.round(Me(ee, Pe) / te),
+                se = Math.round(Me(ee, Ne) / te),
+                Qe = Math.floor((le + se) / 2) + 7;
+              switch (Qe % 4) {
                 case 0:
-                  QO++;
+                  Qe++;
                   break;
                 case 2:
-                  QO--
+                  Qe--
               }
               return {
-                dimension: QO,
-                moduleSize: uO
+                dimension: Qe,
+                moduleSize: te
               }
-            }(HO, MO, uO, OO), QO = aO.dimension, LO = aO.moduleSize
-          } catch (pO) {
+            }(ye, Ne, te, ee), Qe = se.dimension, xe = se.moduleSize
+          } catch (Xe) {
             return null
           }
-          var gO = MO.x - HO.x + uO.x,
-            zO = MO.y - HO.y + uO.y,
-            EO = (TO(HO, uO) + TO(HO, MO)) / 2 / LO,
-            PO = 1 - 3 / EO,
-            xO = {
-              x: HO.x + PO * (gO - HO.x),
-              y: HO.y + PO * (zO - HO.y)
+          var Re = Ne.x - ye.x + te.x,
+            Le = Ne.y - ye.y + te.y,
+            me = (Me(ye, te) + Me(ye, Ne)) / 2 / xe,
+            he = 1 - 3 / me,
+            ue = {
+              x: ye.x + he * (Re - ye.x),
+              y: ye.y + he * (Le - ye.y)
             },
-            XO = DO.map((function(DO) {
-              var MO = (DO.top.startX + DO.top.endX + DO.bottom.startX + DO.bottom.endX) / 4,
-                HO = (DO.top.y + DO.bottom.y + 1) / 2;
-              if (OO.get(Math.floor(MO), Math.floor(HO))) {
-                var IO = [DO.top.endX - DO.top.startX, DO.bottom.endX - DO.bottom.startX, DO.bottom.y - DO.top.y + 1];
-                return SO(IO), {
-                  x: MO,
-                  y: HO,
-                  score: kO({
-                    x: Math.floor(MO),
-                    y: Math.floor(HO)
-                  }, [1, 1, 1], OO) + TO({
-                    x: MO,
-                    y: HO
-                  }, xO)
+            He = Pe.map((function(Pe) {
+              var Ne = (Pe.top.startX + Pe.top.endX + Pe.bottom.startX + Pe.bottom.endX) / 4,
+                ye = (Pe.top.y + Pe.bottom.y + 1) / 2;
+              if (ee.get(Math.floor(Ne), Math.floor(ye))) {
+                var Ye = [Pe.top.endX - Pe.top.startX, Pe.bottom.endX - Pe.bottom.startX, Pe.bottom.y - Pe.top.y + 1];
+                return qe(Ye), {
+                  x: Ne,
+                  y: ye,
+                  score: le({
+                    x: Math.floor(Ne),
+                    y: Math.floor(ye)
+                  }, [1, 1, 1], ee) + Me({
+                    x: Ne,
+                    y: ye
+                  }, ue)
                 }
               }
-            })).filter((function(OO) {
-              return !!OO
-            })).sort((function(OO, DO) {
-              return OO.score - DO.score
+            })).filter((function(ee) {
+              return !!ee
+            })).sort((function(ee, Pe) {
+              return ee.score - Pe.score
             }));
           return {
-            alignmentPattern: EO >= 15 && XO.length ? XO[0] : xO,
-            dimension: QO
+            alignmentPattern: me >= 15 && He.length ? He[0] : ue,
+            dimension: Qe
           }
         }
-        DO.locate = function(OO) {
-          for (var DO = [], MO = [], HO = [], IO = [], uO = function(TO) {
-              for (var uO = 0, kO = !1, aO = [0, 0, 0, 0, 0], QO = function(DO) {
-                  var HO = OO.get(DO, TO);
-                  if (HO === kO) uO++;
+        Pe.locate = function(ee) {
+          for (var Pe = [], Ne = [], ye = [], Ye = [], te = function(Me) {
+              for (var te = 0, le = !1, se = [0, 0, 0, 0, 0], Qe = function(Pe) {
+                  var ye = ee.get(Pe, Me);
+                  if (ye === le) te++;
                   else {
-                    aO = [aO[1], aO[2], aO[3], aO[4], uO], uO = 1, kO = HO;
-                    var QO = SO(aO) / 7,
-                      LO = Math.abs(aO[0] - QO) < QO && Math.abs(aO[1] - QO) < QO && Math.abs(aO[2] - 3 * QO) < 3 * QO && Math.abs(aO[3] - QO) < QO && Math.abs(aO[4] - QO) < QO && !HO,
-                      gO = SO(aO.slice(-3)) / 3,
-                      zO = Math.abs(aO[2] - gO) < gO && Math.abs(aO[3] - gO) < gO && Math.abs(aO[4] - gO) < gO && HO;
-                    if (LO) {
-                      var EO = DO - aO[3] - aO[4],
-                        PO = EO - aO[2],
-                        xO = {
-                          startX: PO,
-                          endX: EO,
-                          y: TO
+                    se = [se[1], se[2], se[3], se[4], te], te = 1, le = ye;
+                    var Qe = qe(se) / 7,
+                      xe = Math.abs(se[0] - Qe) < Qe && Math.abs(se[1] - Qe) < Qe && Math.abs(se[2] - 3 * Qe) < 3 * Qe && Math.abs(se[3] - Qe) < Qe && Math.abs(se[4] - Qe) < Qe && !ye,
+                      Re = qe(se.slice(-3)) / 3,
+                      Le = Math.abs(se[2] - Re) < Re && Math.abs(se[3] - Re) < Re && Math.abs(se[4] - Re) < Re && ye;
+                    if (xe) {
+                      var me = Pe - se[3] - se[4],
+                        he = me - se[2],
+                        ue = {
+                          startX: he,
+                          endX: me,
+                          y: Me
                         };
-                      (XO = MO.filter((function(OO) {
-                        return PO >= OO.bottom.startX && PO <= OO.bottom.endX || EO >= OO.bottom.startX && PO <= OO.bottom.endX || PO <= OO.bottom.startX && EO >= OO.bottom.endX && aO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && aO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
-                      }))).length > 0 ? XO[0].bottom = xO : MO.push({
-                        top: xO,
-                        bottom: xO
+                      (He = Ne.filter((function(ee) {
+                        return he >= ee.bottom.startX && he <= ee.bottom.endX || me >= ee.bottom.startX && he <= ee.bottom.endX || he <= ee.bottom.startX && me >= ee.bottom.endX && se[2] / (ee.bottom.endX - ee.bottom.startX) < 1.5 && se[2] / (ee.bottom.endX - ee.bottom.startX) > .5
+                      }))).length > 0 ? He[0].bottom = ue : Ne.push({
+                        top: ue,
+                        bottom: ue
                       })
                     }
-                    if (zO) {
-                      var XO, pO = DO - aO[4],
-                        wO = pO - aO[3];
-                      xO = {
-                        startX: wO,
-                        y: TO,
-                        endX: pO
-                      }, (XO = IO.filter((function(OO) {
-                        return wO >= OO.bottom.startX && wO <= OO.bottom.endX || pO >= OO.bottom.startX && wO <= OO.bottom.endX || wO <= OO.bottom.startX && pO >= OO.bottom.endX && aO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && aO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
-                      }))).length > 0 ? XO[0].bottom = xO : IO.push({
-                        top: xO,
-                        bottom: xO
+                    if (Le) {
+                      var He, Xe = Pe - se[4],
+                        de = Xe - se[3];
+                      ue = {
+                        startX: de,
+                        y: Me,
+                        endX: Xe
+                      }, (He = Ye.filter((function(ee) {
+                        return de >= ee.bottom.startX && de <= ee.bottom.endX || Xe >= ee.bottom.startX && de <= ee.bottom.endX || de <= ee.bottom.startX && Xe >= ee.bottom.endX && se[2] / (ee.bottom.endX - ee.bottom.startX) < 1.5 && se[2] / (ee.bottom.endX - ee.bottom.startX) > .5
+                      }))).length > 0 ? He[0].bottom = ue : Ye.push({
+                        top: ue,
+                        bottom: ue
                       })
                     }
                   }
-                }, LO = -1; LO <= OO.width; LO++) QO(LO);
-              DO.push.apply(DO, MO.filter((function(OO) {
-                return OO.bottom.y !== TO && OO.bottom.y - OO.top.y >= 2
-              }))), MO = MO.filter((function(OO) {
-                return OO.bottom.y === TO
-              })), HO.push.apply(HO, IO.filter((function(OO) {
-                return OO.bottom.y !== TO
-              }))), IO = IO.filter((function(OO) {
-                return OO.bottom.y === TO
+                }, xe = -1; xe <= ee.width; xe++) Qe(xe);
+              Pe.push.apply(Pe, Ne.filter((function(ee) {
+                return ee.bottom.y !== Me && ee.bottom.y - ee.top.y >= 2
+              }))), Ne = Ne.filter((function(ee) {
+                return ee.bottom.y === Me
+              })), ye.push.apply(ye, Ye.filter((function(ee) {
+                return ee.bottom.y !== Me
+              }))), Ye = Ye.filter((function(ee) {
+                return ee.bottom.y === Me
               }))
-            }, LO = 0; LO <= OO.height; LO++) uO(LO);
-          DO.push.apply(DO, MO.filter((function(OO) {
-            return OO.bottom.y - OO.top.y >= 2
-          }))), HO.push.apply(HO, IO);
-          var gO = DO.filter((function(OO) {
-            return OO.bottom.y - OO.top.y >= 2
-          })).map((function(DO) {
-            var MO = (DO.top.startX + DO.top.endX + DO.bottom.startX + DO.bottom.endX) / 4,
-              TO = (DO.top.y + DO.bottom.y + 1) / 2;
-            if (OO.get(Math.round(MO), Math.round(TO))) {
-              var HO = [DO.top.endX - DO.top.startX, DO.bottom.endX - DO.bottom.startX, DO.bottom.y - DO.top.y + 1],
-                IO = SO(HO) / HO.length;
+            }, xe = 0; xe <= ee.height; xe++) te(xe);
+          Pe.push.apply(Pe, Ne.filter((function(ee) {
+            return ee.bottom.y - ee.top.y >= 2
+          }))), ye.push.apply(ye, Ye);
+          var Re = Pe.filter((function(ee) {
+            return ee.bottom.y - ee.top.y >= 2
+          })).map((function(Pe) {
+            var Ne = (Pe.top.startX + Pe.top.endX + Pe.bottom.startX + Pe.bottom.endX) / 4,
+              Me = (Pe.top.y + Pe.bottom.y + 1) / 2;
+            if (ee.get(Math.round(Ne), Math.round(Me))) {
+              var ye = [Pe.top.endX - Pe.top.startX, Pe.bottom.endX - Pe.bottom.startX, Pe.bottom.y - Pe.top.y + 1],
+                Ye = qe(ye) / ye.length;
               return {
-                score: kO({
-                  x: Math.round(MO),
-                  y: Math.round(TO)
-                }, [1, 1, 3, 1, 1], OO),
-                x: MO,
-                y: TO,
-                size: IO
+                score: le({
+                  x: Math.round(Ne),
+                  y: Math.round(Me)
+                }, [1, 1, 3, 1, 1], ee),
+                x: Ne,
+                y: Me,
+                size: Ye
               }
             }
-          })).filter((function(OO) {
-            return !!OO
-          })).sort((function(OO, DO) {
-            return OO.score - DO.score
-          })).map((function(OO, DO, MO) {
-            if (DO > 4) return null;
-            var TO = MO.filter((function(OO, MO) {
-              return DO !== MO
-            })).map((function(DO) {
+          })).filter((function(ee) {
+            return !!ee
+          })).sort((function(ee, Pe) {
+            return ee.score - Pe.score
+          })).map((function(ee, Pe, Ne) {
+            if (Pe > 4) return null;
+            var Me = Ne.filter((function(ee, Ne) {
+              return Pe !== Ne
+            })).map((function(Pe) {
               return {
-                x: DO.x,
-                y: DO.y,
-                score: DO.score + Math.pow(DO.size - OO.size, 2) / OO.size,
-                size: DO.size
+                x: Pe.x,
+                y: Pe.y,
+                score: Pe.score + Math.pow(Pe.size - ee.size, 2) / ee.size,
+                size: Pe.size
               }
-            })).sort((function(OO, DO) {
-              return OO.score - DO.score
+            })).sort((function(ee, Pe) {
+              return ee.score - Pe.score
             }));
-            if (TO.length < 2) return null;
-            var SO = OO.score + TO[0].score + TO[1].score;
+            if (Me.length < 2) return null;
+            var qe = ee.score + Me[0].score + Me[1].score;
             return {
-              points: [OO].concat(TO.slice(0, 2)),
-              score: SO
+              points: [ee].concat(Me.slice(0, 2)),
+              score: qe
             }
-          })).filter((function(OO) {
-            return !!OO
-          })).sort((function(OO, DO) {
-            return OO.score - DO.score
+          })).filter((function(ee) {
+            return !!ee
+          })).sort((function(ee, Pe) {
+            return ee.score - Pe.score
           }));
-          if (0 === gO.length) return null;
-          var zO = function(OO, DO, MO) {
-              var SO, HO, IO, uO, kO, aO, QO, LO = TO(OO, DO),
-                gO = TO(DO, MO),
-                zO = TO(OO, MO);
-              return gO >= LO && gO >= zO ? (kO = (SO = [DO, OO, MO])[0], aO = SO[1], QO = SO[2]) : zO >= gO && zO >= LO ? (kO = (HO = [OO, DO, MO])[0], aO = HO[1], QO = HO[2]) : (kO = (IO = [OO, MO, DO])[0], aO = IO[1], QO = IO[2]), (QO.x - aO.x) * (kO.y - aO.y) - (QO.y - aO.y) * (kO.x - aO.x) < 0 && (kO = (uO = [QO, kO])[0], QO = uO[1]), {
-                bottomLeft: kO,
-                topLeft: aO,
-                topRight: QO
+          if (0 === Re.length) return null;
+          var Le = function(ee, Pe, Ne) {
+              var qe, ye, Ye, te, le, se, Qe, xe = Me(ee, Pe),
+                Re = Me(Pe, Ne),
+                Le = Me(ee, Ne);
+              return Re >= xe && Re >= Le ? (le = (qe = [Pe, ee, Ne])[0], se = qe[1], Qe = qe[2]) : Le >= Re && Le >= xe ? (le = (ye = [ee, Pe, Ne])[0], se = ye[1], Qe = ye[2]) : (le = (Ye = [ee, Ne, Pe])[0], se = Ye[1], Qe = Ye[2]), (Qe.x - se.x) * (le.y - se.y) - (Qe.y - se.y) * (le.x - se.x) < 0 && (le = (te = [Qe, le])[0], Qe = te[1]), {
+                bottomLeft: le,
+                topLeft: se,
+                topRight: Qe
               }
-            }(gO[0].points[0], gO[0].points[1], gO[0].points[2]),
-            EO = zO.topRight,
-            PO = zO.topLeft,
-            xO = zO.bottomLeft,
-            XO = QO(OO, HO, EO, PO, xO),
-            pO = [];
-          XO && pO.push({
+            }(Re[0].points[0], Re[0].points[1], Re[0].points[2]),
+            me = Le.topRight,
+            he = Le.topLeft,
+            ue = Le.bottomLeft,
+            He = Qe(ee, ye, me, he, ue),
+            Xe = [];
+          He && Xe.push({
             alignmentPattern: {
-              x: XO.alignmentPattern.x,
-              y: XO.alignmentPattern.y
+              x: He.alignmentPattern.x,
+              y: He.alignmentPattern.y
             },
             bottomLeft: {
-              x: xO.x,
-              y: xO.y
+              x: ue.x,
+              y: ue.y
             },
-            dimension: XO.dimension,
+            dimension: He.dimension,
             topLeft: {
-              x: PO.x,
-              y: PO.y
+              x: he.x,
+              y: he.y
             },
             topRight: {
-              x: EO.x,
-              y: EO.y
+              x: me.x,
+              y: me.y
             }
           });
-          var wO = aO(OO, EO),
-            CO = aO(OO, PO),
-            ZO = aO(OO, xO),
-            KO = QO(OO, HO, wO, CO, ZO);
-          return KO && pO.push({
+          var de = se(ee, me),
+            Ve = se(ee, he),
+            Fe = se(ee, ue),
+            Se = Qe(ee, ye, de, Ve, Fe);
+          return Se && Xe.push({
             alignmentPattern: {
-              x: KO.alignmentPattern.x,
-              y: KO.alignmentPattern.y
+              x: Se.alignmentPattern.x,
+              y: Se.alignmentPattern.y
             },
             bottomLeft: {
-              x: ZO.x,
-              y: ZO.y
+              x: Fe.x,
+              y: Fe.y
             },
             topLeft: {
-              x: CO.x,
-              y: CO.y
+              x: Ve.x,
+              y: Ve.y
             },
             topRight: {
-              x: wO.x,
-              y: wO.y
+              x: de.x,
+              y: de.y
             },
-            dimension: KO.dimension
-          }), 0 === pO.length ? null : pO
+            dimension: Se.dimension
+          }), 0 === Xe.length ? null : Xe
         }
       }]).default
-    }, OO.exports = DO()
+    }, ee.exports = Pe()
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

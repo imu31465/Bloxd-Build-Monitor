@@ -1,265 +1,265 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  41428: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => yO,
-      f: () => oO,
-      g: () => tO,
-      i: () => FO,
-      l: () => qO,
-      p: () => mO,
-      r: () => JO
+  41374: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => De,
+      f: () => Ie,
+      h: () => fe,
+      i: () => Ce,
+      k: () => Ee,
+      n: () => Be,
+      r: () => Ge
     });
-    var TO = MO(861),
-      SO = MO(96),
-      HO = MO(761),
-      IO = MO(915),
-      uO = MO(5870),
-      kO = MO(6837),
-      aO = MO(1170),
-      QO = MO(1638),
-      LO = MO(6846),
-      gO = MO(3099),
-      zO = MO(6857),
-      EO = MO(41434),
-      PO = MO(41442),
-      xO = MO(41446);
-    const XO = 1048576,
-      pO = 1024 * XO,
-      wO = 400 * XO,
-      CO = 147456,
-      ZO = .5,
-      KO = 2048,
-      UO = 1.5 * pO,
-      sO = 768 * XO,
-      AO = 560 * XO;
+    var Me = Ne(923),
+      qe = Ne(99),
+      ye = Ne(846),
+      Ye = Ne(973),
+      te = Ne(5993),
+      le = Ne(6874),
+      se = Ne(1227),
+      Qe = Ne(1680),
+      xe = Ne(6877),
+      Re = Ne(3152),
+      Le = Ne(6891),
+      me = Ne(41382),
+      he = Ne(41390),
+      ue = Ne(41396);
+    const He = 1048576,
+      Xe = 1024 * He,
+      de = 400 * He,
+      Ve = 147456,
+      Fe = .5,
+      Se = 2048,
+      Ze = 1.5 * Xe,
+      je = 768 * He,
+      Ke = 560 * He;
 
-    function RO(OO, DO) {
+    function ze(ee, Pe) {
       const {
-        os: MO,
-        deviceMemory: TO
-      } = OO;
-      if (OO.oldIosLowMem) return {
-        footprintBytes: AO,
+        os: Ne,
+        deviceMemory: Me
+      } = ee;
+      if (ee.oldIosLowMem) return {
+        footprintBytes: Ke,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === MO) switch ((0, IO.e)(OO)) {
+      if ("ios" === Ne) switch ((0, Ye.d)(ee)) {
         case "ipad_m":
           return {
-            footprintBytes: eO(EO.d, DO), basis: "ipad-m", namesLimit: !1
+            footprintBytes: ke(me.e, Pe), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: sO, basis: "ipad", namesLimit: !0
+            footprintBytes: je, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: UO, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: Ze, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: sO, basis: "iphone", namesLimit: !0
+            footprintBytes: je, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof TO && Number.isFinite(TO) && TO > 0 ? {
-        footprintBytes: TO * pO * ZO,
-        basis: `memory-${TO}`,
+      return "number" === typeof Me && Number.isFinite(Me) && Me > 0 ? {
+        footprintBytes: Me * Xe * Fe,
+        basis: `memory-${Me}`,
         namesLimit: !0
-      } : "android" === MO ? {
-        footprintBytes: sO,
+      } : "android" === Ne ? {
+        footprintBytes: je,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: eO(EO.k, DO),
+        footprintBytes: ke(me.m, Pe),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function jO(OO) {
-      var DO;
-      return wO + (0, PO.g)(null !== (DO = OO.jsFloor) && void 0 !== DO ? DO : null) - PO.e
+    function We(ee) {
+      var Pe;
+      return de + (0, he.l)(null !== (Pe = ee.jsFloor) && void 0 !== Pe ? Pe : null) - he.h
     }
 
-    function eO(OO) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO) + OO * CO
+    function ke(ee) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de) + ee * Ve
     }
 
-    function yO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : lO(),
-        DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO.siteUsed;
-      if ("android" !== OO.os || "mobileAndroid" === DO) return !0;
+    function De() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ue(),
+        Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye.siteUsed;
+      if ("android" !== ee.os || "mobileAndroid" === Pe) return !0;
       const {
-        footprintBytes: MO,
-        basis: TO
-      } = RO(OO, jO(OO));
-      return "android" === TO || MO > 2 * pO
+        footprintBytes: Ne,
+        basis: Me
+      } = ze(ee, We(ee));
+      return "android" === Me || Ne > 2 * Xe
     }
 
-    function iO(OO, DO) {
-      const MO = Math.min(OO, eO(EO.d, DO));
-      return DO + Math.max(0, MO - DO) / 2
+    function Je(ee, Pe) {
+      const Ne = Math.min(ee, ke(me.e, Pe));
+      return Pe + Math.max(0, Ne - Pe) / 2
     }
 
-    function YO(OO, DO, MO) {
-      var SO, HO, IO, kO, aO;
-      let QO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const gO = jO(OO);
+    function ve(ee, Pe, Ne) {
+      var qe, ye, Ye, le, se;
+      let Qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Re = We(ee);
       let {
-        footprintBytes: PO,
-        basis: xO,
-        namesLimit: XO
-      } = RO(OO, gO);
-      MO && (PO = iO(PO, gO), xO += "+killed", XO = !0), null !== DO && eO(DO, gO) < PO && (PO = eO(DO, gO), xO += "+learned", XO = !0), xO += (0, zO.D)(null !== (SO = OO.x32) && void 0 !== SO ? SO : null) + (0, LO.j)(null !== (HO = OO.lowRam) && void 0 !== HO ? HO : null) + (0, uO.g)(null !== (IO = OO.jsFloor) && void 0 !== IO ? IO : null), "fix" === OO.x32 && eO(KO, gO) < PO && (PO = eO(KO, gO), XO = !0), QO && (PO = iO(PO, gO), xO += "+refused", XO = !0);
-      const pO = function(OO) {
-          let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO;
-          const MO = Math.floor((OO - DO) / CO);
-          return Math.min(EO.d, Math.max(EO.h, MO))
-        }(PO, gO),
-        ZO = XO && pO < EO.d ? Math.min(pO, EO.e) : pO,
-        UO = (0, EO.q)(ZO);
+        footprintBytes: he,
+        basis: ue,
+        namesLimit: He
+      } = ze(ee, Re);
+      Ne && (he = Je(he, Re), ue += "+killed", He = !0), null !== Pe && ke(Pe, Re) < he && (he = ke(Pe, Re), ue += "+learned", He = !0), ue += (0, Le.p)(null !== (qe = ee.x32) && void 0 !== qe ? qe : null) + (0, xe.e)(null !== (ye = ee.lowRam) && void 0 !== ye ? ye : null) + (0, te.f)(null !== (Ye = ee.jsFloor) && void 0 !== Ye ? Ye : null), "fix" === ee.x32 && ke(Se, Re) < he && (he = ke(Se, Re), He = !0), Qe && (he = Je(he, Re), ue += "+refused", He = !0);
+      const Xe = function(ee) {
+          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de;
+          const Ne = Math.floor((ee - Pe) / Ve);
+          return Math.min(me.e, Math.max(me.l, Ne))
+        }(he, Re),
+        Fe = He && Xe < me.e ? Math.min(Xe, me.h) : Xe,
+        Ze = (0, me.t)(Fe);
       return {
-        footprintBytes: PO,
-        shedFootprintBytes: XO ? Math.max(PO, eO(ZO, gO)) : null,
-        chunkCap: ZO,
-        maxHorizDistance: null !== (kO = null === UO || void 0 === UO ? void 0 : UO.horizontal) && void 0 !== kO ? kO : TO.g.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (aO = null === UO || void 0 === UO ? void 0 : UO.vertical) && void 0 !== aO ? aO : TO.g.maxChunkVertAddDistance,
-        basis: xO
+        footprintBytes: he,
+        shedFootprintBytes: He ? Math.max(he, ke(Fe, Re)) : null,
+        chunkCap: Fe,
+        maxHorizDistance: null !== (le = null === Ze || void 0 === Ze ? void 0 : Ze.horizontal) && void 0 !== le ? le : Me.d.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (se = null === Ze || void 0 === Ze ? void 0 : Ze.vertical) && void 0 !== se ? se : Me.d.maxChunkVertAddDistance,
+        basis: ue
       }
     }
-    let WO = null,
-      fO = null,
-      NO = null;
+    let pe = null,
+      Ae = null,
+      ne = null;
 
-    function lO() {
-      var OO, DO, MO;
-      return WO ??= {
-        os: (0, SO.getOperatingSystem)(),
+    function Ue() {
+      var ee, Pe, Ne;
+      return pe ??= {
+        os: (0, qe.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, IO.i)(),
-        oldIosLowMem: (0, gO.k)()
+        ...(0, Ye.g)(),
+        oldIosLowMem: (0, Re.i)()
       }, {
-        ...WO,
-        x32: null !== (OO = (0, zO.C)()) && void 0 !== OO ? OO : void 0,
-        lowRam: null !== (DO = (0, LO.i)()) && void 0 !== DO ? DO : void 0,
-        jsFloor: null !== (MO = (0, uO.c)()) && void 0 !== MO ? MO : void 0
+        ...pe,
+        x32: null !== (ee = (0, Le.o)()) && void 0 !== ee ? ee : void 0,
+        lowRam: null !== (Pe = (0, xe.d)()) && void 0 !== Pe ? Pe : void 0,
+        jsFloor: null !== (Ne = (0, te.e)()) && void 0 !== Ne ? Ne : void 0
       }
     }
 
-    function dO() {
-      return YO(lO(), (0, kO.f)(), (0, aO.X)("wasm").length > 0, JO())
+    function we() {
+      return ve(Ue(), (0, le.f)(), (0, se.S)("wasm").length > 0, Ge())
     }
 
-    function qO() {
-      return NO ??= (0, xO.g)(YO(lO(), null, !1, JO()).chunkCap), NO
+    function Ee() {
+      return ne ??= (0, ue.m)(ve(Ue(), null, !1, Ge()).chunkCap), ne
     }
-    const hO = "wasmMemoryRecord",
-      rO = {
+    const Te = "wasmMemoryRecord",
+      oe = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function cO() {
-      let OO = null;
+    function ge() {
+      let ee = null;
       try {
-        var DO;
-        OO = JSON.parse(null !== (DO = (0, QO.m)((0, QO.w)(), hO)) && void 0 !== DO ? DO : "null")
+        var Pe;
+        ee = JSON.parse(null !== (Pe = (0, Qe.o)((0, Qe.A)(), Te)) && void 0 !== Pe ? Pe : "null")
       } catch {
-        return rO
+        return oe
       }
-      if ("object" !== typeof OO || null === OO) return rO;
+      if ("object" !== typeof ee || null === ee) return oe;
       const {
-        halvedAt: MO,
-        reloadSpent: TO
-      } = OO;
+        halvedAt: Ne,
+        reloadSpent: Me
+      } = ee;
       return {
-        halvedAt: "number" === typeof MO && Number.isFinite(MO) ? MO : null,
-        reloadSpent: !0 === TO
+        halvedAt: "number" === typeof Ne && Number.isFinite(Ne) ? Ne : null,
+        reloadSpent: !0 === Me
       }
     }
 
-    function JO() {
-      return null !== cO().halvedAt
+    function Ge() {
+      return null !== ge().halvedAt
     }
 
-    function BO(OO) {
-      const DO = (0, QO.w)(),
-        MO = JSON.stringify(OO);
+    function re(ee) {
+      const Pe = (0, Qe.A)(),
+        Ne = JSON.stringify(ee);
       try {
-        null === DO || void 0 === DO || DO.setItem(hO, MO)
+        null === Pe || void 0 === Pe || Pe.setItem(Te, Ne)
       } catch {
         return !1
       }
-      return (0, QO.m)(DO, hO) === MO
+      return (0, Qe.o)(Pe, Te) === Ne
     }
 
-    function mO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const MO = cO();
-      return null === MO.halvedAt ? BO({
-        halvedAt: OO,
-        reloadSpent: DO
-      }) ? (NO = null, fO = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : MO.reloadSpent ? "spent" : BO({
-        ...MO,
+    function Be() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Ne = ge();
+      return null === Ne.halvedAt ? re({
+        halvedAt: ee,
+        reloadSpent: Pe
+      }) ? (ne = null, Ae = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Ne.reloadSpent ? "spent" : re({
+        ...Ne,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function FO() {
-      return fO ??= dO(), fO
+    function Ce() {
+      return Ae ??= we(), Ae
     }
 
-    function tO() {
-      var OO;
-      return (null !== (OO = fO) && void 0 !== OO ? OO : dO()).basis
+    function fe() {
+      var ee;
+      return (null !== (ee = Ae) && void 0 !== ee ? ee : we()).basis
     }
 
-    function oO(OO, DO) {
-      return OO.setChunkCap(DO.chunkCap)
+    function Ie(ee, Pe) {
+      return ee.setChunkCap(Pe.chunkCap)
     }
   },
-  41442: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => LO,
-      e: () => IO,
-      g: () => QO,
-      i: () => aO
+  41390: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe,
+      h: () => Ye,
+      l: () => Qe,
+      p: () => se
     });
-    var TO = MO(41160);
-    const SO = 216 * TO.d,
-      HO = 92 * TO.c,
-      IO = 64 * TO.d,
-      uO = 136 * TO.d,
-      kO = 16 * TO.d;
+    var Me = Ne(41098);
+    const qe = 216 * Me.d,
+      ye = 92 * Me.b,
+      Ye = 64 * Me.d,
+      te = 136 * Me.d,
+      le = 16 * Me.d;
 
-    function aO() {
-      var OO, DO;
-      return null !== (OO = null === (DO = performance.memory) || void 0 === DO ? void 0 : DO.Iw) && void 0 !== OO ? OO : null
+    function se() {
+      var ee, Pe;
+      return null !== (ee = null === (Pe = performance.memory) || void 0 === Pe ? void 0 : Pe.yV) && void 0 !== ee ? ee : null
     }
 
-    function QO(OO) {
-      return "floor" === OO ? uO : IO
+    function Qe(ee) {
+      return "floor" === ee ? te : Ye
     }
-    class LO {
-      constructor(OO, DO) {
-        this.budgetBytes = OO, this.reads = DO, this.estimate = null, this.shedAt = null, this.peak = null
+    class xe {
+      constructor(ee, Pe) {
+        this.budgetBytes = ee, this.reads = Pe, this.estimate = null, this.shedAt = null, this.peak = null
       }
-      read(OO) {
-        var DO, MO;
-        const TO = this.reads.storedChunks(),
-          IO = this.reads.gpuBytes(),
-          uO = Math.max(null !== (DO = this.reads.jsHeapBytes()) && void 0 !== DO ? DO : 0, this.reads.jsHeapFloorBytes),
-          kO = SO + OO + uO + IO + TO * HO;
+      read(ee) {
+        var Pe, Ne;
+        const Me = this.reads.storedChunks(),
+          Ye = this.reads.gpuBytes(),
+          te = Math.max(null !== (Pe = this.reads.jsHeapBytes()) && void 0 !== Pe ? Pe : 0, this.reads.jsHeapFloorBytes),
+          le = qe + ee + te + Ye + Me * ye;
         this.estimate = {
-          wasmBytes: OO,
-          jsHeapBytes: uO,
-          gpuBytes: IO,
-          storedChunks: TO,
-          totalBytes: kO
-        }, this.peak = Math.max(null !== (MO = this.peak) && void 0 !== MO ? MO : 0, kO)
+          wasmBytes: ee,
+          jsHeapBytes: te,
+          gpuBytes: Ye,
+          storedChunks: Me,
+          totalBytes: le
+        }, this.peak = Math.max(null !== (Ne = this.peak) && void 0 !== Ne ? Ne : 0, le)
       }
       peakBytes() {
         return this.peak
@@ -269,36 +269,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: OO,
-          budgetBytes: DO,
-          shedAt: MO
+          estimate: ee,
+          budgetBytes: Pe,
+          shedAt: Ne
         } = this;
-        return !(null === OO || null === DO || OO.totalBytes < DO || null !== MO && OO.totalBytes < MO + kO) && (this.shedAt = OO.totalBytes, !0)
+        return !(null === ee || null === Pe || ee.totalBytes < Pe || null !== Ne && ee.totalBytes < Ne + le) && (this.shedAt = ee.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: OO,
-          budgetBytes: DO
+          estimate: ee,
+          budgetBytes: Pe
         } = this;
-        return null === OO ? null : `estimate ${(0,TO.f)(OO.totalBytes)} MiB of budget ${null===DO?"none":(0,TO.f)(DO)}: wasm ${(0,TO.f)(OO.wasmBytes)} js ${(0,TO.f)(OO.jsHeapBytes)} gpu ${(0,TO.f)(OO.gpuBytes)} chunks ${OO.storedChunks}`
+        return null === ee ? null : `estimate ${(0,Me.f)(ee.totalBytes)} MiB of budget ${null===Pe?"none":(0,Me.f)(Pe)}: wasm ${(0,Me.f)(ee.wasmBytes)} js ${(0,Me.f)(ee.jsHeapBytes)} gpu ${(0,Me.f)(ee.gpuBytes)} chunks ${ee.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: OO,
-          budgetBytes: DO
+          estimate: ee,
+          budgetBytes: Pe
         } = this;
         return {
-          ...null === OO ? {} : {
-            footprintMiB: Number((0, TO.f)(OO.totalBytes)),
-            footprintJsMiB: Number((0, TO.f)(OO.jsHeapBytes)),
-            gpuMiB: Number((0, TO.f)(OO.gpuBytes)),
-            storedChunks: OO.storedChunks
+          ...null === ee ? {} : {
+            footprintMiB: Number((0, Me.f)(ee.totalBytes)),
+            footprintJsMiB: Number((0, Me.f)(ee.jsHeapBytes)),
+            gpuMiB: Number((0, Me.f)(ee.gpuBytes)),
+            storedChunks: ee.storedChunks
           },
-          footprintBudgetMiB: null === DO ? -1 : Number((0, TO.f)(DO))
+          footprintBudgetMiB: null === Pe ? -1 : Number((0, Me.f)(Pe))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

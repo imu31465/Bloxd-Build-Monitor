@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7626: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      d: () => kO,
-      h: () => gO,
-      k: () => IO,
-      o: () => zO,
-      p: () => EO
+  7726: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      c: () => le,
+      e: () => Re,
+      i: () => Ye,
+      k: () => Le,
+      m: () => me
     });
-    var TO = MO(1779),
-      SO = MO(7629);
-    const HO = "skyblock_hub";
+    var Me = Ne(1818),
+      qe = Ne(7734);
+    const ye = "skyblock_hub";
 
-    function IO() {
-      var OO;
-      const DO = (0, TO.b)();
-      return DO.gameNameWithVariation !== HO || null === DO.websocketUrl ? null : `${DO.websocketUrl} ${null!==(OO=DO.lobbyName)&&void 0!==OO?OO:""}`
+    function Ye() {
+      var ee;
+      const Pe = (0, Me.e)();
+      return Pe.gameNameWithVariation !== ye || null === Pe.websocketUrl ? null : `${Pe.websocketUrl} ${null!==(ee=Pe.lobbyName)&&void 0!==ee?ee:""}`
     }
-    const uO = new Map([
+    const te = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      kO = "other",
-      aO = new Map;
-    let QO = null,
-      LO = new Map;
+      le = "other",
+      se = new Map;
+    let Qe = null,
+      xe = new Map;
 
-    function gO() {
-      aO.clear(), QO = null
+    function Re() {
+      se.clear(), Qe = null
     }
 
-    function zO(OO, DO, MO, TO) {
-      var HO, gO;
-      const zO = IO();
-      if (null === zO) return;
-      zO !== QO && (aO.clear(), QO = zO);
-      const EO = (0, SO.m)(OO, {}),
-        PO = "string" === typeof EO.opts ? EO.opts : null,
-        xO = "string" === typeof EO.top ? EO.top : null,
-        XO = JSON.stringify(null !== (HO = EO.around) && void 0 !== HO ? HO : null),
-        pO = function(OO) {
-          var DO;
-          const MO = null === (DO = (0, SO.m)(OO, null)) || void 0 === DO ? void 0 : DO.leaderboard;
-          return "string" === typeof MO ? MO : ""
-        }(PO),
-        wO = null !== (gO = uO.get(pO)) && void 0 !== gO ? gO : kO;
-      let CO = LO.get(wO);
-      void 0 === CO && (CO = {
+    function Le(ee, Pe, Ne, Me) {
+      var ye, Re;
+      const Le = Ye();
+      if (null === Le) return;
+      Le !== Qe && (se.clear(), Qe = Le);
+      const me = (0, qe.i)(ee, {}),
+        he = "string" === typeof me.opts ? me.opts : null,
+        ue = "string" === typeof me.top ? me.top : null,
+        He = JSON.stringify(null !== (ye = me.around) && void 0 !== ye ? ye : null),
+        Xe = function(ee) {
+          var Pe;
+          const Ne = null === (Pe = (0, qe.i)(ee, null)) || void 0 === Pe ? void 0 : Pe.leaderboard;
+          return "string" === typeof Ne ? Ne : ""
+        }(he),
+        de = null !== (Re = te.get(Xe)) && void 0 !== Re ? Re : le;
+      let Ve = xe.get(de);
+      void 0 === Ve && (Ve = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, LO.set(wO, CO)), CO.rasters++, CO.pixels += DO * MO, CO.ms += TO;
-      const ZO = aO.get(pO);
-      void 0 === ZO ? CO.first++ : ZO.text === OO ? CO.same++ : ZO.top !== xO ? CO.top++ : ZO.around !== XO ? CO.around++ : CO.opts++, aO.set(pO, {
-        text: OO,
-        top: xO,
-        around: XO
+      }, xe.set(de, Ve)), Ve.rasters++, Ve.pixels += Pe * Ne, Ve.ms += Me;
+      const Fe = se.get(Xe);
+      void 0 === Fe ? Ve.first++ : Fe.text === ee ? Ve.same++ : Fe.top !== ue ? Ve.top++ : Fe.around !== He ? Ve.around++ : Ve.opts++, se.set(Xe, {
+        text: ee,
+        top: ue,
+        around: He
       })
     }
 
-    function EO() {
-      const OO = LO;
-      return LO = new Map, OO
+    function me() {
+      const ee = xe;
+      return xe = new Map, ee
     }
   },
-  7617: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      startBoardRasterDebug: () => PO
+  7724: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      startBoardRasterDebug: () => he
     });
-    var TO = MO(7626);
-    const SO = 6e4,
-      HO = 5,
-      IO = [...TO.c.values(), TO.d];
-    var uO = MO(1687);
-    const kO = 1e3,
-      aO = [];
-    let QO = 0,
-      LO = 0,
-      gO = 0,
-      zO = 0,
-      EO = !1;
+    var Me = Ne(7726);
+    const qe = 6e4,
+      ye = 5,
+      Ye = [...Me.b.values(), Me.c];
+    var te = Ne(1723);
+    const le = 1e3,
+      se = [];
+    let Qe = 0,
+      xe = 0,
+      Re = 0,
+      Le = 0,
+      me = !1;
 
-    function PO() {
-      (0, uO.m)() && (0, uO.s)((() => {
-        XO(), pO()
-      })), zO = Date.now(), document.addEventListener("visibilitychange", (() => {
-        EO ||= document.hidden
-      })), setInterval(xO, kO)
+    function he() {
+      (0, te.q)() && (0, te.B)((() => {
+        He(), Xe()
+      })), Le = Date.now(), document.addEventListener("visibilitychange", (() => {
+        me ||= document.hidden
+      })), setInterval(ue, le)
     }
 
-    function xO() {
-      const OO = Date.now(),
-        DO = Math.max(0, OO - zO);
-      zO = OO;
-      const MO = EO || document.hidden;
-      if (EO = document.hidden, null === (0, TO.k)()) return XO(), void(0, TO.h)();
-      LO += DO, MO && (gO += DO), LO >= SO && XO()
+    function ue() {
+      const ee = Date.now(),
+        Pe = Math.max(0, ee - Le);
+      Le = ee;
+      const Ne = me || document.hidden;
+      if (me = document.hidden, null === (0, Me.i)()) return He(), void(0, Me.e)();
+      xe += Pe, Ne && (Re += Pe), xe >= qe && He()
     }
 
-    function XO() {
-      const OO = (0, TO.p)();
-      if (0 === OO.size && (0 === LO || gO >= LO)) return LO = 0, void(gO = 0);
-      const DO = function(OO) {
+    function He() {
+      const ee = (0, Me.m)();
+      if (0 === ee.size && (0 === xe || Re >= xe)) return xe = 0, void(Re = 0);
+      const Pe = function(ee) {
         let {
-          minute: DO,
-          hubMs: MO,
-          hiddenMs: TO,
-          counts: SO
-        } = OO;
-        const HO = [`boards v1 min=${DO} hubS=${Math.round(MO/1e3)} hidS=${Math.round(TO/1e3)}`];
-        for (const uO of IO) {
-          const OO = SO.get(uO);
-          if (void 0 === OO || 0 === OO.rasters) continue;
-          const DO = (OO.pixels / 1e6).toFixed(1);
-          HO.push(`${uO}=${OO.rasters}/${OO.first}/${OO.same}/${OO.top}/${OO.around}/${OO.opts}/${DO}/${Math.round(OO.ms)}`)
+          minute: Pe,
+          hubMs: Ne,
+          hiddenMs: Me,
+          counts: qe
+        } = ee;
+        const ye = [`boards v1 min=${Pe} hubS=${Math.round(Ne/1e3)} hidS=${Math.round(Me/1e3)}`];
+        for (const te of Ye) {
+          const ee = qe.get(te);
+          if (void 0 === ee || 0 === ee.rasters) continue;
+          const Pe = (ee.pixels / 1e6).toFixed(1);
+          ye.push(`${te}=${ee.rasters}/${ee.first}/${ee.same}/${ee.top}/${ee.around}/${ee.opts}/${Pe}/${Math.round(ee.ms)}`)
         }
-        return 1 === HO.length && HO.push("none"), HO.join(" ")
+        return 1 === ye.length && ye.push("none"), ye.join(" ")
       }({
-        minute: QO,
-        hubMs: LO,
-        hiddenMs: gO,
-        counts: OO
+        minute: Qe,
+        hubMs: xe,
+        hiddenMs: Re,
+        counts: ee
       });
-      QO++, LO = 0, gO = 0, (0, uO.m)() ? (aO.push(DO), aO.length >= HO && pO()) : (0, uO.f)("boards", DO)
+      Qe++, xe = 0, Re = 0, (0, te.q)() ? (se.push(Pe), se.length >= ye && Xe()) : (0, te.l)("boards", Pe)
     }
 
-    function pO() {
-      for (const OO of aO.splice(0))(0, uO.f)("boards", OO)
+    function Xe() {
+      for (const ee of se.splice(0))(0, te.l)("boards", ee)
     }
   },
-  7629: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => PO,
-      i: () => EO,
-      j: () => gO,
-      m: () => QO,
-      p: () => LO
+  7734: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => he,
+      e: () => me,
+      f: () => Re,
+      i: () => Qe,
+      m: () => xe
     });
-    var TO = MO(3911),
-      SO = MO(390);
-    const HO = 1024,
-      IO = 1536,
-      uO = 2 * TO.n + 1,
-      kO = new Intl.NumberFormat("en", {
+    var Me = Ne(3955),
+      qe = Ne(459);
+    const ye = 1024,
+      Ye = 1536,
+      te = 2 * Me.n + 1,
+      le = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      aO = 1.5;
+      se = 1.5;
 
-    function QO(OO, DO, MO) {
-      if ("string" !== typeof OO) return DO;
+    function Qe(ee, Pe, Ne) {
+      if ("string" !== typeof ee) return Pe;
       try {
-        const MO = JSON.parse(OO);
-        return MO && "object" === typeof MO ? MO : DO
-      } catch (TO) {
-        return void 0 !== MO && console.error(`Couldn't parse ${MO}`, TO), DO
+        const Ne = JSON.parse(ee);
+        return Ne && "object" === typeof Ne ? Ne : Pe
+      } catch (Me) {
+        return void 0 !== Ne && console.error(`Couldn't parse ${Ne}`, Me), Pe
       }
     }
 
-    function LO(OO) {
-      return QO(OO, null, "a leaderboard's rows")
+    function xe(ee) {
+      return Qe(ee, null, "a leaderboard's rows")
     }
 
-    function gO(OO, DO) {
-      var MO, TO;
-      return null !== DO && void 0 !== DO ? DO : {
-        status: null !== (MO = OO.status) && void 0 !== MO ? MO : "loading",
-        entries: null !== (TO = OO.entries) && void 0 !== TO ? TO : []
+    function Re(ee, Pe) {
+      var Ne, Me;
+      return null !== Pe && void 0 !== Pe ? Pe : {
+        status: null !== (Ne = ee.status) && void 0 !== Ne ? Ne : "loading",
+        entries: null !== (Me = ee.entries) && void 0 !== Me ? Me : []
       }
     }
 
-    function zO(OO, DO) {
-      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? OO : DO
+    function Le(ee, Pe) {
+      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? ee : Pe
     }
 
-    function EO(OO, DO) {
-      const MO = zO(OO.size, 1);
-      let TO = zO(OO.width, zO(2.5 * MO, 2.5)),
-        SO = zO(OO.height, zO(3.75 * MO, 3.75));
-      Number.isFinite(HO * SO / TO) && Number.isFinite(IO * TO / SO) || (TO = 2.5, SO = 3.75);
-      const uO = SO / TO,
-        kO = Math.max(1, Math.min(HO, DO / uO));
+    function me(ee, Pe) {
+      const Ne = Le(ee.size, 1);
+      let Me = Le(ee.width, Le(2.5 * Ne, 2.5)),
+        qe = Le(ee.height, Le(3.75 * Ne, 3.75));
+      Number.isFinite(ye * qe / Me) && Number.isFinite(Ye * Me / qe) || (Me = 2.5, qe = 3.75);
+      const te = qe / Me,
+        le = Math.max(1, Math.min(ye, Pe / te));
       return {
-        width: TO,
-        height: SO,
-        layoutWidth: Math.max(HO, IO / uO),
-        layoutHeight: Math.max(IO, HO * uO),
-        pixelWidth: Math.round(kO),
-        pixelHeight: Math.round(Math.max(1, Math.min(DO, kO * uO)))
+        width: Me,
+        height: qe,
+        layoutWidth: Math.max(ye, Ye / te),
+        layoutHeight: Math.max(Ye, ye * te),
+        pixelWidth: Math.round(le),
+        pixelHeight: Math.round(Math.max(1, Math.min(Pe, le * te)))
       }
     }
 
-    function PO(OO, DO, MO, IO, QO, LO) {
-      OO.setTransform(1, 0, 0, 1, 0, 0), OO.fillStyle = SO.H.defaultNameTagBackground, OO.fillRect(0, 0, DO, MO), OO.scale(DO / IO.layoutWidth, MO / IO.layoutHeight), OO.translate((IO.layoutWidth - HO) / 2, 0),
-        function(OO, DO, MO, HO) {
-          var IO, QO, LO, gO;
+    function he(ee, Pe, Ne, Ye, Qe, xe) {
+      ee.setTransform(1, 0, 0, 1, 0, 0), ee.fillStyle = qe.x.defaultNameTagBackground, ee.fillRect(0, 0, Pe, Ne), ee.scale(Pe / Ye.layoutWidth, Ne / Ye.layoutHeight), ee.translate((Ye.layoutWidth - ye) / 2, 0),
+        function(ee, Pe, Ne, ye) {
+          var Ye, Qe, xe, Re;
           const {
-            top: zO,
-            around: EO,
-            showPlayerText: PO,
-            localPlayerDbId: pO
-          } = MO, {
-            whiteUiText: wO,
-            grayUiText: CO,
-            yellowUiText: ZO
-          } = SO.H;
-          OO.textBaseline = "middle";
-          const KO = function(DO, MO, TO, SO, HO, IO) {
-              let uO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              OO.font = `bold ${SO}px 'Jetbrains Mono', monospace`, OO.fillStyle = HO, OO.textAlign = uO;
-              let kO = DO.replace(/[\r\n\t]/g, " ");
-              if (OO.measureText(kO).width > IO) {
-                for (; kO.length > 0 && OO.measureText(`${kO}\u2026`).width > IO;) kO = kO.slice(0, -1);
-                kO += "\u2026"
+            top: Le,
+            around: me,
+            showPlayerText: he,
+            localPlayerDbId: Xe
+          } = Ne, {
+            whiteUiText: de,
+            grayUiText: Ve,
+            yellowUiText: Fe
+          } = qe.x;
+          ee.textBaseline = "middle";
+          const Se = function(Pe, Ne, Me, qe, ye, Ye) {
+              let te = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ee.font = `bold ${qe}px 'Jetbrains Mono', monospace`, ee.fillStyle = ye, ee.textAlign = te;
+              let le = Pe.replace(/[\r\n\t]/g, " ");
+              if (ee.measureText(le).width > Ye) {
+                for (; le.length > 0 && ee.measureText(`${le}\u2026`).width > Ye;) le = le.slice(0, -1);
+                le += "\u2026"
               }
-              OO.fillText(kO, MO, TO)
+              ee.fillText(le, Ne, Me)
             },
-            UO = DO => {
-              OO.fillStyle = wO, OO.globalAlpha = .15, OO.fillRect(24, DO, 976, 2), OO.globalAlpha = 1
+            Ze = Pe => {
+              ee.fillStyle = de, ee.globalAlpha = .15, ee.fillRect(24, Pe, 976, 2), ee.globalAlpha = 1
             },
-            sO = null === pO ? null : (0, SO.zc)(pO),
-            AO = OO => null !== sO && OO.playerHash === sO,
-            RO = xO(zO.entries, TO.q),
-            jO = "ready" === zO.status && RO.length > 0,
-            eO = null === EO ? [] : xO(EO.entries, uO),
-            yO = RO.some(AO),
-            iO = null === EO ? null : function(OO) {
-              const DO = OO;
-              if (!DO || !Number.isFinite(DO.rank) || !Number.isFinite(DO.tied) || !Number.isFinite(DO.total)) return null;
-              return DO
-            }(EO.standing),
-            YO = eO.find(AO),
-            WO = RO.find(AO),
-            fO = null === iO || void 0 === YO ? null : {
-              value: YO.value,
-              rank: iO.rank
+            je = null === Xe ? null : (0, qe.gc)(Xe),
+            Ke = ee => null !== je && ee.playerHash === je,
+            ze = ue(Le.entries, Me.p),
+            We = "ready" === Le.status && ze.length > 0,
+            ke = null === me ? [] : ue(me.entries, te),
+            De = ze.some(Ke),
+            Je = null === me ? null : function(ee) {
+              const Pe = ee;
+              if (!Pe || !Number.isFinite(Pe.rank) || !Number.isFinite(Pe.tied) || !Number.isFinite(Pe.total)) return null;
+              return Pe
+            }(me.standing),
+            ve = ke.find(Ke),
+            pe = ze.find(Ke),
+            Ae = null === Je || void 0 === ve ? null : {
+              value: ve.value,
+              rank: Je.rank
             },
-            NO = XO(RO, void 0 === WO || WO.value === (null === fO || void 0 === fO ? void 0 : fO.value) ? fO : null),
-            lO = XO(eO, fO),
-            dO = (OO, DO) => {
-              const MO = OO.findIndex(AO);
-              return MO >= 0 ? DO[MO] : null
+            ne = He(ze, void 0 === pe || pe.value === (null === Ae || void 0 === Ae ? void 0 : Ae.value) ? Ae : null),
+            Ue = He(ke, Ae),
+            we = (ee, Pe) => {
+              const Ne = ee.findIndex(Ke);
+              return Ne >= 0 ? Pe[Ne] : null
             },
-            qO = null !== (IO = null !== (QO = null === iO || void 0 === iO ? void 0 : iO.rank) && void 0 !== QO ? QO : dO(eO, lO)) && void 0 !== IO ? IO : dO(RO, NO);
-          OO.font = "bold 34px 'Jetbrains Mono', monospace";
-          const hO = [...jO ? NO : [], ...yO ? [] : lO],
-            rO = Math.min(280, Math.max(0, ...hO.map((DO => OO.measureText(kO.format(DO)).width)))),
-            cO = rO <= 80,
-            JO = cO ? 80 : 32 + rO,
-            BO = cO ? 148 : JO + 28,
-            mO = 660 - BO;
-          KO(`TOP ${TO.q}  /  ALL TIME`, 24, 52, 28, CO, 976), KO(PO ? String(null !== (LO = DO.title) && void 0 !== LO ? LO : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wO, 976), KO("RANK", 32, 174, 28, CO, BO - 40), KO("PLAYER", BO, 174, 28, CO, mO), KO(PO ? String(null !== (gO = DO.scoreLabel) && void 0 !== gO ? gO : "Score").slice(0, 24) : "Score", 992, 174, 28, CO, 304, "right"), UO(202);
-          const FO = (HO - 232) / (TO.q + aO + uO),
-            tO = 208 + TO.q * FO,
-            oO = tO + aO * FO,
-            vO = (DO, MO, TO, SO) => {
-              const HO = AO(DO);
-              OO.fillStyle = HO ? ZO : wO, OO.globalAlpha = HO ? .15 : SO ? .035 : 0, OO.fillRect(24, TO - FO / 2 + 1, 976, FO - 2), OO.globalAlpha = 1;
-              const IO = HO ? ZO : wO;
-              KO(kO.format(MO), JO, TO, 34, IO, cO ? 80 : rO, cO ? "center" : "right"), KO(PO ? String(DO.name).slice(0, 64) : "Player", BO, TO, 34, IO, mO);
-              const uO = kO.format(DO.value);
-              KO(OO.measureText(uO).width > 304 ? DO.value.toExponential(6) : uO, 992, TO, 34, IO, 304, "right")
+            Ee = null !== (Ye = null !== (Qe = null === Je || void 0 === Je ? void 0 : Je.rank) && void 0 !== Qe ? Qe : we(ke, Ue)) && void 0 !== Ye ? Ye : we(ze, ne);
+          ee.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Te = [...We ? ne : [], ...De ? [] : Ue],
+            oe = Math.min(280, Math.max(0, ...Te.map((Pe => ee.measureText(le.format(Pe)).width)))),
+            ge = oe <= 80,
+            Ge = ge ? 80 : 32 + oe,
+            re = ge ? 148 : Ge + 28,
+            Be = 660 - re;
+          Se(`TOP ${Me.p}  /  ALL TIME`, 24, 52, 28, Ve, 976), Se(he ? String(null !== (xe = Pe.title) && void 0 !== xe ? xe : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, de, 976), Se("RANK", 32, 174, 28, Ve, re - 40), Se("PLAYER", re, 174, 28, Ve, Be), Se(he ? String(null !== (Re = Pe.scoreLabel) && void 0 !== Re ? Re : "Score").slice(0, 24) : "Score", 992, 174, 28, Ve, 304, "right"), Ze(202);
+          const Ce = (ye - 232) / (Me.p + se + te),
+            fe = 208 + Me.p * Ce,
+            Ie = fe + se * Ce,
+            ie = (Pe, Ne, Me, qe) => {
+              const ye = Ke(Pe);
+              ee.fillStyle = ye ? Fe : de, ee.globalAlpha = ye ? .15 : qe ? .035 : 0, ee.fillRect(24, Me - Ce / 2 + 1, 976, Ce - 2), ee.globalAlpha = 1;
+              const Ye = ye ? Fe : de;
+              Se(le.format(Ne), Ge, Me, 34, Ye, ge ? 80 : oe, ge ? "center" : "right"), Se(he ? String(Pe.name).slice(0, 64) : "Player", re, Me, 34, Ye, Be);
+              const te = le.format(Pe.value);
+              Se(ee.measureText(te).width > 304 ? Pe.value.toExponential(6) : te, 992, Me, 34, Ye, 304, "right")
             };
-          if (jO)
-            for (const [TO, SO] of RO.entries()) vO(SO, NO[TO], 208 + (TO + .5) * FO, TO % 2 === 0);
+          if (We)
+            for (const [Me, qe] of ze.entries()) ie(qe, ne[Me], 208 + (Me + .5) * Ce, Me % 2 === 0);
           else {
-            const OO = "error" === zO.status,
-              DO = OO ? "Couldn't load leaderboard" : "ready" === zO.status ? "No scores yet" : "Loading leaderboard\u2026",
-              MO = OO ? "Trying again shortly" : "ready" === zO.status ? "Be the first on the board!" : "Fetching the top players",
-              TO = (208 + tO) / 2;
-            KO(DO, 512, TO - 28, 40, OO ? SO.H.redUiText : wO, 960, "center"), KO(MO, 512, TO + 27, 30, CO, 960, "center")
+            const ee = "error" === Le.status,
+              Pe = ee ? "Couldn't load leaderboard" : "ready" === Le.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Ne = ee ? "Trying again shortly" : "ready" === Le.status ? "Be the first on the board!" : "Fetching the top players",
+              Me = (208 + fe) / 2;
+            Se(Pe, 512, Me - 28, 40, ee ? qe.x.redUiText : de, 960, "center"), Se(Ne, 512, Me + 27, 30, Ve, 960, "center")
           }
-          const VO = tO + aO * FO / 2;
-          if (null === qO) UO(VO);
+          const Oe = fe + se * Ce / 2;
+          if (null === Ee) Ze(Oe);
           else {
-            const DO = null === iO ? 0 : iO.tied - 1,
-              MO = `YOUR RANK #${kO.format(qO)}${null===iO?"":` of ${kO.format(iO.total)}`}`;
-            OO.font = "bold 36px 'Jetbrains Mono', monospace";
-            const TO = Math.max(20, Math.min(36, Math.floor(34560 / OO.measureText(MO).width)));
-            KO(MO, 512, VO - (DO > 0 ? 15 : 0), TO, ZO, 960, "center"), DO > 0 && KO(`Tied with ${kO.format(DO)} other${1===DO?"":"s"}`, 512, VO + 24, 24, CO, 960, "center")
+            const Pe = null === Je ? 0 : Je.tied - 1,
+              Ne = `YOUR RANK #${le.format(Ee)}${null===Je?"":` of ${le.format(Je.total)}`}`;
+            ee.font = "bold 36px 'Jetbrains Mono', monospace";
+            const Me = Math.max(20, Math.min(36, Math.floor(34560 / ee.measureText(Ne).width)));
+            Se(Ne, 512, Oe - (Pe > 0 ? 15 : 0), Me, Fe, 960, "center"), Pe > 0 && Se(`Tied with ${le.format(Pe)} other${1===Pe?"":"s"}`, 512, Oe + 24, 24, Ve, 960, "center")
           }
-          if (null === EO) return;
-          const bO = oO + uO * FO / 2;
-          if (yO) KO(`You're in the top ${TO.q}!`, 512, bO, 40, ZO, 960, "center");
-          else if (0 === eO.length) KO("You're not on this board yet", 512, bO, 34, CO, 960, "center");
+          if (null === me) return;
+          const ce = Ie + te * Ce / 2;
+          if (De) Se(`You're in the top ${Me.p}!`, 512, ce, 40, Fe, 960, "center");
+          else if (0 === ke.length) Se("You're not on this board yet", 512, ce, 34, Ve, 960, "center");
           else
-            for (const [TO, SO] of eO.entries()) vO(SO, lO[TO], oO + (TO + .5) * FO, TO % 2 === 0)
-        }(OO, QO, LO, IO.layoutHeight)
+            for (const [Me, qe] of ke.entries()) ie(qe, Ue[Me], Ie + (Me + .5) * Ce, Me % 2 === 0)
+        }(ee, Qe, xe, Ye.layoutHeight)
     }
 
-    function xO(OO, DO) {
-      return Array.isArray(OO) ? OO.slice(0, DO).filter((OO => OO && Number.isFinite(OO.rank) && Number.isFinite(OO.value))) : []
+    function ue(ee, Pe) {
+      return Array.isArray(ee) ? ee.slice(0, Pe).filter((ee => ee && Number.isFinite(ee.rank) && Number.isFinite(ee.value))) : []
     }
 
-    function XO(OO, DO) {
-      const MO = [];
-      let TO = !1;
-      return OO.forEach(((SO, HO) => {
-        if (null !== DO && SO.value === DO.value) return void MO.push(DO.rank);
-        const IO = HO > 0 && SO.value === OO[HO - 1].value;
-        IO || (TO = 0 === HO && 1 !== SO.rank), MO.push(IO && !TO ? MO[HO - 1] : SO.rank)
-      })), MO
+    function He(ee, Pe) {
+      const Ne = [];
+      let Me = !1;
+      return ee.forEach(((qe, ye) => {
+        if (null !== Pe && qe.value === Pe.value) return void Ne.push(Pe.rank);
+        const Ye = ye > 0 && qe.value === ee[ye - 1].value;
+        Ye || (Me = 0 === ye && 1 !== qe.rank), Ne.push(Ye && !Me ? Ne[ye - 1] : qe.rank)
+      })), Ne
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

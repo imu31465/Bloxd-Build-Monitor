@@ -1,213 +1,220 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  12868: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => lD
+  12967: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => UP
     });
-    var TO = MO(2014),
-      SO = MO(13),
-      HO = MO(7228),
-      IO = MO(63),
-      uO = MO(1926);
-    var kO = MO(2601),
-      aO = MO(2005),
-      QO = MO(1804),
-      LO = MO(1489),
-      gO = MO(12872),
-      zO = MO(12880),
-      EO = MO(12886),
-      PO = MO(3053),
-      xO = MO(662),
-      XO = MO(1415),
-      pO = MO(1487),
-      wO = MO(18),
-      CO = MO(1538),
-      ZO = MO(2341),
-      KO = MO(96),
-      UO = MO(761),
-      sO = MO(2895),
-      AO = MO(1770),
-      RO = MO(1913);
-    const jO = new Set(["Escape", "Shift", "Control", "Alt", "AltGraph", "Meta", "CapsLock", "Fn", "FnLock", "NumLock", "ScrollLock", "Hyper", "Super", "Symbol", "SymbolLock"]);
+    var Me = Ne(2034),
+      qe = Ne(23),
+      ye = Ne(7308),
+      Ye = Ne(64),
+      te = Ne(1966);
+    var le = Ne(2640),
+      se = Ne(2028),
+      Qe = Ne(1834),
+      xe = Ne(1535),
+      Re = Ne(12975),
+      Le = Ne(12978),
+      me = Ne(12983),
+      he = Ne(3112),
+      ue = Ne(742),
+      He = Ne(1464),
+      Xe = Ne(1530),
+      de = Ne(29),
+      Ve = Ne(1583),
+      Fe = Ne(2398),
+      Se = Ne(99),
+      Ze = Ne(846),
+      je = Ne(2991),
+      Ke = Ne(1802),
+      ze = Ne(1955),
+      We = Ne(6161);
 
-    function eO(OO) {
-      return !/^F\d+$/.test(OO.key) && function(OO) {
-        if (jO.has(OO.key) || "Tab" === OO.key || OO.repeat || OO.isComposing || OO.ctrlKey || OO.altKey || OO.metaKey) return !1;
-        const DO = OO.target;
-        return !(DO instanceof Element) || !(DO instanceof HTMLInputElement || DO instanceof HTMLTextAreaElement || DO instanceof HTMLElement && DO.isContentEditable)
-      }(OO)
+    function ke() {
+      (0, ze.f)();
+      const ee = () => {
+          setTimeout(ze.x, 0)
+        },
+        Pe = Pe => {
+          (function(ee) {
+            return !/^F\d+$/.test(ee.key) && (0, We.d)(ee)
+          })(Pe) && ee()
+        };
+      return window.addEventListener("click", ee), window.addEventListener("keydown", Pe), () => {
+        window.removeEventListener("click", ee), window.removeEventListener("keydown", Pe)
+      }
     }
-    var yO = MO(6375),
-      iO = MO(6955),
-      YO = MO(6788),
-      WO = MO(6693),
-      fO = MO(6162),
-      NO = MO(3073),
-      lO = MO(107),
-      dO = MO(12892),
-      qO = MO(111),
-      hO = MO(374),
-      rO = MO(685),
-      cO = MO(6714),
-      JO = MO(372),
-      BO = MO(1989),
-      mO = MO(1809),
-      FO = MO(12902),
-      tO = MO(5964),
-      oO = MO(1386);
+    var De = Ne(6448),
+      Je = Ne(7016),
+      ve = Ne(6831),
+      pe = Ne(6745),
+      Ae = Ne(6287),
+      ne = Ne(3123),
+      Ue = Ne(120),
+      we = Ne(12989),
+      Ee = Ne(124),
+      Te = Ne(445),
+      oe = Ne(767),
+      ge = Ne(6776),
+      Ge = Ne(437),
+      re = Ne(2006),
+      Be = Ne(1838),
+      Ce = Ne(13003),
+      fe = Ne(6076),
+      Ie = Ne(1411);
 
-    function vO() {
-      (0, IO.useEffect)((() => {
-        tO.e.skipPlayWait()
+    function ie() {
+      (0, Ye.useEffect)((() => {
+        fe.d.skipPlayWait()
       }), [])
     }
 
-    function VO(OO) {
+    function Oe(ee) {
       let {
-        onApply: DO,
-        onSkip: MO
-      } = OO;
+        onApply: Pe,
+        onSkip: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, LO.E)();
-      return vO(), (0, oO.jsx)(mO.h, {
+        t: Me
+      } = (0, xe.D)();
+      return ie(), (0, Ie.jsx)(Be.m, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, oO.jsxs)("div", {
+        subtitle: (0, Ie.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [TO("customTexturePack:downloadPrompt"), (0, oO.jsx)("div", {
+          children: [Me("customTexturePack:downloadPrompt"), (0, Ie.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: TO("customTexturePack:authorWarning")
-          }), (0, oO.jsx)("div", {
+            children: Me("customTexturePack:authorWarning")
+          }), (0, Ie.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: TO("customTexturePack:existingPackSaved")
+            children: Me("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: DO
+          onClick: Pe
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: MO
+          onClick: Ne
         }
       })
     }
 
-    function bO(OO) {
+    function ce(ee) {
       let {
-        onRetry: DO,
-        onSkip: MO
-      } = OO;
-      return vO(), (0, oO.jsx)(mO.h, {
+        onRetry: Pe,
+        onSkip: Ne
+      } = ee;
+      return ie(), (0, Ie.jsx)(Be.m, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: DO
+          onClick: Pe
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: MO
+          onClick: Ne
         }
       })
     }
-    async function GO(OO, DO) {
-      let MO = !1;
-      const TO = QO.NotificationProvider.showCustomPopup({
-          body: DO => OO((() => {
-            MO = !0, DO()
-          }), DO),
+    async function ae(ee, Pe) {
+      let Ne = !1;
+      const Me = Qe.NotificationProvider.showCustomPopup({
+          body: Pe => ee((() => {
+            Ne = !0, Pe()
+          }), Pe),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        SO = () => {
-          TO.tearDownNotification()
+        qe = () => {
+          Me.tearDownNotification()
         };
-      return null === DO || void 0 === DO || DO.addEventListener("abort", SO, {
+      return null === Pe || void 0 === Pe || Pe.addEventListener("abort", qe, {
         once: !0
-      }), await TO.getResult(), null === DO || void 0 === DO || DO.removeEventListener("abort", SO), MO && !(null !== DO && void 0 !== DO && DO.aborted)
+      }), await Me.getResult(), null === Pe || void 0 === Pe || Pe.removeEventListener("abort", qe), Ne && !(null !== Pe && void 0 !== Pe && Pe.aborted)
     }
 
-    function nO() {
-      return GO(((OO, DO) => (0, oO.jsx)(VO, {
-        onApply: OO,
-        onSkip: DO
+    function be() {
+      return ae(((ee, Pe) => (0, Ie.jsx)(Oe, {
+        onApply: ee,
+        onSkip: Pe
       })))
     }
-    nO.failed = (OO, DO) => {
-      return (0, BO.f)(DO) ? Promise.resolve(!1) : GO(((OO, DO) => (0, oO.jsx)(bO, {
-        onRetry: OO,
-        onSkip: DO
-      })), MO);
-      var MO
+    be.failed = (ee, Pe) => {
+      return (0, re.e)(Pe) ? Promise.resolve(!1) : ae(((ee, Pe) => (0, Ie.jsx)(ce, {
+        onRetry: ee,
+        onSkip: Pe
+      })), Ne);
+      var Ne
     };
-    let OD = {
+    let eP = {
       wanted: !1
     };
-    let DD = null;
+    let PP = null;
 
-    function MD(OO) {
-      OO.setGamePackConfirm(nO), DD = OO
+    function NP(ee) {
+      ee.setGamePackConfirm(be), PP = ee
     }
-    var TD = MO(1158),
-      SD = MO(6703),
-      HD = MO(6679),
-      ID = MO(2420),
-      uD = MO(12909),
-      kD = MO(2386),
-      aD = MO(12913),
-      QD = MO(2969),
-      LD = MO(12921),
-      gD = MO(6442);
-    class zD extends Error {
+    var MP = Ne(1210),
+      qP = Ne(6766),
+      yP = Ne(6733),
+      YP = Ne(2459),
+      tP = Ne(13010),
+      lP = Ne(2429),
+      sP = Ne(13012),
+      QP = Ne(3044),
+      xP = Ne(13020),
+      RP = Ne(6521);
+    class LP extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var ED = MO(7298),
-      PD = MO(12927),
-      xD = MO(1624),
-      XD = MO(2332),
-      pD = MO(12935),
-      wD = MO(1105),
-      CD = MO(12941),
-      ZD = MO(1981),
-      KD = MO(1121),
-      UD = MO(3300),
-      sD = MO(748);
+    var mP = Ne(7378),
+      hP = Ne(13025),
+      uP = Ne(1668),
+      HP = Ne(2393),
+      XP = Ne(13029),
+      dP = Ne(1150),
+      VP = Ne(13033),
+      FP = Ne(2e3),
+      SP = Ne(1167),
+      ZP = Ne(3337),
+      jP = Ne(827);
 
-    function AD() {
-      !(0, sD.e)("portrait_fov_v1") && (0, KD.l)() && ((0, sD.j)("portrait_fov_v1"), (0, UD.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, ZD.flushClientAnalyticsEvents)())
+    function KP() {
+      !(0, jP.h)("portrait_fov_v1") && (0, SP.i)() && ((0, jP.m)("portrait_fov_v1"), (0, ZP.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, FP.flushClientAnalyticsEvents)())
     }
-    var RD = MO(1093);
+    var zP = Ne(1136);
 
-    function jD(OO, DO, MO) {
-      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dO.f)();
-      const SO = (0, dO.c)((0, lO.b)(OO, DO), TO);
-      return void 0 === MO ? SO : (0, lO.k)(SO, MO)
+    function WP(ee, Pe, Ne) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, we.h)();
+      const qe = (0, we.g)((0, Ue.c)(ee, Pe), Me);
+      return void 0 === Ne ? qe : (0, Ue.p)(qe, Ne)
     }
 
-    function eD() {
-      kO.gameBridge.send("setLookSensitivity", (0, CD.e)())
+    function kP() {
+      le.gameBridge.send("setLookSensitivity", (0, VP.e)())
     }
-    const yD = 45e3;
+    const DP = 45e3;
 
-    function iD(OO) {
-      return PO.e.setupDiscordLobby(OO, "classic").then((() => ({
+    function JP(ee) {
+      return he.c.setupDiscordLobby(ee, "classic").then((() => ({
         next: "matchmake",
-        discordContext: OO
-      }))).catch((OO => (console.error("Failed to setup discord lobby", OO), {
+        discordContext: ee
+      }))).catch((ee => (console.error("Failed to setup discord lobby", ee), {
         next: "back"
       })))
     }
 
-    function YD(OO) {
-      switch (OO.next) {
+    function vP(ee) {
+      switch (ee.next) {
         case "joinWithContext":
-          return iD(OO.discordContext);
+          return JP(ee.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -219,558 +226,547 @@ export const modules = {
       }
     }
 
-    function WD(OO) {
-      if (null === OO || void 0 === OO || !OO.isError()) return !1;
-      const DO = OO.asError();
-      return DO.code === xO.l.REQUEST_TO_MATCHMAKING && !(0, XD.d)(DO.debugResult.error)
+    function pP(ee) {
+      if (null === ee || void 0 === ee || !ee.isError()) return !1;
+      const Pe = ee.asError();
+      return Pe.code === ue.m.REQUEST_TO_MATCHMAKING && !(0, HP.d)(Pe.debugResult.error)
     }
 
-    function fD(OO) {
-      return !0 === (null === OO || void 0 === OO ? void 0 : OO.isError()) && !0 === OO.asError().debugResult.serverWaitEnded
+    function AP(ee) {
+      return !0 === (null === ee || void 0 === ee ? void 0 : ee.isError()) && !0 === ee.asError().debugResult.serverWaitEnded
     }
-    async function ND(OO, DO, MO, TO) {
-      const IO = (0, ED.Q)(DO);
-      async function uO(OO, DO, MO, uO) {
-        if (uO.aborted) return null;
-        null === SO.e.get("gameEntrySource") && (0, SO.l)("directPlayUrl"), (0, FO.loadWasmPlay)().catch((() => {})), SO.e.set({
+    async function nP(ee, Pe, Ne, Me) {
+      const Ye = (0, mP.H)(Pe);
+      async function te(ee, Pe, Ne, te) {
+        if (te.aborted) return null;
+        null === qe.d.get("gameEntrySource") && (0, qe.l)("directPlayUrl"), (0, Ce.loadWasmPlay)().catch((() => {})), qe.d.set({
           gameState: "findingLobby"
-        }), wO.k.kL("loadingScreenState", "loadingPage:findingLobby");
-        const aO = await XO.userContextManager.getCurrentUserContext();
-        aO.markTrafficCodeWanted(), aO.playerHasRank("admin") || kO.gameBridge.send("setRequestedReview", null), kO.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: DO,
-          discordContext: OO instanceof hO.e ? OO.getSerialisableParams() : null
+        }), de.l.Dx("loadingScreenState", "loadingPage:findingLobby");
+        const se = await He.userContextManager.getCurrentUserContext();
+        se.markTrafficCodeWanted(), se.playerHasRank("admin") || le.gameBridge.send("setRequestedReview", null), le.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: Pe,
+          discordContext: ee instanceof Te.h ? ee.getSerialisableParams() : null
         });
-        const QO = tO.e.playInputAt();
-        (0, ID.h)(null !== QO && void 0 !== QO ? QO : performance.now()), TO.fromTap = null !== QO, TO.mark("phase_join_started");
-        const LO = await async function(OO, DO, MO, TO, SO, IO, uO) {
+        const Qe = fe.d.playInputAt();
+        (0, YP.h)(null !== Qe && void 0 !== Qe ? Qe : performance.now()), Me.fromTap = null !== Qe, Me.mark("phase_join_started");
+        const xe = await async function(ee, Pe, Ne, Me, qe, Ye, te) {
           try {
-            await (0, RD.k)(HO.reqLibsLoadedPromise, yD, "Required libraries timed out")
-          } catch (kO) {
-            const OO = kO instanceof RD.e ? `Required libraries still loading after ${yD/1e3} s: ${(0,HO.requiredLibsPending)().join(", ")}` : kO.toString();
-            return CO.d.errorWithCode(OO, xO.l.LOAD_REQUIRED_LIBS, {
-              error: kO,
+            await (0, zP.m)(ye.reqLibsLoadedPromise, DP, "Required libraries timed out")
+          } catch (le) {
+            const ee = le instanceof zP.h ? `Required libraries still loading after ${DP/1e3} s: ${(0,ye.requiredLibsPending)().join(", ")}` : le.toString();
+            return Ve.e.errorWithCode(ee, ue.m.LOAD_REQUIRED_LIBS, {
+              error: le,
               severity: "medium"
             })
           }
-          return wO.k.kL("matchmakeAndPlayStepCompleted", {
-            step: xO.l.LOAD_REQUIRED_LIBS,
+          return de.l.Dx("matchmakeAndPlayStepCompleted", {
+            step: ue.m.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), uO.mark("phase_libs"), (0, HO.matchmakeAndPlayMaybeUnloaded)(OO, DO, MO, TO, SO, IO, uO)
-        }(OO, DO, MO, aO, uO, IO, TO), gO = LO.isError() ? LO.asError() : null;
-        if (uO.aborted) return gO && (0, aD.e)(LO), kO.gameBridge.send("leaveGame", {
+          }), te.mark("phase_libs"), (0, ye.matchmakeAndPlayMaybeUnloaded)(ee, Pe, Ne, Me, qe, Ye, te)
+        }(ee, Pe, Ne, se, te, Ye, Me), Re = xe.isError() ? xe.asError() : null;
+        if (te.aborted) return Re && (0, sP.i)(xe), le.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== gO && void 0 !== gO && gO.debugResult.WO) return console.log("Join cancelled:", gO.message), null;
-        if (gO) return LO;
+        if (null !== Re && void 0 !== Re && Re.debugResult.fN) return console.log("Join cancelled:", Re.message), null;
+        if (Re) return xe;
         const {
-          gameNameWithVariation: zO,
-          lobbyName: EO
-        } = LO.getValue();
-        return eD(), (0, xD.fb)().setGameViewShown(!0), aO.recordJoin(zO, EO), (0, cO.g)(zO), (0, AO._)(), LO
+          gameNameWithVariation: Le,
+          lobbyName: me
+        } = xe.getValue();
+        return kP(), (0, uP.eb)().setGameViewShown(!0), se.recordJoin(Le, me), (0, ge.f)(Le), (0, Ke.ab)(), xe
       }
-      return IO && (0, SO.l)("updateRejoin"), (0, QD.l)((async SO => {
-        TO.mark("phase_prepared");
-        const HO = pO.l.waitOnCheckFromPlay();
+      return Ye && (0, qe.l)("updateRejoin"), (0, QP.o)((async qe => {
+        Me.mark("phase_prepared");
+        const ye = Xe.k.waitOnCheckFromPlay();
         try {
-          var aO;
-          let TO = OO,
-            HO = await uO(TO, DO, MO, SO);
-          for (let OO = 0; IO && OO < ED.h; OO++) {
-            if (fD(HO)) {
-              if ("string" !== typeof TO || !(0, JO.H)(TO)) break;
-              OO = ED.h - 1, (0, PD.m)(SO)
+          var se;
+          let Me = ee,
+            ye = await te(Me, Pe, Ne, qe);
+          for (let ee = 0; Ye && ee < mP.j; ee++) {
+            if (AP(ye)) {
+              if ("string" !== typeof Me || !(0, Ge.z)(Me)) break;
+              ee = mP.j - 1, (0, hP.n)(qe)
             }
-            if (!WD(HO) || !await (0, ED.S)((0, ED.p)(OO), SO)) break;
-            TO = (0, ED.t)(TO, OO + 1, "string" === typeof TO && (0, JO.H)(TO)), HO = await uO(TO, DO, MO, SO)
+            if (!pP(ye) || !await (0, mP.I)((0, mP.o)(ee), qe)) break;
+            Me = (0, mP.q)(Me, ee + 1, "string" === typeof Me && (0, Ge.z)(Me)), ye = await te(Me, Pe, Ne, qe)
           }
-          return null !== (aO = HO) && void 0 !== aO && aO.isError() && (0, aD.e)(HO), HO
-        } catch (QO) {
-          if ((0, kD.reportClientError)("matchmake_failed", QO, "unexpected"), kO.gameBridge.send("leaveGame", {
-              reloadPath: SO.aborted ? null : "/"
-            }), SO.aborted) return null;
-          throw QO
+          return null !== (se = ye) && void 0 !== se && se.isError() && (0, sP.i)(ye), ye
+        } catch (Qe) {
+          if ((0, lP.reportClientError)("matchmake_failed", Qe, "unexpected"), le.gameBridge.send("leaveGame", {
+              reloadPath: qe.aborted ? null : "/"
+            }), qe.aborted) return null;
+          throw Qe
         } finally {
-          HO()
+          ye()
         }
-      }), (async OO => {
-        var MO;
-        if (IO) return;
-        const TO = (0, AO.N)();
-        null !== TO && (await TO, OO.aborted) || (null !== (MO = qO.c[DO]) && void 0 !== MO && MO.playAdBeforeMatchmaking ? (tO.e.skipPlayWait(), await new Promise((OO => {
-          (0, AO.mb)((() => {
-            OO(!0)
+      }), (async ee => {
+        var Ne;
+        if (Ye) return;
+        const Me = (0, Ke.L)();
+        null !== Me && (await Me, ee.aborted) || (null !== (Ne = Ee.d[Pe]) && void 0 !== Ne && Ne.playAdBeforeMatchmaking ? (fe.d.skipPlayWait(), await new Promise((ee => {
+          (0, Ke.sb)((() => {
+            ee(!0)
           }), "video_start")
-        }))) : (0, AO.mb)((() => {}), "video_start"))
+        }))) : (0, Ke.sb)((() => {}), "video_start"))
       }))
     }
 
-    function lD() {
+    function UP() {
       const {
-        t: OO
-      } = (0, LO.E)(), DO = (0, aO.useNavigatePreserveSearch)(), MO = (0, TO.s)(), PO = (0, TO.z)(), pO = (0, IO.useRef)({
-        t: OO,
-        navigate: DO
+        t: ee
+      } = (0, xe.D)(), Pe = (0, se.useNavigatePreserveSearch)(), Ne = (0, Me.s)(), he = (0, Me.C)(), Xe = (0, Ye.useRef)({
+        t: ee,
+        navigate: Pe
       });
-      pO.current = {
-        t: OO,
-        navigate: DO
+      Xe.current = {
+        t: ee,
+        navigate: Pe
       };
-      const jO = (0, IO.useRef)("");
-      jO.current = MO.pathname + MO.search;
+      const We = (0, Ye.useRef)("");
+      We.current = Ne.pathname + Ne.search;
       const {
-        gameState: lO,
-        clientEscMenuOptions: hO
-      } = (0, SO.n)(["gameState", "clientEscMenuOptions"]), cO = (0, IO.useRef)(null), BO = (0, IO.useRef)(!1), mO = (0, IO.useRef)(!1), [vO, VO] = (0, IO.useState)(0);
-      (0, uO.f)(xD.b, (() => {
-        mO.current = !0, VO((OO => OO + 1))
-      })), (0, IO.useEffect)((() => () => {
-        wO.k.kL("leftPlayPage")
-      }), []), (0, QD.p)(), (0, QD.s)(), (0, IO.useEffect)((() => {
-        let OO = !0;
-        return (0, FO.loadWasmPlay)().then((DO => {
-          OO && MD(DO)
+        gameState: Ue,
+        clientEscMenuOptions: Te
+      } = (0, qe.m)(["gameState", "clientEscMenuOptions"]), ge = (0, Ye.useRef)(null), re = (0, Ye.useRef)(!1), Be = (0, Ye.useRef)(!1), [ie, Oe] = (0, Ye.useState)(0);
+      (0, te.i)(uP.c, (() => {
+        Be.current = !0, Oe((ee => ee + 1))
+      })), (0, Ye.useEffect)((() => () => {
+        de.l.Dx("leftPlayPage")
+      }), []), (0, QP.q)(), (0, QP.t)(), (0, Ye.useEffect)((() => {
+        let ee = !0;
+        return (0, Ce.loadWasmPlay)().then((Pe => {
+          ee && NP(Pe)
         })).catch((() => {})), () => {
-          var DO;
-          OO = !1, OD.wanted = !1, null === (DO = DD) || void 0 === DO || DO.setGamePackConfirm(null), DD = null
+          var Pe;
+          ee = !1, eP.wanted = !1, null === (Pe = PP) || void 0 === Pe || Pe.setGamePackConfirm(null), PP = null
         }
-      }), []), (0, IO.useEffect)((() => {
-        var OO, DO, TO, IO;
-        const uO = mO.current;
-        mO.current = !1;
+      }), []), (0, Ye.useEffect)((() => {
+        var ee, Pe, Me, Ye;
+        const te = Be.current;
+        Be.current = !1;
         const {
-          t: LO,
-          navigate: RO
-        } = pO.current, eO = (0, TD.n)(PO, MO.search);
-        if (PO.lobbyName && !new URLSearchParams(MO.search).has("lobby")) return void RO(jD(eO.gameNameWithVariation, eO.lobbyName, eO.review), {
+          t: xe,
+          navigate: ze
+        } = Xe.current, ke = (0, MP.k)(he, Ne.search);
+        if (he.lobbyName && !new URLSearchParams(Ne.search).has("lobby")) return void ze(WP(ke.gameNameWithVariation, ke.lobbyName, ke.review), {
           replace: !0
         });
-        let yO = Promise.resolve({
+        let De = Promise.resolve({
           next: "matchmake"
         });
-        const lO = (0, TD.e)(MO.pathname, eO.lobbyName, SO.e.get("discordContext"));
-        if (MO.pathname === TD.c) {
-          if (null === lO) return void RO("/")
-        } else if (!eO.gameNameWithVariation || !(0, JO.G)(eO.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${eO.gameNameWithVariation}`), void RO(-1);
-        const hO = cO.current;
-        if (!uO && null !== hO && eO.gameNameWithVariation === hO.gameNameWithVariation && eO.lobbyName === hO.lobbyName) return;
-        if (kO.gameBridge.latest("connectedGame").replay) return void(0, QD.h)(null);
-        if ("releaseCountdown" === (null === (OO = (0, NO.k)(eO.gameNameWithVariation)) || void 0 === OO ? void 0 : OO.type)) return console.error(`Game hasn't been released yet: ${eO.gameNameWithVariation}`), void RO(-1);
-        null !== lO ? yO = iD(lO) : (0, UO.isDiscordClient)() && (0, TD.h)(eO.lobbyName) && (yO = (0, TD.j)(eO.lobbyName, {
-          getActivitySdk: () => AO.bloxdSdkManager.discordActivity(),
-          getUserContext: () => XO.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: SD.d
-        }).then(YD, (() => ({
+        const Ue = (0, MP.f)(Ne.pathname, ke.lobbyName, qe.d.get("discordContext"));
+        if (Ne.pathname === MP.c) {
+          if (null === Ue) return void ze("/")
+        } else if (!ke.gameNameWithVariation || !(0, Ge.x)(ke.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${ke.gameNameWithVariation}`), void ze(-1);
+        const Te = ge.current;
+        if (!te && null !== Te && ke.gameNameWithVariation === Te.gameNameWithVariation && ke.lobbyName === Te.lobbyName) return;
+        if (le.gameBridge.latest("connectedGame").replay) return void(0, QP.k)(null);
+        if ("releaseCountdown" === (null === (ee = (0, ne.h)(ke.gameNameWithVariation)) || void 0 === ee ? void 0 : ee.type)) return console.error(`Game hasn't been released yet: ${ke.gameNameWithVariation}`), void ze(-1);
+        null !== Ue ? De = JP(Ue) : (0, Ze.isDiscordClient)() && (0, MP.g)(ke.lobbyName) && (De = (0, MP.j)(ke.lobbyName, {
+          getActivitySdk: () => Ke.bloxdSdkManager.discordActivity(),
+          getUserContext: () => He.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: qP.c
+        }).then(vP, (() => ({
           next: "matchmake"
         }))));
-        const vO = BO.current;
-        BO.current = !1, (0, AO.U)(), kO.gameBridge.send("setRequestedReview", null !== (DO = eO.review) && void 0 !== DO ? DO : null), SO.e.set({
+        const ie = re.current;
+        re.current = !1, (0, Ke.W)(), le.gameBridge.send("setRequestedReview", null !== (Pe = ke.review) && void 0 !== Pe ? Pe : null), qe.d.set({
           gameState: "loadingScreen"
         });
-        const VO = function() {
-            OD.wanted = !1;
-            const OO = {
+        const Oe = function() {
+            eP.wanted = !1;
+            const ee = {
               wanted: !0
             };
-            return OD = OO, () => OO.wanted
+            return eP = ee, () => ee.wanted
           }(),
-          bO = new uD.c,
-          GO = eO.gameNameWithVariation,
-          nO = void 0 !== GO && (0, rO.m)(GO);
-        let DD = Promise.resolve();
-        if (GO) {
-          const OO = Promise.all([(0, FO.loadWasmPlay)(), XO.userContextManager.getCurrentUserContext()]).then((OO => {
-            let [DO, MO] = OO;
-            if (bO.mark("phase_pack_begin"), VO()) return (0, pD.k)(), MD(DO), DO.packForGame(GO, MO, VO)
-          })).catch((OO => {
-            console.error("Failed to check for custom texture pack", OO)
+          ce = new tP.c,
+          ae = ke.gameNameWithVariation,
+          be = void 0 !== ae && (0, oe.h)(ae);
+        let PP = Promise.resolve();
+        if (ae) {
+          const ee = Promise.all([(0, Ce.loadWasmPlay)(), He.userContextManager.getCurrentUserContext()]).then((ee => {
+            let [Pe, Ne] = ee;
+            if (ce.mark("phase_pack_begin"), Oe()) return (0, XP.d)(), NP(Pe), Pe.packForGame(ae, Ne, Oe)
+          })).catch((ee => {
+            console.error("Failed to check for custom texture pack", ee)
           })).then((() => {
-            bO.mark("phase_pack")
+            ce.mark("phase_pack")
           }));
-          DD = OO;
-          const DO = nO ? OO : (0, FO.loadWasmPlay)().catch((() => {})),
-            MO = yO;
-          yO = DO.then((() => MO))
-        }(0, pD.m)(DD);
-        const kD = {
-          game: eO.gameNameWithVariation,
-          custom: nO,
-          lobbyName: null !== (TO = eO.lobbyName) && void 0 !== TO ? TO : null,
-          direct: null !== eO.directJoinVmUrl && void 0 !== eO.directJoinVmUrl,
-          discord: null !== lO || (0, TD.h)(eO.lobbyName),
-          adBeforeMatchmaking: void 0 !== GO && !0 === (null === (IO = qO.c[GO]) || void 0 === IO ? void 0 : IO.playAdBeforeMatchmaking),
-          afterAnother: null !== cO.current || (0, QD.e)()
+          PP = ee;
+          const Pe = be ? ee : (0, Ce.loadWasmPlay)().catch((() => {})),
+            Ne = De;
+          De = Pe.then((() => Ne))
+        }(0, XP.g)(PP);
+        const lP = {
+          game: ke.gameNameWithVariation,
+          custom: be,
+          lobbyName: null !== (Me = ke.lobbyName) && void 0 !== Me ? Me : null,
+          direct: null !== ke.directJoinVmUrl && void 0 !== ke.directJoinVmUrl,
+          discord: null !== Ue || (0, MP.g)(ke.lobbyName),
+          adBeforeMatchmaking: void 0 !== ae && !0 === (null === (Ye = Ee.d[ae]) || void 0 === Ye ? void 0 : Ye.playAdBeforeMatchmaking),
+          afterAnother: null !== ge.current || (0, QP.e)()
         };
-        (0, LD.g)(null), (0, gD.b)();
-        const aD = void 0 === (ED = kD).game || ED.custom || ED.direct || ED.discord || ED.adBeforeMatchmaking || ED.afterAnother ? null : () => {
-          (0, ID.f)(function() {
-            var OO;
-            return null !== (OO = tO.e.playInputAt()) && void 0 !== OO ? OO : performance.now()
+        (0, xP.h)(null), (0, RP.c)();
+        const sP = void 0 === (mP = lP).game || mP.custom || mP.direct || mP.discord || mP.adBeforeMatchmaking || mP.afterAnother ? null : () => {
+          (0, YP.f)(function() {
+            var ee;
+            return null !== (ee = fe.d.playInputAt()) && void 0 !== ee ? ee : performance.now()
           }()),
-          function(OO, DO, MO, TO) {
-            const SO = (0, LD.e)();
-            HO.matchmakingLibrariesPromise.then((OO => {
-              OO.loadGameAheadOfCode(DO, TO)
-            })).catch((() => {})), (0, LD.g)({
-              key: (0, LD.c)(OO, DO),
-              settled: Promise.all([HO.matchmakingLibrariesPromise, XO.userContextManager.getCurrentUserContext()]).then((TO => {
-                let [HO, IO] = TO;
-                if ((0, LD.e)() !== SO) throw new zD;
-                return MO.mark("phase_ahead_sent"), HO.matchmakeForAhead(OO, DO, IO).then((OO => (MO.markAnswer("ahead", OO), OO)))
-              })).catch((OO => ({
-                result: OO instanceof zD ? CO.d.errorWithCode(OO.message, xO.l.REQUEST_TO_MATCHMAKING, {
+          function(ee, Pe, Ne, Me) {
+            const qe = (0, xP.g)();
+            ye.matchmakingLibrariesPromise.then((ee => {
+              ee.loadGameAheadOfCode(Pe, Me)
+            })).catch((() => {})), (0, xP.h)({
+              key: (0, xP.e)(ee, Pe),
+              settled: Promise.all([ye.matchmakingLibrariesPromise, He.userContextManager.getCurrentUserContext()]).then((Me => {
+                let [ye, Ye] = Me;
+                if ((0, xP.g)() !== qe) throw new LP;
+                return Ne.mark("phase_ahead_sent"), ye.matchmakeForAhead(ee, Pe, Ye).then((ee => (Ne.markAnswer("ahead", ee), ee)))
+              })).catch((ee => ({
+                result: ee instanceof LP ? Ve.e.errorWithCode(ee.message, ue.m.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  WO: !0
-                }) : CO.d.errorWithCode(String(OO), xO.l.REQUEST_TO_MATCHMAKING, {
-                  error: OO,
+                  fN: !0
+                }) : Ve.e.errorWithCode(String(ee), ue.m.REQUEST_TO_MATCHMAKING, {
+                  error: ee,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(kD.lobbyName, kD.game, bO, ZD)
+          }(lP.lobbyName, lP.game, ce, FP)
         };
-        var ED;
-        const PD = null !== cO.current;
-        cO.current = null, (0, QD.h)(null);
-        const xD = () => {
-          vO || kO.gameBridge.latest("connectedGame").review ? (0, aO.navigateToHomePage)() : (BO.current = PD, RO(-1))
+        var mP;
+        const hP = null !== ge.current;
+        ge.current = null, (0, QP.k)(null);
+        const uP = () => {
+          ie || le.gameBridge.latest("connectedGame").review ? (0, se.navigateToHomePage)() : (re.current = hP, ze(-1))
         };
-        let wD = !1;
-        const CD = MO.pathname + MO.search,
-          ZD = () => !wD && jO.current === CD;
-        return (0, LD.b)(yO, aD, (OO => {
+        let dP = !1;
+        const VP = Ne.pathname + Ne.search,
+          FP = () => !dP && We.current === VP;
+        return (0, xP.c)(De, sP, (ee => {
           let {
-            next: DO,
-            discordContext: MO
-          } = OO;
-          ZD() && (bO.mark("phase_gate"), "matchmake" === DO ? ND(null !== MO && void 0 !== MO ? MO : eO.lobbyName, MO ? "classic" : eO.gameNameWithVariation, eO.directJoinVmUrl, bO).then((OO => {
-            if (null !== OO && ZD())
-              if (OO.isError()) {
-                var DO, MO;
-                const TO = OO.asError(),
-                  HO = null !== (DO = TO.debugResult.severity) && void 0 !== DO ? DO : "high";
-                if (wO.k.kL("joinFailed", {
-                    step: null !== (MO = TO.code) && void 0 !== MO ? MO : null,
-                    severity: HO
-                  }), (0, XD.d)(TO.debugResult.error)) return void XD.h.reload();
-                if (TO.code === xO.l.SHADER_PACK) return void(0, HD.d)(TO.message, RO);
-                const IO = SO.e.get("gameEntrySource"),
-                  uO = (0, dO.f)(),
-                  aO = TO.code === xO.l.INITIALISE_WEBGL ? (0, YO.c)() : null,
+            next: Pe,
+            discordContext: Ne
+          } = ee;
+          FP() && (ce.mark("phase_gate"), "matchmake" === Pe ? nP(null !== Ne && void 0 !== Ne ? Ne : ke.lobbyName, Ne ? "classic" : ke.gameNameWithVariation, ke.directJoinVmUrl, ce).then((ee => {
+            if (null !== ee && FP())
+              if (ee.isError()) {
+                var Pe, Ne;
+                const Me = ee.asError(),
+                  ye = null !== (Pe = Me.debugResult.severity) && void 0 !== Pe ? Pe : "high";
+                if (de.l.Dx("joinFailed", {
+                    step: null !== (Ne = Me.code) && void 0 !== Ne ? Ne : null,
+                    severity: ye
+                  }), (0, HP.d)(Me.debugResult.error)) return void HP.h.reload();
+                if (Me.code === ue.m.SHADER_PACK) return void(0, yP.b)(Me.message, ze);
+                const Ye = qe.d.get("gameEntrySource"),
+                  te = (0, we.h)(),
+                  se = Me.code === ue.m.INITIALISE_WEBGL ? (0, ve.c)() : null,
                   {
-                    error: PO
-                  } = TO.debugResult;
-                let XO;
-                if ((0, EO.d)(LO, TO)) XO = Promise.resolve(!1);
-                else if (null !== aO) XO = (0, YO.h)(aO);
-                else if (PO instanceof fO.n) XO = (0, WO.e)(PO);
+                    error: he
+                  } = Me.debugResult;
+                let He;
+                if ((0, me.c)(xe, Me)) He = Promise.resolve(!1);
+                else if (null !== se) He = (0, ve.k)(se);
+                else if (he instanceof Ae.i) He = (0, pe.f)(he);
                 else {
-                  let OO;
-                  switch (HO) {
+                  let ee;
+                  switch (ye) {
                     case "low":
-                      OO = "face-diagonal-mouth";
+                      ee = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      OO = "face-worried";
+                      ee = "face-worried";
                       break;
                     case "high":
-                      OO = "face-dizzy"
+                      ee = "face-dizzy"
                   }
-                  const DO = PO instanceof RD.e;
-                  let MO = (0, gO.f)(TO.message);
-                  DO ? MO = LO("general:gameFilesStalled") : TO.debugResult.gameServerUnreachable ? MO = LO((0, KO.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, zO.f)(TO.debugResult.joinFailure) && (MO = LO((0, zO.j)()));
-                  XO = QO.NotificationProvider.showPromptPopup({
-                    icon: OO,
-                    title: xO.E[TO.code],
-                    subtitle: (0, oO.jsxs)(oO.Fragment, {
-                      children: [MO, PO instanceof Error && !DO && (0, oO.jsx)("div", {
+                  const Pe = he instanceof zP.h;
+                  let Ne = (0, Re.g)(Me.message);
+                  Pe ? Ne = xe("general:gameFilesStalled") : Me.debugResult.gameServerUnreachable ? Ne = xe((0, Se.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Le.c)(Me.debugResult.joinFailure) && (Ne = xe((0, Le.g)()));
+                  He = Qe.NotificationProvider.showPromptPopup({
+                    icon: ee,
+                    title: ue.F[Me.code],
+                    subtitle: (0, Ie.jsxs)(Ie.Fragment, {
+                      children: [Ne, he instanceof Error && !Pe && (0, Ie.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, oO.jsx)(iO.c, {
-                          errorString: PO.stack
+                        children: (0, Ie.jsx)(Je.b, {
+                          errorString: he.stack
                         })
                       })]
                     }),
-                    confirmText: LO("general:tryAgain"),
-                    cancelText: LO("general:cancel")
-                  }).getResult().then((OO => !0 === OO))
+                    confirmText: xe("general:tryAgain"),
+                    cancelText: xe("general:cancel")
+                  }).getResult().then((ee => !0 === ee))
                 }
-                XO.then((OO => {
-                  if (OO) {
-                    (0, SO.l)(IO);
-                    const OO = jD(eO.gameNameWithVariation, eO.lobbyName, eO.review, uO);
-                    "low" === HO ? RO(OO) : (0, ZO.reloadBloxd)(OO)
+                He.then((ee => {
+                  if (ee) {
+                    (0, qe.l)(Ye);
+                    const ee = WP(ke.gameNameWithVariation, ke.lobbyName, ke.review, te);
+                    "low" === ye ? ze(ee) : (0, Fe.reloadBloxd)(ee)
                   }
-                })), kO.gameBridge.send("leaveGame", {
+                })), le.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), xD()
+                }), uP()
               } else {
                 const {
-                  gameNameWithVariation: DO,
-                  lobbyName: MO
-                } = OO.getValue();
-                cO.current = {
-                  gameNameWithVariation: DO,
-                  lobbyName: MO
+                  gameNameWithVariation: Pe,
+                  lobbyName: Ne
+                } = ee.getValue();
+                ge.current = {
+                  gameNameWithVariation: Pe,
+                  lobbyName: Ne
                 };
-                const TO = jD(DO, MO, eO.review);
-                RO(TO, {
+                const Me = WP(Pe, Ne, ke.review);
+                ze(Me, {
                   replace: !0
                 })
               }
-          })).catch((OO => {
-            if (!ZD()) return;
-            wO.k.kL("joinFailed", {
+          })).catch((ee => {
+            if (!FP()) return;
+            de.l.Dx("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const DO = (0, dO.f)();
-            QO.NotificationProvider.showPromptPopup({
+            const Pe = (0, we.h)();
+            Qe.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, oO.jsxs)(oO.Fragment, {
-                children: [LO("homePage:pleaseCopyError"), (0, oO.jsx)("div", {
+              subtitle: (0, Ie.jsxs)(Ie.Fragment, {
+                children: [xe("homePage:pleaseCopyError"), (0, Ie.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, oO.jsx)(iO.c, {
-                    errorString: OO.stack
+                  children: (0, Ie.jsx)(Je.b, {
+                    errorString: ee.stack
                   })
                 })]
               }),
-              confirmText: LO("general:tryAgain"),
-              cancelText: LO("general:cancel")
-            }).getResult().then((OO => {
-              !0 === OO && (0, ZO.reloadBloxd)(jD(eO.gameNameWithVariation, eO.lobbyName, eO.review, DO))
-            })), xD()
-          })) : "discordLogin" === DO ? ((0, sO.c)(), (0, aO.navigateToHomePage)()) : RO(-1))
-        }), ZD), () => {
-          wD = !0
+              confirmText: xe("general:tryAgain"),
+              cancelText: xe("general:cancel")
+            }).getResult().then((ee => {
+              !0 === ee && (0, Fe.reloadBloxd)(WP(ke.gameNameWithVariation, ke.lobbyName, ke.review, Pe))
+            })), uP()
+          })) : "discordLogin" === Pe ? ((0, je.d)(), (0, se.navigateToHomePage)()) : ze(-1))
+        }), FP), () => {
+          dP = !0
         }
-      }), [PO, MO.search, MO.pathname, vO]), (0, IO.useEffect)((() => {
-        const OO = "inGame" === lO && (0, yO.o)();
-        hO.disableFullscreen && (0, RO.l)() ? (0, RO.n)() : hO.disableFullscreen || !(0, RO.m)() || OO || (0, RO.u)({
+      }), [he, Ne.search, Ne.pathname, ie]), (0, Ye.useEffect)((() => {
+        const ee = "inGame" === Ue && (0, De.n)();
+        Te.disableFullscreen && (0, ze.i)() ? (0, ze.o)() : Te.disableFullscreen || !(0, ze.m)() || ee || (0, ze.z)({
           automatic: !0
         })
-      }), [lO, hO]), (0, IO.useEffect)((() => {
-        if ("inGame" === lO && !hO.disableFullscreen && !(0, KO.isMobile)()) return function() {
-          (0, RO.h)();
-          const OO = () => {
-              setTimeout(RO.t, 0)
-            },
-            DO = DO => {
-              eO(DO) && OO()
-            };
-          return window.addEventListener("click", OO), window.addEventListener("keydown", DO), () => {
-            window.removeEventListener("click", OO), window.removeEventListener("keydown", DO)
-          }
-        }()
-      }), [lO, hO.disableFullscreen]), (0, IO.useEffect)((() => {
-        "inGame" === lO && eD()
-      }), [lO, hO]), (0, IO.useEffect)((() => {
-        if ("inGame" !== lO) return;
-        const OO = (0, wD.p)(eD),
-          DO = (0, wO.o)("appManagerUpdated|isTouchScreen", eD),
-          MO = ((0, wD.k)() && AD(), (0, wD.p)((OO => {
-            OO && AD()
+      }), [Ue, Te]), (0, Ye.useEffect)((() => {
+        if ("inGame" === Ue && !Te.disableFullscreen && !(0, Se.isMobile)()) return ke()
+      }), [Ue, Te.disableFullscreen]), (0, Ye.useEffect)((() => {
+        "inGame" === Ue && kP()
+      }), [Ue, Te]), (0, Ye.useEffect)((() => {
+        if ("inGame" !== Ue) return;
+        const ee = (0, dP.q)(kP),
+          Pe = (0, de.m)("appManagerUpdated|isTouchScreen", kP),
+          Ne = ((0, dP.o)() && KP(), (0, dP.q)((ee => {
+            ee && KP()
           })));
         return () => {
-          OO(), DO(), MO()
+          ee(), Pe(), Ne()
         }
-      }), [lO]);
-      const bO = function(OO) {
-          const DO = (0, SO.i)(OO),
-            [MO, TO] = (0, IO.useState)(0),
-            [HO, kO] = (0, IO.useState)(!1);
-          (0, uO.f)("gameJoined", (() => {
-            (0, SO.i)(SO.e.get("gameState")) && (TO((OO => OO + 1)), kO(!0))
-          })), (0, IO.useEffect)((() => {
-            DO || kO(!1)
-          }), [DO]);
-          const aO = "inGame" === OO;
+      }), [Ue]);
+      const ce = function(ee) {
+          const Pe = (0, qe.k)(ee),
+            [Ne, Me] = (0, Ye.useState)(0),
+            [ye, le] = (0, Ye.useState)(!1);
+          (0, te.i)("gameJoined", (() => {
+            (0, qe.k)(qe.d.get("gameState")) && (Me((ee => ee + 1)), le(!0))
+          })), (0, Ye.useEffect)((() => {
+            Pe || le(!1)
+          }), [Pe]);
+          const se = "inGame" === ee;
           return {
-            mounted: aO || DO && HO,
-            shown: aO,
-            key: MO
+            mounted: se || Pe && ye,
+            shown: se,
+            key: Ne
           }
-        }(lO),
-        GO = function() {
-          const [, OO] = (0, IO.useState)(0);
-          return (0, IO.useEffect)((() => {
-            if (void 0 !== HO.JoinWaitPrewarm) return;
-            let DO = !0;
-            return HO.inGameUiLibrariesPromise.then((() => {
-              DO && OO((OO => OO + 1))
+        }(Ue),
+        ae = function() {
+          const [, ee] = (0, Ye.useState)(0);
+          return (0, Ye.useEffect)((() => {
+            if (void 0 !== ye.JoinWaitPrewarm) return;
+            let Pe = !0;
+            return ye.inGameUiLibrariesPromise.then((() => {
+              Pe && ee((ee => ee + 1))
             }), (() => {})), () => {
-              DO = !1
+              Pe = !1
             }
-          }), []), HO.JoinWaitPrewarm
+          }), []), ye.JoinWaitPrewarm
         }();
-      return (0, oO.jsxs)(oO.Fragment, {
-        children: [(0, SO.i)(lO) && void 0 !== GO && (0, oO.jsx)(GO, {}), bO.mounted && (0, oO.jsx)(HO.InGameUi, {
-          shown: bO.shown
-        }, bO.key)]
+      return (0, Ie.jsxs)(Ie.Fragment, {
+        children: [(0, qe.k)(Ue) && void 0 !== ae && (0, Ie.jsx)(ae, {}), ce.mounted && (0, Ie.jsx)(ye.InGameUi, {
+          shown: ce.shown
+        }, ce.key)]
       })
     }
   },
-  12886: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xO,
-      g: () => XO
+  12983: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => He
     });
-    var TO = MO(662),
-      SO = MO(861),
-      HO = MO(685),
-      IO = MO(1309),
-      uO = MO(372),
-      kO = MO(2601),
-      aO = MO(3073),
-      QO = MO(1989),
-      LO = MO(1804),
-      gO = MO(1415),
-      zO = MO(12880),
-      EO = MO(2005),
-      PO = MO(2028);
+    var Me = Ne(742),
+      qe = Ne(923),
+      ye = Ne(767),
+      Ye = Ne(1341),
+      te = Ne(437),
+      le = Ne(2640),
+      se = Ne(3123),
+      Qe = Ne(2006),
+      xe = Ne(1834),
+      Re = Ne(1464),
+      Le = Ne(12978),
+      me = Ne(2028),
+      he = Ne(2058);
 
-    function xO(OO, DO) {
-      const MO = !0 === DO.debugResult.gameRefused,
-        HO = MO || DO.code === TO.l.REQUEST_TO_MATCHMAKING ? (0, zO.l)(DO.message) : null;
-      if (null !== HO) return ZO(OO, OO((0, zO.r)(HO)), OO(zO.p[HO])), !0;
-      if (MO) return async function(OO) {
+    function ue(ee, Pe) {
+      const Ne = !0 === Pe.debugResult.gameRefused,
+        ye = Ne || Pe.code === Me.m.REQUEST_TO_MATCHMAKING ? (0, Le.h)(Pe.message) : null;
+      if (null !== ye) return Fe(ee, ee((0, Le.j)(ye)), ee(Le.i[ye])), !0;
+      if (Ne) return async function(ee) {
         const {
-          gameNameWithVariation: DO,
-          lobbyName: MO,
-          shownLobbyName: TO
-        } = kO.gameBridge.latest("connectedGame"), SO = "classic" === DO && (0, uO.C)(MO) ? TO : await (0, aO.i)(OO, DO, MO);
-        return "" !== SO ? OO("general:cantJoinGame", {
-          game: SO
-        }) : OO("general:cantJoinThisGame")
-      }(OO).then((MO => {
-        ZO(OO, MO, DO.message)
+          gameNameWithVariation: Pe,
+          lobbyName: Ne,
+          shownLobbyName: Me
+        } = le.gameBridge.latest("connectedGame"), qe = "classic" === Pe && (0, te.t)(Ne) ? Me : await (0, se.g)(ee, Pe, Ne);
+        return "" !== qe ? ee("general:cantJoinGame", {
+          game: qe
+        }) : ee("general:cantJoinThisGame")
+      }(ee).then((Ne => {
+        Fe(ee, Ne, Pe.message)
       })), !0;
       const {
-        joinFailure: IO
-      } = DO.debugResult, QO = "refused" === (null === IO || void 0 === IO ? void 0 : IO.at) ? IO.code : null;
-      return QO === SO.d.reviewLobbyEmpty.code ? (ZO(OO, OO("general:cantJoinThisGame"), SO.d.reviewLobbyEmpty.text), !0) : QO === SO.d.schematicNotPublished.code ? (async function(OO, DO) {
-        const MO = pO(),
-          TO = await CO(MO);
-        if (null === TO || TO.gamePublished || !await async function(OO) {
-            const DO = await gO.userContextManager.getCurrentUserContext();
-            return !DO.playerHasRank("developer") || DO.getPlayerName() === OO.owner.name
-          }(TO)) return void ZO(OO, OO("general:cantJoinThisGame"), DO);
-        await wO(OO, "rocket-launch", OO("studio:gameNotPublishedTitle", {
-          game: TO.name
-        }), OO("studio:publishInStudio"), MO)
-      }(OO, DO.message), !0) : (QO === SO.d.schematicBanned.code || QO === SO.d.customGameTakenDown.code) && (CO(pO()).then((DO => {
-        XO(OO, DO)
+        joinFailure: Ye
+      } = Pe.debugResult, Qe = "refused" === (null === Ye || void 0 === Ye ? void 0 : Ye.at) ? Ye.code : null;
+      return Qe === qe.c.reviewLobbyEmpty.code ? (Fe(ee, ee("general:cantJoinThisGame"), qe.c.reviewLobbyEmpty.text), !0) : Qe === qe.c.schematicNotPublished.code ? (async function(ee, Pe) {
+        const Ne = Xe(),
+          Me = await Ve(Ne);
+        if (null === Me || Me.gamePublished || !await async function(ee) {
+            const Pe = await Re.userContextManager.getCurrentUserContext();
+            return !Pe.playerHasRank("developer") || Pe.getPlayerName() === ee.owner.name
+          }(Me)) return void Fe(ee, ee("general:cantJoinThisGame"), Pe);
+        await de(ee, "rocket-launch", ee("studio:gameNotPublishedTitle", {
+          game: Me.name
+        }), ee("studio:publishInStudio"), Ne)
+      }(ee, Pe.message), !0) : (Qe === qe.c.schematicBanned.code || Qe === qe.c.customGameTakenDown.code) && (Ve(Xe()).then((Pe => {
+        He(ee, Pe)
       })), !0)
     }
 
-    function XO(OO, DO) {
-      !0 !== (null === DO || void 0 === DO ? void 0 : DO.takenDown) ? ZO(OO, OO("general:cantJoinThisGame"), SO.d.customGameTakenDown.text) : wO(OO, "lock", OO("studio:gameTakenDownTitle", {
-        game: DO.name
-      }), OO("studio:viewInStudio"), DO.schematicId)
+    function He(ee, Pe) {
+      !0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.takenDown) ? Fe(ee, ee("general:cantJoinThisGame"), qe.c.customGameTakenDown.text) : de(ee, "lock", ee("studio:gameTakenDownTitle", {
+        game: Pe.name
+      }), ee("studio:viewInStudio"), Pe.schematicId)
     }
 
-    function pO() {
-      return (0, HO.w)(kO.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function Xe() {
+      return (0, ye.w)(le.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function wO(OO, DO, MO, TO, SO) {
-      !0 === await LO.NotificationProvider.showPromptPopup({
-        icon: DO,
-        title: MO,
-        confirmText: TO,
-        cancelText: OO("general:cancel")
-      }).getResult() && (0, EO.navigatePreserveSearch)((0, PO.r)((0, IO.e)(SO), "manage"))
+    async function de(ee, Pe, Ne, Me, qe) {
+      !0 === await xe.NotificationProvider.showPromptPopup({
+        icon: Pe,
+        title: Ne,
+        confirmText: Me,
+        cancelText: ee("general:cancel")
+      }).getResult() && (0, me.navigatePreserveSearch)((0, he.s)((0, Ye.b)(qe), "manage"))
     }
-    async function CO(OO) {
+    async function Ve(ee) {
       try {
-        return await QO.d.getGame(await gO.userContextManager.getCurrentUserContext(), OO, !0)
-      } catch (DO) {
-        return (0, QO.f)(DO) || console.error(`Failed to get game ${OO}`, DO), null
+        return await Qe.c.getGame(await Re.userContextManager.getCurrentUserContext(), ee, !0)
+      } catch (Pe) {
+        return (0, Qe.e)(Pe) || console.error(`Failed to get game ${ee}`, Pe), null
       }
     }
 
-    function ZO(OO, DO, MO) {
-      LO.NotificationProvider.showPromptPopup({
+    function Fe(ee, Pe, Ne) {
+      xe.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: DO,
-        subtitle: MO,
-        confirmText: OO("general:ok"),
+        title: Pe,
+        subtitle: Ne,
+        confirmText: ee("general:ok"),
         cancelText: ""
       })
     }
   },
-  12892: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => PO,
-      c: () => EO,
-      f: () => zO,
-      i: () => gO
+  12989: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he,
+      g: () => me,
+      h: () => Le,
+      l: () => Re
     });
-    const TO = {
+    const Me = {
       reason: "matchNotKept"
     };
-    const SO = "replays/m/",
-      HO = "A-Za-z0-9_",
-      IO = new RegExp(`^${SO.replace(/\//g,"\\/")}\\d{8}\\/[${HO}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var uO = MO(662),
-      kO = MO(1989),
-      aO = MO(102),
-      QO = MO(1415),
-      LO = MO(12899);
+    const qe = "replays/m/",
+      ye = "A-Za-z0-9_",
+      Ye = new RegExp(`^${qe.replace(/\//g,"\\/")}\\d{8}\\/[${ye}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var te = Ne(742),
+      le = Ne(2006),
+      se = Ne(114),
+      Qe = Ne(1464),
+      xe = Ne(12995);
 
-    function gO() {
-      const OO = aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM);
-      return null === OO ? null : (aO.currentUrl.removeSearchParam(aO.MATCH_REPLAY_PARAM), function(OO) {
-        return "string" === typeof OO && IO.test(OO)
-      }(OO) ? OO : null)
+    function Re() {
+      const ee = se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM);
+      return null === ee ? null : (se.currentUrl.removeSearchParam(se.MATCH_REPLAY_PARAM), function(ee) {
+        return "string" === typeof ee && Ye.test(ee)
+      }(ee) ? ee : null)
     }
 
-    function zO() {
-      return aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM)
+    function Le() {
+      return se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM)
     }
 
-    function EO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zO();
-      if (null === DO) return OO;
-      const MO = new URL(OO, window.location.origin);
-      return MO.searchParams.set(aO.MATCH_REPLAY_PARAM, DO), MO.pathname + MO.search + MO.hash
+    function me(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Le();
+      if (null === Pe) return ee;
+      const Ne = new URL(ee, window.location.origin);
+      return Ne.searchParams.set(se.MATCH_REPLAY_PARAM, Pe), Ne.pathname + Ne.search + Ne.hash
     }
-    async function PO(OO) {
-      (0, LO.l)(LO.e.matchDownloading);
+    async function he(ee) {
+      (0, xe.k)(xe.e.matchDownloading);
       try {
         return {
-          bytes: await kO.d.getMatchReplay(await QO.userContextManager.getCurrentUserContext(), OO),
+          bytes: await le.c.getMatchReplay(await Qe.userContextManager.getCurrentUserContext(), ee),
           source: {
-            fileName: OO.slice(OO.lastIndexOf("/") + 1)
+            fileName: ee.slice(ee.lastIndexOf("/") + 1)
           }
         }
-      } catch (MO) {
-        const OO = MO instanceof uO.b && 435 === MO.httpCode && ("object" === typeof(DO = MO.responseBody) && null !== DO && DO.reason === TO.reason) ? LO.e.matchNotKept : LO.e.matchDownloadFailed;
-        throw new Error(OO.text, {
-          cause: MO
+      } catch (Ne) {
+        const ee = Ne instanceof te.b && 435 === Ne.httpCode && ("object" === typeof(Pe = Ne.responseBody) && null !== Pe && Pe.reason === Me.reason) ? xe.e.matchNotKept : xe.e.matchDownloadFailed;
+        throw new Error(ee.text, {
+          cause: Ne
         })
       } finally {
-        (0, LO.h)(LO.e.matchDownloading)
+        (0, xe.g)(xe.e.matchDownloading)
       }
-      var DO
+      var Pe
     }
   },
-  12899: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => aO,
-      l: () => QO,
-      p: () => kO
+  12995: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      g: () => se,
+      k: () => Qe,
+      m: () => le
     });
-    var TO = MO(18);
-    const SO = 1500,
-      HO = 1e3,
-      IO = {
+    var Me = Ne(29);
+    const qe = 1500,
+      ye = 1e3,
+      Ye = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -879,160 +875,160 @@ export const modules = {
           type: "Error"
         }
       },
-      uO = new Set(Object.values(IO).filter((OO => "Error" === OO.type)).map((OO => OO.text)));
+      te = new Set(Object.values(Ye).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
 
-    function kO(OO) {
-      return OO instanceof Error && uO.has(OO.message) ? OO.message : void 0
+    function le(ee) {
+      return ee instanceof Error && te.has(ee.message) ? ee.message : void 0
     }
 
-    function aO(OO) {
-      TO.k.kL("hideBottomMessage", OO.text)
+    function se(ee) {
+      Me.l.Dx("hideBottomMessage", ee.text)
     }
 
-    function QO(OO) {
-      var DO;
-      const MO = null !== (DO = OO.timeoutMs) && void 0 !== DO ? DO : "Error" === OO.type ? SO : HO;
-      TO.k.kL("showBottomMessage", {
-        message: OO.text,
-        timeoutLength: MO,
-        type: OO.type
+    function Qe(ee) {
+      var Pe;
+      const Ne = null !== (Pe = ee.timeoutMs) && void 0 !== Pe ? Pe : "Error" === ee.type ? qe : ye;
+      Me.l.Dx("showBottomMessage", {
+        message: ee.text,
+        timeoutLength: Ne,
+        type: ee.type
       })
     }
   },
-  12935: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => kO,
-      h: () => IO,
-      k: () => uO,
-      m: () => HO
+  13029: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      c: () => Ye,
+      d: () => te,
+      g: () => ye
     });
-    let TO = Promise.resolve(),
-      SO = !1;
+    let Me = Promise.resolve(),
+      qe = !1;
 
-    function HO(OO) {
-      TO = OO, SO = !1;
-      const DO = () => {
-        TO === OO && (SO = !1)
+    function ye(ee) {
+      Me = ee, qe = !1;
+      const Pe = () => {
+        Me === ee && (qe = !1)
       };
-      OO.then(DO, DO)
+      ee.then(Pe, Pe)
     }
 
-    function IO() {
-      return TO
+    function Ye() {
+      return Me
     }
 
-    function uO() {
-      SO = !0
+    function te() {
+      qe = !0
     }
 
-    function kO() {
-      return SO
+    function le() {
+      return qe
     }
   },
-  12880: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      f: () => kO,
-      g: () => IO,
-      j: () => QO,
-      l: () => LO,
-      p: () => zO,
-      r: () => gO
+  12978: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => le,
+      d: () => Ye,
+      g: () => Qe,
+      h: () => xe,
+      i: () => Le,
+      j: () => Re
     });
-    var TO = MO(861),
-      SO = MO(7078);
+    var Me = Ne(923),
+      qe = Ne(7145);
 
-    function HO(OO) {
-      return IO(OO) === TO.d.gameOrPluginOnPlayerAuthRejected.code
+    function ye(ee) {
+      return Ye(ee) === Me.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function IO(OO) {
-      return "object" === typeof OO && null !== OO ? OO.code : void 0
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const uO = new Set([TO.d.failedConnectionArgs.code, TO.d.failedConnectionArgs2.code, TO.d.failedConnectionArgs4.code, TO.d.failedConnectionArgs5.code]);
+    const te = new Set([Me.c.failedConnectionArgs.code, Me.c.failedConnectionArgs2.code, Me.c.failedConnectionArgs4.code, Me.c.failedConnectionArgs5.code]);
 
-    function kO(OO) {
-      return "refused" === (null === OO || void 0 === OO ? void 0 : OO.at) && uO.has(OO.code)
+    function le(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && te.has(ee.code)
     }
-    let aO = 0;
+    let se = 0;
 
-    function QO() {
-      return aO++, 1 === aO ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function LO(OO) {
-      var DO;
-      return null !== (DO = Object.keys(SO.e).find((DO => SO.e[DO] === OO))) && void 0 !== DO ? DO : null
+    function Qe() {
+      return se++, 1 === se ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function gO(OO) {
-      return "notWhitelisted" === OO ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xe(ee) {
+      var Pe;
+      return null !== (Pe = Object.keys(qe.c).find((Pe => qe.c[Pe] === ee))) && void 0 !== Pe ? Pe : null
     }
-    const zO = {
+
+    function Re(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Le = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  12941: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO
+  13033: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var TO = MO(13),
-      SO = MO(1105),
-      HO = MO(96);
+    var Me = Ne(23),
+      qe = Ne(1150),
+      ye = Ne(99);
 
-    function IO() {
-      const OO = TO.e.get("clientEscMenuOptions");
-      return TO.e.get("isTouchScreen") || (0, HO.isMobile)() ? (0, SO.l)(OO) : OO.mouseSensitivity
+    function Ye() {
+      const ee = Me.d.get("clientEscMenuOptions");
+      return Me.d.get("isTouchScreen") || (0, ye.isMobile)() ? (0, qe.p)(ee) : ee.mouseSensitivity
     }
   },
-  12872: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO,
-      f: () => kO
+  12975: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => se,
+      g: () => le
     });
-    var TO = MO(390);
+    var Me = Ne(459);
 
-    function SO(OO) {
-      if (!OO.startsWith("{")) return OO;
-      let DO;
+    function qe(ee) {
+      if (!ee.startsWith("{")) return ee;
+      let Pe;
       try {
-        DO = JSON.parse(OO)
+        Pe = JSON.parse(ee)
       } catch {
-        return OO
+        return ee
       }
-      return function(OO) {
-        if (null === (0, TO.Wd)(OO)) return !1;
+      return function(ee) {
+        if (null === (0, Me.zd)(ee)) return !1;
         const {
-          params: DO
-        } = OO;
-        return void 0 === DO || "object" === typeof DO && null !== DO && Object.values(DO).every((OO => "string" === typeof OO))
-      }(DO) ? DO : OO
+          params: Pe
+        } = ee;
+        return void 0 === Pe || "object" === typeof Pe && null !== Pe && Object.values(Pe).every((ee => "string" === typeof ee))
+      }(Pe) ? Pe : ee
     }
-    var HO = MO(1489),
-      IO = MO(1540);
+    var ye = Ne(1535),
+      Ye = Ne(1590);
 
-    function uO(OO) {
-      return (0, HO.z)(IO.d.get().getCurrentLanguageCode(), OO.translationKey, OO.params)
-    }
-
-    function kO(OO) {
-      const DO = SO(OO);
-      return "string" === typeof DO ? DO : uO(DO)
+    function te(ee) {
+      return (0, ye.z)(Ye.h.get().getCurrentLanguageCode(), ee.translationKey, ee.params)
     }
 
-    function aO(OO) {
-      const DO = SO(OO);
-      return "string" === typeof DO ? DO : uO({
+    function le(ee) {
+      const Pe = qe(ee);
+      return "string" === typeof Pe ? Pe : te(Pe)
+    }
+
+    function se(ee) {
+      const Pe = qe(ee);
+      return "string" === typeof Pe ? Pe : te({
         translationKey: "moderation:kicked",
         params: {
-          reason: uO(DO)
+          reason: te(Pe)
         }
       })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

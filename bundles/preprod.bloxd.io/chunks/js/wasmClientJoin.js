@@ -1,31 +1,31 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  43816: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => QO
+  43702: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => Qe
     });
-    const TO = new TextDecoder;
+    const Me = new TextDecoder;
 
-    function SO(OO) {
-      const DO = new HO(OO),
-        MO = DO.value();
-      if (DO.at !== OO.length) throw new Error(`msgpack: ${OO.length-DO.at} bytes after the value`);
-      return MO
+    function qe(ee) {
+      const Pe = new ye(ee),
+        Ne = Pe.value();
+      if (Pe.at !== ee.length) throw new Error(`msgpack: ${ee.length-Pe.at} bytes after the value`);
+      return Ne
     }
-    class HO {
-      constructor(OO) {
-        this.bytes = OO, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(OO.buffer, OO.byteOffset, OO.byteLength)
+    class ye {
+      constructor(ee) {
+        this.bytes = ee, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ee.buffer, ee.byteOffset, ee.byteLength)
       }
       value() {
-        const OO = this.u8();
-        if (OO <= 127) return OO;
-        if (OO >= 224) return OO - 256;
-        if (OO >= 128 && OO <= 143) return this.map(15 & OO);
-        if (OO >= 144 && OO <= 159) return this.array(15 & OO);
-        if (OO >= 160 && OO <= 191) return this.str(31 & OO);
-        switch (OO) {
+        const ee = this.u8();
+        if (ee <= 127) return ee;
+        if (ee >= 224) return ee - 256;
+        if (ee >= 128 && ee <= 143) return this.map(15 & ee);
+        if (ee >= 144 && ee <= 159) return this.array(15 & ee);
+        if (ee >= 160 && ee <= 191) return this.str(31 & ee);
+        switch (ee) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${OO.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ee.toString(16)} at ${this.at-1}`)
         }
       }
-      take(OO) {
-        const DO = this.at;
-        if (DO + OO > this.bytes.length) throw new Error(`msgpack: ${OO} bytes past the end at ${DO}`);
-        return this.at = DO + OO, DO
+      take(ee) {
+        const Pe = this.at;
+        if (Pe + ee > this.bytes.length) throw new Error(`msgpack: ${ee} bytes past the end at ${Pe}`);
+        return this.at = Pe + ee, Pe
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(OO) {
-        const DO = this.take(8);
-        return OO ? this.view.getBigInt64(DO, !1) : this.view.getBigUint64(DO, !1)
+      int64(ee) {
+        const Pe = this.take(8);
+        return ee ? this.view.getBigInt64(Pe, !1) : this.view.getBigUint64(Pe, !1)
       }
-      str(OO) {
-        const DO = this.take(OO),
-          MO = this.bytes;
-        if (OO < 16) {
-          let SO = "";
-          for (let HO = DO; HO < DO + OO; HO++) {
-            const IO = MO[HO];
-            if (IO >= 128) return TO.decode(MO.subarray(DO, DO + OO));
-            SO += String.fromCharCode(IO)
+      str(ee) {
+        const Pe = this.take(ee),
+          Ne = this.bytes;
+        if (ee < 16) {
+          let qe = "";
+          for (let ye = Pe; ye < Pe + ee; ye++) {
+            const Ye = Ne[ye];
+            if (Ye >= 128) return Me.decode(Ne.subarray(Pe, Pe + ee));
+            qe += String.fromCharCode(Ye)
           }
-          return SO
+          return qe
         }
-        return TO.decode(MO.subarray(DO, DO + OO))
+        return Me.decode(Ne.subarray(Pe, Pe + ee))
       }
-      bin(OO) {
-        const DO = this.take(OO);
-        return this.bytes.subarray(DO, DO + OO)
+      bin(ee) {
+        const Pe = this.take(ee);
+        return this.bytes.subarray(Pe, Pe + ee)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(OO) {
+      array(ee) {
         this.enter();
-        const DO = [];
-        for (let MO = 0; MO < OO; MO++) DO.push(this.value());
-        return this.depth--, DO
+        const Pe = [];
+        for (let Ne = 0; Ne < ee; Ne++) Pe.push(this.value());
+        return this.depth--, Pe
       }
-      map(OO) {
+      map(ee) {
         this.enter();
-        const DO = {};
-        for (let MO = 0; MO < OO; MO++) {
-          const OO = this.value(),
-            MO = this.value();
-          DO["__proto__" === OO ? "__proto_" : String(OO)] = MO
+        const Pe = {};
+        for (let Ne = 0; Ne < ee; Ne++) {
+          const ee = this.value(),
+            Ne = this.value();
+          Pe["__proto__" === ee ? "__proto_" : String(ee)] = Ne
         }
-        return this.depth--, DO
+        return this.depth--, Pe
       }
-      ext(OO) {
-        const DO = this.view.getInt8(this.take(1)),
-          MO = this.take(OO);
-        if (0 !== DO) {
-          if (-1 === DO) {
-            if (1 === OO) return new Date(NaN);
-            if (4 === OO) return new Date(1e3 * this.view.getUint32(MO, !1));
-            if (8 === OO) {
-              const OO = this.view.getUint32(MO, !1),
-                DO = OO >>> 2,
-                TO = 4294967296 * (3 & OO) + this.view.getUint32(MO + 4, !1);
-              return new Date(1e3 * TO + DO / 1e6)
+      ext(ee) {
+        const Pe = this.view.getInt8(this.take(1)),
+          Ne = this.take(ee);
+        if (0 !== Pe) {
+          if (-1 === Pe) {
+            if (1 === ee) return new Date(NaN);
+            if (4 === ee) return new Date(1e3 * this.view.getUint32(Ne, !1));
+            if (8 === ee) {
+              const ee = this.view.getUint32(Ne, !1),
+                Pe = ee >>> 2,
+                Me = 4294967296 * (3 & ee) + this.view.getUint32(Ne + 4, !1);
+              return new Date(1e3 * Me + Pe / 1e6)
             }
-            if (12 === OO) {
-              const OO = this.view.getUint32(MO, !1),
-                DO = 4294967296 * this.view.getInt32(MO + 4, !1) + this.view.getUint32(MO + 8, !1);
-              return new Date(1e3 * DO + OO / 1e6)
+            if (12 === ee) {
+              const ee = this.view.getUint32(Ne, !1),
+                Pe = 4294967296 * this.view.getInt32(Ne + 4, !1) + this.view.getUint32(Ne + 8, !1);
+              return new Date(1e3 * Pe + ee / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${DO} of ${OO} bytes`)
+          throw new Error(`msgpack: ext type ${Pe} of ${ee} bytes`)
         }
       }
     }
-    const IO = new TextEncoder,
-      uO = -(2n ** 63n),
-      kO = 2n ** 63n - 1n,
-      aO = 2n ** 64n - 1n;
+    const Ye = new TextEncoder,
+      te = -(2n ** 63n),
+      le = 2n ** 63n - 1n,
+      se = 2n ** 64n - 1n;
 
-    function QO(OO) {
-      const DO = new LO;
-      return DO.value(OO, 0), DO.bytes()
+    function Qe(ee) {
+      const Pe = new xe;
+      return Pe.value(ee, 0), Pe.bytes()
     }
-    class LO {
+    class xe {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(OO, DO) {
-        if (DO > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof OO) {
+      value(ee, Pe) {
+        if (Pe > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ee) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(OO ? 195 : 194);
+            return void this.u8(ee ? 195 : 194);
           case "number":
-            return void this.number(OO);
+            return void this.number(ee);
           case "bigint":
-            return void this.bigint(OO);
+            return void this.bigint(ee);
           case "string":
-            return void this.string(OO);
+            return void this.string(ee);
           case "object":
-            if (null === OO) this.u8(192);
-            else if (OO instanceof Uint8Array) this.head(OO.length, 196, -1, 197, 198), this.room(OO.length), this.buf.set(OO, this.at), this.at += OO.length;
-            else if (Array.isArray(OO)) {
-              this.head(OO.length, 220, 144, 220, 221);
-              for (const MO of OO) this.value(MO, DO + 1)
+            if (null === ee) this.u8(192);
+            else if (ee instanceof Uint8Array) this.head(ee.length, 196, -1, 197, 198), this.room(ee.length), this.buf.set(ee, this.at), this.at += ee.length;
+            else if (Array.isArray(ee)) {
+              this.head(ee.length, 220, 144, 220, 221);
+              for (const Ne of ee) this.value(Ne, Pe + 1)
             } else {
-              var MO, TO;
-              if (Object.getPrototypeOf(OO) !== Object.prototype && null !== Object.getPrototypeOf(OO)) throw new Error(`msgpack: can't encode a ${null!==(MO=null===(TO=OO.constructor)||void 0===TO?void 0:TO.name)&&void 0!==MO?MO:"object"}`);
+              var Ne, Me;
+              if (Object.getPrototypeOf(ee) !== Object.prototype && null !== Object.getPrototypeOf(ee)) throw new Error(`msgpack: can't encode a ${null!==(Ne=null===(Me=ee.constructor)||void 0===Me?void 0:Me.name)&&void 0!==Ne?Ne:"object"}`);
               {
-                const MO = Object.keys(OO);
-                this.head(MO.length, 222, 128, 222, 223);
-                for (const TO of MO) this.string(TO), this.value(OO[TO], DO + 1)
+                const Ne = Object.keys(ee);
+                this.head(Ne.length, 222, 128, 222, 223);
+                for (const Me of Ne) this.string(Me), this.value(ee[Me], Pe + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof OO)
+            throw new Error("msgpack: can't encode a " + typeof ee)
         }
       }
-      number(OO) {
-        Number.isInteger(OO) && OO >= -2147483648 && OO <= 4294967295 ? OO >= 0 ? OO < 128 ? this.u8(OO) : OO < 256 ? (this.u8(204), this.u8(OO)) : OO < 65536 ? (this.u8(205), this.u16(OO)) : (this.u8(206), this.u32(OO)) : OO >= -32 ? this.u8(OO + 256) : OO >= -128 ? (this.u8(208), this.u8(OO + 256)) : OO >= -32768 ? (this.u8(209), this.u16(OO + 65536)) : (this.u8(210), this.u32(OO >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, OO, !1), this.at += 8)
+      number(ee) {
+        Number.isInteger(ee) && ee >= -2147483648 && ee <= 4294967295 ? ee >= 0 ? ee < 128 ? this.u8(ee) : ee < 256 ? (this.u8(204), this.u8(ee)) : ee < 65536 ? (this.u8(205), this.u16(ee)) : (this.u8(206), this.u32(ee)) : ee >= -32 ? this.u8(ee + 256) : ee >= -128 ? (this.u8(208), this.u8(ee + 256)) : ee >= -32768 ? (this.u8(209), this.u16(ee + 65536)) : (this.u8(210), this.u32(ee >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ee, !1), this.at += 8)
       }
-      bigint(OO) {
-        const DO = OO >= uO && OO <= kO;
-        if (!DO && (OO < 0n || OO > aO)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(DO ? 211 : 207), this.room(8), DO ? this.view.setBigInt64(this.at, OO, !1) : this.view.setBigUint64(this.at, OO, !1), this.at += 8
+      bigint(ee) {
+        const Pe = ee >= te && ee <= le;
+        if (!Pe && (ee < 0n || ee > se)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Pe ? 211 : 207), this.room(8), Pe ? this.view.setBigInt64(this.at, ee, !1) : this.view.setBigUint64(this.at, ee, !1), this.at += 8
       }
-      string(OO) {
-        const DO = IO.encode(OO);
-        this.head(DO.length, 217, 160, 218, 219), this.room(DO.length), this.buf.set(DO, this.at), this.at += DO.length
+      string(ee) {
+        const Pe = Ye.encode(ee);
+        this.head(Pe.length, 217, 160, 218, 219), this.room(Pe.length), this.buf.set(Pe, this.at), this.at += Pe.length
       }
-      head(OO, DO, MO, TO, SO) {
-        MO >= 0 && OO < (160 === MO ? 32 : 16) ? this.u8(MO | OO) : DO !== TO && OO < 256 ? (this.u8(DO), this.u8(OO)) : OO < 65536 ? (this.u8(TO), this.u16(OO)) : (this.u8(SO), this.u32(OO))
+      head(ee, Pe, Ne, Me, qe) {
+        Ne >= 0 && ee < (160 === Ne ? 32 : 16) ? this.u8(Ne | ee) : Pe !== Me && ee < 256 ? (this.u8(Pe), this.u8(ee)) : ee < 65536 ? (this.u8(Me), this.u16(ee)) : (this.u8(qe), this.u32(ee))
       }
-      room(OO) {
-        if (this.at + OO <= this.buf.length) return;
-        let DO = 2 * this.buf.length;
-        for (; DO < this.at + OO;) DO *= 2;
-        const MO = new Uint8Array(DO);
-        MO.set(this.buf.subarray(0, this.at)), this.buf = MO, this.view = new DataView(MO.buffer)
+      room(ee) {
+        if (this.at + ee <= this.buf.length) return;
+        let Pe = 2 * this.buf.length;
+        for (; Pe < this.at + ee;) Pe *= 2;
+        const Ne = new Uint8Array(Pe);
+        Ne.set(this.buf.subarray(0, this.at)), this.buf = Ne, this.view = new DataView(Ne.buffer)
       }
-      u8(OO) {
-        this.room(1), this.buf[this.at++] = OO
+      u8(ee) {
+        this.room(1), this.buf[this.at++] = ee
       }
-      u16(OO) {
-        this.room(2), this.view.setUint16(this.at, OO, !1), this.at += 2
+      u16(ee) {
+        this.room(2), this.view.setUint16(this.at, ee, !1), this.at += 2
       }
-      u32(OO) {
-        this.room(4), this.view.setUint32(this.at, OO, !1), this.at += 4
+      u32(ee) {
+        this.room(4), this.view.setUint32(this.at, ee, !1), this.at += 4
       }
     }
   },
-  56485: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      joinRoom: () => LO,
-      leaveHeldSeat: () => XO,
-      resumeRoom: () => zO
+  56009: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      joinRoom: () => xe,
+      leaveHeldSeat: () => He,
+      resumeRoom: () => Le
     });
-    var TO = MO(662),
-      SO = MO(1520),
-      HO = MO(9472),
-      IO = MO(43816),
-      uO = MO(7734),
-      kO = MO(41539),
-      aO = MO(43996);
-    const QO = Uint8Array.of(13, ...(0, IO.h)(TO.f));
-    async function LO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var Me = Ne(742),
+      qe = Ne(1565),
+      ye = Ne(9605),
+      Ye = Ne(43702),
+      te = Ne(7847),
+      le = Ne(41503),
+      se = Ne(43917);
+    const Qe = Uint8Array.of(13, ...(0, Ye.e)(Me.f));
+    async function xe(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await gO(OO, DO, MO)
-      } catch (SO) {
-        var TO;
-        const HO = await (null === (TO = DO.optionsAfterRefusal) || void 0 === TO ? void 0 : TO.call(DO, SO));
-        if (!HO) throw SO;
-        return gO(OO, {
-          ...DO,
-          joinOptions: HO
+        return await Re(ee, Pe, Ne)
+      } catch (qe) {
+        var Me;
+        const ye = await (null === (Me = Pe.optionsAfterRefusal) || void 0 === Me ? void 0 : Me.call(Pe, qe));
+        if (!ye) throw qe;
+        return Re(ee, {
+          ...Pe,
+          joinOptions: ye
         }, {
-          ...MO,
+          ...Ne,
           early: void 0
         })
       }
     }
-    async function gO(OO, DO, MO) {
-      var TO;
+    async function Re(ee, Pe, Ne) {
+      var Me;
       const {
-        signal: HO
-      } = MO, IO = () => (0, aO.j)(DO.endpoint, DO.roomName, DO.joinOptions, MO), {
-        early: uO
-      } = MO, kO = uO ? null !== (TO = await uO.take(HO)) && void 0 !== TO ? TO : await uO.reserveInstead(IO, HO) : await IO();
-      return (0, SO.x)(HO), xO(OO, DO.endpoint, kO, MO, !1)
+        signal: ye
+      } = Ne, Ye = () => (0, se.k)(Pe.endpoint, Pe.roomName, Pe.joinOptions, Ne), {
+        early: te
+      } = Ne, le = te ? null !== (Me = await te.take(ye)) && void 0 !== Me ? Me : await te.reserveInstead(Ye, ye) : await Ye();
+      return (0, qe.u)(ye), ue(ee, Pe.endpoint, le, Ne, !1)
     }
-    async function zO(OO, DO, MO, TO) {
-      let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const IO = await (0, aO.g)(DO, MO, TO, HO);
-      return (0, SO.x)(HO.signal), xO(OO, DO, IO, HO, !0)
-    }
-
-    function EO(OO, DO, MO) {
-      const TO = (0, aO.l)(OO, DO);
-      return MO.createSocket ? MO.createSocket(TO) : new WebSocket(TO)
+    async function Le(ee, Pe, Ne, Me) {
+      let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const Ye = await (0, se.h)(Pe, Ne, Me, ye);
+      return (0, qe.u)(ye.signal), ue(ee, Pe, Ye, ye, !0)
     }
 
-    function PO(OO, DO, MO) {
-      var TO;
-      let SO = !1;
-      return (null !== (TO = OO.setTimer) && void 0 !== TO ? TO : (OO, DO) => {
-        setTimeout(OO, DO)
+    function me(ee, Pe, Ne) {
+      const Me = (0, se.m)(ee, Pe);
+      return Ne.createSocket ? Ne.createSocket(Me) : new WebSocket(Me)
+    }
+
+    function he(ee, Pe, Ne) {
+      var Me;
+      let qe = !1;
+      return (null !== (Me = ee.setTimer) && void 0 !== Me ? Me : (ee, Pe) => {
+        setTimeout(ee, Pe)
       })((() => {
-        SO || DO()
-      }), MO), () => {
-        SO = !0
+        qe || Pe()
+      }), Ne), () => {
+        qe = !0
       }
     }
-    async function xO(OO, DO, MO, TO, IO) {
+    async function ue(ee, Pe, Ne, Me, Ye) {
       const {
-        signal: aO
-      } = TO, LO = EO(DO, MO, TO);
-      let gO = !1,
-        zO = null,
-        xO = null;
-      const XO = [];
-      let pO = !1,
-        wO = !1;
-      const CO = OO => {
-        var DO;
-        wO = !0, null === (DO = xO) || void 0 === DO || DO.reject(new kO.c("the room socket closed before the resume", "closed", OO.code))
+        signal: se
+      } = Me, xe = me(Pe, Ne, Me);
+      let Re = !1,
+        Le = null,
+        ue = null;
+      const He = [];
+      let Xe = !1,
+        de = !1;
+      const Ve = ee => {
+        var Pe;
+        de = !0, null === (Pe = ue) || void 0 === Pe || Pe.reject(new le.d("the room socket closed before the resume", "closed", ee.code))
       };
-      IO && LO.addEventListener("close", CO);
-      const ZO = (OO, DO) => {
-          var MO;
-          if (OO === (IO ? uO.D.Resumed : uO.D.Activated)) pO = !0, null === (MO = xO) || void 0 === MO || MO.resolve();
-          else if (!IO || OO !== uO.D.ResumeRefused && OO !== uO.D.Activated)
-            if (OO === uO.D.Error) {
-              var TO;
-              null === (TO = xO) || void 0 === TO || TO.reject(new kO.c(`the room refused the join (code ${DO})`, "roomError", DO))
+      Ye && xe.addEventListener("close", Ve);
+      const Fe = (ee, Pe) => {
+          var Ne;
+          if (ee === (Ye ? te.F.Resumed : te.F.Activated)) Xe = !0, null === (Ne = ue) || void 0 === Ne || Ne.resolve();
+          else if (!Ye || ee !== te.F.ResumeRefused && ee !== te.F.Activated)
+            if (ee === te.F.Error) {
+              var Me;
+              null === (Me = ue) || void 0 === Me || Me.reject(new le.d(`the room refused the join (code ${Pe})`, "roomError", Pe))
             } else {
-              var SO;
-              null === (SO = xO) || void 0 === SO || SO.reject(new kO.c("the room socket closed before the join", "closed", DO, null, gO))
+              var qe;
+              null === (qe = ue) || void 0 === qe || qe.reject(new le.d("the room socket closed before the join", "closed", Pe, null, Re))
             }
           else {
-            var HO;
-            null === (HO = xO) || void 0 === HO || HO.reject(new kO.j("the core refused the resume: it held no game"))
+            var ye;
+            null === (ye = ue) || void 0 === ye || ye.reject(new le.r("the core refused the resume: it held no game"))
           }
         },
-        KO = OO.onConnection(((OO, DO, MO) => {
-          null === zO ? XO.push([OO, DO, MO]) : OO === zO && ZO(DO, MO)
+        Se = ee.onConnection(((ee, Pe, Ne) => {
+          null === Le ? He.push([ee, Pe, Ne]) : ee === Le && Fe(Pe, Ne)
         })),
-        UO = OO.attachSocket(LO);
-      if (null === UO) throw KO(), new kO.c("the core could not take the room socket", "attach");
-      var sO;
-      (zO = UO, IO) && (null === (sO = TO.onAttached) || void 0 === sO || sO.call(TO));
-      const AO = IO ? null : new HO.e((() => {
-        var DO, MO;
-        null === (DO = OO.flushNet) || void 0 === DO || DO.call(OO), null === (MO = xO) || void 0 === MO || MO.reject(new HO.g(gO ? "socket" : "socket_unopened"))
+        Ze = ee.attachSocket(xe);
+      if (null === Ze) throw Se(), new le.d("the core could not take the room socket", "attach");
+      var je;
+      (Le = Ze, Ye) && (null === (je = Me.onAttached) || void 0 === je || je.call(Me));
+      const Ke = Ye ? null : new ye.b((() => {
+        var Pe, Ne;
+        null === (Pe = ee.flushNet) || void 0 === Pe || Pe.call(ee), null === (Ne = ue) || void 0 === Ne || Ne.reject(new ye.d(Re ? "socket" : "socket_unopened"))
       }));
-      LO.addEventListener("open", (() => {
-        gO = !0, null === AO || void 0 === AO || AO.socketOpened()
+      xe.addEventListener("open", (() => {
+        Re = !0, null === Ke || void 0 === Ke || Ke.socketOpened()
       }), {
         once: !0
       });
-      let RO = !1;
-      const jO = () => {
-        if (RO) return;
-        if (RO = !0, KO(), IO && (LO.removeEventListener("close", CO), !pO && !(null !== aO && void 0 !== aO && aO.aborted && (0, SO.g)(aO) instanceof kO.l))) return void(wO || OO.closeSocket(UO));
-        pO && OO.leaveRoom(UO) || OO.sendRaw(UO, kO.g) ? PO(TO, (() => {
-          OO.closeSocket(UO)
-        }), kO.d) : OO.closeSocket(UO)
+      let ze = !1;
+      const We = () => {
+        if (ze) return;
+        if (ze = !0, Se(), Ye && (xe.removeEventListener("close", Ve), !Xe && !(null !== se && void 0 !== se && se.aborted && (0, qe.f)(se) instanceof le.s))) return void(de || ee.closeSocket(Ze));
+        Xe && ee.leaveRoom(Ze) || ee.sendRaw(Ze, le.k) ? he(Me, (() => {
+          ee.closeSocket(Ze)
+        }), le.f) : ee.closeSocket(Ze)
       };
       try {
-        await new Promise(((DO, MO) => {
-          const TO = () => {
-            var DO;
-            IO && (null === (DO = OO.flushNet) || void 0 === DO || DO.call(OO));
-            MO((0, SO.g)(aO))
+        await new Promise(((Pe, Ne) => {
+          const Me = () => {
+            var Pe;
+            Ye && (null === (Pe = ee.flushNet) || void 0 === Pe || Pe.call(ee));
+            Ne((0, qe.f)(se))
           };
-          null === aO || void 0 === aO || aO.addEventListener("abort", TO, {
+          null === se || void 0 === se || se.addEventListener("abort", Me, {
             once: !0
-          }), xO = {
+          }), ue = {
             resolve: () => {
-              null === aO || void 0 === aO || aO.removeEventListener("abort", TO), DO()
+              null === se || void 0 === se || se.removeEventListener("abort", Me), Pe()
             },
-            reject: OO => {
-              null === aO || void 0 === aO || aO.removeEventListener("abort", TO), MO(OO)
+            reject: ee => {
+              null === se || void 0 === se || se.removeEventListener("abort", Me), Ne(ee)
             }
           };
-          for (const [OO, SO, HO] of XO.splice(0)) OO === zO && ZO(SO, HO)
-        })), null === AO || void 0 === AO || AO.answered()
-      } catch (eO) {
-        throw jO(), eO
+          for (const [ee, qe, ye] of He.splice(0)) ee === Le && Fe(qe, ye)
+        })), null === Ke || void 0 === Ke || Ke.answered()
+      } catch (ke) {
+        throw We(), ke
       } finally {
-        null === AO || void 0 === AO || AO.stop()
+        null === Ke || void 0 === Ke || Ke.stop()
       }
-      IO && LO.removeEventListener("close", CO);
+      Ye && xe.removeEventListener("close", Ve);
       return {
-        conn: UO,
-        seat: MO,
-        leave: jO,
+        conn: Ze,
+        seat: Ne,
+        leave: We,
         detach: () => {
-          RO = !0, KO()
+          ze = !0, Se()
         },
-        endJoinAd: () => !RO && OO.sendRaw(UO, QO)
+        endJoinAd: () => !ze && ee.sendRaw(Ze, Qe)
       }
     }
-    async function XO(OO, DO, MO) {
-      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function He(ee, Pe, Ne) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const SO = EO(OO, await (0, aO.g)(OO, DO, MO, TO), TO);
-        SO.binaryType = "arraybuffer", await new Promise((OO => {
-          const DO = PO(TO, (() => {
-            SO.close(), OO()
-          }), kO.d);
-          SO.addEventListener("open", (() => {
-            SO.send(kO.g)
-          })), SO.addEventListener("close", (() => {
-            DO(), OO()
+        const qe = me(ee, await (0, se.h)(ee, Pe, Ne, Me), Me);
+        qe.binaryType = "arraybuffer", await new Promise((ee => {
+          const Pe = he(Me, (() => {
+            qe.close(), ee()
+          }), le.f);
+          qe.addEventListener("open", (() => {
+            qe.send(le.k)
+          })), qe.addEventListener("close", (() => {
+            Pe(), ee()
           }))
         }))
-      } catch (SO) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", SO)
+      } catch (qe) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", qe)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,544 +1,722 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  45678: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => ZO,
-      g: () => wO
+  45348: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe,
+      e: () => Me,
+      i: () => se,
+      l: () => qe,
+      p: () => Ye,
+      r: () => te,
+      u: () => le
     });
-    var TO = MO(43223),
-      SO = MO(43227),
-      HO = MO(43027),
-      IO = MO(43183),
-      uO = MO(43220),
-      kO = MO(43214),
-      aO = MO(43074),
-      QO = MO(43085),
-      LO = MO(43331),
-      gO = MO(43434),
-      zO = MO(43280);
+    const Me = 1.001,
+      qe = .501,
+      ye = .025,
+      Ye = .75,
+      te = .375,
+      le = 1 - (1 - Ye) / (1 - te);
+    const se = .08,
+      Qe = 4;
 
-    function EO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const TO = DO.width,
-        SO = DO.height;
-      if (OO instanceof Float32Array) {
-        let DO = OO.byteLength / OO.BYTES_PER_ELEMENT;
-        const MO = new Uint8Array(DO);
-        for (; --DO >= 0;) {
-          let TO = OO[DO];
-          TO < 0 ? TO = 0 : TO > 1 && (TO = 1), MO[DO] = 255 * TO
+    function xe() {
+      const ee = qe,
+        Pe = ye,
+        Ne = ee - Pe / 2,
+        Me = (2 * ee - 2 * Pe) / (2 * Qe - 1),
+        Ye = [];
+      for (const qe of [-Ne, Ne])
+        for (const ye of [-Ne, Ne])
+          for (let Ne = 0; Ne < Qe; Ne++) {
+            const te = -ee + Pe + Me * (2 * Ne + .5);
+            Ye.push([Me, Pe, Pe, te, qe, ye]), Ye.push([Pe, Me, Pe, qe, te, ye]), Ye.push([Pe, Pe, Me, qe, ye, te])
+          }
+      for (const qe of [-Ne, Ne])
+        for (const ee of [-Ne, Ne])
+          for (const Me of [-Ne, Ne]) Ye.push([Pe, Pe, Pe, qe, ee, Me]);
+      return Ye
+    }
+  },
+  45392: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => Ze,
+      D: () => Fe,
+      F: () => Ve,
+      G: () => Re,
+      I: () => he,
+      L: () => He,
+      N: () => qe,
+      d: () => Qe,
+      f: () => le,
+      h: () => de,
+      i: () => se,
+      m: () => te,
+      p: () => Ye,
+      r: () => ye,
+      s: () => Le,
+      w: () => Se
+    });
+    var Me = Ne(9827);
+
+    function qe(ee) {
+      return Math.floor(ee).toLocaleString("en-US")
+    }
+    const ye = 2e3,
+      Ye = .005,
+      te = .001,
+      le = 2,
+      se = "Fluid Tank",
+      Qe = "Coolant Mixer",
+      xe = 144;
+
+    function Re(ee) {
+      const Pe = ee.split("|")[0];
+      return (0, Me.o)(Pe) ? Pe === Me.e ? "cryo" : "water" : null
+    }
+    const Le = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 1, 0],
+        [0, -1, 0],
+        [0, 0, 1],
+        [0, 0, -1]
+      ],
+      me = 63;
+
+    function he(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Ne = Pe ? function(ee, Pe, Ne) {
+        const Me = Le.findIndex((Me => {
+          let [qe, ye, Ye] = Me;
+          return qe === ee && ye === Pe && Ye === Ne
+        }));
+        return Me < 0 ? 0 : 1 << Me
+      }(Pe[0], Pe[1], Pe[2]) : 0;
+      return "maker" === ee ? {
+        kind: ee,
+        faces: Ne
+      } : "user" === ee ? {
+        kind: ee,
+        faces: me & ~Ne
+      } : {
+        kind: ee,
+        faces: me
+      }
+    }
+
+    function ue(ee) {
+      return "pipe" === ee || "tank" === ee || "maker" === ee
+    }
+
+    function He(ee, Pe, Ne) {
+      return 0 !== (ee.faces & 1 << Ne) && 0 !== (Pe.faces & 1 << (1 ^ Ne)) && (ue(ee.kind) || ue(Pe.kind))
+    }
+    const Xe = (ee, Pe, Ne, Me) => ({
+        input: ee,
+        inputAmount: Me,
+        output: Pe,
+        outputAmount: Ne
+      }),
+      de = {
+        Condenser: {
+          kind: "Condenser",
+          opMs: 2e3,
+          inputSlot: null,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [],
+          powerPerOp: 60,
+          fluidMade: 12,
+          couplable: !0,
+          couplerSlot: 0
+        },
+        Centrifuge: {
+          kind: "Centrifuge",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [Xe("Uranium Grit", "Uranium Pellet", 1, 12), Xe("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          powerPerOp: 600,
+          waterPerOp: 24
+        },
+        Synthesizer: {
+          kind: "Synthesizer",
+          opMs: 6e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [],
+          powerPerOp: 120,
+          waterPerOp: 12,
+          synth: !0
+        },
+        "Coolant Mixer": {
+          kind: "Coolant Mixer",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [Xe("Biomass", "", 0, 1)],
+          powerPerOp: 720,
+          waterPerOp: 144,
+          cryoMade: xe,
+          couplable: !0,
+          couplerSlot: 1
         }
-        OO = MO
-      }
-      const HO = document.createElement("canvas");
-      HO.width = TO, HO.height = SO;
-      const IO = HO.getContext("2d");
-      if (!IO) return null;
-      const uO = IO.createImageData(TO, SO);
-      if (uO.data.set(OO), IO.putImageData(uO, 0, 0), MO) {
-        const OO = document.createElement("canvas");
-        OO.width = TO, OO.height = SO;
-        const DO = OO.getContext("2d");
-        return DO ? (DO.translate(0, SO), DO.scale(1, -1), DO.drawImage(HO, 0, 0), OO.toDataURL("image/png")) : null
-      }
-      return HO.toDataURL("image/png")
+      };
+
+    function Ve(ee, Pe) {
+      return 1e3 * (null !== Pe && void 0 !== Pe ? Pe : 0) / ee.opMs
     }
 
-    function PO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const TO = OO.getInternalTexture();
-      if (!TO) return null;
-      const SO = OO._readPixelsSync(DO, MO);
-      return SO ? EO(SO, OO.getSize(), TO.invertY) : null
+    function Fe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Ne = Ve(de["Coolant Mixer"], xe) * Pe;
+      return ee <= 0 ? 0 : Math.ceil(ee / Ne - 1e-9)
     }
-    async function xO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const TO = OO.getInternalTexture();
-      if (!TO) return null;
-      const SO = await OO.readPixels(DO, MO);
-      return SO ? EO(SO, OO.getSize(), TO.invertY) : null
-    }
-    var XO = MO(43667),
-      pO = MO(43247);
-    let wO = (() => {
-        var OO;
-        let DO, MO, EO, wO, CO, ZO, KO, UO, sO, AO, RO, jO, eO, yO = uO.e,
-          iO = [],
-          YO = [],
-          WO = [],
-          fO = [],
-          NO = [],
-          lO = [],
-          dO = [],
-          qO = [],
-          hO = [],
-          rO = [],
-          cO = [],
-          JO = [],
-          BO = [],
-          mO = [],
-          FO = [],
-          tO = [],
-          oO = [],
-          vO = [],
-          VO = [],
-          bO = [],
-          GO = [],
-          nO = [],
-          OD = [],
-          DD = [],
-          MD = [];
-        return OO = class extends yO {
-          static _CreateVideoTexture(DO, MO, TO) {
-            arguments.length > 5 && void 0 !== arguments[5] || OO.TRILINEAR_SAMPLINGMODE;
-            throw (0, aO.j)("VideoTexture")
-          }
-          get noMipmap() {
-            return this._noMipmap
-          }
-          get mimeType() {
-            return this._mimeType
-          }
-          set isBlocking(OO) {
-            this._isBlocking = OO
-          }
-          get isBlocking() {
-            return this._isBlocking
-          }
-          get invertY() {
-            return this._invertY
-          }
-          constructor(DO, MO, SO, IO) {
-            let uO, kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : OO.TRILINEAR_SAMPLINGMODE,
-              aO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              LO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              gO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              zO = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              EO = arguments.length > 9 ? arguments[9] : void 0,
-              PO = arguments.length > 10 ? arguments[10] : void 0,
-              xO = arguments.length > 11 ? arguments[11] : void 0,
-              pO = arguments.length > 12 ? arguments[12] : void 0,
-              wO = arguments.length > 13 ? arguments[13] : void 0;
-            super(MO), this.url = ((0, TO.m)(this, iO), (0, TO.m)(this, YO, null)), this.uOffset = ((0, TO.m)(this, WO), (0, TO.m)(this, fO, 0)), this.vOffset = ((0, TO.m)(this, NO), (0, TO.m)(this, lO, 0)), this.uScale = ((0, TO.m)(this, dO), (0, TO.m)(this, qO, 1)), this.vScale = ((0, TO.m)(this, hO), (0, TO.m)(this, rO, 1)), this.uAng = ((0, TO.m)(this, cO), (0, TO.m)(this, JO, 0)), this.vAng = ((0, TO.m)(this, BO), (0, TO.m)(this, mO, 0)), this.wAng = ((0, TO.m)(this, FO), (0, TO.m)(this, tO, 0)), this.uRotationCenter = ((0, TO.m)(this, oO), (0, TO.m)(this, vO, .5)), this.vRotationCenter = ((0, TO.m)(this, VO), (0, TO.m)(this, bO, .5)), this.wRotationCenter = ((0, TO.m)(this, GO), (0, TO.m)(this, nO, .5)), this.homogeneousRotationInUVTransform = ((0, TO.m)(this, OD), (0, TO.m)(this, DD, !1)), this.inspectableCustomProperties = ((0, TO.m)(this, MD), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new HO.b, this._isBlocking = !0, this.name = DO || "", this.url = DO;
-            let CO = !1,
-              ZO = null,
-              KO = !0;
-            "object" === typeof SO && null !== SO ? (uO = SO.noMipmap ?? !1, IO = SO.invertY ?? !XO.e, kO = SO.samplingMode ?? OO.TRILINEAR_SAMPLINGMODE, aO = SO.onLoad ?? null, LO = SO.onError ?? null, gO = SO.buffer ?? null, zO = SO.deleteBuffer ?? !1, EO = SO.format, PO = SO.mimeType, xO = SO.loaderOptions, pO = SO.creationFlags, CO = SO.useSRGBBuffer ?? !1, ZO = SO.internalTexture ?? null, KO = SO.gammaSpace ?? KO, wO = SO.forcedExtension ?? wO) : uO = !!SO, this._gammaSpace = KO, this._noMipmap = uO, this._invertY = void 0 === IO ? !XO.e : IO, this._initialSamplingMode = kO, this._buffer = gO, this._deleteBuffer = zO, this._mimeType = PO, this._loaderOptions = xO, this._creationFlags = pO, this._useSRGBBuffer = CO, this._forcedExtension = wO, void 0 !== EO && (this._format = EO);
-            const UO = this.iG(),
-              sO = this._getEngine();
-            if (!sO) return;
-            sO.onBeforeTextureInitObservable.notifyObservers(this);
-            const AO = () => {
-                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), aO && aO(), !this.isBlocking && UO && UO.resetCachedMaterial()
-              },
-              RO = (DO, MO) => {
-                this._loadingError = !0, this._errorObject = {
-                  message: DO,
-                  exception: MO
-                }, LO && LO(DO, MO), OO.OnTextureLoadErrorObservable.notifyObservers(this)
-              };
-            if (!this.url && !ZO) return this._delayedOnLoad = AO, void(this._delayedOnError = RO);
-            if (this._texture = ZO ?? this._getFromCache(this.url, uO, kO, this._invertY, CO, this.isCube), this._texture)
-              if (this._texture.isReady) QO.e.SetImmediate((() => AO()));
-              else {
-                const OO = this._texture.onLoadedObservable.add(AO);
-                this._texture.onErrorObservable.add((DO => {
-                  RO(DO.message, DO.exception), this._texture?.onLoadedObservable.remove(OO)
-                }))
-              }
-            else if (UO && UO.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = AO, this._delayedOnError = RO;
-            else {
-              try {
-                this._texture = sO.createTexture(this.url, uO, this._invertY, UO, kO, AO, RO, this._buffer, void 0, this._format, this._forcedExtension, PO, xO, pO, CO)
-              } catch (jO) {
-                throw RO("error loading", jO), jO
-              }
-              zO && (this._buffer = null)
-            }
-          }
-          updateURL(OO) {
-            let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              MO = arguments.length > 2 ? arguments[2] : void 0,
-              TO = arguments.length > 3 ? arguments[3] : void 0;
-            this.url && (this.releaseInternalTexture(), this.iG().markAllMaterialsAsDirty(1, (OO => OO.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = OO), this.url = OO, this._buffer = DO, this._forcedExtension = TO, this.delayLoadState = 4;
-            const SO = this._delayedOnLoad;
-            this._delayedOnLoad = () => {
-              SO ? SO() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), MO && MO()
-            }, this.delayLoad()
-          }
-          delayLoad() {
-            if (4 !== this.delayLoadState) return;
-            const OO = this.iG();
-            if (!OO) return;
-            let DO = this.url;
-            !DO && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (DO = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(DO, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? QO.e.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = OO.Dp().createTexture(DO, this._noMipmap, this._invertY, OO, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
-          }
-          _prepareRowForTextureGeneration(OO, DO, MO, TO) {
-            OO *= this._cachedUScale, DO *= this._cachedVScale, OO -= this.uRotationCenter * this._cachedUScale, DO -= this.vRotationCenter * this._cachedVScale, MO -= this.wRotationCenter, IO.p.TransformCoordinatesFromFloatsToRef(OO, DO, MO, this._rowGenerationMatrix, TO), TO.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, TO.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, TO.z += this.wRotationCenter
-          }
-          getTextureMatrix() {
-            let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * OO === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
-            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * OO, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = IO.d.Zero(), this._rowGenerationMatrix = new IO.d, this._t0 = IO.p.Zero(), this._t1 = IO.p.Zero(), this._t2 = IO.p.Zero()), IO.d.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (IO.d.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, IO.i.Matrix[0]), IO.d.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, IO.i.Matrix[1]), IO.d.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, IO.i.Matrix[2]), IO.d.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, IO.i.Matrix[3]), IO.i.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IO.i.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IO.i.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IO.i.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.GMO(this._t0), this._t2.GMO(this._t0), IO.d.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
-            const DO = this.iG();
-            if (!DO) return this._cachedTextureMatrix;
-            const MO = this._cachedIdentity3x2;
-            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && MO !== this._cachedIdentity3x2 && DO.markAllMaterialsAsDirty(1, (OO => OO.hasTexture(this))), this._cachedTextureMatrix
-          }
-          getReflectionTextureMatrix() {
-            const DO = this.iG();
-            if (!DO) return this._cachedReflectionTextureMatrix;
-            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
-              if (this.coordinatesMode !== OO.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
-              if (this._cachedReflectionProjectionMatrixId === DO.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
-            }
-            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = IO.d.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = IO.d.Zero());
-            const MO = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
-            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
-              case OO.PLANAR_MODE:
-                IO.d.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
-                break;
-              case OO.PROJECTION_MODE: {
-                IO.d.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
-                const OO = DO.getProjectionMatrix();
-                this._cachedReflectionProjectionMatrixId = OO.updateFlag, OO.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
-                break
-              }
-              default:
-                IO.d.IdentityToRef(this._cachedReflectionTextureMatrix)
-            }
-            return MO && DO.markAllMaterialsAsDirty(1, (OO => OO.hasTexture(this))), this._cachedReflectionTextureMatrix
-          }
-          clone() {
-            const DO = {
-              noMipmap: this._noMipmap,
-              invertY: this._invertY,
-              samplingMode: this.samplingMode,
-              onLoad: void 0,
-              onError: void 0,
-              buffer: this._texture ? this._texture._buffer : void 0,
-              deleteBuffer: this._deleteBuffer,
-              format: this.textureFormat,
-              mimeType: this.mimeType,
-              loaderOptions: this._loaderOptions,
-              creationFlags: this._creationFlags,
-              useSRGBBuffer: this._useSRGBBuffer
-            };
-            return pO.d.Clone((() => new OO(this._texture ? this._texture.url : null, this.iG(), DO)), this)
-          }
-          serialize() {
-            const DO = this.name;
-            OO.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
-            const MO = super.serialize(OO._SerializeInternalTextureUniqueId);
-            if (!MO) return null;
-            if (OO.SerializeBuffers || OO.ForceSerializeBuffers)
-              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) MO.base64String = this._buffer, MO.name = MO.name.replace("data:", "");
-              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
-              const OO = this.mimeType || "image/png";
-              MO.base64String = `data:${OO};base64,${(0,zO.g)(this._buffer)}`
-            } else(OO.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (MO.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? PO(this) : xO(this));
-            return MO.invertY = this._invertY, MO.samplingMode = this.samplingMode, MO._creationFlags = this._creationFlags, MO._useSRGBBuffer = this._useSRGBBuffer, OO._SerializeInternalTextureUniqueId && (MO.internalTextureUniqueId = this._texture?.uniqueId), MO.internalTextureLabel = this._texture?.label, MO.noMipmap = this._noMipmap, this.name = DO, MO
-          }
-          getClassName() {
-            return "Texture"
-          }
-          dispose() {
-            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
-          }
-          static Parse(DO, MO, TO) {
-            if (DO.customType) {
-              const OO = LO.e.Instantiate(DO.customType).Parse(DO, MO, TO);
-              return DO.samplingMode && OO.updateSamplingMode && OO._samplingMode && OO._samplingMode !== DO.samplingMode && OO.updateSamplingMode(DO.samplingMode), OO
-            }
-            if (DO.isCube && !DO.isRenderTarget) return OO._CubeTextureParser(DO, MO, TO);
-            const SO = void 0 !== DO.internalTextureUniqueId;
-            if (!DO.name && !DO.isRenderTarget && !SO) return null;
-            let HO;
-            if (SO) {
-              const OO = MO.Dp().getLoadedTexturesCache();
-              for (const MO of OO)
-                if (MO.uniqueId === DO.internalTextureUniqueId) {
-                  HO = MO;
-                  break
-                }
-            }
-            const IO = OO => {
-              if (OO && OO._texture && (OO._texture._cachedWrapU = null, OO._texture._cachedWrapV = null, OO._texture._cachedWrapR = null), DO.samplingMode) {
-                const MO = DO.samplingMode;
-                OO && OO.samplingMode !== MO && OO.updateSamplingMode(MO)
-              }
-              if (OO && DO.animations)
-                for (let MO = 0; MO < DO.animations.length; MO++) {
-                  const TO = DO.animations[MO],
-                    SO = (0, kO.b)("BABYLON.Animation");
-                  SO && OO.animations.push(SO.Parse(TO))
-                }
-              OO && OO._texture && (SO && !HO && OO._texture._setUniqueId(DO.internalTextureUniqueId), OO._texture.label = DO.internalTextureLabel)
-            };
-            return pO.d.Parse((() => {
-              let SO = !0;
-              if (DO.noMipmap && (SO = !1), DO.mirrorPlane) {
-                const TO = OO._CreateMirror(DO.name, DO.renderTargetSize, MO, SO);
-                return TO._waitingRenderList = DO.renderList, TO.mirrorPlane = gO.b.FromArray(DO.mirrorPlane), IO(TO), TO
-              }
-              if (DO.isRenderTarget && !DO.base64String) {
-                let TO = null;
-                if (DO.isCube) {
-                  if (MO.reflectionProbes)
-                    for (let OO = 0; OO < MO.reflectionProbes.length; OO++) {
-                      const TO = MO.reflectionProbes[OO];
-                      if (TO.name === DO.name) return TO.cubeTexture
-                    }
-                } else TO = OO._CreateRenderTargetTexture(DO.name, DO.renderTargetSize, MO, SO, DO._creationFlags ?? 0), TO._waitingRenderList = DO.renderList;
-                return IO(TO), TO
-              }
-              if (DO.isVideo) {
-                const HO = OO._CreateVideoTexture(TO + (DO.url || DO.name), TO + (DO.src || DO.url), MO, SO, DO.invertY, DO.samplingMode, DO.settings || {});
-                return IO(HO), HO
-              } {
-                let uO;
-                if ("string" === typeof DO.base64String && DO.base64String && !HO) {
-                  const TO = {
-                      buffer: DO.base64String,
-                      noMipmap: !SO,
-                      invertY: DO.invertY,
-                      samplingMode: DO.samplingMode,
-                      useSRGBBuffer: DO._useSRGBBuffer ?? !1,
-                      creationFlags: DO._creationFlags ?? 0,
-                      onLoad: () => {
-                        IO(uO)
-                      }
-                    },
-                    HO = DO.base64String,
-                    kO = HO.startsWith("data:") ? HO.substring(5) : HO;
-                  uO = OO.CreateFromBase64String("", kO, MO, TO), uO.name = DO.name
-                } else {
-                  let kO;
-                  kO = DO.name && (DO.name.indexOf("://") > 0 || DO.name.startsWith("data:")) ? DO.name : TO + DO.name, DO.url && (DO.url.startsWith("data:") || OO.UseSerializedUrlIfAny) && (kO = DO.url);
-                  const aO = {
-                    noMipmap: !SO,
-                    invertY: DO.invertY,
-                    samplingMode: DO.samplingMode,
-                    useSRGBBuffer: DO._useSRGBBuffer ?? !1,
-                    creationFlags: DO._creationFlags ?? 0,
-                    onLoad: () => {
-                      IO(uO)
-                    },
-                    internalTexture: HO
-                  };
-                  uO = new OO(kO, MO, aO)
-                }
-                return uO
-              }
-            }), DO, MO)
-          }
-          static CreateFromBase64String(DO, MO, TO, SO, HO) {
-            let IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : OO.TRILINEAR_SAMPLINGMODE;
-            return new OO("data:" + MO, TO, SO, HO, IO, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, DO, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
-          }
-          static LoadFromDataString(DO, MO, TO) {
-            let SO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              HO = arguments.length > 4 ? arguments[4] : void 0,
-              IO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-              uO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : OO.TRILINEAR_SAMPLINGMODE,
-              kO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              aO = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-              QO = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
-              LO = arguments.length > 10 ? arguments[10] : void 0,
-              gO = arguments.length > 11 ? arguments[11] : void 0;
-            return "data:" !== DO.substring(0, 5) && (DO = "data:" + DO), new OO(DO, TO, HO, IO, uO, kO, aO, MO, SO, QO, void 0, void 0, LO, gO)
-          }
-        }, (() => {
-          const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(yO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, SO.J)()], MO = [(0, SO.J)()], EO = [(0, SO.J)()], wO = [(0, SO.J)()], CO = [(0, SO.J)()], ZO = [(0, SO.J)()], KO = [(0, SO.J)()], UO = [(0, SO.J)()], sO = [(0, SO.J)()], AO = [(0, SO.J)()], RO = [(0, SO.J)()], jO = [(0, SO.J)()], eO = [(0, SO.J)()], (0, TO.j)(OO, null, eO, {
-            kind: "getter",
-            name: "isBlocking",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "isBlocking" in OO,
-              get: OO => OO.isBlocking
-            },
-            metadata: HO
-          }, null, iO), (0, TO.j)(null, null, DO, {
-            kind: "field",
-            name: "url",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "url" in OO,
-              get: OO => OO.url,
-              set: (OO, DO) => {
-                OO.url = DO
-              }
-            },
-            metadata: HO
-          }, YO, WO), (0, TO.j)(null, null, MO, {
-            kind: "field",
-            name: "uOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "uOffset" in OO,
-              get: OO => OO.uOffset,
-              set: (OO, DO) => {
-                OO.uOffset = DO
-              }
-            },
-            metadata: HO
-          }, fO, NO), (0, TO.j)(null, null, EO, {
-            kind: "field",
-            name: "vOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "vOffset" in OO,
-              get: OO => OO.vOffset,
-              set: (OO, DO) => {
-                OO.vOffset = DO
-              }
-            },
-            metadata: HO
-          }, lO, dO), (0, TO.j)(null, null, wO, {
-            kind: "field",
-            name: "uScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "uScale" in OO,
-              get: OO => OO.uScale,
-              set: (OO, DO) => {
-                OO.uScale = DO
-              }
-            },
-            metadata: HO
-          }, qO, hO), (0, TO.j)(null, null, CO, {
-            kind: "field",
-            name: "vScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "vScale" in OO,
-              get: OO => OO.vScale,
-              set: (OO, DO) => {
-                OO.vScale = DO
-              }
-            },
-            metadata: HO
-          }, rO, cO), (0, TO.j)(null, null, ZO, {
-            kind: "field",
-            name: "uAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "uAng" in OO,
-              get: OO => OO.uAng,
-              set: (OO, DO) => {
-                OO.uAng = DO
-              }
-            },
-            metadata: HO
-          }, JO, BO), (0, TO.j)(null, null, KO, {
-            kind: "field",
-            name: "vAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "vAng" in OO,
-              get: OO => OO.vAng,
-              set: (OO, DO) => {
-                OO.vAng = DO
-              }
-            },
-            metadata: HO
-          }, mO, FO), (0, TO.j)(null, null, UO, {
-            kind: "field",
-            name: "wAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "wAng" in OO,
-              get: OO => OO.wAng,
-              set: (OO, DO) => {
-                OO.wAng = DO
-              }
-            },
-            metadata: HO
-          }, tO, oO), (0, TO.j)(null, null, sO, {
-            kind: "field",
-            name: "uRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "uRotationCenter" in OO,
-              get: OO => OO.uRotationCenter,
-              set: (OO, DO) => {
-                OO.uRotationCenter = DO
-              }
-            },
-            metadata: HO
-          }, vO, VO), (0, TO.j)(null, null, AO, {
-            kind: "field",
-            name: "vRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "vRotationCenter" in OO,
-              get: OO => OO.vRotationCenter,
-              set: (OO, DO) => {
-                OO.vRotationCenter = DO
-              }
-            },
-            metadata: HO
-          }, bO, GO), (0, TO.j)(null, null, RO, {
-            kind: "field",
-            name: "wRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "wRotationCenter" in OO,
-              get: OO => OO.wRotationCenter,
-              set: (OO, DO) => {
-                OO.wRotationCenter = DO
-              }
-            },
-            metadata: HO
-          }, nO, OD), (0, TO.j)(null, null, jO, {
-            kind: "field",
-            name: "homogeneousRotationInUVTransform",
-            static: !1,
-            private: !1,
-            access: {
-              has: OO => "homogeneousRotationInUVTransform" in OO,
-              get: OO => OO.homogeneousRotationInUVTransform,
-              set: (OO, DO) => {
-                OO.homogeneousRotationInUVTransform = DO
-              }
-            },
-            metadata: HO
-          }, DD, MD), HO && Object.defineProperty(OO, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: HO
-          })
-        })(), OO.SerializeBuffers = !0, OO.ForceSerializeBuffers = !1, OO.OnTextureLoadErrorObservable = new HO.b, OO._SerializeInternalTextureUniqueId = !1, OO._CubeTextureParser = (OO, DO, MO) => {
-          throw (0, aO.j)("CubeTexture")
-        }, OO._CreateMirror = (OO, DO, MO, TO) => {
-          throw (0, aO.j)("MirrorTexture")
-        }, OO._CreateRenderTargetTexture = (OO, DO, MO, TO, SO) => {
-          throw (0, aO.j)("RenderTargetTexture")
-        }, OO.NEAREST_SAMPLINGMODE = 1, OO.NEAREST_NEAREST_MIPLINEAR = 8, OO.BILINEAR_SAMPLINGMODE = 2, OO.LINEAR_LINEAR_MIPNEAREST = 11, OO.TRILINEAR_SAMPLINGMODE = 3, OO.LINEAR_LINEAR_MIPLINEAR = 3, OO.NEAREST_NEAREST_MIPNEAREST = 4, OO.NEAREST_LINEAR_MIPNEAREST = 5, OO.NEAREST_LINEAR_MIPLINEAR = 6, OO.NEAREST_LINEAR = 7, OO.NEAREST_NEAREST = 1, OO.LINEAR_NEAREST_MIPNEAREST = 9, OO.LINEAR_NEAREST_MIPLINEAR = 10, OO.LINEAR_LINEAR = 2, OO.LINEAR_NEAREST = 12, OO.EXPLICIT_MODE = 0, OO.SPHERICAL_MODE = 1, OO.PLANAR_MODE = 2, OO.CUBIC_MODE = 3, OO.PROJECTION_MODE = 4, OO.SKYBOX_MODE = 5, OO.INVCUBIC_MODE = 6, OO.EQUIRECTANGULAR_MODE = 7, OO.FIXED_EQUIRECTANGULAR_MODE = 8, OO.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, OO.CLAMP_ADDRESSMODE = 0, OO.WRAP_ADDRESSMODE = 1, OO.MIRROR_ADDRESSMODE = 2, OO.UseSerializedUrlIfAny = !1, OO
-      })(),
-      CO = !1;
+    const Se = "baf2Water",
+      Ze = "baf2WaterRequest"
+  },
+  45379: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ee,
+      g: () => Te
+    });
+    var Me = Ne(9736),
+      qe = Ne(9776);
+    const ye = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1],
+      [0, 1, 0],
+      [0, -1, 0]
+    ];
+    var Ye = Ne(9792),
+      te = Ne(45249),
+      le = Ne(9787);
+    const se = {
+      1: [0, -1],
+      2: [-1, 0],
+      3: [0, 1],
+      4: [1, 0]
+    };
 
-    function ZO() {
-      CO || (CO = !0, (0, kO.d)("BABYLON.Texture", wO), pO.d._TextureParser = wO.Parse)
+    function Qe(ee) {
+      let [Pe, Ne] = ee;
+      return [-Ne, Pe]
+    }
+
+    function xe(ee, Pe) {
+      return ee[0] === Pe[0] && ee[1] === Pe[1]
+    }
+
+    function Re(ee, Pe) {
+      return ee[0] * Pe[0] + ee[1] * Pe[1] === 0
+    }
+    const Le = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+    var me = Ne(9812);
+
+    function he(ee, Pe, Ne, Me, qe) {
+      return Pe < me.o || Pe >= me.o + me.q || Math.floor(ee / me.y) === Math.floor(Me / me.y) && Math.floor(Ne / me.y) === Math.floor(qe / me.y)
+    }
+    const ue = "Splitter",
+      He = "Sorting Gate",
+      Xe = new Set(me.K),
+      de = new Set([...me.K, "Belt Loader", "Fast Loader", He]),
+      Ve = new Set(me.u),
+      Fe = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 0, 1],
+        [0, 0, -1],
+        [0, 1, 0],
+        [0, -1, 0]
+      ];
+
+    function Se(ee) {
+      var Pe, Ne;
+      return null !== (Pe = null === (Ne = Me.e[ee]) || void 0 === Ne ? void 0 : Ne.meta.rootName) && void 0 !== Pe ? Pe : ""
+    }
+
+    function Ze(ee) {
+      return Se(ee) === me.i && (0, me.T)(Me.e[ee].name)
+    }
+    var je = Ne(9778),
+      Ke = Ne(9802);
+    const ze = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function We(ee) {
+      var Pe, Ne;
+      const qe = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
+      return (null === qe || void 0 === qe ? void 0 : qe.rootName) !== Ke.l ? null : {
+        rot: null !== (Ne = qe.rot) && void 0 !== Ne ? Ne : 1,
+        half: (0, Ke.h)(qe.rootName, qe.metaStr)
+      }
+    }
+
+    function ke(ee, Pe, Ne, Me) {
+      return We(ee(Pe, Ne, Me))
+    }
+
+    function De(ee, Pe) {
+      return null !== Pe ? (0, Ke.e)(Ke.l, ee, Pe) : 1 === ee ? Ke.l : `${Ke.l}|meta|rot${ee}`
+    }
+
+    function Je(ee, Pe, Ne, Me, qe) {
+      let {
+        rot: ye,
+        half: Ye
+      } = qe;
+      const [te, le] = (0, Ke.k)(ye, Ye), se = ke(ee, Pe + te, Ne, Me + le);
+      return null !== se && se.rot === ye && se.half === Ke.m[Ye]
+    }
+    var ve = Ne(9855);
+    var pe = Ne(45387),
+      Ae = Ne(6263);
+
+    function ne(ee) {
+      const Pe = Me.e[ee];
+      if (void 0 === Pe || 0 === ee) return null;
+      const {
+        rootName: Ne,
+        rot: qe,
+        open: ye,
+        metaStr: Ye
+      } = Pe.meta;
+      return "door" !== Me.e[Ne].model || Ne.startsWith("_") || null === qe || null === ye ? null : {
+        root: Ne,
+        rot: qe,
+        open: ye,
+        hingeRight: (0, Ae.l)(Ye)
+      }
+    }
+
+    function Ue(ee) {
+      let {
+        root: Pe,
+        rot: Ne,
+        open: qe,
+        hingeRight: ye
+      } = ee;
+      return ye ? (0, Me.h)((0, Ae.q)(Pe, Ne, qe)) : 1 !== Ne || qe ? (0, Me.h)(`${Pe}|meta|rot${Ne}|${qe?"open":"closed"}`) : (0, Me.h)(Pe)
+    }
+    const we = [new class {
+      constructor() {
+        this.reshapeOffsets = Le
+      }
+      handles(ee) {
+        var Pe;
+        return "Stairs" === (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.model)
+      }
+      affects(ee) {
+        return this.handles(ee)
+      }
+      shape(ee, Pe, Ne, qe, ye) {
+        const Ye = this.stairsOf(ye),
+          te = this.cornerAt(ee, Pe, Ne, qe, Ye),
+          se = Ye.half === le.d.top ? "top" : "bot";
+        return (0, Me.h)(`${Me.e[ye].meta.rootName}|meta|rot${Ye.rot}|${se}${null===te?"":`|${te}`}`)
+      }
+      stairsOf(ee) {
+        const {
+          rot: Pe,
+          halfblockPlacement: Ne
+        } = Me.e[ee].meta;
+        return {
+          rot: Pe,
+          half: Ne
+        }
+      }
+      stairsAt(ee, Pe, Ne, Me) {
+        const qe = ee(Pe, Ne, Me);
+        return this.handles(qe) ? this.stairsOf(qe) : null
+      }
+      cornerAt(ee, Pe, Ne, Me, qe) {
+        let {
+          rot: ye,
+          half: Ye
+        } = qe;
+        const te = se[ye],
+          le = qe => {
+            let [te, le] = qe;
+            const se = this.stairsAt(ee, Pe + te, Ne, Me + le);
+            return null !== se && se.rot === ye && se.half === Ye
+          },
+          Le = this.stairsAt(ee, Pe + te[0], Ne, Me + te[1]);
+        if (null !== Le && Le.half === Ye) {
+          const ee = se[Le.rot];
+          if (Re(te, ee) && !le([-ee[0], -ee[1]])) return xe(ee, Qe(te)) ? "outerLeft" : "outerRight"
+        }
+        const me = this.stairsAt(ee, Pe - te[0], Ne, Me - te[1]);
+        if (null !== me && me.half === Ye) {
+          const ee = se[me.rot];
+          if (Re(te, ee) && !le(ee)) return xe(ee, Qe(te)) ? "innerLeft" : "innerRight"
+        }
+        return null
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = ye, this.rootIds = new Set(qe.g.map((ee => (0, Me.h)(ee))))
+      }
+      handles(ee) {
+        var Pe;
+        const Ne = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
+        return void 0 !== Ne && this.rootIds.has(Ne.rootId)
+      }
+      affects(ee) {
+        return this.handles(ee)
+      }
+      placedBy(ee) {
+        return Me.e[ee].meta.rootName === qe.o ? null : qe.o
+      }
+      shape(ee, Pe, Ne, ye, Ye) {
+        const {
+          rootId: te,
+          rootName: le,
+          rot: se
+        } = Me.e[Ye].meta;
+        let Qe = 0;
+        return qe.u[se].forEach(((qe, Ye) => {
+          var le;
+          let [xe, Re, Le] = qe;
+          const me = null === (le = Me.e[ee(Pe + xe, Ne + Re, ye + Le)]) || void 0 === le ? void 0 : le.meta;
+          (null === me || void 0 === me ? void 0 : me.rootId) === te && me.rot === se && (Qe |= 1 << Ye)
+        })), (0, Me.h)((0, qe.f)(le, se, Qe))
+      }
+    }, ...Ye.d.map((ee => new te.d(ee))), new class {
+      constructor() {
+        this.reshapeOffsets = Fe
+      }
+      handles(ee) {
+        const Pe = Se(ee);
+        return Xe.has(Pe) || Pe === me.i
+      }
+      affects(ee) {
+        const Pe = Se(ee);
+        return de.has(Pe) || Ve.has(Pe) || Pe === ue || Pe === me.i || void 0 !== me.c[Pe]
+      }
+      shape(ee, Pe, Ne, qe, ye, Ye) {
+        const {
+          rootName: te,
+          rot: le
+        } = Me.e[ye].meta;
+        return te === me.i ? Ye ? ye : function(ee, Pe, Ne, qe, ye) {
+          const [Ye, te] = me.f[ye - 1];
+          for (let le = 1; le <= me.H; le++) {
+            const [se, Qe] = [Pe - Ye * le, qe - te * le], xe = ee(se, Ne, Qe);
+            if (Se(xe) === me.i && Me.e[xe].meta.rot === ye && he(Pe, Ne, qe, se, Qe)) return (0, Me.h)((0, me.ab)(ye, !Ze(xe)))
+          }
+          return (0, Me.h)((0, me.ab)(ye, !1))
+        }(ee, Pe, Ne, qe, le) : (0, Me.h)((0, me.O)(te, le, function(ee, Pe, Ne, qe, ye) {
+          const [Ye, te] = me.f[ye - 1], le = (ye, Ye) => function(ee, Pe, Ne) {
+            var qe;
+            const ye = null === (qe = Me.e[ee]) || void 0 === qe ? void 0 : qe.meta;
+            if (!ye) return !1;
+            const Ye = ye.rootName,
+              te = de.has(Ye) || Ze(ee);
+            if (!te && !Ve.has(Ye) && Ye !== ue) return !1;
+            const [le, se] = me.f[ye.rot - 1];
+            if (te && le === -Pe && se === -Ne) return !0;
+            if (Ve.has(Ye)) return le === Pe && se === Ne;
+            const Qe = Me.e[ee].name;
+            return (Ye === ue ? (0, me.Y)(Qe, le, se) : Ye === He ? [(0, me.P)(Qe, le, se)] : []).some((ee => {
+              let [Me, qe] = ee;
+              return Me === -Pe && qe === -Ne
+            }))
+          }(ee(Pe + ye, Ne, qe + Ye), ye, Ye), se = ee(Pe - Ye, Ne, qe - te), Qe = Se(se) === ue && Me.e[se].meta.rot === ye, xe = 1 === me.c[Se(ee(Pe, Ne - 1, qe))] || -1 === me.c[Se(ee(Pe, Ne + 1, qe))];
+          if (xe || Qe || le(-Ye, -te)) return null;
+          const Re = le(-te, Ye),
+            Le = le(te, -Ye);
+          if (Re === Le) return null;
+          return Re ? "turnLeft" : "turnRight"
+        }(ee, Pe, Ne, qe, le)))
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = ze, this.rootId = (0, Me.h)(Ke.l)
+      }
+      handles(ee) {
+        var Pe;
+        return (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootId) === this.rootId
+      }
+      affects(ee) {
+        return this.handles(ee)
+      }
+      shape(ee, Pe, Ne, qe, ye, Ye, te) {
+        const le = We(ye);
+        return Ye ? (0, Me.h)(De(le.rot, this.reshapedHalf(ee, Pe, Ne, qe, le))) : (0, Me.h)(De(le.rot, te ? null : this.placedHalf(ee, Pe, Ne, qe, le.rot)))
+      }
+      placedHalf(ee, Pe, Ne, Me, qe) {
+        const [ye, Ye] = je.d[qe];
+        for (const [te, le] of [
+            ["right", 1],
+            ["left", -1]
+          ]) {
+          const se = Pe + le * ye,
+            Qe = Me + le * Ye,
+            xe = ke(ee, se, Ne, Qe);
+          if (null !== xe && xe.rot === qe && (null === xe.half || !Je(ee, se, Ne, Qe, xe))) return te
+        }
+        return null
+      }
+      reshapedHalf(ee, Pe, Ne, Me, qe) {
+        if (null !== qe.half && Je(ee, Pe, Ne, Me, qe)) return qe.half;
+        for (const ye of ["right", "left"]) {
+          const [Ye, te] = (0, Ke.k)(qe.rot, ye), le = ke(ee, Pe + Ye, Ne, Me + te);
+          if (null !== le && le.rot === qe.rot && le.half === Ke.m[ye]) return ye
+        }
+        return null
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(ee) {
+        var Pe;
+        const Ne = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
+        return void 0 !== Ne && (0, ve.d)(Ne.rootName, Me.e)
+      }
+      affects() {
+        return !1
+      }
+      shape(ee, Pe, Ne, qe, ye, Ye, te) {
+        if (Ye) return ye;
+        const {
+          rootId: le,
+          rootName: se
+        } = Me.e[ye].meta;
+        return te ? (0, Me.h)((0, ve.e)(se)) : le
+      }
+    }, new pe.e, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(ee) {
+        return null !== ne(ee)
+      }
+      affects() {
+        return !1
+      }
+      shape(ee, Pe, Ne, Me, qe, ye, Ye) {
+        const te = ne(qe);
+        if (ye || null === te) return qe;
+        const [le, se] = je.d[te.rot], Qe = ne(ee(Pe + le, Ne, Me + se)), xe = !Ye && null !== Qe && Qe.root === te.root && Qe.rot === te.rot && !Qe.hingeRight;
+        return Ue({
+          ...te,
+          hingeRight: xe
+        })
+      }
+    }];
+
+    function Ee(ee, Pe, Ne, Me, qe) {
+      let ye = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Ye = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const te of we)
+        if (te.handles(qe)) return te.shape(ee, Pe, Ne, Me, qe, ye, Ye);
+      return qe
+    }
+
+    function Te(ee) {
+      for (const Me of we) {
+        var Pe, Ne;
+        if (Me.handles(ee)) return null !== (Pe = null === (Ne = Me.placedBy) || void 0 === Ne ? void 0 : Ne.call(Me, ee)) && void 0 !== Pe ? Pe : null
+      }
+      return null
+    }
+  },
+  45387: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ke,
+      g: () => Ve,
+      h: () => de
+    });
+    var Me = Ne(9736),
+      qe = Ne(9764),
+      ye = Ne(9827),
+      Ye = Ne(45392),
+      te = Ne(9812);
+    const le = (0, Ye.I)("pipe"),
+      se = (0, Ye.I)("tank"),
+      Qe = (0, Ye.I)("port"),
+      xe = "Reactor Port";
+
+    function Re(ee, Pe, Ne) {
+      const Me = new Set([ye.g, ye.e, xe, ...Pe, ...Ne, ...ee ? [Ye.i] : []]);
+      return {
+        makers: new Set(Pe),
+        roots: Me
+      }
+    }
+    const Le = {
+        water: Re(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ye.d]),
+        cryo: Re(!1, [Ye.d], [])
+      },
+      me = new Set([...Le.water.roots, ...Le.cryo.roots]),
+      he = {
+        nx: [-1, 0, 0],
+        ny: [0, -1, 0],
+        nz: [0, 0, -1],
+        px: [1, 0, 0],
+        py: [0, 1, 0],
+        pz: [0, 0, 1]
+      },
+      ue = qe.f.map((ee => he[ee])),
+      He = ue.map((ee => {
+        let [Pe, Ne, Me] = ee;
+        return Ye.s.findIndex((ee => {
+          let [qe, ye, Ye] = ee;
+          return qe === Pe && ye === Ne && Ye === Me
+        }))
+      }));
+
+    function Xe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const Ne = Me.e[ee],
+        qe = null === Ne || void 0 === Ne ? void 0 : Ne.meta.rootName,
+        Re = Le[Pe];
+      if (!qe || !Re.roots.has(qe)) return null;
+      if ((0, ye.o)(qe)) return (0, Ye.G)(Ne.name) === Pe ? le : null;
+      if (qe === Ye.i) return se;
+      if (qe === xe) return Ne.name.endsWith("|Water") ? Qe : null;
+      const [me, he] = te.f[(Ne.meta.rot || 1) - 1];
+      return (0, Ye.I)(Re.makers.has(qe) ? "maker" : "user", [-me, 0, -he])
+    }
+
+    function de(ee, Pe, Ne, qe) {
+      let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+      const {
+        makers: te
+      } = Le[ye];
+      return ue.some(((se, Qe) => {
+        var xe, Re;
+        let [Le, me, he] = se;
+        const ue = ee(Pe + Le, Ne + me, qe + he),
+          de = Xe(ue, ye);
+        return null !== de && te.has(null !== (xe = null === (Re = Me.e[ue]) || void 0 === Re ? void 0 : Re.meta.rootName) && void 0 !== xe ? xe : "") && !(0, Ye.L)(le, de, He[Qe])
+      }))
+    }
+
+    function Ve(ee) {
+      const Pe = Me.e[ee];
+      return Pe ? (0, Ye.G)(Pe.name) : null
+    }
+    let Fe = null;
+
+    function Se(ee) {
+      if (!Fe) {
+        Fe = new Map;
+        for (const ee of ["water", "cryo"])
+          for (let Pe = 0; Pe < 64; Pe++)
+            for (const Ne of [!1, !0]) Fe.set((0, ye.q)(ee, Pe, Ne), {
+              dR: ee,
+              mask: Pe,
+              full: Ne
+            })
+      }
+      return Fe.get(ee)
+    }
+    const Ze = new Map(Array.from({
+      length: ye.k + 1
+    }, ((ee, Pe) => [(0, ye.r)(Pe), Pe])));
+
+    function je(ee, Pe, Ne, qe, ye, Ye) {
+      return ue.some(((te, le) => {
+        var se, Qe, xe;
+        let [Re, Le, me] = te;
+        if (0 === (Ye >> le & 1)) return !1;
+        const he = null !== (se = null === (Qe = Me.e[ee(Pe + Re, Ne + Le, qe + me)]) || void 0 === Qe ? void 0 : Qe.name) && void 0 !== se ? se : "",
+          ue = Se(he);
+        return ue ? ue.dR === ye && ue.full : (null !== (xe = function(ee) {
+          var Pe;
+          return null !== (Pe = Ze.get(ee)) && void 0 !== Pe ? Pe : null
+        }(he)) && void 0 !== xe ? xe : 0) > 0
+      }))
+    }
+    class Ke {
+      constructor() {
+        this.reshapeOffsets = ue
+      }
+      handles(ee) {
+        return null !== Ve(ee)
+      }
+      affects(ee) {
+        var Pe, Ne;
+        return me.has(null !== (Pe = null === (Ne = Me.e[ee]) || void 0 === Ne ? void 0 : Ne.meta.rootName) && void 0 !== Pe ? Pe : "")
+      }
+      placedBy(ee) {
+        var Pe;
+        return (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) === ye.e ? ye.g : null
+      }
+      shape(ee, Pe, Ne, qe, te, se) {
+        var Qe, xe, Re;
+        const Le = null !== (Qe = null === (xe = Me.e[te]) || void 0 === xe ? void 0 : xe.name) && void 0 !== Qe ? Qe : "",
+          me = se || Le !== ye.g ? null !== (Re = (0, Ye.G)(Le)) && void 0 !== Re ? Re : "water" : function(ee, Pe, Ne, Me) {
+            return ue.some(((qe, ye) => {
+              let [te, se, Qe] = qe;
+              const xe = Xe(ee(Pe + te, Ne + se, Me + Qe), "cryo");
+              return null !== xe && "port" !== xe.kind && (0, Ye.L)(le, xe, He[ye])
+            })) ? "cryo" : "water"
+          }(ee, Pe, Ne, qe),
+          he = function(ee, Pe, Ne, Me) {
+            let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              ye = 0;
+            return ue.forEach(((te, se) => {
+              let [Qe, xe, Re] = te;
+              const Le = Xe(ee(Pe + Qe, Ne + xe, Me + Re), qe);
+              Le && (0, Ye.L)(le, Le, He[se]) && (ye |= 1 << se)
+            })), ye
+          }(ee, Pe, Ne, qe, me),
+          de = se ? function(ee) {
+            var Pe;
+            return !0 === (null === (Pe = Se(ee)) || void 0 === Pe ? void 0 : Pe.full)
+          }(Le) : je(ee, Pe, Ne, qe, me, he);
+        return (0, Me.h)((0, ye.q)(me, he, de))
+      }
+    }
+  },
+  45191: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      c: () => ye
+    });
+    const Me = ["Chest", "Loot Chest", "Moonstone Chest"],
+      qe = [{
+        name: "Workbench",
+        exactMatch: !0
+      }, {
+        name: "Furnace",
+        exactMatch: !0
+      }, {
+        name: "Artisan Bench",
+        exactMatch: !0
+      }, {
+        name: "Potion Table",
+        exactMatch: !0
+      }, {
+        name: "Salvaging Table",
+        exactMatch: !0
+      }, {
+        name: "Enchanting Table",
+        exactMatch: !1
+      }];
+
+    function ye(ee) {
+      return qe.find((Pe => Pe.exactMatch ? ee === Pe.name : ee.includes(Pe.name)))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

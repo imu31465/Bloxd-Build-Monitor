@@ -1,260 +1,260 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  38906: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => XO
+  38853: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => He
     });
-    MO(38915);
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(38900);
+    Ne(38858);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(38851);
 
-    function uO(OO, DO) {
-      return Math.max(1, Math.round(OO * DO))
+    function te(ee, Pe) {
+      return Math.max(1, Math.round(ee * Pe))
     }
 
-    function kO(OO, DO) {
-      const MO = DO * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        TO = function(OO, DO) {
-          if (OO.lines) return uO(OO.lineThickness, DO) % 2;
-          if (OO.dot) return uO(OO.dotSize, DO) % 2;
-          return aO(OO, DO) % 2
-        }(OO, DO),
-        SO = QO(OO.lineThickness * MO, TO),
-        HO = uO(OO.lineLength, MO),
-        IO = Math.round(OO.gap * MO),
-        kO = OO.outline > 0 ? uO(OO.outline, MO) : 0,
-        gO = [];
-      if (OO.lines && (gO.push({
-          x: SO + IO,
+    function le(ee, Pe) {
+      const Ne = Pe * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        Me = function(ee, Pe) {
+          if (ee.lines) return te(ee.lineThickness, Pe) % 2;
+          if (ee.dot) return te(ee.dotSize, Pe) % 2;
+          return se(ee, Pe) % 2
+        }(ee, Pe),
+        qe = Qe(ee.lineThickness * Ne, Me),
+        ye = te(ee.lineLength, Ne),
+        Ye = Math.round(ee.gap * Ne),
+        le = ee.outline > 0 ? te(ee.outline, Ne) : 0,
+        Re = [];
+      if (ee.lines && (Re.push({
+          x: qe + Ye,
           y: 0,
-          w: HO,
-          h: SO,
+          w: ye,
+          h: qe,
           arm: "right"
-        }), gO.push({
-          x: -IO - HO,
+        }), Re.push({
+          x: -Ye - ye,
           y: 0,
-          w: HO,
-          h: SO,
+          w: ye,
+          h: qe,
           arm: "left"
-        }), gO.push({
+        }), Re.push({
           x: 0,
-          y: SO + IO,
-          w: SO,
-          h: HO,
+          y: qe + Ye,
+          w: qe,
+          h: ye,
           arm: "down"
-        }), OO.tStyle || gO.push({
+        }), ee.tStyle || Re.push({
           x: 0,
-          y: -IO - HO,
-          w: SO,
-          h: HO,
+          y: -Ye - ye,
+          w: qe,
+          h: ye,
           arm: "up"
-        }), 0 === IO && gO.push({
+        }), 0 === Ye && Re.push({
           x: 0,
           y: 0,
-          w: SO,
-          h: SO
-        })), OO.dot) {
-        const DO = QO(OO.dotSize * MO, TO),
-          HO = OO.lines && 0 === IO && OO.dotSize > OO.lineThickness ? Math.max(DO, SO + 2) : DO,
-          uO = (SO - HO) / 2;
-        gO.push({
-          x: uO,
-          y: uO,
-          w: HO,
-          h: HO
+          w: qe,
+          h: qe
+        })), ee.dot) {
+        const Pe = Qe(ee.dotSize * Ne, Me),
+          ye = ee.lines && 0 === Ye && ee.dotSize > ee.lineThickness ? Math.max(Pe, qe + 2) : Pe,
+          te = (qe - ye) / 2;
+        Re.push({
+          x: te,
+          y: te,
+          w: ye,
+          h: ye
         })
       }
-      const zO = gO.map((OO => ({
-        ...OO,
-        x: OO.x - kO,
-        y: OO.y - kO,
-        w: OO.w + 2 * kO,
-        h: OO.h + 2 * kO
+      const Le = Re.map((ee => ({
+        ...ee,
+        x: ee.x - le,
+        y: ee.y - le,
+        w: ee.w + 2 * le,
+        h: ee.h + 2 * le
       })));
-      let EO = null,
-        PO = null;
-      if (OO.circle) {
-        const DO = uO(OO.circleThickness, MO),
-          HO = function(OO, DO) {
-            return OO + (OO % 2 === DO ? 0 : 1)
-          }(aO(OO, MO), TO),
-          IO = (SO - HO) / 2;
-        EO = LO(IO, HO, DO), kO > 0 && (PO = LO(IO - kO, HO + 2 * kO, DO + 2 * kO))
+      let me = null,
+        he = null;
+      if (ee.circle) {
+        const Pe = te(ee.circleThickness, Ne),
+          ye = function(ee, Pe) {
+            return ee + (ee % 2 === Pe ? 0 : 1)
+          }(se(ee, Ne), Me),
+          Ye = (qe - ye) / 2;
+        me = xe(Ye, ye, Pe), le > 0 && (he = xe(Ye - le, ye + 2 * le, Pe + 2 * le))
       }
       return {
-        cell: SO,
-        fills: gO,
-        outlines: kO > 0 ? zO : [],
-        ring: EO,
-        ringOutline: PO
+        cell: qe,
+        fills: Re,
+        outlines: le > 0 ? Le : [],
+        ring: me,
+        ringOutline: he
       }
     }
 
-    function aO(OO, DO) {
-      return Math.round(OO.circleRadius * DO * 2 + uO(OO.circleThickness, DO))
+    function se(ee, Pe) {
+      return Math.round(ee.circleRadius * Pe * 2 + te(ee.circleThickness, Pe))
     }
 
-    function QO(OO, DO) {
-      return Math.max(2 - DO, 2 * Math.round((OO - DO) / 2) + DO)
+    function Qe(ee, Pe) {
+      return Math.max(2 - Pe, 2 * Math.round((ee - Pe) / 2) + Pe)
     }
 
-    function LO(OO, DO, MO) {
-      const TO = 2 * MO >= DO - 1;
+    function xe(ee, Pe, Ne) {
+      const Me = 2 * Ne >= Pe - 1;
       return {
-        x: OO,
-        y: OO,
-        size: DO,
-        border: Math.min(MO, Math.floor(DO / 2)),
-        filled: TO
+        x: ee,
+        y: ee,
+        size: Pe,
+        border: Math.min(Ne, Math.floor(Pe / 2)),
+        filled: Me
       }
     }
-    var gO = MO(1386);
-    const zO = 1.4,
-      EO = .999,
-      PO = .001;
+    var Re = Ne(1411);
+    const Le = 1.4,
+      me = .999,
+      he = .001;
 
-    function xO(OO) {
-      return String(OO ? EO : PO)
+    function ue(ee) {
+      return String(ee ? me : he)
     }
 
-    function XO(OO) {
-      return "classic" === OO.settings.style ? (0, gO.jsx)(CO, {
-        ...OO
-      }) : (0, gO.jsx)(jO, {
-        ...OO
+    function He(ee) {
+      return "classic" === ee.settings.style ? (0, Re.jsx)(Ve, {
+        ...ee
+      }) : (0, Re.jsx)(We, {
+        ...ee
       })
     }
-    const pO = .125;
+    const Xe = .125;
 
-    function wO(OO, DO) {
-      const MO = {};
-      if (OO.color !== IO.c.color && (MO.color = (0, IO.g)(OO.color)), OO.opacity !== IO.c.opacity && (MO.opacity = OO.opacity / 100), OO.outline !== IO.c.outline || OO.outlineColor !== IO.c.outlineColor) {
-        const DO = OO.outline,
-          TO = (0, IO.g)(OO.outlineColor);
-        MO.textShadow = DO > 0 ? `-${DO}px 0 ${TO}, 0 ${DO}px ${TO}, ${DO}px 0 ${TO}, 0 -${DO}px ${TO}` : "none"
+    function de(ee, Pe) {
+      const Ne = {};
+      if (ee.color !== Ye.f.color && (Ne.color = (0, Ye.m)(ee.color)), ee.opacity !== Ye.f.opacity && (Ne.opacity = ee.opacity / 100), ee.outline !== Ye.f.outline || ee.outlineColor !== Ye.f.outlineColor) {
+        const Pe = ee.outline,
+          Me = (0, Ye.m)(ee.outlineColor);
+        Ne.textShadow = Pe > 0 ? `-${Pe}px 0 ${Me}, 0 ${Pe}px ${Me}, ${Pe}px 0 ${Me}, 0 -${Pe}px ${Me}` : "none"
       }
-      if (OO.size !== IO.c.size) {
-        const TO = OO.size / 100;
-        MO.fontSize = DO ? `calc(max(1.3rem, 18px) * ${TO})` : `calc(1.3rem * ${TO})`, MO.marginTop = `-${pO}em`, MO.transformOrigin = `50% calc(50% + ${pO}em)`
+      if (ee.size !== Ye.f.size) {
+        const Me = ee.size / 100;
+        Ne.fontSize = Pe ? `calc(max(1.3rem, 18px) * ${Me})` : `calc(1.3rem * ${Me})`, Ne.marginTop = `-${Xe}em`, Ne.transformOrigin = `50% calc(50% + ${Xe}em)`
       }
-      return MO
+      return Ne
     }
 
-    function CO(OO) {
+    function Ve(ee) {
       let {
-        settings: DO,
-        touch: MO,
-        inPreview: TO,
-        inEditor: IO,
-        pressed: uO = !1,
-        pressRef: kO
-      } = OO;
-      const aO = (0, HO.useRef)(null),
-        QO = (0, HO.useRef)(null),
-        LO = void 0 !== kO && DO.growOnClick;
-      (0, HO.useLayoutEffect)((() => {
-        if (kO && LO) return kO.current = OO => {
-          aO.current && QO.current && (aO.current.style.opacity = xO(!OO), QO.current.style.opacity = xO(OO))
+        settings: Pe,
+        touch: Ne,
+        inPreview: Me,
+        inEditor: Ye,
+        pressed: te = !1,
+        pressRef: le
+      } = ee;
+      const se = (0, ye.useRef)(null),
+        Qe = (0, ye.useRef)(null),
+        xe = void 0 !== le && Pe.growOnClick;
+      (0, ye.useLayoutEffect)((() => {
+        if (le && xe) return le.current = ee => {
+          se.current && Qe.current && (se.current.style.opacity = ue(!ee), Qe.current.style.opacity = ue(ee))
         }, () => {
-          kO.current = null
+          le.current = null
         }
-      }), [kO, LO]);
-      const EO = OO => (0, gO.jsx)("div", {
-        className: SO()("Crosshair", {
-          Touch: MO,
-          CrosshairInPreview: TO,
-          CrosshairInEditor: IO || TO
+      }), [le, xe]);
+      const me = ee => (0, Re.jsx)("div", {
+        className: qe()("Crosshair", {
+          Touch: Ne,
+          CrosshairInPreview: Me,
+          CrosshairInEditor: Ye || Me
         }),
         style: {
-          transform: OO ? `scale(${zO})` : "scale(1)",
-          ...wO(DO, MO)
+          transform: ee ? `scale(${Le})` : "scale(1)",
+          ...de(Pe, Ne)
         },
         children: "+"
       });
-      return LO ? (0, gO.jsxs)(gO.Fragment, {
-        children: [(0, gO.jsx)("div", {
+      return xe ? (0, Re.jsxs)(Re.Fragment, {
+        children: [(0, Re.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: aO,
+          ref: se,
           style: {
-            opacity: xO(!uO)
+            opacity: ue(!te)
           },
-          children: EO(!1)
-        }), (0, gO.jsx)("div", {
+          children: me(!1)
+        }), (0, Re.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: QO,
+          ref: Qe,
           style: {
-            opacity: xO(uO)
+            opacity: ue(te)
           },
-          children: EO(!0)
+          children: me(!0)
         })]
-      }) : EO(uO && DO.growOnClick)
+      }) : me(te && Pe.growOnClick)
     }
 
-    function ZO(OO, DO) {
-      return OO / DO + "px"
+    function Fe(ee, Pe) {
+      return ee / Pe + "px"
     }
 
-    function KO(OO, DO, MO, TO) {
+    function Se(ee, Pe, Ne, Me) {
       return {
-        ...AO(OO, DO, MO),
-        width: ZO(OO.w, MO),
-        height: ZO(OO.h, MO),
-        background: TO
+        ...Ke(ee, Pe, Ne),
+        width: Fe(ee.w, Ne),
+        height: Fe(ee.h, Ne),
+        background: Me
       }
     }
 
-    function UO(OO, DO, MO) {
+    function Ze(ee, Pe, Ne) {
       return {
-        left: ZO(OO.x, DO),
-        top: ZO(OO.y, DO),
-        width: ZO(OO.size, DO),
-        height: ZO(OO.size, DO),
-        borderWidth: ZO(OO.border, DO),
-        borderColor: MO,
-        background: OO.filled ? MO : void 0
+        left: Fe(ee.x, Pe),
+        top: Fe(ee.y, Pe),
+        width: Fe(ee.size, Pe),
+        height: Fe(ee.size, Pe),
+        borderWidth: Fe(ee.border, Pe),
+        borderColor: Ne,
+        background: ee.filled ? Ne : void 0
       }
     }
-    const sO = {
+    const je = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function AO(OO, DO, MO) {
-      const [TO, SO] = OO.arm ? sO[OO.arm] : [0, 0], HO = Math.round(DO * MO);
+    function Ke(ee, Pe, Ne) {
+      const [Me, qe] = ee.arm ? je[ee.arm] : [0, 0], ye = Math.round(Pe * Ne);
       return {
-        left: ZO(OO.x + TO * HO, MO),
-        top: ZO(OO.y + SO * HO, MO)
+        left: Fe(ee.x + Me * ye, Ne),
+        top: Fe(ee.y + qe * ye, Ne)
       }
     }
 
-    function RO(OO) {
-      return OO.arm ? {
-        "data-arm": OO.arm,
-        "data-x": OO.x,
-        "data-y": OO.y
+    function ze(ee) {
+      return ee.arm ? {
+        "data-arm": ee.arm,
+        "data-x": ee.x,
+        "data-y": ee.y
       } : {}
     }
 
-    function jO(OO) {
+    function We(ee) {
       let {
-        settings: DO,
-        inPreview: MO,
-        inEditor: TO,
-        pressed: uO = !1,
-        spread: aO,
-        spreadRef: QO
-      } = OO;
-      const LO = (0, HO.useRef)(null),
+        settings: Pe,
+        inPreview: Ne,
+        inEditor: Me,
+        pressed: te = !1,
+        spread: se,
+        spreadRef: Qe
+      } = ee;
+      const xe = (0, ye.useRef)(null),
         {
-          box: EO,
-          dpr: PO
-        } = function(OO) {
-          const [DO, MO] = (0, HO.useState)({
+          box: me,
+          dpr: he
+        } = function(ee) {
+          const [Pe, Ne] = (0, ye.useState)({
             box: {
               left: 0,
               top: 0,
@@ -263,200 +263,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, HO.useLayoutEffect)((() => {
-            const DO = OO.current;
-            if (!DO) return;
-            const TO = () => {
-              const OO = DO.getBoundingClientRect(),
-                TO = window.devicePixelRatio || 1;
-              MO((DO => DO.dpr === TO && DO.box.left === OO.left && DO.box.top === OO.top && DO.box.width === OO.width && DO.box.height === OO.height ? DO : {
+          return (0, ye.useLayoutEffect)((() => {
+            const Pe = ee.current;
+            if (!Pe) return;
+            const Me = () => {
+              const ee = Pe.getBoundingClientRect(),
+                Me = window.devicePixelRatio || 1;
+              Ne((Pe => Pe.dpr === Me && Pe.box.left === ee.left && Pe.box.top === ee.top && Pe.box.width === ee.width && Pe.box.height === ee.height ? Pe : {
                 box: {
-                  left: OO.left,
-                  top: OO.top,
-                  width: OO.width,
-                  height: OO.height
+                  left: ee.left,
+                  top: ee.top,
+                  width: ee.width,
+                  height: ee.height
                 },
-                dpr: TO
+                dpr: Me
               }))
             };
-            TO();
-            const SO = new ResizeObserver(TO);
-            return SO.observe(DO), window.addEventListener("resize", TO), window.addEventListener("scroll", TO, !0), () => {
-              SO.disconnect(), window.removeEventListener("resize", TO), window.removeEventListener("scroll", TO, !0)
+            Me();
+            const qe = new ResizeObserver(Me);
+            return qe.observe(Pe), window.addEventListener("resize", Me), window.addEventListener("scroll", Me, !0), () => {
+              qe.disconnect(), window.removeEventListener("resize", Me), window.removeEventListener("scroll", Me, !0)
             }
-          }), [OO]), DO
-        }(LO),
-        xO = (0, HO.useRef)(PO);
-      xO.current = PO;
-      const XO = kO(DO, PO, uO && DO.growOnClick ? zO : 1),
-        pO = function(OO, DO, MO) {
-          const TO = Math.round((OO.left + OO.width / 2) * MO - DO / 2),
-            SO = Math.round((OO.top + OO.height / 2) * MO - DO / 2);
+          }), [ee]), Pe
+        }(xe),
+        ue = (0, ye.useRef)(he);
+      ue.current = he;
+      const He = le(Pe, he, te && Pe.growOnClick ? Le : 1),
+        Xe = function(ee, Pe, Ne) {
+          const Me = Math.round((ee.left + ee.width / 2) * Ne - Pe / 2),
+            qe = Math.round((ee.top + ee.height / 2) * Ne - Pe / 2);
           return {
-            x: TO / MO - OO.left,
-            y: SO / MO - OO.top
+            x: Me / Ne - ee.left,
+            y: qe / Ne - ee.top
           }
-        }(EO, XO.cell, PO),
-        wO = (0, IO.g)(DO.color),
-        CO = (0, IO.g)(DO.outlineColor),
-        ZO = (0, HO.useRef)(0);
-      (0, HO.useLayoutEffect)((() => {
-        if (QO) return QO.current = OO => {
-          var DO;
-          ZO.current = OO, null === (DO = LO.current) || void 0 === DO || DO.querySelectorAll("[data-arm]").forEach((DO => {
-            Object.assign(DO.style, AO(function(OO) {
+        }(me, He.cell, he),
+        de = (0, Ye.m)(Pe.color),
+        Ve = (0, Ye.m)(Pe.outlineColor),
+        Fe = (0, ye.useRef)(0);
+      (0, ye.useLayoutEffect)((() => {
+        if (Qe) return Qe.current = ee => {
+          var Pe;
+          Fe.current = ee, null === (Pe = xe.current) || void 0 === Pe || Pe.querySelectorAll("[data-arm]").forEach((Pe => {
+            Object.assign(Pe.style, Ke(function(ee) {
               return {
-                x: Number(OO.dataset.x),
-                y: Number(OO.dataset.y),
-                arm: OO.dataset.arm
+                x: Number(ee.dataset.x),
+                y: Number(ee.dataset.y),
+                arm: ee.dataset.arm
               }
-            }(DO), OO, xO.current))
+            }(Pe), ee, ue.current))
           }))
         }, () => {
-          QO.current = null
+          Qe.current = null
         }
-      }), [QO]);
-      const sO = null !== aO && void 0 !== aO ? aO : ZO.current;
-      return (0, gO.jsx)("div", {
-        ref: LO,
-        className: SO()("CrosshairShapes", {
-          CrosshairInPreview: MO,
-          CrosshairInEditor: TO || MO,
-          CrosshairSpreads: void 0 !== QO
+      }), [Qe]);
+      const je = null !== se && void 0 !== se ? se : Fe.current;
+      return (0, Re.jsx)("div", {
+        ref: xe,
+        className: qe()("CrosshairShapes", {
+          CrosshairInPreview: Ne,
+          CrosshairInEditor: Me || Ne,
+          CrosshairSpreads: void 0 !== Qe
         }),
-        children: (0, gO.jsx)("div", {
+        children: (0, Re.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: pO.x,
-            top: pO.y,
-            opacity: DO.opacity / 100
+            left: Xe.x,
+            top: Xe.y,
+            opacity: Pe.opacity / 100
           },
-          children: (0, gO.jsxs)("div", {
+          children: (0, Re.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [XO.ringOutline && (0, gO.jsx)("div", {
+            children: [He.ringOutline && (0, Re.jsx)("div", {
               className: "CrosshairRing",
-              style: UO(XO.ringOutline, PO, CO)
-            }), XO.outlines.map(((OO, DO) => (0, gO.jsx)("div", {
+              style: Ze(He.ringOutline, he, Ve)
+            }), He.outlines.map(((ee, Pe) => (0, Re.jsx)("div", {
               className: "CrosshairPart",
-              ...RO(OO),
-              style: KO(OO, sO, PO, CO)
-            }, `o${DO}`))), XO.ring && (0, gO.jsx)("div", {
+              ...ze(ee),
+              style: Se(ee, je, he, Ve)
+            }, `o${Pe}`))), He.ring && (0, Re.jsx)("div", {
               className: "CrosshairRing",
-              style: UO(XO.ring, PO, wO)
-            }), XO.fills.map(((OO, DO) => (0, gO.jsx)("div", {
+              style: Ze(He.ring, he, de)
+            }), He.fills.map(((ee, Pe) => (0, Re.jsx)("div", {
               className: "CrosshairPart",
-              ...RO(OO),
-              style: KO(OO, sO, PO, wO)
-            }, `f${DO}`)))]
+              ...ze(ee),
+              style: Se(ee, je, he, de)
+            }, `f${Pe}`)))]
           })
         })
       })
     }
   },
-  38917: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      i: () => xO,
-      l: () => PO
+  38867: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Qe,
+      e: () => ue,
+      f: () => he
     });
-    var TO = MO(38900);
-    const SO = "XH1-",
-      HO = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      IO = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      uO = ["color", "outlineColor"],
-      kO = 1 + 3 * uO.length + IO.length + 1,
-      aO = Math.ceil(8 * kO / Math.log2(62)),
-      QO = SO.length + aO;
+    var Me = Ne(38851);
+    const qe = "XH1-",
+      ye = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Ye = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      te = ["color", "outlineColor"],
+      le = 1 + 3 * te.length + Ye.length + 1,
+      se = Math.ceil(8 * le / Math.log2(62)),
+      Qe = qe.length + se;
 
-    function LO(OO) {
-      let DO = 90;
-      for (const MO of OO) DO = 31 * DO + MO & 255;
-      return DO
+    function xe(ee) {
+      let Pe = 90;
+      for (const Ne of ee) Pe = 31 * Pe + Ne & 255;
+      return Pe
     }
-    const gO = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      zO = BigInt(gO.length);
+    const Re = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      Le = BigInt(Re.length);
 
-    function EO(OO, DO) {
-      let MO = 0n;
-      for (const SO of OO) {
-        const OO = gO.indexOf(SO);
-        if (OO < 0) return null;
-        MO = MO * zO + BigInt(OO)
+    function me(ee, Pe) {
+      let Ne = 0n;
+      for (const qe of ee) {
+        const ee = Re.indexOf(qe);
+        if (ee < 0) return null;
+        Ne = Ne * Le + BigInt(ee)
       }
-      if (MO >> BigInt(8 * DO) !== 0n) return null;
-      const TO = [];
-      for (let SO = 0; SO < DO; SO++) TO.unshift(Number(0xffn & MO)), MO >>= 8n;
-      return TO
+      if (Ne >> BigInt(8 * Pe) !== 0n) return null;
+      const Me = [];
+      for (let qe = 0; qe < Pe; qe++) Me.unshift(Number(0xffn & Ne)), Ne >>= 8n;
+      return Me
     }
 
-    function PO(OO) {
-      let DO = "shapes" === OO.style ? 1 : 0;
-      HO.forEach(((MO, TO) => {
-        OO[MO] && (DO |= 1 << TO + 1)
+    function he(ee) {
+      let Pe = "shapes" === ee.style ? 1 : 0;
+      ye.forEach(((Ne, Me) => {
+        ee[Ne] && (Pe |= 1 << Me + 1)
       }));
-      const MO = [DO];
-      for (const SO of uO) {
-        const DO = (0, TO.e)(SO, OO[SO]);
-        MO.push(DO >> 16 & 255, DO >> 8 & 255, 255 & DO)
+      const Ne = [Pe];
+      for (const qe of te) {
+        const Pe = (0, Me.j)(qe, ee[qe]);
+        Ne.push(Pe >> 16 & 255, Pe >> 8 & 255, 255 & Pe)
       }
-      for (const SO of IO) {
+      for (const qe of Ye) {
         const {
-          min: DO,
-          step: HO
-        } = TO.b[SO];
-        MO.push(Math.round(((0, TO.e)(SO, OO[SO]) - DO) / HO))
+          min: Pe,
+          step: ye
+        } = Me.c[qe];
+        Ne.push(Math.round(((0, Me.j)(qe, ee[qe]) - Pe) / ye))
       }
-      return MO.push(LO(MO)), SO + function(OO, DO) {
-        let MO = 0n;
-        for (const SO of OO) MO = MO << 8n | BigInt(SO);
-        let TO = "";
-        for (let SO = 0; SO < DO; SO++) TO = gO[Number(MO % zO)] + TO, MO /= zO;
-        return TO
-      }(MO, aO)
+      return Ne.push(xe(Ne)), qe + function(ee, Pe) {
+        let Ne = 0n;
+        for (const qe of ee) Ne = Ne << 8n | BigInt(qe);
+        let Me = "";
+        for (let qe = 0; qe < Pe; qe++) Me = Re[Number(Ne % Le)] + Me, Ne /= Le;
+        return Me
+      }(Ne, se)
     }
 
-    function xO(OO) {
-      for (const DO of OO.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${aO}})`, "gi"))) {
-        const OO = XO(EO(DO[1], kO));
-        if (OO) return OO
+    function ue(ee) {
+      for (const Pe of ee.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${se}})`, "gi"))) {
+        const ee = He(me(Pe[1], le));
+        if (ee) return ee
       }
       return null
     }
 
-    function XO(OO) {
-      if (!OO || OO.length !== kO || LO(OO.slice(0, -1)) !== OO[OO.length - 1]) return null;
-      const DO = OO[0],
-        MO = {
-          ...TO.c,
-          style: 1 & DO ? "shapes" : "classic"
+    function He(ee) {
+      if (!ee || ee.length !== le || xe(ee.slice(0, -1)) !== ee[ee.length - 1]) return null;
+      const Pe = ee[0],
+        Ne = {
+          ...Me.f,
+          style: 1 & Pe ? "shapes" : "classic"
         };
-      HO.forEach(((OO, TO) => {
-        MO[OO] = 0 !== (DO & 1 << TO + 1)
+      ye.forEach(((ee, Me) => {
+        Ne[ee] = 0 !== (Pe & 1 << Me + 1)
       }));
-      let SO = 1;
-      for (const TO of uO) MO[TO] = OO[SO] << 16 | OO[SO + 1] << 8 | OO[SO + 2], SO += 3;
-      for (const HO of IO) {
+      let qe = 1;
+      for (const Me of te) Ne[Me] = ee[qe] << 16 | ee[qe + 1] << 8 | ee[qe + 2], qe += 3;
+      for (const ye of Ye) {
         const {
-          min: DO,
-          step: IO
-        } = TO.b[HO];
-        MO[HO] = (0, TO.e)(HO, DO + OO[SO] * IO), SO++
+          min: Pe,
+          step: Ye
+        } = Me.c[ye];
+        Ne[ye] = (0, Me.j)(ye, Pe + ee[qe] * Ye), qe++
       }
-      return MO
+      return Ne
     }
   },
-  38900: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => SO,
-      e: () => HO,
-      g: () => aO,
-      k: () => kO,
-      o: () => QO,
-      s: () => uO,
-      t: () => IO
+  38851: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me,
+      f: () => qe,
+      j: () => ye,
+      m: () => se,
+      q: () => le,
+      r: () => Qe,
+      v: () => te,
+      z: () => Ye
     });
-    const TO = {
+    const Me = {
         opacity: {
           min: 5,
           max: 100,
@@ -513,7 +513,7 @@ export const modules = {
           step: 1
         }
       },
-      SO = Object.freeze({
+      qe = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -534,140 +534,167 @@ export const modules = {
         forGuns: !1
       });
 
-    function HO(OO, DO) {
-      var MO;
+    function ye(ee, Pe) {
+      var Ne;
       const {
-        min: HO,
-        max: IO,
-        step: uO
-      } = TO[OO];
-      if (!Number.isFinite(DO)) return SO[OO];
-      const kO = (null !== (MO = String(uO).split(".")[1]) && void 0 !== MO ? MO : "").length,
-        aO = Number((Math.round(DO / uO) * uO).toFixed(kO));
-      return Math.min(IO, Math.max(HO, aO))
+        min: ye,
+        max: Ye,
+        step: te
+      } = Me[ee];
+      if (!Number.isFinite(Pe)) return qe[ee];
+      const le = (null !== (Ne = String(te).split(".")[1]) && void 0 !== Ne ? Ne : "").length,
+        se = Number((Math.round(Pe / te) * te).toFixed(le));
+      return Math.min(Ye, Math.max(ye, se))
     }
 
-    function IO(OO, DO, MO) {
-      const TO = "number" === typeof MO ? HO(DO, MO) : MO;
+    function Ye(ee, Pe, Ne) {
+      const Me = "number" === typeof Ne ? ye(Pe, Ne) : Ne;
       return {
-        ...OO,
-        [DO]: TO
+        ...ee,
+        [Pe]: Me
       }
     }
 
-    function uO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(SO).every((TO => MO.includes(TO) || OO[TO] === DO[TO]))
+    function te(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(qe).every((Me => Ne.includes(Me) || ee[Me] === Pe[Me]))
     }
 
-    function kO(OO) {
-      return uO(OO, SO)
+    function le(ee) {
+      return te(ee, qe)
     }
 
-    function aO(OO) {
-      return `#${OO.toString(16).padStart(6,"0")}`
+    function se(ee) {
+      return `#${ee.toString(16).padStart(6,"0")}`
     }
 
-    function QO(OO) {
-      const DO = /^#?([0-9a-f]{6})$/i.exec(OO.trim());
-      return DO ? parseInt(DO[1], 16) : null
+    function Qe(ee) {
+      const Pe = /^#?([0-9a-f]{6})$/i.exec(ee.trim());
+      return Pe ? parseInt(Pe[1], 16) : null
     }
   },
-  38926: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => QO,
-      d: () => LO,
-      f: () => gO,
-      i: () => zO
+  38871: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Qe,
+      g: () => xe,
+      i: () => Re,
+      l: () => Le
     });
-    var TO = MO(63),
-      SO = MO(27),
-      HO = MO(38917),
-      IO = MO(38900);
-    const uO = "crosshairCode";
-    let kO = null;
-    const aO = new Set;
+    var Me = Ne(64),
+      qe = Ne(37),
+      ye = Ne(38867),
+      Ye = Ne(38851);
+    const te = "crosshairCode";
+    let le = null;
+    const se = new Set;
 
-    function QO() {
-      if (null === kO) {
-        var OO;
-        const DO = SO.g.getItem(uO);
-        kO = null !== (OO = "string" === typeof DO ? (0, HO.i)(DO) : null) && void 0 !== OO ? OO : IO.c
+    function Qe() {
+      if (null === le) {
+        var ee;
+        const Pe = qe.k.getItem(te);
+        le = null !== (ee = "string" === typeof Pe ? (0, ye.e)(Pe) : null) && void 0 !== ee ? ee : Ye.f
       }
-      return kO
+      return le
     }
 
-    function LO(OO) {
-      kO = OO, (0, IO.k)(OO) ? SO.g.removeItem(uO) : SO.g.setItem(uO, (0, HO.l)(OO));
-      for (const DO of aO) DO()
+    function xe(ee) {
+      le = ee, (0, Ye.q)(ee) ? qe.k.removeItem(te) : qe.k.setItem(te, (0, ye.f)(ee));
+      for (const Pe of se) Pe()
     }
 
-    function gO(OO) {
-      return aO.add(OO), () => {
-        aO.delete(OO)
+    function Re(ee) {
+      return se.add(ee), () => {
+        se.delete(ee)
       }
     }
 
-    function zO() {
-      const [OO, DO] = (0, TO.useState)(QO);
-      return (0, TO.useEffect)((() => {
-        const OO = () => {
-          DO(QO())
+    function Le() {
+      const [ee, Pe] = (0, Me.useState)(Qe);
+      return (0, Me.useEffect)((() => {
+        const ee = () => {
+          Pe(Qe())
         };
-        return OO(), gO(OO)
-      }), []), OO
+        return ee(), Re(ee)
+      }), []), ee
     }
   },
-  38897: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      g: () => SO
+  38968: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se,
+      d: () => le,
+      g: () => te
     });
-    var TO = MO(13);
+    var Me = Ne(141);
+    const qe = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let ye = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Ye = qe;
+    new Map, new Map, new Map;
 
-    function SO(OO, DO) {
-      return OO && !DO
+    function te(ee) {
+      var Pe;
+      return null !== (Pe = (0, Me.e)(ye, ee)) && void 0 !== Pe ? Pe : null
     }
 
-    function HO() {
-      return SO(TO.e.get("isTouchScreen"), TO.e.get("clientEscMenuOptions").touchActionButtons)
+    function le(ee) {
+      var Pe;
+      return null !== (Pe = (0, Me.e)(Ye, ee)) && void 0 !== Pe ? Pe : null
+    }
+
+    function se(ee, Pe) {
+      const Ne = ee[Pe];
+      return void 0 === Ne || null === ("pet" === Pe ? te(Ne) : le(Ne)) ? null : Ne
     }
   },
-  12768: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      d: () => IO,
-      e: () => uO,
-      g: () => kO
+  38843: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye,
+      g: () => qe
     });
-    var TO = MO(18);
-    const SO = "touchSprintChanged";
-    let HO = !0;
+    var Me = Ne(23);
 
-    function IO() {
-      return HO
+    function qe(ee, Pe) {
+      return ee && !Pe
     }
 
-    function uO(OO) {
-      OO !== HO && (HO = OO, TO.k.kL(SO, OO))
-    }
-
-    function kO(OO, DO) {
-      return null !== OO && null !== DO && OO > DO
+    function ye() {
+      return qe(Me.d.get("isTouchScreen"), Me.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  39032: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  12884: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      d: () => Ye,
+      e: () => te,
+      h: () => le
     });
-    var TO = MO(115);
-    const SO = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var Me = Ne(29);
+    const qe = "touchSprintChanged";
+    let ye = !0;
 
-    function HO(OO) {
-      return (0, TO.e)(SO, OO)
+    function Ye() {
+      return ye
+    }
+
+    function te(ee) {
+      ee !== ye && (ye = ee, Me.l.Dx(qe, ee))
+    }
+
+    function le(ee, Pe) {
+      return null !== ee && null !== Pe && ee > Pe
     }
   },
-  38915: () => {}
+  38976: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye
+    });
+    var Me = Ne(141);
+    const qe = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+
+    function ye(ee) {
+      return (0, Me.e)(qe, ee)
+    }
+  },
+  38858: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

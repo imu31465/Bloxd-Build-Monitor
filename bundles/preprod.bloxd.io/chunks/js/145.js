@@ -1,219 +1,219 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  7836: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      f: () => gO,
-      h: () => aO,
-      i: () => zO,
-      l: () => QO,
-      p: () => LO
+  7958: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => me,
+      h: () => Re,
+      l: () => se,
+      m: () => Le,
+      p: () => Qe,
+      t: () => xe
     });
-    var TO = MO(63),
-      SO = MO(1989),
-      HO = MO(4750),
-      IO = MO(1410);
-    const uO = {
+    var Me = Ne(64),
+      qe = Ne(2006),
+      ye = Ne(4825),
+      Ye = Ne(1458);
+    const te = {
         kind: "loading"
       },
-      kO = "own";
-    const aO = new class {
+      le = "own";
+    const se = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(OO) {
-        return this.listeners.add(OO), () => {
-          this.listeners.delete(OO)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
-      load(OO, DO, MO) {
-        OO !== this.userContext && (this.userContext = OO, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const TO = this.states.get(DO);
-        if (this.fetching.has(DO) || "loaded" === (null === TO || void 0 === TO ? void 0 : TO.kind) && !MO) return;
-        this.fetching.add(DO), "loaded" !== (null === TO || void 0 === TO ? void 0 : TO.kind) && this.set(DO, uO);
-        const HO = DO === kO ? {} : {
-            dbId: DO
+      load(ee, Pe, Ne) {
+        ee !== this.userContext && (this.userContext = ee, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const Me = this.states.get(Pe);
+        if (this.fetching.has(Pe) || "loaded" === (null === Me || void 0 === Me ? void 0 : Me.kind) && !Ne) return;
+        this.fetching.add(Pe), "loaded" !== (null === Me || void 0 === Me ? void 0 : Me.kind) && this.set(Pe, te);
+        const ye = Pe === le ? {} : {
+            dbId: Pe
           },
-          IO = this.generations.get(DO),
-          aO = MO => {
-            var TO;
-            OO === this.userContext && (this.fetching.delete(DO), IO === this.generations.get(DO) && ("loaded" !== MO.kind && "loaded" === (null === (TO = this.states.get(DO)) || void 0 === TO ? void 0 : TO.kind) || this.set(DO, MO)))
+          Ye = this.generations.get(Pe),
+          se = Ne => {
+            var Me;
+            ee === this.userContext && (this.fetching.delete(Pe), Ye === this.generations.get(Pe) && ("loaded" !== Ne.kind && "loaded" === (null === (Me = this.states.get(Pe)) || void 0 === Me ? void 0 : Me.kind) || this.set(Pe, Ne)))
           };
-        SO.d.makeSocialApiRequest("/social/creator-monetisation/status", OO, HO, {
+        qe.c.makeSocialApiRequest("/social/creator-monetisation/status", ee, ye, {
           retries: 2
-        }).then((OO => {
-          aO("ok" === OO.outcome ? {
+        }).then((ee => {
+          se("ok" === ee.outcome ? {
             kind: "loaded",
-            status: OO.status
+            status: ee.status
           } : {
             kind: "error"
           })
-        })).catch((OO => {
-          console.error("Failed to load creator monetisation status", OO), aO({
+        })).catch((ee => {
+          console.error("Failed to load creator monetisation status", ee), se({
             kind: "error"
           })
         }))
       }
-      answered(OO, DO) {
-        OO === this.userContext && (this.setAnswer(DO.dbId, DO), this.setAnswer(kO, DO))
+      answered(ee, Pe) {
+        ee === this.userContext && (this.setAnswer(Pe.dbId, Pe), this.setAnswer(le, Pe))
       }
-      setAnswer(OO, DO) {
-        var MO;
-        this.generations.set(OO, (null !== (MO = this.generations.get(OO)) && void 0 !== MO ? MO : 0) + 1), this.set(OO, {
+      setAnswer(ee, Pe) {
+        var Ne;
+        this.generations.set(ee, (null !== (Ne = this.generations.get(ee)) && void 0 !== Ne ? Ne : 0) + 1), this.set(ee, {
           kind: "loaded",
-          status: DO
+          status: Pe
         })
       }
-      set(OO, DO) {
-        this.states = new Map(this.states).set(OO, DO);
-        for (const MO of this.listeners) MO()
+      set(ee, Pe) {
+        this.states = new Map(this.states).set(ee, Pe);
+        for (const Ne of this.listeners) Ne()
       }
     };
 
-    function QO(OO) {
-      var DO;
+    function Qe(ee) {
+      var Pe;
       let {
-        refresh: MO = !1
+        refresh: Ne = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: SO,
-        isUserContextUpdating: QO
-      } = (0, IO.d)(), LO = null !== OO && void 0 !== OO ? OO : kO, gO = (0, HO.b)(aO);
-      return (0, TO.useEffect)((() => {
-        QO || aO.load(SO, LO, MO)
-      }), [SO, QO, LO, MO]), null !== (DO = gO.get(LO)) && void 0 !== DO ? DO : uO
+        userContext: qe,
+        isUserContextUpdating: Qe
+      } = (0, Ye.d)(), xe = null !== ee && void 0 !== ee ? ee : le, Re = (0, ye.e)(se);
+      return (0, Me.useEffect)((() => {
+        Qe || se.load(qe, xe, Ne)
+      }), [qe, Qe, xe, Ne]), null !== (Pe = Re.get(xe)) && void 0 !== Pe ? Pe : te
     }
 
-    function LO(OO, DO) {
-      const MO = QO();
-      return DO || !OO ? DO : "loaded" === MO.kind ? null !== MO.status.tab : null
+    function xe(ee, Pe) {
+      const Ne = Qe();
+      return Pe || !ee ? Pe : "loaded" === Ne.kind ? null !== Ne.status.tab : null
     }
-    const gO = new class {
+    const Re = new class {
       constructor() {
         this.prefetched = null
       }
-      prefetch(OO) {
-        const DO = {
-          userContext: OO,
-          response: this.fetch(OO)
+      prefetch(ee) {
+        const Pe = {
+          userContext: ee,
+          response: this.fetch(ee)
         };
-        this.prefetched = DO;
-        const MO = () => {
-          this.prefetched === DO && (this.prefetched = null)
+        this.prefetched = Pe;
+        const Ne = () => {
+          this.prefetched === Pe && (this.prefetched = null)
         };
-        return DO.response.then((OO => {
-          "ok" !== OO.outcome && MO()
-        }), MO), MO
+        return Pe.response.then((ee => {
+          "ok" !== ee.outcome && Ne()
+        }), Ne), Ne
       }
-      load(OO) {
-        const DO = this.prefetched;
-        return this.prefetched = null, (null === DO || void 0 === DO ? void 0 : DO.userContext) === OO ? DO.response : this.fetch(OO)
+      load(ee) {
+        const Pe = this.prefetched;
+        return this.prefetched = null, (null === Pe || void 0 === Pe ? void 0 : Pe.userContext) === ee ? Pe.response : this.fetch(ee)
       }
-      fetch(OO) {
-        const DO = SO.d.makeSocialApiRequest("/social/creator-monetisation/agreement", OO, {}, {
+      fetch(ee) {
+        const Pe = qe.c.makeSocialApiRequest("/social/creator-monetisation/agreement", ee, {}, {
           retries: 2
         });
-        return DO.catch((OO => {
-          console.error("Failed to load the creator agreement", OO)
-        })), DO
+        return Pe.catch((ee => {
+          console.error("Failed to load the creator agreement", ee)
+        })), Pe
       }
     };
 
-    function zO(OO, DO) {
-      var MO;
-      return OO("creatorMonetise:creatorTitle", {
-        name: null !== (MO = DO.name) && void 0 !== MO ? MO : DO.dbId
+    function Le(ee, Pe) {
+      var Ne;
+      return ee("creatorMonetise:creatorTitle", {
+        name: null !== (Ne = Pe.name) && void 0 !== Ne ? Ne : Pe.dbId
       })
     }
-    async function EO(OO, DO) {
-      return await SO.d.makeSocialApiRequest("/social/creator-monetisation/accept", OO, {
-        agreementVersion: DO
+    async function me(ee, Pe) {
+      return await qe.c.makeSocialApiRequest("/social/creator-monetisation/accept", ee, {
+        agreementVersion: Pe
       }, {
         retries: 1
       })
     }
   },
-  7831: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => RO
+  7950: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => ze
     });
-    var TO = MO(2014),
-      SO = MO(63),
-      HO = MO(1489),
-      IO = MO(1410),
-      uO = MO(1407),
-      kO = MO(2839),
-      aO = MO(2005),
-      QO = MO(1951),
-      LO = MO(1403),
-      gO = MO(1357),
-      zO = MO(6557),
-      EO = MO(4464),
-      PO = MO(5263),
-      xO = MO(2028),
-      XO = MO(1940),
-      pO = MO(1844),
-      wO = MO(1386);
+    var Me = Ne(2034),
+      qe = Ne(64),
+      ye = Ne(1535),
+      Ye = Ne(1458),
+      te = Ne(1449),
+      le = Ne(2914),
+      se = Ne(2028),
+      Qe = Ne(1982),
+      xe = Ne(1445),
+      Re = Ne(1381),
+      Le = Ne(6617),
+      me = Ne(4525),
+      he = Ne(5347),
+      ue = Ne(2058),
+      He = Ne(1974),
+      Xe = Ne(1874),
+      de = Ne(1411);
 
-    function CO(OO) {
+    function Ve(ee) {
       let {
-        tab: DO,
-        icon: MO,
-        active: TO,
-        rainbow: SO = !1,
-        className: HO,
-        children: IO
-      } = OO;
-      const uO = (0, aO.useNavigatePreserveSearch)(),
-        kO = SO ? XO.N : XO.X;
-      return (0, wO.jsxs)(kO, {
-        className: HO,
-        active: TO,
-        href: xO.v[DO],
+        tab: Pe,
+        icon: Ne,
+        active: Me,
+        rainbow: qe = !1,
+        className: ye,
+        children: Ye
+      } = ee;
+      const te = (0, se.useNavigatePreserveSearch)(),
+        le = qe ? He.Q : He.Z;
+      return (0, de.jsxs)(le, {
+        className: ye,
+        active: Me,
+        href: ue.w[Pe],
         onClick: () => {
-          uO(xO.v[DO])
+          te(ue.w[Pe])
         },
-        children: [(0, wO.jsx)(pO.b, {
-          name: MO
-        }), IO]
+        children: [(0, de.jsx)(Xe.b, {
+          name: Ne
+        }), Ye]
       })
     }
-    var ZO = MO(1348),
-      KO = MO.n(ZO),
-      UO = MO(7836);
+    var Fe = Ne(1373),
+      Se = Ne.n(Fe),
+      Ze = Ne(7958);
 
-    function sO(OO) {
-      var DO;
+    function je(ee) {
+      var Pe;
       let {
-        active: MO,
-        isPortrait: TO
-      } = OO;
+        active: Ne,
+        isPortrait: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, HO.E)(), IO = (0, UO.l)(), uO = "loaded" === IO.kind ? IO.status : null, kO = null !== (DO = null === uO || void 0 === uO ? void 0 : uO.tab) && void 0 !== DO ? DO : null;
-      if (null === kO && !0 !== (null === uO || void 0 === uO ? void 0 : uO.viewerIsDeveloper)) return null;
-      const aO = "monetiseOnboarding" === kO;
-      return (0, wO.jsxs)(CO, {
+        t: qe
+      } = (0, ye.D)(), Ye = (0, Ze.p)(), te = "loaded" === Ye.kind ? Ye.status : null, le = null !== (Pe = null === te || void 0 === te ? void 0 : te.tab) && void 0 !== Pe ? Pe : null;
+      if (null === le && !0 !== (null === te || void 0 === te ? void 0 : te.viewerIsDeveloper)) return null;
+      const se = "monetiseOnboarding" === le;
+      return (0, de.jsxs)(Ve, {
         tab: "monetise",
         icon: "sparkle",
-        active: MO,
-        rainbow: aO,
-        className: KO()({
-          StudioMonetiseTab: aO
+        active: Ne,
+        rainbow: se,
+        className: Se()({
+          StudioMonetiseTab: se
         }),
-        children: [aO && (0, wO.jsx)("span", {
-          className: KO()("StudioMonetiseTabLabel", {
-            StudioMonetiseTabLabelShimmer: !MO
+        children: [se && (0, de.jsx)("span", {
+          className: Se()("StudioMonetiseTabLabel", {
+            StudioMonetiseTabLabelShimmer: !Ne
           }),
-          children: SO("creatorMonetise:tab")
-        }), !aO && !TO && SO("creatorMonetise:tab")]
+          children: qe("creatorMonetise:tab")
+        }), !se && !Me && qe("creatorMonetise:tab")]
       })
     }
-    const AO = [{
+    const Ke = [{
       id: "myGames",
       icon: "joystick",
       title: "studio:myGames"
@@ -227,84 +227,84 @@ export const modules = {
       title: "general:docs"
     }];
 
-    function RO() {
-      var OO;
+    function ze() {
+      var ee;
       const {
-        t: DO
-      } = (0, HO.E)(), MO = (0, aO.useNavigatePreserveSearch)(), XO = (0, TO.s)(), {
-        isUserContextUpdating: pO
-      } = (0, IO.d)(), ZO = (0, kO.e)("studio"), KO = (0, uO.z)(), UO = (RO = XO.pathname).startsWith(xO.s) ? null : RO.startsWith(xO.v.docs) ? "docs" : RO.startsWith(xO.v.leaderboard) ? "leaderboard" : RO.startsWith(xO.v.monetise) ? "monetise" : "myGames";
-      var RO;
-      const jO = null === (OO = (0, EO.n)()) || void 0 === OO ? void 0 : OO.pageNav,
-        eO = function(OO) {
-          return OO.startsWith(xO.s) ? {
+        t: Pe
+      } = (0, ye.D)(), Ne = (0, se.useNavigatePreserveSearch)(), He = (0, Me.s)(), {
+        isUserContextUpdating: Xe
+      } = (0, Ye.d)(), Fe = (0, le.l)("studio"), Se = (0, te.q)(), Ze = (ze = He.pathname).startsWith(ue.v) ? null : ze.startsWith(ue.w.docs) ? "docs" : ze.startsWith(ue.w.leaderboard) ? "leaderboard" : ze.startsWith(ue.w.monetise) ? "monetise" : "myGames";
+      var ze;
+      const We = null === (ee = (0, me.p)()) || void 0 === ee ? void 0 : ee.pageNav,
+        ke = function(ee) {
+          return ee.startsWith(ue.v) ? {
             title: "studio:backToStudio",
             icon: "arrow-left",
-            to: xO.v.myGames
+            to: ue.w.myGames
           } : {
             title: "studio:leaveStudio",
             icon: "left-from-bracket",
             to: "/"
           }
-        }(XO.pathname),
-        yO = (0, EO.b)();
-      return (0, SO.useEffect)((() => {
-        gO.i.close({
+        }(He.pathname),
+        De = (0, me.c)();
+      return (0, qe.useEffect)((() => {
+        Re.h.close({
           gameState: "studio"
         })
-      }), []), (0, wO.jsxs)("div", {
+      }), []), (0, de.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [ZO && void 0 === jO && (0, wO.jsx)("aside", {
+        children: [Fe && void 0 === We && (0, de.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, wO.jsx)(PO.c, {})
-        }), (0, wO.jsxs)("div", {
+          children: (0, de.jsx)(he.c, {})
+        }), (0, de.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, wO.jsxs)("div", {
+          children: [(0, de.jsxs)("div", {
             className: "StudioTop",
-            children: [void 0 === jO && (0, wO.jsx)(LO.d, {
+            children: [void 0 === We && (0, de.jsx)(xe.d, {
               show: !0,
-              socialBarIsDocked: ZO
-            }), (0, wO.jsxs)("nav", {
+              socialBarIsDocked: Fe
+            }), (0, de.jsxs)("nav", {
               className: "StudioNav",
-              children: [yO && (0, wO.jsx)(zO.e, {
+              children: [De && (0, de.jsx)(Le.d, {
                 fallback: () => {
-                  MO(eO.to, {
+                  Ne(ke.to, {
                     replace: !0
                   })
                 }
-              }), !yO && (0, wO.jsx)(zO.d, {
-                icon: eO.icon,
+              }), !De && (0, de.jsx)(Le.b, {
+                icon: ke.icon,
                 onClick: () => {
-                  MO(eO.to)
+                  Ne(ke.to)
                 },
-                children: DO(eO.title)
-              }), (0, wO.jsxs)("div", {
+                children: Pe(ke.title)
+              }), (0, de.jsxs)("div", {
                 className: "StudioNavTabs",
-                children: [AO.map((OO => (0, wO.jsx)(CO, {
-                  tab: OO.id,
-                  icon: OO.icon,
-                  active: UO === OO.id,
-                  children: !KO && DO(OO.title)
-                }, OO.id))), (0, wO.jsx)(sO, {
-                  active: "monetise" === UO,
-                  isPortrait: KO
+                children: [Ke.map((ee => (0, de.jsx)(Ve, {
+                  tab: ee.id,
+                  icon: ee.icon,
+                  active: Ze === ee.id,
+                  children: !Se && Pe(ee.title)
+                }, ee.id))), (0, de.jsx)(je, {
+                  active: "monetise" === Ze,
+                  isPortrait: Se
                 })]
               })]
             })]
-          }), (0, wO.jsxs)("main", {
+          }), (0, de.jsxs)("main", {
             className: "StudioBottom",
-            children: [pO && (0, wO.jsx)("div", {
+            children: [Xe && (0, de.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, wO.jsx)(QO.c, {})
-            }), !pO && (0, wO.jsx)("div", {
+              children: (0, de.jsx)(Qe.b, {})
+            }), !Xe && (0, de.jsx)("div", {
               className: "StudioContent",
-              children: (0, wO.jsx)(TO.g, {})
+              children: (0, de.jsx)(Me.h, {})
             })]
           })]
-        }), void 0 !== jO && (0, wO.jsx)(jO, {})]
+        }), void 0 !== We && (0, de.jsx)(We, {})]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,98 +1,98 @@
 export const id = 169;
 export const ids = [169, 278];
 export const modules = {
-  42084: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xO,
-      f: () => sO
+  42018: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      d: () => je
     });
-    MO(38915);
-    var TO = MO(63),
-      SO = MO(1926),
-      HO = MO(2601),
-      IO = MO(2654),
-      uO = MO(13),
-      kO = MO(4238),
-      aO = MO(42088),
-      QO = MO(42095),
-      LO = MO(38897),
-      gO = MO(38906),
-      zO = MO(38926),
-      EO = MO(38917);
-    var PO = MO(1386);
-    const xO = (0, TO.memo)((function() {
-      var OO;
+    Ne(38858);
+    var Me = Ne(64),
+      qe = Ne(1966),
+      ye = Ne(2640),
+      Ye = Ne(2705),
+      te = Ne(23),
+      le = Ne(4262),
+      se = Ne(42023),
+      Qe = Ne(42028),
+      xe = Ne(38843),
+      Re = Ne(38853),
+      Le = Ne(38871),
+      me = Ne(38867);
+    var he = Ne(1411);
+    const ue = (0, Me.memo)((function() {
+      var ee;
       const {
-        isTouchScreen: DO,
-        clientEscMenuOptions: MO,
-        scriptedCameraFacing: HO,
-        crosshairShownOverride: xO,
-        crosshairGameView: pO
-      } = (0, uO.n)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), wO = (0, kO.i)("gunshotOrigin"), CO = (0, TO.useRef)(null), ZO = (0, TO.useRef)(!1), [KO, UO] = (0, TO.useState)(XO);
-      (0, SO.f)("cameraZoomSet", UO), (0, TO.useEffect)((() => {
-        UO(XO())
+        isTouchScreen: Pe,
+        clientEscMenuOptions: Ne,
+        scriptedCameraFacing: ye,
+        crosshairShownOverride: ue,
+        crosshairGameView: Xe
+      } = (0, te.m)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), de = (0, le.j)("gunshotOrigin"), Ve = (0, Me.useRef)(null), Fe = (0, Me.useRef)(!1), [Se, Ze] = (0, Me.useState)(He);
+      (0, qe.i)("cameraZoomSet", Ze), (0, Me.useEffect)((() => {
+        Ze(He())
       }), []);
-      const AO = (0, IO.i)("heldItemAim"),
-        RO = (0, zO.i)(),
-        jO = (0, kO.i)("_spectatorHud"),
-        yO = null !== (OO = null === jO || void 0 === jO ? void 0 : jO.watchingId) && void 0 !== OO ? OO : null,
-        iO = !0 === (null === jO || void 0 === jO ? void 0 : jO.close),
-        YO = null === jO || void 0 === jO ? void 0 : jO.viewedCrosshair,
-        WO = null === jO || void 0 === jO ? void 0 : jO.holdsGun,
-        fO = (0, TO.useMemo)((() => function(OO, DO) {
-          if (null === OO || void 0 === OO || null === OO.watchingId || !OO.close) return null;
-          const MO = void 0 === OO.viewedCrosshair ? null : (0, EO.i)(OO.viewedCrosshair);
+      const Ke = (0, Ye.m)("heldItemAim"),
+        ze = (0, Le.l)(),
+        We = (0, le.j)("_spectatorHud"),
+        De = null !== (ee = null === We || void 0 === We ? void 0 : We.watchingId) && void 0 !== ee ? ee : null,
+        Je = !0 === (null === We || void 0 === We ? void 0 : We.close),
+        ve = null === We || void 0 === We ? void 0 : We.viewedCrosshair,
+        pe = null === We || void 0 === We ? void 0 : We.holdsGun,
+        Ae = (0, Me.useMemo)((() => function(ee, Pe) {
+          if (null === ee || void 0 === ee || null === ee.watchingId || !ee.close) return null;
+          const Ne = void 0 === ee.viewedCrosshair ? null : (0, me.e)(ee.viewedCrosshair);
           return {
-            settings: null !== MO && void 0 !== MO ? MO : DO,
-            gun: !0 === OO.holdsGun
+            settings: null !== Ne && void 0 !== Ne ? Ne : Pe,
+            gun: !0 === ee.holdsGun
           }
         }({
-          watchingId: yO,
-          close: iO,
-          viewedCrosshair: YO,
-          holdsGun: WO
-        }, RO)), [yO, iO, YO, WO, RO]),
-        NO = null === fO ? AO.gun : fO.gun,
-        lO = null === fO ? RO : fO.settings,
-        dO = (0, TO.useRef)(lO);
-      dO.current = lO;
-      const qO = (0, TO.useRef)(!0);
-      qO.current = null === fO;
-      const [hO, rO] = (0, TO.useState)(!1);
-      (0, TO.useEffect)((() => (0, QO.f)("crosshairAccuracy", sO)), []), (0, SO.f)("mouseState", (OO => {
-        var DO;
+          watchingId: De,
+          close: Je,
+          viewedCrosshair: ve,
+          holdsGun: pe
+        }, ze)), [De, Je, ve, pe, ze]),
+        ne = null === Ae ? Ke.gun : Ae.gun,
+        Ue = null === Ae ? ze : Ae.settings,
+        we = (0, Me.useRef)(Ue);
+      we.current = Ue;
+      const Ee = (0, Me.useRef)(!0);
+      Ee.current = null === Ae;
+      const [Te, oe] = (0, Me.useState)(!1);
+      (0, Me.useEffect)((() => (0, Qe.e)("crosshairAccuracy", je)), []), (0, qe.i)("mouseState", (ee => {
+        var Pe;
         let {
-          isDown: MO
-        } = OO;
-        const TO = MO && qO.current;
-        ZO.current = TO, null === (DO = CO.current) || void 0 === DO || DO.call(CO, TO), "shapes" === dO.current.style && rO(TO)
+          isDown: Ne
+        } = ee;
+        const Me = Ne && Ee.current;
+        Fe.current = Me, null === (Pe = Ve.current) || void 0 === Pe || Pe.call(Ve, Me), "shapes" === we.current.style && oe(Me)
       }));
-      const cO = (0, LO.g)(DO, MO.touchActionButtons),
-        JO = (0, aO.b)(pO, xO);
-      if (null !== fO) {
-        if (!1 === JO) return null
+      const ge = (0, xe.g)(Pe, Ne.touchActionButtons),
+        Ge = (0, se.e)(Xe, ue);
+      if (null !== Ae) {
+        if (!1 === Ge) return null
       } else {
-        if (!(null !== JO && void 0 !== JO ? JO : (0, aO.g)(AO, KO > 1, cO, wO))) return null;
-        if ("movement" === HO || "cursor" === HO) return null
+        if (!(null !== Ge && void 0 !== Ge ? Ge : (0, se.j)(Ke, Se > 1, ge, de))) return null;
+        if ("movement" === ye || "cursor" === ye) return null
       }
-      return (0, PO.jsxs)(PO.Fragment, {
-        children: [NO && (0, PO.jsx)(eO, {
-          custom: lO.forGuns && "shapes" === lO.style ? lO : null,
-          touch: DO,
-          watched: null !== fO
-        }), !NO && (0, PO.jsx)(gO.e, {
-          settings: lO,
-          touch: DO,
-          pressRef: CO,
-          pressed: "shapes" === lO.style ? hO : ZO.current
+      return (0, he.jsxs)(he.Fragment, {
+        children: [ne && (0, he.jsx)(ke, {
+          custom: Ue.forGuns && "shapes" === Ue.style ? Ue : null,
+          touch: Pe,
+          watched: null !== Ae
+        }), !ne && (0, he.jsx)(Re.c, {
+          settings: Ue,
+          touch: Pe,
+          pressRef: Ve,
+          pressed: "shapes" === Ue.style ? Te : Fe.current
         })]
       })
     }));
 
-    function XO() {
-      return HO.gameBridge.lookup("cameraZoom", null)
+    function He() {
+      return ye.gameBridge.lookup("cameraZoom", null)
     }
-    const pO = [{
+    const Xe = [{
         current: null
       }, {
         current: null
@@ -101,329 +101,330 @@ export const modules = {
       }, {
         current: null
       }],
-      wO = {
+      de = {
         current: null
       },
-      CO = {
+      Ve = {
         current: null
       };
-    let ZO = 0,
-      KO = 0,
-      UO = !1;
+    let Fe = 0,
+      Se = 0,
+      Ze = !1;
 
-    function sO(OO) {
-      KO = OO, pO[0].current || wO.current || CO.current ? jO(AO()) : ZO = OO
+    function je(ee) {
+      Se = ee, Xe[0].current || de.current || Ve.current ? We(Ke()) : Fe = ee
     }
 
-    function AO() {
-      return UO ? 0 : KO
+    function Ke() {
+      return Ze ? 0 : Se
     }
 
-    function RO(OO) {
-      return ((0, aO.f)(OO) - (0, aO.f)(0)) * window.innerHeight / 100
+    function ze(ee) {
+      return ((0, se.h)(ee) - (0, se.h)(0)) * window.innerHeight / 100
     }
 
-    function jO(OO) {
-      var DO;
-      if (null === (DO = CO.current) || void 0 === DO || DO.call(CO, RO(OO)), pO[0].current) {
-        const DO = `${(0,aO.f)(OO)}vh`;
-        pO[0].current.style.transform = `translateX(calc(0px - ${DO}))`, pO[1].current.style.transform = `translateX(calc(0px + ${DO}))`, pO[2].current.style.transform = `translateY(calc(0px - ${DO}))`, pO[3].current.style.transform = `translateY(calc(0px + ${DO}))`
+    function We(ee) {
+      var Pe;
+      if (null === (Pe = Ve.current) || void 0 === Pe || Pe.call(Ve, ze(ee)), Xe[0].current) {
+        const Pe = `${(0,se.h)(ee)}vh`;
+        Xe[0].current.style.transform = `translateX(calc(0px - ${Pe}))`, Xe[1].current.style.transform = `translateX(calc(0px + ${Pe}))`, Xe[2].current.style.transform = `translateY(calc(0px - ${Pe}))`, Xe[3].current.style.transform = `translateY(calc(0px + ${Pe}))`
       }
-      wO.current && (wO.current.style.filter = `blur(${Math.round(OO/10)}px)`)
+      de.current && (de.current.style.filter = `blur(${Math.round(ee/10)}px)`)
     }
 
-    function eO(OO) {
+    function ke(ee) {
       let {
-        custom: DO,
-        touch: MO,
-        watched: HO
-      } = OO;
-      const IO = (0, SO.g)("aimingOverlay", "none"),
-        uO = "1.2vh",
-        kO = "0.3vh";
-      (0, TO.useEffect)((() => {
-        ZO && !UO && jO(ZO)
+        custom: Pe,
+        touch: Ne,
+        watched: ye
+      } = ee;
+      const Ye = (0, qe.k)("aimingOverlay", "none"),
+        te = "1.2vh",
+        le = "0.3vh";
+      (0, Me.useEffect)((() => {
+        Fe && !Ze && We(Fe)
       }), []);
-      const aO = (0, TO.useRef)(null !== DO),
-        QO = (0, TO.useRef)(!1);
-      return (0, TO.useLayoutEffect)((() => {
-        var OO;
-        (UO = HO, DO) ? null === (OO = CO.current) || void 0 === OO || OO.call(CO, RO(AO())): (aO.current || HO || QO.current) && jO(AO());
-        aO.current = null !== DO, QO.current = HO
-      }), [DO, HO]), (0, TO.useLayoutEffect)((() => () => {
-        UO = !1
-      }), []), (0, PO.jsxs)(PO.Fragment, {
-        children: ["sniper" === IO && (0, PO.jsxs)("div", {
-          ref: wO,
+      const se = (0, Me.useRef)(null !== Pe),
+        Qe = (0, Me.useRef)(!1);
+      return (0, Me.useLayoutEffect)((() => {
+        var ee;
+        (Ze = ye, Pe) ? null === (ee = Ve.current) || void 0 === ee || ee.call(Ve, ze(Ke())): (se.current || ye || Qe.current) && We(Ke());
+        se.current = null !== Pe, Qe.current = ye
+      }), [Pe, ye]), (0, Me.useLayoutEffect)((() => () => {
+        Ze = !1
+      }), []), (0, he.jsxs)(he.Fragment, {
+        children: ["sniper" === Ye && (0, he.jsxs)("div", {
+          ref: de,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, PO.jsx)("div", {
+          children: [(0, he.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, PO.jsx)("div", {
+          }), (0, he.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, PO.jsx)("div", {
+          }), (0, he.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, PO.jsx)("div", {
+          }), (0, he.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, PO.jsxs)("div", {
+        }), (0, he.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === IO ? 0 : 1
+            opacity: "sniper" === Ye ? 0 : 1
           },
-          children: [DO && (0, PO.jsx)(gO.e, {
-            settings: DO,
-            touch: MO,
-            spreadRef: CO
-          }), !DO && (0, PO.jsxs)(PO.Fragment, {
-            children: [(0, PO.jsx)("div", {
+          children: [Pe && (0, he.jsx)(Re.c, {
+            settings: Pe,
+            touch: Ne,
+            spreadRef: Ve
+          }), !Pe && (0, he.jsxs)(he.Fragment, {
+            children: [(0, he.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: uO,
-                height: kO,
+                width: te,
+                height: le,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: pO[0]
-            }), (0, PO.jsx)("div", {
+              ref: Xe[0]
+            }), (0, he.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: uO,
-                height: kO,
+                width: te,
+                height: le,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: pO[1]
-            }), (0, PO.jsx)("div", {
+              ref: Xe[1]
+            }), (0, he.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: kO,
-                height: uO,
+                width: le,
+                height: te,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: pO[2]
-            }), (0, PO.jsx)("div", {
+              ref: Xe[2]
+            }), (0, he.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: kO,
-                height: uO,
+                width: le,
+                height: te,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: pO[3]
+              ref: Xe[3]
             })]
           })]
         })]
       })
     }
   },
-  42088: (OO, DO, MO) => {
-    function TO(OO, DO, MO, TO) {
-      return !(MO && !OO.aimable) && (!DO || OO.gun && "head" !== TO)
+  42023: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne, Me) {
+      return !(Ne && !ee.aimable) && (!Pe || ee.gun && "head" !== Me)
     }
 
-    function SO(OO) {
-      return Math.max(.1 * OO, 1)
+    function qe(ee) {
+      return Math.max(.1 * ee, 1)
     }
 
-    function HO(OO, DO) {
-      return !OO && DO
+    function ye(ee, Pe) {
+      return !ee && Pe
     }
-    MO.d(DO, {
-      b: () => HO,
-      f: () => SO,
-      g: () => TO
+    Ne.d(Pe, {
+      e: () => ye,
+      h: () => qe,
+      j: () => Me
     })
   },
-  42095: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      f: () => IO
+  42028: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te,
+      e: () => Ye
     });
-    let TO = null;
-    const SO = {
+    let Me = null;
+    const qe = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      HO = {
-        crosshairAccuracy: OO => {
-          const DO = SO.crosshairAccuracy.at(-1);
-          DO ? DO.hook(OO) : TO = OO
+      ye = {
+        crosshairAccuracy: ee => {
+          const Pe = qe.crosshairAccuracy.at(-1);
+          Pe ? Pe.hook(ee) : Me = ee
         },
-        turnDamageIndicators: OO => {
-          var DO;
-          null === (DO = SO.turnDamageIndicators.at(-1)) || void 0 === DO || DO.hook(OO)
+        turnDamageIndicators: ee => {
+          var Pe;
+          null === (Pe = qe.turnDamageIndicators.at(-1)) || void 0 === Pe || Pe.hook(ee)
         },
-        turnSoundCues: OO => {
-          var DO;
-          null === (DO = SO.turnSoundCues.at(-1)) || void 0 === DO || DO.hook(OO)
+        turnSoundCues: ee => {
+          var Pe;
+          null === (Pe = qe.turnSoundCues.at(-1)) || void 0 === Pe || Pe.hook(ee)
         }
       };
 
-    function IO(OO, DO) {
-      const MO = {
-          hook: DO
+    function Ye(ee, Pe) {
+      const Ne = {
+          hook: Pe
         },
-        IO = SO[OO];
-      if (IO.push(MO), "crosshairAccuracy" === OO && null !== TO) {
-        const OO = TO;
-        TO = null, HO.crosshairAccuracy(OO)
+        Ye = qe[ee];
+      if (Ye.push(Ne), "crosshairAccuracy" === ee && null !== Me) {
+        const ee = Me;
+        Me = null, ye.crosshairAccuracy(ee)
       }
       return () => {
-        const OO = IO.indexOf(MO); - 1 !== OO && IO.splice(OO, 1)
+        const ee = Ye.indexOf(Ne); - 1 !== ee && Ye.splice(ee, 1)
       }
     }
 
-    function uO() {
-      return HO
+    function te() {
+      return ye
     }
   },
-  12702: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      return 0 === OO.length ? 0 : OO[Math.min(OO.length - 1, Math.floor(DO * OO.length))]
+  12838: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      return 0 === ee.length ? 0 : ee[Math.min(ee.length - 1, Math.floor(Pe * ee.length))]
     }
 
-    function SO(OO) {
-      return OO.toFixed(1)
+    function qe(ee) {
+      return ee.toFixed(1)
     }
-    MO.d(DO, {
-      d: () => SO,
-      f: () => TO
+    Ne.d(Pe, {
+      d: () => qe,
+      h: () => Me
     })
   },
-  38531: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  38488: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var TO = MO(3320);
+    var Me = Ne(3377);
 
-    function SO(OO) {
-      return OO === (0, TO.f)().pW ? (0, TO.f)().wW : OO
+    function qe(ee) {
+      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
     }
   },
-  38521: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      soundManager: () => jO,
-      soundVolumes: () => sO
+  38478: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      soundManager: () => ke,
+      soundVolumes: () => Ke
     });
-    var TO = MO(13260),
-      SO = MO(861),
-      HO = MO(7799),
-      IO = MO(13258),
-      uO = MO(38528),
-      kO = MO(38587),
-      aO = MO(38531),
-      QO = MO(398),
-      LO = MO.n(QO),
-      gO = MO(3320),
-      zO = MO(38582),
-      EO = MO(18),
-      PO = MO(13),
-      xO = MO(38538),
-      XO = MO(38543),
-      pO = MO(38551),
-      wO = MO(38559),
-      CO = MO(38565),
-      ZO = MO(38572),
-      KO = MO(38579);
-    const UO = new Set(["note"]),
-      sO = {
+    var Me = Ne(13351),
+      qe = Ne(923),
+      ye = Ne(7918),
+      Ye = Ne(13347),
+      te = Ne(38486),
+      le = Ne(38541),
+      se = Ne(38488),
+      Qe = Ne(468),
+      xe = Ne.n(Qe),
+      Re = Ne(3377),
+      Le = Ne(38536),
+      me = Ne(29),
+      he = Ne(23),
+      ue = Ne(38493),
+      He = Ne(38495),
+      Xe = Ne(38500),
+      de = Ne(38505),
+      Ve = Ne(38507),
+      Fe = Ne(38517),
+      Se = Ne(38526),
+      Ze = Ne(38529);
+    const je = new Set(["note"]),
+      Ke = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const AO = {
-      stop: () => AO,
-      fade: () => AO,
-      rate: () => AO,
+    const ze = {
+      stop: () => ze,
+      fade: () => ze,
+      rate: () => ze,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => AO,
-      setPannerAttr: () => AO,
-      setPosition: () => AO,
-      setMuffle: () => AO
+      setRelativeVolume: () => ze,
+      setPannerAttr: () => ze,
+      setPosition: () => ze,
+      setMuffle: () => ze
     };
-    class RO {
-      constructor(OO, DO) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kO.f, this._volumeMultiplier.setMultiplierType("globalVolume", DO), this._howl = (0, uO.countDecodesAs)(new HO.Howl({
-          src: [...(0, TO.x)(OO).src],
+    class We {
+      constructor(ee, Pe) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
+          src: [...(0, Me.q)(ee).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = this._howl.play(IO.e);
-        OO && this._howl.loop(!0, DO);
-        let MO = 1;
-        (0, IO.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), DO);
-        const TO = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = this._howl.play(Ye.d);
+        ee && this._howl.loop(!0, Pe);
+        let Ne = 1;
+        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
+        const Me = {
           stop: () => {
-            var OO;
-            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(DO), TO
+            var ee;
+            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
           },
-          fade: (OO, MO, SO) => {
-            var HO;
-            return null === (HO = this.liveHowl()) || void 0 === HO || HO.fade(OO, MO, SO, DO), TO
+          fade: (ee, Ne, qe) => {
+            var ye;
+            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
           },
-          rate: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.rate(OO, DO), TO
+          rate: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
           },
-          stopsAtOnce: () => this._howl.playing(DO) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
           isAlive: () => {
-            const OO = this._howl._soundById(DO);
-            return !this._loadFailed && !!OO && !OO._ended
+            const ee = this._howl._soundById(Pe);
+            return !this._loadFailed && !!ee && !ee._ended
           },
-          getDurationMs: () => this._howl._soundById(DO) ? 1e3 * this._howl.duration(DO) / this._howl.rate(DO) : 0,
-          getVolume: () => MO * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => MO,
-          setRelativeVolume: OO => {
-            if (OO > 1) throw new Error("Volume should be <= 1");
-            MO = PO.e.get("soundOnFromAd") ? OO : 0;
-            const SO = this.liveHowl();
-            return SO && (0, IO.h)(SO, Math.min(1, MO * this._volumeMultiplier.getTotalMultipliedVal()), DO), TO
+          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
+          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => Ne,
+          setRelativeVolume: ee => {
+            if (ee > 1) throw new Error("Volume should be <= 1");
+            Ne = he.d.get("soundOnFromAd") ? ee : 0;
+            const qe = this.liveHowl();
+            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
           },
-          setPannerAttr: OO => {
+          setPannerAttr: ee => {
             let {
-              coneInnerAngle: MO,
-              coneOuterAngle: SO = 360,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            } = OO;
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe = 360,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            } = ee;
             return this._setPannerAttr({
-              id: DO,
-              coneInnerAngle: MO,
-              coneOuterAngle: SO,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            }), TO
+              id: Pe,
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            }), Me
           },
-          setPosition: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.pos(OO[2], OO[1], OO[0], DO), TO
+          setPosition: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
           },
-          setMuffle: OO => {
-            const MO = this.liveHowl();
-            return MO && (0, KO.e)(MO, DO, OO), TO
+          setMuffle: ee => {
+            const Ne = this.liveHowl();
+            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
           }
         };
-        return TO
+        return Me
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -432,250 +433,250 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, IO.k)(this._howl, (() => {
+        (0, Ye.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(OO) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
+      setGlobalVolume(ee) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
       }
-      _setPannerAttr(OO) {
+      _setPannerAttr(ee) {
         let {
-          id: DO,
-          coneInnerAngle: MO = 360,
-          coneOuterAngle: TO = 360,
-          coneOuterGain: SO = 0,
-          distanceModel: HO = "inverse",
-          maxDistance: IO = 1e3,
-          panningModel: uO = "HRTF",
-          refDistance: kO = zO.h,
-          rolloffFactor: aO = 1
-        } = OO;
-        const QO = this.liveHowl();
-        if (null === QO) return;
-        QO.pannerAttr({
-          coneOuterAngle: TO
-        }, DO);
-        const LO = {
-          coneInnerAngle: MO,
-          coneOuterAngle: TO,
-          coneOuterGain: SO,
-          distanceModel: HO,
-          maxDistance: IO,
-          panningModel: uO,
-          refDistance: kO,
-          rolloffFactor: aO
+          id: Pe,
+          coneInnerAngle: Ne = 360,
+          coneOuterAngle: Me = 360,
+          coneOuterGain: qe = 0,
+          distanceModel: ye = "inverse",
+          maxDistance: Ye = 1e3,
+          panningModel: te = "HRTF",
+          refDistance: le = Le.f,
+          rolloffFactor: se = 1
+        } = ee;
+        const Qe = this.liveHowl();
+        if (null === Qe) return;
+        Qe.pannerAttr({
+          coneOuterAngle: Me
+        }, Pe);
+        const xe = {
+          coneInnerAngle: Ne,
+          coneOuterAngle: Me,
+          coneOuterGain: qe,
+          distanceModel: ye,
+          maxDistance: Ye,
+          panningModel: te,
+          refDistance: le,
+          rolloffFactor: se
         };
-        QO.pannerAttr(LO, DO)
+        Qe.pannerAttr(xe, Pe)
       }
     }
-    const jO = new class {
+    const ke = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xO.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, EO.k.subscribe("appManagerUpdated|soundVolume", (OO => {
-          const DO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const MO of DO) MO.setGlobalVolume(OO)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
+          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const Ne of Pe) Ne.setGlobalVolume(ee)
         }))
       }
-      play(OO, DO) {
-        var MO;
-        let HO, IO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (MO = (0, gO.f)()) || void 0 === MO ? void 0 : MO.wW,
-          uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zO.e,
-          kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zO.h,
-          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var EO;
-        (0, gO.f)() ? HO = !!Array.isArray(IO) || (0, aO.e)(IO) !== (null === (EO = (0, gO.f)()) || void 0 === EO ? void 0 : EO.wW): HO = !1;
-        const PO = (0, TO.o)(OO),
-          XO = this.loadSound(HO ? this.spatialSounds : this.stereoSounds, OO);
-        if (!HO) {
-          const OO = XO.play(QO);
-          return OO.setRelativeVolume(DO), OO
+      play(ee, Pe) {
+        var Ne;
+        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
+          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
+          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var me;
+        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
+        const he = (0, Me.i)(ee),
+          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
+        if (!ye) {
+          const ee = He.play(Qe);
+          return ee.setRelativeVolume(Pe), ee
         }
-        const pO = (0, gO.f)(),
-          wO = Array.isArray(IO) ? IO : pO.pU.gC(IO),
-          CO = pO.pU.gC(pO.wW);
-        if (!wO || LO().sqrDist(wO, CO) > uO * uO) return AO;
-        let KO;
-        if (!QO) {
+        const Xe = (0, Re.g)(),
+          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
+          Ve = Xe.pW.oV(Xe.Ip);
+        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
+        let Fe;
+        if (!Qe) {
           if (!this.spatialVoices.admit({
-              group: UO.has(PO) ? null : (0, xO.j)(OO),
-              loudness: (0, xO.g)(DO, LO().KQ(wO, CO), kO),
+              group: je.has(he) ? null : (0, ue.j)(ee),
+              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
               startMs: performance.now(),
               getDurationMs: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.getDurationMs()) && void 0 !== OO ? OO : 0
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
               },
               isAlive: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.isAlive()) && void 0 !== OO && OO
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
               },
               canStop: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.stopsAtOnce()) && void 0 !== OO && OO
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
               },
               stop: () => {
-                var OO;
-                null === (OO = KO) || void 0 === OO || OO.stop()
+                var ee;
+                null === (ee = Fe) || void 0 === ee || ee.stop()
               }
-            })) return AO
+            })) return ze
         }
-        return KO = XO.play(QO), KO.setRelativeVolume(DO), KO.setPannerAttr({
-          refDistance: kO
-        }), KO.setPosition([wO[0], wO[1] + SO.g.mg * SO.g.playerEyeToHeightRatio, wO[2]]), !QO && (0, ZO.j)() && (0, ZO.f)(PO, OO, wO[0] - CO[0], wO[2] - CO[2]), KO
+        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
+          refDistance: le
+        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
       }
-      preload(OO) {
-        const DO = (0, TO.u)(OO) ? [OO] : (0, TO.B)(OO);
-        if (0 === DO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
-        for (const MO of DO) this.loadSound(this.stereoSounds, MO)
+      preload(ee) {
+        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
+        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
+        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
       }
-      preloadAtIdle(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO.b;
-        const MO = OO.filter((OO => !this.idlePreloads.has(OO)));
-        for (const SO of MO) this.idlePreloads.add(SO);
-        const TO = this.idlePreloadGeneration;
-        (0, pO.e)(MO, {
-          ...DO,
-          WO: () => TO !== this.idlePreloadGeneration,
-          fetchFile: OO => {
-            this.idlePreloads.delete(OO);
+      preloadAtIdle(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
+        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
+        for (const qe of Ne) this.idlePreloads.add(qe);
+        const Me = this.idlePreloadGeneration;
+        (0, Xe.b)(Ne, {
+          ...Pe,
+          fN: () => Me !== this.idlePreloadGeneration,
+          fetchFile: ee => {
+            this.idlePreloads.delete(ee);
             try {
-              return this.preload(OO), Promise.resolve()
-            } catch (DO) {
-              return Promise.reject(DO)
+              return this.preload(ee), Promise.resolve()
+            } catch (Pe) {
+              return Promise.reject(Pe)
             }
           }
         })
       }
-      loadSound(OO, DO) {
-        const MO = OO[DO];
-        if (MO) return MO;
-        const SO = this.makeSound(OO, DO);
-        for (const IO of null !== (HO = (0, TO.v)(DO)) && void 0 !== HO ? HO : []) {
-          var HO;
-          OO[IO] || this.makeSound(OO, IO)
+      loadSound(ee, Pe) {
+        const Ne = ee[Pe];
+        if (Ne) return Ne;
+        const qe = this.makeSound(ee, Pe);
+        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
+          var ye;
+          ee[Ye] || this.makeSound(ee, Ye)
         }
-        return SO
+        return qe
       }
-      makeSound(OO, DO) {
-        (0, wO.e)(DO);
-        const MO = new RO(DO, PO.e.get("soundVolume"));
-        return OO[DO] = MO, MO
+      makeSound(ee, Pe) {
+        (0, Ve.b)(Pe);
+        const Ne = new We(Pe, he.d.get("soundVolume"));
+        return ee[Pe] = Ne, Ne
       }
       freeSoundsAfterGame() {
-        (0, CO.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const OO of [this.stereoSounds, this.spatialSounds])
-          for (const [DO, MO] of Object.entries(OO)) !XO.c.has((0, TO.o)(DO)) && MO.loaded() && (MO.unloadOnceIdle(), delete OO[DO])
+        for (const ee of [this.stereoSounds, this.spatialSounds])
+          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
       }
     }
   },
-  42206: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      var MO, TO, SO, HO, IO, uO, kO, aO;
-      return OO.name === DO.name && ((null === (MO = OO.attributes) || void 0 === MO || null === (TO = MO.customAttributes) || void 0 === TO ? void 0 : TO.stackKey) === (null === (SO = DO.attributes) || void 0 === SO || null === (HO = SO.customAttributes) || void 0 === HO ? void 0 : HO.stackKey) && (!0 !== (null === (IO = OO.attributes) || void 0 === IO || null === (uO = IO.customAttributes) || void 0 === uO ? void 0 : uO.unstackable) && !0 !== (null === (kO = DO.attributes) || void 0 === kO || null === (aO = kO.customAttributes) || void 0 === aO ? void 0 : aO.unstackable)))
+  42137: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      var Ne, Me, qe, ye, Ye, te, le, se;
+      return ee.name === Pe.name && ((null === (Ne = ee.attributes) || void 0 === Ne || null === (Me = Ne.customAttributes) || void 0 === Me ? void 0 : Me.stackKey) === (null === (qe = Pe.attributes) || void 0 === qe || null === (ye = qe.customAttributes) || void 0 === ye ? void 0 : ye.stackKey) && (!0 !== (null === (Ye = ee.attributes) || void 0 === Ye || null === (te = Ye.customAttributes) || void 0 === te ? void 0 : te.unstackable) && !0 !== (null === (le = Pe.attributes) || void 0 === le || null === (se = le.customAttributes) || void 0 === se ? void 0 : se.unstackable)))
     }
-    MO.d(DO, {
-      b: () => TO
+    Ne.d(Pe, {
+      c: () => Me
     })
   },
-  42369: (OO, DO, MO) => {
-    function TO(OO) {
-      return OO.includes("Leaf Bed")
+  42311: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return ee.includes("Leaf Bed")
     }
 
-    function SO(OO) {
-      return / Bed(?: Head)?(?:\||$)/.test(OO) && !TO(OO)
+    function qe(ee) {
+      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Me(ee)
     }
 
-    function HO(OO) {
-      return OO.includes(" Strongbed")
+    function ye(ee) {
+      return ee.includes(" Strongbed")
     }
 
-    function IO(OO) {
-      return TO(OO) || SO(OO) || HO(OO)
+    function Ye(ee) {
+      return Me(ee) || qe(ee) || ye(ee)
     }
-    MO.d(DO, {
-      b: () => IO,
-      d: () => TO,
-      e: () => HO,
-      i: () => SO
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => Me,
+      g: () => ye,
+      h: () => qe
     })
   },
-  42365: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO
+  42305: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(42369),
-      SO = MO(9579);
-    let HO = null;
+    var Me = Ne(42311),
+      qe = Ne(9736);
+    let ye = null;
 
-    function IO() {
-      if (null !== HO) return HO;
-      const OO = [],
-        DO = [],
-        MO = [],
-        IO = [];
-      for (const HO of Object.keys(SO.m))(0, TO.d)(HO) ? OO.push(HO) : (0, TO.i)(HO) && DO.push(HO), (0, TO.e)(HO) && MO.push(HO), (HO.includes(" Bed Head") || HO.includes(" Strongbed Head")) && IO.push(HO);
-      return HO = {
-        leafBeds: OO,
-        woolBeds: DO,
-        strongBeds: MO,
-        beds: [...OO, ...DO, ...MO],
-        bedHeads: IO
-      }, HO
+    function Ye() {
+      if (null !== ye) return ye;
+      const ee = [],
+        Pe = [],
+        Ne = [],
+        Ye = [];
+      for (const ye of Object.keys(qe.j))(0, Me.f)(ye) ? ee.push(ye) : (0, Me.h)(ye) && Pe.push(ye), (0, Me.g)(ye) && Ne.push(ye), (ye.includes(" Bed Head") || ye.includes(" Strongbed Head")) && Ye.push(ye);
+      return ye = {
+        leafBeds: ee,
+        woolBeds: Pe,
+        strongBeds: Ne,
+        beds: [...ee, ...Pe, ...Ne],
+        bedHeads: Ye
+      }, ye
     }
-    const uO = {
+    const te = {
       get leafBeds() {
-        return IO().leafBeds
+        return Ye().leafBeds
       },
       get woolBeds() {
-        return IO().woolBeds
+        return Ye().woolBeds
       },
       get strongBeds() {
-        return IO().strongBeds
+        return Ye().strongBeds
       },
       get beds() {
-        return IO().beds
+        return Ye().beds
       },
       get bedHeads() {
-        return IO().bedHeads
+        return Ye().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  9426: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => SO,
-      i: () => kO,
-      j: () => HO,
-      m: () => aO,
-      q: () => TO,
-      s: () => uO
+  9560: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      e: () => qe,
+      f: () => le,
+      i: () => ye,
+      j: () => se,
+      n: () => Me,
+      p: () => te
     });
-    let TO = function(OO) {
-        return OO[OO.DEFAULT = 0] = "DEFAULT", OO[OO.BOAT = 1] = "BOAT", OO[OO.GLIDER = 2] = "GLIDER", OO[OO.BALLOON = 3] = "BALLOON", OO[OO.SLEEPING = 4] = "SLEEPING", OO[OO.RIDING_MOB = 5] = "RIDING_MOB", OO[OO.CAR = 6] = "CAR", OO[OO.HOVERCRAFT = 7] = "HOVERCRAFT", OO
+    let Me = function(ee) {
+        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
       }({}),
-      SO = function(OO) {
-        return OO[OO.WOOD = 0] = "WOOD", OO[OO.OBSIDIAN = 1] = "OBSIDIAN", OO[OO.SPEED = 2] = "SPEED", OO
+      qe = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
       }({}),
-      HO = function(OO) {
-        return OO[OO.WOOD = 0] = "WOOD", OO[OO.IRON = 1] = "IRON", OO[OO.GOLD = 2] = "GOLD", OO[OO.DIAMOND = 3] = "DIAMOND", OO
+      ye = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
       }({}),
-      IO = function(OO) {
-        return OO[OO.YELLOW = 0] = "YELLOW", OO[OO.WHITE = 1] = "WHITE", OO[OO.RED = 2] = "RED", OO[OO.PURPLE = 3] = "PURPLE", OO[OO.PINK = 4] = "PINK", OO[OO.ORANGE = 5] = "ORANGE", OO[OO.MAGENTA = 6] = "MAGENTA", OO[OO.LIME = 7] = "LIME", OO[OO.LIGHT_GRAY = 8] = "LIGHT_GRAY", OO[OO.LIGHT_BLUE = 9] = "LIGHT_BLUE", OO[OO.GREEN = 10] = "GREEN", OO[OO.GRAY = 11] = "GRAY", OO[OO.CYAN = 12] = "CYAN", OO[OO.BROWN = 13] = "BROWN", OO[OO.BLUE = 14] = "BLUE", OO[OO.BLACK = 15] = "BLACK", OO
+      Ye = function(ee) {
+        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
       }({}),
-      uO = function(OO) {
-        return OO[OO.ROTATION_1 = 0] = "ROTATION_1", OO[OO.ROTATION_2 = 1] = "ROTATION_2", OO[OO.ROTATION_3 = 2] = "ROTATION_3", OO[OO.ROTATION_4 = 3] = "ROTATION_4", OO
+      te = function(ee) {
+        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
       }({}),
-      kO = function(OO) {
-        return OO[OO.KART = 0] = "KART", OO[OO.OFF_ROADER = 1] = "OFF_ROADER", OO[OO.CAR = 2] = "CAR", OO[OO.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", OO[OO.ARMORED_CAR = 4] = "ARMORED_CAR", OO[OO.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", OO[OO.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", OO[OO.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", OO
+      le = function(ee) {
+        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
       }({});
-    TO.DEFAULT, TO.BOAT, SO.SPEED, TO.GLIDER, HO.DIAMOND, TO.BALLOON, IO.BLACK, TO.SLEEPING, uO.ROTATION_4, TO.RIDING_MOB, TO.CAR, kO.MOONSTONE_MINING_DRILL, TO.HOVERCRAFT;
-    let aO = function(OO) {
-      return OO[OO.NORMAL = 0] = "NORMAL", OO[OO.GLIDING = 1] = "GLIDING", OO[OO.FLOATING = 2] = "FLOATING", OO
+    Me.DEFAULT, Me.BOAT, qe.SPEED, Me.GLIDER, ye.DIAMOND, Me.BALLOON, Ye.BLACK, Me.SLEEPING, te.ROTATION_4, Me.RIDING_MOB, Me.CAR, le.MOONSTONE_MINING_DRILL, Me.HOVERCRAFT;
+    let se = function(ee) {
+      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
     }({})
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

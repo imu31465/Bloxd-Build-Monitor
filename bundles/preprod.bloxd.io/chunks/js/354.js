@@ -1,279 +1,296 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  44133: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      g: () => kO,
-      j: () => QO
+  43888: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Se,
+      d: () => Re,
+      g: () => de,
+      j: () => Fe,
+      k: () => Ve,
+      n: () => Ze
     });
-    var TO = MO(2605),
-      SO = MO(1615),
-      HO = MO(43807),
-      IO = MO(43813),
-      uO = MO(43830);
-    const kO = new class {
-      constructor() {
-        this.members = new Map
-      }
-      apply(OO) {
-        const DO = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const TO of OO.FH) {
-          let OO = this.members.get(TO.tH);
-          if (OO || (OO = {
-              name: null,
-              settings: {}
-            }, this.members.set(TO.tH, OO), DO.added.push(TO.tH)), null !== TO.oH && (OO.name = TO.oH), null !== TO.vH || TO.VH.length > 0) {
-            const MO = null === TO.vH ? {} : JSON.parse(TO.vH);
-            Object.assign(OO.settings, MO);
-            for (const DO of TO.VH) delete OO.settings[DO], MO[DO] = void 0;
-            DO.settingChanges.push({
-              playerId: TO.tH,
-              settings: MO
-            })
+    var Me = Ne(900),
+      qe = Ne(23),
+      ye = Ne(29),
+      Ye = Ne(5919),
+      te = Ne(1668),
+      le = Ne(38817),
+      se = Ne(979),
+      Qe = Ne(99),
+      xe = Ne(898);
+
+    function Re() {
+      var ee;
+      const Pe = (0, Ye.K)(),
+        Ne = function(ee, Pe) {
+          return {
+            sampleCount: ee.antiAliasing ? 4 : 1,
+            n: (0, Ye.B)(ee.pixelScale, Pe),
+            pixelated: (0, Ye.y)(ee.pixelSmoothing)
           }
-        }
-        for (const TO of OO.bH) {
-          const OO = this.members.get(TO);
-          var MO;
-          if (OO) this.members.delete(TO), DO.removed.push({
-            playerId: TO,
-            name: null !== (MO = OO.name) && void 0 !== MO ? MO : void 0
-          })
-        }
-        return DO
-      }
-      has(OO) {
-        return this.members.has(OO)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(OO) {
-        var DO, MO;
-        return null !== (DO = null === (MO = this.members.get(OO)) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : void 0
-      }
-      getSettings(OO) {
-        var DO;
-        return null === (DO = this.members.get(OO)) || void 0 === DO ? void 0 : DO.settings
-      }
-      getSetting(OO, DO) {
-        var MO;
-        return null === (MO = this.members.get(OO)) || void 0 === MO ? void 0 : MO.settings[DO]
-      }
-      clear() {
-        this.members.clear()
-      }
-    };
-    let aO = {};
-
-    function QO(OO) {
-      return aO[OO]
+        }(qe.d.get("clientEscMenuOptions"), Pe);
+      return Ne.sampleCount > 1 && (0, le.c)() && (Ne.sampleCount = 1), Ne.n = null !== (ee = (0, le.o)()) && void 0 !== ee ? ee : Ne.n, Me.h.includes((0, Qe.getSoftwareRenderer)()) && (Ne.sampleCount = 1, Ne.n = Math.max(Ne.n, (0, Ye.B)(xe.r.pixelScale, Pe))), Ne
     }
-    const LO = new SO.e;
+    let Le = null,
+      me = null;
+    const he = new Set;
+    let ue = null;
 
-    function gO(OO) {
-      return LO.add(OO)
+    function He() {
+      for (const ee of he) ee()
     }
 
-    function zO(OO) {
-      LO.callEach(OO, "a roster listener")
-    }(0, uO.n)(HO.T, (OO => {
-      const DO = (0, IO.d)(HO.T, OO);
-      if (void 0 === DO) return;
-      const MO = DO.FH.some((OO => {
-          let {
-            tH: DO,
-            oH: MO
-          } = OO;
-          return null !== MO && kO.has(DO) && kO.getName(DO) !== MO
+    function Xe() {
+      if (null === Le) {
+        const ee = document.createElement("div");
+        ee.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ee.setAttribute("aria-hidden", "true"), document.body.append(ee), me = ee, Le = new Ye.e(ee, He)
+      }
+      return Le
+    }
+
+    function de(ee) {
+      const Pe = (0, Ye.m)(),
+        [Ne, Me] = Xe().size(Pe);
+      return (0, Ye.j)(Ne, Me, Pe, ee.n)
+    }
+
+    function Ve(ee) {
+      var Pe, Ne, Me, qe;
+      const ye = (0, Ye.m)(),
+        [le, se] = Xe().size(ye);
+      if (le <= 0 || se <= 0) return null;
+      const Qe = (0, Ye.j)(le, se, ye, Re().n);
+      return (0, Ye.i)(ee, Qe), ee.style.left = `${null!==(Pe=null===(Ne=ue)||void 0===Ne?void 0:Ne.rect.left)&&void 0!==Pe?Pe:0}px`, ee.style.top = `${null!==(Me=null===(qe=ue)||void 0===qe?void 0:qe.rect.top)&&void 0!==Me?Me:0}px`, (0, te.mb)(ee.style, ue), Qe
+    }
+
+    function Fe(ee) {
+      ue = ee, Xe(), (0, te.ib)(me.style, ee, ""), He()
+    }
+
+    function Se(ee, Pe) {
+      ee.style.imageRendering = (0, Ye.N)(Pe.pixelated)
+    }
+
+    function Ze(ee, Pe) {
+      const Ne = (0, ye.m)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Se(ee, Re()), Pe()
         })),
-        {
-          added: SO,
-          removed: uO,
-          settingChanges: aO
-        } = kO.apply(DO),
-        QO = new Set;
-      for (const TO of aO)
-        for (const OO in TO.settings) QO.add(OO);
-      const LO = MO || SO.length > 0 || uO.length > 0;
-      (LO || QO.has("hideNameSeed")) && function() {
-        const OO = new Map;
-        for (const DO of kO.ids()) {
-          const MO = kO.getName(DO),
-            TO = kO.getSetting(DO, "hideNameSeed");
-          void 0 !== MO && void 0 !== TO && null !== TO && OO.set(MO, TO)
-        }
-        TO.d.replaceAll(OO)
-      }(), zO({
-        kind: "roster",
-        members: LO,
-        settings: QO
-      })
-    })), (0, uO.n)(HO.I, (OO => {
-      const DO = (0, IO.d)(HO.I, OO);
-      if (void 0 !== DO) {
-        for (const {
-            ND: OO,
-            lD: MO,
-            dD: TO
-          }
-          of DO) aO[OO] = {
-          ...aO[OO],
-          [MO]: TO
-        };
-        zO({
-          kind: "cosmetics",
-          updates: DO
+        Me = (0, le.A)(Pe),
+        qe = (0, se.o)(Pe);
+      return Xe(), he.add(Pe), () => {
+        Ne(), Me(), qe(), he.delete(Pe)
+      }
+    }
+  },
+  43960: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se,
+      e: () => Se,
+      g: () => Qe,
+      h: () => De,
+      k: () => Le,
+      m: () => ke,
+      q: () => We,
+      r: () => ve,
+      v: () => pe,
+      z: () => ze
+    });
+    var Me = Ne(3402),
+      qe = Ne(5858);
+    const ye = 8388608,
+      Ye = 65536;
+    const te = 1e3,
+      le = 3e4;
+    class se extends Error {
+      constructor(ee, Pe, Ne) {
+        super(`${"fetch"===ee?"fetching":"decoding"} ${Pe} failed`, Ne), this.stage = ee, this.source = Pe, this.name = "ShellImageError"
+      }
+    }
+    async function Qe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me.y,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return me(await xe(ee, Pe), "string" === typeof ee ? ee : null, Ne)
+    }
+    async function xe(ee, Pe) {
+      if ("string" !== typeof ee) return ee;
+      try {
+        return await Pe(ee)
+      } catch (Ne) {
+        throw new se("fetch", ee, {
+          cause: Ne
         })
       }
-    })), (0, uO.i)((() => {
-      kO.clear(), aO = {}, TO.d.clear(), zO({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, uO.l)((() => {
-      kO.clear(), zO({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  56526: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      packetTapSource: () => gO
-    });
-    var TO = MO(2627),
-      SO = MO(43782),
-      HO = MO(7725),
-      IO = MO(44133),
-      uO = MO(41535),
-      kO = MO(13),
-      aO = (MO(1779), MO(42042), MO(7734));
+    }
+    let Re = null;
 
-    function QO(OO) {
-      const DO = OO.host(),
-        MO = [],
-        TO = [NaN, NaN, NaN];
-      let HO = Number.MAX_SAFE_INTEGER,
-        IO = !1;
-      if (null !== DO && void 0 !== DO && DO.isCoreRunning)
-        if (DO.api.readPosition(DO.api.localId, TO)) {
-          IO = DO.chunks.isLoaded(TO[0], TO[1], TO[2]);
-          const OO = DO.api.apiView;
-          HO = Math.max(Math.abs(SO.q.localVel(OO, 0, 0)), Math.abs(SO.q.localVel(OO, 0, 1)), Math.abs(SO.q.localVel(OO, 0, 2))), IO || MO.push("the player's chunk isn't stored")
-        } else MO.push("the local player hasn't spawned");
-      else MO.push("no game session");
-      const uO = OO.header();
-      let QO = !0;
-      if (OO.rendererBound()) {
-        var LO, gO;
-        const OO = null !== (LO = null === uO || void 0 === uO ? void 0 : uO.firstView) && void 0 !== LO ? LO : aO.Z.NotYet,
-          DO = null !== (gO = null === uO || void 0 === uO ? void 0 : uO.renderPending) && void 0 !== gO ? gO : 0;
-        OO === aO.Z.NotYet && (QO = !1, MO.push("the first view hasn't drawn")), 0 !== DO && (QO = !1, MO.push(`${DO} renderer jobs pending`))
+    function Le(ee) {
+      Re = ee
+    }
+    async function me(ee, Pe, Ne) {
+      const Me = Re,
+        qe = null === Me ? 0 : performance.now();
+      let ye, Ye = 0;
+      try {
+        const Pe = new Blob([ee.slice()], {
+            type: "image/png"
+          }),
+          qe = createImageBitmap(Pe, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            imageOrientation: Ne
+          });
+        Ye = null === Me ? 0 : performance.now(), ye = await qe
+      } catch (te) {
+        throw new se("decode", null !== Pe && void 0 !== Pe ? Pe : `${ee.byteLength} bytes`, {
+          cause: te
+        })
       }
-      const zO = IO ? 0 : 1;
-      return {
-        gameState: kO.e.get("gameState"),
-        playerChunkReady: IO,
-        pendingChunks: zO,
-        pendingByQueue: {
-          playerChunk: zO
-        },
-        sceneReady: QO,
-        notReady: MO,
-        playerPosition: TO,
-        playerSpeed: HO
+      if (null !== Me) try {
+        Me({
+          url: Pe,
+          bytes: ee.byteLength,
+          width: ye.width,
+          height: ye.height,
+          startMs: qe,
+          returnedMs: Ye,
+          resolvedMs: performance.now()
+        })
+      } catch (le) {
+        console.warn("an image decode listener threw", le)
+      }
+      return ye
+    }
+    let he = null;
+    const ue = new Map;
+    let He = 1;
+    const Xe = new Map,
+      de = new Map,
+      Ve = new Map;
+    let Fe = null;
+
+    function Se(ee) {
+      var Pe;
+      if (he = ee, null !== ee) {
+        null === (Pe = ee.I5) || void 0 === Pe || Pe.call(ee, Ke);
+        for (const [Pe, Ne] of ue) Ze(ee, Pe, Ne);
+        ue.clear()
       }
     }
-    const LO = [
-      [0, 0, 0],
-      [1, 0, 0],
-      [-1, 0, 0],
-      [0, 1, 0],
-      [0, -1, 0],
-      [0, 0, 1],
-      [0, 0, -1]
-    ];
 
-    function gO(OO) {
-      const DO = () => {
-          const OO = (0, uO.l)();
-          return null !== OO && void 0 !== OO && OO.isCoreRunning ? OO : null
-        },
-        MO = [0, 0, 0];
-      return {
-        loadState: () => {
-          const MO = QO({
-              host: uO.l,
-              ...OO
-            }),
-            TO = DO(),
-            [HO, IO, kO] = MO.playerPosition;
-          let aO = 0;
-          if (TO && Number.isFinite(HO) && Number.isFinite(IO) && Number.isFinite(kO))
-            for (const [OO, DO, uO] of LO) TO.chunks.isLoaded(HO + OO * SO.A, IO + DO * SO.A, kO + uO * SO.A) || aO++;
-          else aO = 1;
-          return {
-            ...MO,
-            pendingChunks: aO,
-            pendingByQueue: {
-              ...MO.pendingByQueue,
-              toRequest: aO,
-              pending: 0
-            }
+    function Ze(ee, Pe, Ne) {
+      Xe.has(Pe) && void 0 !== ee.y_ ? ee.y_(Pe, Ne) : ee.N_(Pe, Ne)
+    }
+
+    function je(ee, Pe) {
+      he ? Ze(he, ee, Pe) : ue.set(ee, Pe)
+    }
+
+    function Ke(ee) {
+      const Pe = Xe.get(ee);
+      void 0 === Pe || Pe.decoding || (Pe.decoding = !0, me(Pe.bytes, Pe.url, Pe.orientation).then((Ne => {
+        Pe.decoding = !1, Xe.get(ee) === Pe ? (Pe.failures = 0, je(ee, Ne)) : Ne.close()
+      }), (Ne => {
+        Pe.decoding = !1, Pe.failures++, 1 === Pe.failures && console.warn(`shellImages: decoding image ${ee} again failed; trying again until it decodes`, Ne), setTimeout((() => {
+          Ke(ee)
+        }), Math.min(te * 2 ** (Pe.failures - 1), le))
+      })))
+    }
+
+    function ze() {
+      var ee;
+      return "function" === typeof(null === (ee = he) || void 0 === ee ? void 0 : ee.fPe)
+    }
+
+    function We(ee, Pe, Ne) {
+      const Me = he;
+      if (void 0 === (null === Me || void 0 === Me ? void 0 : Me.fPe)) return null;
+      const qe = He++;
+      return Me.fPe(qe, Pe, Ne, ee), qe
+    }
+
+    function ke(ee) {
+      const Pe = He++;
+      return je(Pe, ee), Pe
+    }
+    async function De(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.y,
+        qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        ye = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (ye && "string" === typeof Pe && function() {
+          if (null === Fe) {
+            if ("undefined" === typeof window) return !1;
+            let ee = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === ee) try {
+              ee = window.localStorage.getItem("labAtlasReuse")
+            } catch {}
+            Fe = "off" !== ee
           }
-        },
-        ticksRun: () => {
-          var DO, MO;
-          return null !== (DO = null === (MO = OO.header()) || void 0 === MO ? void 0 : MO.tickIndex) && void 0 !== DO ? DO : null
-        },
-        pose: () => {
-          const OO = DO();
-          if (null === OO || void 0 === OO || !OO.api.readPosition(OO.api.localId, MO)) return null;
-          const TO = OO.api.apiView;
-          return {
-            p: [MO[0], MO[1], MO[2]],
-            h: SO.q.heading(TO, 0),
-            pi: SO.q.pitch(TO, 0)
+          return Fe
+        }()) {
+        const Me = function(ee, Pe, Ne, Me) {
+          const qe = `${Ne} ${ee}`,
+            ye = de.get(qe);
+          if (void 0 === ye) {
+            const ye = {
+              key: qe,
+              holders: new Set([Me]),
+              loaded: Je(ee, Pe, Ne, !0)
+            };
+            return de.set(qe, ye), ye.loaded.then((ee => {
+              Ve.set(ee.id, ye)
+            }), (() => {
+              de.get(qe) === ye && de.delete(qe)
+            })), ye.loaded
           }
-        },
-        eye: () => {
-          const OO = DO();
-          if (!OO) return null;
-          const MO = OO.api.apiView;
-          return [SO.q.jDO(MO, 0, 0), SO.q.jDO(MO, 0, 1), SO.q.jDO(MO, 0, 2)]
-        },
-        look: OO => {
-          const MO = DO();
-          return !!MO && (MO.clientApi.turnCamera([OO[0], OO[1], OO[2]], 0), !0)
-        },
-        move: OO => {
-          var MO;
-          const TO = DO();
-          return null !== (MO = null === TO || void 0 === TO ? void 0 : TO.padMove(OO.x, OO.y, OO.speed, OO.headingOffset, OO.padBits, 0)) && void 0 !== MO && MO
-        },
-        blockAt: (OO, MO, TO) => {
-          const SO = DO();
-          return SO ? SO.chunks.dQ(OO, MO, TO) : null
-        },
-        roomPlayers: () => IO.g.ids().length,
-        otherPlayerNames: () => {
-          var OO;
-          const MO = null === (OO = DO()) || void 0 === OO ? void 0 : OO.api.localId;
-          return IO.g.ids().filter((OO => +OO !== MO)).map((OO => IO.g.getName(OO))).filter((OO => !!OO))
-        },
-        clientOption: OO => TO.c.values[OO],
-        onTicks: OO => (0, HO.v)((DO => {
-          DO > 0 && OO()
-        }))
+          if (ye.holders.has(Me)) return null;
+          return ye.holders.add(Me), ye.loaded.catch((() => Je(ee, Pe, Ne, !0)))
+        }(Pe, Ne, qe, ee);
+        if (null !== Me) return Me
       }
+      return Je(Pe, Ne, qe, ye)
+    }
+    async function Je(ee, Pe, Ne, Me) {
+      const te = "string" === typeof ee ? ee : null,
+        le = await xe(ee, Pe),
+        se = await me(le, te, Ne),
+        {
+          width: Qe,
+          height: Re
+        } = se,
+        Le = He++;
+      return Me && Qe * Re * 4 >= ((0, qe.i)() ? Ye : ye) && Xe.set(Le, {
+        bytes: le.slice(),
+        url: te,
+        orientation: Ne,
+        decoding: !1,
+        failures: 0
+      }), je(Le, se), {
+        id: Le,
+        width: Qe,
+        height: Re
+      }
+    }
+
+    function ve(ee, Pe) {
+      const Ne = Ve.get(Pe);
+      void 0 !== Ne && (!Ne.holders.delete(ee) || Ne.holders.size > 0) || Ae(Pe)
+    }
+
+    function pe(ee) {
+      const Pe = Ve.get(ee);
+      void 0 !== Pe && Pe.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ee} is shared: releaseHeldImage releases it once its last holder does`) : Ae(ee)
+    }
+
+    function Ae(ee) {
+      var Pe;
+      const Ne = Ve.get(ee);
+      void 0 !== Ne && (Ve.delete(ee), de.get(Ne.key) === Ne && de.delete(Ne.key)), Xe.delete(ee);
+      const Me = ue.get(ee);
+      if (Me) return Me.close(), void ue.delete(ee);
+      null === (Pe = he) || void 0 === Pe || Pe.Y_(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

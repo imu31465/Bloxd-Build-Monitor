@@ -1,259 +1,259 @@
 export const id = 200;
 export const ids = [200];
 export const modules = {
-  38634: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      e: () => HO
+  38596: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      f: () => ye
     });
-    var TO = MO(901),
-      SO = MO(38638);
+    var Me = Ne(961),
+      qe = Ne(38598);
 
-    function HO() {
-      var OO;
-      return null !== (OO = (0, TO.u)()) && void 0 !== OO ? OO : "unknown"
+    function ye() {
+      var ee;
+      return null !== (ee = (0, Me.A)()) && void 0 !== ee ? ee : "unknown"
     }
 
-    function IO(OO, DO, MO, TO, HO) {
-      const IO = null === DO ? "untimed" : `${Math.round(DO)} ms`;
-      return `frames stalled, ${MO}, gpu ${(0,SO.b)(HO)}, blocking ${IO}, drawn ${Math.round(OO)} ms apart, timers ${TO.timers}, timer gap ${Math.round(TO.longestGapMs)} ms`
+    function Ye(ee, Pe, Ne, Me, ye) {
+      const Ye = null === Pe ? "untimed" : `${Math.round(Pe)} ms`;
+      return `frames stalled, ${Ne}, gpu ${(0,qe.e)(ye)}, blocking ${Ye}, drawn ${Math.round(ee)} ms apart, timers ${Me.timers}, timer gap ${Math.round(Me.longestGapMs)} ms`
     }
   },
-  12880: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      f: () => kO,
-      g: () => IO,
-      j: () => QO,
-      l: () => LO,
-      p: () => zO,
-      r: () => gO
+  12978: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => le,
+      d: () => Ye,
+      g: () => Qe,
+      h: () => xe,
+      i: () => Le,
+      j: () => Re
     });
-    var TO = MO(861),
-      SO = MO(7078);
+    var Me = Ne(923),
+      qe = Ne(7145);
 
-    function HO(OO) {
-      return IO(OO) === TO.d.gameOrPluginOnPlayerAuthRejected.code
+    function ye(ee) {
+      return Ye(ee) === Me.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function IO(OO) {
-      return "object" === typeof OO && null !== OO ? OO.code : void 0
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const uO = new Set([TO.d.failedConnectionArgs.code, TO.d.failedConnectionArgs2.code, TO.d.failedConnectionArgs4.code, TO.d.failedConnectionArgs5.code]);
+    const te = new Set([Me.c.failedConnectionArgs.code, Me.c.failedConnectionArgs2.code, Me.c.failedConnectionArgs4.code, Me.c.failedConnectionArgs5.code]);
 
-    function kO(OO) {
-      return "refused" === (null === OO || void 0 === OO ? void 0 : OO.at) && uO.has(OO.code)
+    function le(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && te.has(ee.code)
     }
-    let aO = 0;
+    let se = 0;
 
-    function QO() {
-      return aO++, 1 === aO ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function LO(OO) {
-      var DO;
-      return null !== (DO = Object.keys(SO.e).find((DO => SO.e[DO] === OO))) && void 0 !== DO ? DO : null
+    function Qe() {
+      return se++, 1 === se ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function gO(OO) {
-      return "notWhitelisted" === OO ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xe(ee) {
+      var Pe;
+      return null !== (Pe = Object.keys(qe.c).find((Pe => qe.c[Pe] === ee))) && void 0 !== Pe ? Pe : null
     }
-    const zO = {
+
+    function Re(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Le = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  38638: (OO, DO, MO) => {
-    function TO(OO) {
-      return String(OO).replace(/\d/g, (OO => String.fromCharCode(97 + Number(OO))))
+  38598: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return String(ee).replace(/\d/g, (ee => String.fromCharCode(97 + Number(ee))))
     }
-    MO.d(DO, {
-      b: () => TO
+    Ne.d(Pe, {
+      e: () => Me
     })
   },
-  41532: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      e: () => IO
+  41489: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
     });
-    var TO = MO(41517);
-    const SO = ["boot", "core_ready", "joined"];
-    class HO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = OO, this.frames = DO, this.onOver = MO, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var Me = Ne(41478);
+    const qe = ["boot", "core_ready", "joined"];
+    class ye {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = ee, this.frames = Pe, this.onOver = Ne, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = OO, this.step = MO, this.stepAtMs = OO, DO || this.show(OO), !0)
+      start(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = ee, this.step = Ne, this.stepAtMs = ee, Pe || this.show(ee), !0)
       }
-      reach(OO, DO) {
-        !this.open || SO.indexOf(OO) <= SO.indexOf(this.step) || (this.step = OO, this.stepAtMs = DO, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(DO - this.visibleFromMs, 0), this.visibleFromMs = DO, this.gap.restart(DO)))
+      reach(ee, Pe) {
+        !this.open || qe.indexOf(ee) <= qe.indexOf(this.step) || (this.step = ee, this.stepAtMs = Pe, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(Pe - this.visibleFromMs, 0), this.visibleFromMs = Pe, this.gap.restart(Pe)))
       }
-      pageShown(OO) {
-        this.open && null === this.visibleFromMs && this.show(OO)
+      pageShown(ee) {
+        this.open && null === this.visibleFromMs && this.show(ee)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(OO, DO) {
-        var MO, TO, SO, HO;
-        const IO = this.startMs;
-        if (null === IO || this.over) return null;
-        const uO = null === this.visibleFromMs ? 0 : Math.max(DO - this.visibleFromMs, 0);
-        if (this.visibleMs + uO < 2e3) return "hidden" !== OO ? this.done() : null !== this.visibleFromMs && (this.hide(DO), this.hides++), null;
-        const kO = null === this.visibleFromMs ? null : this.gap.seen(DO),
-          aO = {
-            end: OO,
+      end(ee, Pe) {
+        var Ne, Me, qe, ye;
+        const Ye = this.startMs;
+        if (null === Ye || this.over) return null;
+        const te = null === this.visibleFromMs ? 0 : Math.max(Pe - this.visibleFromMs, 0);
+        if (this.visibleMs + te < 2e3) return "hidden" !== ee ? this.done() : null !== this.visibleFromMs && (this.hide(Pe), this.hides++), null;
+        const le = null === this.visibleFromMs ? null : this.gap.seen(Pe),
+          se = {
+            end: ee,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + uO,
-            visibleMs: this.visibleMs + uO,
-            waitedMs: Math.max(DO - IO, 0),
-            stepWaitedMs: Math.max(DO - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + te,
+            visibleMs: this.visibleMs + te,
+            waitedMs: Math.max(Pe - Ye, 0),
+            stepWaitedMs: Math.max(Pe - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === kO ? "" : this.gap.words(!1, DO),
-            seenMs: null !== (MO = null === kO || void 0 === kO ? void 0 : kO.spanMs) && void 0 !== MO ? MO : 0,
-            rafs: null !== (TO = null === kO || void 0 === kO ? void 0 : kO.rafs) && void 0 !== TO ? TO : 0,
-            timers: null !== (SO = null === kO || void 0 === kO ? void 0 : kO.timers) && void 0 !== SO ? SO : 0,
-            timerGapMs: null !== (HO = null === kO || void 0 === kO ? void 0 : kO.longestGapMs) && void 0 !== HO ? HO : 0
+            page: null === le ? "" : this.gap.words(!1, Pe),
+            seenMs: null !== (Ne = null === le || void 0 === le ? void 0 : le.spanMs) && void 0 !== Ne ? Ne : 0,
+            rafs: null !== (Me = null === le || void 0 === le ? void 0 : le.rafs) && void 0 !== Me ? Me : 0,
+            timers: null !== (qe = null === le || void 0 === le ? void 0 : le.timers) && void 0 !== qe ? qe : 0,
+            timerGapMs: null !== (ye = null === le || void 0 === le ? void 0 : le.longestGapMs) && void 0 !== ye ? ye : 0
           };
-        return this.done(), aO
+        return this.done(), se
       }
-      show(OO) {
-        this.visibleFromMs = OO, this.gap.restart(OO), this.frameId ??= this.frames.request(this.onFrame)
+      show(ee) {
+        this.visibleFromMs = ee, this.gap.restart(ee), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(OO) {
+      hide(ee) {
         if (null === this.visibleFromMs) return;
-        const DO = Math.max(OO - this.visibleFromMs, 0);
-        this.visibleMs += DO, this.stepVisibleMs += DO, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const Pe = Math.max(ee - this.visibleFromMs, 0);
+        this.visibleMs += Pe, this.stepVisibleMs += Pe, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function IO(OO, DO) {
-      const MO = [
-        ["", `boot unshown, ${OO.step}, ended ${OO.end}`], ...DO.matchmaking ? [
+    function Ye(ee, Pe) {
+      const Ne = [
+        ["", `boot unshown, ${ee.step}, ended ${ee.end}`], ...Pe.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...DO.pack ? [
+        ] : [], ...Pe.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === DO.videoAd ? [] : [
-          [", ", `ad:${DO.videoAd}`]
+        ] : [], ..."none" === Pe.videoAd ? [] : [
+          [", ", `ad:${Pe.videoAd}`]
         ],
-        [", ", `step visible ${(0,TO.p)(OO.stepVisibleMs)}`],
-        [", ", `visible ${(0,TO.p)(OO.visibleMs)}`], ...OO.page.split(" ").filter((OO => "" !== OO)).map(((OO, DO) => [0 === DO ? ", " : " ", OO])), [", ", `waited ${(0,TO.p)(OO.waitedMs)}`], ...OO.hides > 0 ? [
+        [", ", `step visible ${(0,Me.g)(ee.stepVisibleMs)}`],
+        [", ", `visible ${(0,Me.g)(ee.visibleMs)}`], ...ee.page.split(" ").filter((ee => "" !== ee)).map(((ee, Pe) => [0 === Pe ? ", " : " ", ee])), [", ", `waited ${(0,Me.g)(ee.waitedMs)}`], ...ee.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, TO.j)(MO)
+      return (0, Me.d)(Ne)
     }
   },
-  41557: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      g: () => aO,
-      i: () => uO,
-      j: () => HO
+  41517: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      i: () => se,
+      k: () => te,
+      o: () => ye
     });
-    var TO = MO(861),
-      SO = MO(3392);
+    var Me = Ne(923),
+      qe = Ne(3462);
 
-    function HO(OO) {
-      const DO = OO.endsWith(TO.i);
+    function ye(ee) {
+      const Pe = ee.endsWith(Me.f);
       return {
-        text: (DO ? OO.slice(0, -TO.i.length) : OO) || null,
-        dropsCache: DO
+        text: (Pe ? ee.slice(0, -Me.f.length) : ee) || null,
+        dropsCache: Pe
       }
     }
-    const IO = "Either your internet isn't working or this is a bug.";
+    const Ye = "Either your internet isn't working or this is a bug.";
 
-    function uO(OO, DO) {
-      const MO = aO(OO);
-      return null !== MO.name && "" === TO.d[MO.name].text && null !== DO ? DO : MO.reason
+    function te(ee, Pe) {
+      const Ne = se(ee);
+      return null !== Ne.name && "" === Me.c[Ne.name].text && null !== Pe ? Pe : Ne.reason
     }
-    const kO = "You were removed from the game.";
+    const le = "You were removed from the game.";
 
-    function aO(OO) {
-      var DO;
-      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const HO = null !== (DO = Object.keys(TO.d).find((DO => TO.d[DO].code === OO))) && void 0 !== DO ? DO : null;
-      if (null === HO) return {
-        code: OO,
-        name: HO,
-        reason: null !== MO && void 0 !== MO ? MO : `${IO}\nCode: ${OO}`,
+    function se(ee) {
+      var Pe;
+      let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const ye = null !== (Pe = Object.keys(Me.c).find((Pe => Me.c[Pe].code === ee))) && void 0 !== Pe ? Pe : null;
+      if (null === ye) return {
+        code: ee,
+        name: ye,
+        reason: null !== Ne && void 0 !== Ne ? Ne : `${Ye}\nCode: ${ee}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: uO,
-        canReconnect: aO = !1
-      } = TO.d[HO], QO = OO === TO.d.outdatedVersion.code || OO === TO.d.loadRecaptchaError.code;
+        text: te,
+        canReconnect: se = !1
+      } = Me.c[ye], Qe = ee === Me.c.outdatedVersion.code || ee === Me.c.loadRecaptchaError.code;
       return {
-        code: OO,
-        name: HO,
-        reason: "" !== uO ? uO : null !== MO && void 0 !== MO ? MO : OO === TO.d.gameOrPluginKick.code ? kO : `Code: ${OO}`,
-        canReconnect: aO,
-        automaticallyReconnect: (0, SO.r)(OO),
-        requiresRefresh: QO
+        code: ee,
+        name: ye,
+        reason: "" !== te ? te : null !== Ne && void 0 !== Ne ? Ne : ee === Me.c.gameOrPluginKick.code ? le : `Code: ${ee}`,
+        canReconnect: se,
+        automaticallyReconnect: (0, qe.o)(ee),
+        requiresRefresh: Qe
       }
     }
   },
-  41494: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO,
-      h: () => QO,
-      k: () => IO,
-      m: () => SO,
-      o: () => uO,
-      r: () => aO
+  41447: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      c: () => Qe,
+      e: () => Ye,
+      h: () => qe,
+      k: () => te,
+      m: () => se
     });
-    class TO extends Error {
+    class Me extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function SO(OO) {
-      return OO instanceof RangeError && /call stack/i.test(OO.message) || OO instanceof Error && "InternalError" === OO.name && /recursion/i.test(OO.message)
+    function qe(ee) {
+      return ee instanceof RangeError && /call stack/i.test(ee.message) || ee instanceof Error && "InternalError" === ee.name && /recursion/i.test(ee.message)
     }
-    const HO = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const ye = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function IO(OO) {
-      var DO;
-      return OO instanceof WebAssembly.RuntimeError || OO instanceof TO || SO(OO) && HO.test(null !== (DO = OO.stack) && void 0 !== DO ? DO : "")
-    }
-
-    function uO(OO, DO) {
-      if (IO(OO)) throw OO;
-      console.error(DO, OO)
+    function Ye(ee) {
+      var Pe;
+      return ee instanceof WebAssembly.RuntimeError || ee instanceof Me || qe(ee) && ye.test(null !== (Pe = ee.stack) && void 0 !== Pe ? Pe : "")
     }
 
-    function kO(OO, DO, MO, SO, HO) {
-      if (DO % SO !== 0 || DO + MO > OO.byteLength) throw new TO(`${HO}: ${MO} bytes at ${DO}, ${SO}-aligned, outside ${OO.byteLength} bytes of memory`)
+    function te(ee, Pe) {
+      if (Ye(ee)) throw ee;
+      console.error(Pe, ee)
     }
 
-    function aO(OO, DO, MO, TO, SO) {
-      return 0 === MO ? null : (kO(DO, MO, TO * OO.BYTES_PER_ELEMENT, OO.BYTES_PER_ELEMENT, SO), new OO(DO, MO, TO))
+    function le(ee, Pe, Ne, qe, ye) {
+      if (Pe % qe !== 0 || Pe + Ne > ee.byteLength) throw new Me(`${ye}: ${Ne} bytes at ${Pe}, ${qe}-aligned, outside ${ee.byteLength} bytes of memory`)
     }
 
-    function QO(OO, DO, MO, TO, SO) {
-      return 0 === DO ? null : (kO(OO, DO, MO, TO, SO), new DataView(OO, DO, MO))
+    function se(ee, Pe, Ne, Me, qe) {
+      return 0 === Ne ? null : (le(Pe, Ne, Me * ee.BYTES_PER_ELEMENT, ee.BYTES_PER_ELEMENT, qe), new ee(Pe, Ne, Me))
+    }
+
+    function Qe(ee, Pe, Ne, Me, qe) {
+      return 0 === Pe ? null : (le(ee, Pe, Ne, Me, qe), new DataView(ee, Pe, Ne))
     }
   },
-  41606: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  41571: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me
     });
-    const TO = {
+    const Me = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -266,311 +266,312 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  41471: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => EO,
-      i: () => PO,
-      l: () => gO,
-      p: () => LO
+  41416: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => me,
+      e: () => he,
+      f: () => Re,
+      g: () => xe
     });
-    const TO = 2e3,
-      SO = "unavailable";
-    let HO = () => Promise.resolve().then((() => MO(2390))),
-      IO = null,
-      uO = null,
-      kO = aO();
+    const Me = 2e3,
+      qe = "unavailable";
+    let ye = () => Promise.resolve().then((() => Ne(2434))),
+      Ye = null,
+      te = null,
+      le = se();
 
-    function aO() {
-      let OO = () => {};
+    function se() {
+      let ee = () => {};
       return {
-        promise: new Promise((DO => {
-          OO = () => {
-            DO(null)
+        promise: new Promise((Pe => {
+          ee = () => {
+            Pe(null)
           }
         })),
-        resolve: OO
+        resolve: ee
       }
     }
 
-    function QO() {
-      if (null === IO) {
-        const OO = HO();
-        IO = OO, OO.then((DO => {
-          IO === OO && (uO = DO)
+    function Qe() {
+      if (null === Ye) {
+        const ee = ye();
+        Ye = ee, ee.then((Pe => {
+          Ye === ee && (te = Pe)
         }), (() => {
-          IO === OO && (IO = null)
+          Ye === ee && (Ye = null)
         }))
       }
-      return IO
+      return Ye
     }
 
-    function LO() {
-      QO().catch((() => {}))
+    function xe() {
+      Qe().catch((() => {}))
     }
 
-    function gO() {
-      kO.resolve()
+    function Re() {
+      le.resolve()
     }
 
-    function zO(OO, DO, MO, TO) {
-      if (null === OO) return {
-        errorKind: DO,
-        fingerprint: SO,
-        dedupe: `${DO}|${TO}`
+    function Le(ee, Pe, Ne, Me) {
+      if (null === ee) return {
+        errorKind: Pe,
+        fingerprint: qe,
+        dedupe: `${Pe}|${Me}`
       };
       const {
-        fingerprint: HO
-      } = OO.clientErrorKey(DO, MO, TO);
+        fingerprint: ye
+      } = ee.clientErrorKey(Pe, Ne, Me);
       return {
-        errorKind: DO,
-        fingerprint: HO,
-        dedupe: HO
+        errorKind: Pe,
+        fingerprint: ye,
+        dedupe: ye
       }
     }
 
-    function EO(OO, DO, MO, TO) {
-      return null === uO ? TO ? (LO(), zO(null, OO, DO, MO)) : null : zO(uO, OO, DO, MO)
+    function me(ee, Pe, Ne, Me) {
+      return null === te ? Me ? (xe(), Le(null, ee, Pe, Ne)) : null : Le(te, ee, Pe, Ne)
     }
-    async function PO(OO, DO, MO) {
-      let SO;
-      const HO = new Promise((OO => {
-        SO = setTimeout((() => {
-          OO(null)
-        }), TO)
+    async function he(ee, Pe, Ne) {
+      let qe;
+      const ye = new Promise((ee => {
+        qe = setTimeout((() => {
+          ee(null)
+        }), Me)
       }));
       try {
-        return zO(await Promise.race([QO(), HO, kO.promise]), OO, DO, MO)
+        return Le(await Promise.race([Qe(), ye, le.promise]), ee, Pe, Ne)
       } catch {
-        return zO(null, OO, DO, MO)
+        return Le(null, ee, Pe, Ne)
       } finally {
-        clearTimeout(SO)
+        clearTimeout(qe)
       }
     }
   },
-  41468: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      BUILT_IN_ANIMATIONS_SITE: () => MD,
-      CAMERA_DIRECTOR_SITE: () => kD,
-      CORE_ERRORS_SITE: () => FO,
-      EVENT_OVERFLOW_SITE: () => DD,
-      FIRST_VIEW_SITE: () => HD,
-      GraphicsLostError: () => aM,
-      HIDDEN_KILL_RETRY_WORDS: () => HT,
-      JOIN_SITE: () => oO,
-      LEAVE_SITE: () => vO,
-      MAIN_THREAD_SITE: () => ID,
-      MODEL_FEED_SITE: () => VO,
-      MODEL_POOL_SITE: () => bO,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => gD,
-      NON_FATAL_REPORTS_PER_SESSION: () => fD,
-      PIXEL_N_CHANGE_MEASUREMENT: () => vM,
-      PREVIEW_ANIMATIONS_SITE: () => OD,
-      QUALITY_STEPS_SITE: () => aD,
-      RENDER_RELOAD_SITE: () => nO,
-      REQUEST_DEVICE_SITE: () => uD,
-      TEXTURE_NAMES_SITE: () => GO,
-      TEXTURE_PACK_FEED_SITE: () => TD,
-      TEXTURE_PACK_SWAP_SITE: () => SD,
-      TurnstilePageError: () => ZM,
-      WASM_LOAD_SITE: () => tO,
-      countRenderLost: () => aT,
-      crashError: () => rD,
-      crashReportsSettled: () => bD,
-      deviceLossFields: () => MM,
-      deviceLossWords: () => ST,
-      flushCrashReports: () => vD,
-      joinFailureCode: () => KM,
-      loadRecoveryCode: () => EM,
-      lokiTransport: () => PD,
-      modelFailureCode: () => yM,
-      readTrap: () => HM,
-      renderLoss: () => kT,
-      renderReloadMessage: () => IT,
-      reportBootUnshown: () => tM,
-      reportCameraDirectorFault: () => nM,
-      reportCoreErrors: () => OM,
-      reportCrash: () => cD,
-      reportDataLoadFailure: () => PT,
-      reportDisconnect: () => jM,
-      reportDroppedRequiredLimits: () => xM,
-      reportEventOverflow: () => dM,
-      reportFirstViewNoTerrain: () => mM,
-      reportFirstViewUnshown: () => FM,
-      reportGlOpenReload: () => XM,
-      reportLightFault: () => rM,
-      reportLoadRecovery: () => PM,
-      reportLoadReload: () => wM,
-      reportMainStall: () => oM,
-      reportMemoryShed: () => JM,
-      reportModelFailure: () => iM,
-      reportModelPoolFailure: () => YM,
-      reportModelsModuleRetry: () => WM,
-      reportNoBackendRetry: () => gM,
-      reportPageJoinFailure: () => sM,
-      reportPixelNChange: () => VM,
-      reportReconnectGaveUp: () => eM,
-      reportRenderRecovery: () => FD,
-      reportRenderReload: () => gT,
-      reportReplayFault: () => GM,
-      reportStaleBuildReload: () => XT,
-      reportStoppedCore: () => uM,
-      reportTerrainTextureFailure: () => zT,
-      reportTexturePackFeedLoadFailure: () => NM,
-      reportTexturePackKeptOut: () => lM,
-      reportUnstreamedCoreLoad: () => CM,
-      reportUnusedSeat: () => RM,
-      reportWorkerLost: () => qM,
-      reportWorkerStartTimeout: () => bM,
-      reportWorldgenGaveUp: () => cM,
-      reportWorldgenLoadFailure: () => fM,
-      reportWorldgenWorkerLost: () => hM,
-      resetCrashReports: () => GD,
-      setCrashAdPreload: () => AD,
-      setCrashBackend: () => sD,
-      setCrashCoreRecycles: () => RD,
-      setCrashScreen: () => CD,
-      setCrashTransport: () => pD,
-      showCrash: () => IM,
-      showJoinFailure: () => UM,
-      showUnsupported: () => QM,
-      unknownSkyWords: () => nD,
-      unsupportedCrashScreen: () => LM,
-      warmCrashCounts: () => BD
+  41408: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      BUILT_IN_ANIMATIONS_SITE: () => MP,
+      CAMERA_DIRECTOR_SITE: () => sP,
+      CORE_ERRORS_SITE: () => fe,
+      EVENT_OVERFLOW_SITE: () => NP,
+      FIRST_VIEW_SITE: () => YP,
+      GraphicsLostError: () => xN,
+      HIDDEN_KILL_RETRY_WORDS: () => tM,
+      JOIN_SITE: () => ie,
+      LEAVE_SITE: () => Oe,
+      MAIN_THREAD_SITE: () => tP,
+      MODEL_FEED_SITE: () => ce,
+      MODEL_POOL_SITE: () => ae,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => LP,
+      NON_FATAL_REPORTS_PER_SESSION: () => nP,
+      PIXEL_N_CHANGE_MEASUREMENT: () => cN,
+      PREVIEW_ANIMATIONS_SITE: () => PP,
+      QUALITY_STEPS_SITE: () => QP,
+      RENDER_RELOAD_SITE: () => eP,
+      REQUEST_DEVICE_SITE: () => lP,
+      TEXTURE_NAMES_SITE: () => be,
+      TEXTURE_PACK_FEED_SITE: () => qP,
+      TEXTURE_PACK_SWAP_SITE: () => yP,
+      TurnstilePageError: () => ZN,
+      WASM_LOAD_SITE: () => Ie,
+      countRenderLost: () => xM,
+      crashError: () => gP,
+      crashReportsSettled: () => aP,
+      deviceLossFields: () => qN,
+      deviceLossWords: () => YM,
+      flushCrashReports: () => OP,
+      joinFailureCode: () => jN,
+      loadRecoveryCode: () => uN,
+      lokiTransport: () => uP,
+      modelFailureCode: () => vN,
+      readTrap: () => tN,
+      renderLoss: () => QM,
+      renderReloadMessage: () => lM,
+      reportBootUnshown: () => iN,
+      reportCameraDirectorFault: () => PM,
+      reportCoreErrors: () => PN,
+      reportCrash: () => GP,
+      reportDataLoadFailure: () => HM,
+      reportDisconnect: () => DN,
+      reportDroppedRequiredLimits: () => XN,
+      reportEventOverflow: () => TN,
+      reportFirstViewNoTerrain: () => fN,
+      reportFirstViewUnshown: () => IN,
+      reportGlOpenReload: () => dN,
+      reportLightFault: () => GN,
+      reportLoadRecovery: () => HN,
+      reportLoadReload: () => FN,
+      reportMainStall: () => ON,
+      reportMemoryShed: () => BN,
+      reportModelFailure: () => pN,
+      reportModelPoolFailure: () => AN,
+      reportModelsModuleRetry: () => nN,
+      reportNoBackendRetry: () => mN,
+      reportPageJoinFailure: () => zN,
+      reportPixelNChange: () => aN,
+      reportReconnectGaveUp: () => JN,
+      reportRenderRecovery: () => fP,
+      reportRenderReload: () => mM,
+      reportReplayFault: () => eM,
+      reportStaleBuildReload: () => dM,
+      reportStoppedCore: () => sN,
+      reportTerrainTextureFailure: () => hM,
+      reportTexturePackFeedLoadFailure: () => wN,
+      reportTexturePackKeptOut: () => EN,
+      reportUnstreamedCoreLoad: () => SN,
+      reportUnusedSeat: () => kN,
+      reportWorkerLost: () => oN,
+      reportWorkerStartTimeout: () => bN,
+      reportWorldgenGaveUp: () => rN,
+      reportWorldgenLoadFailure: () => UN,
+      reportWorldgenWorkerLost: () => gN,
+      resetCrashReports: () => bP,
+      setCrashAdPreload: () => zP,
+      setCrashBackend: () => KP,
+      setCrashCoreRecycles: () => WP,
+      setCrashScreen: () => FP,
+      setCrashTransport: () => dP,
+      showCrash: () => lN,
+      showJoinFailure: () => KN,
+      showUnsupported: () => RN,
+      unknownSkyWords: () => eN,
+      unsupportedCrashScreen: () => LN,
+      warmCrashCounts: () => BP
     });
-    var TO = MO(685),
-      SO = MO(107),
-      HO = MO(850),
-      IO = MO(1779),
-      uO = MO(1627),
-      kO = MO(2412),
-      aO = MO(901),
-      QO = MO(6936),
-      LO = MO(2403),
-      gO = MO(6686),
-      zO = MO(41471),
-      EO = MO(7734),
-      PO = MO(41476),
-      xO = MO(38638),
-      XO = MO(3392),
-      pO = MO(38634),
-      wO = MO(6862),
-      CO = MO(761),
-      ZO = MO(732),
-      KO = MO(3396),
-      UO = MO(9472),
-      sO = MO(1093),
-      AO = MO(41490),
-      RO = MO(41517),
-      jO = MO(41532),
-      eO = MO(41535),
-      yO = MO(41539),
-      iO = MO(41548),
-      YO = MO(41446),
-      WO = MO(3330),
-      fO = MO(3338),
-      NO = MO(41583),
-      lO = MO(41525),
-      dO = MO(41601),
-      qO = MO(41615),
-      hO = MO(6152),
-      rO = MO(41623),
-      cO = MO(41394),
-      JO = MO(41164),
-      BO = MO(41627);
-    const mO = "[bloxd-wasm-client]",
-      FO = "coreErrors",
-      tO = "wasmLoad",
-      oO = "join",
-      vO = "leave",
-      VO = "modelFeed",
-      bO = "modelWorkerPool",
-      GO = "textureNames",
-      nO = "renderReload",
-      OD = "previewAnimations",
-      DD = "eventOverflow",
-      MD = "builtInAnimations",
-      TD = "texturePackFeed",
-      SD = "texturePackSwap",
-      HD = "firstView",
-      ID = "mainThread",
-      uD = "requestDevice",
-      kD = "cameraDirector",
-      aD = "qualitySteps",
-      QD = 300,
-      LD = 64,
-      gD = 8;
-    let zD = 0;
-    const ED = new Set,
-      PD = (OO, DO) => {
-        const MO = jD[OO.kind],
-          TO = {
-            backend: ZD,
-            adPreload: KD,
-            coreRecycles: UD
+    var Me = Ne(767),
+      qe = Ne(120),
+      ye = Ne(913),
+      Ye = Ne(1818),
+      te = Ne(1668),
+      le = Ne(1670),
+      se = Ne(2451),
+      Qe = Ne(961),
+      xe = Ne(6986),
+      Re = Ne(2449),
+      Le = Ne(6738),
+      me = Ne(41416),
+      he = Ne(7847),
+      ue = Ne(41424),
+      He = Ne(38598),
+      Xe = Ne(3462),
+      de = Ne(38596),
+      Ve = Ne(6899),
+      Fe = Ne(846),
+      Se = Ne(818),
+      Ze = Ne(3465),
+      je = Ne(9605),
+      Ke = Ne(1136),
+      ze = Ne(41438),
+      We = Ne(41478),
+      ke = Ne(41489),
+      De = Ne(41496),
+      Je = Ne(41503),
+      ve = Ne(41508),
+      pe = Ne(41396),
+      Ae = Ne(3393),
+      ne = Ne(3402),
+      Ue = Ne(41541),
+      we = Ne(41482),
+      Ee = Ne(41562),
+      Te = Ne(41575),
+      oe = Ne(6280),
+      ge = Ne(41584),
+      Ge = Ne(41330),
+      re = Ne(41100),
+      Be = Ne(41590);
+    const Ce = "[bloxd-wasm-client]",
+      fe = "coreErrors",
+      Ie = "wasmLoad",
+      ie = "join",
+      Oe = "leave",
+      ce = "modelFeed",
+      ae = "modelWorkerPool",
+      be = "textureNames",
+      eP = "renderReload",
+      PP = "previewAnimations",
+      NP = "eventOverflow",
+      MP = "builtInAnimations",
+      qP = "texturePackFeed",
+      yP = "texturePackSwap",
+      YP = "firstView",
+      tP = "mainThread",
+      lP = "requestDevice",
+      sP = "cameraDirector",
+      QP = "qualitySteps",
+      xP = 300,
+      RP = 64,
+      LP = 8;
+    let mP = 0;
+    const hP = new Set,
+      uP = (ee, Pe) => {
+        const Ne = kP[ee.kind],
+          Me = {
+            backend: SP,
+            adPreload: ZP,
+            coreRecycles: jP
           };
-        if (null === MO) return void xD(OO, DO, TO, null);
-        const SO = (0, zO.e)(MO, OO.message, OO.code, OO.fatal);
-        null === SO ? oD("Loki", (async () => {
-          xD(OO, DO, TO, await (0, zO.i)(MO, OO.message, OO.code))
-        })) : xD(OO, DO, TO, SO)
+        if (null === Ne) return void HP(ee, Pe, Me, null);
+        const qe = (0, me.c)(Ne, ee.message, ee.code, ee.fatal);
+        null === qe ? iP("Loki", (async () => {
+          HP(ee, Pe, Me, await (0, me.e)(Ne, ee.message, ee.code))
+        })) : HP(ee, Pe, Me, qe)
       };
 
-    function xD(OO, DO, MO, TO) {
+    function HP(ee, Pe, Ne, Me) {
       let {
-        backend: SO,
-        adPreload: HO,
-        coreRecycles: IO
-      } = MO;
+        backend: qe,
+        adPreload: ye,
+        coreRecycles: Ye
+      } = Ne;
       const {
-        kind: kO,
-        code: aO,
-        site: QO,
-        fatal: gO,
-        details: zO
-      } = OO;
-      if (!gO)
-        if (null === TO || (0, LO.d)(TO.errorKind) || ED.has(TO.dedupe)) {
-          if (zD >= gD) return;
-          zD++
-        } else ED.add(TO.dedupe);
-      const EO = {
-        ...zO,
-        kind: kO,
-        code: aO,
-        site: QO,
-        fatal: String(gO),
-        backend: SO
+        kind: te,
+        code: se,
+        site: Qe,
+        fatal: xe,
+        details: Le
+      } = ee;
+      if (!xe)
+        if (null === Me || (0, Re.d)(Me.errorKind) || hP.has(Me.dedupe)) {
+          if (mP >= LP) return;
+          mP++
+        } else hP.add(Me.dedupe);
+      const me = {
+        ...Le,
+        kind: te,
+        code: se,
+        site: Qe,
+        fatal: String(xe),
+        backend: qe
       };
-      HO && (EO.adPreload = "true"), IO > 0 && (EO.coreRecycles = String(IO)), null !== TO && (EO.errorKind = TO.errorKind, EO.fingerprint = TO.fingerprint), DO instanceof Error && "string" === typeof DO.stack && (EO.causeStack = DO.stack.slice(0, 2e3)), (0, uO.Jw)(rD(OO, DO), EO)
+      ye && (me.adPreload = "true"), Ye > 0 && (me.coreRecycles = String(Ye)), null !== Me && (me.errorKind = Me.errorKind, me.fingerprint = Me.fingerprint), Pe instanceof Error && "string" === typeof Pe.stack && (me.causeStack = Pe.stack.slice(0, 2e3)), (0, le.tV)(gP(ee, Pe), me)
     }
-    let XD = PD;
+    let XP = uP;
 
-    function pD(OO) {
-      const DO = XD;
-      return XD = OO, DO
+    function dP(ee) {
+      const Pe = XP;
+      return XP = ee, Pe
     }
-    let wD = () => {};
+    let VP = () => {};
 
-    function CD(OO) {
-      const DO = wD;
-      return wD = OO, DO
+    function FP(ee) {
+      const Pe = VP;
+      return VP = ee, Pe
     }
-    let ZD = "unpicked",
-      KD = !1,
-      UD = 0;
+    let SP = "unpicked",
+      ZP = !1,
+      jP = 0;
 
-    function sD(OO) {
-      ZD = OO
-    }
-
-    function AD(OO) {
-      KD = OO
+    function KP(ee) {
+      SP = ee
     }
 
-    function RD(OO) {
-      UD = OO
+    function zP(ee) {
+      ZP = ee
     }
-    const jD = {
+
+    function WP(ee) {
+      jP = ee
+    }
+    const kP = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -598,7 +599,7 @@ export const modules = {
         linksReadAfterView: "wasm_load",
         pixelNChange: "wasm_load"
       },
-      eD = {
+      DP = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -608,508 +609,528 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      yD = new Set(["unstreamedLoad"]),
-      iD = new Set(["linkCensus", "linksReadAfterView", "pixelNChange"]);
+      JP = new Set(["unstreamedLoad"]),
+      vP = new Set(["linkCensus", "linksReadAfterView", "pixelNChange"]);
 
-    function YD(OO) {
-      return iD.has(OO) || yD.has(OO)
+    function pP(ee) {
+      return vP.has(ee) || JP.has(ee)
     }
-    let WD = !1;
-    const fD = 20,
-      ND = new Map;
-    let lD = 0,
-      dD = 0;
-    const qD = new Set,
-      hD = new Set;
+    let AP = !1;
+    const nP = 20,
+      UP = new Map;
+    let wP = 0,
+      EP = 0;
+    const TP = new Set,
+      oP = new Set;
 
-    function rD(OO, DO) {
-      const MO = Object.assign(new Error(`${OO.code}: ${OO.message}`), {
+    function gP(ee, Pe) {
+      const Ne = Object.assign(new Error(`${ee.code}: ${ee.message}`), {
         name: "WasmClientCrash",
-        cause: null !== DO && void 0 !== DO ? DO : void 0
+        cause: null !== Pe && void 0 !== Pe ? Pe : void 0
       });
-      return DO instanceof Error && DO.stack && (MO.stack = DO.stack), MO
+      return Pe instanceof Error && Pe.stack && (Ne.stack = Pe.stack), Ne
     }
 
-    function cD(OO) {
-      var DO, TO;
+    function GP(ee) {
+      var Pe, Me;
       const {
-        kind: SO,
-        code: HO,
-        site: IO,
-        fatal: uO,
-        message: aO,
-        error: QO
-      } = OO, LO = !1 !== OO.toTransport && !yD.has(SO), gO = !uO && LO && !iD.has(SO), zO = {
-        kind: SO,
-        code: HO,
-        site: IO,
-        fatal: uO,
-        message: aO,
-        details: null !== (DO = OO.details) && void 0 !== DO ? DO : {}
-      }, EO = `${HO}@${IO}${void 0===OO.instance?"":`#${OO.instance}`}${uO?"!":""}`, PO = (null !== (TO = ND.get(EO)) && void 0 !== TO ? TO : 0) + 1;
-      if (ND.set(EO, PO), 1 === PO && (YD(SO) || tD((() => {
-          const DO = OO.countAs;
-          void 0 === DO || qD.has(DO.errorKind) ? (0, kO.l)(SO, HO, aO) : (0, kO.i)(DO.errorKind, DO.code, `${DO.error.name}: ${DO.error.message}`)
-        }))), void 0 !== OO.countAs && 1 === PO && mD(OO.countAs), PO > 1 ? 0 === (PO & PO - 1) && tD((() => {
-          console.warn(`${mO} ${HO} at ${IO} reported ${PO} times`)
-        })) : gO && lD >= fD ? tD((() => {
-          console.warn(`${mO} ${SO} ${HO} at ${IO}: ${aO} (not sent: the session's ${fD} went)`, zO.details, null !== QO && void 0 !== QO ? QO : "")
-        })) : (gO && lD++, function(OO, DO, TO, SO) {
-          var HO, IO;
+        kind: qe,
+        code: ye,
+        site: Ye,
+        fatal: te,
+        message: le,
+        error: Qe
+      } = ee, xe = !1 !== ee.toTransport && !JP.has(qe), Re = !te && xe && !vP.has(qe), Le = {
+        kind: qe,
+        code: ye,
+        site: Ye,
+        fatal: te,
+        message: le,
+        details: null !== (Pe = ee.details) && void 0 !== Pe ? Pe : {}
+      };
+      void 0 !== ee.countContext && (Le.countContext = ee.countContext);
+      const me = `${ye}@${Ye}${void 0===ee.instance?"":`#${ee.instance}`}${te?"!":""}`,
+        he = (null !== (Me = UP.get(me)) && void 0 !== Me ? Me : 0) + 1;
+      if (UP.set(me, he), 1 === he && (pP(qe) || IP((() => {
+          const Pe = ee.countAs;
+          void 0 === Pe || TP.has(Pe.errorKind) ? (0, se.i)(qe, ye, le) : (0, se.g)(Pe.errorKind, Pe.code, `${Pe.error.name}: ${Pe.error.message}`)
+        }))), void 0 !== ee.countAs && 1 === he && CP(ee.countAs), he > 1 ? 0 === (he & he - 1) && IP((() => {
+          console.warn(`${Ce} ${ye} at ${Ye} reported ${he} times`)
+        })) : Re && wP >= nP ? IP((() => {
+          console.warn(`${Ce} ${qe} ${ye} at ${Ye}: ${le} (not sent: the session's ${nP} went)`, Le.details, null !== Qe && void 0 !== Qe ? Qe : "")
+        })) : (Re && wP++, function(ee, Pe, Me, qe) {
+          var ye, Ye;
           const {
-            kind: uO,
-            code: aO,
-            site: QO,
-            fatal: LO,
-            message: gO,
-            details: zO
-          } = OO;
-          tD((() => {
-            (LO ? console.error : console.warn)(`${mO} ${uO} ${aO} at ${QO}: ${gO}`, zO, null !== DO && void 0 !== DO ? DO : "")
+            kind: te,
+            code: le,
+            site: Qe,
+            fatal: xe,
+            message: Re,
+            details: Le
+          } = ee;
+          IP((() => {
+            (xe ? console.error : console.warn)(`${Ce} ${te} ${le} at ${Qe}: ${Re}`, Le, null !== Pe && void 0 !== Pe ? Pe : "")
           }));
-          const EO = eD[uO],
-            PO = null !== (HO = null !== (IO = jD[uO]) && void 0 !== IO ? IO : EO) && void 0 !== HO ? HO : null;
-          SO || null === PO || JD((async () => {
+          const me = DP[te],
+            he = null !== (ye = null !== (Ye = kP[te]) && void 0 !== Ye ? Ye : me) && void 0 !== ye ? ye : null;
+          qe || null === he || rP((async () => {
             const {
-              reportCappedWasmFailure: DO,
-              reportUncappedWasmFailure: TO,
-              reportWasmFailure: SO
-            } = await MO.e(288).then((() => MO(38625))), HO = iD.has(uO) ? TO : void 0 === EO ? SO : DO, IO = function(OO) {
+              reportCappedWasmFailure: Pe,
+              reportUncappedWasmFailure: Me,
+              reportWasmFailure: qe
+            } = await Ne.e(288).then((() => Ne(38589))), ye = vP.has(te) ? Me : void 0 === me ? qe : Pe, Ye = function(ee) {
               let {
-                kind: DO,
-                site: MO,
-                fatal: TO,
-                details: SO
-              } = OO;
-              if ("crash" !== DO) return;
+                kind: Pe,
+                site: Ne,
+                fatal: Me,
+                details: qe,
+                countContext: ye
+              } = ee;
+              if ("crash" !== Pe) return ye;
               return {
-                ...SO,
-                site: MO,
-                fatal: String(TO)
+                ...qe,
+                site: Ne,
+                fatal: String(Me)
               }
-            }(OO), QO = () => {
-              void 0 === IO ? HO(PO, gO, aO) : HO(PO, gO, aO, IO)
+            }(ee), Qe = () => {
+              void 0 === Ye ? ye(he, Re, le) : ye(he, Re, le, Ye)
             };
-            YD(uO) ? (0, kO.e)(QO) : QO()
+            pP(te) ? (0, se.d)(Qe) : Qe()
           }));
-          TO && tD((() => {
-            XD(OO, DO)
+          Me && IP((() => {
+            XP(ee, Pe)
           }))
-        }(zO, QO, LO, void 0 !== OO.countAs)), uO) {
-        var xO;
-        const DO = null !== (xO = OO.screen) && void 0 !== xO ? xO : {
-          text: (0, qO.g)(zO, !0),
+        }(Le, Qe, xe, void 0 !== ee.countAs)), te) {
+        var ue;
+        const Pe = null !== (ue = ee.screen) && void 0 !== ue ? ue : {
+          text: (0, Te.h)(Le, !0),
           reload: !0,
           stillBlocked: null
         };
-        tD((() => {
-          wD(DO)
+        IP((() => {
+          VP(Pe)
         }))
       }
-      return zO
+      return Le
     }
 
-    function JD(OO) {
-      oD("counts", (async () => {
+    function rP(ee) {
+      iP("counts", (async () => {
         const {
-          peekVisitSessionId: DO
-        } = await Promise.resolve().then((() => MO(1173)));
-        null !== DO() && (await OO(), WD = !0)
+          peekVisitSessionId: Pe
+        } = await Promise.resolve().then((() => Ne(1235)));
+        null !== Pe() && (await ee(), AP = !0)
       }))
     }
 
-    function BD() {
-      Promise.all([Promise.resolve().then((() => MO(1173))), MO.e(288).then((() => MO(38625)))]).catch((OO => {
-        console.warn(`${mO} the counts' modules didn't load ahead`, OO)
+    function BP() {
+      Promise.all([Promise.resolve().then((() => Ne(1235))), Ne.e(288).then((() => Ne(38589)))]).catch((ee => {
+        console.warn(`${Ce} the counts' modules didn't load ahead`, ee)
       }))
     }
 
-    function mD(OO) {
-      qD.has(OO.errorKind) || (qD.add(OO.errorKind), JD((async () => {
+    function CP(ee) {
+      TP.has(ee.errorKind) || (TP.add(ee.errorKind), rP((async () => {
         const {
-          reportClientError: DO
-        } = await Promise.resolve().then((() => MO(2386)));
-        DO(OO.errorKind, OO.error, OO.code, !0, void 0, OO.fields)
+          reportClientError: Pe
+        } = await Promise.resolve().then((() => Ne(2429)));
+        Pe(ee.errorKind, ee.error, ee.code, !0, void 0, ee.fields)
       })))
     }
 
-    function FD(OO, DO) {
-      oD("render_lost", (async () => {
+    function fP(ee, Pe) {
+      iP("render_lost", (async () => {
         const [{
-          reportClientError: TO
+          reportClientError: Me
         }, {
-          CAPPED_COUNTS_VISIT_CAP: SO
-        }] = await Promise.all([Promise.resolve().then((() => MO(2386))), MO.e(288).then((() => MO(38625)))]);
-        TO("render_lost", DO, OO, !0, SO)
+          CAPPED_COUNTS_VISIT_CAP: qe
+        }] = await Promise.all([Promise.resolve().then((() => Ne(2429))), Ne.e(288).then((() => Ne(38589)))]);
+        Me("render_lost", Pe, ee, !0, qe)
       }))
     }
 
-    function tD(OO) {
+    function IP(ee) {
       try {
-        OO()
-      } catch (DO) {
+        ee()
+      } catch (Pe) {
         try {
-          console.warn(`${mO} could not send a report`, DO)
+          console.warn(`${Ce} could not send a report`, Pe)
         } catch {}
       }
     }
 
-    function oD(OO, DO) {
+    function iP(ee, Pe) {
       try {
-        const MO = DO().catch((DO => {
-          console.warn(`${mO} could not send the report to ${OO}`, DO)
+        const Ne = Pe().catch((Pe => {
+          console.warn(`${Ce} could not send the report to ${ee}`, Pe)
         })).finally((() => {
-          hD.delete(MO)
+          oP.delete(Ne)
         }));
-        hD.add(MO)
-      } catch (MO) {
-        console.warn(`${mO} could not send the report to ${OO}`, MO)
+        oP.add(Ne)
+      } catch (Ne) {
+        console.warn(`${Ce} could not send the report to ${ee}`, Ne)
       }
     }
-    async function vD(OO) {
-      let DO;
-      (0, zO.l)();
-      const MO = new Promise((MO => {
-        DO = setTimeout(MO, OO)
+    async function OP(ee) {
+      let Pe;
+      (0, me.f)();
+      const Ne = new Promise((Ne => {
+        Pe = setTimeout(Ne, ee)
       }));
-      await Promise.race([VD(), MO]), clearTimeout(DO)
+      await Promise.race([cP(), Ne]), clearTimeout(Pe)
     }
-    async function VD() {
-      if (await Promise.allSettled([...hD]), WD) try {
+    async function cP() {
+      if (await Promise.allSettled([...oP]), AP) try {
         const {
-          flushClientAnalyticsEvents: OO
-        } = await Promise.resolve().then((() => MO(1981)));
-        await OO()
-      } catch (OO) {
-        console.warn(`${mO} could not send the counts`, OO)
+          flushClientAnalyticsEvents: ee
+        } = await Promise.resolve().then((() => Ne(2e3)));
+        await ee()
+      } catch (ee) {
+        console.warn(`${Ce} could not send the counts`, ee)
       }
     }
-    async function bD() {
-      for (; hD.size > 0;) await Promise.allSettled([...hD])
+    async function aP() {
+      for (; oP.size > 0;) await Promise.allSettled([...oP])
     }
 
-    function GD() {
-      ND.clear(), lD = 0, WD = !1, zD = 0, ED.clear(), dD = 0, qD.clear(), (0, PO.U)()
+    function bP() {
+      UP.clear(), wP = 0, AP = !1, mP = 0, hP.clear(), EP = 0, TP.clear(), (0, ue.T)()
     }
 
-    function nD(OO) {
-      const DO = "object" === typeof OO && null !== OO ? OO.type : OO;
-      return "string" !== typeof DO ? "sky not named" : `sky ${JSON.stringify(Array.from(DO).slice(0,LD).join(""))}`
+    function eN(ee) {
+      const Pe = "object" === typeof ee && null !== ee ? ee.type : ee;
+      return "string" !== typeof Pe ? "sky not named" : `sky ${JSON.stringify(Array.from(Pe).slice(0,RP).join(""))}`
     }
 
-    function OM(OO, DO, MO, TO, SO) {
-      dD += DO;
+    function PN(ee, Pe, Ne, Me, qe) {
+      EP += Pe;
       for (const {
-          code: kO,
-          detail: aO
+          code: se,
+          detail: Qe
         }
-        of OO) {
-        var HO, IO, uO;
-        const OO = (0, EO.be)(kO),
-          DO = (0, PO.v)(kO, aO),
-          LO = DO || (0, PO.o)(kO, aO),
-          gO = (0, PO.H)(kO, aO),
-          zO = DO ? "CORE-RenderPreviewLinkPending" : LO ? "CORE-RenderLinkPending" : null !== gO ? (0, PO.E)(gO) : `CORE-${OO}`,
-          XO = (0, PO.l)(kO, aO),
-          pO = null === TO || void 0 === TO ? void 0 : TO(kO, aO),
-          wO = void 0 !== (null === XO || void 0 === XO ? void 0 : XO.gpuDetails),
-          CO = wO ? null === (HO = (0, ZO.x)()) || void 0 === HO ? void 0 : HO.renderer : void 0,
-          KO = wO ? ` ${(0,PO.M)()}` : "",
-          UO = Array.from([CO && `gpu ${(0,xO.b)(CO)}`, pO].filter(Boolean).join("; ")).slice(0, QD).join(""),
-          sO = `core error ${OO}${null!==(IO=null===XO||void 0===XO?void 0:XO.words)&&void 0!==IO?IO:""}${KO}${UO?`: ${UO}`:""}`,
-          AO = {
-            errorCode: String(kO),
-            detail: String(aO),
-            droppedBefore: String(dD),
-            wasmBuild: MO.wasm,
-            clientVersion: MO.client,
-            ...null === XO || void 0 === XO ? void 0 : XO.gpuDetails,
-            ...MM(kO, aO)
+        of ee) {
+        var ye, Ye, le;
+        const ee = (0, he.oe)(se),
+          Pe = (0, ue.v)(se, Qe),
+          Re = Pe || (0, ue.p)(se, Qe),
+          Le = (0, ue.G)(se, Qe),
+          me = Pe ? "CORE-RenderPreviewLinkPending" : Re ? "CORE-RenderLinkPending" : null !== Le ? (0, ue.C)(Le) : `CORE-${ee}`,
+          Xe = (0, ue.h)(se, Qe),
+          de = null === Me || void 0 === Me ? void 0 : Me(se, Qe),
+          Ve = void 0 !== (null === Xe || void 0 === Xe ? void 0 : Xe.gpuDetails),
+          Fe = Ve ? null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer : void 0,
+          Ze = Ve ? ` ${(0,ue.L)()}` : "",
+          je = Array.from([Fe && `gpu ${(0,He.e)(Fe)}`, de].filter(Boolean).join("; ")).slice(0, xP).join(""),
+          Ke = `core error ${ee}${null!==(Ye=null===Xe||void 0===Xe?void 0:Xe.words)&&void 0!==Ye?Ye:""}${Ze}${je?`: ${je}`:""}`,
+          ze = {
+            errorCode: String(se),
+            detail: String(Qe),
+            droppedBefore: String(EP),
+            wasmBuild: Ne.wasm,
+            clientVersion: Ne.client,
+            ...null === Xe || void 0 === Xe ? void 0 : Xe.gpuDetails,
+            ...qN(se, Qe)
           };
-        if ((0, PO.B)(kO, aO) && (0, QO.g)(), (0, PO.x)(kO, aO)) {
-          const OO = (0, PO.V)(kO, aO, PO.e);
-          null !== OO && (0, QO.d)(OO);
-          const DO = (0, PO.V)(kO, aO, PO.i);
-          null !== DO && (0, QO.f)(DO), tD((() => {
-            console.info(`${mO} coreError ${zO}: ${sO} (not sent: a session's underwater twins note, no failure)`, AO)
+        if ((0, ue.B)(se, Qe) && (0, xe.i)(), (0, ue.x)(se, Qe)) {
+          const ee = (0, ue.Z)(se, Qe, ue.d);
+          null !== ee && (0, xe.b)(ee);
+          const Pe = (0, ue.Z)(se, Qe, ue.f);
+          null !== Pe && (0, xe.f)(Pe), IP((() => {
+            console.info(`${Ce} coreError ${me}: ${Ke} (not sent: a session's underwater twins note, no failure)`, ze);
+            const ee = (0, ue.ab)(se, Qe);
+            null !== ee && (0, te.L)({
+              path: ee,
+              atMs: performance.now()
+            })
           }))
-        } else null !== XO && (0, PO.S)(XO) ? tD((() => {
-          console.warn(`${mO} coreError ${zO}: ${sO} (not sent: the session's render warnings of its kind went)`, AO)
-        })) : DM(kO) ? tD((() => {
-          console.warn(`${mO} coreError ${zO}: ${sO} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, AO)
-        })) : cD({
-          kind: LO || "recovered" === gO ? "recovered" : SM(kO, aO),
-          code: zO,
-          site: FO,
+        } else null !== Xe && (0, ue.R)(Xe) ? IP((() => {
+          console.warn(`${Ce} coreError ${me}: ${Ke} (not sent: the session's render warnings of its kind went)`, ze)
+        })) : MN(se) ? IP((() => {
+          console.warn(`${Ce} coreError ${me}: ${Ke} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, ze)
+        })) : GP({
+          kind: Re || "recovered" === Le ? "recovered" : YN(se, Qe),
+          code: me,
+          site: fe,
           fatal: !1,
-          message: sO,
-          details: AO,
-          instance: null !== (uO = null === XO || void 0 === XO ? void 0 : XO.instance) && void 0 !== uO ? uO : TM(kO, aO, SO)
+          message: Ke,
+          details: ze,
+          instance: null !== (le = null === Xe || void 0 === Xe ? void 0 : Xe.instance) && void 0 !== le ? le : yN(se, Qe, qe),
+          countContext: (null === Xe || void 0 === Xe ? void 0 : Xe.countContext) && NN(Xe.countContext, de)
         })
       }
     }
 
-    function DM(OO) {
-      if (OO !== EO.I.AudioUnknownSound && OO !== EO.I.PresentationClipUnplayable) return !1;
-      const {
-        gameNameWithVariation: DO,
-        lobbyName: MO
-      } = (0, IO.b)();
-      return null !== DO && (!!(0, TO.m)(DO) || OO === EO.I.AudioUnknownSound && (0, SO.d)(DO, MO))
+    function NN(ee, Pe) {
+      const Ne = {
+          ...ee
+        },
+        Me = "link_read" === ee.twinsCall ? (0, ue.W)(Pe) : null;
+      null !== Me && (Ne.twinsProgram = Me);
+      const qe = (0, Qe.f)();
+      return null !== qe && (Ne.gpuFamily = qe), Ne
     }
 
-    function MM(OO, DO) {
-      if (OO !== EO.I.RenderDeviceLost) return;
-      const MO = DO >>> EO.R.LINKS_IN_FLIGHT_SHIFT & EO.R.LINKS_IN_FLIGHT_MAX,
-        TO = DO >>> EO.R.OLDEST_LINK_SHIFT & EO.R.OLDEST_LINK_MAX;
+    function MN(ee) {
+      if (ee !== he.K.AudioUnknownSound && ee !== he.K.PresentationClipUnplayable) return !1;
+      const {
+        gameNameWithVariation: Pe,
+        lobbyName: Ne
+      } = (0, Ye.e)();
+      return null !== Pe && (!!(0, Me.h)(Pe) || ee === he.K.AudioUnknownSound && (0, qe.j)(Pe, Ne))
+    }
+
+    function qN(ee, Pe) {
+      if (ee !== he.K.RenderDeviceLost) return;
+      const Ne = Pe >>> he.T.LINKS_IN_FLIGHT_SHIFT & he.T.LINKS_IN_FLIGHT_MAX,
+        Me = Pe >>> he.T.OLDEST_LINK_SHIFT & he.T.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(MO),
-        oldestLinkMs: String(TO * EO.R.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(Ne),
+        oldestLinkMs: String(Me * he.T.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function TM(OO, DO, MO) {
-      if (OO === EO.I.RenderDeviceLost) return null !== MO && void 0 !== MO ? MO : 0 !== (DO & EO.R.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function yN(ee, Pe, Ne) {
+      if (ee === he.K.RenderDeviceLost) return null !== Ne && void 0 !== Ne ? Ne : 0 !== (Pe & he.T.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function SM(OO, DO) {
-      return OO === EO.I.JobsHeapGaveUp ? "meshHeap" : (0, PO.s)(OO, DO) ? "linksReadAfterView" : (0, PO.n)(OO, DO) ? "linkCensus" : "coreError"
+    function YN(ee, Pe) {
+      return ee === he.K.JobsHeapGaveUp ? "meshHeap" : (0, ue.t)(ee, Pe) ? "linksReadAfterView" : (0, ue.l)(ee, Pe) ? "linkCensus" : "coreError"
     }
 
-    function HM(OO) {
-      return (0, rO.h)(OO instanceof cO.d ? OO.trap : OO, WO.A, WO.ab)
+    function tN(ee) {
+      return (0, ge.l)(ee instanceof Ge.d ? ee.trap : ee, Ae.B, Ae.bb)
     }
 
-    function IM(OO, DO, MO) {
-      return kM(OO, DO, MO, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function lN(ee, Pe, Ne) {
+      return QN(ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function uM(OO, DO, MO) {
-      return kM(OO, DO, MO, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function sN(ee, Pe, Ne) {
+      return QN(ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function kM(OO, DO, MO, TO, SO) {
+    function QN(ee, Pe, Ne, Me, qe) {
       let {
-        memoryDetails: HO = {},
-        memoryStep: IO
-      } = TO;
+        memoryDetails: ye = {},
+        memoryStep: Ye
+      } = Me;
       const {
-        code: uO,
-        details: kO,
-        message: aO
-      } = (0, AO.B)(OO, DO), QO = [];
-      Object.assign(kO, (0, JO.e)(OO.error)), null !== MO && (kO.trapKind = MO.kind, null !== MO.panic && (kO.panic = (0, rO.d)(MO.panic)), MO.refusedBytes > 0 && (kO.refusedAllocation = String(MO.refusedBytes)), QO.push((0, rO.k)(MO.kind, MO.refusedBytes))), void 0 !== IO && QO.push(`memory=${IO}`);
-      const LO = OO.error instanceof aM;
-      return cD({
+        code: te,
+        details: le,
+        message: se
+      } = (0, ze.M)(ee, Pe), Qe = [];
+      Object.assign(le, (0, re.e)(ee.error)), null !== Ne && (le.trapKind = Ne.kind, null !== Ne.panic && (le.panic = (0, ge.k)(Ne.panic)), Ne.refusedBytes > 0 && (le.refusedAllocation = String(Ne.refusedBytes)), Qe.push((0, ge.n)(Ne.kind, Ne.refusedBytes))), void 0 !== Ye && Qe.push(`memory=${Ye}`);
+      const xe = ee.error instanceof xN;
+      return GP({
         kind: "crash",
-        code: uO,
-        site: OO.site,
-        fatal: SO,
-        message: [...QO, aO].join("; "),
+        code: te,
+        site: ee.site,
+        fatal: qe,
+        message: [...Qe, se].join("; "),
         details: {
-          ...kO,
-          ...HO,
-          ...void 0 === IO ? {} : {
-            memoryStep: IO
+          ...le,
+          ...ye,
+          ...void 0 === Ye ? {} : {
+            memoryStep: Ye
           }
         },
-        error: OO.error,
-        screen: LO ? LM("graphicsLost") : void 0 !== IO ? LM("memory") : void 0
+        error: ee.error,
+        screen: xe ? LN("graphicsLost") : void 0 !== Ye ? LN("memory") : void 0
       })
     }
-    class aM extends Error {}
+    class xN extends Error {}
 
-    function QM(OO, DO, MO) {
-      return cD({
+    function RN(ee, Pe, Ne) {
+      return GP({
         kind: "unsupported",
-        code: DO,
-        site: tO,
+        code: Pe,
+        site: Ie,
         fatal: !0,
-        message: MO,
+        message: Ne,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: OO,
-          status: DO
+          cause: ee,
+          status: Pe
         },
-        screen: LM(OO)
+        screen: LN(ee)
       })
     }
 
-    function LM(OO) {
-      const DO = (0, HO.s)(CO.siteUsed),
-        MO = (0, qO.v)(OO, DO),
-        TO = "noContext" === OO || "graphicsLost" === OO ? (0, qO.n)(OO, DO) : null;
+    function LN(ee) {
+      const Pe = (0, ye.x)(Fe.siteUsed),
+        Ne = (0, Te.u)(ee, Pe),
+        Me = "noContext" === ee || "graphicsLost" === ee ? (0, Te.n)(ee, Pe) : null;
       return {
-        text: MO,
-        reload: "general:tryAgain" === MO.confirm,
-        stillBlocked: TO
+        text: Ne,
+        reload: "general:tryAgain" === Ne.confirm,
+        stillBlocked: Me
       }
     }
 
-    function gM(OO, DO, MO) {
-      return cD({
+    function mN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
-        code: "reprobed" === OO ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: tO,
+        code: "reprobed" === ee ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: Ie,
         fatal: !1,
-        message: MO,
+        message: Ne,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: DO,
-          step: OO
+          decline: Pe,
+          step: ee
         }
       })
     }
-    const zM = 9;
+    const hN = 9;
 
-    function EM(OO) {
-      const DO = "recovered" === OO.outcome ? "recovered" : "gave_up",
-        MO = "load" === OO.step ? `wasm_load_${DO}${OO.oom?"_oom":""}` : `no_context_${DO}`;
-      return "recovered" === OO.outcome ? `${MO}_t${Math.min(OO.tries,zM)}` : "load" === OO.step ? `${MO}_${OO.stage}` : MO
+    function uN(ee) {
+      const Pe = "recovered" === ee.outcome ? "recovered" : "gave_up",
+        Ne = "load" === ee.step ? `wasm_load_${Pe}${ee.oom?"_oom":""}` : `no_context_${Pe}`;
+      return "recovered" === ee.outcome ? `${Ne}_t${Math.min(ee.tries,hN)}` : "load" === ee.step ? `${Ne}_${ee.stage}` : Ne
     }
 
-    function PM(OO) {
+    function HN(ee) {
       const {
-        step: DO,
-        outcome: MO,
-        tries: TO,
-        detail: SO,
-        details: HO = {}
-      } = OO, IO = "load" === OO.step ? {
-        stage: OO.stage,
-        ...OO.oom ? {
+        step: Pe,
+        outcome: Ne,
+        tries: Me,
+        detail: qe,
+        details: ye = {}
+      } = ee, Ye = "load" === ee.step ? {
+        stage: ee.stage,
+        ...ee.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return cD({
+      return GP({
         kind: "recovered",
-        code: EM(OO),
-        site: tO,
+        code: uN(ee),
+        site: Ie,
         fatal: !1,
-        message: SO,
+        message: qe,
         details: {
-          ...HO,
-          step: DO,
-          outcome: MO,
-          tries: String(TO),
-          ...IO
+          ...ye,
+          step: Pe,
+          outcome: Ne,
+          tries: String(Me),
+          ...Ye
         }
       })
     }
 
-    function xM(OO) {
-      return cD({
+    function XN(ee) {
+      return GP({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: uD,
+        site: lP,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: OO.join(",")
+          limits: ee.join(",")
         }
       })
     }
 
-    function XM(OO) {
-      return cD({
+    function dN(ee) {
+      return GP({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: tO,
+        site: Ie,
         fatal: !1,
-        message: OO
+        message: ee
       })
     }
-    const pM = "reload=wasm";
+    const VN = "reload=wasm";
 
-    function wM(OO, DO, MO) {
-      return cD({
+    function FN(ee, Pe, Ne) {
+      return GP({
         kind: "unsupported",
-        code: DO,
-        site: tO,
+        code: Pe,
+        site: Ie,
         fatal: !1,
-        message: [pM, MO].join("; "),
+        message: [VN, Ne].join("; "),
         details: {
-          cause: OO,
-          status: DO,
+          cause: ee,
+          status: Pe,
           fallback: "wasmReload"
         }
       })
     }
 
-    function CM() {
+    function SN() {
       const {
-        code: OO,
-        message: DO
-      } = hO.d;
-      return cD({
+        code: ee,
+        message: Pe
+      } = oe.e;
+      return GP({
         kind: "unstreamedLoad",
-        code: OO,
-        site: tO,
+        code: ee,
+        site: Ie,
         fatal: !1,
-        message: DO
+        message: Pe
       })
     }
-    class ZM extends Error {
+    class ZN extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function KM(OO) {
-      return OO instanceof yO.i ? 0 === OO.code ? "JOIN-matchmake" : `JOIN-${OO.code}` : OO instanceof yO.c ? 0 === OO.code ? `JOIN-${OO.stage}` : `JOIN-${OO.stage}-${OO.code}` : OO instanceof eO.e ? "JOIN-gameCode" : OO instanceof ZM ? "JOIN-turnstilePage" : OO instanceof yO.t ? "JOIN-trafficCheck" : OO instanceof UO.g ? "JOIN-timeout" : "JOIN-network"
+    function jN(ee) {
+      return ee instanceof Je.o ? 0 === ee.code ? "JOIN-matchmake" : `JOIN-${ee.code}` : ee instanceof Je.d ? 0 === ee.code ? `JOIN-${ee.stage}` : `JOIN-${ee.stage}-${ee.code}` : ee instanceof De.d ? "JOIN-gameCode" : ee instanceof ZN ? "JOIN-turnstilePage" : ee instanceof Je.x ? "JOIN-trafficCheck" : ee instanceof je.d ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function UM(OO, DO) {
-      const MO = (0, JO.l)(OO),
-        TO = {
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function KN(ee, Pe) {
+      const Ne = (0, re.l)(ee),
+        Me = {
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        SO = OO instanceof ZM ? {
-          text: (0, qO.r)(),
+        qe = ee instanceof ZN ? {
+          text: (0, Te.p)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        HO = (0, iO.h)(OO),
-        IO = "expected" !== HO;
-      return cD({
+        ye = (0, ve.h)(ee),
+        Ye = "expected" !== ye;
+      return GP({
         kind: "join",
-        code: KM(OO),
-        site: oO,
+        code: jN(ee),
+        site: ie,
         fatal: !0,
-        message: MO,
-        details: TO,
-        error: OO,
-        screen: SO,
-        toTransport: IO,
-        instance: HO
+        message: Ne,
+        details: Me,
+        error: ee,
+        screen: qe,
+        toTransport: Ye,
+        instance: ye
       })
     }
 
-    function sM(OO, DO, MO) {
-      var TO;
-      const SO = (0, iO.h)(OO),
-        HO = {
-          cause: (OO instanceof yO.c || OO instanceof yO.i) && null !== (TO = OO.serverText) && void 0 !== TO ? TO : "",
-          sinceJoinStart: (0, KO.d)(MO.sinceJoinStartMs),
-          game: MO.game,
-          ...(0, KO.h)(),
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function zN(ee, Pe, Ne) {
+      var Me;
+      const qe = (0, ve.h)(ee),
+        ye = {
+          cause: (ee instanceof Je.d || ee instanceof Je.o) && null !== (Me = ee.serverText) && void 0 !== Me ? Me : "",
+          sinceJoinStart: (0, Ze.e)(Ne.sinceJoinStartMs),
+          game: Ne.game,
+          ...(0, Ze.j)(),
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return cD({
+      return GP({
         kind: "pageJoin",
-        code: KM(OO),
-        site: oO,
+        code: jN(ee),
+        site: ie,
         fatal: !1,
-        message: (0, JO.l)(OO),
-        details: HO,
-        error: OO,
-        toTransport: "unrecognised" === SO,
-        instance: SO
+        message: (0, re.l)(ee),
+        details: ye,
+        error: ee,
+        toTransport: "unrecognised" === qe,
+        instance: qe
       })
     }
-    const AM = {
+    const WN = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1128,746 +1149,746 @@ export const modules = {
       }
     };
 
-    function RM(OO, DO) {
+    function kN(ee, Pe) {
       let {
-        unused: MO,
-        answered: TO,
-        vY: SO
-      } = OO;
+        unused: Ne,
+        answered: Me,
+        Qv: qe
+      } = ee;
       const {
-        code: HO,
-        message: IO
-      } = AM[MO], uO = {
-        unused: MO,
-        answered: String(TO),
-        vY: String(SO),
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+        code: ye,
+        message: Ye
+      } = WN[Ne], te = {
+        unused: Ne,
+        answered: String(Me),
+        Qv: String(qe),
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "seat",
-        code: HO,
-        site: oO,
+        code: ye,
+        site: ie,
         fatal: !1,
-        message: IO,
-        details: uO
+        message: Ye,
+        details: te
       })
     }
 
-    function jM(OO, DO, MO) {
-      var TO;
-      let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (TO = OO.name) && void 0 !== TO ? TO : String(OO.code);
-      const HO = {
-          closeCode: String(OO.code),
-          recognised: String(null !== OO.name),
-          closeReason: MO.closeReason,
-          sinceJoined: (0, KO.d)(MO.sinceJoinedMs),
-          game: MO.game,
-          ...(0, KO.h)(),
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function DN(ee, Pe, Ne) {
+      var Me;
+      let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (Me = ee.name) && void 0 !== Me ? Me : String(ee.code);
+      const ye = {
+          closeCode: String(ee.code),
+          recognised: String(null !== ee.name),
+          closeReason: Ne.closeReason,
+          sinceJoined: (0, Ze.e)(Ne.sinceJoinedMs),
+          game: Ne.game,
+          ...(0, Ze.j)(),
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        IO = null === OO.name && !(0, KO.g)(OO.code);
-      return cD({
+        Ye = null === ee.name && !(0, Ze.f)(ee.code);
+      return GP({
         kind: "disconnect",
-        code: SO,
-        site: vO,
+        code: qe,
+        site: Oe,
         fatal: !1,
         message: "Left room",
-        details: HO,
-        toTransport: IO
+        details: ye,
+        toTransport: Ye
       })
     }
 
-    function eM(OO, DO) {
-      const MO = {
-        ...(0, XO.v)(OO),
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+    function JN(ee, Pe) {
+      const Ne = {
+        ...(0, Xe.t)(ee),
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "disconnect",
-        code: `reconnect-${(0,XO.s)(OO)}`,
-        site: oO,
+        code: `reconnect-${(0,Xe.r)(ee)}`,
+        site: ie,
         fatal: !1,
         message: "Reconnect failed",
-        details: MO
+        details: Ne
       })
     }
 
-    function yM(OO) {
-      return OO.error instanceof fO.g ? `MODEL-${OO.error.status}` : OO.error instanceof NO.g ? "MODEL-ring" : "MODEL-network"
+    function vN(ee) {
+      return ee.error instanceof ne.c ? `MODEL-${ee.error.status}` : ee.error instanceof Ue.j ? "MODEL-ring" : "MODEL-network"
     }
 
-    function iM(OO, DO) {
-      const MO = yM(OO),
-        TO = `model file ${OO.file} ${OO.startup?"(startup) ":""}could not load`,
-        SO = {
-          file: String(OO.file),
-          url: OO.url,
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function pN(ee, Pe) {
+      const Ne = vN(ee),
+        Me = `model file ${ee.file} ${ee.startup?"(startup) ":""}could not load`,
+        qe = {
+          file: String(ee.file),
+          url: ee.url,
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return cD({
-        kind: OO.startup ? "model" : "modelLate",
-        code: MO,
-        site: VO,
-        fatal: OO.startup,
-        message: TO,
-        details: SO,
-        error: OO.error
+      return GP({
+        kind: ee.startup ? "model" : "modelLate",
+        code: Ne,
+        site: ce,
+        fatal: ee.startup,
+        message: Me,
+        details: qe,
+        error: ee.error
       })
     }
 
-    function YM(OO, DO) {
-      const MO = {
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+    function AN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: bO,
+        site: ae,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: MO,
-        error: OO
+        details: Ne,
+        error: ee
       })
     }
 
-    function WM(OO, DO, MO) {
-      const TO = {
-        delayMs: String(DO),
-        wasmBuild: MO.wasm,
-        clientVersion: MO.client
+    function nN(ee, Pe, Ne) {
+      const Me = {
+        delayMs: String(Pe),
+        wasmBuild: Ne.wasm,
+        clientVersion: Ne.client
       };
-      OO instanceof fO.g && (TO.status = String(OO.status));
-      return cD({
+      ee instanceof ne.c && (Me.status = String(ee.status));
+      return GP({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: bO,
+        site: ae,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: TO,
-        error: OO
+        details: Me,
+        error: ee
       })
     }
 
-    function fM(OO, DO) {
-      const MO = {
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+    function UN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: AO.w,
+        site: ze.F,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: MO,
-        error: OO
+        details: Ne,
+        error: ee
       })
     }
 
-    function NM(OO, DO) {
-      const MO = {
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+    function wN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: TD,
+        site: qP,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: MO,
-        error: OO
+        details: Ne,
+        error: ee
       })
     }
 
-    function lM(OO, DO, MO, TO) {
-      const SO = {
-        wasmBuild: TO.wasm,
-        clientVersion: TO.client
+    function EN(ee, Pe, Ne, Me) {
+      const qe = {
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
       };
-      return cD({
+      return GP({
         kind: "texturePackKeptOut",
-        code: (0, gO.g)("wasm", OO, DO),
-        site: SD,
+        code: (0, Le.d)("wasm", ee, Pe),
+        site: yP,
         fatal: !1,
-        message: DO.detail,
-        details: SO,
-        error: MO
+        message: Pe.detail,
+        details: qe,
+        error: Ne
       })
     }
 
-    function dM(OO, DO) {
+    function TN(ee, Pe) {
       const {
-        frames: MO,
-        acks: TO,
-        mask: SO,
-        outcome: HO
-      } = OO, IO = {
-        frames: String(MO),
-        acks: String(TO),
-        mask: String(SO),
-        outcome: null !== HO && void 0 !== HO ? HO : "resynced",
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+        frames: Ne,
+        acks: Me,
+        mask: qe,
+        outcome: ye
+      } = ee, Ye = {
+        frames: String(Ne),
+        acks: String(Me),
+        mask: String(qe),
+        outcome: null !== ye && void 0 !== ye ? ye : "resynced",
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "recovered",
-        code: "rejoined" === HO ? "CORE-eventOverflowRejoin" : "failed" === HO ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: DD,
+        code: "rejoined" === ye ? "CORE-eventOverflowRejoin" : "failed" === ye ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: NP,
         fatal: !1,
-        message: `the event buffer refused records in ${MO} frames`,
-        details: IO
+        message: `the event buffer refused records in ${Ne} frames`,
+        details: Ye
       })
     }
 
-    function qM(OO, DO, MO) {
-      return cD({
+    function oN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: OO,
+        site: ee,
         fatal: !1,
-        message: `a ${OO} worker was lost`,
+        message: `a ${ee} worker was lost`,
         details: {
-          reason: DO,
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+          reason: Pe,
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function hM(OO, DO, MO, TO) {
-      const SO = {
-          reason: OO,
-          pageBuild: TO.build,
-          pageAgeMin: String(Math.floor(TO.ageMs / 6e4)),
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+    function gN(ee, Pe, Ne, Me) {
+      const qe = {
+          reason: ee,
+          pageBuild: Me.build,
+          pageAgeMin: String(Math.floor(Me.ageMs / 6e4)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        HO = DO ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return cD({
+        ye = Pe ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return GP({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: AO.w,
+        site: ze.F,
         fatal: !1,
-        message: HO,
-        details: SO
+        message: ye,
+        details: qe
       })
     }
 
-    function rM(OO, DO, MO) {
-      const TO = {
-        wasmBuild: MO.wasm,
-        clientVersion: MO.client
+    function GN(ee, Pe, Ne) {
+      const Me = {
+        wasmBuild: Ne.wasm,
+        clientVersion: Ne.client
       };
-      return cD({
+      return GP({
         kind: "recovered",
-        code: OO,
-        site: AO.m,
+        code: ee,
+        site: ze.v,
         fatal: !1,
-        message: DO,
-        details: TO
+        message: Pe,
+        details: Me
       })
     }
 
-    function cM(OO, DO) {
-      const MO = {
-        lastReason: OO,
-        wasmBuild: DO.wasm,
-        clientVersion: DO.client
+    function rN(ee, Pe) {
+      const Ne = {
+        lastReason: ee,
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return cD({
+      return GP({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: AO.w,
+        site: ze.F,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: MO
+        details: Ne
       })
     }
 
-    function JM(OO, DO, MO) {
-      return cD({
+    function BN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: AO.l,
+        site: ze.r,
         fatal: !1,
-        message: `${(0,YO.p)(OO)}: the session shed load`,
+        message: `${(0,pe.v)(ee)}: the session shed load`,
         details: {
-          cause: OO,
-          ...DO,
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+          cause: ee,
+          ...Pe,
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function BM(OO, DO, MO, TO) {
-      var SO, HO;
+    function CN(ee, Pe, Ne, Me) {
+      var qe, ye;
       return {
-        game: OO,
-        cause: DO,
-        census: null === MO ? "none" : JSON.stringify(MO),
-        gpu: null !== (SO = null === (HO = (0, ZO.x)()) || void 0 === HO ? void 0 : HO.renderer) && void 0 !== SO ? SO : "",
-        browser: (0, PO.M)(),
-        wasmBuild: TO.wasm,
-        clientVersion: TO.client
+        game: ee,
+        cause: Pe,
+        census: null === Ne ? "none" : JSON.stringify(Ne),
+        gpu: null !== (qe = null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer) && void 0 !== qe ? qe : "",
+        browser: (0, ue.L)(),
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
       }
     }
 
-    function mM(OO, DO, MO, TO) {
-      const SO = (0, PO.P)(),
-        HO = {
-          ...BM(OO, DO, MO, TO),
-          renderWarned: String(SO)
+    function fN(ee, Pe, Ne, Me) {
+      const qe = (0, ue.P)(),
+        ye = {
+          ...CN(ee, Pe, Ne, Me),
+          renderWarned: String(qe)
         },
-        IO = `first view drew no whole terrain in ${lO.f/1e3} s, ${DO}${SO?", render warned":""}`;
-      return cD({
+        Ye = `first view drew no whole terrain in ${we.e/1e3} s, ${Pe}${qe?", render warned":""}`;
+      return GP({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: HD,
+        site: YP,
         fatal: !1,
-        message: IO,
-        details: HO
+        message: Ye,
+        details: ye
       })
     }
 
-    function FM(OO, DO, MO, TO, SO) {
-      const HO = {
-          ...BM(OO, MO.cause, TO, SO),
-          waitedMs: String(Math.round(DO.waitedMs)),
-          visibleMs: String(Math.round(DO.visibleMs)),
-          drawnMs: String(Math.round(DO.drawnMs)),
-          frames: String(DO.frames),
-          renderPending: String(MO.renderPending),
-          viewWait: null === MO.wait ? "none" : MO.wait.slice(0, 6).join(",")
+    function IN(ee, Pe, Ne, Me, qe) {
+      const ye = {
+          ...CN(ee, Ne.cause, Me, qe),
+          waitedMs: String(Math.round(Pe.waitedMs)),
+          visibleMs: String(Math.round(Pe.visibleMs)),
+          drawnMs: String(Math.round(Pe.drawnMs)),
+          frames: String(Pe.frames),
+          renderPending: String(Ne.renderPending),
+          viewWait: null === Ne.wait ? "none" : Ne.wait.slice(0, 6).join(",")
         },
-        IO = (0, RO.n)(DO, MO);
-      return cD({
+        Ye = (0, We.e)(Pe, Ne);
+      return GP({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: HD,
+        site: YP,
         fatal: !1,
-        message: IO,
-        details: HO
+        message: Ye,
+        details: ye
       })
     }
 
-    function tM(OO, DO, MO, TO) {
-      var SO, HO;
-      const IO = {
-          game: OO,
-          step: DO.step,
-          end: DO.end,
-          matchmaking: String(MO.matchmaking),
-          pack: String(MO.pack),
-          videoAd: MO.videoAd,
-          stepVisibleMs: String(Math.round(DO.stepVisibleMs)),
-          visibleMs: String(Math.round(DO.visibleMs)),
-          stepWaitedMs: String(Math.round(DO.stepWaitedMs)),
-          waitedMs: String(Math.round(DO.waitedMs)),
-          hides: String(DO.hides),
-          seenMs: String(Math.round(DO.seenMs)),
-          rafs: String(DO.rafs),
-          timers: String(DO.timers),
-          timerGapMs: String(Math.round(DO.timerGapMs)),
-          gpu: null !== (SO = null === (HO = (0, ZO.x)()) || void 0 === HO ? void 0 : HO.renderer) && void 0 !== SO ? SO : "",
-          browser: (0, PO.M)(),
-          wasmBuild: TO.wasm,
-          clientVersion: TO.client
+    function iN(ee, Pe, Ne, Me) {
+      var qe, ye;
+      const Ye = {
+          game: ee,
+          step: Pe.step,
+          end: Pe.end,
+          matchmaking: String(Ne.matchmaking),
+          pack: String(Ne.pack),
+          videoAd: Ne.videoAd,
+          stepVisibleMs: String(Math.round(Pe.stepVisibleMs)),
+          visibleMs: String(Math.round(Pe.visibleMs)),
+          stepWaitedMs: String(Math.round(Pe.stepWaitedMs)),
+          waitedMs: String(Math.round(Pe.waitedMs)),
+          hides: String(Pe.hides),
+          seenMs: String(Math.round(Pe.seenMs)),
+          rafs: String(Pe.rafs),
+          timers: String(Pe.timers),
+          timerGapMs: String(Math.round(Pe.timerGapMs)),
+          gpu: null !== (qe = null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer) && void 0 !== qe ? qe : "",
+          browser: (0, ue.L)(),
+          wasmBuild: Me.wasm,
+          clientVersion: Me.client
         },
-        uO = (0, jO.e)(DO, MO);
-      return cD({
+        te = (0, ke.f)(Pe, Ne);
+      return GP({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: HD,
+        site: YP,
         fatal: !1,
-        message: uO,
-        details: IO
+        message: te,
+        details: Ye
       })
     }
 
-    function oM(OO, DO, MO, TO, SO) {
-      const HO = (0, pO.e)(),
-        IO = (0, pO.d)(OO, DO, MO, TO, HO),
-        uO = {
-          gpuModel: HO,
-          wasmBuild: SO.wasm,
-          clientVersion: SO.client
+    function ON(ee, Pe, Ne, Me, qe) {
+      const ye = (0, de.f)(),
+        Ye = (0, de.e)(ee, Pe, Ne, Me, ye),
+        te = {
+          gpuModel: ye,
+          wasmBuild: qe.wasm,
+          clientVersion: qe.client
         };
-      return cD({
+      return GP({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: ID,
+        site: tP,
         fatal: !1,
-        message: IO,
-        details: uO
+        message: Ye,
+        details: te
       })
     }
-    const vM = "pixel_n_change";
+    const cN = "pixel_n_change";
 
-    function VM(OO, DO, MO, TO) {
-      const SO = "CORE-pixelNChange";
-      (0, uO.logClientMeasurement)(vM, TO, {
-        ...MO,
-        code: SO,
-        message: DO
+    function aN(ee, Pe, Ne, Me) {
+      const qe = "CORE-pixelNChange";
+      (0, le.logClientMeasurement)(cN, Me, {
+        ...Ne,
+        code: qe,
+        message: Pe
       });
-      const HO = {
-        ...MO,
-        ...Object.fromEntries(Object.entries(TO).map((OO => {
-          let [DO, MO] = OO;
-          return [DO, String(MO)]
+      const ye = {
+        ...Ne,
+        ...Object.fromEntries(Object.entries(Me).map((ee => {
+          let [Pe, Ne] = ee;
+          return [Pe, String(Ne)]
         })))
       };
-      return cD({
+      return GP({
         kind: "pixelNChange",
-        code: SO,
-        site: aD,
+        code: qe,
+        site: QP,
         fatal: !1,
-        message: DO,
-        details: HO,
-        instance: OO,
+        message: Pe,
+        details: ye,
+        instance: ee,
         toTransport: !1
       })
     }
 
-    function bM(OO, DO, MO) {
-      return cD({
+    function bN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: OO,
+        site: ee,
         fatal: !1,
-        message: `a ${OO} worker did not start`,
+        message: `a ${ee} worker did not start`,
         details: {
-          waitedMs: String(Math.round(DO)),
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+          waitedMs: String(Math.round(Pe)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function GM(OO, DO, MO) {
-      return cD({
+    function eM(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: OO,
+        site: ee,
         fatal: !1,
-        message: `the replay's ${OO} failed`,
+        message: `the replay's ${ee} failed`,
         details: {
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        error: DO
+        error: Pe
       })
     }
 
-    function nM(OO, DO) {
-      const MO = {
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function PM(ee, Pe) {
+      const Ne = {
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        TO = OO instanceof Error ? OO.message : String(OO);
-      return cD({
+        Me = ee instanceof Error ? ee.message : String(ee);
+      return GP({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: kD,
+        site: sP,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: MO,
-        instance: TO,
-        error: OO
+        details: Ne,
+        instance: Me,
+        error: ee
       })
     }
-    const OT = {
+    const NM = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function DT(OO) {
-      if (0 === OO) return "none";
-      const DO = [60, 600, 3600].find((DO => OO < DO));
-      return void 0 === DO ? "ge3600" : `lt${DO}`
+    function MM(ee) {
+      if (0 === ee) return "none";
+      const Pe = [60, 600, 3600].find((Pe => ee < Pe));
+      return void 0 === Pe ? "ge3600" : `lt${Pe}`
     }
 
-    function MT(OO, DO) {
-      return null === OO ? "unbound" : (0, wO.f)(DO - OO)
+    function qM(ee, Pe) {
+      return null === ee ? "unbound" : (0, Ve.i)(Pe - ee)
     }
-    const TT = ["first", "second", "third"];
+    const yM = ["first", "second", "third"];
 
-    function ST(OO, DO) {
-      var MO;
-      let TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
-        SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", SO > 0 ? `hidden restore ${null!==(MO=TT[SO-1])&&void 0!==MO?MO:(0,xO.b)(String(SO))}` : "", 0 !== (OO & EO.R.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (OO & EO.R.LINKS_RUNNING) ? "links running" : "", `frames ${(0,xO.b)(DT(OO&EO.R.FRAMES))}`, `up ${(0,xO.b)(MT(DO,TO))}`].filter(Boolean).join(", ")
+    function YM(ee, Pe) {
+      var Ne;
+      let Me = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
+        qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", qe > 0 ? `hidden restore ${null!==(Ne=yM[qe-1])&&void 0!==Ne?Ne:(0,He.e)(String(qe))}` : "", 0 !== (ee & he.T.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ee & he.T.LINKS_RUNNING) ? "links running" : "", `frames ${(0,He.e)(MM(ee&he.T.FRAMES))}`, `up ${(0,He.e)(qM(Pe,Me))}`].filter(Boolean).join(", ")
     }
-    const HT = ", reloading on webgpu after a hidden gpu process kill";
+    const tM = ", reloading on webgpu after a hidden gpu process kill";
 
-    function IT(OO, DO, MO) {
-      const TO = "lost" === DO && void 0 !== MO ? ` (${MO})` : "";
-      return `the ${OO} ${OT[DO]}${TO}`
+    function lM(ee, Pe, Ne) {
+      const Me = "lost" === Pe && void 0 !== Ne ? ` (${Ne})` : "";
+      return `the ${ee} ${NM[Pe]}${Me}`
     }
-    const uT = {
+    const sM = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function kT(OO, DO, MO, TO) {
-      var SO;
+    function QM(ee, Pe, Ne, Me) {
+      var qe;
       let {
-        restoreLost: HO = !1,
-        adapterRemembered: IO = !1,
-        hiddenKillRetry: uO = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, kO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const aO = null === MO || void 0 === MO ? void 0 : MO.message,
-        QO = "pipeline_failed" === DO ? DO : MO instanceof sO.e ? "timeout" : (0, wO.l)("frames_refused" === DO, "string" === typeof aO ? aO : "", "destroyed" === LT(MO)),
-        LO = null === TO.boundAtMs ? "unbound" : `up${(0,wO.c)(kO-TO.boundAtMs)}`,
-        gO = null === TO.adapter ? "no adapter" : (0, wO.i)(TO.adapter),
-        zO = `${!0===TO.indirectHangs?" ih":""}${!0===TO.restoresSkipped?" nr":""}${HO?" rl":""}${IO?" ar":""}${uO?" hk":""}`,
-        EO = `${QO} ${(0,sO.g)()?"hidden":"visible"} ${LO}${zO} ${gO}`;
-      if ("webgpu" !== OO || "lost" !== DO && "frames_refused" !== DO) return {
-        detail: EO,
+        restoreLost: ye = !1,
+        adapterRemembered: Ye = !1,
+        hiddenKillRetry: te = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, le = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const se = null === Ne || void 0 === Ne ? void 0 : Ne.message,
+        Qe = "pipeline_failed" === Pe ? Pe : Ne instanceof Ke.h ? "timeout" : (0, Ve.o)("frames_refused" === Pe, "string" === typeof se ? se : "", "destroyed" === LM(Ne)),
+        xe = null === Me.boundAtMs ? "unbound" : `up${(0,Ve.f)(le-Me.boundAtMs)}`,
+        Re = null === Me.adapter ? "no adapter" : (0, Ve.m)(Me.adapter),
+        Le = `${!0===Me.indirectHangs?" ih":""}${!0===Me.restoresSkipped?" nr":""}${ye?" rl":""}${Ye?" ar":""}${te?" hk":""}`,
+        me = `${Qe} ${(0,Ke.k)()?"hidden":"visible"} ${xe}${Le} ${Re}`;
+      if ("webgpu" !== ee || "lost" !== Pe && "frames_refused" !== Pe) return {
+        detail: me,
         count: void 0
       };
       return {
-        detail: EO,
+        detail: me,
         count: {
           errorKind: "render_lost",
-          error: new Error(EO),
-          code: (0, wO.w)(QO, null !== (SO = TO.boundAtMs) && void 0 !== SO ? SO : kO, kO).code,
+          error: new Error(me),
+          code: (0, Ve.w)(Qe, null !== (qe = Me.boundAtMs) && void 0 !== qe ? qe : le, le).code,
           fields: {
-            renderBackend: BO.d.webgpu
+            renderBackend: Be.d.webgpu
           }
         }
       }
     }
 
-    function aT(OO, DO, MO) {
+    function xM(ee, Pe, Ne) {
       const {
-        count: TO
-      } = kT("webgpu", OO, DO, MO);
-      void 0 !== TO && mD(TO)
+        count: Me
+      } = QM("webgpu", ee, Pe, Ne);
+      void 0 !== Me && CP(Me)
     }
-    const QT = {
+    const RM = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function LT(OO) {
-      var DO;
-      return null !== (DO = OO instanceof Error ? OO.reason : void 0) && void 0 !== DO ? DO : ""
+    function LM(ee) {
+      var Pe;
+      return null !== (Pe = ee instanceof Error ? ee.reason : void 0) && void 0 !== Pe ? Pe : ""
     }
 
-    function gT(OO, DO, TO) {
-      var SO, HO, IO, uO, kO;
+    function mM(ee, Pe, Me) {
+      var qe, ye, Ye, te, le;
       let {
-        from: QO,
-        cause: LO = "lost",
-        restoreLost: gO = !1,
-        adapterRemembered: zO = !1,
-        error: EO,
-        context: XO = uT,
-        session: pO = QT,
-        hiddenRestores: ZO = 0,
-        hiddenKillRetry: KO = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, UO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: se,
+        cause: xe = "lost",
+        restoreLost: Re = !1,
+        adapterRemembered: Le = !1,
+        error: me,
+        context: he = sM,
+        session: Xe = RM,
+        hiddenRestores: de = 0,
+        hiddenKillRetry: Se = !1
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Ze = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: sO,
-        count: AO
-      } = kT(OO, LO, EO, XO, {
-        restoreLost: gO,
-        adapterRemembered: zO,
-        hiddenKillRetry: KO
-      }, UO), RO = {
-        reloadFrom: null !== QO && void 0 !== QO ? QO : "",
-        losses: String(DO),
-        cause: LO,
-        detail: sO,
-        vendor: null !== (SO = null === (HO = XO.adapter) || void 0 === HO ? void 0 : HO.vendor) && void 0 !== SO ? SO : "",
-        architecture: null !== (IO = null === (uO = XO.adapter) || void 0 === uO ? void 0 : uO.architecture) && void 0 !== IO ? IO : "",
-        indirectHangs: String(XO.indirectHangs),
-        restoresSkipped: String(XO.restoresSkipped),
-        restoreLost: String(gO),
-        adapterRemembered: String(zO),
-        lossReason: LT(EO),
-        hiddenRestores: String(ZO),
-        hiddenKillRetry: String(KO),
-        samples: String(pO.samples),
-        sunShadows: String(pO.sunShadows),
-        renderDistance: String(pO.renderDistance),
-        gpuFamily: null !== (kO = (0, aO.d)()) && void 0 !== kO ? kO : "",
-        browser: (0, PO.M)(),
-        siteUsed: CO.siteUsed,
-        wasmBuild: TO.wasm,
-        clientVersion: TO.client
-      }, jO = "webgpu" !== OO && void 0 !== QO ? function(OO, DO, MO, TO) {
-        return `: ${OO}, ${DO?"restore lost":"not restored"}, up ${(0,xO.b)(MT(MO,TO))}`
-      }(QO, gO, XO.boundAtMs, UO) : "", eO = KO ? HT : "", yO = `${IT(OO,LO)}${jO}${eO}`, iO = cD({
+        detail: je,
+        count: Ke
+      } = QM(ee, xe, me, he, {
+        restoreLost: Re,
+        adapterRemembered: Le,
+        hiddenKillRetry: Se
+      }, Ze), ze = {
+        reloadFrom: null !== se && void 0 !== se ? se : "",
+        losses: String(Pe),
+        cause: xe,
+        detail: je,
+        vendor: null !== (qe = null === (ye = he.adapter) || void 0 === ye ? void 0 : ye.vendor) && void 0 !== qe ? qe : "",
+        architecture: null !== (Ye = null === (te = he.adapter) || void 0 === te ? void 0 : te.architecture) && void 0 !== Ye ? Ye : "",
+        indirectHangs: String(he.indirectHangs),
+        restoresSkipped: String(he.restoresSkipped),
+        restoreLost: String(Re),
+        adapterRemembered: String(Le),
+        lossReason: LM(me),
+        hiddenRestores: String(de),
+        hiddenKillRetry: String(Se),
+        samples: String(Xe.samples),
+        sunShadows: String(Xe.sunShadows),
+        renderDistance: String(Xe.renderDistance),
+        gpuFamily: null !== (le = (0, Qe.f)()) && void 0 !== le ? le : "",
+        browser: (0, ue.L)(),
+        siteUsed: Fe.siteUsed,
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
+      }, We = "webgpu" !== ee && void 0 !== se ? function(ee, Pe, Ne, Me) {
+        return `: ${ee}, ${Pe?"restore lost":"not restored"}, up ${(0,He.e)(qM(Ne,Me))}`
+      }(se, Re, he.boundAtMs, Ze) : "", ke = Se ? tM : "", De = `${lM(ee,xe)}${We}${ke}`, Je = GP({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: nO,
+        site: eP,
         fatal: !1,
-        message: yO,
-        details: RO,
-        error: EO,
-        countAs: AO
+        message: De,
+        details: ze,
+        error: me,
+        countAs: Ke
       });
-      return oD("ga", (async () => {
+      return iP("ga", (async () => {
         const {
-          logError: DO
-        } = await Promise.resolve().then((() => MO(5791))), TO = `${wO.b["webgpu"===OO?"WebGPU":"WebGL2"]}\n Error: ${sO}`;
-        DO("warning", TO), DO("error", TO)
-      })), iO
+          logError: Pe
+        } = await Promise.resolve().then((() => Ne(5928))), Me = `${Ve.d["webgpu"===ee?"WebGPU":"WebGL2"]}\n Error: ${je}`;
+        Pe("warning", Me), Pe("error", Me)
+      })), Je
     }
 
-    function zT(OO, DO) {
-      var MO, TO;
-      const SO = null === OO.name ? "TEXTURE-sources" : null === OO.url ? "TEXTURE-nourl" : OO.error instanceof dO.b ? `TEXTURE-${OO.error.status}` : "TEXTURE-network",
-        HO = null === OO.name ? "terrain textures could not load" : `terrain texture ${OO.name} could not load`,
-        IO = {
-          texture: null !== (MO = OO.name) && void 0 !== MO ? MO : "",
-          url: null !== (TO = OO.url) && void 0 !== TO ? TO : "",
-          wasmBuild: DO.wasm,
-          clientVersion: DO.client
+    function hM(ee, Pe) {
+      var Ne, Me;
+      const qe = null === ee.name ? "TEXTURE-sources" : null === ee.url ? "TEXTURE-nourl" : ee.error instanceof Ee.c ? `TEXTURE-${ee.error.status}` : "TEXTURE-network",
+        ye = null === ee.name ? "terrain textures could not load" : `terrain texture ${ee.name} could not load`,
+        Ye = {
+          texture: null !== (Ne = ee.name) && void 0 !== Ne ? Ne : "",
+          url: null !== (Me = ee.url) && void 0 !== Me ? Me : "",
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return cD({
+      return GP({
         kind: "terrainTexture",
-        code: SO,
-        site: AO.u,
+        code: qe,
+        site: ze.E,
         fatal: !1,
-        message: HO,
-        details: IO,
-        error: OO.error
+        message: ye,
+        details: Ye,
+        error: ee.error
       })
     }
-    const ET = {
+    const uM = {
       previewAnimations: {
-        site: OD,
+        site: PP,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: MD,
+        site: MP,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function PT(OO, DO, MO, TO) {
+    function HM(ee, Pe, Ne, Me) {
       const {
-        site: SO,
-        prefix: HO,
-        name: IO
-      } = ET[OO], {
-        stage: uO,
-        error: kO
-      } = MO;
-      return cD({
-        kind: OO,
-        code: "decode" === uO ? null === kO ? `${HO}-decode` : `${HO}-trap` : kO instanceof fO.g ? `${HO}-${kO.status}` : `${HO}-network`,
-        site: SO,
+        site: qe,
+        prefix: ye,
+        name: Ye
+      } = uM[ee], {
+        stage: te,
+        error: le
+      } = Ne;
+      return GP({
+        kind: ee,
+        code: "decode" === te ? null === le ? `${ye}-decode` : `${ye}-trap` : le instanceof ne.c ? `${ye}-${le.status}` : `${ye}-network`,
+        site: qe,
         fatal: !1,
-        message: "decode" === uO ? `${IO} did not decode` : `${IO} could not load`,
+        message: "decode" === te ? `${Ye} did not decode` : `${Ye} could not load`,
         details: {
-          url: DO,
-          wasmBuild: TO.wasm,
-          clientVersion: TO.client
+          url: Pe,
+          wasmBuild: Me.wasm,
+          clientVersion: Me.client
         },
-        error: kO
+        error: le
       })
     }
-    const xT = "staleBuild";
+    const XM = "staleBuild";
 
-    function XT(OO, DO, MO) {
-      const TO = {
-          failedSite: OO.site,
-          url: OO.url,
-          from: OO.from,
-          sameBuild: String(OO.from === DO),
-          reloadMs: String(Math.max(0, Date.now() - OO.at)),
-          wasmBuild: MO.wasm,
-          clientVersion: MO.client
+    function dM(ee, Pe, Ne) {
+      const Me = {
+          failedSite: ee.site,
+          url: ee.url,
+          from: ee.from,
+          sameBuild: String(ee.from === Pe),
+          reloadMs: String(Math.max(0, Date.now() - ee.at)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        SO = `reloaded into a newer build after ${OO.site} failed to load: ${OO.error}`;
-      return cD({
+        qe = `reloaded into a newer build after ${ee.site} failed to load: ${ee.error}`;
+      return GP({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: xT,
+        site: XM,
         fatal: !1,
-        message: SO,
-        details: TO
+        message: qe,
+        details: Me
       })
     }
   },
-  41585: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      h: () => HO,
-      i: () => IO
+  41545: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      f: () => ye,
+      g: () => Ye
     });
-    var TO = MO(41160);
-    const SO = {
+    var Me = Ne(41098);
+    const qe = {
       horizontal: 2,
       vertical: 2
     };
 
-    function HO(OO) {
-      return OO()
+    function ye(ee) {
+      return ee()
     }
 
-    function IO(OO, DO) {
-      return null === DO ? OO : {
-        horizontal: Math.min(OO.horizontal, DO.horizontal),
-        vertical: Math.min(OO.vertical, DO.vertical)
+    function Ye(ee, Pe) {
+      return null === Pe ? ee : {
+        horizontal: Math.min(ee.horizontal, Pe.horizontal),
+        vertical: Math.min(ee.vertical, Pe.vertical)
       }
     }
-    class uO {
-      constructor(OO, DO, MO, TO) {
-        let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = OO, this.signals = DO, this.clock = MO, this.onCeiling = TO, this.log = HO, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = OO => this.pacing() || this.held ? new Promise(((DO, MO) => {
+    class te {
+      constructor(ee, Pe, Ne, Me) {
+        let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ee, this.signals = Pe, this.clock = Ne, this.onCeiling = Me, this.log = ye, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ee => this.pacing() || this.held ? new Promise(((Pe, Ne) => {
           this.queue.push((() => {
-            let TO;
+            let Me;
             try {
-              TO = OO()
-            } catch (SO) {
-              TO = Promise.reject(SO)
+              Me = ee()
+            } catch (qe) {
+              Me = Promise.reject(qe)
             }
-            return TO.then(DO, MO)
+            return Me.then(Pe, Ne)
           })), this.pump()
-        })) : OO(), this.ceiling = OO ? {
-          ...SO
+        })) : ee(), this.ceiling = ee ? {
+          ...qe
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const OO = this.reachableTarget();
-        this.setCeiling(null !== OO && kO(SO, OO) ? null : {
-          ...SO
+        const ee = this.reachableTarget();
+        this.setCeiling(null !== ee && le(qe, ee) ? null : {
+          ...qe
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (OO ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ee ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(OO) {
+      setTarget(ee) {
         this.target = {
-          ...OO
+          ...ee
         }
       }
       distanceCeiling() {
@@ -1886,78 +1907,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: OO
+          generation: ee
         } = this;
-        return DO => OO !== this.generation ? new Promise((() => {})) : this.pace(DO)
+        return Pe => ee !== this.generation ? new Promise((() => {})) : this.pace(Pe)
       }
       check() {
         if (null === this.joinedAt) return;
-        const OO = this.clock.now(),
-          DO = OO - this.joinedAt,
-          MO = DO >= 36e4,
-          TO = MO ? !this.gcHigh() : this.calm();
-        DO >= 3e4 && this.signals.markBaseline(), OO - this.lastLogAt >= 3e4 && (this.lastLogAt = OO, this.logState(DO)), !this.loadsReleased && DO >= 18e4 && TO && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(DO/1e3)} s after the join`), this.drainBacklog());
+        const ee = this.clock.now(),
+          Pe = ee - this.joinedAt,
+          Ne = Pe >= 36e4,
+          Me = Ne ? !this.gcHigh() : this.calm();
+        Pe >= 3e4 && this.signals.markBaseline(), ee - this.lastLogAt >= 3e4 && (this.lastLogAt = ee, this.logState(Pe)), !this.loadsReleased && Pe >= 18e4 && Me && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Pe/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: SO
-        } = this, HO = this.reachableTarget(), IO = this.signals.sheds() > this.shedsAtJoin;
-        if (IO && null !== SO && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(DO/1e3)} s after the join`)), null !== SO && null !== HO && !IO && TO && DO >= 9e4 && OO - this.lastStepAt >= 3e4) {
-          var uO;
-          const TO = function(OO, DO) {
-            return OO.horizontal < DO.horizontal ? {
-              horizontal: OO.horizontal + 1,
-              vertical: OO.vertical
-            } : OO.vertical < DO.vertical ? {
-              horizontal: OO.horizontal,
-              vertical: OO.vertical + 1
+          ceiling: qe
+        } = this, ye = this.reachableTarget(), Ye = this.signals.sheds() > this.shedsAtJoin;
+        if (Ye && null !== qe && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Pe/1e3)} s after the join`)), null !== qe && null !== ye && !Ye && Me && Pe >= 9e4 && ee - this.lastStepAt >= 3e4) {
+          var te;
+          const Me = function(ee, Pe) {
+            return ee.horizontal < Pe.horizontal ? {
+              horizontal: ee.horizontal + 1,
+              vertical: ee.vertical
+            } : ee.vertical < Pe.vertical ? {
+              horizontal: ee.horizontal,
+              vertical: ee.vertical + 1
             } : null
-          }(SO, HO);
-          null === TO ? (this.lastStepAt = OO, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(DO/1e3)} s after the join`)) : (MO || (null !== (uO = this.signals.headroomBytes()) && void 0 !== uO ? uO : 1) > 0) && (this.lastStepAt = OO, this.rings++, this.setCeiling(kO(TO, HO) ? null : TO), this.log(`ring ${this.rings} up: render distance [${TO.horizontal}, ${TO.vertical}] of [${HO.horizontal}, ${HO.vertical}], ${Math.round(DO/1e3)} s after the join${MO?" (backstop)":""}`))
+          }(qe, ye);
+          null === Me ? (this.lastStepAt = ee, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Pe/1e3)} s after the join`)) : (Ne || (null !== (te = this.signals.headroomBytes()) && void 0 !== te ? te : 1) > 0) && (this.lastStepAt = ee, this.rings++, this.setCeiling(le(Me, ye) ? null : Me), this.log(`ring ${this.rings} up: render distance [${Me.horizontal}, ${Me.vertical}] of [${ye.horizontal}, ${ye.vertical}], ${Math.round(Pe/1e3)} s after the join${Ne?" (backstop)":""}`))
         }
-        var aO;
-        if (this.loadsReleased && (null === this.ceiling || IO)) return this.log(`done ${Math.round(DO/1e3)} s after the join: rings ${this.rings}`), null === (aO = this.stopCheck) || void 0 === aO || aO.call(this), void(this.stopCheck = null);
+        var se;
+        if (this.loadsReleased && (null === this.ceiling || Ye)) return this.log(`done ${Math.round(Pe/1e3)} s after the join: rings ${this.rings}`), null === (se = this.stopCheck) || void 0 === se || se.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var OO;
-        null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ee;
+        null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(OO) {
-        const DO = this.signals.gc(),
-          MO = this.signals.headroomBytes(),
-          SO = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(OO/1e3)} s: rings ${this.rings}, ceiling ${SO}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===DO?"-":DO.full30s}${!0===(null===DO||void 0===DO?void 0:DO.high)?" high":""}, headroom ` + (null === MO ? "-" : `${Math.round(MO/TO.d)} MiB`))
+      logState(ee) {
+        const Pe = this.signals.gc(),
+          Ne = this.signals.headroomBytes(),
+          qe = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ee/1e3)} s: rings ${this.rings}, ceiling ${qe}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Pe?"-":Pe.full30s}${!0===(null===Pe||void 0===Pe?void 0:Pe.high)?" high":""}, headroom ` + (null === Ne ? "-" : `${Math.round(Ne/Me.d)} MiB`))
       }
       snapshot() {
-        var OO, DO;
+        var ee, Pe;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (OO = null === (DO = this.ceiling) || void 0 === DO ? void 0 : DO.horizontal) && void 0 !== OO ? OO : -1,
+          rampCeiling: null !== (ee = null === (Pe = this.ceiling) || void 0 === Pe ? void 0 : Pe.horizontal) && void 0 !== ee ? ee : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const OO = this.signals.gc();
-        return null === OO || OO.full30s <= 1 && !OO.high
+        const ee = this.signals.gc();
+        return null === ee || ee.full30s <= 1 && !ee.high
       }
       gcHigh() {
-        var OO;
-        return !0 === (null === (OO = this.signals.gc()) || void 0 === OO ? void 0 : OO.high)
+        var ee;
+        return !0 === (null === (ee = this.signals.gc()) || void 0 === ee ? void 0 : ee.high)
       }
-      setCeiling(OO) {
-        this.ceiling = OO, this.onCeiling(null === OO ? null : {
-          ...OO
+      setCeiling(ee) {
+        this.ceiling = ee, this.onCeiling(null === ee ? null : {
+          ...ee
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var OO, DO, MO;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = null, null !== this.ceiling && (DO = this.ceiling, MO = SO, DO.horizontal === MO.horizontal && DO.vertical === MO.vertical) || this.setCeiling({
-          ...SO
+        var ee, Pe, Ne;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = null, null !== this.ceiling && (Pe = this.ceiling, Ne = qe, Pe.horizontal === Ne.horizontal && Pe.vertical === Ne.vertical) || this.setCeiling({
+          ...qe
         })
       }
       drainBacklog() {
@@ -1968,105 +1989,105 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const OO = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!OO || 0 === this.running);) {
+        const ee = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ee || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const OO = this.clock.now();
-            if (this.pressureSince ??= OO, OO - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ee = this.clock.now();
+            if (this.pressureSince ??= ee, ee - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const OO = this.queue.shift();
-          if (void 0 === OO) return;
-          this.start(OO)
+          const ee = this.queue.shift();
+          if (void 0 === ee) return;
+          this.start(ee)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var OO;
-        null === (OO = this.stopPump) || void 0 === OO || OO.call(this), this.stopPump = null
+        var ee;
+        null === (ee = this.stopPump) || void 0 === ee || ee.call(this), this.stopPump = null
       }
-      start(OO) {
+      start(ee) {
         this.running++;
         const {
-          generation: DO
+          generation: Pe
         } = this;
-        let MO = !1,
-          TO = null;
-        const SO = () => {
-          var OO;
-          MO || (MO = !0, null === (OO = TO) || void 0 === OO || OO(), DO === this.generation && (this.running--, this.pump()))
+        let Ne = !1,
+          Me = null;
+        const qe = () => {
+          var ee;
+          Ne || (Ne = !0, null === (ee = Me) || void 0 === ee || ee(), Pe === this.generation && (this.running--, this.pump()))
         };
-        TO = this.clock.after(1e4, SO), OO().finally(SO)
+        Me = this.clock.after(1e4, qe), ee().finally(qe)
       }
     }
 
-    function kO(OO, DO) {
-      return DO.horizontal <= OO.horizontal && DO.vertical <= OO.vertical
+    function le(ee, Pe) {
+      return Pe.horizontal <= ee.horizontal && Pe.vertical <= ee.vertical
     }
   },
-  41525: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      f: () => SO,
-      i: () => IO,
-      k: () => kO
+  41482: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      e: () => qe,
+      f: () => Ye,
+      j: () => le
     });
-    var TO = MO(7740);
-    const SO = 3e4,
-      HO = 900;
+    var Me = Ne(7850);
+    const qe = 3e4,
+      ye = 900;
 
-    function IO(OO, DO) {
-      const MO = null === OO ? 0 : DO - OO;
-      return MO <= HO ? MO : 0
+    function Ye(ee, Pe) {
+      const Ne = null === ee ? 0 : Pe - ee;
+      return Ne <= ye ? Ne : 0
     }
-    class uO {
-      constructor(OO) {
-        this.xL = OO, this.waitedMs = 0, this.lastMs = null
+    class te {
+      constructor(ee) {
+        this.Tx = ee, this.waitedMs = 0, this.lastMs = null
       }
-      frame(OO, DO) {
-        return !!DO || (this.waitedMs += IO(this.lastMs, OO), this.lastMs = OO, !(this.waitedMs < SO) && (this.xL(), !0))
+      frame(ee, Pe) {
+        return !!Pe || (this.waitedMs += Ye(this.lastMs, ee), this.lastMs = ee, !(this.waitedMs < qe) && (this.Tx(), !0))
       }
     }
 
-    function kO(OO, DO) {
-      return 0 === (OO & TO.W.ChunkRequested) ? "no_chunk_request" : 0 === (OO & TO.W.ChunkStored) ? "chunk_not_stored" : 0 === (OO & TO.W.MeshLanded) ? "not_meshed" : null === DO ? "no_frame_drawn" : 0 === DO.terrainParts ? "no_terrain_parts" : DO.terrainCompiling > 0 ? "terrain_compiling" : DO.terrainOpaque + DO.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function le(ee, Pe) {
+      return 0 === (ee & Me.Z.ChunkRequested) ? "no_chunk_request" : 0 === (ee & Me.Z.ChunkStored) ? "chunk_not_stored" : 0 === (ee & Me.Z.MeshLanded) ? "not_meshed" : null === Pe ? "no_frame_drawn" : 0 === Pe.terrainParts ? "no_terrain_parts" : Pe.terrainCompiling > 0 ? "terrain_compiling" : Pe.terrainOpaque + Pe.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  41517: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => kO,
-      f: () => IO,
-      j: () => LO,
-      n: () => QO,
-      p: () => aO
+  41478: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      c: () => Ye,
+      d: () => xe,
+      e: () => Qe,
+      g: () => se
     });
-    var TO = MO(854),
-      SO = MO(41525);
-    const HO = ["view", "startup", "skipped"];
+    var Me = Ne(916),
+      qe = Ne(41482);
+    const ye = ["view", "startup", "skipped"];
 
-    function IO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO;
-      return 0 === OO.clientWidth || 0 === OO.clientHeight || 0 === DO.width || 0 === DO.height
+    function Ye(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+      return 0 === ee.clientWidth || 0 === ee.clientHeight || 0 === Pe.width || 0 === Pe.height
     }
 
-    function uO(OO) {
-      if (null === OO) return "none";
-      const [DO, MO, TO, SO] = OO, HO = [
-        ["link", DO],
-        ["terrain", MO],
-        ["held", TO],
-        ["other", SO]
+    function te(ee) {
+      if (null === ee) return "none";
+      const [Pe, Ne, Me, qe] = ee, ye = [
+        ["link", Pe],
+        ["terrain", Ne],
+        ["held", Me],
+        ["other", qe]
       ];
-      let IO = "none",
-        uO = 0;
-      for (const [kO, aO] of HO) aO > uO && (IO = kO, uO = aO);
-      return IO
+      let Ye = "none",
+        te = 0;
+      for (const [le, se] of ye) se > te && (Ye = le, te = se);
+      return Ye
     }
-    class kO {
-      constructor(OO) {
-        this.gap = OO, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class le {
+      constructor(ee) {
+        this.gap = ee, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2075,366 +2096,366 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(OO, DO) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = OO, DO || this.pageShown(OO))
+      playerChunk(ee, Pe) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ee, Pe || this.pageShown(ee))
       }
-      pageShown(OO) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = OO, this.gap.restart(OO))
+      pageShown(ee) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = ee, this.gap.restart(ee))
       }
-      animationFrame(OO, DO, MO) {
-        !this.open || null === this.visibleFromMs || OO <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === DO ? this.gap.paced() : "skipped" === DO ? this.undrawn.skipped++ : "none" === DO && this.undrawn[MO ? "startup" : "view"]++)
+      animationFrame(ee, Pe, Ne) {
+        !this.open || null === this.visibleFromMs || ee <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Pe ? this.gap.paced() : "skipped" === Pe ? this.undrawn.skipped++ : "none" === Pe && this.undrawn[Ne ? "startup" : "view"]++)
       }
-      frame(OO) {
-        this.open && (this.drawnMs += (0, SO.i)(this.lastFrameMs, OO), this.lastFrameMs = OO, this.frames++)
+      frame(ee) {
+        this.open && (this.drawnMs += (0, qe.f)(this.lastFrameMs, ee), this.lastFrameMs = ee, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(OO, DO) {
+      end(ee, Pe) {
         if (null === this.chunkAtMs || this.over) return null;
-        if (this.over = !0, "ad" === OO) return this.gap.stop(), null;
-        const MO = null === this.visibleFromMs ? null : this.gap.words(!1, DO);
+        if (this.over = !0, "ad" === ee) return this.gap.stop(), null;
+        const Ne = null === this.visibleFromMs ? null : this.gap.words(!1, Pe);
         return this.gap.stop(), {
-          end: OO,
-          waitedMs: Math.max(DO - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(DO - this.visibleFromMs, 0),
+          end: ee,
+          waitedMs: Math.max(Pe - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Pe - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: MO
+          page: Ne
         }
       }
     }
 
-    function aO(OO) {
-      return OO < 5e3 ? "brief" : OO < 15e3 ? "short" : OO < 6e4 ? "long" : "very_long"
+    function se(ee) {
+      return ee < 5e3 ? "brief" : ee < 15e3 ? "short" : ee < 6e4 ? "long" : "very_long"
     }
 
-    function QO(OO, DO) {
-      var MO, TO;
-      const SO = [...null === OO.page ? [] : OO.page.split(" "), ...HO.filter((DO => OO.undrawn[DO] > 0)).map((OO => `undrawn:${OO}`)), ...DO.canvasEmpty ? ["canvas:empty"] : []];
-      return LO([
-        ["", `first view unshown, ${DO.cause}, ended ${OO.end}`],
-        [", ", 0 === OO.visibleMs ? "visible none" : `visible ${aO(OO.visibleMs)}`],
-        [", ", 0 === OO.frames ? "no frames" : `drew ${aO(OO.drawnMs)}`], ...SO.map(((OO, DO) => [0 === DO ? ", " : " ", OO])), [", ", `waited ${aO(OO.waitedMs)}`],
-        [", ", DO.bound ? "bound" : "unbound"], ...DO.preload ? [
+    function Qe(ee, Pe) {
+      var Ne, Me;
+      const qe = [...null === ee.page ? [] : ee.page.split(" "), ...ye.filter((Pe => ee.undrawn[Pe] > 0)).map((ee => `undrawn:${ee}`)), ...Pe.canvasEmpty ? ["canvas:empty"] : []];
+      return xe([
+        ["", `first view unshown, ${Pe.cause}, ended ${ee.end}`],
+        [", ", 0 === ee.visibleMs ? "visible none" : `visible ${se(ee.visibleMs)}`],
+        [", ", 0 === ee.frames ? "no frames" : `drew ${se(ee.drawnMs)}`], ...qe.map(((ee, Pe) => [0 === Pe ? ", " : " ", ee])), [", ", `waited ${se(ee.waitedMs)}`],
+        [", ", Pe.bound ? "bound" : "unbound"], ...Pe.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", DO.startupLoaded ? "startup in" : "startup out"],
-        [", ", DO.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${uO(DO.wait)}${(null!==(MO=null===(TO=DO.wait)||void 0===TO?void 0:TO[4])&&void 0!==MO?MO:0)>0?" gapped":""}`]
+        [", ", Pe.startupLoaded ? "startup in" : "startup out"],
+        [", ", Pe.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${te(Pe.wait)}${(null!==(Ne=null===(Me=Pe.wait)||void 0===Me?void 0:Me[4])&&void 0!==Ne?Ne:0)>0?" gapped":""}`]
       ])
     }
 
-    function LO(OO) {
-      let DO = "";
-      for (const [MO, SO] of OO) {
-        const OO = DO + MO + SO;
-        if (OO.length > TO.sb) break;
-        DO = OO
+    function xe(ee) {
+      let Pe = "";
+      for (const [Ne, qe] of ee) {
+        const ee = Pe + Ne + qe;
+        if (ee.length > Me.qb) break;
+        Pe = ee
       }
-      return DO
+      return Pe
     }
   },
-  41535: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO,
-      i: () => XO,
-      l: () => PO,
-      p: () => xO,
-      s: () => gO,
-      u: () => zO,
-      v: () => QO,
-      w: () => LO,
-      x: () => EO
+  41496: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me,
+      f: () => He,
+      i: () => he,
+      j: () => ue,
+      k: () => Re,
+      l: () => Le,
+      n: () => Qe,
+      o: () => xe,
+      r: () => me
     });
-    class TO extends Error {
-      constructor(OO) {
-        super(`the join's code did not load: ${OO instanceof Error?OO.message:String(OO)}`, {
-          cause: OO
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === OO || void 0 === OO ? void 0 : OO.request
+    class Me extends Error {
+      constructor(ee) {
+        super(`the join's code did not load: ${ee instanceof Error?ee.message:String(ee)}`, {
+          cause: ee
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ee || void 0 === ee ? void 0 : ee.request
       }
     }
-    let SO = null,
-      HO = null,
-      IO = null;
-    const uO = [];
-    let kO = null;
+    let qe = null,
+      ye = null,
+      Ye = null;
+    const te = [];
+    let le = null;
 
-    function aO(OO, DO) {
+    function se(ee, Pe) {
       try {
-        OO(DO)
-      } catch (MO) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", MO)
+        ee(Pe)
+      } catch (Ne) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ne)
       }
     }
 
-    function QO() {
-      return kO
+    function Qe() {
+      return le
     }
 
-    function LO(OO) {
-      null === kO ? uO.push(OO) : aO(OO, kO)
+    function xe(ee) {
+      null === le ? te.push(ee) : se(ee, le)
     }
 
-    function gO(OO) {
-      return SO ??= Promise.all([MO.e(104), MO.e(139), MO.e(219), MO.e(110), MO.e(262), MO.e(296), MO.e(137), MO.e(315), MO.e(132), MO.e(350), MO.e(294), MO.e(351), MO.e(115), MO.e(116), MO.e(265), MO.e(61), MO.e(128), MO.e(361), MO.e(337), MO.e(168), MO.e(314), MO.e(353), MO.e(84)]).then((() => MO(46429))).then((DO => {
-        DO.loadAudio(OO), kO = DO;
-        for (const OO of uO.splice(0)) aO(OO, DO);
-        return DO
-      })).catch((OO => {
-        throw SO = null, OO
-      })), SO
+    function Re(ee) {
+      return qe ??= Promise.all([Ne.e(104), Ne.e(139), Ne.e(219), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(315), Ne.e(132), Ne.e(351), Ne.e(294), Ne.e(352), Ne.e(115), Ne.e(116), Ne.e(264), Ne.e(61), Ne.e(128), Ne.e(363), Ne.e(337), Ne.e(354), Ne.e(168), Ne.e(314), Ne.e(355), Ne.e(84)]).then((() => Ne(46231))).then((Pe => {
+        Pe.loadAudio(ee), le = Pe;
+        for (const ee of te.splice(0)) se(ee, Pe);
+        return Pe
+      })).catch((ee => {
+        throw qe = null, ee
+      })), qe
     }
-    async function zO(OO, DO) {
+    async function Le(ee, Pe) {
       try {
-        const MO = await gO(OO);
-        await MO.loadClientGame(DO)
-      } catch (MO) {
-        throw new TO(MO)
+        const Ne = await Re(ee);
+        await Ne.loadClientGame(Pe)
+      } catch (Ne) {
+        throw new Me(Ne)
       }
     }
 
-    function EO(OO, DO) {
-      HO = {
-        running: OO,
-        shell: DO
+    function me(ee, Pe) {
+      ye = {
+        running: ee,
+        shell: Pe
       }
     }
 
-    function PO() {
-      return IO
+    function he() {
+      return Ye
     }
-    async function xO(OO) {
-      const DO = HO;
-      if ((null === DO || void 0 === DO ? void 0 : DO.running) !== OO) throw new Error("the core's session has ended");
-      const MO = await gO(DO.shell.audio).catch((OO => {
-        throw new TO(OO)
+    async function ue(ee) {
+      const Pe = ye;
+      if ((null === Pe || void 0 === Pe ? void 0 : Pe.running) !== ee) throw new Error("the core's session has ended");
+      const Ne = await Re(Pe.shell.audio).catch((ee => {
+        throw new Me(ee)
       }));
-      if (null !== IO) return IO;
-      if (HO !== DO || OO.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (IO = MO.startGameHost(OO, DO.shell), null === IO) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return IO
+      if (null !== Ye) return Ye;
+      if (ye !== Pe || ee.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Ye = Ne.startGameHost(ee, Pe.shell), null === Ye) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Ye
     }
 
-    function XO() {
-      null !== IO && (null !== kO ? kO.endGameHost(IO) : IO.closeGame()), IO = null, HO = null
+    function He() {
+      null !== Ye && (null !== le ? le.endGameHost(Ye) : Ye.closeGame()), Ye = null, ye = null
     }
   },
-  41539: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO,
-      d: () => HO,
-      e: () => IO,
-      g: () => SO,
-      i: () => zO,
-      j: () => QO,
-      l: () => kO,
-      p: () => gO,
-      t: () => LO,
-      v: () => uO
+  41503: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => se,
+      f: () => ye,
+      h: () => Ye,
+      k: () => qe,
+      o: () => Le,
+      r: () => Qe,
+      s: () => le,
+      v: () => Re,
+      x: () => xe,
+      y: () => te
     });
-    var TO = MO(2464);
-    const SO = new Uint8Array([12]),
-      HO = 2e3,
-      IO = 257;
+    var Me = Ne(2506);
+    const qe = new Uint8Array([12]),
+      ye = 2e3,
+      Ye = 257;
 
-    function uO(OO) {
-      const DO = new Uint8Array(4);
-      return new DataView(DO.buffer).setUint32(0, OO, !0), DO
+    function te(ee) {
+      const Pe = new Uint8Array(4);
+      return new DataView(Pe.buffer).setUint32(0, ee, !0), Pe
     }
-    class kO extends Error {
+    class le extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class aO extends Error {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          SO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(OO), this.stage = DO, this.code = MO, this.serverText = TO, this.socketOpened = SO, this.name = "JoinError"
+    class se extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ee), this.stage = Pe, this.code = Ne, this.serverText = Me, this.socketOpened = qe, this.name = "JoinError"
       }
     }
-    class QO extends Error {
-      constructor(OO) {
-        super(OO), this.final = !0, this.name = "ResumeRefusedError"
+    class Qe extends Error {
+      constructor(ee) {
+        super(ee), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class LO extends Error {
-      constructor(OO) {
-        super((0, TO.e)(OO), {
-          cause: OO
+    class xe extends Error {
+      constructor(ee) {
+        super((0, Me.d)(ee), {
+          cause: ee
         }), this.name = "TrafficCheckError"
       }
     }
-    class gO extends Error {
-      constructor(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(OO, {
-          cause: MO
-        }), this.networkLost = DO, this.httpStatus = TO, this.name = "SeatRequestError"
+    class Re extends Error {
+      constructor(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(ee, {
+          cause: Ne
+        }), this.networkLost = Pe, this.httpStatus = Me, this.name = "SeatRequestError"
       }
     }
-    class zO extends Error {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(OO), this.code = DO, this.serverText = MO, this.name = "MatchmakeError"
+    class Le extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ee), this.code = Pe, this.serverText = Ne, this.name = "MatchmakeError"
       }
     }
   },
-  41548: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xO,
-      i: () => XO,
-      h: () => PO
+  41508: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ue,
+      i: () => He,
+      h: () => he
     });
-    var TO = MO(4832),
-      SO = MO(3396),
-      HO = MO(12880),
-      IO = MO(9472),
-      uO = MO(41557);
-    const kO = {
+    var Me = Ne(4915),
+      qe = Ne(3465),
+      ye = Ne(12978),
+      Ye = Ne(9605),
+      te = Ne(41517);
+    const le = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      aO = {
+      se = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function QO(OO, DO) {
-      if (OO instanceof IO.g) return {
-        at: kO[DO],
+    function Qe(ee, Pe) {
+      if (ee instanceof Ye.d) return {
+        at: le[Pe],
         code: 0
       };
-      const MO = (0, HO.g)(OO),
-        TO = "number" === typeof MO ? MO : 0;
-      return null !== (0, uO.g)(TO).name ? {
+      const Ne = (0, ye.d)(ee),
+        Me = "number" === typeof Ne ? Ne : 0;
+      return null !== (0, te.i)(Me).name ? {
         at: "refused",
-        code: TO
+        code: Me
       } : {
-        at: aO[DO],
-        code: TO
+        at: se[Pe],
+        code: Me
       }
     }
-    var LO = MO(41539),
-      gO = MO(41560);
-    const zO = "seat reservation expired.",
-      EO = "early_leave";
+    var xe = Ne(41503),
+      Re = Ne(41522);
+    const Le = "seat reservation expired.",
+      me = "early_leave";
 
-    function PO(OO) {
-      if (OO instanceof IO.g) return "expected";
-      if (OO instanceof LO.p) return OO.networkLost ? "expected" : "unrecognised";
-      if (OO instanceof LO.c) {
-        if ("closed" === OO.stage && (0 === OO.code || (0, SO.g)(OO.code))) return "expected";
-        if ("roomError" === OO.stage && (OO.serverText === zO || OO.serverText === EO)) return "expected"
+    function he(ee) {
+      if (ee instanceof Ye.d) return "expected";
+      if (ee instanceof xe.v) return ee.networkLost ? "expected" : "unrecognised";
+      if (ee instanceof xe.d) {
+        if ("closed" === ee.stage && (0 === ee.code || (0, qe.f)(ee.code))) return "expected";
+        if ("roomError" === ee.stage && (ee.serverText === Le || ee.serverText === me)) return "expected"
       }
-      return OO instanceof LO.c || OO instanceof LO.i ? null === (0, uO.g)(OO.code).name ? "unrecognised" : "known" : (0, TO.g)(OO) ? "expected" : OO instanceof LO.t || OO instanceof gO.d ? "known" : "unrecognised"
+      return ee instanceof xe.d || ee instanceof xe.o ? null === (0, te.i)(ee.code).name ? "unrecognised" : "known" : (0, Me.g)(ee) ? "expected" : ee instanceof xe.x || ee instanceof Re.b ? "known" : "unrecognised"
     }
 
-    function xO(OO) {
-      return OO instanceof IO.g ? "timedOut" : "expected" !== PO(OO) || (0, TO.g)(OO) || OO instanceof LO.c && 1001 === OO.code ? void 0 : "failed"
+    function ue(ee) {
+      return ee instanceof Ye.d ? "timedOut" : "expected" !== he(ee) || (0, Me.g)(ee) || ee instanceof xe.d && 1001 === ee.code ? void 0 : "failed"
     }
 
-    function XO(OO) {
-      return OO instanceof LO.c && "attach" !== OO.stage ? QO(OO, "closed" !== OO.stage || OO.socketOpened ? "socket" : "socket_unopened") : OO instanceof LO.p ? {
+    function He(ee) {
+      return ee instanceof xe.d && "attach" !== ee.stage ? Qe(ee, "closed" !== ee.stage || ee.socketOpened ? "socket" : "socket_unopened") : ee instanceof xe.v ? {
         at: "seat_lost",
-        code: OO.httpStatus
-      } : OO instanceof LO.i || OO instanceof IO.g ? QO(OO, OO instanceof IO.g ? OO.leg : "seat") : void 0
+        code: ee.httpStatus
+      } : ee instanceof xe.o || ee instanceof Ye.d ? Qe(ee, ee instanceof Ye.d ? ee.leg : "seat") : void 0
     }
   },
-  41564: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => QO,
-      f: () => gO,
-      i: () => LO
+  41530: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe,
+      g: () => Re,
+      j: () => xe
     });
-    var TO = MO(27);
-    const SO = "wasmJoinWarm",
-      HO = 8,
-      IO = 64;
+    var Me = Ne(37);
+    const qe = "wasmJoinWarm",
+      ye = 8,
+      Ye = 64;
 
-    function uO(OO) {
-      return "number" === typeof OO && Number.isInteger(OO) && OO >= 0 && OO <= 4294967295
+    function te(ee) {
+      return "number" === typeof ee && Number.isInteger(ee) && ee >= 0 && ee <= 4294967295
     }
 
-    function kO(OO) {
-      if ("object" !== typeof OO || null === OO) return !1;
+    function le(ee) {
+      if ("object" !== typeof ee || null === ee) return !1;
       const {
-        game: DO,
-        codes: MO
-      } = OO;
-      return "string" === typeof DO && "" !== DO && Array.isArray(MO) && MO.every(uO)
+        game: Pe,
+        codes: Ne
+      } = ee;
+      return "string" === typeof Pe && "" !== Pe && Array.isArray(Ne) && Ne.every(te)
     }
 
-    function aO(OO) {
-      const DO = OO.getItem(SO);
-      return Array.isArray(DO) ? DO.filter(kO).slice(0, HO) : []
+    function se(ee) {
+      const Pe = ee.getItem(qe);
+      return Array.isArray(Pe) ? Pe.filter(le).slice(0, ye) : []
     }
 
-    function QO(OO) {
-      var DO;
-      const MO = aO(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TO.g),
-        SO = null === OO ? MO[0] : MO.find((DO => DO.game === OO));
-      return Uint32Array.from(null !== (DO = null === SO || void 0 === SO ? void 0 : SO.codes.slice(0, IO)) && void 0 !== DO ? DO : [])
+    function Qe(ee) {
+      var Pe;
+      const Ne = se(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me.k),
+        qe = null === ee ? Ne[0] : Ne.find((Pe => Pe.game === ee));
+      return Uint32Array.from(null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.codes.slice(0, Ye)) && void 0 !== Pe ? Pe : [])
     }
 
-    function LO() {
-      var OO, DO;
-      return null !== (OO = null === (DO = aO(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TO.g)[0]) || void 0 === DO ? void 0 : DO.game) && void 0 !== OO ? OO : null
+    function xe() {
+      var ee, Pe;
+      return null !== (ee = null === (Pe = se(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Me.k)[0]) || void 0 === Pe ? void 0 : Pe.game) && void 0 !== ee ? ee : null
     }
 
-    function gO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : TO.g;
-      const kO = Array.from(DO).filter(uO).slice(0, IO);
-      if ("" === OO || 0 === kO.length) return;
-      const QO = aO(MO).filter((DO => DO.game !== OO));
-      MO.setItem(SO, [{
-        game: OO,
-        codes: kO
-      }, ...QO].slice(0, HO))
+    function Re(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.k;
+      const le = Array.from(Pe).filter(te).slice(0, Ye);
+      if ("" === ee || 0 === le.length) return;
+      const Qe = se(Ne).filter((Pe => Pe.game !== ee));
+      Ne.setItem(qe, [{
+        game: ee,
+        codes: le
+      }, ...Qe].slice(0, ye))
     }
   },
-  41583: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => aO,
-      d: () => QO,
-      e: () => EO,
-      g: () => gO
+  41541: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se,
+      d: () => Qe,
+      h: () => me,
+      j: () => Re
     });
-    var TO = MO(3338),
-      SO = MO(7734),
-      HO = MO(41585),
-      IO = MO(41589),
-      uO = MO(41598),
-      kO = MO(41164);
-    const aO = 395,
-      QO = 2147483648,
-      LO = new Uint8Array(0);
-    class gO extends Error {
+    var Me = Ne(3402),
+      qe = Ne(7847),
+      ye = Ne(41545),
+      Ye = Ne(41553),
+      te = Ne(41555),
+      le = Ne(41100);
+    const se = 395,
+      Qe = 2147483648,
+      xe = new Uint8Array(0);
+    class Re extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class zO extends Error {
+    class Le extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class EO {
-      constructor(OO, DO, MO) {
-        var TO, SO, uO, kO, aO;
-        let QO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = OO, this.onFailure = MO, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.LL = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1;
-        const LO = null !== (TO = QO.pace) && void 0 !== TO ? TO : HO.h,
-          gO = null !== (SO = QO.fetchFile) && void 0 !== SO ? SO : OO => (0, IO.f)(OO);
-        this.fetchFile = OO => LO((() => gO(OO))), this.build = (OO, MO) => LO((() => DO(OO, MO))), this.onWritten = null !== (uO = QO.onWritten) && void 0 !== uO ? uO : null, this.onTaken = null !== (kO = QO.onTaken) && void 0 !== kO ? kO : null, this.onPackFileFailed = null !== (aO = QO.onPackFileFailed) && void 0 !== aO ? aO : null, this.startupLeft = new Set(OO.startup);
-        for (const HO of OO.startup) this.request(HO)
+    class me {
+      constructor(ee, Pe, Ne) {
+        var Me, qe, te, le, se;
+        let Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ee, this.onFailure = Ne, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.Ax = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1;
+        const xe = null !== (Me = Qe.pace) && void 0 !== Me ? Me : ye.f,
+          Re = null !== (qe = Qe.fetchFile) && void 0 !== qe ? qe : ee => (0, Ye.i)(ee);
+        this.fetchFile = ee => xe((() => Re(ee))), this.build = (ee, Ne) => xe((() => Pe(ee, Ne))), this.onWritten = null !== (te = Qe.onWritten) && void 0 !== te ? te : null, this.onTaken = null !== (le = Qe.onTaken) && void 0 !== le ? le : null, this.onPackFileFailed = null !== (se = Qe.onPackFileFailed) && void 0 !== se ? se : null, this.startupLeft = new Set(ee.startup);
+        for (const ye of ee.startup) this.request(ye)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2454,440 +2475,443 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(OO) {
-        return this.drawn.get(OO)
+      drawnUrl(ee) {
+        return this.drawn.get(ee)
       }
-      request(OO) {
-        const DO = this.pending.get(OO);
-        if (!0 === (null === DO || void 0 === DO ? void 0 : DO.ask)) return;
-        const MO = this.AL(OO, !0);
-        MO.recheck = void 0 !== DO;
-        const TO = this.drawn.get(OO);
-        if (void 0 !== TO) return MO.held = !0, MO.recheck = !0, void this.fetch(OO, MO, TO);
-        this.fetchWanted(OO, MO)
+      request(ee) {
+        const Pe = this.pending.get(ee);
+        if (!0 === (null === Pe || void 0 === Pe ? void 0 : Pe.ask)) return;
+        const Ne = this.bx(ee, !0);
+        Ne.recheck = void 0 !== Pe;
+        const Me = this.drawn.get(ee);
+        if (void 0 !== Me) return Ne.held = !0, Ne.recheck = !0, void this.fetch(ee, Ne, Me);
+        this.fetchWanted(ee, Ne)
       }
       async refresh() {
-        const OO = ++this.refreshes,
-          DO = new Set;
-        for (const HO of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const OO of HO) 0 === (OO & IO.c) && DO.add(OO);
-        const MO = [...DO];
-        let TO;
+        const ee = ++this.refreshes,
+          Pe = new Set;
+        for (const ye of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ee of ye) 0 === (ee & Ye.e) && Pe.add(ee);
+        const Ne = [...Pe];
+        let Me;
         try {
-          TO = await Promise.all(MO.map((OO => this.wanted(OO))))
+          Me = await Promise.all(Ne.map((ee => this.wanted(ee))))
         } catch {
           return null
         }
-        if (OO !== this.refreshes) return null;
-        const SO = {
+        if (ee !== this.refreshes) return null;
+        const qe = {
           resent: 0,
           refetched: 0,
-          delivered: MO.filter((OO => this.drawn.has(OO))).length
+          delivered: Ne.filter((ee => this.drawn.has(ee))).length
         };
-        return MO.forEach(((OO, DO) => {
+        return Ne.forEach(((ee, Pe) => {
           const {
-            url: MO,
-            inPlaceOf: HO
-          } = TO[DO], IO = this.pending.get(OO);
-          if (void 0 !== IO) {
-            if (IO.held || void 0 === IO.url) return void(IO.recheck = !0);
-            if (IO.url === MO) return;
-            SO.refetched++;
-            const DO = this.AL(OO, IO.ask);
-            return DO.recheck = IO.recheck, void this.fetch(OO, DO, MO, HO)
+            url: Ne,
+            inPlaceOf: ye
+          } = Me[Pe], Ye = this.pending.get(ee);
+          if (void 0 !== Ye) {
+            if (Ye.held || void 0 === Ye.url) return void(Ye.recheck = !0);
+            if (Ye.url === Ne) return;
+            qe.refetched++;
+            const Pe = this.bx(ee, Ye.ask);
+            return Pe.recheck = Ye.recheck, void this.fetch(ee, Pe, Ne, ye)
           }
-          const uO = this.written.get(OO);
-          void 0 === uO ? this.drawn.get(OO) !== (null !== MO && void 0 !== MO ? MO : void 0) && (SO.resent++, this.fetch(OO, this.AL(OO, !1), MO, HO)) : uO.url !== (null !== MO && void 0 !== MO ? MO : "") && (uO.attempt.recheck = !0)
-        })), SO
+          const te = this.written.get(ee);
+          void 0 === te ? this.drawn.get(ee) !== (null !== Ne && void 0 !== Ne ? Ne : void 0) && (qe.resent++, this.fetch(ee, this.bx(ee, !1), Ne, ye)) : te.url !== (null !== Ne && void 0 !== Ne ? Ne : "") && (te.attempt.recheck = !0)
+        })), qe
       }
-      taken(OO, DO) {
-        const MO = new Set,
-          TO = new Set;
-        for (const SO of Array.from(DO)) 0 === (SO & QO) ? MO.add(SO) : TO.add((SO & ~QO) >>> 0);
-        for (const [SO, HO] of this.written) HO.seq > OO || (this.written.delete(SO), MO.has(HO.seq) ? this.refusedFile(SO, HO) : this.takenFile(SO, HO, !HO.empty && !TO.has(HO.seq)))
+      taken(ee, Pe) {
+        const Ne = new Set,
+          Me = new Set;
+        for (const qe of Array.from(Pe)) 0 === (qe & Qe) ? Ne.add(qe) : Me.add((qe & ~Qe) >>> 0);
+        for (const [qe, ye] of this.written) ye.seq > ee || (this.written.delete(qe), Ne.has(ye.seq) ? this.refusedFile(qe, ye) : this.takenFile(qe, ye, !ye.empty && !Me.has(ye.seq)))
       }
-      takenFile(OO, DO, MO) {
+      takenFile(ee, Pe, Ne) {
         const {
-          attempt: TO
-        } = DO;
-        if (MO) {
-          var SO;
-          this.drawn.set(OO, DO.url), this.undrawn.delete(OO), void 0 !== TO.inPlaceOf ? this.refusedPack.set(OO, TO.inPlaceOf) : TO.held || this.refusedPack.delete(OO), null === (SO = this.onTaken) || void 0 === SO || SO.call(this, OO, !0);
-          const MO = this.pending.get(OO);
-          if (!0 === (null === MO || void 0 === MO ? void 0 : MO.held) && MO.url !== DO.url) {
-            const MO = this.AL(OO, !0);
-            MO.held = !0, MO.recheck = !0, this.fetch(OO, MO, DO.url)
+          attempt: Me
+        } = Pe;
+        if (Ne) {
+          var qe;
+          this.drawn.set(ee, Pe.url), this.undrawn.delete(ee), void 0 !== Me.inPlaceOf ? this.refusedPack.set(ee, Me.inPlaceOf) : Me.held || this.refusedPack.delete(ee), null === (qe = this.onTaken) || void 0 === qe || qe.call(this, ee, !0);
+          const Ne = this.pending.get(ee);
+          if (!0 === (null === Ne || void 0 === Ne ? void 0 : Ne.held) && Ne.url !== Pe.url) {
+            const Ne = this.bx(ee, !0);
+            Ne.held = !0, Ne.recheck = !0, this.fetch(ee, Ne, Pe.url)
           }
         } else {
-          var HO;
-          this.drawn.has(OO) || this.undrawn.add(OO), null === (HO = this.onTaken) || void 0 === HO || HO.call(this, OO, !1)
+          var ye;
+          this.drawn.has(ee) || this.undrawn.add(ee), null === (ye = this.onTaken) || void 0 === ye || ye.call(this, ee, !1)
         }
-        TO.recheck && this.resendIfChanged(OO)
+        Me.recheck && this.resendIfChanged(ee)
       }
-      refusedFile(OO, DO) {
-        var MO, TO;
-        if (null === (MO = this.onTaken) || void 0 === MO || MO.call(this, OO, !1), this.refusedPack.set(OO, DO.url), this.pending.has(OO)) return void(null === (TO = this.onPackFileFailed) || void 0 === TO || TO.call(this, OO, PO(DO.url)));
-        const SO = this.AL(OO, DO.attempt.ask);
-        SO.recheck = DO.attempt.recheck, this.afterRefusal(OO, SO, DO.url)
+      refusedFile(ee, Pe) {
+        var Ne, Me;
+        if (null === (Ne = this.onTaken) || void 0 === Ne || Ne.call(this, ee, !1), this.refusedPack.set(ee, Pe.url), this.pending.has(ee)) return void(null === (Me = this.onPackFileFailed) || void 0 === Me || Me.call(this, ee, he(Pe.url)));
+        const qe = this.bx(ee, Pe.attempt.ask);
+        qe.recheck = Pe.attempt.recheck, this.afterRefusal(ee, qe, Pe.url)
       }
-      async afterRefusal(OO, DO, MO) {
-        var TO;
-        let SO;
+      async afterRefusal(ee, Pe, Ne) {
+        var Me;
+        let qe;
         try {
-          SO = await this.wanted(OO)
-        } catch (HO) {
-          return void(this.pending.get(OO) === DO && this.giveUp(OO, DO, MO, HO))
+          qe = await this.wanted(ee)
+        } catch (ye) {
+          return void(this.pending.get(ee) === Pe && this.giveUp(ee, Pe, Ne, ye))
         }
-        this.pending.get(OO) === DO && (SO.inPlaceOf !== MO ? DO.ask || (null !== (TO = SO.url) && void 0 !== TO ? TO : void 0) !== this.drawn.get(OO) ? this.fetch(OO, DO, SO.url, SO.inPlaceOf) : this.pending.delete(OO) : this.fallBack(OO, DO, MO, PO(MO)))
+        this.pending.get(ee) === Pe && (qe.inPlaceOf !== Ne ? Pe.ask || (null !== (Me = qe.url) && void 0 !== Me ? Me : void 0) !== this.drawn.get(ee) ? this.fetch(ee, Pe, qe.url, qe.inPlaceOf) : this.pending.delete(ee) : this.fallBack(ee, Pe, Ne, he(Ne)))
       }
-      AL(OO, DO) {
-        const MO = {
+      bx(ee, Pe) {
+        const Ne = {
           url: void 0,
-          ask: DO,
+          ask: Pe,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(OO, MO);
-        for (let TO = this.ready.length - 1; TO >= 0; TO--) this.ready[TO].file === OO && this.ready.splice(TO, 1);
-        return MO
+        this.pending.set(ee, Ne);
+        for (let Me = this.ready.length - 1; Me >= 0; Me--) this.ready[Me].file === ee && this.ready.splice(Me, 1);
+        return Ne
       }
-      async wanted(OO) {
-        const DO = await this.files.url(OO);
-        return null !== DO && this.refusedPack.get(OO) === DO ? {
-          url: await this.files.shippedUrl(OO),
-          inPlaceOf: DO
+      async wanted(ee) {
+        const Pe = await this.files.url(ee);
+        return null !== Pe && this.refusedPack.get(ee) === Pe ? {
+          url: await this.files.shippedUrl(ee),
+          inPlaceOf: Pe
         } : {
-          url: DO,
+          url: Pe,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(OO, DO) {
-        const MO = this.files.url(OO);
-        MO instanceof Promise ? MO.then((MO => {
-          this.fetchFound(OO, DO, MO)
-        }), (MO => {
-          this.pending.get(OO) === DO && this.giveUp(OO, DO, "", MO)
-        })) : this.fetchFound(OO, DO, MO)
+      fetchWanted(ee, Pe) {
+        const Ne = this.files.url(ee);
+        Ne instanceof Promise ? Ne.then((Ne => {
+          this.fetchFound(ee, Pe, Ne)
+        }), (Ne => {
+          this.pending.get(ee) === Pe && this.giveUp(ee, Pe, "", Ne)
+        })) : this.fetchFound(ee, Pe, Ne)
       }
-      fetchFound(OO, DO, MO) {
-        null !== MO && this.refusedPack.get(OO) === MO ? Promise.resolve(this.files.shippedUrl(OO)).then((TO => {
-          this.fetch(OO, DO, TO, MO)
-        }), (TO => {
-          this.pending.get(OO) === DO && this.giveUp(OO, DO, MO, TO)
-        })) : this.fetch(OO, DO, MO)
+      fetchFound(ee, Pe, Ne) {
+        null !== Ne && this.refusedPack.get(ee) === Ne ? Promise.resolve(this.files.shippedUrl(ee)).then((Me => {
+          this.fetch(ee, Pe, Me, Ne)
+        }), (Me => {
+          this.pending.get(ee) === Pe && this.giveUp(ee, Pe, Ne, Me)
+        })) : this.fetch(ee, Pe, Ne)
       }
-      fetch(OO, DO, MO, TO) {
-        this.pending.get(OO) === DO && (DO.url = MO, DO.inPlaceOf = TO, null !== MO ? this.load(OO, DO, MO) : this.buildFile(OO, DO, "", LO))
+      fetch(ee, Pe, Ne, Me) {
+        this.pending.get(ee) === Pe && (Pe.url = Ne, Pe.inPlaceOf = Me, null !== Ne ? this.load(ee, Pe, Ne) : this.buildFile(ee, Pe, "", xe))
       }
-      load(OO, DO, MO) {
-        const TO = this.LL.get(OO);
-        (null === TO || void 0 === TO ? void 0 : TO.url) !== MO ? this.fetchFile(MO).then((TO => {
-          var SO, HO;
-          this.pending.get(OO) === DO && (this.keptTotal += TO.byteLength - (null !== (SO = null === (HO = this.LL.get(OO)) || void 0 === HO ? void 0 : HO.glb.byteLength) && void 0 !== SO ? SO : 0), this.LL.set(OO, {
-            url: MO,
-            glb: TO
-          }), this.buildFile(OO, DO, MO, TO))
-        }), (TO => {
-          this.pending.get(OO) === DO && this.fallBack(OO, DO, MO, TO)
-        })) : this.buildFile(OO, DO, MO, TO.glb)
+      load(ee, Pe, Ne) {
+        const Me = this.Ax.get(ee);
+        (null === Me || void 0 === Me ? void 0 : Me.url) !== Ne ? this.fetchFile(Ne).then((Me => {
+          var qe, ye;
+          this.pending.get(ee) === Pe && (this.keptTotal += Me.byteLength - (null !== (qe = null === (ye = this.Ax.get(ee)) || void 0 === ye ? void 0 : ye.glb.byteLength) && void 0 !== qe ? qe : 0), this.Ax.set(ee, {
+            url: Ne,
+            glb: Me
+          }), this.buildFile(ee, Pe, Ne, Me))
+        }), (Me => {
+          this.pending.get(ee) === Pe && this.fallBack(ee, Pe, Ne, Me)
+        })) : this.buildFile(ee, Pe, Ne, Me.glb)
       }
-      buildFile(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const HO = TO.byteLength > 0 && (0, IO.i)(MO) ? (OO | IO.b) >>> 0 : OO;
-        this.queueRecord(OO, DO, MO, TO, this.build(HO, TO), SO)
+      buildFile(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ye = Me.byteLength > 0 && (0, Ye.l)(Ne) ? (ee | Ye.c) >>> 0 : ee;
+        this.queueRecord(ee, Pe, Ne, Me, this.build(ye, Me), qe)
       }
-      queueRecord(OO, DO, MO, TO, HO, IO) {
-        HO.then((HO => {
-          if (this.pending.get(OO) !== DO) return;
-          if (SO.r + (0, SO.re)(HO.byteLength) > SO.Hc) return void this.ringRefused(OO, DO, MO, new gO(`${xO(MO)}'s record is ${HO.byteLength-uO.d} bytes, past the cmd ring's ${SO.Hc}`), IO);
-          const kO = {
-            file: OO,
-            url: MO,
-            payload: HO,
-            glb: TO,
-            attempt: DO
+      queueRecord(ee, Pe, Ne, Me, ye, Ye) {
+        ye.then((ye => {
+          if (this.pending.get(ee) !== Pe) return;
+          if (qe.r + (0, qe.Ge)(ye.byteLength) > qe.Uc) return void this.ringRefused(ee, Pe, Ne, new Re(`${ue(Ne)}'s record is ${ye.byteLength-te.e} bytes, past the cmd ring's ${qe.Uc}`), Ye);
+          const le = {
+            file: ee,
+            url: Ne,
+            payload: ye,
+            glb: Me,
+            attempt: Pe
           };
-          IO ? this.ready.unshift(kO) : this.ready.push(kO)
+          Ye ? this.ready.unshift(le) : this.ready.push(le)
         }))
       }
-      async fallBack(OO, DO, MO, TO) {
-        var SO;
-        let HO = null,
-          IO = TO;
+      async fallBack(ee, Pe, Ne, Me) {
+        var qe;
+        let ye = null,
+          Ye = Me;
         try {
-          HO = await this.files.shippedUrl(OO)
-        } catch (uO) {
-          IO = uO
+          ye = await this.files.shippedUrl(ee)
+        } catch (te) {
+          Ye = te
         }
-        this.pending.get(OO) === DO && (null !== HO && HO !== MO ? (null === (SO = this.onPackFileFailed) || void 0 === SO || SO.call(this, OO, TO), DO.ask || this.drawn.get(OO) !== HO ? (DO.url = HO, DO.inPlaceOf = MO, this.load(OO, DO, HO)) : this.pending.delete(OO)) : this.giveUp(OO, DO, MO, IO))
+        this.pending.get(ee) === Pe && (null !== ye && ye !== Ne ? (null === (qe = this.onPackFileFailed) || void 0 === qe || qe.call(this, ee, Me), Pe.ask || this.drawn.get(ee) !== ye ? (Pe.url = ye, Pe.inPlaceOf = Ne, this.load(ee, Pe, ye)) : this.pending.delete(ee)) : this.giveUp(ee, Pe, Ne, Ye))
       }
-      ringRefused(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, IO.i)(MO) ? this.fallBack(OO, DO, MO, TO): this.giveUp(OO, DO, MO, TO, SO)
+      ringRefused(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, Ye.l)(Ne) ? this.fallBack(ee, Pe, Ne, Me): this.giveUp(ee, Pe, Ne, Me, qe)
       }
-      giveUp(OO, DO, MO, SO) {
-        let HO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ee, Pe, Ne, qe) {
+        let ye = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: OO,
-          url: xO(MO),
-          error: SO,
-          startup: this.startupLeft.has(OO)
-        }), DO.ask || !this.drawn.has(OO) ? (0, TO.R)(SO) ? this.queueRecord(OO, DO, MO, LO, Promise.resolve((0, uO.p)(OO, (0, kO.l)(SO))), HO) : this.buildFile(OO, DO, MO, LO, HO) : this.pending.delete(OO)
+          file: ee,
+          url: ue(Ne),
+          error: qe,
+          startup: this.startupLeft.has(ee)
+        }), Pe.ask || !this.drawn.has(ee) ? (0, Me.G)(qe) ? this.queueRecord(ee, Pe, Ne, xe, Promise.resolve((0, te.l)(ee, (0, le.l)(qe))), ye) : this.buildFile(ee, Pe, Ne, xe, ye) : this.pending.delete(ee)
       }
-      async resendIfChanged(OO) {
-        var DO;
-        if (0 !== (OO & IO.c)) return;
-        let MO;
+      async resendIfChanged(ee) {
+        var Pe;
+        if (0 !== (ee & Ye.e)) return;
+        let Ne;
         try {
-          MO = await this.wanted(OO)
+          Ne = await this.wanted(ee)
         } catch {
           return
-        }(null !== (DO = MO.url) && void 0 !== DO ? DO : void 0) === this.drawn.get(OO) || this.pending.has(OO) || this.written.has(OO) || this.fetch(OO, this.AL(OO, !1), MO.url, MO.inPlaceOf)
+        }(null !== (Pe = Ne.url) && void 0 !== Pe ? Pe : void 0) === this.drawn.get(ee) || this.pending.has(ee) || this.written.has(ee) || this.fetch(ee, this.bx(ee, !1), Ne.url, Ne.inPlaceOf)
       }
-      drain(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === OO) return;
-        let MO = 0,
-          TO = 0;
-        for (; TO < this.ready.length && MO < 262144;) {
-          const IO = this.ready[TO];
-          if (this.written.has(IO.file)) {
-            TO++;
+      drain(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === ee) return;
+        let Ne = 0,
+          Me = 0;
+        for (; Me < this.ready.length && Ne < 262144;) {
+          const Ye = this.ready[Me];
+          if (this.written.has(Ye.file)) {
+            Me++;
             continue
           }
-          const kO = this.nextSeq;
-          new DataView(IO.payload.buffer, IO.payload.byteOffset, IO.payload.byteLength).setUint32(uO.h, kO, !0);
-          const LO = IO.attempt.held && IO.glb.byteLength > 0 && this.drawn.get(IO.file) === IO.url;
-          if (OO(aO, LO ? 1 : 0, IO.payload)) {
-            if (this.nextSeq = kO >= QO - 1 ? 1 : kO + 1, this.ready.splice(TO, 1), MO += IO.payload.byteLength, this.pending.delete(IO.file), this.startupLeft.delete(IO.file), this.written.set(IO.file, {
-                seq: kO,
-                url: IO.url,
-                empty: 0 === IO.glb.byteLength,
-                attempt: IO.attempt
-              }), IO.glb.byteLength > 0) try {
-              var SO;
-              null === (SO = this.onWritten) || void 0 === SO || SO.call(this, IO.file, IO.glb)
-            } catch (HO) {
-              console.warn("ModelFeed: reading the file's images failed", HO)
+          const le = this.nextSeq;
+          new DataView(Ye.payload.buffer, Ye.payload.byteOffset, Ye.payload.byteLength).setUint32(te.h, le, !0);
+          const xe = Ye.attempt.held && Ye.glb.byteLength > 0 && this.drawn.get(Ye.file) === Ye.url;
+          if (ee(se, xe ? 1 : 0, Ye.payload)) {
+            if (this.nextSeq = le >= Qe - 1 ? 1 : le + 1, this.ready.splice(Me, 1), Ne += Ye.payload.byteLength, this.pending.delete(Ye.file), this.startupLeft.delete(Ye.file), this.written.set(Ye.file, {
+                seq: le,
+                url: Ye.url,
+                empty: 0 === Ye.glb.byteLength,
+                attempt: Ye.attempt
+              }), Ye.glb.byteLength > 0) try {
+              var qe;
+              null === (qe = this.onWritten) || void 0 === qe || qe.call(this, Ye.file, Ye.glb)
+            } catch (ye) {
+              console.warn("ModelFeed: reading the file's images failed", ye)
             }
           } else {
-            if (null === DO || 0 === IO.glb.byteLength || DO(IO.payload.byteLength)) return;
-            this.ready.splice(TO, 1);
-            const OO = new gO(`${xO(IO.url)}'s record is ${IO.payload.byteLength-uO.d} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(IO.file, IO.attempt, IO.url, OO, !0)
+            if (null === Pe || 0 === Ye.glb.byteLength || Pe(Ye.payload.byteLength)) return;
+            this.ready.splice(Me, 1);
+            const ee = new Re(`${ue(Ye.url)}'s record is ${Ye.payload.byteLength-te.e} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(Ye.file, Ye.attempt, Ye.url, ee, !0)
           }
         }
       }
     }
 
-    function PO(OO) {
-      return new zO(`presentation refused ${xO(OO)}`)
+    function he(ee) {
+      return new Le(`presentation refused ${ue(ee)}`)
     }
 
-    function xO(OO) {
-      return OO.startsWith("data:") ? `${OO.slice(0,Math.min(Math.max(OO.indexOf(","),5),64))},...` : OO
+    function ue(ee) {
+      return ee.startsWith("data:") ? `${ee.slice(0,Math.min(Math.max(ee.indexOf(","),5),64))},...` : ee
     }
   },
-  41589: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      c: () => HO,
-      f: () => QO,
-      i: () => uO,
-      k: () => aO,
-      m: () => kO
+  41553: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      e: () => ye,
+      i: () => Qe,
+      l: () => te,
+      p: () => se,
+      s: () => le
     });
-    var TO = MO(3338),
-      SO = MO(6120);
-    const HO = 2147483648,
-      IO = 1073741824;
+    var Me = Ne(3402),
+      qe = Ne(6260);
+    const ye = 2147483648,
+      Ye = 1073741824;
 
-    function uO(OO) {
-      return OO.startsWith("data:")
+    function te(ee) {
+      return ee.startsWith("data:")
     }
 
-    function kO(OO) {
+    function le(ee) {
       let {
-        onTableFailed: DO,
-        packUrl: MO
+        onTableFailed: Pe,
+        packUrl: Ne
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const TO = aO();
-      TO.catch((OO => {
-        null === DO || void 0 === DO || DO(OO)
+      const Me = se();
+      Me.catch((ee => {
+        null === Pe || void 0 === Pe || Pe(ee)
       }));
-      const SO = async DO => (await TO).fileUrl((DO & ~HO) >>> 0, OO);
+      const qe = async Pe => (await Me).fileUrl((Pe & ~ye) >>> 0, ee);
       return {
         startup: [],
-        url: async OO => {
-          if (MO && 0 === (OO & HO)) {
-            const DO = await TO,
-              SO = DO.filePackName(OO),
-              HO = null === SO || "lifeform" === DO.fileSource(OO) ? null : MO(SO);
-            if (null !== HO) return HO
+        url: async ee => {
+          if (Ne && 0 === (ee & ye)) {
+            const Pe = await Me,
+              qe = Pe.filePackName(ee),
+              ye = null === qe || "lifeform" === Pe.fileSource(ee) ? null : Ne(qe);
+            if (null !== ye) return ye
           }
-          return SO(OO)
+          return qe(ee)
         },
-        shippedUrl: SO
+        shippedUrl: qe
       }
     }
 
-    function aO() {
-      return MO.e(61).then((() => MO(46452)))
+    function se() {
+      return Ne.e(61).then((() => Ne(46251)))
     }
-    async function QO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return OO.startsWith("data:") ? (0, SO.e)(OO.slice(OO.indexOf(",") + 1), DO) : (0, TO.F)(OO, {
-        spare: DO
+    async function Qe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ee.startsWith("data:") ? (0, qe.c)(ee.slice(ee.indexOf(",") + 1), Pe) : (0, Me.y)(ee, {
+        spare: Pe
       })
     }
   },
-  41598: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO,
-      h: () => aO,
-      l: () => EO,
-      p: () => gO,
-      s: () => LO,
-      u: () => zO
+  41555: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      h: () => se,
+      i: () => me,
+      l: () => Re,
+      o: () => xe,
+      r: () => Le
     });
-    const TO = 826427981,
-      SO = 1,
-      HO = 2,
-      IO = 44,
-      uO = 58,
-      kO = 8,
-      aO = 4;
+    const Me = 826427981,
+      qe = 1,
+      ye = 2,
+      Ye = 44,
+      te = 58,
+      le = 8,
+      se = 4;
 
-    function QO(OO, DO, MO) {
-      const SO = (new TextEncoder).encode(MO),
-        HO = kO + 4 * (DO.length + 2),
-        IO = new Uint8Array(HO + (SO.byteLength + 3 & -4)),
-        uO = new DataView(IO.buffer);
-      return uO.setUint32(0, OO, !0), uO.setUint32(kO, TO, !0), DO.forEach(((OO, DO) => {
-        uO.setUint32(kO + 4 * (DO + 1), OO, !0)
-      })), uO.setUint32(HO - 4, SO.byteLength, !0), IO.set(SO, HO), IO
+    function Qe(ee, Pe, Ne) {
+      const qe = (new TextEncoder).encode(Ne),
+        ye = le + 4 * (Pe.length + 2),
+        Ye = new Uint8Array(ye + (qe.byteLength + 3 & -4)),
+        te = new DataView(Ye.buffer);
+      return te.setUint32(0, ee, !0), te.setUint32(le, Me, !0), Pe.forEach(((ee, Pe) => {
+        te.setUint32(le + 4 * (Pe + 1), ee, !0)
+      })), te.setUint32(ye - 4, qe.byteLength, !0), Ye.set(qe, ye), Ye
     }
 
-    function LO(OO, DO) {
-      return QO(OO, [HO], DO)
+    function xe(ee, Pe) {
+      return Qe(ee, [ye], Pe)
     }
 
-    function gO(OO, DO) {
-      return QO(OO, [SO, uO], DO)
+    function Re(ee, Pe) {
+      return Qe(ee, [qe, te], Pe)
     }
 
-    function zO(OO, DO) {
-      return QO(OO, [SO, IO], DO)
+    function Le(ee, Pe) {
+      return Qe(ee, [qe, Ye], Pe)
     }
 
-    function EO(OO) {
-      const DO = kO;
-      if (OO.byteLength < DO + 12) return !1;
-      const MO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      return MO.getUint32(DO, !0) === TO && MO.getUint32(DO + 4, !0) === SO && MO.getUint32(DO + 8, !0) === IO
+    function me(ee) {
+      const Pe = le;
+      if (ee.byteLength < Pe + 12) return !1;
+      const Ne = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      return Ne.getUint32(Pe, !0) === Me && Ne.getUint32(Pe + 4, !0) === qe && Ne.getUint32(Pe + 8, !0) === Ye
     }
   },
-  41394: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      f: () => QO,
-      g: () => IO,
-      k: () => kO
+  41330: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      g: () => Qe,
+      h: () => Ye,
+      k: () => le
     });
-    var TO = MO(41164);
-    class SO extends Error {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${OO}: the module trapped${MO?" in an earlier call":""}: ${String(DO)}`, {
-          cause: DO
-        }), this.site = OO, this.trap = DO, this.earlier = MO, this.name = "ModuleTrapError", DO instanceof Error && void 0 !== DO.stack && (this.stack = `${this.name}: ${this.message}\n${DO.stack}`)
+    var Me = Ne(41100);
+    class qe extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ee}: the module trapped${Ne?" in an earlier call":""}: ${String(Pe)}`, {
+          cause: Pe
+        }), this.site = ee, this.trap = Pe, this.earlier = Ne, this.name = "ModuleTrapError", Pe instanceof Error && void 0 !== Pe.stack && (this.stack = `${this.name}: ${this.message}\n${Pe.stack}`)
       }
     }
-    const HO = new WeakMap;
+    const ye = new WeakMap;
 
-    function IO(OO) {
-      return HO.has(OO)
+    function Ye(ee) {
+      return ye.has(ee)
     }
 
-    function uO(OO, DO) {
-      HO.has(OO) || HO.set(OO, DO)
+    function te(ee, Pe) {
+      ye.has(ee) || ye.set(ee, Pe)
     }
 
-    function kO(OO, DO) {
-      return !!(0, TO.h)(DO) && (uO(OO, DO), !0)
+    function le(ee, Pe) {
+      return !!(0, Me.i)(Pe) && (te(ee, Pe), !0)
     }
-    const aO = [
-      ["error", OO => OO.error],
-      ["unhandledrejection", OO => OO.reason]
+    const se = [
+      ["error", ee => ee.error],
+      ["unhandledrejection", ee => ee.reason]
     ];
 
-    function QO(OO, DO, MO) {
-      let IO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return HO.has(OO) ? Promise.reject(new SO(DO, HO.get(OO), !0)) : new Promise(((HO, kO) => {
-        const QO = MO => {
-            uO(OO, MO), zO(), kO(new SO(DO, MO))
+    function Qe(ee, Pe, Ne) {
+      let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return ye.has(ee) ? Promise.reject(new qe(Pe, ye.get(ee), !0)) : new Promise(((ye, le) => {
+        const Qe = Ne => {
+            te(ee, Ne), Le(), le(new qe(Pe, Ne))
           },
-          LO = OO => {
-            OO instanceof WebAssembly.RuntimeError ? QO(OO) : (zO(), kO(OO))
+          xe = ee => {
+            ee instanceof WebAssembly.RuntimeError ? Qe(ee) : (Le(), le(ee))
           },
-          gO = aO.map((OO => {
-            let [DO, MO] = OO;
-            return [DO, OO => {
-              const DO = MO(OO);
-              (0, TO.h)(DO) && QO(DO)
+          Re = se.map((ee => {
+            let [Pe, Ne] = ee;
+            return [Pe, ee => {
+              const Pe = Ne(ee);
+              (0, Me.i)(Pe) && Qe(Pe)
             }]
           })),
-          zO = () => {
-            for (const [OO, DO] of gO) null === IO || void 0 === IO || IO.removeEventListener(OO, DO)
+          Le = () => {
+            for (const [ee, Pe] of Re) null === Ye || void 0 === Ye || Ye.removeEventListener(ee, Pe)
           };
-        for (const [OO, DO] of gO) null === IO || void 0 === IO || IO.addEventListener(OO, DO);
-        let EO;
+        for (const [ee, Pe] of Re) null === Ye || void 0 === Ye || Ye.addEventListener(ee, Pe);
+        let me;
         try {
-          EO = MO()
-        } catch (PO) {
-          return void LO(PO)
+          me = Ne()
+        } catch (he) {
+          return void xe(he)
         }
-        EO.then((OO => {
-          zO(), HO(OO)
-        }), LO)
+        me.then((ee => {
+          Le(), ye(ee)
+        }), xe)
       }))
     }
   },
-  41476: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => fO,
-      E: () => KO,
-      H: () => CO,
-      L: () => ZO,
-      M: () => BO,
-      P: () => vO,
-      S: () => oO,
-      U: () => VO,
-      V: () => WO,
-      e: () => yO,
-      i: () => iO,
-      l: () => mO,
-      n: () => rO,
-      o: () => qO,
-      s: () => dO,
-      v: () => hO,
-      x: () => NO
+  41424: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      B: () => ge,
+      C: () => Ze,
+      G: () => Fe,
+      K: () => Se,
+      L: () => ce,
+      P: () => NP,
+      R: () => PP,
+      T: () => MP,
+      W: () => Ae,
+      Z: () => oe,
+      ab: () => pe,
+      d: () => we,
+      f: () => Ee,
+      h: () => ae,
+      l: () => Ie,
+      p: () => Ce,
+      t: () => Be,
+      v: () => fe,
+      x: () => Ge
     });
-    var TO = MO(7740),
-      SO = MO(41484),
-      HO = MO(38638);
-    const IO = 1,
-      uO = 18,
-      kO = 19,
-      aO = 20,
-      QO = 21,
-      LO = 22,
-      gO = 25,
-      zO = 23,
-      EO = 24,
-      PO = {
-        [IO]: "link",
+    var Me = Ne(916),
+      qe = Ne(7850),
+      ye = Ne(41431),
+      Ye = Ne(38598);
+    const te = 1,
+      le = 18,
+      se = 19,
+      Qe = 20,
+      xe = 21,
+      Re = 22,
+      Le = 25,
+      me = 23,
+      he = 24,
+      ue = {
+        [te]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -2901,46 +2925,46 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [uO]: "retry linked",
-        [kO]: "fallback linked",
-        [aO]: "fallback failed",
-        [QO]: "link stalled",
-        [LO]: "link left pending",
-        [zO]: "moved to general",
-        [EO]: "moved to unlit",
-        [gO]: "preview link left pending",
+        [le]: "retry linked",
+        [se]: "fallback linked",
+        [Qe]: "fallback failed",
+        [xe]: "link stalled",
+        [Re]: "link left pending",
+        [me]: "moved to general",
+        [he]: "moved to unlit",
+        [Le]: "preview link left pending",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function xO(OO, DO, MO) {
-      return OO === uO ? "program retry" : OO === IO ? "program link" : OO === QO ? "program link stall" : OO === LO ? "program link pending" : OO === gO ? "program preview link pending" : OO === kO || OO === aO || OO === zO || OO === EO ? `program ${DO} ${MO}` : "program"
+    function He(ee, Pe, Ne) {
+      return ee === le ? "program retry" : ee === te ? "program link" : ee === xe ? "program link stall" : ee === Re ? "program link pending" : ee === Le ? "program preview link pending" : ee === se || ee === Qe || ee === me || ee === he ? `program ${Pe} ${Ne}` : "program"
     }
-    const XO = 6,
-      pO = 7,
-      wO = {
+    const Xe = 6,
+      de = 7,
+      Ve = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [XO]: "meshes pack retry recovered",
-        [pO]: "meshes pack retry failed"
+        [Xe]: "meshes pack retry recovered",
+        [de]: "meshes pack retry failed"
       };
 
-    function CO(OO, DO) {
-      return OO !== TO.j.RenderInternal ? null : DO === XO ? "recovered" : DO === pO ? "failed" : null
+    function Fe(ee, Pe) {
+      return ee !== qe.k.RenderInternal ? null : Pe === Xe ? "recovered" : Pe === de ? "failed" : null
     }
 
-    function ZO(OO, DO) {
-      return void 0 !== OO && null !== DO && OO.includes("model code") ? `${DO} pack: ${OO}` : OO
+    function Se(ee, Pe) {
+      return void 0 !== ee && null !== Pe && ee.includes("model code") ? `${Pe} pack: ${ee}` : ee
     }
 
-    function KO(OO) {
-      return "recovered" === OO ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function Ze(ee) {
+      return "recovered" === ee ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const UO = {
+    const je = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -2953,23 +2977,48 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      sO = {
+      Ke = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      AO = 14,
-      RO = {
-        13: "underwater twins path",
-        15: "underwater twins built"
-      },
-      jO = {
+      ze = 13,
+      We = 14,
+      ke = 15,
+      De = {
+        [ze]: "underwater twins path",
+        [ke]: "underwater twins built"
+      };
+
+    function Je(ee) {
+      return ee >>> 8 & 15
+    }
+
+    function ve(ee) {
+      var Pe;
+      return null !== (Pe = Me._b[ee - 1]) && void 0 !== Pe ? Pe : null
+    }
+
+    function pe(ee, Pe) {
+      if (ee !== qe.k.RenderSerialLinks || (255 & Pe) !== ze) return null;
+      const Ne = Je(Pe);
+      if (0 === Ne) return "twins_on";
+      const Me = ve(Ne);
+      return null === Me ? null : `twins_off_${Me}`
+    }
+
+    function Ae(ee) {
+      var Pe;
+      const Ne = null === (Pe = /\(([A-Za-z0-9_.:+-]{1,64}) \d+ ms\)$/.exec(null !== ee && void 0 !== ee ? ee : "")) || void 0 === Pe ? void 0 : Pe[1];
+      return null !== Ne && void 0 !== Ne ? Ne : null
+    }
+    const ne = {
         11: "none read after view",
         12: "some read after view"
       },
-      eO = {
+      Ue = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -2977,47 +3026,47 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...jO,
-        ...RO,
-        [AO]: "underwater twins tripped"
+        ...ne,
+        ...De,
+        [We]: "underwater twins tripped"
       },
-      yO = 16,
-      iO = 17,
-      YO = 5;
+      we = 16,
+      Ee = 17,
+      Te = 5;
 
-    function WO(OO, DO, MO) {
-      return OO === TO.j.RenderSerialLinks && (DO & (1 << YO) - 1) === MO ? DO >>> YO : null
+    function oe(ee, Pe, Ne) {
+      return ee === qe.k.RenderSerialLinks && (Pe & (1 << Te) - 1) === Ne ? Pe >>> Te : null
     }
 
-    function fO(OO, DO) {
-      return OO === TO.j.RenderSerialLinks && DO === AO
+    function ge(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && (255 & Pe) === We
     }
 
-    function NO(OO, DO) {
-      return OO === TO.j.RenderSerialLinks && (void 0 !== RO[DO] || null !== WO(OO, DO, yO) || null !== WO(OO, DO, iO))
+    function Ge(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && (void 0 !== De[255 & Pe] || null !== oe(ee, Pe, we) || null !== oe(ee, Pe, Ee))
     }
-    const lO = {
+    const re = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function dO(OO, DO) {
-      return OO === TO.j.RenderSerialLinks && void 0 !== jO[DO]
+    function Be(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && void 0 !== ne[Pe]
     }
 
-    function qO(OO, DO) {
-      return OO === TO.j.RenderInternal && (DO >>> 8 & 255) === LO
+    function Ce(ee, Pe) {
+      return ee === qe.k.RenderInternal && (Pe >>> 8 & 255) === Re
     }
 
-    function hO(OO, DO) {
-      return OO === TO.j.RenderInternal && (DO >>> 8 & 255) === gO
+    function fe(ee, Pe) {
+      return ee === qe.k.RenderInternal && (Pe >>> 8 & 255) === Le
     }
 
-    function rO(OO, DO) {
-      return OO === TO.j.RenderSerialLinks && void 0 !== lO[15 & DO]
+    function Ie(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && void 0 !== re[15 & Pe]
     }
-    const cO = {
+    const ie = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3026,101 +3075,124 @@ export const modules = {
       37442: "context lost"
     };
 
-    function JO(OO, DO) {
-      var MO;
-      return null !== (MO = OO[DO]) && void 0 !== MO ? MO : (0, HO.b)(DO)
+    function Oe(ee, Pe) {
+      var Ne;
+      return null !== (Ne = ee[Pe]) && void 0 !== Ne ? Ne : (0, Ye.e)(Pe)
     }
 
-    function BO() {
-      return (0, HO.b)((0, SO.c)())
+    function ce() {
+      return (0, Ye.e)((0, ye.d)())
     }
 
-    function mO(OO, DO) {
-      switch (OO) {
-        case TO.j.RenderSceneRowNotDrawn:
+    function ae(ee, Pe) {
+      switch (ee) {
+        case qe.k.RenderSceneRowNotDrawn:
           return {
-            words: ` ${JO(UO,DO)}`, instance: String(DO), group: String(OO)
+            words: ` ${Oe(je,Pe)}`, instance: String(Pe), group: String(ee)
           };
-        case TO.j.RenderChunkMeshNotDrawn: {
-          const MO = 0 === (128 & DO) ? "" : " shortage",
-            TO = DO >>> 8;
+        case qe.k.RenderChunkMeshNotDrawn: {
+          const Ne = 0 === (128 & Pe) ? "" : " shortage",
+            Me = Pe >>> 8;
           return {
-            words: ` ${JO(sO,127&DO)}${MO}${0===TO?"":` kind ${(0,HO.b)(TO)}`}`,
-            instance: String(DO),
-            group: String(OO)
+            words: ` ${Oe(Ke,127&Pe)}${Ne}${0===Me?"":` kind ${(0,Ye.e)(Me)}`}`,
+            instance: String(Pe),
+            group: String(ee)
           }
         }
-        case TO.j.RenderInternal: {
-          const MO = JO(wO, 255 & DO),
-            TO = DO >>> 8 & 255;
-          if (0 === TO) {
-            const TO = CO(OO, DO);
-            return null !== TO ? {
-              words: ` ${MO}`,
-              instance: String(DO),
+        case qe.k.RenderInternal: {
+          const Ne = Oe(Ve, 255 & Pe),
+            Me = Pe >>> 8 & 255;
+          if (0 === Me) {
+            const Me = Fe(ee, Pe);
+            return null !== Me ? {
+              words: ` ${Ne}`,
+              instance: String(Pe),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: TO
+                modelPackRetry: Me
               }
             } : {
-              words: ` ${MO}`,
-              instance: String(DO),
-              group: String(OO)
+              words: ` ${Ne}`,
+              instance: String(Pe),
+              group: String(ee)
             }
           }
-          const SO = JO(PO, TO),
-            IO = DO >>> 16;
+          const qe = Oe(ue, Me),
+            ye = Pe >>> 16;
           return {
-            words: ` ${MO} ${SO} program ${(0,HO.b)(IO)}`,
-            instance: `${MO} ${SO} ${IO}`,
-            group: xO(TO, SO, MO),
+            words: ` ${Ne} ${qe} program ${(0,Ye.e)(ye)}`,
+            instance: `${Ne} ${qe} ${ye}`,
+            group: He(Me, qe, Ne),
             gpuDetails: {
-              programFailure: SO,
-              program: String(IO)
+              programFailure: qe,
+              program: String(ye)
             }
           }
         }
-        case TO.j.RenderSerialLinks: {
-          if (rO(OO, DO)) {
-            const OO = function(OO) {
-              const DO = (DO, MO) => (0, HO.b)(OO >>> DO & (1 << MO) - 1),
-                MO = OO >>> 30 & 1 ? " restored" : "";
-              return `link census ${lO[15&OO]} linked ${DO(22,8)} failed ${DO(4,6)} retried ${DO(10,6)} fallback ${DO(16,6)}${MO}`
-            }(DO);
+        case qe.k.RenderSerialLinks: {
+          if (Ie(ee, Pe)) {
+            const ee = function(ee) {
+              const Pe = (Pe, Ne) => (0, Ye.e)(ee >>> Pe & (1 << Ne) - 1),
+                Ne = ee >>> 30 & 1 ? " restored" : "";
+              return `link census ${re[15&ee]} linked ${Pe(22,8)} failed ${Pe(4,6)} retried ${Pe(10,6)} fallback ${Pe(16,6)}${Ne}`
+            }(Pe);
             return {
-              words: ` ${OO}`,
-              instance: String(15 & DO),
+              words: ` ${ee}`,
+              instance: String(15 & Pe),
               group: "link census",
               gpuDetails: {
-                linkCensus: OO
+                linkCensus: ee
               }
             }
           }
-          const MO = WO(OO, DO, yO),
-            TO = WO(OO, DO, iO),
-            SO = null !== MO ? `underwater twins ready ${MO} ms after view` : null !== TO ? `underwater twins slowest step ${TO} ms` : JO(eO, DO);
+          const Ne = 255 & Pe;
+          if (Ne === We || void 0 !== De[Ne]) {
+            const qe = Oe(Ue, Ne),
+              ye = Ne === We ? function(ee) {
+                var Pe;
+                const Ne = Je(ee),
+                  qe = {
+                    twinsTrip: null !== (Pe = ve(Ne)) && void 0 !== Pe ? Pe : String(Ne)
+                  },
+                  ye = Me.Zb[(ee >>> 12 & 15) - 1];
+                return void 0 !== ye && (qe.twinsCall = ye, qe.twinsCallMs = String(ee >>> 16)), qe
+              }(Pe) : void 0;
+            return {
+              words: ` ${qe}`,
+              instance: String(Ne),
+              group: String(ee),
+              gpuDetails: {
+                serialLinks: qe,
+                ...ye
+              },
+              countContext: ye
+            }
+          }
+          const qe = oe(ee, Pe, we),
+            ye = oe(ee, Pe, Ee),
+            te = null !== qe ? `underwater twins ready ${qe} ms after view` : null !== ye ? `underwater twins slowest step ${ye} ms` : Oe(Ue, Pe);
           return {
-            words: ` ${SO}`,
-            instance: String(DO),
-            group: String(OO),
+            words: ` ${te}`,
+            instance: String(Pe),
+            group: String(ee),
             gpuDetails: {
-              serialLinks: SO
+              serialLinks: te
             }
           }
         }
-        case TO.j.RenderGlErrorAfterRestore: {
-          const MO = JO(cO, 65535 & DO),
-            TO = DO >>> 16,
-            SO = 65535 !== TO;
+        case qe.k.RenderGlErrorAfterRestore: {
+          const Ne = Oe(ie, 65535 & Pe),
+            Me = Pe >>> 16,
+            qe = 65535 !== Me;
           return {
-            words: ` ${MO}${SO?` program ${(0,HO.b)(TO)}`:""}`,
-            instance: String(DO),
-            group: String(OO),
-            gpuDetails: SO ? {
-              glError: MO,
-              program: String(TO)
+            words: ` ${Ne}${qe?` program ${(0,Ye.e)(Me)}`:""}`,
+            instance: String(Pe),
+            group: String(ee),
+            gpuDetails: qe ? {
+              glError: Ne,
+              program: String(Me)
             } : {
-              glError: MO
+              glError: Ne
             }
           }
         }
@@ -3128,653 +3200,653 @@ export const modules = {
           return null
       }
     }
-    const FO = 2,
-      tO = new Map;
+    const be = 2,
+      eP = new Map;
 
-    function oO(OO) {
+    function PP(ee) {
       let {
-        group: DO,
-        instance: MO
-      } = OO, TO = tO.get(DO);
-      return void 0 === TO && (TO = [], tO.set(DO, TO)), !TO.includes(MO) && (TO.length >= FO || (TO.push(MO), !1))
+        group: Pe,
+        instance: Ne
+      } = ee, Me = eP.get(Pe);
+      return void 0 === Me && (Me = [], eP.set(Pe, Me)), !Me.includes(Ne) && (Me.length >= be || (Me.push(Ne), !1))
     }
 
-    function vO() {
-      return tO.size > 0
+    function NP() {
+      return eP.size > 0
     }
 
-    function VO() {
-      tO.clear()
+    function MP() {
+      eP.clear()
     }
   },
-  41560: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => RO,
-      h: () => fO
+  41522: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ze,
+      c: () => Ae
     });
-    var TO = MO(5653),
-      SO = MO(5660),
-      HO = MO(2476),
-      IO = MO(18),
-      uO = MO(6673),
-      kO = MO(5818),
-      aO = MO(901),
-      QO = MO(27),
-      LO = (MO(5639), MO(5705));
-    const gO = "lowFullModelDraw";
+    var Me = Ne(5788),
+      qe = Ne(5792),
+      ye = Ne(2527),
+      Ye = Ne(29),
+      te = Ne(6731),
+      le = Ne(5944),
+      se = Ne(961),
+      Qe = Ne(37),
+      xe = (Ne(5766), Ne(5834));
+    const Re = "lowFullModelDraw";
 
-    function zO() {
-      const OO = (0, aO.q)(),
-        DO = null === OO ? void 0 : function(OO) {
-          return "adreno_6" === OO ? (0, LO.d)() ? .1 : 1 : "adreno_7" === OO ? .1 : void 0
-        }(OO);
-      return void 0 !== DO && function() {
-        const OO = QO.g.getItem(gO);
-        if ("number" === typeof OO && OO >= 0 && OO < 1) return OO;
-        const DO = Math.random();
-        return QO.g.setItem(gO, DO), DO
-      }() >= DO
+    function Le() {
+      const ee = (0, se.w)(),
+        Pe = null === ee ? void 0 : function(ee) {
+          return "adreno_6" === ee ? (0, xe.g)() ? .1 : 1 : "adreno_7" === ee ? .1 : void 0
+        }(ee);
+      return void 0 !== Pe && function() {
+        const ee = Qe.k.getItem(Re);
+        if ("number" === typeof ee && ee >= 0 && ee < 1) return ee;
+        const Pe = Math.random();
+        return Qe.k.setItem(Re, Pe), Pe
+      }() >= Pe
     }
-    var EO = MO(7740),
-      PO = MO(41564),
-      xO = MO(41571),
-      XO = MO(10077);
+    var me = Ne(7850),
+      he = Ne(41530),
+      ue = Ne(41532),
+      He = Ne(10236);
 
-    function pO(OO, DO) {
-      const MO = xO.m[DO.policy];
-      if (void 0 !== DO.builtIn) return OO.setShaderPackPreset((0, TO.f)(DO.builtIn, DO.plantless), MO);
-      const SO = (0, XO.d)(DO.variants);
-      return OO.setShaderPack(SO.variantFlags, SO.hooks, SO.moduleCodes, (0, xO.G)(DO.layers), MO, DO.keepCircleShadows)
+    function Xe(ee, Pe) {
+      const Ne = ue.l[Pe.policy];
+      if (void 0 !== Pe.builtIn) return ee.setShaderPackPreset((0, Me.f)(Pe.builtIn, Pe.plantless), Ne);
+      const qe = (0, He.c)(Pe.variants);
+      return ee.setShaderPack(qe.variantFlags, qe.hooks, qe.moduleCodes, (0, ue.I)(Pe.layers), Ne, Pe.keepCircleShadows)
     }
-    var wO = MO(41574);
-    const CO = 0,
-      ZO = 1,
-      KO = 2,
-      UO = 3,
-      sO = 4,
-      AO = "shaderPack:failedToCompile";
-    class RO extends Error {
-      constructor(OO) {
-        super(`the shader pack can't run in this game: ${OO}`), this.messageKey = OO, this.name = "ShaderPackJoinError"
+    var de = Ne(41538);
+    const Ve = 0,
+      Fe = 1,
+      Se = 2,
+      Ze = 3,
+      je = 4,
+      Ke = "shaderPack:failedToCompile";
+    class ze extends Error {
+      constructor(ee) {
+        super(`the shader pack can't run in this game: ${ee}`), this.messageKey = ee, this.name = "ShaderPackJoinError"
       }
     }
-    let jO = !1;
-    const eO = "strict";
+    let We = !1;
+    const ke = "strict";
 
-    function yO(OO) {
-      var DO;
-      return null !== (DO = OO.harnessPolicy) && void 0 !== DO ? DO : eO
+    function De(ee) {
+      var Pe;
+      return null !== (Pe = ee.harnessPolicy) && void 0 !== Pe ? Pe : ke
     }
-    class iO {
-      constructor(OO) {
-        this.deps = OO, this.pagePack = void 0, this.loaded = null, this.policy = eO, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = OO.load().catch((DO => (OO.warn("the shader pack could not load: the game draws without it", DO), {
+    class Je {
+      constructor(ee) {
+        this.deps = ee, this.pagePack = void 0, this.loaded = null, this.policy = ke, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ee.load().catch((Pe => (ee.warn("the shader pack could not load: the game draws without it", Pe), {
           status: "none"
-        }))).then((async OO => (this.loaded = OO, "active" === OO.status && (this.handOverToPreviews(OO.pack, yO(OO)), this.policy = await this.homePolicy(OO), this.handOver()), OO)))
+        }))).then((async ee => (this.loaded = ee, "active" === ee.status && (this.handOverToPreviews(ee.pack, De(ee)), this.policy = await this.homePolicy(ee), this.handOver()), ee)))
       }
-      async join(OO) {
+      async join(ee) {
         this.leave();
-        const DO = this.game,
-          [MO, HO] = await Promise.all([this.pagePack, this.policyOf(OO)]);
-        if (DO !== this.game || "none" === MO.status || jO) return null;
-        const IO = "active" === MO.status ? (0, TO.u)(MO.pack, HO) : (0, SO.o)(MO.variants, HO);
-        if (IO && "active" === MO.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (IO) {
-          const OO = this.cantRun(MO, HO);
-          if (null !== OO) return OO
-        } else if ("blocked" === MO.status || null === this.packCore()) return null;
-        return this.policy = HO, this.handOver(), IO && this.refused ? AO : (this.joined = !0, this.offInThisGame = !IO, null)
+        const Pe = this.game,
+          [Ne, ye] = await Promise.all([this.pagePack, this.policyOf(ee)]);
+        if (Pe !== this.game || "none" === Ne.status || We) return null;
+        const Ye = "active" === Ne.status ? (0, Me.t)(Ne.pack, ye) : (0, qe.p)(Ne.variants, ye);
+        if (Ye && "active" === Ne.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (Ye) {
+          const ee = this.cantRun(Ne, ye);
+          if (null !== ee) return ee
+        } else if ("blocked" === Ne.status || null === this.packCore()) return null;
+        return this.policy = ye, this.handOver(), Ye && this.refused ? Ke : (this.joined = !0, this.offInThisGame = !Ye, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const OO = await this.pagePack;
-        if ("active" !== OO.status || jO) return;
-        const DO = yO(OO);
-        DO !== this.policy && (this.policy = DO, this.handOver())
+        const ee = await this.pagePack;
+        if ("active" !== ee.status || We) return;
+        const Pe = De(ee);
+        Pe !== this.policy && (this.policy = Pe, this.handOver())
       }
-      async replay(OO) {
-        var DO;
-        const MO = this.join(OO);
+      async replay(ee) {
+        var Pe;
+        const Ne = this.join(ee);
         this.replayGame = this.game;
-        const TO = await MO;
-        null === TO ? (await (null === (DO = this.deps.looks) || void 0 === DO ? void 0 : DO.ensure(this.joinedGlLook()).catch((OO => {
-          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", OO)
-        }))), this.playable()) : this.deps.failInGame(TO, !1)
+        const Me = await Ne;
+        null === Me ? (await (null === (Pe = this.deps.looks) || void 0 === Pe ? void 0 : Pe.ensure(this.joinedGlLook()).catch((ee => {
+          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", ee)
+        }))), this.playable()) : this.deps.failInGame(Me, !1)
       }
-      cantRun(OO, DO) {
+      cantRun(ee, Pe) {
         const {
-          noWebGpu: MO
-        } = this.deps, TO = this.packCore();
-        if ("blocked" === OO.status) {
-          return "shaderPack:failedUnchecked" === OO.messageKey && null === TO && MO.noAdapter ? MO.messageKey : OO.messageKey
+          noWebGpu: Ne
+        } = this.deps, Me = this.packCore();
+        if ("blocked" === ee.status) {
+          return "shaderPack:failedUnchecked" === ee.messageKey && null === Me && Ne.noAdapter ? Ne.messageKey : ee.messageKey
         }
-        return this.refused || this.failedPolicies.has(DO) ? AO : null
+        return this.refused || this.failedPolicies.has(Pe) ? Ke : null
       }
       runsInJoinedGame() {
-        return this.joined && !this.offInThisGame && !jO
+        return this.joined && !this.offInThisGame && !We
       }
       joinedGlLook() {
         return this.runsInJoinedGame() ? "low" : "classic"
       }
       reachInJoinedGame() {
-        const OO = this.codeInJoinedGame();
-        return null === OO ? null : (0, wO.e)(OO, this.policy)
+        const ee = this.codeInJoinedGame();
+        return null === ee ? null : (0, de.h)(ee, this.policy)
       }
       implInJoinedGame() {
-        const OO = this.codeInJoinedGame();
-        return null === OO ? null : (0, wO.d)(OO)
+        const ee = this.codeInJoinedGame();
+        return null === ee ? null : (0, de.e)(ee)
       }
       codeInJoinedGame() {
-        var OO;
-        return this.runsInJoinedGame() && "active" === (null === (OO = this.loaded) || void 0 === OO ? void 0 : OO.status) ? this.loaded.pack : null
+        var ee;
+        return this.runsInJoinedGame() && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) ? this.loaded.pack : null
       }
       couldntRunInJoinedGame() {
         return this.couldntRun
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(AO);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(Ke);
           else {
-            null !== this.couldntRun ? this.notify(uO.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [OO, DO] of this.fallbackPolicies) DO.has(this.policy) && this.notifyFallback(OO)
+            null !== this.couldntRun ? this.notify(te.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ee, Pe] of this.fallbackPolicies) Pe.has(this.policy) && this.notifyFallback(ee)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(OO) {
+      coreErrors(ee) {
         for (const {
-            code: DO,
-            detail: MO
+            code: Pe,
+            detail: Ne
           }
-          of OO) {
-          if (DO !== EO.j.RenderShaderPackNotRun) continue;
-          const OO = 255 & MO;
-          if (null === this.deps.looks || OO === UO) switch (OO) {
-            case CO:
+          of ee) {
+          if (Pe !== me.k.RenderShaderPackNotRun) continue;
+          const ee = 255 & Ne;
+          if (null === this.deps.looks || ee === Ze) switch (ee) {
+            case Ve:
               this.refused = !0, this.failed();
               break;
-            case ZO:
+            case Fe:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case KO:
-            case sO: {
-              const DO = OO === sO ? "sky" : "model";
-              let MO = this.fallbackPolicies.get(DO);
-              MO || (MO = new Set, this.fallbackPolicies.set(DO, MO)), MO.add(this.policy), this.playing && this.notifyFallback(DO);
+            case Se:
+            case je: {
+              const Pe = ee === je ? "sky" : "model";
+              let Ne = this.fallbackPolicies.get(Pe);
+              Ne || (Ne = new Set, this.fallbackPolicies.set(Pe, Ne)), Ne.add(this.policy), this.playing && this.notifyFallback(Pe);
               break
             }
           } else this.dropToClassic()
         }
       }
       dropToClassic() {
-        if (jO) return;
-        jO = !0, this.deps.droppedToClassic();
+        if (We) return;
+        We = !0, this.deps.droppedToClassic();
         const {
-          looks: OO,
-          core: DO,
-          previews: MO
-        } = this.deps, TO = () => {
-          for (const OO of [DO, MO]) null !== OO && OO.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
+          looks: ee,
+          core: Pe,
+          previews: Ne
+        } = this.deps, Me = () => {
+          for (const ee of [Pe, Ne]) null !== ee && ee.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
         };
-        if (null === OO) return void TO();
+        if (null === ee) return void Me();
         (async () => {
-          for (let MO = 1;; MO++) try {
-            return void await OO.ensure("classic")
-          } catch (DO) {
-            if (3 === MO) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", DO);
-            await (0, HO.d)(2e3)
+          for (let Ne = 1;; Ne++) try {
+            return void await ee.ensure("classic")
+          } catch (Pe) {
+            if (3 === Ne) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", Pe);
+            await (0, ye.b)(2e3)
           }
-        })().finally(TO)
+        })().finally(Me)
       }
       failed() {
-        this.runsInJoinedGame() && (this.playing ? this.fail(AO) : this.failedWhileJoining = !0)
+        this.runsInJoinedGame() && (this.playing ? this.fail(Ke) : this.failedWhileJoining = !0)
       }
-      fail(OO) {
-        const DO = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(OO, DO)
+      fail(ee) {
+        const Pe = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ee, Pe)
       }
-      notifyFallback(OO) {
-        this.notified.has(OO) || (this.notified.add(OO), this.notify(uO.h[OO].notice))
+      notifyFallback(ee) {
+        this.notified.has(ee) || (this.notified.add(ee), this.notify(te.g[ee].notice))
       }
-      notify(OO, DO) {
-        const MO = this.game;
-        this.deps.notify(OO, (() => MO === this.game && this.joined), DO)
+      notify(ee, Pe) {
+        const Ne = this.game;
+        this.deps.notify(ee, (() => Ne === this.game && this.joined), Pe)
       }
       packCore() {
-        const OO = this.loaded;
-        return null === this.deps.looks || "active" === (null === OO || void 0 === OO ? void 0 : OO.status) && void 0 !== OO.pack.builtIn ? this.deps.core : null
+        const ee = this.loaded;
+        return null === this.deps.looks || "active" === (null === ee || void 0 === ee ? void 0 : ee.status) && void 0 !== ee.pack.builtIn ? this.deps.core : null
       }
       handOver() {
-        var OO;
-        const DO = this.packCore();
-        null !== DO && "active" === (null === (OO = this.loaded) || void 0 === OO ? void 0 : OO.status) && (pO(DO, {
+        var ee;
+        const Pe = this.packCore();
+        null !== Pe && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) && (Xe(Pe, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(OO, DO) {
+      handOverToPreviews(ee, Pe) {
         const {
-          previews: MO
+          previews: Ne
         } = this.deps;
-        null === MO || null !== this.deps.looks && void 0 === OO.builtIn || pO(MO, {
-          ...OO,
-          policy: DO
+        null === Ne || null !== this.deps.looks && void 0 === ee.builtIn || Xe(Ne, {
+          ...ee,
+          policy: Pe
         })
       }
-      homePolicy(OO) {
-        const DO = this.deps.likelyGame();
-        return null !== OO.harnessPolicy || null === DO ? Promise.resolve(yO(OO)) : this.policyOf(DO)
+      homePolicy(ee) {
+        const Pe = this.deps.likelyGame();
+        return null !== ee.harnessPolicy || null === Pe ? Promise.resolve(De(ee)) : this.policyOf(Pe)
       }
-      policyOf(OO) {
-        return this.deps.policyOf(OO).catch((OO => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", OO), eO)))
+      policyOf(ee) {
+        return this.deps.policyOf(ee).catch((ee => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ee), ke)))
       }
     }
-    const YO = "wasmShaderPackNotice";
-    let WO = !1;
+    const ve = "wasmShaderPackNotice";
+    let pe = !1;
 
-    function fO(OO, DO, SO, HO, aO) {
-      let QO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      const LO = Promise.all([Promise.resolve().then((() => MO(5691))), Promise.resolve().then((() => MO(5711)))]).then((DO => {
+    function Ae(ee, Pe, qe, ye, se) {
+      let Qe = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      const xe = Promise.all([Promise.resolve().then((() => Ne(5829))), Promise.resolve().then((() => Ne(5839)))]).then((Pe => {
         let [{
-          noteShaderPackPresetRenderer: MO
+          noteShaderPackPresetRenderer: Ne
         }, {
-          noteShaderPackPresetV2Renderer: TO,
-          presetV2RendererOf: SO
-        }] = DO;
-        MO((() => Promise.resolve(null !== OO && "webgpu" === (null === aO || void 0 === aO ? void 0 : aO.backend)))), TO(SO(null !== OO, aO))
-      })).catch((OO => {
-        HO("the shader pack preset test could not load", OO)
+          noteShaderPackPresetV2Renderer: Me,
+          presetV2RendererOf: qe
+        }] = Pe;
+        Ne((() => Promise.resolve(null !== ee && "webgpu" === (null === se || void 0 === se ? void 0 : se.backend)))), Me(qe(null !== ee, se))
+      })).catch((ee => {
+        ye("the shader pack preset test could not load", ee)
       }));
-      return WO || (WO = !0, IO.k.subscribe(YO, (OO => {
+      return pe || (pe = !0, Ye.l.subscribe(ve, (ee => {
         let {
-          translationKey: DO,
-          stillCurrent: MO,
-          reasonKey: TO
-        } = OO;
-        MO() && IO.k.kL("chat", (0, uO.l)(DO, TO))
-      }))), new iO({
-        load: async () => (await LO, async function(OO, DO) {
+          translationKey: Pe,
+          stillCurrent: Ne,
+          reasonKey: Me
+        } = ee;
+        Ne() && Ye.l.Dx("chat", (0, te.j)(Pe, Me))
+      }))), new Je({
+        load: async () => (await xe, async function(ee, Pe) {
           const {
-            shaderPackPage: SO,
-            harnessShaderPackMode: HO
-          } = await Promise.resolve().then((() => MO(5637))), IO = await SO.load();
-          if ("active" !== IO.status) return IO;
+            shaderPackPage: qe,
+            harnessShaderPackMode: ye
+          } = await Promise.resolve().then((() => Ne(5762))), Ye = await qe.load();
+          if ("active" !== Ye.status) return Ye;
           const {
-            pack: uO
-          } = IO;
-          if (void 0 !== uO.builtIn) {
-            if (null !== OO) {
-              if (jO) return {
+            pack: te
+          } = Ye;
+          if (void 0 !== te.builtIn) {
+            if (null !== ee) {
+              if (We) return {
                 status: "none"
               };
               try {
-                await OO.ensure("low")
-              } catch (aO) {
-                return DO("WebGL2's built-in Low look did not load: the page draws the default's", aO), {
+                await ee.ensure("low")
+              } catch (se) {
+                return Pe("WebGL2's built-in Low look did not load: the page draws the default's", se), {
                   status: "none"
                 }
               }
             }
-            const MO = (0, TO.q)(uO.builtIn) && (null !== OO || zO());
+            const Ne = (0, Me.p)(te.builtIn) && (null !== ee || Le());
             return {
               status: "active",
               pack: {
-                builtIn: uO.builtIn,
-                plantless: MO
+                builtIn: te.builtIn,
+                plantless: Ne
               },
-              harnessPolicy: HO()
+              harnessPolicy: ye()
             }
           }
           const {
-            shaderPackTextures: kO
-          } = await Promise.resolve().then((() => MO(5714)));
+            shaderPackTextures: le
+          } = await Promise.resolve().then((() => Ne(5842)));
           return {
             status: "active",
             pack: {
-              variants: uO.variants,
-              layers: kO().layers,
-              keepCircleShadows: uO.keepCircleShadows
+              variants: te.variants,
+              layers: le().layers,
+              keepCircleShadows: te.keepCircleShadows
             },
-            harnessPolicy: HO()
+            harnessPolicy: ye()
           }
-        }(QO, HO)),
-        policyOf: NO,
-        likelyGame: PO.i,
-        core: OO,
-        previews: DO,
-        noWebGpu: SO,
-        notify: (OO, DO, MO) => {
-          const TO = {
-            translationKey: OO,
-            stillCurrent: DO,
-            reasonKey: MO
+        }(Qe, ye)),
+        policyOf: ne,
+        likelyGame: he.j,
+        core: ee,
+        previews: Pe,
+        noWebGpu: qe,
+        notify: (ee, Pe, Ne) => {
+          const Me = {
+            translationKey: ee,
+            stillCurrent: Pe,
+            reasonKey: Ne
           };
-          IO.k.kL(YO, TO, !0)
+          Ye.l.Dx(ve, Me, !0)
         },
-        failInGame: (OO, DO) => {
-          DO && MO.e(330).then((() => MO(43932))).then((OO => {
+        failInGame: (ee, Pe) => {
+          Pe && Ne.e(330).then((() => Ne(43839))).then((ee => {
             let {
-              reportShaderPackFailedInGame: DO
-            } = OO;
-            DO()
-          })).catch((OO => {
-            HO("the shader pack's failure could not be reported", OO)
-          })), IO.k.kL(uO.f, OO)
+              reportShaderPackFailedInGame: Pe
+            } = ee;
+            Pe()
+          })).catch((ee => {
+            ye("the shader pack's failure could not be reported", ee)
+          })), Ye.l.Dx(te.f, ee)
         },
-        looks: QO,
+        looks: Qe,
         droppedToClassic: () => {
-          (0, kO.f)(), MO.e(330).then((() => MO(43932))).then((OO => {
+          (0, le.e)(), Ne.e(330).then((() => Ne(43839))).then((ee => {
             let {
-              reportLowDroppedToClassic: DO
-            } = OO;
-            DO()
-          })).catch((OO => {
-            HO("the built-in Low's drop to the default look could not be reported", OO)
+              reportLowDroppedToClassic: Pe
+            } = ee;
+            Pe()
+          })).catch((ee => {
+            ye("the built-in Low's drop to the default look could not be reported", ee)
           }))
         },
-        warn: HO
+        warn: ye
       })
     }
-    async function NO(OO) {
-      var DO;
+    async function ne(ee) {
+      var Pe;
       const [{
-        shaderPackPage: TO,
-        harnessShaderPackMode: SO
+        shaderPackPage: Me,
+        harnessShaderPackMode: qe
       }, {
-        getShaderPackPolicy: HO
-      }] = await Promise.all([Promise.resolve().then((() => MO(5637))), MO.e(331).then((() => MO(55421)))]);
-      return await TO.load(), null !== (DO = SO()) && void 0 !== DO ? DO : HO(OO)
+        getShaderPackPolicy: ye
+      }] = await Promise.all([Promise.resolve().then((() => Ne(5762))), Ne.e(331).then((() => Ne(54993)))]);
+      return await Me.load(), null !== (Pe = qe()) && void 0 !== Pe ? Pe : ye(ee)
     }
   },
-  41601: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      d: () => xO,
-      g: () => kO,
-      i: () => aO,
-      m: () => QO,
-      o: () => gO
+  41562: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => ue,
+      j: () => le,
+      n: () => se,
+      p: () => Qe,
+      t: () => Re
     });
-    var TO = MO(41232),
-      SO = MO(41606);
-    const HO = "atlas:",
-      IO = 3e4;
-    class uO extends Error {
-      constructor(OO, DO) {
-        super(`fetching ${OO} answered HTTP ${DO}`), this.url = OO, this.status = DO, this.name = "TerrainTextureFetchError"
+    var Me = Ne(41183),
+      qe = Ne(41571);
+    const ye = "atlas:",
+      Ye = 3e4;
+    class te extends Error {
+      constructor(ee, Pe) {
+        super(`fetching ${ee} answered HTTP ${Pe}`), this.url = ee, this.status = Pe, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function kO(OO) {
-      if (!OO.startsWith(HO)) return null;
-      const DO = Number(OO.slice(HO.length));
-      return Number.isInteger(DO) && DO >= 0 ? DO : null
+    function le(ee) {
+      if (!ee.startsWith(ye)) return null;
+      const Pe = Number(ee.slice(ye.length));
+      return Number.isInteger(Pe) && Pe >= 0 ? Pe : null
     }
-    async function aO() {
-      const OO = await MO.e(10).then((() => MO(39242)));
+    async function se() {
+      const ee = await Ne.e(10).then((() => Ne(39170)));
       return {
-        atlasSheets: OO.blockAtlasUrls,
-        texture: DO => {
-          var MO, TO, HO;
-          return null !== (MO = null !== (TO = null !== (HO = OO.animatedBlockTextures[DO]) && void 0 !== HO ? HO : OO.rotatedBlockTextures[DO]) && void 0 !== TO ? TO : SO.e[DO]) && void 0 !== MO ? MO : null
+        atlasSheets: ee.blockAtlasUrls,
+        texture: Pe => {
+          var Ne, Me, ye;
+          return null !== (Ne = null !== (Me = null !== (ye = ee.animatedBlockTextures[Pe]) && void 0 !== ye ? ye : ee.rotatedBlockTextures[Pe]) && void 0 !== Me ? Me : qe.b[Pe]) && void 0 !== Ne ? Ne : null
         }
       }
     }
-    async function QO(OO) {
-      const DO = new AbortController,
-        MO = setTimeout((() => {
-          DO.abort(new DOMException(`${OO} took over ${IO} ms`, "TimeoutError"))
-        }), IO);
-      let TO;
+    async function Qe(ee) {
+      const Pe = new AbortController,
+        Ne = setTimeout((() => {
+          Pe.abort(new DOMException(`${ee} took over ${Ye} ms`, "TimeoutError"))
+        }), Ye);
+      let Me;
       try {
-        const MO = await fetch(OO, {
-          signal: DO.signal
+        const Ne = await fetch(ee, {
+          signal: Pe.signal
         });
-        if (!MO.ok) throw new uO(OO, MO.status);
-        TO = await MO.blob()
+        if (!Ne.ok) throw new te(ee, Ne.status);
+        Me = await Ne.blob()
       } finally {
-        clearTimeout(MO)
+        clearTimeout(Ne)
       }
-      const SO = await createImageBitmap(TO, {
+      const qe = await createImageBitmap(Me, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return gO(SO)
+        return Re(qe)
       } finally {
-        SO.close()
+        qe.close()
       }
     }
-    const LO = 8192;
+    const xe = 8192;
 
-    function gO(OO) {
+    function Re(ee) {
       const {
-        width: DO,
-        height: MO
-      } = OO, SO = Math.max(1, Math.min(MO, LO)), HO = (0, TO.c)(DO, SO, {
+        width: Pe,
+        height: Ne
+      } = ee, qe = Math.max(1, Math.min(Ne, xe)), ye = (0, Me.h)(Pe, qe, {
         willReadFrequently: !0
       });
-      if (!HO) throw new Error("no 2D context to read the texture back");
-      HO.globalCompositeOperation = "copy";
-      const IO = new Uint8Array(DO * MO * 4);
-      for (let TO = 0; TO < MO; TO += SO) {
-        const uO = Math.min(SO, MO - TO);
-        HO.drawImage(OO, 0, TO, DO, uO, 0, 0, DO, uO), IO.set(HO.getImageData(0, 0, DO, uO).data, TO * DO * 4)
+      if (!ye) throw new Error("no 2D context to read the texture back");
+      ye.globalCompositeOperation = "copy";
+      const Ye = new Uint8Array(Pe * Ne * 4);
+      for (let Me = 0; Me < Ne; Me += qe) {
+        const te = Math.min(qe, Ne - Me);
+        ye.drawImage(ee, 0, Me, Pe, te, 0, 0, Pe, te), Ye.set(ye.getImageData(0, 0, Pe, te).data, Me * Pe * 4)
       }
       return {
-        width: DO,
-        height: MO,
-        pixels: IO
+        width: Pe,
+        height: Ne,
+        pixels: Ye
       }
     }
-    async function zO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QO;
-      const TO = [],
-        SO = await Promise.all(OO.map((async OO => {
-          var SO, IO;
-          const uO = null !== (SO = null === (IO = DO.decoded) || void 0 === IO ? void 0 : IO.call(DO, OO)) && void 0 !== SO ? SO : null,
-            aO = null === uO ? function(OO, DO) {
-              if (OO.startsWith(HO)) {
-                var MO;
-                const TO = kO(OO);
-                return null === TO ? null : null !== (MO = DO.atlasSheets[TO]) && void 0 !== MO ? MO : null
+    async function Le(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qe;
+      const Me = [],
+        qe = await Promise.all(ee.map((async ee => {
+          var qe, Ye;
+          const te = null !== (qe = null === (Ye = Pe.decoded) || void 0 === Ye ? void 0 : Ye.call(Pe, ee)) && void 0 !== qe ? qe : null,
+            se = null === te ? function(ee, Pe) {
+              if (ee.startsWith(ye)) {
+                var Ne;
+                const Me = le(ee);
+                return null === Me ? null : null !== (Ne = Pe.atlasSheets[Me]) && void 0 !== Ne ? Ne : null
               }
-              return DO.texture(OO)
-            }(OO, DO) : null,
-            QO = null !== uO && void 0 !== uO ? uO : null === aO ? null : MO(aO);
-          if (null === QO) return TO.push({
-            name: OO,
-            url: aO,
-            error: new Error(`no URL for terrain texture ${OO}`)
+              return Pe.texture(ee)
+            }(ee, Pe) : null,
+            Qe = null !== te && void 0 !== te ? te : null === se ? null : Ne(se);
+          if (null === Qe) return Me.push({
+            name: ee,
+            url: se,
+            error: new Error(`no URL for terrain texture ${ee}`)
           }), null;
           try {
-            const DO = await QO;
-            if (DO.pixels.byteLength !== DO.width * DO.height * 4) throw new Error(`decoded ${DO.pixels.byteLength} bytes for ${DO.width}x${DO.height} texels`);
+            const Pe = await Qe;
+            if (Pe.pixels.byteLength !== Pe.width * Pe.height * 4) throw new Error(`decoded ${Pe.pixels.byteLength} bytes for ${Pe.width}x${Pe.height} texels`);
             return {
-              name: OO,
-              texture: DO
+              name: ee,
+              texture: Pe
             }
-          } catch (LO) {
-            return TO.push({
-              name: OO,
-              url: aO,
-              error: LO
+          } catch (xe) {
+            return Me.push({
+              name: ee,
+              url: se,
+              error: xe
             }), null
           }
         }))),
-        IO = SO.filter((OO => null !== OO)),
-        uO = new Uint32Array(2 * IO.length);
-      IO.forEach(((OO, DO) => {
+        Ye = qe.filter((ee => null !== ee)),
+        te = new Uint32Array(2 * Ye.length);
+      Ye.forEach(((ee, Pe) => {
         let {
-          texture: MO
-        } = OO;
-        uO[2 * DO] = MO.width, uO[2 * DO + 1] = MO.height
+          texture: Ne
+        } = ee;
+        te[2 * Pe] = Ne.width, te[2 * Pe + 1] = Ne.height
       }));
       return {
         handOver: {
-          names: IO.map((OO => {
+          names: Ye.map((ee => {
             let {
-              name: DO
-            } = OO;
-            return DO
+              name: Pe
+            } = ee;
+            return Pe
           })),
-          textures: IO.map((OO => {
+          textures: Ye.map((ee => {
             let {
-              texture: DO
-            } = OO;
-            return DO.pixels
+              texture: Pe
+            } = ee;
+            return Pe.pixels
           })),
-          sizes: uO
+          sizes: te
         },
-        failures: TO
+        failures: Me
       }
     }
-    const EO = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const me = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function PO() {}
-    class xO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EO,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = OO, this.retryMs = DO, this.keepBelow = MO, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function he() {}
+    class ue {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : me,
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ee, this.retryMs = Pe, this.keepBelow = Ne, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aO,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const TO = ++this.started,
-          SO = {
-            decode: MO.decode,
-            wholeAtlas: MO.wholeAtlas
+      async swap(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : se,
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const Me = ++this.started,
+          qe = {
+            decode: Ne.decode,
+            wholeAtlas: Ne.wholeAtlas
           };
-        return this.loadAndHandOver(DO, SO, OO, (() => {
-          var OO;
-          return TO < this.landed || !1 === (null === (OO = MO.wanted) || void 0 === OO ? void 0 : OO.call(MO))
+        return this.loadAndHandOver(Pe, qe, ee, (() => {
+          var ee;
+          return Me < this.landed || !1 === (null === (ee = Ne.wanted) || void 0 === ee ? void 0 : ee.call(Ne))
         }), {
-          onTaken: (OO, MO) => {
-            this.landed = TO, this.current = {
-              mine: TO,
-              sources: DO,
-              load: SO,
-              LL: OO,
-              failed: MO
+          onTaken: (ee, Ne) => {
+            this.landed = Me, this.current = {
+              mine: Me,
+              sources: Pe,
+              load: qe,
+              Ax: ee,
+              failed: Ne
             }
           }
         })
       }
-      restore(OO) {
-        var DO;
-        const MO = this.current;
-        if (null === MO) return Promise.resolve(null);
-        if ((null === (DO = this.restoring) || void 0 === DO ? void 0 : DO.mine) === MO.mine) return this.restoring.done;
-        const TO = {
-          mine: MO.mine,
-          done: this.restoreLanded(MO, OO).finally((() => {
-            this.restoring === TO && (this.restoring = null)
+      restore(ee) {
+        var Pe;
+        const Ne = this.current;
+        if (null === Ne) return Promise.resolve(null);
+        if ((null === (Pe = this.restoring) || void 0 === Pe ? void 0 : Pe.mine) === Ne.mine) return this.restoring.done;
+        const Me = {
+          mine: Ne.mine,
+          done: this.restoreLanded(Ne, ee).finally((() => {
+            this.restoring === Me && (this.restoring = null)
           }))
         };
-        return this.restoring = TO, TO.done
+        return this.restoring = Me, Me.done
       }
-      async restoreLanded(OO, DO) {
-        const MO = () => this.landed !== OO.mine,
+      async restoreLanded(ee, Pe) {
+        const Ne = () => this.landed !== ee.mine,
           {
-            LL: TO
-          } = OO;
-        if (null !== TO) return this.stopped() ? null : this.core.setTerrainTextures(TO.names, TO.textures, TO.sizes);
-        let SO = DO;
-        for (let HO = 0;; HO++) {
-          const DO = this.retryMs.at(HO),
-            TO = {
-              allOrNothingExcept: void 0 === DO ? void 0 : OO.failed
+            Ax: Me
+          } = ee;
+        if (null !== Me) return this.stopped() ? null : this.core.setTerrainTextures(Me.names, Me.textures, Me.sizes);
+        let qe = Pe;
+        for (let ye = 0;; ye++) {
+          const Pe = this.retryMs.at(ye),
+            Me = {
+              allOrNothingExcept: void 0 === Pe ? void 0 : ee.failed
             },
-            IO = await this.loadAndHandOver(OO.sources, OO.load, SO, MO, TO);
-          if (!1 !== IO || void 0 === DO || this.stopped()) return IO;
-          if (SO = PO, await new Promise((OO => {
-              setTimeout(OO, DO)
-            })), MO()) return null
+            Ye = await this.loadAndHandOver(ee.sources, ee.load, qe, Ne, Me);
+          if (!1 !== Ye || void 0 === Pe || this.stopped()) return Ye;
+          if (qe = he, await new Promise((ee => {
+              setTimeout(ee, Pe)
+            })), Ne()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const HO = this.core.terrainTextureNames();
-        var IO;
-        if (0 === HO.length) return null === (IO = SO.onTaken) || void 0 === IO || IO.call(SO, null, new Set), !0;
-        let uO, aO;
+        const ye = this.core.terrainTextureNames();
+        var Ye;
+        if (0 === ye.length) return null === (Ye = qe.onTaken) || void 0 === Ye || Ye.call(qe, null, new Set), !0;
+        let te, se;
         try {
-          uO = await OO(), aO = await zO(HO, uO, DO.decode)
-        } catch (xO) {
-          return TO() ? null : (MO({
+          te = await ee(), se = await Le(ye, te, Pe.decode)
+        } catch (ue) {
+          return Me() ? null : (Ne({
             name: null,
             url: null,
-            error: xO
+            error: ue
           }), !1)
         }
-        if (TO() || this.stopped()) return null;
-        for (const kO of aO.failures) MO(kO);
-        const QO = SO.allOrNothingExcept;
-        if (void 0 !== QO && aO.failures.some((OO => {
+        if (Me() || this.stopped()) return null;
+        for (const le of se.failures) Ne(le);
+        const Qe = qe.allOrNothingExcept;
+        if (void 0 !== Qe && se.failures.some((ee => {
             let {
-              name: DO
-            } = OO;
-            return null === DO || !QO.has(DO)
-          })) || !0 === DO.wholeAtlas && aO.failures.some((OO => {
+              name: Pe
+            } = ee;
+            return null === Pe || !Qe.has(Pe)
+          })) || !0 === Pe.wholeAtlas && se.failures.some((ee => {
             let {
-              name: DO
-            } = OO;
-            return null === DO || null !== kO(DO)
+              name: Pe
+            } = ee;
+            return null === Pe || null !== le(Pe)
           }))) return !1;
         const {
-          handOver: LO
-        } = aO, gO = function(OO) {
-          return OO.textures.reduce(((OO, DO) => OO + DO.byteLength), 0)
-        }(LO) < this.keepBelow, EO = this.core.setTerrainTextures(LO.names, LO.textures, LO.sizes, gO ? void 0 : () => {
-          !async function(OO, DO) {
-            await DO;
+          handOver: xe
+        } = se, Re = function(ee) {
+          return ee.textures.reduce(((ee, Pe) => ee + Pe.byteLength), 0)
+        }(xe) < this.keepBelow, me = this.core.setTerrainTextures(xe.names, xe.textures, xe.sizes, Re ? void 0 : () => {
+          !async function(ee, Pe) {
+            await Pe;
             for (const {
-                buffer: TO
+                buffer: Me
               }
-              of OO) {
-              const OO = TO;
-              var MO;
-              if (!OO.detached) null === (MO = OO.transfer) || void 0 === MO || MO.call(OO, 0)
+              of ee) {
+              const ee = Me;
+              var Ne;
+              if (!ee.detached) null === (Ne = ee.transfer) || void 0 === Ne || Ne.call(ee, 0)
             }
-          }(LO.textures, uO.heldUntil)
+          }(xe.textures, te.heldUntil)
         });
-        if (EO) {
-          var PO;
-          const OO = new Set(aO.failures.flatMap((OO => {
+        if (me) {
+          var he;
+          const ee = new Set(se.failures.flatMap((ee => {
             let {
-              name: DO
-            } = OO;
-            return null === DO ? [] : [DO]
+              name: Pe
+            } = ee;
+            return null === Pe ? [] : [Pe]
           })));
-          null === (PO = SO.onTaken) || void 0 === PO || PO.call(SO, gO ? LO : null, OO)
+          null === (he = qe.onTaken) || void 0 === he || he.call(qe, Re ? xe : null, ee)
         }
-        return EO
+        return me
       }
     }
   },
-  41615: (OO, DO, MO) => {
-    function TO(OO) {
-      return "fetch" === OO || "timeout" === OO || "integrity" === OO ? "download" : "browser"
+  41575: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return "fetch" === ee || "timeout" === ee || "integrity" === ee ? "download" : "browser"
     }
-    MO.d(DO, {
-      d: () => SO,
-      g: () => kO,
-      j: () => QO,
-      k: () => uO,
-      n: () => IO,
-      r: () => aO,
-      s: () => TO,
-      v: () => HO
+    Ne.d(Pe, {
+      d: () => qe,
+      h: () => le,
+      j: () => Qe,
+      k: () => te,
+      n: () => Ye,
+      p: () => se,
+      s: () => Me,
+      u: () => ye
     });
-    const SO = "https://discord.gg/playbloxd";
+    const qe = "https://discord.gg/playbloxd";
 
-    function HO(OO, DO) {
-      return "download" === OO ? {
+    function ye(ee, Pe) {
+      return "download" === ee ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -3782,18 +3854,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === OO || "noContext" === OO || "graphicsLost" === OO ? {
+      } : "memory" === ee || "noContext" === ee || "graphicsLost" === ee ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${OO}Title`,
-        help: `wasmUnsupported:${OO}Help${DO?"App":""}`,
+        title: `wasmUnsupported:${ee}Title`,
+        help: `wasmUnsupported:${ee}Help${Pe?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: DO ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: DO ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === OO ? "noWebAssemblyHelp" : "help"),
+        title: Pe ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Pe ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ee ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -3801,17 +3873,17 @@ export const modules = {
       }
     }
 
-    function IO(OO, DO) {
+    function Ye(ee, Pe) {
       return {
-        ...HO(OO, DO),
-        help: DO ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${OO}StillHelp`
+        ...ye(ee, Pe),
+        help: Pe ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ee}StillHelp`
       }
     }
 
-    function uO(OO) {
+    function te(ee) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${OO}Title`,
+        title: `wasmUnsupported:${ee}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -3820,21 +3892,21 @@ export const modules = {
       }
     }
 
-    function kO(OO, DO) {
+    function le(ee, Pe) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: DO ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Pe ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: OO.code
+          code: ee.code
         },
-        discordLink: DO,
+        discordLink: Pe,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function aO() {
+    function se() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -3846,259 +3918,259 @@ export const modules = {
       }
     }
 
-    function QO(OO, DO, MO) {
+    function Qe(ee, Pe, Ne) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: MO ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: Ne ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: OO.reason
+          reason: ee.reason
         },
-        discordLink: null === OO.name,
-        confirm: DO ? "general:reconnect" : OO.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ee.name,
+        confirm: Pe ? "general:reconnect" : ee.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  41484: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO,
-      g: () => aO
+  41431: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => se
     });
-    var TO = MO(96),
-      SO = MO(6862);
-    const HO = "webgpuPipeline";
+    var Me = Ne(99),
+      qe = Ne(6899);
+    const ye = "webgpuPipeline";
 
-    function IO(OO) {
-      return OO.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function Ye(ee) {
+      return ee.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let uO = null;
+    let te = null;
 
-    function kO() {
-      if (null === uO) try {
-        OO = (0, TO.getBrowserName)(), DO = (0, TO.getBrowserVersion)(), MO = (0, TO.getOperatingSystem)(), SO = (0, TO.getOperatingSystemVersion)(), uO = `${OO.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===DO?"unknown":IO(DO)}-${MO}${void 0===SO?"":`_${IO(SO)}`}`
-      } catch (HO) {
-        console.warn("The user agent couldn't be read for its browser code", HO), uO = "unknown"
+    function le() {
+      if (null === te) try {
+        ee = (0, Me.getBrowserName)(), Pe = (0, Me.getBrowserVersion)(), Ne = (0, Me.getOperatingSystem)(), qe = (0, Me.getOperatingSystemVersion)(), te = `${ee.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Pe?"unknown":Ye(Pe)}-${Ne}${void 0===qe?"":`_${Ye(qe)}`}`
+      } catch (ye) {
+        console.warn("The user agent couldn't be read for its browser code", ye), te = "unknown"
       }
-      var OO, DO, MO, SO;
-      return uO
+      var ee, Pe, Ne, qe;
+      return te
     }
 
-    function aO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const DO = `WGPU-${kO()}`,
-        TO = (OO, TO) => {
+    function se() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const Pe = `WGPU-${le()}`,
+        Me = (ee, Me) => {
           const {
-            reason: IO,
-            message: uO
-          } = TO, kO = String(uO);
-          if ((0, SO.s)(IO, kO)) return;
-          const aO = {
-            pipeline: null !== OO && void 0 !== OO ? OO : "",
-            reason: String(IO),
-            browserMessage: kO
+            reason: Ye,
+            message: te
+          } = Me, le = String(te);
+          if ((0, qe.s)(Ye, le)) return;
+          const se = {
+            pipeline: null !== ee && void 0 !== ee ? ee : "",
+            reason: String(Ye),
+            browserMessage: le
           };
-          Promise.resolve().then((() => MO(41468))).then((OO => {
+          Promise.resolve().then((() => Ne(41408))).then((ee => {
             let {
-              reportCrash: MO
-            } = OO;
-            MO({
+              reportCrash: Ne
+            } = ee;
+            Ne({
               kind: "coreError",
-              code: DO,
-              site: HO,
+              code: Pe,
+              site: ye,
               fatal: !1,
-              message: `${aO.pipeline} ${aO.reason}: ${aO.browserMessage}`,
-              details: aO,
-              error: TO
+              message: `${se.pipeline} ${se.reason}: ${se.browserMessage}`,
+              details: se,
+              error: Me
             })
-          })).catch((OO => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", OO)
+          })).catch((ee => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", ee)
           }))
         },
-        IO = OO.createRenderPipelineAsync;
-      OO.createRenderPipelineAsync = function(OO) {
-        return IO.call(this, OO).catch((DO => {
-          throw TO(OO.label, DO), DO
+        Ye = ee.createRenderPipelineAsync;
+      ee.createRenderPipelineAsync = function(ee) {
+        return Ye.call(this, ee).catch((Pe => {
+          throw Me(ee.label, Pe), Pe
         }))
       };
-      const uO = OO.createComputePipelineAsync;
-      OO.createComputePipelineAsync = function(OO) {
-        return uO.call(this, OO).catch((DO => {
-          throw TO(OO.label, DO), DO
+      const te = ee.createComputePipelineAsync;
+      ee.createComputePipelineAsync = function(ee) {
+        return te.call(this, ee).catch((Pe => {
+          throw Me(ee.label, Pe), Pe
         }))
       }
     }
   },
-  10077: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => jO,
-      g: () => eO,
-      j: () => sO,
-      k: () => UO
+  10236: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => We,
+      d: () => ke,
+      g: () => je,
+      k: () => Ze
     });
-    var TO = MO(5660);
-    const SO = 8,
-      HO = 3,
-      IO = 1,
-      uO = 2,
-      kO = 4,
-      aO = 8,
-      QO = 16,
-      LO = 32,
-      gO = 64,
-      zO = 128,
-      EO = 256,
-      PO = 512,
-      xO = 1024,
-      XO = 2048,
-      pO = 16384,
-      wO = 32768,
-      CO = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", TO.k, TO.h];
+    var Me = Ne(5792);
+    const qe = 8,
+      ye = 3,
+      Ye = 1,
+      te = 2,
+      le = 4,
+      se = 8,
+      Qe = 16,
+      xe = 32,
+      Re = 64,
+      Le = 128,
+      me = 256,
+      he = 512,
+      ue = 1024,
+      He = 2048,
+      Xe = 16384,
+      de = 32768,
+      Ve = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Me.k, Me.j];
 
-    function ZO(OO) {
-      if (!OO) return 0;
-      const DO = CO.indexOf(OO);
-      if (DO <= 0) throw new Error(`"${OO}" is not a shader pack hook function`);
-      return DO
+    function Fe(ee) {
+      if (!ee) return 0;
+      const Pe = Ve.indexOf(ee);
+      if (Pe <= 0) throw new Error(`"${ee}" is not a shader pack hook function`);
+      return Pe
     }
 
-    function KO(OO) {
-      if (0 === OO) return null;
-      const DO = CO[OO];
-      if (void 0 === DO) throw new Error(`${OO} is not a shader pack hook function id`);
-      return DO
+    function Se(ee) {
+      if (0 === ee) return null;
+      const Pe = Ve[ee];
+      if (void 0 === Pe) throw new Error(`${ee} is not a shader pack hook function id`);
+      return Pe
     }
 
-    function UO(OO) {
-      const DO = TO.c.length;
+    function Ze(ee) {
+      const Pe = Me.e.length;
       return {
-        strict: OO >= DO,
-        program: TO.c[OO % DO]
+        strict: ee >= Pe,
+        program: Me.e[ee % Pe]
       }
     }
 
-    function sO(OO) {
-      return Number(OO.strict) * TO.c.length + TO.c.indexOf(OO.program)
+    function je(ee) {
+      return Number(ee.strict) * Me.e.length + Me.e.indexOf(ee.program)
     }
 
-    function AO(OO) {
-      return "" === OO ? [] : OO.split(" ")
+    function Ke(ee) {
+      return "" === ee ? [] : ee.split(" ")
     }
 
-    function RO(OO) {
-      if (null === OO) return 0;
-      if (OO === TO.k) return EO;
-      if (OO === TO.h) return PO;
-      throw new Error(`"${OO}" is not what bloxdSky calls`)
+    function ze(ee) {
+      if (null === ee) return 0;
+      if (ee === Me.k) return me;
+      if (ee === Me.j) return he;
+      throw new Error(`"${ee}" is not what bloxdSky calls`)
     }
 
-    function jO(OO) {
-      const DO = {
-        variantFlags: new Uint16Array(SO),
-        hooks: new Uint8Array(SO * HO),
-        moduleCodes: Array(SO).fill(""),
-        reads: Array(2 * SO).fill("")
+    function We(ee) {
+      const Pe = {
+        variantFlags: new Uint16Array(qe),
+        hooks: new Uint8Array(qe * ye),
+        moduleCodes: Array(qe).fill(""),
+        reads: Array(2 * qe).fill("")
       };
-      for (const MO of OO) {
-        const OO = sO(MO.key),
-          TO = (OO, DO) => null === MO.hooks.surface || MO.reads.fragment.includes(OO) ? 0 : DO;
-        DO.variantFlags[OO] = (MO.sceneDepth ? IO : 0) | (MO.movesVertices ? uO : 0) | (MO.sunShadow ? kO : 0) | (MO.airShadow ? aO : 0) | (MO.discards ? QO : 0) | TO("localPosition", LO) | TO("enchantSpeed", gO) | TO("enchantTier", zO) | RO(MO.sky) | (MO.noise ? xO : 0) | (MO.stars ? XO : 0) | (MO.texel ? pO : 0) | (MO.skyCells ? wO : 0), DO.hooks[OO * HO] = ZO(MO.hooks.vertex), DO.hooks[OO * HO + 1] = ZO(MO.hooks.surface), DO.hooks[OO * HO + 2] = ZO(MO.hooks.light), DO.moduleCodes[OO] = MO.moduleCode, DO.reads[2 * OO] = MO.reads.vertex.join(" "), DO.reads[2 * OO + 1] = MO.reads.fragment.join(" ")
+      for (const Ne of ee) {
+        const ee = je(Ne.key),
+          Me = (ee, Pe) => null === Ne.hooks.surface || Ne.reads.fragment.includes(ee) ? 0 : Pe;
+        Pe.variantFlags[ee] = (Ne.sceneDepth ? Ye : 0) | (Ne.movesVertices ? te : 0) | (Ne.sunShadow ? le : 0) | (Ne.airShadow ? se : 0) | (Ne.discards ? Qe : 0) | Me("localPosition", xe) | Me("enchantSpeed", Re) | Me("enchantTier", Le) | ze(Ne.sky) | (Ne.noise ? ue : 0) | (Ne.stars ? He : 0) | (Ne.texel ? Xe : 0) | (Ne.skyCells ? de : 0), Pe.hooks[ee * ye] = Fe(Ne.hooks.vertex), Pe.hooks[ee * ye + 1] = Fe(Ne.hooks.surface), Pe.hooks[ee * ye + 2] = Fe(Ne.hooks.light), Pe.moduleCodes[ee] = Ne.moduleCode, Pe.reads[2 * ee] = Ne.reads.vertex.join(" "), Pe.reads[2 * ee + 1] = Ne.reads.fragment.join(" ")
       }
-      if (OO.some((OO => void 0 !== OO.retryModuleCode))) {
-        const MO = Array(SO).fill("");
-        for (const DO of OO) MO[sO(DO.key)] = DO.retryModuleCode ?? "";
-        DO.moduleCodes.push(...MO)
+      if (ee.some((ee => void 0 !== ee.retryModuleCode))) {
+        const Ne = Array(qe).fill("");
+        for (const Pe of ee) Ne[je(Pe.key)] = Pe.retryModuleCode ?? "";
+        Pe.moduleCodes.push(...Ne)
       }
-      return DO
+      return Pe
     }
 
-    function eO(OO) {
+    function ke(ee) {
       const {
-        hooks: DO,
-        moduleCodes: MO,
-        reads: LO
-      } = OO;
-      return Array.from(OO.variantFlags, ((OO, gO) => {
-        const zO = gO * HO,
-          CO = MO[SO + gO];
+        hooks: Pe,
+        moduleCodes: Ne,
+        reads: xe
+      } = ee;
+      return Array.from(ee.variantFlags, ((ee, Re) => {
+        const Le = Re * ye,
+          Ve = Ne[qe + Re];
         return {
-          key: UO(gO),
+          key: Ze(Re),
           hooks: {
-            vertex: KO(DO[zO]),
-            surface: KO(DO[zO + 1]),
-            light: KO(DO[zO + 2])
+            vertex: Se(Pe[Le]),
+            surface: Se(Pe[Le + 1]),
+            light: Se(Pe[Le + 2])
           },
-          moduleCode: MO[gO],
-          sceneDepth: 0 !== (OO & IO),
-          sunShadow: 0 !== (OO & kO),
-          airShadow: 0 !== (OO & aO),
-          movesVertices: 0 !== (OO & uO),
-          discards: 0 !== (OO & QO),
-          sky: 0 !== (OO & EO) ? TO.k : 0 !== (OO & PO) ? TO.h : null,
-          noise: 0 !== (OO & xO),
-          stars: 0 !== (OO & XO),
-          texel: 0 !== (OO & pO),
-          skyCells: 0 !== (OO & wO),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(MO[gO]),
+          moduleCode: Ne[Re],
+          sceneDepth: 0 !== (ee & Ye),
+          sunShadow: 0 !== (ee & le),
+          airShadow: 0 !== (ee & se),
+          movesVertices: 0 !== (ee & te),
+          discards: 0 !== (ee & Qe),
+          sky: 0 !== (ee & me) ? Me.k : 0 !== (ee & he) ? Me.j : null,
+          noise: 0 !== (ee & ue),
+          stars: 0 !== (ee & He),
+          texel: 0 !== (ee & Xe),
+          skyCells: 0 !== (ee & de),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Ne[Re]),
           reads: {
-            vertex: AO(LO[2 * gO]),
-            fragment: AO(LO[2 * gO + 1])
+            vertex: Ke(xe[2 * Re]),
+            fragment: Ke(xe[2 * Re + 1])
           },
-          ...CO ? {
-            retryModuleCode: CO
+          ...Ve ? {
+            retryModuleCode: Ve
           } : {}
         }
       }))
     }
   },
-  41571: (OO, DO, MO) => {
-    MO.d(DO, {
-      D: () => kO,
-      E: () => IO,
-      G: () => wO,
-      H: () => xO,
-      K: () => XO,
-      O: () => pO,
-      d: () => SO,
-      e: () => TO,
-      h: () => PO,
-      j: () => zO,
-      m: () => CO,
-      o: () => QO,
-      r: () => LO,
-      t: () => HO,
-      x: () => aO,
-      z: () => uO
+  41532: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      C: () => te,
+      D: () => le,
+      E: () => Ye,
+      I: () => de,
+      M: () => ue,
+      Q: () => He,
+      U: () => Xe,
+      e: () => qe,
+      g: () => Me,
+      i: () => he,
+      j: () => Le,
+      l: () => Ve,
+      p: () => Qe,
+      q: () => xe,
+      u: () => ye,
+      y: () => se
     });
-    const TO = 3,
-      SO = 0,
-      HO = 1,
-      IO = 2,
-      uO = {
+    const Me = 3,
+      qe = 0,
+      ye = 1,
+      Ye = 2,
+      te = {
         uniform: 3,
-        wg: 4,
+        cR: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      kO = 10,
-      aO = {
+      le = 10,
+      se = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      QO = {
+      Qe = {
         texture: 14,
         sampler: 15
       },
-      LO = 256,
-      gO = "BloxdPackInputs",
-      zO = "bloxdPackInputs",
-      EO = [{
+      xe = 256,
+      Re = "BloxdPackInputs",
+      Le = "bloxdPackInputs",
+      me = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4123,94 +4195,94 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      PO = 80;
+      he = 80;
 
-    function xO() {
-      const OO = EO.map((OO => {
+    function ue() {
+      const ee = me.map((ee => {
           let {
-            name: DO,
-            type: MO
-          } = OO;
-          return `    ${DO}: ${MO},\n`
+            name: Pe,
+            type: Ne
+          } = ee;
+          return `    ${Pe}: ${Ne},\n`
         })).join(""),
-        DO = `@group(${TO})`,
-        MO = QO;
-      return `struct ${gO} {\n${OO}}\n${DO} @binding(${SO}) var<uniform> ${zO}: ${gO};\n${DO} @binding(${MO.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${DO} @binding(${MO.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Pe = `@group(${Me})`,
+        Ne = Qe;
+      return `struct ${Re} {\n${ee}}\n${Pe} @binding(${qe}) var<uniform> ${Le}: ${Re};\n${Pe} @binding(${Ne.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Pe} @binding(${Ne.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function XO() {
-      const OO = new Uint8Array(LO * LO * 4);
-      for (let DO = 0; DO < OO.length; DO++) {
-        let MO = DO ^ DO >>> 16;
-        MO = Math.imul(MO, 2146121005), MO ^= MO >>> 15, MO = Math.imul(MO, 2221713035), OO[DO] = (MO ^ MO >>> 16) >>> 24
+    function He() {
+      const ee = new Uint8Array(xe * xe * 4);
+      for (let Pe = 0; Pe < ee.length; Pe++) {
+        let Ne = Pe ^ Pe >>> 16;
+        Ne = Math.imul(Ne, 2146121005), Ne ^= Ne >>> 15, Ne = Math.imul(Ne, 2221713035), ee[Pe] = (Ne ^ Ne >>> 16) >>> 24
       }
-      return OO
+      return ee
     }
 
-    function pO(OO, DO) {
-      const MO = new DataView(OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, PO),
-        [TO, SO, HO, IO, uO, kO] = EO;
-      MO.setFloat32(TO.offset, DO.seconds, !0), MO.setUint32(SO.offset, DO.lit ? 1 : 0, !0);
-      for (let aO = 0; aO < 3; aO++) MO.setInt32(HO.offset + 4 * aO, DO.renderOffset[aO], !0), MO.setFloat32(IO.offset + 4 * aO, DO.sunDirection[aO], !0), MO.setFloat32(uO.offset + 4 * aO, DO.eyePosition[aO], !0), MO.setFloat32(kO.offset + 4 * aO, DO.shadowDirection[aO], !0)
+    function Xe(ee, Pe) {
+      const Ne = new DataView(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, he),
+        [Me, qe, ye, Ye, te, le] = me;
+      Ne.setFloat32(Me.offset, Pe.seconds, !0), Ne.setUint32(qe.offset, Pe.lit ? 1 : 0, !0);
+      for (let se = 0; se < 3; se++) Ne.setInt32(ye.offset + 4 * se, Pe.renderOffset[se], !0), Ne.setFloat32(Ye.offset + 4 * se, Pe.sunDirection[se], !0), Ne.setFloat32(te.offset + 4 * se, Pe.eyePosition[se], !0), Ne.setFloat32(le.offset + 4 * se, Pe.shadowDirection[se], !0)
     }
 
-    function wO(OO) {
-      const DO = new Uint32Array(Math.max(1, OO.length));
-      return OO.forEach(((OO, MO) => {
+    function de(ee) {
+      const Pe = new Uint32Array(Math.max(1, ee.length));
+      return ee.forEach(((ee, Ne) => {
         let {
-          id: TO,
-          rotation: SO
-        } = OO;
-        DO[MO] = 65535 & TO | (3 & SO) << 16
-      })), DO
+          id: Me,
+          rotation: qe
+        } = ee;
+        Pe[Ne] = 65535 & Me | (3 & qe) << 16
+      })), Pe
     }
-    const CO = {
+    const Ve = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  41623: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO,
-      d: () => kO,
-      h: () => IO,
-      k: () => SO
+  41584: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me,
+      g: () => ye,
+      k: () => le,
+      l: () => Ye,
+      n: () => qe
     });
-    const TO = /^alloc_failed (\d+) bytes$/;
+    const Me = /^alloc_failed (\d+) bytes$/;
 
-    function SO(OO, DO) {
-      return HO(OO, DO) ? `trap=alloc_failed ${DO} bytes` : `trap=${OO}`
+    function qe(ee, Pe) {
+      return ye(ee, Pe) ? `trap=alloc_failed ${Pe} bytes` : `trap=${ee}`
     }
 
-    function HO(OO, DO) {
-      return "unreachable" === OO && DO > 0
+    function ye(ee, Pe) {
+      return "unreachable" === ee && Pe > 0
     }
 
-    function IO(OO, DO, MO) {
-      const TO = function(OO) {
-        return OO instanceof WebAssembly.RuntimeError ? /unreachable/i.test(OO.message) ? "unreachable" : /out of bounds/i.test(OO.message) ? "out_of_bounds" : "runtime_error" : (OO instanceof RangeError || OO instanceof Error && "InternalError" === OO.name) && /call stack|recursion/i.test(OO.message) ? "stack_overflow" : "js_error"
-      }(OO);
-      if ("unreachable" !== TO) return {
-        kind: TO,
+    function Ye(ee, Pe, Ne) {
+      const Me = function(ee) {
+        return ee instanceof WebAssembly.RuntimeError ? /unreachable/i.test(ee.message) ? "unreachable" : /out of bounds/i.test(ee.message) ? "out_of_bounds" : "runtime_error" : (ee instanceof RangeError || ee instanceof Error && "InternalError" === ee.name) && /call stack|recursion/i.test(ee.message) ? "stack_overflow" : "js_error"
+      }(ee);
+      if ("unreachable" !== Me) return {
+        kind: Me,
         panic: null,
         refusedBytes: 0
       };
-      const SO = DO(),
-        HO = MO();
+      const qe = Pe(),
+        ye = Ne();
       return {
-        kind: TO,
-        panic: HO > 0 ? null : SO,
-        refusedBytes: HO
+        kind: Me,
+        panic: ye > 0 ? null : qe,
+        refusedBytes: ye
       }
     }
-    const uO = 300;
+    const te = 300;
 
-    function kO(OO) {
-      return OO.replace(/\s*\n\s*/g, " / ").slice(0, uO)
+    function le(ee) {
+      return ee.replace(/\s*\n\s*/g, " / ").slice(0, te)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

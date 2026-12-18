@@ -1,256 +1,256 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  42057: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO,
-      h: () => pO,
-      j: () => zO,
-      l: () => CO,
-      m: () => gO,
-      o: () => wO,
-      p: () => XO
+  41984: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => Xe,
+      h: () => Le,
+      l: () => Ve,
+      p: () => Re,
+      q: () => de,
+      r: () => He
     });
-    var TO = MO(38945),
-      SO = MO(4260),
-      HO = MO(4269),
-      IO = MO(12540),
-      uO = MO(1926),
-      kO = MO(6643),
-      aO = MO(63),
-      QO = MO(80),
-      LO = MO(1386);
+    var Me = Ne(38885),
+      qe = Ne(4286),
+      ye = Ne(4295),
+      Ye = Ne(12690),
+      te = Ne(1966),
+      le = Ne(6700),
+      se = Ne(64),
+      Qe = Ne(80),
+      xe = Ne(1411);
 
-    function gO() {
-      var OO;
-      return (0, uO.g)(SO.d, (0, SO.B)()), (0, LO.jsx)(LO.Fragment, {
-        children: null === (OO = (0, SO.B)()) || void 0 === OO ? void 0 : OO.content
+    function Re() {
+      var ee;
+      return (0, te.k)(qe.d, (0, qe.A)()), (0, xe.jsx)(xe.Fragment, {
+        children: null === (ee = (0, qe.A)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function zO(OO) {
-      var DO;
+    function Le(ee) {
+      var Pe;
       let {
-        show: MO
-      } = OO;
-      (0, uO.g)(SO.d, (0, SO.B)());
-      const kO = null === (DO = (0, SO.B)()) || void 0 === DO ? void 0 : DO.menu;
-      return (0, aO.useEffect)((() => {
-        var OO;
-        MO || (null === kO || void 0 === kO || null === (OO = kO.onClose) || void 0 === OO || OO.call(kO), (0, HO.p)())
-      }), [MO, kO]), (0, aO.useEffect)((() => MO ? (0, IO.f)(HO.v, HO.h) : void 0), [MO]), (0, LO.jsx)(TO.b, {
-        showing: MO,
+        show: Ne
+      } = ee;
+      (0, te.k)(qe.d, (0, qe.A)());
+      const le = null === (Pe = (0, qe.A)()) || void 0 === Pe ? void 0 : Pe.menu;
+      return (0, se.useEffect)((() => {
+        var ee;
+        Ne || (null === le || void 0 === le || null === (ee = le.onClose) || void 0 === ee || ee.call(le), (0, ye.n)())
+      }), [Ne, le]), (0, se.useEffect)((() => Ne ? (0, Ye.f)(ye.v, ye.e) : void 0), [Ne]), (0, xe.jsx)(Me.d, {
+        showing: Ne,
         globallyUniqueKey: "clientGameMenu",
-        children: null === kO || void 0 === kO ? void 0 : kO.content
+        children: null === le || void 0 === le ? void 0 : le.content
       })
     }
-    const EO = new Map;
+    const me = new Map;
 
-    function PO(OO) {
-      let DO = EO.get(OO);
-      return DO || (DO = new kO.e, EO.set(OO, DO)), DO
+    function he(ee) {
+      let Pe = me.get(ee);
+      return Pe || (Pe = new le.e, me.set(ee, Pe)), Pe
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        placement: DO = "bottom"
-      } = OO;
-      const MO = (0, aO.useRef)(null);
-      return (0, aO.useLayoutEffect)((() => PO(DO).claim(MO.current)), [DO]), (0, LO.jsx)("div", {
-        ref: MO,
-        id: `clientGameHud-${DO}`,
+        placement: Pe = "bottom"
+      } = ee;
+      const Ne = (0, se.useRef)(null);
+      return (0, se.useLayoutEffect)((() => he(Pe).claim(Ne.current)), [Pe]), (0, xe.jsx)("div", {
+        ref: Ne,
+        id: `clientGameHud-${Pe}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function XO(OO) {
-      return (0, kO.i)(PO(OO))
+    function He(ee) {
+      return (0, le.h)(he(ee))
     }
 
-    function pO(OO) {
+    function Xe(ee) {
       let {
-        children: DO,
-        placement: MO = "bottom"
-      } = OO;
-      const TO = XO(MO);
-      return TO ? (0, QO.createPortal)(DO, TO) : null
+        children: Pe,
+        placement: Ne = "bottom"
+      } = ee;
+      const Me = He(Ne);
+      return Me ? (0, Qe.createPortal)(Pe, Me) : null
     }
-    const wO = new kO.e;
+    const de = new le.e;
 
-    function CO() {
-      const OO = (0, kO.i)(wO);
-      return (0, LO.jsx)("div", {
+    function Ve() {
+      const ee = (0, le.h)(de);
+      return (0, xe.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === OO ? void 0 : {
-          "--top-hud-floor": `${OO}px`
+        style: null === ee ? void 0 : {
+          "--top-hud-floor": `${ee}px`
         },
-        children: (0, LO.jsx)(xO, {
+        children: (0, xe.jsx)(ue, {
           placement: "topCentre"
         })
       })
     }
   },
-  38945: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  38885: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var TO = MO(6977),
-      SO = MO(6963);
+    var Me = Ne(7038),
+      qe = Ne(7020);
 
-    function HO(OO) {
+    function ye(ee) {
       let {
-        children: DO,
-        showing: MO,
-        globallyUniqueKey: HO,
-        alwaysMountChildren: IO = !1,
-        doGameplayStartStopOnShow: uO = !0,
-        keepsMovement: kO = !1
-      } = OO;
-      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
+        children: Pe,
+        showing: Ne,
+        globallyUniqueKey: ye,
+        alwaysMountChildren: Ye = !1,
+        doGameplayStartStopOnShow: te = !0,
+        keepsMovement: le = !1
+      } = ee;
+      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
     }
   },
-  12540: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => SO
+  12690: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => qe
     });
-    let TO = null;
-    const SO = function(OO) {
-        const DO = {
-          cycle: OO,
+    let Me = null;
+    const qe = function(ee) {
+        const Pe = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return TO = DO, () => {
-          TO === DO && (TO = null)
+        return Me = Pe, () => {
+          Me === Pe && (Me = null)
         }
       },
-      HO = () => {
-        var OO;
-        return null !== (OO = TO) && void 0 !== OO && OO.canCycle() ? TO.cycle : null
+      ye = () => {
+        var ee;
+        return null !== (ee = Me) && void 0 !== ee && ee.canCycle() ? Me.cycle : null
       }
   },
-  68962: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      Smp2OnboardingUi: () => xO
+  68512: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      Smp2OnboardingUi: () => ue
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(66659),
-      uO = MO(18),
-      kO = MO(42057),
-      aO = MO(3966),
-      QO = MO(2743),
-      LO = MO(1564),
-      gO = MO(5266),
-      zO = MO(1357),
-      EO = MO(66655),
-      PO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(66079),
+      te = Ne(29),
+      le = Ne(41984),
+      se = Ne(4017),
+      Qe = Ne(2814),
+      xe = Ne(1623),
+      Re = Ne(5353),
+      Le = Ne(1381),
+      me = Ne(66071),
+      he = Ne(1411);
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        store: DO
-      } = OO;
-      const MO = function(OO) {
-          const [DO, MO] = (0, TO.useState)((() => OO.get()));
-          return (0, TO.useEffect)((() => {
-            const DO = uO.k.subscribe(EO.e, (OO => {
-              MO(OO)
+        store: Pe
+      } = ee;
+      const Ne = function(ee) {
+          const [Pe, Ne] = (0, Me.useState)((() => ee.get()));
+          return (0, Me.useEffect)((() => {
+            const Pe = te.l.subscribe(me.c, (ee => {
+              Ne(ee)
             }));
-            return MO(OO.get()), () => {
-              uO.k.unsubscribe(DO)
+            return Ne(ee.get()), () => {
+              te.l.unsubscribe(Pe)
             }
-          }), [OO]), DO
-        }(DO),
-        SO = (0, gO.c)(),
-        HO = (0, zO.n)().length > 0,
-        IO = !SO && !HO;
-      (0, TO.useEffect)((() => {
-        DO.setShowing(IO)
-      }), [DO, IO]);
-      const xO = Boolean(MO.path);
-      return (0, TO.useEffect)((() => {
-        if (xO) return (0, aO.e)()
-      }), [xO]), IO ? (0, PO.jsxs)(PO.Fragment, {
-        children: [MO.path && (0, PO.jsx)(kO.h, {
+          }), [ee]), Pe
+        }(Pe),
+        qe = (0, Re.b)(),
+        ye = (0, Le.n)().length > 0,
+        Ye = !qe && !ye;
+      (0, Me.useEffect)((() => {
+        Pe.setShowing(Ye)
+      }), [Pe, Ye]);
+      const ue = Boolean(Ne.path);
+      return (0, Me.useEffect)((() => {
+        if (ue) return (0, se.f)()
+      }), [ue]), Ye ? (0, he.jsxs)(he.Fragment, {
+        children: [Ne.path && (0, he.jsx)(le.f, {
           placement: "topRight",
-          children: (0, PO.jsx)(XO, {
-            path: MO.path
+          children: (0, he.jsx)(He, {
+            path: Ne.path
           })
-        }), MO.reward && (0, PO.jsxs)(LO.b, {
+        }), Ne.reward && (0, he.jsxs)(xe.e, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${EO.f}ms`
+            "--smp2-reward-show-ms": `${me.d}ms`
           },
-          children: [(0, PO.jsx)("span", {
+          children: [(0, he.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, PO.jsx)("div", {
+          }), (0, he.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, PO.jsx)(QO.e, {
-              itemName: MO.reward.icon,
+            children: (0, he.jsx)(Qe.c, {
+              itemName: Ne.reward.icon,
               amount: 1
             })
-          }), (0, PO.jsxs)("div", {
+          }), (0, he.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, PO.jsx)("strong", {
-              children: MO.reward.title
-            }), (0, PO.jsx)("span", {
-              children: MO.reward.text
+            children: [(0, he.jsx)("strong", {
+              children: Ne.reward.title
+            }), (0, he.jsx)("span", {
+              children: Ne.reward.text
             })]
           })]
-        }, MO.reward.id)]
+        }, Ne.reward.id)]
       }) : null
     }
 
-    function XO(OO) {
+    function He(ee) {
       let {
-        path: DO
-      } = OO;
-      const MO = DO.steps[DO.step],
-        TO = (0, IO.l)(MO);
-      return (0, PO.jsxs)(LO.b, {
+        path: Pe
+      } = ee;
+      const Ne = Pe.steps[Pe.step],
+        Me = (0, Ye.p)(Ne);
+      return (0, he.jsxs)(xe.e, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, PO.jsx)("span", {
+        children: [(0, he.jsx)("span", {
           className: "Smp2PathTitle",
-          children: DO.title
-        }), (0, PO.jsx)("div", {
+          children: Pe.title
+        }), (0, he.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: DO.steps.map(((OO, MO) => (0, PO.jsx)("span", {
-            className: HO()("Smp2PathSegment", {
-              Filled: MO < DO.step,
-              Current: MO === DO.step
+          children: Pe.steps.map(((ee, Ne) => (0, he.jsx)("span", {
+            className: ye()("Smp2PathSegment", {
+              Filled: Ne < Pe.step,
+              Current: Ne === Pe.step
             })
-          }, OO.key)))
-        }), (0, PO.jsxs)("div", {
+          }, ee.key)))
+        }), (0, he.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, PO.jsx)(LO.b, {
+          children: [(0, he.jsx)(xe.e, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, PO.jsx)(QO.e, {
-              itemName: MO.icon,
+            children: (0, he.jsx)(Qe.c, {
+              itemName: Ne.icon,
               amount: 1
             })
-          }), (0, PO.jsx)("span", {
+          }), (0, he.jsx)("span", {
             className: "Smp2PathStepText",
-            children: MO.text
-          }), TO > 1 && (0, PO.jsxs)("span", {
+            children: Ne.text
+          }), Me > 1 && (0, he.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [DO.progress, "/", TO]
+            children: [Pe.progress, "/", Me]
           })]
-        }, `${DO.step}`)]
+        }, `${Pe.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

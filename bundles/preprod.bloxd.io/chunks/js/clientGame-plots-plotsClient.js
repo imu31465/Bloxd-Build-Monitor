@@ -1,433 +1,433 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  38687: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => sO,
-      f: () => KO,
-      i: () => UO,
-      j: () => EO
+  38633: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => je,
+      d: () => Se,
+      e: () => Ze,
+      i: () => me
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(80),
-      uO = MO(1821),
-      kO = MO(1940),
-      aO = MO(1812),
-      QO = MO(1579),
-      LO = MO(1489),
-      gO = MO(38696),
-      zO = MO(1386);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(80),
+      te = Ne(1856),
+      le = Ne(1974),
+      se = Ne(1847),
+      Qe = Ne(1639),
+      xe = Ne(1535),
+      Re = Ne(38635),
+      Le = Ne(1411);
 
-    function EO(OO) {
-      const [DO, MO] = (0, HO.useState)((() => (0, gO.l)(OO)));
-      return (0, HO.useEffect)((() => (MO((0, gO.l)(OO)), (0, gO.P)((() => {
-        MO((0, gO.l)(OO))
-      })))), [OO]), DO
+    function me(ee) {
+      const [Pe, Ne] = (0, ye.useState)((() => (0, Re.k)(ee)));
+      return (0, ye.useEffect)((() => (Ne((0, Re.k)(ee)), (0, Re.I)((() => {
+        Ne((0, Re.k)(ee))
+      })))), [ee]), Pe
     }
 
-    function PO(OO, DO) {
-      "function" === typeof OO ? OO(DO) : OO && (OO.current = DO)
+    function he(ee, Pe) {
+      "function" === typeof ee ? ee(Pe) : ee && (ee.current = Pe)
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        tutorial: DO,
-        step: MO,
-        enabled: TO = !0
-      } = OO;
-      const SO = EO(DO);
-      return TO && SO === MO
+        tutorial: Pe,
+        step: Ne,
+        enabled: Me = !0
+      } = ee;
+      const qe = me(Pe);
+      return Me && qe === Ne
     }
 
-    function XO(OO, DO) {
-      const MO = (0, gO.p)(OO),
-        TO = MO.indexOf(DO);
-      return !MO.slice(TO + 1).some((DO => (0, gO.w)(OO, DO)))
+    function He(ee, Pe) {
+      const Ne = (0, Re.n)(ee),
+        Me = Ne.indexOf(Pe);
+      return !Ne.slice(Me + 1).some((Pe => (0, Re.x)(ee, Pe)))
     }
 
-    function pO(OO, DO, MO, TO) {
+    function Xe(ee, Pe, Ne, Me) {
       let {
-        tutorial: SO,
-        step: HO,
-        waitForClick: IO = !1,
-        onPrevious: uO
-      } = OO;
-      const kO = DO && (0, gO.u)(SO, HO),
-        aO = DO && !XO(SO, HO),
-        LO = IO ? TO : MO;
-      let zO = null;
-      kO ? zO = () => {
-        null === uO || void 0 === uO || uO(), (0, gO.t)(SO, HO)
-      } : aO && (zO = () => {
-        (0, gO.h)(SO)
-      }), (0, QO.r)("popup", null !== LO && void 0 !== LO ? LO : MO, zO, DO && null !== LO, null, kO ? void 0 : "controller:menusSkipTutorial")
+        tutorial: qe,
+        step: ye,
+        waitForClick: Ye = !1,
+        onPrevious: te
+      } = ee;
+      const le = Pe && (0, Re.v)(qe, ye),
+        se = Pe && !He(qe, ye),
+        xe = Ye ? Me : Ne;
+      let Le = null;
+      le ? Le = () => {
+        null === te || void 0 === te || te(), (0, Re.r)(qe, ye)
+      } : se && (Le = () => {
+        (0, Re.j)(qe)
+      }), (0, Qe.m)("popup", null !== xe && void 0 !== xe ? xe : Ne, Le, Pe && null !== xe, null, le ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function wO(OO) {
+    function de(ee) {
       let {
-        tutorial: DO,
-        step: MO,
-        text: TO,
-        waitForClick: SO = !1,
-        onPrevious: HO
-      } = OO;
+        tutorial: Pe,
+        step: Ne,
+        text: Me,
+        waitForClick: qe = !1,
+        onPrevious: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, LO.E)(), uO = XO(DO, MO);
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [(0, zO.jsx)("div", {
+        t: Ye
+      } = (0, xe.D)(), te = He(Pe, Ne);
+      return (0, Le.jsxs)(Le.Fragment, {
+        children: [(0, Le.jsx)("div", {
           className: "TutorialStepText",
-          children: TO
-        }), (0, zO.jsxs)("div", {
+          children: Me
+        }), (0, Le.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, gO.u)(DO, MO) && (0, zO.jsx)(kO.i, {
+          children: [(0, Re.v)(Pe, Ne) && (0, Le.jsx)(le.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === HO || void 0 === HO || HO(), (0, gO.t)(DO, MO)
+              null === ye || void 0 === ye || ye(), (0, Re.r)(Pe, Ne)
             },
-            children: IO("tutorial:back")
-          }), !SO && (0, zO.jsx)(kO.f, {
+            children: Ye("tutorial:back")
+          }), !qe && (0, Le.jsx)(le.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, gO.e)(MO)
+              (0, Re.e)(Ne)
             },
             padDefaultFocus: !0,
-            children: IO(uO ? "tutorial:done" : "tutorial:next")
-          }), !uO && (0, zO.jsx)(kO.i, {
+            children: Ye(te ? "tutorial:done" : "tutorial:next")
+          }), !te && (0, Le.jsx)(le.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, gO.h)(DO)
+              (0, Re.j)(Pe)
             },
-            children: IO("tutorial:skip")
+            children: Ye("tutorial:skip")
           })]
         })]
       })
     }
-    const CO = 6;
+    const Ve = 6;
 
-    function ZO(OO) {
+    function Fe(ee) {
       let {
-        rect: DO,
-        margin: MO
-      } = OO;
-      const TO = Math.max(0, DO.top - MO),
-        SO = DO.bottom + MO,
-        HO = Math.max(0, DO.left - MO),
-        IO = DO.right + MO;
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [(0, zO.jsx)("div", {
+        rect: Pe,
+        margin: Ne
+      } = ee;
+      const Me = Math.max(0, Pe.top - Ne),
+        qe = Pe.bottom + Ne,
+        ye = Math.max(0, Pe.left - Ne),
+        Ye = Pe.right + Ne;
+      return (0, Le.jsxs)(Le.Fragment, {
+        children: [(0, Le.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: TO
+            height: Me
           }
-        }), (0, zO.jsx)("div", {
+        }), (0, Le.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: SO,
+            top: qe,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, zO.jsx)("div", {
+        }), (0, Le.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: TO,
+            top: Me,
             left: 0,
-            width: HO,
-            height: SO - TO
+            width: ye,
+            height: qe - Me
           }
-        }), (0, zO.jsx)("div", {
+        }), (0, Le.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: TO,
-            left: IO,
+            top: Me,
+            left: Ye,
             right: 0,
-            height: SO - TO
+            height: qe - Me
           }
         })]
       })
     }
 
-    function KO(OO) {
+    function Se(ee) {
       let {
-        target: DO,
-        placement: MO,
-        boxRef: TO,
-        className: kO,
-        spotlight: QO = !0,
-        spotlightMargin: LO = CO,
-        children: gO
-      } = OO;
+        target: Pe,
+        placement: Ne,
+        boxRef: Me,
+        className: le,
+        spotlight: Qe = !0,
+        spotlightMargin: xe = Ve,
+        children: Re
+      } = ee;
       const {
-        getArrowProps: EO,
-        getTooltipProps: PO,
-        setTooltipRef: xO,
-        setTriggerRef: XO,
-        update: pO
-      } = (0, uO.d)({
-        placement: MO,
+        getArrowProps: me,
+        getTooltipProps: he,
+        setTooltipRef: ue,
+        setTriggerRef: He,
+        update: Xe
+      } = (0, te.d)({
+        placement: Ne,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, LO]
+        offset: [0, xe]
       });
-      (0, HO.useLayoutEffect)((() => {
-        XO(DO)
-      }), [DO, XO]);
-      const wO = function(OO, DO) {
-        const [MO, TO] = (0, HO.useState)(null);
-        return (0, HO.useEffect)((() => {
-          if (!DO || !OO) return void TO(null);
-          let MO = 0,
-            SO = null;
-          const HO = () => {
-            const DO = OO.getBoundingClientRect();
-            SO && DO.left === SO.left && DO.top === SO.top && DO.width === SO.width && DO.height === SO.height || (SO = DO, TO(DO)), MO = requestAnimationFrame(HO)
+      (0, ye.useLayoutEffect)((() => {
+        He(Pe)
+      }), [Pe, He]);
+      const de = function(ee, Pe) {
+        const [Ne, Me] = (0, ye.useState)(null);
+        return (0, ye.useEffect)((() => {
+          if (!Pe || !ee) return void Me(null);
+          let Ne = 0,
+            qe = null;
+          const ye = () => {
+            const Pe = ee.getBoundingClientRect();
+            qe && Pe.left === qe.left && Pe.top === qe.top && Pe.width === qe.width && Pe.height === qe.height || (qe = Pe, Me(Pe)), Ne = requestAnimationFrame(ye)
           };
-          return HO(), () => {
-            cancelAnimationFrame(MO)
+          return ye(), () => {
+            cancelAnimationFrame(Ne)
           }
-        }), [OO, DO]), MO
-      }(DO, QO);
-      (0, HO.useEffect)((() => {
-        null === pO || void 0 === pO || pO()
-      }), [wO, pO]), (0, HO.useEffect)((() => {
-        if (QO || !DO || !pO) return;
-        const OO = new ResizeObserver((() => {
-          pO()
+        }), [ee, Pe]), Ne
+      }(Pe, Qe);
+      (0, ye.useEffect)((() => {
+        null === Xe || void 0 === Xe || Xe()
+      }), [de, Xe]), (0, ye.useEffect)((() => {
+        if (Qe || !Pe || !Xe) return;
+        const ee = new ResizeObserver((() => {
+          Xe()
         }));
-        return OO.observe(DO), DO.parentElement && OO.observe(DO.parentElement), () => {
-          OO.disconnect()
+        return ee.observe(Pe), Pe.parentElement && ee.observe(Pe.parentElement), () => {
+          ee.disconnect()
         }
-      }), [DO, QO, pO]), (0, HO.useEffect)((() => {
-        QO && (null === DO || void 0 === DO || DO.scrollIntoView({
+      }), [Pe, Qe, Xe]), (0, ye.useEffect)((() => {
+        Qe && (null === Pe || void 0 === Pe || Pe.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [DO, QO]);
-      const KO = (0, HO.useCallback)((OO => {
-        xO(OO), TO && (TO.current = OO)
-      }), [xO, TO]);
-      return (0, IO.createPortal)((0, zO.jsxs)(zO.Fragment, {
-        children: [wO && (0, zO.jsx)(ZO, {
-          rect: wO,
-          margin: LO
-        }), (0, zO.jsxs)("div", {
-          ref: KO,
-          ...PO({
-            className: SO()("tooltip-container SmallTextLight TutorialStep", kO)
+      }), [Pe, Qe]);
+      const Se = (0, ye.useCallback)((ee => {
+        ue(ee), Me && (Me.current = ee)
+      }), [ue, Me]);
+      return (0, Ye.createPortal)((0, Le.jsxs)(Le.Fragment, {
+        children: [de && (0, Le.jsx)(Fe, {
+          rect: de,
+          margin: xe
+        }), (0, Le.jsxs)("div", {
+          ref: Se,
+          ...he({
+            className: qe()("tooltip-container SmallTextLight TutorialStep", le)
           }),
-          children: [gO, (0, zO.jsx)("div", {
-            ...EO({
+          children: [Re, (0, Le.jsx)("div", {
+            ...me({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, aO.g)())
+      }), (0, se.n)())
     }
-    const UO = (0, HO.forwardRef)((function(OO, DO) {
+    const Ze = (0, ye.forwardRef)((function(ee, Pe) {
       let {
-        placement: MO = "right",
-        children: TO,
-        ...SO
-      } = OO;
-      const IO = xO(SO),
-        uO = (0, HO.useRef)(null),
-        kO = (0, HO.useRef)(null);
-      pO(SO, IO, uO, kO);
-      const [aO, QO] = (0, HO.useState)(null), LO = TO.ref, gO = (0, HO.useCallback)((OO => {
-        kO.current = OO, QO(OO), PO(DO, OO), PO(LO, OO)
-      }), [DO, LO]);
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [(0, HO.cloneElement)(TO, {
-          ref: gO
-        }), IO && (0, zO.jsx)(KO, {
-          target: aO,
-          placement: MO,
-          boxRef: uO,
-          children: (0, zO.jsx)(wO, {
-            ...SO
+        placement: Ne = "right",
+        children: Me,
+        ...qe
+      } = ee;
+      const Ye = ue(qe),
+        te = (0, ye.useRef)(null),
+        le = (0, ye.useRef)(null);
+      Xe(qe, Ye, te, le);
+      const [se, Qe] = (0, ye.useState)(null), xe = Me.ref, Re = (0, ye.useCallback)((ee => {
+        le.current = ee, Qe(ee), he(Pe, ee), he(xe, ee)
+      }), [Pe, xe]);
+      return (0, Le.jsxs)(Le.Fragment, {
+        children: [(0, ye.cloneElement)(Me, {
+          ref: Re
+        }), Ye && (0, Le.jsx)(Se, {
+          target: se,
+          placement: Ne,
+          boxRef: te,
+          children: (0, Le.jsx)(de, {
+            ...qe
           })
         })]
       })
     }));
 
-    function sO(OO) {
-      const DO = xO(OO),
-        MO = (0, HO.useRef)(null);
-      return pO(OO, DO, MO, null), DO ? (0, IO.createPortal)((0, zO.jsx)("div", {
+    function je(ee) {
+      const Pe = ue(ee),
+        Ne = (0, ye.useRef)(null);
+      return Xe(ee, Pe, Ne, null), Pe ? (0, Ye.createPortal)((0, Le.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, zO.jsx)("div", {
-          ref: MO,
+        children: (0, Le.jsx)("div", {
+          ref: Ne,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, zO.jsx)(wO, {
-            ...OO
+          children: (0, Le.jsx)(de, {
+            ...ee
           })
         })
-      }), (0, aO.g)()) : null
+      }), (0, se.n)()) : null
     }
   },
-  66965: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      f: () => kO,
-      h: () => IO,
-      j: () => aO,
-      n: () => QO
+  66378: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te,
+      e: () => le,
+      f: () => Ye,
+      h: () => se,
+      l: () => Qe
     });
-    var TO = MO(66974),
-      SO = MO(66441);
-    const HO = .35,
-      IO = {
+    var Me = Ne(66387),
+      qe = Ne(65850);
+    const ye = .35,
+      Ye = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      uO = {
+      te = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      kO = [.95, .2, .15];
-    class aO {
+      le = [.95, .2, .15];
+    class se {
       constructor() {
         this.groups = []
       }
-      add(OO, DO, MO, SO, HO) {
-        let IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : TO.c;
-        for (const TO of this.groups)
-          if (gO(TO, SO, HO)) return TO.cells.push(OO, DO, MO), void TO.boxes.push(IO);
+      add(ee, Pe, Ne, qe, ye) {
+        let Ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Me.c;
+        for (const Me of this.groups)
+          if (Re(Me, qe, ye)) return Me.cells.push(ee, Pe, Ne), void Me.boxes.push(Ye);
         this.groups.push({
-          rgb: SO,
-          look: HO,
-          cells: [OO, DO, MO],
-          boxes: [IO]
+          rgb: qe,
+          look: ye,
+          cells: [ee, Pe, Ne],
+          boxes: [Ye]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class QO {
-      constructor(OO) {
-        this.api = OO, this.shown = []
+    class Qe {
+      constructor(ee) {
+        this.api = ee, this.shown = []
       }
-      show(OO) {
-        const DO = [];
-        for (const MO of OO) {
-          const OO = this.shown.findIndex((OO => {
+      show(ee) {
+        const Pe = [];
+        for (const Ne of ee) {
+          const ee = this.shown.findIndex((ee => {
             let {
-              group: DO
-            } = OO;
-            return gO(DO, MO.rgb, MO.look) && zO(DO, MO)
-          })); - 1 === OO ? DO.push(this.build(MO)) : (DO.push(this.shown[OO]), this.shown.splice(OO, 1))
+              group: Pe
+            } = ee;
+            return Re(Pe, Ne.rgb, Ne.look) && Le(Pe, Ne)
+          })); - 1 === ee ? Pe.push(this.build(Ne)) : (Pe.push(this.shown[ee]), this.shown.splice(ee, 1))
         }
-        this.dispose(), this.shown = DO
+        this.dispose(), this.shown = Pe
       }
       dispose() {
         for (const {
-            meshes: OO
+            meshes: ee
           }
           of this.shown)
-          for (const DO of OO) this.api.disposeGameMesh(DO);
+          for (const Pe of ee) this.api.disposeGameMesh(Pe);
         this.shown = []
       }
-      build(OO) {
+      build(ee) {
         const {
-          rgb: DO,
-          look: MO,
-          boxes: TO
-        } = OO, IO = [DO[0] + (1 - DO[0]) * HO, DO[1] + (1 - DO[1]) * HO, DO[2] + (1 - DO[2]) * HO], uO = [this.buildMesh(OO.cells, DO, MO.alpha, ((OO, DO, SO, HO) => {
-          LO(OO, DO, SO, TO[HO], MO.size, !1)
-        })), this.buildMesh(OO.cells, IO, MO.alpha, ((OO, DO, SO, HO) => {
-          LO(OO, DO, SO, TO[HO], MO.size, !0)
+          rgb: Pe,
+          look: Ne,
+          boxes: Me
+        } = ee, Ye = [Pe[0] + (1 - Pe[0]) * ye, Pe[1] + (1 - Pe[1]) * ye, Pe[2] + (1 - Pe[2]) * ye], te = [this.buildMesh(ee.cells, Pe, Ne.alpha, ((ee, Pe, qe, ye) => {
+          xe(ee, Pe, qe, Me[ye], Ne.size, !1)
+        })), this.buildMesh(ee.cells, Ye, Ne.alpha, ((ee, Pe, qe, ye) => {
+          xe(ee, Pe, qe, Me[ye], Ne.size, !0)
         }))];
-        return MO.crossed && uO.push(this.buildMesh(OO.cells, DO, .9, ((OO, DO, TO) => {
-          (0, SO.k)(OO, DO, TO, MO.size + .01, .12)
+        return Ne.crossed && te.push(this.buildMesh(ee.cells, Pe, .9, ((ee, Pe, Me) => {
+          (0, qe.j)(ee, Pe, Me, Ne.size + .01, .12)
         }))), {
-          group: OO,
-          meshes: uO
+          group: ee,
+          meshes: te
         }
       }
-      buildMesh(OO, DO, MO, TO) {
-        const SO = [OO[0], OO[1], OO[2]],
-          HO = [],
-          IO = [];
-        for (let uO = 0; uO < OO.length; uO += 3) TO(HO, IO, [OO[uO] - SO[0] + .5, OO[uO + 1] - SO[1] + .5, OO[uO + 2] - SO[2] + .5], uO / 3);
+      buildMesh(ee, Pe, Ne, Me) {
+        const qe = [ee[0], ee[1], ee[2]],
+          ye = [],
+          Ye = [];
+        for (let te = 0; te < ee.length; te += 3) Me(ye, Ye, [ee[te] - qe[0] + .5, ee[te + 1] - qe[1] + .5, ee[te + 2] - qe[2] + .5], te / 3);
         return this.api.createGameMesh({
-          positions: HO,
-          indices: IO
+          positions: ye,
+          indices: Ye
         }, {
-          rgb: [DO[0], DO[1], DO[2]],
-          alpha: MO
-        }, SO)
+          rgb: [Pe[0], Pe[1], Pe[2]],
+          alpha: Ne
+        }, qe)
       }
     }
 
-    function LO(OO, DO, MO, TO, HO, IO) {
-      for (let uO = 0; uO < TO.length; uO += 6) {
-        const kO = [0, 0, 0],
-          aO = [0, 0, 0];
-        for (let OO = 0; OO < 3; OO++) kO[OO] = MO[OO] + ((TO[uO + OO] + TO[uO + OO + 3]) / 2 - .5) * HO, aO[OO] = (TO[uO + OO + 3] - TO[uO + OO]) * HO;
-        (0, SO.g)(OO, DO, kO, aO, IO)
+    function xe(ee, Pe, Ne, Me, ye, Ye) {
+      for (let te = 0; te < Me.length; te += 6) {
+        const le = [0, 0, 0],
+          se = [0, 0, 0];
+        for (let ee = 0; ee < 3; ee++) le[ee] = Ne[ee] + ((Me[te + ee] + Me[te + ee + 3]) / 2 - .5) * ye, se[ee] = (Me[te + ee + 3] - Me[te + ee]) * ye;
+        (0, qe.f)(ee, Pe, le, se, Ye)
       }
     }
 
-    function gO(OO, DO, MO) {
-      return OO.rgb[0] === DO[0] && OO.rgb[1] === DO[1] && OO.rgb[2] === DO[2] && OO.look === MO
+    function Re(ee, Pe, Ne) {
+      return ee.rgb[0] === Pe[0] && ee.rgb[1] === Pe[1] && ee.rgb[2] === Pe[2] && ee.look === Ne
     }
 
-    function zO(OO, DO) {
-      if (OO.cells.length !== DO.cells.length) return !1;
-      for (let MO = 0; MO < OO.cells.length; MO++)
-        if (OO.cells[MO] !== DO.cells[MO]) return !1;
-      return OO.boxes.every(((OO, MO) => OO === DO.boxes[MO]))
+    function Le(ee, Pe) {
+      if (ee.cells.length !== Pe.cells.length) return !1;
+      for (let Ne = 0; Ne < ee.cells.length; Ne++)
+        if (ee.cells[Ne] !== Pe.cells[Ne]) return !1;
+      return ee.boxes.every(((ee, Ne) => ee === Pe.boxes[Ne]))
     }
   },
-  66979: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => xT
+  66389: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => uM
     });
-    const TO = [0, 90, 180, 270],
-      SO = "plotsBlueprintRequest";
-    var HO = MO(63),
-      IO = MO(4260),
-      uO = MO(13),
-      kO = MO(1926),
-      aO = MO(2573),
-      QO = MO(1489),
-      LO = MO(1348),
-      gO = MO.n(LO),
-      zO = MO(2146),
-      EO = MO(42550),
-      PO = MO(42057),
-      xO = MO(1844),
-      XO = MO(2743),
-      pO = MO(2564),
-      wO = MO(6336),
-      CO = MO(2341);
+    const Me = [0, 90, 180, 270],
+      qe = "plotsBlueprintRequest";
+    var ye = Ne(64),
+      Ye = Ne(4286),
+      te = Ne(23),
+      le = Ne(1966),
+      se = Ne(2617),
+      Qe = Ne(1535),
+      xe = Ne(1373),
+      Re = Ne.n(xe),
+      Le = Ne(2197),
+      me = Ne(42497),
+      he = Ne(41984),
+      ue = Ne(1874),
+      He = Ne(2814),
+      Xe = Ne(2614),
+      de = Ne(6169),
+      Ve = Ne(2398);
 
-    function ZO() {}
-    const KO = (0, HO.createContext)({
+    function Fe() {}
+    const Se = (0, ye.createContext)({
       hint: null,
-      journalRef: ZO,
-      placementCardRef: ZO,
-      buildRef: ZO
+      journalRef: Fe,
+      placementCardRef: Fe,
+      buildRef: Fe
     });
-    var UO = MO(18);
-    const sO = [
+    var Ze = Ne(29);
+    const je = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      AO = {
+      Ke = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -501,18 +501,18 @@ export const modules = {
           tier: "large"
         }
       },
-      RO = ["small", "medium", "large"].flatMap((OO => sO.flat().filter((DO => AO[DO].tier === OO))));
+      ze = ["small", "medium", "large"].flatMap((ee => je.flat().filter((Pe => Ke[Pe].tier === ee))));
 
-    function jO(OO) {
-      return AO[OO]
+    function We(ee) {
+      return Ke[ee]
     }
-    const eO = new Map(sO.flatMap((OO => OO.slice(1).map(((DO, MO) => [DO, OO[MO]])))));
+    const ke = new Map(je.flatMap((ee => ee.slice(1).map(((Pe, Ne) => [Pe, ee[Ne]])))));
 
-    function yO(OO) {
-      var DO;
-      return null !== (DO = eO.get(OO)) && void 0 !== DO ? DO : null
+    function De(ee) {
+      var Pe;
+      return null !== (Pe = ke.get(ee)) && void 0 !== Pe ? Pe : null
     }
-    const iO = {
+    const Je = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -535,50 +535,50 @@ export const modules = {
       }
     };
 
-    function YO(OO, DO) {
-      const MO = new Set(OO),
-        TO = function(OO) {
-          const DO = new Set(OO);
-          return new Set(RO.filter((OO => {
-            const MO = yO(OO);
-            return null === MO || DO.has(MO)
+    function ve(ee, Pe) {
+      const Ne = new Set(ee),
+        Me = function(ee) {
+          const Pe = new Set(ee);
+          return new Set(ze.filter((ee => {
+            const Ne = De(ee);
+            return null === Ne || Pe.has(Ne)
           })))
-        }(MO);
-      return RO.map((OO => {
-        const SO = OO === DO;
-        if (MO.has(OO)) return {
-          id: OO,
-          active: SO,
+        }(Ne);
+      return ze.map((ee => {
+        const qe = ee === Pe;
+        if (Ne.has(ee)) return {
+          id: ee,
+          active: qe,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const HO = iO[OO],
-          IO = void 0 === HO || HO.firstBuild && MO.size > 0 ? null : HO.key;
-        return TO.has(OO) ? {
-          id: OO,
-          active: SO,
-          note: IO,
+        const ye = Je[ee],
+          Ye = void 0 === ye || ye.firstBuild && Ne.size > 0 ? null : ye.key;
+        return Me.has(ee) ? {
+          id: ee,
+          active: qe,
+          note: Ye,
           state: "open",
           unlockedBy: null
         } : {
-          id: OO,
-          active: SO,
-          note: IO,
+          id: ee,
+          active: qe,
+          note: Ye,
           state: "locked",
-          unlockedBy: yO(OO)
+          unlockedBy: De(ee)
         }
       }))
     }
-    const WO = "plotsJournalChanged";
-    class fO {
-      constructor(OO, DO) {
-        this.api = OO, this.placement = DO, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.xL(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = OO => {
-          this.placement.start(OO), (0, IO.l)()
+    const pe = "plotsJournalChanged";
+    class Ae {
+      constructor(ee, Pe) {
+        this.api = ee, this.placement = Pe, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.Tx(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = ee => {
+          this.placement.start(ee), (0, Ye.n)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(SO, {
+          this.api.sendMessageToServer(qe, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -586,64 +586,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      iL(OO) {
-        let [, DO, MO] = OO;
-        this.pages = YO(DO, MO), UO.k.kL(WO, this.pages, !0)
+      qR(ee) {
+        let [, Pe, Ne] = ee;
+        this.pages = ve(Pe, Ne), Ze.l.Dx(pe, this.pages, !0)
       }
-      openFromServer(OO) {
-        let [, DO] = OO;
-        this.openRequested = DO, this.fL()
+      openFromServer(ee) {
+        let [, Pe] = ee;
+        this.openRequested = Pe, this.tR()
       }
-      fL() {
-        const OO = this.openRequested;
-        null === OO || uO.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, zO.v)() || (0, CO.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = OO, (0, IO.D)()))
+      tR() {
+        const ee = this.openRequested;
+        null === ee || te.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, Le.r)() || (0, Ve.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = ee, (0, Ye.B)()))
       }
-      xL(OO) {
-        this.reported.has(OO) || (this.reported.add(OO), this.api.sendMessageToServer(SO, {
+      Tx(ee) {
+        this.reported.has(ee) || (this.reported.add(ee), this.api.sendMessageToServer(qe, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: OO
+          plotsReportStep: ee
         }))
       }
     }
-    var NO = MO(1386);
-    const lO = "KeyJ";
+    var ne = Ne(1411);
+    const Ue = "KeyJ";
 
-    function dO(OO) {
+    function we(ee) {
       let {
-        journal: DO
-      } = OO;
-      const MO = (0, kO.g)(WO, DO.getPages()),
+        journal: Pe
+      } = ee;
+      const Ne = (0, le.k)(pe, Pe.getPages()),
         {
-          isTouchScreen: TO
-        } = (0, uO.n)(["isTouchScreen"]),
+          isTouchScreen: Me
+        } = (0, te.m)(["isTouchScreen"]),
         {
-          t: SO
-        } = (0, QO.E)(),
-        aO = (0, HO.useContext)(KO),
-        LO = null !== MO;
-      return (0, HO.useEffect)((() => LO ? (0, EO.d)(lO) : void 0), [LO]), (0, wO.d)((OO => LO && OO.code === lO && !OO.repeat && !(0, CO.isTypingInInput)()), (OO => {
-        (0, zO.W)(OO, !0, IO.D)
-      })), null === MO ? null : (0, NO.jsx)(PO.h, {
+          t: qe
+        } = (0, Qe.D)(),
+        se = (0, ye.useContext)(Se),
+        xe = null !== Ne;
+      return (0, ye.useEffect)((() => xe ? (0, me.e)(Ue) : void 0), [xe]), (0, de.d)((ee => xe && ee.code === Ue && !ee.repeat && !(0, Ve.isTypingInInput)()), (ee => {
+        (0, Le.X)(ee, !0, Ye.B)
+      })), null === Ne ? null : (0, ne.jsx)(he.f, {
         placement: "topRight",
-        children: (0, NO.jsx)("div", {
+        children: (0, ne.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, NO.jsxs)("button", {
-            ref: aO.journalRef,
+          children: (0, ne.jsxs)("button", {
+            ref: se.journalRef,
             type: "button",
-            className: gO()("PlotsJournalButton SmallTextBold", {
-              Touch: TO
+            className: Re()("PlotsJournalButton SmallTextBold", {
+              Touch: Me
             }),
-            onClick: IO.D,
-            children: [(0, NO.jsx)("span", {
+            onClick: Ye.B,
+            children: [(0, ne.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, NO.jsx)(XO.e, {
+              children: (0, ne.jsx)(He.c, {
                 itemName: "Book",
                 amount: 0
               })
-            }), SO("plotsGame:journalButton"), !TO && (0, NO.jsx)(pO.c, {
+            }), qe("plotsGame:journalButton"), !Me && (0, ne.jsx)(Xe.e, {
               className: "PlotsJournalButtonKey",
-              keyCode: lO
-            }), "openJournal" === aO.hint && (0, NO.jsx)(xO.b, {
+              keyCode: Ue
+            }), "openJournal" === se.hint && (0, ne.jsx)(ue.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -651,114 +651,114 @@ export const modules = {
         })
       })
     }
-    var qO = MO(9579);
-    const hO = [0, 90, 180, 270],
-      rO = /^(meta\|rot\d)\|([lrud]+)$/,
-      cO = "nesw",
-      JO = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      BO = function(OO) {
-        const DO = new WeakMap;
-        return (MO, TO) => {
-          let SO = DO.get(MO);
-          return void 0 === SO && (SO = OO(MO, TO), DO.set(MO, SO)), SO
+    var Ee = Ne(9736);
+    const Te = [0, 90, 180, 270],
+      oe = /^(meta\|rot\d)\|([lrud]+)$/,
+      ge = "nesw",
+      Ge = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      re = function(ee) {
+        const Pe = new WeakMap;
+        return (Ne, Me) => {
+          let qe = Pe.get(Ne);
+          return void 0 === qe && (qe = ee(Ne, Me), Pe.set(Ne, qe)), qe
         }
-      }((OO => new mO(OO)));
-    class mO {
-      constructor(OO) {
-        this.blockMetadata = OO, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const DO = new Set(Object.keys(OO).map((DO => OO[DO].id)));
-        DO.add(0), this.maxBlockId = Math.max(...DO)
+      }((ee => new Be(ee)));
+    class Be {
+      constructor(ee) {
+        this.blockMetadata = ee, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const Pe = new Set(Object.keys(ee).map((Pe => ee[Pe].id)));
+        Pe.add(0), this.maxBlockId = Math.max(...Pe)
       }
       static
-      for (OO) {
-        return BO(OO)
+      for (ee) {
+        return re(ee)
       }
-      getBlockIdMapping(OO, DO) {
-        const MO = this.getBlockIdMappingKey(OO, DO);
-        let TO = this.blockIdMappings.get(MO);
-        return void 0 === TO && hO.includes(OO) && (TO = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, OO, DO), this.blockIdMappings.set(MO, TO)), TO
+      getBlockIdMapping(ee, Pe) {
+        const Ne = this.getBlockIdMappingKey(ee, Pe);
+        let Me = this.blockIdMappings.get(Ne);
+        return void 0 === Me && Te.includes(ee) && (Me = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, ee, Pe), this.blockIdMappings.set(Ne, Me)), Me
       }
-      turnBlockId(OO, DO, MO) {
-        return this.mapBlockId(this.blockMetadata[OO], DO, this.getRotationMapping(DO, MO), MO)
+      turnBlockId(ee, Pe, Ne) {
+        return this.mapBlockId(this.blockMetadata[ee], Pe, this.getRotationMapping(Pe, Ne), Ne)
       }
-      getBlockIdMappingKey(OO, DO) {
-        return `r${OO}|m${Number(DO)}`
+      getBlockIdMappingKey(ee, Pe) {
+        return `r${ee}|m${Number(Pe)}`
       }
-      createBlockIdMapping(OO, DO, MO, TO) {
-        const SO = new Uint16Array(DO + 1),
-          HO = this.getRotationMapping(MO, TO);
-        for (const IO in OO) {
-          const DO = OO[IO];
-          SO[DO.id] = this.mapBlockId(DO, MO, HO, TO)
+      createBlockIdMapping(ee, Pe, Ne, Me) {
+        const qe = new Uint16Array(Pe + 1),
+          ye = this.getRotationMapping(Ne, Me);
+        for (const Ye in ee) {
+          const Pe = ee[Ye];
+          qe[Pe.id] = this.mapBlockId(Pe, Ne, ye, Me)
         }
-        return SO
+        return qe
       }
-      getRotationMapping(OO, DO) {
-        const MO = Math.round(OO / 90),
-          TO = new Uint8Array(4);
-        for (let SO = 0; SO < 4; SO++) TO[SO] = (4 + SO - MO) % 4;
-        if (DO) {
-          let OO = TO[0];
-          TO[0] = TO[1], TO[1] = OO, OO = TO[2], TO[2] = TO[3], TO[3] = OO
+      getRotationMapping(ee, Pe) {
+        const Ne = Math.round(ee / 90),
+          Me = new Uint8Array(4);
+        for (let qe = 0; qe < 4; qe++) Me[qe] = (4 + qe - Ne) % 4;
+        if (Pe) {
+          let ee = Me[0];
+          Me[0] = Me[1], Me[1] = ee, ee = Me[2], Me[2] = Me[3], Me[3] = ee
         }
-        return TO
+        return Me
       }
-      mapBlockId(OO, DO, MO, TO) {
-        var SO;
+      mapBlockId(ee, Pe, Ne, Me) {
+        var qe;
         const {
-          blockMetadata: HO
-        } = this, IO = Math.round(DO / 90), {
-          id: uO,
-          meta: kO
-        } = OO, {
-          rot: aO,
-          rootName: QO,
-          metaStr: LO
-        } = kO;
-        let gO;
-        const [, zO, EO] = null !== (SO = JO.exec(LO)) && void 0 !== SO ? SO : [];
-        if (void 0 !== zO) {
-          var PO, xO;
-          gO = null !== (PO = null === (xO = HO[`${QO}|meta|${[cO.split("").filter(((OO,DO)=>zO.split("").some((OO=>{const MO=cO.indexOf(OO);return((TO?3-MO:MO)+IO)%4===DO})))).join(""),EO].filter(Boolean).join("|")}`]) || void 0 === xO ? void 0 : xO.id) && void 0 !== PO ? PO : uO
-        } else if (null === aO) gO = uO;
+          blockMetadata: ye
+        } = this, Ye = Math.round(Pe / 90), {
+          id: te,
+          meta: le
+        } = ee, {
+          rot: se,
+          rootName: Qe,
+          metaStr: xe
+        } = le;
+        let Re;
+        const [, Le, me] = null !== (qe = Ge.exec(xe)) && void 0 !== qe ? qe : [];
+        if (void 0 !== Le) {
+          var he, ue;
+          Re = null !== (he = null === (ue = ye[`${Qe}|meta|${[ge.split("").filter(((ee,Pe)=>Le.split("").some((ee=>{const Ne=ge.indexOf(ee);return((Me?3-Ne:Ne)+Ye)%4===Pe})))).join(""),me].filter(Boolean).join("|")}`]) || void 0 === ue ? void 0 : ue.id) && void 0 !== he ? he : te
+        } else if (null === se) Re = te;
         else {
-          var XO, pO, wO;
-          const OO = MO[aO - 1] + 1;
-          let DO = LO.replace(`rot${aO}`, `rot${OO}`);
-          TO && kO.stairsCorner && (DO = DO.replace(/(Left|Right)$/, (OO => "Left" === OO ? "Right" : "Left"))), TO && "Chest" === QO && (DO = DO.replace(/\|(left|right)$/, ((OO, DO) => "left" === DO ? "|right" : "|left"))), TO && "door" === (null === (XO = HO[QO]) || void 0 === XO ? void 0 : XO.model) && (DO = DO.endsWith("|right") ? DO.slice(0, -6) : `${DO}|right`);
-          const SO = rO.exec(DO);
-          if (TO && null !== SO) {
-            const OO = "lrud".split("").filter((OO => SO[2].includes("l" === OO ? "r" : "r" === OO ? "l" : OO)));
-            DO = `${SO[1]}|${OO.join("")}`
+          var He, Xe, de;
+          const ee = Ne[se - 1] + 1;
+          let Pe = xe.replace(`rot${se}`, `rot${ee}`);
+          Me && le.stairsCorner && (Pe = Pe.replace(/(Left|Right)$/, (ee => "Left" === ee ? "Right" : "Left"))), Me && "Chest" === Qe && (Pe = Pe.replace(/\|(left|right)$/, ((ee, Pe) => "left" === Pe ? "|right" : "|left"))), Me && "door" === (null === (He = ye[Qe]) || void 0 === He ? void 0 : He.model) && (Pe = Pe.endsWith("|right") ? Pe.slice(0, -6) : `${Pe}|right`);
+          const qe = oe.exec(Pe);
+          if (Me && null !== qe) {
+            const ee = "lrud".split("").filter((ee => qe[2].includes("l" === ee ? "r" : "r" === ee ? "l" : ee)));
+            Pe = `${qe[1]}|${ee.join("")}`
           }
-          const IO = `${QO}|${DO}`;
-          if (gO = null !== (pO = null === (wO = HO[IO]) || void 0 === wO ? void 0 : wO.id) && void 0 !== pO ? pO : null, null === gO) {
-            const OO = HO[QO];
-            gO = OO.rootMetaDesc === IO ? OO.id : uO
+          const Ye = `${Qe}|${Pe}`;
+          if (Re = null !== (Xe = null === (de = ye[Ye]) || void 0 === de ? void 0 : de.id) && void 0 !== Xe ? Xe : null, null === Re) {
+            const ee = ye[Qe];
+            Re = ee.rootMetaDesc === Ye ? ee.id : te
           }
         }
-        return gO
+        return Re
       }
     }
 
-    function FO(OO, DO, MO) {
+    function Ce(ee, Pe, Ne) {
       let {
-        xRotationMappedOrigin: TO,
-        shouldSwapXZ: SO
-      } = MO;
-      const HO = SO ? DO : OO;
-      return null === TO ? HO : TO - HO
+        xRotationMappedOrigin: Me,
+        shouldSwapXZ: qe
+      } = Ne;
+      const ye = qe ? Pe : ee;
+      return null === Me ? ye : Me - ye
     }
 
-    function tO(OO, DO, MO) {
+    function fe(ee, Pe, Ne) {
       let {
-        zRotationMappedOrigin: TO,
-        shouldSwapXZ: SO
-      } = MO;
-      const HO = SO ? OO : DO;
-      return null === TO ? HO : TO - HO
+        zRotationMappedOrigin: Me,
+        shouldSwapXZ: qe
+      } = Ne;
+      const ye = qe ? ee : Pe;
+      return null === Me ? ye : Me - ye
     }
-    const oO = {
+    const Ie = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -820,308 +820,308 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      vO = new Map;
+      ie = new Map;
 
-    function VO(OO, DO) {
-      const MO = `${OO}|${DO}`;
-      let TO = vO.get(MO);
-      if (void 0 === TO) {
+    function Oe(ee, Pe) {
+      const Ne = `${ee}|${Pe}`;
+      let Me = ie.get(Ne);
+      if (void 0 === Me) {
         const {
-          size: SO,
-          palette: HO,
-          layers: IO
-        } = oO[OO], uO = 90 === DO || 270 === DO, [kO, aO] = uO ? [SO[2], SO[0]] : [SO[0], SO[2]], QO = function(OO, DO, MO) {
-          let TO = null,
-            SO = null,
-            HO = !1;
-          switch (OO) {
+          size: qe,
+          palette: ye,
+          layers: Ye
+        } = Ie[ee], te = 90 === Pe || 270 === Pe, [le, se] = te ? [qe[2], qe[0]] : [qe[0], qe[2]], Qe = function(ee, Pe, Ne) {
+          let Me = null,
+            qe = null,
+            ye = !1;
+          switch (ee) {
             case 0:
               break;
             case 90:
-              TO = DO - 1, HO = !0;
+              Me = Pe - 1, ye = !0;
               break;
             case 180:
-              TO = DO - 1, SO = MO - 1;
+              Me = Pe - 1, qe = Ne - 1;
               break;
             case 270:
-              SO = MO - 1, HO = !0;
+              qe = Ne - 1, ye = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${OO}`)
+              throw new Error(`Invalid rotation: ${ee}`)
           }
           return {
-            xRotationMappedOrigin: TO,
-            zRotationMappedOrigin: SO,
-            shouldSwapXZ: HO
+            xRotationMappedOrigin: Me,
+            zRotationMappedOrigin: qe,
+            shouldSwapXZ: ye
           }
-        }(DO, kO, aO), LO = mO.for(qO.j), gO = HO.map((OO => (0, qO.h)(LO.turnBlockId((0, qO.k)(OO), DO, !1)))), zO = [];
-        IO.forEach(((OO, DO) => {
-          OO.split(" ").forEach(((OO, MO) => {
-            for (let TO = 0; TO < OO.length; TO++)
-              if ("." !== OO[TO]) {
-                const SO = [FO(TO, MO, QO), DO, tO(TO, MO, QO)];
-                zO.push({
-                  offset: SO,
-                  block: gO[OO.charCodeAt(TO) - "a".charCodeAt(0)]
+        }(Pe, le, se), xe = Be.for(Ee.e), Re = ye.map((ee => (0, Ee.d)(xe.turnBlockId((0, Ee.h)(ee), Pe, !1)))), Le = [];
+        Ye.forEach(((ee, Pe) => {
+          ee.split(" ").forEach(((ee, Ne) => {
+            for (let Me = 0; Me < ee.length; Me++)
+              if ("." !== ee[Me]) {
+                const qe = [Ce(Me, Ne, Qe), Pe, fe(Me, Ne, Qe)];
+                Le.push({
+                  offset: qe,
+                  block: Re[ee.charCodeAt(Me) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), TO = {
-          size: [kO, SO[1], aO],
-          cells: zO
-        }, vO.set(MO, TO)
+        })), Me = {
+          size: [le, qe[1], se],
+          cells: Le
+        }, ie.set(Ne, Me)
       }
-      return TO
+      return Me
     }
-    const bO = "plotsBuildProgressChanged",
-      GO = new Map;
+    const ce = "plotsBuildProgressChanged",
+      ae = new Map;
 
-    function nO(OO, DO, MO) {
-      let TO = 0,
-        SO = 0;
-      return function(OO) {
-        let DO = GO.get(OO);
-        if (void 0 === DO) {
-          const TO = [];
+    function be(ee, Pe, Ne) {
+      let Me = 0,
+        qe = 0;
+      return function(ee) {
+        let Pe = ae.get(ee);
+        if (void 0 === Pe) {
+          const Me = [];
           for (const {
-              offset: DO
+              offset: Pe
             }
-            of VO(OO, 0).cells) {
-            var MO;
-            TO[DO[1]] = (null !== (MO = TO[DO[1]]) && void 0 !== MO ? MO : 0) + 1
+            of Oe(ee, 0).cells) {
+            var Ne;
+            Me[Pe[1]] = (null !== (Ne = Me[Pe[1]]) && void 0 !== Ne ? Ne : 0) + 1
           }
-          DO = TO, GO.set(OO, DO)
+          Pe = Me, ae.set(ee, Pe)
         }
-        return DO
-      }(OO).forEach(((OO, MO) => {
-        TO += OO, MO > DO && (SO += OO)
+        return Pe
+      }(ee).forEach(((ee, Ne) => {
+        Me += ee, Ne > Pe && (qe += ee)
       })), {
-        id: OO,
-        filled: TO - SO - MO,
-        total: TO
+        id: ee,
+        filled: Me - qe - Ne,
+        total: Me
       }
     }
-    class OD {
+    class eP {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(OO) {
-        this.shown = OO, this.topOpen = 0, null === OO && this.kL(null)
+      show(ee) {
+        this.shown = ee, this.topOpen = 0, null === ee && this.Dx(null)
       }
-      update(OO, DO, MO) {
-        const TO = this.shown;
-        null !== TO && (OO >= DO && (this.topOpen = MO), this.kL(nO(TO.id, DO - TO.y, OO >= DO ? MO : this.topOpen + MO)))
+      update(ee, Pe, Ne) {
+        const Me = this.shown;
+        null !== Me && (ee >= Pe && (this.topOpen = Ne), this.Dx(be(Me.id, Pe - Me.y, ee >= Pe ? Ne : this.topOpen + Ne)))
       }
-      kL(OO) {
-        const DO = this.progress;
-        (null === OO || void 0 === OO ? void 0 : OO.id) === (null === DO || void 0 === DO ? void 0 : DO.id) && (null === OO || void 0 === OO ? void 0 : OO.filled) === (null === DO || void 0 === DO ? void 0 : DO.filled) && (null === OO || void 0 === OO ? void 0 : OO.total) === (null === DO || void 0 === DO ? void 0 : DO.total) || (this.progress = OO, UO.k.kL(bO, OO, !0))
+      Dx(ee) {
+        const Pe = this.progress;
+        (null === ee || void 0 === ee ? void 0 : ee.id) === (null === Pe || void 0 === Pe ? void 0 : Pe.id) && (null === ee || void 0 === ee ? void 0 : ee.filled) === (null === Pe || void 0 === Pe ? void 0 : Pe.filled) && (null === ee || void 0 === ee ? void 0 : ee.total) === (null === Pe || void 0 === Pe ? void 0 : Pe.total) || (this.progress = ee, Ze.l.Dx(ce, ee, !0))
       }
     }
-    const DD = "plotsPlotChanged",
-      MD = "plotsGuideChanged",
-      TD = "plotsGuideDone";
-    class SD {
+    const PP = "plotsPlotChanged",
+      NP = "plotsGuideChanged",
+      MP = "plotsGuideDone";
+    class qP {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(OO) {
-        this.plot = OO, UO.k.kL(DD, OO, !0)
+      receivePlot(ee) {
+        this.plot = ee, Ze.l.Dx(PP, ee, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(OO) {
-        this.guide = OO, UO.k.kL(MD, OO, !0)
+      receiveGuide(ee) {
+        this.guide = ee, Ze.l.Dx(NP, ee, !0)
       }
       receiveGuideDone() {
-        UO.k.kL(TD, void 0, !0)
+        Ze.l.Dx(MP, void 0, !0)
       }
     }
-    var HD = MO(1579),
-      ID = MO(66901),
-      uD = MO(38687),
-      kD = MO(1957);
+    var yP = Ne(1639),
+      YP = Ne(66328),
+      tP = Ne(38633),
+      lP = Ne(1989);
 
-    function aD(OO) {
+    function sP(ee) {
       let {
-        onSkip: DO,
-        className: MO
-      } = OO;
+        onSkip: Pe,
+        className: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QO.E)();
-      return (0, NO.jsx)("button", {
+        t: Me
+      } = (0, Qe.D)();
+      return (0, ne.jsx)("button", {
         type: "button",
-        className: gO()("PlotsGuideSkipButton", MO),
-        ...(0, kD.d)(DO, "pointerup"),
-        children: TO("tutorial:skip")
+        className: Re()("PlotsGuideSkipButton", Ne),
+        ...(0, lP.h)(Pe, "pointerup"),
+        children: Me("tutorial:skip")
       })
     }
 
-    function QD(OO) {
+    function QP(ee) {
       let {
-        target: DO,
-        placement: MO,
-        spotlight: TO = null,
-        children: SO
-      } = OO;
+        target: Pe,
+        placement: Ne,
+        spotlight: Me = null,
+        children: qe
+      } = ee;
       const {
-        t: IO
-      } = (0, QO.E)(), uO = (0, HO.useRef)(DO);
-      return uO.current = DO, (0, HD.r)("popup", uO, null === TO ? null : TO.onSkip, null !== TO, null, "controller:menusSkipTutorial"), (0, NO.jsxs)(uD.f, {
-        target: DO,
-        placement: MO,
-        className: gO()("PlotsGuideBubble", {
-          Passive: null === TO
+        t: Ye
+      } = (0, Qe.D)(), te = (0, ye.useRef)(Pe);
+      return te.current = Pe, (0, yP.m)("popup", te, null === Me ? null : Me.onSkip, null !== Me, null, "controller:menusSkipTutorial"), (0, ne.jsxs)(tP.d, {
+        target: Pe,
+        placement: Ne,
+        className: Re()("PlotsGuideBubble", {
+          Passive: null === Me
         }),
-        spotlight: null !== TO,
+        spotlight: null !== Me,
         spotlightMargin: 30,
-        children: [(0, NO.jsxs)("div", {
+        children: [(0, ne.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, NO.jsx)("img", {
+          children: [(0, ne.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: ID,
+            src: YP,
             alt: "",
             draggable: !1
-          }), (0, NO.jsx)("span", {
+          }), (0, ne.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: IO("plotsGame:maverickName")
-          }), null !== TO && (0, NO.jsx)(aD, {
-            onSkip: TO.onSkip
+            children: Ye("plotsGame:maverickName")
+          }), null !== Me && (0, ne.jsx)(sP, {
+            onSkip: Me.onSkip
           })]
-        }), (0, NO.jsx)("p", {
+        }), (0, ne.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: SO
+          children: qe
         })]
       })
     }
 
-    function LD(OO) {
+    function xP(ee) {
       let {
-        className: DO,
-        icon: MO,
-        title: TO,
-        children: SO
-      } = OO;
-      return (0, NO.jsxs)("div", {
-        className: gO()("PlotsCard", DO),
+        className: Pe,
+        icon: Ne,
+        title: Me,
+        children: qe
+      } = ee;
+      return (0, ne.jsxs)("div", {
+        className: Re()("PlotsCard", Pe),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, NO.jsx)("span", {
+        children: [(0, ne.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, NO.jsx)(xO.b, {
-            name: MO
+          children: (0, ne.jsx)(ue.b, {
+            name: Ne
           })
-        }), (0, NO.jsxs)("div", {
+        }), (0, ne.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, NO.jsx)("div", {
+          children: [(0, ne.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: TO
-          }), SO]
+            children: Me
+          }), qe]
         })]
       })
     }
 
-    function gD(OO) {
+    function RP(ee) {
       let {
-        progress: DO,
-        goal: MO
-      } = OO;
-      const TO = Math.min(DO, MO);
-      return (0, NO.jsxs)("div", {
+        progress: Pe,
+        goal: Ne
+      } = ee;
+      const Me = Math.min(Pe, Ne);
+      return (0, ne.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, NO.jsx)("div", {
+        children: [(0, ne.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": MO,
-          "aria-valuenow": TO,
-          children: (0, NO.jsx)("div", {
+          "aria-valuemax": Ne,
+          "aria-valuenow": Me,
+          children: (0, ne.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${TO/MO})`
+              transform: `scaleX(${Me/Ne})`
             }
           })
-        }), (0, NO.jsxs)("span", {
+        }), (0, ne.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [TO, "/", MO]
+          children: [Me, "/", Ne]
         })]
       })
     }
 
-    function zD(OO) {
+    function LP(ee) {
       let {
-        progress: DO,
-        guide: MO
-      } = OO;
+        progress: Pe,
+        guide: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QO.E)(), {
-        isTouchScreen: SO
-      } = (0, uO.n)(["isTouchScreen"]), HO = DO.filled < 5;
-      return (0, NO.jsxs)(NO.Fragment, {
-        children: [(HO || DO.total - DO.filled <= 5) && (0, NO.jsx)("div", {
+        t: Me
+      } = (0, Qe.D)(), {
+        isTouchScreen: qe
+      } = (0, te.m)(["isTouchScreen"]), ye = Pe.filled < 5;
+      return (0, ne.jsxs)(ne.Fragment, {
+        children: [(ye || Pe.total - Pe.filled <= 5) && (0, ne.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, NO.jsx)("div", {
-            ref: MO.bindHand,
+          children: (0, ne.jsx)("div", {
+            ref: Ne.bindHand,
             className: "PlotsGuideHand",
-            children: (0, NO.jsx)(xO.b, {
+            children: (0, ne.jsx)(ue.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, NO.jsx)(PO.h, {
+        }), (0, ne.jsx)(he.f, {
           placement: "bottom",
-          children: (0, NO.jsxs)(LD, {
+          children: (0, ne.jsxs)(xP, {
             icon: "hammer",
-            title: TO(jO(DO.id).displayName.translationKey),
-            children: [HO && (0, NO.jsx)("div", {
+            title: Me(We(Pe.id).displayName.translationKey),
+            children: [ye && (0, ne.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: SO ? TO("plotsGame:guideBuildTouch") : ED(TO)
-            }), (0, NO.jsx)(gD, {
-              progress: DO.filled,
-              goal: DO.total
+              children: qe ? Me("plotsGame:guideBuildTouch") : mP(Me)
+            }), (0, ne.jsx)(RP, {
+              progress: Pe.filled,
+              goal: Pe.total
             })]
           })
         })]
       })
     }
 
-    function ED(OO) {
-      const DO = aO.w["alt-fire"][0];
-      return "Mouse3" === DO ? OO("plotsGame:guideBuildRightClick") : OO("plotsGame:guideBuildKeys", {
-        key: (0, aO.m)(DO)
+    function mP(ee) {
+      const Pe = se.D["alt-fire"][0];
+      return "Mouse3" === Pe ? ee("plotsGame:guideBuildRightClick") : ee("plotsGame:guideBuildKeys", {
+        key: (0, se.r)(Pe)
       })
     }
 
-    function PD() {
-      return (0, NO.jsx)("div", {
+    function hP() {
+      return (0, ne.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, NO.jsx)(xO.b, {
+        children: (0, ne.jsx)(ue.b, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var xD = MO(1357),
-      XD = MO(1372),
-      pD = MO(1609),
-      wD = MO(5266),
-      CD = MO(46444),
-      ZD = MO(45589),
-      KD = MO(45376),
-      UD = MO(42365),
-      sD = MO(9611),
-      AD = MO(9626),
-      RD = MO(390),
-      jD = MO(45267);
-    const eD = new Map([
+    var uP = Ne(1381),
+      HP = Ne(1389),
+      XP = Ne(1663),
+      dP = Ne(5353),
+      VP = Ne(46244),
+      FP = Ne(45379),
+      SP = Ne(45191),
+      ZP = Ne(42305),
+      jP = Ne(9776),
+      KP = Ne(9792),
+      zP = Ne(459),
+      WP = Ne(45104);
+    const kP = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1141,331 +1141,331 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      yD = [...UD.c.blockRemoveActionRoots, ...KD.c, ...sD.h, "Board", "Code Block", "Custom Lobby Block"],
-      iD = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let YD = null;
+      DP = [...ZP.c.blockRemoveActionRoots, ...SP.b, ...jP.g, "Board", "Code Block", "Custom Lobby Block"],
+      JP = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let vP = null;
 
-    function WD() {
-      return YD ??= function() {
-        const OO = fD(),
-          DO = Math.max(...OO.map((OO => qO.j[OO].id))) + 1,
-          MO = new Int32Array(DO),
-          TO = new Int32Array(DO),
-          SO = new Uint8Array(DO).fill(1),
-          HO = new Uint8Array(DO),
-          IO = new Uint8Array(DO),
-          uO = new Array(DO).fill("Air"),
-          kO = new Map,
-          aO = OO => {
-            let DO = kO.get(OO);
-            return void 0 === DO && (DO = kO.size + 1, kO.set(OO, DO)), DO
+    function pP() {
+      return vP ??= function() {
+        const ee = AP(),
+          Pe = Math.max(...ee.map((ee => Ee.e[ee].id))) + 1,
+          Ne = new Int32Array(Pe),
+          Me = new Int32Array(Pe),
+          qe = new Uint8Array(Pe).fill(1),
+          ye = new Uint8Array(Pe),
+          Ye = new Uint8Array(Pe),
+          te = new Array(Pe).fill("Air"),
+          le = new Map,
+          se = ee => {
+            let Pe = le.get(ee);
+            return void 0 === Pe && (Pe = le.size + 1, le.set(ee, Pe)), Pe
           },
-          QO = new Set(yD);
-        for (const gO of OO) {
-          var LO;
+          Qe = new Set(DP);
+        for (const Re of ee) {
+          var xe;
           const {
-            id: OO,
-            meta: DO,
-            altActionable: kO,
-            canBePlacedOver: zO
-          } = qO.j[gO];
-          MO[OO] = aO(ND(gO));
-          const EO = DO.stairsCorner;
-          if (null === EO) TO[OO] = MO[OO];
+            id: ee,
+            meta: Pe,
+            altActionable: le,
+            canBePlacedOver: Le
+          } = Ee.e[Re];
+          Ne[ee] = se(nP(Re));
+          const me = Pe.stairsCorner;
+          if (null === me) Me[ee] = Ne[ee];
           else {
-            const MO = EO.endsWith("Right");
-            TO[OO] = aO(`${DO.rootName}|rot${MO?DO.rot%4+1:DO.rot}|${DO.halfblockPlacement}|${EO.replace("Right","Left")}`)
+            const Ne = me.endsWith("Right");
+            Me[ee] = se(`${Pe.rootName}|rot${Ne?Pe.rot%4+1:Pe.rot}|${Pe.halfblockPlacement}|${me.replace("Right","Left")}`)
           }
-          SO[OO] = zO ? 1 : 0, HO[OO] = kO || null !== DO.open || gO in jD.d || QO.has(DO.rootName) || void 0 !== (0, KD.e)(DO.rootName) ? 1 : 0;
+          qe[ee] = Le ? 1 : 0, ye[ee] = le || null !== Pe.open || Re in WP.c || Qe.has(Pe.rootName) || void 0 !== (0, SP.c)(Pe.rootName) ? 1 : 0;
           const {
-            rootName: PO
-          } = DO;
-          IO[OO] = null !== DO.open || KD.c.includes(PO) || PO.includes("Bookshelf") || PO.includes("Mailbox") ? 1 : 0, uO[OO] = null !== (LO = (0, ZD.h)(OO)) && void 0 !== LO ? LO : PO
+            rootName: he
+          } = Pe;
+          Ye[ee] = null !== Pe.open || SP.b.includes(he) || he.includes("Bookshelf") || he.includes("Mailbox") ? 1 : 0, te[ee] = null !== (xe = (0, FP.g)(ee)) && void 0 !== xe ? xe : he
         }
         return {
-          kinds: MO,
-          shapes: TO,
-          empty: SO,
-          inUse: HO,
-          ownAltActionMessage: IO,
-          placingItems: uO
+          kinds: Ne,
+          shapes: Me,
+          empty: qe,
+          inUse: ye,
+          ownAltActionMessage: Ye,
+          placingItems: te
         }
-      }(), YD
+      }(), vP
     }
 
-    function fD() {
-      return Object.keys(qO.j).filter((OO => qO.j[OO].name === OO))
+    function AP() {
+      return Object.keys(Ee.e).filter((ee => Ee.e[ee].name === ee))
     }
 
-    function ND(OO) {
-      var DO;
-      const MO = qO.j[OO],
+    function nP(ee) {
+      var Pe;
+      const Ne = Ee.e[ee],
         {
-          rootName: TO,
-          rot: SO
-        } = MO.meta,
-        [, ...HO] = (null !== (DO = MO.rootMetaDesc) && void 0 !== DO ? DO : OO).split("|"),
-        IO = HO.filter((OO => !("meta" === OO || iD.test(OO) || (0, AD.z)(MO) && /^[nesw]+$/.test(OO) || "single" === OO && !0 === qO.j[TO].connectedTexture || sD.h.includes(TO) && /^[lrud]+$/.test(OO) || RD.D.includes(TO) && /^(left|right)$/.test(OO))));
-      return [TO, ...IO].map((OO => "fenceGate" === MO.model && OO === `rot${SO}` ? "rot" + ((SO - 1) % 2 + 1) : OO)).join("|")
+          rootName: Me,
+          rot: qe
+        } = Ne.meta,
+        [, ...ye] = (null !== (Pe = Ne.rootMetaDesc) && void 0 !== Pe ? Pe : ee).split("|"),
+        Ye = ye.filter((ee => !("meta" === ee || JP.test(ee) || (0, KP.z)(Ne) && /^[nesw]+$/.test(ee) || "single" === ee && !0 === Ee.e[Me].connectedTexture || jP.g.includes(Me) && /^[lrud]+$/.test(ee) || zP.t.includes(Me) && /^(left|right)$/.test(ee))));
+      return [Me, ...Ye].map((ee => "fenceGate" === Ne.model && ee === `rot${qe}` ? "rot" + ((qe - 1) % 2 + 1) : ee)).join("|")
     }
 
-    function lD(OO, DO) {
+    function UP(ee, Pe) {
       const {
-        kinds: MO,
-        shapes: TO
-      } = WD();
-      return MO[OO] === MO[DO] || TO[OO] === TO[DO]
+        kinds: Ne,
+        shapes: Me
+      } = pP();
+      return Ne[ee] === Ne[Pe] || Me[ee] === Me[Pe]
     }
 
-    function dD(OO) {
-      return 1 === WD().empty[OO]
+    function wP(ee) {
+      return 1 === pP().empty[ee]
     }
 
-    function qD(OO) {
-      return WD().placingItems[OO]
+    function EP(ee) {
+      return pP().placingItems[ee]
     }
 
-    function hD(OO) {
-      return eD.get(qO.j[OO].meta.rootName)
+    function TP(ee) {
+      return kP.get(Ee.e[ee].meta.rootName)
     }
-    var rD = MO(66974),
-      cD = MO(861);
-    class JD {
-      constructor(OO) {
-        this.api = OO, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var oP = Ne(66387),
+      gP = Ne(923);
+    class GP {
+      constructor(ee) {
+        this.api = ee, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(OO) {
-        const DO = cD.g.UL;
+      watch(ee) {
+        const Pe = gP.d.ix;
         this.chunks = [];
-        for (let MO = 0; MO < OO.length; MO += 3) {
-          const TO = Math.floor(OO[MO] / DO),
-            SO = Math.floor(OO[MO + 1] / DO),
-            HO = Math.floor(OO[MO + 2] / DO);
-          this.watches(TO, SO, HO) || this.chunks.push(TO, SO, HO)
+        for (let Ne = 0; Ne < ee.length; Ne += 3) {
+          const Me = Math.floor(ee[Ne] / Pe),
+            qe = Math.floor(ee[Ne + 1] / Pe),
+            ye = Math.floor(ee[Ne + 2] / Pe);
+          this.watches(Me, qe, ye) || this.chunks.push(Me, qe, ye)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const OO = performance.now();
-        if (OO - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = OO;
-        let DO = !1;
-        for (let MO = 0; MO < this.chunks.length; MO += 3) {
-          const OO = this.api.getChunkVersion(this.chunks[MO], this.chunks[MO + 1], this.chunks[MO + 2]);
-          this.versions[MO / 3] !== OO && (this.versions[MO / 3] = OO, DO = !0)
+        const ee = performance.now();
+        if (ee - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = ee;
+        let Pe = !1;
+        for (let Ne = 0; Ne < this.chunks.length; Ne += 3) {
+          const ee = this.api.getChunkVersion(this.chunks[Ne], this.chunks[Ne + 1], this.chunks[Ne + 2]);
+          this.versions[Ne / 3] !== ee && (this.versions[Ne / 3] = ee, Pe = !0)
         }
-        return DO
+        return Pe
       }
-      watches(OO, DO, MO) {
-        for (let TO = 0; TO < this.chunks.length; TO += 3)
-          if (this.chunks[TO] === OO && this.chunks[TO + 1] === DO && this.chunks[TO + 2] === MO) return !0;
+      watches(ee, Pe, Ne) {
+        for (let Me = 0; Me < this.chunks.length; Me += 3)
+          if (this.chunks[Me] === ee && this.chunks[Me + 1] === Pe && this.chunks[Me + 2] === Ne) return !0;
         return !1
       }
     }
-    var BD = MO(66965);
+    var rP = Ne(66378);
 
-    function mD(OO, DO, MO, TO, SO) {
-      if (!OO.isBlockInLoadedChunk(DO, TO - 6, MO) || !OO.isBlockInLoadedChunk(DO, TO + 6 + SO, MO) || !OO.canModifyBlockAt(DO, TO, MO)) return NaN;
-      let HO = TO - 1;
-      if (0 !== OO.getBlockId(DO, HO, MO)) {
-        for (; HO < TO + 6 && 0 !== OO.getBlockId(DO, HO + 1, MO);) HO++;
-        return HO
+    function BP(ee, Pe, Ne, Me, qe) {
+      if (!ee.isBlockInLoadedChunk(Pe, Me - 6, Ne) || !ee.isBlockInLoadedChunk(Pe, Me + 6 + qe, Ne) || !ee.canModifyBlockAt(Pe, Me, Ne)) return NaN;
+      let ye = Me - 1;
+      if (0 !== ee.getBlockId(Pe, ye, Ne)) {
+        for (; ye < Me + 6 && 0 !== ee.getBlockId(Pe, ye + 1, Ne);) ye++;
+        return ye
       }
-      for (; HO > TO - 6;)
-        if (HO--, 0 !== OO.getBlockId(DO, HO, MO)) return HO;
+      for (; ye > Me - 6;)
+        if (ye--, 0 !== ee.getBlockId(Pe, ye, Ne)) return ye;
       return NaN
     }
 
-    function FD(OO, DO, MO, TO, SO) {
-      let HO = 0;
-      for (let IO = TO + 1; IO <= TO + SO; IO++) 0 !== OO.getBlockId(DO, IO, MO) && HO++;
-      return HO
+    function CP(ee, Pe, Ne, Me, qe) {
+      let ye = 0;
+      for (let Ye = Me + 1; Ye <= Me + qe; Ye++) 0 !== ee.getBlockId(Pe, Ye, Ne) && ye++;
+      return ye
     }
 
-    function tD(OO) {
-      const DO = new Map;
-      for (const IO of OO) {
-        var MO;
-        if (Number.isNaN(IO)) return null;
-        DO.set(IO, (null !== (MO = DO.get(IO)) && void 0 !== MO ? MO : 0) + 1)
+    function fP(ee) {
+      const Pe = new Map;
+      for (const Ye of ee) {
+        var Ne;
+        if (Number.isNaN(Ye)) return null;
+        Pe.set(Ye, (null !== (Ne = Pe.get(Ye)) && void 0 !== Ne ? Ne : 0) + 1)
       }
-      let TO = NaN,
-        SO = 0;
-      for (const [IO, uO] of DO)(uO > SO || uO === SO && IO < TO) && (TO = IO, SO = uO);
-      let HO = 0;
-      for (const IO of OO) HO += Math.abs(IO - TO);
-      return HO
+      let Me = NaN,
+        qe = 0;
+      for (const [Ye, te] of Pe)(te > qe || te === qe && Ye < Me) && (Me = Ye, qe = te);
+      let ye = 0;
+      for (const Ye of ee) ye += Math.abs(Ye - Me);
+      return ye
     }
 
-    function oD(OO, DO, MO, TO) {
+    function IP(ee, Pe, Ne, Me) {
       const {
-        eye: SO,
-        forward: HO,
-        tanHalfFovX: IO,
-        tanHalfFovY: uO
-      } = OO, [kO, aO] = function(OO) {
-        let [DO, MO, TO] = OO;
-        const SO = Math.hypot(DO, TO),
-          [HO, IO] = [TO / SO, -DO / SO];
+        eye: qe,
+        forward: ye,
+        tanHalfFovX: Ye,
+        tanHalfFovY: te
+      } = ee, [le, se] = function(ee) {
+        let [Pe, Ne, Me] = ee;
+        const qe = Math.hypot(Pe, Me),
+          [ye, Ye] = [Me / qe, -Pe / qe];
         return [
-          [HO, 0, IO],
-          [MO * IO, TO * HO - DO * IO, -MO * HO]
+          [ye, 0, Ye],
+          [Ne * Ye, Me * ye - Pe * Ye, -Ne * ye]
         ]
-      }(HO), [QO, LO] = [DO * IO, MO * uO], gO = HO[0] + QO * kO[0] + LO * aO[0], zO = HO[1] + LO * aO[1], EO = HO[2] + QO * kO[2] + LO * aO[2], PO = (TO - SO[1]) / zO;
-      return PO > 0 && PO < 1 / 0 ? [SO[0] + PO * gO, SO[2] + PO * EO] : null
+      }(ye), [Qe, xe] = [Pe * Ye, Ne * te], Re = ye[0] + Qe * le[0] + xe * se[0], Le = ye[1] + xe * se[1], me = ye[2] + Qe * le[2] + xe * se[2], he = (Me - qe[1]) / Le;
+      return he > 0 && he < 1 / 0 ? [qe[0] + he * Re, qe[2] + he * me] : null
     }
-    const vD = "plotsBlueprintPlacementChanged",
-      VD = {
+    const iP = "plotsBlueprintPlacementChanged",
+      OP = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class bD {
-      constructor(OO, DO) {
-        this.api = OO, this.localPlayerId = DO, this.placing = null, this.view = null, this.camera = {
+    class cP {
+      constructor(ee, Pe) {
+        this.api = ee, this.localPlayerId = Pe, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = OO => {
-          var DO, MO, TO, HO;
-          const IO = null !== (DO = null === (MO = this.placing) || void 0 === MO ? void 0 : MO.rotation) && void 0 !== DO ? DO : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = ee => {
+          var Pe, Ne, Me, ye;
+          const Ye = null !== (Pe = null === (Ne = this.placing) || void 0 === Ne ? void 0 : Ne.rotation) && void 0 !== Pe ? Pe : 0,
             {
-              size: uO
-            } = VO(OO, IO),
-            kO = this.api.gC(this.localPlayerId),
-            [aO, QO] = null !== (TO = null !== (HO = function(OO, DO, MO, TO) {
-              const [SO, HO, IO] = DO, [uO, kO, aO] = [Math.floor(MO[0]), Math.floor(MO[1]), Math.floor(MO[2])], QO = 6 + Math.max(SO, IO) / 2, [LO, gO] = [Math.ceil(QO + SO / 2), Math.ceil(QO + IO / 2)], [zO, EO] = [uO - LO, aO - gO], [PO, xO] = [2 * LO + 1, 2 * gO + 1], XO = new Float64Array(PO * xO), pO = new Uint16Array(PO * xO);
-              for (let UO = 0; UO < PO; UO++)
-                for (let DO = 0; DO < xO; DO++) {
-                  const MO = mD(OO, zO + UO, EO + DO, kO, HO);
-                  XO[UO * xO + DO] = MO, Number.isNaN(MO) || (pO[UO * xO + DO] = FD(OO, zO + UO, EO + DO, MO, HO))
+              size: te
+            } = Oe(ee, Ye),
+            le = this.api.oV(this.localPlayerId),
+            [se, Qe] = null !== (Me = null !== (ye = function(ee, Pe, Ne, Me) {
+              const [qe, ye, Ye] = Pe, [te, le, se] = [Math.floor(Ne[0]), Math.floor(Ne[1]), Math.floor(Ne[2])], Qe = 6 + Math.max(qe, Ye) / 2, [xe, Re] = [Math.ceil(Qe + qe / 2), Math.ceil(Qe + Ye / 2)], [Le, me] = [te - xe, se - Re], [he, ue] = [2 * xe + 1, 2 * Re + 1], He = new Float64Array(he * ue), Xe = new Uint16Array(he * ue);
+              for (let Ze = 0; Ze < he; Ze++)
+                for (let Pe = 0; Pe < ue; Pe++) {
+                  const Ne = BP(ee, Le + Ze, me + Pe, le, ye);
+                  He[Ze * ue + Pe] = Ne, Number.isNaN(Ne) || (Xe[Ze * ue + Pe] = CP(ee, Le + Ze, me + Pe, Ne, ye))
                 }
-              const wO = Math.hypot(TO[0], TO[2]),
-                CO = [];
-              let ZO = null,
-                KO = 1 / 0;
-              for (let UO = 0; UO + SO <= PO; UO++)
-                for (let OO = 0; OO + IO <= xO; OO++) {
-                  const [DO, HO] = [zO + UO, EO + OO], [kO, LO] = [DO + SO / 2 - MO[0], HO + IO / 2 - MO[2]], gO = Math.hypot(kO, LO);
-                  if (gO > QO || uO >= DO - 2 && uO < DO + SO + 2 && aO >= HO - 2 && aO < HO + IO + 2) continue;
-                  CO.length = 0;
-                  let PO = 0;
-                  for (let MO = 0; MO < SO; MO++)
-                    for (let DO = 0; DO < IO; DO++) CO.push(XO[(UO + MO) * xO + OO + DO]), PO += pO[(UO + MO) * xO + OO + DO];
-                  const sO = tD(CO);
-                  if (null === sO) continue;
-                  const AO = gO + 3 * (sO + PO) + (1 - (0 === wO ? 1 : (kO * TO[0] + LO * TO[2]) / (gO * wO))) / 2 * 6;
-                  AO < KO && (KO = AO, ZO = [DO, HO])
+              const de = Math.hypot(Me[0], Me[2]),
+                Ve = [];
+              let Fe = null,
+                Se = 1 / 0;
+              for (let Ze = 0; Ze + qe <= he; Ze++)
+                for (let ee = 0; ee + Ye <= ue; ee++) {
+                  const [Pe, ye] = [Le + Ze, me + ee], [le, xe] = [Pe + qe / 2 - Ne[0], ye + Ye / 2 - Ne[2]], Re = Math.hypot(le, xe);
+                  if (Re > Qe || te >= Pe - 2 && te < Pe + qe + 2 && se >= ye - 2 && se < ye + Ye + 2) continue;
+                  Ve.length = 0;
+                  let he = 0;
+                  for (let Ne = 0; Ne < qe; Ne++)
+                    for (let Pe = 0; Pe < Ye; Pe++) Ve.push(He[(Ze + Ne) * ue + ee + Pe]), he += Xe[(Ze + Ne) * ue + ee + Pe];
+                  const je = fP(Ve);
+                  if (null === je) continue;
+                  const Ke = Re + 3 * (je + he) + (1 - (0 === de ? 1 : (le * Me[0] + xe * Me[2]) / (Re * de))) / 2 * 6;
+                  Ke < Se && (Se = Ke, Fe = [Pe, ye])
                 }
-              return ZO
-            }(this.api, uO, kO, this.camera.forward)) && void 0 !== HO ? HO : this.cornerOnTarget(uO)) && void 0 !== TO ? TO : [Math.floor(kO[0]) + 2, Math.floor(kO[2])];
+              return Fe
+            }(this.api, te, le, this.camera.forward)) && void 0 !== ye ? ye : this.cornerOnTarget(te)) && void 0 !== Me ? Me : [Math.floor(le[0]) + 2, Math.floor(le[2])];
           this.placing = {
-            id: OO,
-            rotation: IO,
-            corner: [aO, this.playerLevel(), QO],
+            id: ee,
+            rotation: Ye,
+            corner: [se, this.playerLevel(), Qe],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(SO, {
+          }, this.update(), this.api.sendMessageToServer(qe, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: OO,
-            rotation: DO,
-            corner: MO
-          } = this.placing, SO = TO[(TO.indexOf(DO) + 1) % TO.length], [HO, , IO] = VO(OO, DO).size, [uO, , kO] = VO(OO, SO).size;
-          this.moveTo(MO[0] + Math.floor(HO / 2) - Math.floor(uO / 2), MO[2] + Math.floor(IO / 2) - Math.floor(kO / 2), SO)
-        }, this.hoverAt = (OO, DO) => {
-          this.placing.hover = [OO, DO], this.moveCentreTo(this.camera, OO, DO)
+            id: ee,
+            rotation: Pe,
+            corner: Ne
+          } = this.placing, qe = Me[(Me.indexOf(Pe) + 1) % Me.length], [ye, , Ye] = Oe(ee, Pe).size, [te, , le] = Oe(ee, qe).size;
+          this.moveTo(Ne[0] + Math.floor(ye / 2) - Math.floor(te / 2), Ne[2] + Math.floor(Ye / 2) - Math.floor(le / 2), qe)
+        }, this.hoverAt = (ee, Pe) => {
+          this.placing.hover = [ee, Pe], this.moveCentreTo(this.camera, ee, Pe)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (OO, DO) => {
-          const MO = this.placing,
+        }, this.beginDrag = (ee, Pe) => {
+          const Ne = this.placing,
             {
-              eye: TO,
-              forward: SO,
-              tanHalfFovX: HO,
-              tanHalfFovY: IO
+              eye: Me,
+              forward: qe,
+              tanHalfFovX: ye,
+              tanHalfFovY: Ye
             } = this.camera,
-            uO = {
-              eye: [TO[0], TO[1], TO[2]],
-              forward: [SO[0], SO[1], SO[2]],
-              tanHalfFovX: HO,
-              tanHalfFovY: IO
+            te = {
+              eye: [Me[0], Me[1], Me[2]],
+              forward: [qe[0], qe[1], qe[2]],
+              tanHalfFovX: ye,
+              tanHalfFovY: Ye
             },
-            kO = MO.corner[1],
-            aO = oD(uO, OO, DO, kO);
-          MO.hover = null, MO.drag = aO && {
-            view: uO,
-            ground: aO,
-            corner: [MO.corner[0], MO.corner[2]],
-            level: kO
+            le = Ne.corner[1],
+            se = IP(te, ee, Pe, le);
+          Ne.hover = null, Ne.drag = se && {
+            view: te,
+            ground: se,
+            corner: [Ne.corner[0], Ne.corner[2]],
+            level: le
           }
-        }, this.dragTo = (OO, DO) => {
-          const MO = this.placing.drag,
-            TO = MO && oD(MO.view, OO, DO, MO.level);
-          null !== MO && null !== TO && this.moveTo(MO.corner[0] + Math.round(TO[0] - MO.ground[0]), MO.corner[1] + Math.round(TO[1] - MO.ground[1]))
+        }, this.dragTo = (ee, Pe) => {
+          const Ne = this.placing.drag,
+            Me = Ne && IP(Ne.view, ee, Pe, Ne.level);
+          null !== Ne && null !== Me && this.moveTo(Ne.corner[0] + Math.round(Me[0] - Ne.ground[0]), Ne.corner[1] + Math.round(Me[1] - Ne.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const OO = this.view;
-          OO.waiting || (OO.blocked ? this.kL({
-            ...OO,
+          const ee = this.view;
+          ee.waiting || (ee.blocked ? this.Dx({
+            ...ee,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const OO = this.placing,
+          const ee = this.placing,
             {
-              id: DO,
-              rotation: MO,
-              corner: TO
-            } = OO;
-          this.api.sendMessageToServer(SO, {
+              id: Pe,
+              rotation: Ne,
+              corner: Me
+            } = ee;
+          this.api.sendMessageToServer(qe, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: DO,
-            plotsCornerX: TO[0],
-            plotsCornerY: TO[1],
-            plotsCornerZ: TO[2],
-            plotsRotation: MO
-          }), OO.sent = {
+            plotsBlueprintId: Pe,
+            plotsCornerX: Me[0],
+            plotsCornerY: Me[1],
+            plotsCornerZ: Me[2],
+            plotsRotation: Ne
+          }), ee.sent = {
             atMs: performance.now(),
-            corner: [...TO],
-            rotation: MO,
+            corner: [...Me],
+            rotation: Ne,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(SO, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(qe, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new JD(OO), this.meshes = new BD.n(OO)
+        }, this.chunkWatch = new GP(ee), this.meshes = new rP.l(ee)
       }
       getView() {
         return this.view
       }
-      fL() {
-        const OO = this.placing;
-        null !== OO && (null !== OO.sent && !OO.sent.timedOut && performance.now() - OO.sent.atMs > CD.d ? (OO.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(OO) || this.chunkWatch.changed() || this.view.settled !== GD(OO, this.view.blocked)) && this.update())
+      tR() {
+        const ee = this.placing;
+        null !== ee && (null !== ee.sent && !ee.sent.timedOut && performance.now() - ee.sent.atMs > VP.e ? (ee.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(ee) || this.chunkWatch.changed() || this.view.settled !== aP(ee, this.view.blocked)) && this.update())
       }
-      afterRender(OO) {
-        ! function(OO, DO) {
-          for (let MO = 0; MO < 3; MO++) DO.eye[MO] = OO.cameraPosition[MO], DO.forward[MO] = OO.cameraDirection[MO];
-          DO.tanHalfFovX = OO.tanHalfFovX, DO.tanHalfFovY = OO.tanHalfFovY
-        }(OO, this.camera);
-        const DO = this.placing;
-        null !== DO && null !== DO.hover && this.moveCentreTo(this.camera, DO.hover[0], DO.hover[1])
+      afterRender(ee) {
+        ! function(ee, Pe) {
+          for (let Ne = 0; Ne < 3; Ne++) Pe.eye[Ne] = ee.cameraPosition[Ne], Pe.forward[Ne] = ee.cameraDirection[Ne];
+          Pe.tanHalfFovX = ee.tanHalfFovX, Pe.tanHalfFovY = ee.tanHalfFovY
+        }(ee, this.camera);
+        const Pe = this.placing;
+        null !== Pe && null !== Pe.hover && this.moveCentreTo(this.camera, Pe.hover[0], Pe.hover[1])
       }
-      iL(OO) {
-        const DO = this.placing;
-        if (null === DO || null === DO.sent || "active" !== OO[0]) return;
+      qR(ee) {
+        const Pe = this.placing;
+        if (null === Pe || null === Pe.sent || "active" !== ee[0]) return;
         const {
-          sent: MO
-        } = DO, [, TO, SO, HO, IO, uO, kO] = OO;
-        SO && TO === DO.id && kO === MO.rotation && HO === MO.corner[0] && IO === MO.corner[1] && uO === MO.corner[2] && this.close()
+          sent: Ne
+        } = Pe, [, Me, qe, ye, Ye, te, le] = ee;
+        qe && Me === Pe.id && le === Ne.rotation && ye === Ne.corner[0] && Ye === Ne.corner[1] && te === Ne.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1473,1232 +1473,1232 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(OO) {
-        let [DO, , MO] = OO;
-        const TO = this.api.getTargetedBlock();
-        if (null === TO) return null;
-        const [SO, , HO] = TO.position;
-        return [SO - Math.floor(DO / 2), HO - Math.floor(MO / 2)]
+      cornerOnTarget(ee) {
+        let [Pe, , Ne] = ee;
+        const Me = this.api.getTargetedBlock();
+        if (null === Me) return null;
+        const [qe, , ye] = Me.position;
+        return [qe - Math.floor(Pe / 2), ye - Math.floor(Ne / 2)]
       }
       playerLevel() {
-        var OO;
-        const [DO, MO, TO] = this.api.gC(this.localPlayerId);
-        if (null !== (OO = this.api.getLocalPlayerMovement()) && void 0 !== OO && OO.onGround) return Math.ceil(MO - .01);
-        const [SO, HO, IO] = [Math.floor(DO), Math.floor(MO), Math.floor(TO)];
-        for (let uO = HO; uO >= HO - 2; uO--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(SO, uO, IO))) return uO + 1;
-        return HO
+        var ee;
+        const [Pe, Ne, Me] = this.api.oV(this.localPlayerId);
+        if (null !== (ee = this.api.getLocalPlayerMovement()) && void 0 !== ee && ee.onGround) return Math.ceil(Ne - .01);
+        const [qe, ye, Ye] = [Math.floor(Pe), Math.floor(Ne), Math.floor(Me)];
+        for (let te = ye; te >= ye - 2; te--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(qe, te, Ye))) return te + 1;
+        return ye
       }
-      followPlayerLevel(OO) {
-        if (nD(OO)) return !1;
-        const DO = this.playerLevel();
-        return DO !== OO.corner[1] && (OO.corner[1] = DO, !0)
+      followPlayerLevel(ee) {
+        if (bP(ee)) return !1;
+        const Pe = this.playerLevel();
+        return Pe !== ee.corner[1] && (ee.corner[1] = Pe, !0)
       }
-      moveCentreTo(OO, DO, MO) {
-        const TO = this.placing,
-          SO = oD(OO, DO, MO, TO.corner[1]);
-        if (null !== SO) {
-          const [OO, , DO] = VO(TO.id, TO.rotation).size;
-          this.moveTo(Math.round(SO[0] - OO / 2), Math.round(SO[1] - DO / 2))
+      moveCentreTo(ee, Pe, Ne) {
+        const Me = this.placing,
+          qe = IP(ee, Pe, Ne, Me.corner[1]);
+        if (null !== qe) {
+          const [ee, , Pe] = Oe(Me.id, Me.rotation).size;
+          this.moveTo(Math.round(qe[0] - ee / 2), Math.round(qe[1] - Pe / 2))
         }
       }
-      moveTo(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const TO = this.placing;
-        if (nD(TO)) return;
-        const [SO, HO, IO] = TO.corner;
-        if (this.centreOnPlot(SO, IO) && !this.centreOnPlot(OO, DO, MO))
-          if (this.centreOnPlot(OO, IO, MO)) DO = IO;
+      moveTo(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const Me = this.placing;
+        if (bP(Me)) return;
+        const [qe, ye, Ye] = Me.corner;
+        if (this.centreOnPlot(qe, Ye) && !this.centreOnPlot(ee, Pe, Ne))
+          if (this.centreOnPlot(ee, Ye, Ne)) Pe = Ye;
           else {
-            if (!this.centreOnPlot(SO, DO, MO)) return;
-            OO = SO
-          } OO === SO && DO === IO && MO === TO.rotation || (TO.rotation = MO, TO.corner = [OO, HO, DO], TO.moved = !0, TO.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(qe, Pe, Ne)) return;
+            ee = qe
+          } ee === qe && Pe === Ye && Ne === Me.rotation || (Me.rotation = Ne, Me.corner = [ee, ye, Pe], Me.moved = !0, Me.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: TO,
-          corner: SO
-        } = this.placing, [HO, , IO] = VO(TO, MO).size;
-        return this.api.canModifyBlockAt(OO + Math.floor(HO / 2), SO[1], DO + Math.floor(IO / 2))
+          id: Me,
+          corner: qe
+        } = this.placing, [ye, , Ye] = Oe(Me, Ne).size;
+        return this.api.canModifyBlockAt(ee + Math.floor(ye / 2), qe[1], Pe + Math.floor(Ye / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.kL(null)
+        this.placing = null, this.meshes.dispose(), this.Dx(null)
       }
       update() {
         const {
-          id: OO,
-          rotation: DO,
-          corner: MO,
-          refusals: TO
-        } = this.placing, SO = new BD.j, HO = [];
-        let IO = !1,
-          uO = 0;
+          id: ee,
+          rotation: Pe,
+          corner: Ne,
+          refusals: Me
+        } = this.placing, qe = new rP.h, ye = [];
+        let Ye = !1,
+          te = 0;
         for (const {
-            offset: LO,
-            block: gO
+            offset: xe,
+            block: Re
           }
-          of VO(OO, DO).cells) {
-          const [OO, DO, TO] = [MO[0] + LO[0], MO[1] + LO[1], MO[2] + LO[2]];
-          HO.push(OO, DO, TO);
-          const kO = !this.api.canModifyBlockAt(OO, DO, TO),
-            aO = this.api.getBlockId(OO, DO, TO),
-            QO = !dD(aO) && !lD(this.api.blockNameToBlockId(gO), aO);
-          IO ||= kO, uO += QO ? 1 : 0, kO || QO ? SO.add(OO, DO, TO, BD.f, BD.d) : SO.add(OO, DO, TO, hD(gO), VD, (0, rD.d)(gO))
+          of Oe(ee, Pe).cells) {
+          const [ee, Pe, Me] = [Ne[0] + xe[0], Ne[1] + xe[1], Ne[2] + xe[2]];
+          ye.push(ee, Pe, Me);
+          const le = !this.api.canModifyBlockAt(ee, Pe, Me),
+            se = this.api.getBlockId(ee, Pe, Me),
+            Qe = !wP(se) && !UP(this.api.blockNameToBlockId(Re), se);
+          Ye ||= le, te += Qe ? 1 : 0, le || Qe ? qe.add(ee, Pe, Me, rP.e, rP.d) : qe.add(ee, Pe, Me, TP(Re), OP, (0, oP.d)(Re))
         }
-        this.chunkWatch.watch(HO), this.meshes.show(SO.toArray());
-        const kO = this.view,
-          aO = nD(this.placing),
-          QO = GD(this.placing, IO);
-        (null === kO || void 0 === kO ? void 0 : kO.id) === OO && kO.blocked === IO && kO.toClear === uO && kO.waiting === aO && kO.refusals === TO && kO.settled === QO || this.kL({
-          id: OO,
-          blocked: IO,
-          toClear: uO,
-          waiting: aO,
-          refusals: TO,
-          settled: QO
+        this.chunkWatch.watch(ye), this.meshes.show(qe.toArray());
+        const le = this.view,
+          se = bP(this.placing),
+          Qe = aP(this.placing, Ye);
+        (null === le || void 0 === le ? void 0 : le.id) === ee && le.blocked === Ye && le.toClear === te && le.waiting === se && le.refusals === Me && le.settled === Qe || this.Dx({
+          id: ee,
+          blocked: Ye,
+          toClear: te,
+          waiting: se,
+          refusals: Me,
+          settled: Qe
         })
       }
-      kL(OO) {
-        this.view = OO, UO.k.kL(vD, OO, !0)
+      Dx(ee) {
+        this.view = ee, Ze.l.Dx(iP, ee, !0)
       }
     }
 
-    function GD(OO, DO) {
+    function aP(ee, Pe) {
       let {
-        moved: MO,
-        stillSinceMs: TO
-      } = OO;
-      return !DO && performance.now() - TO >= (MO ? 1500 : 6e3)
+        moved: Ne,
+        stillSinceMs: Me
+      } = ee;
+      return !Pe && performance.now() - Me >= (Ne ? 1500 : 6e3)
     }
 
-    function nD(OO) {
+    function bP(ee) {
       let {
-        sent: DO
-      } = OO;
-      return null !== DO && !DO.timedOut
+        sent: Pe
+      } = ee;
+      return null !== Pe && !Pe.timedOut
     }
-    var OM = MO(6963);
-    class DM {
-      constructor(OO) {
-        this.placement = OO, this.press = null
+    var eN = Ne(7020);
+    class PN {
+      constructor(ee) {
+        this.placement = ee, this.press = null
       }
-      down(OO) {
+      down(ee) {
         if (null !== this.press) return !1;
         const {
-          id: DO,
-          mouse: MO,
-          x: TO,
-          y: SO,
-          atMs: HO
-        } = OO;
+          id: Pe,
+          mouse: Ne,
+          x: Me,
+          y: qe,
+          atMs: ye
+        } = ee;
         return this.press = {
-          id: DO,
-          mouse: MO,
-          x: TO,
-          y: SO,
-          atMs: HO,
+          id: Pe,
+          mouse: Ne,
+          x: Me,
+          y: qe,
+          atMs: ye,
           moved: !1
-        }, MO || this.placement.beginDrag(OO.ndcX, OO.ndcY), !0
+        }, Ne || this.placement.beginDrag(ee.ndcX, ee.ndcY), !0
       }
-      move(OO) {
-        const DO = this.press;
-        null !== DO && DO.id === OO.id && (DO.moved ||= Math.hypot(OO.x - DO.x, OO.y - DO.y) > 8), OO.mouse ? this.placement.hoverAt(OO.ndcX, OO.ndcY) : (null === DO || void 0 === DO ? void 0 : DO.id) === OO.id && this.placement.dragTo(OO.ndcX, OO.ndcY)
+      move(ee) {
+        const Pe = this.press;
+        null !== Pe && Pe.id === ee.id && (Pe.moved ||= Math.hypot(ee.x - Pe.x, ee.y - Pe.y) > 8), ee.mouse ? this.placement.hoverAt(ee.ndcX, ee.ndcY) : (null === Pe || void 0 === Pe ? void 0 : Pe.id) === ee.id && this.placement.dragTo(ee.ndcX, ee.ndcY)
       }
-      up(OO) {
-        const DO = this.press;
-        (null === DO || void 0 === DO ? void 0 : DO.id) === OO.id && (this.move(OO), this.end(), !DO.moved && (DO.mouse || OO.atMs - DO.atMs <= 250) && this.placement.tap())
+      up(ee) {
+        const Pe = this.press;
+        (null === Pe || void 0 === Pe ? void 0 : Pe.id) === ee.id && (this.move(ee), this.end(), !Pe.moved && (Pe.mouse || ee.atMs - Pe.atMs <= 250) && this.placement.tap())
       }
-      cancel(OO) {
-        var DO;
-        (null === (DO = this.press) || void 0 === DO ? void 0 : DO.id) === OO && this.end()
+      cancel(ee) {
+        var Pe;
+        (null === (Pe = this.press) || void 0 === Pe ? void 0 : Pe.id) === ee && this.end()
       }
-      leave(OO) {
+      leave(ee) {
         let {
-          id: DO,
-          mouse: MO
-        } = OO;
-        MO && this.placement.endHover(), this.cancel(DO)
+          id: Pe,
+          mouse: Ne
+        } = ee;
+        Ne && this.placement.endHover(), this.cancel(Pe)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const MM = "PlotsPlacementLayer";
+    const NN = "PlotsPlacementLayer";
 
-    function TM(OO) {
+    function MN(ee) {
       let {
-        placement: DO
-      } = OO;
-      return null === (0, kO.g)(vD, DO.getView()) ? null : (0, NO.jsx)(SM, {
-        placement: DO
+        placement: Pe
+      } = ee;
+      return null === (0, le.k)(iP, Pe.getView()) ? null : (0, ne.jsx)(qN, {
+        placement: Pe
       })
     }
 
-    function SM(OO) {
+    function qN(ee) {
       let {
-        placement: DO
-      } = OO;
-      (0, OM.e)(!0, !0, MM);
-      const MO = (0, HO.useMemo)((() => new DM(DO)), [DO]);
-      return (0, NO.jsx)("div", {
+        placement: Pe
+      } = ee;
+      (0, eN.e)(!0, !0, NN);
+      const Ne = (0, ye.useMemo)((() => new PN(Pe)), [Pe]);
+      return (0, ne.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: OO => {
-          "mouse" === OO.pointerType && 0 !== OO.button || !MO.down(HM(OO)) || OO.currentTarget.setPointerCapture(OO.pointerId)
+        onPointerDown: ee => {
+          "mouse" === ee.pointerType && 0 !== ee.button || !Ne.down(yN(ee)) || ee.currentTarget.setPointerCapture(ee.pointerId)
         },
-        onPointerMove: OO => {
-          MO.move(HM(OO))
+        onPointerMove: ee => {
+          Ne.move(yN(ee))
         },
-        onPointerUp: OO => {
-          MO.up(HM(OO))
+        onPointerUp: ee => {
+          Ne.up(yN(ee))
         },
-        onPointerCancel: OO => {
-          MO.cancel(OO.pointerId)
+        onPointerCancel: ee => {
+          Ne.cancel(ee.pointerId)
         },
-        onLostPointerCapture: OO => {
-          MO.cancel(OO.pointerId)
+        onLostPointerCapture: ee => {
+          Ne.cancel(ee.pointerId)
         },
-        onPointerLeave: OO => {
-          MO.leave(HM(OO))
+        onPointerLeave: ee => {
+          Ne.leave(yN(ee))
         },
         "aria-hidden": !0
       })
     }
 
-    function HM(OO) {
+    function yN(ee) {
       const {
-        left: DO,
-        top: MO,
-        width: TO,
-        height: SO
-      } = OO.currentTarget.getBoundingClientRect();
+        left: Pe,
+        top: Ne,
+        width: Me,
+        height: qe
+      } = ee.currentTarget.getBoundingClientRect();
       return {
-        id: OO.pointerId,
-        mouse: "mouse" === OO.pointerType,
-        x: OO.clientX,
-        y: OO.clientY,
-        ndcX: (OO.clientX - DO) / TO * 2 - 1,
-        ndcY: 1 - (OO.clientY - MO) / SO * 2,
-        atMs: OO.timeStamp
+        id: ee.pointerId,
+        mouse: "mouse" === ee.pointerType,
+        x: ee.clientX,
+        y: ee.clientY,
+        ndcX: (ee.clientX - Pe) / Me * 2 - 1,
+        ndcY: 1 - (ee.clientY - Ne) / qe * 2,
+        atMs: ee.timeStamp
       }
     }
 
-    function IM() {
-      return (0, pD.o)().some((OO => OO !== pD.f && OO !== MM))
+    function YN() {
+      return (0, XP.v)().some((ee => ee !== XP.i && ee !== NN))
     }
-    const uM = 2500;
+    const tN = 2500;
 
-    function kM(OO) {
+    function lN(ee) {
       let {
-        hud: DO,
-        guide: MO,
-        tracker: TO,
-        placement: SO,
-        children: IO
-      } = OO;
+        hud: Pe,
+        guide: Ne,
+        tracker: Me,
+        placement: qe,
+        children: Ye
+      } = ee;
       const {
-        t: LO
-      } = (0, QO.E)(), {
-        isTouchScreen: gO
-      } = (0, uO.n)(["isTouchScreen"]), zO = (0, kO.g)(MD, DO.getGuide()), EO = (0, kO.g)(DD, DO.getPlot()), PO = (0, kO.g)(bO, TO.get()), xO = function(OO) {
+        t: xe
+      } = (0, Qe.D)(), {
+        isTouchScreen: Re
+      } = (0, te.m)(["isTouchScreen"]), Le = (0, le.k)(NP, Pe.getGuide()), me = (0, le.k)(PP, Pe.getPlot()), he = (0, le.k)(ce, Me.get()), ue = function(ee) {
         const {
-          loadingOverlayVisible: DO
-        } = (0, uO.n)(["loadingOverlayVisible"]), MO = (0, xD.n)(), TO = (0, wD.c)(), [SO, IO] = (0, HO.useState)(IM);
-        (0, HO.useEffect)((() => {
-          const OO = () => {
-            IO(IM())
+          loadingOverlayVisible: Pe
+        } = (0, te.m)(["loadingOverlayVisible"]), Ne = (0, uP.n)(), Me = (0, dP.b)(), [qe, Ye] = (0, ye.useState)(YN);
+        (0, ye.useEffect)((() => {
+          const ee = () => {
+            Ye(YN())
           };
-          OO();
-          const DO = (0, pD.m)(OO),
-            MO = (0, pD.l)(OO);
+          ee();
+          const Pe = (0, XP.t)(ee),
+            Ne = (0, XP.r)(ee);
           return () => {
-            DO(), MO()
+            Pe(), Ne()
           }
         }), []);
-        const aO = (0, kO.g)(vD, OO.getView()),
-          QO = "clientGame" === (0, XD.p)(MO);
+        const se = (0, le.k)(iP, ee.getView()),
+          Qe = "clientGame" === (0, HP.w)(Ne);
         return {
-          hudHidden: TO || DO,
-          journalOpen: QO,
-          covered: SO || MO.length > 0 && !QO,
-          placing: null === aO ? null : aO.settled ? "placeBuild" : "placeSpot"
+          hudHidden: Me || Pe,
+          journalOpen: Qe,
+          covered: qe || Ne.length > 0 && !Qe,
+          placing: null === se ? null : se.settled ? "placeBuild" : "placeSpot"
         }
-      }(SO), XO = function(OO, DO, MO) {
-        return "none" === OO[0] || MO.hudHidden || MO.journalOpen || MO.covered ? null : null !== MO.placing ? MO.placing : null !== DO ? "build" : "choose" === OO[1] ? "openJournal" : null
-      }(zO, null === PO ? null : PO.id, xO), pO = function() {
-        const [OO, DO] = (0, HO.useState)(null), [MO, TO] = (0, HO.useState)(!1);
-        return (0, kO.f)(TD, (() => {
-          DO(performance.now())
-        })), (0, HO.useEffect)((() => {
-          if (null === OO) return;
-          const DO = window.setTimeout((() => {
-              TO(!0)
-            }), uM),
-            MO = window.setTimeout((() => {
-              TO(!1)
+      }(qe), He = function(ee, Pe, Ne) {
+        return "none" === ee[0] || Ne.hudHidden || Ne.journalOpen || Ne.covered ? null : null !== Ne.placing ? Ne.placing : null !== Pe ? "build" : "choose" === ee[1] ? "openJournal" : null
+      }(Le, null === he ? null : he.id, ue), Xe = function() {
+        const [ee, Pe] = (0, ye.useState)(null), [Ne, Me] = (0, ye.useState)(!1);
+        return (0, le.i)(MP, (() => {
+          Pe(performance.now())
+        })), (0, ye.useEffect)((() => {
+          if (null === ee) return;
+          const Pe = window.setTimeout((() => {
+              Me(!0)
+            }), tN),
+            Ne = window.setTimeout((() => {
+              Me(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(DO), window.clearTimeout(MO)
+            window.clearTimeout(Pe), window.clearTimeout(Ne)
           }
-        }), [OO]), MO
-      }() && !xO.hudHidden && !xO.covered && !xO.journalOpen && null === xO.placing, [wO, CO] = (0, HO.useState)(!1);
-      (0, HO.useEffect)((() => {
-        xO.journalOpen && CO(!0)
-      }), [xO.journalOpen]);
-      const [ZO, UO] = (0, HO.useState)(null), [sO, AO] = (0, HO.useState)(null), [RO, jO] = (0, HO.useState)(null), eO = (0, HO.useMemo)((() => ({
-        hint: XO,
-        journalRef: UO,
-        placementCardRef: AO,
-        buildRef: jO
-      })), [XO]), yO = "plot" === EO[0] && "own" === EO[5], iO = gO && !wO && yO ? {
-        onSkip: MO.skip
+        }), [ee]), Ne
+      }() && !ue.hudHidden && !ue.covered && !ue.journalOpen && null === ue.placing, [de, Ve] = (0, ye.useState)(!1);
+      (0, ye.useEffect)((() => {
+        ue.journalOpen && Ve(!0)
+      }), [ue.journalOpen]);
+      const [Fe, Ze] = (0, ye.useState)(null), [je, Ke] = (0, ye.useState)(null), [ze, We] = (0, ye.useState)(null), ke = (0, ye.useMemo)((() => ({
+        hint: He,
+        journalRef: Ze,
+        placementCardRef: Ke,
+        buildRef: We
+      })), [He]), De = "plot" === me[0] && "own" === me[5], Je = Re && !de && De ? {
+        onSkip: Ne.skip
       } : null;
-      return (0, NO.jsxs)(KO.Provider, {
-        value: eO,
-        children: [IO, "openJournal" === XO && null !== ZO && (0, NO.jsx)(QD, {
-          target: ZO,
+      return (0, ne.jsxs)(Se.Provider, {
+        value: ke,
+        children: [Ye, "openJournal" === He && null !== Fe && (0, ne.jsx)(QP, {
+          target: Fe,
           placement: "left",
-          spotlight: iO,
-          children: gO ? LO("plotsGame:guideOpenJournal") : LO("plotsGame:guideOpenJournalKeys", {
-            key: (0, aO.m)(lO)
+          spotlight: Je,
+          children: Re ? xe("plotsGame:guideOpenJournal") : xe("plotsGame:guideOpenJournalKeys", {
+            key: (0, se.r)(Ue)
           })
-        }), "placeSpot" === XO && null !== sO && (0, NO.jsxs)(NO.Fragment, {
-          children: [gO && (0, NO.jsx)(PD, {}), (0, NO.jsx)(QD, {
-            target: sO,
+        }), "placeSpot" === He && null !== je && (0, ne.jsxs)(ne.Fragment, {
+          children: [Re && (0, ne.jsx)(hP, {}), (0, ne.jsx)(QP, {
+            target: je,
             placement: "top",
-            children: LO(gO ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: xe(Re ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === XO && null !== RO && null !== sO && (0, NO.jsx)(QD, {
-          target: gO ? RO : sO,
+        }), "placeBuild" === He && null !== ze && null !== je && (0, ne.jsx)(QP, {
+          target: Re ? ze : je,
           placement: "top",
-          children: LO(gO ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === XO && null !== PO && (0, NO.jsx)(zD, {
-          progress: PO,
-          guide: MO
-        }), pO && null !== ZO && (0, NO.jsx)(QD, {
-          target: ZO,
+          children: xe(Re ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === He && null !== he && (0, ne.jsx)(LP, {
+          progress: he,
+          guide: Ne
+        }), Xe && null !== Fe && (0, ne.jsx)(QP, {
+          target: Fe,
           placement: "left",
-          children: LO("plotsGame:guideMoreBuilds")
+          children: xe("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var aM = MO(66611),
-      QM = MO(66613);
-    class LM {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.localPlayerId = DO, this.nextCell = MO, this.hand = null, this.skip = () => {
+    var sN = Ne(66031),
+      QN = Ne(66040);
+    class xN {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.nextCell = Ne, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = OO => {
-          this.hand = OO
+        }, this.bindHand = ee => {
+          this.hand = ee
         }
       }
-      afterRender(OO) {
-        const DO = this.hand;
-        if (null === DO) return;
-        const MO = this.nextCell.get();
-        if (null === MO) return void(0, aM.g)(DO, !0);
-        const TO = (0, QM.c)(DO, OO, this.api.getPositionView(this.localPlayerId), MO, 1, 40);
-        null !== TO && (0, aM.d)(DO, Math.round(100 * TO.x) / 100, Math.round(100 * TO.y) / 100)
+      afterRender(ee) {
+        const Pe = this.hand;
+        if (null === Pe) return;
+        const Ne = this.nextCell.get();
+        if (null === Ne) return void(0, sN.h)(Pe, !0);
+        const Me = (0, QN.c)(Pe, ee, this.api.getPositionView(this.localPlayerId), Ne, 1, 40);
+        null !== Me && (0, sN.d)(Pe, Math.round(100 * Me.x) / 100, Math.round(100 * Me.y) / 100)
       }
     }
-    var gM = MO(1940),
-      zM = MO(6974),
-      EM = MO(1109);
-    const PM = {
-        farm_hut: MO.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: MO.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: MO.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: MO.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: MO.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: MO.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: MO.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: MO.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: MO.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: MO.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: MO.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: MO.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var RN = Ne(1974),
+      LN = Ne(7031),
+      mN = Ne(1159);
+    const hN = {
+        farm_hut: Ne.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: Ne.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: Ne.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: Ne.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: Ne.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: Ne.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: Ne.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: Ne.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: Ne.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: Ne.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: Ne.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: Ne.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      xM = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      XM = ["market_stand", "rusticHome_tent", "farm_hut"].map((OO => ({
-        id: OO,
-        blocks: VO(OO, 0).cells.length
-      }))).sort(((OO, DO) => OO.blocks - DO.blocks)).map(((OO, DO) => ({
-        ...OO,
-        effortKey: xM[DO]
+      uN = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      HN = ["market_stand", "rusticHome_tent", "farm_hut"].map((ee => ({
+        id: ee,
+        blocks: Oe(ee, 0).cells.length
+      }))).sort(((ee, Pe) => ee.blocks - Pe.blocks)).map(((ee, Pe) => ({
+        ...ee,
+        effortKey: uN[Pe]
       })));
 
-    function pM(OO) {
+    function XN(ee) {
       let {
-        onBuild: DO
-      } = OO;
+        onBuild: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QO.E)();
-      return (0, NO.jsx)("div", {
+        t: Ne
+      } = (0, Qe.D)();
+      return (0, ne.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, NO.jsxs)("div", {
+        children: (0, ne.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, NO.jsx)("h3", {
+          children: [(0, ne.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: MO("plotsGame:guidePickTitle")
-          }), (0, NO.jsxs)("p", {
+            children: Ne("plotsGame:guidePickTitle")
+          }), (0, ne.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, NO.jsx)("img", {
-              src: ID,
+            children: [(0, ne.jsx)("img", {
+              src: YP,
               alt: "",
               draggable: !1
-            }), MO("plotsGame:guidePickNote")]
-          }), (0, NO.jsx)("div", {
+            }), Ne("plotsGame:guidePickNote")]
+          }), (0, ne.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: XM.map((OO => {
+            children: HN.map((ee => {
               let {
-                id: TO,
-                blocks: SO,
-                effortKey: HO
-              } = OO;
-              return (0, NO.jsxs)("article", {
+                id: Me,
+                blocks: qe,
+                effortKey: ye
+              } = ee;
+              return (0, ne.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, NO.jsx)("button", {
+                children: [(0, ne.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    DO(TO)
+                    Pe(Me)
                   },
-                  children: (0, NO.jsx)("img", {
-                    src: PM[TO],
+                  children: (0, ne.jsx)("img", {
+                    src: hN[Me],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, NO.jsxs)("div", {
+                }), (0, ne.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, NO.jsxs)("span", {
+                  children: [(0, ne.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, NO.jsx)("span", {
+                    children: [(0, ne.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: MO(jO(TO).displayName.translationKey)
-                    }), (0, NO.jsx)("span", {
+                      children: Ne(We(Me).displayName.translationKey)
+                    }), (0, ne.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: MO(HO)
-                    }), (0, NO.jsx)("span", {
+                      children: Ne(ye)
+                    }), (0, ne.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: MO("plotsGame:journalBlocks", {
-                        blocks: String(SO)
+                      children: Ne("plotsGame:journalBlocks", {
+                        blocks: String(qe)
                       })
                     })]
-                  }), (0, NO.jsx)(gM.m, {
+                  }), (0, ne.jsx)(RN.m, {
                     onClick: () => {
-                      DO(TO)
+                      Pe(Me)
                     },
-                    children: MO("plotsGame:placementBuild")
+                    children: Ne("plotsGame:placementBuild")
                   })]
                 })]
-              }, TO)
+              }, Me)
             }))
           })]
         })
       })
     }
 
-    function wM(OO) {
+    function dN(ee) {
       let {
-        direction: DO,
-        disabled: MO,
-        onTurn: TO
-      } = OO;
+        direction: Pe,
+        disabled: Ne,
+        onTurn: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, QO.E)();
-      return (0, NO.jsx)("div", {
-        className: gO()("PlotsJournalArrow", DO),
-        children: (0, NO.jsx)(gM.f, {
-          disabled: MO,
-          ariaLabel: SO("Forward" === DO ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: qe
+      } = (0, Qe.D)();
+      return (0, ne.jsx)("div", {
+        className: Re()("PlotsJournalArrow", Pe),
+        children: (0, ne.jsx)(RN.e, {
+          disabled: Ne,
+          ariaLabel: qe("Forward" === Pe ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            TO(DO)
+            Me(Pe)
           },
-          children: (0, NO.jsx)(xO.b, {
+          children: (0, ne.jsx)(ue.b, {
             name: "angle-up"
           })
         })
       })
     }
-    var CM = MO(5598);
-    const ZM = {
+    var VN = Ne(5718);
+    const FN = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function KM(OO) {
+    function SN(ee) {
       let {
-        page: DO,
-        building: MO,
-        onBuild: TO,
-        onPutAway: SO
-      } = OO;
+        page: Pe,
+        building: Ne,
+        onBuild: Me,
+        onPutAway: qe
+      } = ee;
       const {
-        t: HO
-      } = (0, QO.E)(), {
-        displayName: IO,
-        tier: uO
-      } = jO(DO.id), kO = VO(DO.id, 0).cells.length, aO = "locked" === DO.state, LO = MO ? gM.f : gM.m;
-      return (0, NO.jsxs)("article", {
-        className: gO()("PlotsJournalPage", {
-          Locked: aO
+        t: ye
+      } = (0, Qe.D)(), {
+        displayName: Ye,
+        tier: te
+      } = We(Pe.id), le = Oe(Pe.id, 0).cells.length, se = "locked" === Pe.state, xe = Ne ? RN.e : RN.m;
+      return (0, ne.jsxs)("article", {
+        className: Re()("PlotsJournalPage", {
+          Locked: se
         }),
-        children: [(0, NO.jsx)("h3", {
+        children: [(0, ne.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: HO(IO.translationKey)
-        }), (0, NO.jsxs)("div", {
+          children: ye(Ye.translationKey)
+        }), (0, ne.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [HO(ZM[uO]), " \xb7 ", HO("plotsGame:journalBlocks", {
-            blocks: String(kO)
+          children: [ye(FN[te]), " \xb7 ", ye("plotsGame:journalBlocks", {
+            blocks: String(le)
           })]
-        }), (0, NO.jsxs)("div", {
+        }), (0, ne.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [RO.map((OO => (0, NO.jsx)("img", {
-            className: gO()({
-              Shown: OO === DO.id
+          children: [ze.map((ee => (0, ne.jsx)("img", {
+            className: Re()({
+              Shown: ee === Pe.id
             }),
-            src: PM[OO],
+            src: hN[ee],
             alt: "",
             draggable: !1
-          }, OO))), "completed" === DO.state && (0, NO.jsx)("span", {
+          }, ee))), "completed" === Pe.state && (0, ne.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: HO("plotsGame:journalBuilt")
-          }), aO && (0, NO.jsx)("span", {
+            children: ye("plotsGame:journalBuilt")
+          }), se && (0, ne.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, NO.jsx)(xO.b, {
+            children: (0, ne.jsx)(ue.b, {
               name: "lock"
             })
           })]
-        }), null !== DO.note && (0, NO.jsx)("p", {
+        }), null !== Pe.note && (0, ne.jsx)("p", {
           className: "PlotsJournalNote",
-          children: HO(DO.note)
-        }), (0, NO.jsxs)("div", {
+          children: ye(Pe.note)
+        }), (0, ne.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === DO.state && (0, NO.jsx)("p", {
+          children: ["locked" === Pe.state && (0, ne.jsx)("p", {
             className: "PlotsJournalHint",
-            children: HO("plotsGame:journalLocked", {
-              name: HO(jO(DO.unlockedBy).displayName.translationKey)
+            children: ye("plotsGame:journalLocked", {
+              name: ye(We(Pe.unlockedBy).displayName.translationKey)
             })
-          }), DO.active && (0, NO.jsxs)(NO.Fragment, {
-            children: [(0, NO.jsx)("p", {
+          }), Pe.active && (0, ne.jsxs)(ne.Fragment, {
+            children: [(0, ne.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: HO("plotsGame:journalBuilding")
-            }), (0, NO.jsx)(gM.i, {
-              onClick: SO,
-              children: HO("plotsGame:journalPutAway")
+              children: ye("plotsGame:journalBuilding")
+            }), (0, ne.jsx)(RN.i, {
+              onClick: qe,
+              children: ye("plotsGame:journalPutAway")
             })]
-          }), !aO && !DO.active && (0, NO.jsx)(LO, {
+          }), !se && !Pe.active && (0, ne.jsx)(xe, {
             onClick: () => {
-              TO(DO.id)
+              Me(Pe.id)
             },
-            children: HO("plotsGame:placementBuild")
+            children: ye("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function UM(OO) {
+    function ZN(ee) {
       let {
-        className: DO,
-        page: MO,
-        hidden: TO,
-        building: SO,
-        journal: IO
-      } = OO;
-      const uO = (0, HO.useRef)(null);
-      return (0, CM.d)(uO, TO), (0, NO.jsxs)("div", {
-        ref: uO,
-        className: gO()("PlotsJournalSide", DO),
-        children: [void 0 !== MO && (0, NO.jsx)(KM, {
-          page: MO,
-          building: SO,
-          onBuild: IO.build,
-          onPutAway: IO.putAway
-        }), void 0 === MO && (0, NO.jsx)("div", {
+        className: Pe,
+        page: Ne,
+        hidden: Me,
+        building: qe,
+        journal: Ye
+      } = ee;
+      const te = (0, ye.useRef)(null);
+      return (0, VN.c)(te, Me), (0, ne.jsxs)("div", {
+        ref: te,
+        className: Re()("PlotsJournalSide", Pe),
+        children: [void 0 !== Ne && (0, ne.jsx)(SN, {
+          page: Ne,
+          building: qe,
+          onBuild: Ye.build,
+          onPutAway: Ye.putAway
+        }), void 0 === Ne && (0, ne.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var sM = MO(2555);
+    var jN = Ne(2608);
 
-    function AM(OO) {
-      return Math.cos((0, sM.j)(OO))
+    function KN(ee) {
+      return Math.cos((0, jN.m)(ee))
     }
 
-    function RM(OO) {
-      return (0, sM.B)(Math.acos(RD.e.clamp(OO, -1, 1)))
+    function zN(ee) {
+      return (0, jN.E)(Math.acos(zP.c.clamp(ee, -1, 1)))
     }
 
-    function jM(OO, DO, MO, TO, SO) {
-      const HO = Math.abs(DO - OO),
-        IO = (0, sM.B)(SO / (MO * Math.abs(Math.sin((0, sM.j)(OO))))),
-        uO = 450 * Math.min(1, HO / TO),
-        kO = IO > 0 ? 3 * HO / IO : 1 / 0;
-      return Math.round(Math.max(120, Math.min(uO, kO)))
+    function WN(ee, Pe, Ne, Me, qe) {
+      const ye = Math.abs(Pe - ee),
+        Ye = (0, jN.E)(qe / (Ne * Math.abs(Math.sin((0, jN.m)(ee))))),
+        te = 450 * Math.min(1, ye / Me),
+        le = Ye > 0 ? 3 * ye / Ye : 1 / 0;
+      return Math.round(Math.max(120, Math.min(te, le)))
     }
-    class eM {
+    class kN {
       constructor() {
         this.samples = []
       }
-      add(OO, DO) {
+      add(ee, Pe) {
         for (this.samples.push({
-            x: OO,
-            at: DO
-          }); DO - this.samples[0].at > 100;) this.samples.shift()
+            x: ee,
+            at: Pe
+          }); Pe - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const OO = this.samples[0],
-          DO = this.samples[this.samples.length - 1];
-        return DO.at > OO.at ? (DO.x - OO.x) / (DO.at - OO.at) : 0
+        const ee = this.samples[0],
+          Pe = this.samples[this.samples.length - 1];
+        return Pe.at > ee.at ? (Pe.x - ee.x) / (Pe.at - ee.at) : 0
       }
     }
-    var yM = MO(4733);
+    var DN = Ne(4803);
 
-    function iM(OO) {
-      return RM(new DOMMatrixReadOnly(getComputedStyle(OO).transform).m11)
+    function JN(ee) {
+      return zN(new DOMMatrixReadOnly(getComputedStyle(ee).transform).m11)
     }
 
-    function YM(OO, DO) {
-      OO.style.transform = `rotateY(${-DO}deg)`, OO.classList.add("Turning")
+    function vN(ee, Pe) {
+      ee.style.transform = `rotateY(${-Pe}deg)`, ee.classList.add("Turning")
     }
 
-    function WM(OO, DO, MO) {
-      const [TO, SO] = (0, HO.useState)(MO), IO = (0, HO.useRef)(null), uO = (0, HO.useRef)(null), kO = (0, HO.useRef)({
+    function pN(ee, Pe, Ne) {
+      const [Me, qe] = (0, ye.useState)(Ne), Ye = (0, ye.useRef)(null), te = (0, ye.useRef)(null), le = (0, ye.useRef)({
         Forward: null,
         Back: null
-      }), aO = DO ? 2 : 1, QO = DO ? 180 : 90, LO = TO - TO % aO, gO = LO > 0, zO = LO + aO < OO, EO = (0, HO.useCallback)((() => {
-        const OO = uO.current;
-        return null === OO ? LO : (uO.current = null, OO.animation.cancel(), (DO = kO.current[OO.direction]).style.transform = "", DO.classList.remove("Turning"), null === OO.next ? LO : (SO(OO.next), OO.next));
-        var DO
-      }), [LO]), PO = (0, HO.useCallback)(((OO, DO, MO, TO) => {
-        const SO = kO.current[OO],
-          HO = iM(SO),
-          IO = DO === ("Forward" === OO) ? QO : 0;
-        YM(SO, IO);
-        const LO = SO.animate([{
-          transform: `rotateY(${-HO}deg)`
+      }), se = Pe ? 2 : 1, Qe = Pe ? 180 : 90, xe = Me - Me % se, Re = xe > 0, Le = xe + se < ee, me = (0, ye.useCallback)((() => {
+        const ee = te.current;
+        return null === ee ? xe : (te.current = null, ee.animation.cancel(), (Pe = le.current[ee.direction]).style.transform = "", Pe.classList.remove("Turning"), null === ee.next ? xe : (qe(ee.next), ee.next));
+        var Pe
+      }), [xe]), he = (0, ye.useCallback)(((ee, Pe, Ne, Me) => {
+        const qe = le.current[ee],
+          ye = JN(qe),
+          Ye = Pe === ("Forward" === ee) ? Qe : 0;
+        vN(qe, Ye);
+        const xe = qe.animate([{
+          transform: `rotateY(${-ye}deg)`
         }, {
-          transform: `rotateY(${-IO}deg)`
+          transform: `rotateY(${-Ye}deg)`
         }], {
-          duration: (0, yM.c)() ? 0 : jM(HO, IO, SO.offsetWidth, QO, IO > HO ? -MO : MO),
+          duration: (0, DN.b)() ? 0 : WN(ye, Ye, qe.offsetWidth, Qe, Ye > ye ? -Ne : Ne),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        uO.current = {
-          direction: OO,
-          animation: LO,
-          next: DO ? TO + ("Forward" === OO ? aO : -aO) : null
-        }, LO.onfinish = () => {
-          var OO;
-          (null === (OO = uO.current) || void 0 === OO ? void 0 : OO.animation) === LO && EO()
+        te.current = {
+          direction: ee,
+          animation: xe,
+          next: Pe ? Me + ("Forward" === ee ? se : -se) : null
+        }, xe.onfinish = () => {
+          var ee;
+          (null === (ee = te.current) || void 0 === ee ? void 0 : ee.animation) === xe && me()
         }
-      }), [aO, QO, EO]), xO = (0, HO.useCallback)((DO => {
-        if (null !== IO.current) return;
-        const MO = EO();
-        ("Forward" === DO ? MO + aO < OO : MO > 0) && PO(DO, !0, 0, MO)
-      }), [EO, PO, aO, OO]);
-      (0, HO.useEffect)((() => () => {
-        var OO;
-        null === (OO = uO.current) || void 0 === OO || OO.animation.cancel()
-      }), []), (0, HO.useEffect)((() => {
-        const OO = OO => {
-          var DO;
-          OO.pointerId !== (null === (DO = IO.current) || void 0 === DO ? void 0 : DO.pointerId) || IO.current.following || (IO.current = null)
+      }), [se, Qe, me]), ue = (0, ye.useCallback)((Pe => {
+        if (null !== Ye.current) return;
+        const Ne = me();
+        ("Forward" === Pe ? Ne + se < ee : Ne > 0) && he(Pe, !0, 0, Ne)
+      }), [me, he, se, ee]);
+      (0, ye.useEffect)((() => () => {
+        var ee;
+        null === (ee = te.current) || void 0 === ee || ee.animation.cancel()
+      }), []), (0, ye.useEffect)((() => {
+        const ee = ee => {
+          var Pe;
+          ee.pointerId !== (null === (Pe = Ye.current) || void 0 === Pe ? void 0 : Pe.pointerId) || Ye.current.following || (Ye.current = null)
         };
-        return window.addEventListener("pointerup", OO), () => {
-          window.removeEventListener("pointerup", OO)
+        return window.addEventListener("pointerup", ee), () => {
+          window.removeEventListener("pointerup", ee)
         }
       }), []);
-      const XO = (OO, DO, MO) => {
-          const TO = function(OO, DO, MO, TO) {
-            return (OO < 0 ? MO : TO) ? RD.e.clampAbs(OO, DO) : Math.sign(OO) * DO * (1 - 1 / (.55 * Math.abs(OO) / DO + 1))
-          }(OO.base + MO, aO * OO.width, zO, gO);
-          return "Forward" === DO ? Math.min(TO, 0) : Math.max(TO, 0)
+      const He = (ee, Pe, Ne) => {
+          const Me = function(ee, Pe, Ne, Me) {
+            return (ee < 0 ? Ne : Me) ? zP.c.clampAbs(ee, Pe) : Math.sign(ee) * Pe * (1 - 1 / (.55 * Math.abs(ee) / Pe + 1))
+          }(ee.base + Ne, se * ee.width, Le, Re);
+          return "Forward" === Pe ? Math.min(Me, 0) : Math.max(Me, 0)
         },
-        pO = (OO, DO) => {
-          const MO = IO.current;
-          if (IO.current = null, null === MO.direction) return;
-          MO.speed.add(OO, DO);
-          const TO = MO.speed.get(),
-            SO = XO(MO, MO.direction, OO - MO.x);
-          PO(MO.direction, null !== function(OO, DO, MO, TO, SO) {
-            if (Math.abs(DO) >= .3 ? Math.sign(DO) !== Math.sign(OO) : Math.abs(OO) < .5 * MO) return null;
-            const HO = OO < 0 ? "Forward" : "Back";
-            return ("Forward" === HO ? TO : SO) ? HO : null
-          }(SO, TO, aO * MO.width, zO, gO), TO, LO)
+        Xe = (ee, Pe) => {
+          const Ne = Ye.current;
+          if (Ye.current = null, null === Ne.direction) return;
+          Ne.speed.add(ee, Pe);
+          const Me = Ne.speed.get(),
+            qe = He(Ne, Ne.direction, ee - Ne.x);
+          he(Ne.direction, null !== function(ee, Pe, Ne, Me, qe) {
+            if (Math.abs(Pe) >= .3 ? Math.sign(Pe) !== Math.sign(ee) : Math.abs(ee) < .5 * Ne) return null;
+            const ye = ee < 0 ? "Forward" : "Back";
+            return ("Forward" === ye ? Me : qe) ? ye : null
+          }(qe, Me, se * Ne.width, Le, Re), Me, xe)
         },
-        wO = {
-          onPointerDown: OO => {
-            var DO;
-            if (!OO.isPrimary || 0 !== OO.button || null !== uO.current && null !== OO.target.closest("button")) return;
-            const MO = new eM;
-            MO.add(OO.clientX, OO.timeStamp);
-            const TO = kO.current.Forward.offsetWidth,
-              SO = uO.current;
-            uO.current = null;
-            let HO = 0;
-            if (null !== SO) {
-              const DO = kO.current[SO.direction],
-                MO = iM(DO);
-              SO.animation.cancel(), YM(DO, MO), HO = function(OO, DO, MO, TO) {
-                return (OO < 0 ? MO : TO) ? OO : Math.sign(OO) * DO * (1 / (1 - Math.min(Math.abs(OO) / DO, .99)) - 1) / .55
-              }(function(OO, DO, MO, TO) {
-                return MO * (AM(DO) - AM("Forward" === OO ? 0 : TO))
-              }(SO.direction, MO, TO, QO), aO * TO, zO, gO), OO.currentTarget.setPointerCapture(OO.pointerId)
+        de = {
+          onPointerDown: ee => {
+            var Pe;
+            if (!ee.isPrimary || 0 !== ee.button || null !== te.current && null !== ee.target.closest("button")) return;
+            const Ne = new kN;
+            Ne.add(ee.clientX, ee.timeStamp);
+            const Me = le.current.Forward.offsetWidth,
+              qe = te.current;
+            te.current = null;
+            let ye = 0;
+            if (null !== qe) {
+              const Pe = le.current[qe.direction],
+                Ne = JN(Pe);
+              qe.animation.cancel(), vN(Pe, Ne), ye = function(ee, Pe, Ne, Me) {
+                return (ee < 0 ? Ne : Me) ? ee : Math.sign(ee) * Pe * (1 / (1 - Math.min(Math.abs(ee) / Pe, .99)) - 1) / .55
+              }(function(ee, Pe, Ne, Me) {
+                return Ne * (KN(Pe) - KN("Forward" === ee ? 0 : Me))
+              }(qe.direction, Ne, Me, Qe), se * Me, Le, Re), ee.currentTarget.setPointerCapture(ee.pointerId)
             }
-            IO.current = {
-              pointerId: OO.pointerId,
-              x: OO.clientX,
-              y: OO.clientY,
-              base: HO,
-              width: TO,
-              following: null !== SO,
-              direction: null !== (DO = null === SO || void 0 === SO ? void 0 : SO.direction) && void 0 !== DO ? DO : null,
-              speed: MO
+            Ye.current = {
+              pointerId: ee.pointerId,
+              x: ee.clientX,
+              y: ee.clientY,
+              base: ye,
+              width: Me,
+              following: null !== qe,
+              direction: null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.direction) && void 0 !== Pe ? Pe : null,
+              speed: Ne
             }
           },
-          onPointerMove: OO => {
-            const DO = IO.current;
-            if (null === DO || OO.pointerId !== DO.pointerId) return;
-            if (0 === OO.buttons) return void pO(OO.clientX, OO.timeStamp);
-            const MO = OO.clientX - DO.x;
-            !DO.following && function(OO, DO) {
-              return Math.abs(OO) > 8 && Math.abs(OO) > Math.abs(DO)
-            }(MO, OO.clientY - DO.y) && (DO.following = !0, DO.direction = MO < 0 ? "Forward" : "Back", OO.currentTarget.setPointerCapture(OO.pointerId)), null !== DO.direction && (DO.speed.add(OO.clientX, OO.timeStamp), YM(kO.current[DO.direction], function(OO, DO, MO, TO) {
-              const SO = MO * AM("Forward" === OO ? 0 : TO) + DO;
-              return RD.e.clamp(RM(SO / MO), 0, TO)
-            }(DO.direction, XO(DO, DO.direction, MO), DO.width, QO)))
+          onPointerMove: ee => {
+            const Pe = Ye.current;
+            if (null === Pe || ee.pointerId !== Pe.pointerId) return;
+            if (0 === ee.buttons) return void Xe(ee.clientX, ee.timeStamp);
+            const Ne = ee.clientX - Pe.x;
+            !Pe.following && function(ee, Pe) {
+              return Math.abs(ee) > 8 && Math.abs(ee) > Math.abs(Pe)
+            }(Ne, ee.clientY - Pe.y) && (Pe.following = !0, Pe.direction = Ne < 0 ? "Forward" : "Back", ee.currentTarget.setPointerCapture(ee.pointerId)), null !== Pe.direction && (Pe.speed.add(ee.clientX, ee.timeStamp), vN(le.current[Pe.direction], function(ee, Pe, Ne, Me) {
+              const qe = Ne * KN("Forward" === ee ? 0 : Me) + Pe;
+              return zP.c.clamp(zN(qe / Ne), 0, Me)
+            }(Pe.direction, He(Pe, Pe.direction, Ne), Pe.width, Qe)))
           },
-          onPointerUp: OO => {
-            var DO;
-            OO.pointerId === (null === (DO = IO.current) || void 0 === DO ? void 0 : DO.pointerId) && pO(OO.clientX, OO.timeStamp)
+          onPointerUp: ee => {
+            var Pe;
+            ee.pointerId === (null === (Pe = Ye.current) || void 0 === Pe ? void 0 : Pe.pointerId) && Xe(ee.clientX, ee.timeStamp)
           },
-          onPointerCancel: OO => {
-            const DO = IO.current;
-            OO.pointerId === (null === DO || void 0 === DO ? void 0 : DO.pointerId) && (IO.current = null, null !== DO.direction && PO(DO.direction, !1, 0, LO))
+          onPointerCancel: ee => {
+            const Pe = Ye.current;
+            ee.pointerId === (null === Pe || void 0 === Pe ? void 0 : Pe.pointerId) && (Ye.current = null, null !== Pe.direction && he(Pe.direction, !1, 0, xe))
           }
         };
       return {
-        first: LO,
-        step: aO,
-        canGoBack: gO,
-        canGoForward: zO,
-        turnPage: xO,
-        leaves: kO,
-        pagesHandlers: wO
+        first: xe,
+        step: se,
+        canGoBack: Re,
+        canGoForward: Le,
+        turnPage: ue,
+        leaves: le,
+        pagesHandlers: de
       }
     }
 
-    function fM(OO, DO) {
-      return OO > DO && OO >= 600
+    function AN(ee, Pe) {
+      return ee > Pe && ee >= 600
     }
 
-    function NM(OO) {
+    function nN(ee) {
       let {
-        journal: DO,
-        hud: MO,
-        guide: TO
-      } = OO;
+        journal: Pe,
+        hud: Ne,
+        guide: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, QO.E)(), uO = (0, kO.g)(WO, DO.getPages()), aO = (0, kO.g)(MD, MO.getGuide()), LO = uO.find((OO => OO.active)), zO = (EO = aO, PO = void 0 === LO ? null : LO.id, "active" === EO[0] && null === PO);
-      var EO, PO;
-      const xO = (0, EM.r)(fM),
+        t: qe
+      } = (0, Qe.D)(), te = (0, le.k)(pe, Pe.getPages()), se = (0, le.k)(NP, Ne.getGuide()), xe = te.find((ee => ee.active)), Le = (me = se, he = void 0 === xe ? null : xe.id, "active" === me[0] && null === he);
+      var me, he;
+      const ue = (0, mN.l)(AN),
         {
-          first: XO,
-          step: pO,
-          canGoBack: ZO,
-          canGoForward: KO,
-          turnPage: UO,
-          leaves: sO,
-          pagesHandlers: AO
-        } = WM(uO.length, xO, (() => function(OO) {
-          const DO = OO.findIndex((OO => OO.active));
-          return -1 !== DO ? DO : Math.max(0, OO.findIndex((OO => "open" === OO.state)))
-        }(uO)));
-      (0, HO.useEffect)((() => {
-        DO.onOpened()
-      }), [DO]), (0, wO.d)((OO => !zO && ("ArrowLeft" === OO.code || "ArrowRight" === OO.code) && !(0, CO.isTypingInInput)()), (OO => {
-        OO.stopPropagation(), UO("ArrowLeft" === OO.code ? "Back" : "Forward")
+          first: He,
+          step: Xe,
+          canGoBack: Fe,
+          canGoForward: Se,
+          turnPage: Ze,
+          leaves: je,
+          pagesHandlers: Ke
+        } = pN(te.length, ue, (() => function(ee) {
+          const Pe = ee.findIndex((ee => ee.active));
+          return -1 !== Pe ? Pe : Math.max(0, ee.findIndex((ee => "open" === ee.state)))
+        }(te)));
+      (0, ye.useEffect)((() => {
+        Pe.onOpened()
+      }), [Pe]), (0, de.d)((ee => !Le && ("ArrowLeft" === ee.code || "ArrowRight" === ee.code) && !(0, Ve.isTypingInInput)()), (ee => {
+        ee.stopPropagation(), Ze("ArrowLeft" === ee.code ? "Back" : "Forward")
       }));
-      const RO = void 0 !== LO,
-        jO = (OO, MO, TO) => (0, NO.jsx)(UM, {
-          className: OO,
-          page: MO >= 0 && MO < uO.length ? uO[MO] : void 0,
-          hidden: TO,
-          building: RO,
-          journal: DO
+      const ze = void 0 !== xe,
+        We = (ee, Ne, Me) => (0, ne.jsx)(ZN, {
+          className: ee,
+          page: Ne >= 0 && Ne < te.length ? te[Ne] : void 0,
+          hidden: Me,
+          building: ze,
+          journal: Pe
         });
-      return (0, NO.jsx)(zM.b, {
-        close: IO.o,
+      return (0, ne.jsx)(LN.c, {
+        close: Ye.o,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, NO.jsxs)("section", {
-          className: gO()("PlotsJournal", {
-            Spread: xO
+        children: (0, ne.jsxs)("section", {
+          className: Re()("PlotsJournal", {
+            Spread: ue
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": SO("plotsGame:journalTitle"),
-          children: [(0, NO.jsx)(gM.k, {
+          "aria-label": qe("plotsGame:journalTitle"),
+          children: [(0, ne.jsx)(RN.l, {
             className: "PlotsJournalClose",
-            onClick: IO.o
-          }), "active" === aO[0] && (0, NO.jsx)(aD, {
+            onClick: Ye.o
+          }), "active" === se[0] && (0, ne.jsx)(sP, {
             className: "PlotsJournalGuideSkip",
-            onSkip: TO.skip
-          }), zO && (0, NO.jsx)(pM, {
-            onBuild: DO.build
-          }), !zO && (0, NO.jsx)(wM, {
+            onSkip: Me.skip
+          }), Le && (0, ne.jsx)(XN, {
+            onBuild: Pe.build
+          }), !Le && (0, ne.jsx)(dN, {
             direction: "Back",
-            disabled: !ZO,
-            onTurn: UO
-          }), (0, NO.jsx)("div", {
-            hidden: zO,
+            disabled: !Fe,
+            onTurn: Ze
+          }), (0, ne.jsx)("div", {
+            hidden: Le,
             className: "PlotsJournalBookPages",
-            ...AO,
-            children: (0, NO.jsxs)("div", {
+            ...Ke,
+            children: (0, ne.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [xO && jO("Left", XO - 2, !0), jO("Right", XO + 2 * pO - 1, !0), (0, NO.jsxs)("div", {
-                ref: OO => {
-                  sO.current.Back = OO
+              children: [ue && We("Left", He - 2, !0), We("Right", He + 2 * Xe - 1, !0), (0, ne.jsxs)("div", {
+                ref: ee => {
+                  je.current.Back = ee
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [jO("Recto", XO - 1, !0), xO && jO("Verso", XO, !1)]
-              }), (0, NO.jsxs)("div", {
-                ref: OO => {
-                  sO.current.Forward = OO
+                children: [We("Recto", He - 1, !0), ue && We("Verso", He, !1)]
+              }), (0, ne.jsxs)("div", {
+                ref: ee => {
+                  je.current.Forward = ee
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [jO("Recto", XO + pO - 1, !1), xO && jO("Verso", XO + pO, !0)]
+                children: [We("Recto", He + Xe - 1, !1), ue && We("Verso", He + Xe, !0)]
               })]
             })
-          }), !zO && (0, NO.jsx)(wM, {
+          }), !Le && (0, ne.jsx)(dN, {
             direction: "Forward",
-            disabled: !KO,
-            onTurn: UO
+            disabled: !Se,
+            onTurn: Ze
           })]
         })
       })
     }
 
-    function lM(OO, DO, MO, TO, SO) {
-      const HO = Math.hypot(...DO.dir);
-      if (!Number.isFinite(HO) || 0 === HO) return -1;
+    function UN(ee, Pe, Ne, Me, qe) {
+      const ye = Math.hypot(...Pe.dir);
+      if (!Number.isFinite(ye) || 0 === ye) return -1;
       const {
-        from: IO,
-        reach: uO,
-        solid: kO
-      } = DO, aO = [DO.dir[0] / HO, DO.dir[1] / HO, DO.dir[2] / HO], QO = null === kO ? uO : Math.min(uO, function(OO, DO, MO) {
-        const TO = dM(OO, DO, MO);
-        if (TO !== 1 / 0) return TO;
-        return (MO[0] + .5 - OO[0]) * DO[0] + (MO[1] + .5 - OO[1]) * DO[1] + (MO[2] + .5 - OO[2]) * DO[2]
-      }(IO, aO, kO) + .75);
-      let LO = -1,
-        gO = 1 / 0,
-        zO = 1 / 0;
-      for (let EO = 0; EO < OO.length; EO += 4) {
-        const DO = [OO[EO], OO[EO + 1], OO[EO + 2]],
-          HO = SO(EO) ? uO : QO;
-        let kO = -1,
-          PO = dM(IO, aO, DO);
-        if (PO > HO) {
-          const OO = [DO[0] + .5 - IO[0], DO[1] + .5 - IO[1], DO[2] + .5 - IO[2]];
-          if (PO = OO[0] * aO[0] + OO[1] * aO[1] + OO[2] * aO[2], PO <= 0 || PO > HO) continue;
-          if (kO = Math.hypot(OO[0] - PO * aO[0], OO[1] - PO * aO[1], OO[2] - PO * aO[2]), kO > .7 || !TO(EO)) continue
-        }(kO < gO || kO === gO && PO < zO) && MO(EO) && (LO = EO, gO = kO, zO = PO)
+        from: Ye,
+        reach: te,
+        solid: le
+      } = Pe, se = [Pe.dir[0] / ye, Pe.dir[1] / ye, Pe.dir[2] / ye], Qe = null === le ? te : Math.min(te, function(ee, Pe, Ne) {
+        const Me = wN(ee, Pe, Ne);
+        if (Me !== 1 / 0) return Me;
+        return (Ne[0] + .5 - ee[0]) * Pe[0] + (Ne[1] + .5 - ee[1]) * Pe[1] + (Ne[2] + .5 - ee[2]) * Pe[2]
+      }(Ye, se, le) + .75);
+      let xe = -1,
+        Re = 1 / 0,
+        Le = 1 / 0;
+      for (let me = 0; me < ee.length; me += 4) {
+        const Pe = [ee[me], ee[me + 1], ee[me + 2]],
+          ye = qe(me) ? te : Qe;
+        let le = -1,
+          he = wN(Ye, se, Pe);
+        if (he > ye) {
+          const ee = [Pe[0] + .5 - Ye[0], Pe[1] + .5 - Ye[1], Pe[2] + .5 - Ye[2]];
+          if (he = ee[0] * se[0] + ee[1] * se[1] + ee[2] * se[2], he <= 0 || he > ye) continue;
+          if (le = Math.hypot(ee[0] - he * se[0], ee[1] - he * se[1], ee[2] - he * se[2]), le > .7 || !Me(me)) continue
+        }(le < Re || le === Re && he < Le) && Ne(me) && (xe = me, Re = le, Le = he)
       }
-      return LO
+      return xe
     }
 
-    function dM(OO, DO, MO) {
-      let TO = 0,
-        SO = 1 / 0;
-      for (let HO = 0; HO < 3; HO++) {
-        const IO = MO[HO] - OO[HO];
-        if (0 === DO[HO]) {
-          if (IO > 0 || IO + 1 < 0) return 1 / 0;
+    function wN(ee, Pe, Ne) {
+      let Me = 0,
+        qe = 1 / 0;
+      for (let ye = 0; ye < 3; ye++) {
+        const Ye = Ne[ye] - ee[ye];
+        if (0 === Pe[ye]) {
+          if (Ye > 0 || Ye + 1 < 0) return 1 / 0;
           continue
         }
-        const uO = IO / DO[HO],
-          kO = (IO + 1) / DO[HO];
-        TO = Math.max(TO, Math.min(uO, kO)), SO = Math.min(SO, Math.max(uO, kO))
+        const te = Ye / Pe[ye],
+          le = (Ye + 1) / Pe[ye];
+        Me = Math.max(Me, Math.min(te, le)), qe = Math.min(qe, Math.max(te, le))
       }
-      return TO <= SO ? TO : 1 / 0
+      return Me <= qe ? Me : 1 / 0
     }
-    var qM = MO(42317),
-      hM = MO(45565),
-      rM = MO(66441);
-    const cM = [1, 1, 1];
-    class JM {
-      constructor(OO) {
-        this.api = OO, this.meshes = null, this.shown = null
+    var EN = Ne(42261),
+      TN = Ne(45348),
+      oN = Ne(65850);
+    const gN = [1, 1, 1];
+    class GN {
+      constructor(ee) {
+        this.api = ee, this.meshes = null, this.shown = null
       }
-      show(OO) {
-        if (!(0, qM.e)(OO, this.shown))
-          if (this.shown = null === OO ? null : [OO[0], OO[1], OO[2]], null !== this.meshes)
-            for (const DO of this.meshes) this.api.setGameMesh(DO, null === OO ? {
+      show(ee) {
+        if (!(0, EN.i)(ee, this.shown))
+          if (this.shown = null === ee ? null : [ee[0], ee[1], ee[2]], null !== this.meshes)
+            for (const Pe of this.meshes) this.api.setGameMesh(Pe, null === ee ? {
               visible: !1
             } : {
-              anchor: OO,
+              anchor: ee,
               visible: !0
             });
-          else if (null !== OO) {
-          const DO = [hM.i, hM.i, hM.i, 0, 0, 0];
-          this.meshes = [this.build([DO], hM.l, OO), this.build((0, hM.e)(), hM.n, OO)]
+          else if (null !== ee) {
+          const Pe = [TN.e, TN.e, TN.e, 0, 0, 0];
+          this.meshes = [this.build([Pe], TN.i, ee), this.build((0, TN.d)(), TN.p, ee)]
         }
       }
       dispose() {
-        for (const DO of null !== (OO = this.meshes) && void 0 !== OO ? OO : []) {
-          var OO;
-          this.api.disposeGameMesh(DO)
+        for (const Pe of null !== (ee = this.meshes) && void 0 !== ee ? ee : []) {
+          var ee;
+          this.api.disposeGameMesh(Pe)
         }
         this.meshes = null, this.shown = null
       }
-      build(OO, DO, MO) {
-        return (0, rM.n)(this.api, OO, {
-          rgb: cM,
-          alpha: DO,
+      build(ee, Pe, Ne) {
+        return (0, oN.n)(this.api, ee, {
+          rgb: gN,
+          alpha: Pe,
           onTop: !0
-        }, MO)
+        }, Ne)
       }
     }
 
-    function BM(OO, DO) {
-      const MO = cD.g.Bg / 2;
-      return OO[0] < DO[0] + MO && OO[0] + 1 > DO[0] - MO && OO[1] < DO[1] + cD.g.mg && OO[1] + 1 > DO[1] && OO[2] < DO[2] + MO && OO[2] + 1 > DO[2] - MO
+    function rN(ee, Pe) {
+      const Ne = gP.d.ZL / 2;
+      return ee[0] < Pe[0] + Ne && ee[0] + 1 > Pe[0] - Ne && ee[1] < Pe[1] + gP.d.jL && ee[1] + 1 > Pe[1] && ee[2] < Pe[2] + Ne && ee[2] + 1 > Pe[2] - Ne
     }
 
-    function mM(OO, DO) {
-      return OO.getClientOption(DO, "blockReach") + 1
+    function BN(ee, Pe) {
+      return ee.getClientOption(Pe, "blockReach") + 1
     }
-    class FM {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.localPlayerId = DO, this.foreseen = MO, this.cells = [], this.playerCells = [], this.next = null
+    class CN {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.foreseen = Ne, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(OO) {
-        this.cells = OO
+      setCells(ee) {
+        this.cells = ee
       }
       playerMoved() {
-        return tM(this.api.getPositionView(this.localPlayerId)).some(((OO, DO) => OO !== this.playerCells[DO]))
+        return fN(this.api.getPositionView(this.localPlayerId)).some(((ee, Pe) => ee !== this.playerCells[Pe]))
       }
-      bg(OO) {
-        const DO = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...tM(DO)), this.next = this.pickFrom(null === OO ? [DO[0], DO[1] + 1, DO[2]] : (0, qM.c)(OO), (() => !1)), this.next
+      JL(ee) {
+        const Pe = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...fN(Pe)), this.next = this.pickFrom(null === ee ? [Pe[0], Pe[1] + 1, Pe[2]] : (0, EN.e)(ee), (() => !1)), this.next
       }
-      pickFrom(OO, DO) {
-        const MO = this.api.getPositionView(this.localPlayerId),
-          TO = [MO[0], MO[1] + cD.g.mg * cD.g.playerEyeToHeightRatio, MO[2]],
-          SO = mM(this.api, this.localPlayerId),
+      pickFrom(ee, Pe) {
+        const Ne = this.api.getPositionView(this.localPlayerId),
+          Me = [Ne[0], Ne[1] + gP.d.jL * gP.d.playerEyeToHeightRatio, Ne[2]],
+          qe = BN(this.api, this.localPlayerId),
           {
-            cells: HO
+            cells: ye
           } = this,
-          IO = OO => [HO[OO], HO[OO + 1], HO[OO + 2]],
-          uO = function(OO, DO, MO, TO, SO, HO) {
-            let IO = -1,
-              uO = -1,
-              kO = 1 / 0;
-            for (let aO = 0; aO < OO.length; aO += DO) {
-              const DO = (HO(aO) ? 2 : 0) + (TO(aO) ? 1 : 0);
-              if (DO < uO || SO(aO)) continue;
-              const QO = (OO[aO] + .5 - MO[0]) ** 2 + (OO[aO + 1] + .5 - MO[1]) ** 2 + (OO[aO + 2] + .5 - MO[2]) ** 2;
-              (DO > uO || QO < kO) && (IO = aO, uO = DO, kO = QO)
+          Ye = ee => [ye[ee], ye[ee + 1], ye[ee + 2]],
+          te = function(ee, Pe, Ne, Me, qe, ye) {
+            let Ye = -1,
+              te = -1,
+              le = 1 / 0;
+            for (let se = 0; se < ee.length; se += Pe) {
+              const Pe = (ye(se) ? 2 : 0) + (Me(se) ? 1 : 0);
+              if (Pe < te || qe(se)) continue;
+              const Qe = (ee[se] + .5 - Ne[0]) ** 2 + (ee[se + 1] + .5 - Ne[1]) ** 2 + (ee[se + 2] + .5 - Ne[2]) ** 2;
+              (Pe > te || Qe < le) && (Ye = se, te = Pe, le = Qe)
             }
-            return IO
-          }(HO, 4, OO, (OO => 1 === HO[OO + 3]), (OO => {
-            const TO = IO(OO);
-            return BM(TO, MO) || this.foreseen.has(TO.join()) || DO(TO)
-          }), (OO => function(OO, DO, MO) {
-            return (DO[0] + .5 - OO[0]) ** 2 + (DO[1] + .5 - OO[1]) ** 2 + (DO[2] + .5 - OO[2]) ** 2 <= MO ** 2
-          }(TO, IO(OO), SO)));
-        return -1 === uO ? null : IO(uO)
+            return Ye
+          }(ye, 4, ee, (ee => 1 === ye[ee + 3]), (ee => {
+            const Me = Ye(ee);
+            return rN(Me, Ne) || this.foreseen.has(Me.join()) || Pe(Me)
+          }), (ee => function(ee, Pe, Ne) {
+            return (Pe[0] + .5 - ee[0]) ** 2 + (Pe[1] + .5 - ee[1]) ** 2 + (Pe[2] + .5 - ee[2]) ** 2 <= Ne ** 2
+          }(Me, Ye(ee), qe)));
+        return -1 === te ? null : Ye(te)
       }
     }
 
-    function tM(OO) {
-      let [DO, MO, TO] = OO;
-      const SO = cD.g.Bg / 2;
-      return [Math.floor(DO), Math.floor(MO), Math.floor(TO), Math.floor(DO - SO), Math.floor(DO + SO), Math.floor(MO + cD.g.mg), Math.floor(TO - SO), Math.floor(TO + SO)]
+    function fN(ee) {
+      let [Pe, Ne, Me] = ee;
+      const qe = gP.d.ZL / 2;
+      return [Math.floor(Pe), Math.floor(Ne), Math.floor(Me), Math.floor(Pe - qe), Math.floor(Pe + qe), Math.floor(Ne + gP.d.jL), Math.floor(Me - qe), Math.floor(Me + qe)]
     }
-    class oM {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.localPlayerId = DO, this.pickNext = MO, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class IN {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.pickNext = Ne, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(OO) {
-        const [DO, , MO] = OO.cameraDirection, TO = Math.hypot(DO, MO);
-        TO > .001 && (this.heading = [DO / TO, MO / TO])
+      look(ee) {
+        const [Pe, , Ne] = ee.cameraDirection, Me = Math.hypot(Pe, Ne);
+        Me > .001 && (this.heading = [Pe / Me, Ne / Me])
       }
-      tapped(OO, DO, MO) {
-        const TO = mM(this.api, this.localPlayerId),
+      tapped(ee, Pe, Ne) {
+        const Me = BN(this.api, this.localPlayerId),
           {
-            origin: SO,
-            direction: HO
+            origin: qe,
+            direction: ye
           } = this.api.getActionRay(),
-          IO = [...SO],
-          uO = [
-            [IO, [IO[0] + HO[0] * TO, IO[1] + HO[1] * TO, IO[2] + HO[2] * TO]]
+          Ye = [...qe],
+          te = [
+            [Ye, [Ye[0] + ye[0] * Me, Ye[1] + ye[1] * Me, Ye[2] + ye[2] * Me]]
           ];
-        null !== OO && uO.push([IO, (0, qM.c)(OO)]), this.tap = {
-          lines: uO,
-          next: DO,
-          ms: MO
+        null !== ee && te.push([Ye, (0, EN.e)(ee)]), this.tap = {
+          lines: te,
+          next: Pe,
+          ms: Ne
         }
       }
-      filled(OO, DO) {
-        this.tap = null, this.turnFrom(OO, DO), this.retry(DO)
+      filled(ee, Pe) {
+        this.tap = null, this.turnFrom(ee, Pe), this.retry(Pe)
       }
-      arrived(OO, DO) {
+      arrived(ee, Pe) {
         const {
-          tap: MO
+          tap: Ne
         } = this;
-        if (null === MO || DO - MO.ms > 1500) return null;
-        const TO = (0, qM.c)(OO);
-        return (0, qM.e)(MO.next, OO) || MO.lines.some((OO => {
-          let [DO, MO] = OO;
-          return function(OO, DO, MO) {
-            const TO = [MO[0] - DO[0], MO[1] - DO[1], MO[2] - DO[2]],
-              SO = [OO[0] - DO[0], OO[1] - DO[1], OO[2] - DO[2]],
-              HO = TO[0] ** 2 + TO[1] ** 2 + TO[2] ** 2,
-              IO = 0 === HO ? 0 : Math.min(1, Math.max(0, (SO[0] * TO[0] + SO[1] * TO[1] + SO[2] * TO[2]) / HO));
-            return Math.hypot(SO[0] - TO[0] * IO, SO[1] - TO[1] * IO, SO[2] - TO[2] * IO)
-          }(TO, DO, MO) <= .9
-        })) ? (this.tap = null, this.turnFrom(OO, DO), MO.ms) : null
+        if (null === Ne || Pe - Ne.ms > 1500) return null;
+        const Me = (0, EN.e)(ee);
+        return (0, EN.i)(Ne.next, ee) || Ne.lines.some((ee => {
+          let [Pe, Ne] = ee;
+          return function(ee, Pe, Ne) {
+            const Me = [Ne[0] - Pe[0], Ne[1] - Pe[1], Ne[2] - Pe[2]],
+              qe = [ee[0] - Pe[0], ee[1] - Pe[1], ee[2] - Pe[2]],
+              ye = Me[0] ** 2 + Me[1] ** 2 + Me[2] ** 2,
+              Ye = 0 === ye ? 0 : Math.min(1, Math.max(0, (qe[0] * Me[0] + qe[1] * Me[1] + qe[2] * Me[2]) / ye));
+            return Math.hypot(qe[0] - Me[0] * Ye, qe[1] - Me[1] * Ye, qe[2] - Me[2] * Ye)
+          }(Me, Pe, Ne) <= .9
+        })) ? (this.tap = null, this.turnFrom(ee, Pe), Ne.ms) : null
       }
-      turnFrom(OO, DO) {
+      turnFrom(ee, Pe) {
         this.pending = {
-          from: OO,
-          ms: DO,
-          turnMs: Math.max(50, Math.min(250, DO - this.lastFillMs))
-        }, this.lastFillMs = DO
+          from: ee,
+          ms: Pe,
+          turnMs: Math.max(50, Math.min(250, Pe - this.lastFillMs))
+        }, this.lastFillMs = Pe
       }
-      retry(OO) {
+      retry(ee) {
         const {
-          pending: DO
+          pending: Pe
         } = this;
-        if (null === DO) return;
-        if (OO - DO.ms > 1500) return void(this.pending = null);
-        const MO = this.pickNext((0, qM.c)(DO.from), (OO => (0, qM.e)(OO, DO.from)));
-        if (null === MO) return;
+        if (null === Pe) return;
+        if (ee - Pe.ms > 1500) return void(this.pending = null);
+        const Ne = this.pickNext((0, EN.e)(Pe.from), (ee => (0, EN.i)(ee, Pe.from)));
+        if (null === Ne) return;
         this.pending = null;
         const {
-          turning: TO
+          turning: Me
         } = this;
-        if (null !== TO && OO < TO.endMs && (0, qM.e)(TO.to, MO)) return;
-        const SO = this.api.getActionRay().origin,
-          HO = [MO[0] + .5 - SO[0], MO[1] + .5 - SO[1], MO[2] + .5 - SO[2]],
-          IO = Math.hypot(HO[0], HO[2]);
-        if (IO < .3) {
-          const OO = Math.max(IO, .001);
-          HO[0] = this.heading[0] * OO, HO[2] = this.heading[1] * OO
+        if (null !== Me && ee < Me.endMs && (0, EN.i)(Me.to, Ne)) return;
+        const qe = this.api.getActionRay().origin,
+          ye = [Ne[0] + .5 - qe[0], Ne[1] + .5 - qe[1], Ne[2] + .5 - qe[2]],
+          Ye = Math.hypot(ye[0], ye[2]);
+        if (Ye < .3) {
+          const ee = Math.max(Ye, .001);
+          ye[0] = this.heading[0] * ee, ye[2] = this.heading[1] * ee
         }
-        this.api.turnCamera(HO, DO.turnMs), this.turning = {
-          to: MO,
-          endMs: OO + DO.turnMs
+        this.api.turnCamera(ye, Pe.turnMs), this.turning = {
+          to: Ne,
+          endMs: ee + Pe.turnMs
         }
       }
     }
-    class vM {
-      constructor(OO, DO, MO, TO) {
-        this.api = OO, this.localPlayerId = DO, this.juice = MO, this.tracker = TO, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new JD(OO), this.meshes = new BD.n(OO), this.outline = new JM(OO), this.nextCell = new FM(OO, DO, this.foreseen), this.turn = new oM(OO, DO, ((OO, DO) => this.nextCell.pickFrom(OO, DO)))
+    class iN {
+      constructor(ee, Pe, Ne, Me) {
+        this.api = ee, this.localPlayerId = Pe, this.juice = Ne, this.tracker = Me, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new GP(ee), this.meshes = new rP.l(ee), this.outline = new GN(ee), this.nextCell = new CN(ee, Pe, this.foreseen), this.turn = new IN(ee, Pe, ((ee, Pe) => this.nextCell.pickFrom(ee, Pe)))
       }
-      iL(OO) {
-        const DO = "active" === OO[0] ? `${OO[1]}|${OO[3]}|${OO[4]}|${OO[5]}|${OO[6]}` : "";
-        if ("active" !== OO[0]) "built" === OO[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      qR(ee) {
+        const Pe = "active" === ee[0] ? `${ee[1]}|${ee[3]}|${ee[4]}|${ee[5]}|${ee[6]}` : "";
+        if ("active" !== ee[0]) "built" === ee[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , MO, TO, SO, HO] = OO;
-          DO !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = MO) : MO === this.layerY ? this.burstUnlisted(TO) : MO > this.layerY && this.finishLayer(MO), this.layerY = MO, this.layerCells.has(MO) || this.layerCells.set(MO, TO.filter(VM)), this.ghostCells = TO, this.palette = SO, this.occupiedCells = HO
+          const [, , , , , , , Ne, Me, qe, ye] = ee;
+          Pe !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Ne) : Ne === this.layerY ? this.burstUnlisted(Me) : Ne > this.layerY && this.finishLayer(Ne), this.layerY = Ne, this.layerCells.has(Ne) || this.layerCells.set(Ne, Me.filter(ON)), this.ghostCells = Me, this.palette = qe, this.occupiedCells = ye
         }
-        DO !== this.blueprint && (this.tracker.show("active" === OO[0] && OO[2] ? {
-          id: OO[1],
-          y: OO[4]
-        } : null), this.blueprint = DO, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((OO => this.api.blockNameToBlockId(OO))), this.chunkWatch.watch([...this.ghostCells.filter(VM), ...this.occupiedCells]), this.refresh()
+        Pe !== this.blueprint && (this.tracker.show("active" === ee[0] && ee[2] ? {
+          id: ee[1],
+          y: ee[4]
+        } : null), this.blueprint = Pe, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((ee => this.api.blockNameToBlockId(ee))), this.chunkWatch.watch([...this.ghostCells.filter(ON), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(OO) {
-        this.burstUnlisted([]), OO > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = OO)
+      finishLayer(ee) {
+        this.burstUnlisted([]), ee > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = ee)
       }
-      fL() {
+      tR() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const OO = performance.now();
-        let DO = !1;
-        for (const [TO, SO] of this.foreseen) {
-          var MO;
-          if (OO - SO > 1e3) this.foreseen.delete(TO), DO = !0, (null === (MO = this.lastFilled) || void 0 === MO ? void 0 : MO.join()) === TO && (this.lastFilled = this.lastSeenFilled)
-        }(DO || this.nextCell.playerMoved()) && this.showNext()
+        const ee = performance.now();
+        let Pe = !1;
+        for (const [Me, qe] of this.foreseen) {
+          var Ne;
+          if (ee - qe > 1e3) this.foreseen.delete(Me), Pe = !0, (null === (Ne = this.lastFilled) || void 0 === Ne ? void 0 : Ne.join()) === Me && (this.lastFilled = this.lastSeenFilled)
+        }(Pe || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(OO) {
-        const DO = new Set;
-        for (let SO = 0; SO < OO.length; SO += 4) DO.add(`${OO[SO]},${OO[SO+1]},${OO[SO+2]}`);
-        const MO = [],
+      burstUnlisted(ee) {
+        const Pe = new Set;
+        for (let qe = 0; qe < ee.length; qe += 4) Pe.add(`${ee[qe]},${ee[qe+1]},${ee[qe+2]}`);
+        const Ne = [],
           {
-            ghostCells: TO
+            ghostCells: Me
           } = this;
-        for (let SO = 0; SO < TO.length; SO += 4) {
-          const OO = `${TO[SO]},${TO[SO+1]},${TO[SO+2]}`;
-          !DO.has(OO) && this.open.delete(OO) && MO.push(this.filledCell(SO))
+        for (let qe = 0; qe < Me.length; qe += 4) {
+          const ee = `${Me[qe]},${Me[qe+1]},${Me[qe+2]}`;
+          !Pe.has(ee) && this.open.delete(ee) && Ne.push(this.filledCell(qe))
         }
-        this.burst(MO)
+        this.burst(Ne)
       }
       refresh() {
         const {
-          ghostCells: OO,
-          palette: DO,
-          occupiedCells: MO
-        } = this, TO = new BD.j, SO = new Set, HO = [], IO = [];
-        let uO = 0;
-        for (let kO = 0; kO < OO.length; kO += 4) {
-          const [MO, aO, QO, LO] = [OO[kO], OO[kO + 1], OO[kO + 2], OO[kO + 3]], gO = this.api.getBlockId(MO, aO, QO), zO = `${MO},${aO},${QO}`, EO = lD(this.blockIds[LO], gO);
-          !EO && dD(gO) ? TO.add(MO, aO, QO, hD(DO[LO]), BD.h, (0, rD.d)(DO[LO])) : EO ? this.open.has(zO) && HO.push(this.filledCell(kO)) : TO.add(MO, aO, QO, BD.f, BD.d), EO || uO++, !EO && this.api.isBlockInLoadedChunk(MO, aO, QO) && (SO.add(zO), IO.push(MO, aO, QO, dD(gO) ? 0 : 1))
+          ghostCells: ee,
+          palette: Pe,
+          occupiedCells: Ne
+        } = this, Me = new rP.h, qe = new Set, ye = [], Ye = [];
+        let te = 0;
+        for (let le = 0; le < ee.length; le += 4) {
+          const [Ne, se, Qe, xe] = [ee[le], ee[le + 1], ee[le + 2], ee[le + 3]], Re = this.api.getBlockId(Ne, se, Qe), Le = `${Ne},${se},${Qe}`, me = UP(this.blockIds[xe], Re);
+          !me && wP(Re) ? Me.add(Ne, se, Qe, TP(Pe[xe]), rP.f, (0, oP.d)(Pe[xe])) : me ? this.open.has(Le) && ye.push(this.filledCell(le)) : Me.add(Ne, se, Qe, rP.e, rP.d), me || te++, !me && this.api.isBlockInLoadedChunk(Ne, se, Qe) && (qe.add(Le), Ye.push(Ne, se, Qe, wP(Re) ? 0 : 1))
         }
-        this.open = SO, this.nextCell.setCells(IO), this.tracker.update(this.layerY, this.topLayerY, uO);
-        for (let kO = 0; kO < MO.length; kO += 3) {
-          const [OO, DO, SO] = [MO[kO], MO[kO + 1], MO[kO + 2]];
-          dD(this.api.getBlockId(OO, DO, SO)) || TO.add(OO, DO, SO, BD.f, BD.d)
+        this.open = qe, this.nextCell.setCells(Ye), this.tracker.update(this.layerY, this.topLayerY, te);
+        for (let le = 0; le < Ne.length; le += 3) {
+          const [ee, Pe, qe] = [Ne[le], Ne[le + 1], Ne[le + 2]];
+          wP(this.api.getBlockId(ee, Pe, qe)) || Me.add(ee, Pe, qe, rP.e, rP.d)
         }
-        this.meshes.show(TO.toArray()), this.burst(HO), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(Me.toArray()), this.burst(ye), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(OO) {
-        const DO = performance.now(),
-          MO = [];
-        for (const [SO, HO, IO] of OO) {
-          const OO = [SO, HO, IO];
-          this.lastSeenFilled = OO, this.foreseen.delete(OO.join()) || MO.push(OO)
+      burst(ee) {
+        const Pe = performance.now(),
+          Ne = [];
+        for (const [qe, ye, Ye] of ee) {
+          const ee = [qe, ye, Ye];
+          this.lastSeenFilled = ee, this.foreseen.delete(ee.join()) || Ne.push(ee)
         }
-        const TO = this.isHolding(DO);
-        for (const SO of MO) {
-          if (this.lastFilled = SO, TO && this.pressFilled) {
-            this.turn.filled(SO, DO);
+        const Me = this.isHolding(Pe);
+        for (const qe of Ne) {
+          if (this.lastFilled = qe, Me && this.pressFilled) {
+            this.turn.filled(qe, Pe);
             continue
           }
-          const OO = this.turn.arrived(SO, DO);
-          if (null !== OO) {
-            this.pressFilled = TO;
-            for (const [DO, MO] of this.foreseen) MO <= OO && this.foreseen.delete(DO)
+          const ee = this.turn.arrived(qe, Pe);
+          if (null !== ee) {
+            this.pressFilled = Me;
+            for (const [Pe, Ne] of this.foreseen) Ne <= ee && this.foreseen.delete(Pe)
           }
         }
-        this.juice.filled(OO)
+        this.juice.filled(ee)
       }
       showNext() {
-        var OO;
-        this.outline.show(null !== (OO = this.aimed) && void 0 !== OO ? OO : this.nextCell.bg(this.lastFilled))
+        var ee;
+        this.outline.show(null !== (ee = this.aimed) && void 0 !== ee ? ee : this.nextCell.JL(this.lastFilled))
       }
-      afterRender(OO) {
-        var DO;
-        this.turn.look(OO);
-        const MO = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === MO ? null : MO.position), this.outline.show(null !== (DO = this.aimed) && void 0 !== DO ? DO : this.nextCell.get())
+      afterRender(ee) {
+        var Pe;
+        this.turn.look(ee);
+        const Ne = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Ne ? null : Ne.position), this.outline.show(null !== (Pe = this.aimed) && void 0 !== Pe ? Pe : this.nextCell.get())
       }
-      isHolding(OO) {
-        return null !== this.altMs && OO - this.altMs <= 500
+      isHolding(ee) {
+        return null !== this.altMs && ee - this.altMs <= 500
       }
-      attemptAltAction(OO) {
-        const DO = performance.now();
-        if (this.isHolding(DO) || (this.pressFilled = !1), this.altMs = DO, this.pressFilled) return "preventPlacement";
-        const MO = this.findAimed(OO);
-        if (null !== MO) return this.foreseen.set(MO.join(), DO), this.lastFilled = MO, this.aimed = null, this.showNext(), this.turn.filled(MO, DO), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(ee) {
+        const Pe = performance.now();
+        if (this.isHolding(Pe) || (this.pressFilled = !1), this.altMs = Pe, this.pressFilled) return "preventPlacement";
+        const Ne = this.findAimed(ee);
+        if (null !== Ne) return this.foreseen.set(Ne.join(), Pe), this.lastFilled = Ne, this.aimed = null, this.showNext(), this.turn.filled(Ne, Pe), this.pressFilled = !0, "preventPlacement";
         {
-          const MO = this.nextCell.get();
-          null !== MO && this.turn.tapped(OO, MO, DO)
+          const Ne = this.nextCell.get();
+          null !== Ne && this.turn.tapped(ee, Ne, Pe)
         }
       }
       holdPressOnEntity() {
-        const OO = performance.now();
-        this.pressFilled && this.isHolding(OO) && (this.altMs = OO)
+        const ee = performance.now();
+        this.pressFilled && this.isHolding(ee) && (this.altMs = ee)
       }
-      findAimed(OO) {
-        return function(OO, DO, MO, TO, SO, HO, IO) {
-          const uO = OO.lN(DO),
-            kO = null === uO || null === OO.blockNameToBlockId(uO.name, !0) ? null : uO.name,
-            aO = OO.getPositionView(DO),
+      findAimed(ee) {
+        return function(ee, Pe, Ne, Me, qe, ye, Ye) {
+          const te = ee.yE(Pe),
+            le = null === te || null === ee.blockNameToBlockId(te.name, !0) ? null : te.name,
+            se = ee.getPositionView(Pe),
             {
-              origin: QO,
-              direction: LO
-            } = OO.getActionRay(),
-            gO = lM(TO, {
-              from: QO,
-              dir: LO,
-              reach: mM(OO, DO),
-              solid: MO
-            }, (DO => {
-              const MO = [TO[DO], TO[DO + 1], TO[DO + 2]];
-              return !lD(SO[TO[DO + 3]], OO.getBlockId(...MO)) && !IO.has(MO.join()) && OO.isBlockInLoadedChunk(...MO) && !BM(MO, aO)
-            }), (OO => null === kO || kO === qD(SO[TO[OO + 3]])), (OO => null !== HO && TO[OO] === HO[0] && TO[OO + 1] === HO[1] && TO[OO + 2] === HO[2]));
-          return -1 === gO ? null : [TO[gO], TO[gO + 1], TO[gO + 2]]
-        }(this.api, this.localPlayerId, OO, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: Qe,
+              direction: xe
+            } = ee.getActionRay(),
+            Re = UN(Me, {
+              from: Qe,
+              dir: xe,
+              reach: BN(ee, Pe),
+              solid: Ne
+            }, (Pe => {
+              const Ne = [Me[Pe], Me[Pe + 1], Me[Pe + 2]];
+              return !UP(qe[Me[Pe + 3]], ee.getBlockId(...Ne)) && !Ye.has(Ne.join()) && ee.isBlockInLoadedChunk(...Ne) && !rN(Ne, se)
+            }), (ee => null === le || le === EP(qe[Me[ee + 3]])), (ee => null !== ye && Me[ee] === ye[0] && Me[ee + 1] === ye[1] && Me[ee + 2] === ye[2]));
+          return -1 === Re ? null : [Me[Re], Me[Re + 1], Me[Re + 2]]
+        }(this.api, this.localPlayerId, ee, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(OO) {
+      filledCell(ee) {
         const {
-          ghostCells: DO
-        } = this, [MO, TO, SO] = hD(this.palette[DO[OO + 3]]);
-        return [DO[OO], DO[OO + 1], DO[OO + 2], MO, TO, SO]
+          ghostCells: Pe
+        } = this, [Ne, Me, qe] = TP(this.palette[Pe[ee + 3]]);
+        return [Pe[ee], Pe[ee + 1], Pe[ee + 2], Ne, Me, qe]
       }
     }
 
-    function VM(OO, DO) {
-      return DO % 4 !== 3
+    function ON(ee, Pe) {
+      return Pe % 4 !== 3
     }
-    class bM {
-      constructor(OO) {
-        this.api = OO, this.sent = !1
+    class cN {
+      constructor(ee) {
+        this.api = ee, this.sent = !1
       }
-      fL() {
-        this.sent || uO.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      tR() {
+        this.sent || te.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var GM = MO(3911),
-      nM = MO(66430);
+    var aN = Ne(3955),
+      bN = Ne(65841);
 
-    function OT(OO, DO, MO) {
-      const TO = [255 * OO, 255 * DO, 255 * MO],
-        [SO, HO, IO] = TO.map((OO => OO + .4 * (255 - OO)));
+    function eM(ee, Pe, Ne) {
+      const Me = [255 * ee, 255 * Pe, 255 * Ne],
+        [qe, ye, Ye] = Me.map((ee => ee + .4 * (255 - ee)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / nM.c,
-        maxLifeTime: .55 / nM.c,
+        minLifeTime: .3 / bN.e,
+        maxLifeTime: .55 / bN.e,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * nM.c * nM.c, 0],
+        gravity: [0, -14 * bN.e * bN.e, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...TO, 1],
-          maxColor: [SO, HO, IO, 1]
+          minColor: [...Me, 1],
+          maxColor: [qe, ye, Ye, 1]
         }, {
           timeFraction: 1,
-          minColor: [...TO, 0],
-          maxColor: [SO, HO, IO, 0]
+          minColor: [...Me, 0],
+          maxColor: [qe, ye, Ye, 0]
         }],
-        blendMode: GM.h.Standard
+        blendMode: aN.i.Standard
       }
     }
-    const DT = {
+    const PM = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / nM.c,
-      maxLifeTime: .9 / nM.c,
+      minLifeTime: .5 / bN.e,
+      maxLifeTime: .9 / bN.e,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * nM.c * nM.c, 0],
+      gravity: [0, 2 * bN.e * bN.e, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -2707,112 +2707,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: GM.h.OneOne
+      blendMode: aN.i.OneOne
     };
-    class MT {
-      constructor(OO, DO) {
-        this.api = OO, this.localPlayerId = DO, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class NM {
+      constructor(ee, Pe) {
+        this.api = ee, this.localPlayerId = Pe, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(OO) {
+      filled(ee) {
         if (this.api.particlesEnabled())
-          for (const [DO, MO, TO, SO, HO, IO] of OO.slice(0, 3)) {
-            const OO = `${SO},${HO},${IO}`;
-            let uO = this.chips.get(OO);
-            void 0 === uO && (uO = this.api.createParticles(OT(SO, HO, IO), {
-              pos: [DO + .5, MO + .5, TO + .5]
-            }), this.chips.set(OO, uO));
-            for (let DO = 0; DO < 8; DO++) this.setPoint(DO, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            uO.emitPoints([DO + .5, MO + .5, TO + .5], this.points, 8)
+          for (const [Pe, Ne, Me, qe, ye, Ye] of ee.slice(0, 3)) {
+            const ee = `${qe},${ye},${Ye}`;
+            let te = this.chips.get(ee);
+            void 0 === te && (te = this.api.createParticles(eM(qe, ye, Ye), {
+              pos: [Pe + .5, Ne + .5, Me + .5]
+            }), this.chips.set(ee, te));
+            for (let Pe = 0; Pe < 8; Pe++) this.setPoint(Pe, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            te.emitPoints([Pe + .5, Ne + .5, Me + .5], this.points, 8)
           }
       }
-      layerDone(OO) {
+      layerDone(ee) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const DO = OO.length / 3;
-        if (0 === DO || !this.api.particlesEnabled()) return;
-        const MO = Math.min(DO, 48),
-          [TO, SO, HO] = [OO[0] + .5, OO[1] + 1, OO[2] + .5];
-        let IO = 0;
-        for (let uO = 0; uO < MO; uO++) {
-          const kO = 3 * Math.floor(uO * DO / MO);
-          for (let DO = 0; DO < 2; DO++) this.setPoint(IO++, OO[kO] + Math.random() - TO, OO[kO + 1] + 1 - SO, OO[kO + 2] + Math.random() - HO, .6 + .8 * Math.random())
+        const Pe = ee.length / 3;
+        if (0 === Pe || !this.api.particlesEnabled()) return;
+        const Ne = Math.min(Pe, 48),
+          [Me, qe, ye] = [ee[0] + .5, ee[1] + 1, ee[2] + .5];
+        let Ye = 0;
+        for (let te = 0; te < Ne; te++) {
+          const le = 3 * Math.floor(te * Pe / Ne);
+          for (let Pe = 0; Pe < 2; Pe++) this.setPoint(Ye++, ee[le] + Math.random() - Me, ee[le + 1] + 1 - qe, ee[le + 2] + Math.random() - ye, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(DT, {
-          pos: [TO, SO, HO]
-        }), this.sparkles.emitPoints([TO, SO, HO], this.points, IO)
+        this.sparkles ??= this.api.createParticles(PM, {
+          pos: [Me, qe, ye]
+        }), this.sparkles.emitPoints([Me, qe, ye], this.points, Ye)
       }
       dispose() {
-        var OO;
-        for (const DO of this.chips.values()) DO.stop();
-        this.chips.clear(), null === (OO = this.sparkles) || void 0 === OO || OO.stop(), this.sparkles = null
+        var ee;
+        for (const Pe of this.chips.values()) Pe.stop();
+        this.chips.clear(), null === (ee = this.sparkles) || void 0 === ee || ee.stop(), this.sparkles = null
       }
-      setPoint(OO, DO, MO, TO, SO) {
-        const HO = 4 * OO;
-        this.points[HO] = DO, this.points[HO + 1] = MO, this.points[HO + 2] = TO, this.points[HO + 3] = SO
+      setPoint(ee, Pe, Ne, Me, qe) {
+        const ye = 4 * ee;
+        this.points[ye] = Pe, this.points[ye + 1] = Ne, this.points[ye + 2] = Me, this.points[ye + 3] = qe
       }
     }
-    const TT = "SpecialAction1",
-      ST = "KeyY",
-      HT = "KeyX";
+    const MM = "SpecialAction1",
+      qM = "KeyY",
+      yM = "KeyX";
 
-    function IT(OO) {
+    function YM(ee) {
       let {
-        placement: DO
-      } = OO;
-      const MO = (0, kO.g)(vD, DO.getView()),
+        placement: Pe
+      } = ee;
+      const Ne = (0, le.k)(iP, Pe.getView()),
         {
-          t: TO
-        } = (0, QO.E)(),
+          t: Me
+        } = (0, Qe.D)(),
         {
-          isTouchScreen: SO
-        } = (0, uO.n)(["isTouchScreen"]),
-        IO = (0, HO.useContext)(KO),
-        LO = null !== MO,
-        EO = LO && !MO.blocked && !MO.waiting;
-      if ((0, wO.d)((OO => LO && !OO.repeat && !(0, CO.isTypingInInput)() && !(0, zO.v)() && !SO), (OO => {
-          const MO = function(OO, DO, MO) {
-            if (OO === HT) return DO.stop;
-            if (OO === ST) return MO ? DO.build : kT;
-            return aO.w[TT].includes(OO) ? DO.rotate : null
-          }(OO.code, DO, EO);
-          null !== MO && (OO.stopPropagation(), MO())
-        })), !LO) return null;
-      let xO = SO ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return MO.blocked ? xO = "plotsGame:placementOffPlot" : MO.toClear > 0 ? xO = "plotsGame:placementClear" : "placeSpot" !== IO.hint && "placeBuild" !== IO.hint || (xO = null), (0, NO.jsx)(PO.h, {
+          isTouchScreen: qe
+        } = (0, te.m)(["isTouchScreen"]),
+        Ye = (0, ye.useContext)(Se),
+        xe = null !== Ne,
+        me = xe && !Ne.blocked && !Ne.waiting;
+      if ((0, de.d)((ee => xe && !ee.repeat && !(0, Ve.isTypingInInput)() && !(0, Le.r)() && !qe), (ee => {
+          const Ne = function(ee, Pe, Ne) {
+            if (ee === yM) return Pe.stop;
+            if (ee === qM) return Ne ? Pe.build : lM;
+            return se.D[MM].includes(ee) ? Pe.rotate : null
+          }(ee.code, Pe, me);
+          null !== Ne && (ee.stopPropagation(), Ne())
+        })), !xe) return null;
+      let ue = qe ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return Ne.blocked ? ue = "plotsGame:placementOffPlot" : Ne.toClear > 0 ? ue = "plotsGame:placementClear" : "placeSpot" !== Ye.hint && "placeBuild" !== Ye.hint || (ue = null), (0, ne.jsx)(he.f, {
         placement: "bottom",
-        children: (0, NO.jsxs)("div", {
-          ref: IO.placementCardRef,
+        children: (0, ne.jsxs)("div", {
+          ref: Ye.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, NO.jsx)("div", {
+          children: [(0, ne.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: TO(jO(MO.id).displayName.translationKey)
-          }), null !== xO && (0, NO.jsx)("div", {
-            className: gO()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: MO.refusals > 0
+            children: Me(We(Ne.id).displayName.translationKey)
+          }), null !== ue && (0, ne.jsx)("div", {
+            className: Re()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: Ne.refusals > 0
             }),
-            children: TO(xO)
-          }, MO.refusals), (0, NO.jsxs)("div", {
+            children: Me(ue)
+          }, Ne.refusals), (0, ne.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, NO.jsxs)(gM.f, {
-              onClick: DO.rotate,
-              children: [(0, NO.jsx)(uT, {
-                noaAction: TT
-              }), TO("plotsGame:placementRotate")]
-            }), (0, NO.jsxs)(gM.R, {
-              onClick: DO.stop,
-              children: [(0, NO.jsx)(uT, {
-                keyCode: HT
-              }), TO("general:cancel")]
-            }), (0, NO.jsx)("span", {
-              ref: IO.buildRef,
-              className: gO()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === IO.hint && EO && SO
+            children: [(0, ne.jsxs)(RN.e, {
+              onClick: Pe.rotate,
+              children: [(0, ne.jsx)(tM, {
+                noaAction: MM
+              }), Me("plotsGame:placementRotate")]
+            }), (0, ne.jsxs)(RN.R, {
+              onClick: Pe.stop,
+              children: [(0, ne.jsx)(tM, {
+                keyCode: yM
+              }), Me("general:cancel")]
+            }), (0, ne.jsx)("span", {
+              ref: Ye.buildRef,
+              className: Re()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === Ye.hint && me && qe
               }),
-              children: (0, NO.jsxs)(gM.m, {
-                disabled: !EO,
-                onClick: DO.build,
-                children: [(0, NO.jsx)(uT, {
-                  keyCode: ST
-                }), TO("plotsGame:placementBuild")]
+              children: (0, ne.jsxs)(RN.m, {
+                disabled: !me,
+                onClick: Pe.build,
+                children: [(0, ne.jsx)(tM, {
+                  keyCode: qM
+                }), Me("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -2820,541 +2820,541 @@ export const modules = {
       })
     }
 
-    function uT(OO) {
-      return (0, NO.jsx)(pO.c, {
+    function tM(ee) {
+      return (0, ne.jsx)(Xe.e, {
         className: "PlotsPlacementKey",
-        ...OO
+        ...ee
       })
     }
 
-    function kT() {}
-    var aT = MO(4189),
-      QT = MO(42099),
-      LT = MO(2654),
-      gT = MO(1548);
-    const zT = {
+    function lM() {}
+    var sM = Ne(4205),
+      QM = Ne(42034),
+      xM = Ne(2705),
+      RM = Ne(1600);
+    const LM = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function ET(OO) {
+    function mM(ee) {
       let {
-        hud: DO
-      } = OO;
-      const MO = (0, kO.g)(DD, DO.getPlot()),
-        [TO, SO] = (0, HO.useState)(null),
-        IO = (0, QT.B)(TO);
-      if ("none" === MO[0]) return null;
-      const [, uO, aO, QO, LO, zO] = MO;
-      return (0, NO.jsx)("div", {
-        className: gO()("PlotsPlotBannerContainer", {
-          Below: IO
+        hud: Pe
+      } = ee;
+      const Ne = (0, le.k)(PP, Pe.getPlot()),
+        [Me, qe] = (0, ye.useState)(null),
+        Ye = (0, QM.D)(Me);
+      if ("none" === Ne[0]) return null;
+      const [, te, se, Qe, xe, Le] = Ne;
+      return (0, ne.jsx)("div", {
+        className: Re()("PlotsPlotBannerContainer", {
+          Below: Ye
         }),
-        children: (0, NO.jsx)(PT, {
-          plotX: uO,
-          plotZ: aO,
-          ownerName: QO,
-          ownerId: LO,
-          relation: zO,
-          plaqueRef: SO
-        }, `${uO},${aO}`)
+        children: (0, ne.jsx)(hM, {
+          plotX: te,
+          plotZ: se,
+          ownerName: Qe,
+          ownerId: xe,
+          relation: Le,
+          plaqueRef: qe
+        }, `${te},${se}`)
       })
     }
 
-    function PT(OO) {
-      var DO, MO;
+    function hM(ee) {
+      var Pe, Ne;
       let {
-        plotX: TO,
-        plotZ: SO,
-        ownerName: HO,
-        ownerId: IO,
-        relation: uO,
-        plaqueRef: kO
-      } = OO;
+        plotX: Me,
+        plotZ: qe,
+        ownerName: ye,
+        ownerId: Ye,
+        relation: te,
+        plaqueRef: le
+      } = ee;
       const {
-        t: aO
-      } = (0, QO.E)(), LO = (0, LT.i)("hiddenPlayerNames"), zO = (0, LT.i)("players"), EO = null === IO ? null : null !== (DO = null === (MO = zO.byId[IO]) || void 0 === MO ? void 0 : MO.cosmetics) && void 0 !== DO ? DO : null, PO = aO("plotsGame:plotBannerCoords", {
-        x: TO,
-        z: SO
-      }), XO = "own" === uO || null !== HO;
-      return (0, NO.jsxs)("div", {
-        ref: kO,
-        className: gO()("PlotsPlotBanner", {
-          Own: "own" === uO,
-          Shared: "shared" === uO
+        t: se
+      } = (0, Qe.D)(), xe = (0, xM.m)("hiddenPlayerNames"), Le = (0, xM.m)("players"), me = null === Ye ? null : null !== (Pe = null === (Ne = Le.byId[Ye]) || void 0 === Ne ? void 0 : Ne.cosmetics) && void 0 !== Pe ? Pe : null, he = se("plotsGame:plotBannerCoords", {
+        x: Me,
+        z: qe
+      }), He = "own" === te || null !== ye;
+      return (0, ne.jsxs)("div", {
+        ref: le,
+        className: Re()("PlotsPlotBanner", {
+          Own: "own" === te,
+          Shared: "shared" === te
         }),
         role: "status",
-        children: [(0, NO.jsxs)("span", {
-          className: gO()("PlotsPlotBannerSeal", {
-            Face: null !== EO
+        children: [(0, ne.jsxs)("span", {
+          className: Re()("PlotsPlotBannerSeal", {
+            Face: null !== me
           }),
-          children: [null !== EO && (0, NO.jsx)(aT.e, {
-            cosmetics: EO
-          }), null === EO && (0, NO.jsx)(xO.b, {
-            name: zT[uO]
+          children: [null !== me && (0, ne.jsx)(sM.e, {
+            cosmetics: me
+          }), null === me && (0, ne.jsx)(ue.b, {
+            name: LM[te]
           })]
-        }), (0, NO.jsxs)("div", {
+        }), (0, ne.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, NO.jsxs)("div", {
+          children: [(0, ne.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === uO && aO("plotsGame:plotBannerYours"), "own" !== uO && null !== HO && aO("plotsGame:plotBannerOwner", {
-              name: (0, gT.h)(HO, LO)
-            }), !XO && PO]
-          }), XO && (0, NO.jsxs)("div", {
+            children: ["own" === te && se("plotsGame:plotBannerYours"), "own" !== te && null !== ye && se("plotsGame:plotBannerOwner", {
+              name: (0, RM.g)(ye, xe)
+            }), !He && he]
+          }), He && (0, ne.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [PO, "shared" === uO && (0, NO.jsx)("span", {
+            children: [he, "shared" === te && (0, ne.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: aO("plotsGame:plotBannerShared")
+              children: se("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const xT = function(OO, DO, MO, TO) {
+    const uM = function(ee, Pe, Ne, Me) {
       let {
-        localPlayerId: SO
-      } = TO;
-      const uO = new SD;
-      let kO = null,
-        aO = null,
-        QO = null,
-        LO = null,
-        gO = null,
-        zO = null;
-      const EO = [];
+        localPlayerId: qe
+      } = Me;
+      const te = new qP;
+      let le = null,
+        se = null,
+        Qe = null,
+        xe = null,
+        Re = null,
+        Le = null;
+      const me = [];
       return {
-        onCreate: OO => {
-          kO = new MT(OO, SO);
-          const DO = new OD;
-          aO = new vM(OO, SO, kO, DO), QO = new bD(OO, SO), LO = new fO(OO, QO), gO = new LM(OO, SO, aO.nextCell), zO = new bM(OO), EO.push((0, IO.P)((0, HO.createElement)(kM, {
-            hud: uO,
-            guide: gO,
-            tracker: DO,
-            placement: QO
-          }, (0, HO.createElement)(ET, {
-            hud: uO
-          }), (0, HO.createElement)(dO, {
-            journal: LO
-          }), (0, HO.createElement)(TM, {
-            placement: QO
-          }), (0, HO.createElement)(IT, {
-            placement: QO
+        onCreate: ee => {
+          le = new NM(ee, qe);
+          const Pe = new eP;
+          se = new iN(ee, qe, le, Pe), Qe = new cP(ee, qe), xe = new Ae(ee, Qe), Re = new xN(ee, qe, se.nextCell), Le = new cN(ee), me.push((0, Ye.P)((0, ye.createElement)(lN, {
+            hud: te,
+            guide: Re,
+            tracker: Pe,
+            placement: Qe
+          }, (0, ye.createElement)(mM, {
+            hud: te
+          }), (0, ye.createElement)(we, {
+            journal: xe
+          }), (0, ye.createElement)(MN, {
+            placement: Qe
+          }), (0, ye.createElement)(YM, {
+            placement: Qe
           })), {
-            content: (0, HO.createElement)(NM, {
-              journal: LO,
-              hud: uO,
-              guide: gO
+            content: (0, ye.createElement)(nN, {
+              journal: xe,
+              hud: te,
+              guide: Re
             })
           }))
         },
-        fL: () => {
-          zO.fL(), aO.fL(), QO.fL(), LO.fL()
+        tR: () => {
+          Le.tR(), se.tR(), Qe.tR(), xe.tR()
         },
-        onPlayerAttemptAltAction: (OO, DO, MO, TO, SO, HO) => {
-          if (null !== HO) return void aO.holdPressOnEntity();
-          const IO = void 0 === DO ? null : [DO, MO, TO];
-          return aO.attemptAltAction(IO)
+        onPlayerAttemptAltAction: (ee, Pe, Ne, Me, qe, ye) => {
+          if (null !== ye) return void se.holdPressOnEntity();
+          const Ye = void 0 === Pe ? null : [Pe, Ne, Me];
+          return se.attemptAltAction(Ye)
         },
         onPlayerClickUp: () => {
-          aO.endPress()
+          se.endPress()
         },
-        onAfterRender: (OO, DO) => {
-          QO.afterRender(DO), aO.afterRender(DO), gO.afterRender(DO)
+        onAfterRender: (ee, Pe) => {
+          Qe.afterRender(Pe), se.afterRender(Pe), Re.afterRender(Pe)
         },
         onClose: () => {
-          for (const OO of EO) OO();
-          kO.dispose(), aO.dispose(), QO.dispose(), kO = null, aO = null, QO = null, LO = null, gO = null, zO = null
+          for (const ee of me) ee();
+          le.dispose(), se.dispose(), Qe.dispose(), le = null, se = null, Qe = null, xe = null, Re = null, Le = null
         },
-        onReceivedMessageFromServer: (OO, DO) => {
-          if ("plotsPlot" === OO) uO.receivePlot(DO);
-          else if ("plotsBlueprint" === OO) {
-            const OO = DO;
-            aO.iL(OO), QO.iL(OO)
-          } else "plotsJournal" === OO ? LO.iL(DO) : "plotsJournalOpen" === OO ? LO.openFromServer(DO) : "plotsPreviewEnd" === OO ? QO.endFromServer() : "plotsGuide" === OO ? uO.receiveGuide(DO) : "plotsGuideDone" === OO && uO.receiveGuideDone()
+        onReceivedMessageFromServer: (ee, Pe) => {
+          if ("plotsPlot" === ee) te.receivePlot(Pe);
+          else if ("plotsBlueprint" === ee) {
+            const ee = Pe;
+            se.qR(ee), Qe.qR(ee)
+          } else "plotsJournal" === ee ? xe.qR(Pe) : "plotsJournalOpen" === ee ? xe.openFromServer(Pe) : "plotsPreviewEnd" === ee ? Qe.endFromServer() : "plotsGuide" === ee ? te.receiveGuide(Pe) : "plotsGuideDone" === ee && te.receiveGuideDone()
         }
       }
     }
   },
-  66430: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      d: () => HO
+  65841: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      f: () => ye
     });
-    const TO = 1 / .6,
-      SO = {
+    const Me = 1 / .6,
+      qe = {
         kind: "smokePuff"
       };
-    class HO {
-      constructor(OO, DO, MO) {
-        this.style = OO, this.capacity = DO, this.half = MO, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class ye {
+      constructor(ee, Pe, Ne) {
+        this.style = ee, this.capacity = Pe, this.half = Ne, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(OO, DO, MO) {
-        var TO;
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (MO === this.lastFrame) return !1;
-        if (this.lastFrame = MO, this.hidden) return !0;
+      emit(ee, Pe, Ne) {
+        var Me;
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Ne === this.lastFrame) return !1;
+        if (this.lastFrame = Ne, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const HO = null !== (TO = this.particles) && void 0 !== TO ? TO : this.make(OO, DO, MO);
-        return HO && (HO.moveTo(DO, this.half), HO.emit(SO)), !0
+        const ye = null !== (Me = this.particles) && void 0 !== Me ? Me : this.make(ee, Pe, Ne);
+        return ye && (ye.moveTo(Pe, this.half), ye.emit(qe)), !0
       }
-      make(OO, DO, MO) {
-        if (MO - this.failedFrame < this.retryFrames && MO >= this.failedFrame) return null;
-        const HO = OO.createParticles(function(OO, DO) {
-          var MO;
+      make(ee, Pe, Ne) {
+        if (Ne - this.failedFrame < this.retryFrames && Ne >= this.failedFrame) return null;
+        const ye = ee.createParticles(function(ee, Pe) {
+          var Ne;
           const [
-            [HO, IO, uO],
-            [kO, aO, QO]
-          ] = OO.colours, [LO, gO] = "number" === typeof OO.alpha ? [OO.alpha, OO.alpha] : OO.alpha, zO = {
-            minColor: [HO, IO, uO, LO],
-            maxColor: [kO, aO, QO, gO]
-          }, EO = [{
+            [ye, Ye, te],
+            [le, se, Qe]
+          ] = ee.colours, [xe, Re] = "number" === typeof ee.alpha ? [ee.alpha, ee.alpha] : ee.alpha, Le = {
+            minColor: [ye, Ye, te, xe],
+            maxColor: [le, se, Qe, Re]
+          }, me = [{
             timeFraction: 0,
-            ...zO
+            ...Le
           }];
-          return OO.hold && EO.push({
-            timeFraction: OO.hold,
-            ...zO
-          }), EO.push({
+          return ee.hold && me.push({
+            timeFraction: ee.hold,
+            ...Le
+          }), me.push({
             timeFraction: 1,
-            minColor: [HO, IO, uO, 0],
-            maxColor: [kO, aO, QO, 0]
+            minColor: [ye, Ye, te, 0],
+            maxColor: [le, se, Qe, 0]
           }), {
-            texture: null !== (MO = OO.texture) && void 0 !== MO ? MO : OO.soft ? SO : "square_particle",
-            capacity: DO,
-            minLifeTime: OO.life[0] / TO,
-            maxLifeTime: OO.life[1] / TO,
-            minEmitPower: OO.power[0] * TO,
-            maxEmitPower: OO.power[1] * TO,
-            minSize: OO.size[0],
-            maxSize: OO.size[1],
+            texture: null !== (Ne = ee.texture) && void 0 !== Ne ? Ne : ee.soft ? qe : "square_particle",
+            capacity: Pe,
+            minLifeTime: ee.life[0] / Me,
+            maxLifeTime: ee.life[1] / Me,
+            minEmitPower: ee.power[0] * Me,
+            maxEmitPower: ee.power[1] * Me,
+            minSize: ee.size[0],
+            maxSize: ee.size[1],
             emitRate: 0,
-            gravity: [0, OO.lift * TO * TO, 0],
-            dir1: [-OO.spread, 1, -OO.spread],
-            dir2: [OO.spread, 1, OO.spread],
-            colorGradients: EO,
-            blendMode: OO.blendMode
+            gravity: [0, ee.lift * Me * Me, 0],
+            dir1: [-ee.spread, 1, -ee.spread],
+            dir2: [ee.spread, 1, ee.spread],
+            colorGradients: me,
+            blendMode: ee.blendMode
           }
         }(this.style, this.capacity), {
-          pos: DO,
+          pos: Pe,
           half: this.half
         });
-        return HO.isLive() ? (this.retryFrames = 0, this.particles = HO, HO) : (HO.dispose(), this.failedFrame = MO, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return ye.isLive() ? (this.retryFrames = 0, this.particles = ye, ye) : (ye.dispose(), this.failedFrame = Ne, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var OO;
-        null === (OO = this.particles) || void 0 === OO || OO.stop(), this.particles = null, this.retryFrames = 0
+        var ee;
+        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  42550: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      h: () => uO,
-      i: () => kO
+  42497: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      g: () => te,
+      k: () => le
     });
-    const TO = new Map,
-      SO = [];
+    const Me = new Map,
+      qe = [];
 
-    function HO() {
-      for (const OO of SO) OO()
+    function ye() {
+      for (const ee of qe) ee()
     }
 
-    function IO(OO) {
-      var DO;
-      return TO.set(OO, (null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : 0) + 1), HO(), () => {
-        const DO = TO.get(OO) - 1;
-        0 === DO ? TO.delete(OO) : TO.set(OO, DO), HO()
+    function Ye(ee) {
+      var Pe;
+      return Me.set(ee, (null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : 0) + 1), ye(), () => {
+        const Pe = Me.get(ee) - 1;
+        0 === Pe ? Me.delete(ee) : Me.set(ee, Pe), ye()
       }
     }
 
-    function uO() {
-      return [...TO.keys()]
+    function te() {
+      return [...Me.keys()]
     }
 
-    function kO(OO) {
-      SO.push(OO)
+    function le(ee) {
+      qe.push(ee)
     }
   },
-  38696: (OO, DO, MO) => {
-    MO.d(DO, {
-      D: () => lO,
-      H: () => dO,
-      L: () => fO,
-      P: () => qO,
-      c: () => kO,
-      e: () => eO,
-      g: () => uO,
-      h: () => WO,
-      l: () => RO,
-      p: () => KO,
-      t: () => YO,
-      u: () => iO,
-      w: () => AO,
-      z: () => NO
+  38635: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => ne,
+      E: () => Ue,
+      F: () => we,
+      G: () => Ae,
+      I: () => Ee,
+      c: () => le,
+      e: () => ke,
+      h: () => te,
+      j: () => pe,
+      k: () => ze,
+      n: () => Se,
+      r: () => ve,
+      v: () => Je,
+      x: () => Ke
     });
-    var TO = MO(27);
-    const SO = {
+    var Me = Ne(37);
+    const qe = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      HO = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      IO = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      uO = HO.filter((OO => "docsButton" !== OO)),
-      kO = IO.filter((OO => "aiHelperButton" !== OO)),
-      aO = "codeEditorTutorials",
-      QO = {
+      ye = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Ye = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      te = ye.filter((ee => "docsButton" !== ee)),
+      le = Ye.filter((ee => "aiHelperButton" !== ee)),
+      se = "codeEditorTutorials",
+      Qe = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      LO = {
+      xe = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let gO = null,
-      zO = null;
-    const EO = new Set,
-      PO = new Set;
-    let xO = null;
-    const XO = new Set,
-      pO = new Set;
+    let Re = null,
+      Le = null;
+    const me = new Set,
+      he = new Set;
+    let ue = null;
+    const He = new Set,
+      Xe = new Set;
 
-    function wO() {
-      pO.forEach((OO => {
-        OO()
+    function de() {
+      Xe.forEach((ee => {
+        ee()
       }))
     }
 
-    function CO() {
-      if (!gO) {
-        const OO = TO.g.getItem(aO);
-        gO = {
+    function Ve() {
+      if (!Re) {
+        const ee = Me.k.getItem(se);
+        Re = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof OO && null !== OO ? OO : {}
+          ..."object" === typeof ee && null !== ee ? ee : {}
         }
       }
-      return gO
+      return Re
     }
 
-    function ZO(OO) {
-      const DO = CO();
-      DO[OO] || (gO = {
-        ...DO,
-        [OO]: !0
-      }, TO.g.setItem(aO, gO))
+    function Fe(ee) {
+      const Pe = Ve();
+      Pe[ee] || (Re = {
+        ...Pe,
+        [ee]: !0
+      }, Me.k.setItem(se, Re))
     }
 
-    function KO(OO) {
-      return "docsOverview" === OO ? HO : "aiHelperOverview" === OO ? IO : zO ? SO[zO] : []
+    function Se(ee) {
+      return "docsOverview" === ee ? ye : "aiHelperOverview" === ee ? Ye : Le ? qe[Le] : []
     }
 
-    function UO(OO) {
-      return ("worldCodeButton" !== OO || !CO().worldCodeIntroShown) && !XO.has(OO)
+    function Ze(ee) {
+      return ("worldCodeButton" !== ee || !Ve().worldCodeIntroShown) && !He.has(ee)
     }
 
-    function sO(OO) {
-      var DO;
-      return (null === (DO = xO) || void 0 === DO ? void 0 : DO.name) === OO ? xO.stepsDone : EO
+    function je(ee) {
+      var Pe;
+      return (null === (Pe = ue) || void 0 === Pe ? void 0 : Pe.name) === ee ? ue.stepsDone : me
     }
 
-    function AO(OO, DO) {
-      if (! function(OO) {
-          return xO ? xO.name === OO : "welcome" === OO
-        }(OO) || !UO(DO) || sO(OO).has(DO)) return !1;
-      if (xO) return !0;
-      const MO = QO[DO];
-      return MO ? !CO()[MO] || PO.has(DO) : !CO()[LO[OO]]
+    function Ke(ee, Pe) {
+      if (! function(ee) {
+          return ue ? ue.name === ee : "welcome" === ee
+        }(ee) || !Ze(Pe) || je(ee).has(Pe)) return !1;
+      if (ue) return !0;
+      const Ne = Qe[Pe];
+      return Ne ? !Ve()[Ne] || he.has(Pe) : !Ve()[xe[ee]]
     }
 
-    function RO(OO) {
-      var DO;
-      return null !== (DO = KO(OO).find((DO => AO(OO, DO)))) && void 0 !== DO ? DO : null
+    function ze(ee) {
+      var Pe;
+      return null !== (Pe = Se(ee).find((Pe => Ke(ee, Pe)))) && void 0 !== Pe ? Pe : null
     }
 
-    function jO(OO) {
-      var DO;
-      ZO(LO[OO]), (null === (DO = xO) || void 0 === DO ? void 0 : DO.name) === OO && (xO = null)
+    function We(ee) {
+      var Pe;
+      Fe(xe[ee]), (null === (Pe = ue) || void 0 === Pe ? void 0 : Pe.name) === ee && (ue = null)
     }
 
-    function eO(OO) {
-      const DO = (xO ? [xO.name] : ["welcome", "docsOverview"]).find((DO => RO(DO) === OO));
-      if (!DO) return;
-      sO(DO).add(OO);
-      const MO = QO[OO];
-      MO && (ZO(MO), xO || PO.add(OO)), null === RO(DO) && jO(DO), wO()
+    function ke(ee) {
+      const Pe = (ue ? [ue.name] : ["welcome", "docsOverview"]).find((Pe => ze(Pe) === ee));
+      if (!Pe) return;
+      je(Pe).add(ee);
+      const Ne = Qe[ee];
+      Ne && (Fe(Ne), ue || he.add(ee)), null === ze(Pe) && We(Pe), de()
     }
 
-    function yO(OO, DO) {
-      const MO = KO(OO),
-        TO = sO(OO);
-      for (let SO = MO.indexOf(DO) - 1; SO >= 0; SO--)
-        if (TO.has(MO[SO]) && UO(MO[SO])) return MO[SO];
+    function De(ee, Pe) {
+      const Ne = Se(ee),
+        Me = je(ee);
+      for (let qe = Ne.indexOf(Pe) - 1; qe >= 0; qe--)
+        if (Me.has(Ne[qe]) && Ze(Ne[qe])) return Ne[qe];
       return null
     }
 
-    function iO(OO, DO) {
-      return null !== yO(OO, DO)
+    function Je(ee, Pe) {
+      return null !== De(ee, Pe)
     }
 
-    function YO(OO, DO) {
-      const MO = yO(OO, DO);
-      MO && (sO(OO).delete(MO), wO())
+    function ve(ee, Pe) {
+      const Ne = De(ee, Pe);
+      Ne && (je(ee).delete(Ne), de())
     }
 
-    function WO(OO) {
-      jO(OO), "welcome" === OO && KO("welcome").forEach((OO => {
-        const DO = QO[OO];
-        DO && ZO(DO)
-      })), wO()
+    function pe(ee) {
+      We(ee), "welcome" === ee && Se("welcome").forEach((ee => {
+        const Pe = Qe[ee];
+        Pe && Fe(Pe)
+      })), de()
     }
 
-    function fO(OO) {
-      xO = {
-        name: OO,
+    function Ae(ee) {
+      ue = {
+        name: ee,
         stepsDone: new Set
-      }, wO()
+      }, de()
     }
 
-    function NO() {
-      (xO || 0 !== EO.size || 0 !== PO.size) && (xO = null, EO.clear(), PO.clear(), wO())
+    function ne() {
+      (ue || 0 !== me.size || 0 !== he.size) && (ue = null, me.clear(), he.clear(), de())
     }
 
-    function lO(OO, DO) {
-      const MO = DO ? OO : zO === OO ? null : zO;
-      MO !== zO && (zO = MO, wO())
+    function Ue(ee, Pe) {
+      const Ne = Pe ? ee : Le === ee ? null : Le;
+      Ne !== Le && (Le = Ne, de())
     }
 
-    function dO(OO, DO) {
-      XO.has(OO) === DO && (DO ? XO.delete(OO) : XO.add(OO), wO())
+    function we(ee, Pe) {
+      He.has(ee) === Pe && (Pe ? He.delete(ee) : He.add(ee), de())
     }
 
-    function qO(OO) {
-      return pO.add(OO), () => {
-        pO.delete(OO)
+    function Ee(ee) {
+      return Xe.add(ee), () => {
+        Xe.delete(ee)
       }
     }
   },
-  66974: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => IO,
-      d: () => LO
+  66387: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      d: () => xe
     });
-    var TO = MO(9579),
-      SO = MO(9606),
-      HO = MO(9620);
-    const IO = [0, 0, 0, 1, 1, 1],
-      uO = (0, SO.e)([
+    var Me = Ne(9736),
+      qe = Ne(9769),
+      ye = Ne(9787);
+    const Ye = [0, 0, 0, 1, 1, 1],
+      te = (0, qe.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      kO = (0, SO.e)([
+      le = (0, qe.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      aO = (0, SO.e)([
+      se = (0, qe.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      QO = [0, 1, 2, 3].map((OO => (0, SO.e)((0, SO.p)([
+      Qe = [0, 1, 2, 3].map((ee => (0, qe.b)((0, qe.i)([
         [3, 2, 0, 5, 7, 3]
-      ], OO))));
+      ], ee))));
 
-    function LO(OO) {
+    function xe(ee) {
       const {
-        nP: DO,
-        model: MO,
-        blockModel: SO,
-        meta: LO
-      } = TO.j[OO];
-      return void 0 !== DO ? DO : "CentreCross" === MO ? uO : null !== SO && void 0 !== SO && SO.startsWith("torch") ? LO.halfblockPlacement === HO.e.side ? QO[LO.rot - 1] : LO.halfblockPlacement === HO.e.top ? aO : kO : IO
+        Lu: Pe,
+        model: Ne,
+        blockModel: qe,
+        meta: xe
+      } = Me.e[ee];
+      return void 0 !== Pe ? Pe : "CentreCross" === Ne ? te : null !== qe && void 0 !== qe && qe.startsWith("torch") ? xe.halfblockPlacement === ye.d.side ? Qe[xe.rot - 1] : xe.halfblockPlacement === ye.d.top ? se : le : Ye
     }
   },
-  42317: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      return null === OO || null === DO ? OO === DO : OO[0] === DO[0] && OO[1] === DO[1] && OO[2] === DO[2]
+  42261: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      return null === ee || null === Pe ? ee === Pe : ee[0] === Pe[0] && ee[1] === Pe[1] && ee[2] === Pe[2]
     }
 
-    function SO(OO) {
-      return [OO[0] + .5, OO[1] + .5, OO[2] + .5]
+    function qe(ee) {
+      return [ee[0] + .5, ee[1] + .5, ee[2] + .5]
     }
-    MO.d(DO, {
-      c: () => SO,
-      e: () => TO
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => Me
     })
   },
-  42369: (OO, DO, MO) => {
-    function TO(OO) {
-      return OO.includes("Leaf Bed")
+  42311: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return ee.includes("Leaf Bed")
     }
 
-    function SO(OO) {
-      return / Bed(?: Head)?(?:\||$)/.test(OO) && !TO(OO)
+    function qe(ee) {
+      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Me(ee)
     }
 
-    function HO(OO) {
-      return OO.includes(" Strongbed")
+    function ye(ee) {
+      return ee.includes(" Strongbed")
     }
 
-    function IO(OO) {
-      return TO(OO) || SO(OO) || HO(OO)
+    function Ye(ee) {
+      return Me(ee) || qe(ee) || ye(ee)
     }
-    MO.d(DO, {
-      b: () => IO,
-      d: () => TO,
-      e: () => HO,
-      i: () => SO
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => Me,
+      g: () => ye,
+      h: () => qe
     })
   },
-  42365: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO
+  42305: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(42369),
-      SO = MO(9579);
-    let HO = null;
+    var Me = Ne(42311),
+      qe = Ne(9736);
+    let ye = null;
 
-    function IO() {
-      if (null !== HO) return HO;
-      const OO = [],
-        DO = [],
-        MO = [],
-        IO = [];
-      for (const HO of Object.keys(SO.m))(0, TO.d)(HO) ? OO.push(HO) : (0, TO.i)(HO) && DO.push(HO), (0, TO.e)(HO) && MO.push(HO), (HO.includes(" Bed Head") || HO.includes(" Strongbed Head")) && IO.push(HO);
-      return HO = {
-        leafBeds: OO,
-        woolBeds: DO,
-        strongBeds: MO,
-        beds: [...OO, ...DO, ...MO],
-        bedHeads: IO
-      }, HO
+    function Ye() {
+      if (null !== ye) return ye;
+      const ee = [],
+        Pe = [],
+        Ne = [],
+        Ye = [];
+      for (const ye of Object.keys(qe.j))(0, Me.f)(ye) ? ee.push(ye) : (0, Me.h)(ye) && Pe.push(ye), (0, Me.g)(ye) && Ne.push(ye), (ye.includes(" Bed Head") || ye.includes(" Strongbed Head")) && Ye.push(ye);
+      return ye = {
+        leafBeds: ee,
+        woolBeds: Pe,
+        strongBeds: Ne,
+        beds: [...ee, ...Pe, ...Ne],
+        bedHeads: Ye
+      }, ye
     }
-    const uO = {
+    const te = {
       get leafBeds() {
-        return IO().leafBeds
+        return Ye().leafBeds
       },
       get woolBeds() {
-        return IO().woolBeds
+        return Ye().woolBeds
       },
       get strongBeds() {
-        return IO().strongBeds
+        return Ye().strongBeds
       },
       get beds() {
-        return IO().beds
+        return Ye().beds
       },
       get bedHeads() {
-        return IO().bedHeads
+        return Ye().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  66901: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  66328: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

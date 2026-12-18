@@ -1,985 +1,991 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  13087: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => CO
+  13193: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ve
     });
-    var TO = MO(1564),
-      SO = MO(1339),
-      HO = MO(1348),
-      IO = MO.n(HO),
-      uO = MO(63),
-      kO = MO(1989),
-      aO = MO(4925),
-      QO = MO(1489),
-      LO = MO(3994),
-      gO = MO(1951),
-      zO = MO(4848),
-      EO = MO(4557),
-      PO = MO(4987),
-      xO = MO(1410),
-      XO = MO(1386);
-    const pO = 15e3,
-      wO = 2500;
+    var Me = Ne(1623),
+      qe = Ne(1368),
+      ye = Ne(1373),
+      Ye = Ne.n(ye),
+      te = Ne(64),
+      le = Ne(2006),
+      se = Ne(4996),
+      Qe = Ne(1535),
+      xe = Ne(4045),
+      Re = Ne(1982),
+      Le = Ne(4928),
+      me = Ne(4609),
+      he = Ne(5060),
+      ue = Ne(1458),
+      He = Ne(1411);
+    const Xe = 15e3,
+      de = 2500;
 
-    function CO(OO) {
-      var DO;
+    function Ve(ee) {
+      var Pe;
       let {
-        eventName: MO,
-        inPlace: HO = !1,
-        children: CO
-      } = OO;
+        eventName: Ne,
+        inPlace: ye = !1,
+        children: Ve
+      } = ee;
       const {
-        t: KO
-      } = (0, QO.E)(), UO = SO.e[MO], [sO, AO] = (0, uO.useState)((() => Date.now() >= UO.endsAt.getTime())), [RO, jO] = (0, uO.useState)("overall"), eO = function(OO, DO) {
+        t: Se
+      } = (0, Qe.D)(), Ze = qe.g[Ne], [je, Ke] = (0, te.useState)((() => Date.now() >= Ze.endsAt.getTime())), [ze, We] = (0, te.useState)("overall"), ke = function(ee, Pe) {
         const {
-          userContext: MO,
-          isUserContextUpdating: TO
-        } = (0, xO.d)(), SO = `${OO}:${DO}`, [HO, IO] = (0, uO.useState)({
-          requestKey: SO,
+          userContext: Ne,
+          isUserContextUpdating: Me
+        } = (0, ue.d)(), qe = `${ee}:${Pe}`, [ye, Ye] = (0, te.useState)({
+          requestKey: qe,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, uO.useEffect)((() => {
-          if (TO) return;
-          let HO, uO = !1;
-          const aO = async () => {
+        return (0, te.useEffect)((() => {
+          if (Me) return;
+          let ye, te = !1;
+          const se = async () => {
             if ("visible" === document.visibilityState) try {
-              const TO = await kO.d.getGameEventLeaderboard(MO, {
-                event: OO,
-                scope: DO
+              const Me = await le.c.getGameEventLeaderboard(Ne, {
+                event: ee,
+                scope: Pe
               });
-              uO || IO({
-                requestKey: SO,
+              te || Ye({
+                requestKey: qe,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: TO
+                  leaderboard: Me
                 }
               })
             } catch {
-              uO || IO((OO => OO.requestKey === SO && "loaded" === OO.leaderboard.status ? OO : {
-                requestKey: SO,
+              te || Ye((ee => ee.requestKey === qe && "loaded" === ee.leaderboard.status ? ee : {
+                requestKey: qe,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            uO || (HO = setTimeout(aO, pO))
+            te || (ye = setTimeout(se, Xe))
           };
-          return aO(), () => {
-            uO = !0, clearTimeout(HO)
+          return se(), () => {
+            te = !0, clearTimeout(ye)
           }
-        }), [OO, DO, SO, MO, TO]), HO.requestKey === SO ? HO.leaderboard : {
+        }), [ee, Pe, qe, Ne, Me]), ye.requestKey === qe ? ye.leaderboard : {
           status: "loading"
         }
-      }(MO, RO), yO = function(OO) {
-        const DO = (0, uO.useRef)(null),
-          MO = (0, uO.useRef)(0),
-          TO = (0, uO.useRef)(),
-          [SO, HO] = (0, uO.useState)({});
-        return (0, uO.useEffect)((() => {
-          const SO = null === OO || void 0 === OO ? void 0 : OO.entries;
-          if (!SO) return;
-          const IO = new Map(SO.map((OO => [OO.player.name, OO.value]))),
-            uO = DO.current;
-          if (DO.current = IO, null === uO) return;
-          const kO = {};
-          for (const [OO, DO] of IO) {
-            const TO = uO.get(OO);
-            void 0 !== TO && DO > TO && (kO[OO] = {
-              amount: DO - TO,
-              key: MO.current++
+      }(Ne, ze), De = function(ee) {
+        const Pe = (0, te.useRef)(null),
+          Ne = (0, te.useRef)(0),
+          Me = (0, te.useRef)(),
+          [qe, ye] = (0, te.useState)({});
+        return (0, te.useEffect)((() => {
+          const qe = null === ee || void 0 === ee ? void 0 : ee.entries;
+          if (!qe) return;
+          const Ye = new Map(qe.map((ee => [ee.player.name, ee.value]))),
+            te = Pe.current;
+          if (Pe.current = Ye, null === te) return;
+          const le = {};
+          for (const [ee, Pe] of Ye) {
+            const Me = te.get(ee);
+            void 0 !== Me && Pe > Me && (le[ee] = {
+              amount: Pe - Me,
+              key: Ne.current++
             })
           }
-          0 !== Object.keys(kO).length && (HO(kO), clearTimeout(TO.current), TO.current = setTimeout((() => {
-            HO({})
-          }), wO))
-        }), [OO]), (0, uO.useEffect)((() => () => {
-          clearTimeout(TO.current)
-        }), []), SO
-      }("loaded" === eO.status ? eO.leaderboard : null), iO = function(OO) {
-        const [DO, MO] = (0, uO.useState)(null), TO = "loaded" === OO.status ? OO.leaderboard.goalProgress : void 0;
-        return (0, uO.useEffect)((() => {
-          TO && MO(TO)
-        }), [TO]), DO
-      }(eO), YO = LO.f[`profileEffect_${UO.prizePack}`], WO = YO ? null : (0, aO.d)(UO.prizePack);
-      if (sO) return null;
-      const fO = "loaded" === eO.status ? eO.leaderboard : null,
-        NO = null !== (DO = null === fO || void 0 === fO ? void 0 : fO.entries) && void 0 !== DO ? DO : null,
-        lO = null !== fO && void 0 !== fO && fO.own && null !== NO && !NO.some((OO => OO.isOwn)) ? fO.own : null;
-      return (0, XO.jsx)("section", {
-        className: IO()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: HO
+          0 !== Object.keys(le).length && (ye(le), clearTimeout(Me.current), Me.current = setTimeout((() => {
+            ye({})
+          }), de))
+        }), [ee]), (0, te.useEffect)((() => () => {
+          clearTimeout(Me.current)
+        }), []), qe
+      }("loaded" === ke.status ? ke.leaderboard : null), Je = function(ee) {
+        const [Pe, Ne] = (0, te.useState)(null), Me = "loaded" === ee.status ? ee.leaderboard.goalProgress : void 0;
+        return (0, te.useEffect)((() => {
+          Me && Ne(Me)
+        }), [Me]), Pe
+      }(ke), ve = xe.e[`profileEffect_${Ze.prizePack}`], pe = ve ? null : (0, se.c)(Ze.prizePack);
+      if (je) return null;
+      const Ae = "loaded" === ke.status ? ke.leaderboard : null,
+        ne = null !== (Pe = null === Ae || void 0 === Ae ? void 0 : Ae.entries) && void 0 !== Pe ? Pe : null,
+        Ue = null !== Ae && void 0 !== Ae && Ae.own && null !== ne && !ne.some((ee => ee.isOwn)) ? Ae.own : null;
+      return (0, He.jsx)("section", {
+        className: Ye()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: ye
         }),
-        children: (0, XO.jsxs)(TO.b, {
+        children: (0, He.jsxs)(Me.e, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, XO.jsxs)("div", {
+          children: [(0, He.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, XO.jsxs)("div", {
+            children: [(0, He.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, XO.jsxs)("span", {
+              children: [(0, He.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, XO.jsx)("span", {
+                children: [(0, He.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), KO("gameEvents:live")]
-              }), (0, XO.jsxs)("span", {
+                }), Se("gameEvents:live")]
+              }), (0, He.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [KO("gameEvents:endsIn"), (0, XO.jsx)(EO.e, {
-                  toTime: UO.endsAt,
+                children: [Se("gameEvents:endsIn"), (0, He.jsx)(me.b, {
+                  toTime: Ze.endsAt,
                   onReachEndOfCountdown: () => {
-                    AO(!0)
+                    Ke(!0)
                   }
                 })]
               })]
-            }), (0, XO.jsx)("h2", {
+            }), (0, He.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: KO(UO.titleKey)
-            }), UO.descriptionKey && (0, XO.jsx)("p", {
+              children: Se(Ze.titleKey)
+            }), Ze.descriptionKey && (0, He.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: KO(UO.descriptionKey)
-            }), (0, XO.jsxs)("div", {
+              children: Se(Ze.descriptionKey)
+            }), (0, He.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, XO.jsxs)("div", {
+              children: [(0, He.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(YO || WO) && (0, XO.jsxs)("div", {
+                children: [(ve || pe) && (0, He.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [YO && (0, XO.jsx)(YO, {}), WO && (0, XO.jsx)("img", {
+                  children: [ve && (0, He.jsx)(ve, {}), pe && (0, He.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: WO,
+                    src: pe,
                     alt: ""
                   })]
-                }), (0, XO.jsxs)("div", {
+                }), (0, He.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, XO.jsx)("div", {
+                  children: [(0, He.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: KO("gameEvents:prize")
-                  }), (0, XO.jsx)("div", {
+                    children: Se("gameEvents:prize")
+                  }), (0, He.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: KO(UO.prizeNameKey)
+                    children: Se(Ze.prizeNameKey)
                   })]
                 })]
-              }), (0, XO.jsx)(ZO, {
-                event: UO,
-                progress: iO
+              }), (0, He.jsx)(Fe, {
+                event: Ze,
+                progress: Je
               })]
             })]
-          }), (0, XO.jsxs)("div", {
+          }), (0, He.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, XO.jsxs)("div", {
+            children: [(0, He.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, XO.jsx)("h3", {
+              children: [(0, He.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: KO(UO.leaderboard.titleKey)
-              }), (0, XO.jsx)(PO.c, {
-                ariaLabel: KO("gameEvents:leaderboardScope"),
-                options: SO.d.map((OO => ({
-                  value: OO,
-                  label: KO(`gameEvents:${OO}Scope`)
+                children: Se(Ze.leaderboard.titleKey)
+              }), (0, He.jsx)(he.d, {
+                ariaLabel: Se("gameEvents:leaderboardScope"),
+                options: qe.e.map((ee => ({
+                  value: ee,
+                  label: Se(`gameEvents:${ee}Scope`)
                 }))),
-                value: RO,
-                onChange: jO
+                value: ze,
+                onChange: We
               })]
-            }), "loading" === eO.status && (0, XO.jsx)("div", {
+            }), "loading" === ke.status && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, XO.jsx)(gO.c, {})
-            }), ("unavailable" === eO.status || "loaded" === eO.status && null === NO) && (0, XO.jsx)("div", {
+              children: (0, He.jsx)(Re.b, {})
+            }), ("unavailable" === ke.status || "loaded" === ke.status && null === ne) && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KO("gameEvents:leaderboardUnavailable")
-            }), null !== NO && 0 === NO.length && (0, XO.jsx)("div", {
+              children: Se("gameEvents:leaderboardUnavailable")
+            }), null !== ne && 0 === ne.length && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KO("friends" === RO ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== NO && NO.length > 0 && (0, XO.jsx)("ol", {
+              children: Se("friends" === ze ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== ne && ne.length > 0 && (0, He.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: NO.map((OO => {
-                const DO = yO[OO.player.name];
-                return (0, XO.jsxs)("li", {
-                  className: IO()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: OO.isOwn,
-                    GameEventPanelRowTop: OO.rank <= 3
+              children: ne.map((ee => {
+                const Pe = De[ee.player.name];
+                return (0, He.jsxs)("li", {
+                  className: Ye()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: ee.isOwn,
+                    GameEventPanelRowTop: ee.rank <= 3
                   }),
-                  children: [(0, XO.jsxs)("span", {
+                  children: [(0, He.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", OO.rank]
-                  }), (0, XO.jsx)("div", {
+                    children: ["#", ee.rank]
+                  }), (0, He.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, XO.jsx)(zO.h, {
+                    children: (0, He.jsx)(Le.f, {
                       playerSocialPreview: {
-                        ...OO.player,
+                        ...ee.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== DO && (0, XO.jsxs)("span", {
+                  }), void 0 !== Pe && (0, He.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", DO.amount.toLocaleString()]
-                  }, DO.key), (0, XO.jsx)("span", {
+                    children: ["+", Pe.amount.toLocaleString()]
+                  }, Pe.key), (0, He.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: OO.value.toLocaleString()
+                    children: ee.value.toLocaleString()
                   })]
-                }, OO.player.name)
+                }, ee.player.name)
               }))
-            }), lO && (0, XO.jsxs)("div", {
+            }), Ue && (0, He.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, XO.jsxs)("span", {
+              children: [(0, He.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", lO.rank.toLocaleString()]
-              }), (0, XO.jsx)("span", {
+                children: ["#", Ue.rank.toLocaleString()]
+              }), (0, He.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: KO("gameEvents:yourPlace")
-              }), (0, XO.jsx)("span", {
+                children: Se("gameEvents:yourPlace")
+              }), (0, He.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: lO.value.toLocaleString()
+                children: Ue.value.toLocaleString()
               })]
             })]
-          }), CO]
+          }), Ve]
         })
       })
     }
 
-    function ZO(OO) {
+    function Fe(ee) {
       let {
-        event: DO,
-        progress: MO
-      } = OO;
+        event: Pe,
+        progress: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QO.E)(), SO = null !== MO && DO.prizeGoals.some(((OO, DO) => MO[DO] >= OO.target));
-      let HO = 1 === DO.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return SO && (HO = "gameEvents:prizeEarned"), (0, XO.jsxs)("div", {
+        t: Me
+      } = (0, Qe.D)(), qe = null !== Ne && Pe.prizeGoals.some(((ee, Pe) => Ne[Pe] >= ee.target));
+      let ye = 1 === Pe.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return qe && (ye = "gameEvents:prizeEarned"), (0, He.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, XO.jsx)("div", {
+        children: [(0, He.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: TO(HO)
-        }), (0, XO.jsx)("div", {
+          children: Me(ye)
+        }), (0, He.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: DO.prizeGoals.map(((OO, DO) => {
-            const SO = null === MO ? null : Math.min(MO[DO], OO.target);
-            return (0, XO.jsxs)(uO.Fragment, {
-              children: [DO > 0 && (0, XO.jsx)("div", {
+          children: Pe.prizeGoals.map(((ee, Pe) => {
+            const qe = null === Ne ? null : Math.min(Ne[Pe], ee.target);
+            return (0, He.jsxs)(te.Fragment, {
+              children: [Pe > 0 && (0, He.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: TO("gameEvents:goalsOr")
-              }), (0, XO.jsxs)("div", {
-                className: IO()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: SO === OO.target
+                children: Me("gameEvents:goalsOr")
+              }), (0, He.jsxs)("div", {
+                className: Ye()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: qe === ee.target
                 }),
-                children: [(0, XO.jsx)("span", {
+                children: [(0, He.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: TO(OO.labelKey)
-                }), (0, XO.jsxs)("div", {
+                  children: Me(ee.labelKey)
+                }), (0, He.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, XO.jsx)("div", {
+                  children: [(0, He.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== SO && void 0 !== SO ? SO : 0) / OO.target * 100 + "%"
+                      width: (null !== qe && void 0 !== qe ? qe : 0) / ee.target * 100 + "%"
                     }
-                  }), null !== SO && (0, XO.jsxs)("span", {
+                  }), null !== qe && (0, He.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [SO.toLocaleString(), " / ", OO.target.toLocaleString()]
+                    children: [qe.toLocaleString(), " / ", ee.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, OO.board)
+            }, ee.board)
           }))
         })]
       })
     }
   },
-  13079: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => ND
+  13186: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => wP
     });
-    var TO = MO(1564),
-      SO = MO(383),
-      HO = MO(5102),
-      IO = MO(5038),
-      uO = MO(5121),
-      kO = MO(6510),
-      aO = MO(1489),
-      QO = MO(27),
-      LO = MO(2341),
-      gO = MO(1812),
-      zO = MO(1940),
-      EO = MO(1348),
-      PO = MO.n(EO),
-      xO = MO(2236),
-      XO = MO(63),
-      pO = MO(80),
-      wO = MO(3073),
-      CO = MO(107),
-      ZO = MO(2116),
-      KO = MO(1410),
-      UO = MO(6336),
-      sO = MO(7008),
-      AO = MO(4557),
-      RO = MO(2558),
-      jO = MO(6488),
-      eO = MO(13087),
-      yO = MO(4464),
-      iO = MO(1386);
+    var Me = Ne(1623),
+      qe = Ne(449),
+      ye = Ne(5186),
+      Ye = Ne(5119),
+      te = Ne(5202),
+      le = Ne(6578),
+      se = Ne(1535),
+      Qe = Ne(37),
+      xe = Ne(2398),
+      Re = Ne(1847),
+      Le = Ne(1974),
+      me = Ne(1373),
+      he = Ne.n(me),
+      ue = Ne(2327),
+      He = Ne(64),
+      Xe = Ne(80),
+      de = Ne(3123),
+      Ve = Ne(120),
+      Fe = Ne(2162),
+      Se = Ne(1458),
+      Ze = Ne(6169),
+      je = Ne(7061),
+      Ke = Ne(4609),
+      ze = Ne(2610),
+      We = Ne(6549),
+      ke = Ne(13193),
+      De = Ne(4525),
+      Je = Ne(1411);
 
-    function YO(OO) {
-      var DO;
+    function ve(ee) {
+      var Pe;
       let {
-        leaderboard: MO,
-        children: TO
-      } = OO;
-      const SO = null === (DO = (0, yO.n)()) || void 0 === DO ? void 0 : DO.gameSide;
-      return void 0 === SO ? (0, iO.jsx)(iO.Fragment, {
-        children: TO
-      }) : (0, iO.jsx)(SO, {
-        leaderboard: MO,
-        children: TO
+        leaderboard: Ne,
+        children: Me
+      } = ee;
+      const qe = null === (Pe = (0, De.p)()) || void 0 === Pe ? void 0 : Pe.gameSide;
+      return void 0 === qe ? (0, Je.jsx)(Je.Fragment, {
+        children: Me
+      }) : (0, Je.jsx)(qe, {
+        leaderboard: Ne,
+        children: Me
       })
     }
-    var WO = MO(2034),
-      fO = MO(2090),
-      NO = MO(1326),
-      lO = MO(1192),
-      dO = MO(6472);
+    var pe = Ne(2066),
+      Ae = Ne(2135),
+      ne = Ne(1354),
+      Ue = Ne(2187),
+      we = Ne(1247),
+      Ee = Ne(6541);
 
-    function qO(OO) {
+    function Te(ee) {
       let {
-        gameNameWithVariation: DO
-      } = OO;
-      const MO = (0, WO.E)(DO),
-        [TO, SO] = (0, XO.useState)(null);
-      if ((0, XO.useEffect)((() => {
-          if (!MO) return;
-          let OO = !0;
-          return (0, fO.f)(MO).then((DO => {
-            OO && SO(DO)
-          })).catch((OO => {
-            console.error(`Failed to load the page copy for ${MO.name}`, OO)
+        gameNameWithVariation: Pe
+      } = ee;
+      const Ne = (0, pe.D)(Pe),
+        [Me, qe] = (0, He.useState)(null);
+      if ((0, He.useEffect)((() => {
+          if (!Ne) return;
+          let ee = !0;
+          return Promise.all([(0, Ae.l)(Ne), (0, Ue.f)()]).then((Pe => {
+            let [Ne] = Pe;
+            ee && qe(Ne)
+          })).catch((ee => {
+            console.error(`Failed to load the page copy for ${Ne.name}`, ee)
           })), () => {
-            OO = !1
+            ee = !1
           }
-        }), [MO]), !MO || !TO || TO.name !== MO.name) return null;
-      const HO = (0, fO.c)(TO),
-        IO = new Set((0, NO.e)((0, lO.k)()).map((OO => (0, WO.w)(OO)))),
-        uO = TO.similarGames.filter((OO => IO.has((0, WO.w)(OO))));
-      return (0, iO.jsx)("div", {
+        }), [Ne]), !Ne || !Me || Me.name !== Ne.name) return null;
+      const ye = (0, Ae.i)(Me),
+        Ye = new Set((0, ne.b)((0, we.k)()).map((ee => (0, pe.x)(ee)))),
+        te = Me.similarGames.filter((ee => Ye.has((0, pe.x)(ee))));
+      return (0, Je.jsx)("div", {
         className: "GamePageContent",
-        children: (0, iO.jsxs)("div", {
+        children: (0, Je.jsxs)("div", {
           className: "GamePageContentColumns",
-          children: [(0, iO.jsxs)("section", {
+          children: [(0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.whatIs
-            }), TO.whatIs.map((OO => (0, iO.jsx)("p", {
-              children: OO
-            }, OO)))]
-          }), (0, iO.jsxs)("section", {
+            children: [(0, Je.jsx)("h2", {
+              children: ye.whatIs
+            }), Me.whatIs.map((ee => (0, Je.jsx)("p", {
+              children: ee
+            }, ee)))]
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.howToPlay
-            }), TO.howToPlay.map((OO => (0, iO.jsx)("p", {
-              children: OO
-            }, OO)))]
-          }), (0, iO.jsxs)("section", {
+            children: [(0, Je.jsx)("h2", {
+              children: ye.howToPlay
+            }), Me.howToPlay.map((ee => (0, Je.jsx)("p", {
+              children: ee
+            }, ee)))]
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.features
-            }), (0, iO.jsx)("ul", {
-              children: TO.features.map((OO => (0, iO.jsx)("li", {
-                children: OO
-              }, OO)))
+            children: [(0, Je.jsx)("h2", {
+              children: ye.features
+            }), (0, Je.jsx)("ul", {
+              children: Me.features.map((ee => (0, Je.jsx)("li", {
+                children: ee
+              }, ee)))
             })]
-          }), (0, iO.jsxs)("aside", {
+          }), (0, Je.jsxs)("aside", {
             className: "GamePageContentSection",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.tips
-            }), (0, iO.jsx)("ul", {
-              children: TO.tips.map((OO => (0, iO.jsx)("li", {
-                children: OO
-              }, OO)))
+            children: [(0, Je.jsx)("h2", {
+              children: ye.tips
+            }), (0, Je.jsx)("ul", {
+              children: Me.tips.map((ee => (0, Je.jsx)("li", {
+                children: ee
+              }, ee)))
             })]
-          }), (0, iO.jsxs)("section", {
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection GamePageContentFaq",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.faq
-            }), TO.faq.map((OO => {
+            children: [(0, Je.jsx)("h2", {
+              children: ye.faq
+            }), Me.faq.map((ee => {
               let {
-                question: DO,
-                answer: MO
-              } = OO;
-              return (0, iO.jsxs)("div", {
+                question: Pe,
+                answer: Ne
+              } = ee;
+              return (0, Je.jsxs)("div", {
                 className: "GamePageContentFaqItem",
-                children: [(0, iO.jsx)("h3", {
-                  children: DO
-                }), (0, iO.jsx)("p", {
-                  children: MO
+                children: [(0, Je.jsx)("h3", {
+                  children: Pe
+                }), (0, Je.jsx)("p", {
+                  children: Ne
                 })]
-              }, DO)
+              }, Pe)
             }))]
-          }), uO.length > 0 && (0, iO.jsxs)("nav", {
+          }), te.length > 0 && (0, Je.jsxs)("nav", {
             className: "GamePageContentSection GamePageContentSimilarGamesSection",
-            children: [(0, iO.jsx)("h2", {
-              children: HO.similarGames
-            }), (0, iO.jsx)("ul", {
+            children: [(0, Je.jsx)("h2", {
+              children: ye.similarGames
+            }), (0, Je.jsx)("ul", {
               className: "GamePageContentSimilarGames",
-              children: uO.map((OO => (0, iO.jsx)("li", {
-                children: (0, iO.jsx)(dO.h, {
+              children: te.map((ee => (0, Je.jsx)("li", {
+                children: (0, Je.jsx)(Ee.h, {
                   source: {
                     type: "game",
-                    gameNameWithVariation: OO
+                    gameNameWithVariation: ee
                   },
                   entrySource: "other",
                   gameWidth: "100%",
                   useLongRatio: !0
                 })
-              }, OO)))
+              }, ee)))
             })]
           })]
         })
       })
     }
-    var hO = MO(1951),
-      rO = MO(1844),
-      cO = MO(96),
-      JO = MO(1989),
-      BO = MO(1415),
-      mO = MO(13092),
-      FO = MO(2178),
-      tO = MO(2014),
-      oO = MO(2005),
-      vO = MO(2107),
-      VO = MO(1366),
-      bO = MO(1804),
-      GO = MO(3036),
-      nO = MO(4848),
-      OD = MO(702),
-      DD = MO(685),
-      MD = MO(390),
-      TD = MO(1309),
-      SD = MO(2028),
-      HD = MO(1158),
-      ID = MO(1155),
-      uD = MO(13),
-      kD = MO(4432),
-      aD = MO(111),
-      QD = MO(4418),
-      LD = MO(372),
-      gD = MO(9494),
-      zD = MO(2951),
-      ED = MO(1602);
+    var oe = Ne(1982),
+      ge = Ne(1874),
+      Ge = Ne(99),
+      re = Ne(2006),
+      Be = Ne(1464),
+      Ce = Ne(7266),
+      fe = Ne(2270),
+      Ie = Ne(2034),
+      ie = Ne(2028),
+      Oe = Ne(2156),
+      ce = Ne(1387),
+      ae = Ne(1834),
+      be = Ne(3101),
+      eP = Ne(4928),
+      PP = Ne(783),
+      NP = Ne(767),
+      MP = Ne(459),
+      qP = Ne(1341),
+      yP = Ne(2058),
+      YP = Ne(1210),
+      tP = Ne(1202),
+      lP = Ne(23),
+      sP = Ne(4488),
+      QP = Ne(1332),
+      xP = Ne(124),
+      RP = Ne(4464),
+      LP = Ne(437),
+      mP = Ne(9626),
+      hP = Ne(3036),
+      uP = Ne(1658);
 
-    function PD(OO) {
+    function HP(ee) {
       let {
-        preview: DO,
-        isBroken: MO
-      } = OO;
-      const TO = null === DO ? null : (0, IO.f)(DO, "small"),
-        SO = (0, HO.h)(null !== TO && void 0 !== TO ? TO : IO.q);
-      return null === DO ? (0, iO.jsx)("div", {
-        className: PO()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
-          FeaturedGamesPopupSlotThumbnailBroken: MO
+        preview: Pe,
+        isBroken: Ne
+      } = ee;
+      const Me = null === Pe ? null : (0, Ye.g)(Pe, "small"),
+        qe = (0, ye.f)(null !== Me && void 0 !== Me ? Me : Ye.r);
+      return null === Pe ? (0, Je.jsx)("div", {
+        className: he()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
+          FeaturedGamesPopupSlotThumbnailBroken: Ne
         }),
-        children: (0, iO.jsx)(rO.b, {
-          name: MO ? "triangle-exclamation" : "star"
+        children: (0, Je.jsx)(ge.b, {
+          name: Ne ? "triangle-exclamation" : "star"
         })
-      }) : (0, iO.jsx)("div", {
-        className: PO()("FeaturedGamesPopupSlotThumbnail", kO.i),
-        style: (0, kO.e)(SO),
+      }) : (0, Je.jsx)("div", {
+        className: he()("FeaturedGamesPopupSlotThumbnail", le.e),
+        style: (0, le.c)(qe),
         role: "img",
-        "aria-label": DO.name,
-        children: (0, iO.jsx)(kO.d, {
-          image: SO
+        "aria-label": Pe.name,
+        children: (0, Je.jsx)(le.b, {
+          image: qe
         })
       })
     }
 
-    function xD(OO) {
+    function XP(ee) {
       let {
-        schematicId: DO,
-        gameName: MO
-      } = OO;
+        schematicId: Pe,
+        gameName: Ne
+      } = ee;
       const {
-        userContext: TO
-      } = (0, KO.d)(), HO = (0, zD.b)(), [IO, uO] = (0, XO.useState)(null), [kO, aO] = (0, XO.useState)(null), [QO, LO] = (0, XO.useState)(!1), gO = (0, XO.useCallback)((() => {
-        aO(null), JO.d.getFeaturedGames(TO).then((OO => {
-          HO.current && uO(OO.slots)
-        })).catch((OO => {
-          console.error("Failed to get featured games", OO), HO.current && aO("Failed to load featured games")
+        userContext: Me
+      } = (0, Se.d)(), ye = (0, hP.d)(), [Ye, te] = (0, He.useState)(null), [le, se] = (0, He.useState)(null), [Qe, xe] = (0, He.useState)(!1), Re = (0, He.useCallback)((() => {
+        se(null), re.c.getFeaturedGames(Me).then((ee => {
+          ye.current && te(ee.slots)
+        })).catch((ee => {
+          console.error("Failed to get featured games", ee), ye.current && se("Failed to load featured games")
         }))
-      }), [TO, HO]);
-      (0, XO.useEffect)((() => {
-        gO()
-      }), [gO]);
-      const EO = (OO, DO) => {
-        QO || (LO(!0), JO.d.setFeaturedGame(TO, OO, DO).then((() => {
-          HO.current && gO()
-        })).catch((OO => {
-          console.error("Failed to set featured game", OO), HO.current && aO("Failed to update the featured slot")
+      }), [Me, ye]);
+      (0, He.useEffect)((() => {
+        Re()
+      }), [Re]);
+      const me = (ee, Pe) => {
+        Qe || (xe(!0), re.c.setFeaturedGame(Me, ee, Pe).then((() => {
+          ye.current && Re()
+        })).catch((ee => {
+          console.error("Failed to set featured game", ee), ye.current && se("Failed to update the featured slot")
         })).finally((() => {
-          HO.current && LO(!1)
+          ye.current && xe(!1)
         })))
       };
-      return (0, iO.jsxs)("div", {
+      return (0, Je.jsxs)("div", {
         className: "FeaturedGamesPopupBody",
-        children: [(0, iO.jsx)(ED.b, {
+        children: [(0, Je.jsx)(uP.b, {
           role: "heading",
           "aria-level": 1,
           children: "Featured Games"
-        }), !IO && !kO && (0, iO.jsx)("div", {
+        }), !Ye && !le && (0, Je.jsx)("div", {
           className: "FeaturedGamesPopupLoader",
-          children: (0, iO.jsx)(hO.c, {})
-        }), kO && (0, iO.jsx)("div", {
+          children: (0, Je.jsx)(oe.b, {})
+        }), le && (0, Je.jsx)("div", {
           className: "FeaturedGamesPopupError",
-          children: kO
-        }), IO && (0, iO.jsxs)(iO.Fragment, {
-          children: [(0, iO.jsx)("div", {
+          children: le
+        }), Ye && (0, Je.jsxs)(Je.Fragment, {
+          children: [(0, Je.jsx)("div", {
             className: "FeaturedGamesPopupSlots",
-            children: IO.map((OO => {
-              const MO = OO.schematicId === DO,
-                TO = null === OO.schematicId,
+            children: Ye.map((ee => {
+              const Ne = ee.schematicId === Pe,
+                Me = null === ee.schematicId,
                 {
-                  categoryGroup: HO
-                } = SO.$[OO.slotId];
-              return (0, iO.jsxs)("div", {
+                  categoryGroup: ye
+                } = qe.J[ee.slotId];
+              return (0, Je.jsxs)("div", {
                 className: "FeaturedGamesPopupSlot",
-                children: [(0, iO.jsx)(PD, {
-                  preview: OO.preview,
-                  isBroken: !TO
-                }), (0, iO.jsxs)("div", {
+                children: [(0, Je.jsx)(HP, {
+                  preview: ee.preview,
+                  isBroken: !Me
+                }), (0, Je.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotText",
-                  children: [(0, iO.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotLabel",
-                    children: [(0, SO.Fb)(HO), " \xb7 position", " ", (0, SO.cb)(OO.slotId, SO.hc) + 1, " of", " ", (0, SO.fc)(HO, SO.hc)]
-                  }), TO && (0, iO.jsx)("div", {
+                    children: [(0, qe.lb)(ye), " \xb7 position", " ", (0, qe.K)(ee.slotId, qe.Kb) + 1, " of", " ", (0, qe.Hb)(ye, qe.Kb)]
+                  }), Me && (0, Je.jsx)("div", {
                     className: "FeaturedGamesPopupSlotEmpty",
                     children: "Empty"
-                  }), !TO && null !== OO.preview && (0, iO.jsx)("div", {
+                  }), !Me && null !== ee.preview && (0, Je.jsx)("div", {
                     className: "FeaturedGamesPopupSlotGame",
-                    children: OO.preview.name
-                  }), !TO && null === OO.preview && (0, iO.jsxs)("div", {
+                    children: ee.preview.name
+                  }), !Me && null === ee.preview && (0, Je.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotMissing",
-                    children: [(0, iO.jsx)(rO.b, {
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "triangle-exclamation"
                     }), " Pinned game is no longer published"]
                   })]
-                }), (0, iO.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotActions",
-                  children: [TO && (0, iO.jsxs)(zO.r, {
+                  children: [Me && (0, Je.jsxs)(Le.r, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      EO(OO.slotId, DO)
+                      me(ee.slotId, Pe)
                     },
-                    disabled: QO,
-                    children: [(0, iO.jsx)(rO.b, {
+                    disabled: Qe,
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "star"
                     }), " Feature here"]
-                  }), !TO && !MO && (0, iO.jsxs)(zO.X, {
+                  }), !Me && !Ne && (0, Je.jsxs)(Le.Z, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      EO(OO.slotId, DO)
+                      me(ee.slotId, Pe)
                     },
-                    disabled: QO,
-                    children: [(0, iO.jsx)(rO.b, {
+                    disabled: Qe,
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "star"
                     }), " Replace"]
-                  }), !TO && (0, iO.jsxs)(zO.R, {
+                  }), !Me && (0, Je.jsxs)(Le.R, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      EO(OO.slotId, null)
+                      me(ee.slotId, null)
                     },
-                    disabled: QO,
-                    children: [(0, iO.jsx)(rO.b, {
+                    disabled: Qe,
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "xmark"
                     }), " Clear"]
                   })]
                 })]
-              }, OO.slotId)
+              }, ee.slotId)
             }))
-          }), (0, iO.jsx)("p", {
+          }), (0, Je.jsx)("p", {
             className: "FeaturedGamesPopupHint",
             children: "A game leaves its slot once it ranks higher on its own."
           })]
         })]
       })
     }
-    var XD = MO(7296),
-      pD = MO(6562),
-      wD = MO(7046),
-      CD = MO(2136);
-    const ZD = 8,
-      KD = 12;
+    var dP = Ne(7374),
+      VP = Ne(6622),
+      FP = Ne(7099);
+    const SP = 8,
+      ZP = 12;
 
-    function UD(OO) {
+    function jP(ee) {
       let {
-        customLobbies: DO,
-        favouriteLobbies: MO,
-        toggleLikeLobby: TO,
-        showReport: SO
-      } = OO;
-      const [HO, IO] = (0, XO.useState)(ZD);
-      return (0, XO.useEffect)((() => {
-        if (HO >= DO.length) return;
-        let OO = !0;
-        return (0, CD.d)().then((() => {
-          OO && IO(HO + KD)
+        customLobbies: Pe,
+        favouriteLobbies: Ne,
+        toggleLikeLobby: Me,
+        showReport: qe
+      } = ee;
+      const [ye, Ye] = (0, He.useState)(SP);
+      return (0, He.useEffect)((() => {
+        if (ye >= Pe.length) return;
+        let ee = !0;
+        return (0, Ue.f)().then((() => {
+          ee && Ye(ye + ZP)
         })), () => {
-          OO = !1
+          ee = !1
         }
-      }), [HO, DO.length]), (0, iO.jsx)(iO.Fragment, {
-        children: DO.slice(0, HO).map((OO => (0, iO.jsx)(wD.e, {
-          customLobby: OO,
-          favouriteLobbies: MO,
-          toggleLikeLobby: TO,
-          showReport: SO
-        }, OO.name)))
+      }), [ye, Pe.length]), (0, Je.jsx)(Je.Fragment, {
+        children: Pe.slice(0, ye).map((ee => (0, Je.jsx)(FP.e, {
+          customLobby: ee,
+          favouriteLobbies: Ne,
+          toggleLikeLobby: Me,
+          showReport: qe
+        }, ee.name)))
       })
     }
-    var sD = MO(7050),
-      AD = MO(7069),
-      RD = MO(7027),
-      jD = MO(2139),
-      eD = MO(7233),
-      yD = MO(3064),
-      iD = MO(2153);
-    var YD = MO(12886);
-    var WD = MO(13100);
-    const fD = (0, QD.e)() ? (0, XO.lazy)((() => Promise.all([MO.e(275), MO.e(320), MO.e(273), MO.e(324), MO.e(304)]).then((() => MO(44226))))) : null;
+    var KP = Ne(7106),
+      zP = Ne(7131),
+      WP = Ne(7081),
+      kP = Ne(2192),
+      DP = Ne(7310),
+      JP = Ne(3120),
+      vP = Ne(1318),
+      pP = Ne(2212);
+    var AP = Ne(12983);
+    var nP = Ne(13201);
+    const UP = (0, RP.c)() ? (0, He.lazy)((() => Promise.all([Ne.e(275), Ne.e(320), Ne.e(273), Ne.e(324), Ne.e(305)]).then((() => Ne(44112))))) : null;
 
-    function ND() {
+    function wP() {
       const {
-        gameNameWithVariation: OO
-      } = (0, tO.z)();
-      if ((0, XO.useEffect)(jD.t, []), OO && (0, OD.s)(OO)) return (0, iO.jsx)(lD, {
-        urlId: OO
-      }, OO);
-      const DO = OO && (0, DD.m)(OO) ? OO : "firstParty";
-      return (0, iO.jsx)(qD, {}, DO)
+        gameNameWithVariation: ee
+      } = (0, Ie.C)();
+      if ((0, He.useEffect)(kP.s, []), ee && (0, PP.r)(ee)) return (0, Je.jsx)(EP, {
+        urlId: ee
+      }, ee);
+      const Pe = ee && (0, NP.h)(ee) ? ee : "firstParty";
+      return (0, Je.jsx)(oP, {}, Pe)
     }
 
-    function lD(OO) {
+    function EP(ee) {
       let {
-        urlId: DO
-      } = OO;
+        urlId: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, aO.E)(), {
-        userContext: TO,
-        isUserContextUpdating: SO
-      } = (0, KO.d)(), HO = (0, XO.useMemo)((() => (0, FO.f)(DO)), [DO]);
-      (0, XO.useMemo)((() => {
-        if (null === HO) return;
-        const OO = BO.userContextManager.peekCurrentUserContext();
-        (null !== OO ? JO.d.getGame(OO, HO.schematicId) : BO.userContextManager.getCurrentUserContext().then((OO => JO.d.getGame(OO, HO.schematicId)))).catch((OO => {
-          null === (0, JO.j)(OO) && console.error(`Failed to get the custom game ${HO.schematicId}`, OO), (0, FO.d)(DO)
+        t: Ne
+      } = (0, se.D)(), {
+        userContext: Me,
+        isUserContextUpdating: qe
+      } = (0, Se.d)(), ye = (0, He.useMemo)((() => (0, fe.i)(Pe)), [Pe]);
+      (0, He.useMemo)((() => {
+        if (null === ye) return;
+        const ee = Be.userContextManager.peekCurrentUserContext();
+        (null !== ee ? re.c.getGame(ee, ye.schematicId) : Be.userContextManager.getCurrentUserContext().then((ee => re.c.getGame(ee, ye.schematicId)))).catch((ee => {
+          null === (0, re.i)(ee) && console.error(`Failed to get the custom game ${ye.schematicId}`, ee), (0, fe.e)(Pe)
         }))
-      }), [HO, DO]);
-      const [IO, uO] = (0, XO.useState)(null), kO = (0, mO.e)();
-      (0, XO.useEffect)((() => {
-        if (null !== HO || SO) return;
-        let OO = !0;
-        return JO.d.getGameByUrlId(TO, DO).then((TO => {
-          OO && (TO.takenDown ? dD(MO, TO) : uO({
-            urlId: DO,
-            game: TO
+      }), [ye, Pe]);
+      const [Ye, te] = (0, He.useState)(null), le = (0, Ce.b)();
+      (0, He.useEffect)((() => {
+        if (null !== ye || qe) return;
+        let ee = !0;
+        return re.c.getGameByUrlId(Me, Pe).then((Me => {
+          ee && (Me.takenDown ? TP(Ne, Me) : te({
+            urlId: Pe,
+            game: Me
           }))
-        })).catch((TO => {
-          const SO = null !== (0, JO.j)(TO);
-          SO || console.error(`Failed to find the custom game with urlId ${DO}`, TO), OO && (SO ? dD(MO, null) : (0, oO.navigateToHomePage)())
+        })).catch((Me => {
+          const qe = null !== (0, re.i)(Me);
+          qe || console.error(`Failed to find the custom game with urlId ${Pe}`, Me), ee && (qe ? TP(Ne, null) : (0, ie.navigateToHomePage)())
         })), () => {
-          OO = !1
+          ee = !1
         }
-      }), [DO, HO, SO, TO, MO]);
-      const QO = null !== HO && void 0 !== HO ? HO : (null === IO || void 0 === IO ? void 0 : IO.urlId) === DO ? IO.game : null;
-      return null === QO ? (0, iO.jsx)(hO.c, {}) : kO ? (0, iO.jsx)(qD, {
-        gameNameWithVariation: (0, DD.A)(QO.schematicId),
-        knownCustomGame: QO
-      }, QO.schematicId) : null
+      }), [Pe, ye, qe, Me, Ne]);
+      const Qe = null !== ye && void 0 !== ye ? ye : (null === Ye || void 0 === Ye ? void 0 : Ye.urlId) === Pe ? Ye.game : null;
+      return null === Qe ? (0, Je.jsx)(oe.b, {}) : le ? (0, Je.jsx)(oP, {
+        gameNameWithVariation: (0, NP.y)(Qe.schematicId),
+        knownCustomGame: Qe
+      }, Qe.schematicId) : null
     }
 
-    function dD(OO, DO) {
-      (0, oO.navigateToHomePage)(), (0, YD.g)(OO, DO)
+    function TP(ee, Pe) {
+      (0, ie.navigateToHomePage)(), (0, AP.f)(ee, Pe)
     }
 
-    function qD(OO) {
-      var DO, MO, IO, uO, QO, EO, wO, fO;
+    function oP(ee) {
+      var Pe, Ne, Ye, te, Qe, me, de, Ae;
       let {
-        gameNameWithVariation: NO,
-        knownCustomGame: lO = null
-      } = OO;
+        gameNameWithVariation: ne,
+        knownCustomGame: Ue = null
+      } = ee;
       const {
-        t: dO
-      } = (0, aO.E)();
-      (0, kD.f)();
-      const hO = (0, kD.j)(),
+        t: we
+      } = (0, se.D)();
+      (0, sP.j)();
+      const Ee = (0, sP.m)(),
         {
-          userContext: BO,
-          isUserContextUpdating: mO
-        } = (0, KO.d)(),
-        FO = (0, RD.f)(),
-        VO = (0, oO.useNavigatePreserveSearch)(),
-        OD = (0, tO.z)(),
-        QD = (0, XO.useMemo)((() => NO ? {
-          gameNameWithVariation: NO
-        } : OD), [NO, OD]),
-        zD = (0, HD.n)(QD),
-        ED = (0, XO.useMemo)((() => {
-          const OO = (0, WD.x)(zD.gameNameWithVariation);
-          return OO === zD.gameNameWithVariation ? zD : {
-            ...zD,
-            gameNameWithVariation: OO
+          userContext: oe,
+          isUserContextUpdating: Be
+        } = (0, Se.d)(),
+        Ce = (0, WP.g)(),
+        fe = (0, ie.useNavigatePreserveSearch)(),
+        ce = (0, Ie.C)(),
+        PP = (0, He.useMemo)((() => ne ? {
+          gameNameWithVariation: ne
+        } : ce), [ne, ce]),
+        RP = (0, YP.k)(PP),
+        hP = (0, He.useMemo)((() => {
+          const ee = (0, nP.q)(RP.gameNameWithVariation);
+          return ee === RP.gameNameWithVariation ? RP : {
+            ...RP,
+            gameNameWithVariation: ee
           }
-        }), [zD]);
-      (0, XO.useEffect)((() => {
-        const OO = zD.gameNameWithVariation;
-        ED.gameNameWithVariation !== OO && OO !== (0, MD.Xb)(OO) && VO((0, WO.A)(ED.gameNameWithVariation), {
+        }), [RP]);
+      (0, He.useEffect)((() => {
+        const ee = RP.gameNameWithVariation;
+        hP.gameNameWithVariation !== ee && ee !== (0, MP.Qb)(ee) && fe((0, pe.y)(hP.gameNameWithVariation), {
           replace: !0
         })
-      }), [ED.gameNameWithVariation, zD.gameNameWithVariation, VO]);
-      const PD = (0, yD.m)({
+      }), [hP.gameNameWithVariation, RP.gameNameWithVariation, fe]);
+      const uP = (0, JP.o)({
         kind: "play",
-        gameNameWithVariation: ED.gameNameWithVariation,
+        gameNameWithVariation: hP.gameNameWithVariation,
         lobbyName: null
       });
-      var CD;
-      CD = zD.gameNameWithVariation, (0, XO.useEffect)((() => (iD.b.setViewingGame(CD), () => {
-        iD.b.setViewingGame(null)
-      })), [CD]);
-      const [ZD, KD] = (0, XO.useState)(""), jD = XO.useRef(null), [YD, ND] = (0, XO.useState)(), lD = (0, DD.m)(ED.gameNameWithVariation), qD = (0, XO.useMemo)((() => lD ? null : (0, WD.l)(ED.gameNameWithVariation, hO, dO)), [lD, ED.gameNameWithVariation, hO, dO]), [rD, cD] = (0, XO.useState)(!1), [JD, BD] = (0, XO.useState)(null), [mD, FD] = (0, XO.useState)((() => lO ? (0, WD.h)(lO, dO) : WD.e)), tD = null !== qD && void 0 !== qD ? qD : mD, [oD] = (0, XO.useState)(tD === WD.e), vD = (0, HO.h)(tD.backgroundImage, {
+      var HP;
+      HP = RP.gameNameWithVariation, (0, He.useEffect)((() => {
+        if (!vP.d.has(HP)) return pP.d.setViewingGame(HP), () => {
+          pP.d.setViewingGame(null)
+        }
+      }), [HP]);
+      const [SP, ZP] = (0, He.useState)(""), kP = He.useRef(null), [AP, wP] = (0, He.useState)(), EP = (0, NP.h)(hP.gameNameWithVariation), oP = (0, He.useMemo)((() => EP ? null : (0, nP.h)(hP.gameNameWithVariation, Ee, we)), [EP, hP.gameNameWithVariation, Ee, we]), [GP, rP] = (0, He.useState)(!1), [BP, CP] = (0, He.useState)(null), [fP, IP] = (0, He.useState)((() => Ue ? (0, nP.f)(Ue, we) : nP.d)), iP = null !== oP && void 0 !== oP ? oP : fP, [OP] = (0, He.useState)(iP === nP.d), cP = (0, ye.f)(iP.backgroundImage, {
         keepPrevious: !0,
         decode: !0
       }), {
-        recentlyPlayedPublicLobbies: VD,
-        recentlyPlayedCustomLobbies: bD
-      } = (0, XO.useMemo)((() => (0, WD.t)(ED.gameNameWithVariation, FO, tD.showWorldsInsteadOfCustomLobbies, tD.canCreateCustomLobbies)), [ED.gameNameWithVariation, FO, tD.showWorldsInsteadOfCustomLobbies, tD.canCreateCustomLobbies]), [GD, nD] = (0, XO.useState)(!0), [OM, DM] = (0, XO.useState)([]), [MM, TM] = (0, XO.useState)(null), [SM, HM] = (0, XO.useState)("explore"), IM = (0, XO.useRef)(!1), uM = (0, XO.useCallback)((OO => {
-        (0, pO.unstable_batchedUpdates)((() => {
-          ND(OO), FD((DO => ({
-            ...(0, WD.h)(OO, dO),
-            isFavourite: DO.isFavourite
+        recentlyPlayedPublicLobbies: aP,
+        recentlyPlayedCustomLobbies: bP
+      } = (0, He.useMemo)((() => (0, nP.n)(hP.gameNameWithVariation, Ce, iP.showWorldsInsteadOfCustomLobbies, iP.canCreateCustomLobbies)), [hP.gameNameWithVariation, Ce, iP.showWorldsInsteadOfCustomLobbies, iP.canCreateCustomLobbies]), [eN, PN] = (0, He.useState)(!0), [NN, MN] = (0, He.useState)([]), [qN, yN] = (0, He.useState)(null), [YN, tN] = (0, He.useState)("explore"), lN = (0, He.useRef)(!1), sN = (0, He.useCallback)((ee => {
+        (0, Xe.unstable_batchedUpdates)((() => {
+          wP(ee), IP((Pe => ({
+            ...(0, nP.f)(ee, we),
+            isFavourite: Pe.isFavourite
           })))
         }))
-      }), [dO]);
-      (0, XO.useEffect)((() => {
-        null === uD.e.get("gameEntrySource") && (0, uD.l)("gameInformationPageDirect")
+      }), [we]);
+      (0, He.useEffect)((() => {
+        null === lP.d.get("gameEntrySource") && (0, lP.l)("gameInformationPageDirect")
       }), []);
-      const kM = (0, XO.useRef)(null);
-      (0, XO.useEffect)((() => {
-        const OO = OO => {
-            kM.current = OO.target instanceof Element ? OO.target.closest("a, button") : null
+      const QN = (0, He.useRef)(null);
+      (0, He.useEffect)((() => {
+        const ee = ee => {
+            QN.current = ee.target instanceof Element ? ee.target.closest("a, button") : null
           },
-          DO = OO => {
-            "Tab" === OO.key && (kM.current = null)
+          Pe = ee => {
+            "Tab" === ee.key && (QN.current = null)
           };
-        return document.addEventListener("pointerdown", OO, !0), document.addEventListener("keydown", DO, !0), () => {
-          document.removeEventListener("pointerdown", OO, !0), document.removeEventListener("keydown", DO, !0)
+        return document.addEventListener("pointerdown", ee, !0), document.addEventListener("keydown", Pe, !0), () => {
+          document.removeEventListener("pointerdown", ee, !0), document.removeEventListener("keydown", Pe, !0)
         }
-      }), []), (0, UO.d)("Enter", (OO => {
-        const DO = OO.target instanceof Element ? OO.target : null;
-        if (OO.defaultPrevented || null !== DO && void 0 !== DO && DO.closest("input, textarea, select")) return;
-        const MO = null === DO || void 0 === DO ? void 0 : DO.closest("a, button");
-        MO && MO !== kM.current || (OO.preventDefault(), wM())
-      })), (0, sO.e)((() => {
-        (0, yO.b)() ? (0, oO.navigateBackOr)(oO.navigateToHomePage) : (0, oO.navigateToHomePage)()
+      }), []), (0, Ze.d)("Enter", (ee => {
+        const Pe = ee.target instanceof Element ? ee.target : null;
+        if (ee.defaultPrevented || null !== Pe && void 0 !== Pe && Pe.closest("input, textarea, select")) return;
+        const Ne = null === Pe || void 0 === Pe ? void 0 : Pe.closest("a, button");
+        Ne && Ne !== QN.current || (ee.preventDefault(), SN())
+      })), (0, je.c)((() => {
+        (0, De.c)() ? (0, ie.navigateBackOr)(ie.navigateToHomePage) : (0, ie.navigateToHomePage)()
       }));
-      const aM = VD.length > 0 || bD.length > 0,
-        QM = VD[0],
-        LM = PD.asksLeader || !tD.useRejoinLastLobbyButton || 0 === VD.length,
-        gM = lD && null === tD.ownerSocialPreviewWithoutLocation,
-        zM = BO.getPlayerName() === (null === YD || void 0 === YD || null === (DO = YD.owner) || void 0 === DO ? void 0 : DO.name),
-        EM = null !== (MO = null === (IO = tD.badges.find((OO => "event" === OO.type))) || void 0 === IO ? void 0 : IO.event) && void 0 !== MO ? MO : null,
-        PM = LM ? zO.m : zO.f,
-        xM = function(OO, DO, MO, TO) {
-          const SO = void 0 === DO || MO ? null : TO("homePage:rejoinLobbyNumber", {
-            number: DO
+      const xN = aP.length > 0 || bP.length > 0,
+        RN = aP[0],
+        LN = uP.asksLeader || !iP.useRejoinLastLobbyButton || 0 === aP.length,
+        mN = EP && null === iP.ownerSocialPreviewWithoutLocation,
+        hN = oe.getPlayerName() === (null === AP || void 0 === AP || null === (Pe = AP.owner) || void 0 === Pe ? void 0 : Pe.name),
+        uN = oe.playerHasRank("developer") || oe.playerHasRank("admin") && hN ? (0, qP.e)(hP.gameNameWithVariation, !0) : null,
+        HN = null !== (Ne = null === (Ye = iP.badges.find((ee => "event" === ee.type))) || void 0 === Ye ? void 0 : Ye.event) && void 0 !== Ne ? Ne : null,
+        XN = LN ? Le.m : Le.e,
+        dN = function(ee, Pe, Ne, Me) {
+          const qe = void 0 === Pe || Ne ? null : Me("homePage:rejoinLobbyNumber", {
+            number: Pe
           });
-          return OO.length > 0 ? {
-            target: OO,
-            label: TO("general:join"),
-            reserveLabel: SO
+          return ee.length > 0 ? {
+            target: ee,
+            label: Me("general:join"),
+            reserveLabel: qe
           } : {
-            target: DO,
-            label: null !== SO && void 0 !== SO ? SO : TO("general:join"),
+            target: Pe,
+            label: null !== qe && void 0 !== qe ? qe : Me("general:join"),
             reserveLabel: null
           }
-        }(ZD, QM, !LM, dO),
-        XM = (0, iO.jsx)(gO.d, {
-          tooltipInner: (0, iO.jsx)("div", {
-            children: dO("homePage:quickPlayInfo")
+        }(SP, RN, !LN, we),
+        VN = (0, Je.jsx)(Re.i, {
+          tooltipInner: (0, Je.jsx)("div", {
+            children: we("homePage:quickPlayInfo")
           }),
           hoverOnly: !0,
-          children: (0, iO.jsx)(PM, {
+          children: (0, Je.jsx)(XN, {
             className: "GameInformationButton",
-            padDefaultFocus: LM,
-            disabled: PD.requested,
+            padDefaultFocus: LN,
+            disabled: uP.requested,
             onClick: () => {
-              wM()
+              SN()
             },
-            children: (0, iO.jsxs)("div", {
+            children: (0, Je.jsxs)("div", {
               className: "GameInformationButtonInner",
-              children: [LM && !PD.requested && (0, iO.jsxs)(iO.Fragment, {
-                children: [(0, iO.jsx)(rO.b, {
+              children: [LN && !uP.requested && (0, Je.jsxs)(Je.Fragment, {
+                children: [(0, Je.jsx)(ge.b, {
                   name: "play"
                 }), " "]
-              }), (0, yD.d)(dO, PD, "homePage:quickPlay")]
+              }), (0, JP.b)(we, uP, "homePage:quickPlay")]
             })
           })
         });
-      (0, XO.useEffect)((() => {
-        if (!lD || mO) return;
-        let OO = !0;
-        const DO = (0, DD.w)(ED.gameNameWithVariation);
-        return JO.d.getGame(BO, DO).then((DO => {
-          OO && (DO.takenDown ? BD({
-            ownGame: DO
-          }) : uM(DO))
-        })).catch((DO => {
-          const MO = null !== (0, JO.j)(DO);
-          MO || console.error("Failed to get Custom Game information", DO), OO && (MO ? BD({
+      (0, He.useEffect)((() => {
+        if (!EP || Be) return;
+        let ee = !0;
+        const Pe = (0, NP.w)(hP.gameNameWithVariation);
+        return re.c.getGame(oe, Pe).then((Pe => {
+          ee && (Pe.takenDown ? CP({
+            ownGame: Pe
+          }) : sN(Pe))
+        })).catch((Pe => {
+          const Ne = null !== (0, re.i)(Pe);
+          Ne || console.error("Failed to get Custom Game information", Pe), ee && (Ne ? CP({
             ownGame: null
-          }) : (0, oO.navigateToHomePage)())
-        })), JO.d.getFavouriteGames(BO).then((MO => {
-          OO && FD((OO => ({
-            ...OO,
-            isFavourite: MO.includes(DO)
+          }) : (0, ie.navigateToHomePage)())
+        })), re.c.getFavouriteGames(oe).then((Ne => {
+          ee && IP((ee => ({
+            ...ee,
+            isFavourite: Ne.includes(Pe)
           })))
-        })).catch((DO => {
-          console.error("Failed to get favourite games", DO), OO && cD(!0)
+        })).catch((Pe => {
+          console.error("Failed to get favourite games", Pe), ee && rP(!0)
         })), () => {
-          OO = !1
+          ee = !1
         }
-      }), [lD, mO, ED.gameNameWithVariation, uM, BO]), (0, XO.useEffect)((() => {
-        null !== JD && dD(dO, JD.ownGame)
-      }), [JD, dO]);
-      const pM = !lD && null === qD;
+      }), [EP, Be, hP.gameNameWithVariation, sN, oe]), (0, He.useEffect)((() => {
+        null !== BP && TP(we, BP.ownGame)
+      }), [BP, we]);
+      const FN = !EP && null === oP;
 
-      function wM(OO) {
-        (0, yD.j)(ED.gameNameWithVariation, null !== OO && void 0 !== OO ? OO : null, "game_page", void 0 !== OO) || function(OO) {
-          (0, eD.d)();
-          const DO = void 0 === OO ? (0, ID.f)() : null;
-          VO(null !== DO && void 0 !== DO ? DO : (0, CO.b)(ED.gameNameWithVariation, OO))
-        }(OO)
-      }(0, XO.useEffect)((() => {
-        pM && (0, oO.navigateToHomePage)()
-      }), [pM]), (0, XO.useEffect)((() => {
-        if (!1 === tD.canCreateCustomLobbies) return;
-        let OO = !0;
-        return null !== tD.showWorldsInsteadOfCustomLobbies && !1 === mO && (nD(!0), JO.d.getFavouriteLobbies(BO).then((OO => {
-          TM(OO)
-        })), JO.d.getOpenCustomLobbies(BO, {
-          gameNameWithVariation: tD.showWorldsInsteadOfCustomLobbies ? "classic" : ED.gameNameWithVariation,
-          onlyOwnedLobbies: "owned" === SM,
-          onlyFavouriteLobbies: "favourite" === SM
-        }).then((DO => {
-          OO && (0, pO.unstable_batchedUpdates)((() => {
-            DM(DO), nD(!1)
+      function SN(ee) {
+        (0, JP.l)(hP.gameNameWithVariation, null !== ee && void 0 !== ee ? ee : null, "game_page", void 0 !== ee) || function(ee) {
+          (0, DP.g)();
+          const Pe = void 0 === ee ? (0, tP.l)() : null;
+          fe(null !== Pe && void 0 !== Pe ? Pe : (0, Ve.c)(hP.gameNameWithVariation, ee))
+        }(ee)
+      }(0, He.useEffect)((() => {
+        FN && (0, ie.navigateToHomePage)()
+      }), [FN]), (0, He.useEffect)((() => {
+        if (!1 === iP.canCreateCustomLobbies) return;
+        let ee = !0;
+        return null !== iP.showWorldsInsteadOfCustomLobbies && !1 === Be && (PN(!0), re.c.getFavouriteLobbies(oe).then((ee => {
+          yN(ee)
+        })), re.c.getOpenCustomLobbies(oe, {
+          gameNameWithVariation: iP.showWorldsInsteadOfCustomLobbies ? "classic" : hP.gameNameWithVariation,
+          onlyOwnedLobbies: "owned" === YN,
+          onlyFavouriteLobbies: "favourite" === YN
+        }).then((Pe => {
+          ee && (0, Xe.unstable_batchedUpdates)((() => {
+            MN(Pe), PN(!1)
           }))
-        })).catch((DO => {
-          console.error("Failed to get open custom lobbies", DO), OO && nD(!1)
+        })).catch((Pe => {
+          console.error("Failed to get open custom lobbies", Pe), ee && PN(!1)
         }))), () => {
-          OO = !1
+          ee = !1
         }
-      }), [mO, ED, SM, tD.showWorldsInsteadOfCustomLobbies, tD.canCreateCustomLobbies, BO]);
-      const CM = (0, XO.useCallback)((async OO => {
+      }), [Be, hP, YN, iP.showWorldsInsteadOfCustomLobbies, iP.canCreateCustomLobbies, oe]);
+      const ZN = (0, He.useCallback)((async ee => {
           try {
-            if (!MM) return;
-            MM.includes(OO) ? (JO.d.unfavouriteLobby(BO, OO), TM(MM.filter((DO => DO !== OO)))) : (JO.d.favouriteLobby(BO, OO).catch((OO => {
-              console.error("Failed to favourite lobby", OO)
-            })), TM([...MM, OO]))
-          } catch (DO) {
-            console.error("Failed to like lobby", DO)
+            if (!qN) return;
+            qN.includes(ee) ? (re.c.unfavouriteLobby(oe, ee), yN(qN.filter((Pe => Pe !== ee)))) : (re.c.favouriteLobby(oe, ee).catch((ee => {
+              console.error("Failed to favourite lobby", ee)
+            })), yN([...qN, ee]))
+          } catch (Pe) {
+            console.error("Failed to like lobby", Pe)
           }
-        }), [BO, MM]),
-        ZM = (null === YD || void 0 === YD ? void 0 : YD.schematicId) === (0, DD.w)(zD.gameNameWithVariation) ? YD : null,
-        KM = ZM && (0, WO.F)(zD.gameNameWithVariation, (OO => dO(OO)), ZM);
-      (0, vO.d)(ZM && (0, WO.A)(zD.gameNameWithVariation, ZM));
-      const UM = cO.featureFlags.canUseCustomLobbies && !0 === tD.canCreateCustomLobbies;
-      (0, XO.useEffect)((() => {
-        UM && (0, GO.f)()
-      }), [UM]);
-      const sM = (0, iO.jsx)("div", {
+        }), [oe, qN]),
+        jN = (null === AP || void 0 === AP ? void 0 : AP.schematicId) === (0, NP.w)(RP.gameNameWithVariation) ? AP : null,
+        KN = jN && (0, pe.H)(RP.gameNameWithVariation, (ee => we(ee)), jN);
+      (0, Oe.h)(jN && (0, pe.y)(RP.gameNameWithVariation, jN));
+      const zN = Ge.featureFlags.canUseCustomLobbies && !0 === iP.canCreateCustomLobbies;
+      (0, He.useEffect)((() => {
+        zN && (0, be.l)()
+      }), [zN]);
+      const WN = (0, Je.jsx)("div", {
         className: "GameInformationPageContentAnchor",
-        children: (0, iO.jsx)(qO, {
-          gameNameWithVariation: ED.gameNameWithVariation
+        children: (0, Je.jsx)(Te, {
+          gameNameWithVariation: hP.gameNameWithVariation
         })
       });
-      return (0, iO.jsx)(iO.Fragment, {
-        children: (0, iO.jsxs)("article", {
-          className: PO()("GameInformation", {
-            GameInformationFadeIn: oD,
-            GameInformationReleaseCountdown: "releaseCountdown" === (null === (uO = tD.countdownInformation) || void 0 === uO ? void 0 : uO.type)
+      return (0, Je.jsx)(Je.Fragment, {
+        children: (0, Je.jsxs)("article", {
+          className: he()("GameInformation", {
+            GameInformationFadeIn: OP,
+            GameInformationReleaseCountdown: "releaseCountdown" === (null === (te = iP.countdownInformation) || void 0 === te ? void 0 : te.type)
           }),
-          children: [KM && (0, iO.jsx)(ZO.c, {
-            meta: KM
-          }), (0, iO.jsx)(pD.e, {
+          children: [KN && (0, Je.jsx)(Fe.b, {
+            meta: KN
+          }), (0, Je.jsx)(VP.c, {
             inPage: !0
-          }), (0, iO.jsxs)("div", {
+          }), (0, Je.jsxs)("div", {
             className: "GameInformationInner",
-            children: [(0, iO.jsxs)("div", {
+            children: [(0, Je.jsxs)("div", {
               className: "GameInformationTop",
-              children: [(0, iO.jsxs)("div", {
+              children: [(0, Je.jsxs)("div", {
                 className: "GameInformationTopBackgroundContainer",
-                children: [(0, iO.jsx)("div", {
+                children: [(0, Je.jsx)("div", {
                   className: "GameInformationTopBackgroundColor"
-                }), (0, iO.jsx)("div", {
-                  className: PO()("GameInformationTopBackgroundImage", kO.i),
-                  style: (0, kO.e)(vD),
-                  children: (0, iO.jsx)(kO.d, {
-                    image: vD
+                }), (0, Je.jsx)("div", {
+                  className: he()("GameInformationTopBackgroundImage", le.e),
+                  style: (0, le.c)(cP),
+                  children: (0, Je.jsx)(le.b, {
+                    image: cP
                   })
                 })]
-              }), (0, iO.jsxs)("div", {
+              }), (0, Je.jsxs)("div", {
                 className: "GameInformationTopLeft",
-                children: [(0, iO.jsx)(XD.d, {
+                children: [(0, Je.jsx)(dP.b, {
                   gamePage: !0
-                }), (0, iO.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "GameInformationTopLeftBody",
-                  children: [(0, iO.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "GameInformationHeader",
-                    children: [(0, iO.jsxs)("div", {
-                      className: PO()("GameInformationHeaderTagList", {
-                        GameInformationHeaderTagListPending: gM
+                    children: [(0, Je.jsxs)("div", {
+                      className: he()("GameInformationHeaderTagList", {
+                        GameInformationHeaderTagListPending: mN
                       }),
-                      children: [tD.badges.map((OO => (0, iO.jsx)(TO.b, {
+                      children: [iP.badges.map((ee => (0, Je.jsx)(Me.e, {
                         level: 3,
                         surface: "page",
-                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${OO.type}`,
-                        children: (0, iO.jsx)(jO.c, {
-                          badge: OO
+                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${ee.type}`,
+                        children: (0, Je.jsx)(We.d, {
+                          badge: ee
                         })
-                      }, OO.type))), lD && (0, iO.jsx)(TO.b, {
+                      }, ee.type))), EP && (0, Je.jsx)(Me.e, {
                         level: 3,
                         surface: "page",
                         className: "GameInformationHeaderTag playerCrafted AnimFadeInScaleUp",
-                        children: (0, iO.jsx)(RO.d, {
-                          text: (0, SO.xb)({
+                        children: (0, Je.jsx)(ze.b, {
+                          text: (0, qe.cb)({
                             type: "playerCrafted"
                           })
                         })
-                      }), tD.category && (0, iO.jsx)(TO.b, {
+                      }), iP.category && (0, Je.jsx)(Me.e, {
                         level: 3,
                         surface: "page",
                         className: "GameInformationHeaderTag CustomGameCategory AnimFadeInScaleUp",
-                        children: (0, iO.jsx)(RO.d, {
+                        children: (0, Je.jsx)(ze.b, {
                           text: [{
-                            str: (0, SO.zb)(tD.category).toUpperCase()
+                            str: (0, qe.gb)(iP.category).toUpperCase()
                           }]
                         })
-                      }), null !== tD.ccu && (0, iO.jsxs)(TO.b, {
+                      }), null !== iP.ccu && (0, Je.jsxs)(Me.e, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipCcu AnimFadeIn",
-                        children: [(0, iO.jsx)(rO.b, {
+                        children: [(0, Je.jsx)(ge.b, {
                           name: "user"
-                        }), (0, LD.M)(tD.ccu), " online"]
-                      }), null !== tD.ownerSocialPreviewWithoutLocation && (0, iO.jsxs)(TO.b, {
+                        }), (0, LP.I)(iP.ccu), " online"]
+                      }), null !== iP.ownerSocialPreviewWithoutLocation && (0, Je.jsxs)(Me.e, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipOwner AnimFadeIn",
-                        children: [(0, iO.jsx)("span", {
+                        children: [(0, Je.jsx)("span", {
                           children: "Made by"
-                        }), (0, iO.jsx)(nO.h, {
+                        }), (0, Je.jsx)(eP.f, {
                           playerSocialPreview: {
-                            ...tD.ownerSocialPreviewWithoutLocation,
+                            ...iP.ownerSocialPreviewWithoutLocation,
                             location: {
                               status: "offline"
                             }
@@ -987,435 +993,435 @@ export const modules = {
                           showLocation: !1,
                           linkToProfile: !0
                         })]
-                      }), gM && (0, iO.jsxs)(TO.b, {
+                      }), mN && (0, Je.jsxs)(Me.e, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipOwner",
-                        children: [(0, iO.jsx)("span", {
+                        children: [(0, Je.jsx)("span", {
                           children: "Made by"
-                        }), (0, iO.jsx)("div", {
+                        }), (0, Je.jsx)("div", {
                           className: "CustomGameChipOwnerPlaceholder"
                         })]
-                      }), null !== tD.favourites && (null !== tD.isFavourite || lD && !rD) && (0, iO.jsx)(zO.y, {
+                      }), null !== iP.favourites && (null !== iP.isFavourite || EP && !GP) && (0, Je.jsx)(Le.x, {
                         onClick: () => {
                           ! function() {
-                            if (!0 !== IM.current && (IM.current = !0, null !== tD.isFavourite)) {
-                              const OO = (0, DD.w)(ED.gameNameWithVariation);
-                              let DO;
-                              tD.isFavourite ? (DO = -1, JO.d.unfavouriteGame(BO, OO).catch((OO => {
-                                console.error("Failed to get unfavourite game", OO)
+                            if (!0 !== lN.current && (lN.current = !0, null !== iP.isFavourite)) {
+                              const ee = (0, NP.w)(hP.gameNameWithVariation);
+                              let Pe;
+                              iP.isFavourite ? (Pe = -1, re.c.unfavouriteGame(oe, ee).catch((ee => {
+                                console.error("Failed to get unfavourite game", ee)
                               })).finally((() => {
-                                IM.current = !1
-                              }))) : (DO = 1, JO.d.favouriteGame(BO, OO).catch((OO => {
-                                console.error("Failed to get favourite game", OO)
+                                lN.current = !1
+                              }))) : (Pe = 1, re.c.favouriteGame(oe, ee).catch((ee => {
+                                console.error("Failed to get favourite game", ee)
                               })).finally((() => {
-                                IM.current = !1
-                              }))), FD((OO => ({
-                                ...OO,
-                                isFavourite: !OO.isFavourite
-                              }))), FD((OO => ({
-                                ...OO,
-                                favourites: OO.favourites + DO
+                                lN.current = !1
+                              }))), IP((ee => ({
+                                ...ee,
+                                isFavourite: !ee.isFavourite
+                              }))), IP((ee => ({
+                                ...ee,
+                                favourites: ee.favourites + Pe
                               })))
                             }
                           }()
                         },
-                        isLiked: null !== (QO = tD.isFavourite) && void 0 !== QO && QO,
-                        disabled: null === tD.isFavourite,
-                        className: PO()("CustomGameChip AnimFadeIn", {
-                          CustomGameChipPending: null === tD.isFavourite
+                        isLiked: null !== (Qe = iP.isFavourite) && void 0 !== Qe && Qe,
+                        disabled: null === iP.isFavourite,
+                        className: he()("CustomGameChip AnimFadeIn", {
+                          CustomGameChipPending: null === iP.isFavourite
                         })
-                      }, null === tD.isFavourite ? "pending" : "known"), lD && !gM && cO.featureFlags.useSocialFeatures && !zM && (0, iO.jsx)(sD.c, {
+                      }, null === iP.isFavourite ? "pending" : "known"), EP && !mN && Ge.featureFlags.useSocialFeatures && !hN && (0, Je.jsx)(KP.e, {
                         targetType: "customGame",
-                        targetId: (0, DD.w)(ED.gameNameWithVariation),
+                        targetId: (0, NP.w)(hP.gameNameWithVariation),
                         className: "CustomGameChip AnimFadeIn"
-                      }), (BO.playerHasRank("developer") || BO.playerHasRank("admin") && zM) && (0, iO.jsxs)(zO.m, {
+                      }), uN && (EP || (0, QP.f)(uN)) && (0, Je.jsxs)(Le.m, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          VO((0, SD.r)((0, TD.i)(ED.gameNameWithVariation, !0)))
+                          fe((0, yP.s)(uN))
                         },
-                        children: [(0, iO.jsx)(rO.b, {
+                        children: [(0, Je.jsx)(ge.b, {
                           name: "star-christmas"
-                        }), " ", dO("studio:viewInStudio")]
-                      }), lD && BO.playerHasRank("developer") && (0, iO.jsxs)(zO.f, {
+                        }), " ", we("studio:viewInStudio")]
+                      }), EP && oe.playerHasRank("developer") && (0, Je.jsxs)(Le.e, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          (0, gD.d)({
-                            schematicId: (0, DD.w)(ED.gameNameWithVariation),
+                          (0, mP.d)({
+                            schematicId: (0, NP.w)(hP.gameNameWithVariation),
                             canOverride: !0
                           })
                         },
-                        children: [(0, iO.jsx)(rO.b, {
+                        children: [(0, Je.jsx)(ge.b, {
                           name: "circle-info"
                         }), " Approval Info"]
-                      }), lD && BO.playerHasRank("developer") && (0, iO.jsxs)(zO.f, {
+                      }), EP && oe.playerHasRank("developer") && (0, Je.jsxs)(Le.e, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          bO.NotificationProvider.showCustomPopup({
-                            body: () => (0, iO.jsx)(xD, {
-                              schematicId: (0, DD.w)(ED.gameNameWithVariation),
-                              gameName: tD.title
+                          ae.NotificationProvider.showCustomPopup({
+                            body: () => (0, Je.jsx)(XP, {
+                              schematicId: (0, NP.w)(hP.gameNameWithVariation),
+                              gameName: iP.title
                             }),
                             middleScreenPopupClassName: "FeaturedGamesPopup",
                             onClose: () => {},
                             unlockPointerKey: "featuredGamesPopup"
                           })
                         },
-                        children: [(0, iO.jsx)(rO.b, {
+                        children: [(0, Je.jsx)(ge.b, {
                           name: "star"
                         }), " Featured Games"]
-                      }), "updateCountdown" === (null === (EO = tD.countdownInformation) || void 0 === EO ? void 0 : EO.type) && (0, iO.jsxs)(TO.b, {
+                      }), "updateCountdown" === (null === (me = iP.countdownInformation) || void 0 === me ? void 0 : me.type) && (0, Je.jsxs)(Me.e, {
                         level: 3,
                         className: "CustomGameChip GameChipUpdateCountdown AnimFadeIn",
-                        children: [(0, iO.jsxs)("div", {
+                        children: [(0, Je.jsxs)("div", {
                           className: "GameChipUpdateCountdownTop",
-                          children: ["Update in ", (0, iO.jsx)(AO.e, {
-                            toTime: tD.countdownInformation.countdownToTime
+                          children: ["Update in ", (0, Je.jsx)(Ke.b, {
+                            toTime: iP.countdownInformation.countdownToTime
                           })]
-                        }), (0, iO.jsx)("div", {
+                        }), (0, Je.jsx)("div", {
                           className: "GameChipUpdateCountdownBottom",
-                          children: tD.countdownInformation.previewText
+                          children: iP.countdownInformation.previewText
                         })]
                       })]
-                    }, gM ? "pending" : "shown"), (0, iO.jsxs)("header", {
+                    }, mN ? "pending" : "shown"), (0, Je.jsxs)("header", {
                       className: "GameInformationTitle",
-                      children: [(0, iO.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "GameInformationTitleAndChips",
-                        children: (0, iO.jsxs)("h1", {
+                        children: (0, Je.jsxs)("h1", {
                           className: "GameInformationTitleText FullyFancyText",
-                          children: [tD.title, " ", tD.variationTitle && (null === (wO = aD.c[ED.gameNameWithVariation]) || void 0 === wO ? void 0 : wO.variationThumbnailUseBigRatio) && (0, iO.jsx)("span", {
+                          children: [iP.title, " ", iP.variationTitle && (null === (de = xP.d[hP.gameNameWithVariation]) || void 0 === de ? void 0 : de.variationThumbnailUseBigRatio) && (0, Je.jsx)("span", {
                             className: "GameInformationTitleVariation",
-                            children: tD.variationTitle
+                            children: iP.variationTitle
                           })]
                         })
-                      }), tD.listedVariations && tD.listedVariations.length > 1 && (0, iO.jsx)("div", {
-                        className: PO()("GameInformationVariationList", {
-                          GameInformationVariationListBig: null === (fO = aD.c[ED.gameNameWithVariation]) || void 0 === fO ? void 0 : fO.variationThumbnailUseBigRatio
+                      }), iP.listedVariations && iP.listedVariations.length > 1 && (0, Je.jsx)("div", {
+                        className: he()("GameInformationVariationList", {
+                          GameInformationVariationListBig: null === (Ae = xP.d[hP.gameNameWithVariation]) || void 0 === Ae ? void 0 : Ae.variationThumbnailUseBigRatio
                         }),
-                        children: tD.listedVariations.map((OO => {
-                          var DO, MO;
-                          return (0, iO.jsxs)(hD, {
-                            variation: OO,
-                            isSelected: ED.gameNameWithVariation === OO,
-                            children: [null !== hO && (0, iO.jsx)("div", {
+                        children: iP.listedVariations.map((ee => {
+                          var Pe, Ne;
+                          return (0, Je.jsxs)(gP, {
+                            variation: ee,
+                            isSelected: hP.gameNameWithVariation === ee,
+                            children: [null !== Ee && (0, Je.jsx)("div", {
                               className: "GameInformationVariationCCU AnimFadeIn",
-                              children: (0, iO.jsxs)("div", {
+                              children: (0, Je.jsxs)("div", {
                                 className: "GameInformationVariationCCUInner",
-                                children: [(0, iO.jsx)(rO.b, {
+                                children: [(0, Je.jsx)(ge.b, {
                                   name: "user"
-                                }), " ", (0, LD.M)(null !== (DO = hO[OO]) && void 0 !== DO ? DO : 0)]
+                                }), " ", (0, LP.I)(null !== (Pe = Ee[ee]) && void 0 !== Pe ? Pe : 0)]
                               })
-                            }), (0, iO.jsx)("div", {
+                            }), (0, Je.jsx)("div", {
                               className: "GameInformationVariationTitle SmallTextBold",
-                              children: dO(null !== (MO = aD.c[OO].variationTitle) && void 0 !== MO ? MO : aD.c[OO].title)
-                            }), (0, iO.jsx)("div", {
+                              children: we(null !== (Ne = xP.d[ee].variationTitle) && void 0 !== Ne ? Ne : xP.d[ee].title)
+                            }), (0, Je.jsx)("div", {
                               className: "ThumbnailBadgesContainer",
-                              children: (0, LO.filterBadges)(aD.c[OO].badges).map((OO => (0, iO.jsx)("div", {
-                                className: "ThumbnailBadgeContainer " + OO.type,
-                                children: (0, iO.jsx)("div", {
+                              children: (0, xe.filterBadges)(xP.d[ee].badges).map((ee => (0, Je.jsx)("div", {
+                                className: "ThumbnailBadgeContainer " + ee.type,
+                                children: (0, Je.jsx)("div", {
                                   className: "ThumbnailBadgeMain",
-                                  children: (0, iO.jsx)(jO.c, {
-                                    badge: OO
+                                  children: (0, Je.jsx)(We.d, {
+                                    badge: ee
                                   })
                                 })
-                              }, OO.type)))
+                              }, ee.type)))
                             })]
-                          }, OO)
+                          }, ee)
                         }))
                       })]
-                    }), tD.description && (0, iO.jsx)("p", {
+                    }), iP.description && (0, Je.jsx)("p", {
                       className: "GameInformationDescription",
-                      children: tD.description
+                      children: iP.description
                     })]
-                  }), (0, iO.jsxs)("div", {
+                  }), (0, Je.jsxs)("div", {
                     className: "GameInformationButtonRows",
-                    children: [(0, iO.jsxs)("div", {
+                    children: [(0, Je.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowPrimary",
-                      children: [!LM && (0, iO.jsx)(gO.d, {
-                        tooltipInner: (0, iO.jsx)("div", {
-                          children: dO("homePage:rejoinLobbyNumberInfo")
+                      children: [!LN && (0, Je.jsx)(Re.i, {
+                        tooltipInner: (0, Je.jsx)("div", {
+                          children: we("homePage:rejoinLobbyNumberInfo")
                         }),
                         hoverOnly: !0,
-                        children: (0, iO.jsx)(zO.m, {
+                        children: (0, Je.jsx)(Le.m, {
                           className: "GameInformationButton",
                           padDefaultFocus: !0,
                           onClick: () => {
-                            wM(QM)
+                            SN(RN)
                           },
-                          children: (0, iO.jsxs)("div", {
+                          children: (0, Je.jsxs)("div", {
                             className: "GameInformationButtonInner",
-                            children: [(0, iO.jsx)(rO.b, {
+                            children: [(0, Je.jsx)(ge.b, {
                               name: "play"
-                            }), " ", dO("homePage:rejoinLobbyNumber", {
-                              number: QM
+                            }), " ", we("homePage:rejoinLobbyNumber", {
+                              number: RN
                             })]
                           })
                         })
-                      }), LM && XM]
-                    }), (0, iO.jsxs)("div", {
+                      }), LN && VN]
+                    }), (0, Je.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowSecondary",
-                      children: [!LM && XM, (0, iO.jsxs)("div", {
+                      children: [!LN && VN, (0, Je.jsxs)("div", {
                         className: "JoinLobbyContainer",
-                        children: [(0, iO.jsx)(rO.b, {
+                        children: [(0, Je.jsx)(ge.b, {
                           name: "magnifying-glass",
                           className: "JoinLobbyInputIcon"
-                        }), (0, iO.jsx)(xO.b, {
+                        }), (0, Je.jsx)(ue.b, {
                           className: "JoinLobbyInput",
-                          placeholderText: dO("homePage:lobbyName"),
-                          maxLength: LD.L,
-                          domRef: jD,
-                          onValueChange: OO => {
-                            OO = (0, LD.nb)(OO), KD(OO)
+                          placeholderText: we("homePage:lobbyName"),
+                          maxLength: LP.G,
+                          domRef: kP,
+                          onValueChange: ee => {
+                            ee = (0, LP.fb)(ee), ZP(ee)
                           },
                           onEnter: () => {
-                            wM(xM.target)
+                            SN(dN.target)
                           }
-                        }), (0, iO.jsx)(zO.f, {
+                        }), (0, Je.jsx)(Le.e, {
                           className: "JoinLobbyButton",
                           onClick: () => {
-                            wM(xM.target)
+                            SN(dN.target)
                           },
-                          children: (0, iO.jsxs)("span", {
+                          children: (0, Je.jsxs)("span", {
                             className: "JoinLobbyButtonLabels",
-                            children: [(0, iO.jsx)("span", {
-                              children: xM.label
-                            }), null !== xM.reserveLabel && (0, iO.jsx)("span", {
+                            children: [(0, Je.jsx)("span", {
+                              children: dN.label
+                            }), null !== dN.reserveLabel && (0, Je.jsx)("span", {
                               className: "JoinLobbyButtonLabelReserve",
                               "aria-hidden": "true",
-                              children: xM.reserveLabel
+                              children: dN.reserveLabel
                             })]
                           })
                         })]
                       })]
-                    }), (0, iO.jsxs)("section", {
-                      className: PO()("LobbyCollection RecentLobbyCollection", {
-                        LobbyCollectionHidden: !aM
+                    }), (0, Je.jsxs)("section", {
+                      className: he()("LobbyCollection RecentLobbyCollection", {
+                        LobbyCollectionHidden: !xN
                       }),
-                      children: [(0, iO.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionHeader RecentLobbyCollectionHeader",
-                        children: (0, iO.jsxs)("div", {
+                        children: (0, Je.jsxs)("div", {
                           className: "LobbyCollectionTitle",
-                          children: [(0, iO.jsx)(rO.b, {
+                          children: [(0, Je.jsx)(ge.b, {
                             name: "clock-rotate-left"
-                          }), aM && (0, iO.jsx)("h2", {
+                          }), xN && (0, Je.jsx)("h2", {
                             className: "VisuallyHidden",
-                            children: dO("homePage:recentlyPlayedLobbies")
+                            children: we("homePage:recentlyPlayedLobbies")
                           })]
                         })
-                      }), (0, iO.jsx)(AD.e, {
-                        lobbyGroups: [VD, bD],
-                        onLobbyClick: OO => {
-                          wM(OO)
+                      }), (0, Je.jsx)(zP.e, {
+                        lobbyGroups: [aP, bP],
+                        onLobbyClick: ee => {
+                          SN(ee)
                         },
-                        keyPrefix: ED.gameNameWithVariation
+                        keyPrefix: hP.gameNameWithVariation
                       })]
                     })]
                   })]
                 })]
-              }), null !== EM && (0, iO.jsx)(YO, {
+              }), null !== HN && (0, Je.jsx)(ve, {
                 leaderboard: !0,
-                children: (0, iO.jsx)(eO.b, {
-                  eventName: EM,
-                  children: fD && !lD && (0, iO.jsx)(XO.Suspense, {
+                children: (0, Je.jsx)(ke.d, {
+                  eventName: HN,
+                  children: UP && !EP && (0, Je.jsx)(He.Suspense, {
                     fallback: null,
-                    children: (0, iO.jsx)(fD, {
-                      gameNameWithVariation: ED.gameNameWithVariation,
+                    children: (0, Je.jsx)(UP, {
+                      gameNameWithVariation: hP.gameNameWithVariation,
                       inEventPanel: !0
                     })
                   })
                 })
-              }), tD.description && (0, iO.jsx)("p", {
+              }), iP.description && (0, Je.jsx)("p", {
                 className: "GameInformationDescription GameInformationDescriptionBelow",
-                children: tD.description
-              }), fD && null === EM && !lD && (0, iO.jsx)(YO, {
+                children: iP.description
+              }), UP && null === HN && !EP && (0, Je.jsx)(ve, {
                 leaderboard: !1,
-                children: (0, iO.jsx)(XO.Suspense, {
+                children: (0, Je.jsx)(He.Suspense, {
                   fallback: null,
-                  children: (0, iO.jsx)(fD, {
-                    gameNameWithVariation: ED.gameNameWithVariation,
+                  children: (0, Je.jsx)(UP, {
+                    gameNameWithVariation: hP.gameNameWithVariation,
                     inEventPanel: !1
                   })
                 })
               })]
-            }), UM && (0, iO.jsx)("div", {
+            }), zN && (0, Je.jsx)("div", {
               className: "GameInformationBottom",
-              children: (0, iO.jsxs)("section", {
+              children: (0, Je.jsxs)("section", {
                 className: "LobbyCollection",
-                children: [(0, iO.jsxs)("div", {
-                  className: PO()("LobbyCollectionHeader", {
-                    SandboxWorldsLobbyCollectionHeader: !0 === tD.showWorldsInsteadOfCustomLobbies
+                children: [(0, Je.jsxs)("div", {
+                  className: he()("LobbyCollectionHeader", {
+                    SandboxWorldsLobbyCollectionHeader: !0 === iP.showWorldsInsteadOfCustomLobbies
                   }),
-                  children: [!0 === tD.showWorldsInsteadOfCustomLobbies && (0, iO.jsxs)("h2", {
+                  children: [!0 === iP.showWorldsInsteadOfCustomLobbies && (0, Je.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, iO.jsx)(rO.b, {
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "planet-ringed",
                       kit: "duotone"
-                    }), (0, iO.jsxs)("div", {
+                    }), (0, Je.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, iO.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), dO("game:worlds")]
+                      }), we("game:worlds")]
                     })]
-                  }), !1 === tD.showWorldsInsteadOfCustomLobbies && (0, iO.jsxs)("h2", {
+                  }), !1 === iP.showWorldsInsteadOfCustomLobbies && (0, Je.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, iO.jsx)(rO.b, {
+                    children: [(0, Je.jsx)(ge.b, {
                       name: "joystick"
-                    }), (0, iO.jsxs)("div", {
+                    }), (0, Je.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, iO.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), dO("homePage:customLobbies")]
+                      }), we("homePage:customLobbies")]
                     })]
-                  }), (0, iO.jsx)(zO.X, {
+                  }), (0, Je.jsx)(Le.Z, {
                     onClick: () => {
-                      HM("explore")
+                      tN("explore")
                     },
-                    active: "explore" === SM,
-                    children: dO("general:explore")
-                  }), (0, iO.jsx)(zO.X, {
+                    active: "explore" === YN,
+                    children: we("general:explore")
+                  }), (0, Je.jsx)(Le.Z, {
                     onClick: () => {
-                      HM("favourite")
+                      tN("favourite")
                     },
-                    active: "favourite" === SM,
-                    children: dO("homePage:favouriteLobbies")
-                  }), (0, iO.jsx)(zO.X, {
+                    active: "favourite" === YN,
+                    children: we("homePage:favouriteLobbies")
+                  }), (0, Je.jsx)(Le.Z, {
                     onClick: () => {
-                      HM("owned")
+                      tN("owned")
                     },
-                    active: "owned" === SM,
-                    children: dO("homePage:ownedLobbies")
+                    active: "owned" === YN,
+                    children: we("homePage:ownedLobbies")
                   })]
-                }), (0, iO.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "CustomLobbyList",
-                  children: [(0, iO.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "CustomLobbyListInner",
-                    children: [(0, iO.jsx)(wD.c, {
+                    children: [(0, Je.jsx)(FP.d, {
                       label: "Create",
-                      gameNameWithVariation: ED.gameNameWithVariation,
+                      gameNameWithVariation: hP.gameNameWithVariation,
                       onClick: () => {
-                        (0, GO.d)(ED.gameNameWithVariation)
+                        (0, be.h)(hP.gameNameWithVariation)
                       }
-                    }), !0 === GD && (0, iO.jsx)(wD.h, {}), !1 === GD && (0, iO.jsx)(UD, {
-                      customLobbies: OM,
-                      favouriteLobbies: MM,
-                      toggleLikeLobby: CM,
-                      showReport: cO.featureFlags.useSocialFeatures && "owned" !== SM
+                    }), !0 === eN && (0, Je.jsx)(FP.i, {}), !1 === eN && (0, Je.jsx)(jP, {
+                      customLobbies: NN,
+                      favouriteLobbies: qN,
+                      toggleLikeLobby: ZN,
+                      showReport: Ge.featureFlags.useSocialFeatures && "owned" !== YN
                     })]
-                  }), sM]
+                  }), WN]
                 })]
               })
             })]
-          }), !UM && sM]
+          }), !zN && WN]
         })
       })
     }
 
-    function hD(OO) {
+    function gP(ee) {
       let {
-        variation: DO,
-        isSelected: MO,
-        children: SO
-      } = OO;
-      const aO = aD.c[DO],
-        LO = (0, IO.l)(DO, (0, IO.m)(aO)),
-        gO = (0, HO.h)(LO),
-        zO = (0, uO.e)([(0, IO.i)(DO, (0, IO.d)(aO))]);
-      return (0, iO.jsxs)(TO.b, {
-        as: oO.LinkPreserveSearch,
+        variation: Pe,
+        isSelected: Ne,
+        children: qe
+      } = ee;
+      const se = xP.d[Pe],
+        xe = (0, Ye.l)(Pe, (0, Ye.p)(se)),
+        Re = (0, ye.f)(xe),
+        Le = (0, te.g)([(0, Ye.h)(Pe, (0, Ye.c)(se))]);
+      return (0, Je.jsxs)(Me.e, {
+        as: ie.LinkPreserveSearch,
         level: 3,
         surface: "raised",
-        to: (0, WO.A)(DO),
+        to: (0, pe.y)(Pe),
         replace: !0,
-        className: PO()("GameInformationVariation", kO.i, {
-          SelectedGameInformationVariation: MO
+        className: he()("GameInformationVariation", le.e, {
+          SelectedGameInformationVariation: Ne
         }),
-        onClick: OO => {
-          if (!(0, VO.e)(OO)) return;
-          const MO = (0, wO.o)(DO);
-          QO.g.setItem(MO, DO)
+        onClick: ee => {
+          if (!(0, ce.d)(ee)) return;
+          const Ne = (0, de.l)(Pe);
+          Qe.k.setItem(Ne, Pe)
         },
-        onMouseEnter: zO.start,
-        onMouseLeave: zO.cancel,
-        onFocus: zO.start,
-        onBlur: zO.cancel,
-        style: null !== gO.src ? {
-          "--variation-art": `url(${gO.src})`
+        onMouseEnter: Le.start,
+        onMouseLeave: Le.cancel,
+        onFocus: Le.start,
+        onBlur: Le.cancel,
+        style: null !== Re.src ? {
+          "--variation-art": `url(${Re.src})`
         } : void 0,
-        children: [(0, iO.jsx)(kO.d, {
-          image: gO
-        }), SO]
+        children: [(0, Je.jsx)(le.b, {
+          image: Re
+        }), qe]
       })
     }
   },
-  9494: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => wO
+  9626: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => de
     });
-    var TO = MO(63),
-      SO = MO(1940),
-      HO = MO(1989),
-      IO = MO(2951),
-      uO = MO(1410),
-      kO = MO(1951),
-      aO = MO(1812),
-      QO = MO(1844),
-      LO = MO(1348),
-      gO = MO.n(LO),
-      zO = MO(9492),
-      EO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1974),
+      ye = Ne(2006),
+      Ye = Ne(3036),
+      te = Ne(1458),
+      le = Ne(1982),
+      se = Ne(1847),
+      Qe = Ne(1874),
+      xe = Ne(1373),
+      Re = Ne.n(xe),
+      Le = Ne(9619),
+      me = Ne(1411);
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        info: DO,
-        className: MO
-      } = OO;
+        info: Pe,
+        className: Ne
+      } = ee;
       const {
-        statusText: TO,
-        rowText: SO
-      } = (0, zO.d)();
-      return (0, EO.jsxs)("div", {
-        className: gO()("GameApprovalInfoDetails", MO),
-        children: [(0, EO.jsxs)("div", {
-          className: gO()("GameApprovalInfoSummary", DO.overallPassed ? "Passed" : "Failed"),
-          children: [(0, EO.jsx)(QO.b, {
-            name: DO.overallPassed ? "circle-check" : "circle-xmark"
-          }), (0, EO.jsx)("span", {
-            children: TO(DO.status)
+        statusText: Me,
+        rowText: qe
+      } = (0, Le.g)();
+      return (0, me.jsxs)("div", {
+        className: Re()("GameApprovalInfoDetails", Ne),
+        children: [(0, me.jsxs)("div", {
+          className: Re()("GameApprovalInfoSummary", Pe.overallPassed ? "Passed" : "Failed"),
+          children: [(0, me.jsx)(Qe.b, {
+            name: Pe.overallPassed ? "circle-check" : "circle-xmark"
+          }), (0, me.jsx)("span", {
+            children: Me(Pe.status)
           })]
-        }), DO.rows.length > 0 && (0, EO.jsx)("div", {
+        }), Pe.rows.length > 0 && (0, me.jsx)("div", {
           className: "GameApprovalInfoRows",
-          children: DO.rows.map((OO => {
+          children: Pe.rows.map((ee => {
             const {
-              label: DO,
-              value: MO
-            } = SO(OO);
-            return (0, EO.jsxs)("div", {
-              className: gO()("GameApprovalInfoRow", OO.passed ? "Passed" : "Failed"),
-              children: [(0, EO.jsx)(QO.b, {
-                name: OO.passed ? "check" : "xmark"
-              }), (0, EO.jsxs)("div", {
+              label: Pe,
+              value: Ne
+            } = qe(ee);
+            return (0, me.jsxs)("div", {
+              className: Re()("GameApprovalInfoRow", ee.passed ? "Passed" : "Failed"),
+              children: [(0, me.jsx)(Qe.b, {
+                name: ee.passed ? "check" : "xmark"
+              }), (0, me.jsxs)("div", {
                 className: "GameApprovalInfoRowText",
-                children: [(0, EO.jsx)("div", {
+                children: [(0, me.jsx)("div", {
                   className: "GameApprovalInfoRowLabel",
-                  children: DO
-                }), null !== MO && (0, EO.jsx)("div", {
+                  children: Pe
+                }), null !== Ne && (0, me.jsx)("div", {
                   className: "GameApprovalInfoRowValue",
-                  children: MO
+                  children: Ne
                 })]
               })]
-            }, OO.kind)
+            }, ee.kind)
           }))
         })]
       })
     }
-    var xO = MO(1489),
-      XO = MO(1804),
-      pO = MO(1602);
+    var ue = Ne(1535),
+      He = Ne(1834),
+      Xe = Ne(1658);
 
-    function wO(OO) {
-      XO.NotificationProvider.showCustomPopup({
-        body: () => (0, EO.jsx)(CO, {
-          ...OO
+    function de(ee) {
+      He.NotificationProvider.showCustomPopup({
+        body: () => (0, me.jsx)(Ve, {
+          ...ee
         }),
         middleScreenPopupClassName: "ApprovalInfoPopup",
         onClose: () => {},
@@ -1423,93 +1429,93 @@ export const modules = {
       })
     }
 
-    function CO(OO) {
+    function Ve(ee) {
       let {
-        schematicId: DO,
-        canOverride: MO,
-        onApprovalChanged: LO
-      } = OO;
+        schematicId: Pe,
+        canOverride: Ne,
+        onApprovalChanged: xe
+      } = ee;
       const {
-        t: gO
-      } = (0, xO.E)(), {
-        userContext: zO
-      } = (0, uO.d)(), XO = (0, IO.b)(), [wO, CO] = (0, TO.useState)(null), [ZO, KO] = (0, TO.useState)(null), [UO, sO] = (0, TO.useState)(!1), AO = (0, TO.useCallback)((() => {
-        KO(null), HO.d.getGameApprovalInfo(zO, DO).then((OO => {
-          XO.current && CO(OO)
-        })).catch((OO => {
-          console.error("Failed to get game approval info", OO), XO.current && KO(gO("studio:approvalLoadFailed"))
+        t: Re
+      } = (0, ue.D)(), {
+        userContext: Le
+      } = (0, te.d)(), He = (0, Ye.d)(), [de, Ve] = (0, Me.useState)(null), [Fe, Se] = (0, Me.useState)(null), [Ze, je] = (0, Me.useState)(!1), Ke = (0, Me.useCallback)((() => {
+        Se(null), ye.c.getGameApprovalInfo(Le, Pe).then((ee => {
+          He.current && Ve(ee)
+        })).catch((ee => {
+          console.error("Failed to get game approval info", ee), He.current && Se(Re("studio:approvalLoadFailed"))
         }))
-      }), [zO, DO, XO, gO]);
-      (0, TO.useEffect)((() => {
-        AO()
-      }), [AO]);
-      const RO = OO => {
-        UO || (sO(!0), HO.d.setGameApproval(zO, DO, OO).then((() => {
-          null === LO || void 0 === LO || LO(), XO.current && AO()
-        })).catch((OO => {
-          console.error("Failed to set game approval", OO)
+      }), [Le, Pe, He, Re]);
+      (0, Me.useEffect)((() => {
+        Ke()
+      }), [Ke]);
+      const ze = ee => {
+        Ze || (je(!0), ye.c.setGameApproval(Le, Pe, ee).then((() => {
+          null === xe || void 0 === xe || xe(), He.current && Ke()
+        })).catch((ee => {
+          console.error("Failed to set game approval", ee)
         })).finally((() => {
-          XO.current && sO(!1)
+          He.current && je(!1)
         })))
       };
-      return (0, EO.jsxs)("div", {
+      return (0, me.jsxs)("div", {
         className: "ApprovalInfoPopupBody",
-        children: [(0, EO.jsx)(pO.b, {
+        children: [(0, me.jsx)(Xe.b, {
           role: "heading",
           "aria-level": 1,
-          children: gO("studio:approvalTitle")
-        }), !wO && !ZO && (0, EO.jsx)("div", {
+          children: Re("studio:approvalTitle")
+        }), !de && !Fe && (0, me.jsx)("div", {
           className: "ApprovalInfoPopupLoader",
-          children: (0, EO.jsx)(kO.c, {})
-        }), ZO && (0, EO.jsx)("div", {
+          children: (0, me.jsx)(le.b, {})
+        }), Fe && (0, me.jsx)("div", {
           className: "ApprovalInfoPopupError",
-          children: ZO
-        }), wO && (0, EO.jsxs)(EO.Fragment, {
-          children: [(0, EO.jsx)(PO, {
-            info: wO
-          }), MO && (0, EO.jsxs)("div", {
+          children: Fe
+        }), de && (0, me.jsxs)(me.Fragment, {
+          children: [(0, me.jsx)(he, {
+            info: de
+          }), Ne && (0, me.jsxs)("div", {
             className: "ApprovalInfoPopupActions",
-            children: [!0 !== wO.manualOverride && (0, EO.jsx)(aO.d, {
-              tooltipInner: (0, EO.jsx)("div", {
-                children: gO("studio:approvalApproveTooltip")
+            children: [!0 !== de.manualOverride && (0, me.jsx)(se.i, {
+              tooltipInner: (0, me.jsx)("div", {
+                children: Re("studio:approvalApproveTooltip")
               }),
-              children: (0, EO.jsxs)(SO.m, {
+              children: (0, me.jsxs)(qe.m, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  RO(!0)
+                  ze(!0)
                 },
-                disabled: UO,
-                children: [(0, EO.jsx)(QO.b, {
+                disabled: Ze,
+                children: [(0, me.jsx)(Qe.b, {
                   name: "check"
-                }), " ", gO("studio:approvalApprove")]
+                }), " ", Re("studio:approvalApprove")]
               })
-            }), !1 !== wO.manualOverride && (0, EO.jsx)(aO.d, {
-              tooltipInner: (0, EO.jsx)("div", {
-                children: gO("studio:approvalDenyTooltip")
+            }), !1 !== de.manualOverride && (0, me.jsx)(se.i, {
+              tooltipInner: (0, me.jsx)("div", {
+                children: Re("studio:approvalDenyTooltip")
               }),
-              children: (0, EO.jsxs)(SO.R, {
+              children: (0, me.jsxs)(qe.R, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  RO(!1)
+                  ze(!1)
                 },
-                disabled: UO,
-                children: [(0, EO.jsx)(QO.b, {
+                disabled: Ze,
+                children: [(0, me.jsx)(Qe.b, {
                   name: "xmark"
-                }), " ", gO("studio:approvalDeny")]
+                }), " ", Re("studio:approvalDeny")]
               })
-            }), null !== wO.manualOverride && (0, EO.jsx)(aO.d, {
-              tooltipInner: (0, EO.jsx)("div", {
-                children: gO("studio:approvalClearOverrideTooltip")
+            }), null !== de.manualOverride && (0, me.jsx)(se.i, {
+              tooltipInner: (0, me.jsx)("div", {
+                children: Re("studio:approvalClearOverrideTooltip")
               }),
-              children: (0, EO.jsxs)(SO.f, {
+              children: (0, me.jsxs)(qe.e, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  RO(null)
+                  ze(null)
                 },
-                disabled: UO,
-                children: [(0, EO.jsx)(QO.b, {
+                disabled: Ze,
+                children: [(0, me.jsx)(Qe.b, {
                   name: "arrows-rotate"
-                }), " ", gO("studio:approvalClearOverride")]
+                }), " ", Re("studio:approvalClearOverride")]
               })
             })]
           })]
@@ -1517,14 +1523,14 @@ export const modules = {
       })
     }
   },
-  9492: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      d: () => IO
+  9619: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      g: () => Ye
     });
-    var TO = MO(390),
-      SO = MO(1489);
-    const HO = {
+    var Me = Ne(459),
+      qe = Ne(1535);
+    const ye = {
       manuallyApproved: "studio:approvalStatusManuallyApproved",
       manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
       manuallyDenied: "studio:approvalStatusManuallyDenied",
@@ -1533,60 +1539,60 @@ export const modules = {
       notIndexed: "studio:approvalStatusNotIndexed"
     };
 
-    function IO() {
+    function Ye() {
       const {
-        t: OO,
-        selectedLanguage: DO
-      } = (0, SO.E)();
+        t: ee,
+        selectedLanguage: Pe
+      } = (0, qe.D)();
       return {
-        statusText: DO => OO(HO[DO]),
-        rowText: MO => {
-          const HO = (OO, MO) => (0, TO.ib)((0, SO.q)(DO.code, OO), 0, MO),
-            IO = (DO, MO) => null === MO ? DO : OO("studio:approvalWithMinDays", {
-              value: DO,
-              days: MO
+        statusText: Pe => ee(ye[Pe]),
+        rowText: Ne => {
+          const ye = (ee, Ne) => (0, Me.db)((0, qe.s)(Pe.code, ee), 0, Ne),
+            Ye = (Pe, Ne) => null === Ne ? Pe : ee("studio:approvalWithMinDays", {
+              value: Pe,
+              days: Ne
             });
-          switch (MO.kind) {
+          switch (Ne.kind) {
             case "ownerAccountAge": {
-              const DO = MO.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
+              const Pe = Ne.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
               return {
-                label: OO("studio:approvalAccountAgeLabel"),
-                value: IO(OO(DO, {
-                  age: HO(DO, MO.accountAgeMs)
-                }), MO.minAccountAgeDays)
+                label: ee("studio:approvalAccountAgeLabel"),
+                value: Ye(ee(Pe, {
+                  age: ye(Pe, Ne.accountAgeMs)
+                }), Ne.minAccountAgeDays)
               }
             }
             case "sinceUnbannedOrUnmuted":
               return {
-                label: OO("studio:approvalSinceUnbannedLabel"), value: IO(HO("studio:approvalSinceUnbannedLabel", MO.sinceMs), MO.minDays)
+                label: ee("studio:approvalSinceUnbannedLabel"), value: Ye(ye("studio:approvalSinceUnbannedLabel", Ne.sinceMs), Ne.minDays)
               };
             case "reportHold": {
               const {
-                detail: DO
-              } = MO;
-              if (null === DO) return {
-                label: OO("studio:approvalUnderInvestigation"),
+                detail: Pe
+              } = Ne;
+              if (null === Pe) return {
+                label: ee("studio:approvalUnderInvestigation"),
                 value: null
               };
-              const TO = DO.weightedReporters.toFixed(1),
-                SO = DO.threshold.toFixed(1),
-                IO = OO("studio:approvalReportHoldLabel", {
-                  hours: DO.windowHours
+              const Me = Pe.weightedReporters.toFixed(1),
+                qe = Pe.threshold.toFixed(1),
+                Ye = ee("studio:approvalReportHoldLabel", {
+                  hours: Pe.windowHours
                 });
-              if (null === DO.heldUntil) return {
-                label: IO,
-                value: OO("studio:approvalReportHoldValue", {
-                  weightedReporters: TO,
-                  threshold: SO
+              if (null === Pe.heldUntil) return {
+                label: Ye,
+                value: ee("studio:approvalReportHoldValue", {
+                  weightedReporters: Me,
+                  threshold: qe
                 })
               };
-              const uO = "studio:approvalReportHoldValueHeld";
+              const te = "studio:approvalReportHoldValueHeld";
               return {
-                label: IO,
-                value: OO(uO, {
-                  weightedReporters: TO,
-                  threshold: SO,
-                  time: HO(uO, DO.heldUntil - Date.now())
+                label: Ye,
+                value: ee(te, {
+                  weightedReporters: Me,
+                  threshold: qe,
+                  time: ye(te, Pe.heldUntil - Date.now())
                 })
               }
             }
@@ -1595,55 +1601,36 @@ export const modules = {
       }
     }
 
-    function uO(OO) {
-      return null === OO.manualOverride && OO.rows.some((OO => "reportHold" === OO.kind && !OO.passed))
+    function te(ee) {
+      return null === ee.manualOverride && ee.rows.some((ee => "reportHold" === ee.kind && !ee.passed))
     }
   },
-  13092: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  13201: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => he,
+      f: () => He,
+      h: () => ue,
+      l: () => de,
+      n: () => Xe,
+      q: () => Ve
     });
-    var TO = MO(63),
-      SO = MO(2136);
-
-    function HO() {
-      const [OO, DO] = (0, TO.useState)(!1);
-      return (0, TO.useLayoutEffect)((() => {
-        let OO = !0;
-        return (0, SO.d)().then((() => {
-          OO && DO(!0)
-        })), () => {
-          OO = !1
-        }
-      }), []), OO
-    }
-  },
-  13100: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => PO,
-      h: () => XO,
-      l: () => xO,
-      p: () => wO,
-      t: () => pO,
-      x: () => CO
-    });
-    var TO = MO(685),
-      SO = MO(372),
-      HO = MO(355),
-      IO = MO(13104),
-      uO = MO(390);
-    const kO = {
-      skyblock: [IO.b]
+    var Me = Ne(767),
+      qe = Ne(437),
+      ye = Ne(127),
+      Ye = Ne(13210),
+      te = Ne(459);
+    const le = {
+      skyblock: [Ye.e]
     };
-    var aO = MO(675),
-      QO = MO(111),
-      LO = MO(5038),
-      gO = MO(27),
-      zO = MO(2341),
-      EO = MO(3073);
-    const PO = {
+    var se = Ne(755),
+      Qe = Ne(124),
+      xe = Ne(5119),
+      Re = Ne(37),
+      Le = Ne(2398),
+      me = Ne(3123);
+    const he = {
       listedVariations: null,
-      backgroundImage: LO.q,
+      backgroundImage: xe.r,
       badges: [],
       category: null,
       title: null,
@@ -1659,237 +1646,237 @@ export const modules = {
       countdownInformation: null
     };
 
-    function xO(OO, DO, MO) {
-      var TO, SO;
-      const HO = QO.c[OO];
-      return (0, aO.B)(HO) ? null : {
-        listedVariations: wO(OO),
-        backgroundImage: (0, LO.l)(OO, (0, LO.d)(HO)),
-        badges: (0, zO.filterBadges)(HO.badges),
-        category: HO.type,
-        title: MO(HO.title),
-        variationTitle: HO.variationTitle ? MO(HO.variationTitle) : null,
-        description: MO(HO.description),
+    function ue(ee, Pe, Ne) {
+      var Me, qe;
+      const ye = Qe.d[ee];
+      return (0, se.B)(ye) ? null : {
+        listedVariations: de(ee),
+        backgroundImage: (0, xe.l)(ee, (0, xe.c)(ye)),
+        badges: (0, Le.filterBadges)(ye.badges),
+        category: ye.type,
+        title: Ne(ye.title),
+        variationTitle: ye.variationTitle ? Ne(ye.variationTitle) : null,
+        description: Ne(ye.description),
         ownerSocialPreviewWithoutLocation: null,
-        ccu: null !== DO ? null !== (TO = DO[OO]) && void 0 !== TO ? TO : 0 : null,
+        ccu: null !== Pe ? null !== (Me = Pe[ee]) && void 0 !== Me ? Me : 0 : null,
         favourites: null,
         isFavourite: null,
-        useRejoinLastLobbyButton: HO.useRejoinLastLobbyButton,
-        showWorldsInsteadOfCustomLobbies: HO.showWorldsInsteadOfCustomLobbies,
-        canCreateCustomLobbies: null === (SO = HO.canCreateCustomLobbies) || void 0 === SO || SO,
-        countdownInformation: (0, EO.k)(OO)
+        useRejoinLastLobbyButton: ye.useRejoinLastLobbyButton,
+        showWorldsInsteadOfCustomLobbies: ye.showWorldsInsteadOfCustomLobbies,
+        canCreateCustomLobbies: null === (qe = ye.canCreateCustomLobbies) || void 0 === qe || qe,
+        countdownInformation: (0, me.h)(ee)
       }
     }
 
-    function XO(OO, DO) {
-      const MO = QO.g[OO.schematicId];
+    function He(ee, Pe) {
+      const Ne = Qe.i[ee.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, LO.f)(OO, "large"),
+        backgroundImage: (0, xe.g)(ee, "large"),
         badges: [],
-        category: OO.gameCategory,
-        title: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.title) ? DO(MO.title) : OO.name,
+        category: ee.gameCategory,
+        title: void 0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.title) ? Pe(Ne.title) : ee.name,
         variationTitle: null,
-        description: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.description) ? DO(MO.description) : OO.description,
-        ownerSocialPreviewWithoutLocation: "owner" in OO ? OO.owner : null,
-        ccu: OO.ccu,
-        favourites: OO.favourites,
+        description: void 0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.description) ? Pe(Ne.description) : ee.description,
+        ownerSocialPreviewWithoutLocation: "owner" in ee ? ee.owner : null,
+        ccu: ee.ccu,
+        favourites: ee.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in OO ? OO.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in ee ? ee.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function pO(OO, DO, MO, HO) {
-      var IO;
-      const uO = OO => {
-          const MO = (0, TO.w)(OO),
-            SO = DO.find((DO => "custom" === DO.type ? DO.schematicId === MO : DO.gameNameWithVariation === OO));
-          return SO ? [...SO.recentLobbies] : []
+    function Xe(ee, Pe, Ne, ye) {
+      var Ye;
+      const te = ee => {
+          const Ne = (0, Me.w)(ee),
+            qe = Pe.find((Pe => "custom" === Pe.type ? Pe.schematicId === Ne : Pe.gameNameWithVariation === ee));
+          return qe ? [...qe.recentLobbies] : []
         },
-        kO = (0, zO.getRecentGameNameWithVariationLobbiesKey)(OO),
-        aO = null !== (IO = gO.g.getItem(kO)) && void 0 !== IO ? IO : [],
-        QO = [...uO(OO), ...aO],
-        LO = [];
-      for (const TO of QO)(0, SO.H)(TO) && !LO.includes(TO) && LO.push(TO);
-      let EO = QO;
-      if (MO) {
-        const OO = uO("classic_worlds"),
-          DO = QO.filter((DO => !OO.includes(DO)));
-        EO = [...OO, ...DO]
+        le = (0, Le.getRecentGameNameWithVariationLobbiesKey)(ee),
+        se = null !== (Ye = Re.k.getItem(le)) && void 0 !== Ye ? Ye : [],
+        Qe = [...te(ee), ...se],
+        xe = [];
+      for (const Me of Qe)(0, qe.z)(Me) && !xe.includes(Me) && xe.push(Me);
+      let me = Qe;
+      if (Ne) {
+        const ee = te("classic_worlds"),
+          Pe = Qe.filter((Pe => !ee.includes(Pe)));
+        me = [...ee, ...Pe]
       }
-      const PO = [],
-        xO = !1 === HO ? [] : EO;
-      for (const TO of xO)(0, SO.H)(TO) || PO.includes(TO) || PO.push(TO);
+      const he = [],
+        ue = !1 === ye ? [] : me;
+      for (const Me of ue)(0, qe.z)(Me) || he.includes(Me) || he.push(Me);
       return {
-        recentlyPlayedPublicLobbies: LO,
-        recentlyPlayedCustomLobbies: PO
+        recentlyPlayedPublicLobbies: xe,
+        recentlyPlayedCustomLobbies: he
       }
     }
 
-    function wO(OO) {
-      var DO, MO, TO;
-      return null !== (DO = null !== (MO = (0, HO.l)() ? function(OO) {
-        for (const [DO, MO] of Object.entries(kO)) {
-          const TO = [DO, ...MO.map((OO => (0, uO.Ub)(DO, OO)))];
-          if (TO.includes(OO)) return TO
+    function de(ee) {
+      var Pe, Ne, Me;
+      return null !== (Pe = null !== (Ne = (0, ye.j)() ? function(ee) {
+        for (const [Pe, Ne] of Object.entries(le)) {
+          const Me = [Pe, ...Ne.map((ee => (0, te.Nb)(Pe, ee)))];
+          if (Me.includes(ee)) return Me
         }
         return null
-      }(OO) : null) && void 0 !== MO ? MO : null === (TO = QO.c[OO]) || void 0 === TO ? void 0 : TO.listedVariations) && void 0 !== DO ? DO : null
+      }(ee) : null) && void 0 !== Ne ? Ne : null === (Me = Qe.d[ee]) || void 0 === Me ? void 0 : Me.listedVariations) && void 0 !== Pe ? Pe : null
     }
 
-    function CO(OO) {
-      var DO, MO;
-      const TO = wO(OO);
-      if (!TO || 0 === TO.length || TO.includes(OO)) return OO;
-      const SO = gO.g.getItem((0, EO.o)(OO));
-      return SO && TO.includes(SO) ? SO : null !== (DO = null === (MO = QO.c[OO]) || void 0 === MO ? void 0 : MO.defaultListedVariation) && void 0 !== DO ? DO : TO[0]
+    function Ve(ee) {
+      var Pe, Ne;
+      const Me = de(ee);
+      if (!Me || 0 === Me.length || Me.includes(ee)) return ee;
+      const qe = Re.k.getItem((0, me.l)(ee));
+      return qe && Me.includes(qe) ? qe : null !== (Pe = null === (Ne = Qe.d[ee]) || void 0 === Ne ? void 0 : Ne.defaultListedVariation) && void 0 !== Pe ? Pe : Me[0]
     }
   },
-  12886: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xO,
-      g: () => XO
+  12983: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => He
     });
-    var TO = MO(662),
-      SO = MO(861),
-      HO = MO(685),
-      IO = MO(1309),
-      uO = MO(372),
-      kO = MO(2601),
-      aO = MO(3073),
-      QO = MO(1989),
-      LO = MO(1804),
-      gO = MO(1415),
-      zO = MO(12880),
-      EO = MO(2005),
-      PO = MO(2028);
+    var Me = Ne(742),
+      qe = Ne(923),
+      ye = Ne(767),
+      Ye = Ne(1341),
+      te = Ne(437),
+      le = Ne(2640),
+      se = Ne(3123),
+      Qe = Ne(2006),
+      xe = Ne(1834),
+      Re = Ne(1464),
+      Le = Ne(12978),
+      me = Ne(2028),
+      he = Ne(2058);
 
-    function xO(OO, DO) {
-      const MO = !0 === DO.debugResult.gameRefused,
-        HO = MO || DO.code === TO.l.REQUEST_TO_MATCHMAKING ? (0, zO.l)(DO.message) : null;
-      if (null !== HO) return ZO(OO, OO((0, zO.r)(HO)), OO(zO.p[HO])), !0;
-      if (MO) return async function(OO) {
+    function ue(ee, Pe) {
+      const Ne = !0 === Pe.debugResult.gameRefused,
+        ye = Ne || Pe.code === Me.m.REQUEST_TO_MATCHMAKING ? (0, Le.h)(Pe.message) : null;
+      if (null !== ye) return Fe(ee, ee((0, Le.j)(ye)), ee(Le.i[ye])), !0;
+      if (Ne) return async function(ee) {
         const {
-          gameNameWithVariation: DO,
-          lobbyName: MO,
-          shownLobbyName: TO
-        } = kO.gameBridge.latest("connectedGame"), SO = "classic" === DO && (0, uO.C)(MO) ? TO : await (0, aO.i)(OO, DO, MO);
-        return "" !== SO ? OO("general:cantJoinGame", {
-          game: SO
-        }) : OO("general:cantJoinThisGame")
-      }(OO).then((MO => {
-        ZO(OO, MO, DO.message)
+          gameNameWithVariation: Pe,
+          lobbyName: Ne,
+          shownLobbyName: Me
+        } = le.gameBridge.latest("connectedGame"), qe = "classic" === Pe && (0, te.t)(Ne) ? Me : await (0, se.g)(ee, Pe, Ne);
+        return "" !== qe ? ee("general:cantJoinGame", {
+          game: qe
+        }) : ee("general:cantJoinThisGame")
+      }(ee).then((Ne => {
+        Fe(ee, Ne, Pe.message)
       })), !0;
       const {
-        joinFailure: IO
-      } = DO.debugResult, QO = "refused" === (null === IO || void 0 === IO ? void 0 : IO.at) ? IO.code : null;
-      return QO === SO.d.reviewLobbyEmpty.code ? (ZO(OO, OO("general:cantJoinThisGame"), SO.d.reviewLobbyEmpty.text), !0) : QO === SO.d.schematicNotPublished.code ? (async function(OO, DO) {
-        const MO = pO(),
-          TO = await CO(MO);
-        if (null === TO || TO.gamePublished || !await async function(OO) {
-            const DO = await gO.userContextManager.getCurrentUserContext();
-            return !DO.playerHasRank("developer") || DO.getPlayerName() === OO.owner.name
-          }(TO)) return void ZO(OO, OO("general:cantJoinThisGame"), DO);
-        await wO(OO, "rocket-launch", OO("studio:gameNotPublishedTitle", {
-          game: TO.name
-        }), OO("studio:publishInStudio"), MO)
-      }(OO, DO.message), !0) : (QO === SO.d.schematicBanned.code || QO === SO.d.customGameTakenDown.code) && (CO(pO()).then((DO => {
-        XO(OO, DO)
+        joinFailure: Ye
+      } = Pe.debugResult, Qe = "refused" === (null === Ye || void 0 === Ye ? void 0 : Ye.at) ? Ye.code : null;
+      return Qe === qe.c.reviewLobbyEmpty.code ? (Fe(ee, ee("general:cantJoinThisGame"), qe.c.reviewLobbyEmpty.text), !0) : Qe === qe.c.schematicNotPublished.code ? (async function(ee, Pe) {
+        const Ne = Xe(),
+          Me = await Ve(Ne);
+        if (null === Me || Me.gamePublished || !await async function(ee) {
+            const Pe = await Re.userContextManager.getCurrentUserContext();
+            return !Pe.playerHasRank("developer") || Pe.getPlayerName() === ee.owner.name
+          }(Me)) return void Fe(ee, ee("general:cantJoinThisGame"), Pe);
+        await de(ee, "rocket-launch", ee("studio:gameNotPublishedTitle", {
+          game: Me.name
+        }), ee("studio:publishInStudio"), Ne)
+      }(ee, Pe.message), !0) : (Qe === qe.c.schematicBanned.code || Qe === qe.c.customGameTakenDown.code) && (Ve(Xe()).then((Pe => {
+        He(ee, Pe)
       })), !0)
     }
 
-    function XO(OO, DO) {
-      !0 !== (null === DO || void 0 === DO ? void 0 : DO.takenDown) ? ZO(OO, OO("general:cantJoinThisGame"), SO.d.customGameTakenDown.text) : wO(OO, "lock", OO("studio:gameTakenDownTitle", {
-        game: DO.name
-      }), OO("studio:viewInStudio"), DO.schematicId)
+    function He(ee, Pe) {
+      !0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.takenDown) ? Fe(ee, ee("general:cantJoinThisGame"), qe.c.customGameTakenDown.text) : de(ee, "lock", ee("studio:gameTakenDownTitle", {
+        game: Pe.name
+      }), ee("studio:viewInStudio"), Pe.schematicId)
     }
 
-    function pO() {
-      return (0, HO.w)(kO.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function Xe() {
+      return (0, ye.w)(le.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function wO(OO, DO, MO, TO, SO) {
-      !0 === await LO.NotificationProvider.showPromptPopup({
-        icon: DO,
-        title: MO,
-        confirmText: TO,
-        cancelText: OO("general:cancel")
-      }).getResult() && (0, EO.navigatePreserveSearch)((0, PO.r)((0, IO.e)(SO), "manage"))
+    async function de(ee, Pe, Ne, Me, qe) {
+      !0 === await xe.NotificationProvider.showPromptPopup({
+        icon: Pe,
+        title: Ne,
+        confirmText: Me,
+        cancelText: ee("general:cancel")
+      }).getResult() && (0, me.navigatePreserveSearch)((0, he.s)((0, Ye.b)(qe), "manage"))
     }
-    async function CO(OO) {
+    async function Ve(ee) {
       try {
-        return await QO.d.getGame(await gO.userContextManager.getCurrentUserContext(), OO, !0)
-      } catch (DO) {
-        return (0, QO.f)(DO) || console.error(`Failed to get game ${OO}`, DO), null
+        return await Qe.c.getGame(await Re.userContextManager.getCurrentUserContext(), ee, !0)
+      } catch (Pe) {
+        return (0, Qe.e)(Pe) || console.error(`Failed to get game ${ee}`, Pe), null
       }
     }
 
-    function ZO(OO, DO, MO) {
-      LO.NotificationProvider.showPromptPopup({
+    function Fe(ee, Pe, Ne) {
+      xe.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: DO,
-        subtitle: MO,
-        confirmText: OO("general:ok"),
+        title: Pe,
+        subtitle: Ne,
+        confirmText: ee("general:ok"),
         cancelText: ""
       })
     }
   },
-  12880: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      f: () => kO,
-      g: () => IO,
-      j: () => QO,
-      l: () => LO,
-      p: () => zO,
-      r: () => gO
+  12978: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => le,
+      d: () => Ye,
+      g: () => Qe,
+      h: () => xe,
+      i: () => Le,
+      j: () => Re
     });
-    var TO = MO(861),
-      SO = MO(7078);
+    var Me = Ne(923),
+      qe = Ne(7145);
 
-    function HO(OO) {
-      return IO(OO) === TO.d.gameOrPluginOnPlayerAuthRejected.code
+    function ye(ee) {
+      return Ye(ee) === Me.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function IO(OO) {
-      return "object" === typeof OO && null !== OO ? OO.code : void 0
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const uO = new Set([TO.d.failedConnectionArgs.code, TO.d.failedConnectionArgs2.code, TO.d.failedConnectionArgs4.code, TO.d.failedConnectionArgs5.code]);
+    const te = new Set([Me.c.failedConnectionArgs.code, Me.c.failedConnectionArgs2.code, Me.c.failedConnectionArgs4.code, Me.c.failedConnectionArgs5.code]);
 
-    function kO(OO) {
-      return "refused" === (null === OO || void 0 === OO ? void 0 : OO.at) && uO.has(OO.code)
+    function le(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && te.has(ee.code)
     }
-    let aO = 0;
+    let se = 0;
 
-    function QO() {
-      return aO++, 1 === aO ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function LO(OO) {
-      var DO;
-      return null !== (DO = Object.keys(SO.e).find((DO => SO.e[DO] === OO))) && void 0 !== DO ? DO : null
+    function Qe() {
+      return se++, 1 === se ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function gO(OO) {
-      return "notWhitelisted" === OO ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xe(ee) {
+      var Pe;
+      return null !== (Pe = Object.keys(qe.c).find((Pe => qe.c[Pe] === ee))) && void 0 !== Pe ? Pe : null
     }
-    const zO = {
+
+    function Re(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Le = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  13104: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => TO
+  13210: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     });
-    const TO = "skyblockSkills",
-      SO = "skills_test_gym"
+    const Me = "skyblockSkills",
+      qe = "skills_test_gym"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

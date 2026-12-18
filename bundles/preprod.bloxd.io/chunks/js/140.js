@@ -1,29 +1,29 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  55574: OO => {
-    function DO(OO) {
-      var DO = new Error("Cannot find module '" + OO + "'");
-      throw DO.code = "MODULE_NOT_FOUND", DO
+  55146: ee => {
+    function Pe(ee) {
+      var Pe = new Error("Cannot find module '" + ee + "'");
+      throw Pe.code = "MODULE_NOT_FOUND", Pe
     }
-    DO.keys = () => [], DO.resolve = DO, DO.id = 55574, OO.exports = DO
+    Pe.keys = () => [], Pe.resolve = Pe, Pe.id = 55146, ee.exports = Pe
   },
-  55636: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO,
-      i: () => SO
+  55221: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      g: () => qe
     });
-    const TO = "Sends one question to the AI",
-      SO = {
-        title: TO,
+    const Me = "Sends one question to the AI",
+      qe = {
+        title: Me,
         "data-asks-ai": !0
       }
   },
-  55542: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO
+  55123: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me
     });
-    const TO = String.raw`
+    const Me = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4352,6 +4352,8 @@ type ClientOptions = {
 		airAccScale: number
 		/** Whether to allow players to strafe and conserve momentum while airborne */
 		airMomentumConservation: boolean
+		/** Whether a player leaving a moving surface (a conveyor) keeps moving with it until they land */
+		airKeepsSurfaceVelocity: boolean
 		/** Multiplier applied to gravity during normal movement */
 		gravityMultiplier: number
 		/** How much the player bounces off of solid blocks */
@@ -4431,106 +4433,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  7812: (OO, DO, MO) => {
-    function TO(OO) {
+  7932: (ee, Pe, Ne) => {
+    function Me(ee) {
       return {
-        notAfter: OO
+        notAfter: ee
       }
     }
-    MO.d(DO, {
-      c: () => kO,
-      d: () => aO,
-      h: () => uO,
-      k: () => TO,
-      l: () => SO,
-      m: () => HO,
-      n: () => IO,
-      r: () => QO,
-      s: () => LO
+    Ne.d(Pe, {
+      d: () => le,
+      h: () => se,
+      l: () => te,
+      m: () => Me,
+      n: () => qe,
+      o: () => ye,
+      p: () => Ye,
+      r: () => Qe,
+      u: () => xe
     });
-    const SO = TO("\\w$."),
-      HO = TO("\\w.,");
+    const qe = Me("\\w$."),
+      ye = Me("\\w.,");
 
-    function IO(OO) {
-      return DO => kO(DO, OO)
+    function Ye(ee) {
+      return Pe => le(Pe, ee)
     }
 
-    function uO(OO) {
-      return DO => !OO.test(DO.input.slice(0, DO.index))
+    function te(ee) {
+      return Pe => !ee.test(Pe.input.slice(0, Pe.index))
     }
 
-    function kO(OO, DO) {
-      return OO.index > 0 && new RegExp(`[${DO}]`).test(OO.input[OO.index - 1])
+    function le(ee, Pe) {
+      return ee.index > 0 && new RegExp(`[${Pe}]`).test(ee.input[ee.index - 1])
     }
 
-    function aO(OO, DO, MO) {
-      return function(OO) {
-        return void 0 !== OO && "function" !== typeof OO
-      }(MO) ? function(OO, DO, MO) {
-        const TO = DO.flags.replace(/[gy]/g, ""),
-          SO = new RegExp(`[^${MO}](?:${DO.source})`, `${TO}g`),
-          HO = [],
-          IO = MO => {
-            const TO = MO.index + MO[0].length;
-            return ("" === MO[0] ? gO(OO, DO, TO) : TO) - 1
+    function se(ee, Pe, Ne) {
+      return function(ee) {
+        return void 0 !== ee && "function" !== typeof ee
+      }(Ne) ? function(ee, Pe, Ne) {
+        const Me = Pe.flags.replace(/[gy]/g, ""),
+          qe = new RegExp(`[^${Ne}](?:${Pe.source})`, `${Me}g`),
+          ye = [],
+          Ye = Ne => {
+            const Me = Ne.index + Ne[0].length;
+            return ("" === Ne[0] ? Re(ee, Pe, Me) : Me) - 1
           },
-          uO = new RegExp(`(?:${DO.source})`, `${TO}y`).exec(OO);
-        if (uO) {
-          if (HO.push(uO), !DO.global) return HO;
-          SO.lastIndex = IO(uO)
+          te = new RegExp(`(?:${Pe.source})`, `${Me}y`).exec(ee);
+        if (te) {
+          if (ye.push(te), !Pe.global) return ye;
+          qe.lastIndex = Ye(te)
         }
-        for (let kO = SO.exec(OO); kO; kO = SO.exec(OO)) {
-          const MO = gO(OO, DO, kO.index) - kO.index;
-          if (kO[0] = kO[0].slice(MO), kO.index += MO, HO.push(kO), !DO.global) break;
-          SO.lastIndex = IO(kO)
+        for (let le = qe.exec(ee); le; le = qe.exec(ee)) {
+          const Ne = Re(ee, Pe, le.index) - le.index;
+          if (le[0] = le[0].slice(Ne), le.index += Ne, ye.push(le), !Pe.global) break;
+          qe.lastIndex = Ye(le)
         }
-        return HO
-      }(OO, DO, MO.notAfter) : function(OO, DO, MO) {
-        const TO = new RegExp(DO.source, `${DO.flags.replace(/[gy]/g,"")}g`),
-          SO = [];
-        for (let HO = TO.exec(OO); HO; HO = TO.exec(OO))
-          if (!MO || MO(HO)) {
-            if (SO.push(HO), !DO.global) break;
-            "" === HO[0] && (TO.lastIndex = gO(OO, DO, TO.lastIndex))
-          } else TO.lastIndex = gO(OO, DO, HO.index);
-        return SO
-      }(OO, DO, MO)
+        return ye
+      }(ee, Pe, Ne.notAfter) : function(ee, Pe, Ne) {
+        const Me = new RegExp(Pe.source, `${Pe.flags.replace(/[gy]/g,"")}g`),
+          qe = [];
+        for (let ye = Me.exec(ee); ye; ye = Me.exec(ee))
+          if (!Ne || Ne(ye)) {
+            if (qe.push(ye), !Pe.global) break;
+            "" === ye[0] && (Me.lastIndex = Re(ee, Pe, Me.lastIndex))
+          } else Me.lastIndex = Re(ee, Pe, ye.index);
+        return qe
+      }(ee, Pe, Ne)
     }
 
-    function QO(OO, DO, MO, TO) {
-      let SO = "",
-        HO = 0;
-      for (const IO of aO(OO, DO, MO)) SO += OO.slice(HO, IO.index) + TO(IO), HO = IO.index + IO[0].length;
-      return SO + OO.slice(HO)
+    function Qe(ee, Pe, Ne, Me) {
+      let qe = "",
+        ye = 0;
+      for (const Ye of se(ee, Pe, Ne)) qe += ee.slice(ye, Ye.index) + Me(Ye), ye = Ye.index + Ye[0].length;
+      return qe + ee.slice(ye)
     }
 
-    function LO(OO, DO, MO) {
-      const TO = [];
-      let SO = 0;
-      for (const HO of aO(OO, DO, MO)) TO.push(OO.slice(SO, HO.index)), SO = HO.index + HO[0].length;
-      return [...TO, OO.slice(SO)]
+    function xe(ee, Pe, Ne) {
+      const Me = [];
+      let qe = 0;
+      for (const ye of se(ee, Pe, Ne)) Me.push(ee.slice(qe, ye.index)), qe = ye.index + ye[0].length;
+      return [...Me, ee.slice(qe)]
     }
 
-    function gO(OO, DO, MO) {
-      var TO;
-      return MO + (DO.unicode && (null !== (TO = OO.codePointAt(MO)) && void 0 !== TO ? TO : 0) > 65535 ? 2 : 1)
+    function Re(ee, Pe, Ne) {
+      var Me;
+      return Ne + (Pe.unicode && (null !== (Me = ee.codePointAt(Ne)) && void 0 !== Me ? Me : 0) > 65535 ? 2 : 1)
     }
   },
-  55618: OO => {
-    function DO(OO) {
-      var DO = new Error("Cannot find module '" + OO + "'");
-      throw DO.code = "MODULE_NOT_FOUND", DO
+  55200: ee => {
+    function Pe(ee) {
+      var Pe = new Error("Cannot find module '" + ee + "'");
+      throw Pe.code = "MODULE_NOT_FOUND", Pe
     }
-    DO.keys = () => [], DO.resolve = DO, DO.id = 55618, OO.exports = DO
+    Pe.keys = () => [], Pe.resolve = Pe, Pe.id = 55200, ee.exports = Pe
   },
-  55565: () => {},
-  55609: () => {},
-  55597: () => {},
-  55620: () => {},
-  55603: () => {},
-  55600: () => {},
-  55590: () => {},
-  55615: () => {}
+  55144: () => {},
+  55189: () => {},
+  55169: () => {},
+  55207: () => {},
+  55180: () => {},
+  55177: () => {},
+  55160: () => {},
+  55192: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

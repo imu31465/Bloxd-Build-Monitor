@@ -1,130 +1,130 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  43932: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      reportLowDroppedToClassic: () => zO,
-      reportShaderPackCouldntRun: () => LO,
-      reportShaderPackFailedInGame: () => gO,
-      reportShaderPackSession: () => EO
+  43839: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      reportLowDroppedToClassic: () => Le,
+      reportShaderPackCouldntRun: () => xe,
+      reportShaderPackFailedInGame: () => Re,
+      reportShaderPackSession: () => me
     });
-    var TO = MO(662),
-      SO = MO(854),
-      HO = MO(1972),
-      IO = MO(2386),
-      uO = MO(1989),
-      kO = MO(41803),
-      aO = MO(1173),
-      QO = MO(5637);
+    var Me = Ne(742),
+      qe = Ne(916),
+      ye = Ne(1998),
+      Ye = Ne(2429),
+      te = Ne(2006),
+      le = Ne(41760),
+      se = Ne(1235),
+      Qe = Ne(5762);
 
-    function LO(OO) {
-      (0, IO.reportClientError)("matchmake_failed", OO, TO.l[TO.l.SHADER_PACK])
+    function xe(ee) {
+      (0, Ye.reportClientError)("matchmake_failed", ee, Me.m[Me.m.SHADER_PACK])
     }
 
-    function gO() {
-      LO("shaderPack:failedToCompile"), QO.shaderPackPage.loadActivePreset().then((async OO => {
-        if (null !== OO && void 0 !== OO && OO.presetCopy) {
+    function Re() {
+      xe("shaderPack:failedToCompile"), Qe.shaderPackPage.loadActivePreset().then((async ee => {
+        if (null !== ee && void 0 !== ee && ee.presetCopy) {
           const {
-            turnOffFailedPreset: DO
-          } = await MO.e(196).then((() => MO(10088)));
-          await DO(OO.presetCopy)
-        } else if (null !== OO && void 0 !== OO && OO.fromTestArm) {
+            turnOffFailedPreset: Pe
+          } = await Ne.e(196).then((() => Ne(10251)));
+          await Pe(ee.presetCopy)
+        } else if (null !== ee && void 0 !== ee && ee.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: OO
-          } = await Promise.resolve().then((() => MO(5711)));
-          OO()
+            noteShaderPackPresetV2LowFailed: ee
+          } = await Promise.resolve().then((() => Ne(5839)));
+          ee()
         }
-      })).catch((OO => {
-        console.error("Failed to turn off the shader pack preset", OO)
+      })).catch((ee => {
+        console.error("Failed to turn off the shader pack preset", ee)
       }))
     }
 
-    function zO() {
-      LO("shaderPack:lowDroppedToClassic"), QO.shaderPackPage.loadActivePreset().then((async OO => {
-        if (null !== OO && void 0 !== OO && OO.presetCopy) {
+    function Le() {
+      xe("shaderPack:lowDroppedToClassic"), Qe.shaderPackPage.loadActivePreset().then((async ee => {
+        if (null !== ee && void 0 !== ee && ee.presetCopy) {
           const {
-            turnOffFailedPreset: DO
-          } = await MO.e(196).then((() => MO(10088)));
-          await DO(OO.presetCopy)
-        } else if (null !== OO && void 0 !== OO && OO.fromTestArm) {
+            turnOffFailedPreset: Pe
+          } = await Ne.e(196).then((() => Ne(10251)));
+          await Pe(ee.presetCopy)
+        } else if (null !== ee && void 0 !== ee && ee.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: OO
-          } = await Promise.resolve().then((() => MO(5711)));
-          OO()
+            noteShaderPackPresetV2LowDroppedOnGl: ee
+          } = await Promise.resolve().then((() => Ne(5839)));
+          ee()
         }
-      })).catch((OO => {
-        console.error("Failed to turn off the Low WebGL2 dropped", OO)
+      })).catch((ee => {
+        console.error("Failed to turn off the Low WebGL2 dropped", ee)
       }))
     }
-    async function EO(OO, DO) {
-      var MO;
-      const TO = null === (MO = await QO.shaderPackPage.preload()) || void 0 === MO ? void 0 : MO.listing,
-        IO = (0, kO.d)();
-      TO && null !== IO && await uO.d.reportShaderPackSession(OO, {
-        packId: TO.packId,
-        sourceHash: TO.sourceHash,
-        game: (0, HO.f)(DO, SO.L, "other"),
-        playSessionId: IO,
-        visitSessionId: (0, aO.getVisitSessionId)()
+    async function me(ee, Pe) {
+      var Ne;
+      const Me = null === (Ne = await Qe.shaderPackPage.preload()) || void 0 === Ne ? void 0 : Ne.listing,
+        Ye = (0, le.e)();
+      Me && null !== Ye && await te.c.reportShaderPackSession(ee, {
+        packId: Me.packId,
+        sourceHash: Me.sourceHash,
+        game: (0, ye.e)(Pe, qe.I, "other"),
+        playSessionId: Ye,
+        visitSessionId: (0, se.getVisitSessionId)()
       })
     }
   },
-  41803: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => gO,
-      g: () => QO,
-      j: () => zO,
-      m: () => LO
+  41760: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Re,
+      h: () => Qe,
+      j: () => Le,
+      n: () => xe
     });
-    var TO = MO(390),
-      SO = MO(1086),
-      HO = MO(1178),
-      IO = MO(27);
-    const uO = {
+    var Me = Ne(459),
+      qe = Ne(1133),
+      ye = Ne(1238),
+      Ye = Ne(37);
+    const te = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      kO = "playSessionGameNameWithVariation",
-      aO = "wasMatchmakePlayer";
+      le = "playSessionGameNameWithVariation",
+      se = "wasMatchmakePlayer";
 
-    function QO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i;
-      (0, HO.h)(OO, uO)
+    function Qe() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ye.n;
+      (0, ye.g)(ee, te)
     }
 
-    function LO() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).setItem(aO, !0)
+    function xe() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ye.n).setItem(se, !0)
     }
 
-    function gO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i;
-      return (0, HO.c)(OO, uO)
+    function Re() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ye.n;
+      return (0, ye.b)(ee, te)
     }
 
-    function zO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IO.i;
-      const MO = (0, HO.c)(DO, uO),
-        QO = function(OO) {
-          const DO = OO.getItem(kO);
-          return "string" !== typeof DO ? null : DO
-        }(DO),
-        LO = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).getItem(aO)
-        }(DO);
-      let gO;
-      return gO = null !== MO && null !== QO && (0, HO.g)(DO, uO) && function(OO, DO, MO) {
-          const SO = (0, TO.Xb)(OO),
-            HO = (0, TO.Xb)(DO),
-            IO = (0, TO.Rb)(OO),
-            uO = (0, TO.Rb)(DO);
-          return !(SO !== HO || !MO) || SO === HO && IO === uO
-        }(QO, OO, LO) ? MO : (0, SO.d)(), (0, HO.i)(DO, uO, gO), DO.setItem(kO, OO),
+    function Le(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ye.n;
+      const Ne = (0, ye.b)(Pe, te),
+        Qe = function(ee) {
+          const Pe = ee.getItem(le);
+          return "string" !== typeof Pe ? null : Pe
+        }(Pe),
+        xe = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ye.n).getItem(se)
+        }(Pe);
+      let Re;
+      return Re = null !== Ne && null !== Qe && (0, ye.d)(Pe, te) && function(ee, Pe, Ne) {
+          const qe = (0, Me.Qb)(ee),
+            ye = (0, Me.Qb)(Pe),
+            Ye = (0, Me.Jb)(ee),
+            te = (0, Me.Jb)(Pe);
+          return !(qe !== ye || !Ne) || qe === ye && Ye === te
+        }(Qe, ee, xe) ? Ne : (0, qe.d)(), (0, ye.k)(Pe, te, Re), Pe.setItem(le, ee),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO.i).removeItem(aO)
-        }(DO), gO
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ye.n).removeItem(se)
+        }(Pe), Re
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

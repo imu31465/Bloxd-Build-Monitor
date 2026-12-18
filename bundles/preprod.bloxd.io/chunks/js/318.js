@@ -1,78 +1,78 @@
 export const id = 318;
 export const ids = [92, 318];
 export const modules = {
-  42409: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => LO,
-      e: () => IO,
-      i: () => gO,
-      k: () => QO,
-      o: () => aO,
-      q: () => kO
+  42351: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => xe,
+      e: () => Ye,
+      f: () => Re,
+      i: () => Qe,
+      j: () => se,
+      m: () => le
     });
-    var TO = MO(63),
-      SO = MO(888);
-    const HO = {
-      frame: OO => {
-        const DO = requestAnimationFrame((() => {
-          OO()
+    var Me = Ne(64),
+      qe = Ne(948);
+    const ye = {
+      frame: ee => {
+        const Pe = requestAnimationFrame((() => {
+          ee()
         }));
         return () => {
-          cancelAnimationFrame(DO)
+          cancelAnimationFrame(Pe)
         }
       },
-      afterFrame: OO => {
-        const DO = setTimeout(OO, 0);
+      afterFrame: ee => {
+        const Pe = setTimeout(ee, 0);
         return () => {
-          clearTimeout(DO)
+          clearTimeout(Pe)
         }
       },
       hidden: () => "hidden" === document.visibilityState
     };
-    class IO {
+    class Ye {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SO.d,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.idle = OO, this.page = DO, this.onHiddenMount = MO, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qe.d,
+          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye,
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.idle = ee, this.page = Pe, this.onHiddenMount = Ne, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
       }
-      request(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.shown ? (OO(), () => {}) : (DO ? this.waiting.unshift(OO) : this.waiting.push(OO), this.schedule(), () => {
-          const DO = this.waiting.indexOf(OO);
-          DO >= 0 && (this.waiting.splice(DO, 1), this.settle())
+      request(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.shown ? (ee(), () => {}) : (Pe ? this.waiting.unshift(ee) : this.waiting.push(ee), this.schedule(), () => {
+          const Pe = this.waiting.indexOf(ee);
+          Pe >= 0 && (this.waiting.splice(Pe, 1), this.settle())
         })
       }
       show() {
         this.shown = !0, this.allMounted.length = 0, this.mountWhile((() => !0))
       }
-      finish(OO) {
+      finish(ee) {
         this.finishing = !0, this.allMounted.length = 0;
-        const DO = () => {
-          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? OO() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(DO))
+        const Pe = () => {
+          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? ee() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(Pe))
         };
-        this.shown || 0 === this.waiting.length || this.page.hidden() ? DO() : this.page.afterFrame(DO)
+        this.shown || 0 === this.waiting.length || this.page.hidden() ? Pe() : this.page.afterFrame(Pe)
       }
-      whenAllMounted(OO) {
-        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (OO(), () => {}) : (this.allMounted.push(OO), () => {
-          const DO = this.allMounted.indexOf(OO);
-          DO >= 0 && this.allMounted.splice(DO, 1)
+      whenAllMounted(ee) {
+        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (ee(), () => {}) : (this.allMounted.push(ee), () => {
+          const Pe = this.allMounted.indexOf(ee);
+          Pe >= 0 && this.allMounted.splice(Pe, 1)
         })
       }
       hurry() {
         1 !== this.starvedFramesToMount && (this.starvedFramesToMount = 1, this.schedule())
       }
       mountForTask() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
-        const DO = performance.now();
-        for (; this.waiting.length > 0 && OO() && (this.mountNext(), !(performance.now() - DO >= 30)););
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
+        const Pe = performance.now();
+        for (; this.waiting.length > 0 && ee() && (this.mountNext(), !(performance.now() - Pe >= 30)););
       }
-      mountWhile(OO) {
-        for (; this.waiting.length > 0 && OO();) this.mountNext()
+      mountWhile(ee) {
+        for (; this.waiting.length > 0 && ee();) this.mountNext()
       }
       schedule() {
-        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((OO => {
-          this.cancelIdle = null, this.mountForTask((() => OO.timeRemaining() >= 8)), this.schedule()
+        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((ee => {
+          this.cancelIdle = null, this.mountForTask((() => ee.timeRemaining() >= 8)), this.schedule()
         })), this.cancelFrame ??= this.page.frame((() => {
           this.cancelFrame = null, this.starvedFrames++, this.starvedFrames >= this.starvedFramesToMount && (this.cancelAfterFrame ??= this.page.afterFrame((() => {
             this.cancelAfterFrame = null, this.mountForTask(), this.schedule()
@@ -81,246 +81,246 @@ export const modules = {
       }
       mountNext() {
         this.starvedFrames = 0;
-        const OO = this.waiting.shift(),
-          DO = !this.shown,
-          MO = performance.now();
+        const ee = this.waiting.shift(),
+          Pe = !this.shown,
+          Ne = performance.now();
         try {
-          OO()
+          ee()
         } finally {
-          DO && this.onHiddenMount(performance.now() - MO), this.settle()
+          Pe && this.onHiddenMount(performance.now() - Ne), this.settle()
         }
       }
       settle() {
         if (0 === this.waiting.length) {
           this.stop();
-          for (const OO of this.allMounted.splice(0)) OO()
+          for (const ee of this.allMounted.splice(0)) ee()
         }
       }
       stop() {
-        var OO, DO, MO;
-        null === (OO = this.cancelIdle) || void 0 === OO || OO.call(this), this.cancelIdle = null, null === (DO = this.cancelFrame) || void 0 === DO || DO.call(this), this.cancelFrame = null, null === (MO = this.cancelAfterFrame) || void 0 === MO || MO.call(this), this.cancelAfterFrame = null
+        var ee, Pe, Ne;
+        null === (ee = this.cancelIdle) || void 0 === ee || ee.call(this), this.cancelIdle = null, null === (Pe = this.cancelFrame) || void 0 === Pe || Pe.call(this), this.cancelFrame = null, null === (Ne = this.cancelAfterFrame) || void 0 === Ne || Ne.call(this), this.cancelAfterFrame = null
       }
     }
-    let uO = null;
+    let te = null;
 
-    function kO(OO) {
-      return uO = OO, () => {
-        uO === OO && (uO = null)
+    function le(ee) {
+      return te = ee, () => {
+        te === ee && (te = null)
       }
     }
 
-    function aO() {
-      var OO;
-      null === (OO = uO) || void 0 === OO || OO.hurry()
+    function se() {
+      var ee;
+      null === (ee = te) || void 0 === ee || ee.hurry()
     }
 
-    function QO(OO) {
-      null !== uO ? uO.finish(OO) : OO()
+    function Qe(ee) {
+      null !== te ? te.finish(ee) : ee()
     }
-    const LO = (0, TO.createContext)(null);
+    const xe = (0, Me.createContext)(null);
 
-    function gO(OO) {
+    function Re(ee) {
       let {
-        children: DO,
-        first: MO = !1
-      } = OO;
-      const SO = (0, TO.useContext)(LO),
-        [HO, IO] = (0, TO.useState)(null === SO);
-      return (0, TO.useEffect)((() => {
-        if (!HO && null !== SO) return SO.request((() => {
-          IO(!0)
-        }), MO)
-      }), [MO, HO, SO]), HO ? (0, TO.createElement)(TO.Fragment, null, DO) : null
+        children: Pe,
+        first: Ne = !1
+      } = ee;
+      const qe = (0, Me.useContext)(xe),
+        [ye, Ye] = (0, Me.useState)(null === qe);
+      return (0, Me.useEffect)((() => {
+        if (!ye && null !== qe) return qe.request((() => {
+          Ye(!0)
+        }), Ne)
+      }), [Ne, ye, qe]), ye ? (0, Me.createElement)(Me.Fragment, null, Pe) : null
     }
   },
-  41813: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      f: () => IO,
-      i: () => kO,
-      l: () => aO
+  41770: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => Ye,
+      g: () => le,
+      i: () => se
     });
-    let TO = 0;
-    const SO = new Set;
+    let Me = 0;
+    const qe = new Set;
 
-    function HO() {
-      for (const OO of [...SO]) OO()
+    function ye() {
+      for (const ee of [...qe]) ee()
     }
 
-    function IO(OO) {
-      let DO = !0;
-      TO++, 1 === TO && HO();
-      const MO = () => {
-        DO && (DO = !1, null === OO || void 0 === OO || OO.removeEventListener("abort", MO), TO--, 0 === TO && HO())
+    function Ye(ee) {
+      let Pe = !0;
+      Me++, 1 === Me && ye();
+      const Ne = () => {
+        Pe && (Pe = !1, null === ee || void 0 === ee || ee.removeEventListener("abort", Ne), Me--, 0 === Me && ye())
       };
-      return null !== OO && void 0 !== OO && OO.aborted ? MO() : null === OO || void 0 === OO || OO.addEventListener("abort", MO, {
+      return null !== ee && void 0 !== ee && ee.aborted ? Ne() : null === ee || void 0 === ee || ee.addEventListener("abort", Ne, {
         once: !0
-      }), MO
+      }), Ne
     }
 
-    function uO(OO, DO) {
-      const MO = IO(DO);
-      return OO.then(MO, MO), OO
+    function te(ee, Pe) {
+      const Ne = Ye(Pe);
+      return ee.then(Ne, Ne), ee
     }
 
-    function kO() {
-      return TO > 0
+    function le() {
+      return Me > 0
     }
 
-    function aO(OO) {
-      return SO.add(OO), () => {
-        SO.delete(OO)
+    function se(ee) {
+      return qe.add(ee), () => {
+        qe.delete(ee)
       }
     }
   },
-  42209: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => HO
+  42146: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      h: () => ye
     });
-    var TO = MO(41394);
-    let SO = null;
+    var Me = Ne(41330);
+    let qe = null;
 
-    function HO(OO) {
-      SO = OO
+    function ye(ee) {
+      qe = ee
     }
 
-    function IO() {
-      const OO = SO;
-      if (void 0 === (null === OO || void 0 === OO ? void 0 : OO.LJ)) return null;
-      if ((0, TO.g)(OO)) return !1;
+    function Ye() {
+      const ee = qe;
+      if (void 0 === (null === ee || void 0 === ee ? void 0 : ee.YG)) return null;
+      if ((0, Me.h)(ee)) return !1;
       try {
-        return OO.LJ()
-      } catch (DO) {
-        return (0, TO.k)(OO, DO), !1
+        return ee.YG()
+      } catch (Pe) {
+        return (0, Me.k)(ee, Pe), !1
       }
     }
   },
-  41194: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => KO,
-      E: () => sO,
-      d: () => YO,
-      f: () => wO,
-      j: () => iO,
-      k: () => AO,
-      o: () => ZO,
-      p: () => UO,
-      r: () => CO,
-      u: () => WO,
-      x: () => RO,
-      z: () => jO
+  41129: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => We,
+      C: () => Se,
+      G: () => je,
+      c: () => ve,
+      d: () => de,
+      g: () => Je,
+      j: () => Ke,
+      n: () => Fe,
+      q: () => Ze,
+      s: () => Ve,
+      v: () => pe,
+      z: () => ze
     });
-    var TO = MO(7162);
-    const SO = 30,
-      HO = 4,
-      IO = 10,
-      uO = 5,
-      kO = 3;
-    let aO = 0,
-      QO = [],
-      LO = !1,
-      gO = !1,
-      zO = null,
-      EO = !1,
-      PO = Number.NEGATIVE_INFINITY,
-      xO = [],
-      XO = [],
-      pO = [];
+    var Me = Ne(7228);
+    const qe = 30,
+      ye = 4,
+      Ye = 10,
+      te = 5,
+      le = 3;
+    let se = 0,
+      Qe = [],
+      xe = !1,
+      Re = !1,
+      Le = null,
+      me = !1,
+      he = Number.NEGATIVE_INFINITY,
+      ue = [],
+      He = [],
+      Xe = [];
 
-    function wO() {
-      0 === aO && (LO = !1, gO = !1, zO = null, EO = !1), aO++;
-      let OO = !1;
+    function de() {
+      0 === se && (xe = !1, Re = !1, Le = null, me = !1), se++;
+      let ee = !1;
       return () => {
-        OO || (OO = !0, aO--)
+        ee || (ee = !0, se--)
       }
     }
 
-    function CO() {
-      var OO;
-      let DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SO,
-        MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      aO + QO.length === 0 && (LO = !1);
-      const TO = {
-        fps: DO,
-        costAware: null !== (OO = MO.costAware) && void 0 !== OO && OO
+    function Ve() {
+      var ee;
+      let Pe = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qe,
+        Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      se + Qe.length === 0 && (xe = !1);
+      const Me = {
+        fps: Pe,
+        costAware: null !== (ee = Ne.costAware) && void 0 !== ee && ee
       };
-      return TO.costAware && !QO.some(eO) && (XO = []), QO.push(TO), () => {
-        const OO = QO.indexOf(TO);
-        OO >= 0 && QO.splice(OO, 1)
+      return Me.costAware && !Qe.some(ke) && (He = []), Qe.push(Me), () => {
+        const ee = Qe.indexOf(Me);
+        ee >= 0 && Qe.splice(ee, 1)
       }
     }
 
-    function ZO(OO) {
-      OO && !gO && (gO = !0, zO = performance.now())
+    function Fe(ee) {
+      ee && !Re && (Re = !0, Le = performance.now())
     }
 
-    function KO() {
-      return zO
+    function Se() {
+      return Le
     }
 
-    function UO(OO) {
-      EO = OO
+    function Ze(ee) {
+      me = ee
     }
 
-    function sO() {
-      return EO
+    function je() {
+      return me
     }
 
-    function AO(OO) {
-      LO = OO
+    function Ke(ee) {
+      xe = ee
     }
 
-    function RO() {
-      return aO > 0
+    function ze() {
+      return se > 0
     }
 
-    function jO(OO) {
-      if ((0, TO.b)(OO), aO + QO.length > 0) {
-        const DO = yO() ? XO.length < kO ? 0 : Math.min(...XO) : 0;
-        if (LO || OO - PO < function(OO, DO) {
-            return Math.max(1e3 / OO, IO * DO)
-          }(Math.min(aO > 0 ? SO : 1 / 0, ...QO.map((OO => OO.fps))), DO) - HO) return !1
+    function We(ee) {
+      if ((0, Me.c)(ee), se + Qe.length > 0) {
+        const Pe = De() ? He.length < le ? 0 : Math.min(...He) : 0;
+        if (xe || ee - he < function(ee, Pe) {
+            return Math.max(1e3 / ee, Ye * Pe)
+          }(Math.min(se > 0 ? qe : 1 / 0, ...Qe.map((ee => ee.fps))), Pe) - ye) return !1
       }
-      return PO = OO, !0
+      return he = ee, !0
     }
 
-    function eO(OO) {
-      return OO.costAware
+    function ke(ee) {
+      return ee.costAware
     }
 
-    function yO() {
-      return 0 === aO && QO.length > 0 && QO.every(eO)
+    function De() {
+      return 0 === se && Qe.length > 0 && Qe.every(ke)
     }
 
-    function iO() {
-      const OO = {
+    function Je() {
+      const ee = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return pO.push(OO), () => (pO = pO.filter((DO => DO !== OO)), OO)
+      return Xe.push(ee), () => (Xe = Xe.filter((Pe => Pe !== ee)), ee)
     }
 
-    function YO(OO) {
-      return xO.push(OO), () => {
-        xO = xO.filter((DO => DO !== OO))
+    function ve(ee) {
+      return ue.push(ee), () => {
+        ue = ue.filter((Pe => Pe !== ee))
       }
     }
 
-    function WO(OO) {
-      yO() && (XO.push(OO), XO.length > uO && XO.shift());
-      for (const TO of pO) TO.draws++, TO.costMs += OO, TO.maxMs = Math.max(TO.maxMs, OO);
-      if (0 === xO.length) return;
-      const DO = xO;
-      xO = [];
-      for (const TO of DO) try {
-        TO()
-      } catch (MO) {
-        console.warn("[bloxd-previews] an after-draw callback threw", MO)
+    function pe(ee) {
+      De() && (He.push(ee), He.length > te && He.shift());
+      for (const Me of Xe) Me.draws++, Me.costMs += ee, Me.maxMs = Math.max(Me.maxMs, ee);
+      if (0 === ue.length) return;
+      const Pe = ue;
+      ue = [];
+      for (const Me of Pe) try {
+        Me()
+      } catch (Ne) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Ne)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

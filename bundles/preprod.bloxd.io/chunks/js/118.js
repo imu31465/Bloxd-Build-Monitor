@@ -1,99 +1,99 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  7645: OO => {
-    function DO(OO) {
-      return OO instanceof Map ? OO.clear = OO.delete = OO.set = function() {
+  7760: ee => {
+    function Pe(ee) {
+      return ee instanceof Map ? ee.clear = ee.delete = ee.set = function() {
         throw new Error("map is read-only")
-      } : OO instanceof Set && (OO.add = OO.clear = OO.delete = function() {
+      } : ee instanceof Set && (ee.add = ee.clear = ee.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(OO), Object.getOwnPropertyNames(OO).forEach((MO => {
-        const TO = OO[MO],
-          SO = typeof TO;
-        "object" !== SO && "function" !== SO || Object.isFrozen(TO) || DO(TO)
-      })), OO
+      }), Object.freeze(ee), Object.getOwnPropertyNames(ee).forEach((Ne => {
+        const Me = ee[Ne],
+          qe = typeof Me;
+        "object" !== qe && "function" !== qe || Object.isFrozen(Me) || Pe(Me)
+      })), ee
     }
-    class MO {
-      constructor(OO) {
-        void 0 === OO.data && (OO.data = {}), this.data = OO.data, this.isMatchIgnored = !1
+    class Ne {
+      constructor(ee) {
+        void 0 === ee.data && (ee.data = {}), this.data = ee.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function TO(OO) {
-      return OO.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function Me(ee) {
+      return ee.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function SO(OO) {
-      const DO = Object.create(null);
-      for (const HO in OO) DO[HO] = OO[HO];
-      for (var MO = arguments.length, TO = new Array(MO > 1 ? MO - 1 : 0), SO = 1; SO < MO; SO++) TO[SO - 1] = arguments[SO];
-      return TO.forEach((function(OO) {
-        for (const MO in OO) DO[MO] = OO[MO]
-      })), DO
+    function qe(ee) {
+      const Pe = Object.create(null);
+      for (const ye in ee) Pe[ye] = ee[ye];
+      for (var Ne = arguments.length, Me = new Array(Ne > 1 ? Ne - 1 : 0), qe = 1; qe < Ne; qe++) Me[qe - 1] = arguments[qe];
+      return Me.forEach((function(ee) {
+        for (const Ne in ee) Pe[Ne] = ee[Ne]
+      })), Pe
     }
-    const HO = OO => !!OO.scope;
-    class IO {
-      constructor(OO, DO) {
-        this.buffer = "", this.classPrefix = DO.classPrefix, OO.walk(this)
+    const ye = ee => !!ee.scope;
+    class Ye {
+      constructor(ee, Pe) {
+        this.buffer = "", this.classPrefix = Pe.classPrefix, ee.walk(this)
       }
-      addText(OO) {
-        this.buffer += TO(OO)
+      addText(ee) {
+        this.buffer += Me(ee)
       }
-      openNode(OO) {
-        if (!HO(OO)) return;
-        const DO = ((OO, DO) => {
+      openNode(ee) {
+        if (!ye(ee)) return;
+        const Pe = ((ee, Pe) => {
           let {
-            prefix: MO
-          } = DO;
-          if (OO.startsWith("language:")) return OO.replace("language:", "language-");
-          if (OO.includes(".")) {
-            const DO = OO.split(".");
-            return [`${MO}${DO.shift()}`, ...DO.map(((OO, DO) => `${OO}${"_".repeat(DO+1)}`))].join(" ")
+            prefix: Ne
+          } = Pe;
+          if (ee.startsWith("language:")) return ee.replace("language:", "language-");
+          if (ee.includes(".")) {
+            const Pe = ee.split(".");
+            return [`${Ne}${Pe.shift()}`, ...Pe.map(((ee, Pe) => `${ee}${"_".repeat(Pe+1)}`))].join(" ")
           }
-          return `${MO}${OO}`
-        })(OO.scope, {
+          return `${Ne}${ee}`
+        })(ee.scope, {
           prefix: this.classPrefix
         });
-        this.span(DO)
+        this.span(Pe)
       }
-      closeNode(OO) {
-        HO(OO) && (this.buffer += "</span>")
+      closeNode(ee) {
+        ye(ee) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(OO) {
-        this.buffer += `<span class="${OO}">`
+      span(ee) {
+        this.buffer += `<span class="${ee}">`
       }
     }
-    const uO = function() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const DO = {
+    const te = function() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const Pe = {
         children: []
       };
-      return Object.assign(DO, OO), DO
+      return Object.assign(Pe, ee), Pe
     };
-    class kO {
+    class le {
       constructor() {
-        this.uC = uO(), this.stack = [this.uC]
+        this.jV = te(), this.stack = [this.jV]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.uC
+        return this.jV
       }
-      add(OO) {
-        this.top.children.push(OO)
+      add(ee) {
+        this.top.children.push(ee)
       }
-      openNode(OO) {
-        const DO = uO({
-          scope: OO
+      openNode(ee) {
+        const Pe = te({
+          scope: ee
         });
-        this.add(DO), this.stack.push(DO)
+        this.add(Pe), this.stack.push(Pe)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.uC, null, 4)
+        return JSON.stringify(this.jV, null, 4)
       }
-      walk(OO) {
-        return this.constructor._walk(OO, this.uC)
+      walk(ee) {
+        return this.constructor._walk(ee, this.jV)
       }
-      static _walk(OO, DO) {
-        return "string" === typeof DO ? OO.addText(DO) : DO.children && (OO.openNode(DO), DO.children.forEach((DO => this._walk(OO, DO))), OO.closeNode(DO)), OO
+      static _walk(ee, Pe) {
+        return "string" === typeof Pe ? ee.addText(Pe) : Pe.children && (ee.openNode(Pe), Pe.children.forEach((Pe => this._walk(ee, Pe))), ee.closeNode(Pe)), ee
       }
-      static _collapse(OO) {
-        "string" !== typeof OO && OO.children && (OO.children.every((OO => "string" === typeof OO)) ? OO.children = [OO.children.join("")] : OO.children.forEach((OO => {
-          kO._collapse(OO)
+      static _collapse(ee) {
+        "string" !== typeof ee && ee.children && (ee.children.every((ee => "string" === typeof ee)) ? ee.children = [ee.children.join("")] : ee.children.forEach((ee => {
+          le._collapse(ee)
         })))
       }
     }
-    class aO extends kO {
-      constructor(OO) {
-        super(), this.options = OO
+    class se extends le {
+      constructor(ee) {
+        super(), this.options = ee
       }
-      addText(OO) {
-        "" !== OO && this.add(OO)
+      addText(ee) {
+        "" !== ee && this.add(ee)
       }
-      startScope(OO) {
-        this.openNode(OO)
+      startScope(ee) {
+        this.openNode(ee)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(OO, DO) {
-        const MO = OO.root;
-        DO && (MO.scope = `language:${DO}`), this.add(MO)
+      __addSublanguage(ee, Pe) {
+        const Ne = ee.root;
+        Pe && (Ne.scope = `language:${Pe}`), this.add(Ne)
       }
       toHTML() {
-        return new IO(this, this.options).value()
+        return new Ye(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function QO(OO) {
-      return OO ? "string" === typeof OO ? OO : OO.source : null
+    function Qe(ee) {
+      return ee ? "string" === typeof ee ? ee : ee.source : null
     }
 
-    function LO(OO) {
-      return EO("(?=", OO, ")")
+    function xe(ee) {
+      return me("(?=", ee, ")")
     }
 
-    function gO(OO) {
-      return EO("(?:", OO, ")*")
+    function Re(ee) {
+      return me("(?:", ee, ")*")
     }
 
-    function zO(OO) {
-      return EO("(?:", OO, ")?")
+    function Le(ee) {
+      return me("(?:", ee, ")?")
     }
 
-    function EO() {
-      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-      return DO.map((OO => QO(OO))).join("")
+    function me() {
+      for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
+      return Pe.map((ee => Qe(ee))).join("")
     }
 
-    function PO() {
-      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-      const TO = function(OO) {
-        const DO = OO[OO.length - 1];
-        return "object" === typeof DO && DO.constructor === Object ? (OO.splice(OO.length - 1, 1), DO) : {}
-      }(DO);
-      return "(" + (TO.capture ? "" : "?:") + DO.map((OO => QO(OO))).join("|") + ")"
+    function he() {
+      for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
+      const Me = function(ee) {
+        const Pe = ee[ee.length - 1];
+        return "object" === typeof Pe && Pe.constructor === Object ? (ee.splice(ee.length - 1, 1), Pe) : {}
+      }(Pe);
+      return "(" + (Me.capture ? "" : "?:") + Pe.map((ee => Qe(ee))).join("|") + ")"
     }
 
-    function xO(OO) {
-      return new RegExp(OO.toString() + "|").exec("").length - 1
+    function ue(ee) {
+      return new RegExp(ee.toString() + "|").exec("").length - 1
     }
-    const XO = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const He = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function pO(OO, DO) {
+    function Xe(ee, Pe) {
       let {
-        joinWith: MO
-      } = DO, TO = 0;
-      return OO.map((OO => {
-        TO += 1;
-        const DO = TO;
-        let MO = QO(OO),
-          SO = "";
-        for (; MO.length > 0;) {
-          const OO = XO.exec(MO);
-          if (!OO) {
-            SO += MO;
+        joinWith: Ne
+      } = Pe, Me = 0;
+      return ee.map((ee => {
+        Me += 1;
+        const Pe = Me;
+        let Ne = Qe(ee),
+          qe = "";
+        for (; Ne.length > 0;) {
+          const ee = He.exec(Ne);
+          if (!ee) {
+            qe += Ne;
             break
           }
-          SO += MO.substring(0, OO.index), MO = MO.substring(OO.index + OO[0].length), "\\" === OO[0][0] && OO[1] ? SO += "\\" + String(Number(OO[1]) + DO) : (SO += OO[0], "(" === OO[0] && TO++)
+          qe += Ne.substring(0, ee.index), Ne = Ne.substring(ee.index + ee[0].length), "\\" === ee[0][0] && ee[1] ? qe += "\\" + String(Number(ee[1]) + Pe) : (qe += ee[0], "(" === ee[0] && Me++)
         }
-        return SO
-      })).map((OO => `(${OO})`)).join(MO)
+        return qe
+      })).map((ee => `(${ee})`)).join(Ne)
     }
-    const wO = "[a-zA-Z]\\w*",
-      CO = "[a-zA-Z_]\\w*",
-      ZO = "\\b\\d+(\\.\\d+)?",
-      KO = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      UO = "\\b(0b[01]+)",
-      sO = {
-        AL: "\\\\[\\s\\S]",
+    const de = "[a-zA-Z]\\w*",
+      Ve = "[a-zA-Z_]\\w*",
+      Fe = "\\b\\d+(\\.\\d+)?",
+      Se = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      Ze = "\\b(0b[01]+)",
+      je = {
+        bx: "\\\\[\\s\\S]",
         relevance: 0
       },
-      AO = {
+      Ke = {
         scope: "string",
-        AL: "'",
+        bx: "'",
         end: "'",
         illegal: "\\n",
-        contains: [sO]
+        contains: [je]
       },
-      RO = {
+      ze = {
         scope: "string",
-        AL: '"',
+        bx: '"',
         end: '"',
         illegal: "\\n",
-        contains: [sO]
+        contains: [je]
       },
-      jO = function(OO, DO) {
-        const MO = SO({
+      We = function(ee, Pe) {
+        const Ne = qe({
           scope: "comment",
-          AL: OO,
-          end: DO,
+          bx: ee,
+          end: Pe,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        MO.contains.push({
+        Ne.contains.push({
           scope: "doctag",
-          AL: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          bx: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const TO = PO("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return MO.contains.push({
-          AL: EO(/[ ]+/, "(", TO, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), MO
+        const Me = he("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return Ne.contains.push({
+          bx: me(/[ ]+/, "(", Me, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), Ne
       },
-      eO = jO("//", "$"),
-      yO = jO("/\\*", "\\*/"),
-      iO = jO("#", "$"),
-      YO = {
+      ke = We("//", "$"),
+      De = We("/\\*", "\\*/"),
+      Je = We("#", "$"),
+      ve = {
         scope: "number",
-        AL: ZO,
+        bx: Fe,
         relevance: 0
       },
-      WO = {
+      pe = {
         scope: "number",
-        AL: KO,
+        bx: Se,
         relevance: 0
       },
-      fO = {
+      Ae = {
         scope: "number",
-        AL: UO,
+        bx: Ze,
         relevance: 0
       },
-      NO = {
+      ne = {
         scope: "regexp",
-        AL: /\/(?=[^/\n]*\/)/,
+        bx: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [sO, {
-          AL: /\[/,
+        contains: [je, {
+          bx: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [sO]
+          contains: [je]
         }]
       },
-      lO = {
+      Ue = {
         scope: "title",
-        AL: wO,
+        bx: de,
         relevance: 0
       },
-      dO = {
+      we = {
         scope: "title",
-        AL: CO,
+        bx: Ve,
         relevance: 0
       },
-      qO = {
-        AL: "\\.\\s*" + CO,
+      Ee = {
+        bx: "\\.\\s*" + Ve,
         relevance: 0
       };
-    var hO = Object.freeze({
+    var Te = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: AO,
-      BACKSLASH_ESCAPE: sO,
-      BINARY_NUMBER_MODE: fO,
-      BINARY_NUMBER_RE: UO,
-      COMMENT: jO,
-      C_BLOCK_COMMENT_MODE: yO,
-      C_LINE_COMMENT_MODE: eO,
-      C_NUMBER_MODE: WO,
-      C_NUMBER_RE: KO,
-      END_SAME_AS_BEGIN: function(OO) {
-        return Object.assign(OO, {
-          "on:begin": (OO, DO) => {
-            DO.data._beginMatch = OO[1]
+      APOS_STRING_MODE: Ke,
+      BACKSLASH_ESCAPE: je,
+      BINARY_NUMBER_MODE: Ae,
+      BINARY_NUMBER_RE: Ze,
+      COMMENT: We,
+      C_BLOCK_COMMENT_MODE: De,
+      C_LINE_COMMENT_MODE: ke,
+      C_NUMBER_MODE: pe,
+      C_NUMBER_RE: Se,
+      END_SAME_AS_BEGIN: function(ee) {
+        return Object.assign(ee, {
+          "on:begin": (ee, Pe) => {
+            Pe.data._beginMatch = ee[1]
           },
-          "on:end": (OO, DO) => {
-            DO.data._beginMatch !== OO[1] && DO.ignoreMatch()
+          "on:end": (ee, Pe) => {
+            Pe.data._beginMatch !== ee[1] && Pe.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: iO,
-      IDENT_RE: wO,
+      HASH_COMMENT_MODE: Je,
+      IDENT_RE: de,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: qO,
-      NUMBER_MODE: YO,
-      NUMBER_RE: ZO,
+      METHOD_GUARD: Ee,
+      NUMBER_MODE: ve,
+      NUMBER_RE: Fe,
       PHRASAL_WORDS_MODE: {
-        AL: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        bx: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: RO,
-      REGEXP_MODE: NO,
+      QUOTE_STRING_MODE: ze,
+      REGEXP_MODE: ne,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const DO = /^#![ ]*\//;
-        return OO.binary && (OO.AL = EO(DO, /.*\b/, OO.binary, /\b.*/)), SO({
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const Pe = /^#![ ]*\//;
+        return ee.binary && (ee.bx = me(Pe, /.*\b/, ee.binary, /\b.*/)), qe({
           scope: "meta",
-          AL: DO,
+          bx: Pe,
           end: /$/,
           relevance: 0,
-          "on:begin": (OO, DO) => {
-            0 !== OO.index && DO.ignoreMatch()
+          "on:begin": (ee, Pe) => {
+            0 !== ee.index && Pe.ignoreMatch()
           }
-        }, OO)
+        }, ee)
       },
-      TITLE_MODE: lO,
-      UNDERSCORE_IDENT_RE: CO,
-      UNDERSCORE_TITLE_MODE: dO
+      TITLE_MODE: Ue,
+      UNDERSCORE_IDENT_RE: Ve,
+      UNDERSCORE_TITLE_MODE: we
     });
 
-    function rO(OO, DO) {
-      "." === OO.input[OO.index - 1] && DO.ignoreMatch()
+    function oe(ee, Pe) {
+      "." === ee.input[ee.index - 1] && Pe.ignoreMatch()
     }
 
-    function cO(OO, DO) {
-      void 0 !== OO.className && (OO.scope = OO.className, delete OO.className)
+    function ge(ee, Pe) {
+      void 0 !== ee.className && (ee.scope = ee.className, delete ee.className)
     }
 
-    function JO(OO, DO) {
-      DO && OO.beginKeywords && (OO.AL = "\\b(" + OO.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", OO.__beforeBegin = rO, OO.keywords = OO.keywords || OO.beginKeywords, delete OO.beginKeywords, void 0 === OO.relevance && (OO.relevance = 0))
+    function Ge(ee, Pe) {
+      Pe && ee.beginKeywords && (ee.bx = "\\b(" + ee.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", ee.__beforeBegin = oe, ee.keywords = ee.keywords || ee.beginKeywords, delete ee.beginKeywords, void 0 === ee.relevance && (ee.relevance = 0))
     }
 
-    function BO(OO, DO) {
-      Array.isArray(OO.illegal) && (OO.illegal = PO(...OO.illegal))
+    function re(ee, Pe) {
+      Array.isArray(ee.illegal) && (ee.illegal = he(...ee.illegal))
     }
 
-    function mO(OO, DO) {
-      if (OO.match) {
-        if (OO.AL || OO.end) throw new Error("begin & end are not supported with match");
-        OO.AL = OO.match, delete OO.match
+    function Be(ee, Pe) {
+      if (ee.match) {
+        if (ee.bx || ee.end) throw new Error("begin & end are not supported with match");
+        ee.bx = ee.match, delete ee.match
       }
     }
 
-    function FO(OO, DO) {
-      void 0 === OO.relevance && (OO.relevance = 1)
+    function Ce(ee, Pe) {
+      void 0 === ee.relevance && (ee.relevance = 1)
     }
-    const tO = (OO, DO) => {
-        if (!OO.beforeMatch) return;
-        if (OO.starts) throw new Error("beforeMatch cannot be used with starts");
-        const MO = Object.assign({}, OO);
-        Object.keys(OO).forEach((DO => {
-          delete OO[DO]
-        })), OO.keywords = MO.keywords, OO.AL = EO(MO.beforeMatch, LO(MO.AL)), OO.starts = {
+    const fe = (ee, Pe) => {
+        if (!ee.beforeMatch) return;
+        if (ee.starts) throw new Error("beforeMatch cannot be used with starts");
+        const Ne = Object.assign({}, ee);
+        Object.keys(ee).forEach((Pe => {
+          delete ee[Pe]
+        })), ee.keywords = Ne.keywords, ee.bx = me(Ne.beforeMatch, xe(Ne.bx)), ee.starts = {
           relevance: 0,
-          contains: [Object.assign(MO, {
+          contains: [Object.assign(Ne, {
             endsParent: !0
           })]
-        }, OO.relevance = 0, delete MO.beforeMatch
+        }, ee.relevance = 0, delete Ne.beforeMatch
       },
-      oO = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      Ie = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function vO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const TO = Object.create(null);
-      return "string" === typeof OO ? SO(MO, OO.split(" ")) : Array.isArray(OO) ? SO(MO, OO) : Object.keys(OO).forEach((function(MO) {
-        Object.assign(TO, vO(OO[MO], DO, MO))
-      })), TO;
+    function ie(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const Me = Object.create(null);
+      return "string" === typeof ee ? qe(Ne, ee.split(" ")) : Array.isArray(ee) ? qe(Ne, ee) : Object.keys(ee).forEach((function(Ne) {
+        Object.assign(Me, ie(ee[Ne], Pe, Ne))
+      })), Me;
 
-      function SO(OO, MO) {
-        DO && (MO = MO.map((OO => OO.toLowerCase()))), MO.forEach((function(DO) {
-          const MO = DO.split("|");
-          TO[MO[0]] = [OO, VO(MO[0], MO[1])]
+      function qe(ee, Ne) {
+        Pe && (Ne = Ne.map((ee => ee.toLowerCase()))), Ne.forEach((function(Pe) {
+          const Ne = Pe.split("|");
+          Me[Ne[0]] = [ee, Oe(Ne[0], Ne[1])]
         }))
       }
     }
 
-    function VO(OO, DO) {
-      return DO ? Number(DO) : function(OO) {
-        return oO.includes(OO.toLowerCase())
-      }(OO) ? 0 : 1
+    function Oe(ee, Pe) {
+      return Pe ? Number(Pe) : function(ee) {
+        return Ie.includes(ee.toLowerCase())
+      }(ee) ? 0 : 1
     }
-    const bO = {},
-      GO = OO => {
-        console.error(OO)
+    const ce = {},
+      ae = ee => {
+        console.error(ee)
       },
-      nO = function(OO) {
-        for (var DO = arguments.length, MO = new Array(DO > 1 ? DO - 1 : 0), TO = 1; TO < DO; TO++) MO[TO - 1] = arguments[TO];
-        console.log(`WARN: ${OO}`, ...MO)
+      be = function(ee) {
+        for (var Pe = arguments.length, Ne = new Array(Pe > 1 ? Pe - 1 : 0), Me = 1; Me < Pe; Me++) Ne[Me - 1] = arguments[Me];
+        console.log(`WARN: ${ee}`, ...Ne)
       },
-      OD = (OO, DO) => {
-        bO[`${OO}/${DO}`] || (console.log(`Deprecated as of ${OO}. ${DO}`), bO[`${OO}/${DO}`] = !0)
+      eP = (ee, Pe) => {
+        ce[`${ee}/${Pe}`] || (console.log(`Deprecated as of ${ee}. ${Pe}`), ce[`${ee}/${Pe}`] = !0)
       },
-      DD = new Error;
+      PP = new Error;
 
-    function MD(OO, DO, MO) {
+    function NP(ee, Pe, Ne) {
       let {
-        key: TO
-      } = MO, SO = 0;
-      const HO = OO[TO],
-        IO = {},
-        uO = {};
-      for (let kO = 1; kO <= DO.length; kO++) uO[kO + SO] = HO[kO], IO[kO + SO] = !0, SO += xO(DO[kO - 1]);
-      OO[TO] = uO, OO[TO]._emit = IO, OO[TO]._multi = !0
+        key: Me
+      } = Ne, qe = 0;
+      const ye = ee[Me],
+        Ye = {},
+        te = {};
+      for (let le = 1; le <= Pe.length; le++) te[le + qe] = ye[le], Ye[le + qe] = !0, qe += ue(Pe[le - 1]);
+      ee[Me] = te, ee[Me]._emit = Ye, ee[Me]._multi = !0
     }
 
-    function TD(OO) {
-      ! function(OO) {
-        OO.scope && "object" === typeof OO.scope && null !== OO.scope && (OO.beginScope = OO.scope, delete OO.scope)
-      }(OO), "string" === typeof OO.beginScope && (OO.beginScope = {
-          _wrap: OO.beginScope
-        }), "string" === typeof OO.endScope && (OO.endScope = {
-          _wrap: OO.endScope
+    function MP(ee) {
+      ! function(ee) {
+        ee.scope && "object" === typeof ee.scope && null !== ee.scope && (ee.beginScope = ee.scope, delete ee.scope)
+      }(ee), "string" === typeof ee.beginScope && (ee.beginScope = {
+          _wrap: ee.beginScope
+        }), "string" === typeof ee.endScope && (ee.endScope = {
+          _wrap: ee.endScope
         }),
-        function(OO) {
-          if (Array.isArray(OO.AL)) {
-            if (OO.skip || OO.excludeBegin || OO.returnBegin) throw GO("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), DD;
-            if ("object" !== typeof OO.beginScope || null === OO.beginScope) throw GO("beginScope must be object"), DD;
-            MD(OO, OO.AL, {
+        function(ee) {
+          if (Array.isArray(ee.bx)) {
+            if (ee.skip || ee.excludeBegin || ee.returnBegin) throw ae("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), PP;
+            if ("object" !== typeof ee.beginScope || null === ee.beginScope) throw ae("beginScope must be object"), PP;
+            NP(ee, ee.bx, {
               key: "beginScope"
-            }), OO.AL = pO(OO.AL, {
+            }), ee.bx = Xe(ee.bx, {
               joinWith: ""
             })
           }
-        }(OO),
-        function(OO) {
-          if (Array.isArray(OO.end)) {
-            if (OO.skip || OO.excludeEnd || OO.returnEnd) throw GO("skip, excludeEnd, returnEnd not compatible with endScope: {}"), DD;
-            if ("object" !== typeof OO.endScope || null === OO.endScope) throw GO("endScope must be object"), DD;
-            MD(OO, OO.end, {
+        }(ee),
+        function(ee) {
+          if (Array.isArray(ee.end)) {
+            if (ee.skip || ee.excludeEnd || ee.returnEnd) throw ae("skip, excludeEnd, returnEnd not compatible with endScope: {}"), PP;
+            if ("object" !== typeof ee.endScope || null === ee.endScope) throw ae("endScope must be object"), PP;
+            NP(ee, ee.end, {
               key: "endScope"
-            }), OO.end = pO(OO.end, {
+            }), ee.end = Xe(ee.end, {
               joinWith: ""
             })
           }
-        }(OO)
+        }(ee)
     }
 
-    function SD(OO) {
-      function DO(DO, MO) {
-        return new RegExp(QO(DO), "m" + (OO.case_insensitive ? "i" : "") + (OO.unicodeRegex ? "u" : "") + (MO ? "g" : ""))
+    function qP(ee) {
+      function Pe(Pe, Ne) {
+        return new RegExp(Qe(Pe), "m" + (ee.case_insensitive ? "i" : "") + (ee.unicodeRegex ? "u" : "") + (Ne ? "g" : ""))
       }
-      class MO {
+      class Ne {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(OO, DO) {
-          DO.position = this.position++, this.matchIndexes[this.matchAt] = DO, this.regexes.push([DO, OO]), this.matchAt += xO(OO) + 1
+        addRule(ee, Pe) {
+          Pe.position = this.position++, this.matchIndexes[this.matchAt] = Pe, this.regexes.push([Pe, ee]), this.matchAt += ue(ee) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const OO = this.regexes.map((OO => OO[1]));
-          this.matcherRe = DO(pO(OO, {
+          const ee = this.regexes.map((ee => ee[1]));
+          this.matcherRe = Pe(Xe(ee, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(OO) {
+        exec(ee) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const DO = this.matcherRe.exec(OO);
-          if (!DO) return null;
-          const MO = DO.findIndex(((OO, DO) => DO > 0 && void 0 !== OO)),
-            TO = this.matchIndexes[MO];
-          return DO.splice(0, MO), Object.assign(DO, TO)
+          const Pe = this.matcherRe.exec(ee);
+          if (!Pe) return null;
+          const Ne = Pe.findIndex(((ee, Pe) => Pe > 0 && void 0 !== ee)),
+            Me = this.matchIndexes[Ne];
+          return Pe.splice(0, Ne), Object.assign(Pe, Me)
         }
       }
-      class TO {
+      class Me {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(OO) {
-          if (this.multiRegexes[OO]) return this.multiRegexes[OO];
-          const DO = new MO;
-          return this.rules.slice(OO).forEach((OO => {
-            let [MO, TO] = OO;
-            return DO.addRule(MO, TO)
-          })), DO.compile(), this.multiRegexes[OO] = DO, DO
+        getMatcher(ee) {
+          if (this.multiRegexes[ee]) return this.multiRegexes[ee];
+          const Pe = new Ne;
+          return this.rules.slice(ee).forEach((ee => {
+            let [Ne, Me] = ee;
+            return Pe.addRule(Ne, Me)
+          })), Pe.compile(), this.multiRegexes[ee] = Pe, Pe
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(OO, DO) {
-          this.rules.push([OO, DO]), "AL" === DO.type && this.count++
+        addRule(ee, Pe) {
+          this.rules.push([ee, Pe]), "bx" === Pe.type && this.count++
         }
-        exec(OO) {
-          const DO = this.getMatcher(this.regexIndex);
-          DO.lastIndex = this.lastIndex;
-          let MO = DO.exec(OO);
+        exec(ee) {
+          const Pe = this.getMatcher(this.regexIndex);
+          Pe.lastIndex = this.lastIndex;
+          let Ne = Pe.exec(ee);
           if (this.resumingScanAtSamePosition())
-            if (MO && MO.index === this.lastIndex);
+            if (Ne && Ne.index === this.lastIndex);
             else {
-              const DO = this.getMatcher(0);
-              DO.lastIndex = this.lastIndex + 1, MO = DO.exec(OO)
-            } return MO && (this.regexIndex += MO.position + 1, this.regexIndex === this.count && this.considerAll()), MO
+              const Pe = this.getMatcher(0);
+              Pe.lastIndex = this.lastIndex + 1, Ne = Pe.exec(ee)
+            } return Ne && (this.regexIndex += Ne.position + 1, this.regexIndex === this.count && this.considerAll()), Ne
         }
       }
-      if (OO.compilerExtensions || (OO.compilerExtensions = []), OO.contains && OO.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return OO.classNameAliases = SO(OO.classNameAliases || {}),
-        function MO(HO, IO) {
-          const uO = HO;
-          if (HO.isCompiled) return uO;
-          [cO, mO, TD, tO].forEach((OO => OO(HO, IO))), OO.compilerExtensions.forEach((OO => OO(HO, IO))), HO.__beforeBegin = null, [JO, BO, FO].forEach((OO => OO(HO, IO))), HO.isCompiled = !0;
-          let kO = null;
-          return "object" === typeof HO.keywords && HO.keywords.$pattern && (HO.keywords = Object.assign({}, HO.keywords), kO = HO.keywords.$pattern, delete HO.keywords.$pattern), kO = kO || /\w+/, HO.keywords && (HO.keywords = vO(HO.keywords, OO.case_insensitive)), uO.keywordPatternRe = DO(kO, !0), IO && (HO.AL || (HO.AL = /\B|\b/), uO.beginRe = DO(uO.AL), HO.end || HO.endsWithParent || (HO.end = /\B|\b/), HO.end && (uO.endRe = DO(uO.end)), uO.terminatorEnd = QO(uO.end) || "", HO.endsWithParent && IO.terminatorEnd && (uO.terminatorEnd += (HO.end ? "|" : "") + IO.terminatorEnd)), HO.illegal && (uO.illegalRe = DO(HO.illegal)), HO.contains || (HO.contains = []), HO.contains = [].concat(...HO.contains.map((function(OO) {
-            return function(OO) {
-              OO.variants && !OO.cachedVariants && (OO.cachedVariants = OO.variants.map((function(DO) {
-                return SO(OO, {
+      if (ee.compilerExtensions || (ee.compilerExtensions = []), ee.contains && ee.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return ee.classNameAliases = qe(ee.classNameAliases || {}),
+        function Ne(ye, Ye) {
+          const te = ye;
+          if (ye.isCompiled) return te;
+          [ge, Be, MP, fe].forEach((ee => ee(ye, Ye))), ee.compilerExtensions.forEach((ee => ee(ye, Ye))), ye.__beforeBegin = null, [Ge, re, Ce].forEach((ee => ee(ye, Ye))), ye.isCompiled = !0;
+          let le = null;
+          return "object" === typeof ye.keywords && ye.keywords.$pattern && (ye.keywords = Object.assign({}, ye.keywords), le = ye.keywords.$pattern, delete ye.keywords.$pattern), le = le || /\w+/, ye.keywords && (ye.keywords = ie(ye.keywords, ee.case_insensitive)), te.keywordPatternRe = Pe(le, !0), Ye && (ye.bx || (ye.bx = /\B|\b/), te.beginRe = Pe(te.bx), ye.end || ye.endsWithParent || (ye.end = /\B|\b/), ye.end && (te.endRe = Pe(te.end)), te.terminatorEnd = Qe(te.end) || "", ye.endsWithParent && Ye.terminatorEnd && (te.terminatorEnd += (ye.end ? "|" : "") + Ye.terminatorEnd)), ye.illegal && (te.illegalRe = Pe(ye.illegal)), ye.contains || (ye.contains = []), ye.contains = [].concat(...ye.contains.map((function(ee) {
+            return function(ee) {
+              ee.variants && !ee.cachedVariants && (ee.cachedVariants = ee.variants.map((function(Pe) {
+                return qe(ee, {
                   variants: null
-                }, DO)
+                }, Pe)
               })));
-              if (OO.cachedVariants) return OO.cachedVariants;
-              if (HD(OO)) return SO(OO, {
-                starts: OO.starts ? SO(OO.starts) : null
+              if (ee.cachedVariants) return ee.cachedVariants;
+              if (yP(ee)) return qe(ee, {
+                starts: ee.starts ? qe(ee.starts) : null
               });
-              if (Object.isFrozen(OO)) return SO(OO);
-              return OO
-            }("self" === OO ? HO : OO)
-          }))), HO.contains.forEach((function(OO) {
-            MO(OO, uO)
-          })), HO.starts && MO(HO.starts, IO), uO.matcher = function(OO) {
-            const DO = new TO;
-            return OO.contains.forEach((OO => DO.addRule(OO.AL, {
-              rule: OO,
-              type: "AL"
-            }))), OO.terminatorEnd && DO.addRule(OO.terminatorEnd, {
+              if (Object.isFrozen(ee)) return qe(ee);
+              return ee
+            }("self" === ee ? ye : ee)
+          }))), ye.contains.forEach((function(ee) {
+            Ne(ee, te)
+          })), ye.starts && Ne(ye.starts, Ye), te.matcher = function(ee) {
+            const Pe = new Me;
+            return ee.contains.forEach((ee => Pe.addRule(ee.bx, {
+              rule: ee,
+              type: "bx"
+            }))), ee.terminatorEnd && Pe.addRule(ee.terminatorEnd, {
               type: "end"
-            }), OO.illegal && DO.addRule(OO.illegal, {
+            }), ee.illegal && Pe.addRule(ee.illegal, {
               type: "illegal"
-            }), DO
-          }(uO), uO
-        }(OO)
+            }), Pe
+          }(te), te
+        }(ee)
     }
 
-    function HD(OO) {
-      return !!OO && (OO.endsWithParent || HD(OO.starts))
+    function yP(ee) {
+      return !!ee && (ee.endsWithParent || yP(ee.starts))
     }
-    class ID extends Error {
-      constructor(OO, DO) {
-        super(OO), this.name = "HTMLInjectionError", this.html = DO
+    class YP extends Error {
+      constructor(ee, Pe) {
+        super(ee), this.name = "HTMLInjectionError", this.html = Pe
       }
     }
-    const uD = TO,
-      kD = SO,
-      aD = Symbol("nomatch"),
-      QD = function(OO) {
-        const TO = Object.create(null),
-          SO = Object.create(null),
-          HO = [];
-        let IO = !0;
-        const uO = "Could not find the language '{}', did you forget to load/include a language module?",
-          kO = {
+    const tP = Me,
+      lP = qe,
+      sP = Symbol("nomatch"),
+      QP = function(ee) {
+        const Me = Object.create(null),
+          qe = Object.create(null),
+          ye = [];
+        let Ye = !0;
+        const te = "Could not find the language '{}', did you forget to load/include a language module?",
+          le = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let QO = {
+        let Qe = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: aO
+          __emitter: se
         };
 
-        function xO(OO) {
-          return QO.noHighlightRe.test(OO)
+        function ue(ee) {
+          return Qe.noHighlightRe.test(ee)
         }
 
-        function XO(OO, DO, MO) {
-          let TO = "",
-            SO = "";
-          "object" === typeof DO ? (TO = OO, MO = DO.ignoreIllegals, SO = DO.language) : (OD("10.7.0", "highlight(lang, code, ...args) has been deprecated."), OD("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), SO = OO, TO = DO), void 0 === MO && (MO = !0);
-          const HO = {
-            code: TO,
-            language: SO
+        function He(ee, Pe, Ne) {
+          let Me = "",
+            qe = "";
+          "object" === typeof Pe ? (Me = ee, Ne = Pe.ignoreIllegals, qe = Pe.language) : (eP("10.7.0", "highlight(lang, code, ...args) has been deprecated."), eP("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), qe = ee, Me = Pe), void 0 === Ne && (Ne = !0);
+          const ye = {
+            code: Me,
+            language: qe
           };
-          RO("before:highlight", HO);
-          const IO = HO.result ? HO.result : pO(HO.language, HO.code, MO);
-          return IO.code = HO.code, RO("after:highlight", IO), IO
+          ze("before:highlight", ye);
+          const Ye = ye.result ? ye.result : Xe(ye.language, ye.code, Ne);
+          return Ye.code = ye.code, ze("after:highlight", Ye), Ye
         }
 
-        function pO(OO, DO, SO, HO) {
-          const kO = Object.create(null);
+        function Xe(ee, Pe, qe, ye) {
+          const le = Object.create(null);
 
-          function aO() {
-            if (!RO.keywords) return void eO.addText(yO);
-            let OO = 0;
-            RO.keywordPatternRe.lastIndex = 0;
-            let DO = RO.keywordPatternRe.exec(yO),
-              MO = "";
-            for (; DO;) {
-              MO += yO.substring(OO, DO.index);
-              const SO = KO.case_insensitive ? DO[0].toLowerCase() : DO[0],
-                HO = (TO = SO, RO.keywords[TO]);
-              if (HO) {
-                const [OO, TO] = HO;
-                if (eO.addText(MO), MO = "", kO[SO] = (kO[SO] || 0) + 1, kO[SO] <= 7 && (iO += TO), OO.startsWith("_")) MO += DO[0];
+          function se() {
+            if (!ze.keywords) return void ke.addText(De);
+            let ee = 0;
+            ze.keywordPatternRe.lastIndex = 0;
+            let Pe = ze.keywordPatternRe.exec(De),
+              Ne = "";
+            for (; Pe;) {
+              Ne += De.substring(ee, Pe.index);
+              const qe = Se.case_insensitive ? Pe[0].toLowerCase() : Pe[0],
+                ye = (Me = qe, ze.keywords[Me]);
+              if (ye) {
+                const [ee, Me] = ye;
+                if (ke.addText(Ne), Ne = "", le[qe] = (le[qe] || 0) + 1, le[qe] <= 7 && (Je += Me), ee.startsWith("_")) Ne += Pe[0];
                 else {
-                  const MO = KO.classNameAliases[OO] || OO;
-                  gO(DO[0], MO)
+                  const Ne = Se.classNameAliases[ee] || ee;
+                  Re(Pe[0], Ne)
                 }
-              } else MO += DO[0];
-              OO = RO.keywordPatternRe.lastIndex, DO = RO.keywordPatternRe.exec(yO)
+              } else Ne += Pe[0];
+              ee = ze.keywordPatternRe.lastIndex, Pe = ze.keywordPatternRe.exec(De)
             }
-            var TO;
-            MO += yO.substring(OO), eO.addText(MO)
+            var Me;
+            Ne += De.substring(ee), ke.addText(Ne)
           }
 
-          function LO() {
-            null != RO.subLanguage ? function() {
-              if ("" === yO) return;
-              let OO = null;
-              if ("string" === typeof RO.subLanguage) {
-                if (!TO[RO.subLanguage]) return void eO.addText(yO);
-                OO = pO(RO.subLanguage, yO, !0, jO[RO.subLanguage]), jO[RO.subLanguage] = OO._top
-              } else OO = wO(yO, RO.subLanguage.length ? RO.subLanguage : null);
-              RO.relevance > 0 && (iO += OO.relevance), eO.__addSublanguage(OO._emitter, OO.language)
-            }() : aO(), yO = ""
+          function xe() {
+            null != ze.subLanguage ? function() {
+              if ("" === De) return;
+              let ee = null;
+              if ("string" === typeof ze.subLanguage) {
+                if (!Me[ze.subLanguage]) return void ke.addText(De);
+                ee = Xe(ze.subLanguage, De, !0, We[ze.subLanguage]), We[ze.subLanguage] = ee._top
+              } else ee = de(De, ze.subLanguage.length ? ze.subLanguage : null);
+              ze.relevance > 0 && (Je += ee.relevance), ke.__addSublanguage(ee._emitter, ee.language)
+            }() : se(), De = ""
           }
 
-          function gO(OO, DO) {
-            "" !== OO && (eO.startScope(DO), eO.addText(OO), eO.endScope())
+          function Re(ee, Pe) {
+            "" !== ee && (ke.startScope(Pe), ke.addText(ee), ke.endScope())
           }
 
-          function zO(OO, DO) {
-            let MO = 1;
-            const TO = DO.length - 1;
-            for (; MO <= TO;) {
-              if (!OO._emit[MO]) {
-                MO++;
+          function Le(ee, Pe) {
+            let Ne = 1;
+            const Me = Pe.length - 1;
+            for (; Ne <= Me;) {
+              if (!ee._emit[Ne]) {
+                Ne++;
                 continue
               }
-              const TO = KO.classNameAliases[OO[MO]] || OO[MO],
-                SO = DO[MO];
-              TO ? gO(SO, TO) : (yO = SO, aO(), yO = ""), MO++
+              const Me = Se.classNameAliases[ee[Ne]] || ee[Ne],
+                qe = Pe[Ne];
+              Me ? Re(qe, Me) : (De = qe, se(), De = ""), Ne++
             }
           }
 
-          function EO(OO, DO) {
-            return OO.scope && "string" === typeof OO.scope && eO.openNode(KO.classNameAliases[OO.scope] || OO.scope), OO.beginScope && (OO.beginScope._wrap ? (gO(yO, KO.classNameAliases[OO.beginScope._wrap] || OO.beginScope._wrap), yO = "") : OO.beginScope._multi && (zO(OO.beginScope, DO), yO = "")), RO = Object.create(OO, {
+          function me(ee, Pe) {
+            return ee.scope && "string" === typeof ee.scope && ke.openNode(Se.classNameAliases[ee.scope] || ee.scope), ee.beginScope && (ee.beginScope._wrap ? (Re(De, Se.classNameAliases[ee.beginScope._wrap] || ee.beginScope._wrap), De = "") : ee.beginScope._multi && (Le(ee.beginScope, Pe), De = "")), ze = Object.create(ee, {
               parent: {
-                value: RO
+                value: ze
               }
-            }), RO
+            }), ze
           }
 
-          function PO(OO, DO, TO) {
-            let SO = function(OO, DO) {
-              const MO = OO && OO.exec(DO);
-              return MO && 0 === MO.index
-            }(OO.endRe, TO);
-            if (SO) {
-              if (OO["on:end"]) {
-                const TO = new MO(OO);
-                OO["on:end"](DO, TO), TO.isMatchIgnored && (SO = !1)
+          function he(ee, Pe, Me) {
+            let qe = function(ee, Pe) {
+              const Ne = ee && ee.exec(Pe);
+              return Ne && 0 === Ne.index
+            }(ee.endRe, Me);
+            if (qe) {
+              if (ee["on:end"]) {
+                const Me = new Ne(ee);
+                ee["on:end"](Pe, Me), Me.isMatchIgnored && (qe = !1)
               }
-              if (SO) {
-                for (; OO.endsParent && OO.parent;) OO = OO.parent;
-                return OO
+              if (qe) {
+                for (; ee.endsParent && ee.parent;) ee = ee.parent;
+                return ee
               }
             }
-            if (OO.endsWithParent) return PO(OO.parent, DO, TO)
+            if (ee.endsWithParent) return he(ee.parent, Pe, Me)
           }
 
-          function xO(OO) {
-            return 0 === RO.matcher.regexIndex ? (yO += OO[0], 1) : (fO = !0, 0)
+          function ue(ee) {
+            return 0 === ze.matcher.regexIndex ? (De += ee[0], 1) : (Ae = !0, 0)
           }
 
-          function XO(OO) {
-            const MO = OO[0],
-              TO = DO.substring(OO.index),
-              SO = PO(RO, OO, TO);
-            if (!SO) return aD;
-            const HO = RO;
-            RO.endScope && RO.endScope._wrap ? (LO(), gO(MO, RO.endScope._wrap)) : RO.endScope && RO.endScope._multi ? (LO(), zO(RO.endScope, OO)) : HO.skip ? yO += MO : (HO.returnEnd || HO.excludeEnd || (yO += MO), LO(), HO.excludeEnd && (yO = MO));
+          function He(ee) {
+            const Ne = ee[0],
+              Me = Pe.substring(ee.index),
+              qe = he(ze, ee, Me);
+            if (!qe) return sP;
+            const ye = ze;
+            ze.endScope && ze.endScope._wrap ? (xe(), Re(Ne, ze.endScope._wrap)) : ze.endScope && ze.endScope._multi ? (xe(), Le(ze.endScope, ee)) : ye.skip ? De += Ne : (ye.returnEnd || ye.excludeEnd || (De += Ne), xe(), ye.excludeEnd && (De = Ne));
             do {
-              RO.scope && eO.closeNode(), RO.skip || RO.subLanguage || (iO += RO.relevance), RO = RO.parent
-            } while (RO !== SO.parent);
-            return SO.starts && EO(SO.starts, OO), HO.returnEnd ? 0 : MO.length
+              ze.scope && ke.closeNode(), ze.skip || ze.subLanguage || (Je += ze.relevance), ze = ze.parent
+            } while (ze !== qe.parent);
+            return qe.starts && me(qe.starts, ee), ye.returnEnd ? 0 : Ne.length
           }
-          let CO = {};
+          let Ve = {};
 
-          function ZO(TO, HO) {
-            const uO = HO && HO[0];
-            if (yO += TO, null == uO) return LO(), 0;
-            if ("AL" === CO.type && "end" === HO.type && CO.index === HO.index && "" === uO) {
-              if (yO += DO.slice(HO.index, HO.index + 1), !IO) {
-                const DO = new Error(`0 width match regex (${OO})`);
-                throw DO.languageName = OO, DO.badRule = CO.rule, DO
+          function Fe(Me, ye) {
+            const te = ye && ye[0];
+            if (De += Me, null == te) return xe(), 0;
+            if ("bx" === Ve.type && "end" === ye.type && Ve.index === ye.index && "" === te) {
+              if (De += Pe.slice(ye.index, ye.index + 1), !Ye) {
+                const Pe = new Error(`0 width match regex (${ee})`);
+                throw Pe.languageName = ee, Pe.badRule = Ve.rule, Pe
               }
               return 1
             }
-            if (CO = HO, "AL" === HO.type) return function(OO) {
-              const DO = OO[0],
-                TO = OO.rule,
-                SO = new MO(TO),
-                HO = [TO.__beforeBegin, TO["on:begin"]];
-              for (const MO of HO)
-                if (MO && (MO(OO, SO), SO.isMatchIgnored)) return xO(DO);
-              return TO.skip ? yO += DO : (TO.excludeBegin && (yO += DO), LO(), TO.returnBegin || TO.excludeBegin || (yO = DO)), EO(TO, OO), TO.returnBegin ? 0 : DO.length
-            }(HO);
-            if ("illegal" === HO.type && !SO) {
-              const OO = new Error('Illegal lexeme "' + uO + '" for mode "' + (RO.scope || "<unnamed>") + '"');
-              throw OO.mode = RO, OO
+            if (Ve = ye, "bx" === ye.type) return function(ee) {
+              const Pe = ee[0],
+                Me = ee.rule,
+                qe = new Ne(Me),
+                ye = [Me.__beforeBegin, Me["on:begin"]];
+              for (const Ne of ye)
+                if (Ne && (Ne(ee, qe), qe.isMatchIgnored)) return ue(Pe);
+              return Me.skip ? De += Pe : (Me.excludeBegin && (De += Pe), xe(), Me.returnBegin || Me.excludeBegin || (De = Pe)), me(Me, ee), Me.returnBegin ? 0 : Pe.length
+            }(ye);
+            if ("illegal" === ye.type && !qe) {
+              const ee = new Error('Illegal lexeme "' + te + '" for mode "' + (ze.scope || "<unnamed>") + '"');
+              throw ee.mode = ze, ee
             }
-            if ("end" === HO.type) {
-              const OO = XO(HO);
-              if (OO !== aD) return OO
+            if ("end" === ye.type) {
+              const ee = He(ye);
+              if (ee !== sP) return ee
             }
-            if ("illegal" === HO.type && "" === uO) return yO += "\n", 1;
-            if (WO > 1e5 && WO > 3 * HO.index) {
+            if ("illegal" === ye.type && "" === te) return De += "\n", 1;
+            if (pe > 1e5 && pe > 3 * ye.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return yO += uO, uO.length
+            return De += te, te.length
           }
-          const KO = UO(OO);
-          if (!KO) throw GO(uO.replace("{}", OO)), new Error('Unknown language: "' + OO + '"');
-          const sO = SD(KO);
-          let AO = "",
-            RO = HO || sO;
-          const jO = {},
-            eO = new QO.__emitter(QO);
+          const Se = Ze(ee);
+          if (!Se) throw ae(te.replace("{}", ee)), new Error('Unknown language: "' + ee + '"');
+          const je = qP(Se);
+          let Ke = "",
+            ze = ye || je;
+          const We = {},
+            ke = new Qe.__emitter(Qe);
           ! function() {
-            const OO = [];
-            for (let DO = RO; DO !== KO; DO = DO.parent) DO.scope && OO.unshift(DO.scope);
-            OO.forEach((OO => eO.openNode(OO)))
+            const ee = [];
+            for (let Pe = ze; Pe !== Se; Pe = Pe.parent) Pe.scope && ee.unshift(Pe.scope);
+            ee.forEach((ee => ke.openNode(ee)))
           }();
-          let yO = "",
-            iO = 0,
-            YO = 0,
-            WO = 0,
-            fO = !1;
+          let De = "",
+            Je = 0,
+            ve = 0,
+            pe = 0,
+            Ae = !1;
           try {
-            if (KO.__emitTokens) KO.__emitTokens(DO, eO);
+            if (Se.__emitTokens) Se.__emitTokens(Pe, ke);
             else {
-              for (RO.matcher.considerAll();;) {
-                WO++, fO ? fO = !1 : RO.matcher.considerAll(), RO.matcher.lastIndex = YO;
-                const OO = RO.matcher.exec(DO);
-                if (!OO) break;
-                const MO = ZO(DO.substring(YO, OO.index), OO);
-                YO = OO.index + MO
+              for (ze.matcher.considerAll();;) {
+                pe++, Ae ? Ae = !1 : ze.matcher.considerAll(), ze.matcher.lastIndex = ve;
+                const ee = ze.matcher.exec(Pe);
+                if (!ee) break;
+                const Ne = Fe(Pe.substring(ve, ee.index), ee);
+                ve = ee.index + Ne
               }
-              ZO(DO.substring(YO))
+              Fe(Pe.substring(ve))
             }
-            return eO.finalize(), AO = eO.toHTML(), {
-              language: OO,
-              value: AO,
-              relevance: iO,
+            return ke.finalize(), Ke = ke.toHTML(), {
+              language: ee,
+              value: Ke,
+              relevance: Je,
               illegal: !1,
-              _emitter: eO,
-              _top: RO
+              _emitter: ke,
+              _top: ze
             }
-          } catch (NO) {
-            if (NO.message && NO.message.includes("Illegal")) return {
-              language: OO,
-              value: uD(DO),
+          } catch (ne) {
+            if (ne.message && ne.message.includes("Illegal")) return {
+              language: ee,
+              value: tP(Pe),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: NO.message,
-                index: YO,
-                context: DO.slice(YO - 100, YO + 100),
-                mode: NO.mode,
-                resultSoFar: AO
+                message: ne.message,
+                index: ve,
+                context: Pe.slice(ve - 100, ve + 100),
+                mode: ne.mode,
+                resultSoFar: Ke
               },
-              _emitter: eO
+              _emitter: ke
             };
-            if (IO) return {
-              language: OO,
-              value: uD(DO),
+            if (Ye) return {
+              language: ee,
+              value: tP(Pe),
               illegal: !1,
               relevance: 0,
-              errorRaised: NO,
-              _emitter: eO,
-              _top: RO
+              errorRaised: ne,
+              _emitter: ke,
+              _top: ze
             };
-            throw NO
+            throw ne
           }
         }
 
-        function wO(OO, DO) {
-          DO = DO || QO.languages || Object.keys(TO);
-          const MO = function(OO) {
-              const DO = {
-                value: uD(OO),
+        function de(ee, Pe) {
+          Pe = Pe || Qe.languages || Object.keys(Me);
+          const Ne = function(ee) {
+              const Pe = {
+                value: tP(ee),
                 illegal: !1,
                 relevance: 0,
-                _top: kO,
-                _emitter: new QO.__emitter(QO)
+                _top: le,
+                _emitter: new Qe.__emitter(Qe)
               };
-              return DO._emitter.addText(OO), DO
-            }(OO),
-            SO = DO.filter(UO).filter(AO).map((DO => pO(DO, OO, !1)));
-          SO.unshift(MO);
-          const HO = SO.sort(((OO, DO) => {
-              if (OO.relevance !== DO.relevance) return DO.relevance - OO.relevance;
-              if (OO.language && DO.language) {
-                if (UO(OO.language).supersetOf === DO.language) return 1;
-                if (UO(DO.language).supersetOf === OO.language) return -1
+              return Pe._emitter.addText(ee), Pe
+            }(ee),
+            qe = Pe.filter(Ze).filter(Ke).map((Pe => Xe(Pe, ee, !1)));
+          qe.unshift(Ne);
+          const ye = qe.sort(((ee, Pe) => {
+              if (ee.relevance !== Pe.relevance) return Pe.relevance - ee.relevance;
+              if (ee.language && Pe.language) {
+                if (Ze(ee.language).supersetOf === Pe.language) return 1;
+                if (Ze(Pe.language).supersetOf === ee.language) return -1
               }
               return 0
             })),
-            [IO, uO] = HO,
-            aO = IO;
-          return aO.secondBest = uO, aO
+            [Ye, te] = ye,
+            se = Ye;
+          return se.secondBest = te, se
         }
 
-        function CO(OO) {
-          let DO = null;
-          const MO = function(OO) {
-            let DO = OO.className + " ";
-            DO += OO.parentNode ? OO.parentNode.className : "";
-            const MO = QO.languageDetectRe.exec(DO);
-            if (MO) {
-              const DO = UO(MO[1]);
-              return DO || (nO(uO.replace("{}", MO[1])), nO("Falling back to no-highlight mode for this block.", OO)), DO ? MO[1] : "no-highlight"
+        function Ve(ee) {
+          let Pe = null;
+          const Ne = function(ee) {
+            let Pe = ee.className + " ";
+            Pe += ee.parentNode ? ee.parentNode.className : "";
+            const Ne = Qe.languageDetectRe.exec(Pe);
+            if (Ne) {
+              const Pe = Ze(Ne[1]);
+              return Pe || (be(te.replace("{}", Ne[1])), be("Falling back to no-highlight mode for this block.", ee)), Pe ? Ne[1] : "no-highlight"
             }
-            return DO.split(/\s+/).find((OO => xO(OO) || UO(OO)))
-          }(OO);
-          if (xO(MO)) return;
-          if (RO("before:highlightElement", {
-              el: OO,
-              language: MO
-            }), OO.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", OO);
-          if (OO.children.length > 0 && (QO.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(OO)), QO.throwUnescapedHTML)) {
-            throw new ID("One of your code blocks includes unescaped HTML.", OO.innerHTML)
+            return Pe.split(/\s+/).find((ee => ue(ee) || Ze(ee)))
+          }(ee);
+          if (ue(Ne)) return;
+          if (ze("before:highlightElement", {
+              el: ee,
+              language: Ne
+            }), ee.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", ee);
+          if (ee.children.length > 0 && (Qe.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(ee)), Qe.throwUnescapedHTML)) {
+            throw new YP("One of your code blocks includes unescaped HTML.", ee.innerHTML)
           }
-          DO = OO;
-          const TO = DO.textContent,
-            HO = MO ? XO(TO, {
-              language: MO,
+          Pe = ee;
+          const Me = Pe.textContent,
+            ye = Ne ? He(Me, {
+              language: Ne,
               ignoreIllegals: !0
-            }) : wO(TO);
-          OO.innerHTML = HO.value, OO.dataset.highlighted = "yes",
-            function(OO, DO, MO) {
-              const TO = DO && SO[DO] || MO;
-              OO.classList.add("hljs"), OO.classList.add(`language-${TO}`)
-            }(OO, MO, HO.language), OO.result = {
-              language: HO.language,
-              re: HO.relevance,
-              relevance: HO.relevance
-            }, HO.secondBest && (OO.secondBest = {
-              language: HO.secondBest.language,
-              relevance: HO.secondBest.relevance
-            }), RO("after:highlightElement", {
-              el: OO,
-              result: HO,
-              text: TO
+            }) : de(Me);
+          ee.innerHTML = ye.value, ee.dataset.highlighted = "yes",
+            function(ee, Pe, Ne) {
+              const Me = Pe && qe[Pe] || Ne;
+              ee.classList.add("hljs"), ee.classList.add(`language-${Me}`)
+            }(ee, Ne, ye.language), ee.result = {
+              language: ye.language,
+              re: ye.relevance,
+              relevance: ye.relevance
+            }, ye.secondBest && (ee.secondBest = {
+              language: ye.secondBest.language,
+              relevance: ye.secondBest.relevance
+            }), ze("after:highlightElement", {
+              el: ee,
+              result: ye,
+              text: Me
             })
         }
-        let ZO = !1;
+        let Fe = !1;
 
-        function KO() {
-          if ("loading" === document.readyState) return ZO || window.addEventListener("DOMContentLoaded", (function() {
-            KO()
-          }), !1), void(ZO = !0);
-          document.querySelectorAll(QO.cssSelector).forEach(CO)
+        function Se() {
+          if ("loading" === document.readyState) return Fe || window.addEventListener("DOMContentLoaded", (function() {
+            Se()
+          }), !1), void(Fe = !0);
+          document.querySelectorAll(Qe.cssSelector).forEach(Ve)
         }
 
-        function UO(OO) {
-          return OO = (OO || "").toLowerCase(), TO[OO] || TO[SO[OO]]
+        function Ze(ee) {
+          return ee = (ee || "").toLowerCase(), Me[ee] || Me[qe[ee]]
         }
 
-        function sO(OO, DO) {
+        function je(ee, Pe) {
           let {
-            languageName: MO
-          } = DO;
-          "string" === typeof OO && (OO = [OO]), OO.forEach((OO => {
-            SO[OO.toLowerCase()] = MO
+            languageName: Ne
+          } = Pe;
+          "string" === typeof ee && (ee = [ee]), ee.forEach((ee => {
+            qe[ee.toLowerCase()] = Ne
           }))
         }
 
-        function AO(OO) {
-          const DO = UO(OO);
-          return DO && !DO.disableAutodetect
+        function Ke(ee) {
+          const Pe = Ze(ee);
+          return Pe && !Pe.disableAutodetect
         }
 
-        function RO(OO, DO) {
-          const MO = OO;
-          HO.forEach((function(OO) {
-            OO[MO] && OO[MO](DO)
+        function ze(ee, Pe) {
+          const Ne = ee;
+          ye.forEach((function(ee) {
+            ee[Ne] && ee[Ne](Pe)
           }))
         }
-        Object.assign(OO, {
-          highlight: XO,
-          highlightAuto: wO,
-          highlightAll: KO,
-          highlightElement: CO,
-          highlightBlock: function(OO) {
-            return OD("10.7.0", "highlightBlock will be removed entirely in v12.0"), OD("10.7.0", "Please use highlightElement now."), CO(OO)
+        Object.assign(ee, {
+          highlight: He,
+          highlightAuto: de,
+          highlightAll: Se,
+          highlightElement: Ve,
+          highlightBlock: function(ee) {
+            return eP("10.7.0", "highlightBlock will be removed entirely in v12.0"), eP("10.7.0", "Please use highlightElement now."), Ve(ee)
           },
-          configure: function(OO) {
-            QO = kD(QO, OO)
+          configure: function(ee) {
+            Qe = lP(Qe, ee)
           },
           initHighlighting: () => {
-            KO(), OD("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            Se(), eP("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            KO(), OD("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            Se(), eP("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(DO, MO) {
-            let SO = null;
+          registerLanguage: function(Pe, Ne) {
+            let qe = null;
             try {
-              SO = MO(OO)
-            } catch (HO) {
-              if (GO("Language definition for '{}' could not be registered.".replace("{}", DO)), !IO) throw HO;
-              GO(HO), SO = kO
+              qe = Ne(ee)
+            } catch (ye) {
+              if (ae("Language definition for '{}' could not be registered.".replace("{}", Pe)), !Ye) throw ye;
+              ae(ye), qe = le
             }
-            SO.name || (SO.name = DO), TO[DO] = SO, SO.rawDefinition = MO.bind(null, OO), SO.aliases && sO(SO.aliases, {
-              languageName: DO
+            qe.name || (qe.name = Pe), Me[Pe] = qe, qe.rawDefinition = Ne.bind(null, ee), qe.aliases && je(qe.aliases, {
+              languageName: Pe
             })
           },
-          unregisterLanguage: function(OO) {
-            delete TO[OO];
-            for (const DO of Object.keys(SO)) SO[DO] === OO && delete SO[DO]
+          unregisterLanguage: function(ee) {
+            delete Me[ee];
+            for (const Pe of Object.keys(qe)) qe[Pe] === ee && delete qe[Pe]
           },
           listLanguages: function() {
-            return Object.keys(TO)
+            return Object.keys(Me)
           },
-          getLanguage: UO,
-          registerAliases: sO,
-          autoDetection: AO,
-          inherit: kD,
-          addPlugin: function(OO) {
-            ! function(OO) {
-              OO["before:highlightBlock"] && !OO["before:highlightElement"] && (OO["before:highlightElement"] = DO => {
-                OO["before:highlightBlock"](Object.assign({
-                  block: DO.el
-                }, DO))
-              }), OO["after:highlightBlock"] && !OO["after:highlightElement"] && (OO["after:highlightElement"] = DO => {
-                OO["after:highlightBlock"](Object.assign({
-                  block: DO.el
-                }, DO))
+          getLanguage: Ze,
+          registerAliases: je,
+          autoDetection: Ke,
+          inherit: lP,
+          addPlugin: function(ee) {
+            ! function(ee) {
+              ee["before:highlightBlock"] && !ee["before:highlightElement"] && (ee["before:highlightElement"] = Pe => {
+                ee["before:highlightBlock"](Object.assign({
+                  block: Pe.el
+                }, Pe))
+              }), ee["after:highlightBlock"] && !ee["after:highlightElement"] && (ee["after:highlightElement"] = Pe => {
+                ee["after:highlightBlock"](Object.assign({
+                  block: Pe.el
+                }, Pe))
               })
-            }(OO), HO.push(OO)
+            }(ee), ye.push(ee)
           },
-          removePlugin: function(OO) {
-            const DO = HO.indexOf(OO); - 1 !== DO && HO.splice(DO, 1)
+          removePlugin: function(ee) {
+            const Pe = ye.indexOf(ee); - 1 !== Pe && ye.splice(Pe, 1)
           }
-        }), OO.debugMode = function() {
-          IO = !1
-        }, OO.safeMode = function() {
-          IO = !0
-        }, OO.versionString = "11.11.1", OO.regex = {
-          concat: EO,
-          lookahead: LO,
-          either: PO,
-          optional: zO,
-          anyNumberOfTimes: gO
+        }), ee.debugMode = function() {
+          Ye = !1
+        }, ee.safeMode = function() {
+          Ye = !0
+        }, ee.versionString = "11.11.1", ee.regex = {
+          concat: me,
+          lookahead: xe,
+          either: he,
+          optional: Le,
+          anyNumberOfTimes: Re
         };
-        for (const MO in hO) "object" === typeof hO[MO] && DO(hO[MO]);
-        return Object.assign(OO, hO), OO
+        for (const Ne in Te) "object" === typeof Te[Ne] && Pe(Te[Ne]);
+        return Object.assign(ee, Te), ee
       },
-      LD = QD({});
-    LD.newInstance = () => QD({}), OO.exports = LD, LD.HighlightJS = LD, LD.default = LD
+      xP = QP({});
+    xP.newInstance = () => QP({}), ee.exports = xP, xP.HighlightJS = xP, xP.default = xP
   },
-  7641: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  7755: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me
     });
-    const TO = MO(7645)
+    const Me = Ne(7760)
   },
-  7651: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => LO
+  7767: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe
     });
-    const TO = "[A-Za-z$_][0-9A-Za-z$_]*",
-      SO = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      HO = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      IO = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      uO = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      kO = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      aO = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      QO = [].concat(kO, IO, uO);
+    const Me = "[A-Za-z$_][0-9A-Za-z$_]*",
+      qe = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      ye = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Ye = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      te = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      le = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      se = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Qe = [].concat(le, Ye, te);
 
-    function LO(OO) {
-      const DO = OO.regex,
-        MO = TO,
-        LO = "<>",
-        gO = "</>",
-        zO = {
-          AL: /<[A-Za-z0-9\\._:-]+/,
+    function xe(ee) {
+      const Pe = ee.regex,
+        Ne = Me,
+        xe = "<>",
+        Re = "</>",
+        Le = {
+          bx: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (OO, DO) => {
-            const MO = OO[0].length + OO.index,
-              TO = OO.input[MO];
-            if ("<" === TO || "," === TO) return void DO.ignoreMatch();
-            let SO;
-            ">" === TO && (((OO, DO) => {
+          isTrulyOpeningTag: (ee, Pe) => {
+            const Ne = ee[0].length + ee.index,
+              Me = ee.input[Ne];
+            if ("<" === Me || "," === Me) return void Pe.ignoreMatch();
+            let qe;
+            ">" === Me && (((ee, Pe) => {
               let {
-                after: MO
-              } = DO;
-              const TO = "</" + OO[0].slice(1);
-              return -1 !== OO.input.indexOf(TO, MO)
-            })(OO, {
-              after: MO
-            }) || DO.ignoreMatch());
-            const HO = OO.input.substring(MO);
-            ((SO = HO.match(/^\s*=/)) || (SO = HO.match(/^\s+extends\s+/)) && 0 === SO.index) && DO.ignoreMatch()
+                after: Ne
+              } = Pe;
+              const Me = "</" + ee[0].slice(1);
+              return -1 !== ee.input.indexOf(Me, Ne)
+            })(ee, {
+              after: Ne
+            }) || Pe.ignoreMatch());
+            const ye = ee.input.substring(Ne);
+            ((qe = ye.match(/^\s*=/)) || (qe = ye.match(/^\s+extends\s+/)) && 0 === qe.index) && Pe.ignoreMatch()
           }
         },
-        EO = {
-          $pattern: TO,
-          keyword: SO,
-          literal: HO,
-          built_in: QO,
-          "variable.language": aO
+        me = {
+          $pattern: Me,
+          keyword: qe,
+          literal: ye,
+          built_in: Qe,
+          "variable.language": se
         },
-        PO = "[0-9](_?[0-9])*",
-        xO = `\\.(${PO})`,
-        XO = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        pO = {
+        he = "[0-9](_?[0-9])*",
+        ue = `\\.(${he})`,
+        He = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        Xe = {
           className: "number",
           variants: [{
-            AL: `(\\b(${XO})((${xO})|\\.)?|(${xO}))[eE][+-]?(${PO})\\b`
+            bx: `(\\b(${He})((${ue})|\\.)?|(${ue}))[eE][+-]?(${he})\\b`
           }, {
-            AL: `\\b(${XO})\\b((${xO})\\b|\\.)?|(${xO})\\b`
+            bx: `\\b(${He})\\b((${ue})\\b|\\.)?|(${ue})\\b`
           }, {
-            AL: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            bx: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            AL: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            bx: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            AL: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            bx: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            AL: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            bx: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            AL: "\\b0[0-7]+n?\\b"
+            bx: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        wO = {
+        de = {
           className: "subst",
-          AL: "\\$\\{",
+          bx: "\\$\\{",
           end: "\\}",
-          keywords: EO,
+          keywords: me,
           contains: []
         },
-        CO = {
-          AL: ".?html`",
+        Ve = {
+          bx: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "xml"
           }
         },
-        ZO = {
-          AL: ".?css`",
+        Fe = {
+          bx: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "css"
           }
         },
-        KO = {
-          AL: ".?gql`",
+        Se = {
+          bx: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "graphql"
           }
         },
-        UO = {
+        Ze = {
           className: "string",
-          AL: "`",
+          bx: "`",
           end: "`",
-          contains: [OO.BACKSLASH_ESCAPE, wO]
+          contains: [ee.BACKSLASH_ESCAPE, de]
         },
-        sO = {
+        je = {
           className: "comment",
-          variants: [OO.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [ee.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              AL: "(?=@[A-Za-z]+)",
+              bx: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                AL: "@[A-Za-z]+"
+                bx: "@[A-Za-z]+"
               }, {
                 className: "type",
-                AL: "\\{",
+                bx: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                AL: MO + "(?=\\s*(-)|$)",
+                bx: Ne + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                AL: /(?=[^\n])\s/,
+                bx: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), OO.C_BLOCK_COMMENT_MODE, OO.C_LINE_COMMENT_MODE]
+          }), ee.C_BLOCK_COMMENT_MODE, ee.C_LINE_COMMENT_MODE]
         },
-        AO = [OO.APOS_STRING_MODE, OO.QUOTE_STRING_MODE, CO, ZO, KO, UO, {
+        Ke = [ee.APOS_STRING_MODE, ee.QUOTE_STRING_MODE, Ve, Fe, Se, Ze, {
           match: /\$\d+/
-        }, pO];
-      wO.contains = AO.concat({
-        AL: /\{/,
+        }, Xe];
+      de.contains = Ke.concat({
+        bx: /\{/,
         end: /\}/,
-        keywords: EO,
-        contains: ["self"].concat(AO)
+        keywords: me,
+        contains: ["self"].concat(Ke)
       });
-      const RO = [].concat(sO, wO.contains),
-        jO = RO.concat([{
-          AL: /(\s*)\(/,
+      const ze = [].concat(je, de.contains),
+        We = ze.concat([{
+          bx: /(\s*)\(/,
           end: /\)/,
-          keywords: EO,
-          contains: ["self"].concat(RO)
+          keywords: me,
+          contains: ["self"].concat(ze)
         }]),
-        eO = {
+        ke = {
           className: "params",
-          AL: /(\s*)\(/,
+          bx: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: EO,
-          contains: jO
+          keywords: me,
+          contains: We
         },
-        yO = {
+        De = {
           variants: [{
-            match: [/class/, /\s+/, MO, /\s+/, /extends/, /\s+/, DO.concat(MO, "(", DO.concat(/\./, MO), ")*")],
+            match: [/class/, /\s+/, Ne, /\s+/, /extends/, /\s+/, Pe.concat(Ne, "(", Pe.concat(/\./, Ne), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, MO],
+            match: [/class/, /\s+/, Ne],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        iO = {
+        Je = {
           relevance: 0,
-          match: DO.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: Pe.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...IO, ...uO]
+            _: [...Ye, ...te]
           }
         },
-        YO = {
+        ve = {
           variants: [{
-            match: [/function/, /\s+/, MO, /(?=\s*\()/]
+            match: [/function/, /\s+/, Ne, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [eO],
+          contains: [ke],
           illegal: /%/
         };
-      const WO = {
-        match: DO.concat(/\b/, (fO = [...kO, "super", "import"].map((OO => `${OO}\\s*\\(`)), DO.concat("(?!", fO.join("|"), ")")), MO, DO.lookahead(/\s*\(/)),
+      const pe = {
+        match: Pe.concat(/\b/, (Ae = [...le, "super", "import"].map((ee => `${ee}\\s*\\(`)), Pe.concat("(?!", Ae.join("|"), ")")), Ne, Pe.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var fO;
-      const NO = {
-          AL: DO.concat(/\./, DO.lookahead(DO.concat(MO, /(?![0-9A-Za-z$_(])/))),
-          end: MO,
+      var Ae;
+      const ne = {
+          bx: Pe.concat(/\./, Pe.lookahead(Pe.concat(Ne, /(?![0-9A-Za-z$_(])/))),
+          end: Ne,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        lO = {
-          match: [/get|set/, /\s+/, MO, /(?=\()/],
+        Ue = {
+          match: [/get|set/, /\s+/, Ne, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            AL: /\(\)/
-          }, eO]
+            bx: /\(\)/
+          }, ke]
         },
-        dO = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + OO.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        qO = {
-          match: [/const|var|let/, /\s+/, MO, /\s*/, /=\s*/, /(async\s*)?/, DO.lookahead(dO)],
+        we = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + ee.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        Ee = {
+          match: [/const|var|let/, /\s+/, Ne, /\s*/, /=\s*/, /(async\s*)?/, Pe.lookahead(we)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [eO]
+          contains: [ke]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: EO,
+        keywords: me,
         exports: {
-          PARAMS_CONTAINS: jO,
-          CLASS_REFERENCE: iO
+          PARAMS_CONTAINS: We,
+          CLASS_REFERENCE: Je
         },
         illegal: /#(?![$_A-z])/,
-        contains: [OO.SHEBANG({
+        contains: [ee.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          AL: /^\s*['"]use (strict|asm)['"]/
-        }, OO.APOS_STRING_MODE, OO.QUOTE_STRING_MODE, CO, ZO, KO, UO, sO, {
+          bx: /^\s*['"]use (strict|asm)['"]/
+        }, ee.APOS_STRING_MODE, ee.QUOTE_STRING_MODE, Ve, Fe, Se, Ze, je, {
           match: /\$\d+/
-        }, pO, iO, {
+        }, Xe, Je, {
           scope: "attr",
-          match: MO + DO.lookahead(":"),
+          match: Ne + Pe.lookahead(":"),
           relevance: 0
-        }, qO, {
-          AL: "(" + OO.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, Ee, {
+          bx: "(" + ee.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [sO, OO.REGEXP_MODE, {
+          contains: [je, ee.REGEXP_MODE, {
             className: "function",
-            AL: dO,
+            bx: we,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                AL: OO.UNDERSCORE_IDENT_RE,
+                bx: ee.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                AL: /\(\s*\)/,
+                bx: /\(\s*\)/,
                 skip: !0
               }, {
-                AL: /(\s*)\(/,
+                bx: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: EO,
-                contains: jO
+                keywords: me,
+                contains: We
               }]
             }]
           }, {
-            AL: /,/,
+            bx: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              AL: LO,
-              end: gO
+              bx: xe,
+              end: Re
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              AL: zO.AL,
-              "on:begin": zO.isTrulyOpeningTag,
-              end: zO.end
+              bx: Le.bx,
+              "on:begin": Le.isTrulyOpeningTag,
+              end: Le.end
             }],
             subLanguage: "xml",
             contains: [{
-              AL: zO.AL,
-              end: zO.end,
+              bx: Le.bx,
+              end: Le.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, YO, {
+        }, ve, {
           beginKeywords: "while if switch catch for"
         }, {
-          AL: "\\b(?!function)" + OO.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          bx: "\\b(?!function)" + ee.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [eO, OO.inherit(OO.TITLE_MODE, {
-            AL: MO,
+          contains: [ke, ee.inherit(ee.TITLE_MODE, {
+            bx: Ne,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NO, {
-          match: "\\$" + MO,
+        }, ne, {
+          match: "\\$" + Ne,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [eO]
-        }, WO, {
+          contains: [ke]
+        }, pe, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, yO, lO, {
+        }, De, Ue, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  7658: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO
+  7773: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Re
     });
-    const TO = "[A-Za-z$_][0-9A-Za-z$_]*",
-      SO = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      HO = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      IO = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      uO = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      kO = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      aO = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      QO = [].concat(kO, IO, uO);
+    const Me = "[A-Za-z$_][0-9A-Za-z$_]*",
+      qe = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      ye = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Ye = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      te = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      le = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      se = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Qe = [].concat(le, Ye, te);
 
-    function LO(OO) {
-      const DO = OO.regex,
-        MO = TO,
-        LO = "<>",
-        gO = "</>",
-        zO = {
-          AL: /<[A-Za-z0-9\\._:-]+/,
+    function xe(ee) {
+      const Pe = ee.regex,
+        Ne = Me,
+        xe = "<>",
+        Re = "</>",
+        Le = {
+          bx: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (OO, DO) => {
-            const MO = OO[0].length + OO.index,
-              TO = OO.input[MO];
-            if ("<" === TO || "," === TO) return void DO.ignoreMatch();
-            let SO;
-            ">" === TO && (((OO, DO) => {
+          isTrulyOpeningTag: (ee, Pe) => {
+            const Ne = ee[0].length + ee.index,
+              Me = ee.input[Ne];
+            if ("<" === Me || "," === Me) return void Pe.ignoreMatch();
+            let qe;
+            ">" === Me && (((ee, Pe) => {
               let {
-                after: MO
-              } = DO;
-              const TO = "</" + OO[0].slice(1);
-              return -1 !== OO.input.indexOf(TO, MO)
-            })(OO, {
-              after: MO
-            }) || DO.ignoreMatch());
-            const HO = OO.input.substring(MO);
-            ((SO = HO.match(/^\s*=/)) || (SO = HO.match(/^\s+extends\s+/)) && 0 === SO.index) && DO.ignoreMatch()
+                after: Ne
+              } = Pe;
+              const Me = "</" + ee[0].slice(1);
+              return -1 !== ee.input.indexOf(Me, Ne)
+            })(ee, {
+              after: Ne
+            }) || Pe.ignoreMatch());
+            const ye = ee.input.substring(Ne);
+            ((qe = ye.match(/^\s*=/)) || (qe = ye.match(/^\s+extends\s+/)) && 0 === qe.index) && Pe.ignoreMatch()
           }
         },
-        EO = {
-          $pattern: TO,
-          keyword: SO,
-          literal: HO,
-          built_in: QO,
-          "variable.language": aO
+        me = {
+          $pattern: Me,
+          keyword: qe,
+          literal: ye,
+          built_in: Qe,
+          "variable.language": se
         },
-        PO = "[0-9](_?[0-9])*",
-        xO = `\\.(${PO})`,
-        XO = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        pO = {
+        he = "[0-9](_?[0-9])*",
+        ue = `\\.(${he})`,
+        He = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        Xe = {
           className: "number",
           variants: [{
-            AL: `(\\b(${XO})((${xO})|\\.)?|(${xO}))[eE][+-]?(${PO})\\b`
+            bx: `(\\b(${He})((${ue})|\\.)?|(${ue}))[eE][+-]?(${he})\\b`
           }, {
-            AL: `\\b(${XO})\\b((${xO})\\b|\\.)?|(${xO})\\b`
+            bx: `\\b(${He})\\b((${ue})\\b|\\.)?|(${ue})\\b`
           }, {
-            AL: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            bx: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            AL: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            bx: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            AL: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            bx: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            AL: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            bx: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            AL: "\\b0[0-7]+n?\\b"
+            bx: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        wO = {
+        de = {
           className: "subst",
-          AL: "\\$\\{",
+          bx: "\\$\\{",
           end: "\\}",
-          keywords: EO,
+          keywords: me,
           contains: []
         },
-        CO = {
-          AL: ".?html`",
+        Ve = {
+          bx: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "xml"
           }
         },
-        ZO = {
-          AL: ".?css`",
+        Fe = {
+          bx: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "css"
           }
         },
-        KO = {
-          AL: ".?gql`",
+        Se = {
+          bx: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [OO.BACKSLASH_ESCAPE, wO],
+            contains: [ee.BACKSLASH_ESCAPE, de],
             subLanguage: "graphql"
           }
         },
-        UO = {
+        Ze = {
           className: "string",
-          AL: "`",
+          bx: "`",
           end: "`",
-          contains: [OO.BACKSLASH_ESCAPE, wO]
+          contains: [ee.BACKSLASH_ESCAPE, de]
         },
-        sO = {
+        je = {
           className: "comment",
-          variants: [OO.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [ee.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              AL: "(?=@[A-Za-z]+)",
+              bx: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                AL: "@[A-Za-z]+"
+                bx: "@[A-Za-z]+"
               }, {
                 className: "type",
-                AL: "\\{",
+                bx: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                AL: MO + "(?=\\s*(-)|$)",
+                bx: Ne + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                AL: /(?=[^\n])\s/,
+                bx: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), OO.C_BLOCK_COMMENT_MODE, OO.C_LINE_COMMENT_MODE]
+          }), ee.C_BLOCK_COMMENT_MODE, ee.C_LINE_COMMENT_MODE]
         },
-        AO = [OO.APOS_STRING_MODE, OO.QUOTE_STRING_MODE, CO, ZO, KO, UO, {
+        Ke = [ee.APOS_STRING_MODE, ee.QUOTE_STRING_MODE, Ve, Fe, Se, Ze, {
           match: /\$\d+/
-        }, pO];
-      wO.contains = AO.concat({
-        AL: /\{/,
+        }, Xe];
+      de.contains = Ke.concat({
+        bx: /\{/,
         end: /\}/,
-        keywords: EO,
-        contains: ["self"].concat(AO)
+        keywords: me,
+        contains: ["self"].concat(Ke)
       });
-      const RO = [].concat(sO, wO.contains),
-        jO = RO.concat([{
-          AL: /(\s*)\(/,
+      const ze = [].concat(je, de.contains),
+        We = ze.concat([{
+          bx: /(\s*)\(/,
           end: /\)/,
-          keywords: EO,
-          contains: ["self"].concat(RO)
+          keywords: me,
+          contains: ["self"].concat(ze)
         }]),
-        eO = {
+        ke = {
           className: "params",
-          AL: /(\s*)\(/,
+          bx: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: EO,
-          contains: jO
+          keywords: me,
+          contains: We
         },
-        yO = {
+        De = {
           variants: [{
-            match: [/class/, /\s+/, MO, /\s+/, /extends/, /\s+/, DO.concat(MO, "(", DO.concat(/\./, MO), ")*")],
+            match: [/class/, /\s+/, Ne, /\s+/, /extends/, /\s+/, Pe.concat(Ne, "(", Pe.concat(/\./, Ne), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, MO],
+            match: [/class/, /\s+/, Ne],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        iO = {
+        Je = {
           relevance: 0,
-          match: DO.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: Pe.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...IO, ...uO]
+            _: [...Ye, ...te]
           }
         },
-        YO = {
+        ve = {
           variants: [{
-            match: [/function/, /\s+/, MO, /(?=\s*\()/]
+            match: [/function/, /\s+/, Ne, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [eO],
+          contains: [ke],
           illegal: /%/
         };
-      const WO = {
-        match: DO.concat(/\b/, (fO = [...kO, "super", "import"].map((OO => `${OO}\\s*\\(`)), DO.concat("(?!", fO.join("|"), ")")), MO, DO.lookahead(/\s*\(/)),
+      const pe = {
+        match: Pe.concat(/\b/, (Ae = [...le, "super", "import"].map((ee => `${ee}\\s*\\(`)), Pe.concat("(?!", Ae.join("|"), ")")), Ne, Pe.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var fO;
-      const NO = {
-          AL: DO.concat(/\./, DO.lookahead(DO.concat(MO, /(?![0-9A-Za-z$_(])/))),
-          end: MO,
+      var Ae;
+      const ne = {
+          bx: Pe.concat(/\./, Pe.lookahead(Pe.concat(Ne, /(?![0-9A-Za-z$_(])/))),
+          end: Ne,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        lO = {
-          match: [/get|set/, /\s+/, MO, /(?=\()/],
+        Ue = {
+          match: [/get|set/, /\s+/, Ne, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            AL: /\(\)/
-          }, eO]
+            bx: /\(\)/
+          }, ke]
         },
-        dO = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + OO.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        qO = {
-          match: [/const|var|let/, /\s+/, MO, /\s*/, /=\s*/, /(async\s*)?/, DO.lookahead(dO)],
+        we = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + ee.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        Ee = {
+          match: [/const|var|let/, /\s+/, Ne, /\s*/, /=\s*/, /(async\s*)?/, Pe.lookahead(we)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [eO]
+          contains: [ke]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: EO,
+        keywords: me,
         exports: {
-          PARAMS_CONTAINS: jO,
-          CLASS_REFERENCE: iO
+          PARAMS_CONTAINS: We,
+          CLASS_REFERENCE: Je
         },
         illegal: /#(?![$_A-z])/,
-        contains: [OO.SHEBANG({
+        contains: [ee.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          AL: /^\s*['"]use (strict|asm)['"]/
-        }, OO.APOS_STRING_MODE, OO.QUOTE_STRING_MODE, CO, ZO, KO, UO, sO, {
+          bx: /^\s*['"]use (strict|asm)['"]/
+        }, ee.APOS_STRING_MODE, ee.QUOTE_STRING_MODE, Ve, Fe, Se, Ze, je, {
           match: /\$\d+/
-        }, pO, iO, {
+        }, Xe, Je, {
           scope: "attr",
-          match: MO + DO.lookahead(":"),
+          match: Ne + Pe.lookahead(":"),
           relevance: 0
-        }, qO, {
-          AL: "(" + OO.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, Ee, {
+          bx: "(" + ee.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [sO, OO.REGEXP_MODE, {
+          contains: [je, ee.REGEXP_MODE, {
             className: "function",
-            AL: dO,
+            bx: we,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                AL: OO.UNDERSCORE_IDENT_RE,
+                bx: ee.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                AL: /\(\s*\)/,
+                bx: /\(\s*\)/,
                 skip: !0
               }, {
-                AL: /(\s*)\(/,
+                bx: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: EO,
-                contains: jO
+                keywords: me,
+                contains: We
               }]
             }]
           }, {
-            AL: /,/,
+            bx: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              AL: LO,
-              end: gO
+              bx: xe,
+              end: Re
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              AL: zO.AL,
-              "on:begin": zO.isTrulyOpeningTag,
-              end: zO.end
+              bx: Le.bx,
+              "on:begin": Le.isTrulyOpeningTag,
+              end: Le.end
             }],
             subLanguage: "xml",
             contains: [{
-              AL: zO.AL,
-              end: zO.end,
+              bx: Le.bx,
+              end: Le.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, YO, {
+        }, ve, {
           beginKeywords: "while if switch catch for"
         }, {
-          AL: "\\b(?!function)" + OO.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          bx: "\\b(?!function)" + ee.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [eO, OO.inherit(OO.TITLE_MODE, {
-            AL: MO,
+          contains: [ke, ee.inherit(ee.TITLE_MODE, {
+            bx: Ne,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NO, {
-          match: "\\$" + MO,
+        }, ne, {
+          match: "\\$" + Ne,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [eO]
-        }, WO, {
+          contains: [ke]
+        }, pe, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, yO, lO, {
+        }, De, Ue, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function gO(OO) {
-      const DO = OO.regex,
-        MO = LO(OO),
-        IO = TO,
-        uO = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        kO = {
-          AL: [/namespace/, /\s+/, OO.IDENT_RE],
+    function Re(ee) {
+      const Pe = ee.regex,
+        Ne = xe(ee),
+        Ye = Me,
+        te = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        le = {
+          bx: [/namespace/, /\s+/, ee.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        gO = {
+        Re = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: uO
+            built_in: te
           },
-          contains: [MO.exports.CLASS_REFERENCE]
+          contains: [Ne.exports.CLASS_REFERENCE]
         },
-        zO = {
-          $pattern: TO,
-          keyword: SO.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: HO,
-          built_in: QO.concat(uO),
-          "variable.language": aO
+        Le = {
+          $pattern: Me,
+          keyword: qe.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: ye,
+          built_in: Qe.concat(te),
+          "variable.language": se
         },
-        EO = {
+        me = {
           className: "meta",
-          AL: "@" + IO
+          bx: "@" + Ye
         },
-        PO = (OO, DO, MO) => {
-          const TO = OO.contains.findIndex((OO => OO.label === DO));
-          if (-1 === TO) throw new Error("can not find mode to replace");
-          OO.contains.splice(TO, 1, MO)
+        he = (ee, Pe, Ne) => {
+          const Me = ee.contains.findIndex((ee => ee.label === Pe));
+          if (-1 === Me) throw new Error("can not find mode to replace");
+          ee.contains.splice(Me, 1, Ne)
         };
-      Object.assign(MO.keywords, zO), MO.exports.PARAMS_CONTAINS.push(EO);
-      const xO = MO.contains.find((OO => "attr" === OO.scope)),
-        XO = Object.assign({}, xO, {
-          match: DO.concat(IO, DO.lookahead(/\s*\?:/))
+      Object.assign(Ne.keywords, Le), Ne.exports.PARAMS_CONTAINS.push(me);
+      const ue = Ne.contains.find((ee => "attr" === ee.scope)),
+        He = Object.assign({}, ue, {
+          match: Pe.concat(Ye, Pe.lookahead(/\s*\?:/))
         });
-      MO.exports.PARAMS_CONTAINS.push([MO.exports.CLASS_REFERENCE, xO, XO]), MO.contains = MO.contains.concat([EO, kO, gO, XO]), PO(MO, "shebang", OO.SHEBANG()), PO(MO, "use_strict", {
+      Ne.exports.PARAMS_CONTAINS.push([Ne.exports.CLASS_REFERENCE, ue, He]), Ne.contains = Ne.contains.concat([me, le, Re, He]), he(Ne, "shebang", ee.SHEBANG()), he(Ne, "use_strict", {
         className: "meta",
         relevance: 10,
-        AL: /^\s*['"]use strict['"]/
+        bx: /^\s*['"]use strict['"]/
       });
-      return MO.contains.find((OO => "func.def" === OO.label)).relevance = 0, Object.assign(MO, {
+      return Ne.contains.find((ee => "func.def" === ee.label)).relevance = 0, Object.assign(Ne, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), MO
+      }), Ne
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

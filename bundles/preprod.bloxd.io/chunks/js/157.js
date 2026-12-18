@@ -1,196 +1,196 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  38419: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO
+  38364: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(7035),
-      uO = MO(1386);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(7086),
+      te = Ne(1411);
 
-    function kO(OO) {
+    function le(ee) {
       let {
-        locked: DO,
-        children: MO
-      } = OO;
-      const TO = (0, HO.useRef)(null),
-        kO = (0, IO.e)(TO, "y");
-      return (0, uO.jsx)("div", {
-        ref: TO,
-        className: SO()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: kO.before,
-          CreateCustomLobbyBodyMoreBelow: kO.after
+        locked: Pe,
+        children: Ne
+      } = ee;
+      const Me = (0, ye.useRef)(null),
+        le = (0, Ye.e)(Me, "y");
+      return (0, te.jsx)("div", {
+        ref: Me,
+        className: qe()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: le.before,
+          CreateCustomLobbyBodyMoreBelow: le.after
         }),
-        "data-pad-ignore": DO || void 0,
-        children: MO
+        "data-pad-ignore": Pe || void 0,
+        children: Ne
       })
     }
   },
-  41731: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      showFirstWorldSetupPopup: () => XO
+  41688: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      showFirstWorldSetupPopup: () => He
     });
-    MO(7866), MO(38400);
-    var TO = MO(7078),
-      SO = MO(63),
-      HO = MO(3053),
-      IO = MO(1489),
-      uO = MO(1804),
-      kO = MO(38419),
-      aO = MO(1844),
-      QO = MO(7870),
-      LO = MO(1940),
-      gO = MO(1602),
-      zO = MO(2951),
-      EO = MO(38410),
-      PO = MO(7071),
-      xO = MO(1386);
+    Ne(8019), Ne(38350);
+    var Me = Ne(7145),
+      qe = Ne(64),
+      ye = Ne(3112),
+      Ye = Ne(1535),
+      te = Ne(1834),
+      le = Ne(38364),
+      se = Ne(1874),
+      Qe = Ne(8028),
+      xe = Ne(1974),
+      Re = Ne(1658),
+      Le = Ne(3036),
+      me = Ne(38359),
+      he = Ne(7138),
+      ue = Ne(1411);
 
-    function XO(OO) {
-      const DO = {
+    function He(ee) {
+      const Pe = {
         requested: !1,
         closed: !1,
         requestClose: () => {}
       };
-      uO.NotificationProvider.showCustomPopup({
-        body: MO => (0, xO.jsx)(pO, {
-          flow: DO,
-          close: MO,
-          ...OO
+      te.NotificationProvider.showCustomPopup({
+        body: Ne => (0, ue.jsx)(Xe, {
+          flow: Pe,
+          close: Ne,
+          ...ee
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         ignoreBackgroundPress: !0,
         onExitButton: () => {
-          DO.requestClose("x")
+          Pe.requestClose("x")
         },
         dismiss: () => {
-          DO.requestClose("back")
+          Pe.requestClose("back")
         },
         onClose: () => {
-          DO.closed = !0, DO.requested || (0, PO.j)("none")
+          Pe.closed = !0, Pe.requested || (0, he.p)("none")
         }
       })
     }
 
-    function pO(OO) {
+    function Xe(ee) {
       let {
-        flow: DO,
-        close: MO,
-        onCreating: uO,
-        onCreated: XO,
-        onFailedClosed: pO,
-        join: wO
-      } = OO;
+        flow: Pe,
+        close: Ne,
+        onCreating: te,
+        onCreated: He,
+        onFailedClosed: Xe,
+        join: de
+      } = ee;
       const {
-        t: CO
-      } = (0, IO.E)(), [ZO, KO] = (0, SO.useState)(TO.D), [UO, sO] = (0, SO.useState)(!1), [AO, RO] = (0, SO.useState)(!1), [jO, eO] = (0, SO.useState)(""), yO = (0, SO.useRef)(performance.now()), iO = (0, zO.b)();
-      (0, SO.useEffect)((() => {
-        (0, PO.t)()
+        t: Ve
+      } = (0, Ye.D)(), [Fe, Se] = (0, qe.useState)(Me.s), [Ze, je] = (0, qe.useState)(!1), [Ke, ze] = (0, qe.useState)(!1), [We, ke] = (0, qe.useState)(""), De = (0, qe.useRef)(performance.now()), Je = (0, Le.d)();
+      (0, qe.useEffect)((() => {
+        (0, he.z)()
       }), []);
-      const YO = () => (performance.now() - yO.current) / 1e3,
-        WO = OO => ({
-          isEnabled: () => ZO.plugins[OO],
-          eZ: DO => {
-            (0, PO.m)({
-              plugin: OO,
-              enabled: DO
-            }), KO({
-              ...ZO,
+      const ve = () => (performance.now() - De.current) / 1e3,
+        pe = ee => ({
+          isEnabled: () => Fe.plugins[ee],
+          bZ: Pe => {
+            (0, he.s)({
+              plugin: ee,
+              enabled: Pe
+            }), Se({
+              ...Fe,
               plugins: {
-                ...ZO.plugins,
-                [OO]: DO
+                ...Fe.plugins,
+                [ee]: Pe
               }
             })
           }
         }),
-        fO = OO => {
-          (0, PO.g)(OO, YO()), DO.requested = !0, RO(!0), uO(!0), eO(""), (0, PO.q)(ZO), HO.e.createPersonalWorld(ZO).then((OO => {
-            uO(!1);
-            const TO = XO(OO);
-            !DO.closed && iO.current ? (MO(), wO(OO)) : TO || (0, PO.j)("LL")
-          }), (OO => {
-            if (console.error("Failed to create personal world:", OO), uO(!1), DO.requested = !1, DO.closed || !iO.current) return (0, PO.j)("none"), void pO(OO);
-            eO(OO.message), RO(!1)
+        Ae = ee => {
+          (0, he.i)(ee, ve()), Pe.requested = !0, ze(!0), te(!0), ke(""), (0, he.w)(Fe), ye.c.createPersonalWorld(Fe).then((ee => {
+            te(!1);
+            const Me = He(ee);
+            !Pe.closed && Je.current ? (Ne(), de(ee)) : Me || (0, he.p)("Ax")
+          }), (ee => {
+            if (console.error("Failed to create personal world:", ee), te(!1), Pe.requested = !1, Pe.closed || !Je.current) return (0, he.p)("none"), void Xe(ee);
+            ke(ee.message), ze(!1)
           }))
         };
-      (0, SO.useLayoutEffect)((() => {
-        DO.requestClose = OO => {
-          if (DO.requested || jO) return (0, PO.g)(OO, YO()), void MO();
-          fO(OO)
+      (0, qe.useLayoutEffect)((() => {
+        Pe.requestClose = ee => {
+          if (Pe.requested || We) return (0, he.i)(ee, ve()), void Ne();
+          Ae(ee)
         }
       }));
-      const NO = (0, PO.e)(ZO, CO);
-      return (0, xO.jsxs)("div", {
+      const ne = (0, he.f)(Fe, Ve);
+      return (0, ue.jsxs)("div", {
         className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, xO.jsx)(gO.b, {
-          children: CO("homePage:myWorld")
-        }), (0, xO.jsxs)("div", {
+        children: [(0, ue.jsx)(Re.b, {
+          children: Ve("homePage:myWorld")
+        }), (0, ue.jsxs)("div", {
           className: "FirstWorldSetupLead",
-          children: [(0, xO.jsx)("div", {
+          children: [(0, ue.jsx)("div", {
             className: "FirstWorldSetupSummary",
-            children: NO
-          }), (0, xO.jsx)(LO.m, {
+            children: ne
+          }), (0, ue.jsx)(xe.m, {
             className: "FirstWorldSetupPlay",
             padDefaultFocus: !0,
-            loading: AO,
+            loading: Ke,
             onClick: () => {
-              fO("play")
+              Ae("play")
             },
-            children: CO("general:play")
-          }), jO && (0, xO.jsx)("div", {
+            children: Ve("general:play")
+          }), We && (0, ue.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: jO
-          }), (0, xO.jsxs)("button", {
+            children: We
+          }), (0, ue.jsxs)("button", {
             type: "button",
             className: "FirstWorldSetupCustomise",
-            "aria-expanded": UO,
-            disabled: AO,
+            "aria-expanded": Ze,
+            disabled: Ke,
             onClick: () => {
-              UO || (0, PO.i)(), sO(!UO)
+              Ze || (0, he.l)(), je(!Ze)
             },
-            children: [CO("general:customize"), (0, xO.jsx)(aO.b, {
-              name: UO ? "caret-up" : "caret-down"
+            children: [Ve("general:customize"), (0, ue.jsx)(se.b, {
+              name: Ze ? "caret-up" : "caret-down"
             })]
           })]
-        }), UO && (0, xO.jsx)(kO.d, {
-          locked: AO,
-          children: (0, xO.jsxs)("div", {
+        }), Ze && (0, ue.jsx)(le.b, {
+          locked: Ke,
+          children: (0, ue.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, xO.jsx)(EO.d, {
-              value: ZO.defaultGamemode,
-              onChange: OO => {
-                (0, TO.H)(OO) && OO !== ZO.defaultGamemode && ((0, PO.m)({
-                  defaultGamemode: OO
-                }), KO({
-                  ...ZO,
-                  defaultGamemode: OO
+            children: [(0, ue.jsx)(me.b, {
+              value: Fe.defaultGamemode,
+              onChange: ee => {
+                (0, Me.t)(ee) && ee !== Fe.defaultGamemode && ((0, he.s)({
+                  defaultGamemode: ee
+                }), Se({
+                  ...Fe,
+                  defaultGamemode: ee
                 }))
               },
               showAll: !1,
-              disabled: AO
-            }), (0, xO.jsx)(EO.g, {
-              mapTypes: TO.l,
-              value: ZO.mapType,
-              onChange: OO => {
-                (0, TO.I)(OO) && OO !== ZO.mapType && ((0, PO.m)({
-                  mapType: OO
-                }), KO({
-                  ...ZO,
-                  mapType: OO
+              disabled: Ke
+            }), (0, ue.jsx)(me.f, {
+              mapTypes: Me.i,
+              value: Fe.mapType,
+              onChange: ee => {
+                (0, Me.u)(ee) && ee !== Fe.mapType && ((0, he.s)({
+                  mapType: ee
+                }), Se({
+                  ...Fe,
+                  mapType: ee
                 }))
               },
               showAll: !1,
-              disabled: AO
-            }), (0, xO.jsx)(QO.d, {
+              disabled: Ke
+            }), (0, ue.jsx)(Qe.c, {
               callbacks: {
-                dayNight: WO("dayNight"),
-                fallDamage: WO("fallDamage"),
-                survivalGuns: WO("survivalGuns")
+                dayNight: pe("dayNight"),
+                fallDamage: pe("fallDamage"),
+                survivalGuns: pe("survivalGuns")
               },
-              disabled: AO,
+              disabled: Ke,
               advancedMode: !1
             })]
           })
@@ -198,93 +198,93 @@ export const modules = {
       })
     }
   },
-  7870: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => QO
+  8028: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(7078),
-      IO = MO(1489),
-      uO = MO(1564),
-      kO = MO(1386);
-    const aO = [...HO.p, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(7145),
+      Ye = Ne(1535),
+      te = Ne(1623),
+      le = Ne(1411);
+    const se = [...ye.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function QO(OO) {
+    function Qe(ee) {
       const {
-        disabled: DO,
-        hideWrapper: MO
-      } = OO, {
-        t: TO
-      } = (0, IO.E)(), SO = (OO.advancedMode ? aO.map((DO => [DO, OO.callbacks[DO]])) : HO.p.map((DO => [DO, OO.callbacks[DO]]))).map((OO => {
-        let [MO, TO] = OO;
-        return (0, kO.jsx)(LO, {
-          plugin: MO,
-          callbacks: TO,
-          disabled: DO
-        }, MO)
+        disabled: Pe,
+        hideWrapper: Ne
+      } = ee, {
+        t: Me
+      } = (0, Ye.D)(), qe = (ee.advancedMode ? se.map((Pe => [Pe, ee.callbacks[Pe]])) : ye.j.map((Pe => [Pe, ee.callbacks[Pe]]))).map((ee => {
+        let [Ne, Me] = ee;
+        return (0, le.jsx)(xe, {
+          plugin: Ne,
+          callbacks: Me,
+          disabled: Pe
+        }, Ne)
       }));
-      return MO ? (0, kO.jsx)("div", {
+      return Ne ? (0, le.jsx)("div", {
         className: "PluginsGrid",
-        children: SO
-      }) : (0, kO.jsxs)("div", {
+        children: qe
+      }) : (0, le.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, kO.jsx)("div", {
+        children: [(0, le.jsx)("div", {
           className: "SectionTitle",
-          children: TO("worldBuilder:pluginsSection")
-        }), (0, kO.jsx)(uO.b, {
+          children: Me("worldBuilder:pluginsSection")
+        }), (0, le.jsx)(te.e, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: SO
+          children: qe
         })]
       })
     }
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        plugin: DO,
+        plugin: Pe,
         callbacks: {
-          isEnabled: MO,
-          eZ: TO
+          isEnabled: Ne,
+          bZ: Me
         },
-        disabled: HO
-      } = OO;
+        disabled: ye
+      } = ee;
       const {
-        t: aO
-      } = (0, IO.E)(), QO = MO();
-      return (0, kO.jsxs)(uO.b, {
+        t: se
+      } = (0, Ye.D)(), Qe = Ne();
+      return (0, le.jsxs)(te.e, {
         level: 2,
-        className: SO()("PluginCard", {
-          PluginCardEnabled: QO,
-          PluginCardDisabledForm: HO
+        className: qe()("PluginCard", {
+          PluginCardEnabled: Qe,
+          PluginCardDisabledForm: ye
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": HO || void 0,
+        "aria-disabled": ye || void 0,
         onClick: () => {
-          HO || TO(!QO)
+          ye || Me(!Qe)
         },
-        children: [(0, kO.jsx)("div", {
+        children: [(0, le.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, kO.jsx)("img", {
-            src: `/textures/games/classic/customGames/${DO}.png`,
-            alt: DO
+          children: (0, le.jsx)("img", {
+            src: `/textures/games/classic/customGames/${Pe}.png`,
+            alt: Pe
           })
-        }), (0, kO.jsxs)("div", {
+        }), (0, le.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, kO.jsx)("div", {
+          children: [(0, le.jsx)("div", {
             className: "PluginCardTitle",
-            children: aO(gO[DO])
-          }), (0, kO.jsx)("div", {
+            children: se(Re[Pe])
+          }), (0, le.jsx)("div", {
             className: "PluginCardDescription",
-            children: aO(zO[DO])
+            children: se(Le[Pe])
           })]
-        }), (0, kO.jsx)("span", {
+        }), (0, le.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: aO(QO ? "general:on" : "general:off")
+          children: se(Qe ? "general:on" : "general:off")
         })]
       })
     }
-    const gO = {
+    const Re = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -293,7 +293,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      zO = {
+      Le = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -303,99 +303,99 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  38410: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => QO,
-      g: () => LO
+  38359: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Qe,
+      f: () => xe
     });
-    var TO = MO(1564),
-      SO = (MO(63), MO(1348)),
-      HO = MO.n(SO),
-      IO = MO(7078),
-      uO = MO(383),
-      kO = MO(1489),
-      aO = MO(1386);
+    var Me = Ne(1623),
+      qe = (Ne(64), Ne(1373)),
+      ye = Ne.n(qe),
+      Ye = Ne(7145),
+      te = Ne(449),
+      le = Ne(1535),
+      se = Ne(1411);
 
-    function QO(OO) {
+    function Qe(ee) {
       let {
-        value: DO,
-        onChange: MO,
-        showAll: SO,
-        disabled: QO = !1
-      } = OO;
+        value: Pe,
+        onChange: Ne,
+        showAll: qe,
+        disabled: Qe = !1
+      } = ee;
       const {
-        t: LO
-      } = (0, kO.E)();
-      return (0, aO.jsxs)("div", {
-        className: HO()("BloxdForm GamemodeForm", {
-          BasicOptions: !SO
+        t: xe
+      } = (0, le.D)();
+      return (0, se.jsxs)("div", {
+        className: ye()("BloxdForm GamemodeForm", {
+          BasicOptions: !qe
         }),
-        children: [(0, aO.jsx)("div", {
+        children: [(0, se.jsx)("div", {
           className: "SectionTitle",
-          children: LO("classic:defaultGamemode")
-        }), (0, aO.jsx)(TO.b, {
+          children: xe("classic:defaultGamemode")
+        }), (0, se.jsx)(Me.e, {
           level: 2,
           className: "SectionBody",
-          children: IO.M.map((OO => SO || (0, IO.H)(OO) ? (0, aO.jsx)("button", {
+          children: Ye.z.map((ee => qe || (0, Ye.t)(ee) ? (0, se.jsx)("button", {
             type: "button",
-            className: HO()("WorldGamemode", {
-              Selected: DO === OO
+            className: ye()("WorldGamemode", {
+              Selected: Pe === ee
             }),
-            disabled: QO,
+            disabled: Qe,
             onClick: () => {
-              MO(OO)
+              Ne(ee)
             },
             style: {
-              "--background-image": `url(${uO.E[OO]})`
+              "--background-image": `url(${te.v[ee]})`
             },
-            children: uO.A[OO]
-          }, OO) : null))
+            children: te.s[ee]
+          }, ee) : null))
         })]
       })
     }
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        mapTypes: DO,
-        value: MO,
-        onChange: SO,
-        showAll: QO,
-        disabled: LO = !1,
-        children: gO
-      } = OO;
+        mapTypes: Pe,
+        value: Ne,
+        onChange: qe,
+        showAll: Qe,
+        disabled: xe = !1,
+        children: Re
+      } = ee;
       const {
-        t: zO
-      } = (0, kO.E)();
-      return (0, aO.jsxs)("div", {
-        className: HO()("BloxdForm MapTypeForm", {
-          BasicOptions: !QO
+        t: Le
+      } = (0, le.D)();
+      return (0, se.jsxs)("div", {
+        className: ye()("BloxdForm MapTypeForm", {
+          BasicOptions: !Qe
         }),
-        children: [(0, aO.jsx)("div", {
+        children: [(0, se.jsx)("div", {
           className: "SectionTitle",
-          children: zO("customLobby:mapType")
-        }), (0, aO.jsx)(TO.b, {
+          children: Le("customLobby:mapType")
+        }), (0, se.jsx)(Me.e, {
           level: 2,
           className: "SectionBody",
-          children: DO.map((OO => QO || (0, IO.I)(OO) ? (0, aO.jsx)("button", {
+          children: Pe.map((ee => Qe || (0, Ye.u)(ee) ? (0, se.jsx)("button", {
             type: "button",
-            className: HO()("MapType", {
-              Selected: MO === OO
+            className: ye()("MapType", {
+              Selected: Ne === ee
             }),
-            disabled: LO,
+            disabled: xe,
             onClick: () => {
-              SO(OO)
+              qe(ee)
             },
             style: {
-              "--background-image": `url(${uO.p[OO]})`
+              "--background-image": `url(${te.j[ee]})`
             },
-            children: uO.n[OO]
-          }, OO) : null))
-        }), gO]
+            children: te.h[ee]
+          }, ee) : null))
+        }), Re]
       })
     }
   },
-  7866: () => {},
-  38400: () => {}
+  8019: () => {},
+  38350: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

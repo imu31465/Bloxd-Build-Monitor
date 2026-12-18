@@ -1,470 +1,470 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  44277: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO
+  44148: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te
     });
-    var TO = MO(38509),
-      SO = MO(2622),
-      HO = MO(5044);
-    const IO = 1e3;
+    var Me = Ne(38452),
+      qe = Ne(2670),
+      ye = Ne(5129);
+    const Ye = 1e3;
 
-    function uO(OO) {
-      let DO;
-      const MO = () => {
-          clearTimeout(DO);
-          const OO = (0, HO.t)(),
-            MO = (0, TO.i)(OO);
-          null !== MO && (DO = setTimeout(uO, Math.min(MO - OO + IO, SO.e)))
+    function te(ee) {
+      let Pe;
+      const Ne = () => {
+          clearTimeout(Pe);
+          const ee = (0, ye.u)(),
+            Ne = (0, Me.l)(ee);
+          null !== Ne && (Pe = setTimeout(te, Math.min(Ne - ee + Ye, qe.e)))
         },
-        uO = () => {
-          OO(), MO()
+        te = () => {
+          ee(), Ne()
         },
-        kO = (0, HO.p)(uO);
-      return MO(), () => {
-        clearTimeout(DO), kO()
+        le = (0, ye.m)(te);
+      return Ne(), () => {
+        clearTimeout(Pe), le()
       }
     }
   },
-  44268: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      g: () => IO,
-      k: () => SO
+  44139: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ye,
+      g: () => Ye,
+      j: () => qe
     });
-    var TO = MO(41257);
+    var Me = Ne(41202);
 
-    function SO(OO) {
-      const DO = new Map;
-      for (const TO of OO) {
-        var MO;
-        if (TO) DO.set(TO.currency, (null !== (MO = DO.get(TO.currency)) && void 0 !== MO ? MO : 0) + TO.amount)
+    function qe(ee) {
+      const Pe = new Map;
+      for (const Me of ee) {
+        var Ne;
+        if (Me) Pe.set(Me.currency, (null !== (Ne = Pe.get(Me.currency)) && void 0 !== Ne ? Ne : 0) + Me.amount)
       }
-      return [...DO].map((OO => {
-        let [DO, MO] = OO;
+      return [...Pe].map((ee => {
+        let [Pe, Ne] = ee;
         return {
-          currency: DO,
-          amount: MO
+          currency: Pe,
+          amount: Ne
         }
       }))
     }
 
-    function HO(OO) {
-      let DO = 0;
-      for (const MO of OO.achClaims) DO += MO.achXp;
+    function ye(ee) {
+      let Pe = 0;
+      for (const Ne of ee.achClaims) Pe += Ne.achXp;
       return {
-        keys: OO.achClaims.map((OO => {
+        keys: ee.achClaims.map((ee => {
           let {
-            achKey: DO
-          } = OO;
-          return DO
+            achKey: Pe
+          } = ee;
+          return Pe
         })),
-        xp: DO,
-        rewards: SO(OO.achClaims.map((OO => {
+        xp: Pe,
+        rewards: qe(ee.achClaims.map((ee => {
           let {
-            achReward: DO
-          } = OO;
-          return DO && {
-            currency: DO.achCurrency,
-            amount: DO.achAmount
+            achReward: Pe
+          } = ee;
+          return Pe && {
+            currency: Pe.achCurrency,
+            amount: Pe.achAmount
           }
         }))),
-        newLevel: TO.b ? OO.achNewLevel : null
+        newLevel: Me.d ? ee.achNewLevel : null
       }
     }
 
-    function IO(OO, DO) {
-      const MO = [OO.newLevel, DO.newLevel].filter((OO => null !== OO));
+    function Ye(ee, Pe) {
+      const Ne = [ee.newLevel, Pe.newLevel].filter((ee => null !== ee));
       return {
-        keys: [...OO.keys, ...DO.keys],
-        xp: OO.xp + DO.xp,
-        rewards: SO([...OO.rewards, ...DO.rewards]),
-        newLevel: 0 === MO.length ? null : Math.max(...MO)
+        keys: [...ee.keys, ...Pe.keys],
+        xp: ee.xp + Pe.xp,
+        rewards: qe([...ee.rewards, ...Pe.rewards]),
+        newLevel: 0 === Ne.length ? null : Math.max(...Ne)
       }
     }
   },
-  44231: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => xO
+  44114: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue
     });
-    var TO = MO(4406),
-      SO = MO(4412),
-      HO = MO(38497),
-      IO = MO(41661),
-      uO = MO(44238),
-      kO = MO(39102),
-      aO = MO(38509),
-      QO = MO(41257),
-      LO = MO(44251),
-      gO = MO(4400);
-    class zO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, uO.d)(DO, "all");
-        this.record = OO, this.pL = DO, this.isScopeUnlockable = MO, this.releaseNow = TO
+    var Me = Ne(4450),
+      qe = Ne(4456),
+      ye = Ne(38434),
+      Ye = Ne(41616),
+      te = Ne(44118),
+      le = Ne(39051),
+      se = Ne(38452),
+      Qe = Ne(41202),
+      xe = Ne(44128),
+      Re = Ne(4442);
+    class Le {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, te.e)(Pe, "all");
+        this.record = ee, this.gx = Pe, this.isScopeUnlockable = Ne, this.releaseNow = Me
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(OO) {
-        return Object.hasOwn(this.record.unlocks, OO)
+      isUnlocked(ee) {
+        return Object.hasOwn(this.record.unlocks, ee)
       }
-      isClaimed(OO) {
-        return Object.hasOwn(this.record.claims, OO)
+      isClaimed(ee) {
+        return Object.hasOwn(this.record.claims, ee)
       }
-      isUnclaimed(OO) {
-        return this.isUnlocked(OO) && !this.isClaimed(OO) && null !== this.pL.getDefinition(OO) && this.release.isKeyShown(OO)
+      isUnclaimed(ee) {
+        return this.isUnlocked(ee) && !this.isClaimed(ee) && null !== this.gx.getDefinition(ee) && this.release.isKeyShown(ee)
       }
-      isClaimable(OO, DO) {
-        return this.isUnclaimed(OO) && this.pL.givesClaimAt(OO, DO)
+      isClaimable(ee, Pe) {
+        return this.isUnclaimed(ee) && this.gx.givesClaimAt(ee, Pe)
       }
       getUnclaimedKeys() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((DO => {
-          var MO;
-          return this.isUnclaimed(DO) && (null === OO || (null === (MO = (0, TO.m)(DO)) || void 0 === MO ? void 0 : MO.scope) === OO)
-        })).sort(((OO, DO) => this.record.unlocks[OO] - this.record.unlocks[DO]))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((Pe => {
+          var Ne;
+          return this.isUnclaimed(Pe) && (null === ee || (null === (Ne = (0, Me.j)(Pe)) || void 0 === Ne ? void 0 : Ne.scope) === ee)
+        })).sort(((ee, Pe) => this.record.unlocks[ee] - this.record.unlocks[Pe]))
       }
-      getClaimableKeys(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return this.getUnclaimedKeys(DO).filter((DO => this.pL.givesClaimAt(DO, OO)))
+      getClaimableKeys(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        return this.getUnclaimedKeys(Pe).filter((Pe => this.gx.givesClaimAt(Pe, ee)))
       }
-      getCounter(OO, DO) {
-        var MO;
-        return OO === SO.ab && SO.z.includes(DO) ? this.getDerivedCounters()[DO] : null !== (MO = this.record.counters[(0, TO.g)(OO, DO)]) && void 0 !== MO ? MO : 0
+      getCounter(ee, Pe) {
+        var Ne;
+        return ee === qe.ob && qe.E.includes(Pe) ? this.getDerivedCounters()[Pe] : null !== (Ne = this.record.counters[(0, Me.h)(ee, Pe)]) && void 0 !== Ne ? Ne : 0
       }
       getDerivedCounters() {
         const {
-          shown: OO
+          shown: ee
         } = this.release;
-        let DO = 0;
-        for (const TO in this.record.unlocks) !TO.startsWith(`${SO.ab}/`) && OO.getDefinition(TO) && DO++;
-        const MO = OO.sets.filter((DO => DO !== OO.globalSet && this.isSetMastered(DO))).length;
+        let Pe = 0;
+        for (const Me in this.record.unlocks) !Me.startsWith(`${qe.ob}/`) && ee.getDefinition(Me) && Pe++;
+        const Ne = ee.sets.filter((Pe => Pe !== ee.globalSet && this.isSetMastered(Pe))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: DO,
+          achievements_unlocked: Pe,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: MO
+          games_mastered: Ne
         }
       }
       getShownDerivedCounters() {
-        const OO = this.getDerivedCounters(),
-          DO = {};
-        for (const MO of SO.z) {
-          const HO = (0, TO.g)(SO.ab, MO);
-          this.release.isCounterShown(HO) && (DO[HO] = OO[MO])
+        const ee = this.getDerivedCounters(),
+          Pe = {};
+        for (const Ne of qe.E) {
+          const ye = (0, Me.h)(qe.ob, Ne);
+          this.release.isCounterShown(ye) && (Pe[ye] = ee[Ne])
         }
-        return DO
+        return Pe
       }
       getAchievementXp() {
-        let OO = 0;
-        for (const DO in this.record.claims) {
-          const MO = this.pL.getDefinition(DO);
-          MO && this.isUnlocked(DO) && (OO += (0, SO.Y)(MO))
+        let ee = 0;
+        for (const Pe in this.record.claims) {
+          const Ne = this.gx.getDefinition(Pe);
+          Ne && this.isUnlocked(Pe) && (ee += (0, qe.jb)(Ne))
         }
-        return OO
+        return ee
       }
       getPlayXp() {
-        var OO;
-        return Math.floor(null !== (OO = this.record.counters[TO.c]) && void 0 !== OO ? OO : 0) * kO.e
+        var ee;
+        return Math.floor(null !== (ee = this.record.counters[Me.e]) && void 0 !== ee ? ee : 0) * le.c
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, QO.k)(this.getXp())
+        return (0, Qe.n)(this.getXp())
       }
-      isSetMastered(OO) {
-        const DO = (0, SO.Z)(OO);
-        return (0, SO.Z)(OO, Number.POSITIVE_INFINITY).length > 0 && DO.length > 0 && DO.every((DO => this.isUnlocked((0, TO.g)(OO.scope, DO))))
+      isSetMastered(ee) {
+        const Pe = (0, qe.lb)(ee);
+        return (0, qe.lb)(ee, Number.POSITIVE_INFINITY).length > 0 && Pe.length > 0 && Pe.every((Pe => this.isUnlocked((0, Me.h)(ee.scope, Pe))))
       }
-      applyIncrement(OO, DO, MO, TO) {
-        const SO = this.addToSum(OO, DO, MO);
-        return SO ? this.unlockReachedTargets(SO, DO, TO) : []
+      applyIncrement(ee, Pe, Ne, Me) {
+        const qe = this.addToSum(ee, Pe, Ne);
+        return qe ? this.unlockReachedTargets(qe, Pe, Me) : []
       }
-      unlockCounterTargets(OO, DO, MO) {
-        const TO = this.getStoredCounterSet(OO, DO, "sum");
-        return TO ? this.unlockReachedTargets(TO, DO, MO) : []
+      unlockCounterTargets(ee, Pe, Ne) {
+        const Me = this.getStoredCounterSet(ee, Pe, "sum");
+        return Me ? this.unlockReachedTargets(Me, Pe, Ne) : []
       }
-      applyMax(OO, DO, MO, TO) {
-        return this.raiseCounter(this.getStoredCounterSet(OO, DO, "max"), OO, DO, MO, TO)
+      applyMax(ee, Pe, Ne, Me) {
+        return this.raiseCounter(this.getStoredCounterSet(ee, Pe, "max"), ee, Pe, Ne, Me)
       }
-      seedCounter(OO, DO, MO, TO) {
-        var SO;
-        return this.raiseCounter(null !== (SO = this.getStoredCounterSet(OO, DO, "sum")) && void 0 !== SO ? SO : this.getStoredCounterSet(OO, DO, "max"), OO, DO, MO, TO)
+      seedCounter(ee, Pe, Ne, Me) {
+        var qe;
+        return this.raiseCounter(null !== (qe = this.getStoredCounterSet(ee, Pe, "sum")) && void 0 !== qe ? qe : this.getStoredCounterSet(ee, Pe, "max"), ee, Pe, Ne, Me)
       }
-      raiseCounter(OO, DO, MO, SO, HO) {
-        var IO;
-        if (!OO || !(Number.isSafeInteger(SO) && SO >= 0)) return console.warn(`Ignored achievement counter ${DO}/${MO} raised to ${SO}`), [];
-        const uO = (0, TO.g)(DO, MO);
-        return SO <= (null !== (IO = this.record.counters[uO]) && void 0 !== IO ? IO : 0) ? [] : (this.record.counters[uO] = SO, this.unlockReachedTargets(OO, MO, HO))
+      raiseCounter(ee, Pe, Ne, qe, ye) {
+        var Ye;
+        if (!ee || !(Number.isSafeInteger(qe) && qe >= 0)) return console.warn(`Ignored achievement counter ${Pe}/${Ne} raised to ${qe}`), [];
+        const te = (0, Me.h)(Pe, Ne);
+        return qe <= (null !== (Ye = this.record.counters[te]) && void 0 !== Ye ? Ye : 0) ? [] : (this.record.counters[te] = qe, this.unlockReachedTargets(ee, Ne, ye))
       }
-      unlock(OO, DO, MO) {
-        return this.unlockWithoutMeta(OO, DO, MO) ? [(0, TO.g)(OO, DO), ...this.evaluateDerivedUnlocks(MO)] : []
+      unlock(ee, Pe, Ne) {
+        return this.unlockWithoutMeta(ee, Pe, Ne) ? [(0, Me.h)(ee, Pe), ...this.evaluateDerivedUnlocks(Ne)] : []
       }
-      unlockWithoutMeta(OO, DO, MO) {
-        const HO = (0, TO.g)(OO, DO),
-          IO = this.pL.getDefinition(HO);
-        return !IO || IO.progress || (0, SO.cb)(IO, 1e3 * MO) ? (console.warn(`Ignored direct unlock of achievement ${HO}`), !1) : !(this.isUnlocked(HO) || !this.isScopeUnlockable(OO)) && (this.record.unlocks[HO] = MO, !0)
+      unlockWithoutMeta(ee, Pe, Ne) {
+        const ye = (0, Me.h)(ee, Pe),
+          Ye = this.gx.getDefinition(ye);
+        return !Ye || Ye.progress || (0, qe.rb)(Ye, 1e3 * Ne) ? (console.warn(`Ignored direct unlock of achievement ${ye}`), !1) : !(this.isUnlocked(ye) || !this.isScopeUnlockable(ee)) && (this.record.unlocks[ye] = Ne, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: OO
-        } = this.record, DO = gO.e.filter((DO => this.isUnlocked(DO) && !OO.includes(DO)));
-        return this.record.announcedOutOfGame = (0, IO.n)([...OO, ...DO]), DO
+          announcedOutOfGame: ee
+        } = this.record, Pe = Re.g.filter((Pe => this.isUnlocked(Pe) && !ee.includes(Pe)));
+        return this.record.announcedOutOfGame = (0, Ye.m)([...ee, ...Pe]), Pe
       }
-      markModePlayed(OO, DO) {
-        const MO = this.pL.getModeKey(OO);
-        return !this.record.modesPlayed.includes(MO) && this.record.modesPlayed.length < IO.b && this.record.modesPlayed.push(MO), this.evaluateDerivedUnlocks(DO)
+      markModePlayed(ee, Pe) {
+        const Ne = this.gx.getModeKey(ee);
+        return !this.record.modesPlayed.includes(Ne) && this.record.modesPlayed.length < Ye.b && this.record.modesPlayed.push(Ne), this.evaluateDerivedUnlocks(Pe)
       }
-      evaluateDerivedUnlocks(OO) {
-        const DO = this.release.shown.globalSet,
-          MO = [];
-        let TO;
+      evaluateDerivedUnlocks(ee) {
+        const Pe = this.release.shown.globalSet,
+          Ne = [];
+        let Me;
         do {
-          TO = MO.length;
-          const HO = this.getDerivedCounters();
-          for (const TO of SO.z) Object.hasOwn(DO.counters, TO) && MO.push(...this.unlockTargetsAt(DO, TO, HO[TO], OO))
-        } while (MO.length > TO);
-        return MO
+          Me = Ne.length;
+          const ye = this.getDerivedCounters();
+          for (const Me of qe.E) Object.hasOwn(Pe.counters, Me) && Ne.push(...this.unlockTargetsAt(Pe, Me, ye[Me], ee))
+        } while (Ne.length > Me);
+        return Ne
       }
-      getUnlockSteps(OO) {
-        return OO.map((OO => {
-          const DO = this.pL.getDefinition(OO);
+      getUnlockSteps(ee) {
+        return ee.map((ee => {
+          const Pe = this.gx.getDefinition(ee);
           return {
-            key: OO,
-            unlockedAt: this.record.unlocks[OO],
-            xp: DO ? (0, SO.Y)(DO) : 0
+            key: ee,
+            unlockedAt: this.record.unlocks[ee],
+            xp: Pe ? (0, qe.jb)(Pe) : 0
           }
         }))
       }
-      claimWithoutMeta(OO, DO) {
-        const MO = (0, TO.m)(OO);
-        return !!(MO && this.isClaimable(OO, 1e3 * DO) && this.isScopeUnlockable(MO.scope)) && (this.record.claims[OO] = DO, !0)
+      claimWithoutMeta(ee, Pe) {
+        const Ne = (0, Me.j)(ee);
+        return !!(Ne && this.isClaimable(ee, 1e3 * Pe) && this.isScopeUnlockable(Ne.scope)) && (this.record.claims[ee] = Pe, !0)
       }
-      getClaimSteps(OO) {
-        const DO = OO.map((OO => this.pL.getDefinition(OO))),
-          MO = DO.map((OO => OO ? (0, SO.Y)(OO) : 0));
-        let TO = this.getXp();
-        for (const SO of MO) TO -= SO;
-        let HO = (0, QO.k)(TO).level;
-        return OO.map(((OO, SO) => {
-          var IO;
-          TO += MO[SO];
-          const uO = (0, QO.k)(TO).level,
-            kO = DO[SO],
-            LO = {
-              key: OO,
-              xp: kO ? (0, aO.h)(kO, 1e3 * (null !== (IO = this.record.claims[OO]) && void 0 !== IO ? IO : 0)) : 0,
-              newLevel: uO > HO ? uO : null
+      getClaimSteps(ee) {
+        const Pe = ee.map((ee => this.gx.getDefinition(ee))),
+          Ne = Pe.map((ee => ee ? (0, qe.jb)(ee) : 0));
+        let Me = this.getXp();
+        for (const qe of Ne) Me -= qe;
+        let ye = (0, Qe.n)(Me).level;
+        return ee.map(((ee, qe) => {
+          var Ye;
+          Me += Ne[qe];
+          const te = (0, Qe.n)(Me).level,
+            le = Pe[qe],
+            xe = {
+              key: ee,
+              xp: le ? (0, se.h)(le, 1e3 * (null !== (Ye = this.record.claims[ee]) && void 0 !== Ye ? Ye : 0)) : 0,
+              newLevel: te > ye ? te : null
             };
-          return HO = uO, LO
+          return ye = te, xe
         }))
       }
-      setShowcase(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const MO = OO.length <= IO.d && new Set(OO).size === OO.length && OO.every((OO => this.isUnlocked(OO) && null !== this.pL.getDefinition(OO) && this.release.isKeyShown(OO)));
-        return MO && (this.record.showcase = [...OO], this.record.showcaseChosenAt = Math.max(DO, this.record.showcaseChosenAt + 1)), MO
+      setShowcase(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const Ne = ee.length <= Ye.d && new Set(ee).size === ee.length && ee.every((ee => this.isUnlocked(ee) && null !== this.gx.getDefinition(ee) && this.release.isKeyShown(ee)));
+        return Ne && (this.record.showcase = [...ee], this.record.showcaseChosenAt = Math.max(Pe, this.record.showcaseChosenAt + 1)), Ne
       }
-      unlockStoredTargets(OO, DO) {
-        const MO = this.pL.getAchievementSet(OO);
-        return MO ? Object.keys(MO.counters).flatMap((OO => "derived" === (0, SO.D)(MO, OO) ? [] : this.unlockReachedTargets(MO, OO, DO))) : []
+      unlockStoredTargets(ee, Pe) {
+        const Ne = this.gx.getAchievementSet(ee);
+        return Ne ? Object.keys(Ne.counters).flatMap((ee => "derived" === (0, qe.K)(Ne, ee) ? [] : this.unlockReachedTargets(Ne, ee, Pe))) : []
       }
-      getStoredCounterSet(OO, DO, MO) {
-        const TO = this.pL.getAchievementSet(OO);
-        return TO && Object.hasOwn(TO.counters, DO) && (0, SO.D)(TO, DO) === MO ? TO : null
+      getStoredCounterSet(ee, Pe, Ne) {
+        const Me = this.gx.getAchievementSet(ee);
+        return Me && Object.hasOwn(Me.counters, Pe) && (0, qe.K)(Me, Pe) === Ne ? Me : null
       }
-      addToSum(OO, DO, MO) {
-        var SO;
-        const HO = this.getStoredCounterSet(OO, DO, "sum");
-        if (!HO || !(Number.isSafeInteger(MO) && MO > 0)) return console.warn(`Ignored achievement increment of ${OO}/${DO} by ${MO}`), null;
-        const IO = (0, TO.g)(OO, DO);
-        return this.record.counters[IO] = (null !== (SO = this.record.counters[IO]) && void 0 !== SO ? SO : 0) + MO, HO
+      addToSum(ee, Pe, Ne) {
+        var qe;
+        const ye = this.getStoredCounterSet(ee, Pe, "sum");
+        if (!ye || !(Number.isSafeInteger(Ne) && Ne > 0)) return console.warn(`Ignored achievement increment of ${ee}/${Pe} by ${Ne}`), null;
+        const Ye = (0, Me.h)(ee, Pe);
+        return this.record.counters[Ye] = (null !== (qe = this.record.counters[Ye]) && void 0 !== qe ? qe : 0) + Ne, ye
       }
-      unlockReachedTargets(OO, DO, MO) {
-        const SO = this.unlockTargetsAt(OO, DO, this.record.counters[(0, TO.g)(OO.scope, DO)], MO);
-        return SO.length > 0 ? [...SO, ...this.evaluateDerivedUnlocks(MO)] : []
+      unlockReachedTargets(ee, Pe, Ne) {
+        const qe = this.unlockTargetsAt(ee, Pe, this.record.counters[(0, Me.h)(ee.scope, Pe)], Ne);
+        return qe.length > 0 ? [...qe, ...this.evaluateDerivedUnlocks(Ne)] : []
       }
-      unlockTargetsAt(OO, DO, MO, HO) {
-        const IO = [];
-        if (!this.isScopeUnlockable(OO.scope)) return IO;
-        for (const uO of (0, SO.J)(OO, DO)) {
-          const DO = (0, TO.g)(OO.scope, uO),
-            kO = OO.achievements[uO];
-          !(0, SO.cb)(kO, 1e3 * HO) && !this.isUnlocked(DO) && MO >= kO.progress.target && (this.record.unlocks[DO] = HO, this.record.showcase = (0, LO.b)(this.pL, DO, this.record.showcase), IO.push(DO))
+      unlockTargetsAt(ee, Pe, Ne, ye) {
+        const Ye = [];
+        if (!this.isScopeUnlockable(ee.scope)) return Ye;
+        for (const te of (0, qe.T)(ee, Pe)) {
+          const Pe = (0, Me.h)(ee.scope, te),
+            le = ee.achievements[te];
+          !(0, qe.rb)(le, 1e3 * ye) && !this.isUnlocked(Pe) && Ne >= le.progress.target && (this.record.unlocks[Pe] = ye, this.record.showcase = (0, xe.c)(this.gx, Pe, this.record.showcase), Ye.push(Pe))
         }
-        return IO
+        return Ye
       }
     }
-    var EO = MO(5044);
-    const PO = (0, TO.g)(SO.ab, "modes_played");
+    var me = Ne(5129);
+    const he = (0, Me.h)(qe.ob, "modes_played");
 
-    function xO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO.d,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, EO.t)();
-      const TO = {
-          ...(0, IO.h)(),
+    function ue(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye.c,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, me.u)();
+      const Me = {
+          ...(0, Ye.f)(),
           unlocks: {
-            ...OO.unlocks
+            ...ee.unlocks
           },
           claims: {
-            ...OO.claims
+            ...ee.claims
           },
           counters: {
-            ...OO.counters
+            ...ee.counters
           }
         },
-        SO = (0, uO.d)(DO, OO.releasedScopes),
-        kO = new zO(TO, DO, void 0, SO),
-        aO = {
-          ...OO.counters
+        qe = (0, te.e)(Pe, ee.releasedScopes),
+        le = new Le(Me, Pe, void 0, qe),
+        se = {
+          ...ee.counters
         };
-      for (const [HO, IO] of Object.entries(kO.getShownDerivedCounters())) HO !== PO && (aO[HO] = IO);
-      const QO = kO.getClaimableKeys(MO);
+      for (const [ye, Ye] of Object.entries(le.getShownDerivedCounters())) ye !== he && (se[ye] = Ye);
+      const Qe = le.getClaimableKeys(Ne);
       return {
-        hasRecord: OO.hasRecord,
-        releasedScopes: OO.releasedScopes,
-        shown: SO.shown,
-        scopes: [...OO.scopes],
-        rewardScopes: [...OO.rewardScopes],
-        unlocks: OO.unlocks,
-        claims: OO.claims,
-        counters: aO,
-        xp: kO.getXp(),
-        level: kO.getLevel(),
-        unclaimed: QO,
-        claimable: QO.filter((MO => DO.isClaimableIn(MO, OO.rewardScopes))),
-        showcase: SO.shown.getKnownKeys(OO.showcase),
-        creatorGames: OO.creatorGames,
-        creatorSet: OO.creatorSet,
-        companions: OO.companions,
-        ...!0 === OO.hidden && {
+        hasRecord: ee.hasRecord,
+        releasedScopes: ee.releasedScopes,
+        shown: qe.shown,
+        scopes: [...ee.scopes],
+        rewardScopes: [...ee.rewardScopes],
+        unlocks: ee.unlocks,
+        claims: ee.claims,
+        counters: se,
+        xp: le.getXp(),
+        level: le.getLevel(),
+        unclaimed: Qe,
+        claimable: Qe.filter((Ne => Pe.isClaimableIn(Ne, ee.rewardScopes))),
+        showcase: qe.shown.getKnownKeys(ee.showcase),
+        creatorGames: ee.creatorGames,
+        creatorSet: ee.creatorSet,
+        companions: ee.companions,
+        ...!0 === ee.hidden && {
           hidden: !0
         }
       }
     }
   },
-  44265: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      AchievementClientState: () => pO,
-      achievementClientState: () => ZO
+  44136: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      AchievementClientState: () => Xe,
+      achievementClientState: () => Fe
     });
-    var TO = MO(115),
-      SO = MO(18),
-      HO = MO(38497),
-      IO = MO(42236),
-      uO = MO(41661),
-      kO = MO(4406),
-      aO = MO(44251),
-      QO = MO(44242),
-      LO = MO(44268),
-      gO = MO(44277),
-      zO = MO(44231),
-      EO = MO(2601),
-      PO = MO(1779),
-      xO = MO(1793);
-    class XO {
+    var Me = Ne(141),
+      qe = Ne(29),
+      ye = Ne(38434),
+      Ye = Ne(42179),
+      te = Ne(41616),
+      le = Ne(4450),
+      se = Ne(44128),
+      Qe = Ne(44120),
+      xe = Ne(44139),
+      Re = Ne(44148),
+      Le = Ne(44114),
+      me = Ne(2640),
+      he = Ne(1818),
+      ue = Ne(1826);
+    class He {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(OO) {
-        return this.listeners.add(OO), this.held.length > 0 && queueMicrotask((() => {
-          const OO = this.held;
+      subscribe(ee) {
+        return this.listeners.add(ee), this.held.length > 0 && queueMicrotask((() => {
+          const ee = this.held;
           this.held = [];
-          for (const DO of OO) this.tell(DO)
+          for (const Pe of ee) this.tell(Pe)
         })), () => {
-          this.listeners.delete(OO)
+          this.listeners.delete(ee)
         }
       }
-      emit(OO) {
-        0 === this.listeners.size ? this.held.push(OO) : this.tell(OO)
+      emit(ee) {
+        0 === this.listeners.size ? this.held.push(ee) : this.tell(ee)
       }
       dropHeld() {
         this.held = []
       }
-      tell(OO) {
-        for (const DO of this.listeners) DO(OO)
+      tell(ee) {
+        for (const Pe of this.listeners) Pe(ee)
       }
     }
-    class pO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO.d;
-        this.sender = OO, this.pL = DO, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new XO, this.backfills = new XO, this.claimed = new XO, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(wO())
+    class Xe {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye.c;
+        this.sender = ee, this.gx = Pe, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new He, this.backfills = new He, this.claimed = new He, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(de())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(OO) {
-        return this.listeners.add(OO), this.stopWatchingClaimXp ??= (0, gO.b)((() => {
+      subscribe(ee) {
+        return this.listeners.add(ee), this.stopWatchingClaimXp ??= (0, Re.d)((() => {
           this.snapshot = this.buildSnapshot(this.snapshot), this.notify()
         })), () => {
-          var DO;
-          (this.listeners.delete(OO), 0 === this.listeners.size) && (null === (DO = this.stopWatchingClaimXp) || void 0 === DO || DO.call(this), this.stopWatchingClaimXp = null)
+          var Pe;
+          (this.listeners.delete(ee), 0 === this.listeners.size) && (null === (Pe = this.stopWatchingClaimXp) || void 0 === Pe || Pe.call(this), this.stopWatchingClaimXp = null)
         }
       }
-      onUnlock(OO) {
-        return this.unlocks.subscribe(OO)
+      onUnlock(ee) {
+        return this.unlocks.subscribe(ee)
       }
-      onBackfill(OO) {
-        return this.backfills.subscribe(OO)
+      onBackfill(ee) {
+        return this.backfills.subscribe(ee)
       }
-      onClaimed(OO) {
-        return this.claimed.subscribe(OO)
+      onClaimed(ee) {
+        return this.claimed.subscribe(ee)
       }
-      setRequestSender(OO) {
-        const DO = this.sender;
-        return this.sender = OO, DO
+      setRequestSender(ee) {
+        const Pe = this.sender;
+        return this.sender = ee, Pe
       }
-      applyServerMessage(OO) {
-        const DO = (0, IO.k)(OO);
-        DO && this.apply(DO)
+      applyServerMessage(ee) {
+        const Pe = (0, Ye.j)(ee);
+        Pe && this.apply(Pe)
       }
-      setShowcase(OO) {
-        return OO.length <= uO.d && new Set(OO).size === OO.length && OO.every((OO => Object.hasOwn(this.snapshot.unlocks, OO) && null !== this.snapshot.shown.getDefinition(OO))) && this.sendShown({
+      setShowcase(ee) {
+        return ee.length <= te.d && new Set(ee).size === ee.length && ee.every((ee => Object.hasOwn(this.snapshot.unlocks, ee) && null !== this.snapshot.shown.getDefinition(ee))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...OO]
+          achKeys: [...ee]
         }, {
           ...this.snapshot,
-          showcase: [...OO]
+          showcase: [...ee]
         })
       }
-      claim(OO) {
-        const DO = [...new Set(OO)].filter((OO => this.snapshot.claimable.includes(OO)));
-        let MO = !1;
-        for (let TO = 0; TO < DO.length; TO += IO.e) {
-          const OO = DO.slice(TO, TO + IO.e);
+      claim(ee) {
+        const Pe = [...new Set(ee)].filter((ee => this.snapshot.claimable.includes(ee)));
+        let Ne = !1;
+        for (let Me = 0; Me < Pe.length; Me += Ye.b) {
+          const ee = Pe.slice(Me, Me + Ye.b);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: OO
-            }, this.withClaimed(OO))) break;
-          MO = !0
+              achKeys: ee
+            }, this.withClaimed(ee))) break;
+          Ne = !0
         }
-        return MO
+        return Ne
       }
-      claimAll(OO) {
-        const DO = this.snapshot.claimable.filter((DO => {
-          var MO;
-          return null === OO || (null === (MO = (0, kO.m)(DO)) || void 0 === MO ? void 0 : MO.scope) === OO
+      claimAll(ee) {
+        const Pe = this.snapshot.claimable.filter((Pe => {
+          var Ne;
+          return null === ee || (null === (Ne = (0, le.j)(Pe)) || void 0 === Ne ? void 0 : Ne.scope) === ee
         }));
-        return DO.length > 0 && this.sendShown({
+        return Pe.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: OO
-        }, this.withClaimed(DO))
+          achScope: ee
+        }, this.withClaimed(Pe))
       }
-      sendShown(OO, DO) {
-        const MO = this.snapshot;
-        return this.snapshot = DO, this.notify(), !!this.sender.send(OO) || (this.snapshot === DO && (this.snapshot = MO, this.notify()), !1)
+      sendShown(ee, Pe) {
+        const Ne = this.snapshot;
+        return this.snapshot = Pe, this.notify(), !!this.sender.send(ee) || (this.snapshot === Pe && (this.snapshot = Ne, this.notify()), !1)
       }
-      apply(OO) {
-        switch (OO.achKind) {
+      apply(ee) {
+        switch (ee.achKind) {
           case "snapshot":
-            return void this.applySnapshot(OO);
+            return void this.applySnapshot(ee);
           case "unlock":
-            return void this.applyUnlock(OO);
+            return void this.applyUnlock(ee);
           case "claimed": {
-            const DO = (0, LO.c)(OO);
-            return this.markClaimed(DO.keys), this.claimed.emit(DO), void SO.k.kL("achievementsClaimed")
+            const Pe = (0, xe.e)(ee);
+            return this.markClaimed(Pe.keys), this.claimed.emit(Pe), void qe.l.Dx("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -472,185 +472,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...OO.achCounters
+                ...ee.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const DO of OO.achKeys) this.announced.add(DO);
+            for (const Pe of ee.achKeys) this.announced.add(Pe);
             return void this.backfills.emit({
-              scope: OO.achScope,
-              keys: OO.achKeys
+              scope: ee.achScope,
+              keys: ee.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(OO.achShown)
+            return void this.applyShown(ee.achShown)
         }
       }
-      applyShown(OO) {
-        const DO = !OO;
-        if (DO !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), DO)
-            for (const OO of [this.unlocks, this.backfills, this.claimed]) OO.dropHeld();
+      applyShown(ee) {
+        const Pe = !ee;
+        if (Pe !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), Pe)
+            for (const ee of [this.unlocks, this.backfills, this.claimed]) ee.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...wO(),
-            ...DO ? {
+            ...de(),
+            ...Pe ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(OO) {
-        var DO;
-        const MO = OO.achCreatorSet;
-        for (const TO of this.announced) Object.hasOwn(OO.achUnlocks, TO) || this.announced.delete(TO);
+      applySnapshot(ee) {
+        var Pe;
+        const Ne = ee.achCreatorSet;
+        for (const Me of this.announced) Object.hasOwn(ee.achUnlocks, Me) || this.announced.delete(Me);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (DO = OO.achReleasedScopes) && void 0 !== DO ? DO : [],
-          scopes: OO.achScopes,
-          rewardScopes: OO.achRewardScopes,
-          unlocks: CO(OO.achUnlocks),
-          claims: CO(OO.achClaims),
-          counters: CO(OO.achCounters),
-          companions: CO(OO.achCompanions),
-          showcase: OO.achShowcase,
-          creatorGames: OO.achCreatorGames.map((OO => {
+          releasedScopes: null !== (Pe = ee.achReleasedScopes) && void 0 !== Pe ? Pe : [],
+          scopes: ee.achScopes,
+          rewardScopes: ee.achRewardScopes,
+          unlocks: Ve(ee.achUnlocks),
+          claims: Ve(ee.achClaims),
+          counters: Ve(ee.achCounters),
+          companions: Ve(ee.achCompanions),
+          showcase: ee.achShowcase,
+          creatorGames: ee.achCreatorGames.map((ee => {
             let {
-              achScope: DO,
-              achGameName: MO,
-              achPlayedAt: TO
-            } = OO;
+              achScope: Pe,
+              achGameName: Ne,
+              achPlayedAt: Me
+            } = ee;
             return {
-              scope: DO,
-              name: MO,
-              playedAt: TO
+              scope: Pe,
+              name: Ne,
+              playedAt: Me
             }
           })),
-          creatorSet: MO && {
+          creatorSet: Ne && {
             game: {
-              scope: MO.achScope,
-              name: MO.achGameName
+              scope: Ne.achScope,
+              name: Ne.achGameName
             },
-            achievements: MO.achAchievements.map((OO => {
+            achievements: Ne.achAchievements.map((ee => {
               let {
-                achId: DO,
-                achTitle: MO,
-                achDescription: TO,
-                achTarget: SO
-              } = OO;
+                achId: Pe,
+                achTitle: Ne,
+                achDescription: Me,
+                achTarget: qe
+              } = ee;
               return {
-                id: DO,
-                title: MO,
-                description: TO,
-                ...null === SO ? {} : {
-                  target: SO
+                id: Pe,
+                title: Ne,
+                description: Me,
+                ...null === qe ? {} : {
+                  target: qe
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(OO) {
+      applyUnlock(ee) {
         const {
-          achKey: DO
-        } = OO;
-        if (this.announced.has(DO)) return;
-        this.announced.add(DO);
-        const MO = {
+          achKey: Pe
+        } = ee;
+        if (this.announced.has(Pe)) return;
+        this.announced.add(Pe);
+        const Ne = {
             ...this.snapshot.unlocks,
-            [DO]: OO.achUnlockedAt
+            [Pe]: ee.achUnlockedAt
           },
-          TO = (0, aO.b)(this.pL, DO, this.snapshot.showcase),
-          SO = this.withCreatorGameFirst(DO, OO.achUnlockedAt),
-          HO = OO.achWith,
-          IO = null === HO ? this.snapshot.companions : {
+          Me = (0, se.c)(this.gx, Pe, this.snapshot.showcase),
+          qe = this.withCreatorGameFirst(Pe, ee.achUnlockedAt),
+          ye = ee.achWith,
+          Ye = null === ye ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [DO]: HO
+            [Pe]: ye
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: MO,
-          showcase: TO,
-          creatorGames: SO,
-          companions: IO
+          unlocks: Ne,
+          showcase: Me,
+          creatorGames: qe,
+          companions: Ye
         }), this.notify(), this.unlocks.emit({
-          key: DO,
-          unlockedAt: OO.achUnlockedAt,
-          companion: HO
+          key: Pe,
+          unlockedAt: ee.achUnlockedAt,
+          companion: ye
         })
       }
-      markClaimed(OO) {
-        const DO = this.withClaimed(OO);
-        DO !== this.snapshot && (this.snapshot = DO, this.notify())
+      markClaimed(ee) {
+        const Pe = this.withClaimed(ee);
+        Pe !== this.snapshot && (this.snapshot = Pe, this.notify())
       }
-      withClaimed(OO) {
-        const DO = OO.filter((OO => !Object.hasOwn(this.snapshot.claims, OO)));
-        if (0 === DO.length) return this.snapshot;
-        const MO = Math.floor(Date.now() / 1e3),
-          TO = CO(this.snapshot.claims);
-        for (const SO of DO) TO[SO] = MO;
+      withClaimed(ee) {
+        const Pe = ee.filter((ee => !Object.hasOwn(this.snapshot.claims, ee)));
+        if (0 === Pe.length) return this.snapshot;
+        const Ne = Math.floor(Date.now() / 1e3),
+          Me = Ve(this.snapshot.claims);
+        for (const qe of Pe) Me[qe] = Ne;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: TO
+          claims: Me
         })
       }
-      withCreatorGameFirst(OO, DO) {
-        var MO;
+      withCreatorGameFirst(ee, Pe) {
+        var Ne;
         const {
-          creatorGames: TO,
-          creatorSet: SO
-        } = this.snapshot, HO = null === (MO = (0, kO.m)(OO)) || void 0 === MO ? void 0 : MO.scope;
-        if (!SO || HO !== SO.game.scope) return TO;
-        const IO = TO.filter((OO => OO.scope !== HO));
+          creatorGames: Me,
+          creatorSet: qe
+        } = this.snapshot, ye = null === (Ne = (0, le.j)(ee)) || void 0 === Ne ? void 0 : Ne.scope;
+        if (!qe || ye !== qe.game.scope) return Me;
+        const Ye = Me.filter((ee => ee.scope !== ye));
         return [{
-          scope: HO,
-          name: SO.game.name,
-          playedAt: DO
-        }, ...IO].slice(0, uO.j)
+          scope: ye,
+          name: qe.game.name,
+          playedAt: Pe
+        }, ...Ye].slice(0, te.i)
       }
-      buildSnapshot(OO) {
-        return (0, zO.b)(OO, this.pL)
+      buildSnapshot(ee) {
+        return (0, Le.c)(ee, this.gx)
       }
       notify() {
-        for (const OO of this.listeners) OO()
+        for (const ee of this.listeners) ee()
       }
     }
 
-    function wO() {
+    function de() {
       return {
         hasRecord: !1,
-        releasedScopes: QO.c.releasedSets,
+        releasedScopes: Qe.e.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, TO.h)(),
-        claims: (0, TO.h)(),
-        counters: (0, TO.h)(),
+        unlocks: (0, Me.k)(),
+        claims: (0, Me.k)(),
+        counters: (0, Me.k)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, TO.h)()
+        companions: (0, Me.k)()
       }
     }
 
-    function CO(OO) {
-      const DO = (0, TO.h)();
-      for (const MO in OO) DO[MO] = OO[MO];
-      return DO
+    function Ve(ee) {
+      const Pe = (0, Me.k)();
+      for (const Ne in ee) Pe[Ne] = ee[Ne];
+      return Pe
     }
-    const ZO = new pO(new class {
+    const Fe = new Xe(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, xO.b.subscribe("connectedGameChanged", (() => {
-          (0, PO.b)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, ue.c.subscribe("connectedGameChanged", (() => {
+          (0, he.e)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(OO) {
-        if (null === (0, PO.b)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, PO.b)().websocketUrl), this.queued.push(OO);
+      send(ee) {
+        if (null === (0, he.e)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, he.e)().websocketUrl), this.queued.push(ee);
         try {
           this.flush()
-        } catch (DO) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", DO), !1
+        } catch (Pe) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Pe), !1
         }
         return !0
       }
@@ -658,97 +658,97 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const OO = Date.now();
-        for (; this.sentAtMs.length > 0 && OO - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const ee = Date.now();
+        for (; this.sentAtMs.length > 0 && ee - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const DO = this.queued.shift();
-          EO.gameBridge.send("achievementRequest", DO), this.sentAtMs.push(OO)
+          const Pe = this.queued.shift();
+          me.gameBridge.send("achievementRequest", Pe), this.sentAtMs.push(ee)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (OO) {
-            this.dropQueued(), console.warn("Dropped achievement requests", OO)
+          } catch (ee) {
+            this.dropQueued(), console.warn("Dropped achievement requests", ee)
           }
-        }), this.sentAtMs[0] + 1e4 - OO))
+        }), this.sentAtMs[0] + 1e4 - ee))
       }
     })
   },
-  44242: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => QO,
-      e: () => kO,
-      h: () => aO
+  44120: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Qe,
+      g: () => le,
+      k: () => se
     });
-    var TO = MO(38500),
-      SO = MO(4418),
-      HO = MO(4406),
-      IO = MO(4412);
+    var Me = Ne(38443),
+      qe = Ne(4464),
+      ye = Ne(4450),
+      Ye = Ne(4456);
 
-    function uO(OO) {
-      return (0, SO.h)() || TO.i.includes(OO)
+    function te(ee) {
+      return (0, qe.d)() || Me.k.includes(ee)
     }
 
-    function kO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, SO.h)() || (0, TO.h)(OO, DO, MO)
+    function le(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, qe.d)() || (0, Me.i)(ee, Pe, Ne)
     }
 
-    function aO(OO, DO) {
-      return DO === IO.ab || (0, HO.j)(DO) || ("all" === OO || OO.includes(DO)) && uO(DO)
+    function se(ee, Pe) {
+      return Pe === Ye.ob || (0, ye.i)(Pe) || ("all" === ee || ee.includes(Pe)) && te(Pe)
     }
-    const QO = {
+    const Qe = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, SO.h)() ? "all" : [],
+      releasedSets: (0, qe.d)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(QO)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(Qe)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  41257: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => PO,
-      i: () => EO,
-      k: () => LO
+  41202: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      g: () => he,
+      k: () => me,
+      n: () => xe
     });
-    var TO = MO(39102);
-    const SO = !1,
-      HO = 12e3,
-      IO = 101,
-      uO = TO.e,
-      kO = (() => {
-        const OO = (HO / 1e3) ** (1 / (IO - 2)),
-          DO = 1e3 / uO,
-          MO = [0, 0];
-        for (let TO = 2; TO <= IO; TO++) MO.push(MO[TO - 1] + Math.round(DO * OO ** (TO - 2)) * uO);
-        return MO
+    var Me = Ne(39051);
+    const qe = !1,
+      ye = 12e3,
+      Ye = 101,
+      te = Me.c,
+      le = (() => {
+        const ee = (ye / 1e3) ** (1 / (Ye - 2)),
+          Pe = 1e3 / te,
+          Ne = [0, 0];
+        for (let Me = 2; Me <= Ye; Me++) Ne.push(Ne[Me - 1] + Math.round(Pe * ee ** (Me - 2)) * te);
+        return Ne
       })();
 
-    function aO(OO) {
-      return OO < IO ? kO[OO + 1] - kO[OO] : HO
+    function se(ee) {
+      return ee < Ye ? le[ee + 1] - le[ee] : ye
     }
 
-    function QO(OO) {
-      return OO <= IO ? kO[Math.max(OO, 1)] : kO[IO] + (OO - IO) * HO
+    function Qe(ee) {
+      return ee <= Ye ? le[Math.max(ee, 1)] : le[Ye] + (ee - Ye) * ye
     }
 
-    function LO(OO) {
-      let DO;
-      if (OO >= kO[IO]) DO = IO + Math.floor((OO - kO[IO]) / HO);
+    function xe(ee) {
+      let Pe;
+      if (ee >= le[Ye]) Pe = Ye + Math.floor((ee - le[Ye]) / ye);
       else
-        for (DO = 1; kO[DO + 1] <= OO;) DO++;
+        for (Pe = 1; le[Pe + 1] <= ee;) Pe++;
       return {
-        level: DO,
-        xpIntoLevel: OO - QO(DO),
-        xpForNextLevel: aO(DO)
+        level: Pe,
+        xpIntoLevel: ee - Qe(Pe),
+        xpForNextLevel: se(Pe)
       }
     }
-    const gO = [
+    const Re = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -758,7 +758,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      zO = {
+      Le = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -769,182 +769,182 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function EO(OO) {
-      return zO[function(OO) {
-        var DO;
-        return (null !== (DO = gO.findLast((DO => {
-          let [, MO] = DO;
-          return OO >= MO
-        }))) && void 0 !== DO ? DO : gO[0])[0]
-      }(OO)]
+    function me(ee) {
+      return Le[function(ee) {
+        var Pe;
+        return (null !== (Pe = Re.findLast((Pe => {
+          let [, Ne] = Pe;
+          return ee >= Ne
+        }))) && void 0 !== Pe ? Pe : Re[0])[0]
+      }(ee)]
     }
-    const PO = "trophy"
+    const he = "trophy"
   },
-  41661: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO,
-      d: () => uO,
-      h: () => gO,
-      j: () => aO,
-      n: () => zO
+  41616: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      d: () => te,
+      f: () => Re,
+      i: () => se,
+      m: () => Le
     });
-    var TO = MO(115),
-      SO = MO(4406),
-      HO = MO(4412),
-      IO = MO(4400);
-    const uO = 3,
-      kO = 64,
-      aO = 20,
-      QO = 64,
-      LO = 1;
+    var Me = Ne(141),
+      qe = Ne(4450),
+      ye = Ne(4456),
+      Ye = Ne(4442);
+    const te = 3,
+      le = 64,
+      se = 20,
+      Qe = 64,
+      xe = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function gO() {
+    function Re() {
       return {
-        unlocks: (0, TO.h)(),
-        claims: (0, TO.h)(),
-        counters: (0, TO.h)(),
+        unlocks: (0, Me.k)(),
+        claims: (0, Me.k)(),
+        counters: (0, Me.k)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, TO.h)(),
-        companions: (0, TO.h)(),
+        seeds: (0, Me.k)(),
+        companions: (0, Me.k)(),
         announcedOutOfGame: [],
-        schema: LO,
-        unknownFields: (0, TO.h)()
+        schema: xe,
+        unknownFields: (0, Me.k)()
       }
     }
 
-    function zO(OO) {
-      const DO = new Set(OO.filter((OO => {
-          var DO;
-          return "string" === typeof OO && (null === (DO = (0, SO.m)(OO)) || void 0 === DO ? void 0 : DO.scope) === HO.ab
+    function Le(ee) {
+      const Pe = new Set(ee.filter((ee => {
+          var Pe;
+          return "string" === typeof ee && (null === (Pe = (0, qe.j)(ee)) || void 0 === Pe ? void 0 : Pe.scope) === ye.ob
         }))),
-        MO = IO.e.filter((OO => DO.has(OO)));
-      return [...new Set([...MO, ...DO])].slice(0, QO)
+        Ne = Ye.g.filter((ee => Pe.has(ee)));
+      return [...new Set([...Ne, ...Pe])].slice(0, Qe)
     }
   },
-  44238: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => PO
+  44118: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he
     });
-    var TO = MO(115),
-      SO = MO(44242),
-      HO = MO(4406),
-      IO = MO(38497),
-      uO = MO(4412);
+    var Me = Ne(141),
+      qe = Ne(44120),
+      ye = Ne(4450),
+      Ye = Ne(38434),
+      te = Ne(4456);
 
-    function kO(OO) {
-      return (0, uO.Z)(OO, Number.POSITIVE_INFINITY)
+    function le(ee) {
+      return (0, te.lb)(ee, Number.POSITIVE_INFINITY)
     }
 
-    function aO(OO) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO(OO)).reduce(((DO, MO) => DO + (0, uO.Y)(OO.achievements[MO])), 0)
+    function se(ee) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le(ee)).reduce(((Pe, Ne) => Pe + (0, te.jb)(ee.achievements[Ne])), 0)
     }
 
-    function QO(OO, DO, MO) {
-      return kO(OO).filter((TO => {
-        const SO = OO.achievements[TO].progress;
-        return (null === SO || void 0 === SO ? void 0 : SO.counter) === DO && SO.target > MO
+    function Qe(ee, Pe, Ne) {
+      return le(ee).filter((Me => {
+        const qe = ee.achievements[Me].progress;
+        return (null === qe || void 0 === qe ? void 0 : qe.counter) === Pe && qe.target > Ne
       }))
     }
 
-    function LO(OO) {
-      const DO = DO => (0, SO.e)(OO.scope, DO),
-        MO = DO => (0, SO.e)(OO.scope, DO, "counter");
-      return Object.keys(OO.achievements).every(DO) && Object.keys(OO.counters).every(MO) ? OO : {
-        ...OO,
-        achievements: (0, TO.l)(OO.achievements, DO),
-        counters: (0, TO.l)(OO.counters, MO)
+    function xe(ee) {
+      const Pe = Pe => (0, qe.g)(ee.scope, Pe),
+        Ne = Pe => (0, qe.g)(ee.scope, Pe, "counter");
+      return Object.keys(ee.achievements).every(Pe) && Object.keys(ee.counters).every(Ne) ? ee : {
+        ...ee,
+        achievements: (0, Me.l)(ee.achievements, Pe),
+        counters: (0, Me.l)(ee.counters, Ne)
       }
     }
-    class gO {
-      constructor(OO, DO) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = OO => (0, HO.j)(OO) || null !== this.shown.getAchievementSet(OO), this.isKeyShown = OO => {
-          var DO;
-          const MO = null === (DO = (0, HO.m)(OO)) || void 0 === DO ? void 0 : DO.scope;
-          return void 0 !== MO && ((0, HO.j)(MO) || null !== this.shown.getDefinition(OO))
-        }, this.isCounterShown = OO => {
-          const DO = (0, HO.m)(OO);
-          if (!DO) return !1;
-          if ((0, HO.j)(DO.scope)) return !0;
-          const MO = this.shown.getAchievementSet(DO.scope);
-          return null !== MO && Object.hasOwn(MO.counters, DO.name)
+    class Re {
+      constructor(ee, Pe) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = ee => (0, ye.i)(ee) || null !== this.shown.getAchievementSet(ee), this.isKeyShown = ee => {
+          var Pe;
+          const Ne = null === (Pe = (0, ye.j)(ee)) || void 0 === Pe ? void 0 : Pe.scope;
+          return void 0 !== Ne && ((0, ye.i)(Ne) || null !== this.shown.getDefinition(ee))
+        }, this.isCounterShown = ee => {
+          const Pe = (0, ye.j)(ee);
+          if (!Pe) return !1;
+          if ((0, ye.i)(Pe.scope)) return !0;
+          const Ne = this.shown.getAchievementSet(Pe.scope);
+          return null !== Ne && Object.hasOwn(Ne.counters, Pe.name)
         };
-        const MO = OO.sets.filter((MO => MO !== OO.globalSet && (0, SO.h)(DO, MO.scope))).map(LO),
-          TO = function(OO, DO) {
-            const MO = DO.reduce(((OO, DO) => OO + kO(DO).length), 0),
-              TO = DO.filter((OO => kO(OO).length > 0)).length,
-              SO = [...QO(OO, "achievements_unlocked", MO), ...QO(OO, "games_mastered", TO)],
-              HO = kO(OO).flatMap((DO => {
-                const MO = OO.achievements[DO].progress;
-                return "achievement_xp" === (null === MO || void 0 === MO ? void 0 : MO.counter) ? [{
-                  id: DO,
-                  target: MO.target
+        const Ne = ee.sets.filter((Ne => Ne !== ee.globalSet && (0, qe.k)(Pe, Ne.scope))).map(xe),
+          Me = function(ee, Pe) {
+            const Ne = Pe.reduce(((ee, Pe) => ee + le(Pe).length), 0),
+              Me = Pe.filter((ee => le(ee).length > 0)).length,
+              qe = [...Qe(ee, "achievements_unlocked", Ne), ...Qe(ee, "games_mastered", Me)],
+              ye = le(ee).flatMap((Pe => {
+                const Ne = ee.achievements[Pe].progress;
+                return "achievement_xp" === (null === Ne || void 0 === Ne ? void 0 : Ne.counter) ? [{
+                  id: Pe,
+                  target: Ne.target
                 }] : []
-              })).sort(((OO, DO) => OO.target - DO.target)),
-              IO = kO(OO).filter((OO => !SO.includes(OO) && !HO.some((DO => DO.id === OO))));
-            let LO = aO(OO, IO) + DO.reduce(((OO, DO) => OO + aO(DO)), 0),
-              gO = 0;
-            for (; gO < HO.length && HO[gO].target <= LO;) LO += (0, uO.Y)(OO.achievements[HO[gO].id]), gO++;
-            if (SO.push(...HO.slice(gO).map((OO => OO.id))), 0 === SO.length) return OO;
-            const zO = {
-              ...OO.achievements
+              })).sort(((ee, Pe) => ee.target - Pe.target)),
+              Ye = le(ee).filter((ee => !qe.includes(ee) && !ye.some((Pe => Pe.id === ee))));
+            let xe = se(ee, Ye) + Pe.reduce(((ee, Pe) => ee + se(Pe)), 0),
+              Re = 0;
+            for (; Re < ye.length && ye[Re].target <= xe;) xe += (0, te.jb)(ee.achievements[ye[Re].id]), Re++;
+            if (qe.push(...ye.slice(Re).map((ee => ee.id))), 0 === qe.length) return ee;
+            const Le = {
+              ...ee.achievements
             };
-            for (const uO of SO) delete zO[uO];
+            for (const te of qe) delete Le[te];
             return {
-              ...OO,
-              achievements: zO
+              ...ee,
+              achievements: Le
             }
-          }(LO(OO.globalSet), MO),
-          gO = [TO, ...MO],
-          zO = gO.length === OO.sets.length && gO.every((DO => OO.sets.includes(DO)));
-        this.shown = zO ? OO : new IO.c(gO), this.scopes = gO.map((OO => {
+          }(xe(ee.globalSet), Ne),
+          Re = [Me, ...Ne],
+          Le = Re.length === ee.sets.length && Re.every((Pe => ee.sets.includes(Pe)));
+        this.shown = Le ? ee : new Ye.b(Re), this.scopes = Re.map((ee => {
           let {
-            scope: DO
-          } = OO;
-          return DO
+            scope: Pe
+          } = ee;
+          return Pe
         }))
       }
     }
-    const zO = new WeakMap,
-      EO = 16;
+    const Le = new WeakMap,
+      me = 16;
 
-    function PO(OO, DO) {
-      const MO = "all" === DO ? "*" : [...DO].sort().join(",");
-      let TO = zO.get(OO);
-      TO || (TO = new Map, zO.set(OO, TO));
-      let SO = TO.get(MO);
-      return SO || (TO.size >= EO && TO.clear(), SO = new gO(OO, DO), TO.set(MO, SO)), SO
+    function he(ee, Pe) {
+      const Ne = "all" === Pe ? "*" : [...Pe].sort().join(",");
+      let Me = Le.get(ee);
+      Me || (Me = new Map, Le.set(ee, Me));
+      let qe = Me.get(Ne);
+      return qe || (Me.size >= me && Me.clear(), qe = new Re(ee, Pe), Me.set(Ne, qe)), qe
     }
   },
-  44251: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO
+  44128: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(4406),
-      SO = MO(4412);
+    var Me = Ne(4450),
+      qe = Ne(4456);
 
-    function HO(OO, DO) {
-      var MO, HO;
-      const IO = (0, TO.m)(DO),
-        uO = IO && OO.getAchievementSet(IO.scope),
-        kO = null === (MO = OO.getDefinition(DO)) || void 0 === MO || null === (HO = MO.progress) || void 0 === HO ? void 0 : HO.counter;
-      return uO && void 0 !== kO ? (0, SO.T)(uO, kO).map((OO => (0, TO.g)(uO.scope, OO))) : []
+    function ye(ee, Pe) {
+      var Ne, ye;
+      const Ye = (0, Me.j)(Pe),
+        te = Ye && ee.getAchievementSet(Ye.scope),
+        le = null === (Ne = ee.getDefinition(Pe)) || void 0 === Ne || null === (ye = Ne.progress) || void 0 === ye ? void 0 : ye.counter;
+      return te && void 0 !== le ? (0, qe.db)(te, le).map((ee => (0, Me.h)(te.scope, ee))) : []
     }
 
-    function IO(OO, DO, MO) {
-      const TO = OO.indexOf(DO);
-      return TO >= 0 && TO < OO.indexOf(MO) ? MO : DO
+    function Ye(ee, Pe, Ne) {
+      const Me = ee.indexOf(Pe);
+      return Me >= 0 && Me < ee.indexOf(Ne) ? Ne : Pe
     }
 
-    function uO(OO, DO, MO) {
-      const TO = HO(OO, DO),
-        SO = MO.map((OO => IO(TO, OO, DO)));
-      return [...new Set(SO)]
+    function te(ee, Pe, Ne) {
+      const Me = ye(ee, Pe),
+        qe = Ne.map((ee => Ye(Me, ee, Pe)));
+      return [...new Set(qe)]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

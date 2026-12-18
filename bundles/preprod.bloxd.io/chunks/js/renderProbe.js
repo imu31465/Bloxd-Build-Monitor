@@ -1,17 +1,17 @@
 export const id = 71;
 export const ids = [71];
 export const modules = {
-  56524: (OO, DO, MO) => {
-    MO.d(DO, {
-      startRenderProbe: () => LO
+  56046: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      startRenderProbe: () => xe
     });
-    var TO = MO(679),
-      SO = MO(6829),
-      HO = MO(1687),
-      IO = MO(6939);
-    const uO = 1e3,
-      kO = 36e5,
-      aO = [{
+    var Me = Ne(760),
+      qe = Ne(6871),
+      ye = Ne(1723),
+      Ye = Ne(6993);
+    const te = 1e3,
+      le = 36e5,
+      se = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function QO(OO, DO, MO) {
-      var SO, HO;
-      return `${OO}; ${MO?`os ${MO.os}, gpu ${null!==(SO=MO.gpuFamily)&&void 0!==SO?SO:"unknown"} ${null!==(HO=MO.gpuModel)&&void 0!==HO?HO:"unknown"}`:"device unknown"}, version ${TO.b}; ${DO}`
+    function Qe(ee, Pe, Ne) {
+      var qe, ye;
+      return `${ee}; ${Ne?`os ${Ne.os}, gpu ${null!==(qe=Ne.gpuFamily)&&void 0!==qe?qe:"unknown"} ${null!==(ye=Ne.gpuModel)&&void 0!==ye?ye:"unknown"}`:"device unknown"}, version ${Me.b}; ${Pe}`
     }
 
-    function LO(OO) {
-      var DO;
-      const MO = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.backend) && void 0 !== DO ? DO : "none";
-      if ("webgl" !== MO) {
-        const OO = (0, IO.i)();
+    function xe(ee) {
+      var Pe;
+      const Ne = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.backend) && void 0 !== Pe ? Pe : "none";
+      if ("webgl" !== Ne) {
+        const ee = (0, Ye.f)();
         for (const {
-            field: DO
+            field: Pe
           }
-          of aO) delete OO[DO];
-        return void(0, HO.f)("renderprobe", `decode and particle probes not run: the renderer is ${MO}, and they read WebGL2's draws`)
+          of se) delete ee[Pe];
+        return void(0, ye.l)("renderprobe", `decode and particle probes not run: the renderer is ${Ne}, and they read WebGL2's draws`)
       }
-      const TO = (0, IO.i)();
+      const Me = (0, Ye.f)();
       for (const {
-          field: LO,
-          name: gO
+          field: xe,
+          name: Re
         }
-        of aO)(0, IO.j)(TO, LO, ["1", "pending"], kO, uO).then((OO => {
-        void 0 !== OO && (0, HO.f)("renderprobe", QO(gO, OO, (0, SO.b)(!1)))
+        of se)(0, Ye.j)(Me, xe, ["1", "pending"], le, te).then((ee => {
+        void 0 !== ee && (0, ye.l)("renderprobe", Qe(Re, ee, (0, qe.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

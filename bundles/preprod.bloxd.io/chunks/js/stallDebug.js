@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  7553: (OO, DO, MO) => {
-    MO.d(DO, {
-      A: () => xO,
-      E: () => IO,
-      G: () => EO,
-      I: () => CO,
-      M: () => ZO,
-      P: () => sO,
-      T: () => pO,
-      V: () => HO,
-      X: () => XO,
-      Y: () => wO,
-      d: () => kO,
-      e: () => aO,
-      f: () => QO,
-      h: () => TO,
-      j: () => PO,
-      l: () => uO,
-      p: () => LO,
-      r: () => gO,
-      s: () => SO,
-      w: () => zO
+  7642: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => qe,
+      B: () => Le,
+      F: () => ue,
+      J: () => Ye,
+      M: () => me,
+      N: () => Ve,
+      P: () => Fe,
+      R: () => je,
+      S: () => Xe,
+      T: () => ye,
+      U: () => He,
+      W: () => de,
+      e: () => le,
+      i: () => se,
+      m: () => Qe,
+      o: () => Me,
+      r: () => he,
+      s: () => te,
+      u: () => xe,
+      x: () => Re
     });
-    const TO = {
+    const Me = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -104,96 +104,96 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      SO = "_vs2fs_location0";
+      qe = "_vs2fs_location0";
 
-    function HO(OO) {
-      return OO.replace(`\nvec3 ${SO} = vec3(0);\n`, `\nout vec3 ${SO};\n`)
+    function ye(ee) {
+      return ee.replace(`\nvec3 ${qe} = vec3(0);\n`, `\nout vec3 ${qe};\n`)
     }
-    const IO = 0,
-      uO = 4,
-      kO = 6,
-      aO = [0, 1, 2, 0, 2, 3],
-      QO = 2048,
-      LO = 4,
-      gO = 256,
-      zO = 64,
-      EO = 268435456,
-      PO = 65536,
-      xO = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const Ye = 0,
+      te = 4,
+      le = 6,
+      se = [0, 1, 2, 0, 2, 3],
+      Qe = 2048,
+      xe = 4,
+      Re = 256,
+      Le = 64,
+      me = 268435456,
+      he = 65536,
+      ue = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function XO(OO) {
-      return null === OO.name ? `#${OO.id}` : `#${OO.id} ${OO.name}`
+    function He(ee) {
+      return null === ee.name ? `#${ee.id}` : `#${ee.id} ${ee.name}`
     }
-    const pO = [],
-      wO = new WeakMap,
-      CO = new WeakMap,
-      ZO = {
+    const Xe = [],
+      de = new WeakMap,
+      Ve = new WeakMap,
+      Fe = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let KO = 1;
-    const UO = new WeakMap;
+    let Se = 1;
+    const Ze = new WeakMap;
 
-    function sO(OO) {
-      if (null === OO) return 0;
-      let DO = UO.get(OO);
-      return void 0 === DO && (DO = KO++, UO.set(OO, DO)), DO
+    function je(ee) {
+      if (null === ee) return 0;
+      let Pe = Ze.get(ee);
+      return void 0 === Pe && (Pe = Se++, Ze.set(ee, Pe)), Pe
     }
   },
-  7559: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => HO,
-      j: () => IO,
-      n: () => uO
+  7647: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe,
+      e: () => ye,
+      h: () => Ye,
+      j: () => te
     });
-    var TO = MO(7561);
-    const SO = 20,
-      HO = 24,
-      IO = Reflect.apply;
+    var Me = Ne(7653);
+    const qe = 20,
+      ye = 24,
+      Ye = Reflect.apply;
 
-    function uO(OO, DO, MO) {
-      if (!OO) return;
-      const SO = OO[DO];
-      if ("function" === typeof SO) {
-        const HO = MO(SO);
-        OO[DO] = HO, (0, TO.k)(HO, SO)
+    function te(ee, Pe, Ne) {
+      if (!ee) return;
+      const qe = ee[Pe];
+      if ("function" === typeof qe) {
+        const ye = Ne(qe);
+        ee[Pe] = ye, (0, Me.l)(ye, qe)
       }
     }
   },
-  56502: (OO, DO, MO) => {
-    MO.d(DO, {
-      startStallDebug: () => KD
+  56030: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      startStallDebug: () => SP
     });
-    var TO = MO(7740),
-      SO = MO(1687),
-      HO = MO(6939),
-      IO = MO(7553),
-      uO = MO(7559);
-    const kO = 5121,
-      aO = 5120,
-      QO = 5125,
-      LO = 5124,
-      gO = 5126,
-      zO = 32819,
-      EO = 32820,
-      PO = 33635,
-      xO = 33640,
-      XO = 35899,
-      pO = 35902,
-      wO = 34042,
-      CO = 36269,
-      ZO = 33319,
-      KO = 33320,
-      UO = 6410,
-      sO = 6407,
-      AO = 36248,
-      RO = 6408,
-      jO = 36249,
-      eO = new Map([
+    var Me = Ne(7850),
+      qe = Ne(1723),
+      ye = Ne(6993),
+      Ye = Ne(7642),
+      te = Ne(7647);
+    const le = 5121,
+      se = 5120,
+      Qe = 5125,
+      xe = 5124,
+      Re = 5126,
+      Le = 32819,
+      me = 32820,
+      he = 33635,
+      ue = 33640,
+      He = 35899,
+      Xe = 35902,
+      de = 34042,
+      Ve = 36269,
+      Fe = 33319,
+      Se = 33320,
+      Ze = 6410,
+      je = 6407,
+      Ke = 36248,
+      ze = 6408,
+      We = 36249,
+      ke = new Map([
         [33321, 1],
         [33330, 1],
         [33329, 1],
@@ -227,141 +227,141 @@ export const modules = {
         [36168, 1]
       ]);
 
-    function yO(OO, DO) {
-      switch (DO) {
-        case zO:
-        case EO:
-        case PO:
+    function De(ee, Pe) {
+      switch (Pe) {
+        case Le:
+        case me:
+        case he:
           return 2;
-        case xO:
-        case XO:
-        case pO:
-        case wO:
+        case ue:
+        case He:
+        case Xe:
+        case de:
           return 4;
-        case CO:
+        case Ve:
           return 8
       }
-      return (DO === kO || DO === aO ? 1 : DO === gO || DO === QO || DO === LO ? 4 : 2) * function(OO) {
-        switch (OO) {
-          case ZO:
-          case KO:
-          case UO:
+      return (Pe === le || Pe === se ? 1 : Pe === Re || Pe === Qe || Pe === xe ? 4 : 2) * function(ee) {
+        switch (ee) {
+          case Fe:
+          case Se:
+          case Ze:
             return 2;
-          case sO:
-          case AO:
+          case je:
+          case Ke:
             return 3;
-          case RO:
-          case jO:
+          case ze:
+          case We:
             return 4;
           default:
             return 1
         }
-      }(OO)
+      }(ee)
     }
 
-    function iO(OO) {
-      var DO;
-      return null !== (DO = eO.get(OO)) && void 0 !== DO ? DO : 4
+    function Je(ee) {
+      var Pe;
+      return null !== (Pe = ke.get(ee)) && void 0 !== Pe ? Pe : 4
     }
 
-    function YO(OO, DO, MO, TO) {
-      let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        HO = 0;
-      for (let IO = 0; IO < Math.max(1, DO); IO++) HO += Math.max(1, MO >> IO) * Math.max(1, TO >> IO) * SO;
-      return HO * iO(OO)
+    function ve(ee, Pe, Ne, Me) {
+      let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        ye = 0;
+      for (let Ye = 0; Ye < Math.max(1, Pe); Ye++) ye += Math.max(1, Ne >> Ye) * Math.max(1, Me >> Ye) * qe;
+      return ye * Je(ee)
     }
 
-    function WO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (OO instanceof ArrayBuffer) return OO.byteLength;
-      if (!ArrayBuffer.isView(OO)) return 0;
-      const TO = "BYTES_PER_ELEMENT" in OO ? OO.BYTES_PER_ELEMENT : 1,
-        SO = OO.byteLength / TO,
-        HO = MO > 0 ? MO : SO - DO;
-      return Math.max(0, HO) * TO
+    function pe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (ee instanceof ArrayBuffer) return ee.byteLength;
+      if (!ArrayBuffer.isView(ee)) return 0;
+      const Me = "BYTES_PER_ELEMENT" in ee ? ee.BYTES_PER_ELEMENT : 1,
+        qe = ee.byteLength / Me,
+        ye = Ne > 0 ? Ne : qe - Pe;
+      return Math.max(0, ye) * Me
     }
 
-    function fO(OO) {
-      return "number" === typeof OO ? OO : 0
+    function Ae(ee) {
+      return "number" === typeof ee ? ee : 0
     }
 
-    function NO(OO, DO, MO, TO, SO) {
-      var HO, IO, uO;
-      const kO = function(OO) {
-          var DO, MO, TO, SO, HO, IO, uO, kO;
-          if ("object" !== typeof OO || null === OO || ArrayBuffer.isView(OO)) return null;
-          const aO = null !== (DO = null === (MO = OO.constructor) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : "image",
-            QO = OO,
-            LO = null !== (TO = null !== (SO = null !== (HO = QO.naturalWidth) && void 0 !== HO ? HO : QO.videoWidth) && void 0 !== SO ? SO : QO.displayWidth) && void 0 !== TO ? TO : QO.width,
-            gO = null !== (IO = null !== (uO = null !== (kO = QO.naturalHeight) && void 0 !== kO ? kO : QO.videoHeight) && void 0 !== uO ? uO : QO.displayHeight) && void 0 !== IO ? IO : QO.height;
-          return "number" !== typeof LO || "number" !== typeof gO ? null : {
-            kind: aO,
-            width: LO,
-            height: gO
+    function ne(ee, Pe, Ne, Me, qe) {
+      var ye, Ye, te;
+      const le = function(ee) {
+          var Pe, Ne, Me, qe, ye, Ye, te, le;
+          if ("object" !== typeof ee || null === ee || ArrayBuffer.isView(ee)) return null;
+          const se = null !== (Pe = null === (Ne = ee.constructor) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : "image",
+            Qe = ee,
+            xe = null !== (Me = null !== (qe = null !== (ye = Qe.naturalWidth) && void 0 !== ye ? ye : Qe.videoWidth) && void 0 !== qe ? qe : Qe.displayWidth) && void 0 !== Me ? Me : Qe.width,
+            Re = null !== (Ye = null !== (te = null !== (le = Qe.naturalHeight) && void 0 !== le ? le : Qe.videoHeight) && void 0 !== te ? te : Qe.displayHeight) && void 0 !== Ye ? Ye : Qe.height;
+          return "number" !== typeof xe || "number" !== typeof Re ? null : {
+            kind: se,
+            width: xe,
+            height: Re
           }
-        }(OO),
-        aO = "number" === typeof TO ? TO : null !== (HO = null === kO || void 0 === kO ? void 0 : kO.width) && void 0 !== HO ? HO : 0,
-        QO = "number" === typeof SO ? SO : null !== (IO = null === kO || void 0 === kO ? void 0 : kO.height) && void 0 !== IO ? IO : 0;
+        }(ee),
+        se = "number" === typeof Me ? Me : null !== (ye = null === le || void 0 === le ? void 0 : le.width) && void 0 !== ye ? ye : 0,
+        Qe = "number" === typeof qe ? qe : null !== (Ye = null === le || void 0 === le ? void 0 : le.height) && void 0 !== Ye ? Ye : 0;
       return {
-        bytes: aO * QO * yO(fO(DO), fO(MO)),
+        bytes: se * Qe * De(Ae(Pe), Ae(Ne)),
         alloc: 0,
-        w: aO,
-        h: QO,
-        kind: null !== (uO = null === kO || void 0 === kO ? void 0 : kO.kind) && void 0 !== uO ? uO : "image"
+        w: se,
+        h: Qe,
+        kind: null !== (te = null === le || void 0 === le ? void 0 : le.kind) && void 0 !== te ? te : "image"
       }
     }
 
-    function lO(OO, DO, MO, TO, SO, HO) {
-      const IO = fO(DO),
-        uO = fO(MO),
-        kO = IO * uO * Math.max(1, fO(TO)) * yO(fO(SO), fO(HO));
-      return null === OO || void 0 === OO ? {
+    function Ue(ee, Pe, Ne, Me, qe, ye) {
+      const Ye = Ae(Pe),
+        te = Ae(Ne),
+        le = Ye * te * Math.max(1, Ae(Me)) * De(Ae(qe), Ae(ye));
+      return null === ee || void 0 === ee ? {
         bytes: 0,
-        alloc: kO,
-        w: IO,
-        h: uO,
+        alloc: le,
+        w: Ye,
+        h: te,
         kind: ""
-      } : "number" === typeof OO ? {
-        bytes: kO,
+      } : "number" === typeof ee ? {
+        bytes: le,
         alloc: 0,
-        w: IO,
-        h: uO,
+        w: Ye,
+        h: te,
         kind: "unpackBuffer"
-      } : ArrayBuffer.isView(OO) ? {
-        bytes: kO,
+      } : ArrayBuffer.isView(ee) ? {
+        bytes: le,
         alloc: 0,
-        w: IO,
-        h: uO,
+        w: Ye,
+        h: te,
         kind: ""
-      } : NO(OO, SO, HO, IO, uO)
+      } : ne(ee, qe, ye, Ye, te)
     }
 
-    function dO(OO, DO, MO) {
+    function we(ee, Pe, Ne) {
       return {
-        bytes: "number" === typeof OO ? OO : WO(OO),
+        bytes: "number" === typeof ee ? ee : pe(ee),
         alloc: 0,
-        w: fO(DO),
-        h: fO(MO),
+        w: Ae(Pe),
+        h: Ae(Ne),
         kind: "compressed"
       }
     }
 
-    function qO(OO, DO, MO, TO) {
+    function Ee(ee, Pe, Ne, Me) {
       return {
-        bytes: WO(OO, fO(MO), fO(TO)),
-        alloc: DO,
+        bytes: pe(ee, Ae(Ne), Ae(Me)),
+        alloc: Pe,
         w: null,
         h: null,
         kind: ""
       }
     }
-    class hO {
-      constructor(OO, DO) {
-        this.cols = OO, this.max = DO, this.rows = [], this.dropped = 0
+    class Te {
+      constructor(ee, Pe) {
+        this.cols = ee, this.max = Pe, this.rows = [], this.dropped = 0
       }
-      push(OO) {
-        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(OO), !0)
+      push(ee) {
+        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(ee), !0)
       }
       toJSON() {
         return {
@@ -372,25 +372,25 @@ export const modules = {
       }
     }
 
-    function rO(OO, DO) {
-      return OO.indexOf(DO)
+    function oe(ee, Pe) {
+      return ee.indexOf(Pe)
     }
 
-    function cO(OO) {
-      return Math.round(10 * OO) / 10
+    function ge(ee) {
+      return Math.round(10 * ee) / 10
     }
-    const JO = 5e3,
-      BO = ["at", "tag", "PL", "w", "h", "bytes", "callMs"],
-      mO = ["at", "key", "pipe"],
-      FO = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
-      tO = rO(FO, "read"),
-      oO = rO(FO, "statusMs"),
-      vO = rO(FO, "drawnBefore"),
-      VO = rO(FO, "firstDrawAt");
-    class bO {
+    const Ge = 5e3,
+      re = ["at", "tag", "Ex", "w", "h", "bytes", "callMs"],
+      Be = ["at", "key", "pipe"],
+      Ce = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
+      fe = oe(Ce, "read"),
+      Ie = oe(Ce, "statusMs"),
+      ie = oe(Ce, "drawnBefore"),
+      Oe = oe(Ce, "firstDrawAt");
+    class ce {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
-        this.now = OO, this.frame = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
+        this.now = ee, this.frame = {
           draws: 0,
           binds: 0,
           newPipes: 0,
@@ -410,13 +410,13 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, this.ups = new hO(BO, JO), this.pipes = new hO(mO, JO), this.links = new hO(FO, JO), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
+        }, this.ups = new Te(re, Ge), this.pipes = new Te(Be, Ge), this.links = new Te(Ce, Ge), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
       }
-      counted(OO) {
-        return null === this.main || OO === this.main
+      counted(ee) {
+        return null === this.main || ee === this.main
       }
       takeFrame() {
-        const OO = this.frame;
+        const ee = this.frame;
         return this.frame = {
           draws: 0,
           binds: 0,
@@ -427,7 +427,7 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, OO
+        }, ee
       }
       resetPass() {
         this.pass = {
@@ -442,255 +442,255 @@ export const modules = {
           flushes: 0
         }
       }
-      install(OO) {
-        const DO = (DO, MO) => {
-          GO(OO, DO, ((OO, DO, TO) => (this.counted(OO) && MO(OO, DO), (0, uO.j)(TO, OO, DO))))
+      install(ee) {
+        const Pe = (Pe, Ne) => {
+          ae(ee, Pe, ((ee, Pe, Me) => (this.counted(ee) && Ne(ee, Pe), (0, te.h)(Me, ee, Pe))))
         };
-        GO(OO, "fenceSync", ((OO, DO, MO) => (this.main = OO, (0, uO.j)(MO, OO, DO))));
-        for (const MO of ["createTexture", "createBuffer"]) GO(OO, MO, ((OO, DO, MO) => {
-          var TO;
-          const SO = (0, uO.j)(MO, OO, DO),
-            HO = null === (TO = window.bloxdRenderDebug) || void 0 === TO ? void 0 : TO.stallLabel;
-          return null !== SO && "object" === typeof SO && HO && (this.labels.set(SO, HO), this.labelled++), SO
+        ae(ee, "fenceSync", ((ee, Pe, Ne) => (this.main = ee, (0, te.h)(Ne, ee, Pe))));
+        for (const Ne of ["createTexture", "createBuffer"]) ae(ee, Ne, ((ee, Pe, Ne) => {
+          var Me;
+          const qe = (0, te.h)(Ne, ee, Pe),
+            ye = null === (Me = window.bloxdRenderDebug) || void 0 === Me ? void 0 : Me.stallLabel;
+          return null !== qe && "object" === typeof qe && ye && (this.labels.set(qe, ye), this.labelled++), qe
         }));
-        DO("activeTexture", ((OO, DO) => {
-          let [MO] = DO;
-          this.unit = MO - IO.h.TEXTURE0
-        })), DO("bindTexture", ((OO, DO) => {
-          let [MO, TO] = DO;
-          this.frame.binds++, this.textures.set(65536 * this.unit + MO, TO)
+        Pe("activeTexture", ((ee, Pe) => {
+          let [Ne] = Pe;
+          this.unit = Ne - Ye.o.TEXTURE0
+        })), Pe("bindTexture", ((ee, Pe) => {
+          let [Ne, Me] = Pe;
+          this.frame.binds++, this.textures.set(65536 * this.unit + Ne, Me)
         }));
-        for (const MO of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) DO(MO, ((OO, DO) => {
+        for (const Ne of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) Pe(Ne, ((ee, Pe) => {
           this.frame.binds++;
-          const TO = "bindBuffer" === MO ? DO[1] : DO[2];
-          DO[0] === IO.h.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = TO : this.elements.set(this.vao, TO) : this.buffers.set(DO[0], TO)
+          const Me = "bindBuffer" === Ne ? Pe[1] : Pe[2];
+          Pe[0] === Ye.o.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = Me : this.elements.set(this.vao, Me) : this.buffers.set(Pe[0], Me)
         }));
-        DO("bindVertexArray", ((OO, DO) => {
-          let [MO] = DO;
-          this.frame.binds++, this.vao = null !== MO && void 0 !== MO ? MO : null
-        })), DO("bindSampler", (() => {
+        Pe("bindVertexArray", ((ee, Pe) => {
+          let [Ne] = Pe;
+          this.frame.binds++, this.vao = null !== Ne && void 0 !== Ne ? Ne : null
+        })), Pe("bindSampler", (() => {
           this.frame.binds++
-        })), DO("useProgram", ((OO, DO) => {
-          let [MO] = DO;
-          this.frame.binds++, this.program = null !== MO && void 0 !== MO ? MO : null
-        })), DO("bindFramebuffer", ((OO, DO) => {
-          let [MO, TO] = DO;
-          if (this.frame.binds++, MO !== IO.h.FRAMEBUFFER && MO !== IO.h.DRAW_FRAMEBUFFER) return;
-          const SO = null !== TO && void 0 !== TO ? TO : null;
-          var HO;
-          SO !== this.drawTarget && (null === (HO = this.onTargetSwitch) || void 0 === HO || HO.call(this, OO));
-          this.drawTarget = SO
+        })), Pe("useProgram", ((ee, Pe) => {
+          let [Ne] = Pe;
+          this.frame.binds++, this.program = null !== Ne && void 0 !== Ne ? Ne : null
+        })), Pe("bindFramebuffer", ((ee, Pe) => {
+          let [Ne, Me] = Pe;
+          if (this.frame.binds++, Ne !== Ye.o.FRAMEBUFFER && Ne !== Ye.o.DRAW_FRAMEBUFFER) return;
+          const qe = null !== Me && void 0 !== Me ? Me : null;
+          var ye;
+          qe !== this.drawTarget && (null === (ye = this.onTargetSwitch) || void 0 === ye || ye.call(this, ee));
+          this.drawTarget = qe
         }));
-        for (const MO of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) DO(MO, (() => {
+        for (const Ne of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) Pe(Ne, (() => {
           this.draw()
         }));
-        for (const MO of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) DO(MO, (() => {
+        for (const Ne of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) Pe(Ne, (() => {
           this.frame.clears++, this.pass.clears++
         }));
-        DO("flush", (() => {
+        Pe("flush", (() => {
           this.frame.flushes++
         }));
-        for (const MO of ["readPixels", "getBufferSubData"]) DO(MO, (() => {
+        for (const Ne of ["readPixels", "getBufferSubData"]) Pe(Ne, (() => {
           this.frame.readbacks++
         }));
-        this.installAllocations(DO), this.installUploads(OO), this.installLinks(OO, DO), GO(OO, "getExtension", ((OO, DO, MO) => {
-          const TO = (0, uO.j)(MO, OO, DO);
-          return "WEBGL_multi_draw" === DO[0] && null !== TO && "object" === typeof TO && this.wrapMultiDraw(OO, TO), TO
+        this.installAllocations(Pe), this.installUploads(ee), this.installLinks(ee, Pe), ae(ee, "getExtension", ((ee, Pe, Ne) => {
+          const Me = (0, te.h)(Ne, ee, Pe);
+          return "WEBGL_multi_draw" === Pe[0] && null !== Me && "object" === typeof Me && this.wrapMultiDraw(ee, Me), Me
         }))
       }
       draw() {
-        var OO, DO;
+        var ee, Pe;
         this.frame.draws++, this.pass.draws++;
-        const MO = this.program;
-        if (null === MO || this.drawn.has(MO)) return;
-        this.drawn.add(MO), this.frame.newPipes++, this.pass.newPipes++;
-        const TO = cO(this.now()),
-          SO = this.programs.get(MO);
-        null !== SO && void 0 !== SO && SO.link && null === SO.link[VO] && (SO.link[VO] = TO), this.pipes.push([TO, null !== (OO = null === SO || void 0 === SO ? void 0 : SO.name) && void 0 !== OO ? OO : "?", null !== (DO = null === SO || void 0 === SO ? void 0 : SO.id) && void 0 !== DO ? DO : 0])
+        const Ne = this.program;
+        if (null === Ne || this.drawn.has(Ne)) return;
+        this.drawn.add(Ne), this.frame.newPipes++, this.pass.newPipes++;
+        const Me = ge(this.now()),
+          qe = this.programs.get(Ne);
+        null !== qe && void 0 !== qe && qe.link && null === qe.link[Oe] && (qe.link[Oe] = Me), this.pipes.push([Me, null !== (ee = null === qe || void 0 === qe ? void 0 : qe.name) && void 0 !== ee ? ee : "?", null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.id) && void 0 !== Pe ? Pe : 0])
       }
-      wrapMultiDraw(OO, DO) {
-        var MO = this;
-        const TO = DO;
-        if (!TO.bloxdStall) {
-          TO.bloxdStall = !0;
-          for (const SO of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
-            const HO = TO[SO];
-            "function" === typeof HO && (TO[SO] = function() {
-              MO.counted(OO) && MO.draw();
-              for (var TO = arguments.length, SO = new Array(TO), IO = 0; IO < TO; IO++) SO[IO] = arguments[IO];
-              return (0, uO.j)(HO, DO, SO)
+      wrapMultiDraw(ee, Pe) {
+        var Ne = this;
+        const Me = Pe;
+        if (!Me.bloxdStall) {
+          Me.bloxdStall = !0;
+          for (const qe of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
+            const ye = Me[qe];
+            "function" === typeof ye && (Me[qe] = function() {
+              Ne.counted(ee) && Ne.draw();
+              for (var Me = arguments.length, qe = new Array(Me), Ye = 0; Ye < Me; Ye++) qe[Ye] = arguments[Ye];
+              return (0, te.h)(ye, Pe, qe)
             })
           }
         }
       }
-      installAllocations(OO) {
-        OO("texStorage2D", ((OO, DO) => {
-          const [, MO, TO, SO, HO] = DO;
-          this.frame.allocBytes += YO(TO, MO, SO, HO)
-        })), OO("texStorage3D", ((OO, DO) => {
-          const [, MO, TO, SO, HO, IO] = DO;
-          this.frame.allocBytes += YO(TO, MO, SO, HO, IO)
-        })), OO("renderbufferStorage", ((OO, DO) => {
-          const [, MO, TO, SO] = DO;
-          this.frame.allocBytes += TO * SO * iO(MO)
-        })), OO("renderbufferStorageMultisample", ((OO, DO) => {
-          const [, MO, TO, SO, HO] = DO;
-          this.frame.allocBytes += Math.max(1, MO) * SO * HO * iO(TO)
+      installAllocations(ee) {
+        ee("texStorage2D", ((ee, Pe) => {
+          const [, Ne, Me, qe, ye] = Pe;
+          this.frame.allocBytes += ve(Me, Ne, qe, ye)
+        })), ee("texStorage3D", ((ee, Pe) => {
+          const [, Ne, Me, qe, ye, Ye] = Pe;
+          this.frame.allocBytes += ve(Me, Ne, qe, ye, Ye)
+        })), ee("renderbufferStorage", ((ee, Pe) => {
+          const [, Ne, Me, qe] = Pe;
+          this.frame.allocBytes += Me * qe * Je(Ne)
+        })), ee("renderbufferStorageMultisample", ((ee, Pe) => {
+          const [, Ne, Me, qe, ye] = Pe;
+          this.frame.allocBytes += Math.max(1, Ne) * qe * ye * Je(Me)
         }))
       }
-      installUploads(OO) {
-        const DO = (DO, MO) => {
-          GO(OO, DO, ((OO, TO, SO) => {
-            if (!this.counted(OO)) return (0, uO.j)(SO, OO, TO);
-            const HO = this.now(),
-              IO = (0, uO.j)(SO, OO, TO);
-            return this.uploaded(DO, TO, MO(TO), HO, this.now() - HO), IO
+      installUploads(ee) {
+        const Pe = (Pe, Ne) => {
+          ae(ee, Pe, ((ee, Me, qe) => {
+            if (!this.counted(ee)) return (0, te.h)(qe, ee, Me);
+            const ye = this.now(),
+              Ye = (0, te.h)(qe, ee, Me);
+            return this.uploaded(Pe, Me, Ne(Me), ye, this.now() - ye), Ye
           }))
         };
-        DO("texImage2D", (OO => 6 === OO.length ? NO(OO[5], OO[3], OO[4]) : lO(OO[8], OO[3], OO[4], 1, OO[6], OO[7]))), DO("texSubImage2D", (OO => 7 === OO.length ? NO(OO[6], OO[4], OO[5]) : lO(OO[8], OO[4], OO[5], 1, OO[6], OO[7]))), DO("texImage3D", (OO => lO(OO[9], OO[3], OO[4], OO[5], OO[7], OO[8]))), DO("texSubImage3D", (OO => lO(OO[10], OO[5], OO[6], OO[7], OO[8], OO[9]))), DO("compressedTexImage2D", (OO => dO(OO[6], OO[3], OO[4]))), DO("compressedTexSubImage2D", (OO => dO(OO[7], OO[4], OO[5]))), DO("bufferData", (OO => "number" === typeof OO[1] ? qO(0, OO[1]) : qO(OO[1], 0, OO[3], OO[4]))), DO("bufferSubData", (OO => qO(OO[2], 0, OO[3], OO[4])))
+        Pe("texImage2D", (ee => 6 === ee.length ? ne(ee[5], ee[3], ee[4]) : Ue(ee[8], ee[3], ee[4], 1, ee[6], ee[7]))), Pe("texSubImage2D", (ee => 7 === ee.length ? ne(ee[6], ee[4], ee[5]) : Ue(ee[8], ee[4], ee[5], 1, ee[6], ee[7]))), Pe("texImage3D", (ee => Ue(ee[9], ee[3], ee[4], ee[5], ee[7], ee[8]))), Pe("texSubImage3D", (ee => Ue(ee[10], ee[5], ee[6], ee[7], ee[8], ee[9]))), Pe("compressedTexImage2D", (ee => we(ee[6], ee[3], ee[4]))), Pe("compressedTexSubImage2D", (ee => we(ee[7], ee[4], ee[5]))), Pe("bufferData", (ee => "number" === typeof ee[1] ? Ee(0, ee[1]) : Ee(ee[1], 0, ee[3], ee[4]))), Pe("bufferSubData", (ee => Ee(ee[2], 0, ee[3], ee[4])))
       }
-      uploaded(OO, DO, MO, TO, SO) {
-        if (this.frame.allocBytes += MO.alloc, 0 !== MO.bytes) {
-          if (this.frame.upCalls++, this.frame.upBytes += MO.bytes, this.pass.upBytes += MO.bytes, MO.bytes >= 65536 || SO >= 10) {
-            const HO = this.tagOf(OO, DO[0]);
-            this.ups.push([cO(TO), HO, MO.kind ? `${OO}:${MO.kind}` : OO, MO.w, MO.h, MO.bytes, cO(SO)])
+      uploaded(ee, Pe, Ne, Me, qe) {
+        if (this.frame.allocBytes += Ne.alloc, 0 !== Ne.bytes) {
+          if (this.frame.upCalls++, this.frame.upBytes += Ne.bytes, this.pass.upBytes += Ne.bytes, Ne.bytes >= 65536 || qe >= 10) {
+            const ye = this.tagOf(ee, Pe[0]);
+            this.ups.push([ge(Me), ye, Ne.kind ? `${ee}:${Ne.kind}` : ee, Ne.w, Ne.h, Ne.bytes, ge(qe)])
           }
-          var HO;
-          if (MO.bytes >= 1048576) null === (HO = this.onBigUpload) || void 0 === HO || HO.call(this)
+          var ye;
+          if (Ne.bytes >= 1048576) null === (ye = this.onBigUpload) || void 0 === ye || ye.call(this)
         }
       }
-      tagOf(OO, DO) {
-        let MO;
-        if (OO.startsWith("buffer")) MO = DO !== IO.h.ELEMENT_ARRAY_BUFFER ? this.buffers.get(DO) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
+      tagOf(ee, Pe) {
+        let Ne;
+        if (ee.startsWith("buffer")) Ne = Pe !== Ye.o.ELEMENT_ARRAY_BUFFER ? this.buffers.get(Pe) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
         else {
-          const OO = DO > IO.h.TEXTURE_CUBE_MAP && DO <= IO.h.TEXTURE_CUBE_MAP + 7 ? IO.h.TEXTURE_CUBE_MAP : DO;
-          MO = this.textures.get(65536 * this.unit + OO)
+          const ee = Pe > Ye.o.TEXTURE_CUBE_MAP && Pe <= Ye.o.TEXTURE_CUBE_MAP + 7 ? Ye.o.TEXTURE_CUBE_MAP : Pe;
+          Ne = this.textures.get(65536 * this.unit + ee)
         }
-        return MO && this.labels.get(MO) || "?"
+        return Ne && this.labels.get(Ne) || "?"
       }
-      installLinks(OO, DO) {
-        DO("shaderSource", ((OO, DO) => {
-          let [MO, TO] = DO;
-          "string" === typeof TO && this.sources.set(MO, TO)
-        })), DO("attachShader", ((OO, DO) => {
-          var MO;
-          let [TO, SO] = DO;
-          const HO = null !== (MO = this.attached.get(TO)) && void 0 !== MO ? MO : [];
-          HO.push(SO), this.attached.set(TO, HO)
-        })), DO("linkProgram", ((OO, DO) => {
-          var MO;
-          let [TO] = DO;
-          const SO = null !== (MO = this.programs.get(TO)) && void 0 !== MO ? MO : {
+      installLinks(ee, Pe) {
+        Pe("shaderSource", ((ee, Pe) => {
+          let [Ne, Me] = Pe;
+          "string" === typeof Me && this.sources.set(Ne, Me)
+        })), Pe("attachShader", ((ee, Pe) => {
+          var Ne;
+          let [Me, qe] = Pe;
+          const ye = null !== (Ne = this.attached.get(Me)) && void 0 !== Ne ? Ne : [];
+          ye.push(qe), this.attached.set(Me, ye)
+        })), Pe("linkProgram", ((ee, Pe) => {
+          var Ne;
+          let [Me] = Pe;
+          const qe = null !== (Ne = this.programs.get(Me)) && void 0 !== Ne ? Ne : {
             id: this.nextProgram++,
-            name: this.nameOf(TO),
+            name: this.nameOf(Me),
             link: null
           };
-          this.programs.set(TO, SO), SO.link && null === SO.link[tO] && this.linksPending--, SO.link = [SO.id, SO.name, cO(this.now()), null, null, 0, null], this.linksPending++, this.links.push(SO.link)
-        })), GO(OO, "getProgramParameter", ((OO, DO, MO) => {
-          var TO;
-          const SO = DO[1] === IO.h.LINK_STATUS && this.counted(OO) ? this.programs.get(DO[0]) : void 0;
-          if (null !== (null === SO || void 0 === SO || null === (TO = SO.link) || void 0 === TO ? void 0 : TO[tO])) return (0, uO.j)(MO, OO, DO);
-          const HO = this.now(),
-            kO = (0, uO.j)(MO, OO, DO),
-            aO = this.now(),
-            QO = SO.link;
-          return QO[tO] = cO(aO), QO[oO] = cO(aO - HO), QO[vO] = null === QO[VO] ? 0 : 1, this.linksPending--, kO
+          this.programs.set(Me, qe), qe.link && null === qe.link[fe] && this.linksPending--, qe.link = [qe.id, qe.name, ge(this.now()), null, null, 0, null], this.linksPending++, this.links.push(qe.link)
+        })), ae(ee, "getProgramParameter", ((ee, Pe, Ne) => {
+          var Me;
+          const qe = Pe[1] === Ye.o.LINK_STATUS && this.counted(ee) ? this.programs.get(Pe[0]) : void 0;
+          if (null !== (null === qe || void 0 === qe || null === (Me = qe.link) || void 0 === Me ? void 0 : Me[fe])) return (0, te.h)(Ne, ee, Pe);
+          const ye = this.now(),
+            le = (0, te.h)(Ne, ee, Pe),
+            se = this.now(),
+            Qe = qe.link;
+          return Qe[fe] = ge(se), Qe[Ie] = ge(se - ye), Qe[ie] = null === Qe[Oe] ? 0 : 1, this.linksPending--, le
         }))
       }
-      nameOf(OO) {
-        for (const SO of null !== (DO = this.attached.get(OO)) && void 0 !== DO ? DO : []) {
-          var DO, MO, TO;
-          const OO = null === (MO = IO.A.exec(null !== (TO = this.sources.get(SO)) && void 0 !== TO ? TO : "")) || void 0 === MO ? void 0 : MO[1];
-          if (OO) return OO
+      nameOf(ee) {
+        for (const qe of null !== (Pe = this.attached.get(ee)) && void 0 !== Pe ? Pe : []) {
+          var Pe, Ne, Me;
+          const ee = null === (Ne = Ye.F.exec(null !== (Me = this.sources.get(qe)) && void 0 !== Me ? Me : "")) || void 0 === Ne ? void 0 : Ne[1];
+          if (ee) return ee
         }
         return "?"
       }
     }
 
-    function GO(OO, DO, MO) {
-      (0, uO.n)(OO, DO, (OO => function() {
-        for (var DO = arguments.length, TO = new Array(DO), SO = 0; SO < DO; SO++) TO[SO] = arguments[SO];
-        return MO(this, TO, OO)
+    function ae(ee, Pe, Ne) {
+      (0, te.j)(ee, Pe, (ee => function() {
+        for (var Pe = arguments.length, Me = new Array(Pe), qe = 0; qe < Pe; qe++) Me[qe] = arguments[qe];
+        return Ne(this, Me, ee)
       }))
     }
-    const nO = 37143;
-    class OD {
-      constructor(OO) {
-        this.fenceSync = OO, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
+    const be = 37143;
+    class eP {
+      constructor(ee) {
+        this.fenceSync = ee, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
       }
-      put(OO, DO, MO) {
+      put(ee, Pe, Ne) {
         if (this.pending.length >= 256) return this.skipped++, !1;
-        const TO = this.fenceSync(OO);
-        return null === TO ? (this.skipped++, !1) : (this.pending.push({
-          gl: OO,
-          sync: TO,
-          row: DO,
-          doneCol: MO
+        const Me = this.fenceSync(ee);
+        return null === Me ? (this.skipped++, !1) : (this.pending.push({
+          gl: ee,
+          sync: Me,
+          row: Pe,
+          doneCol: Ne
         }), !0)
       }
-      poll(OO, DO) {
+      poll(ee, Pe) {
         if (0 === this.pending.length) return;
         this.polls++;
-        const MO = null === DO || OO - DO > 8;
-        let TO = 0;
-        for (const SO of this.pending) {
-          if (SO.gl.isContextLost()) {
-            TO++;
+        const Ne = null === Pe || ee - Pe > 8;
+        let Me = 0;
+        for (const qe of this.pending) {
+          if (qe.gl.isContextLost()) {
+            Me++;
             continue
           }
-          const DO = SO.gl.getSyncParameter(SO.sync, 37140);
-          if (37144 === DO) break;
-          37145 === DO ? (SO.row[SO.doneCol] = cO(OO), SO.row[SO.doneCol + 1] = MO ? 1 : 0, MO && this.lateDone++, SO.gl.deleteSync(SO.sync), TO++) : (SO.row[SO.doneCol + 1] = -1, TO++)
+          const Pe = qe.gl.getSyncParameter(qe.sync, 37140);
+          if (37144 === Pe) break;
+          37145 === Pe ? (qe.row[qe.doneCol] = ge(ee), qe.row[qe.doneCol + 1] = Ne ? 1 : 0, Ne && this.lateDone++, qe.gl.deleteSync(qe.sync), Me++) : (qe.row[qe.doneCol + 1] = -1, Me++)
         }
-        this.pending.splice(0, TO)
+        this.pending.splice(0, Me)
       }
       dropAll() {
-        for (const OO of this.pending) OO.gl.isContextLost() || OO.gl.deleteSync(OO.sync);
+        for (const ee of this.pending) ee.gl.isContextLost() || ee.gl.deleteSync(ee.sync);
         this.pending.length = 0
       }
     }
 
-    function DD(OO) {
-      return DO => {
-        Reflect.apply(OO, DO, [])
+    function PP(ee) {
+      return Pe => {
+        Reflect.apply(ee, Pe, [])
       }
     }
-    const MD = ["due", "ran", "n"];
-    class TD {
-      constructor(OO, DO) {
-        this.clock = OO, this.Gw = DO, this.rows = new hO(MD, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.fL = () => {
-          const OO = this.clock.now();
-          this.keep(this.due, OO);
-          const DO = this.lastRan;
-          this.lastRan = OO, this.Gw(OO, DO), OO >= this.stopAtMs ? this.timer = null : this.schedule()
+    const NP = ["due", "ran", "n"];
+    class MP {
+      constructor(ee, Pe) {
+        this.clock = ee, this.mV = Pe, this.rows = new Te(NP, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.tR = () => {
+          const ee = this.clock.now();
+          this.keep(this.due, ee);
+          const Pe = this.lastRan;
+          this.lastRan = ee, this.mV(ee, Pe), ee >= this.stopAtMs ? this.timer = null : this.schedule()
         }
       }
-      start(OO) {
-        this.stopAtMs = OO, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
+      start(ee) {
+        this.stopAtMs = ee, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
       }
-      stopAt(OO) {
-        this.stopAtMs = OO
+      stopAt(ee) {
+        this.stopAtMs = ee
       }
       stop() {
         null !== this.timer && (this.clock.clearTimeout(this.timer), this.timer = null)
       }
       schedule() {
-        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.fL, 4)
+        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.tR, 4)
       }
-      keep(OO, DO) {
-        const MO = DO - OO <= 2;
-        if (MO && null !== this.run) return this.run[1] = cO(DO), void this.run[2]++;
-        const TO = [cO(OO), cO(DO), 1];
-        this.run = this.rows.push(TO) && MO ? TO : null
+      keep(ee, Pe) {
+        const Ne = Pe - ee <= 2;
+        if (Ne && null !== this.run) return this.run[1] = ge(Pe), void this.run[2]++;
+        const Me = [ge(ee), ge(Pe), 1];
+        this.run = this.rows.push(Me) && Ne ? Me : null
       }
     }
-    var SD = MO(1709);
-    const HD = 40,
-      ID = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
-      uD = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
-    class kD extends hO {
+    var qP = Ne(1747);
+    const yP = 40,
+      YP = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
+      tP = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
+    class lP extends Te {
       constructor() {
-        super(ID, 6e3), this.scriptCols = uD, this.supported = !1
+        super(YP, 6e3), this.scriptCols = tP, this.supported = !1
       }
       toJSON() {
         return {
@@ -701,152 +701,152 @@ export const modules = {
       }
     }
 
-    function aD(OO) {
-      const DO = String(null !== OO && void 0 !== OO ? OO : ""),
-        MO = DO.search(/[?#]/);
-      return (MO < 0 ? DO : DO.slice(0, MO)).slice(0, 300)
+    function sP(ee) {
+      const Pe = String(null !== ee && void 0 !== ee ? ee : ""),
+        Ne = Pe.search(/[?#]/);
+      return (Ne < 0 ? Pe : Pe.slice(0, Ne)).slice(0, 300)
     }
 
-    function QD(OO) {
-      const DO = String(null !== OO && void 0 !== OO ? OO : "");
-      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(DO) ? aD(DO) : DO).slice(0, 200)
+    function QP(ee) {
+      const Pe = String(null !== ee && void 0 !== ee ? ee : "");
+      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(Pe) ? sP(Pe) : Pe).slice(0, 200)
     }
 
-    function LD(OO) {
-      return "number" === typeof OO ? cO(OO) : null
+    function xP(ee) {
+      return "number" === typeof ee ? ge(ee) : null
     }
 
-    function gD() {
-      const OO = new kD;
-      return OO.supported = null !== (0, SD.c)("long-animation-frame", (DO => {
-        OO.push(function(OO) {
-          const DO = Array.from(OO.scripts);
-          return [LD(OO.startTime), LD(OO.duration), LD(OO.blockingDuration), LD(OO.renderStart), LD(OO.styleAndLayoutStart), Math.max(0, DO.length - HD), DO.slice(0, HD).map((OO => {
-            var DO, MO, TO, SO;
-            return [String(null !== (DO = OO.name) && void 0 !== DO ? DO : "").slice(0, 80), QD(OO.invoker), String(null !== (MO = OO.invokerType) && void 0 !== MO ? MO : ""), aD(OO.sourceURL), String(null !== (TO = OO.sourceFunctionName) && void 0 !== TO ? TO : "").slice(0, 120), null !== (SO = OO.sourceCharPosition) && void 0 !== SO ? SO : null, LD(OO.startTime), LD(OO.executionStart), LD(OO.duration), LD(OO.forcedStyleAndLayoutDuration), LD(OO.pauseDuration)]
+    function RP() {
+      const ee = new lP;
+      return ee.supported = null !== (0, qP.d)("long-animation-frame", (Pe => {
+        ee.push(function(ee) {
+          const Pe = Array.from(ee.scripts);
+          return [xP(ee.startTime), xP(ee.duration), xP(ee.blockingDuration), xP(ee.renderStart), xP(ee.styleAndLayoutStart), Math.max(0, Pe.length - yP), Pe.slice(0, yP).map((ee => {
+            var Pe, Ne, Me, qe;
+            return [String(null !== (Pe = ee.name) && void 0 !== Pe ? Pe : "").slice(0, 80), QP(ee.invoker), String(null !== (Ne = ee.invokerType) && void 0 !== Ne ? Ne : ""), sP(ee.sourceURL), String(null !== (Me = ee.sourceFunctionName) && void 0 !== Me ? Me : "").slice(0, 120), null !== (qe = ee.sourceCharPosition) && void 0 !== qe ? qe : null, xP(ee.startTime), xP(ee.executionStart), xP(ee.duration), xP(ee.forcedStyleAndLayoutDuration), xP(ee.pauseDuration)]
           }))]
-        }(DO))
-      })), OO
+        }(Pe))
+      })), ee
     }
-    const zD = 12e4,
-      ED = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
-      PD = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
-      xD = rO(ED, "sub"),
-      XD = rO(ED, "done"),
-      pD = rO(PD, "f"),
-      wD = rO(PD, "done");
-    class CD {
-      constructor(OO, DO, MO, TO, SO) {
-        this.gl = OO, this.clock = MO, this.options = SO, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.fL = (OO, DO) => {
-          this.fences.poll(OO, DO), null !== this.until && OO >= this.until && this.endCapture()
-        }, this.targetSwitch = OO => {
-          if (null === this.until || OO !== this.gl.main || this.segsThisFrame.length >= 32) return;
+    const LP = 12e4,
+      mP = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
+      hP = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
+      uP = oe(mP, "sub"),
+      HP = oe(mP, "done"),
+      XP = oe(hP, "f"),
+      dP = oe(hP, "done");
+    class VP {
+      constructor(ee, Pe, Ne, Me, qe) {
+        this.gl = ee, this.clock = Ne, this.options = qe, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.tR = (ee, Pe) => {
+          this.fences.poll(ee, Pe), null !== this.until && ee >= this.until && this.endCapture()
+        }, this.targetSwitch = ee => {
+          if (null === this.until || ee !== this.gl.main || this.segsThisFrame.length >= 32) return;
           if (!this.options.segFences || !this.uploadOwed && !this.watched()) return;
-          const DO = this.gl.pass;
-          if (DO.draws + DO.clears + DO.upBytes === 0 || OO.isContextLost()) return;
-          const MO = [null, this.segsThisFrame.length, cO(this.clock.now()), null, null, DO.draws, DO.newPipes, DO.upBytes];
-          this.fences.put(OO, MO, wD) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(MO), this.record.segs.push(MO))
+          const Pe = this.gl.pass;
+          if (Pe.draws + Pe.clears + Pe.upBytes === 0 || ee.isContextLost()) return;
+          const Ne = [null, this.segsThisFrame.length, ge(this.clock.now()), null, null, Pe.draws, Pe.newPipes, Pe.upBytes];
+          this.fences.put(ee, Ne, dP) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(Ne), this.record.segs.push(Ne))
         }, this.bigUpload = () => {
           null !== this.until && null !== this.gl.main && (this.uploadOwed = !0)
-        }, this.fences = new OD(DO), this.heartbeat = new TD(MO, this.fL), OO.onTargetSwitch = this.targetSwitch, OO.onBigUpload = this.bigUpload;
-        const HO = this.fences;
+        }, this.fences = new eP(Pe), this.heartbeat = new MP(Ne, this.tR), ee.onTargetSwitch = this.targetSwitch, ee.onBigUpload = this.bigUpload;
+        const ye = this.fences;
         this.record = {
           version: 1,
-          segFences: SO.segFences,
+          segFences: qe.segFences,
           get labelled() {
-            return OO.labelled
+            return ee.labelled
           },
           joined: [],
           view: null,
           until: null,
-          frames: new hO(ED, 12e3),
-          segs: new hO(PD, 4e4),
-          ups: OO.ups,
-          pipes: OO.pipes,
-          links: OO.links,
+          frames: new Te(mP, 12e3),
+          segs: new Te(hP, 4e4),
+          ups: ee.ups,
+          pipes: ee.pipes,
+          links: ee.links,
           ticks: this.heartbeat.rows,
           poll: {
             everyMs: 4,
             get n() {
-              return HO.polls
+              return ye.polls
             },
             get lateN() {
-              return HO.lateDone
+              return ye.lateDone
             },
             get skipped() {
-              return HO.skipped
+              return ye.skipped
             }
           },
-          loaf: TO
+          loaf: Me
         }
       }
       joined() {
-        const OO = this.clock.now();
-        this.record.joined.push(cO(OO)), this.setUntil(OO + zD), this.heartbeat.start(OO + zD)
+        const ee = this.clock.now();
+        this.record.joined.push(ge(ee)), this.setUntil(ee + LP), this.heartbeat.start(ee + LP)
       }
       view() {
-        const OO = this.clock.now();
-        this.record.view = cO(OO), this.framesSinceView = 0, null !== this.until && (this.setUntil(OO + 25e3), this.heartbeat.stopAt(OO + 25e3))
+        const ee = this.clock.now();
+        this.record.view = ge(ee), this.framesSinceView = 0, null !== this.until && (this.setUntil(ee + 25e3), this.heartbeat.stopAt(ee + 25e3))
       }
-      frame(OO, DO) {
-        const MO = this.gl.takeFrame(),
-          SO = this.gl.main,
-          HO = this.segsThisFrame;
+      frame(ee, Pe) {
+        const Ne = this.gl.takeFrame(),
+          qe = this.gl.main,
+          ye = this.segsThisFrame;
         this.segsThisFrame = [], this.watchedNow = null, null !== this.framesSinceView && this.framesSinceView++;
-        const IO = OO.headerWord(TO.K.FrameIndex);
-        for (const TO of HO) TO[pD] = IO;
+        const Ye = ee.headerWord(Me.K.FrameIndex);
+        for (const Me of ye) Me[XP] = Ye;
         if (null === this.until) return void this.gl.resetPass();
-        const uO = OO.headerWord(TO.K.Pacing) & TO._.AheadMask,
-          kO = [IO, cO(DO), null, null, null, MO.draws, MO.binds, MO.newPipes, MO.upCalls];
-        kO.push(MO.upBytes, MO.allocBytes, MO.readbacks, this.gl.linksPending, uO);
-        if ((MO.draws + MO.clears + MO.upCalls + MO.binds > 0 || this.uploadOwed) && null !== SO && !SO.isContextLost()) {
-          const OO = cO(this.clock.now());
-          this.fences.put(SO, kO, XD) && (kO[xD] = OO, this.lastFenced = kO, MO.flushes > 0 && this.options.flush(SO))
+        const te = ee.headerWord(Me.K.Pacing) & Me.fb.AheadMask,
+          le = [Ye, ge(Pe), null, null, null, Ne.draws, Ne.binds, Ne.newPipes, Ne.upCalls];
+        le.push(Ne.upBytes, Ne.allocBytes, Ne.readbacks, this.gl.linksPending, te);
+        if ((Ne.draws + Ne.clears + Ne.upCalls + Ne.binds > 0 || this.uploadOwed) && null !== qe && !qe.isContextLost()) {
+          const ee = ge(this.clock.now());
+          this.fences.put(qe, le, HP) && (le[uP] = ee, this.lastFenced = le, Ne.flushes > 0 && this.options.flush(qe))
         }
-        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(kO)
+        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(le)
       }
       endCapture() {
         this.until = null, this.heartbeat.stop(), this.fences.dropAll(), this.lastFenced = null, this.uploadOwed = !1
       }
-      setUntil(OO) {
-        this.until = OO, this.record.until = cO(OO)
+      setUntil(ee) {
+        this.until = ee, this.record.until = ge(ee)
       }
       watched() {
         if (null === this.watchedNow) {
-          const OO = null !== this.framesSinceView && this.framesSinceView < 300,
-            DO = this.lastFenced,
-            MO = null === DO || void 0 === DO ? void 0 : DO[xD],
-            TO = null !== DO && null === DO[XD] && "number" === typeof MO && this.clock.now() - MO >= 100;
-          this.watchedNow = OO || TO
+          const ee = null !== this.framesSinceView && this.framesSinceView < 300,
+            Pe = this.lastFenced,
+            Ne = null === Pe || void 0 === Pe ? void 0 : Pe[uP],
+            Me = null !== Pe && null === Pe[HP] && "number" === typeof Ne && this.clock.now() - Ne >= 100;
+          this.watchedNow = ee || Me
         }
         return this.watchedNow
       }
     }
-    let ZD = null;
+    let FP = null;
 
-    function KD() {
-      if (null !== ZD) return ZD;
+    function SP() {
+      if (null !== FP) return FP;
       if ("undefined" === typeof WebGL2RenderingContext) return null;
-      (0, HO.i)().stallLabels = "1";
-      const OO = WebGL2RenderingContext.prototype,
-        DO = (MO = OO.fenceSync, OO => Reflect.apply(MO, OO, [nO, 0]));
-      var MO;
-      const TO = {
-          flush: DD(OO.flush),
-          segFences: "0" !== (0, SO.i)("stallSegs")
+      (0, ye.f)().stallLabels = "1";
+      const ee = WebGL2RenderingContext.prototype,
+        Pe = (Ne = ee.fenceSync, ee => Reflect.apply(Ne, ee, [be, 0]));
+      var Ne;
+      const Me = {
+          flush: PP(ee.flush),
+          segFences: "0" !== (0, qe.n)("stallSegs")
         },
-        IO = new bO;
-      IO.install(OO);
-      const uO = {
+        Ye = new ce;
+      Ye.install(ee);
+      const te = {
         now: () => performance.now(),
-        setTimeout: (OO, DO) => window.setTimeout(OO, DO),
-        clearTimeout: OO => {
-          window.clearTimeout(OO)
+        setTimeout: (ee, Pe) => window.setTimeout(ee, Pe),
+        clearTimeout: ee => {
+          window.clearTimeout(ee)
         }
       };
-      return ZD = new CD(IO, DO, uO, gD(), TO), window.bloxdStall = ZD.record, ZD
+      return FP = new VP(Ye, Pe, te, RP(), Me), window.bloxdStall = FP.record, FP
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

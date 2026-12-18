@@ -1,54 +1,54 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  41220: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      rasterNametag: () => IO
+  41157: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      rasterNametag: () => Ye
     });
-    var TO = MO(41223),
-      SO = MO(41225),
-      HO = MO(41316);
-    async function IO(OO) {
-      var DO;
-      await HO.l.load();
-      const MO = {
-          name: OO.name,
+    var Me = Ne(41166),
+      qe = Ne(41175),
+      ye = Ne(41278);
+    async function Ye(ee) {
+      var Pe;
+      await ye.k.load();
+      const Ne = {
+          name: ee.name,
           info: null,
-          colour: null !== (DO = OO.nameColour) && void 0 !== DO ? DO : "default",
-          ranks: OO.ranks,
+          colour: null !== (Pe = ee.nameColour) && void 0 !== Pe ? Pe : "default",
+          ranks: ee.ranks,
           effects: [],
           health: null,
-          KQ: null,
+          sl: null,
           hideNameSeed: null,
-          player: !OO.isYou && void 0 === OO.relation
+          player: !ee.isYou && void 0 === ee.relation
         },
-        IO = document.createElement("canvas");
-      IO.getContext("2d", {
+        Ye = document.createElement("canvas");
+      Ye.getContext("2d", {
         willReadFrequently: !0
       });
-      const [uO, kO] = (0, SO.c)((0, SO.g)(TO.c.Nametag, MO), IO, !0);
-      return 0 === uO || 0 === kO ? null : {
-        src: IO.toDataURL("image/png"),
-        width: uO,
-        height: kO
+      const [te, le] = (0, qe.c)((0, qe.f)(Me.b.Nametag, Ne), Ye, !0);
+      return 0 === te || 0 === le ? null : {
+        src: Ye.toDataURL("image/png"),
+        width: te,
+        height: le
       }
     }
   },
-  41232: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, DO).getContext("2d", MO);
-      const TO = document.createElement("canvas");
-      return TO.width = OO, TO.height = DO, TO.getContext("2d", MO)
+  41183: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ee, Pe).getContext("2d", Ne);
+      const Me = document.createElement("canvas");
+      return Me.width = ee, Me.height = Pe, Me.getContext("2d", Ne)
     }
 
-    function SO(OO, DO) {
-      return OO.getContext("2d", DO)
+    function qe(ee, Pe) {
+      return ee.getContext("2d", Pe)
     }
-    MO.d(DO, {
-      b: () => SO,
-      c: () => TO
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     })
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

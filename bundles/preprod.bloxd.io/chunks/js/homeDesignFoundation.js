@@ -1,26 +1,26 @@
 export const id = 49;
 export const ids = [49];
 export const modules = {
-  38459: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      applyHomeDesignFoundation: () => IO
+  38392: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      applyHomeDesignFoundation: () => Ye
     });
-    const TO = 400;
-    let SO = 0;
+    const Me = 400;
+    let qe = 0;
 
-    function HO(OO) {
-      let DO = OO.state.location.pathname;
-      OO.subscribe((OO => {
-        OO.location.pathname !== DO && (DO = OO.location.pathname, SO = performance.now() + TO)
-      })), document.addEventListener("click", (OO => {
-        performance.now() < SO && (OO.preventDefault(), OO.stopPropagation())
+    function ye(ee) {
+      let Pe = ee.state.location.pathname;
+      ee.subscribe((ee => {
+        ee.location.pathname !== Pe && (Pe = ee.location.pathname, qe = performance.now() + Me)
+      })), document.addEventListener("click", (ee => {
+        performance.now() < qe && (ee.preventDefault(), ee.stopPropagation())
       }), !0)
     }
 
-    function IO(OO, DO, MO) {
-      document.documentElement.classList.add("HomeDesign", `HomeDesign-${OO}`, "phone" === DO ? "HomeDevicePhone" : "HomeDeviceTablet"), HO(MO)
+    function Ye(ee, Pe, Ne) {
+      document.documentElement.classList.add("HomeDesign", `HomeDesign-${ee}`, "phone" === Pe ? "HomeDevicePhone" : "HomeDeviceTablet"), ye(Ne)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

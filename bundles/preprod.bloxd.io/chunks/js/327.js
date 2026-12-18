@@ -1,171 +1,171 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  55463: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      PostMatchWinners: () => zO
+  55044: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      PostMatchWinners: () => Le
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(39046),
-      uO = MO(41745),
-      kO = MO(41771),
-      aO = MO(2654),
-      QO = MO(42068),
-      LO = MO(42071),
-      gO = MO(1386);
-    const zO = (0, TO.memo)((function(OO) {
-      var DO, MO;
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(38992),
+      te = Ne(41703),
+      le = Ne(41735),
+      se = Ne(2705),
+      Qe = Ne(41997),
+      xe = Ne(42006),
+      Re = Ne(1411);
+    const Le = (0, Me.memo)((function(ee) {
+      var Pe, Ne;
       let {
-        view: SO
-      } = OO;
-      const zO = (0, aO.i)("players"),
-        EO = (0, TO.useRef)(null),
-        PO = SO.winners.slice(0, (0, QO.k)(SO)),
-        xO = SO.winners.length - PO.length,
-        XO = (0, TO.useMemo)((() => PO.map((OO => ({
-          cosmetics: (0, QO.c)(OO, zO.byId),
+        view: qe
+      } = ee;
+      const Le = (0, se.m)("players"),
+        me = (0, Me.useRef)(null),
+        he = qe.winners.slice(0, (0, Qe.n)(qe)),
+        ue = qe.winners.length - he.length,
+        He = (0, Me.useMemo)((() => he.map((ee => ({
+          cosmetics: (0, Qe.d)(ee, Le.byId),
           size: 1.15,
-          lK: null,
-          animation: uO.g
-        })))), [SO.xL]),
-        pO = (0, TO.useMemo)((() => ({
-          figures: XO,
-          shown: XO.map((() => !0))
-        })), [XO]);
-      return (0, kO.b)(EO, IO.h, pO), (0, gO.jsxs)("div", {
+          aK: null,
+          animation: te.i
+        })))), [qe.Tx]),
+        Xe = (0, Me.useMemo)((() => ({
+          figures: He,
+          shown: He.map((() => !0))
+        })), [He]);
+      return (0, le.d)(me, Ye.e, Xe), (0, Re.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": PO.length,
-          "--teamColour": null !== (DO = null === (MO = PO[0]) || void 0 === MO ? void 0 : MO.colour) && void 0 !== DO ? DO : void 0
+          "--figures": he.length,
+          "--teamColour": null !== (Pe = null === (Ne = he[0]) || void 0 === Ne ? void 0 : Ne.colour) && void 0 !== Pe ? Pe : void 0
         },
-        children: [(0, gO.jsx)("div", {
+        children: [(0, Re.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, gO.jsx)("div", {
+          children: (0, Re.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: EO
+            ref: me
           })
-        }), (0, gO.jsx)("div", {
+        }), (0, Re.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: PO.map((OO => (0, gO.jsxs)("div", {
-            className: HO()("PostMatchWinnersName", {
-              IsLocal: OO.isLocal
+          children: he.map((ee => (0, Re.jsxs)("div", {
+            className: ye()("PostMatchWinnersName", {
+              IsLocal: ee.isLocal
             }),
-            children: [(0, gO.jsx)("span", {
+            children: [(0, Re.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: OO.name
-            }), (0, gO.jsx)(LO.c, {
-              row: OO
+              children: ee.name
+            }), (0, Re.jsx)(xe.c, {
+              row: ee
             })]
-          }, OO.index)))
-        }), xO > 0 && (0, gO.jsxs)("div", {
+          }, ee.index)))
+        }), ue > 0 && (0, Re.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", xO]
+          children: ["+", ue]
         })]
       })
     }))
   },
-  41771: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  41735: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var TO = MO(63),
-      SO = MO(5591);
+    var Me = Ne(64),
+      qe = Ne(5714);
 
-    function HO(OO, DO, MO) {
-      const HO = (0, TO.useRef)(null),
+    function ye(ee, Pe, Ne) {
+      const ye = (0, Me.useRef)(null),
         {
-          width: IO,
-          height: uO
-        } = (0, SO.b)(OO);
-      (0, TO.useEffect)((() => {
-        const MO = DO(OO.current);
-        return HO.current = MO, () => {
-          MO.close(), HO.current = null
+          width: Ye,
+          height: te
+        } = (0, qe.b)(ee);
+      (0, Me.useEffect)((() => {
+        const Ne = Pe(ee.current);
+        return ye.current = Ne, () => {
+          Ne.close(), ye.current = null
         }
-      }), [OO, DO]), (0, TO.useEffect)((() => {
-        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
-      }), [IO, uO]), (0, TO.useEffect)((() => {
-        HO.current.show(MO)
-      }), [MO])
+      }), [ee, Pe]), (0, Me.useEffect)((() => {
+        Ye <= 0 || te <= 0 || ye.current.resize(Ye, te)
+      }), [Ye, te]), (0, Me.useEffect)((() => {
+        ye.current.show(Ne)
+      }), [Ne])
     }
   },
-  41745: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      e: () => LO,
-      g: () => kO
+  41703: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Re,
+      f: () => xe,
+      i: () => le
     });
-    var TO = MO(41754),
-      SO = MO(41749);
+    var Me = Ne(41715),
+      qe = Ne(41709);
 
-    function HO(OO, DO) {
-      let [MO, TO, SO] = OO;
-      return [0, .5, 1].map((OO => ({
-        timeFraction: OO,
+    function ye(ee, Pe) {
+      let [Ne, Me, qe] = ee;
+      return [0, .5, 1].map((ee => ({
+        timeFraction: ee,
         rotation: {
-          zT: "catmull-rom-spline",
-          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
+          iy: "catmull-rom-spline",
+          point: [Ne, Me, qe + (.5 === ee ? Pe : 0)]
         }
       })))
     }
 
-    function IO(OO, DO, MO) {
+    function Ye(ee, Pe, Ne) {
       return {
-        uT: 3200,
+        gy: 3200,
         loop: !0,
-        aT: {
+        By: {
           Root: {
-            timeline: [0, .5, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .5, 1].map((ee => ({
+              timeFraction: ee,
               position: {
-                zT: "catmull-rom-spline",
-                point: [0, .5 === OO ? .18 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .5 === ee ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((OO => ({
-              timeFraction: OO,
+            timeline: [0, .25, .75, 1].map((ee => ({
+              timeFraction: ee,
               rotation: {
-                zT: "catmull-rom-spline",
-                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .25 === ee ? .12 : .75 === ee ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: HO(OO, MO)
+            timeline: ye(ee, Ne)
           },
           ArmRightMesh: {
-            timeline: HO(DO, -MO)
+            timeline: ye(Pe, -Ne)
           }
         }
       }
     }
-    const uO = IO([0, 0, 0], [0, 0, 0], .07),
-      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
-      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
-      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
+    const te = Ye([0, 0, 0], [0, 0, 0], .07),
+      le = (0, qe.e)((0, Me.d)(te), "mobIdle"),
+      se = Ye([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Qe = Ye([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xe = (0, qe.e)((0, Me.d)(se), "gunReady"),
+      Re = (0, qe.e)((0, Me.d)(Qe), "gunAimed")
   },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
+  41709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => ye
     });
-    const TO = new WeakMap;
+    const Me = new WeakMap;
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function qe(ee, Pe) {
+      return Me.set(ee, Pe), ee
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
+    function ye(ee) {
+      var Pe;
+      return null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

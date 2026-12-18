@@ -1,20 +1,20 @@
 export const id = 290;
 export const ids = [289, 290];
 export const modules = {
-  38766: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO
+  38724: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me
     });
-    const TO = new Set(["chunkBorders"])
+    const Me = new Set(["chunkBorders"])
   },
-  38762: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      coreDevTools: () => SO,
-      devTools: () => HO
+  38716: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      coreDevTools: () => qe,
+      devTools: () => ye
     });
-    var TO = MO(1624);
-    const SO = {
-      tools: MO(38766).c,
+    var Me = Ne(1668);
+    const qe = {
+      tools: Ne(38724).e,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -28,33 +28,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const HO = new class {
+    const ye = new class {
       constructor() {
-        this.host = SO
+        this.host = qe
       }
-      setHost(OO) {
-        this.host = null !== OO && void 0 !== OO ? OO : SO
+      setHost(ee) {
+        this.host = null !== ee && void 0 !== ee ? ee : qe
       }
-      supports(OO) {
-        return this.host.tools.has(OO)
+      supports(ee) {
+        return this.host.tools.has(ee)
       }
-      downloadScene(OO, DO) {
-        return this.host.downloadScene(OO, DO)
+      downloadScene(ee, Pe) {
+        return this.host.downloadScene(ee, Pe)
       }
-      setAmbientLightIntensity(OO) {
-        return this.host.setAmbientLightIntensity(OO)
+      setAmbientLightIntensity(ee) {
+        return this.host.setAmbientLightIntensity(ee)
       }
-      capturePhoto(OO, DO, MO) {
-        return this.host.capturePhoto(OO, DO, MO)
+      capturePhoto(ee, Pe, Ne) {
+        return this.host.capturePhoto(ee, Pe, Ne)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, TO.Z)((() => {
-      HO.setHost(SO)
+    (0, Me.ab)((() => {
+      ye.setHost(qe)
     }))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,363 +1,363 @@
 export const id = 333;
 export const ids = [333];
 export const modules = {
-  44716: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      LobbyManageView: () => UD
+  44596: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      LobbyManageView: () => ZP
     });
-    var TO = MO(63),
-      SO = MO(1960),
-      HO = MO(42424),
-      IO = MO(4256),
-      uO = MO(4258),
-      kO = MO(42268),
-      aO = MO(1348),
-      QO = MO.n(aO),
-      LO = MO(1489),
-      gO = MO(39022),
-      zO = MO(1844),
-      EO = MO(1951),
-      PO = MO(2136);
-    var xO = MO(2654),
-      XO = MO(5438),
-      pO = MO(1940),
-      wO = MO(41904),
-      CO = MO(5299),
-      ZO = MO(5443),
-      KO = MO(2650),
-      UO = MO(42160),
-      sO = MO(2153),
-      AO = MO(5173),
-      RO = MO(390);
+    var Me = Ne(64),
+      qe = Ne(1993),
+      ye = Ne(42361),
+      Ye = Ne(4280),
+      te = Ne(4283),
+      le = Ne(42223),
+      se = Ne(1373),
+      Qe = Ne.n(se),
+      xe = Ne(1535),
+      Re = Ne(38957),
+      Le = Ne(1874),
+      me = Ne(1982),
+      he = Ne(2187);
+    var ue = Ne(2705),
+      He = Ne(5531),
+      Xe = Ne(1974),
+      de = Ne(41849),
+      Ve = Ne(5388),
+      Fe = Ne(5535),
+      Se = Ne(2699),
+      Ze = Ne(42095),
+      je = Ne(2212),
+      Ke = Ne(5255),
+      ze = Ne(459);
 
-    function jO(OO, DO, MO) {
-      return DO.map((DO => {
-        if ("string" === typeof DO) return DO;
-        const TO = "str" in DO ? DO.str : DO;
-        return "string" === typeof TO ? TO : "entityName" in TO ? TO.entityName : "translationKey" in TO ? OO(TO.translationKey, (0, LO.r)(TO.params, MO)) : ""
+    function We(ee, Pe, Ne) {
+      return Pe.map((Pe => {
+        if ("string" === typeof Pe) return Pe;
+        const Me = "str" in Pe ? Pe.str : Pe;
+        return "string" === typeof Me ? Me : "entityName" in Me ? Me.entityName : "translationKey" in Me ? ee(Me.translationKey, (0, xe.t)(Me.params, Ne)) : ""
       })).join("")
     }
 
-    function eO(OO, DO, MO, TO, SO) {
-      return SO - TO < 6e4 ? OO(`${MO}JustNow`) : OO(MO, {
-        time: (0, RO.ib)((0, LO.q)(DO, MO), TO, SO)
+    function ke(ee, Pe, Ne, Me, qe) {
+      return qe - Me < 6e4 ? ee(`${Ne}JustNow`) : ee(Ne, {
+        time: (0, ze.db)((0, xe.s)(Pe, Ne), Me, qe)
       })
     }
-    var yO = MO(2558),
-      iO = MO(2236),
-      YO = MO(1386);
+    var De = Ne(2610),
+      Je = Ne(2327),
+      ve = Ne(1411);
 
-    function WO(OO) {
+    function pe(ee) {
       let {
-        status: DO
-      } = OO;
-      return (0, YO.jsx)("span", {
-        className: QO()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !DO.ok
+        status: Pe
+      } = ee;
+      return (0, ve.jsx)("span", {
+        className: Qe()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !Pe.ok
         }),
-        children: (0, YO.jsx)(yO.d, {
-          text: DO.text
+        children: (0, ve.jsx)(De.b, {
+          text: Pe.text
         })
       })
     }
 
-    function fO(OO) {
+    function Ae(ee) {
       let {
-        names: DO,
-        cap: MO,
-        filterFrom: SO,
-        moreLabel: HO,
-        reveal: IO = null,
-        renderRow: uO
-      } = OO;
+        names: Pe,
+        cap: Ne,
+        filterFrom: qe,
+        moreLabel: ye,
+        reveal: Ye = null,
+        renderRow: te
+      } = ee;
       const {
-        t: kO
-      } = (0, LO.E)(), [aO, QO] = (0, TO.useState)(!1), [gO, EO] = (0, TO.useState)(""), PO = aO || null !== IO && DO.indexOf(IO) >= MO, xO = (PO || DO.length <= MO) && null !== SO && DO.length > SO, pO = gO.trim().toLowerCase();
-      let wO = PO ? DO : DO.slice(0, MO);
-      return xO && "" !== pO && (wO = wO.filter((OO => OO.toLowerCase().includes(pO)))), (0, YO.jsxs)(YO.Fragment, {
-        children: [xO && (0, YO.jsx)(iO.b, {
+        t: le
+      } = (0, xe.D)(), [se, Qe] = (0, Me.useState)(!1), [Re, me] = (0, Me.useState)(""), he = se || null !== Ye && Pe.indexOf(Ye) >= Ne, ue = (he || Pe.length <= Ne) && null !== qe && Pe.length > qe, Xe = Re.trim().toLowerCase();
+      let de = he ? Pe : Pe.slice(0, Ne);
+      return ue && "" !== Xe && (de = de.filter((ee => ee.toLowerCase().includes(Xe)))), (0, ve.jsxs)(ve.Fragment, {
+        children: [ue && (0, ve.jsx)(Je.b, {
           className: "LobbyManageFilter",
-          placeholderText: kO("lobbyManage:findName"),
-          ariaLabel: kO("lobbyManage:findName"),
-          onValueChange: OO => {
-            EO(OO)
+          placeholderText: le("lobbyManage:findName"),
+          ariaLabel: le("lobbyManage:findName"),
+          onValueChange: ee => {
+            me(ee)
           }
-        }), wO.length > 0 && (0, YO.jsx)("div", {
+        }), de.length > 0 && (0, ve.jsx)("div", {
           className: "PlayerRows",
-          children: wO.map(((OO, DO) => uO(OO, wO.length - DO)))
-        }), !PO && DO.length > MO && (0, YO.jsx)("div", {
+          children: de.map(((ee, Pe) => te(ee, de.length - Pe)))
+        }), !he && Pe.length > Ne && (0, ve.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, YO.jsx)(XO.d, {
-            label: (0, YO.jsxs)(YO.Fragment, {
-              children: [HO, " ", (0, YO.jsx)(zO.b, {
+          children: (0, ve.jsx)(He.f, {
+            label: (0, ve.jsxs)(ve.Fragment, {
+              children: [ye, " ", (0, ve.jsx)(Le.b, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              QO(!0)
+              Qe(!0)
             }
           })
         })]
       })
     }
 
-    function NO(OO) {
+    function ne(ee) {
       let {
-        value: DO,
-        placeholder: MO,
-        ariaLabel: SO,
-        maxLength: HO,
-        wide: IO = !1,
-        onSave: uO
-      } = OO;
-      const kO = (0, TO.useRef)(null),
-        [aO, LO] = (0, TO.useState)(0),
-        gO = (0, TO.useRef)(!0),
-        zO = (0, TO.useRef)(null),
-        EO = (0, TO.useRef)({
-          value: DO,
-          onSave: uO
+        value: Pe,
+        placeholder: Ne,
+        ariaLabel: qe,
+        maxLength: ye,
+        wide: Ye = !1,
+        onSave: te
+      } = ee;
+      const le = (0, Me.useRef)(null),
+        [se, xe] = (0, Me.useState)(0),
+        Re = (0, Me.useRef)(!0),
+        Le = (0, Me.useRef)(null),
+        me = (0, Me.useRef)({
+          value: Pe,
+          onSave: te
         });
-      EO.current = {
-        value: DO,
-        onSave: uO
+      me.current = {
+        value: Pe,
+        onSave: te
       };
-      const PO = () => {
-        const OO = zO.current;
-        zO.current = null, null !== OO && OO !== EO.current.value && EO.current.onSave(OO).then((() => {
-          gO.current && LO((OO => OO + 1))
+      const he = () => {
+        const ee = Le.current;
+        Le.current = null, null !== ee && ee !== me.current.value && me.current.onSave(ee).then((() => {
+          Re.current && xe((ee => ee + 1))
         }))
       };
-      return (0, TO.useEffect)((() => {
-        null === zO.current && kO.current && (kO.current.value = DO)
-      }), [DO, aO]), (0, TO.useEffect)((() => () => {
-        gO.current = !1, PO()
-      }), []), (0, YO.jsx)("div", {
-        className: QO()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: IO
+      return (0, Me.useEffect)((() => {
+        null === Le.current && le.current && (le.current.value = Pe)
+      }), [Pe, se]), (0, Me.useEffect)((() => () => {
+        Re.current = !1, he()
+      }), []), (0, ve.jsx)("div", {
+        className: Qe()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: Ye
         }),
-        onBlur: PO,
-        children: (0, YO.jsx)(iO.b, {
-          domRef: kO,
-          defaultValue: DO,
-          placeholderText: MO,
-          ariaLabel: SO,
-          maxLength: HO,
-          onValueChange: OO => {
-            zO.current = OO
+        onBlur: he,
+        children: (0, ve.jsx)(Je.b, {
+          domRef: le,
+          defaultValue: Pe,
+          placeholderText: Ne,
+          ariaLabel: qe,
+          maxLength: ye,
+          onValueChange: ee => {
+            Le.current = ee
           },
-          onEnter: PO
+          onEnter: he
         })
       })
     }
-    const lO = ["mod", "coOwner"],
-      dO = {
+    const Ue = ["mod", "coOwner"],
+      we = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function qO(OO) {
-      var DO, MO, HO, IO;
+    function Ee(ee) {
+      var Pe, Ne, ye, Ye;
       let {
-        name: uO,
-        place: aO,
-        openedIn: QO,
-        isYou: gO,
-        manage: EO,
-        hiddenNames: PO,
-        zIndex: xO
-      } = OO;
+        name: te,
+        place: se,
+        openedIn: Qe,
+        isYou: Re,
+        manage: me,
+        hiddenNames: he,
+        zIndex: ue
+      } = ee;
       const {
-        t: XO,
-        selectedLanguage: RO
-      } = (0, LO.E)(), [yO, iO] = (0, TO.useState)(null), {
-        state: fO
-      } = EO, NO = `player:${uO}`, qO = (0, wO.h)(aO, null !== fO.gamemodes), hO = EO.statusOf(NO), rO = EO.isPending(NO), cO = (0, kO.h)(), JO = Date.now(), BO = OO => {
-        var DO, MO;
-        return null !== (DO = null === (MO = (OO => fO.roles.find((DO => DO.role === OO)))(OO)) || void 0 === MO ? void 0 : MO.label) && void 0 !== DO ? DO : OO
-      }, mO = OO => {
-        const DO = dO[OO];
-        return void 0 === DO ? void 0 : XO(DO)
-      }, FO = "here" === aO.section || "away" === aO.section ? aO.player : null, tO = null !== (DO = cO.get("role")) && void 0 !== DO ? DO : null === FO || void 0 === FO ? void 0 : FO.role, oO = "here" === aO.section ? aO.player.id : null, vO = (0, KO.e)(uO), VO = null === oO ? null !== (MO = (0, ZO.c)(uO)) && void 0 !== MO ? MO : (0, UO.i)(uO, null) : (0, ZO.j)(oO, uO).playerSocialPreview, bO = function() {
-        EO.send(...arguments)
-      }, GO = (OO, DO) => {
-        cO.hold("role", OO, EO.send({
+        t: He,
+        selectedLanguage: ze
+      } = (0, xe.D)(), [De, Je] = (0, Me.useState)(null), {
+        state: Ae
+      } = me, ne = `player:${te}`, Ee = (0, de.k)(se, null !== Ae.gamemodes), Te = me.statusOf(ne), oe = me.isPending(ne), ge = (0, le.e)(), Ge = Date.now(), re = ee => {
+        var Pe, Ne;
+        return null !== (Pe = null === (Ne = (ee => Ae.roles.find((Pe => Pe.role === ee)))(ee)) || void 0 === Ne ? void 0 : Ne.label) && void 0 !== Pe ? Pe : ee
+      }, Be = ee => {
+        const Pe = we[ee];
+        return void 0 === Pe ? void 0 : He(Pe)
+      }, Ce = "here" === se.section || "away" === se.section ? se.player : null, fe = null !== (Pe = ge.get("role")) && void 0 !== Pe ? Pe : null === Ce || void 0 === Ce ? void 0 : Ce.role, Ie = "here" === se.section ? se.player.id : null, ie = (0, Se.c)(te), Oe = null === Ie ? null !== (Ne = (0, Fe.b)(te)) && void 0 !== Ne ? Ne : (0, Ze.i)(te, null) : (0, Fe.i)(Ie, te).playerSocialPreview, ce = function() {
+        me.send(...arguments)
+      }, ae = (ee, Pe) => {
+        ge.hold("role", ee, me.send({
           type: "setRole",
-          name: uO,
-          role: OO
-        }, NO, DO))
+          name: te,
+          role: ee
+        }, ne, Pe))
       };
-      let nO = null;
-      if ("ban" === (null === yO || void 0 === yO ? void 0 : yO.kind)) nO = XO("lobbyManageEntry:banConfirm", {
-        playerName: uO
+      let be = null;
+      if ("ban" === (null === De || void 0 === De ? void 0 : De.kind)) be = He("lobbyManageEntry:banConfirm", {
+        playerName: te
       });
-      else if ("role" === (null === yO || void 0 === yO ? void 0 : yO.kind)) {
-        var OD;
-        nO = `${XO("lobbyManage:roleConfirm",{playerName:uO,role:BO(yO.role)})} ${null!==(OD=mO(yO.role))&&void 0!==OD?OD:""}`
-      } else if (hO) nO = (0, YO.jsx)(WO, {
-        status: hO
+      else if ("role" === (null === De || void 0 === De ? void 0 : De.kind)) {
+        var eP;
+        be = `${He("lobbyManage:roleConfirm",{playerName:te,role:re(De.role)})} ${null!==(eP=Be(De.role))&&void 0!==eP?eP:""}`
+      } else if (Te) be = (0, ve.jsx)(pe, {
+        status: Te
       });
-      else if (gO) nO = XO("lobbyManage:you");
-      else if ("here" === aO.section) "none" === aO.player.role && JO - aO.player.at < 6e5 && (nO = eO(XO, RO.code, "lobbyManage:joinedAgo", aO.player.at, JO));
-      else if ("away" === aO.section) {
-        if (aO.player.at > 0) {
-          const OO = "kicked" === aO.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          nO = eO(XO, RO.code, OO, aO.player.at, JO)
+      else if (Re) be = He("lobbyManage:you");
+      else if ("here" === se.section) "none" === se.player.role && Ge - se.player.at < 6e5 && (be = ke(He, ze.code, "lobbyManage:joinedAgo", se.player.at, Ge));
+      else if ("away" === se.section) {
+        if (se.player.at > 0) {
+          const ee = "kicked" === se.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          be = ke(He, ze.code, ee, se.player.at, Ge)
         }
-      } else "banned" === aO.section ? null !== aO.bannedAt && (nO = eO(XO, RO.code, "lobbyManage:bannedAgo", aO.bannedAt, JO)) : "banned" === QO && (nO = XO("lobbyManageEntry:unbanned"));
-      return (0, YO.jsx)("div", {
+      } else "banned" === se.section ? null !== se.bannedAt && (be = ke(He, ze.code, "lobbyManage:bannedAgo", se.bannedAt, Ge)) : "banned" === Qe && (be = He("lobbyManageEntry:unbanned"));
+      return (0, ve.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": uO,
-        children: (0, YO.jsxs)(CO.i, {
-          playerSocialPreview: VO,
-          isFriend: vO,
-          onFriendRemoved: OO => {
-            sO.b.removeFriendFromState(OO)
+        "data-lobby-manage-row": te,
+        children: (0, ve.jsxs)(Ve.i, {
+          playerSocialPreview: Oe,
+          isFriend: ie,
+          onFriendRemoved: ee => {
+            je.d.removeFriendFromState(ee)
           },
-          status: nO,
-          opensProfileCard: !gO && (0, ZO.m)(!0, uO, PO),
-          zIndex: xO,
-          children: [null !== yO && (0, YO.jsxs)("div", {
+          status: be,
+          opensProfileCard: !Re && (0, Fe.k)(!0, te, he),
+          zIndex: ue,
+          children: [null !== De && (0, ve.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === yO.kind && (0, YO.jsxs)(pO.R, {
+            children: ["ban" === De.kind && (0, ve.jsxs)(Xe.R, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                iO(null), bO({
+                Je(null), ce({
                   type: "ban",
-                  name: uO
-                }, NO)
+                  name: te
+                }, ne)
               },
-              children: [(0, YO.jsx)(zO.b, {
+              children: [(0, ve.jsx)(Le.b, {
                 name: "gavel"
-              }), (0, YO.jsx)("span", {
+              }), (0, ve.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: XO("lobbyManageEntry:ban")
+                children: He("lobbyManageEntry:ban")
               })]
-            }), "role" === yO.kind && (0, YO.jsx)(pO.f, {
+            }), "role" === De.kind && (0, ve.jsx)(Xe.e, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: yO.role
+                value: De.role
               },
               onClick: () => {
-                iO(null), GO(yO.role)
+                Je(null), ae(De.role)
               },
-              children: XO("lobbyManage:makeRole", {
-                role: BO(yO.role)
+              children: He("lobbyManage:makeRole", {
+                role: re(De.role)
               })
-            }), (0, YO.jsx)(pO.i, {
+            }), (0, ve.jsx)(Xe.i, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                iO(null)
+                Je(null)
               },
-              children: XO("general:cancel")
+              children: He("general:cancel")
             })]
-          }), null === yO && (0, YO.jsxs)(YO.Fragment, {
-            children: [(0, YO.jsxs)("div", {
+          }), null === De && (0, ve.jsxs)(ve.Fragment, {
+            children: [(0, ve.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [qO.gamemode && null !== FO && (0, YO.jsx)(AO.d, {
-                options: (null !== (HO = fO.gamemodes) && void 0 !== HO ? HO : []).map((OO => ({
-                  value: OO.value,
-                  label: jO(XO, OO.label, PO)
+              children: [Ee.gamemode && null !== Ce && (0, ve.jsx)(Ke.d, {
+                options: (null !== (ye = Ae.gamemodes) && void 0 !== ye ? ye : []).map((ee => ({
+                  value: ee.value,
+                  label: We(He, ee.label, he)
                 }))),
-                value: null !== (IO = cO.get("gamemode")) && void 0 !== IO ? IO : FO.gamemode,
-                disabled: rO,
+                value: null !== (Ye = ge.get("gamemode")) && void 0 !== Ye ? Ye : Ce.gamemode,
+                disabled: oe,
                 revealOnOpen: !0,
-                onChange: OO => {
-                  (0, SO.reportAnalyticsClick)({
+                onChange: ee => {
+                  (0, qe.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: OO.value
-                  }), cO.hold("gamemode", OO.value, EO.send({
+                    value: ee.value
+                  }), ge.hold("gamemode", ee.value, me.send({
                     type: "setGamemode",
-                    name: uO,
-                    gamemode: OO.value
-                  }, NO))
+                    name: te,
+                    gamemode: ee.value
+                  }, ne))
                 }
-              }), qO.roles.length > 0 && null !== FO && (0, YO.jsx)(AO.d, {
-                options: [...fO.roles].reverse().filter((OO => qO.roles.includes(OO.role))).map((OO => ({
-                  value: OO.role,
-                  label: OO.label
+              }), Ee.roles.length > 0 && null !== Ce && (0, ve.jsx)(Ke.d, {
+                options: [...Ae.roles].reverse().filter((ee => Ee.roles.includes(ee.role))).map((ee => ({
+                  value: ee.role,
+                  label: ee.label
                 }))),
-                value: "none" === tO ? void 0 : tO,
-                placeholder: XO("lobbyManageEntry:giveRole"),
-                disabled: rO,
+                value: "none" === fe ? void 0 : fe,
+                placeholder: He("lobbyManageEntry:giveRole"),
+                disabled: oe,
                 revealOnOpen: !0,
-                onChange: OO => {
-                  var DO;
-                  (DO = OO.value) !== (null === FO || void 0 === FO ? void 0 : FO.role) && (lO.includes(DO) ? iO({
+                onChange: ee => {
+                  var Pe;
+                  (Pe = ee.value) !== (null === Ce || void 0 === Ce ? void 0 : Ce.role) && (Ue.includes(Pe) ? Je({
                     kind: "role",
-                    role: DO
-                  }) : ((0, SO.reportAnalyticsClick)({
+                    role: Pe
+                  }) : ((0, qe.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: DO
-                  }), GO(DO, mO(DO))))
+                    value: Pe
+                  }), ae(Pe, Be(Pe))))
                 }
-              }), null !== qO.fixedRole && (0, YO.jsx)("div", {
+              }), null !== Ee.fixedRole && (0, ve.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: BO(qO.fixedRole)
+                children: re(Ee.fixedRole)
               })]
-            }), (0, YO.jsxs)("div", {
+            }), (0, ve.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [qO.kick && (0, YO.jsxs)(pO.i, {
+              children: [Ee.kick && (0, ve.jsxs)(Xe.i, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${XO("lobbyManageEntry:kick")} ${uO}`,
-                disabled: rO,
+                ariaLabel: `${He("lobbyManageEntry:kick")} ${te}`,
+                disabled: oe,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  bO({
+                  ce({
                     type: "kick",
-                    name: uO
-                  }, NO)
+                    name: te
+                  }, ne)
                 },
-                children: [(0, YO.jsx)(zO.b, {
+                children: [(0, ve.jsx)(Le.b, {
                   name: "person-falling-burst"
-                }), (0, YO.jsx)("span", {
+                }), (0, ve.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: XO("lobbyManageEntry:kick")
+                  children: He("lobbyManageEntry:kick")
                 })]
-              }), qO.ban && (0, YO.jsxs)(pO.U, {
+              }), Ee.ban && (0, ve.jsxs)(Xe.V, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${XO("lobbyManageEntry:ban")} ${uO}`,
-                disabled: rO,
+                ariaLabel: `${He("lobbyManageEntry:ban")} ${te}`,
+                disabled: oe,
                 padDestructive: !0,
                 onClick: () => {
-                  iO({
+                  Je({
                     kind: "ban"
                   })
                 },
-                children: [(0, YO.jsx)(zO.b, {
+                children: [(0, ve.jsx)(Le.b, {
                   name: "gavel"
-                }), (0, YO.jsx)("span", {
+                }), (0, ve.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: XO("lobbyManageEntry:ban")
+                  children: He("lobbyManageEntry:ban")
                 })]
-              }), qO.unban && (0, YO.jsxs)(pO.i, {
+              }), Ee.unban && (0, ve.jsxs)(Xe.i, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${XO("lobbyManageEntry:unban")} ${uO}`,
-                disabled: rO,
+                ariaLabel: `${He("lobbyManageEntry:unban")} ${te}`,
+                disabled: oe,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  bO({
+                  ce({
                     type: "unban",
-                    name: uO
-                  }, NO)
+                    name: te
+                  }, ne)
                 },
-                children: [(0, YO.jsx)(zO.b, {
+                children: [(0, ve.jsx)(Le.b, {
                   name: "user-unlock"
-                }), (0, YO.jsx)("span", {
+                }), (0, ve.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: XO("lobbyManageEntry:unban")
+                  children: He("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -365,772 +365,772 @@ export const modules = {
         })
       })
     }
-    var hO = MO(5512);
+    var Te = Ne(5643);
 
-    function rO(OO) {
-      var DO, MO, SO, HO;
+    function oe(ee) {
+      var Pe, Ne, qe, ye;
       let {
-        manage: IO,
-        focusRequest: uO,
-        onFocused: kO
-      } = OO;
+        manage: Ye,
+        focusRequest: te,
+        onFocused: le
+      } = ee;
       const {
-        t: aO
-      } = (0, LO.E)(), QO = (0, xO.i)("players"), gO = (0, xO.i)("hiddenPlayerNames"), EO = (0, TO.useRef)(null), {
-        state: PO
-      } = IO, CO = null === QO.localId ? null : null !== (DO = null === (MO = QO.byId[QO.localId]) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : null, [ZO] = (0, TO.useState)((() => (0, wO.n)(PO, CO))), KO = (0, wO.l)(ZO, PO, CO), [UO, sO] = (0, TO.useState)(!1), AO = (0, wO.g)(PO, CO), RO = IO.statusOf("kickAll");
-      (0, TO.useEffect)((() => {
-        var OO, DO;
-        if (null === uO) return;
-        const MO = null === (OO = EO.current) || void 0 === OO ? void 0 : OO.querySelector(`[data-lobby-manage-row="${CSS.escape(uO.name)}"]`);
-        null === MO || void 0 === MO || MO.scrollIntoView({
+        t: se
+      } = (0, xe.D)(), Qe = (0, ue.m)("players"), Re = (0, ue.m)("hiddenPlayerNames"), me = (0, Me.useRef)(null), {
+        state: he
+      } = Ye, Ve = null === Qe.localId ? null : null !== (Pe = null === (Ne = Qe.byId[Qe.localId]) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : null, [Fe] = (0, Me.useState)((() => (0, de.s)(he, Ve))), Se = (0, de.p)(Fe, he, Ve), [Ze, je] = (0, Me.useState)(!1), Ke = (0, de.g)(he, Ve), ze = Ye.statusOf("kickAll");
+      (0, Me.useEffect)((() => {
+        var ee, Pe;
+        if (null === te) return;
+        const Ne = null === (ee = me.current) || void 0 === ee ? void 0 : ee.querySelector(`[data-lobby-manage-row="${CSS.escape(te.name)}"]`);
+        null === Ne || void 0 === Ne || Ne.scrollIntoView({
           block: "center"
-        }), null === MO || void 0 === MO || null === (DO = MO.querySelector(".ProfilePreview")) || void 0 === DO || DO.focus({
+        }), null === Ne || void 0 === Ne || null === (Pe = Ne.querySelector(".ProfilePreview")) || void 0 === Pe || Pe.focus({
           preventScroll: !0
-        }), kO(uO.seq)
-      }), [null === uO || void 0 === uO ? void 0 : uO.seq]);
-      const jO = OO => (DO, MO) => (0, YO.jsx)(qO, {
-        name: DO,
-        place: (0, wO.d)(PO, DO),
-        openedIn: OO,
-        isYou: DO === CO,
-        manage: IO,
-        hiddenNames: gO,
-        zIndex: MO
-      }, DO);
-      return (0, YO.jsxs)("div", {
-        ref: EO,
+        }), le(te.seq)
+      }), [null === te || void 0 === te ? void 0 : te.seq]);
+      const We = ee => (Pe, Ne) => (0, ve.jsx)(Ee, {
+        name: Pe,
+        place: (0, de.d)(he, Pe),
+        openedIn: ee,
+        isYou: Pe === Ve,
+        manage: Ye,
+        hiddenNames: Re,
+        zIndex: Ne
+      }, Pe);
+      return (0, ve.jsxs)("div", {
+        ref: me,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [KO.here.length > 0 && (0, YO.jsxs)(hO.b, {
+        children: [Se.here.length > 0 && (0, ve.jsxs)(Te.b, {
           className: "LobbyManageBox",
-          children: [(0, YO.jsxs)("div", {
+          children: [(0, ve.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, YO.jsx)(XO.d, {
-              label: aO("lobbyManage:here"),
-              meta: PO.here.length
-            }), AO >= wO.m && !UO && (0, YO.jsxs)(pO.U, {
+            children: [(0, ve.jsx)(He.f, {
+              label: se("lobbyManage:here"),
+              meta: he.here.length
+            }), Ke >= de.q && !Ze && (0, ve.jsxs)(Xe.V, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: IO.isPending("kickAll"),
+              disabled: Ye.isPending("kickAll"),
               onClick: () => {
-                sO(!0)
+                je(!0)
               },
-              children: [(0, YO.jsx)(zO.b, {
+              children: [(0, ve.jsx)(Le.b, {
                 name: "person-falling-burst"
-              }), " ", aO("lobbyManage:kickAll")]
+              }), " ", se("lobbyManage:kickAll")]
             })]
-          }), UO && AO >= wO.m && (0, YO.jsxs)("div", {
+          }), Ze && Ke >= de.q && (0, ve.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, YO.jsx)("span", {
+            children: [(0, ve.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: aO("lobbyManage:kickAllConfirm", {
-                count: AO
+              children: se("lobbyManage:kickAllConfirm", {
+                count: Ke
               })
-            }), (0, YO.jsxs)("div", {
+            }), (0, ve.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, YO.jsx)(pO.R, {
+              children: [(0, ve.jsx)(Xe.R, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  sO(!1), IO.send({
+                  je(!1), Ye.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: aO("lobbyManage:kickAll")
-              }), (0, YO.jsx)(pO.i, {
+                children: se("lobbyManage:kickAll")
+              }), (0, ve.jsx)(Xe.i, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  sO(!1)
+                  je(!1)
                 },
-                children: aO("general:cancel")
+                children: se("general:cancel")
               })]
             })]
-          }), RO && (0, YO.jsx)("div", {
+          }), ze && (0, ve.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, YO.jsx)(WO, {
-              status: RO
+            children: (0, ve.jsx)(pe, {
+              status: ze
             })
-          }), (0, YO.jsx)(fO, {
-            names: KO.here,
-            cap: KO.here.length,
+          }), (0, ve.jsx)(Ae, {
+            names: Se.here,
+            cap: Se.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: jO("here")
+            renderRow: We("here")
           })]
-        }), KO.away.length > 0 && (0, YO.jsxs)(hO.b, {
+        }), Se.away.length > 0 && (0, ve.jsxs)(Te.b, {
           className: "LobbyManageBox",
-          children: [(0, YO.jsx)(XO.d, {
-            label: aO("lobbyManage:notHere"),
-            meta: KO.away.length
-          }), (0, YO.jsx)(fO, {
-            names: KO.away,
+          children: [(0, ve.jsx)(He.f, {
+            label: se("lobbyManage:notHere"),
+            meta: Se.away.length
+          }), (0, ve.jsx)(Ae, {
+            names: Se.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: aO("lobbyManage:allCount", {
-              count: KO.away.length
+            moreLabel: se("lobbyManage:allCount", {
+              count: Se.away.length
             }),
-            reveal: null !== (SO = null === uO || void 0 === uO ? void 0 : uO.name) && void 0 !== SO ? SO : null,
-            renderRow: jO("away")
+            reveal: null !== (qe = null === te || void 0 === te ? void 0 : te.name) && void 0 !== qe ? qe : null,
+            renderRow: We("away")
           })]
-        }), KO.banned.length > 0 && (0, YO.jsxs)(hO.b, {
+        }), Se.banned.length > 0 && (0, ve.jsxs)(Te.b, {
           className: "LobbyManageBox",
-          children: [(0, YO.jsx)(XO.d, {
-            label: aO("lobbyManage:banned"),
-            meta: KO.banned.length
-          }), (0, YO.jsx)(fO, {
-            names: KO.banned,
+          children: [(0, ve.jsx)(He.f, {
+            label: se("lobbyManage:banned"),
+            meta: Se.banned.length
+          }), (0, ve.jsx)(Ae, {
+            names: Se.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: aO("lobbyManage:allCount", {
-              count: KO.banned.length
+            moreLabel: se("lobbyManage:allCount", {
+              count: Se.banned.length
             }),
-            reveal: null !== (HO = null === uO || void 0 === uO ? void 0 : uO.name) && void 0 !== HO ? HO : null,
-            renderRow: jO("banned")
+            reveal: null !== (ye = null === te || void 0 === te ? void 0 : te.name) && void 0 !== ye ? ye : null,
+            renderRow: We("banned")
           })]
         })]
       })
     }
-    var cO = MO(7078),
-      JO = MO(42133),
-      BO = MO(42152),
-      mO = MO(42147),
-      FO = MO(42138),
-      tO = MO(3031),
-      oO = MO(42169),
-      vO = MO(42173);
+    var ge = Ne(7145),
+      Ge = Ne(42072),
+      re = Ne(42086),
+      Be = Ne(42084),
+      Ce = Ne(42076),
+      fe = Ne(3099),
+      Ie = Ne(42104),
+      ie = Ne(42106);
 
-    function VO(OO) {
-      const DO = new Set;
-      for (const MO of OO) DO.add(MO.toLowerCase());
-      return DO
+    function Oe(ee) {
+      const Pe = new Set;
+      for (const Ne of ee) Pe.add(Ne.toLowerCase());
+      return Pe
     }
 
-    function bO(OO) {
-      var DO, MO;
+    function ce(ee) {
+      var Pe, Ne;
       let {
-        state: SO,
-        lobbyName: HO,
-        listed: IO,
-        isListed: uO,
-        Gw: kO,
-        GK: aO,
-        statusOf: QO
-      } = OO;
+        state: qe,
+        lobbyName: ye,
+        listed: Ye,
+        isListed: te,
+        mV: le,
+        dW: se,
+        statusOf: Qe
+      } = ee;
       const {
-        t: gO,
-        selectedLanguage: zO
-      } = (0, LO.E)(), EO = (0, sO.l)(), PO = (0, xO.i)("players"), pO = null === PO.localId ? null : null !== (DO = null === (MO = PO.byId[PO.localId]) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : null, wO = (0, TO.useMemo)((() => (0, FO.g)(EO.friends, HO, SO.here.map((OO => OO.name)))), [EO.friends, HO, SO.here]), CO = new Map(wO.map((OO => [OO.friend.name.toLowerCase(), OO]))), KO = function(OO) {
+        t: Re,
+        selectedLanguage: Le
+      } = (0, xe.D)(), me = (0, je.q)(), he = (0, ue.m)("players"), Xe = null === he.localId ? null : null !== (Pe = null === (Ne = he.byId[he.localId]) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : null, de = (0, Me.useMemo)((() => (0, Ce.l)(me.friends, ye, qe.here.map((ee => ee.name)))), [me.friends, ye, qe.here]), Ve = new Map(de.map((ee => [ee.friend.name.toLowerCase(), ee]))), Se = function(ee) {
         let {
-          refused: DO,
-          listed: MO,
-          here: TO,
-          friends: SO,
-          excluded: HO
-        } = OO;
-        const IO = VO(HO),
-          uO = OO => OO.filter((OO => {
-            const DO = OO.toLowerCase();
-            return !IO.has(DO) && (IO.add(DO), !0)
+          refused: Pe,
+          listed: Ne,
+          here: Me,
+          friends: qe,
+          excluded: ye
+        } = ee;
+        const Ye = Oe(ye),
+          te = ee => ee.filter((ee => {
+            const Pe = ee.toLowerCase();
+            return !Ye.has(Pe) && (Ye.add(Pe), !0)
           }));
         return {
           added: [],
-          refused: uO(DO),
-          listed: uO(MO),
-          suggested: uO([...TO, ...SO])
+          refused: te(Pe),
+          listed: te(Ne),
+          suggested: te([...Me, ...qe])
         }
       }({
-        refused: SO.refused.map((OO => OO.name)),
-        listed: IO,
-        here: SO.here.map((OO => OO.name)),
-        friends: wO.flatMap((OO => "here" === OO.place ? [] : [OO.friend.name])),
-        excluded: [...null === pO ? [] : [pO], ...[...SO.here, ...SO.away].flatMap((OO => "none" === OO.role || (0, FO.h)(IO, OO.name) ? [] : [OO.name]))]
-      }), [AO] = (0, TO.useState)(KO), [RO, jO] = (0, TO.useState)([]), yO = function(OO, DO, MO) {
-        const TO = VO(MO),
-          SO = VO([...MO, ...OO.refused, ...OO.listed, ...OO.suggested]),
-          HO = MO => [...OO[MO].filter((OO => !TO.has(OO.toLowerCase()))), ...DO[MO].filter((OO => {
-            const DO = OO.toLowerCase();
-            return !SO.has(DO) && (SO.add(DO), !0)
+        refused: qe.refused.map((ee => ee.name)),
+        listed: Ye,
+        here: qe.here.map((ee => ee.name)),
+        friends: de.flatMap((ee => "here" === ee.place ? [] : [ee.friend.name])),
+        excluded: [...null === Xe ? [] : [Xe], ...[...qe.here, ...qe.away].flatMap((ee => "none" === ee.role || (0, Ce.o)(Ye, ee.name) ? [] : [ee.name]))]
+      }), [Ke] = (0, Me.useState)(Se), [ze, We] = (0, Me.useState)([]), De = function(ee, Pe, Ne) {
+        const Me = Oe(Ne),
+          qe = Oe([...Ne, ...ee.refused, ...ee.listed, ...ee.suggested]),
+          ye = Ne => [...ee[Ne].filter((ee => !Me.has(ee.toLowerCase()))), ...Pe[Ne].filter((ee => {
+            const Pe = ee.toLowerCase();
+            return !qe.has(Pe) && (qe.add(Pe), !0)
           }))];
         return {
-          added: [...MO],
-          refused: HO("refused"),
-          listed: HO("listed"),
-          suggested: HO("suggested")
+          added: [...Ne],
+          refused: ye("refused"),
+          listed: ye("listed"),
+          suggested: ye("suggested")
         }
-      }(AO, KO, RO), iO = (OO, DO) => {
-        var MO, TO;
-        const HO = OO.toLowerCase(),
-          IO = CO.get(HO),
-          aO = SO.here.find((OO => OO.name.toLowerCase() === HO)),
-          LO = SO.refused.find((OO => OO.name.toLowerCase() === HO)),
-          EO = null !== (MO = null === QO || void 0 === QO ? void 0 : QO(OO)) && void 0 !== MO ? MO : null;
-        let PO = null;
-        EO ? PO = (0, YO.jsx)(WO, {
-          status: EO
-        }) : LO ? PO = eO(gO, zO.code, "lobbyManage:triedToJoinAgo", LO.at, Date.now()) : IO && aO ? PO = gO("lobbyManage:friendHere") : IO ? PO = "online" === IO.place ? gO("lobbyManage:friendOnline") : gO("lobbyManage:friend") : aO && (PO = gO("lobbyManage:hereStatus"));
-        let xO = null !== (TO = null === IO || void 0 === IO ? void 0 : IO.friend) && void 0 !== TO ? TO : (0, UO.i)(OO, null);
-        return !IO && null !== aO && void 0 !== aO && aO.id && (xO = (0, ZO.j)(aO.id, aO.name).playerSocialPreview), (0, YO.jsx)(oO.e, {
-          playerSocialPreview: xO,
-          isFriend: void 0 !== IO,
+      }(Ke, Se, ze), Je = (ee, Pe) => {
+        var Ne, Me;
+        const ye = ee.toLowerCase(),
+          Ye = Ve.get(ye),
+          se = qe.here.find((ee => ee.name.toLowerCase() === ye)),
+          xe = qe.refused.find((ee => ee.name.toLowerCase() === ye)),
+          me = null !== (Ne = null === Qe || void 0 === Qe ? void 0 : Qe(ee)) && void 0 !== Ne ? Ne : null;
+        let he = null;
+        me ? he = (0, ve.jsx)(pe, {
+          status: me
+        }) : xe ? he = ke(Re, Le.code, "lobbyManage:triedToJoinAgo", xe.at, Date.now()) : Ye && se ? he = Re("lobbyManage:friendHere") : Ye ? he = "online" === Ye.place ? Re("lobbyManage:friendOnline") : Re("lobbyManage:friend") : se && (he = Re("lobbyManage:hereStatus"));
+        let ue = null !== (Me = null === Ye || void 0 === Ye ? void 0 : Ye.friend) && void 0 !== Me ? Me : (0, Ze.i)(ee, null);
+        return !Ye && null !== se && void 0 !== se && se.id && (ue = (0, Fe.i)(se.id, se.name).playerSocialPreview), (0, ve.jsx)(Ie.b, {
+          playerSocialPreview: ue,
+          isFriend: void 0 !== Ye,
           hideFriendBadge: !0,
-          status: PO,
-          zIndex: DO,
-          fL: {
-            on: uO(OO),
-            onChange: DO => {
-              kO(OO, DO)
+          status: he,
+          zIndex: Pe,
+          tR: {
+            on: te(ee),
+            onChange: Pe => {
+              le(ee, Pe)
             }
           }
-        }, HO)
-      }, NO = [...yO.added, ...yO.refused];
-      return (0, YO.jsxs)(hO.b, {
+        }, ye)
+      }, ne = [...De.added, ...De.refused];
+      return (0, ve.jsxs)(Te.b, {
         className: "LobbyManageBox",
-        children: [(0, YO.jsx)(XO.d, {
-          label: gO("worldSocial:whitelist"),
-          meta: IO.length
-        }), (0, YO.jsx)(vO.d, {
-          label: gO("lobbyManage:add"),
+        children: [(0, ve.jsx)(He.f, {
+          label: Re("worldSocial:whitelist"),
+          meta: Ye.length
+        }), (0, ve.jsx)(ie.c, {
+          label: Re("lobbyManage:add"),
           icon: "user-check",
-          placeholder: gO("socialBar:enterPlayerName"),
-          onSubmit: async OO => {
-            const DO = await aO(OO);
-            return DO.ok && jO((DO => [OO, ...DO])), DO
+          placeholder: Re("socialBar:enterPlayerName"),
+          onSubmit: async ee => {
+            const Pe = await se(ee);
+            return Pe.ok && We((Pe => [ee, ...Pe])), Pe
           }
-        }), NO.length > 0 && (0, YO.jsx)("div", {
+        }), ne.length > 0 && (0, ve.jsx)("div", {
           className: "PlayerRows",
-          children: NO.map(((OO, DO) => iO(OO, NO.length - DO)))
-        }), (0, YO.jsx)(fO, {
-          names: yO.listed,
+          children: ne.map(((ee, Pe) => Je(ee, ne.length - Pe)))
+        }), (0, ve.jsx)(Ae, {
+          names: De.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: gO("lobbyManage:allOnWhitelist", {
-            count: yO.listed.length
+          moreLabel: Re("lobbyManage:allOnWhitelist", {
+            count: De.listed.length
           }),
-          renderRow: iO
-        }), (0, YO.jsx)(fO, {
-          names: yO.suggested,
+          renderRow: Je
+        }), (0, ve.jsx)(Ae, {
+          names: De.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: gO("lobbyManage:allCount", {
-            count: yO.suggested.length
+          moreLabel: Re("lobbyManage:allCount", {
+            count: De.suggested.length
           }),
-          renderRow: iO
+          renderRow: Je
         })]
       })
     }
 
-    function GO(OO) {
+    function ae(ee) {
       let {
-        manage: DO,
-        listing: MO
-      } = OO;
+        manage: Pe,
+        listing: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, LO.E)(), HO = (OO, MO) => ((0, SO.reportAnalyticsClick)({
+        t: Me
+      } = (0, xe.D)(), ye = (ee, Ne) => ((0, qe.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: OO
-      }), DO.send({
+        value: ee
+      }), Pe.send({
         type: "setListing",
-        field: OO,
-        value: MO
-      }, `listing:${OO}`)), IO = OO => {
-        const MO = DO.statusOf(`listing:${OO}`);
-        return MO && !MO.ok && (0, YO.jsx)("div", {
+        field: ee,
+        value: Ne
+      }, `listing:${ee}`)), Ye = ee => {
+        const Ne = Pe.statusOf(`listing:${ee}`);
+        return Ne && !Ne.ok && (0, ve.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, YO.jsx)(WO, {
-            status: MO
+          children: (0, ve.jsx)(pe, {
+            status: Ne
           })
         })
       };
-      return (0, YO.jsxs)(hO.b, {
+      return (0, ve.jsxs)(Te.b, {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, YO.jsx)(XO.d, {
-          label: TO("lobbyManage:inWorldsList")
-        }), (0, YO.jsxs)("div", {
+        children: [(0, ve.jsx)(He.f, {
+          label: Me("lobbyManage:inWorldsList")
+        }), (0, ve.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, YO.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "SliderText",
-            children: TO("lobbyManage:description")
-          }), (0, YO.jsx)(NO, {
-            value: MO.description,
-            ariaLabel: TO("lobbyManage:description"),
+            children: Me("lobbyManage:description")
+          }), (0, ve.jsx)(ne, {
+            value: Ne.description,
+            ariaLabel: Me("lobbyManage:description"),
             wide: !0,
-            onSave: OO => HO("description", OO)
+            onSave: ee => ye("description", ee)
           })]
-        }), IO("description"), (0, YO.jsxs)("div", {
+        }), Ye("description"), (0, ve.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, YO.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "SliderText",
-            children: TO("lobbyManage:emojis")
-          }), (0, YO.jsx)(NO, {
-            value: MO.emojis,
-            ariaLabel: TO("lobbyManage:emojis"),
-            onSave: OO => HO("emojis", OO)
+            children: Me("lobbyManage:emojis")
+          }), (0, ve.jsx)(ne, {
+            value: Ne.emojis,
+            ariaLabel: Me("lobbyManage:emojis"),
+            onSave: ee => ye("emojis", ee)
           })]
-        }), IO("emojis"), (0, YO.jsxs)("div", {
+        }), Ye("emojis"), (0, ve.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, YO.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "SliderText",
-            children: TO("lobbyManage:colour")
-          }), (0, YO.jsx)(nO, {
-            value: MO.colour,
-            ariaLabel: TO("lobbyManage:colour"),
-            onSave: OO => {
-              HO("colour", OO)
+            children: Me("lobbyManage:colour")
+          }), (0, ve.jsx)(be, {
+            value: Ne.colour,
+            ariaLabel: Me("lobbyManage:colour"),
+            onSave: ee => {
+              ye("colour", ee)
             }
           })]
-        }), IO("colour")]
+        }), Ye("colour")]
       })
     }
 
-    function nO(OO) {
+    function be(ee) {
       let {
-        value: DO,
-        ariaLabel: MO,
-        onSave: SO
-      } = OO;
-      const HO = (0, TO.useRef)(null),
-        IO = (0, TO.useRef)({
-          value: DO,
-          onSave: SO
+        value: Pe,
+        ariaLabel: Ne,
+        onSave: qe
+      } = ee;
+      const ye = (0, Me.useRef)(null),
+        Ye = (0, Me.useRef)({
+          value: Pe,
+          onSave: qe
         });
-      IO.current = {
-        value: DO,
-        onSave: SO
+      Ye.current = {
+        value: Pe,
+        onSave: qe
       };
-      const uO = (0, TO.useRef)(null),
-        kO = (0, TO.useRef)(!1),
-        aO = OO => {
-          kO.current && OO.value !== IO.current.value && OO.value !== uO.current && (uO.current = OO.value, IO.current.onSave(OO.value))
+      const te = (0, Me.useRef)(null),
+        le = (0, Me.useRef)(!1),
+        se = ee => {
+          le.current && ee.value !== Ye.current.value && ee.value !== te.current && (te.current = ee.value, Ye.current.onSave(ee.value))
         };
-      return (0, TO.useEffect)((() => {
-        HO.current && document.activeElement !== HO.current && (HO.current.value = DO)
-      }), [DO]), (0, TO.useEffect)((() => {
-        const OO = HO.current,
-          DO = () => {
-            aO(OO)
+      return (0, Me.useEffect)((() => {
+        ye.current && document.activeElement !== ye.current && (ye.current.value = Pe)
+      }), [Pe]), (0, Me.useEffect)((() => {
+        const ee = ye.current,
+          Pe = () => {
+            se(ee)
           };
-        return OO.addEventListener("change", DO), () => {
-          OO.removeEventListener("change", DO), aO(OO)
+        return ee.addEventListener("change", Pe), () => {
+          ee.removeEventListener("change", Pe), se(ee)
         }
-      }), []), (0, YO.jsx)("input", {
-        ref: HO,
+      }), []), (0, ve.jsx)("input", {
+        ref: ye,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: DO,
-        "aria-label": MO,
+        defaultValue: Pe,
+        "aria-label": Ne,
         onInput: () => {
-          kO.current = !0
+          le.current = !0
         },
-        onBlur: OO => {
-          aO(OO.currentTarget)
+        onBlur: ee => {
+          se(ee.currentTarget)
         }
       })
     }
 
-    function OD(OO) {
+    function eP(ee) {
       let {
-        manage: DO
-      } = OO;
+        manage: Pe
+      } = ee;
       const {
-        lobbyName: MO,
-        shownLobbyName: TO
-      } = (0, xO.i)("connectedGame");
-      return DO.state.you.canSetVisibility && null !== MO ? (0, YO.jsx)(MD, {
-        manage: DO,
-        lobbyName: MO,
-        worldCode: null !== TO && void 0 !== TO ? TO : MO
-      }, MO) : (0, YO.jsx)(TD, {
-        manage: DO,
-        lobbyName: null !== MO && void 0 !== MO ? MO : ""
+        lobbyName: Ne,
+        shownLobbyName: Me
+      } = (0, ue.m)("connectedGame");
+      return Pe.state.you.canSetVisibility && null !== Ne ? (0, ve.jsx)(NP, {
+        manage: Pe,
+        lobbyName: Ne,
+        worldCode: null !== Me && void 0 !== Me ? Me : Ne
+      }, Ne) : (0, ve.jsx)(MP, {
+        manage: Pe,
+        lobbyName: null !== Ne && void 0 !== Ne ? Ne : ""
       })
     }
 
-    function DD(OO) {
-      return OO.map((OO => OO.toLowerCase())).sort().join(",")
+    function PP(ee) {
+      return ee.map((ee => ee.toLowerCase())).sort().join(",")
     }
 
-    function MD(OO) {
-      var DO;
+    function NP(ee) {
+      var Pe;
       let {
-        manage: MO,
-        lobbyName: HO,
-        worldCode: IO
-      } = OO;
+        manage: Ne,
+        lobbyName: ye,
+        worldCode: Ye
+      } = ee;
       const {
-        t: uO
-      } = (0, LO.E)(), {
-        settings: kO,
-        loading: aO,
-        change: QO,
-        retry: gO,
-        refresh: zO
-      } = (0, JO.k)(HO), PO = (0, sO.l)(), {
-        state: xO
-      } = MO, wO = (0, TO.useRef)(kO);
-      wO.current = kO;
-      const CO = DD(null !== (DO = xO.whitelist) && void 0 !== DO ? DO : []),
-        ZO = null !== xO.whitelist;
-      (0, TO.useEffect)((() => {
-        const OO = wO.current;
-        null !== OO && (OO.visibility !== xO.visibility || ZO && DD(OO.whitelist) !== CO) && zO()
-      }), [xO.visibility, CO, ZO, zO]);
-      const KO = async (OO, DO) => {
-        let MO = null;
-        return await QO(OO, DO, {
+        t: te
+      } = (0, xe.D)(), {
+        settings: le,
+        loading: se,
+        change: Qe,
+        retry: Re,
+        refresh: Le
+      } = (0, Ge.k)(ye), he = (0, je.q)(), {
+        state: ue
+      } = Ne, de = (0, Me.useRef)(le);
+      de.current = le;
+      const Ve = PP(null !== (Pe = ue.whitelist) && void 0 !== Pe ? Pe : []),
+        Fe = null !== ue.whitelist;
+      (0, Me.useEffect)((() => {
+        const ee = de.current;
+        null !== ee && (ee.visibility !== ue.visibility || Fe && PP(ee.whitelist) !== Ve) && Le()
+      }), [ue.visibility, Ve, Fe, Le]);
+      const Se = async (ee, Pe) => {
+        let Ne = null;
+        return await Qe(ee, Pe, {
           quiet: !0,
-          onAnswer: OO => {
-            MO = OO
+          onAnswer: ee => {
+            Ne = ee
           }
-        }), MO
-      }, UO = (OO, DO) => {
-        null !== DO && "error" in DO && MO.showStatus(OO, {
+        }), Ne
+      }, Ze = (ee, Pe) => {
+        null !== Pe && "error" in Pe && Ne.showStatus(ee, {
           ok: !1,
-          text: [uO(DO.error)]
+          text: [te(Pe.error)]
         })
-      }, AO = async OO => {
-        if (null === kO || OO === kO.visibility) return;
-        (0, SO.reportAnalyticsClick)({
+      }, Ke = async ee => {
+        if (null === le || ee === le.visibility) return;
+        (0, qe.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: OO
+          value: ee
         });
-        const DO = "whitelist" === OO ? (0, FO.f)((0, FO.g)(PO.friends, HO, xO.here.map((OO => OO.name))), tO.g.getRecentlyInvited(HO), kO.whitelist) : [],
-          MO = await KO({
-            setVisibility: OO
-          }, (DO => ({
-            ...DO,
-            visibility: OO
+        const Pe = "whitelist" === ee ? (0, Ce.i)((0, Ce.l)(he.friends, ye, ue.here.map((ee => ee.name))), fe.f.getRecentlyInvited(ye), le.whitelist) : [],
+          Ne = await Se({
+            setVisibility: ee
+          }, (Pe => ({
+            ...Pe,
+            visibility: ee
           })));
-        UO("mode", MO), null === MO || "error" in MO || await (async OO => {
-          for (const DO of (0, FO.i)(OO, cO.K))
-            if (!await QO({
-                whitelistAdd: DO
-              }, (OO => (0, FO.n)(OO, DO, !0)))) return !1;
+        Ze("mode", Ne), null === Ne || "error" in Ne || await (async ee => {
+          for (const Pe of (0, Ce.r)(ee, ge.x))
+            if (!await Qe({
+                whitelistAdd: Pe
+              }, (ee => (0, Ce.u)(ee, Pe, !0)))) return !1;
           return !0
-        })(DO)
-      }, RO = (0, TO.useMemo)((() => {
-        var OO;
-        if (null === kO) return [];
-        const DO = null !== (OO = xO.whitelist) && void 0 !== OO ? OO : [];
-        return [...DO.filter((OO => (0, FO.h)(kO.whitelist, OO))), ...kO.whitelist.filter((OO => !(0, FO.h)(DO, OO)))]
-      }), [kO, xO.whitelist]), jO = MO.statusOf("mode");
-      return (0, YO.jsxs)("div", {
+        })(Pe)
+      }, ze = (0, Me.useMemo)((() => {
+        var ee;
+        if (null === le) return [];
+        const Pe = null !== (ee = ue.whitelist) && void 0 !== ee ? ee : [];
+        return [...Pe.filter((ee => (0, Ce.o)(le.whitelist, ee))), ...le.whitelist.filter((ee => !(0, Ce.o)(Pe, ee)))]
+      }), [le, ue.whitelist]), We = Ne.statusOf("mode");
+      return (0, ve.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, YO.jsxs)(hO.b, {
+        children: [(0, ve.jsxs)(Te.b, {
           className: "LobbyManageBox",
-          children: [(0, YO.jsx)(XO.d, {
-            label: uO("worldSocial:whoCanJoin")
-          }), null === kO && aO && (0, YO.jsx)("div", {
+          children: [(0, ve.jsx)(He.f, {
+            label: te("worldSocial:whoCanJoin")
+          }), null === le && se && (0, ve.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, YO.jsx)(EO.c, {})
-          }), null === kO && !aO && (0, YO.jsx)(pO.i, {
+            children: (0, ve.jsx)(me.b, {})
+          }), null === le && !se && (0, ve.jsx)(Xe.i, {
             className: "SmallTextLight",
-            onClick: gO,
-            children: uO("worldSocial:loadFailed")
-          }), null !== kO && (0, YO.jsx)(BO.e, {
-            visibility: kO.visibility,
-            onPick: OO => {
-              AO(OO)
+            onClick: Re,
+            children: te("worldSocial:loadFailed")
+          }), null !== le && (0, ve.jsx)(re.d, {
+            visibility: le.visibility,
+            onPick: ee => {
+              Ke(ee)
             }
-          }), jO && (0, YO.jsx)("div", {
+          }), We && (0, ve.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, YO.jsx)(WO, {
-              status: jO
+            children: (0, ve.jsx)(pe, {
+              status: We
             })
-          }), null !== kO && "private" !== kO.visibility && (0, YO.jsx)(mO.e, {
-            worldCode: IO,
+          }), null !== le && "private" !== le.visibility && (0, ve.jsx)(Be.d, {
+            worldCode: Ye,
             message: null,
             discordInvite: !1
           })]
-        }), "whitelist" === (null === kO || void 0 === kO ? void 0 : kO.visibility) && (0, YO.jsx)(bO, {
-          state: xO,
-          lobbyName: HO,
-          listed: RO,
-          isListed: OO => (0, FO.h)(kO.whitelist, OO),
-          Gw: (OO, DO) => {
-            (0, SO.reportAnalyticsClick)(DO ? {
+        }), "whitelist" === (null === le || void 0 === le ? void 0 : le.visibility) && (0, ve.jsx)(ce, {
+          state: ue,
+          lobbyName: ye,
+          listed: ze,
+          isListed: ee => (0, Ce.o)(le.whitelist, ee),
+          mV: (ee, Pe) => {
+            (0, qe.reportAnalyticsClick)(Pe ? {
               id: "lobby_manage.whitelist_add",
-              value: "fL"
+              value: "tR"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), KO(DO ? {
-              whitelistAdd: [OO]
+            }), Se(Pe ? {
+              whitelistAdd: [ee]
             } : {
-              whitelistRemove: OO
-            }, (MO => (0, FO.n)(MO, [OO], DO))).then((DO => {
-              UO(`whitelist:${OO.toLowerCase()}`, DO)
+              whitelistRemove: ee
+            }, (Ne => (0, Ce.u)(Ne, [ee], Pe))).then((Pe => {
+              Ze(`whitelist:${ee.toLowerCase()}`, Pe)
             }))
           },
-          GK: async OO => {
-            (0, SO.reportAnalyticsClick)({
+          dW: async ee => {
+            (0, qe.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const DO = await KO({
-              whitelistAdd: [OO]
-            }, (DO => (0, FO.n)(DO, [OO], !0)));
-            return null === DO ? {
+            const Pe = await Se({
+              whitelistAdd: [ee]
+            }, (Pe => (0, Ce.u)(Pe, [ee], !0)));
+            return null === Pe ? {
               ok: !1,
-              error: uO("worldSocial:changeFailed")
-            } : "error" in DO ? {
+              error: te("worldSocial:changeFailed")
+            } : "error" in Pe ? {
               ok: !1,
-              error: uO(DO.error)
-            } : (0, FO.h)(DO.notFound, OO) ? {
+              error: te(Pe.error)
+            } : (0, Ce.o)(Pe.notFound, ee) ? {
               ok: !1,
-              error: uO("lobbyManage:noPlayerCalled", {
-                playerName: OO
+              error: te("lobbyManage:noPlayerCalled", {
+                playerName: ee
               })
             } : {
               ok: !0
             }
           },
-          statusOf: OO => MO.statusOf(`whitelist:${OO.toLowerCase()}`)
-        }), "public" === (null === kO || void 0 === kO ? void 0 : kO.visibility) && null !== xO.listing && (0, YO.jsx)(GO, {
-          manage: MO,
-          listing: xO.listing
+          statusOf: ee => Ne.statusOf(`whitelist:${ee.toLowerCase()}`)
+        }), "public" === (null === le || void 0 === le ? void 0 : le.visibility) && null !== ue.listing && (0, ve.jsx)(ae, {
+          manage: Ne,
+          listing: ue.listing
         })]
       })
     }
 
-    function TD(OO) {
-      var DO;
+    function MP(ee) {
+      var Pe;
       let {
-        manage: MO,
-        lobbyName: TO
-      } = OO;
+        manage: Ne,
+        lobbyName: Me
+      } = ee;
       const {
-        t: HO
-      } = (0, LO.E)(), {
-        state: IO
-      } = MO, uO = (0, kO.h)(), aO = null !== (DO = IO.whitelist) && void 0 !== DO ? DO : [];
-      return (0, YO.jsxs)("div", {
+        t: ye
+      } = (0, xe.D)(), {
+        state: Ye
+      } = Ne, te = (0, le.e)(), se = null !== (Pe = Ye.whitelist) && void 0 !== Pe ? Pe : [];
+      return (0, ve.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, YO.jsxs)(hO.b, {
+        children: [(0, ve.jsxs)(Te.b, {
           className: "LobbyManageBox",
-          children: [(0, YO.jsx)(XO.d, {
-            label: HO("worldSocial:whoCanJoin")
-          }), (0, YO.jsx)("div", {
+          children: [(0, ve.jsx)(He.f, {
+            label: ye("worldSocial:whoCanJoin")
+          }), (0, ve.jsx)("div", {
             className: "LobbyManageModeText",
-            children: HO(`worldSocial:${IO.visibility}`)
+            children: ye(`worldSocial:${Ye.visibility}`)
           })]
-        }), "whitelist" === IO.visibility && IO.you.canEditWhitelist && (0, YO.jsx)(bO, {
-          state: IO,
-          lobbyName: TO,
-          listed: aO,
-          isListed: OO => {
-            var DO;
-            return null !== (DO = uO.get(OO.toLowerCase())) && void 0 !== DO ? DO : (0, FO.h)(aO, OO)
+        }), "whitelist" === Ye.visibility && Ye.you.canEditWhitelist && (0, ve.jsx)(ce, {
+          state: Ye,
+          lobbyName: Me,
+          listed: se,
+          isListed: ee => {
+            var Pe;
+            return null !== (Pe = te.get(ee.toLowerCase())) && void 0 !== Pe ? Pe : (0, Ce.o)(se, ee)
           },
-          Gw: (OO, DO) => {
-            (0, SO.reportAnalyticsClick)(DO ? {
+          mV: (ee, Pe) => {
+            (0, qe.reportAnalyticsClick)(Pe ? {
               id: "lobby_manage.whitelist_add",
-              value: "fL"
+              value: "tR"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const TO = OO.toLowerCase();
-            uO.hold(TO, DO, MO.send(DO ? {
+            const Me = ee.toLowerCase();
+            te.hold(Me, Pe, Ne.send(Pe ? {
               type: "whitelistAdd",
-              names: [OO]
+              names: [ee]
             } : {
               type: "whitelistRemove",
-              name: OO
-            }, `whitelist:${TO}`))
+              name: ee
+            }, `whitelist:${Me}`))
           },
-          GK: async OO => {
-            (0, SO.reportAnalyticsClick)({
+          dW: async ee => {
+            (0, qe.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const DO = await MO.send({
+            const Pe = await Ne.send({
               type: "whitelistAdd",
-              names: [OO]
+              names: [ee]
             }, "whitelist-field");
-            return DO.ok ? {
+            return Pe.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, YO.jsx)(yO.d, {
-                text: DO.message
+              error: (0, ve.jsx)(De.b, {
+                text: Pe.message
               })
             }
           },
-          statusOf: OO => MO.statusOf(`whitelist:${OO.toLowerCase()}`)
-        }), "public" === IO.visibility && null !== IO.listing && (0, YO.jsx)(GO, {
-          manage: MO,
-          listing: IO.listing
+          statusOf: ee => Ne.statusOf(`whitelist:${ee.toLowerCase()}`)
+        }), "public" === Ye.visibility && null !== Ye.listing && (0, ve.jsx)(ae, {
+          manage: Ne,
+          listing: Ye.listing
         })]
       })
     }
-    var SD = MO(10125),
-      HD = MO(1812);
-    const ID = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const uD = (0, TO.memo)((function(OO) {
-      var DO;
+    var qP = Ne(10286),
+      yP = Ne(1847);
+    const YP = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const tP = (0, Me.memo)((function(ee) {
+      var Pe;
       let {
-        rule: MO,
-        value: TO,
-        status: SO,
-        pending: HO,
-        hiddenNames: IO,
-        SF: uO,
-        onAction: kO
-      } = OO;
+        rule: Ne,
+        value: Me,
+        status: qe,
+        pending: ye,
+        hiddenNames: Ye,
+        pB: te,
+        onAction: le
+      } = ee;
       const {
-        t: aO
-      } = (0, LO.E)(), QO = OO => uO(MO, OO), gO = (OO, DO) => {
-        kO(MO, OO, DO)
-      }, zO = jO(aO, MO.label, IO), EO = MO.info ? jO(aO, MO.info, IO) : void 0, PO = MO.placeholder ? jO(aO, MO.placeholder, IO) : void 0, xO = (null !== (DO = MO.options) && void 0 !== DO ? DO : []).map((OO => ({
-        value: OO.value,
-        label: jO(aO, OO.label, IO)
-      }))), XO = Math.max(0, ...xO.map((OO => function(OO) {
-        let DO = 0;
-        for (const MO of OO) DO += ID.test(MO) ? 2 : 1;
-        return DO
-      }(OO.label)))), wO = SO && (0, YO.jsx)("div", {
+        t: se
+      } = (0, xe.D)(), Qe = ee => te(Ne, ee), Re = (ee, Pe) => {
+        le(Ne, ee, Pe)
+      }, Le = We(se, Ne.label, Ye), me = Ne.info ? We(se, Ne.info, Ye) : void 0, he = Ne.placeholder ? We(se, Ne.placeholder, Ye) : void 0, ue = (null !== (Pe = Ne.options) && void 0 !== Pe ? Pe : []).map((ee => ({
+        value: ee.value,
+        label: We(se, ee.label, Ye)
+      }))), He = Math.max(0, ...ue.map((ee => function(ee) {
+        let Pe = 0;
+        for (const Ne of ee) Pe += YP.test(Ne) ? 2 : 1;
+        return Pe
+      }(ee.label)))), de = qe && (0, ve.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, YO.jsx)(WO, {
-          status: SO
+        children: (0, ve.jsx)(pe, {
+          status: qe
         })
-      }), CO = (0, YO.jsxs)("div", {
+      }), Ve = (0, ve.jsxs)("div", {
         className: "SliderText",
-        children: [zO, void 0 !== EO && (0, YO.jsx)(HD.c, {
+        children: [Le, void 0 !== me && (0, ve.jsx)(yP.e, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: EO
+          hoverInfo: me
         })]
       });
-      return "toggle" === MO.kind ? (0, YO.jsxs)(YO.Fragment, {
-        children: [(0, YO.jsx)(SD.b, {
-          label: zO,
-          checked: !0 === TO,
-          circleInfoText: EO,
-          disabled: HO,
-          onClick: QO
-        }), wO]
-      }) : "choice" === MO.kind && xO.length <= 3 ? (0, YO.jsxs)(YO.Fragment, {
-        children: [(0, YO.jsx)(SD.e, {
-          label: zO,
-          options: xO,
-          value: String(TO),
-          circleInfoText: EO,
-          onChange: QO
-        }), wO]
-      }) : (0, YO.jsxs)("div", {
+      return "toggle" === Ne.kind ? (0, ve.jsxs)(ve.Fragment, {
+        children: [(0, ve.jsx)(qP.d, {
+          label: Le,
+          checked: !0 === Me,
+          circleInfoText: me,
+          disabled: ye,
+          onClick: Qe
+        }), de]
+      }) : "choice" === Ne.kind && ue.length <= 3 ? (0, ve.jsxs)(ve.Fragment, {
+        children: [(0, ve.jsx)(qP.e, {
+          label: Le,
+          options: ue,
+          value: String(Me),
+          circleInfoText: me,
+          onChange: Qe
+        }), de]
+      }) : (0, ve.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [CO, "choice" === MO.kind && (0, YO.jsx)("span", {
+        children: [Ve, "choice" === Ne.kind && (0, ve.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": XO
+            "--lobby-choice-chars": He
           },
-          children: (0, YO.jsx)(AO.d, {
-            options: xO,
-            value: String(TO),
-            disabled: HO,
+          children: (0, ve.jsx)(Ke.d, {
+            options: ue,
+            value: String(Me),
+            disabled: ye,
             revealOnOpen: !0,
-            onChange: OO => {
-              QO(OO.value)
+            onChange: ee => {
+              Qe(ee.value)
             }
           })
-        }), ("number" === MO.kind || "text" === MO.kind) && (0, YO.jsx)(NO, {
-          value: null === TO ? "" : String(TO),
-          placeholder: PO,
-          ariaLabel: zO,
-          onSave: OO => {
-            const DO = OO.trim(),
-              TO = Number(DO);
-            return QO("number" === MO.kind && "" !== DO && Number.isFinite(TO) ? TO : DO)
+        }), ("number" === Ne.kind || "text" === Ne.kind) && (0, ve.jsx)(ne, {
+          value: null === Me ? "" : String(Me),
+          placeholder: he,
+          ariaLabel: Le,
+          onSave: ee => {
+            const Pe = ee.trim(),
+              Me = Number(Pe);
+            return Qe("number" === Ne.kind && "" !== Pe && Number.isFinite(Me) ? Me : Pe)
           }
-        }), "action" === MO.kind && (0, YO.jsxs)("div", {
+        }), "action" === Ne.kind && (0, ve.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [xO.length > 3 && (0, YO.jsx)(AO.d, {
-            options: xO,
+          children: [ue.length > 3 && (0, ve.jsx)(Ke.d, {
+            options: ue,
             value: {
               value: "",
-              label: null !== PO && void 0 !== PO ? PO : zO
+              label: null !== he && void 0 !== he ? he : Le
             },
-            disabled: HO,
+            disabled: ye,
             revealOnOpen: !0,
-            onChange: OO => {
-              gO(OO.value)
+            onChange: ee => {
+              Re(ee.value)
             }
-          }), xO.length > 0 && xO.length <= 3 && xO.map((OO => (0, YO.jsx)(pO.i, {
+          }), ue.length > 0 && ue.length <= 3 && ue.map((ee => (0, ve.jsx)(Xe.i, {
             className: "SmallTextLight",
-            disabled: HO,
+            disabled: ye,
             onClick: () => {
-              gO(OO.value)
+              Re(ee.value)
             },
-            children: OO.label
-          }, OO.value))), 0 === xO.length && (0, YO.jsx)(pO.i, {
+            children: ee.label
+          }, ee.value))), 0 === ue.length && (0, ve.jsx)(Xe.i, {
             className: "SmallTextLight",
-            disabled: HO,
+            disabled: ye,
             onClick: () => {
-              gO()
+              Re()
             },
-            children: null !== PO && void 0 !== PO ? PO : zO
+            children: null !== he && void 0 !== he ? he : Le
           })]
-        }), "names" === MO.kind && (0, YO.jsx)(kD, {
-          names: Array.isArray(TO) ? TO : [],
-          pending: HO,
-          onAction: gO
-        }), wO]
+        }), "names" === Ne.kind && (0, ve.jsx)(lP, {
+          names: Array.isArray(Me) ? Me : [],
+          pending: ye,
+          onAction: Re
+        }), de]
       })
     }));
 
-    function kD(OO) {
+    function lP(ee) {
       let {
-        names: DO,
-        pending: MO,
-        onAction: SO
-      } = OO;
+        names: Pe,
+        pending: Ne,
+        onAction: qe
+      } = ee;
       const {
-        t: HO
-      } = (0, LO.E)(), IO = (0, TO.useRef)(null), [uO, kO] = (0, TO.useState)(""), aO = () => {
-        const OO = uO.trim();
-        "" !== OO && (SO(OO, "add"), IO.current && (IO.current.value = ""), kO(""))
+        t: ye
+      } = (0, xe.D)(), Ye = (0, Me.useRef)(null), [te, le] = (0, Me.useState)(""), se = () => {
+        const ee = te.trim();
+        "" !== ee && (qe(ee, "add"), Ye.current && (Ye.current.value = ""), le(""))
       };
-      return (0, YO.jsxs)("div", {
+      return (0, ve.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [DO.map((OO => (0, YO.jsxs)("div", {
+        children: [Pe.map((ee => (0, ve.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, YO.jsx)("span", {
+          children: [(0, ve.jsx)("span", {
             className: "LobbyManageNameText",
-            children: OO
-          }), (0, YO.jsx)(pO.i, {
+            children: ee
+          }), (0, ve.jsx)(Xe.i, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: HO("lobbyManage:removeName", {
-              name: OO
+            ariaLabel: ye("lobbyManage:removeName", {
+              name: ee
             }),
-            disabled: MO,
+            disabled: Ne,
             onClick: () => {
-              SO(OO, "remove")
+              qe(ee, "remove")
             },
-            children: (0, YO.jsx)(zO.b, {
+            children: (0, ve.jsx)(Le.b, {
               name: "xmark"
             })
           })]
-        }, OO))), (0, YO.jsxs)("div", {
+        }, ee))), (0, ve.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, YO.jsx)(iO.b, {
-            domRef: IO,
-            placeholderText: HO("lobbyManage:namePlaceholder"),
-            ariaLabel: HO("lobbyManage:namePlaceholder"),
+          children: [(0, ve.jsx)(Je.b, {
+            domRef: Ye,
+            placeholderText: ye("lobbyManage:namePlaceholder"),
+            ariaLabel: ye("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: OO => {
-              kO(OO)
+            onValueChange: ee => {
+              le(ee)
             },
-            onEnter: aO
-          }), (0, YO.jsx)(pO.i, {
+            onEnter: se
+          }), (0, ve.jsx)(Xe.i, {
             className: "SmallTextLight",
-            disabled: MO || "" === uO.trim(),
-            onClick: aO,
-            children: HO("lobbyManage:addHere")
+            disabled: Ne || "" === te.trim(),
+            onClick: se,
+            children: ye("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const aD = [{
+    const sP = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1138,150 +1138,150 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function QD(OO, DO) {
-      return aD.map((MO => {
+    function QP(ee, Pe) {
+      return sP.map((Ne => {
         let {
-          group: TO,
-          title: SO
-        } = MO;
-        const HO = OO.filter((OO => OO.group === TO && void 0 === OO.parent)).map((MO => {
-          const TO = !0 === DO(MO) ? OO.filter((OO => OO.parent === MO.key)) : [];
+          group: Me,
+          title: qe
+        } = Ne;
+        const ye = ee.filter((ee => ee.group === Me && void 0 === ee.parent)).map((Ne => {
+          const Me = !0 === Pe(Ne) ? ee.filter((ee => ee.parent === Ne.key)) : [];
           return {
-            rule: MO,
-            children: TO
+            rule: Ne,
+            children: Me
           }
         }));
         return {
-          group: TO,
-          title: SO,
-          items: HO
+          group: Me,
+          title: qe,
+          items: ye
         }
       }))
     }
 
-    function LD(OO) {
-      return OO.flatMap((OO => {
+    function xP(ee) {
+      return ee.flatMap((ee => {
         let {
-          items: DO
-        } = OO;
-        return DO.flatMap((OO => {
+          items: Pe
+        } = ee;
+        return Pe.flatMap((ee => {
           let {
-            rule: DO,
-            children: MO
-          } = OO;
-          return [DO, ...MO]
+            rule: Pe,
+            children: Ne
+          } = ee;
+          return [Pe, ...Ne]
         }))
       }))
     }
 
-    function gD(OO) {
+    function RP(ee) {
       let {
-        manage: DO,
-        rowsShown: MO
-      } = OO;
+        manage: Pe,
+        rowsShown: Ne
+      } = ee;
       const {
-        t: HO
-      } = (0, LO.E)(), IO = (0, xO.i)("hiddenPlayerNames"), {
-        rules: uO
-      } = DO.state, aO = (0, kO.h)(), QO = OO => {
-        const DO = aO.get(OO.key);
-        return void 0 === DO ? OO.value : DO
-      }, gO = QD(uO, QO), [zO] = (0, TO.useState)((() => LD(gO).map((OO => OO.key)))), EO = MO === 1 / 0 ? null : new Set(zO.slice(0, MO)), PO = OO => null === EO || EO.has(OO.key), {
-        hold: pO
-      } = aO, wO = (0, TO.useCallback)(((OO, MO) => {
-        (0, SO.reportAnalyticsClick)({
+        t: ye
+      } = (0, xe.D)(), Ye = (0, ue.m)("hiddenPlayerNames"), {
+        rules: te
+      } = Pe.state, se = (0, le.e)(), Qe = ee => {
+        const Pe = se.get(ee.key);
+        return void 0 === Pe ? ee.value : Pe
+      }, Re = QP(te, Qe), [Le] = (0, Me.useState)((() => xP(Re).map((ee => ee.key)))), me = Ne === 1 / 0 ? null : new Set(Le.slice(0, Ne)), he = ee => null === me || me.has(ee.key), {
+        hold: Xe
+      } = se, de = (0, Me.useCallback)(((ee, Ne) => {
+        (0, qe.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: OO.key
+          value: ee.key
         });
-        const TO = DO.send({
+        const Me = Pe.send({
           type: "setRule",
-          key: OO.key,
-          value: MO
-        }, `rule:${OO.key}`);
-        return pO(OO.key, MO, TO), TO
-      }), [DO, pO]), CO = (0, TO.useCallback)(((OO, MO, TO) => {
-        (0, SO.reportAnalyticsClick)({
+          key: ee.key,
+          value: Ne
+        }, `rule:${ee.key}`);
+        return Xe(ee.key, Ne, Me), Me
+      }), [Pe, Xe]), Ve = (0, Me.useCallback)(((ee, Ne, Me) => {
+        (0, qe.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: OO.key
-        }), DO.send({
+          value: ee.key
+        }), Pe.send({
           type: "ruleAction",
-          key: OO.key,
-          ...void 0 === MO ? {} : {
-            arg: MO
+          key: ee.key,
+          ...void 0 === Ne ? {} : {
+            arg: Ne
           },
-          ...void 0 === TO ? {} : {
-            op: TO
+          ...void 0 === Me ? {} : {
+            op: Me
           }
-        }, `rule:${OO.key}`, void 0 === TO ? HO("lobbyManage:setJustNow") : void 0)
-      }), [DO, HO]), ZO = OO => {
-        const MO = `rule:${OO.key}`;
-        return (0, YO.jsx)(uD, {
-          rule: OO,
-          value: QO(OO),
-          status: DO.statusOf(MO),
-          pending: DO.isPending(MO),
-          hiddenNames: IO,
-          SF: wO,
-          onAction: CO
-        }, OO.key)
+        }, `rule:${ee.key}`, void 0 === Me ? ye("lobbyManage:setJustNow") : void 0)
+      }), [Pe, ye]), Fe = ee => {
+        const Ne = `rule:${ee.key}`;
+        return (0, ve.jsx)(tP, {
+          rule: ee,
+          value: Qe(ee),
+          status: Pe.statusOf(Ne),
+          pending: Pe.isPending(Ne),
+          hiddenNames: Ye,
+          pB: de,
+          onAction: Ve
+        }, ee.key)
       };
-      return (0, YO.jsx)("div", {
+      return (0, ve.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: gO.map((OO => {
+        children: Re.map((ee => {
           let {
-            group: DO,
-            title: MO,
-            items: SO
-          } = OO;
-          const IO = SO.filter((OO => {
+            group: Pe,
+            title: Ne,
+            items: qe
+          } = ee;
+          const Ye = qe.filter((ee => {
             let {
-              rule: DO
-            } = OO;
-            return PO(DO)
+              rule: Pe
+            } = ee;
+            return he(Pe)
           }));
-          return 0 === IO.length ? null : (0, YO.jsxs)(TO.Fragment, {
-            children: [(0, YO.jsx)(XO.d, {
-              label: HO(MO)
-            }), IO.map((OO => {
+          return 0 === Ye.length ? null : (0, ve.jsxs)(Me.Fragment, {
+            children: [(0, ve.jsx)(He.f, {
+              label: ye(Ne)
+            }), Ye.map((ee => {
               let {
-                rule: DO,
-                children: MO
-              } = OO;
-              return 0 === MO.length ? ZO(DO) : (0, YO.jsxs)("div", {
+                rule: Pe,
+                children: Ne
+              } = ee;
+              return 0 === Ne.length ? Fe(Pe) : (0, ve.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [ZO(DO), MO.filter(PO).map(ZO)]
-              }, DO.key)
+                children: [Fe(Pe), Ne.filter(he).map(Fe)]
+              }, Pe.key)
             }))]
-          }, DO)
+          }, Pe)
         }))
       })
     }
-    var zD = MO(38733),
-      ED = MO(38727);
+    var LP = Ne(38682),
+      mP = Ne(38675);
 
-    function PD(OO) {
+    function hP(ee) {
       let {
-        sectionRef: DO,
-        held: MO,
-        heading: TO,
-        children: SO
-      } = OO;
-      return (0, YO.jsxs)("section", {
-        ref: DO,
+        sectionRef: Pe,
+        held: Ne,
+        heading: Me,
+        children: qe
+      } = ee;
+      return (0, ve.jsxs)("section", {
+        ref: Pe,
         className: "ScrollSection",
-        "data-pad-initial-area": MO || void 0,
-        children: [TO && (0, YO.jsx)("div", {
+        "data-pad-initial-area": Ne || void 0,
+        children: [Me && (0, ve.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": MO || void 0,
-          "data-pad-unavailable": MO || void 0,
-          children: (0, YO.jsx)(XO.d, {
-            label: TO
+          "data-pad-focusable": Ne || void 0,
+          "data-pad-unavailable": Ne || void 0,
+          children: (0, ve.jsx)(He.f, {
+            label: Me
           })
-        }), SO]
+        }), qe]
       })
     }
-    var xD = MO(44632);
-    const XD = {
+    var uP = Ne(44522);
+    const HP = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1299,336 +1299,336 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      pD = 5,
-      wD = (0, TO.memo)((function(OO) {
+      XP = 5,
+      dP = (0, Me.memo)((function(ee) {
         let {
-          page: DO,
-          manage: MO,
-          leaderboard: SO,
-          focusRequest: HO,
-          onFocused: IO,
-          ruleRowsShown: uO
-        } = OO;
-        return "leaderboard" === DO ? (0, YO.jsx)(TO.Suspense, {
-          fallback: (0, YO.jsx)("div", {
+          page: Pe,
+          manage: Ne,
+          leaderboard: qe,
+          focusRequest: ye,
+          onFocused: Ye,
+          ruleRowsShown: te
+        } = ee;
+        return "leaderboard" === Pe ? (0, ve.jsx)(Me.Suspense, {
+          fallback: (0, ve.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, YO.jsx)(EO.c, {})
+            children: (0, ve.jsx)(me.b, {})
           }),
-          children: SO
-        }) : "joining" === DO ? (0, YO.jsx)(OD, {
-          manage: MO
-        }) : "rules" === DO ? (0, YO.jsx)(gD, {
-          manage: MO,
-          rowsShown: uO
-        }) : (0, YO.jsx)(rO, {
-          manage: MO,
-          focusRequest: HO,
-          onFocused: IO
+          children: qe
+        }) : "joining" === Pe ? (0, ve.jsx)(eP, {
+          manage: Ne
+        }) : "rules" === Pe ? (0, ve.jsx)(RP, {
+          manage: Ne,
+          rowsShown: te
+        }) : (0, ve.jsx)(oe, {
+          manage: Ne,
+          focusRequest: ye,
+          onFocused: Ye
         })
       }));
 
-    function CD(OO) {
+    function VP(ee) {
       let {
-        page: DO
-      } = OO;
+        page: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, LO.E)(), TO = XD[DO];
-      return (0, YO.jsxs)(YO.Fragment, {
-        children: [(0, YO.jsx)(zO.b, {
-          name: TO.icon
-        }), " ", MO(TO.title)]
+        t: Ne
+      } = (0, xe.D)(), Me = HP[Pe];
+      return (0, ve.jsxs)(ve.Fragment, {
+        children: [(0, ve.jsx)(Le.b, {
+          name: Me.icon
+        }), " ", Ne(Me.title)]
       })
     }
 
-    function ZD(OO) {
-      var DO;
+    function FP(ee) {
+      var Pe;
       const {
-        t: MO
-      } = (0, LO.E)(), {
-        pages: HO,
-        landing: IO
-      } = OO, uO = (0, TO.useRef)(null), kO = (0, TO.useRef)(null), aO = (0, TO.useRef)(null), [zO] = (0, TO.useState)(null !== (DO = null === IO || void 0 === IO ? void 0 : IO.page) && void 0 !== DO ? DO : null), EO = null !== zO && HO.includes(zO) ? [zO, ...HO.filter((OO => OO !== zO))] : HO, [xO] = (0, TO.useState)((() => {
-        const DO = LD(QD(OO.manage.state.rules, (OO => OO.value)));
-        return Math.max(1, Math.ceil(DO.length / pD))
-      })), XO = EO.flatMap((OO => "rules" === OO ? Array(xO).fill(OO) : [OO])), pO = function(OO, DO) {
-        const [MO, SO] = (0, TO.useState)(OO), HO = MO >= DO;
-        return HO && MO !== 1 / 0 && SO(1 / 0), (0, TO.useLayoutEffect)((() => {
-          if (HO) return;
-          let OO = !0;
-          return (0, PO.d)().then((() => {
-            OO && SO((OO => OO + 1))
+        t: Ne
+      } = (0, xe.D)(), {
+        pages: ye,
+        landing: Ye
+      } = ee, te = (0, Me.useRef)(null), le = (0, Me.useRef)(null), se = (0, Me.useRef)(null), [Le] = (0, Me.useState)(null !== (Pe = null === Ye || void 0 === Ye ? void 0 : Ye.page) && void 0 !== Pe ? Pe : null), me = null !== Le && ye.includes(Le) ? [Le, ...ye.filter((ee => ee !== Le))] : ye, [ue] = (0, Me.useState)((() => {
+        const Pe = xP(QP(ee.manage.state.rules, (ee => ee.value)));
+        return Math.max(1, Math.ceil(Pe.length / XP))
+      })), He = me.flatMap((ee => "rules" === ee ? Array(ue).fill(ee) : [ee])), Xe = function(ee, Pe) {
+        const [Ne, qe] = (0, Me.useState)(ee), ye = Ne >= Pe;
+        return ye && Ne !== 1 / 0 && qe(1 / 0), (0, Me.useLayoutEffect)((() => {
+          if (ye) return;
+          let ee = !0;
+          return (0, he.f)().then((() => {
+            ee && qe((ee => ee + 1))
           })), () => {
-            OO = !1
+            ee = !1
           }
-        }), [MO, HO]), HO ? 1 / 0 : MO
-      }(1, XO.length), wO = XO.slice(0, pO), CO = new Set(wO), ZO = pO < XO.length, KO = ZO ? wO.filter((OO => "rules" === OO)).length * pD : 1 / 0, UO = (0, TO.useRef)(OO.focusRequest);
-      UO.current = OO.focusRequest;
-      const sO = (0, xD.e)({
-          pages: HO,
-          bodyRef: uO,
-          innerRef: kO,
-          tabsRef: aO,
-          mountedCount: pO,
-          lastMounted: ZO ? XO[pO - 1] : null,
-          placeFocused: OO => {
-            const DO = document.activeElement,
-              MO = UO.current,
-              TO = null === MO ? null : OO.querySelector(`[data-lobby-manage-row="${CSS.escape(MO.name)}"]`);
-            return !!(DO instanceof HTMLElement && null !== TO && void 0 !== TO && TO.contains(DO)) && (DO.scrollIntoView({
+        }), [Ne, ye]), ye ? 1 / 0 : Ne
+      }(1, He.length), de = He.slice(0, Xe), Ve = new Set(de), Fe = Xe < He.length, Se = Fe ? de.filter((ee => "rules" === ee)).length * XP : 1 / 0, Ze = (0, Me.useRef)(ee.focusRequest);
+      Ze.current = ee.focusRequest;
+      const je = (0, uP.b)({
+          pages: ye,
+          bodyRef: te,
+          innerRef: le,
+          tabsRef: se,
+          mountedCount: Xe,
+          lastMounted: Fe ? He[Xe - 1] : null,
+          placeFocused: ee => {
+            const Pe = document.activeElement,
+              Ne = Ze.current,
+              Me = null === Ne ? null : ee.querySelector(`[data-lobby-manage-row="${CSS.escape(Ne.name)}"]`);
+            return !!(Pe instanceof HTMLElement && null !== Me && void 0 !== Me && Me.contains(Pe)) && (Pe.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        AO = OO => {
-          (0, SO.reportAnalyticsClick)({
+        Ke = ee => {
+          (0, qe.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: OO
-          }), sO.jumpTo(OO)
+            value: ee
+          }), je.jumpTo(ee)
         };
-      (0, TO.useLayoutEffect)((() => {
-        null !== IO && HO.includes(IO.page) && AO(IO.page)
-      }), [null === IO || void 0 === IO ? void 0 : IO.seq]);
+      (0, Me.useLayoutEffect)((() => {
+        null !== Ye && ye.includes(Ye.page) && Ke(Ye.page)
+      }), [null === Ye || void 0 === Ye ? void 0 : Ye.seq]);
       const {
-        onFocused: RO
-      } = OO, {
-        placeHeld: jO
-      } = sO, eO = (0, TO.useCallback)((OO => {
-        jO(), RO(OO)
-      }), [RO]);
-      return (0, YO.jsx)(ED.b, {
-        children: (0, YO.jsxs)("div", {
-          ref: uO,
+        onFocused: ze
+      } = ee, {
+        placeHeld: We
+      } = je, ke = (0, Me.useCallback)((ee => {
+        We(), ze(ee)
+      }), [ze]);
+      return (0, ve.jsx)(mP.b, {
+        children: (0, ve.jsxs)("div", {
+          ref: te,
           className: "LobbyManage",
-          ...sO.scrollerProps,
-          children: [HO.length > 1 && (0, YO.jsx)(zD.b, {
-            tabs: HO.map((OO => ({
-              value: OO,
-              icon: XD[OO].icon,
-              label: MO(XD[OO].title)
+          ...je.scrollerProps,
+          children: [ye.length > 1 && (0, ve.jsx)(LP.d, {
+            tabs: ye.map((ee => ({
+              value: ee,
+              icon: HP[ee].icon,
+              label: Ne(HP[ee].title)
             }))),
-            value: sO.lit,
-            ariaLabel: MO("lobbyManageEntry:manageLobby"),
+            value: je.lit,
+            ariaLabel: Ne("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: AO,
-            rowRef: aO
-          }), (0, YO.jsx)(gO.d, {}), (0, YO.jsx)("div", {
-            ref: kO,
-            className: QO()("ScrollSections", {
-              Staging: ZO
+            onChange: Ke,
+            rowRef: se
+          }), (0, ve.jsx)(Re.e, {}), (0, ve.jsx)("div", {
+            ref: le,
+            className: Qe()("ScrollSections", {
+              Staging: Fe
             }),
-            children: HO.filter((OO => CO.has(OO))).map((DO => (0, YO.jsx)(PD, {
-              sectionRef: sO.sectionRef(DO),
-              held: DO === sO.held,
-              heading: HO.length > 1 && (0, YO.jsx)(CD, {
-                page: DO
+            children: ye.filter((ee => Ve.has(ee))).map((Pe => (0, ve.jsx)(hP, {
+              sectionRef: je.sectionRef(Pe),
+              held: Pe === je.held,
+              heading: ye.length > 1 && (0, ve.jsx)(VP, {
+                page: Pe
               }),
-              children: (0, YO.jsx)(wD, {
-                page: DO,
-                manage: OO.manage,
-                leaderboard: OO.leaderboard,
-                focusRequest: OO.focusRequest,
-                onFocused: eO,
-                ruleRowsShown: "rules" === DO ? KO : 1 / 0
+              children: (0, ve.jsx)(dP, {
+                page: Pe,
+                manage: ee.manage,
+                leaderboard: ee.leaderboard,
+                focusRequest: ee.focusRequest,
+                onFocused: ke,
+                ruleRowsShown: "rules" === Pe ? Se : 1 / 0
               })
-            }, DO)))
+            }, Pe)))
           })]
         })
       })
     }
 
-    function KD(OO) {
-      return void 0 === (null === OO || void 0 === OO ? void 0 : OO.page) ? null : {
-        page: OO.page,
-        seq: OO.seq
+    function SP(ee) {
+      return void 0 === (null === ee || void 0 === ee ? void 0 : ee.page) ? null : {
+        page: ee.page,
+        seq: ee.seq
       }
     }
 
-    function UD(OO) {
+    function ZP(ee) {
       let {
-        leaderboard: DO
-      } = OO;
-      const MO = (0, kO.d)(),
-        aO = (0, uO.g)((0, HO.e)()),
-        QO = (0, IO.o)(),
-        [LO, gO] = (0, TO.useState)((() => KD(QO))),
-        [zO, EO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        null === QO && (0, SO.reportAnalyticsClick)({
+        leaderboard: Pe
+      } = ee;
+      const Ne = (0, le.b)(),
+        se = (0, te.i)((0, ye.c)()),
+        Qe = (0, Ye.o)(),
+        [xe, Re] = (0, Me.useState)((() => SP(Qe))),
+        [Le, me] = (0, Me.useState)(null);
+      return (0, Me.useEffect)((() => {
+        null === Qe && (0, qe.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, TO.useEffect)((() => {
-        null !== QO && (gO((OO => (null === OO || void 0 === OO ? void 0 : OO.seq) === QO.seq ? OO : KD(QO))), void 0 !== QO.focusName && "players" === QO.page ? EO({
-          name: QO.focusName,
-          seq: QO.seq
-        }) : (0, IO.k)(QO.seq))
-      }), [null === QO || void 0 === QO ? void 0 : QO.seq]), null === MO ? null : (0, YO.jsx)(ZD, {
-        pages: (0, uO.f)(MO.state, aO),
-        manage: MO,
-        leaderboard: DO,
-        focusRequest: zO,
-        onFocused: IO.k,
-        landing: LO
+      }), []), (0, Me.useEffect)((() => {
+        null !== Qe && (Re((ee => (null === ee || void 0 === ee ? void 0 : ee.seq) === Qe.seq ? ee : SP(Qe))), void 0 !== Qe.focusName && "players" === Qe.page ? me({
+          name: Qe.focusName,
+          seq: Qe.seq
+        }) : (0, Ye.k)(Qe.seq))
+      }), [null === Qe || void 0 === Qe ? void 0 : Qe.seq]), null === Ne ? null : (0, ve.jsx)(FP, {
+        pages: (0, te.h)(Ne.state, se),
+        manage: Ne,
+        leaderboard: Pe,
+        focusRequest: Le,
+        onFocused: Ye.k,
+        landing: xe
       })
     }
   },
-  41896: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      g: () => kO
+  41840: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe,
+      f: () => le
     });
-    var TO = MO(1960),
-      SO = MO(2627),
-      HO = MO(2601);
-    const IO = 1e4;
-    let uO = 0;
+    var Me = Ne(1993),
+      qe = Ne(2676),
+      ye = Ne(2640);
+    const Ye = 1e4;
+    let te = 0;
 
-    function kO(OO) {
-      const DO = ++uO;
-      return new Promise((MO => {
-        const uO = DO => {
-            kO(), clearTimeout(aO), !1 === (null === DO || void 0 === DO ? void 0 : DO.ok) && (0, TO.reportAnalyticsClick)({
+    function le(ee) {
+      const Pe = ++te;
+      return new Promise((Ne => {
+        const te = Pe => {
+            le(), clearTimeout(se), !1 === (null === Pe || void 0 === Pe ? void 0 : Pe.ok) && (0, Me.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: OO.type
-            }), MO(DO)
+              value: ee.type
+            }), Ne(Pe)
           },
-          kO = SO.c.subscribe("lobbyManage", (OO => {
-            const MO = function(OO, DO) {
-              var MO;
-              return null !== (MO = null === OO || void 0 === OO ? void 0 : OO.results.find((OO => OO.requestId === DO))) && void 0 !== MO ? MO : null
-            }(OO, DO);
-            null !== MO && uO(MO)
+          le = qe.b.subscribe("lobbyManage", (ee => {
+            const Ne = function(ee, Pe) {
+              var Ne;
+              return null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.results.find((ee => ee.requestId === Pe))) && void 0 !== Ne ? Ne : null
+            }(ee, Pe);
+            null !== Ne && te(Ne)
           })),
-          aO = setTimeout((() => {
-            uO(null)
-          }), IO);
-        HO.gameBridge.send("lobbyManage", {
-          ...OO,
-          requestId: DO
+          se = setTimeout((() => {
+            te(null)
+          }), Ye);
+        ye.gameBridge.send("lobbyManage", {
+          ...ee,
+          requestId: Pe
         })
       }))
     }
-    const aO = [{
+    const se = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class QO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO;
-        this.onChange = OO, this.sendAction = DO, this.pending = new Map, this.statuses = new Map
+    class Qe {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le;
+        this.onChange = ee, this.sendAction = Pe, this.pending = new Map, this.statuses = new Map
       }
-      send(OO, DO, MO) {
-        var TO;
-        return this.statuses.delete(DO), this.pending.set(DO, (null !== (TO = this.pending.get(DO)) && void 0 !== TO ? TO : 0) + 1), this.sendAction(OO).then((OO => {
-          var TO;
-          const SO = null !== OO && void 0 !== OO ? OO : {
+      send(ee, Pe, Ne) {
+        var Me;
+        return this.statuses.delete(Pe), this.pending.set(Pe, (null !== (Me = this.pending.get(Pe)) && void 0 !== Me ? Me : 0) + 1), this.sendAction(ee).then((ee => {
+          var Me;
+          const qe = null !== ee && void 0 !== ee ? ee : {
               requestId: -1,
               ok: !1,
-              message: aO
+              message: se
             },
-            HO = (null !== (TO = this.pending.get(DO)) && void 0 !== TO ? TO : 1) - 1;
-          HO > 0 ? this.pending.set(DO, HO) : this.pending.delete(DO);
-          const IO = !SO.ok || SO.message.length > 0 ? SO.message : null === MO ? null : [MO];
-          return null !== IO && this.statuses.set(DO, {
-            ok: SO.ok,
-            text: IO,
+            ye = (null !== (Me = this.pending.get(Pe)) && void 0 !== Me ? Me : 1) - 1;
+          ye > 0 ? this.pending.set(Pe, ye) : this.pending.delete(Pe);
+          const Ye = !qe.ok || qe.message.length > 0 ? qe.message : null === Ne ? null : [Ne];
+          return null !== Ye && this.statuses.set(Pe, {
+            ok: qe.ok,
+            text: Ye,
             until: Date.now() + 4e3
-          }), this.onChange(), SO
+          }), this.onChange(), qe
         }))
       }
-      show(OO, DO) {
-        this.statuses.set(OO, {
-          ...DO,
+      show(ee, Pe) {
+        this.statuses.set(ee, {
+          ...Pe,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(OO) {
-        for (const [DO, MO] of this.statuses) MO.until <= OO && this.statuses.delete(DO)
+      expire(ee) {
+        for (const [Pe, Ne] of this.statuses) Ne.until <= ee && this.statuses.delete(Pe)
       }
       nextDeadline() {
-        let OO = null;
-        for (const MO of this.statuses.values()) {
-          var DO;
-          OO = Math.min(null !== (DO = OO) && void 0 !== DO ? DO : 1 / 0, MO.until)
+        let ee = null;
+        for (const Ne of this.statuses.values()) {
+          var Pe;
+          ee = Math.min(null !== (Pe = ee) && void 0 !== Pe ? Pe : 1 / 0, Ne.until)
         }
-        return OO
+        return ee
       }
-      statusOf(OO, DO) {
-        const MO = this.statuses.get(OO);
-        return !MO || MO.until <= DO ? null : {
-          ok: MO.ok,
-          text: MO.text
+      statusOf(ee, Pe) {
+        const Ne = this.statuses.get(ee);
+        return !Ne || Ne.until <= Pe ? null : {
+          ok: Ne.ok,
+          text: Ne.text
         }
       }
-      isPending(OO) {
-        return this.pending.has(OO)
+      isPending(ee) {
+        return this.pending.has(ee)
       }
     }
   },
-  41904: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      g: () => LO,
-      h: () => QO,
-      i: () => aO,
-      l: () => IO,
-      m: () => TO,
-      n: () => HO
+  41849: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te,
+      g: () => xe,
+      k: () => Qe,
+      m: () => se,
+      p: () => Ye,
+      q: () => Me,
+      s: () => ye
     });
-    const TO = 2;
+    const Me = 2;
 
-    function SO(OO, DO, MO) {
-      const TO = OO.filter((OO => OO.name !== DO)),
-        SO = TO.filter((OO => "none" === OO.role)).sort(((OO, DO) => DO.at - OO.at)),
-        HO = TO.filter((OO => "none" !== OO.role)).sort(((OO, DO) => MO.indexOf(OO.role) - MO.indexOf(DO.role) || DO.at - OO.at));
-      return [...OO.some((OO => OO.name === DO)) && null !== DO ? [DO] : [], ...[...SO, ...HO].map((OO => OO.name))]
+    function qe(ee, Pe, Ne) {
+      const Me = ee.filter((ee => ee.name !== Pe)),
+        qe = Me.filter((ee => "none" === ee.role)).sort(((ee, Pe) => Pe.at - ee.at)),
+        ye = Me.filter((ee => "none" !== ee.role)).sort(((ee, Pe) => Ne.indexOf(ee.role) - Ne.indexOf(Pe.role) || Pe.at - ee.at));
+      return [...ee.some((ee => ee.name === Pe)) && null !== Pe ? [Pe] : [], ...[...qe, ...ye].map((ee => ee.name))]
     }
 
-    function HO(OO, DO) {
-      const MO = OO.banned.map((OO => OO.name)),
-        TO = new Set(MO);
+    function ye(ee, Pe) {
+      const Ne = ee.banned.map((ee => ee.name)),
+        Me = new Set(Ne);
       return {
-        here: SO(OO.here, DO, OO.roles.map((OO => OO.role))),
-        away: OO.away.filter((OO => !TO.has(OO.name))).map((OO => OO.name)),
-        banned: MO
+        here: qe(ee.here, Pe, ee.roles.map((ee => ee.role))),
+        away: ee.away.filter((ee => !Me.has(ee.name))).map((ee => ee.name)),
+        banned: Ne
       }
     }
 
-    function IO(OO, DO, MO) {
-      const TO = new Set([...OO.here, ...OO.away, ...OO.banned]),
-        SO = HO(DO, MO),
-        IO = DO => {
-          const MO = SO[DO].filter((OO => !TO.has(OO)));
-          for (const OO of MO) TO.add(OO);
-          return [...OO[DO], ...MO]
+    function Ye(ee, Pe, Ne) {
+      const Me = new Set([...ee.here, ...ee.away, ...ee.banned]),
+        qe = ye(Pe, Ne),
+        Ye = Pe => {
+          const Ne = qe[Pe].filter((ee => !Me.has(ee)));
+          for (const ee of Ne) Me.add(ee);
+          return [...ee[Pe], ...Ne]
         };
       return {
-        here: IO("here"),
-        away: IO("away"),
-        banned: IO("banned")
+        here: Ye("here"),
+        away: Ye("away"),
+        banned: Ye("banned")
       }
     }
 
-    function uO(OO, DO) {
-      const MO = OO.here.find((OO => OO.name === DO));
-      if (MO) return {
+    function te(ee, Pe) {
+      const Ne = ee.here.find((ee => ee.name === Pe));
+      if (Ne) return {
         section: "here",
-        player: MO
+        player: Ne
       };
-      const TO = OO.banned.find((OO => OO.name === DO));
-      if (TO) return {
+      const Me = ee.banned.find((ee => ee.name === Pe));
+      if (Me) return {
         section: "banned",
-        bannedAt: TO.at
+        bannedAt: Me.at
       };
-      const SO = OO.away.find((OO => OO.name === DO));
-      return SO ? {
+      const qe = ee.away.find((ee => ee.name === Pe));
+      return qe ? {
         section: "away",
-        player: SO
+        player: qe
       } : {
         section: "gone"
       }
     }
-    const kO = {
+    const le = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1637,369 +1637,369 @@ export const modules = {
       unban: !1
     };
 
-    function aO(OO) {
-      const DO = OO.can.roles.filter((DO => "none" !== DO || "none" !== OO.role));
-      return DO.some((DO => DO !== OO.role)) ? DO : []
+    function se(ee) {
+      const Pe = ee.can.roles.filter((Pe => "none" !== Pe || "none" !== ee.role));
+      return Pe.some((Pe => Pe !== ee.role)) ? Pe : []
     }
 
-    function QO(OO, DO) {
-      if ("banned" === OO.section) return {
-        ...kO,
+    function Qe(ee, Pe) {
+      if ("banned" === ee.section) return {
+        ...le,
         unban: !0
       };
-      if ("gone" === OO.section) return kO;
+      if ("gone" === ee.section) return le;
       const {
-        player: MO
-      } = OO, TO = "here" === OO.section, SO = aO(MO), HO = TO && DO && null !== MO.gamemode && MO.can.gamemode;
+        player: Ne
+      } = ee, Me = "here" === ee.section, qe = se(Ne), ye = Me && Pe && null !== Ne.gamemode && Ne.can.gamemode;
       return {
-        gamemode: HO,
-        roles: SO,
-        fixedRole: 0 !== SO.length || "none" === MO.role && !HO ? null : MO.role,
-        kick: TO && MO.can.kick,
-        ban: MO.can.ban,
+        gamemode: ye,
+        roles: qe,
+        fixedRole: 0 !== qe.length || "none" === Ne.role && !ye ? null : Ne.role,
+        kick: Me && Ne.can.kick,
+        ban: Ne.can.ban,
         unban: !1
       }
     }
 
-    function LO(OO, DO) {
-      return OO.here.filter((OO => OO.name !== DO && "none" === OO.role && OO.can.kick)).length
+    function xe(ee, Pe) {
+      return ee.here.filter((ee => ee.name !== Pe && "none" === ee.role && ee.can.kick)).length
     }
   },
-  42268: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      h: () => uO
+  42223: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      e: () => te
     });
-    var TO = MO(63),
-      SO = MO(4238),
-      HO = MO(41896);
+    var Me = Ne(64),
+      qe = Ne(4262),
+      ye = Ne(41840);
 
-    function IO() {
-      const OO = (0, SO.i)("lobbyManage"),
-        [DO, MO] = (0, TO.useReducer)((OO => OO + 1), 0),
-        [IO] = (0, TO.useState)((() => new HO.e(MO)));
-      return (0, TO.useEffect)((() => {
-        const OO = IO.nextDeadline();
-        if (null === OO) return;
-        const DO = setTimeout((() => {
-          IO.expire(Date.now()), MO()
-        }), Math.max(0, OO - Date.now()));
+    function Ye() {
+      const ee = (0, qe.j)("lobbyManage"),
+        [Pe, Ne] = (0, Me.useReducer)((ee => ee + 1), 0),
+        [Ye] = (0, Me.useState)((() => new ye.c(Ne)));
+      return (0, Me.useEffect)((() => {
+        const ee = Ye.nextDeadline();
+        if (null === ee) return;
+        const Pe = setTimeout((() => {
+          Ye.expire(Date.now()), Ne()
+        }), Math.max(0, ee - Date.now()));
         return () => {
-          clearTimeout(DO)
+          clearTimeout(Pe)
         }
-      })), (0, TO.useMemo)((() => null === OO ? null : {
-        state: OO,
-        send: (OO, DO, TO) => {
-          const SO = IO.send(OO, DO, null !== TO && void 0 !== TO ? TO : null);
-          return MO(), SO
+      })), (0, Me.useMemo)((() => null === ee ? null : {
+        state: ee,
+        send: (ee, Pe, Me) => {
+          const qe = Ye.send(ee, Pe, null !== Me && void 0 !== Me ? Me : null);
+          return Ne(), qe
         },
-        statusOf: OO => IO.statusOf(OO, Date.now()),
-        showStatus: (OO, DO) => {
-          IO.show(OO, DO)
+        statusOf: ee => Ye.statusOf(ee, Date.now()),
+        showStatus: (ee, Pe) => {
+          Ye.show(ee, Pe)
         },
-        isPending: OO => IO.isPending(OO)
-      }), [OO, DO, IO])
+        isPending: ee => Ye.isPending(ee)
+      }), [ee, Pe, Ye])
     }
 
-    function uO() {
-      const [OO, DO] = (0, TO.useState)(new Map);
+    function te() {
+      const [ee, Pe] = (0, Me.useState)(new Map);
       return {
-        get: DO => OO.get(DO),
-        hold: (0, TO.useCallback)(((OO, MO, TO) => {
-          DO((DO => new Map(DO).set(OO, MO))), TO.then((() => {
-            DO((DO => {
-              const MO = new Map(DO);
-              return MO.delete(OO), MO
+        get: Pe => ee.get(Pe),
+        hold: (0, Me.useCallback)(((ee, Ne, Me) => {
+          Pe((Pe => new Map(Pe).set(ee, Ne))), Me.then((() => {
+            Pe((Pe => {
+              const Ne = new Map(Pe);
+              return Ne.delete(ee), Ne
             }))
           }))
         }), [])
       }
     }
   },
-  44632: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  44522: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe
     });
-    var TO = MO(63);
+    var Me = Ne(64);
 
-    function SO(OO) {
+    function qe(ee) {
       let {
-        pages: DO,
-        bodyRef: MO,
-        innerRef: SO,
-        tabsRef: HO,
-        mountedCount: IO,
-        lastMounted: uO,
-        placeFocused: kO
-      } = OO;
-      const aO = (0, TO.useRef)(new Map),
-        [QO, LO] = (0, TO.useState)(null),
-        gO = (0, TO.useRef)(QO),
-        zO = (0, TO.useRef)(0),
-        [EO, PO] = (0, TO.useState)(DO[0]),
-        xO = null !== QO && void 0 !== QO ? QO : DO.includes(EO) ? EO : DO[0],
-        XO = (0, TO.useRef)(kO);
-      XO.current = kO;
-      const pO = OO => {
-          gO.current = OO, LO(OO)
+        pages: Pe,
+        bodyRef: Ne,
+        innerRef: qe,
+        tabsRef: ye,
+        mountedCount: Ye,
+        lastMounted: te,
+        placeFocused: le
+      } = ee;
+      const se = (0, Me.useRef)(new Map),
+        [Qe, xe] = (0, Me.useState)(null),
+        Re = (0, Me.useRef)(Qe),
+        Le = (0, Me.useRef)(0),
+        [me, he] = (0, Me.useState)(Pe[0]),
+        ue = null !== Qe && void 0 !== Qe ? Qe : Pe.includes(me) ? me : Pe[0],
+        He = (0, Me.useRef)(le);
+      He.current = le;
+      const Xe = ee => {
+          Re.current = ee, xe(ee)
         },
-        wO = OO => {
-          var DO;
-          const TO = MO.current,
-            SO = aO.current.get(OO);
-          void 0 !== SO && (!0 !== (null === (DO = XO.current) || void 0 === DO ? void 0 : DO.call(XO, SO)) && (null === SO.previousElementSibling ? TO.scrollTop = 0 : SO.scrollIntoView({
+        de = ee => {
+          var Pe;
+          const Me = Ne.current,
+            qe = se.current.get(ee);
+          void 0 !== qe && (!0 !== (null === (Pe = He.current) || void 0 === Pe ? void 0 : Pe.call(He, qe)) && (null === qe.previousElementSibling ? Me.scrollTop = 0 : qe.scrollIntoView({
             block: "start"
-          })), zO.current = TO.scrollTop)
+          })), Le.current = Me.scrollTop)
         },
-        CO = () => {
-          null !== gO.current && wO(gO.current)
+        Ve = () => {
+          null !== Re.current && de(Re.current)
         },
-        ZO = () => {
-          const OO = MO.current,
-            TO = OO.getBoundingClientRect().top,
-            SO = DO.map((OO => {
-              var DO, MO;
-              return (null !== (DO = null === (MO = aO.current.get(OO)) || void 0 === MO ? void 0 : MO.getBoundingClientRect().top) && void 0 !== DO ? DO : 1 / 0) - TO
+        Fe = () => {
+          const ee = Ne.current,
+            Me = ee.getBoundingClientRect().top,
+            qe = Pe.map((ee => {
+              var Pe, Ne;
+              return (null !== (Pe = null === (Ne = se.current.get(ee)) || void 0 === Ne ? void 0 : Ne.getBoundingClientRect().top) && void 0 !== Pe ? Pe : 1 / 0) - Me
             })),
-            HO = null === uO && OO.scrollTop + OO.clientHeight >= OO.scrollHeight - 1;
-          PO(DO[function(OO, DO) {
-            if (DO) return OO.length - 1;
-            const MO = OO.findLastIndex((OO => OO <= 1));
-            return Math.max(0, MO)
-          }(SO, HO)])
+            ye = null === te && ee.scrollTop + ee.clientHeight >= ee.scrollHeight - 1;
+          he(Pe[function(ee, Pe) {
+            if (Pe) return ee.length - 1;
+            const Ne = ee.findLastIndex((ee => ee <= 1));
+            return Math.max(0, Ne)
+          }(qe, ye)])
         },
-        KO = () => {
-          null !== gO.current && (pO(null), ZO())
+        Se = () => {
+          null !== Re.current && (Xe(null), Fe())
         };
-      (0, TO.useLayoutEffect)((() => {
-        null === gO.current || DO.includes(gO.current) || KO()
-      })), (0, TO.useLayoutEffect)((() => {
-        const OO = gO.current;
-        null !== OO && (null === uO || DO.indexOf(uO) < DO.indexOf(OO)) && wO(OO)
-      }), [IO]), (0, TO.useEffect)((() => {
-        const OO = new ResizeObserver(CO);
-        return OO.observe(MO.current), OO.observe(SO.current), () => {
-          OO.disconnect()
+      (0, Me.useLayoutEffect)((() => {
+        null === Re.current || Pe.includes(Re.current) || Se()
+      })), (0, Me.useLayoutEffect)((() => {
+        const ee = Re.current;
+        null !== ee && (null === te || Pe.indexOf(te) < Pe.indexOf(ee)) && de(ee)
+      }), [Ye]), (0, Me.useEffect)((() => {
+        const ee = new ResizeObserver(Ve);
+        return ee.observe(Ne.current), ee.observe(qe.current), () => {
+          ee.disconnect()
         }
       }), []);
-      const UO = (0, TO.useRef)(new Map);
+      const Ze = (0, Me.useRef)(new Map);
       return {
-        lit: xO,
-        held: QO,
-        jumpTo: OO => {
-          pO(OO), wO(OO)
+        lit: ue,
+        held: Qe,
+        jumpTo: ee => {
+          Xe(ee), de(ee)
         },
-        placeHeld: CO,
-        sectionRef: OO => {
-          let DO = UO.current.get(OO);
-          return void 0 === DO && (DO = DO => {
-            DO ? aO.current.set(OO, DO) : aO.current.delete(OO)
-          }, UO.current.set(OO, DO)), DO
+        placeHeld: Ve,
+        sectionRef: ee => {
+          let Pe = Ze.current.get(ee);
+          return void 0 === Pe && (Pe = Pe => {
+            Pe ? se.current.set(ee, Pe) : se.current.delete(ee)
+          }, Ze.current.set(ee, Pe)), Pe
         },
         scrollerProps: {
           onScroll: () => {
-            null === gO.current ? ZO() : Math.abs(MO.current.scrollTop - zO.current) > 1 && KO()
+            null === Re.current ? Fe() : Math.abs(Ne.current.scrollTop - Le.current) > 1 && Se()
           },
-          onClick: OO => {
-            var DO;
-            null !== (DO = HO.current) && void 0 !== DO && DO.contains(OO.target) || KO()
+          onClick: ee => {
+            var Pe;
+            null !== (Pe = ye.current) && void 0 !== Pe && Pe.contains(ee.target) || Se()
           },
-          onFocus: OO => {
-            var DO;
-            const MO = null === gO.current ? null : aO.current.get(gO.current);
-            !MO || MO.contains(OO.target) || null !== (DO = HO.current) && void 0 !== DO && DO.contains(OO.target) || KO()
+          onFocus: ee => {
+            var Pe;
+            const Ne = null === Re.current ? null : se.current.get(Re.current);
+            !Ne || Ne.contains(ee.target) || null !== (Pe = ye.current) && void 0 !== Pe && Pe.contains(ee.target) || Se()
           }
         }
       }
     }
   },
-  42173: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => LO
+  42106: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(2236),
-      uO = MO(1940),
-      kO = MO(1951),
-      aO = MO(1844),
-      QO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(2327),
+      te = Ne(1974),
+      le = Ne(1982),
+      se = Ne(1874),
+      Qe = Ne(1411);
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        label: DO,
-        icon: MO,
-        placeholder: SO,
-        onSubmit: LO
-      } = OO;
-      const gO = (0, TO.useRef)(null),
-        [zO, EO] = (0, TO.useState)(""),
-        [PO, xO] = (0, TO.useState)("Enter"),
-        [XO, pO] = (0, TO.useState)(null);
-      (0, TO.useEffect)((() => {
-        if ("Success" !== PO && "Error" !== PO) return;
-        const OO = setTimeout((() => {
-          "Success" === PO && gO.current && (gO.current.value = "", EO("")), xO("Enter")
-        }), "Success" === PO ? 1e3 : 4e3);
+        label: Pe,
+        icon: Ne,
+        placeholder: qe,
+        onSubmit: xe
+      } = ee;
+      const Re = (0, Me.useRef)(null),
+        [Le, me] = (0, Me.useState)(""),
+        [he, ue] = (0, Me.useState)("Enter"),
+        [He, Xe] = (0, Me.useState)(null);
+      (0, Me.useEffect)((() => {
+        if ("Success" !== he && "Error" !== he) return;
+        const ee = setTimeout((() => {
+          "Success" === he && Re.current && (Re.current.value = "", me("")), ue("Enter")
+        }), "Success" === he ? 1e3 : 4e3);
         return () => {
-          clearTimeout(OO)
+          clearTimeout(ee)
         }
-      }), [PO]);
-      const wO = () => {
-        const OO = zO.trim();
-        "" !== OO && "Enter" === PO && (xO("Loading"), LO(OO).then((OO => {
-          gO.current && ("error" in OO ? null === OO.error ? xO("Enter") : (pO(OO.error), xO("Error")) : xO("Success"))
+      }), [he]);
+      const de = () => {
+        const ee = Le.trim();
+        "" !== ee && "Enter" === he && (ue("Loading"), xe(ee).then((ee => {
+          Re.current && ("error" in ee ? null === ee.error ? ue("Enter") : (Xe(ee.error), ue("Error")) : ue("Success"))
         })))
       };
-      return (0, QO.jsxs)("div", {
+      return (0, Qe.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: OO => {
-          OO.target === gO.current && "Escape" !== OO.key && OO.stopPropagation()
+        onKeyDown: ee => {
+          ee.target === Re.current && "Escape" !== ee.key && ee.stopPropagation()
         },
-        children: [(0, QO.jsxs)("div", {
-          className: HO()("AddFriendBodyOverlay", `AddFriendBodyOverlay${PO}`),
-          children: ["Loading" === PO && (0, QO.jsx)(kO.c, {}), "Success" === PO && (0, QO.jsx)(aO.b, {
+        children: [(0, Qe.jsxs)("div", {
+          className: ye()("AddFriendBodyOverlay", `AddFriendBodyOverlay${he}`),
+          children: ["Loading" === he && (0, Qe.jsx)(le.b, {}), "Success" === he && (0, Qe.jsx)(se.b, {
             name: "check"
-          }), "Error" === PO && XO]
-        }), (0, QO.jsxs)("div", {
+          }), "Error" === he && He]
+        }), (0, Qe.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, QO.jsx)(IO.b, {
+          children: [(0, Qe.jsx)(Ye.b, {
             className: "PlayerSearchInput",
-            domRef: gO,
+            domRef: Re,
             maxLength: 32,
-            placeholderText: SO,
-            ariaLabel: SO,
+            placeholderText: qe,
+            ariaLabel: qe,
             stopPropagation: !1,
-            onValueChange: OO => {
-              EO(OO)
+            onValueChange: ee => {
+              me(ee)
             },
-            onEnter: wO
-          }), (0, QO.jsxs)(uO.f, {
+            onEnter: de
+          }), (0, Qe.jsxs)(te.e, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== PO || "" === zO.trim(),
-            onClick: wO,
-            children: [(0, QO.jsx)(aO.b, {
-              name: MO
-            }), " ", DO]
+            disabled: "Enter" !== he || "" === Le.trim(),
+            onClick: de,
+            children: [(0, Qe.jsx)(se.b, {
+              name: Ne
+            }), " ", Pe]
           })]
         })]
       })
     }
   },
-  42152: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO
+  42086: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1489),
-      uO = MO(1844),
-      kO = MO(1386);
-    const aO = {
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(1535),
+      te = Ne(1874),
+      le = Ne(1411);
+    const se = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      QO = ["unlisted", "public", "whitelist", "private"];
+      Qe = ["unlisted", "public", "whitelist", "private"];
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        visibility: DO,
-        onPick: MO
-      } = OO;
+        visibility: Pe,
+        onPick: Ne
+      } = ee;
       const {
-        t: SO
-      } = (0, IO.E)(), LO = (0, TO.useRef)([]);
-      return (0, kO.jsx)("div", {
+        t: qe
+      } = (0, Ye.D)(), xe = (0, Me.useRef)([]);
+      return (0, le.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": SO("worldSocial:whoCanJoin"),
-        children: QO.map(((OO, TO) => {
-          const IO = OO === DO;
-          return (0, kO.jsxs)("button", {
-            ref: OO => {
-              LO.current[TO] = OO
+        "aria-label": qe("worldSocial:whoCanJoin"),
+        children: Qe.map(((ee, Me) => {
+          const Ye = ee === Pe;
+          return (0, le.jsxs)("button", {
+            ref: ee => {
+              xe.current[Me] = ee
             },
             type: "button",
-            className: HO()("WorldSocialTile", {
-              WorldSocialTileSelected: IO
+            className: ye()("WorldSocialTile", {
+              WorldSocialTileSelected: Ye
             }),
-            "aria-pressed": IO,
-            tabIndex: IO ? 0 : -1,
-            onKeyDown: OO => {
-              ((OO, DO) => {
-                const MO = "ArrowRight" === OO.key || "ArrowDown" === OO.key ? 1 : "ArrowLeft" === OO.key || "ArrowUp" === OO.key ? -1 : 0;
-                var TO;
-                0 !== MO && (OO.preventDefault(), null === (TO = LO.current[(DO + MO + QO.length) % QO.length]) || void 0 === TO || TO.focus())
-              })(OO, TO)
+            "aria-pressed": Ye,
+            tabIndex: Ye ? 0 : -1,
+            onKeyDown: ee => {
+              ((ee, Pe) => {
+                const Ne = "ArrowRight" === ee.key || "ArrowDown" === ee.key ? 1 : "ArrowLeft" === ee.key || "ArrowUp" === ee.key ? -1 : 0;
+                var Me;
+                0 !== Ne && (ee.preventDefault(), null === (Me = xe.current[(Pe + Ne + Qe.length) % Qe.length]) || void 0 === Me || Me.focus())
+              })(ee, Me)
             },
             onClick: () => {
-              MO(OO)
+              Ne(ee)
             },
-            children: [(0, kO.jsx)("span", {
+            children: [(0, le.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, kO.jsx)(uO.b, {
-                name: aO[OO]
+              children: (0, le.jsx)(te.b, {
+                name: se[ee]
               })
-            }), (0, kO.jsxs)("span", {
+            }), (0, le.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, kO.jsx)("span", {
+              children: [(0, le.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: SO(`worldSocial:${OO}`)
-              }), (0, kO.jsx)("span", {
+                children: qe(`worldSocial:${ee}`)
+              }), (0, le.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: SO(`worldSocial:${OO}Description`)
+                children: qe(`worldSocial:${ee}Description`)
               })]
             })]
-          }, OO)
+          }, ee)
         }))
       })
     }
   },
-  42169: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO
+  42104: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te
     });
-    var TO = MO(1489),
-      SO = MO(5299),
-      HO = MO(6797),
-      IO = MO(1386);
+    var Me = Ne(1535),
+      qe = Ne(5388),
+      ye = Ne(6840),
+      Ye = Ne(1411);
 
-    function uO(OO) {
+    function te(ee) {
       let {
-        fL: DO,
-        children: MO,
-        ...uO
-      } = OO;
+        tR: Pe,
+        children: Ne,
+        ...te
+      } = ee;
       const {
-        t: kO
-      } = (0, TO.E)();
-      return (0, IO.jsx)("div", {
+        t: le
+      } = (0, Me.D)();
+      return (0, Ye.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          DO.onChange(!DO.on)
+          Pe.onChange(!Pe.on)
         },
-        children: (0, IO.jsx)(SO.i, {
-          ...uO,
+        children: (0, Ye.jsx)(qe.i, {
+          ...te,
           opensProfileCard: !1,
-          children: (0, IO.jsxs)("div", {
+          children: (0, Ye.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: OO => {
-              OO.stopPropagation()
+            onClick: ee => {
+              ee.stopPropagation()
             },
-            children: [MO, (0, IO.jsx)("label", {
+            children: [Ne, (0, Ye.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, IO.jsx)(HO.c, {
-                checked: DO.on,
+              children: (0, Ye.jsx)(ye.e, {
+                checked: Pe.on,
                 disabled: !1,
-                ariaLabel: kO("worldSocial:letJoin", {
-                  playerName: uO.playerSocialPreview.name
+                ariaLabel: le("worldSocial:letJoin", {
+                  playerName: te.playerSocialPreview.name
                 }),
-                onChange: OO => {
-                  DO.onChange(OO.target.checked)
+                onChange: ee => {
+                  Pe.onChange(ee.target.checked)
                 }
               })
             })]
@@ -2008,385 +2008,385 @@ export const modules = {
       })
     }
   },
-  42147: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO
+  42084: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ue
     });
-    var TO = MO(63),
-      SO = MO(1489),
-      HO = MO(2160),
-      IO = MO(96),
-      uO = MO(13),
-      kO = MO(1960),
-      aO = MO(5342),
-      QO = MO(6701),
-      LO = MO(38822),
-      gO = MO(1940),
-      zO = MO(1844),
-      EO = MO(1564),
-      PO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1535),
+      ye = Ne(2225),
+      Ye = Ne(99),
+      te = Ne(23),
+      le = Ne(1993),
+      se = Ne(5437),
+      Qe = Ne(6760),
+      xe = Ne(38777),
+      Re = Ne(1974),
+      Le = Ne(1874),
+      me = Ne(1623),
+      he = Ne(1411);
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        worldCode: DO,
-        message: MO,
-        discordInvite: xO
-      } = OO;
+        worldCode: Pe,
+        message: Ne,
+        discordInvite: ue
+      } = ee;
       const {
-        t: XO
-      } = (0, SO.E)(), {
-        isTouchScreen: pO
-      } = (0, uO.n)(["isTouchScreen"]), wO = IO.featureFlags.canUseInviteLinks, CO = (0, LO.i)(wO && null === MO), [ZO, KO] = (0, aO.k)(), UO = (0, TO.useRef)(null);
-      if (null !== MO) return (0, PO.jsxs)("div", {
+        t: He
+      } = (0, qe.D)(), {
+        isTouchScreen: Xe
+      } = (0, te.m)(["isTouchScreen"]), de = Ye.featureFlags.canUseInviteLinks || (0, se.b)(), Ve = (0, xe.i)(de && null === Ne), [Fe, Se] = (0, se.k)(), Ze = (0, Me.useRef)(null);
+      if (null !== Ne) return (0, he.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, PO.jsx)(zO.b, {
+        children: [(0, he.jsx)(Le.b, {
           name: "lock"
-        }), (0, PO.jsx)("span", {
-          children: MO
+        }), (0, he.jsx)("span", {
+          children: Ne
         })]
       });
-      const sO = wO ? CO : DO,
-        AO = pO && wO && (0, aO.e)();
-      return (0, PO.jsxs)("div", {
+      const je = de ? Ve : Pe,
+        Ke = Xe && de && (0, se.f)();
+      return (0, he.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!wO && (0, PO.jsx)("span", {
+        children: [!de && (0, he.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: XO("worldSocial:worldCode")
-        }), (0, PO.jsx)(EO.b, {
+          children: He("worldSocial:worldCode")
+        }), (0, he.jsx)(me.e, {
           as: "input",
           level: 2,
           surface: "input",
-          ref: UO,
+          ref: Ze,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== sO && void 0 !== sO ? sO : "",
-          "aria-label": XO(wO ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: OO => {
-            OO.currentTarget.select()
+          value: null !== je && void 0 !== je ? je : "",
+          "aria-label": He(de ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: ee => {
+            ee.currentTarget.select()
           }
-        }), (0, PO.jsxs)(gO.f, {
+        }), (0, he.jsxs)(Re.e, {
           className: "WorldSocialCopy",
-          disabled: null === sO,
+          disabled: null === je,
           onClick: () => {
-            null !== sO && (0, aO.i)(sO, {
-              useShareSheet: AO,
-              onOutcome: OO => {
-                if ((0, kO.reportAnalyticsClick)({
+            null !== je && (0, se.h)(je, {
+              useShareSheet: Ke,
+              onOutcome: ee => {
+                if ((0, le.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== OO || wO ? OO : "code"
-                  }), "copied" === OO) KO();
-                else if ("failed" === OO) {
-                  var DO;
-                  null === (DO = UO.current) || void 0 === DO || DO.focus(), HO.g.showMessage({
+                    value: "copied" !== ee || de ? ee : "code"
+                  }), "copied" === ee) Se();
+                else if ("failed" === ee) {
+                  var Pe;
+                  null === (Pe = Ze.current) || void 0 === Pe || Pe.focus(), ye.g.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, PO.jsx)(zO.b, {
-            name: ZO ? "check" : AO ? "up-from-bracket" : "copy"
-          }), " ", XO(ZO ? "general:copied" : AO ? "worldSocial:share" : "general:copy")]
-        }), xO && (0, PO.jsxs)(gO.f, {
+          children: [(0, he.jsx)(Le.b, {
+            name: Fe ? "check" : Ke ? "up-from-bracket" : "copy"
+          }), " ", He(Fe ? "general:copied" : Ke ? "worldSocial:share" : "general:copy")]
+        }), ue && (0, he.jsxs)(Re.e, {
           className: "WorldSocialCopy",
-          onClick: QO.openDiscordInvite,
-          children: [(0, PO.jsx)(zO.b, {
+          onClick: Qe.openDiscordInvite,
+          children: [(0, he.jsx)(Le.b, {
             name: "user-plus"
-          }), " ", XO("general:invite")]
+          }), " ", He("general:invite")]
         })]
       })
     }
   },
-  42160: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => zO,
-      f: () => gO,
-      i: () => LO
+  42095: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Le,
+      e: () => Re,
+      i: () => xe
     });
-    var TO = MO(654),
-      SO = MO(1489),
-      HO = MO(2153),
-      IO = MO(5299),
-      uO = MO(4848),
-      kO = MO(1940),
-      aO = MO(42169),
-      QO = MO(1386);
+    var Me = Ne(738),
+      qe = Ne(1535),
+      ye = Ne(2212),
+      Ye = Ne(5388),
+      te = Ne(4928),
+      le = Ne(1974),
+      se = Ne(42104),
+      Qe = Ne(1411);
 
-    function LO(OO, DO) {
-      var MO;
+    function xe(ee, Pe) {
+      var Ne;
       return {
         isError: !1,
-        name: OO,
+        name: ee,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== DO && void 0 !== DO ? DO : {},
-        nameColour: null !== (MO = null === DO || void 0 === DO ? void 0 : DO.nameColour) && void 0 !== MO ? MO : TO.c,
+        cosmetics: null !== Pe && void 0 !== Pe ? Pe : {},
+        nameColour: null !== (Ne = null === Pe || void 0 === Pe ? void 0 : Pe.nameColour) && void 0 !== Ne ? Ne : Me.c,
         location: {
           status: "offline"
         }
       }
     }
 
-    function gO(OO) {
+    function Re(ee) {
       let {
-        player: DO,
-        isFriend: MO = !1,
-        status: TO,
-        showLocation: kO = void 0 === TO,
-        fL: LO,
-        onSendFriendRequest: gO,
-        actions: zO,
-        zIndex: EO
-      } = OO;
+        player: Pe,
+        isFriend: Ne = !1,
+        status: Me,
+        showLocation: le = void 0 === Me,
+        tR: xe,
+        onSendFriendRequest: Re,
+        actions: Le,
+        zIndex: me
+      } = ee;
       const {
-        t: PO
-      } = (0, SO.E)();
-      let xO = TO;
-      null !== LO && void 0 !== LO && LO.on && (xO = (0, QO.jsxs)(QO.Fragment, {
-        children: [null !== TO && void 0 !== TO ? TO : (0, QO.jsx)(uO.d, {
-          socialPreview: DO
-        }), (0, QO.jsxs)("span", {
+        t: he
+      } = (0, qe.D)();
+      let ue = Me;
+      null !== xe && void 0 !== xe && xe.on && (ue = (0, Qe.jsxs)(Qe.Fragment, {
+        children: [null !== Me && void 0 !== Me ? Me : (0, Qe.jsx)(te.b, {
+          socialPreview: Pe
+        }), (0, Qe.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", PO("worldSocial:canJoin")]
+          children: [" \xb7 ", he("worldSocial:canJoin")]
         })]
       }));
-      const XO = {
-        playerSocialPreview: DO,
-        isFriend: MO,
+      const He = {
+        playerSocialPreview: Pe,
+        isFriend: Ne,
         hideFriendBadge: !0,
-        onFriendRemoved: MO ? OO => {
-          HO.b.removeFriendFromState(OO)
+        onFriendRemoved: Ne ? ee => {
+          ye.d.removeFriendFromState(ee)
         } : void 0,
-        status: xO,
-        showLocation: kO,
-        onSendFriendRequest: gO,
-        zIndex: EO
+        status: ue,
+        showLocation: le,
+        onSendFriendRequest: Re,
+        zIndex: me
       };
-      return LO ? (0, QO.jsx)(aO.e, {
-        ...XO,
-        fL: LO,
-        children: zO
-      }) : (0, QO.jsx)(IO.i, {
-        ...XO,
+      return xe ? (0, Qe.jsx)(se.b, {
+        ...He,
+        tR: xe,
+        children: Le
+      }) : (0, Qe.jsx)(Ye.i, {
+        ...He,
         opensProfileCard: !1,
-        children: zO || void 0
+        children: Le || void 0
       })
     }
 
-    function zO(OO) {
+    function Le(ee) {
       let {
-        row: DO,
-        fL: MO,
-        canInvite: TO,
-        invited: HO,
-        onInvite: IO,
-        zIndex: uO
-      } = OO;
+        row: Pe,
+        tR: Ne,
+        canInvite: Me,
+        invited: ye,
+        onInvite: Ye,
+        zIndex: te
+      } = ee;
       const {
-        t: aO
-      } = (0, SO.E)(), LO = "online" === DO.place ? kO.f : kO.i;
-      return (0, QO.jsx)(gO, {
-        player: DO.friend,
+        t: se
+      } = (0, qe.D)(), xe = "online" === Pe.place ? le.e : le.i;
+      return (0, Qe.jsx)(Re, {
+        player: Pe.friend,
         isFriend: !0,
-        status: "here" === DO.place ? aO("worldSocial:inThisWorld") : void 0,
+        status: "here" === Pe.place ? se("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        fL: MO,
-        zIndex: uO,
-        actions: TO && (0, QO.jsx)(LO, {
+        tR: Ne,
+        zIndex: te,
+        actions: Me && (0, Qe.jsx)(xe, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: HO,
-          onClick: IO,
-          ariaLabel: `${aO("worldSocial:invite")} ${DO.friend.name}`,
-          children: aO(HO ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: ye,
+          onClick: Ye,
+          ariaLabel: `${se("worldSocial:invite")} ${Pe.friend.name}`,
+          children: se(ye ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  42133: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO,
-      g: () => IO,
-      k: () => aO
+  42072: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      h: () => Ye,
+      k: () => se
     });
-    var TO = MO(63),
-      SO = MO(3053),
-      HO = MO(2160);
+    var Me = Ne(64),
+      qe = Ne(3112),
+      ye = Ne(2225);
 
-    function IO(OO) {
-      const DO = {
-        lobbyName: OO,
+    function Ye(ee) {
+      const Pe = {
+        lobbyName: ee,
         answer: null,
-        response: SO.e.getSocialSettings(OO)
+        response: qe.c.getSocialSettings(ee)
       };
-      return DO.response.then((OO => {
-        DO.answer = OO
-      })), DO
+      return Pe.response.then((ee => {
+        Pe.answer = ee
+      })), Pe
     }
-    const uO = new Map;
+    const te = new Map;
 
-    function kO(OO) {
-      uO.set(OO.lobbyName, OO)
+    function le(ee) {
+      te.set(ee.lobbyName, ee)
     }
 
-    function aO(OO) {
-      const [DO] = (0, TO.useState)((() => function(OO) {
-        var DO;
-        const MO = null !== (DO = uO.get(OO)) && void 0 !== DO ? DO : null;
-        return null !== MO && void 0 !== MO && MO.answer && "error" in MO.answer ? null : MO
-      }(OO))), [MO, IO] = (0, TO.useState)((() => null !== DO && void 0 !== DO && DO.answer && "settings" in DO.answer ? DO.answer.settings : null)), [kO, aO] = (0, TO.useState)(!0), [QO, LO] = (0, TO.useState)(null !== MO), gO = (0, TO.useRef)(MO);
-      gO.current = MO;
-      const zO = (0, TO.useRef)(0),
-        EO = (0, TO.useRef)(0),
-        PO = (0, TO.useRef)(!1),
-        xO = (0, TO.useRef)(!0),
-        XO = (0, TO.useCallback)((async DO => {
-          const MO = ++zO.current,
-            TO = await (null !== DO && void 0 !== DO ? DO : SO.e.getSocialSettings(OO));
-          xO.current && MO === zO.current && (LO(!0), aO(!1), "error" in TO || IO(TO.settings))
-        }), [OO]),
-        pO = (0, TO.useCallback)((() => {
-          aO(!0), XO()
-        }), [XO]),
-        wO = (0, TO.useCallback)((() => {
-          EO.current > 0 ? PO.current = !0 : XO()
-        }), [XO]);
-      (0, TO.useEffect)((() => (xO.current = !0, uO.delete(OO), aO(!0), XO(null === DO || void 0 === DO ? void 0 : DO.response), () => {
-        xO.current = !1
-      })), [XO, OO, DO]);
-      const CO = OO => {
-        zO.current++, aO(!1), gO.current = OO, IO(OO)
+    function se(ee) {
+      const [Pe] = (0, Me.useState)((() => function(ee) {
+        var Pe;
+        const Ne = null !== (Pe = te.get(ee)) && void 0 !== Pe ? Pe : null;
+        return null !== Ne && void 0 !== Ne && Ne.answer && "error" in Ne.answer ? null : Ne
+      }(ee))), [Ne, Ye] = (0, Me.useState)((() => null !== Pe && void 0 !== Pe && Pe.answer && "settings" in Pe.answer ? Pe.answer.settings : null)), [le, se] = (0, Me.useState)(!0), [Qe, xe] = (0, Me.useState)(null !== Ne), Re = (0, Me.useRef)(Ne);
+      Re.current = Ne;
+      const Le = (0, Me.useRef)(0),
+        me = (0, Me.useRef)(0),
+        he = (0, Me.useRef)(!1),
+        ue = (0, Me.useRef)(!0),
+        He = (0, Me.useCallback)((async Pe => {
+          const Ne = ++Le.current,
+            Me = await (null !== Pe && void 0 !== Pe ? Pe : qe.c.getSocialSettings(ee));
+          ue.current && Ne === Le.current && (xe(!0), se(!1), "error" in Me || Ye(Me.settings))
+        }), [ee]),
+        Xe = (0, Me.useCallback)((() => {
+          se(!0), He()
+        }), [He]),
+        de = (0, Me.useCallback)((() => {
+          me.current > 0 ? he.current = !0 : He()
+        }), [He]);
+      (0, Me.useEffect)((() => (ue.current = !0, te.delete(ee), se(!0), He(null === Pe || void 0 === Pe ? void 0 : Pe.response), () => {
+        ue.current = !1
+      })), [He, ee, Pe]);
+      const Ve = ee => {
+        Le.current++, se(!1), Re.current = ee, Ye(ee)
       };
       return {
-        settings: MO,
-        loading: kO,
-        answered: QO,
-        retry: pO,
-        refresh: wO,
-        change: async function(DO, MO) {
+        settings: Ne,
+        loading: le,
+        answered: Qe,
+        retry: Xe,
+        refresh: de,
+        change: async function(Pe, Ne) {
           let {
-            quiet: TO = !1,
-            onAnswer: IO
+            quiet: Me = !1,
+            onAnswer: Ye
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const uO = gO.current;
-          if (null === uO) return !1;
-          CO(MO(uO)), EO.current > 0 && (PO.current = !0), EO.current++;
-          const kO = await SO.e.setSocialSettings(OO, DO);
-          EO.current--;
-          const aO = !("error" in kO);
-          if (!xO.current) return aO;
-          if (null === IO || void 0 === IO || IO(kO), TO);
-          else if ("error" in kO) HO.g.showMessage({
-            translationKey: kO.error
+          const te = Re.current;
+          if (null === te) return !1;
+          Ve(Ne(te)), me.current > 0 && (he.current = !0), me.current++;
+          const le = await qe.c.setSocialSettings(ee, Pe);
+          me.current--;
+          const se = !("error" in le);
+          if (!ue.current) return se;
+          if (null === Ye || void 0 === Ye || Ye(le), Me);
+          else if ("error" in le) ye.g.showMessage({
+            translationKey: le.error
           });
           else
-            for (const OO of kO.notFound) HO.g.showMessage({
+            for (const ee of le.notFound) ye.g.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: OO
+                playerName: ee
               }
             });
-          if (EO.current > 0) return aO;
-          const QO = PO.current;
-          return PO.current = !1, !QO && "settings" in kO ? CO(kO.settings) : (QO || CO(uO), XO()), aO
+          if (me.current > 0) return se;
+          const Qe = he.current;
+          return he.current = !1, !Qe && "settings" in le ? Ve(le.settings) : (Qe || Ve(te), He()), se
         }
       }
     }
   },
-  42138: (OO, DO, MO) => {
-    function TO(OO, DO) {
-      const MO = DO.toLowerCase();
-      for (const TO of OO)
-        if (TO.toLowerCase() === MO) return !0;
+  42076: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      const Ne = Pe.toLowerCase();
+      for (const Me of ee)
+        if (Me.toLowerCase() === Ne) return !0;
       return !1
     }
 
-    function SO(OO, DO, MO) {
-      const SO = [],
-        HO = [],
-        IO = [];
-      for (const uO of OO) !uO.isError && uO.name && ("inGame" === uO.location.status && uO.location.inLobbyName === DO || TO(MO, uO.name) ? HO.push({
-        friend: uO,
+    function qe(ee, Pe, Ne) {
+      const qe = [],
+        ye = [],
+        Ye = [];
+      for (const te of ee) !te.isError && te.name && ("inGame" === te.location.status && te.location.inLobbyName === Pe || Me(Ne, te.name) ? ye.push({
+        friend: te,
         place: "here"
-      }) : "offline" === uO.location.status ? IO.push({
-        friend: uO,
+      }) : "offline" === te.location.status ? Ye.push({
+        friend: te,
         place: "offline"
-      }) : SO.push({
-        friend: uO,
+      }) : qe.push({
+        friend: te,
         place: "online"
       }));
-      return [...SO, ...HO, ...IO]
+      return [...qe, ...ye, ...Ye]
     }
 
-    function HO(OO, DO, MO) {
-      const SO = [],
-        HO = OO.flatMap((OO => "here" === OO.place ? [OO.friend.name] : []));
-      for (const IO of [...HO, ...DO]) TO(SO, IO) || TO(MO, IO) || SO.push(IO);
-      return SO
+    function ye(ee, Pe, Ne) {
+      const qe = [],
+        ye = ee.flatMap((ee => "here" === ee.place ? [ee.friend.name] : []));
+      for (const Ye of [...ye, ...Pe]) Me(qe, Ye) || Me(Ne, Ye) || qe.push(Ye);
+      return qe
     }
 
-    function IO(OO, DO) {
-      return null === OO || void 0 === OO || !OO.canManage || TO(OO.whitelist, DO) ? "none" : "whitelist" === OO.visibility ? "required" : "quiet"
+    function Ye(ee, Pe) {
+      return null === ee || void 0 === ee || !ee.canManage || Me(ee.whitelist, Pe) ? "none" : "whitelist" === ee.visibility ? "required" : "quiet"
     }
 
-    function uO(OO) {
-      if (null === OO) return !0;
+    function te(ee) {
+      if (null === ee) return !0;
       const {
-        visibility: DO
-      } = OO;
-      return "public" === DO || "unlisted" === DO || "whitelist" === DO && OO.canManage
+        visibility: Pe
+      } = ee;
+      return "public" === Pe || "unlisted" === Pe || "whitelist" === Pe && ee.canManage
     }
 
-    function kO(OO, DO, MO) {
-      if (MO) {
-        const MO = DO.filter((DO => !TO(OO.whitelist, DO)));
+    function le(ee, Pe, Ne) {
+      if (Ne) {
+        const Ne = Pe.filter((Pe => !Me(ee.whitelist, Pe)));
         return {
-          ...OO,
-          whitelist: [...OO.whitelist, ...MO]
+          ...ee,
+          whitelist: [...ee.whitelist, ...Ne]
         }
       }
       return {
-        ...OO,
-        whitelist: OO.whitelist.filter((OO => !TO(DO, OO)))
+        ...ee,
+        whitelist: ee.whitelist.filter((ee => !Me(Pe, ee)))
       }
     }
 
-    function aO(OO, DO) {
-      const MO = [];
-      for (let TO = 0; TO < OO.length; TO += DO) MO.push(OO.slice(TO, TO + DO));
-      return MO
+    function se(ee, Pe) {
+      const Ne = [];
+      for (let Me = 0; Me < ee.length; Me += Pe) Ne.push(ee.slice(Me, Me + Pe));
+      return Ne
     }
-    MO.d(DO, {
-      b: () => uO,
-      f: () => HO,
-      g: () => SO,
-      h: () => TO,
-      i: () => aO,
-      m: () => IO,
-      n: () => kO
+    Ne.d(Pe, {
+      e: () => te,
+      i: () => ye,
+      l: () => qe,
+      o: () => Me,
+      r: () => se,
+      s: () => Ye,
+      u: () => le
     })
   },
-  42424: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
+  42361: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye
     });
-    var TO = MO(63),
-      SO = MO(4238);
+    var Me = Ne(64),
+      qe = Ne(4262);
 
-    function HO() {
-      const OO = (0, SO.i)("lobbyLeaderboardInfo");
-      return (0, TO.useMemo)((() => function(OO) {
-        if (null === OO) return null;
-        const DO = Object.entries(OO),
-          MO = DO.filter((OO => {
-            let [, DO] = OO;
-            return void 0 !== DO
+    function ye() {
+      const ee = (0, qe.j)("lobbyLeaderboardInfo");
+      return (0, Me.useMemo)((() => function(ee) {
+        if (null === ee) return null;
+        const Pe = Object.entries(ee),
+          Ne = Pe.filter((ee => {
+            let [, Pe] = ee;
+            return void 0 !== Pe
           }));
-        if (MO.length === DO.length) return OO;
-        const TO = Object.fromEntries(MO),
-          SO = Object.keys(OO).filter((OO => !Object.hasOwn(TO, OO)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${SO.join(", ")}`), TO
-      }(OO)), [OO])
+        if (Ne.length === Pe.length) return ee;
+        const Me = Object.fromEntries(Ne),
+          qe = Object.keys(ee).filter((ee => !Object.hasOwn(Me, ee)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${qe.join(", ")}`), Me
+      }(ee)), [ee])
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

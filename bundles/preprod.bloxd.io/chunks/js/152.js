@@ -1,684 +1,684 @@
 export const id = 152;
 export const ids = [152];
 export const modules = {
-  39203: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO,
-      h: () => XO,
-      l: () => kO,
-      n: () => QO,
-      q: () => gO,
-      t: () => PO
+  39142: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => He,
+      j: () => le,
+      n: () => Qe,
+      o: () => Re,
+      p: () => he
     });
-    var TO = MO(63),
-      SO = MO(1615),
-      HO = MO(13);
-    let IO = !1;
-    const uO = new SO.e;
+    var Me = Ne(64),
+      qe = Ne(1665),
+      ye = Ne(23);
+    let Ye = !1;
+    const te = new qe.e;
 
-    function kO() {
-      const [OO, DO] = (0, TO.useState)(IO);
-      return (0, TO.useEffect)((() => (DO(IO), uO.add(DO))), []), OO
+    function le() {
+      const [ee, Pe] = (0, Me.useState)(Ye);
+      return (0, Me.useEffect)((() => (Pe(Ye), te.add(Pe))), []), ee
     }
-    const aO = 800;
+    const se = 800;
 
-    function QO(OO) {
-      return wO(OO + aO)
+    function Qe(ee) {
+      return de(ee + se)
     }
-    const LO = 600;
+    const xe = 600;
 
-    function gO(OO) {
-      return wO(OO + LO)
+    function Re(ee) {
+      return de(ee + xe)
     }
-    let zO = 0,
-      EO = 0;
+    let Le = 0,
+      me = 0;
 
-    function PO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return pO(zO + 1, EO), () => {
-          pO(zO - 1, EO)
+    function he(ee) {
+      (0, Me.useEffect)((() => {
+        if (ee) return Xe(Le + 1, me), () => {
+          Xe(Le - 1, me)
         }
-      }), [OO])
+      }), [ee])
     }
 
-    function xO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return HO.e.set({
+    function ue(ee) {
+      (0, Me.useEffect)((() => {
+        if (ee) return ye.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          HO.e.set({
+          ye.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [OO])
+      }), [ee])
     }
 
-    function XO(OO) {
-      (0, TO.useEffect)((() => {
-        if (OO) return pO(zO, EO + 1), () => {
-          pO(zO, EO - 1)
+    function He(ee) {
+      (0, Me.useEffect)((() => {
+        if (ee) return Xe(Le, me + 1), () => {
+          Xe(Le, me - 1)
         }
-      }), [OO])
+      }), [ee])
     }
 
-    function pO(OO, DO) {
-      zO = OO, EO = DO, HO.e.set({
-        isUiHiddenByPostMatch: OO > 0
+    function Xe(ee, Pe) {
+      Le = ee, me = Pe, ye.d.set({
+        isUiHiddenByPostMatch: ee > 0
       });
-      const MO = OO + DO > 0;
-      MO !== IO && (IO = MO, uO.forEach((OO => {
-        OO(MO)
+      const Ne = ee + Pe > 0;
+      Ne !== Ye && (Ye = Ne, te.forEach((ee => {
+        ee(Ne)
       })))
     }
 
-    function wO(OO) {
-      const [DO, MO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        const DO = OO - performance.now();
-        if (DO <= 0) return void MO(OO);
-        const TO = window.setTimeout((() => {
-          MO(OO)
-        }), DO);
+    function de(ee) {
+      const [Pe, Ne] = (0, Me.useState)(null);
+      return (0, Me.useEffect)((() => {
+        const Pe = ee - performance.now();
+        if (Pe <= 0) return void Ne(ee);
+        const Me = window.setTimeout((() => {
+          Ne(ee)
+        }), Pe);
         return () => {
-          window.clearTimeout(TO)
+          window.clearTimeout(Me)
         }
-      }), [OO]), DO === OO || performance.now() >= OO
+      }), [ee]), Pe === ee || performance.now() >= ee
     }
   },
-  39184: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO
+  39123: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
     });
-    var TO = MO(39190);
+    var Me = Ne(39129);
 
-    function SO() {
-      return (0, TO.e)("Leave current game and play recording?")
+    function qe() {
+      return (0, Me.d)("Leave current game and play recording?")
     }
   },
-  39197: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      g: () => uO,
-      i: () => IO
+  39135: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      f: () => te,
+      g: () => Ye
     });
-    var TO = MO(1804),
-      SO = MO(12899);
-    const HO = "Failed to load recording";
+    var Me = Ne(1834),
+      qe = Ne(12995);
+    const ye = "Failed to load recording";
 
-    function IO(OO, DO, MO) {
-      var HO;
-      console.error(DO), TO.NotificationProvider.showAlertPopup({
-        title: OO,
-        subtitle: null !== (HO = (0, SO.p)(DO)) && void 0 !== HO ? HO : MO,
+    function Ye(ee, Pe, Ne) {
+      var ye;
+      console.error(Pe), Me.NotificationProvider.showAlertPopup({
+        title: ee,
+        subtitle: null !== (ye = (0, qe.m)(Pe)) && void 0 !== ye ? ye : Ne,
         confirmText: "OK"
       })
     }
 
-    function uO(OO) {
-      IO(HO, OO, SO.e.cantOpen.text)
+    function te(ee) {
+      Ye(ye, ee, qe.e.cantOpen.text)
     }
   },
-  39173: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => gO,
-      e: () => LO,
-      g: () => zO
+  39114: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Re,
+      e: () => xe,
+      h: () => Le
     });
-    var TO = MO(63),
-      SO = MO(2601),
-      HO = MO(39177),
-      IO = MO(390);
-    const uO = "Someone";
-    class kO {
-      constructor(OO, DO) {
-        this.found = OO, this.scope = DO, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = OO.me, this.myTeam = null === OO.me ? void 0 : OO.teams.get(OO.me), this.subject = OO.ownRecording || "me" === DO ? OO.me : null
+    var Me = Ne(64),
+      qe = Ne(2640),
+      ye = Ne(39121),
+      Ye = Ne(459);
+    const te = "Someone";
+    class le {
+      constructor(ee, Pe) {
+        this.found = ee, this.scope = Pe, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ee.me, this.myTeam = null === ee.me ? void 0 : ee.teams.get(ee.me), this.subject = ee.ownRecording || "me" === Pe ? ee.me : null
       }
-      shows(OO) {
+      shows(ee) {
         const {
-          me: DO,
-          myTeam: MO
-        } = this, TO = "me" === this.scope;
-        switch (OO.kind) {
+          me: Pe,
+          myTeam: Ne
+        } = this, Me = "me" === this.scope;
+        switch (ee.kind) {
           case "kill":
-            return !TO || OO.killer === DO || OO.victim === DO;
+            return !Me || ee.killer === Pe || ee.victim === Pe;
           case "death":
-            return !TO || OO.victim === DO;
+            return !Me || ee.victim === Pe;
           case "bed":
-            return !TO || OO.breaker === DO || OO.team === MO;
+            return !Me || ee.breaker === Pe || ee.team === Ne;
           case "feed":
-            return !TO || OO.actor === DO || OO.targetId === DO;
+            return !Me || ee.actor === Pe || ee.targetId === Pe;
           case "armour":
-            return !TO && !this.found.ownRecording || OO.player === DO;
+            return !Me && !this.found.ownRecording || ee.player === Pe;
           case "upgrade":
-            return !TO && !this.found.ownRecording || OO.team === MO
+            return !Me && !this.found.ownRecording || ee.team === Ne
         }
       }
-      marker(OO) {
+      marker(ee) {
         const {
-          subject: DO
-        } = this, MO = null === DO ? void 0 : this.myTeam;
-        switch (OO.kind) {
+          subject: Pe
+        } = this, Ne = null === Pe ? void 0 : this.myTeam;
+        switch (ee.kind) {
           case "kill": {
-            const MO = OO.streak > 0 ? ` \xb7 ${OO.streak} kill streak` : "",
-              TO = `${OO.finalKill?"Final kill: ":""}${this.name(OO.killer)} eliminated ${this.name(OO.victim,"you")}${MO}`;
-            if (OO.victim === DO) return {
-              fL: OO.fL,
+            const Ne = ee.streak > 0 ? ` \xb7 ${ee.streak} kill streak` : "",
+              Me = `${ee.finalKill?"Final kill: ":""}${this.name(ee.killer)} eliminated ${this.name(ee.victim,"you")}${Ne}`;
+            if (ee.victim === Pe) return {
+              tR: ee.tR,
               icon: "skull",
               tone: "bad",
-              label: TO
+              label: Me
             };
-            const SO = OO.finalKill ? "star" : OO.streak > 0 ? "fire" : "swords";
+            const qe = ee.finalKill ? "star" : ee.streak > 0 ? "fire" : "swords";
             return {
-              fL: OO.fL,
-              icon: SO,
-              tone: OO.killer === DO ? "good" : "neutral",
-              label: TO
+              tR: ee.tR,
+              icon: qe,
+              tone: ee.killer === Pe ? "good" : "neutral",
+              label: Me
             }
           }
           case "death":
             return {
-              fL: OO.fL, icon: "skull", tone: OO.victim === DO ? "bad" : "neutral", label: `${this.name(OO.victim)} died`
+              tR: ee.tR, icon: "skull", tone: ee.victim === Pe ? "bad" : "neutral", label: `${this.name(ee.victim)} died`
             };
           case "bed": {
-            var TO;
-            const SO = null === OO.breaker ? null !== (TO = OO.breakerName) && void 0 !== TO ? TO : "Something" : this.name(OO.breaker),
-              HO = OO.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,IO.N)(OO.team)} bed`,
-              uO = OO.team === MO ? "bad" : OO.breaker === DO && null !== DO ? "good" : "neutral";
+            var Me;
+            const qe = null === ee.breaker ? null !== (Me = ee.breakerName) && void 0 !== Me ? Me : "Something" : this.name(ee.breaker),
+              ye = ee.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Ye.F)(ee.team)} bed`,
+              te = ee.team === Ne ? "bad" : ee.breaker === Pe && null !== Pe ? "good" : "neutral";
             return {
-              fL: OO.fL,
+              tR: ee.tR,
               icon: "hammer",
-              tone: uO,
-              label: `${SO} broke ${HO}`
+              tone: te,
+              label: `${qe} broke ${ye}`
             }
           }
           case "feed": {
-            const DO = null === OO.targetId ? OO.targetName : this.name(OO.targetId, "you"),
-              MO = null === DO ? "" : ` \u2192 ${DO}`,
-              TO = "" === OO.withItem ? "" : ` (${OO.withItem})`;
+            const Pe = null === ee.targetId ? ee.targetName : this.name(ee.targetId, "you"),
+              Ne = null === Pe ? "" : ` \u2192 ${Pe}`,
+              Me = "" === ee.withItem ? "" : ` (${ee.withItem})`;
             return {
-              fL: OO.fL,
+              tR: ee.tR,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(OO.actor)}${MO}${TO}`
+              label: `${this.name(ee.actor)}${Ne}${Me}`
             }
           }
           case "armour":
             return {
-              fL: OO.fL, icon: "shield", tone: OO.player === DO ? "good" : "neutral", label: `${this.name(OO.player)} got ${OO.material} armour`
+              tR: ee.tR, icon: "shield", tone: ee.player === Pe ? "good" : "neutral", label: `${this.name(ee.player)} got ${ee.material} armour`
             };
           case "upgrade": {
-            const DO = OO.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,IO.N)(OO.team)} team`;
+            const Pe = ee.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Ye.F)(ee.team)} team`;
             return {
-              fL: OO.fL,
+              tR: ee.tR,
               icon: "angles-up",
-              tone: OO.team === MO ? "good" : "neutral",
-              label: `${DO} upgraded armour to ${OO.tier}`
+              tone: ee.team === Ne ? "good" : "neutral",
+              label: `${Pe} upgraded armour to ${ee.tier}`
             }
           }
         }
       }
-      name(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return OO === this.me && this.found.ownRecording ? DO : this.found.names.get(OO) || uO
+      name(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return ee === this.me && this.found.ownRecording ? Pe : this.found.names.get(ee) || te
       }
     }
-    var aO = MO(1615);
-    const QO = new class {
-      constructor(OO, DO, MO) {
-        this.scan = OO, this.replayId = DO, this.playbackMark = MO, this.listeners = new aO.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var se = Ne(1665);
+    const Qe = new class {
+      constructor(ee, Pe, Ne) {
+        this.scan = ee, this.replayId = Pe, this.playbackMark = Ne, this.listeners = new se.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(OO, DO) {
-        var MO, TO;
-        const SO = ++this.opens;
-        this.opening.add(SO), this.crop = null;
-        const HO = this.startScan(OO, SO);
+      async open(ee, Pe) {
+        var Ne, Me;
+        const qe = ++this.opens;
+        this.opening.add(qe), this.crop = null;
+        const ye = this.startScan(ee, qe);
         try {
-          await DO()
-        } catch (aO) {
-          var IO;
-          throw this.opening.delete(SO), null === (IO = this.scanning.get(SO)) || void 0 === IO || IO.abort(), this.showSettled(), aO
+          await Pe()
+        } catch (se) {
+          var Ye;
+          throw this.opening.delete(qe), null === (Ye = this.scanning.get(qe)) || void 0 === Ye || Ye.abort(), this.showSettled(), se
         }
-        this.opening.delete(SO);
-        const uO = this.replayId(),
-          kO = this.playbackMark();
-        null !== uO && SO > (null !== (MO = null === (TO = this.settled) || void 0 === TO ? void 0 : TO.open) && void 0 !== MO ? MO : this.shownOpen) && (this.settled = {
-          open: SO,
-          replayId: uO,
-          scan: HO,
-          openedMark: kO
+        this.opening.delete(qe);
+        const te = this.replayId(),
+          le = this.playbackMark();
+        null !== te && qe > (null !== (Ne = null === (Me = this.settled) || void 0 === Me ? void 0 : Me.open) && void 0 !== Ne ? Ne : this.shownOpen) && (this.settled = {
+          open: qe,
+          replayId: te,
+          scan: ye,
+          openedMark: le
         }), this.showSettled()
       }
-      noteCrop(OO, DO, MO) {
-        var TO;
-        const SO = (null === (TO = this.shown) || void 0 === TO ? void 0 : TO.replayId) === OO ? this.shown : null;
-        this.crop = SO && {
-          fromId: OO,
-          scan: SO.scan,
-          crops: [...SO.crops, {
-            start: DO,
-            end: MO
+      noteCrop(ee, Pe, Ne) {
+        var Me;
+        const qe = (null === (Me = this.shown) || void 0 === Me ? void 0 : Me.replayId) === ee ? this.shown : null;
+        this.crop = qe && {
+          fromId: ee,
+          scan: qe.scan,
+          crops: [...qe.crops, {
+            start: Pe,
+            end: Ne
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(OO) {
+      noteReplayId(ee) {
         const {
-          crop: DO
+          crop: Pe
         } = this;
-        null !== DO && null !== OO && OO !== DO.fromId && (this.crop = null, this.show(OO, DO.scan, DO.crops, null))
+        null !== Pe && null !== ee && ee !== Pe.fromId && (this.crop = null, this.show(ee, Pe.scan, Pe.crops, null))
       }
-      momentsFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.moments : null
+      momentsFor(ee) {
+        return null !== this.shown && this.shown.replayId === ee ? this.shown.moments : null
       }
-      scopeFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.scan.scope : null
+      scopeFor(ee) {
+        return null !== this.shown && this.shown.replayId === ee ? this.shown.scan.scope : null
       }
-      openedMarkFor(OO) {
-        return null !== this.shown && this.shown.replayId === OO ? this.shown.openedMark : null
+      openedMarkFor(ee) {
+        return null !== this.shown && this.shown.replayId === ee ? this.shown.openedMark : null
       }
-      chooseScope(OO, DO) {
-        var MO;
-        (null === (MO = this.shown) || void 0 === MO ? void 0 : MO.replayId) === OO && (this.shown.scan.scope = DO, this.changed())
+      chooseScope(ee, Pe) {
+        var Ne;
+        (null === (Ne = this.shown) || void 0 === Ne ? void 0 : Ne.replayId) === ee && (this.shown.scan.scope = Pe, this.changed())
       }
-      subscribe(OO) {
-        return this.listeners.add(OO)
+      subscribe(ee) {
+        return this.listeners.add(ee)
       }
-      startScan(OO, DO) {
-        const MO = {
+      startScan(ee, Pe) {
+        const Ne = {
             found: null,
             scope: null
           },
-          TO = new AbortController;
-        return this.scanning.set(DO, TO), this.scan(OO, TO.signal).then((OO => {
-          var DO;
-          MO.found = OO, (null === (DO = this.shown) || void 0 === DO ? void 0 : DO.scan) === MO && this.show(this.shown.replayId, MO, this.shown.crops, this.shown.openedMark)
-        }), (OO => {
-          console.error(OO)
+          Me = new AbortController;
+        return this.scanning.set(Pe, Me), this.scan(ee, Me.signal).then((ee => {
+          var Pe;
+          Ne.found = ee, (null === (Pe = this.shown) || void 0 === Pe ? void 0 : Pe.scan) === Ne && this.show(this.shown.replayId, Ne, this.shown.crops, this.shown.openedMark)
+        }), (ee => {
+          console.error(ee)
         })).finally((() => {
-          this.scanning.delete(DO)
-        })), MO
+          this.scanning.delete(Pe)
+        })), Ne
       }
       showSettled() {
         const {
-          settled: OO
+          settled: ee
         } = this;
-        if (null !== OO && ![...this.opening].some((DO => DO > OO.open)) && (this.settled = null, this.replayId() === OO.replayId)) {
-          for (const [DO, MO] of this.scanning) DO < OO.open && MO.abort();
-          this.shownOpen = OO.open, this.show(OO.replayId, OO.scan, [], OO.openedMark)
+        if (null !== ee && ![...this.opening].some((Pe => Pe > ee.open)) && (this.settled = null, this.replayId() === ee.replayId)) {
+          for (const [Pe, Ne] of this.scanning) Pe < ee.open && Ne.abort();
+          this.shownOpen = ee.open, this.show(ee.replayId, ee.scan, [], ee.openedMark)
         }
       }
-      show(OO, DO, MO, TO) {
-        const SO = DO.found && MO.reduce(((OO, DO) => function(OO, DO, MO) {
-          const TO = OO.moments.filter((OO => OO.fL >= DO && OO.fL <= MO)).map((OO => ({
-            ...OO,
-            fL: OO.fL - DO
+      show(ee, Pe, Ne, Me) {
+        const qe = Pe.found && Ne.reduce(((ee, Pe) => function(ee, Pe, Ne) {
+          const Me = ee.moments.filter((ee => ee.tR >= Pe && ee.tR <= Ne)).map((ee => ({
+            ...ee,
+            tR: ee.tR - Pe
           })));
           return {
-            ...OO,
-            moments: TO
+            ...ee,
+            moments: Me
           }
-        }(OO, DO.start, DO.end)), DO.found);
+        }(ee, Pe.start, Pe.end)), Pe.found);
         this.shown = {
-          replayId: OO,
-          scan: DO,
-          crops: MO,
-          moments: SO,
-          openedMark: TO
+          replayId: ee,
+          scan: Pe,
+          crops: Ne,
+          moments: qe,
+          openedMark: Me
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((OO => {
-          OO()
+        this.listeners.forEach((ee => {
+          ee()
         }))
       }
-    }((async function(OO, DO) {
-      var TO;
-      if (OO.byteLength > (null !== (TO = (0, HO.c)().maxBytes) && void 0 !== TO ? TO : 1 / 0)) return null;
-      const SO = OO.slice(),
-        IO = await MO.e(311).then((() => MO(45753)));
-      if (DO.aborted) return null;
-      const uO = new IO.default;
-      return new Promise(((OO, MO) => {
-        DO.addEventListener("abort", (() => {
-          uO.terminate(), OO(null)
-        })), uO.onmessage = DO => {
-          uO.terminate(), OO(DO.data)
-        }, uO.onerror = OO => {
-          uO.terminate(), MO(new Error(`Reading the replay's moments failed: ${OO.message}`))
-        }, uO.postMessage(SO, [SO.buffer])
+    }((async function(ee, Pe) {
+      var Me;
+      if (ee.byteLength > (null !== (Me = (0, ye.c)().maxBytes) && void 0 !== Me ? Me : 1 / 0)) return null;
+      const qe = ee.slice(),
+        Ye = await Ne.e(311).then((() => Ne(45534)));
+      if (Pe.aborted) return null;
+      const te = new Ye.default;
+      return new Promise(((ee, Ne) => {
+        Pe.addEventListener("abort", (() => {
+          te.terminate(), ee(null)
+        })), te.onmessage = Pe => {
+          te.terminate(), ee(Pe.data)
+        }, te.onerror = ee => {
+          te.terminate(), Ne(new Error(`Reading the replay's moments failed: ${ee.message}`))
+        }, te.postMessage(qe, [qe.buffer])
       }))
     }), (() => {
-      var OO, DO;
-      return null !== (OO = null === (DO = SO.gameBridge.latest("replay")) || void 0 === DO ? void 0 : DO.id) && void 0 !== OO ? OO : null
+      var ee, Pe;
+      return null !== (ee = null === (Pe = qe.gameBridge.latest("replay")) || void 0 === Pe ? void 0 : Pe.id) && void 0 !== ee ? ee : null
     }), (() => {
-      var OO, DO;
-      return null !== (OO = null === (DO = SO.gameBridge.latest("replayEdits")) || void 0 === DO ? void 0 : DO.playbackMark) && void 0 !== OO ? OO : null
+      var ee, Pe;
+      return null !== (ee = null === (Pe = qe.gameBridge.latest("replayEdits")) || void 0 === Pe ? void 0 : Pe.playbackMark) && void 0 !== ee ? ee : null
     }));
 
-    function LO(OO, DO) {
-      return QO.open(OO, (() => (0, HO.c)().open(OO, DO)))
+    function xe(ee, Pe) {
+      return Qe.open(ee, (() => (0, ye.c)().open(ee, Pe)))
     }
 
-    function gO(OO, DO, MO) {
-      QO.noteCrop(OO, DO, MO)
+    function Re(ee, Pe, Ne) {
+      Qe.noteCrop(ee, Pe, Ne)
     }
 
-    function zO(OO) {
-      const [, DO] = (0, TO.useReducer)((OO => OO + 1), 0);
-      (0, TO.useEffect)((() => (DO(), QO.subscribe(DO))), []), (0, TO.useEffect)((() => {
-        QO.noteReplayId(OO)
-      }), [OO]);
-      const MO = QO.momentsFor(OO),
-        SO = QO.openedMarkFor(OO),
-        HO = QO.scopeFor(OO),
-        IO = null === MO || null === MO.me ? "all" : null !== HO && void 0 !== HO ? HO : MO.ownRecording ? "me" : "all",
-        aO = (0, TO.useMemo)((() => null === MO ? [] : function(OO, DO) {
-          const MO = new kO(OO, null === OO.me ? "all" : DO);
-          return OO.moments.filter((OO => MO.shows(OO))).map((OO => MO.marker(OO)))
-        }(MO, IO)), [MO, IO]),
-        LO = (0, TO.useCallback)((DO => {
-          null !== OO && QO.chooseScope(OO, DO)
-        }), [OO]);
-      return (0, TO.useMemo)((() => {
-        if (null === MO || 0 === MO.moments.length) return null;
-        const OO = null === MO.me ? null : MO.ownRecording ? "Me" : MO.names.get(MO.me) || uO,
-          DO = MO.ownRecording ? null : SO;
+    function Le(ee) {
+      const [, Pe] = (0, Me.useReducer)((ee => ee + 1), 0);
+      (0, Me.useEffect)((() => (Pe(), Qe.subscribe(Pe))), []), (0, Me.useEffect)((() => {
+        Qe.noteReplayId(ee)
+      }), [ee]);
+      const Ne = Qe.momentsFor(ee),
+        qe = Qe.openedMarkFor(ee),
+        ye = Qe.scopeFor(ee),
+        Ye = null === Ne || null === Ne.me ? "all" : null !== ye && void 0 !== ye ? ye : Ne.ownRecording ? "me" : "all",
+        se = (0, Me.useMemo)((() => null === Ne ? [] : function(ee, Pe) {
+          const Ne = new le(ee, null === ee.me ? "all" : Pe);
+          return ee.moments.filter((ee => Ne.shows(ee))).map((ee => Ne.marker(ee)))
+        }(Ne, Ye)), [Ne, Ye]),
+        xe = (0, Me.useCallback)((Pe => {
+          null !== ee && Qe.chooseScope(ee, Pe)
+        }), [ee]);
+      return (0, Me.useMemo)((() => {
+        if (null === Ne || 0 === Ne.moments.length) return null;
+        const ee = null === Ne.me ? null : Ne.ownRecording ? "Me" : Ne.names.get(Ne.me) || te,
+          Pe = Ne.ownRecording ? null : qe;
         return {
-          markers: aO,
-          followed: OO,
-          scope: IO,
-          onScopeChange: LO,
-          gameMark: DO
+          markers: se,
+          followed: ee,
+          scope: Ye,
+          onScopeChange: xe,
+          gameMark: Pe
         }
-      }), [MO, aO, LO, SO, IO])
+      }), [Ne, se, xe, qe, Ye])
     }
   },
-  39166: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO
+  39109: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye
     });
-    var TO = MO(2654),
-      SO = MO(6610);
+    var Me = Ne(2705),
+      qe = Ne(6654);
 
-    function HO() {
-      const OO = (0, SO.k)(),
-        DO = (0, TO.e)("replay", (OO => null !== OO));
-      return OO || DO
+    function ye() {
+      const ee = (0, qe.j)(),
+        Pe = (0, Me.i)("replay", (ee => null !== ee));
+      return ee || Pe
     }
   },
-  39171: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      g: () => PO,
-      k: () => xO
+  39111: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => me,
+      g: () => he,
+      k: () => ue
     });
-    var TO = MO(2601),
-      SO = MO(2627),
-      HO = MO(12892),
-      IO = MO(12899),
-      uO = MO(6610),
-      kO = MO(39173),
-      aO = MO(39184),
-      QO = MO(39193),
-      LO = MO(2146);
-    let gO = !1;
-    const zO = new Set;
+    var Me = Ne(2640),
+      qe = Ne(2676),
+      ye = Ne(12989),
+      Ye = Ne(12995),
+      te = Ne(6654),
+      le = Ne(39114),
+      se = Ne(39123),
+      Qe = Ne(39132),
+      xe = Ne(2197);
+    let Re = !1;
+    const Le = new Set;
 
-    function EO(OO) {
-      return zO.has(OO)
+    function me(ee) {
+      return Le.has(ee)
     }
-    async function PO(OO) {
-      await wO(await (0, HO.b)(OO))
+    async function he(ee) {
+      await de(await (0, ye.e)(ee))
     }
-    async function xO(OO, DO) {
-      if (!gO && XO(OO)) {
-        gO = !0;
+    async function ue(ee, Pe) {
+      if (!Re && He(ee)) {
+        Re = !0;
         try {
-          if (!await (0, aO.c)() || !XO(OO)) return;
-          const TO = await (0, HO.b)(OO).catch((DO => {
-            var MO;
-            DO instanceof Error && DO.message === IO.e.matchNotKept.text && (zO.add(OO), (null === (MO = SO.c.values.matchReplay) || void 0 === MO ? void 0 : MO.key) === OO && SO.c.apply({
+          if (!await (0, se.c)() || !He(ee)) return;
+          const Me = await (0, ye.e)(ee).catch((Pe => {
+            var Ne;
+            Pe instanceof Error && Pe.message === Ye.e.matchNotKept.text && (Le.add(ee), (null === (Ne = qe.b.values.matchReplay) || void 0 === Ne ? void 0 : Ne.key) === ee && qe.b.apply({
               matchReplay: null
             }));
-            throw DO
+            throw Pe
           }));
-          if (!XO(OO)) return;
-          (0, LO.i)();
+          if (!He(ee)) return;
+          (0, xe.e)();
           const {
-            pathname: uO,
-            search: kO
+            pathname: te,
+            search: le
           } = window.location;
-          uO.startsWith("/play/") && (0, QO.g)(uO + kO);
+          te.startsWith("/play/") && (0, Qe.i)(te + le);
           try {
-            await wO({
-              bytes: TO.bytes,
+            await de({
+              bytes: Me.bytes,
               source: {
-                ...TO.source,
-                followEntityId: DO
+                ...Me.source,
+                followEntityId: Pe
               }
             })
-          } catch (MO) {
-            throw pO() && (0, QO.g)("/"), MO
+          } catch (Ne) {
+            throw Xe() && (0, Qe.i)("/"), Ne
           }
         } finally {
-          gO = !1
+          Re = !1
         }
       }
     }
 
-    function XO(OO) {
-      var DO;
-      return (null === (DO = SO.c.values.matchReplay) || void 0 === DO ? void 0 : DO.key) === OO && pO() && !(0, uO.h)()
+    function He(ee) {
+      var Pe;
+      return (null === (Pe = qe.b.values.matchReplay) || void 0 === Pe ? void 0 : Pe.key) === ee && Xe() && !(0, te.e)()
     }
 
-    function pO() {
+    function Xe() {
       const {
-        websocketUrl: OO,
-        replay: DO
-      } = TO.gameBridge.latest("connectedGame");
-      return null !== OO && !DO
+        websocketUrl: ee,
+        replay: Pe
+      } = Me.gameBridge.latest("connectedGame");
+      return null !== ee && !Pe
     }
-    async function wO(OO) {
-      (0, uO.j)(!0), await (0, kO.e)(OO.bytes, OO.source), TO.gameBridge.send("setReplayPlaying", !0)
+    async function de(ee) {
+      (0, te.h)(!0), await (0, le.e)(ee.bytes, ee.source), Me.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  7848: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO
+  7976: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Re
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1844),
-      IO = MO(1951),
-      uO = MO(5102),
-      kO = MO(761),
-      aO = MO(5038),
-      QO = MO(6510),
-      LO = MO(1386);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1874),
+      Ye = Ne(1982),
+      te = Ne(5186),
+      le = Ne(846),
+      se = Ne(5119),
+      Qe = Ne(6578),
+      xe = Ne(1411);
 
-    function gO(OO) {
+    function Re(ee) {
       let {
-        game: DO
-      } = OO;
-      const MO = (0, kO.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        TO = (0, aO.f)(DO, MO),
-        gO = (0, uO.h)(TO),
-        zO = void 0 !== gO.blurhash;
-      return (0, LO.jsxs)("div", {
+        game: Pe
+      } = ee;
+      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Me = (0, se.g)(Pe, Ne),
+        Re = (0, te.f)(Me),
+        Le = void 0 !== Re.blurhash;
+      return (0, xe.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [gO.isLoading && !zO && (0, LO.jsx)(IO.c, {
+        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
           loaderType: "Secondary"
-        }), !gO.failed && (null !== gO.src || zO) && (0, LO.jsx)("div", {
-          className: SO()("SchematicImage", QO.i, {
-            SchematicImageFadeIn: gO.fadeIn && !zO
+        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
+          className: qe()("SchematicImage", Qe.e, {
+            SchematicImageFadeIn: Re.fadeIn && !Le
           }),
-          style: (0, QO.e)(gO),
-          children: (0, LO.jsx)(QO.d, {
-            image: gO
+          style: (0, Qe.c)(Re),
+          children: (0, xe.jsx)(Qe.b, {
+            image: Re
           })
-        }), gO.failed && (0, LO.jsx)("div", {
+        }), Re.failed && (0, xe.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, LO.jsx)(HO.b, {
+          children: (0, xe.jsx)(ye.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38945: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  38885: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var TO = MO(6977),
-      SO = MO(6963);
+    var Me = Ne(7038),
+      qe = Ne(7020);
 
-    function HO(OO) {
+    function ye(ee) {
       let {
-        children: DO,
-        showing: MO,
-        globallyUniqueKey: HO,
-        alwaysMountChildren: IO = !1,
-        doGameplayStartStopOnShow: uO = !0,
-        keepsMovement: kO = !1
-      } = OO;
-      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
+        children: Pe,
+        showing: Ne,
+        globallyUniqueKey: ye,
+        alwaysMountChildren: Ye = !1,
+        doGameplayStartStopOnShow: te = !0,
+        keepsMovement: le = !1
+      } = ee;
+      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
     }
   },
-  12892: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => PO,
-      c: () => EO,
-      f: () => zO,
-      i: () => gO
+  12989: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he,
+      g: () => me,
+      h: () => Le,
+      l: () => Re
     });
-    const TO = {
+    const Me = {
       reason: "matchNotKept"
     };
-    const SO = "replays/m/",
-      HO = "A-Za-z0-9_",
-      IO = new RegExp(`^${SO.replace(/\//g,"\\/")}\\d{8}\\/[${HO}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var uO = MO(662),
-      kO = MO(1989),
-      aO = MO(102),
-      QO = MO(1415),
-      LO = MO(12899);
+    const qe = "replays/m/",
+      ye = "A-Za-z0-9_",
+      Ye = new RegExp(`^${qe.replace(/\//g,"\\/")}\\d{8}\\/[${ye}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var te = Ne(742),
+      le = Ne(2006),
+      se = Ne(114),
+      Qe = Ne(1464),
+      xe = Ne(12995);
 
-    function gO() {
-      const OO = aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM);
-      return null === OO ? null : (aO.currentUrl.removeSearchParam(aO.MATCH_REPLAY_PARAM), function(OO) {
-        return "string" === typeof OO && IO.test(OO)
-      }(OO) ? OO : null)
+    function Re() {
+      const ee = se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM);
+      return null === ee ? null : (se.currentUrl.removeSearchParam(se.MATCH_REPLAY_PARAM), function(ee) {
+        return "string" === typeof ee && Ye.test(ee)
+      }(ee) ? ee : null)
     }
 
-    function zO() {
-      return aO.currentUrl.getSearchParam(aO.MATCH_REPLAY_PARAM)
+    function Le() {
+      return se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM)
     }
 
-    function EO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zO();
-      if (null === DO) return OO;
-      const MO = new URL(OO, window.location.origin);
-      return MO.searchParams.set(aO.MATCH_REPLAY_PARAM, DO), MO.pathname + MO.search + MO.hash
+    function me(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Le();
+      if (null === Pe) return ee;
+      const Ne = new URL(ee, window.location.origin);
+      return Ne.searchParams.set(se.MATCH_REPLAY_PARAM, Pe), Ne.pathname + Ne.search + Ne.hash
     }
-    async function PO(OO) {
-      (0, LO.l)(LO.e.matchDownloading);
+    async function he(ee) {
+      (0, xe.k)(xe.e.matchDownloading);
       try {
         return {
-          bytes: await kO.d.getMatchReplay(await QO.userContextManager.getCurrentUserContext(), OO),
+          bytes: await le.c.getMatchReplay(await Qe.userContextManager.getCurrentUserContext(), ee),
           source: {
-            fileName: OO.slice(OO.lastIndexOf("/") + 1)
+            fileName: ee.slice(ee.lastIndexOf("/") + 1)
           }
         }
-      } catch (MO) {
-        const OO = MO instanceof uO.b && 435 === MO.httpCode && ("object" === typeof(DO = MO.responseBody) && null !== DO && DO.reason === TO.reason) ? LO.e.matchNotKept : LO.e.matchDownloadFailed;
-        throw new Error(OO.text, {
-          cause: MO
+      } catch (Ne) {
+        const ee = Ne instanceof te.b && 435 === Ne.httpCode && ("object" === typeof(Pe = Ne.responseBody) && null !== Pe && Pe.reason === Me.reason) ? xe.e.matchNotKept : xe.e.matchDownloadFailed;
+        throw new Error(ee.text, {
+          cause: Ne
         })
       } finally {
-        (0, LO.h)(LO.e.matchDownloading)
+        (0, xe.g)(xe.e.matchDownloading)
       }
-      var DO
+      var Pe
     }
   },
-  12731: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => kO
+  12851: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le
     });
-    var TO = MO(13),
-      SO = MO(2969),
-      HO = MO(1804),
-      IO = MO(1856),
-      uO = MO(6666);
-    const kO = async () => {
-      if ((0, IO.m)()) {
-        if (!0 !== await HO.NotificationProvider.showPromptPopup({
+    var Me = Ne(23),
+      qe = Ne(3044),
+      ye = Ne(1834),
+      Ye = Ne(1889),
+      te = Ne(6724);
+    const le = async () => {
+      if ((0, Ye.j)()) {
+        if (!0 !== await ye.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== TO.e.get("gameState")) return
+          }).getResult() || "inGame" !== Me.d.get("gameState")) return
       }
-      const OO = await (0, uO.c)();
-      "stay" !== OO && "inGame" === TO.e.get("gameState") && ("save" === OO && (0, uO.j)(), (0, SO.f)())
+      const ee = await (0, te.d)();
+      "stay" !== ee && "inGame" === Me.d.get("gameState") && ("save" === ee && (0, te.g)(), (0, qe.g)())
     }
   },
-  39193: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      e: () => HO,
-      g: () => SO
+  39132: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      e: () => ye,
+      i: () => qe
     });
-    let TO = "/";
+    let Me = "/";
 
-    function SO(OO) {
-      TO = OO
+    function qe(ee) {
+      Me = ee
     }
 
-    function HO() {
-      return TO
+    function ye() {
+      return Me
     }
-    let IO = !1;
-    async function uO(OO, DO) {
-      if (!IO) {
-        IO = !0;
+    let Ye = !1;
+    async function te(ee, Pe) {
+      if (!Ye) {
+        Ye = !0;
         try {
           const [{
-            reloadBloxd: TO
+            reloadBloxd: Me
           }, {
-            NotificationProvider: SO
-          }] = await Promise.all([Promise.resolve().then((() => MO(2341))), Promise.resolve().then((() => MO(1804)))]);
-          if (!OO || !0 === await SO.showPromptPopup({
+            NotificationProvider: qe
+          }] = await Promise.all([Promise.resolve().then((() => Ne(2398))), Promise.resolve().then((() => Ne(1834)))]);
+          if (!ee || !0 === await qe.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void TO(DO)
-        } catch (TO) {
-          console.error("Leaving the replay failed", TO)
+            }).getResult()) return void Me(Pe)
+        } catch (Me) {
+          console.error("Leaving the replay failed", Me)
         }
-        IO = !1
+        Ye = !1
       }
     }
   },
-  39190: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => HO,
-      e: () => IO
+  39129: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      d: () => Ye
     });
-    var TO = MO(2601),
-      SO = MO(1804);
-    async function HO(OO) {
-      return !0 === await SO.NotificationProvider.showPromptPopup({
-        title: OO,
+    var Me = Ne(2640),
+      qe = Ne(1834);
+    async function ye(ee) {
+      return !0 === await qe.NotificationProvider.showPromptPopup({
+        title: ee,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function IO(OO) {
-      return null === TO.gameBridge.latest("connectedGame").websocketUrl || HO(OO)
+    async function Ye(ee) {
+      return null === Me.gameBridge.latest("connectedGame").websocketUrl || ye(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

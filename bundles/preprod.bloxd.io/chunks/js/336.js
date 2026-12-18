@@ -1,44 +1,44 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  42559: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => aO
+  42508: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se
     });
-    var TO = MO(7270);
-    const SO = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var Me = Ne(7343);
+    const qe = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function HO(OO) {
-      return new Promise(((DO, MO) => {
-        OO.onsuccess = () => {
-          DO(OO.result)
-        }, OO.onerror = () => {
-          MO(OO.error)
+    function ye(ee) {
+      return new Promise(((Pe, Ne) => {
+        ee.onsuccess = () => {
+          Pe(ee.result)
+        }, ee.onerror = () => {
+          Ne(ee.error)
         }
       }))
     }
 
-    function IO(OO) {
-      return new Promise(((DO, MO) => {
-        OO.oncomplete = () => {
-          DO()
-        }, OO.onerror = () => {
-          MO(OO.error)
-        }, OO.onabort = () => {
-          var DO;
-          MO(null !== (DO = OO.error) && void 0 !== DO ? DO : new Error("IndexedDB transaction aborted"))
+    function Ye(ee) {
+      return new Promise(((Pe, Ne) => {
+        ee.oncomplete = () => {
+          Pe()
+        }, ee.onerror = () => {
+          Ne(ee.error)
+        }, ee.onabort = () => {
+          var Pe;
+          Ne(null !== (Pe = ee.error) && void 0 !== Pe ? Pe : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function uO(OO) {
-      return IDBKeyRange.bound([OO], [OO, []])
+    function te(ee) {
+      return IDBKeyRange.bound([ee], [ee, []])
     }
 
-    function kO(OO, DO) {
-      return IDBKeyRange.bound([OO, DO], [OO, DO, []])
+    function le(ee, Pe) {
+      return IDBKeyRange.bound([ee, Pe], [ee, Pe, []])
     }
-    class aO {
+    class se {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(OO) {
-        this.write(["recordings"], (DO => {
-          DO.objectStore("recordings").put(OO)
+      putRecording(ee) {
+        this.write(["recordings"], (Pe => {
+          Pe.objectStore("recordings").put(ee)
         }))
       }
-      putVideoSequence(OO, DO, MO) {
-        this.write(["recordings", "videoSequences"], (TO => {
-          TO.objectStore("recordings").put(OO), TO.objectStore("videoSequences").put({
-            recordingId: OO.recordingId,
-            segmentId: DO,
-            sequence: MO
+      putVideoSequence(ee, Pe, Ne) {
+        this.write(["recordings", "videoSequences"], (Me => {
+          Me.objectStore("recordings").put(ee), Me.objectStore("videoSequences").put({
+            recordingId: ee.recordingId,
+            segmentId: Pe,
+            sequence: Ne
           })
         }))
       }
-      appendVideo(OO, DO) {
-        this.write(["videoHeaders", "videoChunks"], (MO => {
-          MO.objectStore("videoHeaders").put(OO);
-          const TO = MO.objectStore("videoChunks");
-          for (const OO of DO) TO.put(OO)
+      appendVideo(ee, Pe) {
+        this.write(["videoHeaders", "videoChunks"], (Ne => {
+          Ne.objectStore("videoHeaders").put(ee);
+          const Me = Ne.objectStore("videoChunks");
+          for (const ee of Pe) Me.put(ee)
         }))
       }
-      putVideoProgress(OO, DO) {
-        this.write(["videoProgress", "videoChunks"], (MO => {
-          if (MO.objectStore("videoProgress").put(OO), DO > 0) {
+      putVideoProgress(ee, Pe) {
+        this.write(["videoProgress", "videoChunks"], (Ne => {
+          if (Ne.objectStore("videoProgress").put(ee), Pe > 0) {
             const {
-              recordingId: TO,
-              segmentId: SO
-            } = OO;
-            MO.objectStore("videoChunks").delete(IDBKeyRange.bound([TO, SO, 0], [TO, SO, DO], !1, !0))
+              recordingId: Me,
+              segmentId: qe
+            } = ee;
+            Ne.objectStore("videoChunks").delete(IDBKeyRange.bound([Me, qe, 0], [Me, qe, Pe], !1, !0))
           }
         }))
       }
-      removeVideoChunks(OO, DO) {
-        this.write(["videoChunks"], (MO => {
-          MO.objectStore("videoChunks").delete(kO(OO, DO))
+      removeVideoChunks(ee, Pe) {
+        this.write(["videoChunks"], (Ne => {
+          Ne.objectStore("videoChunks").delete(le(ee, Pe))
         }))
       }
-      removeVideo(OO, DO) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (MO => {
-          MO.objectStore("videoHeaders").delete([OO, DO]), MO.objectStore("videoChunks").delete(kO(OO, DO)), MO.objectStore("videoSequences").delete([OO, DO]), MO.objectStore("videoProgress").delete([OO, DO])
+      removeVideo(ee, Pe) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Ne => {
+          Ne.objectStore("videoHeaders").delete([ee, Pe]), Ne.objectStore("videoChunks").delete(le(ee, Pe)), Ne.objectStore("videoSequences").delete([ee, Pe]), Ne.objectStore("videoProgress").delete([ee, Pe])
         }))
       }
-      putTelemetry(OO) {
-        this.write(["telemetry"], (DO => {
-          DO.objectStore("telemetry").put(OO)
+      putTelemetry(ee) {
+        this.write(["telemetry"], (Pe => {
+          Pe.objectStore("telemetry").put(ee)
         }))
       }
-      removeTelemetry(OO, DO) {
-        this.write(["telemetry"], (MO => {
-          MO.objectStore("telemetry").delete([OO, DO])
+      removeTelemetry(ee, Pe) {
+        this.write(["telemetry"], (Ne => {
+          Ne.objectStore("telemetry").delete([ee, Pe])
         }))
       }
-      putDom(OO) {
-        this.write(["dom"], (DO => {
-          DO.objectStore("dom").put(OO)
+      putDom(ee) {
+        this.write(["dom"], (Pe => {
+          Pe.objectStore("dom").put(ee)
         }))
       }
-      queueDom(OO, DO, MO) {
-        this.write(["recordings", "dom", "domTail"], (TO => {
-          TO.objectStore("recordings").put(OO), TO.objectStore("dom").put(DO), TO.objectStore("domTail").delete(kO(DO.recordingId, MO))
-        }), (TO => {
-          console.warn(`Session replay couldn't journal page recording chunk ${DO.sequence}; a closing tab may lose it.`, TO), this.write(["recordings", "domTail"], (TO => {
-            TO.objectStore("recordings").put(OO), TO.objectStore("domTail").delete(kO(DO.recordingId, MO))
+      queueDom(ee, Pe, Ne) {
+        this.write(["recordings", "dom", "domTail"], (Me => {
+          Me.objectStore("recordings").put(ee), Me.objectStore("dom").put(Pe), Me.objectStore("domTail").delete(le(Pe.recordingId, Ne))
+        }), (Me => {
+          console.warn(`Session replay couldn't journal page recording chunk ${Pe.sequence}; a closing tab may lose it.`, Me), this.write(["recordings", "domTail"], (Me => {
+            Me.objectStore("recordings").put(ee), Me.objectStore("domTail").delete(le(Pe.recordingId, Ne))
           }))
         }))
       }
-      putDomTail(OO) {
-        this.tailRecordings.add(OO.recordingId), this.write(["domTail"], (DO => {
-          DO.objectStore("domTail").put(OO)
+      putDomTail(ee) {
+        this.tailRecordings.add(ee.recordingId), this.write(["domTail"], (Pe => {
+          Pe.objectStore("domTail").put(ee)
         }))
       }
-      removeDomTail(OO, DO) {
-        this.write(["domTail"], (MO => {
-          MO.objectStore("domTail").delete(kO(OO, DO))
+      removeDomTail(ee, Pe) {
+        this.write(["domTail"], (Ne => {
+          Ne.objectStore("domTail").delete(le(ee, Pe))
         }))
       }
-      removeDom(OO, DO) {
-        this.write(["dom"], (MO => {
-          MO.objectStore("dom").delete([OO, DO])
+      removeDom(ee, Pe) {
+        this.write(["dom"], (Ne => {
+          Ne.objectStore("dom").delete([ee, Pe])
         }))
       }
-      putTimeline(OO) {
-        this.write(["timeline"], (DO => {
-          DO.objectStore("timeline").put(OO)
+      putTimeline(ee) {
+        this.write(["timeline"], (Pe => {
+          Pe.objectStore("timeline").put(ee)
         }))
       }
-      removeTimeline(OO, DO) {
-        0 !== DO.length && this.write(["timeline"], (MO => {
-          const TO = MO.objectStore("timeline");
-          for (const SO of DO) TO.delete([OO, SO])
+      removeTimeline(ee, Pe) {
+        0 !== Pe.length && this.write(["timeline"], (Ne => {
+          const Me = Ne.objectStore("timeline");
+          for (const qe of Pe) Me.delete([ee, qe])
         }))
       }
       async listRecordings() {
-        const OO = await this.open();
-        return await HO(OO.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const ee = await this.open();
+        return await ye(ee.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(OO) {
-        const DO = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          MO = uO(OO.recordingId),
-          TO = OO => HO(DO.objectStore(OO).getAll(MO)),
-          [SO, IO, kO, aO, QO, LO, gO, zO] = await Promise.all([TO("videoHeaders"), TO("videoChunks"), TO("videoSequences"), TO("videoProgress"), TO("telemetry"), TO("dom"), TO("domTail"), TO("timeline")]);
+      async read(ee) {
+        const Pe = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          Ne = te(ee.recordingId),
+          Me = ee => ye(Pe.objectStore(ee).getAll(Ne)),
+          [qe, Ye, le, se, Qe, xe, Re, Le] = await Promise.all([Me("videoHeaders"), Me("videoChunks"), Me("videoSequences"), Me("videoProgress"), Me("telemetry"), Me("dom"), Me("domTail"), Me("timeline")]);
         return {
-          recording: OO,
-          telemetry: QO,
-          dom: LO,
-          domTails: gO,
-          timeline: zO,
-          video: SO.map((OO => {
-            var DO, MO, TO;
+          recording: ee,
+          telemetry: Qe,
+          dom: xe,
+          domTails: Re,
+          timeline: Le,
+          video: qe.map((ee => {
+            var Pe, Ne, Me;
             return {
-              header: OO,
-              sequence: null !== (DO = null === (MO = kO.find((DO => DO.segmentId === OO.segmentId))) || void 0 === MO ? void 0 : MO.sequence) && void 0 !== DO ? DO : null,
-              progress: null !== (TO = aO.find((DO => DO.segmentId === OO.segmentId))) && void 0 !== TO ? TO : null,
-              chunks: IO.filter((DO => DO.segmentId === OO.segmentId))
+              header: ee,
+              sequence: null !== (Pe = null === (Ne = le.find((Pe => Pe.segmentId === ee.segmentId))) || void 0 === Ne ? void 0 : Ne.sequence) && void 0 !== Pe ? Pe : null,
+              progress: null !== (Me = se.find((Pe => Pe.segmentId === ee.segmentId))) && void 0 !== Me ? Me : null,
+              chunks: Ye.filter((Pe => Pe.segmentId === ee.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(OO) {
-        const DO = (await this.open()).transaction([...SO], "readwrite");
-        DO.objectStore("recordings").delete(OO);
-        for (const MO of SO.slice(1)) DO.objectStore(MO).delete(uO(OO));
-        await IO(DO)
+      async deleteRecording(ee) {
+        const Pe = (await this.open()).transaction([...qe], "readwrite");
+        Pe.objectStore("recordings").delete(ee);
+        for (const Ne of qe.slice(1)) Pe.objectStore(Ne).delete(te(ee));
+        await Ye(Pe)
       }
-      async forgetSent(OO, DO) {
-        const MO = (await this.open()).transaction([...SO], "readwrite"),
+      async forgetSent(ee, Pe) {
+        const Ne = (await this.open()).transaction([...qe], "readwrite"),
           {
-            recordingId: TO
-          } = OO;
-        MO.objectStore("recordings").put(OO);
-        for (const SO of DO.videoSegmentIds) MO.objectStore("videoHeaders").delete([TO, SO]), MO.objectStore("videoChunks").delete(kO(TO, SO)), MO.objectStore("videoSequences").delete([TO, SO]), MO.objectStore("videoProgress").delete([TO, SO]);
-        for (const SO of DO.telemetrySequences) MO.objectStore("telemetry").delete([TO, SO]);
-        for (const SO of DO.domSequences) MO.objectStore("dom").delete([TO, SO]);
-        for (const SO of DO.domTailChunks) MO.objectStore("domTail").delete(kO(TO, SO));
-        for (const SO of DO.timelineUuids) MO.objectStore("timeline").delete([TO, SO]);
-        await IO(MO)
+            recordingId: Me
+          } = ee;
+        Ne.objectStore("recordings").put(ee);
+        for (const qe of Pe.videoSegmentIds) Ne.objectStore("videoHeaders").delete([Me, qe]), Ne.objectStore("videoChunks").delete(le(Me, qe)), Ne.objectStore("videoSequences").delete([Me, qe]), Ne.objectStore("videoProgress").delete([Me, qe]);
+        for (const qe of Pe.telemetrySequences) Ne.objectStore("telemetry").delete([Me, qe]);
+        for (const qe of Pe.domSequences) Ne.objectStore("dom").delete([Me, qe]);
+        for (const qe of Pe.domTailChunks) Ne.objectStore("domTail").delete(le(Me, qe));
+        for (const qe of Pe.timelineUuids) Ne.objectStore("timeline").delete([Me, qe]);
+        await Ye(Ne)
       }
-      write(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : OO => {
-          this.fail(OO)
+      write(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee => {
+          this.fail(ee)
         };
         if (this.failed) return;
-        const TO = TO => {
+        const Me = Me => {
           try {
-            var SO;
-            const HO = TO.transaction(OO, "readwrite");
-            DO(HO), null === (SO = HO.commit) || void 0 === SO || SO.call(HO), IO(HO).catch(MO)
-          } catch (HO) {
-            MO(HO)
+            var qe;
+            const ye = Me.transaction(ee, "readwrite");
+            Pe(ye), null === (qe = ye.commit) || void 0 === qe || qe.call(ye), Ye(ye).catch(Ne)
+          } catch (ye) {
+            Ne(ye)
           }
         };
-        null === this.db ? this.open().then(TO, (OO => {
-          this.fail(OO)
-        })) : TO(this.db)
+        null === this.db ? this.open().then(Me, (ee => {
+          this.fail(ee)
+        })) : Me(this.db)
       }
-      fail(OO) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", OO), this.dropTails())
+      fail(ee) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", ee), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const OO = OO => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", OO)
+        const ee = ee => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", ee)
         };
         try {
-          const DO = this.db.transaction(["domTail"], "readwrite");
-          for (const OO of this.tailRecordings) DO.objectStore("domTail").delete(uO(OO));
-          IO(DO).catch(OO)
-        } catch (DO) {
-          OO(DO)
+          const Pe = this.db.transaction(["domTail"], "readwrite");
+          for (const ee of this.tailRecordings) Pe.objectStore("domTail").delete(te(ee));
+          Ye(Pe).catch(ee)
+        } catch (Pe) {
+          ee(Pe)
         }
       }
       open() {
-        return this.opening ??= new Promise(((OO, DO) => {
-          const MO = indexedDB.open(TO.f, 5);
-          MO.onupgradeneeded = OO => {
-            const DO = MO.result;
-            OO.oldVersion < 1 && (DO.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((ee, Pe) => {
+          const Ne = indexedDB.open(Me.p, 5);
+          Ne.onupgradeneeded = ee => {
+            const Pe = Ne.result;
+            ee.oldVersion < 1 && (Pe.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), DO.createObjectStore("videoHeaders", {
+            }), Pe.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), DO.createObjectStore("videoChunks", {
+            }), Pe.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), DO.createObjectStore("videoSequences", {
+            }), Pe.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), DO.createObjectStore("telemetry", {
+            }), Pe.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), OO.oldVersion < 2 && DO.createObjectStore("videoProgress", {
+            })), ee.oldVersion < 2 && Pe.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), OO.oldVersion < 3 && DO.createObjectStore("dom", {
+            }), ee.oldVersion < 3 && Pe.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), OO.oldVersion < 4 && DO.createObjectStore("domTail", {
+            }), ee.oldVersion < 4 && Pe.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), DO.createObjectStore("timeline", {
+            }), Pe.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let SO = !1;
-          MO.onblocked = () => {
-            SO = !0, DO(new Error("An older tab holds the upload journal at an earlier version"))
-          }, MO.onsuccess = () => {
-            SO ? MO.result.close() : (this.db = MO.result, this.db.onversionchange = () => {
-              var OO;
-              this.dropTails(), null === (OO = this.db) || void 0 === OO || OO.close(), this.db = null, this.opening = null
-            }, OO(MO.result))
-          }, MO.onerror = () => {
-            DO(MO.error)
+          let qe = !1;
+          Ne.onblocked = () => {
+            qe = !0, Pe(new Error("An older tab holds the upload journal at an earlier version"))
+          }, Ne.onsuccess = () => {
+            qe ? Ne.result.close() : (this.db = Ne.result, this.db.onversionchange = () => {
+              var ee;
+              this.dropTails(), null === (ee = this.db) || void 0 === ee || ee.close(), this.db = null, this.opening = null
+            }, ee(Ne.result))
+          }, Ne.onerror = () => {
+            Pe(Ne.error)
           }
         })), this.opening
       }
     }
   },
-  42522: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO,
-      g: () => HO,
-      k: () => uO
+  42469: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => le,
+      f: () => ye,
+      i: () => te
     });
-    var TO = MO(42509);
-    const SO = new TextEncoder;
+    var Me = Ne(42452);
+    const qe = new TextEncoder;
 
-    function HO(OO, DO) {
-      return new Blob([SO.encode(`${JSON.stringify(OO)}\n`), DO], {
+    function ye(ee, Pe) {
+      return new Blob([qe.encode(`${JSON.stringify(ee)}\n`), Pe], {
         type: "text/plain"
       })
     }
-    class IO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = OO, this.relay = DO, this.nowMs = MO, this.refused = !1, this.skipUntilMs = 0
+    class Ye {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = ee, this.relay = Pe, this.nowMs = Ne, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(OO, DO, MO, SO, IO) {
-        if (this.goesDirect(DO, MO)) return null;
-        const uO = HO({
+      async send(ee, Pe, Ne, qe, Ye) {
+        if (this.goesDirect(Pe, Ne)) return null;
+        const te = ye({
             token: this.token,
-            contentType: MO,
-            target: OO
-          }, DO),
-          kO = {
+            contentType: Ne,
+            target: ee
+          }, Pe),
+          le = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: uO,
-            signal: SO
+            body: te,
+            signal: qe
           };
-        let aO;
+        let se;
         try {
-          const OO = DO.byteLength <= TO.c ? await TO.f.fetch(this.relay.url, kO, uO.size, MO) : await fetch(this.relay.url, kO);
-          if (!OO.ok) throw new Error(`HTTP ${OO.status}`);
-          if (aO = await OO.json(), "refused" !== aO.outcome && ("forwarded" !== aO.outcome || !Number.isInteger(aO.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(aO)}`)
-        } catch (QO) {
-          if (!0 === (null === IO || void 0 === IO ? void 0 : IO.aborted)) throw QO;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", QO), this.skipUntilMs = this.nowMs() + 12e4, null
+          const ee = Pe.byteLength <= Me.b ? await Me.c.fetch(this.relay.url, le, te.size, Ne) : await fetch(this.relay.url, le);
+          if (!ee.ok) throw new Error(`HTTP ${ee.status}`);
+          if (se = await ee.json(), "refused" !== se.outcome && ("forwarded" !== se.outcome || !Number.isInteger(se.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(se)}`)
+        } catch (Qe) {
+          if (!0 === (null === Ye || void 0 === Ye ? void 0 : Ye.aborted)) throw Qe;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Qe), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === aO.outcome ? (console.info(`Session replay's part joiner refused to relay (${aO.reason}); uploading straight to storage.`), this.refused = !0, null) : aO.status
+        return "refused" === se.outcome ? (console.info(`Session replay's part joiner refused to relay (${se.reason}); uploading straight to storage.`), this.refused = !0, null) : se.status
       }
-      beacon(OO, DO, MO, TO) {
-        if (this.goesDirect(DO, MO)) return null;
-        const SO = HO({
+      beacon(ee, Pe, Ne, Me) {
+        if (this.goesDirect(Pe, Ne)) return null;
+        const qe = ye({
           token: this.token,
-          contentType: MO,
-          target: OO
-        }, DO);
-        return TO.sendUploadBeacon(this.relay.url, SO, SO.size)
+          contentType: Ne,
+          target: ee
+        }, Pe);
+        return Me.sendUploadBeacon(this.relay.url, qe, qe.size)
       }
-      goesDirect(OO, DO) {
-        return this.refused || this.nowMs() < this.skipUntilMs || OO.byteLength > this.relay.maxBytes || "video/mp4" === DO
+      goesDirect(ee, Pe) {
+        return this.refused || this.nowMs() < this.skipUntilMs || ee.byteLength > this.relay.maxBytes || "video/mp4" === Pe
       }
     }
 
-    function uO(OO) {
-      return void 0 === (null === OO || void 0 === OO ? void 0 : OO.relay) ? null : new IO(OO.token, OO.relay)
+    function te(ee) {
+      return void 0 === (null === ee || void 0 === ee ? void 0 : ee.relay) ? null : new Ye(ee.token, ee.relay)
     }
-    class kO {
+    class le {
       constructor() {
         this.relays = new Map
       }
-      for (OO) {
-        let DO = this.relays.get(OO.recordingId);
-        return void 0 === DO && (DO = uO(OO.partJoiner), this.relays.set(OO.recordingId, DO)), DO
+      for (ee) {
+        let Pe = this.relays.get(ee.recordingId);
+        return void 0 === Pe && (Pe = te(ee.partJoiner), this.relays.set(ee.recordingId, Pe)), Pe
       }
     }
   },
-  42534: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      e: () => zO,
-      f: () => kO
+  42483: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => me,
+      e: () => Le,
+      h: () => le
     });
-    var TO = MO(42509),
-      SO = MO(1520),
-      HO = MO(42527);
-    const IO = 1024;
+    var Me = Ne(42452),
+      qe = Ne(1565),
+      ye = Ne(42477);
+    const Ye = 1024;
 
-    function uO(OO) {
-      return 6e4 + Math.ceil(OO / 16384 * 1e3)
+    function te(ee) {
+      return 6e4 + Math.ceil(ee / 16384 * 1e3)
     }
 
-    function kO(OO, DO, MO) {
-      const SO = new FormData;
-      let HO = DO.byteLength + IO;
-      for (const [IO, uO] of Object.entries(OO.fields)) SO.append(IO, uO), HO += (0, TO.i)(IO) + (0, TO.i)(uO);
-      return SO.append("file", new Blob([DO], {
-        type: MO
+    function le(ee, Pe, Ne) {
+      const qe = new FormData;
+      let ye = Pe.byteLength + Ye;
+      for (const [Ye, te] of Object.entries(ee.fields)) qe.append(Ye, te), ye += (0, Me.d)(Ye) + (0, Me.d)(te);
+      return qe.append("file", new Blob([Pe], {
+        type: Ne
       })), {
-        form: SO,
-        byteLength: HO
+        form: qe,
+        byteLength: ye
       }
     }
 
-    function aO(OO, DO, MO) {
-      return new HO.d(`Segment ${OO} failed with ${DO}${null===MO?"":` (${MO})`}`, DO, MO)
+    function se(ee, Pe, Ne) {
+      return new ye.c(`Segment ${ee} failed with ${Pe}${null===Ne?"":` (${Ne})`}`, Pe, Ne)
     }
 
-    function QO(OO) {
-      if (OO < 200 || OO > 299) throw aO("POST", OO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function Qe(ee) {
+      if (ee < 200 || ee > 299) throw se("POST", ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function LO(OO, DO) {
-      if ((OO < 200 || OO > 299) && (!DO || 412 !== OO)) throw aO("PUT", OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function xe(ee, Pe) {
+      if ((ee < 200 || ee > 299) && (!Pe || 412 !== ee)) throw se("PUT", ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function gO(OO) {
-      var DO, MO;
-      if (OO.ok) return null;
-      let TO;
+    async function Re(ee) {
+      var Pe, Ne;
+      if (ee.ok) return null;
+      let Me;
       try {
-        TO = await OO.text()
-      } catch (SO) {
-        return console.warn("Session replay couldn't read storage's error answer", SO), null
+        Me = await ee.text()
+      } catch (qe) {
+        return console.warn("Session replay couldn't read storage's error answer", qe), null
       }
-      return null !== (DO = null === (MO = /<Code>([^<]+)<\/Code>/.exec(TO)) || void 0 === MO ? void 0 : MO[1]) && void 0 !== DO ? DO : null
+      return null !== (Pe = null === (Ne = /<Code>([^<]+)<\/Code>/.exec(Me)) || void 0 === Ne ? void 0 : Ne[1]) && void 0 !== Pe ? Pe : null
     }
-    class zO {
-      constructor(OO) {
-        var DO;
-        let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = OO, this.deadline = void 0, this.relay = void 0, this.deadline = MO.deadline, this.relay = null !== (DO = MO.relay) && void 0 !== DO ? DO : null
+    class Le {
+      constructor(ee) {
+        var Pe;
+        let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = ee, this.deadline = void 0, this.relay = void 0, this.deadline = Ne.deadline, this.relay = null !== (Pe = Ne.relay) && void 0 !== Pe ? Pe : null
       }
-      requestPutUrl(OO) {
-        return this.presign(OO)
+      requestPutUrl(ee) {
+        return this.presign(ee)
       }
-      requestPostTargets(OO) {
-        return this.presign(OO)
+      requestPostTargets(ee) {
+        return this.presign(ee)
       }
-      async presign(OO) {
-        const DO = await fetch(this.segmentUploadUrl, {
+      async presign(ee) {
+        const Pe = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(OO),
+          body: JSON.stringify(ee),
           signal: this.signal(6e4)
         });
-        if (!DO.ok) throw new HO.d(`Segment presign failed with ${DO.status}`, DO.status);
-        return await DO.json()
+        if (!Pe.ok) throw new ye.c(`Segment presign failed with ${Pe.status}`, Pe.status);
+        return await Pe.json()
       }
-      async put(OO, DO, MO, SO) {
-        const HO = await this.sendThroughRelay({
+      async put(ee, Pe, Ne, qe) {
+        const ye = await this.sendThroughRelay({
           method: "PUT",
-          url: OO,
-          ifNoneMatch: SO
-        }, DO, MO);
-        if (null !== HO) return void LO(HO, SO);
-        const IO = {
+          url: ee,
+          ifNoneMatch: qe
+        }, Pe, Ne);
+        if (null !== ye) return void xe(ye, qe);
+        const Ye = {
             method: "PUT",
             headers: {
-              "Content-Type": MO,
-              ...SO ? {
+              "Content-Type": Ne,
+              ...qe ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: DO,
-            signal: this.signal(uO(DO.byteLength))
+            body: Pe,
+            signal: this.signal(te(Pe.byteLength))
           },
-          kO = DO.byteLength <= TO.c ? await TO.f.fetch(OO, IO, DO.byteLength, MO) : await fetch(OO, IO);
-        LO(kO.status, SO, await gO(kO))
+          le = Pe.byteLength <= Me.b ? await Me.c.fetch(ee, Ye, Pe.byteLength, Ne) : await fetch(ee, Ye);
+        xe(le.status, qe, await Re(le))
       }
-      async post(OO, DO, MO) {
-        const SO = await this.sendThroughRelay({
+      async post(ee, Pe, Ne) {
+        const qe = await this.sendThroughRelay({
           method: "POST",
-          url: OO.url,
-          fields: OO.fields
-        }, DO, MO);
-        if (null !== SO) return void QO(SO);
+          url: ee.url,
+          fields: ee.fields
+        }, Pe, Ne);
+        if (null !== qe) return void Qe(qe);
         const {
-          form: HO,
-          byteLength: IO
-        } = kO(OO, DO, MO), aO = {
+          form: ye,
+          byteLength: Ye
+        } = le(ee, Pe, Ne), se = {
           method: "POST",
-          body: HO,
-          signal: this.signal(uO(IO))
-        }, LO = IO <= TO.c ? await TO.f.fetch(OO.url, aO, IO, MO) : await fetch(OO.url, aO);
-        QO(LO.status, await gO(LO))
+          body: ye,
+          signal: this.signal(te(Ye))
+        }, xe = Ye <= Me.b ? await Me.c.fetch(ee.url, se, Ye, Ne) : await fetch(ee.url, se);
+        Qe(xe.status, await Re(xe))
       }
-      async sendThroughRelay(OO, DO, MO) {
-        return null === this.relay ? null : await this.relay.send(OO, DO, MO, this.signal(uO(DO.byteLength)), this.deadline)
+      async sendThroughRelay(ee, Pe, Ne) {
+        return null === this.relay ? null : await this.relay.send(ee, Pe, Ne, this.signal(te(Pe.byteLength)), this.deadline)
       }
-      signal(OO) {
-        const DO = (0, SO.A)(OO);
-        return void 0 === this.deadline ? DO : (0, SO.n)([this.deadline, DO])
+      signal(ee) {
+        const Pe = (0, qe.x)(ee);
+        return void 0 === this.deadline ? Pe : (0, qe.q)([this.deadline, Pe])
       }
     }
-    class EO {
-      async requestPutUrl(OO) {
+    class me {
+      async requestPutUrl(ee) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(OO) {
+      async requestPostTargets(ee) {
         return {
           targets: Array.from({
-            length: OO.parts.count
+            length: ee.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  42483: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => IO
+  42420: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye
     });
-    var TO = MO(41154),
-      SO = MO.n(TO);
+    var Me = Ne(41092),
+      qe = Ne.n(Me);
 
-    function HO() {
-      return SO()('(()=>{var OO={10:(OO,DO,MO)=>{function TO(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function SO(OO){return OO instanceof Uint8Array&&(!TO()||!Buffer.isBuffer(OO))}function HO(OO){return OO instanceof ArrayBuffer}function IO(OO){return!!TO()&&Buffer.isBuffer(OO)}var uO=MO(14).d,kO=MO(16).b,aO="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";DO.e=function(OO){if(!SO(OO)&&!HO(OO)&&!IO(OO))throw new TypeError(aO);var DO=!1,MO=!1;SO(OO)?DO=!0:HO(OO)&&(MO=!0,OO=new Uint8Array(OO));var TO,uO,QO,LO=new kO(OO),gO=LO.maxCompressedLength();if(DO?(TO=new Uint8Array(gO),QO=LO.compressToBuffer(TO)):MO?(TO=new ArrayBuffer(gO),uO=new Uint8Array(TO),QO=LO.compressToBuffer(uO)):(TO=Buffer.alloc(gO),QO=LO.compressToBuffer(TO)),!TO.slice){var zO=new Uint8Array(Array.prototype.slice.call(TO,0,QO));if(DO)return zO;if(MO)return zO.buffer;throw new Error("Not implemented")}return TO.slice(0,QO)}},16:(OO,DO)=>{var MO=new Array(15);function TO(OO,DO){return 506832829*OO>>>DO}function SO(OO,DO){return OO[DO]+(OO[DO+1]<<8)+(OO[DO+2]<<16)+(OO[DO+3]<<24)}function HO(OO,DO,MO){return OO[DO]===OO[MO]&&OO[DO+1]===OO[MO+1]&&OO[DO+2]===OO[MO+2]&&OO[DO+3]===OO[MO+3]}function IO(OO,DO,MO,TO,SO){return MO<=60?(TO[SO]=MO-1<<2,SO+=1):MO<256?(TO[SO]=240,TO[SO+1]=MO-1,SO+=2):(TO[SO]=244,TO[SO+1]=MO-1&255,TO[SO+2]=MO-1>>>8,SO+=3),function(OO,DO,MO,TO,SO){var HO;for(HO=0;HO<SO;HO++)MO[TO+HO]=OO[DO+HO]}(OO,DO,TO,SO,MO),SO+MO}function uO(OO,DO,MO,TO){return TO<12&&MO<2048?(OO[DO]=1+(TO-4<<2)+(MO>>>8<<5),OO[DO+1]=255&MO,DO+2):(OO[DO]=2+(TO-1<<2),OO[DO+1]=255&MO,OO[DO+2]=MO>>>8,DO+3)}function kO(OO,DO,MO,TO){for(;TO>=68;)DO=uO(OO,DO,MO,64),TO-=64;return TO>64&&(DO=uO(OO,DO,MO,60),TO-=60),uO(OO,DO,MO,TO)}function aO(OO,DO,uO,aO,QO){for(var LO=1;1<<LO<=uO&&LO<=14;)LO+=1;var gO=32-(LO-=1);"undefined"===typeof MO[LO]&&(MO[LO]=new Uint16Array(1<<LO));var zO,EO=MO[LO];for(zO=0;zO<EO.length;zO++)EO[zO]=0;var PO,xO,XO,pO,wO,CO,ZO,KO,UO,sO,AO=DO+uO,RO=DO,jO=DO,eO=!0;if(uO>=15)for(PO=AO-15,XO=TO(SO(OO,DO+=1),gO);eO;){CO=32,pO=DO;do{if(xO=XO,ZO=CO>>>5,CO+=1,pO=(DO=pO)+ZO,DO>PO){eO=!1;break}XO=TO(SO(OO,pO),gO),wO=RO+EO[xO],EO[xO]=DO-RO}while(!HO(OO,DO,wO));if(!eO)break;QO=IO(OO,jO,DO-jO,aO,QO);do{for(KO=DO,UO=4;DO+UO<AO&&OO[DO+UO]===OO[wO+UO];)UO+=1;if(DO+=UO,QO=kO(aO,QO,KO-wO,UO),jO=DO,DO>=PO){eO=!1;break}EO[TO(SO(OO,DO-1),gO)]=DO-1-RO,wO=RO+EO[sO=TO(SO(OO,DO),gO)],EO[sO]=DO-RO}while(HO(OO,DO,wO));if(!eO)break;XO=TO(SO(OO,DO+=1),gO)}return jO<AO&&(QO=IO(OO,jO,AO-jO,aO,QO)),QO}function QO(OO){this.array=OO}QO.prototype.maxCompressedLength=function(){var OO=this.array.length;return 32+OO+Math.floor(OO/6)},QO.prototype.compressToBuffer=function(OO){var DO,MO=this.array,TO=MO.length,SO=0,HO=0;for(HO=function(OO,DO,MO){do{DO[MO]=127&OO,(OO>>>=7)>0&&(DO[MO]+=128),MO+=1}while(OO>0);return MO}(TO,OO,HO);SO<TO;)HO=aO(MO,SO,DO=Math.min(TO-SO,65536),OO,HO),SO+=DO;return HO},DO.b=QO},14:(OO,DO)=>{var MO=[0,255,65535,16777215,4294967295];function TO(OO,DO,MO,TO,SO){var HO;for(HO=0;HO<SO;HO++)MO[TO+HO]=OO[DO+HO]}function SO(OO,DO,MO,TO){var SO;for(SO=0;SO<TO;SO++)OO[DO+SO]=OO[DO-MO+SO]}function HO(OO){this.array=OO,this.pos=0}HO.prototype.readUncompressedLength=function(){for(var OO,DO,MO=0,TO=0;TO<32&&this.pos<this.array.length;){if(OO=this.array[this.pos],this.pos+=1,(DO=127&OO)<<TO>>>TO!==DO)return-1;if(MO|=DO<<TO,OO<128)return MO;TO+=7}return-1},HO.prototype.uncompressToBuffer=function(OO){for(var DO,HO,IO,uO,kO=this.array,aO=kO.length,QO=this.pos,LO=0;QO<kO.length;)if(DO=kO[QO],QO+=1,0===(3&DO)){if((HO=1+(DO>>>2))>60){if(QO+3>=aO)return!1;IO=HO-60,HO=1+((HO=kO[QO]+(kO[QO+1]<<8)+(kO[QO+2]<<16)+(kO[QO+3]<<24))&MO[IO]),QO+=IO}if(QO+HO>aO)return!1;TO(kO,QO,OO,LO,HO),QO+=HO,LO+=HO}else{switch(3&DO){case 1:HO=4+(DO>>>2&7),uO=kO[QO]+(DO>>>5<<8),QO+=1;break;case 2:if(QO+1>=aO)return!1;HO=1+(DO>>>2),uO=kO[QO]+(kO[QO+1]<<8),QO+=2;break;case 3:if(QO+3>=aO)return!1;HO=1+(DO>>>2),uO=kO[QO]+(kO[QO+1]<<8)+(kO[QO+2]<<16)+(kO[QO+3]<<24),QO+=4}if(0===uO||uO>LO)return!1;SO(OO,LO,uO,HO),LO+=HO}return!0},DO.d=HO}},DO={};var MO=function MO(TO){var SO=DO[TO];if(void 0!==SO)return SO.exports;var HO=DO[TO]={exports:{}};return OO[TO](HO,HO.exports,MO),HO.exports}(10);function TO(OO){const DO=(new TextEncoder).encode(OO);return{bytes:(0,MO.e)(DO),inflatedBytes:DO.byteLength}}const SO=self;self.onmessage=OO=>{const{id:DO,text:MO}=OO.data,HO={id:DO,...TO(MO)};SO.postMessage(HO,[HO.bytes.buffer])}})();', "Worker", void 0, MO.p + "replayDomChunk.worker.3a0006f5.worker.js")
+    function ye() {
+      return qe()('(()=>{var ee={9:(ee,Pe,Ne)=>{function Me(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function qe(ee){return ee instanceof Uint8Array&&(!Me()||!Buffer.isBuffer(ee))}function ye(ee){return ee instanceof ArrayBuffer}function Ye(ee){return!!Me()&&Buffer.isBuffer(ee)}var te=Ne(12).c,le=Ne(19).b,se="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Pe.e=function(ee){if(!qe(ee)&&!ye(ee)&&!Ye(ee))throw new TypeError(se);var Pe=!1,Ne=!1;qe(ee)?Pe=!0:ye(ee)&&(Ne=!0,ee=new Uint8Array(ee));var Me,te,Qe,xe=new le(ee),Re=xe.maxCompressedLength();if(Pe?(Me=new Uint8Array(Re),Qe=xe.compressToBuffer(Me)):Ne?(Me=new ArrayBuffer(Re),te=new Uint8Array(Me),Qe=xe.compressToBuffer(te)):(Me=Buffer.alloc(Re),Qe=xe.compressToBuffer(Me)),!Me.slice){var Le=new Uint8Array(Array.prototype.slice.call(Me,0,Qe));if(Pe)return Le;if(Ne)return Le.buffer;throw new Error("Not implemented")}return Me.slice(0,Qe)}},19:(ee,Pe)=>{var Ne=new Array(15);function Me(ee,Pe){return 506832829*ee>>>Pe}function qe(ee,Pe){return ee[Pe]+(ee[Pe+1]<<8)+(ee[Pe+2]<<16)+(ee[Pe+3]<<24)}function ye(ee,Pe,Ne){return ee[Pe]===ee[Ne]&&ee[Pe+1]===ee[Ne+1]&&ee[Pe+2]===ee[Ne+2]&&ee[Pe+3]===ee[Ne+3]}function Ye(ee,Pe,Ne,Me,qe){return Ne<=60?(Me[qe]=Ne-1<<2,qe+=1):Ne<256?(Me[qe]=240,Me[qe+1]=Ne-1,qe+=2):(Me[qe]=244,Me[qe+1]=Ne-1&255,Me[qe+2]=Ne-1>>>8,qe+=3),function(ee,Pe,Ne,Me,qe){var ye;for(ye=0;ye<qe;ye++)Ne[Me+ye]=ee[Pe+ye]}(ee,Pe,Me,qe,Ne),qe+Ne}function te(ee,Pe,Ne,Me){return Me<12&&Ne<2048?(ee[Pe]=1+(Me-4<<2)+(Ne>>>8<<5),ee[Pe+1]=255&Ne,Pe+2):(ee[Pe]=2+(Me-1<<2),ee[Pe+1]=255&Ne,ee[Pe+2]=Ne>>>8,Pe+3)}function le(ee,Pe,Ne,Me){for(;Me>=68;)Pe=te(ee,Pe,Ne,64),Me-=64;return Me>64&&(Pe=te(ee,Pe,Ne,60),Me-=60),te(ee,Pe,Ne,Me)}function se(ee,Pe,te,se,Qe){for(var xe=1;1<<xe<=te&&xe<=14;)xe+=1;var Re=32-(xe-=1);"undefined"===typeof Ne[xe]&&(Ne[xe]=new Uint16Array(1<<xe));var Le,me=Ne[xe];for(Le=0;Le<me.length;Le++)me[Le]=0;var he,ue,He,Xe,de,Ve,Fe,Se,Ze,je,Ke=Pe+te,ze=Pe,We=Pe,ke=!0;if(te>=15)for(he=Ke-15,He=Me(qe(ee,Pe+=1),Re);ke;){Ve=32,Xe=Pe;do{if(ue=He,Fe=Ve>>>5,Ve+=1,Xe=(Pe=Xe)+Fe,Pe>he){ke=!1;break}He=Me(qe(ee,Xe),Re),de=ze+me[ue],me[ue]=Pe-ze}while(!ye(ee,Pe,de));if(!ke)break;Qe=Ye(ee,We,Pe-We,se,Qe);do{for(Se=Pe,Ze=4;Pe+Ze<Ke&&ee[Pe+Ze]===ee[de+Ze];)Ze+=1;if(Pe+=Ze,Qe=le(se,Qe,Se-de,Ze),We=Pe,Pe>=he){ke=!1;break}me[Me(qe(ee,Pe-1),Re)]=Pe-1-ze,de=ze+me[je=Me(qe(ee,Pe),Re)],me[je]=Pe-ze}while(ye(ee,Pe,de));if(!ke)break;He=Me(qe(ee,Pe+=1),Re)}return We<Ke&&(Qe=Ye(ee,We,Ke-We,se,Qe)),Qe}function Qe(ee){this.array=ee}Qe.prototype.maxCompressedLength=function(){var ee=this.array.length;return 32+ee+Math.floor(ee/6)},Qe.prototype.compressToBuffer=function(ee){var Pe,Ne=this.array,Me=Ne.length,qe=0,ye=0;for(ye=function(ee,Pe,Ne){do{Pe[Ne]=127&ee,(ee>>>=7)>0&&(Pe[Ne]+=128),Ne+=1}while(ee>0);return Ne}(Me,ee,ye);qe<Me;)ye=se(Ne,qe,Pe=Math.min(Me-qe,65536),ee,ye),qe+=Pe;return ye},Pe.b=Qe},12:(ee,Pe)=>{var Ne=[0,255,65535,16777215,4294967295];function Me(ee,Pe,Ne,Me,qe){var ye;for(ye=0;ye<qe;ye++)Ne[Me+ye]=ee[Pe+ye]}function qe(ee,Pe,Ne,Me){var qe;for(qe=0;qe<Me;qe++)ee[Pe+qe]=ee[Pe-Ne+qe]}function ye(ee){this.array=ee,this.pos=0}ye.prototype.readUncompressedLength=function(){for(var ee,Pe,Ne=0,Me=0;Me<32&&this.pos<this.array.length;){if(ee=this.array[this.pos],this.pos+=1,(Pe=127&ee)<<Me>>>Me!==Pe)return-1;if(Ne|=Pe<<Me,ee<128)return Ne;Me+=7}return-1},ye.prototype.uncompressToBuffer=function(ee){for(var Pe,ye,Ye,te,le=this.array,se=le.length,Qe=this.pos,xe=0;Qe<le.length;)if(Pe=le[Qe],Qe+=1,0===(3&Pe)){if((ye=1+(Pe>>>2))>60){if(Qe+3>=se)return!1;Ye=ye-60,ye=1+((ye=le[Qe]+(le[Qe+1]<<8)+(le[Qe+2]<<16)+(le[Qe+3]<<24))&Ne[Ye]),Qe+=Ye}if(Qe+ye>se)return!1;Me(le,Qe,ee,xe,ye),Qe+=ye,xe+=ye}else{switch(3&Pe){case 1:ye=4+(Pe>>>2&7),te=le[Qe]+(Pe>>>5<<8),Qe+=1;break;case 2:if(Qe+1>=se)return!1;ye=1+(Pe>>>2),te=le[Qe]+(le[Qe+1]<<8),Qe+=2;break;case 3:if(Qe+3>=se)return!1;ye=1+(Pe>>>2),te=le[Qe]+(le[Qe+1]<<8)+(le[Qe+2]<<16)+(le[Qe+3]<<24),Qe+=4}if(0===te||te>xe)return!1;qe(ee,xe,te,ye),xe+=ye}return!0},Pe.c=ye}},Pe={};var Ne=function Ne(Me){var qe=Pe[Me];if(void 0!==qe)return qe.exports;var ye=Pe[Me]={exports:{}};return ee[Me](ye,ye.exports,Ne),ye.exports}(9);function Me(ee){const Pe=(new TextEncoder).encode(ee);return{bytes:(0,Ne.e)(Pe),inflatedBytes:Pe.byteLength}}const qe=self;self.onmessage=ee=>{const{id:Pe,text:Ne}=ee.data,ye={id:Pe,...Me(Ne)};qe.postMessage(ye,[ye.bytes.buffer])}})();', "Worker", void 0, Ne.p + "replayDomChunk.worker.f48e5984.worker.js")
     }
-    class IO {
+    class Ye {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = OO, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = ee, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(OO) {
-        return new Promise(((DO, MO) => {
-          var TO;
-          const SO = null !== (TO = this.worker) && void 0 !== TO ? TO : this.start();
-          if (null === SO) return void MO(this.failure);
-          const HO = this.nextId++;
-          this.waiting.set(HO, {
-            resolve: DO,
-            reject: MO
+      pack(ee) {
+        return new Promise(((Pe, Ne) => {
+          var Me;
+          const qe = null !== (Me = this.worker) && void 0 !== Me ? Me : this.start();
+          if (null === qe) return void Ne(this.failure);
+          const ye = this.nextId++;
+          this.waiting.set(ye, {
+            resolve: Pe,
+            reject: Ne
           });
-          const IO = {
-            id: HO,
-            text: OO
+          const Ye = {
+            id: ye,
+            text: ee
           };
-          SO.postMessage(IO), this.watchdog ??= this.startWatchdog()
+          qe.postMessage(Ye), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new HO
-        } catch (OO) {
-          return this.broke(`didn't start: ${String(OO)}`), null
+          this.worker = new ye
+        } catch (ee) {
+          return this.broke(`didn't start: ${String(ee)}`), null
         }
-        return this.worker.onmessage = OO => {
+        return this.worker.onmessage = ee => {
           const {
-            id: DO,
-            bytes: MO,
-            inflatedBytes: TO
-          } = OO.data, SO = this.waiting.get(DO);
-          this.waiting.delete(DO), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === SO || void 0 === SO || SO.resolve({
-            bytes: MO,
-            inflatedBytes: TO
+            id: Pe,
+            bytes: Ne,
+            inflatedBytes: Me
+          } = ee.data, qe = this.waiting.get(Pe);
+          this.waiting.delete(Pe), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === qe || void 0 === qe || qe.resolve({
+            bytes: Ne,
+            inflatedBytes: Me
           })
-        }, this.worker.onerror = OO => {
-          this.broke(OO.message || "it didn't load")
+        }, this.worker.onerror = ee => {
+          this.broke(ee.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const OO = performance.now();
+        const ee = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - OO > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - ee > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(OO) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${OO}`), this.fail(new Error(`page recording worker failed: ${OO}`))
+      broke(ee) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${ee}`), this.fail(new Error(`page recording worker failed: ${ee}`))
       }
-      fail(OO) {
-        var DO;
-        this.failure ??= OO, this.stopWatchdog(), null === (DO = this.worker) || void 0 === DO || DO.terminate(), this.worker = null;
+      fail(ee) {
+        var Pe;
+        this.failure ??= ee, this.stopWatchdog(), null === (Pe = this.worker) || void 0 === Pe || Pe.terminate(), this.worker = null;
         for (const {
-            reject: MO
+            reject: Ne
           }
-          of this.waiting.values()) MO(OO);
+          of this.waiting.values()) Ne(ee);
         this.waiting.clear()
       }
     }
   },
-  42465: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO
+  42401: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe
     });
-    var TO = MO(42469);
+    var Me = Ne(42406);
 
-    function SO(OO) {
-      const DO = (new TextEncoder).encode(OO);
+    function qe(ee) {
+      const Pe = (new TextEncoder).encode(ee);
       return {
-        bytes: (0, TO.e)(DO),
-        inflatedBytes: DO.byteLength
+        bytes: (0, Me.c)(Pe),
+        inflatedBytes: Pe.byteLength
       }
     }
   },
-  42485: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  42429: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye
     });
-    const TO = 20;
-    let SO = Date.now() - performance.now();
+    const Me = 20;
+    let qe = Date.now() - performance.now();
 
-    function HO() {
-      const OO = performance.now(),
-        DO = Date.now();
-      return Math.abs(DO - (OO + SO)) > TO && (SO = DO - OO), OO + SO
+    function ye() {
+      const ee = performance.now(),
+        Pe = Date.now();
+      return Math.abs(Pe - (ee + qe)) > Me && (qe = Pe - ee), ee + qe
     }
   },
-  42493: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO
+  42437: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var TO = MO(42501),
-      SO = MO(42505),
-      HO = MO(1501);
+    var Me = Ne(42439),
+      qe = Ne(42448),
+      ye = Ne(1541);
 
-    function IO() {
+    function Ye() {
       return {
-        segmentUploadUrl: `${HO.clientSideServerUrls.indexUrl}${TO.k}`,
-        manifestUrl: `${HO.clientSideServerUrls.indexUrl}${TO.g}`,
+        segmentUploadUrl: `${ye.clientSideServerUrls.indexUrl}${Me.m}`,
+        manifestUrl: `${ye.clientSideServerUrls.indexUrl}${Me.h}`,
         timeline: {
-          url: `${HO.clientSideServerUrls.indexUrl}${SO.j}`,
-          maxEvents: SO.e,
-          maxBodyBytes: SO.c
+          url: `${ye.clientSideServerUrls.indexUrl}${qe.n}`,
+          maxEvents: qe.e,
+          maxBodyBytes: qe.b
         }
       }
     }
   },
-  42509: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO,
-      f: () => IO,
-      i: () => HO
+  42452: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      c: () => Ye,
+      d: () => ye
     });
-    var TO = MO(2198);
-    const SO = 32768;
+    var Me = Ne(2289);
+    const qe = 32768;
 
-    function HO(OO) {
-      return (new TextEncoder).encode(OO).byteLength
+    function ye(ee) {
+      return (new TextEncoder).encode(ee).byteLength
     }
-    const IO = new class {
+    const Ye = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(OO, DO, MO, SO, HO) {
-        if (this.inFlightBytes + MO > 49152) return await fetch(OO, DO);
-        this.inFlightBytes += MO, this.countLabel(SO, 1), null === HO || void 0 === HO || HO(!0);
-        const IO = () => {
-          this.inFlightBytes -= MO, this.countLabel(SO, -1)
+      async fetch(ee, Pe, Ne, qe, ye) {
+        if (this.inFlightBytes + Ne > 49152) return await fetch(ee, Pe);
+        this.inFlightBytes += Ne, this.countLabel(qe, 1), null === ye || void 0 === ye || ye(!0);
+        const Ye = () => {
+          this.inFlightBytes -= Ne, this.countLabel(qe, -1)
         };
-        let uO;
+        let te;
         try {
-          uO = await fetch(OO, {
-            ...DO,
+          te = await fetch(ee, {
+            ...Pe,
             keepalive: !0
           })
-        } catch (aO) {
-          var kO;
-          if (IO(), null !== (kO = DO.signal) && void 0 !== kO && kO.aborted || (0, TO.d)()) throw aO;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", aO), null === HO || void 0 === HO || HO(!1), await fetch(OO, DO)
+        } catch (se) {
+          var le;
+          if (Ye(), null !== (le = Pe.signal) && void 0 !== le && le.aborted || (0, Me.c)()) throw se;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", se), null === ye || void 0 === ye || ye(!1), await fetch(ee, Pe)
         }
-        return IO(), uO
+        return Ye(), te
       }
-      isInFlight(OO) {
-        var DO;
-        return (null !== (DO = this.inFlightLabels.get(OO)) && void 0 !== DO ? DO : 0) > 0
+      isInFlight(ee) {
+        var Pe;
+        return (null !== (Pe = this.inFlightLabels.get(ee)) && void 0 !== Pe ? Pe : 0) > 0
       }
-      sendBeacon(OO, DO) {
-        const MO = HO(DO);
-        return !(this.inFlightBytes + MO > 57344) && this.beaconSent(navigator.sendBeacon(OO, new Blob([DO], {
+      sendBeacon(ee, Pe) {
+        const Ne = ye(Pe);
+        return !(this.inFlightBytes + Ne > 57344) && this.beaconSent(navigator.sendBeacon(ee, new Blob([Pe], {
           type: "text/plain"
-        })), MO)
+        })), Ne)
       }
-      sendUploadBeacon(OO, DO, MO) {
-        return !(this.inFlightBytes + MO > 40960) && this.beaconSent(navigator.sendBeacon(OO, DO), MO)
+      sendUploadBeacon(ee, Pe, Ne) {
+        return !(this.inFlightBytes + Ne > 40960) && this.beaconSent(navigator.sendBeacon(ee, Pe), Ne)
       }
-      countLabel(OO, DO) {
-        var MO;
-        void 0 !== OO && this.inFlightLabels.set(OO, (null !== (MO = this.inFlightLabels.get(OO)) && void 0 !== MO ? MO : 0) + DO)
+      countLabel(ee, Pe) {
+        var Ne;
+        void 0 !== ee && this.inFlightLabels.set(ee, (null !== (Ne = this.inFlightLabels.get(ee)) && void 0 !== Ne ? Ne : 0) + Pe)
       }
-      beaconSent(OO, DO) {
-        return OO && (this.inFlightBytes += DO, setTimeout((() => {
-          this.inFlightBytes -= DO
-        }), 1e4)), OO
+      beaconSent(ee, Pe) {
+        return ee && (this.inFlightBytes += Pe, setTimeout((() => {
+          this.inFlightBytes -= Pe
+        }), 1e4)), ee
       }
     }
   },
-  42514: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO
+  42459: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
     });
-    var TO = MO(42509),
-      SO = MO(1520);
-    const HO = 6e4;
-    async function IO(OO, DO) {
-      const MO = JSON.stringify(DO);
+    var Me = Ne(42452),
+      qe = Ne(1565);
+    const ye = 6e4;
+    async function Ye(ee, Pe) {
+      const Ne = JSON.stringify(Pe);
       try {
-        const DO = await TO.f.fetch(OO, {
+        const Pe = await Me.c.fetch(ee, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: MO,
-          signal: (0, SO.A)(HO)
-        }, (0, TO.i)(MO));
-        return await async function(OO) {
-          if (!OO.ok) return 413 === OO.status ? "refused" : "retryLater";
-          const DO = await OO.json();
-          return "rejected" in DO ? (console.warn(`Session replay manifest refused: ${DO.reason}`), DO.retryable ? "retryLater" : "refused") : "uploaded"
-        }(DO)
-      } catch (IO) {
-        return console.warn("Session replay manifest upload failed.", IO), "retryLater"
+          body: Ne,
+          signal: (0, qe.x)(ye)
+        }, (0, Me.d)(Ne));
+        return await async function(ee) {
+          if (!ee.ok) return 413 === ee.status ? "refused" : "retryLater";
+          const Pe = await ee.json();
+          return "rejected" in Pe ? (console.warn(`Session replay manifest refused: ${Pe.reason}`), Pe.retryable ? "retryLater" : "refused") : "uploaded"
+        }(Pe)
+      } catch (Ye) {
+        return console.warn("Session replay manifest upload failed.", Ye), "retryLater"
       }
     }
   },
-  42519: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      e: () => kO
+  42463: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      e: () => le
     });
-    var TO = MO(42509);
-    const SO = 16384,
-      HO = 100,
-      IO = (0, TO.i)(',"domSegments":[]');
+    var Me = Ne(42452);
+    const qe = 16384,
+      ye = 100,
+      Ye = (0, Me.d)(',"domSegments":[]');
 
-    function uO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : SO;
+    function te(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qe;
       const {
-        domSegments: uO,
-        ...kO
-      } = OO.manifest, aO = () => ({
-        ...OO,
+        domSegments: te,
+        ...le
+      } = ee.manifest, se = () => ({
+        ...ee,
         manifest: {
-          ...kO,
+          ...le,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), QO = (0, TO.i)(JSON.stringify(aO())), LO = [];
-      let gO = {
-          request: aO(),
+      }), Qe = (0, Me.d)(JSON.stringify(se())), xe = [];
+      let Re = {
+          request: se(),
           items: []
         },
-        zO = QO;
-      const EO = (OO, DO) => {
-          var MO;
-          return "domSegments" === DO ? null !== (MO = OO.manifest.domSegments) && void 0 !== MO ? MO : [] : "creatorGrants" === DO ? OO.creatorGrants : OO.manifest[DO]
+        Le = Qe;
+      const me = (ee, Pe) => {
+          var Ne;
+          return "domSegments" === Pe ? null !== (Ne = ee.manifest.domSegments) && void 0 !== Ne ? Ne : [] : "creatorGrants" === Pe ? ee.creatorGrants : ee.manifest[Pe]
         },
-        PO = (OO, DO, MO) => MO + (OO.length > 0 ? 1 : "domSegments" === DO.list ? IO : 0);
-      for (const SO of DO) {
-        const OO = (0, TO.i)(JSON.stringify(SO.value));
-        let DO = EO(gO.request, SO.list);
-        gO.items.length > 0 && (zO + PO(DO, SO, OO) > MO || DO.length >= HO) && (LO.push(gO), gO = {
-          request: aO(),
+        he = (ee, Pe, Ne) => Ne + (ee.length > 0 ? 1 : "domSegments" === Pe.list ? Ye : 0);
+      for (const qe of Pe) {
+        const ee = (0, Me.d)(JSON.stringify(qe.value));
+        let Pe = me(Re.request, qe.list);
+        Re.items.length > 0 && (Le + he(Pe, qe, ee) > Ne || Pe.length >= ye) && (xe.push(Re), Re = {
+          request: se(),
           items: []
-        }, zO = QO, DO = EO(gO.request, SO.list)), zO += PO(DO, SO, OO), "domSegments" === SO.list && (gO.request.manifest.domSegments = DO), DO.push(SO.value), gO.items.push(SO)
+        }, Le = Qe, Pe = me(Re.request, qe.list)), Le += he(Pe, qe, ee), "domSegments" === qe.list && (Re.request.manifest.domSegments = Pe), Pe.push(qe.value), Re.items.push(qe)
       }
-      return LO.push(gO), LO
+      return xe.push(Re), xe
     }
 
-    function kO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO;
-      return uO(OO, function(OO) {
-        var DO;
-        return [...OO.creatorGrants.map((OO => ({
+    function le(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qe;
+      return te(ee, function(ee) {
+        var Pe;
+        return [...ee.creatorGrants.map((ee => ({
           list: "creatorGrants",
-          value: OO
-        }))), ...OO.manifest.games.map((OO => ({
+          value: ee
+        }))), ...ee.manifest.games.map((ee => ({
           list: "games",
-          value: OO
-        }))), ...OO.manifest.videoSegments.map((OO => ({
+          value: ee
+        }))), ...ee.manifest.videoSegments.map((ee => ({
           list: "videoSegments",
-          value: OO
-        }))), ...OO.manifest.telemetrySegments.map((OO => ({
+          value: ee
+        }))), ...ee.manifest.telemetrySegments.map((ee => ({
           list: "telemetrySegments",
-          value: OO
-        }))), ...(null !== (DO = OO.manifest.domSegments) && void 0 !== DO ? DO : []).map((OO => ({
+          value: ee
+        }))), ...(null !== (Pe = ee.manifest.domSegments) && void 0 !== Pe ? Pe : []).map((ee => ({
           list: "domSegments",
-          value: OO
+          value: ee
         })))]
-      }(OO), DO).map((OO => {
+      }(ee), Pe).map((ee => {
         let {
-          request: DO
-        } = OO;
-        return DO
+          request: Pe
+        } = ee;
+        return Pe
       }))
     }
   },
-  42527: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO
+  42477: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me
     });
-    class TO extends Error {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(OO), this.status = DO, this.storageCode = MO
+    class Me extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ee), this.status = Pe, this.storageCode = Ne
       }
     }
   },
-  42505: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO,
-      e: () => HO,
-      f: () => IO,
-      h: () => uO,
-      j: () => TO
+  42448: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => ye,
+      i: () => Ye,
+      m: () => te,
+      n: () => Me
     });
-    const TO = "/index/replay/timeline",
-      SO = 102400,
-      HO = 100,
-      IO = 64,
-      uO = 32768
+    const Me = "/index/replay/timeline",
+      qe = 102400,
+      ye = 100,
+      Ye = 64,
+      te = 32768
   },
-  42501: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO,
-      d: () => kO,
-      g: () => SO,
-      j: () => HO,
-      k: () => TO,
-      n: () => IO
+  42439: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      d: () => le,
+      h: () => qe,
+      j: () => ye,
+      m: () => Me,
+      o: () => Ye
     });
-    const TO = "/index/replay/segment-upload-url",
-      SO = "/index/replay/manifest";
-    const HO = 65536;
+    const Me = "/index/replay/segment-upload-url",
+      qe = "/index/replay/manifest";
+    const ye = 65536;
 
-    function IO(OO) {
+    function Ye(ee) {
       return {
-        count: Math.ceil(OO.segmentDurationMs / OO.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * OO.bitrate / 8 * (OO.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(ee.segmentDurationMs / ee.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * ee.bitrate / 8 * (ee.partDurationMs / 1e3)) + 32768
       }
     }
-    const uO = 24576,
-      kO = (Math.ceil(uO / 3), 432e5)
+    const te = 24576,
+      le = (Math.ceil(te / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

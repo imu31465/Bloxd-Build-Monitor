@@ -1,909 +1,1127 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  44085: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => HO
+  43698: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      g: () => te,
+      h: () => Ye
     });
-    var TO = MO(2988),
-      SO = MO(685);
+    var Me = Ne(43702),
+      qe = Ne(7847),
+      ye = Ne(43709);
 
-    function HO(OO, DO) {
-      return null !== OO.gameSource && (0, TO.m)(DO, OO.gameSource)
+    function Ye(ee) {
+      return ee.payloadKind === qe.zc.Msgpack ? (0, Me.b)(ee.payload) : void 0
     }
 
-    function IO(OO, DO) {
-      if (null === OO.gameSource || "" === OO.gameSource || null === DO) return !0;
-      const MO = (0, SO.m)(DO) ? (0, SO.w)(DO) : null;
-      return null !== MO && HO(OO, MO)
+    function te(ee, Pe) {
+      if (Pe.payloadKind === qe.zc.Bytes || Pe.payloadKind === qe.zc.MsgpackBin) return (0, ye.d)(ee, Pe.payload)
+    }
+
+    function le(ee) {
+      return null !== ee && "object" === typeof ee
     }
   },
-  44037: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO
+  43713: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => xe,
+      h: () => Re,
+      k: () => Le,
+      o: () => Qe,
+      q: () => ue
     });
-    var TO = MO(664),
-      SO = MO(44046),
-      HO = MO(41601);
-    async function IO(OO) {
-      const DO = await (0, SO.e)({
-        Helmet: MO(44050),
-        Chestplate: MO(44056),
-        Gauntlets: MO(44062),
-        Leggings: MO(44070),
-        Boots: MO(44073)
-      } [TO.e[OO]]);
-      try {
-        return (0, HO.o)(DO)
-      } finally {
-        DO.close()
+    var Me = Ne(7847),
+      qe = Ne(41447);
+    const ye = new Map,
+      Ye = new Set,
+      te = new Set;
+    let le = 0,
+      se = 0;
+
+    function Qe(ee, Pe) {
+      let Ne = ye.get(ee);
+      return Ne || (Ne = new Set, ye.set(ee, Ne)), Ne.add(Pe), () => {
+        Ne.delete(Pe)
       }
     }
-    const uO = new class {
-      constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IO,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO.k;
-        this.decode = OO, this.register = DO, this.decoded = new Map
+
+    function xe() {
+      return 0 !== le
+    }
+
+    function Re(ee) {
+      return Ye.add(ee), () => {
+        Ye.delete(ee)
       }
-      warm() {
-        for (let OO = 0; OO < TO.e.length; OO++) this.part(OO).catch((DO => {
-          console.warn(`The grayscale armour ${TO.e[OO]} image didn't decode ahead of use`, DO)
-        }))
+    }
+
+    function Le(ee) {
+      return te.add(ee), () => {
+        te.delete(ee)
       }
-      async load(OO, DO) {
-        const {
-          width: MO,
-          height: HO,
-          pixels: IO
-        } = await this.part(OO), uO = new ImageData(function(OO, DO) {
-          const MO = new Uint8ClampedArray(OO.length);
-          for (let TO = 0; TO < OO.length; TO += 4) MO[TO] = Math.round(OO[TO] * DO[0] / 255), MO[TO + 1] = Math.round(OO[TO + 1] * DO[1] / 255), MO[TO + 2] = Math.round(OO[TO + 2] * DO[2] / 255), MO[TO + 3] = OO[TO + 3];
-          return MO
-        }(IO, function(OO) {
-          return [OO >>> 16 & 255, OO >>> 8 & 255, 255 & OO]
-        }(DO)), MO, HO);
-        let kO;
-        try {
-          kO = await createImageBitmap(uO, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none"
-          })
-        } catch (aO) {
-          throw new SO.c("decode", `grayscale armour ${TO.e[OO]}`, {
-            cause: aO
-          })
+    }
+    const me = "A raw message listener threw";
+
+    function he(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ye;
+      for (const Me of Pe) try {
+        Me()
+      } catch (Ne) {
+        ee ? (0, qe.k)(Ne, me) : console.error(me, Ne)
+      }
+    }
+    const ue = {
+      fire: function(ee) {
+        if ("connection" === ee.type) {
+          const Pe = ee.phase === Me.F.Activated && ee.conn !== le && ee.conn > se,
+            Ne = (ee.phase === Me.F.Left || ee.phase === Me.F.Closed) && ee.conn === le;
+          return void(Pe || Ne ? (le = Pe ? ee.conn : 0, he(!0)) : ee.phase === Me.F.Resumed && 0 !== le && ee.conn > se && (le = ee.conn, he(!0, te)))
         }
+        const Pe = ye.get(ee.Rt);
+        if (Pe && ee.conn === le && 0 !== le)
+          for (const Me of Pe) try {
+            Me(ee)
+          } catch (Ne) {
+            (0, qe.k)(Ne, me)
+          }
+      },
+      close: function(ee) {
+        se = Math.max(se, ee, le), 0 !== le && (le = 0, he(!1))
+      }
+    }
+  },
+  43702: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => Qe
+    });
+    const Me = new TextDecoder;
+
+    function qe(ee) {
+      const Pe = new ye(ee),
+        Ne = Pe.value();
+      if (Pe.at !== ee.length) throw new Error(`msgpack: ${ee.length-Pe.at} bytes after the value`);
+      return Ne
+    }
+    class ye {
+      constructor(ee) {
+        this.bytes = ee, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ee.buffer, ee.byteOffset, ee.byteLength)
+      }
+      value() {
+        const ee = this.u8();
+        if (ee <= 127) return ee;
+        if (ee >= 224) return ee - 256;
+        if (ee >= 128 && ee <= 143) return this.map(15 & ee);
+        if (ee >= 144 && ee <= 159) return this.array(15 & ee);
+        if (ee >= 160 && ee <= 191) return this.str(31 & ee);
+        switch (ee) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${ee.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(ee) {
+        const Pe = this.at;
+        if (Pe + ee > this.bytes.length) throw new Error(`msgpack: ${ee} bytes past the end at ${Pe}`);
+        return this.at = Pe + ee, Pe
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(ee) {
+        const Pe = this.take(8);
+        return ee ? this.view.getBigInt64(Pe, !1) : this.view.getBigUint64(Pe, !1)
+      }
+      str(ee) {
+        const Pe = this.take(ee),
+          Ne = this.bytes;
+        if (ee < 16) {
+          let qe = "";
+          for (let ye = Pe; ye < Pe + ee; ye++) {
+            const Ye = Ne[ye];
+            if (Ye >= 128) return Me.decode(Ne.subarray(Pe, Pe + ee));
+            qe += String.fromCharCode(Ye)
+          }
+          return qe
+        }
+        return Me.decode(Ne.subarray(Pe, Pe + ee))
+      }
+      bin(ee) {
+        const Pe = this.take(ee);
+        return this.bytes.subarray(Pe, Pe + ee)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(ee) {
+        this.enter();
+        const Pe = [];
+        for (let Ne = 0; Ne < ee; Ne++) Pe.push(this.value());
+        return this.depth--, Pe
+      }
+      map(ee) {
+        this.enter();
+        const Pe = {};
+        for (let Ne = 0; Ne < ee; Ne++) {
+          const ee = this.value(),
+            Ne = this.value();
+          Pe["__proto__" === ee ? "__proto_" : String(ee)] = Ne
+        }
+        return this.depth--, Pe
+      }
+      ext(ee) {
+        const Pe = this.view.getInt8(this.take(1)),
+          Ne = this.take(ee);
+        if (0 !== Pe) {
+          if (-1 === Pe) {
+            if (1 === ee) return new Date(NaN);
+            if (4 === ee) return new Date(1e3 * this.view.getUint32(Ne, !1));
+            if (8 === ee) {
+              const ee = this.view.getUint32(Ne, !1),
+                Pe = ee >>> 2,
+                Me = 4294967296 * (3 & ee) + this.view.getUint32(Ne + 4, !1);
+              return new Date(1e3 * Me + Pe / 1e6)
+            }
+            if (12 === ee) {
+              const ee = this.view.getUint32(Ne, !1),
+                Pe = 4294967296 * this.view.getInt32(Ne + 4, !1) + this.view.getUint32(Ne + 8, !1);
+              return new Date(1e3 * Pe + ee / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${Pe} of ${ee} bytes`)
+        }
+      }
+    }
+    const Ye = new TextEncoder,
+      te = -(2n ** 63n),
+      le = 2n ** 63n - 1n,
+      se = 2n ** 64n - 1n;
+
+    function Qe(ee) {
+      const Pe = new xe;
+      return Pe.value(ee, 0), Pe.bytes()
+    }
+    class xe {
+      constructor() {
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+      }
+      bytes() {
+        return this.buf.subarray(0, this.at)
+      }
+      value(ee, Pe) {
+        if (Pe > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ee) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(ee ? 195 : 194);
+          case "number":
+            return void this.number(ee);
+          case "bigint":
+            return void this.bigint(ee);
+          case "string":
+            return void this.string(ee);
+          case "object":
+            if (null === ee) this.u8(192);
+            else if (ee instanceof Uint8Array) this.head(ee.length, 196, -1, 197, 198), this.room(ee.length), this.buf.set(ee, this.at), this.at += ee.length;
+            else if (Array.isArray(ee)) {
+              this.head(ee.length, 220, 144, 220, 221);
+              for (const Ne of ee) this.value(Ne, Pe + 1)
+            } else {
+              var Ne, Me;
+              if (Object.getPrototypeOf(ee) !== Object.prototype && null !== Object.getPrototypeOf(ee)) throw new Error(`msgpack: can't encode a ${null!==(Ne=null===(Me=ee.constructor)||void 0===Me?void 0:Me.name)&&void 0!==Ne?Ne:"object"}`);
+              {
+                const Ne = Object.keys(ee);
+                this.head(Ne.length, 222, 128, 222, 223);
+                for (const Me of Ne) this.string(Me), this.value(ee[Me], Pe + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof ee)
+        }
+      }
+      number(ee) {
+        Number.isInteger(ee) && ee >= -2147483648 && ee <= 4294967295 ? ee >= 0 ? ee < 128 ? this.u8(ee) : ee < 256 ? (this.u8(204), this.u8(ee)) : ee < 65536 ? (this.u8(205), this.u16(ee)) : (this.u8(206), this.u32(ee)) : ee >= -32 ? this.u8(ee + 256) : ee >= -128 ? (this.u8(208), this.u8(ee + 256)) : ee >= -32768 ? (this.u8(209), this.u16(ee + 65536)) : (this.u8(210), this.u32(ee >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ee, !1), this.at += 8)
+      }
+      bigint(ee) {
+        const Pe = ee >= te && ee <= le;
+        if (!Pe && (ee < 0n || ee > se)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Pe ? 211 : 207), this.room(8), Pe ? this.view.setBigInt64(this.at, ee, !1) : this.view.setBigUint64(this.at, ee, !1), this.at += 8
+      }
+      string(ee) {
+        const Pe = Ye.encode(ee);
+        this.head(Pe.length, 217, 160, 218, 219), this.room(Pe.length), this.buf.set(Pe, this.at), this.at += Pe.length
+      }
+      head(ee, Pe, Ne, Me, qe) {
+        Ne >= 0 && ee < (160 === Ne ? 32 : 16) ? this.u8(Ne | ee) : Pe !== Me && ee < 256 ? (this.u8(Pe), this.u8(ee)) : ee < 65536 ? (this.u8(Me), this.u16(ee)) : (this.u8(qe), this.u32(ee))
+      }
+      room(ee) {
+        if (this.at + ee <= this.buf.length) return;
+        let Pe = 2 * this.buf.length;
+        for (; Pe < this.at + ee;) Pe *= 2;
+        const Ne = new Uint8Array(Pe);
+        Ne.set(this.buf.subarray(0, this.at)), this.buf = Ne, this.view = new DataView(Ne.buffer)
+      }
+      u8(ee) {
+        this.room(1), this.buf[this.at++] = ee
+      }
+      u16(ee) {
+        this.room(2), this.view.setUint16(this.at, ee, !1), this.at += 2
+      }
+      u32(ee) {
+        this.room(4), this.view.setUint32(this.at, ee, !1), this.at += 4
+      }
+    }
+  },
+  43709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye
+    });
+    var Me = Ne(43694);
+    const qe = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class ye {
+      constructor(ee) {
+        this.buf = ee, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let ee = this.u8(),
+          Pe = 127 & ee,
+          Ne = 128;
+        for (; 128 & ee;) {
+          if (Ne > 2 ** 63) throw new RangeError("avro: varint too long");
+          ee = this.u8(), Pe += (127 & ee) * Ne, Ne *= 128
+        }
+        return Pe % 2 === 1 ? -(Pe + 1) / 2 : Pe / 2
+      }
+      float() {
+        const ee = this.take(4);
+        return this.floats().getFloat32(ee, !0)
+      }
+      double() {
+        const ee = this.take(8);
+        return this.floats().getFloat64(ee, !0)
+      }
+      str() {
+        const ee = this.size(),
+          Pe = this.take(ee),
+          Ne = Pe + ee;
+        if (ee <= 32) {
+          let ee = "";
+          for (let Me = Pe; Me < Ne; Me++) {
+            const ye = this.buf[Me];
+            if (ye >= 128) return qe.decode(this.buf.subarray(Pe, Ne));
+            ee += String.fromCharCode(ye)
+          }
+          return ee
+        }
+        return qe.decode(this.buf.subarray(Pe, Ne))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(ee) {
+        const Pe = this.take(ee);
+        return this.buf.slice(Pe, Pe + ee)
+      }
+      index(ee) {
+        const Pe = this.long();
+        if (!(Pe >= 0 && Pe < ee)) throw new RangeError(`avro: index ${Pe} of ${ee}`);
+        return Pe
+      }
+      wx(ee) {
+        const Pe = [];
+        for (let Ne = this.long(); 0 !== Ne; Ne = this.long()) {
+          Ne = this.block(Ne);
+          for (let Me = 0; Me < Ne; Me++) Pe.push(ee(this))
+        }
+        return Pe
+      }
+      map(ee) {
+        const Pe = {};
+        for (let Ne = this.long(); 0 !== Ne; Ne = this.long()) {
+          Ne = this.block(Ne);
+          for (let Me = 0; Me < Ne; Me++) {
+            Pe[this.str()] = ee(this)
+          }
+        }
+        return Pe
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(ee) {
+        let Pe = ee;
+        if (Pe < 0 && (Pe = -Pe, this.long()), Pe > this.buf.length - this.at) throw new RangeError(`avro: block of ${Pe} items in ${this.buf.length-this.at} bytes`);
+        return Pe
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const ee = this.long();
+        if (ee < 0) throw new RangeError(`avro: length ${ee}`);
+        return ee
+      }
+      u8() {
+        const ee = this.buf[this.at];
+        if (void 0 === ee) throw new RangeError("avro: truncated");
+        return this.at++, ee
+      }
+      take(ee) {
+        const Pe = this.at;
+        if (ee > this.buf.length - Pe) throw new RangeError("avro: truncated");
+        return this.at = Pe + ee, Pe
+      }
+    }
+
+    function Ye(ee, Pe) {
+      const Ne = new ye(Pe),
+        qe = (0, Me.ib)(ee, Ne);
+      return Ne.end(), qe
+    }
+  },
+  43694: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      $: () => Qe,
+      B: () => Ye,
+      F: () => We,
+      J: () => qe,
+      N: () => te,
+      Q: () => Le,
+      U: () => Ke,
+      W: () => je,
+      X: () => Se,
+      ab: () => xe,
+      bb: () => ze,
+      cb: () => me,
+      e: () => Fe,
+      fb: () => de,
+      g: () => ue,
+      gb: () => he,
+      h: () => He,
+      hb: () => le,
+      ib: () => ke,
+      l: () => Xe,
+      n: () => Ze,
+      o: () => Me,
+      s: () => ye,
+      t: () => Ve,
+      w: () => Re,
+      z: () => se
+    });
+    const Me = 2,
+      qe = 12,
+      ye = 27,
+      Ye = 40,
+      te = 52,
+      le = 59,
+      se = 63,
+      Qe = 83,
+      xe = 84,
+      Re = 89,
+      Le = 91,
+      me = 93,
+      he = 94,
+      ue = 95,
+      He = 97,
+      Xe = 101,
+      de = 102,
+      Ve = 73,
+      Fe = 16,
+      Se = 86,
+      Ze = 60,
+      je = 17,
+      Ke = 56,
+      ze = 100,
+      We = 81;
+
+    function ke(ee, Pe) {
+      switch (ee) {
+        case Me:
+          return function(ee) {
+            return {
+              RP: ie(ee),
+              hP: ee.float(),
+              uP: ee.long()
+            }
+          }(Pe);
+        case qe:
+          return function(ee) {
+            return {
+              Wq: Ae(ee),
+              kq: Ae(ee)
+            }
+          }(Pe);
+        case ye:
+          return function(ee) {
+            return {
+              Kq: ee.bool(),
+              zq: Ae(ee)
+            }
+          }(Pe);
+        case Ye:
+          return Pe.str();
+        case te:
+          return function(ee) {
+            return {
+              id: ee.long(),
+              qy: YP(ee)
+            }
+          }(Pe);
+        case le:
+          return function(ee) {
+            return {
+              HP: Ae(ee),
+              XP: lP(ee)
+            }
+          }(Pe);
+        case se:
+          return Pe.str();
+        case Qe:
+        case xe:
+          return Pe.long();
+        case Re:
+          return function(ee) {
+            return {
+              tP: ee.long(),
+              lP: ee.bool(),
+              sP: ee.float()
+            }
+          }(Pe);
+        case Le:
+          return Pe.long();
+        case me:
+          return function(ee) {
+            return {
+              QP: ee.bool(),
+              xP: xP(ee)
+            }
+          }(Pe);
+        case he:
+          return function(ee) {
+            return {
+              id: ee.str(),
+              position: QP(ee),
+              qq: RP(ee),
+              style: oe(ee),
+              Yq: ee.bool()
+            }
+          }(Pe);
+        case ue:
+          return function(ee) {
+            return {
+              id: Ae(ee)
+            }
+          }(Pe);
+        case He:
+          return function(ee) {
+            return {
+              Aq: ee.long(),
+              nq: ee.str(),
+              Uq: qP(ee),
+              wq: qP(ee),
+              Eq: Ae(ee),
+              Tq: Ae(ee),
+              oq: Ae(ee),
+              gq: Ae(ee),
+              Gq: Ae(ee),
+              rq: qP(ee),
+              Bq: qP(ee),
+              Cq: Ae(ee),
+              fq: Ae(ee),
+              Iq: Ae(ee)
+            }
+          }(Pe);
+        case Xe:
+          return Pe.str();
+        case de:
+          return Pe.long();
+        case Ve:
+          return function(ee) {
+            return {
+              qP: ee.long(),
+              yP: ee.str(),
+              YP: ee.float()
+            }
+          }(Pe);
+        case Fe:
+          return function(ee) {
+            return {
+              FP: ee.bool(),
+              SP: Ae(ee),
+              ZP: ee.str(),
+              jP: mP(ee),
+              KP: mP(ee),
+              zP: ee.bool(),
+              WP: ee.long(),
+              kP: hP(ee)
+            }
+          }(Pe);
+        case Se:
+          return function(ee) {
+            return {
+              ZN: Ae(ee)
+            }
+          }(Pe);
+        case Ze:
+          return function(ee) {
+            return {
+              FM: ee.str(),
+              SM: ee.str(),
+              ZM: uP(ee),
+              jM: ee.str(),
+              KM: ae(ee),
+              zM: ee.float()
+            }
+          }(Pe);
+        case je:
+          return function(ee) {
+            return {
+              FM: ee.str(),
+              SM: ee.str(),
+              ZM: uP(ee)
+            }
+          }(Pe);
+        case Ke:
+          return function(ee) {
+            return ee.wx(HP)
+          }(Pe);
+        case ze:
+          return function(ee) {
+            return {
+              ge: dP(ee),
+              Ie: re(ee)
+            }
+          }(Pe);
+        case We:
+          return function(ee) {
+            return {
+              pP: ee.bool(),
+              AP: Ae(ee),
+              nP: FP(ee),
+              wP: wP(ee),
+              SN: ee.bool()
+            }
+          }(Pe);
+        default:
+          throw new Error(`no reader for to-client message ${ee}`)
+      }
+    }
+
+    function De(ee) {
+      return {
+        entityName: ee.str()
+      }
+    }
+
+    function Je(ee) {
+      const Pe = ee.index(4);
+      return 0 === Pe ? ee.str() : 1 === Pe ? ee.long() : 2 === Pe ? ee.bool() : De(ee)
+    }
+
+    function ve(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.map(Je)
+      }(ee)
+    }
+
+    function pe(ee) {
+      return {
+        translationKey: ee.str(),
+        params: ve(ee)
+      }
+    }
+
+    function Ae(ee) {
+      return 0 === ee.index(2) ? null : ee.str()
+    }
+
+    function ne(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          id: this.register(kO),
-          width: MO,
-          height: HO
+          color: Ae(ee),
+          colour: Ae(ee),
+          fontSize: Ae(ee)
         }
-      }
-      part(OO) {
-        const DO = this.decoded.get(OO);
-        if (void 0 !== DO) return DO;
-        const MO = this.decode(OO).catch((DO => {
-          throw this.decoded.delete(OO), DO instanceof SO.c ? DO : new SO.c("decode", `grayscale armour ${TO.e[OO]}`, {
-            cause: DO
-          })
-        }));
-        return this.decoded.set(OO, MO), MO
-      }
+      }(ee)
     }
-  },
-  43964: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => IO
-    });
-    var TO = MO(972),
-      SO = MO(964),
-      HO = MO(5859);
-    const IO = new class {
-      constructor(OO) {
-        this.deps = OO, this.enabled = void 0, this.restoredCount = 0
-      }
-      beforeFrame(OO, DO) {
-        this.enabled ??= this.deps.on();
-        const MO = this.enabled && this.restoredCount < 3 && this.deps.hidden(DO),
-          {
-            B5: TO
-          } = OO;
-        null === TO || void 0 === TO || TO(MO)
-      }
-      lost(OO) {
-        var DO, MO;
-        const TO = !0 === this.enabled && !0 === (null === OO || void 0 === OO || null === (DO = (MO = OO).E1) || void 0 === DO ? void 0 : DO.call(MO));
-        return TO && this.restoredCount++, TO
-      }
-      get restored() {
-        return this.restoredCount
-      }
-    }({
-      on: HO.e,
-      hidden: OO => "hidden" === (0, SO.o)((0, TO.k)(), OO)
-    })
-  },
-  44031: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      f: () => XO,
-      h: () => LO,
-      j: () => gO,
-      l: () => xO
-    });
-    var TO = MO(41589),
-      SO = MO(41585),
-      HO = MO(44037),
-      IO = MO(44046);
-    const uO = 396,
-      kO = 1,
-      aO = 2,
-      QO = 3,
-      LO = {
-        Glb: 1,
-        LifeformAtlas: 2,
-        ArmourAtlas: 3,
-        Cape: 4,
-        GroupAtlas: 5,
-        Particle: 6,
-        AttachmentImage: 7,
-        BlockImage: 8,
-        GreyscaleArmour: 9
-      },
-      gO = {
-        File: 0,
-        Item: 1
-      },
-      zO = 0,
-      EO = 1,
-      PO = 2;
 
-    function xO(OO) {
-      const DO = (0, TO.k)();
-      DO.catch((() => {}));
-      let SO = null;
+    function Ue(ee) {
       return {
-        glbUrl: OO,
-        lifeformAtlasUrl: async OO => (await DO).lifeformAtlasUrl(OO),
-        armourAtlasUrl: async () => (await MO.e(10).then((() => MO(39242)))).armourAtlasUrl,
-        capeUrl: async OO => (await DO).capeUrl(OO),
-        attachmentImageUrl: async OO => (await DO).attachmentImageUrl(OO),
-        blockImageUrl: async OO => (await DO).blockImageUrl(OO),
-        groupAtlasUrl: async OO => (await DO).groupAtlasUrl(OO),
-        particleTextureUrl: async OO => (await DO).particleTextureUrl(OO),
-        particleItemUrl: async OO => (SO ??= MO.e(54).then((() => MO(56601))).catch((OO => {
-          throw SO = null, OO
-        })), (await SO).particleItemUrl(OO))
-      }
-    }
-    class XO {
-      constructor(OO, DO) {
-        var MO, uO, kO, aO, QO;
-        let LO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = OO, this.onFailure = DO, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Vg = !1;
-        const gO = null !== (MO = LO.pace) && void 0 !== MO ? MO : SO.h,
-          zO = null !== (uO = LO.load) && void 0 !== uO ? uO : (OO, DO, MO) => (0, IO.g)(this, OO, LO.fetchImage, DO, MO);
-        this.load = (OO, DO, MO) => gO((() => zO(OO, DO, MO))), this.release = null !== (kO = LO.release) && void 0 !== kO ? kO : OO => {
-          (0, IO.p)(this, OO)
-        }, this.fetchFile = null !== (aO = LO.fetchFile) && void 0 !== aO ? aO : OO => (0, TO.f)(OO), this.greyscaleArmour = null !== (QO = LO.greyscaleArmour) && void 0 !== QO ? QO : HO.e
-      }
-      get waiting() {
-        return this.ready.length
-      }
-      get inFlight() {
-        return this.loading.size
-      }
-      glbWritten(OO, DO) {
-        this.glbWrittenImages.set(OO, sO(DO))
-      }
-      glbTaken(OO, DO) {
-        const MO = this.glbWrittenImages.get(OO);
-        this.glbWrittenImages.delete(OO), DO && this.setGlbImages(OO, void 0 !== MO && MO.length > 0 ? MO : void 0)
-      }
-      setGlbImages(OO, DO) {
-        var MO;
-        this.glbTakenCount.set(OO, (null !== (MO = this.glbTakenCount.get(OO)) && void 0 !== MO ? MO : 0) + 1), void 0 === DO ? this.glbImages.delete(OO) : this.glbImages.set(OO, DO);
-        const TO = [];
-        for (const {
-            key: SO
-          }
-          of this.loading.values()) SO.kind === LO.Glb && SO.word === OO && TO.push(SO);
-        for (let SO = this.ready.length - 1; SO >= 0; SO--) {
-          const {
-            key: DO,
-            id: MO
-          } = this.ready[SO];
-          DO.kind === LO.Glb && DO.word === OO && (this.ready.splice(SO, 1), null !== MO && (this.answered.delete(MO), this.release(MO)), TO.push(DO))
-        }
-        this.loadAgain(TO)
-      }
-      onEvent(OO) {
-        if (this.Vg) return;
-        const DO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-        for (let MO = 0; MO + 8 <= OO.byteLength; MO += 8) {
-          const OO = DO.getUint8(MO),
-            TO = DO.getUint32(MO + 4, !0);
-          if (OO === QO) {
-            this.answered.delete(TO), this.release(TO);
-            continue
-          }
-          const SO = {
-            kind: DO.getUint8(MO + 1),
-            index: DO.getUint8(MO + 2),
-            word: TO
-          };
-          OO === kO ? this.want(SO) : OO === aO && this.loading.delete(pO(SO))
-        }
-      }
-      reload(OO, DO) {
-        const MO = MO => OO.includes(MO.kind) && (void 0 === DO || DO(MO)),
-          TO = new Map;
-        for (const SO of this.answered.values()) MO(SO) && TO.set(pO(SO), SO);
-        for (const [SO, {
-            key: HO
-          }] of this.loading) MO(HO) && TO.set(SO, HO);
-        this.loadAgain(TO.values())
-      }
-      loadAgain(OO) {
-        for (const DO of OO) this.loading.delete(pO(DO)), this.want(DO)
-      }
-      drain(OO) {
-        if (null !== OO)
-          for (; this.ready.length > 0;) {
-            if (!OO(uO, 0, this.ready[0].record)) return;
-            this.ready.shift()
-          }
-      }
-      dispose() {
-        this.Vg = !0, this.loading.clear(), this.ready.length = 0;
-        for (const OO of this.answered.keys()) this.release(OO);
-        this.answered.clear()
-      }
-      want(OO) {
-        const DO = pO(OO);
-        if (this.loading.has(DO)) return;
-        const MO = {
-          key: OO
-        };
-        this.loading.set(DO, MO), this.loadKey(OO).then((TO => {
-          this.Vg || this.loading.get(DO) !== MO ? this.release(TO.id) : (this.loading.delete(DO), this.answered.set(TO.id, OO), this.ready.push({
-            record: CO(OO, zO, TO),
-            key: OO,
-            id: TO.id
-          }))
-        }), (TO => {
-          if (this.Vg || this.loading.get(DO) !== MO) return;
-          this.loading.delete(DO), this.onFailure({
-            key: OO,
-            error: TO
-          });
-          const SO = TO instanceof IO.c && "decode" === TO.stage ? EO : PO;
-          this.ready.push({
-            record: CO(OO, SO, null),
-            key: OO,
-            id: null
-          })
-        }))
-      }
-      async loadKey(OO) {
-        switch (OO.kind) {
-          case LO.Glb:
-            return this.load(await this.glbImage(OO), "none");
-          case LO.LifeformAtlas:
-            return this.load(wO(await this.sources.lifeformAtlasUrl(OO.word), OO), "none", !0);
-          case LO.ArmourAtlas:
-            return this.load(wO(await this.sources.armourAtlasUrl(), OO), "none");
-          case LO.Cape:
-            return this.load(wO(await this.sources.capeUrl(OO.word), OO), "none");
-          case LO.AttachmentImage:
-            return this.load(wO(await this.sources.attachmentImageUrl(OO.word), OO), "none");
-          case LO.GroupAtlas:
-            return this.load(wO(await this.sources.groupAtlasUrl(OO.word), OO), "none");
-          case LO.BlockImage:
-            return this.load(wO(await this.sources.blockImageUrl(OO.word), OO), "none");
-          case LO.Particle: {
-            const DO = await (OO.index === gO.Item ? this.sources.particleItemUrl(OO.word) : this.sources.particleTextureUrl(OO.word));
-            return this.load(wO(DO, OO), "flipY")
-          }
-          case LO.GreyscaleArmour:
-            return this.greyscaleArmour.load(OO.index, OO.word);
-          default:
-            throw new IO.c("fetch", `image kind ${OO.kind}`, {
-              cause: null
-            })
-        }
-      }
-      async glbImage(OO) {
-        var DO;
-        let MO = this.glbImages.get(OO.word);
-        if (void 0 === MO) {
-          const DO = this.glbTakenCount.get(OO.word),
-            TO = wO(await this.sources.glbUrl(OO.word), OO);
-          try {
-            MO = sO(await this.fetchFile(TO))
-          } catch (SO) {
-            throw new IO.c("fetch", TO, {
-              cause: SO
-            })
-          }
-          this.glbTakenCount.get(OO.word) === DO && this.glbImages.set(OO.word, MO)
-        }
-        const TO = null === (DO = MO) || void 0 === DO ? void 0 : DO[OO.index];
-        if (!TO) throw new IO.c("decode", `image ${OO.index} of file ${2147483647&OO.word}`, {
-          cause: null
-        });
-        return TO
+        icon: ee.str(),
+        style: ne(ee)
       }
     }
 
-    function pO(OO) {
-      let {
-        kind: DO,
-        index: MO,
-        word: TO
-      } = OO;
-      return `${DO}:${MO}:${TO}`
+    function we(ee) {
+      const Pe = ee.index(3);
+      return 0 === Pe ? {
+        string: ee.str()
+      } : 1 === Pe ? {
+        styledEntityName: De(ee)
+      } : {
+        styledTranslatedText: pe(ee)
+      }
     }
 
-    function wO(OO, DO) {
-      if (null === OO) throw new IO.c("fetch", `no URL for image ${pO(DO)}`, {
-        cause: null
-      });
-      return OO
+    function Ee(ee) {
+      const Pe = ee.index(3);
+      return 0 === Pe ? null : 1 === Pe ? ee.str() : ee.long()
     }
 
-    function CO(OO, DO, MO) {
-      var TO, SO, HO;
-      const IO = new Uint8Array(16),
-        uO = new DataView(IO.buffer);
-      return uO.setUint8(0, OO.kind), uO.setUint8(1, OO.index), uO.setUint8(2, DO), uO.setUint32(4, OO.word, !0), uO.setUint32(8, null !== (TO = null === MO || void 0 === MO ? void 0 : MO.id) && void 0 !== TO ? TO : 0, !0), uO.setUint16(12, Math.min(null !== (SO = null === MO || void 0 === MO ? void 0 : MO.width) && void 0 !== SO ? SO : 0, 65535), !0), uO.setUint16(14, Math.min(null !== (HO = null === MO || void 0 === MO ? void 0 : MO.height) && void 0 !== HO ? HO : 0, 65535), !0), IO
+    function Te(ee) {
+      return 0 === ee.index(2) ? null : ee.float()
     }
-    const ZO = 1179937895,
-      KO = 1313821514,
-      UO = 5130562;
 
-    function sO(OO) {
-      var DO;
-      const MO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      if (OO.byteLength < 20 || MO.getUint32(0, !0) !== ZO || MO.getUint32(16, !0) !== KO) return [];
-      let TO, SO = 20 + MO.getUint32(12, !0);
-      try {
-        TO = JSON.parse((new TextDecoder).decode(OO.subarray(20, SO)))
-      } catch {
-        return []
-      }
-      for (; SO + 8 <= OO.byteLength && MO.getUint32(SO + 4, !0) !== UO;) SO += 8 + MO.getUint32(SO, !0);
-      const HO = null !== (DO = TO.images) && void 0 !== DO ? DO : [];
-      if (0 === HO.length || SO + 8 > OO.byteLength) return HO.map((() => null));
-      const IO = OO.subarray(SO + 8, Math.min(OO.byteLength, SO + 8 + MO.getUint32(SO, !0)));
-      return HO.map((OO => {
-        var DO, MO, SO;
-        const HO = void 0 === OO.bufferView || null === (DO = TO.bufferViews) || void 0 === DO ? void 0 : DO[OO.bufferView];
-        if (!HO || 0 !== (null !== (MO = HO.buffer) && void 0 !== MO ? MO : 0) || void 0 === HO.byteLength) return null;
-        const uO = null !== (SO = HO.byteOffset) && void 0 !== SO ? SO : 0,
-          kO = uO + HO.byteLength;
-        return kO <= IO.byteLength ? IO.slice(uO, kO) : null
-      }))
-    }
-  },
-  44079: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      g: () => HO,
-      h: () => LO,
-      j: () => IO
-    });
-    var TO = MO(44031),
-      SO = MO(41589);
-    const HO = new class {
-      constructor() {
-        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
-      }
-      get current() {
-        return void 0 === this.session ? this.page : this.session
-      }
-      setPageFiles(OO) {
-        this.change((() => {
-          this.page = OO
-        }))
-      }
-      setSessionFiles(OO) {
-        const DO = void 0 !== this.session && void 0 === OO;
-        if (this.change((() => {
-            this.session = OO
-          })), DO)
-          for (const MO of [...this.pageListeners]) MO()
-      }
-      showsPage() {
-        return void 0 === this.session
-      }
-      onPageShown(OO) {
-        return this.pageListeners.add(OO), () => {
-          this.pageListeners.delete(OO)
+    function oe(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          color: Ae(ee),
+          colour: Ae(ee),
+          fontWeight: Ee(ee),
+          fontStyle: Ae(ee),
+          fontSize: Ae(ee),
+          opacity: Te(ee)
         }
-      }
-      setFollower(OO) {
-        this.follower = OO, this.startFollower()
-      }
-      wanted() {
-        this.isWanted = !0;
-        for (const OO of [...this.wantedListeners]) OO();
-        this.startFollower()
-      }
-      onWanted(OO) {
-        return this.wantedListeners.add(OO), () => {
-          this.wantedListeners.delete(OO)
-        }
-      }
-      onChange(OO) {
-        return this.listeners.add(OO), () => {
-          this.listeners.delete(OO)
-        }
-      }
-      startFollower() {
-        const OO = this.follower;
-        this.isWanted && null !== OO && (this.follower = null, OO((() => {
-          this.follower = OO
-        })))
-      }
-      change(OO) {
-        const DO = this.current;
-        if (OO(), this.current !== DO)
-          for (const MO of this.listeners) MO()
-      }
-    };
+      }(ee)
+    }
 
-    function IO(OO, DO) {
+    function ge(ee) {
       return {
-        ...OO,
-        armourAtlasUrl: () => {
-          var MO, TO;
-          return null !== (MO = null === (TO = DO()) || void 0 === TO ? void 0 : TO.armourAtlasUrl()) && void 0 !== MO ? MO : OO.armourAtlasUrl()
-        },
-        lifeformAtlasUrl: MO => kO(DO(), (OO => OO.LIFEFORM_ATLAS_PATHS[MO]), (() => OO.lifeformAtlasUrl(MO))),
-        groupAtlasUrl: MO => kO(DO(), (OO => OO.GROUP_ATLAS_PATHS[MO]), (() => OO.groupAtlasUrl(MO))),
-        particleItemUrl: TO => aO(DO(), (async () => {
-          const OO = await MO.e(54).then((() => MO(56601))).catch((() => null));
-          return (null === OO || void 0 === OO ? void 0 : OO.particleItemSprite(TO)) || null
-        }), (() => OO.particleItemUrl(TO))),
-        blockImageUrl: MO => aO(DO(), (async () => {
-          var OO, DO;
-          return null !== (OO = null === (DO = await uO()) || void 0 === DO ? void 0 : DO.blockImageName(MO)) && void 0 !== OO ? OO : null
-        }), (() => OO.blockImageUrl(MO)))
+        str: we(ee),
+        style: oe(ee),
+        clickableUrl: Ae(ee)
       }
     }
 
-    function uO() {
-      return (0, SO.k)().catch((() => null))
+    function Ge(ee) {
+      return ee.str()
     }
 
-    function kO(OO, DO, MO) {
-      return aO(OO, (async () => {
-        var OO;
-        const MO = await uO(),
-          TO = null === MO ? null : DO(MO),
-          SO = null !== (OO = null === TO || void 0 === TO ? void 0 : TO.slice(TO.lastIndexOf("/") + 1)) && void 0 !== OO ? OO : null;
-        return "Player_Atlas" === SO ? null : SO
-      }), MO)
+    function re(ee) {
+      return ee.wx(Ge)
     }
-    async function aO(OO, DO, MO) {
-      if (null !== OO) {
-        const MO = await DO(),
-          TO = null === MO ? null : OO.textureUrl(MO);
-        if (null !== TO) return TO
+
+    function Be(ee) {
+      return 0 === ee.index(2) ? null : re(ee)
+    }
+
+    function Ce(ee) {
+      return {
+        type: ee.str(),
+        progress: ee.float(),
+        width: Ae(ee),
+        height: Ae(ee),
+        colours: Be(ee),
+        backgroundColour: Ae(ee)
       }
-      return MO()
     }
-    const QO = 0;
 
-    function LO(OO) {
-      const DO = [TO.h.ArmourAtlas, TO.h.LifeformAtlas, TO.h.GroupAtlas, TO.h.BlockImage, TO.h.Particle];
-      OO.reload(DO, (OO => {
-        switch (OO.kind) {
-          case TO.h.Particle:
-            return OO.index === TO.j.Item;
-          case TO.h.LifeformAtlas:
-            return OO.word !== QO;
-          default:
-            return !0
+    function fe(ee) {
+      return {
+        type: ee.str(),
+        action: ee.str(),
+        style: oe(ee)
+      }
+    }
+
+    function Ie(ee) {
+      const Pe = ee.index(7);
+      return 0 === Pe ? {
+        string: ee.str()
+      } : 1 === Pe ? {
+        entityName: De(ee)
+      } : 2 === Pe ? {
+        translatedText: pe(ee)
+      } : 3 === Pe ? {
+        styledIcon: Ue(ee)
+      } : 4 === Pe ? {
+        LP: ge(ee)
+      } : 5 === Pe ? {
+        styledProgressBar: Ce(ee)
+      } : {
+        styledKeyBinding: fe(ee)
+      }
+    }
+
+    function ie(ee) {
+      return ee.wx(Ie)
+    }
+    const Oe = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function ce(ee) {
+      return Oe[ee.index(5)]
+    }
+
+    function ae(ee) {
+      return 0 === ee.index(2) ? null : ee.double()
+    }
+
+    function be(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          ly: ae(ee),
+          Qy: ee.double(),
+          xy: ee.double(),
+          Ry: ee.bool(),
+          description: ie(ee),
+          Ly: ee.str(),
+          scale: ae(ee),
+          rotation: ae(ee)
         }
-      }))
-    }
-  },
-  43953: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO,
-      g: () => uO,
-      k: () => SO,
-      l: () => HO
-    });
-    const TO = 1e3;
-
-    function SO() {
-      kO((() => {
-        window.location.reload()
-      }))
+      }(ee)
     }
 
-    function HO() {
-      return new Promise((() => {}))
+    function eP(ee) {
+      return 0 === ee.index(2) ? null : ee.bool()
     }
 
-    function IO(OO) {
-      kO((() => {
-        window.location.replace(OO(window.location.href))
-      }))
-    }
-
-    function uO(OO) {
-      Promise.resolve().then((() => MO(102))).then((DO => {
-        let {
-          currentUrl: MO
-        } = DO;
-        IO((() => MO.mergeSearchParamsInto(OO)))
-      }), (() => {
-        IO((() => OO))
-      }))
-    }
-
-    function kO(OO) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => MO(2341))).then((DO => {
-        let {
-          prepareForUnloadWithoutConfirmation: MO
-        } = DO;
-        try {
-          MO()
-        } catch (TO) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", TO), window.onbeforeunload = null
+    function PP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          hy: ee.double(),
+          icon: ee.str(),
+          label: ie(ee),
+          uy: ee.bool(),
+          scale: ae(ee),
+          rotation: ae(ee),
+          Hy: eP(ee)
         }
-        OO()
-      }), (() => {
-        window.onbeforeunload = null, OO()
-      })) : OO()
-    }
-  },
-  43970: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => KO,
-      e: () => gO,
-      f: () => wO,
-      h: () => ZO,
-      k: () => CO,
-      m: () => UO
-    });
-    var TO = MO(838),
-      SO = MO(13),
-      HO = MO(18),
-      IO = MO(5782),
-      uO = MO(1624),
-      kO = MO(38863),
-      aO = MO(919),
-      QO = MO(96),
-      LO = MO(829);
-
-    function gO() {
-      var OO;
-      const DO = (0, IO.J)(),
-        MO = function(OO, DO) {
-          return {
-            sampleCount: OO.antiAliasing ? 4 : 1,
-            n: (0, IO.A)(OO.pixelScale, DO),
-            pixelated: (0, IO.z)(OO.pixelSmoothing)
-          }
-        }(SO.e.get("clientEscMenuOptions"), DO);
-      return MO.sampleCount > 1 && (0, kO.c)() && (MO.sampleCount = 1), MO.n = null !== (OO = (0, kO.q)()) && void 0 !== OO ? OO : MO.n, TO.l.includes((0, QO.getSoftwareRenderer)()) && (MO.sampleCount = 1, MO.n = Math.max(MO.n, (0, IO.A)(LO.t.pixelScale, DO))), MO
-    }
-    let zO = null,
-      EO = null;
-    const PO = new Set;
-    let xO = null;
-
-    function XO() {
-      for (const OO of PO) OO()
+      }(ee)
     }
 
-    function pO() {
-      if (null === zO) {
-        const OO = document.createElement("div");
-        OO.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", OO.setAttribute("aria-hidden", "true"), document.body.append(OO), EO = OO, zO = new IO.e(OO, XO)
-      }
-      return zO
-    }
-
-    function wO(OO) {
-      const DO = (0, IO.q)(),
-        [MO, TO] = pO().size(DO);
-      return (0, IO.m)(MO, TO, DO, OO.n)
-    }
-
-    function CO(OO) {
-      var DO, MO, TO, SO;
-      const HO = (0, IO.q)(),
-        [kO, aO] = pO().size(HO);
-      if (kO <= 0 || aO <= 0) return null;
-      const QO = (0, IO.m)(kO, aO, HO, gO().n);
-      return (0, IO.i)(OO, QO), OO.style.left = `${null!==(DO=null===(MO=xO)||void 0===MO?void 0:MO.rect.left)&&void 0!==DO?DO:0}px`, OO.style.top = `${null!==(TO=null===(SO=xO)||void 0===SO?void 0:SO.rect.top)&&void 0!==TO?TO:0}px`, (0, uO.tb)(OO.style, xO), QO
-    }
-
-    function ZO(OO) {
-      xO = OO, pO(), (0, uO.jb)(EO.style, OO, ""), XO()
-    }
-
-    function KO(OO, DO) {
-      OO.style.imageRendering = (0, IO.K)(DO.pixelated)
-    }
-
-    function UO(OO, DO) {
-      const MO = (0, HO.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          KO(OO, gO()), DO()
-        })),
-        TO = (0, kO.F)(DO),
-        SO = (0, aO.r)(DO);
-      return pO(), PO.add(DO), () => {
-        MO(), TO(), SO(), PO.delete(DO)
-      }
-    }
-  },
-  44083: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO
-    });
-    var TO = MO(44085),
-      SO = MO(44079);
-    const HO = new class {
-      constructor(OO) {
-        this.pack = OO, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, OO.onWanted((() => {
-          this.release()
-        }))
-      }
-      setGame(OO) {
-        if (void 0 === OO && null !== this.hold) return void(this.endedWhileHeld = !0);
-        this.hold = null, this.endedWhileHeld = !1;
-        const DO = this.inGame();
-        if (this.game = OO, this.update(), this.inGame() !== DO)
-          for (const MO of this.gameListeners) MO()
-      }
-      inGame() {
-        return void 0 !== this.game
-      }
-      onGameChange(OO) {
-        return this.gameListeners.add(OO), () => {
-          this.gameListeners.delete(OO)
+    function NP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          ly: ae(ee),
+          Vy: ee.double(),
+          Fy: ee.double(),
+          Sy: ee.double(),
+          gravity: ee.double(),
+          Zy: ee.double(),
+          jy: ee.double(),
+          Ky: ee.double(),
+          Ry: ee.bool(),
+          description: ie(ee),
+          icon: Ae(ee)
         }
-      }
-      unwantedLeave(OO) {
-        OO && void 0 !== this.game ? this.hold = {
-          game: this.game
-        } : this.release()
-      }
-      rejoinHold() {
-        return this.hold
-      }
-      releaseHold(OO) {
-        null !== OO && OO === this.hold && this.release()
-      }
-      release() {
-        if (null === this.hold) return;
-        const OO = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, OO && this.setGame(void 0)
-      }
-      setSettled(OO) {
-        this.settle = OO, this.update()
-      }
-      update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, TO.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
-      }
-    }(SO.g)
-  },
-  44046: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO,
-      d: () => KO,
-      e: () => QO,
-      g: () => yO,
-      j: () => zO,
-      k: () => eO,
-      m: () => jO,
-      p: () => YO,
-      t: () => WO,
-      u: () => RO
-    });
-    var TO = MO(3338),
-      SO = MO(5733);
-    const HO = 8388608,
-      IO = 65536;
-    const uO = 1e3,
-      kO = 3e4;
-    class aO extends Error {
-      constructor(OO, DO, MO) {
-        super(`${"fetch"===OO?"fetching":"decoding"} ${DO} failed`, MO), this.stage = OO, this.source = DO, this.name = "ShellImageError"
-      }
+      }(ee)
     }
-    async function QO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TO.F,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return EO(await LO(OO, DO), "string" === typeof OO ? OO : null, MO)
-    }
-    async function LO(OO, DO) {
-      if ("string" !== typeof OO) return OO;
-      try {
-        return await DO(OO)
-      } catch (MO) {
-        throw new aO("fetch", OO, {
-          cause: MO
-        })
-      }
-    }
-    let gO = null;
 
-    function zO(OO) {
-      gO = OO
+    function MP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          speed: ee.double(),
+          Wy: ee.double(),
+          label: ie(ee),
+          icon: Ae(ee),
+          scale: ae(ee),
+          rotation: ae(ee)
+        }
+      }(ee)
     }
-    async function EO(OO, DO, MO) {
-      const TO = gO,
-        SO = null === TO ? 0 : performance.now();
-      let HO, IO = 0;
-      try {
-        const DO = new Blob([OO.slice()], {
-            type: "image/png"
-          }),
-          SO = createImageBitmap(DO, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            imageOrientation: MO
-          });
-        IO = null === TO ? 0 : performance.now(), HO = await SO
-      } catch (uO) {
-        throw new aO("decode", null !== DO && void 0 !== DO ? DO : `${OO.byteLength} bytes`, {
-          cause: uO
-        })
-      }
-      if (null !== TO) try {
-        TO({
-          url: DO,
-          bytes: OO.byteLength,
-          width: HO.width,
-          height: HO.height,
-          startMs: SO,
-          returnedMs: IO,
-          resolvedMs: performance.now()
-        })
-      } catch (kO) {
-        console.warn("an image decode listener threw", kO)
-      }
-      return HO
-    }
-    let PO = null;
-    const xO = new Map;
-    let XO = 1;
-    const pO = new Map,
-      wO = new Map,
-      CO = new Map;
-    let ZO = null;
 
-    function KO(OO) {
-      var DO;
-      if (PO = OO, null !== OO) {
-        null === (DO = OO.K3) || void 0 === DO || DO.call(OO, AO);
-        for (const [DO, MO] of xO) UO(OO, DO, MO);
-        xO.clear()
+    function qP(ee) {
+      return 0 === ee.index(2) ? null : ee.long()
+    }
+
+    function yP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          Dy: ee.long(),
+          Jy: ee.double(),
+          vy: ee.double(),
+          py: qP(ee),
+          label: ie(ee),
+          icon: Ae(ee)
+        }
+      }(ee)
+    }
+
+    function YP(ee) {
+      return {
+        type: ce(ee),
+        progressBar: be(ee),
+        timedClick: PP(ee),
+        gravityBar: NP(ee),
+        precisionBar: MP(ee),
+        rhythmClick: yP(ee)
+      }
+    }
+    const tP = ["playerGone", "rateLimited"];
+
+    function lP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return tP[ee.index(2)]
+      }(ee)
+    }
+
+    function sP(ee) {
+      return ee.float()
+    }
+
+    function QP(ee) {
+      return ee.wx(sP)
+    }
+
+    function xP(ee) {
+      return 0 === ee.index(2) ? null : QP(ee)
+    }
+
+    function RP(ee) {
+      return 0 === ee.index(2) ? null : ie(ee)
+    }
+
+    function LP(ee) {
+      return ee.long()
+    }
+
+    function mP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.wx(LP)
+      }(ee)
+    }
+
+    function hP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          JP: ee.str(),
+          vP: ee.long()
+        }
+      }(ee)
+    }
+
+    function uP(ee) {
+      const Pe = ee.index(3);
+      return 0 === Pe ? null : 1 === Pe ? ee.str() : pe(ee)
+    }
+
+    function HP(ee) {
+      return {
+        jN: ee.str(),
+        KN: ee.str(),
+        zN: ee.str()
       }
     }
 
-    function UO(OO, DO, MO) {
-      pO.has(DO) && void 0 !== OO.i9 ? OO.i9(DO, MO) : OO.J3(DO, MO)
-    }
-
-    function sO(OO, DO) {
-      PO ? UO(PO, OO, DO) : xO.set(OO, DO)
-    }
-
-    function AO(OO) {
-      const DO = pO.get(OO);
-      void 0 === DO || DO.decoding || (DO.decoding = !0, EO(DO.bytes, DO.url, DO.orientation).then((MO => {
-        DO.decoding = !1, pO.get(OO) === DO ? (DO.failures = 0, sO(OO, MO)) : MO.close()
-      }), (MO => {
-        DO.decoding = !1, DO.failures++, 1 === DO.failures && console.warn(`shellImages: decoding image ${OO} again failed; trying again until it decodes`, MO), setTimeout((() => {
-          AO(OO)
-        }), Math.min(uO * 2 ** (DO.failures - 1), kO))
-      })))
-    }
-
-    function RO() {
-      var OO;
-      return "function" === typeof(null === (OO = PO) || void 0 === OO ? void 0 : OO.pDO)
-    }
-
-    function jO(OO, DO, MO) {
-      const TO = PO;
-      if (void 0 === (null === TO || void 0 === TO ? void 0 : TO.pDO)) return null;
-      const SO = XO++;
-      return TO.pDO(SO, DO, MO, OO), SO
-    }
-
-    function eO(OO) {
-      const DO = XO++;
-      return sO(DO, OO), DO
-    }
-    async function yO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : TO.F,
-        SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        HO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (HO && "string" === typeof DO && function() {
-          if (null === ZO) {
-            if ("undefined" === typeof window) return !1;
-            let OO = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === OO) try {
-              OO = window.localStorage.getItem("labAtlasReuse")
-            } catch {}
-            ZO = "off" !== OO
-          }
-          return ZO
-        }()) {
-        const TO = function(OO, DO, MO, TO) {
-          const SO = `${MO} ${OO}`,
-            HO = wO.get(SO);
-          if (void 0 === HO) {
-            const HO = {
-              key: SO,
-              holders: new Set([TO]),
-              loaded: iO(OO, DO, MO, !0)
-            };
-            return wO.set(SO, HO), HO.loaded.then((OO => {
-              CO.set(OO.id, HO)
-            }), (() => {
-              wO.get(SO) === HO && wO.delete(SO)
-            })), HO.loaded
-          }
-          if (HO.holders.has(TO)) return null;
-          return HO.holders.add(TO), HO.loaded.catch((() => iO(OO, DO, MO, !0)))
-        }(DO, MO, SO, OO);
-        if (null !== TO) return TO
-      }
-      return iO(DO, MO, SO, HO)
-    }
-    async function iO(OO, DO, MO, TO) {
-      const uO = "string" === typeof OO ? OO : null,
-        kO = await LO(OO, DO),
-        aO = await EO(kO, uO, MO),
-        {
-          width: QO,
-          height: gO
-        } = aO,
-        zO = XO++;
-      return TO && QO * gO * 4 >= ((0, SO.k)() ? IO : HO) && pO.set(zO, {
-        bytes: kO.slice(),
-        url: uO,
-        orientation: MO,
-        decoding: !1,
-        failures: 0
-      }), sO(zO, aO), {
-        id: zO,
-        width: QO,
-        height: gO
+    function XP(ee) {
+      return {
+        Ge: ee.str(),
+        Be: Ae(ee),
+        Ce: Ae(ee),
+        fe: re(ee)
       }
     }
 
-    function YO(OO, DO) {
-      const MO = CO.get(DO);
-      void 0 !== MO && (!MO.holders.delete(OO) || MO.holders.size > 0) || fO(DO)
+    function dP(ee) {
+      return ee.wx(XP)
     }
 
-    function WO(OO) {
-      const DO = CO.get(OO);
-      void 0 !== DO && DO.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${OO} is shared: releaseHeldImage releases it once its last holder does`) : fO(OO)
+    function VP(ee) {
+      return {
+        UP: ee.str(),
+        x: ee.long(),
+        y: ee.long(),
+        z: ee.long()
+      }
     }
 
-    function fO(OO) {
-      var DO;
-      const MO = CO.get(OO);
-      void 0 !== MO && (CO.delete(OO), wO.get(MO.key) === MO && wO.delete(MO.key)), pO.delete(OO);
-      const TO = xO.get(OO);
-      if (TO) return TO.close(), void xO.delete(OO);
-      null === (DO = PO) || void 0 === DO || DO.G9(OO)
+    function FP(ee) {
+      return ee.wx(VP)
+    }
+
+    function SP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          qN: ee.float(),
+          yN: ee.long(),
+          YN: ee.long()
+        }
+      }(ee)
+    }
+
+    function ZP(ee) {
+      return {
+        blockName: ee.str(),
+        OP: ee.bool(),
+        cP: ee.bool(),
+        aP: ee.bool(),
+        bP: ee.float(),
+        eN: ee.float(),
+        PN: ee.long(),
+        NN: SP(ee)
+      }
+    }
+
+    function jP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.wx(ZP)
+      }(ee)
+    }
+
+    function KP(ee) {
+      return {
+        fP: ee.str(),
+        IP: jP(ee)
+      }
+    }
+
+    function zP(ee) {
+      return {
+        blockName: ee.str(),
+        frequency: ee.float()
+      }
+    }
+
+    function WP(ee) {
+      return ee.wx(zP)
+    }
+
+    function kP(ee) {
+      return {
+        sN: ee.str(),
+        QN: ee.str(),
+        frequency: ee.float(),
+        xN: WP(ee)
+      }
+    }
+
+    function DP(ee) {
+      return ee.wx(kP)
+    }
+
+    function JP(ee) {
+      return {
+        blockName: ee.str(),
+        radius: ee.long(),
+        hN: ee.long(),
+        oP: ee.long(),
+        gP: ee.long(),
+        uN: ee.float()
+      }
+    }
+
+    function vP(ee) {
+      return ee.wx(JP)
+    }
+
+    function pP(ee) {
+      return {
+        oP: ee.long(),
+        gP: ee.long(),
+        GP: ee.long(),
+        rP: ee.bool(),
+        BP: KP(ee),
+        tN: DP(ee),
+        LN: vP(ee)
+      }
+    }
+
+    function AP(ee) {
+      return ee.wx(pP)
+    }
+
+    function nP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          name: ee.str(),
+          VN: Ae(ee)
+        }
+      }(ee)
+    }
+
+    function UP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          terrain: nP(ee),
+          FN: vP(ee)
+        }
+      }(ee)
+    }
+
+    function wP(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          layers: AP(ee),
+          HN: UP(ee)
+        }
+      }(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,80 +1,106 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  45744: (OO, DO, MO) => {
-    var TO = {
-      "./cape_cow_cream.png": 31837,
-      "./cape_cow_normal.png": 31841,
-      "./cape_creator_level1.png": 31845,
-      "./cape_creator_level2.png": 31854,
-      "./cape_creator_level3.png": 31861,
-      "./cape_gift.png": 31863,
-      "./cape_none.png": 31865,
-      "./cape_pig.png": 31874,
-      "./cape_sheep.png": 31881,
-      "./cape_super.png": 31885,
-      "./cape_super_inverted.png": 31890,
-      "./cape_youtuber.png": 31898
+  45531: (ee, Pe, Ne) => {
+    var Me = {
+      "./cape_cow_cream.png": 31875,
+      "./cape_cow_normal.png": 31881,
+      "./cape_creator_level1.png": 31885,
+      "./cape_creator_level2.png": 31889,
+      "./cape_creator_level3.png": 31897,
+      "./cape_gift.png": 31900,
+      "./cape_none.png": 31904,
+      "./cape_pig.png": 31911,
+      "./cape_sheep.png": 31915,
+      "./cape_super.png": 31919,
+      "./cape_super_inverted.png": 31924,
+      "./cape_youtuber.png": 31929
     };
 
-    function SO(OO) {
-      var DO = HO(OO);
-      return MO(DO)
+    function qe(ee) {
+      var Pe = ye(ee);
+      return Ne(Pe)
     }
 
-    function HO(OO) {
-      if (!MO.o(TO, OO)) {
-        var DO = new Error("Cannot find module '" + OO + "'");
-        throw DO.code = "MODULE_NOT_FOUND", DO
+    function ye(ee) {
+      if (!Ne.o(Me, ee)) {
+        var Pe = new Error("Cannot find module '" + ee + "'");
+        throw Pe.code = "MODULE_NOT_FOUND", Pe
       }
-      return TO[OO]
+      return Me[ee]
     }
-    SO.keys = function() {
-      return Object.keys(TO)
-    }, SO.resolve = HO, OO.exports = SO, SO.id = 45744
+    qe.keys = function() {
+      return Object.keys(Me)
+    }, qe.resolve = ye, ee.exports = qe, qe.id = 45531
   },
-  45730: (OO, DO, MO) => {
-    function TO(OO) {
-      return void 0 === OO ? void 0 : [OO[0], OO[1], OO[2]]
+  45523: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
+    });
+    var Me = Ne(3955);
+
+    function qe(ee) {
+      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
     }
 
-    function SO(OO) {
-      const DO = OO.particles;
+    function ye(ee) {
+      const Pe = ee.particles;
       return {
         opts: {
-          texture: DO.texture,
-          capacity: DO.capacity,
-          minLifeTime: DO.minLifeTime,
-          maxLifeTime: DO.maxLifeTime,
-          minSize: DO.minSize,
-          maxSize: DO.maxSize,
-          minEmitPower: DO.minEmitPower,
-          maxEmitPower: DO.maxEmitPower,
-          emitRate: DO.emitRate,
-          gravity: TO(DO.gravity),
-          dir1: TO(DO.dir1),
-          dir2: TO(DO.dir2),
-          colorGradients: DO.colorGradients,
-          blendMode: DO.blendMode
+          texture: Pe.texture,
+          capacity: Pe.capacity,
+          minLifeTime: Pe.minLifeTime,
+          maxLifeTime: Pe.maxLifeTime,
+          minSize: Pe.minSize,
+          maxSize: Pe.maxSize,
+          minEmitPower: Pe.minEmitPower,
+          maxEmitPower: Pe.maxEmitPower,
+          emitRate: Pe.emitRate,
+          gravity: qe(Pe.gravity),
+          dir1: qe(Pe.dir1),
+          dir2: qe(Pe.dir2),
+          colorGradients: Pe.colorGradients,
+          blendMode: Pe.blendMode
         },
-        half: [DO.width / 2, DO.height / 2, DO.depth / 2]
+        half: [Pe.width / 2, Pe.height / 2, Pe.depth / 2]
       }
     }
-    MO.d(DO, {
-      b: () => SO
-    })
+
+    function Ye(ee, Pe) {
+      const Ne = Ne => {
+        switch (ee.blendMode) {
+          case Me.i.OneOne:
+            return [Ne[0] * Pe, Ne[1] * Pe, Ne[2] * Pe, Ne[3]];
+          case Me.i.Multiply:
+            return [255 - (255 - Ne[0]) * Pe, 255 - (255 - Ne[1]) * Pe, 255 - (255 - Ne[2]) * Pe, Ne[3]];
+          default:
+            return [Ne[0], Ne[1], Ne[2], Ne[3] * Pe]
+        }
+      };
+      return {
+        ...ee,
+        colorGradients: ee.colorGradients.map((ee => ({
+          ...ee,
+          minColor: Ne(ee.minColor),
+          ...ee.maxColor && {
+            maxColor: Ne(ee.maxColor)
+          }
+        })))
+      }
+    }
   },
-  45727: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => kO,
-      e: () => QO,
-      i: () => aO,
-      j: () => gO
+  45519: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      d: () => Qe,
+      g: () => se,
+      h: () => Re
     });
-    var TO = MO(115),
-      SO = MO(3269),
-      HO = MO(4820);
-    const IO = {
+    var Me = Ne(141),
+      qe = Ne(3302),
+      ye = Ne(4896);
+    const Ye = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -198,666 +224,667 @@ export const modules = {
           head_21_4: 131
         }
       },
-      uO = ["hat", "head"];
-    class kO {
+      te = ["hat", "head"];
+    class le {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = OO, this.pose = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ee, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Tx = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.Hu = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(OO) {
-        var DO;
+      step(ee) {
+        var Pe;
         const {
-          feet: MO,
-          heading: TO,
-          tuning: SO
-        } = OO, HO = Math.min(Math.max(OO.dt, 0), .1), {
-          pose: IO,
-          Tx: uO,
-          target: kO
+          feet: Ne,
+          heading: Me,
+          tuning: qe
+        } = ee, ye = Math.min(Math.max(ee.dt, 0), .1), {
+          pose: Ye,
+          Hu: te,
+          target: le
         } = this;
-        if (this.started && HO > 0) {
-          const OO = Math.hypot(MO[0] - this.lastFeet[0], MO[1] - this.lastFeet[1], MO[2] - this.lastFeet[2]);
-          this.speed += (OO / HO - this.speed) * Math.min(HO / .15, 1)
+        if (this.started && ye > 0) {
+          const ee = Math.hypot(Ne[0] - this.lastFeet[0], Ne[1] - this.lastFeet[1], Ne[2] - this.lastFeet[2]);
+          this.speed += (ee / ye - this.speed) * Math.min(ye / .15, 1)
         }
-        this.lastFeet[0] = MO[0], this.lastFeet[1] = MO[1], this.lastFeet[2] = MO[2];
-        const QO = this.speed > .3;
-        this.stillS = QO ? 0 : this.stillS + HO;
-        const LO = this.stillS >= .6 && !this.tricking(SO) ? "perched" : "flying";
-        "flying" === LO && "perched" === IO.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += HO, this.stepTrick(SO, "flying" === LO && QO && this.sinceTakeOffS >= .4, HO), IO.mode = LO, IO.moving = QO;
-        const zO = Math.sin(TO),
-          EO = Math.cos(TO);
-        "perched" === LO ? (gO(kO, MO, SO.perchOffset, zO, EO), kO[1] += OO.headTopY - MO[1]) : (gO(kO, MO, SO.followOffset, zO, EO), kO[1] += aO(SO, OO.timeS));
+        this.lastFeet[0] = Ne[0], this.lastFeet[1] = Ne[1], this.lastFeet[2] = Ne[2];
+        const Qe = this.speed > .3;
+        this.stillS = Qe ? 0 : this.stillS + ye;
+        const xe = this.stillS >= .6 && !this.tricking(qe) ? "perched" : "flying";
+        "flying" === xe && "perched" === Ye.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ye, this.stepTrick(qe, "flying" === xe && Qe && this.sinceTakeOffS >= .4, ye), Ye.mode = xe, Ye.moving = Qe;
+        const Le = Math.sin(Me),
+          me = Math.cos(Me);
+        "perched" === xe ? (Re(le, Ne, qe.perchOffset, Le, me), le[1] += ee.headTopY - Ne[1]) : (Re(le, Ne, qe.followOffset, Le, me), le[1] += se(qe, ee.timeS));
         const {
-          pos: PO
-        } = IO, xO = Math.hypot(kO[0] - PO[0], kO[1] - PO[1], kO[2] - PO[2]);
-        if (!this.started || xO > 8 || "perched" === LO && (this.perchLocked || xO < .05)) this.perchLocked = this.started && "perched" === LO, PO[0] = kO[0], PO[1] = kO[1], PO[2] = kO[2], uO[0] = uO[1] = uO[2] = 0;
+          pos: he
+        } = Ye, ue = Math.hypot(le[0] - he[0], le[1] - he[1], le[2] - he[2]);
+        if (!this.started || ue > 8 || "perched" === xe && (this.perchLocked || ue < .05)) this.perchLocked = this.started && "perched" === xe, he[0] = le[0], he[1] = le[1], he[2] = le[2], te[0] = te[1] = te[2] = 0;
         else {
-          const OO = SO.followStiffness;
-          for (let DO = 0; DO < 3; DO++) uO[DO] += (OO * OO * (kO[DO] - PO[DO]) - 2 * OO * uO[DO]) * HO, PO[DO] += uO[DO] * HO
+          const ee = qe.followStiffness;
+          for (let Pe = 0; Pe < 3; Pe++) te[Pe] += (ee * ee * (le[Pe] - he[Pe]) - 2 * ee * te[Pe]) * ye, he[Pe] += te[Pe] * ye
         }
-        const XO = TO + SO.yawOffset;
-        var pO;
-        return this.started ? IO.yaw += ((pO = XO - IO.yaw) - 2 * Math.PI * Math.round(pO / (2 * Math.PI))) * Math.min(8 * HO, 1) : IO.yaw = XO, this.started = !0, IO.seated = "perched" === LO && this.perchLocked, IO.clip = null === (DO = SO.clips) || void 0 === DO ? void 0 : DO[this.ST(LO, SO)], IO
+        const He = Me + qe.yawOffset;
+        var Xe;
+        return this.started ? Ye.yaw += ((Xe = He - Ye.yaw) - 2 * Math.PI * Math.round(Xe / (2 * Math.PI))) * Math.min(8 * ye, 1) : Ye.yaw = He, this.started = !0, Ye.seated = "perched" === xe && this.perchLocked, Ye.clip = null === (Pe = qe.clips) || void 0 === Pe ? void 0 : Pe[this.Ey(xe, qe)], Ye
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(OO) {
-        return void 0 !== OO.trick && this.trickS < OO.trick.lengthS
+      tricking(ee) {
+        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
       }
-      stepTrick(OO, DO, MO) {
-        var TO;
-        this.trickS += MO;
+      stepTrick(ee, Pe, Ne) {
+        var Me;
+        this.trickS += Ne;
         const {
-          trick: SO
-        } = OO;
-        SO && void 0 !== (null === (TO = OO.clips) || void 0 === TO ? void 0 : TO.trick) && DO && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(SO)), this.untilTrickS -= MO, this.untilTrickS <= 0 && !this.tricking(OO) && (this.trickS = 0, this.untilTrickS = this.trickGap(SO)))
+          trick: qe
+        } = ee;
+        qe && void 0 !== (null === (Me = ee.clips) || void 0 === Me ? void 0 : Me.trick) && Pe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(qe)), this.untilTrickS -= Ne, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(qe)))
       }
-      trickGap(OO) {
+      trickGap(ee) {
         let {
-          minGapS: DO,
-          maxGapS: MO
-        } = OO;
-        return DO + (MO - DO) * this.random()
+          minGapS: Pe,
+          maxGapS: Ne
+        } = ee;
+        return Pe + (Ne - Pe) * this.random()
       }
-      ST(OO, DO) {
-        return "perched" === OO ? this.perchLocked ? "perch" : "land" : this.tricking(DO) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Ey(ee, Pe) {
+        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Pe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function aO(OO, DO) {
-      return OO.bobAmplitude * Math.sin(2 * Math.PI * OO.bobHz * DO)
+    function se(ee, Pe) {
+      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Pe)
     }
 
-    function QO(OO, DO) {
-      let MO = HO.g;
-      for (const HO of uO) {
-        const uO = OO[HO];
-        if (void 0 === uO) continue;
-        const kO = (0, TO.e)(IO[HO], uO);
-        void 0 !== kO && kO > MO && !LO((0, TO.e)(SO.c[HO], uO), DO) && (MO = kO)
+    function Qe(ee, Pe) {
+      let Ne = ye.h;
+      for (const ye of te) {
+        const te = ee[ye];
+        if (void 0 === te) continue;
+        const le = (0, Me.e)(Ye[ye], te);
+        void 0 !== le && le > Ne && !xe((0, Me.e)(qe.f[ye], te), Pe) && (Ne = le)
       }
-      return (MO - HO.g) / 64
+      return (Ne - ye.h) / 64
     }
 
-    function LO(OO, DO) {
-      var MO;
-      const TO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.attachments) && void 0 !== MO ? MO : [];
-      return TO.length > 0 && TO.every((OO => {
-        var MO, TO;
-        return null !== (MO = null === (TO = OO.hideOnArmourPartsEquip) || void 0 === TO ? void 0 : TO.some(DO)) && void 0 !== MO && MO
+    function xe(ee, Pe) {
+      var Ne;
+      const Me = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== Ne ? Ne : [];
+      return Me.length > 0 && Me.every((ee => {
+        var Ne, Me;
+        return null !== (Ne = null === (Me = ee.hideOnArmourPartsEquip) || void 0 === Me ? void 0 : Me.some(Pe)) && void 0 !== Ne && Ne
       }))
     }
 
-    function gO(OO, DO, MO, TO, SO) {
-      const [HO, IO, uO] = MO;
-      OO[0] = DO[0] + HO * SO + uO * TO, OO[1] = DO[1] + IO, OO[2] = DO[2] - HO * TO + uO * SO
+    function Re(ee, Pe, Ne, Me, qe) {
+      const [ye, Ye, te] = Ne;
+      ee[0] = Pe[0] + ye * qe + te * Me, ee[1] = Pe[1] + Ye, ee[2] = Pe[2] - ye * Me + te * qe
     }
   },
-  44186: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      h: () => IO
+  44089: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => Ye
     });
-    var TO = MO(7769);
-    const SO = "particle-",
-      HO = new Set(TO.d);
+    var Me = Ne(7881);
+    const qe = "particle-",
+      ye = new Set(Me.b);
 
-    function IO(OO) {
-      return HO.has(OO)
+    function Ye(ee) {
+      return ye.has(ee)
     }
   },
-  12715: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      d: () => kO,
-      e: () => uO
+  12843: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      g: () => le,
+      h: () => te
     });
-    MO(18);
-    var TO = MO(2593),
-      SO = MO(1873),
-      HO = MO(1856);
-    const IO = OO => {
-        var DO, MO;
-        return (0, HO.m)() && null !== (DO = null === (MO = (0, SO.d)()) || void 0 === MO ? void 0 : MO.getGlyphForNoaAction(OO)) && void 0 !== DO ? DO : null
+    Ne(29);
+    var Me = Ne(2638),
+      qe = Ne(1906),
+      ye = Ne(1889);
+    const Ye = ee => {
+        var Pe, Ne;
+        return (0, ye.j)() && null !== (Pe = null === (Ne = (0, qe.d)()) || void 0 === Ne ? void 0 : Ne.getGlyphForNoaAction(ee)) && void 0 !== Pe ? Pe : null
       },
-      uO = "controllerGlyph:",
-      kO = OO => OO.startsWith(uO);
-    HO.d, TO.h, TO.d
+      te = "controllerGlyph:",
+      le = ee => ee.startsWith(te);
+    ye.b, Me.h, Me.d
   },
-  45725: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      openCharacterPreview: () => eD
+  45513: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      openCharacterPreview: () => kP
     });
-    var TO = MO(44777),
-      SO = MO(3320),
-      HO = MO(654),
-      IO = MO(41754),
-      uO = MO(3271),
-      kO = MO(41766),
-      aO = MO(43017),
-      QO = MO(43310),
-      LO = MO(44728),
-      gO = MO(43627),
-      zO = MO(43497),
-      EO = MO(43621),
-      PO = MO(43514),
-      xO = MO(45680),
-      XO = MO(44742),
-      pO = MO(45646),
-      wO = MO(44733),
-      CO = MO(44891);
-    MO(5626), MO(5629);
+    var Me = Ne(44652),
+      qe = Ne(3377),
+      ye = Ne(738),
+      Ye = Ne(41715),
+      te = Ne(3309),
+      le = Ne(41730),
+      se = Ne(42924),
+      Qe = Ne(43232),
+      xe = Ne(44610),
+      Re = Ne(43529),
+      Le = Ne(43409),
+      me = Ne(43520),
+      he = Ne(43418),
+      ue = Ne(45463),
+      He = Ne(44619),
+      Xe = Ne(45432),
+      de = Ne(44614),
+      Ve = Ne(44775);
+    Ne(5753), Ne(5755);
     new Set;
-    MO(13), MO(6899), MO(5782);
-    MO(102), MO(96), MO(27), MO(957), MO(720);
+    Ne(23), Ne(6943), Ne(5919);
+    Ne(114), Ne(99), Ne(37), Ne(1014), Ne(806);
 
-    function ZO() {
-      return Promise.all([MO.e(342), MO.e(406), MO.e(0)]).then((() => MO(66340)))
+    function Fe() {
+      return Promise.all([Ne.e(342), Ne.e(409), Ne.e(0)]).then((() => Ne(65756)))
     }
-    var KO = MO(44901),
-      UO = MO(45727),
-      sO = MO(45730),
-      AO = MO(45196);
-    var RO = MO(6065),
-      jO = MO(45076);
-    const eO = [0, 1, 0];
-    class yO {
-      constructor(OO) {
-        this.node = OO, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const DO of OO.getChildTransformNodes()) this.nodesByName.set(DO.name, DO), this.rests.set(DO.name, (0, jO.g)(DO))
+    var Se = Ne(38968),
+      Ze = Ne(45519),
+      je = Ne(45523),
+      Ke = Ne(45045);
+    var ze = Ne(6197),
+      We = Ne(44929);
+    const ke = [0, 1, 0];
+    class De {
+      constructor(ee) {
+        this.node = ee, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Pe of ee.getChildTransformNodes()) this.nodesByName.set(Pe.name, Pe), this.rests.set(Pe.name, (0, We.e)(Pe))
       }
-      play(OO, DO) {
-        const MO = this.clip(OO);
-        MO && (MO.pose.pose(DO), (0, jO.m)(MO.pose, MO.nodes))
+      play(ee, Pe) {
+        const Ne = this.clip(ee);
+        Ne && (Ne.pose.pose(Pe), (0, We.k)(Ne.pose, Ne.nodes))
       }
-      clip(OO) {
-        let DO = this.clips.get(OO);
-        if (void 0 === DO) {
-          const MO = (0, jO.h)(OO, (OO => {
-            var DO;
-            return null !== (DO = this.rests.get(OO)) && void 0 !== DO ? DO : null
+      clip(ee) {
+        let Pe = this.clips.get(ee);
+        if (void 0 === Pe) {
+          const Ne = (0, We.g)(ee, (ee => {
+            var Pe;
+            return null !== (Pe = this.rests.get(ee)) && void 0 !== Pe ? Pe : null
           }));
-          DO = MO && {
-            pose: MO,
-            nodes: MO.boneNames.map((OO => this.nodesByName.get(OO)))
-          }, this.clips.set(OO, DO)
+          Pe = Ne && {
+            pose: Ne,
+            nodes: Ne.boneNames.map((ee => this.nodesByName.get(ee)))
+          }, this.clips.set(ee, Pe)
         }
-        return DO
+        return Pe
       }
     }
 
-    function iO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new gO.k(OO[0] * DO, OO[1] * DO, OO[2] * DO)
+    function Je(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new Re.k(ee[0] * Pe, ee[1] * Pe, ee[2] * Pe)
     }
-    class YO {
-      constructor(OO, DO) {
-        this.TO = OO, this.scale = DO, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class ve {
+      constructor(ee, Pe) {
+        this.AN = ee, this.scale = Pe, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(OO) {
-        var DO;
-        this.petName = OO, null === (DO = this.shownPet) || void 0 === DO || DO.node.eZ(!1), this.shownPet = null;
-        const MO = (0, KO.h)(OO);
-        if (!MO) return;
-        let TO;
+      async setPet(ee) {
+        var Pe;
+        this.petName = ee, null === (Pe = this.shownPet) || void 0 === Pe || Pe.node.bZ(!1), this.shownPet = null;
+        const Ne = (0, Se.g)(ee);
+        if (!Ne) return;
+        let Me;
         try {
-          TO = await this.petNode(MO.model)
+          Me = await this.petNode(Ne.model)
         } catch {
           return
         }
-        this.petName === OO && (TO.node.eZ(!0), this.shownPet = TO)
+        this.petName === ee && (Me.node.bZ(!0), this.shownPet = Me)
       }
-      setAura(OO) {
-        const DO = (0, KO.d)(OO);
-        return OO === this.auraName && DO === this.auraTuning || (this.auraName = OO, this.auraTuning = DO, this.auraDrawn = this.showAura(OO, DO)), this.auraDrawn
+      setAura(ee) {
+        const Pe = (0, Se.d)(ee);
+        return ee === this.auraName && Pe === this.auraTuning || (this.auraName = ee, this.auraTuning = Pe, this.auraDrawn = this.showAura(ee, Pe)), this.auraDrawn
       }
-      async showAura(OO, DO) {
-        var MO, TO, SO;
-        const HO = ++this.auraSeq;
-        if (null === (MO = this.aura) || void 0 === MO || MO.dispose(!1), this.aura = null, !DO) return;
-        const IO = await async function() {
-          return (await ZO()).createSceneParticleSystem
-        }().catch((DO => (console.error(`Couldn't load the preview's particles for ${OO}:`, DO), null)));
-        if (!IO || HO !== this.auraSeq) return;
+      async showAura(ee, Pe) {
+        var Ne, Me, qe;
+        const ye = ++this.auraSeq;
+        if (null === (Ne = this.aura) || void 0 === Ne || Ne.dispose(!1), this.aura = null, !Pe) return;
+        const Ye = await async function() {
+          return (await Fe()).createSceneParticleSystem
+        }().catch((Pe => (console.error(`Couldn't load the preview's particles for ${ee}:`, Pe), null)));
+        if (!Ye || ye !== this.auraSeq) return;
         const {
-          scale: uO
+          scale: te
         } = this, {
-          opts: kO,
-          half: aO
-        } = (0, sO.b)(DO), QO = IO(this.TO, `aura|${OO}`, kO.capacity), LO = this.particleTexture(DO.particles.texture);
-        QO.texture = LO,
-          function(OO, DO) {
-            var MO;
-            OO.blendMode = DO.blendMode, OO.minLifeTime = DO.minLifeTime, OO.maxLifeTime = DO.maxLifeTime, OO.minSize = DO.minSize, OO.maxSize = DO.maxSize, OO.minEmitPower = DO.minEmitPower, OO.maxEmitPower = DO.maxEmitPower;
-            const TO = null !== (MO = DO.gravity) && void 0 !== MO ? MO : [0, 0, 0];
-            OO.gravity = new gO.k(TO[0], TO[1], TO[2]);
-            for (const SO of DO.colorGradients) OO.addColorGradient(SO.timeFraction, (0, AO.h)(SO.minColor), SO.maxColor ? (0, AO.h)(SO.maxColor) : void 0)
-          }(QO, {
-            ...kO,
-            minSize: kO.minSize * uO,
-            maxSize: kO.maxSize * uO,
-            minEmitPower: kO.minEmitPower * uO,
-            maxEmitPower: kO.maxEmitPower * uO,
-            gravity: kO.gravity && [kO.gravity[0] * uO, kO.gravity[1] * uO, kO.gravity[2] * uO]
-          }), QO.emitRate = kO.emitRate, QO.createBoxEmitter(iO(null !== (TO = kO.dir1) && void 0 !== TO ? TO : eO), iO(null !== (SO = kO.dir2) && void 0 !== SO ? SO : eO), iO(aO, -uO), iO(aO, uO));
-        const [zO, EO, PO] = DO.offset;
-        QO.emitter = new gO.k(zO * uO, (EO - 1) * uO, PO * uO), QO.start(), this.aura = QO;
-        const xO = LO.mirror;
-        xO.isReady() || xO.loadingError || await new Promise((DO => {
-          xO.onLoadObservable.addOnce((() => {
-            DO()
-          })), xO.getInternalTexture().onErrorObservable.addOnce((MO => {
+          opts: le,
+          half: se
+        } = (0, je.b)(Pe), Qe = Ye(this.AN, `aura|${ee}`, le.capacity), xe = this.particleTexture(Pe.particles.texture);
+        Qe.texture = xe,
+          function(ee, Pe) {
+            var Ne;
+            ee.blendMode = Pe.blendMode, ee.minLifeTime = Pe.minLifeTime, ee.maxLifeTime = Pe.maxLifeTime, ee.minSize = Pe.minSize, ee.maxSize = Pe.maxSize, ee.minEmitPower = Pe.minEmitPower, ee.maxEmitPower = Pe.maxEmitPower;
+            const Me = null !== (Ne = Pe.gravity) && void 0 !== Ne ? Ne : [0, 0, 0];
+            ee.gravity = new Re.k(Me[0], Me[1], Me[2]);
+            for (const qe of Pe.colorGradients) ee.addColorGradient(qe.timeFraction, (0, Ke.i)(qe.minColor), qe.maxColor ? (0, Ke.i)(qe.maxColor) : void 0)
+          }(Qe, {
+            ...le,
+            minSize: le.minSize * te,
+            maxSize: le.maxSize * te,
+            minEmitPower: le.minEmitPower * te,
+            maxEmitPower: le.maxEmitPower * te,
+            gravity: le.gravity && [le.gravity[0] * te, le.gravity[1] * te, le.gravity[2] * te]
+          }), Qe.emitRate = le.emitRate, Qe.createBoxEmitter(Je(null !== (Me = le.dir1) && void 0 !== Me ? Me : ke), Je(null !== (qe = le.dir2) && void 0 !== qe ? qe : ke), Je(se, -te), Je(se, te));
+        const [Le, me, he] = Pe.offset;
+        Qe.emitter = new Re.k(Le * te, (me - 1) * te, he * te), Qe.start(), this.aura = Qe;
+        const ue = xe.mirror;
+        ue.isReady() || ue.loadingError || await new Promise((Pe => {
+          ue.onLoadObservable.addOnce((() => {
+            Pe()
+          })), ue.getInternalTexture().onErrorObservable.addOnce((Ne => {
             let {
-              message: TO
-            } = MO;
-            console.error(`Preview aura ${OO}'s texture failed to load: ${TO}`), DO()
+              message: Me
+            } = Ne;
+            console.error(`Preview aura ${ee}'s texture failed to load: ${Me}`), Pe()
           }))
         }))
       }
-      writePose(OO) {
-        var DO;
+      writePose(ee) {
+        var Pe;
         if (!this.shownPet) return;
-        const MO = (0, KO.h)(this.petName),
+        const Ne = (0, Se.g)(this.petName),
           {
-            scale: TO
+            scale: Me
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, MO);
-        const [SO, HO, IO] = MO.followOffset, {
-          node: uO
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Ne);
+        const [qe, ye, Ye] = Ne.followOffset, {
+          node: te
         } = this.shownPet;
-        uO.position.set(SO * TO, (HO + (0, UO.i)(MO, OO) - 1) * TO, IO * TO), uO.rotation.y = MO.yawOffset, uO.yL.Qv(MO.scale * TO), null !== (DO = MO.clips) && void 0 !== DO && DO.fly && this.shownPet.play(MO.clips.fly, OO)
+        te.position.set(qe * Me, (ye + (0, Ze.g)(Ne, ee) - 1) * Me, Ye * Me), te.rotation.y = Ne.yawOffset, te.MR.pC(Ne.scale * Me), null !== (Pe = Ne.clips) && void 0 !== Pe && Pe.fly && this.shownPet.play(Ne.clips.fly, ee)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(OO, DO) {
-        var MO, TO, SO;
+      writeIsolatedPose(ee, Pe) {
+        var Ne, Me, qe;
         const {
-          node: HO
-        } = OO;
-        HO.position.Qv(0), HO.rotation.y = DO.yawOffset, HO.yL.Qv(1);
-        const IO = null !== (MO = null === (TO = DO.clips) || void 0 === TO ? void 0 : TO.perch) && void 0 !== MO ? MO : null === (SO = DO.clips) || void 0 === SO ? void 0 : SO.fly;
-        IO && OO.play(IO, 0);
+          node: ye
+        } = ee;
+        ye.position.pC(0), ye.rotation.y = Pe.yawOffset, ye.MR.pC(1);
+        const Ye = null !== (Ne = null === (Me = Pe.clips) || void 0 === Me ? void 0 : Me.perch) && void 0 !== Ne ? Ne : null === (qe = Pe.clips) || void 0 === qe ? void 0 : qe.fly;
+        Ye && ee.play(Ye, 0);
         const {
-          min: uO,
-          max: kO
-        } = HO.getHierarchyBoundingVectors(!0), aO = 2 * this.scale / (kO.y - uO.y);
-        HO.yL.Qv(aO), HO.position.set(-(uO.x + kO.x) / 2 * aO, -(uO.y + kO.y) / 2 * aO, -(uO.z + kO.z) / 2 * aO)
+          min: te,
+          max: le
+        } = ye.getHierarchyBoundingVectors(!0), se = 2 * this.scale / (le.y - te.y);
+        ye.MR.pC(se), ye.position.set(-(te.x + le.x) / 2 * se, -(te.y + le.y) / 2 * se, -(te.z + le.z) / 2 * se)
       }
-      petNode(OO) {
-        let DO = this.petNodes.get(OO);
-        return DO || (DO = (0, pO.h)(this.TO, OO, void 0, {
+      petNode(ee) {
+        let Pe = this.petNodes.get(ee);
+        return Pe || (Pe = (0, Xe.h)(this.AN, ee, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((DO => {
-          const MO = new wO.d(`pet|${OO}`, this.TO);
-          MO.eZ(!1);
-          for (const OO of DO.rootNodes) OO.parent = MO, (0, pO.o)(OO, !0);
-          return new yO(MO)
-        }), (DO => {
-          throw this.petNodes.delete(OO), console.error(`Failed to load preview pet ${OO}:`, DO), DO
-        })), this.petNodes.set(OO, DO)), DO
+        }).then((Pe => {
+          const Ne = new de.b(`pet|${ee}`, this.AN);
+          Ne.bZ(!1);
+          for (const ee of Pe.rootNodes) ee.parent = Ne, (0, Xe.o)(ee, !0);
+          return new De(Ne)
+        }), (Pe => {
+          throw this.petNodes.delete(ee), console.error(`Failed to load preview pet ${ee}:`, Pe), Pe
+        })), this.petNodes.set(ee, Pe)), Pe
       }
-      particleTexture(OO) {
-        let DO = this.particleTextures.get(OO);
-        return DO || (DO = (0, CO.k)(this.TO, (0, RO.c)(OO)), this.particleTextures.set(OO, DO)), DO
+      particleTexture(ee) {
+        let Pe = this.particleTextures.get(ee);
+        return Pe || (Pe = (0, Ve.h)(this.AN, (0, ze.g)(ee)), this.particleTextures.set(ee, Pe)), Pe
       }
     }
-    var WO = MO(43635),
-      fO = MO(43647),
-      NO = MO(43667);
+    var pe = Ne(43531),
+      Ae = Ne(43539),
+      ne = Ne(43561);
 
-    function lO(OO) {
-      const DO = [],
-        MO = [],
-        TO = [],
-        SO = [],
-        HO = void 0 !== OO.width ? OO.width : void 0 !== OO.size ? OO.size : 1,
-        IO = void 0 !== OO.height ? OO.height : void 0 !== OO.size ? OO.size : 1,
-        uO = 0 === OO.sideOrientation ? 0 : OO.sideOrientation || fO.b.DEFAULTSIDE,
-        kO = HO / 2,
-        aO = IO / 2;
-      MO.push(-kO, -aO, 0), TO.push(0, 0, -1), SO.push(0, NO.e ? 1 : 0), MO.push(kO, -aO, 0), TO.push(0, 0, -1), SO.push(1, NO.e ? 1 : 0), MO.push(kO, aO, 0), TO.push(0, 0, -1), SO.push(1, NO.e ? 0 : 1), MO.push(-kO, aO, 0), TO.push(0, 0, -1), SO.push(0, NO.e ? 0 : 1), DO.push(0), DO.push(1), DO.push(2), DO.push(0), DO.push(2), DO.push(3), fO.b._ComputeSides(uO, MO, DO, TO, SO, OO.frontUVs, OO.backUVs);
-      const QO = new fO.b;
-      return QO.indices = DO, QO.positions = MO, QO.normals = TO, QO.uvs = SO, QO
+    function Ue(ee) {
+      const Pe = [],
+        Ne = [],
+        Me = [],
+        qe = [],
+        ye = void 0 !== ee.width ? ee.width : void 0 !== ee.size ? ee.size : 1,
+        Ye = void 0 !== ee.height ? ee.height : void 0 !== ee.size ? ee.size : 1,
+        te = 0 === ee.sideOrientation ? 0 : ee.sideOrientation || Ae.d.DEFAULTSIDE,
+        le = ye / 2,
+        se = Ye / 2;
+      Ne.push(-le, -se, 0), Me.push(0, 0, -1), qe.push(0, ne.d ? 1 : 0), Ne.push(le, -se, 0), Me.push(0, 0, -1), qe.push(1, ne.d ? 1 : 0), Ne.push(le, se, 0), Me.push(0, 0, -1), qe.push(1, ne.d ? 0 : 1), Ne.push(-le, se, 0), Me.push(0, 0, -1), qe.push(0, ne.d ? 0 : 1), Pe.push(0), Pe.push(1), Pe.push(2), Pe.push(0), Pe.push(2), Pe.push(3), Ae.d._ComputeSides(te, Ne, Pe, Me, qe, ee.frontUVs, ee.backUVs);
+      const Qe = new Ae.d;
+      return Qe.indices = Pe, Qe.positions = Ne, Qe.normals = Me, Qe.uvs = qe, Qe
     }
 
-    function dO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const TO = new WO.d(OO, MO);
-      DO.sideOrientation = WO.d._GetDefaultSideOrientation(DO.sideOrientation), TO._originalBuilderSideOrientation = DO.sideOrientation;
-      return lO(DO).applyToMesh(TO, DO.updatable), DO.sourcePlane && (TO.translate(DO.sourcePlane.normal, -DO.sourcePlane.d), TO.setDirection(DO.sourcePlane.normal.scale(-1))), TO
+    function we(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Me = new pe.d(ee, Ne);
+      Pe.sideOrientation = pe.d._GetDefaultSideOrientation(Pe.sideOrientation), Me._originalBuilderSideOrientation = Pe.sideOrientation;
+      return Ue(Pe).applyToMesh(Me, Pe.updatable), Pe.sourcePlane && (Me.translate(Pe.sourcePlane.normal, -Pe.sourcePlane.d), Me.setDirection(Pe.sourcePlane.normal.scale(-1))), Me
     }
-    let qO = !1;
-    qO || (qO = !0, fO.b.CreatePlane = lO, WO.d.CreatePlane = (OO, DO, MO, TO, SO) => dO(OO, {
-      size: DO,
-      width: DO,
-      height: DO,
-      sideOrientation: SO,
-      updatable: TO
-    }, MO));
-    var hO = MO(45717),
-      rO = MO(45706),
-      cO = MO(41232),
-      JO = MO(41266),
-      BO = MO(41316);
-    MO(1489), MO(1540), MO(2771), MO(2777), MO(398);
+    let Ee = !1;
+    Ee || (Ee = !0, Ae.d.CreatePlane = Ue, pe.d.CreatePlane = (ee, Pe, Ne, Me, qe) => we(ee, {
+      size: Pe,
+      width: Pe,
+      height: Pe,
+      sideOrientation: qe,
+      updatable: Me
+    }, Ne));
+    var Te = Ne(45500),
+      oe = Ne(45485),
+      ge = Ne(41183),
+      Ge = Ne(41211),
+      re = Ne(41278);
+    Ne(1535), Ne(1590), Ne(2844), Ne(2849), Ne(468);
     new WeakMap;
-    MO(45348), MO(45722);
-    MO(44870), MO(1548), MO(2605), MO(6067), MO(2573), MO(12715);
-    MO(44186);
-    MO(41249), MO(41268);
+    Ne(45168), Ne(45507);
+    Ne(44748), Ne(1600), Ne(2645), Ne(6199), Ne(2617), Ne(12843);
+    Ne(44089);
+    Ne(41195), Ne(41220);
     Object.create(null), Object.create(null);
-    const mO = .2 / 64;
-    var FO = MO(6437);
-    class tO {
-      constructor(OO, DO) {
-        this.scale = DO, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new hO.d("previewNametag", this.canvas, OO, !1, xO.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const MO = new PO.c("previewNametag", OO);
-        MO.diffuseTexture = this.texture, MO.useAlphaFromDiffuseTexture = !0, MO.emissiveColor = EO.d.White(), MO.disableLighting = !0, this.plane = dO("previewNametag", {
+    const Be = .2 / 64;
+    var Ce = Ne(6513);
+    class fe {
+      constructor(ee, Pe) {
+        this.scale = Pe, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Te.b("previewNametag", this.canvas, ee, !1, ue.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const Ne = new he.c("previewNametag", ee);
+        Ne.diffuseTexture = this.texture, Ne.useAlphaFromDiffuseTexture = !0, Ne.emissiveColor = me.d.White(), Ne.disableLighting = !0, this.plane = we("previewNametag", {
           size: 1
-        }, OO), this.plane.material = MO, this.plane.billboardMode = rO.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.dW = !1, this.plane.eZ(!1)
+        }, ee), this.plane.material = Ne, this.plane.billboardMode = oe.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.pU = !1, this.plane.bZ(!1)
       }
-      set(OO) {
-        var DO;
-        if (OO !== this.shown) {
-          if (this.shown = OO, null === (DO = this.stopRedrawing) || void 0 === DO || DO.call(this), this.stopRedrawing = null, null === OO || void 0 === OO || !OO.name) return this.heightPx = 0, void this.plane.eZ(!1);
-          BO.l.untilLoadedFor(OO.name).then((() => {
-            this.shown === OO && (this.draw(OO), this.stopRedrawing = (0, BO.k)((() => {
-              this.draw(OO)
+      set(ee) {
+        var Pe;
+        if (ee !== this.shown) {
+          if (this.shown = ee, null === (Pe = this.stopRedrawing) || void 0 === Pe || Pe.call(this), this.stopRedrawing = null, null === ee || void 0 === ee || !ee.name) return this.heightPx = 0, void this.plane.bZ(!1);
+          re.k.untilLoadedFor(ee.name).then((() => {
+            this.shown === ee && (this.draw(ee), this.stopRedrawing = (0, re.h)((() => {
+              this.draw(ee)
             })))
           }))
         }
       }
-      update(OO, DO) {
+      update(ee, Pe) {
         if (0 === this.heightPx) return;
-        const MO = -this.scale,
-          TO = FO.d + DO,
-          SO = TO * this.scale + MO,
-          HO = OO.position,
-          IO = Math.hypot(HO.x, HO.y - SO, HO.z) / this.scale,
-          uO = 2 * IO * Math.tan(OO.fov / 2) * OO.Dp().getAspectRatio(OO),
-          kO = Math.min((0, FO.g)(IO), .9 * uO / (mO * this.widthPx)),
-          aO = kO * mO * this.heightPx;
-        this.plane.position.set(0, MO + (TO + .5 * aO - .05) * this.scale, 0);
-        const QO = kO * mO * this.scale;
-        this.plane.yL.set(QO * this.widthPx, QO * this.heightPx, 1)
+        const Ne = -this.scale,
+          Me = Ce.d + Pe,
+          qe = Me * this.scale + Ne,
+          ye = ee.position,
+          Ye = Math.hypot(ye.x, ye.y - qe, ye.z) / this.scale,
+          te = 2 * Ye * Math.tan(ee.fov / 2) * ee.IH().getAspectRatio(ee),
+          le = Math.min((0, Ce.h)(Ye), .9 * te / (Be * this.widthPx)),
+          se = le * Be * this.heightPx;
+        this.plane.position.set(0, Ne + (Me + .5 * se - .05) * this.scale, 0);
+        const Qe = le * Be * this.scale;
+        this.plane.MR.set(Qe * this.widthPx, Qe * this.heightPx, 1)
       }
-      draw(OO) {
-        const DO = (0, cO.b)(this.canvas),
-          MO = (0, JO.d)({
-            name: OO.name,
-            ranks: OO.ranks,
-            colour: OO.nameColour,
+      draw(ee) {
+        const Pe = (0, ge.e)(this.canvas),
+          Ne = (0, Ge.d)({
+            name: ee.name,
+            ranks: ee.ranks,
+            colour: ee.nameColour,
             mesh: !0
-          }, DO, BO.q);
-        if (null === MO) return this.heightPx = 0, void this.plane.eZ(!1);
-        this.texture.scaleTo(Math.ceil(2 * MO.width), Math.ceil(2 * MO.height)), DO.scale(2, 2), MO.draw(DO), this.texture.update(), this.widthPx = MO.width, this.heightPx = MO.height, this.plane.eZ(!0)
+          }, Pe, re.p);
+        if (null === Ne) return this.heightPx = 0, void this.plane.bZ(!1);
+        this.texture.scaleTo(Math.ceil(2 * Ne.width), Math.ceil(2 * Ne.height)), Pe.scale(2, 2), Ne.draw(Pe), this.texture.update(), this.widthPx = Ne.width, this.heightPx = Ne.height, this.plane.bZ(!0)
       }
     }
-    var oO = MO(6430),
-      vO = MO(45626);
-    const VO = (bO = 4, GO = vO.o, bO / (8 * GO));
-    var bO, GO;
-    class nO {
-      constructor(OO, DO) {
-        this.animator = OO, this.attachments = DO, this.walk = null, this.cycle = 0, this.shown = !1
+    var Ie = Ne(6506),
+      ie = Ne(45419);
+    const Oe = (ce = 4, ae = ie.s, ce / (8 * ae));
+    var ce, ae;
+    class be {
+      constructor(ee, Pe) {
+        this.animator = ee, this.attachments = Pe, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(OO) {
-        OO !== this.walk && (this.release(), this.walk = OO, this.cycle = 0)
+      set(ee) {
+        ee !== this.walk && (this.release(), this.walk = ee, this.cycle = 0)
       }
-      write(OO) {
+      write(ee) {
         const {
-          walk: DO,
-          animator: MO
+          walk: Pe,
+          animator: Ne
         } = this;
-        null !== DO && (MO.isAnimationPlaying(kO.d.Emote) ? this.release() : (this.cycle = (this.cycle + OO * VO) % 1, DO.bodyPose(MO).apply(MO, DO.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(DO, this.cycle, 1), this.shown = !0))
+        null !== Pe && (Ne.isAnimationPlaying(le.e.Emote) ? this.release() : (this.cycle = (this.cycle + ee * Oe) % 1, Pe.bodyPose(Ne).apply(Ne, Pe.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(Pe, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var OD = MO(45220),
-      DD = MO(45637),
-      MD = (MO(45655), MO(43692), MO(45663), MO(4811)),
-      TD = MO(41196),
-      SD = MO(45736);
-    let HD, ID, uD, kD, aD, QD, LD, gD, zD, ED, PD, xD, XD, pD;
-    const wD = 8.33,
-      CD = document.createElement("canvas");
-    async function ZD() {
-      await new Promise((OO => {
+    var eP = Ne(45056),
+      PP = Ne(45428),
+      NP = (Ne(45435), Ne(43577), Ne(45439), Ne(4885)),
+      MP = Ne(41137),
+      qP = Ne(45526);
+    let yP, YP, tP, lP, sP, QP, xP, RP, LP, mP, hP, uP, HP, XP;
+    const dP = 8.33,
+      VP = document.createElement("canvas");
+    async function FP() {
+      await new Promise((ee => {
         setTimeout((() => {
-          OO()
+          ee()
         }), 100)
       }))
     }
-    CD.classList.add("CharCustomisationPreviewCanvas");
-    const KD = {};
+    VP.classList.add("CharCustomisationPreviewCanvas");
+    const SP = {};
 
-    function UD(OO, DO) {
-      if (!kD) return;
-      const IO = (0, SO.f)();
-      if (IO.EY(!1), TO.e.Player.meshApi.updatePlayerCosmetic(IO.wW, LD, OO, DO, !0), xD.wear(OO, DO), "cape" === OO)
-        if (DO === HO.f) aD.eZ(!1);
+    function ZP(ee, Pe) {
+      if (!lP) return;
+      const Ye = (0, qe.g)();
+      if (Ye.QJ(!1), Me.e.Player.meshApi.updatePlayerCosmetic(Ye.Ip, xP, ee, Pe, !0), uP.wear(ee, Pe), "cape" === ee)
+        if (Pe === ye.d) sP.bZ(!1);
         else {
-          aD.eZ(!0);
-          aD.material.diffuseTexture = new xO.e(MO(45744)(`./cape_${DO}.png`), aD.iG(), {
+          sP.bZ(!0);
+          sP.material.diffuseTexture = new ue.c(Ne(45531)(`./cape_${Pe}.png`), sP.W4(), {
             invertY: !1,
-            samplingMode: xO.e.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: ue.c.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== OO ? "pet" === OO ? KD.pet = ED.setPet(DO) : "aura" === OO ? KD.aura = ED.setAura(DO) : KD[OO] = zD.update(OO, DO) : pD.set((0, OD.e)(DO))
+      "walk" !== ee ? "pet" === ee ? SP.pet = mP.setPet(Pe) : "aura" === ee ? SP.aura = mP.setAura(Pe) : SP[ee] = LP.update(ee, Pe) : XP.set((0, eP.e)(Pe))
     }
 
-    function sD(OO, DO) {
-      const [MO, TO] = (0, TD.c)(OO, DO, window.devicePixelRatio);
-      HD.setSize(Math.max(MO, Math.floor(OO)), Math.max(TO, Math.floor(DO)))
+    function jP(ee, Pe) {
+      const [Ne, Me] = (0, MP.d)(ee, Pe, window.devicePixelRatio);
+      yP.setSize(Math.max(Ne, Math.floor(ee)), Math.max(Me, Math.floor(Pe)))
     }
-    let AD = 0;
-    class RD {
-      constructor(OO, DO) {
-        var MO;
-        this.framing = DO, this.ready = XD, this.dev = {
-          canvas: () => CD,
-          captureFrame: OO => (0, SD.d)((() => this.closed ? null : CD), (OO => {
-            const DO = uD.onAfterRenderObservable.addOnce(OO);
+    let KP = 0;
+    class zP {
+      constructor(ee, Pe) {
+        var Ne;
+        this.framing = Pe, this.ready = HP, this.dev = {
+          canvas: () => VP,
+          captureFrame: ee => (0, qP.d)((() => this.closed ? null : VP), (ee => {
+            const Pe = tP.onAfterRenderObservable.addOnce(ee);
             return () => {
-              uD.onAfterRenderObservable.remove(DO)
+              tP.onAfterRenderObservable.remove(Pe)
             }
-          }), OO),
-          isolateHead(OO) {
-            const DO = QD.getNodeNames(LD);
-            for (let MO = 0; MO < DO.length; MO++) "HeadMesh" !== DO[MO] && "__root__" !== DO[MO] && "TorsoNode" !== DO[MO] && QD.setNodeEnabled(LD, MO, !1);
-            if (OO) {
-              const OO = QD.getNamedNode(LD, "HeadMesh");
-              QD.setNodeDisableColorWrite(LD, OO, !0, (OO => {
-                const DO = new PO.c(`${OO.name}_depthOnly`, OO.iG());
-                return DO.disableColorWrite = !0, DO
+          }), ee),
+          isolateHead(ee) {
+            const Pe = QP.getNodeNames(xP);
+            for (let Ne = 0; Ne < Pe.length; Ne++) "HeadMesh" !== Pe[Ne] && "__root__" !== Pe[Ne] && "TorsoNode" !== Pe[Ne] && QP.setNodeEnabled(xP, Ne, !1);
+            if (ee) {
+              const ee = QP.getNamedNode(xP, "HeadMesh");
+              QP.setNodeDisableColorWrite(xP, ee, !0, (ee => {
+                const Pe = new he.c(`${ee.name}_depthOnly`, ee.W4());
+                return Pe.disableColorWrite = !0, Pe
               }))
             }
-            QD.setPosition(LD, 0, -12, 0), PD.set(null), UD("pet", "pet_none"), UD("aura", "aura_none"), UD("walk", "walk_none")
+            QP.setPosition(xP, 0, -12, 0), hP.set(null), ZP("pet", "pet_none"), ZP("aura", "aura_none"), ZP("walk", "walk_none")
           },
-          fitOutfit: OO => {
-            xD.setFits(OO && "player" === this.framing)
+          fitOutfit: ee => {
+            uP.setFits(ee && "player" === this.framing)
           },
           drawAt() {
             console.warn("drawAt: the wasm client's character preview only")
           },
           isolatePet() {
-            const OO = QD.getNodeNames(LD).length;
-            for (let DO = 0; DO < OO; DO++) QD.setNodeEnabled(LD, DO, !1);
-            aD.eZ(!1), UD("aura", "aura_none"), PD.set(null), ED.isolatePet()
+            const ee = QP.getNodeNames(xP).length;
+            for (let Pe = 0; Pe < ee; Pe++) QP.setNodeEnabled(xP, Pe, !1);
+            sP.bZ(!1), ZP("aura", "aura_none"), hP.set(null), mP.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (MO = PD) || void 0 === MO || MO.set(null);
-        const TO = OO.getBoundingClientRect();
-        sD(TO.width, TO.height), AD++, HD.stopRenderLoop(), HD.runRenderLoop((() => {
-          var OO, DO, MO, TO, SO;
-          const HO = HD.getDeltaTime();
-          null === (OO = pD) || void 0 === OO || OO.write(HO), null === (DO = gD) || void 0 === DO || DO.render(HO);
-          const IO = performance.now() / 1e3;
-          null === (MO = zD) || void 0 === MO || MO.writePoses(IO), null === (TO = ED) || void 0 === TO || TO.writePose(IO), null === (SO = PD) || void 0 === SO || SO.update(ID, xD.rise), uD.render()
+        }, this.closed = !1, this.resetCamera(), null === (Ne = hP) || void 0 === Ne || Ne.set(null);
+        const Me = ee.getBoundingClientRect();
+        jP(Me.width, Me.height), KP++, yP.stopRenderLoop(), yP.runRenderLoop((() => {
+          var ee, Pe, Ne, Me, qe;
+          const ye = yP.getDeltaTime();
+          null === (ee = XP) || void 0 === ee || ee.write(ye), null === (Pe = RP) || void 0 === Pe || Pe.render(ye);
+          const Ye = performance.now() / 1e3;
+          null === (Ne = LP) || void 0 === Ne || Ne.writePoses(Ye), null === (Me = mP) || void 0 === Me || Me.writePose(Ye), null === (qe = hP) || void 0 === qe || qe.update(YP, uP.rise), tP.render()
         }))
       }
       isReady() {
-        return !!kD
+        return !!lP
       }
-      setCosmetic(OO, DO) {
-        UD(OO, DO)
+      setCosmetic(ee, Pe) {
+        ZP(ee, Pe)
       }
-      setArmour(OO) {}
-      setParked(OO) {}
-      setStill(OO) {}
-      setNametag(OO) {
-        var DO;
-        null === (DO = PD) || void 0 === DO || DO.set(OO)
+      setArmour(ee) {}
+      showScene(ee) {}
+      setParked(ee) {}
+      setStill(ee) {}
+      setNametag(ee) {
+        var Pe;
+        null === (Pe = hP) || void 0 === Pe || Pe.set(ee)
       }
-      playEmote(OO) {
-        if (!gD) return;
-        if (!OO) return void gD.stopAnimation(kO.d.Emote);
-        const DO = (0, IO.g)((0, uO.i)(OO).animation);
-        gD.startAnimation(DO, kO.d.Emote, 0, uO.d)
+      playEmote(ee) {
+        if (!RP) return;
+        if (!ee) return void RP.stopAnimation(le.e.Emote);
+        const Pe = (0, Ye.d)((0, te.e)(ee).animation);
+        RP.startAnimation(Pe, le.e.Emote, 0, te.c)
       }
-      async untilDrawn(OO) {
-        if (await ZD(), "cape" === OO && aD) {
-          const OO = aD.material,
-            DO = null === OO || void 0 === OO ? void 0 : OO.diffuseTexture;
-          DO && !DO.isReady() && (await new Promise((OO => {
-            DO.onLoadObservable.addOnce((() => {
-              OO()
+      async untilDrawn(ee) {
+        if (await FP(), "cape" === ee && sP) {
+          const ee = sP.material,
+            Pe = null === ee || void 0 === ee ? void 0 : ee.diffuseTexture;
+          Pe && !Pe.isReady() && (await new Promise((ee => {
+            Pe.onLoadObservable.addOnce((() => {
+              ee()
             }))
-          })), await ZD())
+          })), await FP())
         }
-        KD[OO] && (await KD[OO], await ZD()), await uD.whenReadyAsync(), await new Promise((OO => {
-          uD.onAfterRenderObservable.addOnce((() => {
-            OO()
+        SP[ee] && (await SP[ee], await FP()), await tP.whenReadyAsync(), await new Promise((ee => {
+          tP.onAfterRenderObservable.addOnce((() => {
+            ee()
           }))
         }))
       }
-      setOrbit(OO) {
-        jD(OO)
+      setOrbit(ee) {
+        WP(ee)
       }
       resetCamera() {
-        ID.inertialAlphaOffset = 0, ID.inertialBetaOffset = 0, ID.inertialRadiusOffset = 0, this.setZoom(null), xD.setFits("player" === this.framing), jD(MD.e[this.framing])
+        YP.inertialAlphaOffset = 0, YP.inertialBetaOffset = 0, YP.inertialRadiusOffset = 0, this.setZoom(null), uP.setFits("player" === this.framing), WP(NP.d[this.framing])
       }
-      setZoom(OO) {
-        var DO, MO;
-        ID.lowerRadiusLimit = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.min) && void 0 !== DO ? DO : null, ID.upperRadiusLimit = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.max) && void 0 !== MO ? MO : null, null !== OO && jD({
-          yaw: ID.alpha,
-          pitch: ID.beta,
-          radius: OO.radius
+      setZoom(ee) {
+        var Pe, Ne;
+        YP.lowerRadiusLimit = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.min) && void 0 !== Pe ? Pe : null, YP.upperRadiusLimit = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.max) && void 0 !== Ne ? Ne : null, null !== ee && WP({
+          yaw: YP.alpha,
+          pitch: YP.beta,
+          radius: ee.radius
         })
       }
-      resize(OO, DO) {
-        sD(OO, DO)
+      resize(ee, Pe) {
+        jP(ee, Pe)
       }
       close() {
-        var OO;
-        this.closed || (this.closed = !0, AD--, 0 === AD && (HD.stopRenderLoop(), null === (OO = PD) || void 0 === OO || OO.set(null)))
+        var ee;
+        this.closed || (this.closed = !0, KP--, 0 === KP && (yP.stopRenderLoop(), null === (ee = hP) || void 0 === ee || ee.set(null)))
       }
     }
 
-    function jD(OO) {
+    function WP(ee) {
       let {
-        yaw: DO,
-        pitch: MO,
-        radius: TO,
-        target: SO
-      } = OO;
-      xD.orbit((() => {
-        ID.alpha = DO, ID.beta = MO, TO && (ID.radius = TO), SO && ID.target.set(SO[0], SO[1], SO[2])
+        yaw: Pe,
+        pitch: Ne,
+        radius: Me,
+        target: qe
+      } = ee;
+      uP.orbit((() => {
+        YP.alpha = Pe, YP.beta = Ne, Me && (YP.radius = Me), qe && YP.target.set(qe[0], qe[1], qe[2])
       }))
     }
 
-    function eD(OO, DO) {
-      return OO.appendChild(CD), HD || function() {
-        HD = new aO.d(CD, !0, {
+    function kP(ee, Pe) {
+      return ee.appendChild(VP), yP || function() {
+        yP = new se.c(VP, !0, {
           preserveDrawingBuffer: !0
         });
-        const OO = (0, SO.f)();
-        HD.YF = OO.YL.engine.YF, uD = new QO.e(HD), uD.clearColor = new EO.e(0, 0, 0, 0), uD.ambientColor = new EO.d(1, 1, 1), ID = new LO.d("lg", 0, 0, 1, gO.k.Zero(), uD), ID.attachControl(CD, !0), ID.panningSensibility = 0, xD = new oO.d(ID, wD, MD.e.player.pitch), XD = (0, TO.l)("Player", uD, !0).then((DO => {
-          kD = DO.meshApi, aD = DO.capeMesh, QD = OO.YL.jF, LD = (0, TO.f)("Player", wD, !0, !0), QD.setPosition(LD, 0, -wD, 0);
-          const MO = QD.getNamedNode(LD, "BodyMesh");
-          QD.attachTransformNode(aD, LD, MO), QD.set(LD, "aOpacity", 1), QD.vG(LD, "aOpacity", 1), zD = new pO.e(uD, QD, LD), ED = new YO(uD, wD), PD = new tO(uD, wD), gD = new XO.e, gD.yg = OO, gD.thinInstMgr = QD, gD.kF = LD, gD.dF = QD.fW(LD, 0), gD.modelLifeformType = "Player", gD.nodeNameAliases = (0, DD.c)("Player").nodeNameAliases, pD = new nO(gD, zD);
-          const SO = aD.YG().boundingBox;
-          aD.position.y = ((24 - SO.maximum.y + SO.minimum.y) / 2 - 1 / 32) / wD, aD.position.z = -1 / wD, aD.rotationQuaternion = null;
-          const HO = Math.PI / 18,
-            IO = SO.maximum.y / wD;
-          aD.rotation.x = HO;
-          const uO = Math.cos(HO),
-            kO = Math.sin(HO);
-          aD.position.y += IO * (1 - uO) + 0 * kO, aD.position.z -= IO * kO + 0 * (1 - uO);
-          const aO = new PO.c("capeMaterial", aD.iG());
-          aD.material = aO;
-          const QO = new EO.d(1, 1, 1);
-          aO.diffuseColor = new EO.d, aO.specularColor = new EO.d, aO.emissiveColor = new EO.d, aO.ambientColor = new EO.d, QO.scaleToRef(.43, aO.diffuseColor), QO.scaleToRef(1.75, aO.ambientColor), aO.freeze();
-          const LO = new zO.c("light", new gO.k(-.1, 1, -.3), uD);
-          LO.diffuse = new EO.d(1, 1, 1), LO.specular = new EO.d(1, 1, 1), LO.groundColor = new EO.d(.5, .5, .5)
+        const ee = (0, qe.g)();
+        yP.mC = ee.yR.engine.mC, tP = new Qe.c(yP), tP.clearColor = new me.g(0, 0, 0, 0), tP.ambientColor = new me.d(1, 1, 1), YP = new xe.d("uL", 0, 0, 1, Re.k.Zero(), tP), YP.attachControl(VP, !0), YP.panningSensibility = 0, uP = new Ie.e(YP, dP, NP.d.player.pitch), HP = (0, Me.p)("Player", tP, !0).then((Pe => {
+          lP = Pe.meshApi, sP = Pe.capeMesh, QP = ee.yR.YC, xP = (0, Me.g)("Player", dP, !0, !0), QP.setPosition(xP, 0, -dP, 0);
+          const Ne = QP.getNamedNode(xP, "BodyMesh");
+          QP.attachTransformNode(sP, xP, Ne), QP.set(xP, "aOpacity", 1), QP.Y5(xP, "aOpacity", 1), LP = new Xe.d(tP, QP, xP), mP = new ve(tP, dP), hP = new fe(tP, dP), RP = new He.b, RP.QL = ee, RP.thinInstMgr = QP, RP.eC = xP, RP.uC = QP.WU(xP, 0), RP.modelLifeformType = "Player", RP.nodeNameAliases = (0, PP.e)("Player").nodeNameAliases, XP = new be(RP, LP);
+          const qe = sP.o4().boundingBox;
+          sP.position.y = ((24 - qe.maximum.y + qe.minimum.y) / 2 - 1 / 32) / dP, sP.position.z = -1 / dP, sP.rotationQuaternion = null;
+          const ye = Math.PI / 18,
+            Ye = qe.maximum.y / dP;
+          sP.rotation.x = ye;
+          const te = Math.cos(ye),
+            le = Math.sin(ye);
+          sP.position.y += Ye * (1 - te) + 0 * le, sP.position.z -= Ye * le + 0 * (1 - te);
+          const se = new he.c("capeMaterial", sP.W4());
+          sP.material = se;
+          const Qe = new me.d(1, 1, 1);
+          se.diffuseColor = new me.d, se.specularColor = new me.d, se.emissiveColor = new me.d, se.ambientColor = new me.d, Qe.scaleToRef(.43, se.diffuseColor), Qe.scaleToRef(1.75, se.ambientColor), se.freeze();
+          const xe = new Le.c("light", new Re.k(-.1, 1, -.3), tP);
+          xe.diffuse = new me.d(1, 1, 1), xe.specular = new me.d(1, 1, 1), xe.groundColor = new me.d(.5, .5, .5)
         }))
-      }(), new RD(OO, DO)
+      }(), new zP(ee, Pe)
     }
   },
-  41232: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, DO).getContext("2d", MO);
-      const TO = document.createElement("canvas");
-      return TO.width = OO, TO.height = DO, TO.getContext("2d", MO)
+  41183: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ee, Pe).getContext("2d", Ne);
+      const Me = document.createElement("canvas");
+      return Me.width = ee, Me.height = Pe, Me.getContext("2d", Ne)
     }
 
-    function SO(OO, DO) {
-      return OO.getContext("2d", DO)
+    function qe(ee, Pe) {
+      return ee.getContext("2d", Pe)
     }
-    MO.d(DO, {
-      b: () => SO,
-      c: () => TO
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     })
   },
-  45736: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      return new Promise((TO => {
-        const SO = setTimeout((() => {
-            HO(), TO(null)
-          }), MO),
-          HO = DO((() => {
-            clearTimeout(SO);
-            const DO = OO();
-            TO(null === DO ? null : function(OO) {
-              if (0 === OO.width || 0 === OO.height) return null;
-              const DO = document.createElement("canvas");
-              DO.width = OO.width, DO.height = OO.height;
-              const MO = DO.getContext("2d");
-              return MO ? (MO.drawImage(OO, 0, 0), DO) : null
-            }(DO))
+  45526: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      return new Promise((Me => {
+        const qe = setTimeout((() => {
+            ye(), Me(null)
+          }), Ne),
+          ye = Pe((() => {
+            clearTimeout(qe);
+            const Pe = ee();
+            Me(null === Pe ? null : function(ee) {
+              if (0 === ee.width || 0 === ee.height) return null;
+              const Pe = document.createElement("canvas");
+              Pe.width = ee.width, Pe.height = ee.height;
+              const Ne = Pe.getContext("2d");
+              return Ne ? (Ne.drawImage(ee, 0, 0), Pe) : null
+            }(Pe))
           }))
       }))
     }
-    MO.d(DO, {
-      d: () => TO
+    Ne.d(Pe, {
+      d: () => Me
     })
   },
-  41196: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO
+  41137: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      d: () => ye
     });
-    const TO = 4e5,
-      SO = 2;
+    const Me = 4e5,
+      qe = 2;
 
-    function HO(OO, DO, MO) {
-      let [HO, IO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, DO], uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TO, kO = Math.min(Number.isFinite(MO) && MO > 0 ? MO : 1, SO);
-      const aO = Math.max(0, HO, OO) * Math.max(0, IO, DO) * kO * kO;
-      return aO > uO && (kO *= Math.sqrt(uO / aO)), [Math.max(1, Math.floor(Math.max(0, OO) * kO)), Math.max(1, Math.floor(Math.max(0, DO) * kO))]
+    function ye(ee, Pe, Ne) {
+      let [ye, Ye] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Pe], te = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me, le = Math.min(Number.isFinite(Ne) && Ne > 0 ? Ne : 1, qe);
+      const se = Math.max(0, ye, ee) * Math.max(0, Ye, Pe) * le * le;
+      return se > te && (le *= Math.sqrt(te / se)), [Math.max(1, Math.floor(Math.max(0, ee) * le)), Math.max(1, Math.floor(Math.max(0, Pe) * le))]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

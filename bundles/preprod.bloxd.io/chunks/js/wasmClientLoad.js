@@ -1,182 +1,182 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  38563: (OO, DO, MO) => {
-    async function TO(OO) {
-      const DO = await fetch(OO, {
+  38513: (ee, Pe, Ne) => {
+    async function Me(ee) {
+      const Pe = await fetch(ee, {
         priority: "low"
       });
-      if (!DO.ok) throw new Error(`Fetching ${OO} failed: HTTP ${DO.status}`);
-      const MO = DO.body.getReader();
-      for (; !(await MO.read()).done;);
+      if (!Pe.ok) throw new Error(`Fetching ${ee} failed: HTTP ${Pe.status}`);
+      const Ne = Pe.body.getReader();
+      for (; !(await Ne.read()).done;);
     }
-    MO.d(DO, {
-      d: () => TO
+    Ne.d(Pe, {
+      e: () => Me
     })
   },
-  43859: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      prefetchWasmClient: () => jO,
-      probeWebgl2AheadOfJoin: () => EO.K,
-      startJoinLoad: () => UO,
-      startLoadAheadOfJoin: () => AO
+  43759: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      prefetchWasmClient: () => We,
+      probeWebgl2AheadOfJoin: () => me.eb,
+      startJoinLoad: () => Ze,
+      startLoadAheadOfJoin: () => Ke
     });
-    var TO = MO(3330),
-      SO = MO(43905),
-      HO = MO(43887),
-      IO = MO(43866),
-      uO = MO(1627),
-      kO = MO(41373),
-      aO = (MO(41500), MO(43880)),
-      QO = MO(41826),
-      LO = MO(38563),
-      gO = MO(3099),
-      zO = MO(2985),
-      EO = MO(41369),
-      PO = MO(43900),
-      xO = MO(41329);
-    const XO = "[bloxd-wasm-client]";
-    let pO = null,
-      wO = null,
-      CO = null,
-      ZO = null,
-      KO = null;
+    var Me = Ne(3393),
+      qe = Ne(43820),
+      ye = Ne(43797),
+      Ye = Ne(43766),
+      te = Ne(1670),
+      le = Ne(41311),
+      se = (Ne(41455), Ne(43788)),
+      Qe = Ne(41782),
+      xe = Ne(38513),
+      Re = Ne(3152),
+      Le = Ne(3065),
+      me = Ne(41307),
+      he = Ne(43815),
+      ue = Ne(41282);
+    const He = "[bloxd-wasm-client]";
+    let Xe = null,
+      de = null,
+      Ve = null,
+      Fe = null,
+      Se = null;
 
-    function UO() {
-      return ZO ??= (async () => {
+    function Ze() {
+      return Fe ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const OO = await (0, EO.J)();
-        if (null === OO) return;
-        if ((0, kO.F)(OO)) return (0, EO.O)("none"), void sO("none");
-        (0, EO.O)(OO.backend);
-        const DO = await OO.load();
-        sO(DO.name);
-        const MO = "unloaded" === (0, TO.w)();
-        if (MO && (0, EO.m)(), !await (0, PO.c)(DO)) return void console.warn(`${XO} the join's early wasm load failed: the boot loads the client itself`);
-        if (!MO) return;
-        const HO = (0, SO.n)(DO.name);
-        void 0 !== HO ? (0, uO.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(HO.ms)
+        const ee = await (0, me.cb)();
+        if (null === ee) return;
+        if ((0, le.z)(ee)) return (0, me.gb)("none"), void je("none");
+        (0, me.gb)(ee.backend);
+        const Pe = await ee.load();
+        je(Pe.name);
+        const Ne = "unloaded" === (0, Me.w)();
+        if (Ne && (0, me.v)(), !await (0, he.c)(Pe)) return void console.warn(`${He} the join's early wasm load failed: the boot loads the client itself`);
+        if (!Ne) return;
+        const ye = (0, qe.q)(Pe.name);
+        void 0 !== ye ? (0, te.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(ye.ms)
         }, {
-          path: HO.path,
-          build: DO.name
-        }) : console.warn(`${XO} the join's wasm load left no record of how it compiled ${DO.name}`)
-      })().catch((OO => {
-        console.warn(`${XO} the join's early wasm load did not start: the boot loads the client itself`, OO)
-      })), ZO
+          path: ye.path,
+          build: Pe.name
+        }) : console.warn(`${He} the join's wasm load left no record of how it compiled ${Pe.name}`)
+      })().catch((ee => {
+        console.warn(`${He} the join's early wasm load did not start: the boot loads the client itself`, ee)
+      })), Fe
     }
 
-    function sO(OO) {
-      null !== KO && (0, uO.logClientMeasurement)("wasm_compile_ahead", {
-        hit: KO.name === OO ? 1 : 0
+    function je(ee) {
+      null !== Se && (0, te.logClientMeasurement)("wasm_compile_ahead", {
+        hit: Se.name === ee ? 1 : 0
       }, {
-        guessed: KO.name,
-        loaded: OO,
-        basis: KO.first ? "first" : "recorded"
+        guessed: Se.name,
+        loaded: ee,
+        basis: Se.first ? "first" : "recorded"
       })
     }
 
-    function AO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === CO) {
-        var DO;
-        const MO = performance.now();
-        (0, QO.e)({
+    function Ke() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === Ve) {
+        var Pe;
+        const Ne = performance.now();
+        (0, Qe.d)({
           step: "start"
         });
-        const TO = null !== (DO = OO.joinStarted) && void 0 !== DO ? DO : () => !1;
-        CO = Promise.all([jO(OO), RO(TO)]).then((OO => {
-          let [DO, TO] = OO;
-          (0, QO.e)({
+        const Me = null !== (Pe = ee.joinStarted) && void 0 !== Pe ? Pe : () => !1;
+        Ve = Promise.all([We(ee), ze(Me)]).then((ee => {
+          let [Pe, Me] = ee;
+          (0, Qe.d)({
             step: "finish",
-            compile: TO,
-            files: DO,
-            ahead: (0, SO.l)(),
-            tookMs: performance.now() - MO
+            compile: Me,
+            files: Pe,
+            ahead: (0, qe.m)(),
+            tookMs: performance.now() - Ne
           })
         }))
       }
-      return CO
+      return Ve
     }
 
-    function RO(OO) {
-      return wO ??= (async () => {
+    function ze(ee) {
+      return de ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, gO.k)()) return "ios_low_memory";
-        const DO = !(0, EO.f)(),
-          MO = await (0, EO.h)();
-        return null === MO ? "no_build" : OO() ? "join_first" : "unloaded" !== (0, TO.w)() ? "load_started" : (KO = {
-          name: MO.name,
-          first: DO
-        }, await (0, SO.g)([MO, IO.g], "low"), MO.name)
-      })().catch((OO => (console.warn(`${XO} the compile ahead of the join did not start: the join loads the client itself`, OO), "failed"))), wO
+        if ((0, Re.i)()) return "ios_low_memory";
+        const Pe = !(0, me.k)(),
+          Ne = await (0, me.s)();
+        return null === Ne ? "no_build" : ee() ? "join_first" : "unloaded" !== (0, Me.w)() ? "load_started" : (Se = {
+          name: Ne.name,
+          first: Pe
+        }, await (0, qe.g)([Ne, Ye.i], "low"), Ne.name)
+      })().catch((ee => (console.warn(`${He} the compile ahead of the join did not start: the join loads the client itself`, ee), "failed"))), de
     }
 
-    function jO() {
+    function We() {
       let {
-        joinStarted: OO = () => !1,
-        language: DO = ""
+        joinStarted: ee = () => !1,
+        language: Pe = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return pO ??= async function(OO, DO) {
-        const MO = await async function(OO) {
-          if (OO()) return "join_first";
-          let DO;
+      return Xe ??= async function(ee, Pe) {
+        const Ne = await async function(ee) {
+          if (ee()) return "join_first";
+          let Pe;
           try {
-            var MO;
-            const OO = await fetch((0, zO.e)("static/js/kq0h7.wasmJoinFiles.json"), {
-              ...zO.b,
+            var Ne;
+            const ee = await fetch((0, Le.d)("static/js/wnn0nb.wasmJoinFiles.json"), {
+              ...Le.b,
               priority: "low"
             });
-            if (OO.ok && /\bno-store\b/.test(null !== (MO = OO.headers.get("Cache-Control")) && void 0 !== MO ? MO : "")) return "no_store";
-            DO = await (0, zO.g)(OO)
-          } catch (SO) {
-            return console.warn(`${XO} the join's chunk list did not load: the join downloads its chunks itself`, SO), OO() ? "join_first" : "list_failed"
+            if (ee.ok && /\bno-store\b/.test(null !== (Ne = ee.headers.get("Cache-Control")) && void 0 !== Ne ? Ne : "")) return "no_store";
+            Pe = await (0, Le.h)(ee)
+          } catch (qe) {
+            return console.warn(`${He} the join's chunk list did not load: the join downloads its chunks itself`, qe), ee() ? "join_first" : "list_failed"
           }
-          if (OO()) return "join_first";
-          const TO = document.createElement("link").relList.supports("prefetch");
-          for (const HO of DO) {
-            const OO = (0, zO.e)(HO);
-            TO ? eO(OO) : (0, LO.d)(OO).catch((DO => {
-              console.warn(`${XO} prefetching ${OO} failed`, DO)
+          if (ee()) return "join_first";
+          const Me = document.createElement("link").relList.supports("prefetch");
+          for (const ye of Pe) {
+            const ee = (0, Le.d)(ye);
+            Me ? ke(ee) : (0, xe.e)(ee).catch((Pe => {
+              console.warn(`${He} prefetching ${ee} failed`, Pe)
             }))
           }
           return "done"
-        }(OO);
-        if ("done" !== MO && "list_failed" !== MO) return MO;
-        const TO = [(0, LO.d)((0, xO.c)())];
-        (0, xO.b)(DO) && TO.push((0, LO.d)((0, xO.d)()));
-        "undefined" !== typeof WebAssembly && ((0, aO.e)(), TO.push((0, HO.i)(IO.c)));
-        return await Promise.all(TO), MO
-      }(OO, DO).catch((OO => (console.warn(`${XO} the prefetch failed: the join downloads the client itself`, OO), "failed"))), pO
+        }(ee);
+        if ("done" !== Ne && "list_failed" !== Ne) return Ne;
+        const Me = [(0, xe.e)((0, ue.e)())];
+        (0, ue.b)(Pe) && Me.push((0, xe.e)((0, ue.f)()));
+        "undefined" !== typeof WebAssembly && ((0, se.f)(), Me.push((0, ye.i)(Ye.e)));
+        return await Promise.all(Me), Ne
+      }(ee, Pe).catch((ee => (console.warn(`${He} the prefetch failed: the join downloads the client itself`, ee), "failed"))), Xe
     }
 
-    function eO(OO) {
-      const DO = document.createElement("link");
-      DO.rel = "prefetch", DO.href = OO, OO.endsWith(".js") && (DO.crossOrigin = "anonymous"), document.head.appendChild(DO)
+    function ke(ee) {
+      const Pe = document.createElement("link");
+      Pe.rel = "prefetch", Pe.href = ee, ee.endsWith(".js") && (Pe.crossOrigin = "anonymous"), document.head.appendChild(Pe)
     }
   },
-  41826: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  41782: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var TO = MO(1627);
+    var Me = Ne(1670);
 
-    function SO(OO) {
-      const DO = Math.round(performance.now());
-      if ("finish" === OO.step) {
+    function qe(ee) {
+      const Pe = Math.round(performance.now());
+      if ("finish" === ee.step) {
         const {
-          tookMs: MO,
-          ...SO
-        } = OO;
-        (0, TO.logClientMeasurement)("wasm_load_ahead", {
-          ms: DO,
-          took: Math.round(MO)
-        }, SO)
-      } else(0, TO.logClientMeasurement)("wasm_load_ahead", {
-        ms: DO
-      }, OO)
+          tookMs: Ne,
+          ...qe
+        } = ee;
+        (0, Me.logClientMeasurement)("wasm_load_ahead", {
+          ms: Pe,
+          took: Math.round(Ne)
+        }, qe)
+      } else(0, Me.logClientMeasurement)("wasm_load_ahead", {
+        ms: Pe
+      }, ee)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

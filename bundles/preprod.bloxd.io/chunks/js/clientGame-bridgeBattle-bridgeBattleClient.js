@@ -1,22 +1,22 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  66589: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => TO
+  66005: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => Me
     });
-    const TO = function(OO, DO, MO) {
-      let TO;
+    const Me = function(ee, Pe, Ne) {
+      let Me;
       return {
-        onCreate: OO => {
-          TO = OO
+        onCreate: ee => {
+          Me = ee
         },
-        onPlayerAltAction: (OO, DO, MO, SO, HO, IO) => {
-          IO && "Mesh" === TO.getEntityType(IO) && ("Permanent Upgrades" === TO.getEntityName(IO) ? TO.openShop(OO, !1, "Upgrades") : "Items" === TO.getEntityName(IO) ? TO.openShop(OO, !1, "Items") : "Prestige" === TO.getEntityName(IO) && TO.openShop(OO, !1, "Prestige"))
+        onPlayerAltAction: (ee, Pe, Ne, qe, ye, Ye) => {
+          Ye && "Mesh" === Me.getEntityType(Ye) && ("Permanent Upgrades" === Me.getEntityName(Ye) ? Me.openShop(ee, !1, "Upgrades") : "Items" === Me.getEntityName(Ye) ? Me.openShop(ee, !1, "Items") : "Prestige" === Me.getEntityName(Ye) && Me.openShop(ee, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,192 +1,192 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  39231: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      e: () => HO
+  39163: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => ye
     });
-    var TO = MO(6173);
+    var Me = Ne(6303);
 
-    function SO() {
+    function qe() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const OO = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const ee = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const DO = new BroadcastChannel(TO.l);
-        DO.postMessage({
-          stored: OO
-        }), DO.close()
+        const Pe = new BroadcastChannel(Me.l);
+        Pe.postMessage({
+          stored: ee
+        }), Pe.close()
       } catch {
         return null
       }
-      return OO
+      return ee
     }
 
-    function HO(OO) {
-      const DO = "object" === typeof OO && null !== OO ? OO.stored : null;
-      return "string" === typeof DO ? DO : null
+    function ye(ee) {
+      const Pe = "object" === typeof ee && null !== ee ? ee.stored : null;
+      return "string" === typeof Pe ? Pe : null
     }
   },
-  39222: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      g: () => SO,
-      h: () => HO
+  39154: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      i: () => qe,
+      m: () => ye
     });
-    var TO = MO(6173);
-    async function SO(OO, DO, MO) {
-      let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const HO = IO(await OO.getItem(TO.h, DO));
-      if (null === HO || SO()) return null;
-      const uO = await OO.getItem(TO.k, DO);
-      return SO() ? null : (await async function(OO) {
-        await Promise.all([OO.removeItem(TO.h), OO.removeItem(TO.k)])
-      }(OO).catch(MO), {
-        pack: HO,
-        source: "string" === typeof uO ? uO : null
+    var Me = Ne(6303);
+    async function qe(ee, Pe, Ne) {
+      let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const ye = Ye(await ee.getItem(Me.h, Pe));
+      if (null === ye || qe()) return null;
+      const te = await ee.getItem(Me.i, Pe);
+      return qe() ? null : (await async function(ee) {
+        await Promise.all([ee.removeItem(Me.h), ee.removeItem(Me.i)])
+      }(ee).catch(Ne), {
+        pack: ye,
+        source: "string" === typeof te ? te : null
       })
     }
 
-    function HO(OO) {
-      return (0, TO.s)() ? Promise.resolve(null) : SO(OO, !1, (OO => {
-        console.error("Error removing temporary texture pack: ", OO)
-      }), TO.s)
+    function ye(ee) {
+      return (0, Me.t)() ? Promise.resolve(null) : qe(ee, !1, (ee => {
+        console.error("Error removing temporary texture pack: ", ee)
+      }), Me.t)
     }
 
-    function IO(OO) {
-      if ("object" !== typeof OO || null === OO) return null;
-      const DO = OO.metaData;
-      return "object" !== typeof DO || null === DO || "string" !== typeof DO.id ? null : OO
+    function Ye(ee) {
+      if ("object" !== typeof ee || null === ee) return null;
+      const Pe = ee.metaData;
+      return "object" !== typeof Pe || null === Pe || "string" !== typeof Pe.id ? null : ee
     }
   },
-  56543: (OO, DO, MO) => {
-    function TO(OO) {
-      return null === OO.gameSource ? "player" : "customGame"
+  56058: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return null === ee.gameSource ? "player" : "customGame"
     }
-    MO.d(DO, {
-      d: () => HO,
-      e: () => PO,
-      f: () => EO,
-      i: () => TO
+    Ne.d(Pe, {
+      c: () => ye,
+      e: () => he,
+      g: () => me,
+      i: () => Me
     });
-    const SO = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
+    const qe = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
 
-    function HO(OO) {
-      return "" === OO || "string" === typeof OO && SO.test(OO)
+    function ye(ee) {
+      return "" === ee || "string" === typeof ee && qe.test(ee)
     }
 
-    function IO(OO) {
-      return "object" === typeof OO && null !== OO && ("earth" === OO.type || Object.entries(OO).every((OO => {
-        let [DO, MO] = OO;
-        return "type" === DO || HO(MO)
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee && ("earth" === ee.type || Object.entries(ee).every((ee => {
+        let [Pe, Ne] = ee;
+        return "type" === Pe || ye(Ne)
       })))
     }
-    const uO = /(?:src|image|image-set|cross-fade)\(/i,
-      kO = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      aO = /url\(/gi,
-      QO = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      LO = new Set([...QO.map((OO => new URL(OO).origin)), "https://fonts.gstatic.com"]),
-      gO = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
+    const te = /(?:src|image|image-set|cross-fade)\(/i,
+      le = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      se = /url\(/gi,
+      Qe = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      xe = new Set([...Qe.map((ee => new URL(ee).origin)), "https://fonts.gstatic.com"]),
+      Re = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
 
-    function zO(OO) {
-      var DO, MO;
-      if (OO.includes("\\") || uO.test(OO)) return !0;
-      const TO = [...OO.matchAll(kO)];
-      return TO.length !== (null !== (DO = null === (MO = OO.match(aO)) || void 0 === MO ? void 0 : MO.length) && void 0 !== DO ? DO : 0) || !TO.every((OO => {
-        var DO, MO, TO;
+    function Le(ee) {
+      var Pe, Ne;
+      if (ee.includes("\\") || te.test(ee)) return !0;
+      const Me = [...ee.matchAll(le)];
+      return Me.length !== (null !== (Pe = null === (Ne = ee.match(se)) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Pe ? Pe : 0) || !Me.every((ee => {
+        var Pe, Ne, Me;
         let {
-          groups: SO
-        } = OO;
-        return function(OO) {
+          groups: qe
+        } = ee;
+        return function(ee) {
           try {
-            return QO.every((DO => {
-              const MO = new URL(OO, DO);
-              return "data:" === MO.protocol || LO.has(MO.origin) || gO.has(MO.href)
+            return Qe.every((Pe => {
+              const Ne = new URL(ee, Pe);
+              return "data:" === Ne.protocol || xe.has(Ne.origin) || Re.has(Ne.href)
             }))
           } catch {
             return !1
           }
-        }(null !== (DO = null !== (MO = null !== (TO = null === SO || void 0 === SO ? void 0 : SO.doubleQuoted) && void 0 !== TO ? TO : null === SO || void 0 === SO ? void 0 : SO.singleQuoted) && void 0 !== MO ? MO : null === SO || void 0 === SO ? void 0 : SO.unquoted) && void 0 !== DO ? DO : "")
+        }(null !== (Pe = null !== (Ne = null !== (Me = null === qe || void 0 === qe ? void 0 : qe.doubleQuoted) && void 0 !== Me ? Me : null === qe || void 0 === qe ? void 0 : qe.singleQuoted) && void 0 !== Ne ? Ne : null === qe || void 0 === qe ? void 0 : qe.unquoted) && void 0 !== Pe ? Pe : "")
       }))
     }
 
-    function EO(OO) {
-      var DO, MO, TO, SO, uO, kO, aO;
-      const QO = [...Object.values(null !== (DO = OO.textureOverrides) && void 0 !== DO ? DO : {}), ...Object.values(null !== (MO = OO.modelOverrides) && void 0 !== MO ? MO : {})],
-        LO = [...Object.values(null !== (TO = null === (SO = OO.customCss) || void 0 === SO ? void 0 : SO.fontFaces) && void 0 !== TO ? TO : {}), ...Object.values(null !== (uO = null === (kO = OO.customCss) || void 0 === kO ? void 0 : kO.classStyles) && void 0 !== uO ? uO : {})].flatMap((OO => Object.values(null !== OO && void 0 !== OO ? OO : {})));
-      return !QO.every(HO) || !Object.values(null !== (aO = OO.skyBoxes) && void 0 !== aO ? aO : {}).every(IO) || LO.some((OO => "string" === typeof OO && zO(OO)))
+    function me(ee) {
+      var Pe, Ne, Me, qe, te, le, se;
+      const Qe = [...Object.values(null !== (Pe = ee.textureOverrides) && void 0 !== Pe ? Pe : {}), ...Object.values(null !== (Ne = ee.modelOverrides) && void 0 !== Ne ? Ne : {})],
+        xe = [...Object.values(null !== (Me = null === (qe = ee.customCss) || void 0 === qe ? void 0 : qe.fontFaces) && void 0 !== Me ? Me : {}), ...Object.values(null !== (te = null === (le = ee.customCss) || void 0 === le ? void 0 : le.classStyles) && void 0 !== te ? te : {})].flatMap((ee => Object.values(null !== ee && void 0 !== ee ? ee : {})));
+      return !Qe.every(ye) || !Object.values(null !== (se = ee.skyBoxes) && void 0 !== se ? se : {}).every(Ye) || xe.some((ee => "string" === typeof ee && Le(ee)))
     }
 
-    function PO(OO, DO) {
-      if (null === OO || "player" === DO || !EO(OO)) return OO;
-      const MO = {
-        ...OO
+    function he(ee, Pe) {
+      if (null === ee || "player" === Pe || !me(ee)) return ee;
+      const Ne = {
+        ...ee
       };
-      return OO.textureOverrides && (MO.textureOverrides = XO(OO.textureOverrides, HO, "texture")), OO.modelOverrides && (MO.modelOverrides = XO(OO.modelOverrides, HO, "model")), OO.skyBoxes && (MO.skyBoxes = XO(OO.skyBoxes, IO, "sky")), OO.customCss && (MO.customCss = function(OO) {
-        const DO = OO => XO(OO, (OO => "string" === typeof OO && !zO(OO)), "CSS"),
+      return ee.textureOverrides && (Ne.textureOverrides = He(ee.textureOverrides, ye, "texture")), ee.modelOverrides && (Ne.modelOverrides = He(ee.modelOverrides, ye, "model")), ee.skyBoxes && (Ne.skyBoxes = He(ee.skyBoxes, Ye, "sky")), ee.customCss && (Ne.customCss = function(ee) {
+        const Pe = ee => He(ee, (ee => "string" === typeof ee && !Le(ee)), "CSS"),
           {
-            fontFaces: MO,
-            classStyles: TO
-          } = xO(OO) ? OO : {},
-          SO = {};
-        for (const [HO, IO] of Object.entries(xO(TO) ? TO : {})) SO[HO] = DO(IO);
+            fontFaces: Ne,
+            classStyles: Me
+          } = ue(ee) ? ee : {},
+          qe = {};
+        for (const [ye, Ye] of Object.entries(ue(Me) ? Me : {})) qe[ye] = Pe(Ye);
         return {
-          fontFaces: (Array.isArray(MO) ? MO : []).map(DO),
-          classStyles: SO
+          fontFaces: (Array.isArray(Ne) ? Ne : []).map(Pe),
+          classStyles: qe
         }
-      }(OO.customCss)), MO
+      }(ee.customCss)), Ne
     }
 
-    function xO(OO) {
-      return "object" === typeof OO && null !== OO && !Array.isArray(OO)
+    function ue(ee) {
+      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
     }
 
-    function XO(OO, DO, MO) {
-      const TO = Object.entries(xO(OO) ? OO : {}),
-        SO = TO.filter((OO => {
-          let [, MO] = OO;
-          return !DO(MO)
+    function He(ee, Pe, Ne) {
+      const Me = Object.entries(ue(ee) ? ee : {}),
+        qe = Me.filter((ee => {
+          let [, Ne] = ee;
+          return !Pe(Ne)
         }));
-      if (SO.length > 0) {
-        const OO = SO.map((OO => {
-          let [DO] = OO;
-          return DO
+      if (qe.length > 0) {
+        const ee = qe.map((ee => {
+          let [Pe] = ee;
+          return Pe
         }));
-        console.warn(`Ignoring a custom game texture pack's ${MO} files that name another site: ${OO.join(", ")}`)
+        console.warn(`Ignoring a custom game texture pack's ${Ne} files that name another site: ${ee.join(", ")}`)
       }
-      return Object.fromEntries(TO.filter((OO => {
-        let [, MO] = OO;
-        return DO(MO)
+      return Object.fromEntries(Me.filter((ee => {
+        let [, Ne] = ee;
+        return Pe(Ne)
       })))
     }
   },
-  56549: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => EO,
-      f: () => wO,
-      j: () => pO
+  56060: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => me,
+      h: () => de,
+      i: () => Xe
     });
-    var TO = MO(685),
-      SO = MO(2988),
-      HO = MO(6162),
-      IO = MO(6173),
-      uO = MO(39231),
-      kO = MO(39222),
-      aO = MO(56543),
-      QO = MO(44103),
-      LO = MO(44085),
-      gO = MO(7954);
-    const zO = {
+    var Me = Ne(767),
+      qe = Ne(3070),
+      ye = Ne(6287),
+      Ye = Ne(6303),
+      te = Ne(39163),
+      le = Ne(39154),
+      se = Ne(56058),
+      Qe = Ne(44022),
+      xe = Ne(44e3),
+      Re = Ne(8125);
+    const Le = {
       pack: null,
       gameSource: null
     };
-    class EO {
-      constructor(OO) {
-        this.host = OO, this.ready = void 0, this.state = zO, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.Vg = !1, (0, IO.o)(), this.ready = this.readStored()
+    class me {
+      constructor(ee) {
+        this.host = ee, this.ready = void 0, this.state = Le, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.DL = !1, (0, Ye.n)(), this.ready = this.readStored()
       }
-      readyWithin(OO) {
-        return Promise.race([this.ready, new Promise((DO => {
-          setTimeout(DO, OO)
+      readyWithin(ee) {
+        return Promise.race([this.ready, new Promise((Pe => {
+          setTimeout(Pe, ee)
         }))])
       }
       current() {
@@ -198,122 +198,122 @@ export const modules = {
           gameSource: null
         }
       }
-      onPlayerPackChange(OO) {
-        return this.ownListeners.add(OO), () => {
-          this.ownListeners.delete(OO)
+      onPlayerPackChange(ee) {
+        return this.ownListeners.add(ee), () => {
+          this.ownListeners.delete(ee)
         }
       }
-      isUsingCustomGameTexturePack(OO) {
-        return (0, LO.h)(this.state, OO)
+      isUsingCustomGameTexturePack(ee) {
+        return (0, xe.e)(this.state, ee)
       }
-      setGamePackConfirm(OO) {
-        this.confirmGamePack = OO
+      setGamePackConfirm(ee) {
+        this.confirmGamePack = ee
       }
-      subscribe(OO) {
-        return this.listeners.set(OO, null), this.ready.then((() => {
-          this.deliver(OO)
+      subscribe(ee) {
+        return this.listeners.set(ee, null), this.ready.then((() => {
+          this.deliver(ee)
         })), () => {
-          this.listeners.delete(OO)
+          this.listeners.delete(ee)
         }
       }
-      async setPlayerPack(OO) {
-        const DO = xO(OO) ? null : OO;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(DO), this.change({
-          pack: DO,
+      async setPlayerPack(ee) {
+        const Pe = ue(ee) ? null : ee;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(Pe), this.change({
+          pack: Pe,
           gameSource: null
         }, !1);
-        const MO = await this.storePlayerPack(DO);
-        return MO && this.announce(), MO
+        const Ne = await this.storePlayerPack(Pe);
+        return Ne && this.announce(), Ne
       }
-      async packForGame(OO, DO, MO) {
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== MO && void 0 !== MO ? MO : performance.now() + QO.c) - performance.now()));
-        const HO = ++this.picks,
-          IO = () => this.Vg || this.picks !== HO || !SO(),
-          uO = () => {
-            this.Vg || this.picks !== HO || SO() || this.usePlayerPack()
+      async packForGame(ee, Pe, Ne) {
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== Ne && void 0 !== Ne ? Ne : performance.now() + Qe.d) - performance.now()));
+        const ye = ++this.picks,
+          Ye = () => this.DL || this.picks !== ye || !qe(),
+          te = () => {
+            this.DL || this.picks !== ye || qe() || this.usePlayerPack()
           },
-          kO = (0, TO.m)(OO) ? (0, TO.w)(OO) : null;
-        if (null === kO) return void this.usePlayerPack();
-        let LO = null,
-          zO = null;
-        const EO = function(OO) {
-          let DO;
-          const MO = new Promise(((MO, TO) => {
-            DO = setTimeout((() => {
-              TO(new Error(`no answer in ${OO} ms`))
-            }), OO)
+          le = (0, Me.h)(ee) ? (0, Me.w)(ee) : null;
+        if (null === le) return void this.usePlayerPack();
+        let xe = null,
+          Le = null;
+        const me = function(ee) {
+          let Pe;
+          const Ne = new Promise(((Ne, Me) => {
+            Pe = setTimeout((() => {
+              Me(new Error(`no answer in ${ee} ms`))
+            }), ee)
           }));
-          return MO.catch((() => {})), {
-            passed: MO,
+          return Ne.catch((() => {})), {
+            passed: Ne,
             clear: () => {
-              clearTimeout(DO)
+              clearTimeout(Pe)
             }
           }
         }(2e4);
         try {
-          const OO = await Promise.race([DO.packKey(kO), EO.passed]);
-          if (null !== OO && this.onGamePack && this.state.gameSource === OO) return void uO();
-          if (null !== OO && OO === this.skippedKey) return void(this.Vg || this.picks !== HO || this.usePlayerPack());
-          LO = null === OO ? null : await Promise.race([PO(kO, OO, DO), EO.passed])
-        } catch (pO) {
-          const OO = !this.Vg && this.picks === HO && this.holdsOtherGamePack(kO);
-          this.host.warn(`the texture pack of ${kO} didn't load: ${OO?"the player's own shows":"the pack in play stays"}`, pO), OO && this.usePlayerPack(), uO(), zO = {
-            error: pO
+          const ee = await Promise.race([Pe.packKey(le), me.passed]);
+          if (null !== ee && this.onGamePack && this.state.gameSource === ee) return void te();
+          if (null !== ee && ee === this.skippedKey) return void(this.DL || this.picks !== ye || this.usePlayerPack());
+          xe = null === ee ? null : await Promise.race([he(le, ee, Pe), me.passed])
+        } catch (Xe) {
+          const ee = !this.DL && this.picks === ye && this.holdsOtherGamePack(le);
+          this.host.warn(`the texture pack of ${le} didn't load: ${ee?"the player's own shows":"the pack in play stays"}`, Xe), ee && this.usePlayerPack(), te(), Le = {
+            error: Xe
           }
         } finally {
-          EO.clear()
+          me.clear()
         }
-        if (null !== zO) return void(IO() || this.isUsingCustomGameTexturePack(kO) || !await this.retryAfterFailure(kO, zO.error) || IO() || await this.packForGame(OO, DO, void 0, SO));
-        if (IO()) return void uO();
-        null !== LO && (0, aO.f)(LO.pack) && (this.host.warn(`the texture pack of ${kO} names files on other sites: the player's own shows`, null), LO = null);
-        const xO = null !== LO && null !== this.playerPack && (0, gO.e)(LO.pack, this.playerPack),
-          XO = null === LO || xO || await this.confirmed(LO.pack, kO) ? null : LO.key;
-        IO() ? uO() : (null !== XO && (this.skippedKey = XO, LO = null), null === LO ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: LO.pack,
-          gameSource: LO.key
+        if (null !== Le) return void(Ye() || this.isUsingCustomGameTexturePack(le) || !await this.retryAfterFailure(le, Le.error) || Ye() || await this.packForGame(ee, Pe, void 0, qe));
+        if (Ye()) return void te();
+        null !== xe && (0, se.g)(xe.pack) && (this.host.warn(`the texture pack of ${le} names files on other sites: the player's own shows`, null), xe = null);
+        const ue = null !== xe && null !== this.playerPack && (0, Re.e)(xe.pack, this.playerPack),
+          He = null === xe || ue || await this.confirmed(xe.pack, le) ? null : xe.key;
+        Ye() ? te() : (null !== He && (this.skippedKey = He, xe = null), null === xe ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: xe.pack,
+          gameSource: xe.key
         }, !0)))
       }
       endGamePack() {
         this.picks++, this.usePlayerPack()
       }
-      holdsOtherGamePack(OO) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(OO)
+      holdsOtherGamePack(ee) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(ee)
       }
-      async confirmed(OO, DO) {
-        const MO = this.confirmGamePack;
-        if (null === MO) return !0;
+      async confirmed(ee, Pe) {
+        const Ne = this.confirmGamePack;
+        if (null === Ne) return !0;
         try {
-          return await MO(OO, DO)
-        } catch (TO) {
-          return this.host.warn(`the texture pack prompt of ${DO} failed: the pack is skipped`, TO), !1
+          return await Ne(ee, Pe)
+        } catch (Me) {
+          return this.host.warn(`the texture pack prompt of ${Pe} failed: the pack is skipped`, Me), !1
         }
       }
-      async retryAfterFailure(OO, DO) {
-        var MO;
-        const TO = null === (MO = this.confirmGamePack) || void 0 === MO ? void 0 : MO.failed;
-        if (void 0 === TO) return !1;
+      async retryAfterFailure(ee, Pe) {
+        var Ne;
+        const Me = null === (Ne = this.confirmGamePack) || void 0 === Ne ? void 0 : Ne.failed;
+        if (void 0 === Me) return !1;
         try {
-          return await TO(OO, DO)
-        } catch (DO) {
-          return this.host.warn(`the texture pack failure prompt of ${OO} failed: the pack is skipped`, DO), !1
+          return await Me(ee, Pe)
+        } catch (Pe) {
+          return this.host.warn(`the texture pack failure prompt of ${ee} failed: the pack is skipped`, Pe), !1
         }
       }
       async readPlayerPack() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== OO && this.ownAnnouncements.delete(OO)) return;
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== ee && this.ownAnnouncements.delete(ee)) return;
         await this.ready;
-        const DO = this.ownChanges;
-        let MO;
+        const Pe = this.ownChanges;
+        let Ne;
         try {
-          MO = await this.host.store.getItem(IO.d, !0)
-        } catch (SO) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", SO)
+          Ne = await this.host.store.getItem(Ye.d, !0)
+        } catch (qe) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", qe)
         }
-        if (this.Vg || this.ownChanges !== DO) return;
-        const TO = XO(MO);
-        (0, gO.h)(TO, this.playerPack) || (this.ownChanges++, this.setOwn(TO), this.onGamePack || this.change({
-          pack: TO,
+        if (this.DL || this.ownChanges !== Pe) return;
+        const Me = He(Ne);
+        (0, Re.h)(Me, this.playerPack) || (this.ownChanges++, this.setOwn(Me), this.onGamePack || this.change({
+          pack: Me,
           gameSource: null
         }, !1))
       }
@@ -321,68 +321,68 @@ export const modules = {
         this.picks++
       }
       dispose() {
-        this.Vg = !0, this.listeners.clear()
+        this.DL = !0, this.listeners.clear()
       }
       async readStored() {
         const {
-          store: OO,
-          warn: DO
+          store: ee,
+          warn: Pe
         } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, kO.g)(OO, !0, (OO => {
-          DO("the custom game's texture pack wasn't removed from storage", OO)
-        })).then((OO => {
-          this.takeOneShot(OO)
-        }), (OO => {
-          DO("the custom game's texture pack didn't read: the player's own shows", OO)
-        })), OO.getItem(IO.d, !0).then((OO => {
-          this.takeStoredOwn(OO)
-        }), (OO => {
-          DO("the stored texture pack didn't read: the default pack shows", OO), this.takeStoredOwn(null)
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, le.i)(ee, !0, (ee => {
+          Pe("the custom game's texture pack wasn't removed from storage", ee)
+        })).then((ee => {
+          this.takeOneShot(ee)
+        }), (ee => {
+          Pe("the custom game's texture pack didn't read: the player's own shows", ee)
+        })), ee.getItem(Ye.d, !0).then((ee => {
+          this.takeStoredOwn(ee)
+        }), (ee => {
+          Pe("the stored texture pack didn't read: the default pack shows", ee), this.takeStoredOwn(null)
         }))]), this.update()
       }
-      takeOneShot(OO) {
-        var DO;
-        null === OO || this.Vg || this.changes > 0 || this.picks > 0 || ((0, aO.f)(OO.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: OO.pack,
-          gameSource: null !== (DO = OO.source) && void 0 !== DO ? DO : ""
+      takeOneShot(ee) {
+        var Pe;
+        null === ee || this.DL || this.changes > 0 || this.picks > 0 || ((0, se.g)(ee.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: ee.pack,
+          gameSource: null !== (Pe = ee.source) && void 0 !== Pe ? Pe : ""
         }))
       }
-      takeStoredOwn(OO) {
-        if (this.playerPicked || this.Vg) return;
-        if (this.ownChanges++, this.setOwn(XO(OO)), this.onGamePack) return;
-        const DO = {
+      takeStoredOwn(ee) {
+        if (this.playerPicked || this.DL) return;
+        if (this.ownChanges++, this.setOwn(He(ee)), this.onGamePack) return;
+        const Pe = {
           pack: this.playerPack,
           gameSource: null
         };
-        0 === this.changes ? this.state = DO : this.change(DO, !1)
+        0 === this.changes ? this.state = Pe : this.change(Pe, !1)
       }
       async update() {
-        const OO = this.playerPack,
-          DO = null === OO || void 0 === OO ? void 0 : OO.metaData.id;
-        if (!OO || !DO || !this.host.fetchLatest || DO === SO.d || DO === SO.n.CUSTOM) return;
-        const MO = SO.r[DO];
-        if (void 0 === MO || OO.metaData.version >= MO) return;
-        let TO;
+        const ee = this.playerPack,
+          Pe = null === ee || void 0 === ee ? void 0 : ee.metaData.id;
+        if (!ee || !Pe || !this.host.fetchLatest || Pe === qe.e || Pe === qe.p.CUSTOM) return;
+        const Ne = qe.q[Pe];
+        if (void 0 === Ne || ee.metaData.version >= Ne) return;
+        let Me;
         try {
-          TO = XO(await this.host.fetchLatest(DO))
-        } catch (HO) {
-          return void this.host.warn(`texture pack ${DO} didn't update to version ${MO}`, HO)
+          Me = He(await this.host.fetchLatest(Pe))
+        } catch (ye) {
+          return void this.host.warn(`texture pack ${Pe} didn't update to version ${Ne}`, ye)
         }
-        null === TO || this.Vg || this.playerPack !== OO || (this.ownChanges++, this.setOwn(TO), this.onGamePack || this.change({
-          pack: TO,
+        null === Me || this.DL || this.playerPack !== ee || (this.ownChanges++, this.setOwn(Me), this.onGamePack || this.change({
+          pack: Me,
           gameSource: null
-        }, !1), await this.storePlayerPack(TO) && this.announce())
+        }, !1), await this.storePlayerPack(Me) && this.announce())
       }
       announce() {
-        const OO = (0, uO.d)();
-        null !== OO && this.ownAnnouncements.add(OO)
+        const ee = (0, te.e)();
+        null !== ee && this.ownAnnouncements.add(ee)
       }
-      setOwn(OO) {
-        this.playerPack = OO;
-        for (const MO of [...this.ownListeners]) try {
-          MO()
-        } catch (DO) {
-          this.host.warn("a texture pack listener threw", DO)
+      setOwn(ee) {
+        this.playerPack = ee;
+        for (const Ne of [...this.ownListeners]) try {
+          Ne()
+        } catch (Pe) {
+          this.host.warn("a texture pack listener threw", Pe)
         }
       }
       usePlayerPack() {
@@ -391,72 +391,72 @@ export const modules = {
           gameSource: null
         }, !1)
       }
-      async storePlayerPack(OO) {
+      async storePlayerPack(ee) {
         try {
-          return null === OO ? (await this.host.store.removeItem(IO.d), !0) : await this.host.store.setItem(IO.d, OO)
-        } catch (DO) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", DO), !1
+          return null === ee ? (await this.host.store.removeItem(Ye.d), !0) : await this.host.store.setItem(Ye.d, ee)
+        } catch (Pe) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", Pe), !1
         }
       }
-      change(OO, DO) {
-        if (!this.Vg) {
-          this.changes++, this.onGamePack = DO, this.state = OO;
-          for (const OO of [...this.listeners.keys()]) this.deliver(OO)
+      change(ee, Pe) {
+        if (!this.DL) {
+          this.changes++, this.onGamePack = Pe, this.state = ee;
+          for (const ee of [...this.listeners.keys()]) this.deliver(ee)
         }
       }
-      deliver(OO) {
-        if (!this.Vg && this.listeners.has(OO) && this.listeners.get(OO) !== this.state) {
-          this.listeners.set(OO, this.state);
+      deliver(ee) {
+        if (!this.DL && this.listeners.has(ee) && this.listeners.get(ee) !== this.state) {
+          this.listeners.set(ee, this.state);
           try {
-            OO(this.state)
-          } catch (DO) {
-            this.host.warn("a texture pack listener threw", DO)
+            ee(this.state)
+          } catch (Pe) {
+            this.host.warn("a texture pack listener threw", Pe)
           }
         }
       }
     }
-    async function PO(OO, DO, MO) {
-      const TO = (0, kO.d)(await MO.fetchPack(DO));
-      if (null !== TO) return {
-        pack: TO,
-        key: DO
+    async function he(ee, Pe, Ne) {
+      const Me = (0, le.e)(await Ne.fetchPack(Pe));
+      if (null !== Me) return {
+        pack: Me,
+        key: Pe
       };
-      const SO = await MO.packKey(OO);
-      if (null === SO) return null;
-      const HO = (0, kO.d)(await MO.fetchPack(SO));
-      if (null === HO) throw new Error(`no texture pack at ${SO}`);
+      const qe = await Ne.packKey(ee);
+      if (null === qe) return null;
+      const ye = (0, le.e)(await Ne.fetchPack(qe));
+      if (null === ye) throw new Error(`no texture pack at ${qe}`);
       return {
-        pack: HO,
-        key: SO
+        pack: ye,
+        key: qe
       }
     }
 
-    function xO(OO) {
-      return null === OO || OO.metaData.id === SO.d
+    function ue(ee) {
+      return null === ee || ee.metaData.id === qe.e
     }
 
-    function XO(OO) {
-      const DO = (0, kO.d)(OO);
-      return xO(DO) ? null : DO
+    function He(ee) {
+      const Pe = (0, le.e)(ee);
+      return ue(Pe) ? null : Pe
     }
-    async function pO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO.c;
-      if (null === OO.pack) return null;
+    async function Xe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye.b;
+      if (null === ee.pack) return null;
       const {
-        packAssets: TO
-      } = await MO.e(64).then((() => MO(67277)));
-      return TO(OO, DO)
+        packAssets: Me
+      } = await Ne.e(64).then((() => Ne(66737)));
+      return Me(ee, Pe)
     }
 
-    function wO(OO) {
-      const DO = (0, IO.t)();
-      return null === DO ? () => {} : (DO.onmessage = DO => {
-        OO.readPlayerPack((0, uO.e)(DO.data))
+    function de(ee) {
+      const Pe = (0, Ye.u)();
+      return null === Pe ? () => {} : (Pe.onmessage = Pe => {
+        ee.readPlayerPack((0, te.h)(Pe.data))
       }, () => {
-        DO.close()
+        Pe.close()
       })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

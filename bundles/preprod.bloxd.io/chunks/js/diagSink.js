@@ -1,130 +1,130 @@
 export const id = 41;
 export const ids = [41];
 export const modules = {
-  41722: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      DUMP_GAP_MS: () => aO,
-      DiagSink: () => zO,
-      ITEM_GAP_MS: () => SO,
-      ITEM_METADATA_BYTES: () => kO,
-      MAX_LINE_CHARS: () => IO,
-      MAX_MESSAGE_BYTES: () => HO
+  41674: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      DUMP_GAP_MS: () => se,
+      DiagSink: () => Le,
+      ITEM_GAP_MS: () => qe,
+      ITEM_METADATA_BYTES: () => le,
+      MAX_LINE_CHARS: () => Ye,
+      MAX_MESSAGE_BYTES: () => ye
     });
-    const TO = "bloxdDiagSinkDays",
-      SO = 4e4,
-      HO = 2048,
-      IO = 400,
-      uO = 262144,
-      kO = 1500,
-      aO = 6e5,
-      QO = new TextEncoder;
+    const Me = "bloxdDiagSinkDays",
+      qe = 4e4,
+      ye = 2048,
+      Ye = 400,
+      te = 262144,
+      le = 1500,
+      se = 6e5,
+      Qe = new TextEncoder;
 
-    function LO(OO) {
-      return QO.encode(OO).length
+    function xe(ee) {
+      return Qe.encode(ee).length
     }
 
-    function gO(OO) {
-      return kO + LO(OO)
+    function Re(ee) {
+      return le + xe(ee)
     }
-    class zO {
-      constructor(OO, DO) {
-        this.claim = OO, this.deps = DO, this.queue = [], this.pageLines = 0, this.pageBytes = 0, this.stopped = !1, this.dropped = !1, this.lastSentMs = Number.NEGATIVE_INFINITY, this.lastDumpMs = void 0, this.sentDumps = new Map, this.lastDumpMs = DO.now()
+    class Le {
+      constructor(ee, Pe) {
+        this.claim = ee, this.deps = Pe, this.queue = [], this.pageLines = 0, this.pageBytes = 0, this.stopped = !1, this.dropped = !1, this.lastSentMs = Number.NEGATIVE_INFINITY, this.lastDumpMs = void 0, this.sentDumps = new Map, this.lastDumpMs = Pe.now()
       }
       start() {
         setInterval((() => {
-          this.fL()
-        }), SO), window.addEventListener("visibilitychange", (() => {
+          this.tR()
+        }), qe), window.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && (this.deps.releaseHeld(), this.flush())
         }), !0)
       }
-      add(OO) {
-        this.stopped || (this.pageLines + this.queue.length < 500 ? this.queue.push(function(OO) {
-          const DO = OO.replace(/\n/g, " | ");
-          if (DO.length <= IO) return DO;
-          let MO = IO - 3;
-          const TO = DO.charCodeAt(MO - 1);
-          return TO >= 55296 && TO <= 56319 && MO--, `${DO.slice(0,MO)}...`
-        }(OO)) : this.dropped = !0)
+      add(ee) {
+        this.stopped || (this.pageLines + this.queue.length < 500 ? this.queue.push(function(ee) {
+          const Pe = ee.replace(/\n/g, " | ");
+          if (Pe.length <= Ye) return Pe;
+          let Ne = Ye - 3;
+          const Me = Pe.charCodeAt(Ne - 1);
+          return Me >= 55296 && Me <= 56319 && Ne--, `${Pe.slice(0,Ne)}...`
+        }(ee)) : this.dropped = !0)
       }
-      fL() {
-        this.deps.now() - this.lastDumpMs >= aO && (this.lastDumpMs = this.deps.now(), this.queueDumps()), this.flush()
+      tR() {
+        this.deps.now() - this.lastDumpMs >= se && (this.lastDumpMs = this.deps.now(), this.queueDumps()), this.flush()
       }
       flush() {
-        if (this.stopped || 0 === this.queue.length || this.deps.now() - this.lastSentMs < SO - 1e3) return;
-        const OO = this.readDay(),
-          DO = [];
-        let MO = 0,
-          TO = null;
-        for (const SO of this.queue) {
-          const IO = LO(SO) + (DO.length > 0 ? 1 : 0);
-          if (MO + IO > HO) break;
-          const aO = kO + MO + IO;
-          if (this.pageBytes + aO > uO) {
-            TO = "page";
+        if (this.stopped || 0 === this.queue.length || this.deps.now() - this.lastSentMs < qe - 1e3) return;
+        const ee = this.readDay(),
+          Pe = [];
+        let Ne = 0,
+          Me = null;
+        for (const qe of this.queue) {
+          const Ye = xe(qe) + (Pe.length > 0 ? 1 : 0);
+          if (Ne + Ye > ye) break;
+          const se = le + Ne + Ye;
+          if (this.pageBytes + se > te) {
+            Me = "page";
             break
           }
-          if (!this.dayFits(OO, DO.length + 1, aO)) {
-            TO = "day";
+          if (!this.dayFits(ee, Pe.length + 1, se)) {
+            Me = "day";
             break
           }
-          DO.push(SO), MO += IO
+          Pe.push(qe), Ne += Ye
         }
-        null === TO && this.dropped && DO.length === this.queue.length && (TO = "page"), this.queue.splice(0, DO.length), DO.length > 0 && !this.sendCharged(OO, DO.join("\n"), DO.length, "lines") || null !== TO && this.stopAt(TO, OO)
+        null === Me && this.dropped && Pe.length === this.queue.length && (Me = "page"), this.queue.splice(0, Pe.length), Pe.length > 0 && !this.sendCharged(ee, Pe.join("\n"), Pe.length, "lines") || null !== Me && this.stopAt(Me, ee)
       }
       queueDumps() {
-        for (const [OO, DO] of this.deps.dumps()) {
-          const MO = DO.split("\n").slice(0, 20),
-            TO = MO.join("\n");
-          if (this.sentDumps.get(OO) !== TO) {
-            this.sentDumps.set(OO, TO);
-            for (const DO of MO) this.add(`[dump:${OO}] ${DO}`)
+        for (const [ee, Pe] of this.deps.dumps()) {
+          const Ne = Pe.split("\n").slice(0, 20),
+            Me = Ne.join("\n");
+          if (this.sentDumps.get(ee) !== Me) {
+            this.sentDumps.set(ee, Me);
+            for (const Pe of Ne) this.add(`[dump:${ee}] ${Pe}`)
           }
         }
       }
-      stopAt(OO, DO) {
+      stopAt(ee, Pe) {
         this.stopped = !0, this.queue.length = 0;
-        const MO = "page" === OO ? "diag_cap: the page's cap (500 lines, 256 KB), so this page sends no more" : `diag_cap: the claim's daily cap (${this.claim.perClientLines} lines, ${this.dayBytes()/1e3} KB), so it sends no more today`;
-        if ("day" === OO) {
-          if (DO.capSent) return;
-          DO.capSent = !0
-        } else if (!this.dayFits(DO, 1, gO(MO))) return;
-        this.sendCharged(DO, MO, 1, "cap")
+        const Ne = "page" === ee ? "diag_cap: the page's cap (500 lines, 256 KB), so this page sends no more" : `diag_cap: the claim's daily cap (${this.claim.perClientLines} lines, ${this.dayBytes()/1e3} KB), so it sends no more today`;
+        if ("day" === ee) {
+          if (Pe.capSent) return;
+          Pe.capSent = !0
+        } else if (!this.dayFits(Pe, 1, Re(Ne))) return;
+        this.sendCharged(Pe, Ne, 1, "cap")
       }
       dayBytes() {
         return 400 * this.claim.perClientLines
       }
-      dayFits(OO, DO, MO) {
-        return OO.lines + DO <= this.claim.perClientLines && OO.bytes + MO <= this.dayBytes()
+      dayFits(ee, Pe, Ne) {
+        return ee.lines + Pe <= this.claim.perClientLines && ee.bytes + Ne <= this.dayBytes()
       }
       readDays() {
-        var OO;
-        return null !== (OO = this.deps.storage.getItem(TO)) && void 0 !== OO ? OO : {}
+        var ee;
+        return null !== (ee = this.deps.storage.getItem(Me)) && void 0 !== ee ? ee : {}
       }
       readDay() {
-        const OO = new Date(this.deps.now()).toISOString().slice(0, 10),
-          DO = this.readDays()[this.claim.claimId];
-        return (null === DO || void 0 === DO ? void 0 : DO.day) === OO ? DO : {
-          day: OO,
+        const ee = new Date(this.deps.now()).toISOString().slice(0, 10),
+          Pe = this.readDays()[this.claim.claimId];
+        return (null === Pe || void 0 === Pe ? void 0 : Pe.day) === ee ? Pe : {
+          day: ee,
           lines: 0,
           bytes: 0,
           capSent: !1
         }
       }
-      writeDay(OO) {
-        const DO = Object.fromEntries(Object.entries(this.readDays()).filter((DO => {
-          let [, MO] = DO;
-          return MO.day === OO.day
+      writeDay(ee) {
+        const Pe = Object.fromEntries(Object.entries(this.readDays()).filter((Pe => {
+          let [, Ne] = Pe;
+          return Ne.day === ee.day
         })));
-        return DO[this.claim.claimId] = OO, this.deps.storage.setItem(TO, DO)
+        return Pe[this.claim.claimId] = ee, this.deps.storage.setItem(Me, Pe)
       }
-      sendCharged(OO, DO, MO, TO) {
-        const SO = gO(DO);
-        return OO.lines += MO, OO.bytes += SO, this.writeDay(OO) ? (this.pageLines += MO, this.pageBytes += SO, this.lastSentMs = this.deps.now(), this.deps.send(DO, {
-          diag_kind: TO
+      sendCharged(ee, Pe, Ne, Me) {
+        const qe = Re(Pe);
+        return ee.lines += Ne, ee.bytes += qe, this.writeDay(ee) ? (this.pageLines += Ne, this.pageBytes += qe, this.lastSentMs = this.deps.now(), this.deps.send(Pe, {
+          diag_kind: Me
         }), !0) : (console.warn("The diag sink can't keep its daily count, so it sends nothing"), this.stopped = !0, this.queue.length = 0, !1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

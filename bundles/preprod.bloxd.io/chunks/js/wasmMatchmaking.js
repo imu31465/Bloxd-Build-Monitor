@@ -1,23 +1,23 @@
 export const id = 91;
 export const ids = [91];
 export const modules = {
-  42432: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      InGameUi: () => SO.b,
-      JoinWaitPrewarm: () => HO.e,
-      LobbyLeaderboard: () => IO.d,
-      loadCharacterCustomisationUI: () => TO.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => TO.loadCharacterPreview,
-      loadGameAheadOfCode: () => TO.loadGameAheadOfCode,
-      matchmakeAndPlay: () => TO.matchmakeAndPlay,
-      matchmakeForAhead: () => TO.matchmakeForAhead,
-      setUpGame: () => TO.setUpGame
+  42374: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      InGameUi: () => qe.d,
+      JoinWaitPrewarm: () => ye.c,
+      LobbyLeaderboard: () => Ye.d,
+      loadCharacterCustomisationUI: () => Me.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => Me.loadCharacterPreview,
+      loadGameAheadOfCode: () => Me.loadGameAheadOfCode,
+      matchmakeAndPlay: () => Me.matchmakeAndPlay,
+      matchmakeForAhead: () => Me.matchmakeForAhead,
+      setUpGame: () => Me.setUpGame
     });
-    var TO = MO(41782),
-      SO = MO(41842),
-      HO = MO(42427),
-      IO = MO(42416)
+    var Me = Ne(41750),
+      qe = Ne(41802),
+      ye = Ne(42368),
+      Ye = Ne(42354)
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

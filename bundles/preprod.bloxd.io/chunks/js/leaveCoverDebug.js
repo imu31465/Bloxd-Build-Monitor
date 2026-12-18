@@ -1,357 +1,358 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7569: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      HOTBAR_SELECTOR: () => sO,
-      POINTER_MARGIN_PX: () => KO,
-      RECHECK_MS: () => ZO,
-      iframeHost: () => RO,
-      isNear: () => WO,
-      leaveCoverLine: () => yO,
-      overlaps: () => YO,
-      resetLeaveCoverDebugForTest: () => lO,
-      startLeaveCoverDebug: () => qO,
-      startLeaveCoverProbe: () => dO,
-      whereIs: () => eO
+  7677: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      HOTBAR_SELECTOR: () => je,
+      POINTER_MARGIN_PX: () => Se,
+      RECHECK_MS: () => Fe,
+      iframeHost: () => ze,
+      isNear: () => pe,
+      leaveCoverLine: () => De,
+      overlaps: () => ve,
+      resetLeaveCoverDebugForTest: () => Ue,
+      startLeaveCoverDebug: () => Ee,
+      startLeaveCoverProbe: () => we,
+      whereIs: () => ke
     });
-    var TO = MO(7575),
-      SO = MO(1687),
-      HO = MO(7578),
-      IO = MO(2310);
-    const uO = 80;
+    var Me = Ne(7682),
+      qe = Ne(1723),
+      ye = Ne(7684),
+      Ye = Ne(2380);
+    const te = 80;
 
-    function kO(OO) {
-      const DO = OO.trim().replace(/[\s=]+/g, ".").slice(0, uO);
-      return "" === DO ? "-" : DO
+    function le(ee) {
+      const Pe = ee.trim().replace(/[\s=]+/g, ".").slice(0, te);
+      return "" === Pe ? "-" : Pe
     }
 
-    function aO(OO) {
-      const DO = Number.parseFloat(OO.opacity);
-      return Number.isNaN(DO) ? 1 : DO
+    function se(ee) {
+      const Pe = Number.parseFloat(ee.opacity);
+      return Number.isNaN(Pe) ? 1 : Pe
     }
 
-    function QO(OO, DO) {
-      return String(Number(OO.toFixed(DO)))
+    function Qe(ee, Pe) {
+      return String(Number(ee.toFixed(Pe)))
     }
-    const LO = {
+    const xe = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function gO(OO, DO) {
-      const MO = DO.getComputedStyle(OO);
-      let TO = aO(MO);
-      for (let SO = OO.parentElement; null !== SO; SO = SO.parentElement) TO *= aO(DO.getComputedStyle(SO));
+    function Re(ee, Pe) {
+      const Ne = Pe.getComputedStyle(ee);
+      let Me = se(Ne);
+      for (let qe = ee.parentElement; null !== qe; qe = qe.parentElement) Me *= se(Pe.getComputedStyle(qe));
       return {
-        opacity: `${kO(MO.opacity)}/${QO(TO,2)}`,
-        visibility: kO(MO.visibility),
-        display: kO(MO.display)
+        opacity: `${le(Ne.opacity)}/${Qe(Me,2)}`,
+        visibility: le(Ne.visibility),
+        display: le(Ne.display)
       }
     }
 
-    function zO(OO) {
-      const DO = OO.getBoundingClientRect();
-      return `${Math.round(DO.width)}x${Math.round(DO.height)}`
+    function Le(ee) {
+      const Pe = ee.getBoundingClientRect();
+      return `${Math.round(Pe.width)}x${Math.round(Pe.height)}`
     }
 
-    function EO() {
-      if ((0, IO.f)()) return "showing";
-      const OO = (0, IO.c)();
-      return null === OO ? "-" : xO(OO.endedAt)
+    function me() {
+      if ((0, Ye.h)()) return "showing";
+      const ee = (0, Ye.d)();
+      return null === ee ? "-" : ue(ee.endedAt)
     }
 
-    function PO() {
-      const OO = (0, IO.o)();
-      return null === OO ? "-" : QO(OO / 1e3, 1)
+    function he() {
+      const ee = (0, Ye.w)();
+      return null === ee ? "-" : Qe(ee / 1e3, 1)
     }
 
-    function xO(OO) {
-      return QO(Math.max(0, performance.now() - OO) / 1e3, 1)
+    function ue(ee) {
+      return Qe(Math.max(0, performance.now() - ee) / 1e3, 1)
     }
 
-    function XO() {
+    function He() {
       const {
-        waiting: OO,
-        newest: DO
-      } = (0, HO.h)();
-      if (OO) return "waiting";
-      if (null === DO || null === DO.opened) return "-";
-      const MO = `${DO.opened.why}.${xO(DO.opened.at)}`;
-      return null === DO.shown ? MO : `${MO}>${DO.shown.why}.${xO(DO.shown.at)}`
+        waiting: ee,
+        newest: Pe
+      } = (0, ye.e)();
+      if (ee) return "waiting";
+      if (null === Pe || null === Pe.opened) return "-";
+      const Ne = `${Pe.opened.why}.${ue(Pe.opened.at)}`;
+      return null === Pe.shown ? Ne : `${Ne}>${Pe.shown.why}.${ue(Pe.shown.at)}`
     }
-    const pO = 3;
+    const Xe = 3;
 
-    function wO() {
-      const OO = (0, HO.n)();
-      if (null === OO) return "-";
-      if (0 === OO.length) return "none";
-      const DO = OO.slice(0, pO).map((OO => `${OO.width}x${OO.height}.${OO.state}.${QO(OO.playedS,1)}`)),
-        MO = OO.length - DO.length;
-      return DO.join("+") + (MO > 0 ? `+${MO}more` : "")
+    function de() {
+      const ee = (0, ye.h)();
+      if (null === ee) return "-";
+      if (0 === ee.length) return "none";
+      const Pe = ee.slice(0, Xe).map((ee => `${ee.width}x${ee.height}.${ee.state}.${Qe(ee.playedS,1)}`)),
+        Ne = ee.length - Pe.length;
+      return Pe.join("+") + (Ne > 0 ? `+${Ne}more` : "")
     }
 
-    function CO(OO) {
-      const DO = OO.getElementById(HO.l),
-        MO = OO.defaultView;
-      if (null === DO || null === MO) return "-";
-      const TO = gO(DO, MO),
-        SO = kO(MO.getComputedStyle(DO).pointerEvents || "auto"),
-        IO = DO.classList.contains("PrerollWaiting") ? ".waiting" : "";
-      return `${zO(DO)}.${TO.display}.${TO.visibility}.${TO.opacity}.${SO}${IO}`
+    function Ve(ee) {
+      const Pe = ee.getElementById(ye.g),
+        Ne = ee.defaultView;
+      if (null === Pe || null === Ne) return "-";
+      const Me = Re(Pe, Ne),
+        qe = le(Ne.getComputedStyle(Pe).pointerEvents || "auto"),
+        Ye = Pe.hasAttribute(ye.l) ? ".waiting" : "";
+      return `${Le(Pe)}.${Me.display}.${Me.visibility}.${Me.opacity}.${qe}${Ye}`
     }
-    const ZO = 2e3,
-      KO = 32,
-      UO = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      sO = ".HotBarContainer",
-      AO = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const Fe = 2e3,
+      Se = 32,
+      Ze = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      je = ".HotBarContainer",
+      Ke = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function RO(OO, DO) {
-      const MO = OO.getAttribute("src");
-      if (null === MO || "" === MO.trim()) return "none";
+    function ze(ee, Pe) {
+      const Ne = ee.getAttribute("src");
+      if (null === Ne || "" === Ne.trim()) return "none";
       try {
-        const OO = new URL(MO, DO);
-        return "http:" === OO.protocol || "https:" === OO.protocol ? OO.hostname : OO.protocol.replace(":", "")
+        const ee = new URL(Ne, Pe);
+        return "http:" === ee.protocol || "https:" === ee.protocol ? ee.hostname : ee.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function jO(OO) {
-      const DO = OO.closest(`#${HO.l}`);
-      return null === DO ? "no" : DO === OO ? "self" : "inside"
+    function We(ee) {
+      const Pe = ee.closest(`#${ye.g}`);
+      return null === Pe ? "no" : Pe === ee ? "self" : "inside"
     }
 
-    function eO(OO, DO) {
-      return null !== OO.closest(UO) ? "banner" : null !== DO && DO.contains(OO) ? "app" : "body"
+    function ke(ee, Pe) {
+      return null !== ee.closest(Ze) ? "banner" : null !== Pe && Pe.contains(ee) ? "app" : "body"
     }
 
-    function yO(OO, DO, MO, TO, SO) {
-      var HO, IO, uO;
-      if (null === OO || function(OO, DO, MO) {
-          return OO === DO || DO.contains(OO) || "hotbar" === MO && null !== OO.closest(AO)
-        }(OO, DO, SO)) return null;
-      const aO = OO.ownerDocument.defaultView,
-        QO = null === aO || void 0 === aO ? void 0 : aO.getComputedStyle(OO),
-        xO = null === aO ? LO : gO(OO, aO),
-        pO = "IFRAME" === OO.tagName ? OO : OO.contains(DO) ? null : OO.querySelector("iframe"),
-        ZO = null === pO || null === aO ? LO : gO(pO, aO);
-      var KO;
-      return `${SO} covered ${[["trigger",TO],["where",eO(OO,MO)],["tag",OO.tagName.toLowerCase()],["id",kO(OO.id)],["class",kO(null!==(HO=OO.getAttribute("class"))&&void 0!==HO?HO:"")],["z",kO(null!==(IO=null===QO||void 0===QO?void 0:QO.zIndex)&&void 0!==IO?IO:"")],["position",kO(null!==(uO=null===QO||void 0===QO?void 0:QO.position)&&void 0!==uO?uO:"")],["size",zO(OO)],["iframe",null===pO?"-":kO(RO(pO,OO.ownerDocument.baseURI))],["preroll",jO(OO)],["opacity",xO.opacity],["visibility",xO.visibility],["display",xO.display],["frameSize",null===pO?"-":zO(pO)],["frameOpacity",ZO.opacity],["frameVisibility",ZO.visibility],["frameDisplay",ZO.display],...(KO=OO.ownerDocument,[["adEndedAgo",EO()],["adRequestedAgo",PO()],["gate",XO()],["adVideo",wO()],["prerollLayer",CO(KO)]])].map((OO=>{let[DO,MO]=OO;return`${DO}=${MO}`})).join(" ")}`
+    function De(ee, Pe, Ne, Me, qe) {
+      var ye, Ye, te;
+      if (null === ee || function(ee, Pe, Ne) {
+          return ee === Pe || Pe.contains(ee) || "hotbar" === Ne && null !== ee.closest(Ke)
+        }(ee, Pe, qe)) return null;
+      const se = ee.ownerDocument.defaultView,
+        Qe = null === se || void 0 === se ? void 0 : se.getComputedStyle(ee),
+        ue = null === se ? xe : Re(ee, se),
+        Xe = "IFRAME" === ee.tagName ? ee : ee.contains(Pe) ? null : ee.querySelector("iframe"),
+        Fe = null === Xe || null === se ? xe : Re(Xe, se);
+      var Se;
+      return `${qe} covered ${[["trigger",Me],["where",ke(ee,Ne)],["tag",ee.tagName.toLowerCase()],["id",le(ee.id)],["class",le(null!==(ye=ee.getAttribute("class"))&&void 0!==ye?ye:"")],["z",le(null!==(Ye=null===Qe||void 0===Qe?void 0:Qe.zIndex)&&void 0!==Ye?Ye:"")],["position",le(null!==(te=null===Qe||void 0===Qe?void 0:Qe.position)&&void 0!==te?te:"")],["size",Le(ee)],["iframe",null===Xe?"-":le(ze(Xe,ee.ownerDocument.baseURI))],["preroll",We(ee)],["opacity",ue.opacity],["visibility",ue.visibility],["display",ue.display],["frameSize",null===Xe?"-":Le(Xe)],["frameOpacity",Fe.opacity],["frameVisibility",Fe.visibility],["frameDisplay",Fe.display],...(Se=ee.ownerDocument,[["adEndedAgo",me()],["adRequestedAgo",he()],["gate",He()],["adVideo",de()],["prerollLayer",Ve(Se)]])].map((ee=>{let[Pe,Ne]=ee;return`${Pe}=${Ne}`})).join(" ")}`
     }
 
-    function iO(OO) {
-      const DO = OO.getBoundingClientRect();
-      return 0 === DO.width || 0 === DO.height ? null : {
-        x: DO.left + DO.width / 2,
-        y: DO.top + DO.height / 2
+    function Je(ee) {
+      const Pe = ee.getBoundingClientRect();
+      return 0 === Pe.width || 0 === Pe.height ? null : {
+        x: Pe.left + Pe.width / 2,
+        y: Pe.top + Pe.height / 2
       }
     }
 
-    function YO(OO, DO) {
-      const MO = OO.getBoundingClientRect(),
-        TO = DO.getBoundingClientRect();
-      return Math.max(MO.left, TO.left) < Math.min(MO.right, TO.right) && Math.max(MO.top, TO.top) < Math.min(MO.bottom, TO.bottom)
+    function ve(ee, Pe) {
+      const Ne = ee.getBoundingClientRect(),
+        Me = Pe.getBoundingClientRect();
+      return Math.max(Ne.left, Me.left) < Math.min(Ne.right, Me.right) && Math.max(Ne.top, Me.top) < Math.min(Ne.bottom, Me.bottom)
     }
 
-    function WO(OO, DO, MO, TO) {
-      const SO = OO.getBoundingClientRect();
-      return DO >= SO.left - TO && DO <= SO.right + TO && MO >= SO.top - TO && MO <= SO.bottom + TO
+    function pe(ee, Pe, Ne, Me) {
+      const qe = ee.getBoundingClientRect();
+      return Pe >= qe.left - Me && Pe <= qe.right + Me && Ne >= qe.top - Me && Ne <= qe.bottom + Me
     }
 
-    function fO(OO) {
-      (0, SO.f)("leavecover", OO)
+    function Ae(ee) {
+      (0, qe.l)("leavecover", ee)
     }
-    const NO = new Set;
+    const ne = new Set;
 
-    function lO() {
-      NO.clear()
+    function Ue() {
+      ne.clear()
     }
 
-    function dO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fO;
-      const TO = OO.ownerDocument,
-        SO = TO.defaultView;
-      if (null === SO) return () => {};
-      const HO = (OO, DO, SO, HO) => {
-          if (null === OO) return;
-          const IO = TO.getElementById("root"),
-            uO = `${HO}.${eO(OO,IO)}`,
-            kO = yO(OO, DO, IO, SO, HO);
-          null === kO || NO.has(uO) || (NO.add(uO), MO(kO))
+    function we(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ae;
+      const Me = ee.ownerDocument,
+        qe = Me.defaultView;
+      if (null === qe) return () => {};
+      const ye = (ee, Pe, qe, ye) => {
+          if (null === ee) return;
+          const Ye = Me.getElementById("root"),
+            te = `${ye}.${ke(ee,Ye)}`,
+            le = De(ee, Pe, Ye, qe, ye);
+          null === le || ne.has(te) || (ne.add(te), Ne(le))
         },
-        IO = MO => {
-          const SO = OO.isConnected ? iO(OO) : null;
-          null !== SO && HO(TO.elementFromPoint(SO.x, SO.y), OO, MO, DO)
+        Ye = Ne => {
+          const qe = ee.isConnected ? Je(ee) : null;
+          null !== qe && ye(Me.elementFromPoint(qe.x, qe.y), ee, Ne, Pe)
         };
-      let uO = null;
-      const kO = OO => {
-          uO = {
-            x: OO.clientX,
-            y: OO.clientY
+      let te = null;
+      const le = ee => {
+          te = {
+            x: ee.clientX,
+            y: ee.clientY
           }
         },
-        aO = "inventory" === DO || "chest" === DO,
-        QO = (OO, DO, MO) => {
-          const TO = iO(DO),
-            SO = null !== TO && WO(OO, TO.x, TO.y, 0),
-            IO = uO,
-            kO = null !== IO && WO(DO, IO.x, IO.y, KO);
-          YO(OO, DO) && (SO || kO) && HO(OO, DO, "blurIframe", MO)
+        se = "inventory" === Pe || "chest" === Pe,
+        Qe = (ee, Pe, Ne) => {
+          const Me = Je(Pe),
+            qe = null !== Me && pe(ee, Me.x, Me.y, 0),
+            Ye = te,
+            le = null !== Ye && pe(Pe, Ye.x, Ye.y, Se);
+          ve(ee, Pe) && (qe || le) && ye(ee, Pe, "blurIframe", Ne)
         };
-      let LO = null;
-      const gO = () => {
-          LO = setTimeout((() => {
-            LO = null;
-            const MO = TO.activeElement;
-            if ("IFRAME" !== (null === MO || void 0 === MO ? void 0 : MO.tagName) || !OO.isConnected) return;
-            QO(MO, OO, DO);
-            const SO = aO ? TO.querySelector(sO) : null;
-            null !== SO && QO(MO, SO, "hotbar")
+      let xe = null;
+      const Re = () => {
+          xe = setTimeout((() => {
+            xe = null;
+            const Ne = Me.activeElement;
+            if ("IFRAME" !== (null === Ne || void 0 === Ne ? void 0 : Ne.tagName) || !ee.isConnected) return;
+            Qe(Ne, ee, Pe);
+            const qe = se ? Me.querySelector(je) : null;
+            null !== qe && Qe(Ne, qe, "hotbar")
           }), 0)
         },
-        zO = SO.requestAnimationFrame((() => {
-          IO("open")
+        Le = qe.requestAnimationFrame((() => {
+          Ye("open")
         })),
-        EO = setTimeout((() => {
-          IO("recheck")
-        }), ZO),
-        PO = aO ? OO => {
-          kO(OO);
-          const DO = TO.querySelector(sO);
-          null !== DO && WO(DO, OO.clientX, OO.clientY, 0) && HO(TO.elementFromPoint(OO.clientX, OO.clientY), DO, "pointerup" === OO.type ? "pointerup" : "pointerdown", "hotbar")
-        } : kO;
-      return SO.addEventListener("pointermove", kO, {
+        me = setTimeout((() => {
+          Ye("recheck")
+        }), Fe),
+        he = se ? ee => {
+          le(ee);
+          const Pe = Me.querySelector(je);
+          null !== Pe && pe(Pe, ee.clientX, ee.clientY, 0) && ye(Me.elementFromPoint(ee.clientX, ee.clientY), Pe, "pointerup" === ee.type ? "pointerup" : "pointerdown", "hotbar")
+        } : le;
+      return qe.addEventListener("pointermove", le, {
         capture: !0,
         passive: !0
-      }), SO.addEventListener("pointerdown", PO, {
+      }), qe.addEventListener("pointerdown", he, {
         capture: !0,
         passive: !0
-      }), SO.addEventListener("pointerup", PO, {
+      }), qe.addEventListener("pointerup", he, {
         capture: !0,
         passive: !0
-      }), SO.addEventListener("blur", gO), () => {
-        SO.cancelAnimationFrame(zO), clearTimeout(EO), null !== LO && clearTimeout(LO), SO.removeEventListener("pointermove", kO, {
+      }), qe.addEventListener("blur", Re), () => {
+        qe.cancelAnimationFrame(Le), clearTimeout(me), null !== xe && clearTimeout(xe), qe.removeEventListener("pointermove", le, {
           capture: !0
-        }), SO.removeEventListener("pointerdown", PO, {
+        }), qe.removeEventListener("pointerdown", he, {
           capture: !0
-        }), SO.removeEventListener("pointerup", PO, {
+        }), qe.removeEventListener("pointerup", he, {
           capture: !0
-        }), SO.removeEventListener("blur", gO)
+        }), qe.removeEventListener("blur", Re)
       }
     }
 
-    function qO() {
-      (0, TO.g)(((OO, DO) => dO(OO, DO)))
+    function Ee() {
+      (0, Me.f)(((ee, Pe) => we(ee, Pe)))
     }
   },
-  7575: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => HO,
-      g: () => SO
+  7682: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ye,
+      f: () => qe
     });
-    let TO = null;
+    let Me = null;
 
-    function SO(OO) {
-      TO = OO
+    function qe(ee) {
+      Me = ee
     }
 
-    function HO() {
-      return TO
+    function ye() {
+      return Me
     }
   },
-  7578: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => wO,
-      h: () => LO,
-      l: () => SO,
-      n: () => gO,
-      q: () => xO
+  7684: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => de,
+      e: () => xe,
+      g: () => qe,
+      h: () => Re,
+      l: () => ye,
+      o: () => ue
     });
-    var TO = MO(7580);
-    const SO = "preroll",
-      HO = "PrerollWaiting",
-      IO = 1e4,
-      uO = /click the play icon/i,
-      kO = 200;
-    let aO = 0,
-      QO = null;
+    var Me = Ne(7688);
+    const qe = "preroll",
+      ye = "data-preroll-waiting",
+      Ye = 1e4,
+      te = /click the play icon/i,
+      le = 200;
+    let se = 0,
+      Qe = null;
 
-    function LO() {
+    function xe() {
       return {
-        waiting: aO > 0,
-        newest: QO
+        waiting: se > 0,
+        newest: Qe
       }
     }
 
-    function gO() {
-      const OO = document.getElementById(SO);
-      return null === OO ? null : zO(OO).filter(EO).map((OO => ({
-        width: OO.clientWidth,
-        height: OO.clientHeight,
-        state: OO.ended ? "ended" : PO(OO) ? "playing" : "paused",
-        playedS: OO.currentTime
+    function Re() {
+      const ee = document.getElementById(qe);
+      return null === ee ? null : Le(ee).filter(me).map((ee => ({
+        width: ee.clientWidth,
+        height: ee.clientHeight,
+        state: ee.ended ? "ended" : he(ee) ? "playing" : "paused",
+        playedS: ee.currentTime
       })))
     }
 
-    function zO(OO) {
-      const DO = [...OO.querySelectorAll("video")];
-      for (const MO of OO.querySelectorAll("iframe")) {
-        let OO = null;
+    function Le(ee) {
+      const Pe = [...ee.querySelectorAll("video")];
+      for (const Ne of ee.querySelectorAll("iframe")) {
+        let ee = null;
         try {
-          OO = MO.contentDocument
+          ee = Ne.contentDocument
         } catch {}
-        null !== OO && DO.push(...zO(OO))
+        null !== ee && Pe.push(...Le(ee))
       }
-      return DO
+      return Pe
     }
 
-    function EO(OO) {
-      return OO.clientWidth > 1 && OO.clientHeight > 1
+    function me(ee) {
+      return ee.clientWidth > 1 && ee.clientHeight > 1
     }
 
-    function PO(OO) {
-      return !OO.paused && OO.currentTime > 0
+    function he(ee) {
+      return !ee.paused && ee.currentTime > 0
     }
-    const xO = 6e4,
-      XO = 1e3,
-      pO = 5e3;
+    const ue = 6e4,
+      He = 1e3,
+      Xe = 5e3;
 
-    function wO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IO,
-        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xO;
-      const LO = document.getElementById(SO);
-      if (null === LO) return OO(!0), () => {};
-      const gO = {
+    function de(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ye,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ue;
+      const xe = document.getElementById(qe);
+      if (null === xe) return ee(!0), () => {};
+      const Re = {
         opened: null,
         shown: null
       };
-      QO = gO;
-      let wO = !1;
-      const CO = OO => {
-        wO || (wO = !0, gO.opened = {
-          why: OO,
+      Qe = Re;
+      let de = !1;
+      const Ve = ee => {
+        de || (de = !0, Re.opened = {
+          why: ee,
           at: performance.now()
-        }, clearTimeout(rO), aO--, 0 === aO && LO.classList.remove(HO))
+        }, clearTimeout(oe), se--, 0 === se && xe.removeAttribute(ye))
       };
-      let ZO = !1;
-      const KO = DO => {
-          if (ZO) return;
-          ZO = !0, clearInterval(WO), clearTimeout(cO), YO.disconnect(), AO.clear();
-          for (const OO of lO) OO.removeEventListener("resize", NO);
-          window.removeEventListener("orientationchange", NO), eO.abort();
-          const MO = wO;
-          CO(DO), "ended" !== DO && (MO && (gO.shown = {
-            why: DO,
+      let Fe = !1;
+      const Se = Pe => {
+          if (Fe) return;
+          Fe = !0, clearInterval(pe), clearTimeout(ge), ve.disconnect(), Ke.clear();
+          for (const ee of Ue) ee.removeEventListener("resize", ne);
+          window.removeEventListener("orientationchange", ne), ke.abort();
+          const Ne = de;
+          Ve(Pe), "ended" !== Pe && (Ne && (Re.shown = {
+            why: Pe,
             at: performance.now()
-          }), OO(!0))
+          }), ee(!0))
         },
-        UO = new WeakSet,
-        sO = new WeakSet,
-        AO = new Set,
-        RO = OO => {
-          YO.observe(OO, {
+        Ze = new WeakSet,
+        je = new WeakSet,
+        Ke = new Set,
+        ze = ee => {
+          ve.observe(ee, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -359,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        jO = new WeakSet,
-        eO = new AbortController,
-        yO = OO => {
-          if (ZO) return;
-          jO.has(OO) || (jO.add(OO), OO.addEventListener("load", (() => {
-            yO(OO)
+        We = new WeakSet,
+        ke = new AbortController,
+        De = ee => {
+          if (Fe) return;
+          We.has(ee) || (We.add(ee), ee.addEventListener("load", (() => {
+            De(ee)
           }), {
-            signal: eO.signal
+            signal: ke.signal
           }));
-          let DO = null;
+          let Pe = null;
           try {
-            DO = OO.contentDocument
+            Pe = ee.contentDocument
           } catch {}
-          if (null !== DO && !AO.has(DO)) {
-            AO.add(DO), RO(DO);
-            for (const OO of DO.querySelectorAll("iframe")) yO(OO)
+          if (null !== Pe && !Ke.has(Pe)) {
+            Ke.add(Pe), ze(Pe);
+            for (const ee of Pe.querySelectorAll("iframe")) De(ee)
           }
         },
-        iO = OO => {
-          let DO = !1;
-          for (const SO of OO) {
-            var MO;
-            "characterData" === SO.type && uO.test(null !== (MO = SO.target.textContent) && void 0 !== MO ? MO : "") && (DO = !0), "attributes" === SO.type && (null === SO.oldValue || SO.target.hasAttribute("autoplay") || UO.add(SO.target));
-            for (const OO of SO.addedNodes) {
-              var TO;
-              if (uO.test(null !== (TO = OO.textContent) && void 0 !== TO ? TO : "") && (DO = !0), "IFRAME" === OO.nodeName) yO(OO);
-              else if (OO.nodeType === Node.ELEMENT_NODE)
-                for (const DO of OO.querySelectorAll("iframe")) yO(DO)
+        Je = ee => {
+          let Pe = !1;
+          for (const qe of ee) {
+            var Ne;
+            "characterData" === qe.type && te.test(null !== (Ne = qe.target.textContent) && void 0 !== Ne ? Ne : "") && (Pe = !0), "attributes" === qe.type && (null === qe.oldValue || qe.target.hasAttribute("autoplay") || Ze.add(qe.target));
+            for (const ee of qe.addedNodes) {
+              var Me;
+              if (te.test(null !== (Me = ee.textContent) && void 0 !== Me ? Me : "") && (Pe = !0), "IFRAME" === ee.nodeName) De(ee);
+              else if (ee.nodeType === Node.ELEMENT_NODE)
+                for (const Pe of ee.querySelectorAll("iframe")) De(Pe)
             }
           }
-          DO && KO("clickToPlay")
+          Pe && Se("clickToPlay")
         },
-        YO = new MutationObserver(iO);
-      RO(LO);
-      for (const TO of LO.querySelectorAll("iframe")) yO(TO);
-      aO++, LO.classList.add(HO);
-      const WO = setInterval((() => {
-        if (iO(YO.takeRecords()), !ZO) {
-          for (const OO of LO.querySelectorAll("iframe")) yO(OO);
-          if ((0, TO.e)(LO)) KO("frame");
+        ve = new MutationObserver(Je);
+      ze(xe);
+      for (const Me of xe.querySelectorAll("iframe")) De(Me);
+      se++, xe.setAttribute(ye, "");
+      const pe = setInterval((() => {
+        if (Je(ve.takeRecords()), !Fe) {
+          for (const ee of xe.querySelectorAll("iframe")) De(ee);
+          if ((0, Me.e)(xe)) Se("frame");
           else
-            for (const OO of zO(LO))
-              if (OO.autoplay ? sO.add(OO) : sO.has(OO) && UO.add(OO), EO(OO) && (PO(OO) || UO.has(OO) && !OO.autoplay)) return void KO("video")
+            for (const ee of Le(xe))
+              if (ee.autoplay ? je.add(ee) : je.has(ee) && Ze.add(ee), me(ee) && (he(ee) || Ze.has(ee) && !ee.autoplay)) return void Se("video")
         }
-      }), kO);
-      let fO = -1 / 0;
-      const NO = () => {
-          fO = Date.now()
+      }), le);
+      let Ae = -1 / 0;
+      const ne = () => {
+          Ae = Date.now()
         },
-        lO = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const TO of lO) TO.addEventListener("resize", NO);
-      window.addEventListener("orientationchange", NO);
-      const dO = Date.now(),
-        qO = dO + DO + pO,
-        hO = () => {
-          const DO = fO + XO - Date.now();
-          DO > 0 && Date.now() < qO ? rO = setTimeout(hO, Math.min(DO, qO - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-dO)/1e3}s, letting it take clicks`), CO("bound"), OO(!1))
+        Ue = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const Me of Ue) Me.addEventListener("resize", ne);
+      window.addEventListener("orientationchange", ne);
+      const we = Date.now(),
+        Ee = we + Pe + Xe,
+        Te = () => {
+          const Pe = Ae + He - Date.now();
+          Pe > 0 && Date.now() < Ee ? oe = setTimeout(Te, Math.min(Pe, Ee - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-we)/1e3}s, letting it take clicks`), Ve("bound"), ee(!1))
         };
-      let rO = setTimeout(hO, DO);
-      const cO = setTimeout((() => {
-        KO("ended")
-      }), Math.max(DO, MO));
+      let oe = setTimeout(Te, Pe);
+      const ge = setTimeout((() => {
+        Se("ended")
+      }), Math.max(Pe, Ne));
       return () => {
-        KO("ended")
+        Se("ended")
       }
     }
   },
-  7580: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      i: () => HO,
-      j: () => TO
+  7688: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      i: () => ye,
+      l: () => Me
     });
-    const TO = .05,
-      SO = .25;
+    const Me = .05,
+      qe = .25;
 
-    function HO(OO, DO) {
-      const MO = Number.parseFloat(DO.getComputedStyle(OO).opacity);
-      return Number.isNaN(MO) ? 1 : MO
+    function ye(ee, Pe) {
+      const Ne = Number.parseFloat(Pe.getComputedStyle(ee).opacity);
+      return Number.isNaN(Ne) ? 1 : Ne
     }
 
-    function IO(OO, DO, MO) {
-      let TO = 1,
-        SO = OO;
-      for (; null !== SO;) TO *= HO(SO, MO), SO = SO === DO ? null : SO.parentElement;
-      return TO
+    function Ye(ee, Pe, Ne) {
+      let Me = 1,
+        qe = ee;
+      for (; null !== qe;) Me *= ye(qe, Ne), qe = qe === Pe ? null : qe.parentElement;
+      return Me
     }
 
-    function uO(OO) {
-      const DO = OO.ownerDocument.defaultView;
-      if (null === DO) return !1;
-      const MO = DO.innerWidth * DO.innerHeight * SO;
-      for (const SO of OO.querySelectorAll("iframe")) {
-        var HO;
-        if (!(SO.clientWidth * SO.clientHeight < MO || !1 === (null === (HO = SO.checkVisibility) || void 0 === HO ? void 0 : HO.call(SO, {
+    function te(ee) {
+      const Pe = ee.ownerDocument.defaultView;
+      if (null === Pe) return !1;
+      const Ne = Pe.innerWidth * Pe.innerHeight * qe;
+      for (const qe of ee.querySelectorAll("iframe")) {
+        var ye;
+        if (!(qe.clientWidth * qe.clientHeight < Ne || !1 === (null === (ye = qe.checkVisibility) || void 0 === ye ? void 0 : ye.call(qe, {
             visibilityProperty: !0
-          }))) && IO(SO, OO, DO) >= TO) return !0
+          }))) && Ye(qe, ee, Pe) >= Me) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

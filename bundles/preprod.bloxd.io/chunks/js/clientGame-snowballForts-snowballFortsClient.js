@@ -1,98 +1,98 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  38945: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  38885: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var TO = MO(6977),
-      SO = MO(6963);
+    var Me = Ne(7038),
+      qe = Ne(7020);
 
-    function HO(OO) {
+    function ye(ee) {
       let {
-        children: DO,
-        showing: MO,
-        globallyUniqueKey: HO,
-        alwaysMountChildren: IO = !1,
-        doGameplayStartStopOnShow: uO = !0,
-        keepsMovement: kO = !1
-      } = OO;
-      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
+        children: Pe,
+        showing: Ne,
+        globallyUniqueKey: ye,
+        alwaysMountChildren: Ye = !1,
+        doGameplayStartStopOnShow: te = !0,
+        keepsMovement: le = !1
+      } = ee;
+      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
     }
   },
-  39160: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO
+  39101: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
     });
-    var TO = MO(63);
+    var Me = Ne(64);
 
-    function SO(OO, DO) {
-      (0, TO.useLayoutEffect)((() => {
-        if (!DO) return;
-        const MO = document.documentElement.classList;
-        return MO.add(OO), () => {
-          MO.remove(OO)
+    function qe(ee, Pe) {
+      (0, Me.useLayoutEffect)((() => {
+        if (!Pe) return;
+        const Ne = document.documentElement.classList;
+        return Ne.add(ee), () => {
+          Ne.remove(ee)
         }
-      }), [OO, DO])
+      }), [ee, Pe])
     }
   },
-  66825: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      var TO;
+  66257: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      var Me;
       const {
-        width: SO,
-        height: HO
-      } = MO, IO = null !== (TO = OO.text) && void 0 !== TO ? TO : OO, uO = (IO.x / 100 - .5) * SO, kO = (IO.y / 100 - .5) * HO, aO = SO / 2 - DO.x;
-      if (null !== OO.text && Math.abs(uO) <= aO && kO >= DO.top - HO / 2 && kO <= HO / 2 - DO.bottom) return {
-        x: IO.x,
-        y: IO.y
+        width: qe,
+        height: ye
+      } = Ne, Ye = null !== (Me = ee.text) && void 0 !== Me ? Me : ee, te = (Ye.x / 100 - .5) * qe, le = (Ye.y / 100 - .5) * ye, se = qe / 2 - Pe.x;
+      if (null !== ee.text && Math.abs(te) <= se && le >= Pe.top - ye / 2 && le <= ye / 2 - Pe.bottom) return {
+        x: Ye.x,
+        y: Ye.y
       };
-      const QO = Math.min(0 === uO ? 1 / 0 : aO / Math.abs(uO), kO > 0 ? (HO / 2 - DO.bottom) / kO : kO < 0 ? (DO.top - HO / 2) / kO : 1 / 0);
-      return !Number.isFinite(QO) || QO < 0 ? {
+      const Qe = Math.min(0 === te ? 1 / 0 : se / Math.abs(te), le > 0 ? (ye / 2 - Pe.bottom) / le : le < 0 ? (Pe.top - ye / 2) / le : 1 / 0);
+      return !Number.isFinite(Qe) || Qe < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + uO * QO / SO * 100,
-        y: 50 + kO * QO / HO * 100
+        x: 50 + te * Qe / qe * 100,
+        y: 50 + le * Qe / ye * 100
       }
     }
-    MO.d(DO, {
-      b: () => TO
+    Ne.d(Pe, {
+      b: () => Me
     })
   },
-  67172: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => oD
+  66594: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => IP
     });
-    let TO = function(OO) {
-      return OO[OO.Info = 0] = "Info", OO[OO.Own = 1] = "Own", OO[OO.Present = 2] = "Present", OO[OO.Urgent = 3] = "Urgent", OO
+    let Me = function(ee) {
+      return ee[ee.Info = 0] = "Info", ee[ee.Own = 1] = "Own", ee[ee.Present = 2] = "Present", ee[ee.Urgent = 3] = "Urgent", ee
     }({});
-    const SO = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      HO = 2.5,
-      IO = 1500,
-      uO = {
+    const qe = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      ye = 2.5,
+      Ye = 1500,
+      te = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var kO = MO(63),
-      aO = MO(4260),
-      QO = MO(66928),
-      LO = MO(66937),
-      gO = MO(1348),
-      zO = MO.n(gO),
-      EO = MO(42057),
-      PO = MO(1489),
-      xO = MO(42099),
-      XO = MO(1926),
-      pO = MO(39160),
-      wO = MO(42081),
-      CO = MO(18),
-      ZO = MO(27),
-      KO = MO(66515);
-    const UO = 180,
-      sO = {
+    var le = Ne(64),
+      se = Ne(4286),
+      Qe = Ne(66346),
+      xe = Ne(66349),
+      Re = Ne(1373),
+      Le = Ne.n(Re),
+      me = Ne(41984),
+      he = Ne(1535),
+      ue = Ne(42034),
+      He = Ne(1966),
+      Xe = Ne(39101),
+      de = Ne(42015),
+      Ve = Ne(29),
+      Fe = Ne(37),
+      Se = Ne(65923);
+    const Ze = 180,
+      je = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -100,80 +100,80 @@ export const modules = {
         waiting: []
       };
 
-    function AO(OO, DO, MO) {
-      const [, , ...TO] = OO;
-      return [DO, MO, ...TO]
+    function Ke(ee, Pe, Ne) {
+      const [, , ...Me] = ee;
+      return [Pe, Ne, ...Me]
     }
 
-    function RO(OO, DO, MO) {
-      const TO = JSON.stringify(DO.wire[1]),
-        SO = OO.waiting.filter((OO => JSON.stringify(OO.wire[1]) !== TO)),
-        HO = DO.wire[5],
-        IO = SO.findIndex((OO => OO.wire[5] < HO)),
-        uO = -1 === IO ? [...SO, DO] : [...SO.slice(0, IO), DO, ...SO.slice(IO)];
-      if (uO.length > 4) {
-        const OO = uO[uO.length - 1].wire[5];
-        uO.splice(uO.findIndex((DO => DO.wire[5] === OO)), 1)
+    function ze(ee, Pe, Ne) {
+      const Me = JSON.stringify(Pe.wire[1]),
+        qe = ee.waiting.filter((ee => JSON.stringify(ee.wire[1]) !== Me)),
+        ye = Pe.wire[5],
+        Ye = qe.findIndex((ee => ee.wire[5] < ye)),
+        te = -1 === Ye ? [...qe, Pe] : [...qe.slice(0, Ye), Pe, ...qe.slice(Ye)];
+      if (te.length > 4) {
+        const ee = te[te.length - 1].wire[5];
+        te.splice(te.findIndex((Pe => Pe.wire[5] === ee)), 1)
       }
       const {
-        plate: kO
-      } = OO, aO = null !== kO && kO.until > MO ? {
-        ...kO,
-        until: Math.max(MO, Math.min(kO.until, OO.plateShownAt + 1800))
-      } : kO;
+        plate: le
+      } = ee, se = null !== le && le.until > Ne ? {
+        ...le,
+        until: Math.max(Ne, Math.min(le.until, ee.plateShownAt + 1800))
+      } : le;
       return {
-        ...OO,
-        plate: aO,
-        waiting: uO
+        ...ee,
+        plate: se,
+        waiting: te
       }
     }
 
-    function jO(OO, DO) {
-      let MO = OO;
-      if (MO.big && DO >= MO.big.until + UO && (MO = {
-          ...MO,
+    function We(ee, Pe) {
+      let Ne = ee;
+      if (Ne.big && Pe >= Ne.big.until + Ze && (Ne = {
+          ...Ne,
           big: null
-        }), MO.plate && DO < MO.plate.until + UO) return MO;
-      const TO = MO.waiting.filter((OO => DO - OO.at < 8e3));
-      if (0 === TO.length) return null === MO.plate && 0 === MO.waiting.length ? MO : {
-        ...MO,
+        }), Ne.plate && Pe < Ne.plate.until + Ze) return Ne;
+      const Me = Ne.waiting.filter((ee => Pe - ee.at < 8e3));
+      if (0 === Me.length) return null === Ne.plate && 0 === Ne.waiting.length ? Ne : {
+        ...Ne,
         plate: null,
         waiting: []
       };
-      const [SO, ...HO] = TO, IO = HO.length > 0 ? Math.min(SO.wire[3], 1800) : SO.wire[3];
+      const [qe, ...ye] = Me, Ye = ye.length > 0 ? Math.min(qe.wire[3], 1800) : qe.wire[3];
       return {
-        ...MO,
+        ...Ne,
         plate: {
-          ...SO,
-          until: DO + IO
+          ...qe,
+          until: Pe + Ye
         },
-        plateShownAt: DO,
-        waiting: HO
+        plateShownAt: Pe,
+        waiting: ye
       }
     }
-    const eO = "fortsRoundChanged",
-      yO = "fortsSelfChanged",
-      iO = "fortsToastChanged",
-      YO = "fortsMarkersChanged",
-      WO = "fortsRoundEndChanged",
-      fO = "fortsFrozenByChanged",
-      NO = "fortsItemChanged",
-      lO = "fortsBoardChanged",
-      dO = "fortsIntroChanged",
-      qO = ["", !1, 0, 0, [], null],
-      hO = "snowballFortsHintsSeen";
+    const ke = "fortsRoundChanged",
+      De = "fortsSelfChanged",
+      Je = "fortsToastChanged",
+      ve = "fortsMarkersChanged",
+      pe = "fortsRoundEndChanged",
+      Ae = "fortsFrozenByChanged",
+      ne = "fortsItemChanged",
+      Ue = "fortsBoardChanged",
+      we = "fortsIntroChanged",
+      Ee = ["", !1, 0, 0, [], null],
+      Te = "snowballFortsHintsSeen";
 
-    function rO() {
-      var OO;
-      return null !== (OO = ZO.g.getItem(hO)) && void 0 !== OO ? OO : []
+    function oe() {
+      var ee;
+      return null !== (ee = Fe.k.getItem(Te)) && void 0 !== ee ? ee : []
     }
 
-    function cO(OO) {
-      var DO;
-      const MO = OO[1][0];
-      return null !== (DO = SO.find((OO => OO === MO))) && void 0 !== DO ? DO : null
+    function ge(ee) {
+      var Pe;
+      const Ne = ee[1][0];
+      return null !== (Pe = qe.find((ee => ee === Ne))) && void 0 !== Pe ? Pe : null
     }
-    class JO {
+    class Ge {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -184,7 +184,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = sO, this.intro = {
+        }, this.toasts = je, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -200,154 +200,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: qO,
+          wire: Ee,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(OO) {
-        const DO = "round" === OO[0] && "starting" !== OO[5] ? (0, KO.e)(OO[4], this.round.endsAt) : 0;
+      receiveRound(ee) {
+        const Pe = "round" === ee[0] && "starting" !== ee[5] ? (0, Se.b)(ee[4], this.round.endsAt) : 0;
         this.round = {
-          wire: OO,
-          endsAt: DO,
-          move: this.lineMove(OO)
-        }, "round" === OO[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === OO[0] && this.receiveBoard(qO), CO.k.kL(eO, this.round, !0)
+          wire: ee,
+          endsAt: Pe,
+          move: this.lineMove(ee)
+        }, "round" === ee[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === ee[0] && this.receiveBoard(Ee), Ve.l.Dx(ke, this.round, !0)
       }
-      lineMove(OO) {
-        const DO = this.round.wire;
-        if ("round" !== OO[0] || "starting" === OO[5]) return null;
-        if ("round" !== DO[0] || "starting" === DO[5] || DO[2] === OO[2]) return this.round.move;
-        const MO = OO[2] - DO[2],
-          TO = MO > 0 ? "Ice" : "Snow",
-          SO = Math.abs(MO),
-          HO = performance.now(),
-          IO = this.round.move,
-          uO = (null === IO || void 0 === IO ? void 0 : IO.gainer) === TO && HO - this.moveAt < 100;
-        return this.moveAt = HO, {
-          gainer: TO,
-          rows: uO ? IO.rows + SO : SO,
+      lineMove(ee) {
+        const Pe = this.round.wire;
+        if ("round" !== ee[0] || "starting" === ee[5]) return null;
+        if ("round" !== Pe[0] || "starting" === Pe[5] || Pe[2] === ee[2]) return this.round.move;
+        const Ne = ee[2] - Pe[2],
+          Me = Ne > 0 ? "Ice" : "Snow",
+          qe = Math.abs(Ne),
+          ye = performance.now(),
+          Ye = this.round.move,
+          te = (null === Ye || void 0 === Ye ? void 0 : Ye.gainer) === Me && ye - this.moveAt < 100;
+        return this.moveAt = ye, {
+          gainer: Me,
+          rows: te ? Ye.rows + qe : qe,
           key: ++this.moveKey
         }
       }
-      receiveSelf(OO) {
-        let [, , DO, MO, TO] = OO;
-        const SO = performance.now(),
-          HO = this.self.frozenEndsAt > SO;
+      receiveSelf(ee) {
+        let [, , Pe, Ne, Me] = ee;
+        const qe = performance.now(),
+          ye = this.self.frozenEndsAt > qe;
         this.self = {
-          frozenEndsAt: DO > 0 ? SO + DO : 0,
-          frozenMs: DO > 0 ? HO ? this.self.frozenMs : DO : 1,
-          thawing: MO,
-          protectedEndsAt: TO > 0 ? SO + TO : 0
-        }, CO.k.kL(yO, this.self, !0)
+          frozenEndsAt: Pe > 0 ? qe + Pe : 0,
+          frozenMs: Pe > 0 ? ye ? this.self.frozenMs : Pe : 1,
+          thawing: Ne,
+          protectedEndsAt: Me > 0 ? qe + Me : 0
+        }, Ve.l.Dx(De, this.self, !0)
       }
-      receiveToast(OO) {
-        const DO = this.unseenOnly(OO);
-        DO && this.setToasts(function(OO, DO, MO, SO) {
-          const HO = {
-            wire: DO,
-            key: MO,
-            at: SO,
-            until: SO + DO[3]
+      receiveToast(ee) {
+        const Pe = this.unseenOnly(ee);
+        Pe && this.setToasts(function(ee, Pe, Ne, qe) {
+          const ye = {
+            wire: Pe,
+            key: Ne,
+            at: qe,
+            until: qe + Pe[3]
           };
-          if ("big" === DO[0]) {
-            if (DO[5] === TO.Urgent || SO - OO.lastBigAt >= 15e3) {
+          if ("big" === Pe[0]) {
+            if (Pe[5] === Me.Urgent || qe - ee.lastBigAt >= 15e3) {
               const {
-                big: DO
-              } = OO;
-              return jO({
-                ...null !== DO && DO.until - SO > DO.wire[3] / 2 && DO.wire[5] !== TO.Urgent ? RO(OO, {
-                  ...DO,
-                  at: SO,
-                  wire: AO(DO.wire, "plate", DO.wire[1])
-                }, SO) : OO,
-                big: HO,
-                lastBigAt: SO
-              }, SO)
+                big: Pe
+              } = ee;
+              return We({
+                ...null !== Pe && Pe.until - qe > Pe.wire[3] / 2 && Pe.wire[5] !== Me.Urgent ? ze(ee, {
+                  ...Pe,
+                  at: qe,
+                  wire: Ke(Pe.wire, "plate", Pe.wire[1])
+                }, qe) : ee,
+                big: ye,
+                lastBigAt: qe
+              }, qe)
             }
-            return jO(RO(OO, {
-              ...HO,
-              wire: AO(DO, "plate", DO[1])
-            }, SO), SO)
+            return We(ze(ee, {
+              ...ye,
+              wire: Ke(Pe, "plate", Pe[1])
+            }, qe), qe)
           }
-          return jO(RO(OO, HO, SO), SO)
-        }(this.toasts, DO, ++this.toastKey, performance.now()))
+          return We(ze(ee, ye, qe), qe)
+        }(this.toasts, Pe, ++this.toastKey, performance.now()))
       }
-      receiveIntro(OO) {
-        let [DO, MO, TO, SO] = OO;
+      receiveIntro(ee) {
+        let [Pe, Ne, Me, qe] = ee;
         this.intro = {
-          map: DO,
-          isNew: MO,
-          modifier: TO,
+          map: Pe,
+          isNew: Ne,
+          modifier: Me,
           key: this.intro.key + 1,
-          until: performance.now() + SO
-        }, CO.k.kL(dO, this.intro, !0)
+          until: performance.now() + qe
+        }, Ve.l.Dx(we, this.intro, !0)
       }
-      receiveMarkers(OO) {
-        this.markers = OO, this.markersAt = performance.now(), CO.k.kL(YO, this.markers, !0)
+      receiveMarkers(ee) {
+        this.markers = ee, this.markersAt = performance.now(), Ve.l.Dx(ve, this.markers, !0)
       }
-      receiveRoundEnd(OO) {
-        const DO = "roundEnd" === OO[0] ? performance.now() + OO[6] : 0;
+      receiveRoundEnd(ee) {
+        const Pe = "roundEnd" === ee[0] ? performance.now() + ee[6] : 0;
         this.roundEnd = {
-          wire: OO,
+          wire: ee,
           key: this.roundEnd.key + 1,
-          closesAt: DO
-        }, CO.k.kL(WO, this.roundEnd, !0)
+          closesAt: Pe
+        }, Ve.l.Dx(pe, this.roundEnd, !0)
       }
-      receiveItem(OO) {
-        let [DO, MO, TO, SO] = OO;
+      receiveItem(ee) {
+        let [Pe, Ne, Me, qe] = ee;
         this.item = {
-          item: DO,
-          charges: MO,
-          endsAt: performance.now() + TO,
-          ms: Math.max(1, SO)
-        }, CO.k.kL(NO, this.item, !0)
+          item: Pe,
+          charges: Ne,
+          endsAt: performance.now() + Me,
+          ms: Math.max(1, qe)
+        }, Ve.l.Dx(ne, this.item, !0)
       }
-      receiveBoard(OO) {
+      receiveBoard(ee) {
         this.board = {
-          wire: OO,
-          startsAt: (0, KO.e)(OO[2], this.board.startsAt)
-        }, CO.k.kL(lO, this.board, !0)
+          wire: ee,
+          startsAt: (0, Se.b)(ee[2], this.board.startsAt)
+        }, Ve.l.Dx(Ue, this.board, !0)
       }
-      receiveFrozenBy(OO) {
-        this.frozenBy = OO, CO.k.kL(fO, this.frozenBy, !0)
+      receiveFrozenBy(ee) {
+        this.frozenBy = ee, Ve.l.Dx(Ae, this.frozenBy, !0)
       }
-      unseenOnly(OO) {
-        const DO = cO(OO);
-        return DO && rO().includes(DO) ? "warmGot" === DO ? AO(OO, OO[0], ["warmReady"]) : null : OO
+      unseenOnly(ee) {
+        const Pe = ge(ee);
+        return Pe && oe().includes(Pe) ? "warmGot" === Pe ? Ke(ee, ee[0], ["warmReady"]) : null : ee
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(OO) {
-        var DO;
+      setToasts(ee) {
+        var Pe;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: MO
-        } = OO;
-        MO && MO.key !== (null === (DO = this.toasts.plate) || void 0 === DO ? void 0 : DO.key) && function(OO) {
-          const DO = cO(OO),
-            MO = rO();
-          DO && !MO.includes(DO) && ZO.g.setItem(hO, [...MO, DO])
-        }(MO.wire), OO !== this.toasts && (this.toasts = OO, CO.k.kL(iO, this.toasts, !0));
-        const TO = function(OO) {
-          const DO = [OO.big, OO.plate].filter((OO => null !== OO)).map((OO => OO.until + UO));
-          return DO.length > 0 ? Math.min(...DO) : null
-        }(OO);
-        null !== TO && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(jO(this.toasts, performance.now()))
-        }), Math.max(0, TO - performance.now())))
+          plate: Ne
+        } = ee;
+        Ne && Ne.key !== (null === (Pe = this.toasts.plate) || void 0 === Pe ? void 0 : Pe.key) && function(ee) {
+          const Pe = ge(ee),
+            Ne = oe();
+          Pe && !Ne.includes(Pe) && Fe.k.setItem(Te, [...Ne, Pe])
+        }(Ne.wire), ee !== this.toasts && (this.toasts = ee, Ve.l.Dx(Je, this.toasts, !0));
+        const Me = function(ee) {
+          const Pe = [ee.big, ee.plate].filter((ee => null !== ee)).map((ee => ee.until + Ze));
+          return Pe.length > 0 ? Math.min(...Pe) : null
+        }(ee);
+        null !== Me && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(We(this.toasts, performance.now()))
+        }), Math.max(0, Me - performance.now())))
       }
     }
-    const BO = {
+    const re = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      mO = {
+      Be = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      FO = {
+      Ce = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -361,7 +361,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      tO = {
+      fe = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -431,7 +431,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      oO = {
+      Ie = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -449,12 +449,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      vO = {
+      ie = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      VO = {
+      Oe = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -462,79 +462,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function bO(OO) {
-      return OO.length > 12 ? `${OO.slice(0,12)}\u2026` : OO
+    function ce(ee) {
+      return ee.length > 12 ? `${ee.slice(0,12)}\u2026` : ee
     }
-    var GO = MO(1386);
+    var ae = Ne(1411);
 
-    function nO(OO) {
+    function be(ee) {
       let {
-        className: DO
-      } = OO;
-      return (0, GO.jsx)("svg", {
-        className: DO,
+        className: Pe
+      } = ee;
+      return (0, ae.jsx)("svg", {
+        className: Pe,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, GO.jsx)("g", {
+        children: (0, ae.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((OO => (0, GO.jsxs)("g", {
-            transform: `rotate(${OO})`,
-            children: [(0, GO.jsx)("line", {
+          children: [0, 60, 120].map((ee => (0, ae.jsxs)("g", {
+            transform: `rotate(${ee})`,
+            children: [(0, ae.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, GO.jsx)("polyline", {
+            }), (0, ae.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, GO.jsx)("polyline", {
+            }), (0, ae.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, OO)))
+          }, ee)))
         })
       })
     }
 
-    function OD(OO) {
+    function eP(ee) {
       let {
-        className: DO
-      } = OO;
-      return (0, GO.jsxs)("svg", {
-        className: DO,
+        className: Pe
+      } = ee;
+      return (0, ae.jsxs)("svg", {
+        className: Pe,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, GO.jsx)("circle", {
+        children: [(0, ae.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, GO.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, GO.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, GO.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, GO.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, GO.jsx)("path", {
+        }), (0, ae.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, GO.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -544,48 +544,48 @@ export const modules = {
       })
     }
 
-    function DD(OO) {
+    function PP(ee) {
       let {
-        className: DO
-      } = OO;
-      return (0, GO.jsxs)("svg", {
-        className: DO,
+        className: Pe
+      } = ee;
+      return (0, ae.jsxs)("svg", {
+        className: Pe,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, GO.jsx)("rect", {
+        children: [(0, ae.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, GO.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, GO.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, GO.jsx)("path", {
+        }), (0, ae.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function MD(OO) {
+    function NP(ee) {
       let {
-        className: DO
-      } = OO;
-      return (0, GO.jsx)("svg", {
-        className: DO,
+        className: Pe
+      } = ee;
+      return (0, ae.jsx)("svg", {
+        className: Pe,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, GO.jsx)("path", {
+        children: (0, ae.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -594,12 +594,12 @@ export const modules = {
         })
       })
     }
-    const TD = {
+    const MP = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      SD = {
+      qP = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -609,141 +609,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      HD = (0, kO.memo)((function(OO) {
+      yP = (0, le.memo)((function(ee) {
         let {
-          store: DO
-        } = OO;
+          store: Pe
+        } = ee;
         const {
-          t: MO
-        } = (0, PO.E)(), TO = (0, XO.g)(WO, DO.roundEnd), SO = Math.max(0, Math.ceil((0, wO.f)(TO.closesAt))), {
-          wire: HO
-        } = TO, IO = "roundEnd" === HO[0];
-        if ((0, pO.d)("FortsStateRoundOver", IO), !IO) return null;
-        const [, uO, kO, aO, QO, LO, , gO, EO, xO] = HO, CO = function(OO, DO) {
-          let [, , MO, TO, SO, , , , , , HO] = DO;
-          if (!MO) return "suddenDeathTime" === HO ? OO("snowballFortsHud:decidedLevel") : "";
-          const IO = OO(BO[MO]),
-            uO = OO(BO["Ice" === MO ? "Snow" : "Ice"]),
-            kO = "Ice" === MO ? TO : SO - TO;
-          switch (HO) {
+          t: Ne
+        } = (0, he.D)(), Me = (0, He.k)(pe, Pe.roundEnd), qe = Math.max(0, Math.ceil((0, de.g)(Me.closesAt))), {
+          wire: ye
+        } = Me, Ye = "roundEnd" === ye[0];
+        if ((0, Xe.c)("FortsStateRoundOver", Ye), !Ye) return null;
+        const [, te, le, se, Qe, xe, , Re, me, ue] = ye, Ve = function(ee, Pe) {
+          let [, , Ne, Me, qe, , , , , , ye] = Pe;
+          if (!Ne) return "suddenDeathTime" === ye ? ee("snowballFortsHud:decidedLevel") : "";
+          const Ye = ee(re[Ne]),
+            te = ee(re["Ice" === Ne ? "Snow" : "Ice"]),
+            le = "Ice" === Ne ? Me : qe - Me;
+          switch (ye) {
             case "fort":
-              return OO("snowballFortsHud:decidedFort", {
-                team: IO,
-                loser: uO
+              return ee("snowballFortsHud:decidedFort", {
+                team: Ye,
+                loser: te
               });
             case "ground":
-              return OO("snowballFortsHud:decidedGround", {
-                team: IO,
-                won: kO,
-                lost: SO - kO
+              return ee("snowballFortsHud:decidedGround", {
+                team: Ye,
+                won: le,
+                lost: qe - le
               });
             case "suddenDeath":
-              return OO("snowballFortsHud:decidedSuddenDeath", {
-                team: IO
+              return ee("snowballFortsHud:decidedSuddenDeath", {
+                team: Ye
               });
             case "suddenDeathTime":
-              return OO("snowballFortsHud:decidedSuddenDeathTime", {
-                team: IO
+              return ee("snowballFortsHud:decidedSuddenDeathTime", {
+                team: Ye
               });
             case "teamLeft":
-              return OO("snowballFortsHud:decidedTeamLeft", {
-                team: IO,
-                loser: uO
+              return ee("snowballFortsHud:decidedTeamLeft", {
+                team: Ye,
+                loser: te
               });
             default:
-              return OO("snowballFortsHud:teamWins", {
-                team: IO
+              return ee("snowballFortsHud:teamWins", {
+                team: Ye
               })
           }
-        }(MO, HO);
-        return (0, GO.jsxs)("div", {
-          className: zO()("FortsRoundEnd", `Result-${uO}`, kO && `Winner-${kO}`),
-          children: [(0, GO.jsx)("div", {
+        }(Ne, ye);
+        return (0, ae.jsxs)("div", {
+          className: Le()("FortsRoundEnd", `Result-${te}`, le && `Winner-${le}`),
+          children: [(0, ae.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, GO.jsx)("div", {
+            children: (0, ae.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, GO.jsx)("span", {
-                children: MO(TD[uO])
+              children: (0, ae.jsx)("span", {
+                children: Ne(MP[te])
               })
             })
-          }), CO && (0, GO.jsx)("div", {
+          }), Ve && (0, ae.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: CO
-          }), (0, GO.jsxs)("div", {
+            children: Ve
+          }), (0, ae.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, GO.jsx)(nO, {
+            children: [(0, ae.jsx)(be, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, GO.jsxs)("div", {
+            }), (0, ae.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, GO.jsx)("i", {
+              children: [(0, ae.jsx)("i", {
                 style: {
-                  width: aO / QO * 100 + "%"
+                  width: se / Qe * 100 + "%"
                 }
-              }), (0, GO.jsx)("b", {
+              }), (0, ae.jsx)("b", {
                 style: {
-                  left: aO / QO * 100 + "%"
+                  left: se / Qe * 100 + "%"
                 }
               })]
-            }), (0, GO.jsx)(OD, {
+            }), (0, ae.jsx)(eP, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, GO.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: MO("snowballFortsHud:youStats", {
-              freezes: EO,
-              thaws: xO
+            children: Ne("snowballFortsHud:youStats", {
+              freezes: me,
+              thaws: ue
             })
-          }), LO.length > 0 && (0, GO.jsx)("div", {
+          }), xe.length > 0 && (0, ae.jsx)("div", {
             className: "FortsAwards",
-            children: LO.map((OO => {
-              let [DO, TO, SO, HO] = OO;
-              return (0, GO.jsxs)("div", {
-                className: zO()("FortsAward", `Team-${HO}`),
-                children: [(0, GO.jsx)("div", {
+            children: xe.map((ee => {
+              let [Pe, Me, qe, ye] = ee;
+              return (0, ae.jsxs)("div", {
+                className: Le()("FortsAward", `Team-${ye}`),
+                children: [(0, ae.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: MO(SD[DO].title)
-                }), (0, GO.jsx)("div", {
-                  className: zO()("FortsAwardName", {
-                    Long: TO.length > 14
+                  children: Ne(qP[Pe].title)
+                }), (0, ae.jsx)("div", {
+                  className: Le()("FortsAwardName", {
+                    Long: Me.length > 14
                   }),
-                  children: TO
-                }), (0, GO.jsx)("div", {
+                  children: Me
+                }), (0, ae.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: MO(SD[DO].count, {
-                    count: SO
+                  children: Ne(qP[Pe].count, {
+                    count: qe
                   })
                 })]
-              }, DO)
+              }, Pe)
             }))
-          }), (0, GO.jsxs)("div", {
+          }), (0, ae.jsxs)("div", {
             className: "FortsNextRound",
-            children: [MO("snowballFortsHud:toLobby", {
-              seconds: SO
-            }), gO && (0, GO.jsx)("b", {
-              children: MO("snowballFortsHud:nextMap", {
-                map: gO
+            children: [Ne("snowballFortsHud:toLobby", {
+              seconds: qe
+            }), Re && (0, ae.jsx)("b", {
+              children: Ne("snowballFortsHud:nextMap", {
+                map: Re
               })
             })]
           })]
-        }, TO.key)
+        }, Me.key)
       }));
-    var ID = MO(13),
-      uD = MO(1856);
-    const kD = {
+    var YP = Ne(23),
+      tP = Ne(1889);
+    const lP = {
       gift: {
-        Icon: DD,
+        Icon: PP,
         fill: "Gold"
       },
       crate: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("rect", {
+            children: [(0, ae.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -751,11 +751,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, GO.jsx)("rect", {
+            }), (0, ae.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -764,7 +764,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, GO.jsx)("rect", {
+            }), (0, ae.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -776,34 +776,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -815,27 +815,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -847,25 +847,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsxs)("g", {
+            children: [(0, ae.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, GO.jsx)("path", {
+              children: [(0, ae.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, GO.jsx)("path", {
+              }), (0, ae.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, GO.jsx)("ellipse", {
+            }), (0, ae.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -873,19 +873,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -896,45 +896,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, GO.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -947,21 +947,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -970,27 +970,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: nO,
+        Icon: be,
         fill: "Ice"
       },
       snowman: {
-        Icon: OD,
+        Icon: eP,
         fill: "Ice"
       },
       star: {
-        Icon: MD,
+        Icon: NP,
         fill: "Pine"
       },
       wall: {
-        Icon: function(OO) {
+        Icon: function(ee) {
           let {
-            className: DO
-          } = OO;
-          return (0, GO.jsxs)("svg", {
-            className: DO,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, GO.jsx)("rect", {
+            children: [(0, ae.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -998,7 +998,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, GO.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -1009,709 +1009,709 @@ export const modules = {
       }
     };
 
-    function aD(OO) {
+    function sP(ee) {
       let {
-        icon: DO,
-        className: MO
-      } = OO;
-      if (!DO || !(DO in kD)) return null;
+        icon: Pe,
+        className: Ne
+      } = ee;
+      if (!Pe || !(Pe in lP)) return null;
       const {
-        Icon: TO,
-        fill: SO
-      } = kD[DO];
-      return (0, GO.jsx)("div", {
-        className: `FortsBadge Fill-${SO}${MO?` ${MO}`:""}`,
-        children: (0, GO.jsx)(TO, {})
+        Icon: Me,
+        fill: qe
+      } = lP[Pe];
+      return (0, ae.jsx)("div", {
+        className: `FortsBadge Fill-${qe}${Ne?` ${Ne}`:""}`,
+        children: (0, ae.jsx)(Me, {})
       })
     }
-    const QD = "snowballFortsIntroShown";
+    const QP = "snowballFortsIntroShown";
 
-    function LD(OO) {
-      var DO;
-      const MO = (0, XO.g)(dO, OO.intro),
-        [TO, SO] = (0, kO.useState)(null);
-      (0, kO.useEffect)((() => {
-        var OO;
-        const DO = performance.now();
-        if (MO.until <= DO) return;
-        const TO = null !== (OO = ZO.g.getItem(QD)) && void 0 !== OO ? OO : 0;
-        ZO.g.setItem(QD, TO + 1);
-        const HO = TO < 3;
-        SO({
-          view: MO,
-          card: HO,
-          until: HO ? DO + 11e3 : MO.until,
-          closableAt: DO + 1e3
+    function xP(ee) {
+      var Pe;
+      const Ne = (0, He.k)(we, ee.intro),
+        [Me, qe] = (0, le.useState)(null);
+      (0, le.useEffect)((() => {
+        var ee;
+        const Pe = performance.now();
+        if (Ne.until <= Pe) return;
+        const Me = null !== (ee = Fe.k.getItem(QP)) && void 0 !== ee ? ee : 0;
+        Fe.k.setItem(QP, Me + 1);
+        const ye = Me < 3;
+        qe({
+          view: Ne,
+          card: ye,
+          until: ye ? Pe + 11e3 : Ne.until,
+          closableAt: Pe + 1e3
         })
-      }), [MO]);
+      }), [Ne]);
       return {
-        shown: function(OO) {
-          const [, DO] = (0, kO.useState)(0);
-          return (0, kO.useEffect)((() => {
-            const MO = OO - performance.now();
-            if (MO <= 0) return;
-            const TO = window.setTimeout((() => {
-              DO((OO => OO + 1))
-            }), MO);
+        shown: function(ee) {
+          const [, Pe] = (0, le.useState)(0);
+          return (0, le.useEffect)((() => {
+            const Ne = ee - performance.now();
+            if (Ne <= 0) return;
+            const Me = window.setTimeout((() => {
+              Pe((ee => ee + 1))
+            }), Ne);
             return () => {
-              window.clearTimeout(TO)
+              window.clearTimeout(Me)
             }
-          }), [OO]), OO > performance.now()
-        }(null !== (DO = null === TO || void 0 === TO ? void 0 : TO.until) && void 0 !== DO ? DO : 0) ? TO : null,
-        close: (0, kO.useCallback)((() => {
-          SO(null)
+          }), [ee]), ee > performance.now()
+        }(null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.until) && void 0 !== Pe ? Pe : 0) ? Me : null,
+        close: (0, le.useCallback)((() => {
+          qe(null)
         }), [])
       }
     }
 
-    function gD(OO) {
+    function RP(ee) {
       let {
-        view: DO
-      } = OO;
+        view: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, PO.E)();
-      return (0, GO.jsxs)(GO.Fragment, {
-        children: [DO.map, DO.isNew && (0, GO.jsx)("span", {
+        t: Ne
+      } = (0, he.D)();
+      return (0, ae.jsxs)(ae.Fragment, {
+        children: [Pe.map, Pe.isNew && (0, ae.jsx)("span", {
           className: "FortsNewMap",
-          children: MO("clientGameLobby:new")
-        }), DO.modifier && `${DO.map?" \xb7 ":""}${MO(FO[DO.modifier].name)}`]
+          children: Ne("clientGameLobby:new")
+        }), Pe.modifier && `${Pe.map?" \xb7 ":""}${Ne(Ce[Pe.modifier].name)}`]
       })
     }
 
-    function zD(OO) {
-      var DO, MO;
+    function LP(ee) {
+      var Pe, Ne;
       let {
-        shown: TO,
-        team: SO,
-        close: HO
-      } = OO;
+        shown: Me,
+        team: qe,
+        close: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, PO.E)(), {
-        isTouchScreen: uO
-      } = (0, ID.n)(["isTouchScreen"]), aO = (0, uD.u)(), [QO, LO] = (0, kO.useState)(null), {
-        top: gO
-      } = (0, xO.C)(QO), EO = null !== (DO = null === TO || void 0 === TO ? void 0 : TO.card) && void 0 !== DO && DO;
-      (0, pO.d)("FortsStateIntro", EO);
-      const XO = null !== (MO = null === TO || void 0 === TO ? void 0 : TO.closableAt) && void 0 !== MO ? MO : 0;
-      if ((0, kO.useEffect)((() => {
-          if (!EO) return;
-          const OO = () => {
-            performance.now() >= XO && HO()
+        t: Ye
+      } = (0, he.D)(), {
+        isTouchScreen: te
+      } = (0, YP.m)(["isTouchScreen"]), se = (0, tP.v)(), [Qe, xe] = (0, le.useState)(null), {
+        top: Re
+      } = (0, ue.E)(Qe), me = null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.card) && void 0 !== Pe && Pe;
+      (0, Xe.c)("FortsStateIntro", me);
+      const He = null !== (Ne = null === Me || void 0 === Me ? void 0 : Me.closableAt) && void 0 !== Ne ? Ne : 0;
+      if ((0, le.useEffect)((() => {
+          if (!me) return;
+          const ee = () => {
+            performance.now() >= He && ye()
           };
-          return window.addEventListener("pointerdown", OO, !0), () => {
-            window.removeEventListener("pointerdown", OO, !0)
+          return window.addEventListener("pointerdown", ee, !0), () => {
+            window.removeEventListener("pointerdown", ee, !0)
           }
-        }), [EO, XO, HO]), !EO || !TO) return null;
-      const wO = Boolean(TO.view.map || TO.view.modifier);
-      return (0, GO.jsxs)("div", {
-        ref: LO,
-        className: zO()("FortsIntro", `Team-${SO}`),
-        style: null === gO ? void 0 : {
-          top: `max(${gO}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [me, He, ye]), !me || !Me) return null;
+      const de = Boolean(Me.view.map || Me.view.modifier);
+      return (0, ae.jsxs)("div", {
+        ref: xe,
+        className: Le()("FortsIntro", `Team-${qe}`),
+        style: null === Re ? void 0 : {
+          top: `max(${Re}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [wO && (0, GO.jsx)("div", {
+        children: [de && (0, ae.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, GO.jsx)(gD, {
-            view: TO.view
+          children: (0, ae.jsx)(RP, {
+            view: Me.view
           })
-        }), (0, GO.jsx)("div", {
+        }), (0, ae.jsx)("div", {
           className: "FortsIntroLead",
-          children: IO("snowballFortsHud:youreOn")
-        }), (0, GO.jsxs)("div", {
+          children: Ye("snowballFortsHud:youreOn")
+        }), (0, ae.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === SO ? (0, GO.jsx)(nO, {
+          children: ["Ice" === qe ? (0, ae.jsx)(be, {
             className: "FortsIntroCrest"
-          }) : (0, GO.jsx)(OD, {
+          }) : (0, ae.jsx)(eP, {
             className: "FortsIntroCrest"
-          }), IO(BO[SO])]
-        }), (0, GO.jsx)("div", {
+          }), Ye(re[qe])]
+        }), (0, ae.jsx)("div", {
           className: "FortsIntroGoal",
-          children: IO("snowballFortsHud:introGoal")
-        }), (0, GO.jsxs)("div", {
+          children: Ye("snowballFortsHud:introGoal")
+        }), (0, ae.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, GO.jsx)(PD, {
+          children: [(0, ae.jsx)(hP, {
             icon: "snowflake",
-            text: IO("snowballFortsHud:stepThrow")
-          }), (0, GO.jsx)(PD, {
+            text: Ye("snowballFortsHud:stepThrow")
+          }), (0, ae.jsx)(hP, {
             icon: "wall",
-            text: IO("snowballFortsHud:stepBuild")
-          }), (0, GO.jsx)(PD, {
+            text: Ye("snowballFortsHud:stepBuild")
+          }), (0, ae.jsx)(hP, {
             icon: "snowman",
-            text: IO("snowballFortsHud:stepThaw")
+            text: Ye("snowballFortsHud:stepThaw")
           })]
-        }), !aO && (0, GO.jsx)("div", {
+        }), !se && (0, ae.jsx)("div", {
           className: "FortsIntroClose",
-          children: IO(uO ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: Ye(te ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, TO.view.key)
+      }, Me.view.key)
     }
 
-    function ED(OO) {
+    function mP(ee) {
       let {
-        shown: DO,
-        team: MO
-      } = OO;
+        shown: Pe,
+        team: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, PO.E)();
-      if (!DO || DO.card) return null;
-      const SO = Boolean(DO.view.map || DO.view.modifier);
-      return (0, GO.jsxs)("div", {
-        className: zO()("FortsTeamChip", `Team-${MO}`),
-        children: ["Ice" === MO ? (0, GO.jsx)(nO, {
+        t: Me
+      } = (0, he.D)();
+      if (!Pe || Pe.card) return null;
+      const qe = Boolean(Pe.view.map || Pe.view.modifier);
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsTeamChip", `Team-${Ne}`),
+        children: ["Ice" === Ne ? (0, ae.jsx)(be, {
           className: "FortsTeamChipCrest"
-        }) : (0, GO.jsx)(OD, {
+        }) : (0, ae.jsx)(eP, {
           className: "FortsTeamChipCrest"
-        }), (0, GO.jsx)("b", {
-          children: TO(BO[MO])
-        }), SO && (0, GO.jsx)("span", {
-          children: (0, GO.jsx)(gD, {
-            view: DO.view
+        }), (0, ae.jsx)("b", {
+          children: Me(re[Ne])
+        }), qe && (0, ae.jsx)("span", {
+          children: (0, ae.jsx)(RP, {
+            view: Pe.view
           })
         })]
-      }, DO.view.key)
+      }, Pe.view.key)
     }
 
-    function PD(OO) {
+    function hP(ee) {
       let {
-        icon: DO,
-        text: MO
-      } = OO;
-      return (0, GO.jsxs)("div", {
+        icon: Pe,
+        text: Ne
+      } = ee;
+      return (0, ae.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, GO.jsx)(aD, {
-          icon: DO,
+        children: [(0, ae.jsx)(sP, {
+          icon: Pe,
           className: "FortsStepBadge"
-        }), (0, GO.jsx)("span", {
-          children: MO
+        }), (0, ae.jsx)("span", {
+          children: Ne
         })]
       })
     }
-    var xD = MO(66522),
-      XD = MO(66525);
+    var uP = Ne(65928),
+      HP = Ne(65935);
 
-    function pD(OO) {
+    function XP(ee) {
       let {
-        store: DO,
-        roundOver: MO
-      } = OO;
+        store: Pe,
+        roundOver: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, PO.E)(), {
-        wire: SO,
-        startsAt: HO
-      } = (0, XO.g)(lO, DO.board), [IO, uO, , kO, , aO] = SO, QO = kO > 0;
-      return !IO || MO && !QO ? null : (0, GO.jsx)(xD.e, {
-        status: (0, GO.jsx)(XD.g, {
-          waiting: QO,
-          waitingFor: kO,
-          startsAt: HO,
-          lead: (0, GO.jsxs)(GO.Fragment, {
-            children: [IO, uO && (0, GO.jsx)("span", {
+        t: Me
+      } = (0, he.D)(), {
+        wire: qe,
+        startsAt: ye
+      } = (0, He.k)(Ue, Pe.board), [Ye, te, , le, , se] = qe, Qe = le > 0;
+      return !Ye || Ne && !Qe ? null : (0, ae.jsx)(uP.b, {
+        status: (0, ae.jsx)(HP.k, {
+          waiting: Qe,
+          waitingFor: le,
+          startsAt: ye,
+          lead: (0, ae.jsxs)(ae.Fragment, {
+            children: [Ye, te && (0, ae.jsx)("span", {
               className: "FortsNewMap",
-              children: TO("clientGameLobby:new")
+              children: Me("clientGameLobby:new")
             })]
           }),
-          children: aO ? (0, GO.jsx)(CD, {
-            prize: aO
+          children: se ? (0, ae.jsx)(VP, {
+            prize: se
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function wD(OO) {
+    function dP(ee) {
       let {
-        store: DO
-      } = OO;
+        store: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, PO.E)(), TO = (0, XO.g)(lO, DO.board).wire[4];
-      return 0 === TO.length ? null : (0, GO.jsxs)("div", {
+        t: Ne
+      } = (0, he.D)(), Me = (0, He.k)(Ue, Pe.board).wire[4];
+      return 0 === Me.length ? null : (0, ae.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, GO.jsxs)("div", {
+        children: [(0, ae.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, GO.jsx)(MD, {
+          children: [(0, ae.jsx)(NP, {
             className: "FortsStarBoardIcon"
-          }), MO("snowballFortsHud:starBoard")]
-        }), TO.map(((OO, DO) => {
-          let [MO, TO] = OO;
-          return (0, GO.jsxs)("div", {
+          }), Ne("snowballFortsHud:starBoard")]
+        }), Me.map(((ee, Pe) => {
+          let [Ne, Me] = ee;
+          return (0, ae.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, GO.jsx)("b", {
-              children: DO + 1
-            }), (0, GO.jsx)("span", {
-              children: MO
-            }), (0, GO.jsxs)("em", {
-              children: ["\u2b50 ", TO]
+            children: [(0, ae.jsx)("b", {
+              children: Pe + 1
+            }), (0, ae.jsx)("span", {
+              children: Ne
+            }), (0, ae.jsxs)("em", {
+              children: ["\u2b50 ", Me]
             })]
-          }, MO)
-        })), (0, GO.jsx)("div", {
+          }, Ne)
+        })), (0, ae.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: MO("snowballFortsHud:starBoardHint")
+          children: Ne("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function CD(OO) {
+    function VP(ee) {
       let {
-        prize: [DO, MO]
-      } = OO;
+        prize: [Pe, Ne]
+      } = ee;
       const {
-        t: TO
-      } = (0, PO.E)();
-      return DO >= MO ? (0, GO.jsxs)("span", {
+        t: Me
+      } = (0, he.D)();
+      return Pe >= Ne ? (0, ae.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, GO.jsx)(DD, {
+        children: [(0, ae.jsx)(PP, {
           className: "FortsPrizeIcon"
-        }), TO("snowballFortsHud:prizeEarned")]
-      }) : (0, GO.jsxs)("span", {
+        }), Me("snowballFortsHud:prizeEarned")]
+      }) : (0, ae.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, GO.jsx)(DD, {
+        children: [(0, ae.jsx)(PP, {
           className: "FortsPrizeIcon"
-        }), (0, GO.jsx)("span", {
-          children: TO("snowballFortsHud:prizeGoal", {
-            target: MO
+        }), (0, ae.jsx)("span", {
+          children: Me("snowballFortsHud:prizeGoal", {
+            target: Ne
           })
-        }), (0, GO.jsxs)("span", {
+        }), (0, ae.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, GO.jsx)("span", {
+          children: [(0, ae.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, GO.jsx)("span", {
+            children: (0, ae.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: DO / MO * 100 + "%"
+                width: Pe / Ne * 100 + "%"
               }
             })
-          }), (0, GO.jsxs)("span", {
+          }), (0, ae.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [DO, "/", MO]
+            children: [Pe, "/", Ne]
           })]
         })]
       })
     }
-    const ZD = {
+    const FP = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function KD(OO) {
+    function SP(ee) {
       let {
-        store: DO
-      } = OO;
+        store: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, PO.E)(), TO = (0, XO.g)(NO, DO.item), SO = (0, wO.f)(TO.endsAt);
-      if (!TO.item || SO <= 0) return null;
-      const HO = uO[TO.item];
-      return (0, GO.jsxs)("div", {
-        className: zO()("FortsItemChip", `Item-${TO.item}`),
-        children: [(0, GO.jsx)(aD, {
-          icon: TO.item,
+        t: Ne
+      } = (0, he.D)(), Me = (0, He.k)(ne, Pe.item), qe = (0, de.g)(Me.endsAt);
+      if (!Me.item || qe <= 0) return null;
+      const ye = te[Me.item];
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsItemChip", `Item-${Me.item}`),
+        children: [(0, ae.jsx)(sP, {
+          icon: Me.item,
           className: "FortsItemBadge"
-        }), (0, GO.jsxs)("div", {
+        }), (0, ae.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, GO.jsxs)("div", {
+          children: [(0, ae.jsxs)("div", {
             className: "FortsItemName",
-            children: [MO(mO[TO.item]), HO > 0 && (0, GO.jsx)("span", {
+            children: [Ne(Be[Me.item]), ye > 0 && (0, ae.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: HO
-              }, ((OO, DO) => (0, GO.jsx)("i", {
-                className: zO()({
-                  Spent: DO >= TO.charges
+                length: ye
+              }, ((ee, Pe) => (0, ae.jsx)("i", {
+                className: Le()({
+                  Spent: Pe >= Me.charges
                 })
-              }, DO)))
+              }, Pe)))
             })]
-          }), (0, GO.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsItemHint",
-            children: MO(ZD[TO.item])
-          }), (0, GO.jsx)("div", {
+            children: Ne(FP[Me.item])
+          }), (0, ae.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, GO.jsx)("i", {
+            children: (0, ae.jsx)("i", {
               style: {
-                animationDuration: `${TO.ms}ms`,
-                animationDelay: `${Math.round(1e3*SO-TO.ms)}ms`
+                animationDuration: `${Me.ms}ms`,
+                animationDelay: `${Math.round(1e3*qe-Me.ms)}ms`
               }
             })
           })]
         })]
-      }, `${TO.item}${TO.endsAt}`)
+      }, `${Me.item}${Me.endsAt}`)
     }
-    const UD = (0, kO.forwardRef)((function(OO, DO) {
+    const ZP = (0, le.forwardRef)((function(ee, Pe) {
         let {
-          item: MO
-        } = OO;
+          item: Ne
+        } = ee;
         const {
-          t: TO
-        } = (0, PO.E)(), {
-          Icon: SO,
-          fill: HO
-        } = kD[MO && MO in kD ? MO : "crate"];
-        return (0, GO.jsxs)("div", {
-          ref: DO,
+          t: Me
+        } = (0, he.D)(), {
+          Icon: qe,
+          fill: ye
+        } = lP[Ne && Ne in lP ? Ne : "crate"];
+        return (0, ae.jsxs)("div", {
+          ref: Pe,
           className: "FortsMarker Kind-crate",
-          children: [(0, GO.jsx)("div", {
-            className: `FortsCrateBadge Fill-${HO}`,
-            children: (0, GO.jsx)(SO, {
+          children: [(0, ae.jsx)("div", {
+            className: `FortsCrateBadge Fill-${ye}`,
+            children: (0, ae.jsx)(qe, {
               className: "FortsMarkerIcon"
             })
-          }), (0, GO.jsx)("span", {
-            children: TO(MO && MO in mO ? mO[MO] : "snowballFortsHud:grab")
+          }), (0, ae.jsx)("span", {
+            children: Me(Ne && Ne in Be ? Be[Ne] : "snowballFortsHud:grab")
           })]
         })
       })),
-      sD = "--fortsTopBarBottom",
-      AD = 2 * Math.PI * 15;
+      jP = "--fortsTopBarBottom",
+      KP = 2 * Math.PI * 15;
 
-    function RD(OO) {
+    function zP(ee) {
       let {
-        store: DO,
-        reticle: MO,
-        markers: TO
-      } = OO;
-      const SO = (0, XO.g)(eO, DO.round),
-        HO = (0, XO.g)(yO, DO.self),
-        IO = (0, XO.g)(iO, DO.toasts),
-        uO = (0, XO.g)(YO, DO.markers),
-        kO = (0, XO.g)(fO, DO.frozenBy),
-        aO = "roundEnd" === (0, XO.g)(WO, DO.roundEnd).wire[0],
-        QO = "round" === SO.wire[0] ? SO.wire[1] : null,
-        LO = LD(DO);
-      return (0, GO.jsxs)(GO.Fragment, {
-        children: [(0, GO.jsx)(WD, {
-          wire: uO,
-          markers: TO
-        }), (0, GO.jsx)(YD, {
-          self: HO,
-          frozenByName: kO[0],
-          markers: TO
-        }), (0, GO.jsx)(iD, {
-          reticle: MO
-        }), QO && (0, GO.jsx)(zD, {
-          shown: LO.shown,
-          team: QO,
-          close: LO.close
-        }), (0, GO.jsx)(HD, {
-          store: DO
-        }), (0, GO.jsx)(fD, {
-          toast: IO.big,
+        store: Pe,
+        reticle: Ne,
+        markers: Me
+      } = ee;
+      const qe = (0, He.k)(ke, Pe.round),
+        ye = (0, He.k)(De, Pe.self),
+        Ye = (0, He.k)(Je, Pe.toasts),
+        te = (0, He.k)(ve, Pe.markers),
+        le = (0, He.k)(Ae, Pe.frozenBy),
+        se = "roundEnd" === (0, He.k)(pe, Pe.roundEnd).wire[0],
+        Qe = "round" === qe.wire[0] ? qe.wire[1] : null,
+        xe = xP(Pe);
+      return (0, ae.jsxs)(ae.Fragment, {
+        children: [(0, ae.jsx)(pP, {
+          wire: te,
+          markers: Me
+        }), (0, ae.jsx)(vP, {
+          self: ye,
+          frozenByName: le[0],
+          markers: Me
+        }), (0, ae.jsx)(JP, {
+          reticle: Ne
+        }), Qe && (0, ae.jsx)(LP, {
+          shown: xe.shown,
+          team: Qe,
+          close: xe.close
+        }), (0, ae.jsx)(yP, {
+          store: Pe
+        }), (0, ae.jsx)(AP, {
+          toast: Ye.big,
           className: "FortsBig"
-        }), !aO && (0, GO.jsx)(jD, {
-          round: SO,
-          markers: TO,
-          intro: LO.shown
-        }), !QO && (0, GO.jsx)(pD, {
-          store: DO,
-          roundOver: aO
-        }), !QO && !aO && (0, GO.jsx)(wD, {
-          store: DO
-        }), (0, GO.jsxs)(EO.h, {
-          children: [(0, GO.jsx)(KD, {
-            store: DO
-          }), (0, GO.jsx)(fD, {
-            toast: IO.plate,
+        }), !se && (0, ae.jsx)(WP, {
+          round: qe,
+          markers: Me,
+          intro: xe.shown
+        }), !Qe && (0, ae.jsx)(XP, {
+          store: Pe,
+          roundOver: se
+        }), !Qe && !se && (0, ae.jsx)(dP, {
+          store: Pe
+        }), (0, ae.jsxs)(me.f, {
+          children: [(0, ae.jsx)(SP, {
+            store: Pe
+          }), (0, ae.jsx)(AP, {
+            toast: Ye.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const jD = (0, kO.memo)((function(OO) {
+    const WP = (0, le.memo)((function(ee) {
       let {
-        round: DO,
-        markers: MO,
-        intro: TO
-      } = OO;
+        round: Pe,
+        markers: Ne,
+        intro: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, PO.E)(), [HO, IO] = (0, kO.useState)(null), {
-        top: uO
-      } = (0, xO.C)(HO), aO = "round" === DO.wire[0] ? DO.wire[5] : null;
-      if ((0, kO.useLayoutEffect)((() => {
-          if (!HO) return;
-          const OO = HO.querySelector(".FortsClock"),
-            DO = () => {
-              var DO, TO;
-              const SO = (null !== OO && void 0 !== OO ? OO : HO).getBoundingClientRect().bottom;
-              MO.setTopBarBottom(SO), MO.refreshRootFont();
-              const IO = null !== (DO = null === (TO = HO.offsetParent) || void 0 === TO ? void 0 : TO.getBoundingClientRect().top) && void 0 !== DO ? DO : 0;
-              document.documentElement.style.setProperty(sD, `${Math.ceil(SO-IO)}px`)
+        t: qe
+      } = (0, he.D)(), [ye, Ye] = (0, le.useState)(null), {
+        top: te
+      } = (0, ue.E)(ye), se = "round" === Pe.wire[0] ? Pe.wire[5] : null;
+      if ((0, le.useLayoutEffect)((() => {
+          if (!ye) return;
+          const ee = ye.querySelector(".FortsClock"),
+            Pe = () => {
+              var Pe, Me;
+              const qe = (null !== ee && void 0 !== ee ? ee : ye).getBoundingClientRect().bottom;
+              Ne.setTopBarBottom(qe), Ne.refreshRootFont();
+              const Ye = null !== (Pe = null === (Me = ye.offsetParent) || void 0 === Me ? void 0 : Me.getBoundingClientRect().top) && void 0 !== Pe ? Pe : 0;
+              document.documentElement.style.setProperty(jP, `${Math.ceil(qe-Ye)}px`)
             };
-          DO();
-          const TO = new ResizeObserver(DO);
-          return TO.observe(HO), null === OO || void 0 === OO || OO.addEventListener("transitionend", DO), OO && TO.observe(OO), () => {
-            TO.disconnect(), null === OO || void 0 === OO || OO.removeEventListener("transitionend", DO), MO.setTopBarBottom(0), document.documentElement.style.removeProperty(sD)
+          Pe();
+          const Me = new ResizeObserver(Pe);
+          return Me.observe(ye), null === ee || void 0 === ee || ee.addEventListener("transitionend", Pe), ee && Me.observe(ee), () => {
+            Me.disconnect(), null === ee || void 0 === ee || ee.removeEventListener("transitionend", Pe), Ne.setTopBarBottom(0), document.documentElement.style.removeProperty(jP)
           }
-        }), [HO, uO, aO, MO]), "round" !== DO.wire[0]) return null;
-      const [, QO, LO, gO, , EO] = DO.wire, XO = LO / gO * 100;
-      return (0, GO.jsxs)("div", {
-        ref: IO,
-        className: zO()("FortsTopBar", `You-${QO}`, `Phase-${EO}`),
-        style: null === uO ? void 0 : {
-          top: uO
+        }), [ye, te, se, Ne]), "round" !== Pe.wire[0]) return null;
+      const [, Qe, xe, Re, , me] = Pe.wire, He = xe / Re * 100;
+      return (0, ae.jsxs)("div", {
+        ref: Ye,
+        className: Le()("FortsTopBar", `You-${Qe}`, `Phase-${me}`),
+        style: null === te ? void 0 : {
+          top: te
         },
-        children: [(0, GO.jsxs)("div", {
+        children: [(0, ae.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, GO.jsx)(nO, {
+          children: [(0, ae.jsx)(be, {
             className: "FortsCrestIcon"
-          }), (0, GO.jsx)("span", {
-            children: SO("snowballFortsHud:ice")
-          }), "Ice" === QO && (0, GO.jsx)("em", {
-            children: SO("snowballFortsHud:you")
+          }), (0, ae.jsx)("span", {
+            children: qe("snowballFortsHud:ice")
+          }), "Ice" === Qe && (0, ae.jsx)("em", {
+            children: qe("snowballFortsHud:you")
           })]
-        }), (0, GO.jsx)(eD, {
+        }), (0, ae.jsx)(kP, {
           team: "Ice",
-          rows: LO,
-          leading: 2 * LO > gO,
-          move: DO.move
-        }), (0, GO.jsxs)("div", {
+          rows: xe,
+          leading: 2 * xe > Re,
+          move: Pe.move
+        }), (0, ae.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, GO.jsx)("div", {
+          children: [(0, ae.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${XO}%`
+              width: `${He}%`
             }
-          }), (0, GO.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${XO}%`
+              left: `${He}%`
             }
-          }, LO)]
-        }), (0, GO.jsx)(eD, {
+          }, xe)]
+        }), (0, ae.jsx)(kP, {
           team: "Snow",
-          rows: gO - LO,
-          leading: 2 * LO < gO,
-          move: DO.move
-        }), (0, GO.jsxs)("div", {
+          rows: Re - xe,
+          leading: 2 * xe < Re,
+          move: Pe.move
+        }), (0, ae.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, GO.jsx)(OD, {
+          children: [(0, ae.jsx)(eP, {
             className: "FortsCrestIcon"
-          }), (0, GO.jsx)("span", {
-            children: SO("snowballFortsHud:snow")
-          }), "Snow" === QO && (0, GO.jsx)("em", {
-            children: SO("snowballFortsHud:you")
+          }), (0, ae.jsx)("span", {
+            children: qe("snowballFortsHud:snow")
+          }), "Snow" === Qe && (0, ae.jsx)("em", {
+            children: qe("snowballFortsHud:you")
           })]
-        }), (0, GO.jsx)(yD, {
-          round: DO
-        }), (0, GO.jsx)(ED, {
-          shown: TO,
-          team: QO
+        }), (0, ae.jsx)(DP, {
+          round: Pe
+        }), (0, ae.jsx)(mP, {
+          shown: Me,
+          team: Qe
         })]
       })
     }));
 
-    function eD(OO) {
-      var DO, MO;
+    function kP(ee) {
+      var Pe, Ne;
       let {
-        team: TO,
-        rows: SO,
-        leading: HO,
-        move: IO
-      } = OO;
-      const uO = (null === IO || void 0 === IO ? void 0 : IO.gainer) === TO ? IO : null,
-        [aO, QO] = (0, kO.useState)(null !== (DO = null === uO || void 0 === uO ? void 0 : uO.key) && void 0 !== DO ? DO : 0),
-        LO = null !== uO && uO.key !== aO;
-      return (0, GO.jsxs)("div", {
-        className: zO()("FortsRowsHeld", TO, {
-          Leading: HO
+        team: Me,
+        rows: qe,
+        leading: ye,
+        move: Ye
+      } = ee;
+      const te = (null === Ye || void 0 === Ye ? void 0 : Ye.gainer) === Me ? Ye : null,
+        [se, Qe] = (0, le.useState)(null !== (Pe = null === te || void 0 === te ? void 0 : te.key) && void 0 !== Pe ? Pe : 0),
+        xe = null !== te && te.key !== se;
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsRowsHeld", Me, {
+          Leading: ye
         }),
-        children: [(0, GO.jsx)("b", {
-          className: zO()({
-            Gained: LO
+        children: [(0, ae.jsx)("b", {
+          className: Le()({
+            Gained: xe
           }),
-          children: SO
-        }, `rows${null!==(MO=null===uO||void 0===uO?void 0:uO.key)&&void 0!==MO?MO:0}`), LO && (0, GO.jsxs)("span", {
+          children: qe
+        }, `rows${null!==(Ne=null===te||void 0===te?void 0:te.key)&&void 0!==Ne?Ne:0}`), xe && (0, ae.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            QO(uO.key)
+            Qe(te.key)
           },
-          children: ["+", uO.rows]
-        }, `gain${uO.key}`)]
+          children: ["+", te.rows]
+        }, `gain${te.key}`)]
       })
     }
 
-    function yD(OO) {
+    function DP(ee) {
       let {
-        round: DO
-      } = OO;
+        round: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, PO.E)(), TO = Math.max(0, Math.ceil((0, wO.f)(DO.endsAt)));
-      if ("round" !== DO.wire[0]) return null;
-      const SO = DO.wire[5],
-        HO = "starting" === SO ? Math.ceil(DO.wire[4] / 1e3) : TO,
-        IO = "starting" !== SO && TO <= 10;
-      return (0, GO.jsxs)("div", {
-        className: zO()("FortsClock", {
-          Urgent: IO
+        t: Ne
+      } = (0, he.D)(), Me = Math.max(0, Math.ceil((0, de.g)(Pe.endsAt)));
+      if ("round" !== Pe.wire[0]) return null;
+      const qe = Pe.wire[5],
+        ye = "starting" === qe ? Math.ceil(Pe.wire[4] / 1e3) : Me,
+        Ye = "starting" !== qe && Me <= 10;
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsClock", {
+          Urgent: Ye
         }),
-        children: ["blizzard" === SO && (0, GO.jsx)("span", {
+        children: ["blizzard" === qe && (0, ae.jsx)("span", {
           className: "FortsClockTag",
-          children: MO("snowballFortsHud:blizzard")
-        }), "suddenDeath" === SO && (0, GO.jsx)("span", {
+          children: Ne("snowballFortsHud:blizzard")
+        }), "suddenDeath" === qe && (0, ae.jsx)("span", {
           className: "FortsClockTag",
-          children: MO("snowballFortsHud:suddenDeath")
-        }), (0, GO.jsxs)("span", {
+          children: Ne("snowballFortsHud:suddenDeath")
+        }), (0, ae.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(HO / 60), ":", String(HO % 60).padStart(2, "0")]
-        }, IO ? HO : "time")]
+          children: [Math.floor(ye / 60), ":", String(ye % 60).padStart(2, "0")]
+        }, Ye ? ye : "time")]
       })
     }
-    const iD = (0, kO.memo)((function(OO) {
+    const JP = (0, le.memo)((function(ee) {
       let {
-        reticle: DO
-      } = OO;
-      return (0, GO.jsxs)("div", {
+        reticle: Pe
+      } = ee;
+      return (0, ae.jsxs)("div", {
         className: "FortsReticle",
-        ref: DO.bindElement,
-        children: [(0, GO.jsxs)("svg", {
+        ref: Pe.bindElement,
+        children: [(0, ae.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, GO.jsx)("circle", {
+          children: [(0, ae.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, GO.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: AD
+              strokeDasharray: KP
             }
-          }), (0, GO.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, GO.jsx)("path", {
+          }), (0, ae.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, GO.jsx)(nO, {
+        }), (0, ae.jsx)(be, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function YD(OO) {
+    function vP(ee) {
       let {
-        self: DO,
-        frozenByName: MO,
-        markers: TO
-      } = OO;
+        self: Pe,
+        frozenByName: Ne,
+        markers: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, PO.E)(), HO = (0, wO.f)(DO.frozenEndsAt), IO = 0 !== DO.frozenEndsAt && HO > 0, uO = (0, wO.f)(DO.protectedEndsAt) > 0 && 0 !== DO.protectedEndsAt;
-      return (0, pO.d)("FortsStateFrozen", IO), IO ? (0, GO.jsxs)("div", {
-        className: zO()("FortsFrozen", {
-          Thawing: DO.thawing
+        t: qe
+      } = (0, he.D)(), ye = (0, de.g)(Pe.frozenEndsAt), Ye = 0 !== Pe.frozenEndsAt && ye > 0, te = (0, de.g)(Pe.protectedEndsAt) > 0 && 0 !== Pe.protectedEndsAt;
+      return (0, Xe.c)("FortsStateFrozen", Ye), Ye ? (0, ae.jsxs)("div", {
+        className: Le()("FortsFrozen", {
+          Thawing: Pe.thawing
         }),
-        children: [(0, GO.jsx)("div", {
+        children: [(0, ae.jsx)("div", {
           className: "FortsFrost"
-        }), (0, GO.jsxs)("div", {
+        }), (0, ae.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, GO.jsxs)("div", {
+          children: [(0, ae.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, GO.jsx)(nO, {
+            children: [(0, ae.jsx)(be, {
               className: "FortsFrozenIcon"
-            }), SO("snowballFortsHud:frozen")]
-          }), MO && (0, GO.jsxs)("div", {
+            }), qe("snowballFortsHud:frozen")]
+          }), Ne && (0, ae.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, GO.jsx)("span", {
+            children: [(0, ae.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: TO.bindArrow,
+              ref: Me.bindArrow,
               children: "\u25b2"
-            }), SO("snowballFortsHud:frozenBy", {
-              name: bO(MO)
+            }), qe("snowballFortsHud:frozenBy", {
+              name: ce(Ne)
             })]
-          }), (0, GO.jsxs)("div", {
+          }), (0, ae.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, GO.jsx)("div", {
+            children: [(0, ae.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, GO.jsx)("i", {
+              children: (0, ae.jsx)("i", {
                 style: {
-                  animationDuration: `${DO.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*HO-DO.frozenMs)}ms`
+                  animationDuration: `${Pe.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*ye-Pe.frozenMs)}ms`
                 }
-              }, DO.frozenEndsAt)
-            }), (0, GO.jsx)("b", {
+              }, Pe.frozenEndsAt)
+            }), (0, ae.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(HO)
+              children: Math.ceil(ye)
             })]
-          }), (0, GO.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsFrozenHint",
-            children: DO.thawing ? SO("snowballFortsHud:thawing") : SO("snowballFortsHud:friendCanThawFaster")
+            children: Pe.thawing ? qe("snowballFortsHud:thawing") : qe("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : uO ? (0, GO.jsx)("div", {
+      }) : te ? (0, ae.jsx)("div", {
         className: "FortsSafe",
-        children: SO("snowballFortsHud:safe")
+        children: qe("snowballFortsHud:safe")
       }) : null
     }
-    const WD = (0, kO.memo)((function(OO) {
+    const pP = (0, le.memo)((function(ee) {
       let {
-        wire: DO,
-        markers: MO
-      } = OO;
+        wire: Pe,
+        markers: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, PO.E)();
-      return (0, GO.jsxs)("div", {
-        ref: MO.bindRoot,
+        t: Me
+      } = (0, he.D)();
+      return (0, ae.jsxs)("div", {
+        ref: Ne.bindRoot,
         className: "FortsMarkers",
-        children: [(0, GO.jsxs)("div", {
-          ref: MO.bindThawBar,
+        children: [(0, ae.jsxs)("div", {
+          ref: Ne.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, GO.jsx)("span", {
-            children: TO("snowballFortsHud:thawingFriend")
-          }), (0, GO.jsx)("div", {
+          children: [(0, ae.jsx)("span", {
+            children: Me("snowballFortsHud:thawingFriend")
+          }), (0, ae.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, GO.jsx)("div", {
+            children: (0, ae.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, GO.jsx)("b", {
+          }), (0, ae.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, GO.jsx)("svg", {
+        }), (0, ae.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: DO.map(((OO, DO) => {
-            let [TO] = OO;
-            return "frozenFriend" === TO ? (0, GO.jsxs)("g", {
-              ref: MO.bindRing(DO),
-              children: [(0, GO.jsx)("path", {
+          children: Pe.map(((ee, Pe) => {
+            let [Me] = ee;
+            return "frozenFriend" === Me ? (0, ae.jsxs)("g", {
+              ref: Ne.bindRing(Pe),
+              children: [(0, ae.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, GO.jsx)("path", {
+              }), (0, ae.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${TO}${DO}`) : null
+            }, `${Me}${Pe}`) : null
           }))
-        }), DO.map(((OO, DO) => {
-          let [SO, , , , , , HO] = OO;
-          return "crate" === SO ? (0, GO.jsx)(UD, {
-            ref: MO.bindMarker(DO),
-            item: null !== HO && void 0 !== HO ? HO : ""
-          }, `${SO}${DO}`) : "present" === SO ? (0, GO.jsxs)("div", {
-            ref: MO.bindMarker(DO),
+        }), Pe.map(((ee, Pe) => {
+          let [qe, , , , , , ye] = ee;
+          return "crate" === qe ? (0, ae.jsx)(ZP, {
+            ref: Ne.bindMarker(Pe),
+            item: null !== ye && void 0 !== ye ? ye : ""
+          }, `${qe}${Pe}`) : "present" === qe ? (0, ae.jsxs)("div", {
+            ref: Ne.bindMarker(Pe),
             className: "FortsMarker Kind-present",
-            children: [(0, GO.jsx)(DD, {
+            children: [(0, ae.jsx)(PP, {
               className: "FortsMarkerIcon"
-            }), (0, GO.jsx)("span", {
-              children: TO("snowballFortsHud:grab")
+            }), (0, ae.jsx)("span", {
+              children: Me("snowballFortsHud:grab")
             })]
-          }, `${SO}${DO}`) : (0, GO.jsxs)("div", {
-            ref: MO.bindMarker(DO),
+          }, `${qe}${Pe}`) : (0, ae.jsxs)("div", {
+            ref: Ne.bindMarker(Pe),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, GO.jsxs)("div", {
+            children: [(0, ae.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, GO.jsx)(nO, {
+              children: [(0, ae.jsx)(be, {
                 className: "FortsMarkerIcon"
-              }), (0, GO.jsx)("svg", {
+              }), (0, ae.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, GO.jsx)("circle", {
+                children: (0, ae.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1719,144 +1719,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, GO.jsx)("span", {
+            }), (0, ae.jsx)("span", {
               className: "FortsThawOut",
-              children: TO("snowballFortsHud:thaw")
-            }), (0, GO.jsx)("span", {
+              children: Me("snowballFortsHud:thaw")
+            }), (0, ae.jsx)("span", {
               className: "FortsThawBlocked",
-              children: TO("snowballFortsHud:thawBlocked")
-            }), (0, GO.jsxs)("span", {
+              children: Me("snowballFortsHud:thawBlocked")
+            }), (0, ae.jsxs)("span", {
               className: "FortsThawIn",
-              children: [TO("snowballFortsHud:thawStay"), " ", (0, GO.jsx)("b", {
+              children: [Me("snowballFortsHud:thawStay"), " ", (0, ae.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${SO}${DO}`)
+          }, `${qe}${Pe}`)
         }))]
       })
     }));
 
-    function fD(OO) {
+    function AP(ee) {
       let {
-        toast: DO,
-        className: MO
-      } = OO;
+        toast: Pe,
+        className: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, PO.E)(), SO = function(OO) {
-        const [, DO] = (0, kO.useState)(0);
-        (0, kO.useEffect)((() => {
-          if (!OO) return;
-          const MO = [OO.until, OO.until + UO].map((OO => window.setTimeout((() => {
-            DO((OO => OO + 1))
-          }), Math.max(0, OO - performance.now()))));
+        t: Me
+      } = (0, he.D)(), qe = function(ee) {
+        const [, Pe] = (0, le.useState)(0);
+        (0, le.useEffect)((() => {
+          if (!ee) return;
+          const Ne = [ee.until, ee.until + Ze].map((ee => window.setTimeout((() => {
+            Pe((ee => ee + 1))
+          }), Math.max(0, ee - performance.now()))));
           return () => {
-            for (const OO of MO) window.clearTimeout(OO)
+            for (const ee of Ne) window.clearTimeout(ee)
           }
-        }), [OO]);
-        const MO = performance.now();
-        if (!OO || MO >= OO.until + UO) return "hidden";
-        return MO >= OO.until ? "leaving" : "shown"
-      }(DO);
-      if ("hidden" === SO || !DO) return null;
-      const [, HO, IO, , uO] = DO.wire, {
-        title: aO,
-        detail: QO
-      } = function(OO, DO) {
-        switch (DO[0]) {
+        }), [ee]);
+        const Ne = performance.now();
+        if (!ee || Ne >= ee.until + Ze) return "hidden";
+        return Ne >= ee.until ? "leaving" : "shown"
+      }(Pe);
+      if ("hidden" === qe || !Pe) return null;
+      const [, ye, Ye, , te] = Pe.wire, {
+        title: se,
+        detail: Qe
+      } = function(ee, Pe) {
+        switch (Pe[0]) {
           case "countdown":
             return {
-              title: String(DO[1]), detail: ""
+              title: String(Pe[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: OO(tO[DO[1]].title), detail: OO("snowballFortsHud:toastMomentSoon", {
-                seconds: DO[2]
+              title: ee(fe[Pe[1]].title), detail: ee("snowballFortsHud:toastMomentSoon", {
+                seconds: Pe[2]
               })
             };
           case "moment":
             return {
-              title: OO(tO[DO[1]].title), detail: OO(tO[DO[1]].detail)
+              title: ee(fe[Pe[1]].title), detail: ee(fe[Pe[1]].detail)
             };
           case "modifier": {
-            const MO = FO[DO[1]];
+            const Ne = Ce[Pe[1]];
             return {
-              title: OO("snowballFortsHud:toastModifier", {
-                name: OO(MO.name)
+              title: ee("snowballFortsHud:toastModifier", {
+                name: ee(Ne.name)
               }),
-              detail: OO(MO.detail)
+              detail: ee(Ne.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: OO("streakLost" === DO[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: OO("snowballFortsHud:toastStreakEnded", {
-                by: bO(DO[1]),
-                name: bO(DO[2]),
-                rows: DO[3]
+              title: ee("streakLost" === Pe[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: ee("snowballFortsHud:toastStreakEnded", {
+                by: ce(Pe[1]),
+                name: ce(Pe[2]),
+                rows: Pe[3]
               })
             };
           case "streakYou":
             return {
-              title: OO("snowballFortsHud:toastStreakYou", {
-                count: DO[1]
-              }), detail: OO("snowballFortsHud:toastStreakYouDetail")
+              title: ee("snowballFortsHud:toastStreakYou", {
+                count: Pe[1]
+              }), detail: ee("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: DO[1] ? OO("snowballFortsHud:toastCrateFor", {
-                team: OO(BO[DO[1]])
-              }) : OO("snowballFortsHud:toastCrateDrop"), detail: OO(DO[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: Pe[1] ? ee("snowballFortsHud:toastCrateFor", {
+                team: ee(re[Pe[1]])
+              }) : ee("snowballFortsHud:toastCrateDrop"), detail: ee(Pe[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: OO("snowballFortsHud:toastAlreadyHaveItem", {
-                item: OO(mO[DO[1]])
-              }), detail: OO("snowballFortsHud:toastLeaveForTeammate")
+              title: ee("snowballFortsHud:toastAlreadyHaveItem", {
+                item: ee(Be[Pe[1]])
+              }), detail: ee("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: OO(vO[DO[0]], {
-                item: OO(mO[DO[1]])
+              title: ee(ie[Pe[0]], {
+                item: ee(Be[Pe[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: OO("snowballFortsHud:toastEnemyHasItem", {
-                name: bO(DO[1]),
-                item: OO(mO[DO[2]])
-              }), detail: OO("snowballFortsHud:toastFreezeBeforeUse")
+              title: ee("snowballFortsHud:toastEnemyHasItem", {
+                name: ce(Pe[1]),
+                item: ee(Be[Pe[2]])
+              }), detail: ee("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === DO[1] ? OO("snowballFortsHud:toastMistletoeThawedOne") : OO("snowballFortsHud:toastMistletoeThawedMany", {
-                count: DO[1]
-              }), detail: OO("snowballFortsHud:toastTeamwork")
+              title: 1 === Pe[1] ? ee("snowballFortsHud:toastMistletoeThawedOne") : ee("snowballFortsHud:toastMistletoeThawedMany", {
+                count: Pe[1]
+              }), detail: ee("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return DO[2] ? {
-              title: OO("snowballFortsHud:toastPresentForYou"),
-              detail: OO("snowballFortsHud:toastPresentGrab", {
-                rows: DO[3]
+            return Pe[2] ? {
+              title: ee("snowballFortsHud:toastPresentForYou"),
+              detail: ee("snowballFortsHud:toastPresentGrab", {
+                rows: Pe[3]
               })
             } : {
-              title: OO("snowballFortsHud:toastPresentFor", {
-                team: OO(BO[DO[1]])
+              title: ee("snowballFortsHud:toastPresentFor", {
+                team: ee(re[Pe[1]])
               }),
-              detail: OO("snowballFortsHud:toastPresentHeadStart")
+              detail: ee("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: OO("snowballFortsHud:toastGotPresent"), detail: OO("snowballFortsHud:toastPresentMoves", {
-                rows: DO[1]
+              title: ee("snowballFortsHud:toastGotPresent"), detail: ee("snowballFortsHud:toastPresentMoves", {
+                rows: Pe[1]
               })
             };
           case "almostThere":
             return {
-              title: OO("snowballFortsHud:toastAlmostThere"), detail: OO("snowballFortsHud:toastPushInto", {
-                team: OO(BO[DO[1]])
+              title: ee("snowballFortsHud:toastAlmostThere"), detail: ee("snowballFortsHud:toastPushInto", {
+                team: ee(re[Pe[1]])
               })
             };
           case "thawedYou":
@@ -1864,361 +1864,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [MO, TO] = VO[DO[0]];
+            const [Ne, Me] = Oe[Pe[0]];
             return {
-              title: OO(MO, {
-                name: bO(DO[1])
+              title: ee(Ne, {
+                name: ce(Pe[1])
               }),
-              detail: OO(TO)
+              detail: ee(Me)
             }
           }
           default: {
-            const [MO, TO] = oO[DO[0]];
+            const [Ne, Me] = Ie[Pe[0]];
             return {
-              title: OO(MO),
-              detail: TO ? OO(TO) : ""
+              title: ee(Ne),
+              detail: Me ? ee(Me) : ""
             }
           }
         }
-      }(TO, HO), LO = (0, GO.jsxs)("div", {
-        className: zO()(MO, `Tone-${IO}`, {
-          Leaving: "leaving" === SO,
-          HasIcon: !!uO
+      }(Me, ye), xe = (0, ae.jsxs)("div", {
+        className: Le()(Ne, `Tone-${Ye}`, {
+          Leaving: "leaving" === qe,
+          HasIcon: !!te
         }),
-        children: [(0, GO.jsx)(aD, {
-          icon: uO,
-          className: `${MO}Badge`
-        }), (0, GO.jsxs)("div", {
-          className: `${MO}Text`,
-          children: [(0, GO.jsx)("div", {
-            className: `${MO}Title`,
-            children: aO
-          }), QO && (0, GO.jsx)("div", {
-            className: `${MO}Detail`,
-            children: QO
+        children: [(0, ae.jsx)(sP, {
+          icon: te,
+          className: `${Ne}Badge`
+        }), (0, ae.jsxs)("div", {
+          className: `${Ne}Text`,
+          children: [(0, ae.jsx)("div", {
+            className: `${Ne}Title`,
+            children: se
+          }), Qe && (0, ae.jsx)("div", {
+            className: `${Ne}Detail`,
+            children: Qe
           })]
         })]
-      }, DO.key);
-      return "FortsPlate" === MO ? (0, GO.jsx)("div", {
-        className: zO()("FortsPlateWrap", {
-          Leaving: "leaving" === SO
+      }, Pe.key);
+      return "FortsPlate" === Ne ? (0, ae.jsx)("div", {
+        className: Le()("FortsPlateWrap", {
+          Leaving: "leaving" === qe
         }),
-        children: LO
-      }, DO.key) : LO
+        children: xe
+      }, Pe.key) : xe
     }
-    var ND = MO(66611),
-      lD = MO(66825);
-    const dD = {
+    var nP = Ne(66031),
+      UP = Ne(66257);
+    const wP = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class qD {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.localPlayerId = DO, this.store = MO, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class EP {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.store = Ne, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = hD(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = OO => {
-          this.bar = OO ? {
-            root: OO,
-            fill: OO.querySelector(".FortsThawBarFill"),
-            seconds: OO.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = TP(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ee => {
+          this.bar = ee ? {
+            root: ee,
+            fill: ee.querySelector(".FortsThawBarFill"),
+            seconds: ee.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = OO => {
-          this.root = OO, this.shownSelfFrozen = !1
-        }, this.bindArrow = OO => {
-          this.arrow = OO, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.Mw = () => {
+        }, this.bindRoot = ee => {
+          this.root = ee, this.shownSelfFrozen = !1
+        }, this.bindArrow = ee => {
+          this.arrow = ee, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.cX = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = hD()
-        }, window.addEventListener("resize", this.Mw)
+          }, this.rootFontPx = TP()
+        }, window.addEventListener("resize", this.cX)
       }
-      bindMarker(OO) {
-        let DO = this.refs.get(OO);
-        return DO || (DO = DO => {
-          this.shownFlags.delete(OO), this.shownEdgeDeg.delete(OO), DO ? this.markers.set(OO, {
-            marker: DO,
-            meter: DO.querySelector(".FortsThawMeterFill"),
-            seconds: DO.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(OO)
-        }, this.refs.set(OO, DO)), DO
+      bindMarker(ee) {
+        let Pe = this.refs.get(ee);
+        return Pe || (Pe = Pe => {
+          this.shownFlags.delete(ee), this.shownEdgeDeg.delete(ee), Pe ? this.markers.set(ee, {
+            marker: Pe,
+            meter: Pe.querySelector(".FortsThawMeterFill"),
+            seconds: Pe.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(ee)
+        }, this.refs.set(ee, Pe)), Pe
       }
-      bindRing(OO) {
-        let DO = this.ringRefs.get(OO);
-        return DO || (DO = DO => {
-          DO ? this.rings.set(OO, {
-            group: DO,
-            paths: [...DO.querySelectorAll("path")]
-          }) : this.rings.delete(OO)
-        }, this.ringRefs.set(OO, DO)), DO
+      bindRing(ee) {
+        let Pe = this.ringRefs.get(ee);
+        return Pe || (Pe = Pe => {
+          Pe ? this.rings.set(ee, {
+            group: Pe,
+            paths: [...Pe.querySelectorAll("path")]
+          }) : this.rings.delete(ee)
+        }, this.ringRefs.set(ee, Pe)), Pe
       }
-      setTopBarBottom(OO) {
-        this.topBarBottom = OO
+      setTopBarBottom(ee) {
+        this.topBarBottom = ee
       }
       refreshRootFont() {
-        this.rootFontPx = hD()
+        this.rootFontPx = TP()
       }
-      frame(OO) {
-        const DO = (50 - OO.screenBandPct.y) / 100 * this.viewport.height,
-          MO = {
+      frame(ee) {
+        const Pe = (50 - ee.screenBandPct.y) / 100 * this.viewport.height,
+          Ne = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + DO
+            bottom: 22 + Pe
           },
-          TO = this.api.checkValid(this.localPlayerId) ? this.api.gC(this.localPlayerId) : null,
-          SO = performance.now(),
-          IO = this.store.self.frozenEndsAt > SO;
-        this.root && IO !== this.shownSelfFrozen && (this.shownSelfFrozen = IO, this.root.classList.toggle("SelfFrozen", IO)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((OO => {
-          let [DO] = OO;
-          return "frozenFriend" === DO
+          Me = this.api.checkValid(this.localPlayerId) ? this.api.oV(this.localPlayerId) : null,
+          qe = performance.now(),
+          Ye = this.store.self.frozenEndsAt > qe;
+        this.root && Ye !== this.shownSelfFrozen && (this.shownSelfFrozen = Ye, this.root.classList.toggle("SelfFrozen", Ye)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ee => {
+          let [Pe] = ee;
+          return "frozenFriend" === Pe
         })).length));
-        let uO = -1;
+        let te = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const kO = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          aO = this.store.markers.map(((OO, DO) => DO)).sort(((OO, DO) => {
-            var MO, TO;
-            return (null !== (MO = dD[this.store.markers[OO][0]]) && void 0 !== MO ? MO : 9) - (null !== (TO = dD[this.store.markers[DO][0]]) && void 0 !== TO ? TO : 9)
+        const le = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          se = this.store.markers.map(((ee, Pe) => Pe)).sort(((ee, Pe) => {
+            var Ne, Me;
+            return (null !== (Ne = wP[this.store.markers[ee][0]]) && void 0 !== Ne ? Ne : 9) - (null !== (Me = wP[this.store.markers[Pe][0]]) && void 0 !== Me ? Me : 9)
           }));
-        for (const QO of aO) {
-          const [DO, aO, LO, gO, zO, EO] = this.store.markers[QO], PO = this.markers.get(QO);
-          if (!PO) continue;
-          this.target[0] = aO, this.target[1] = LO + 3.3, this.target[2] = gO;
-          const xO = OO.projectWorldPosToViewport(this.target),
-            XO = null !== xO && void 0 !== xO ? xO : OO.projectWorldPosToScreenPos(this.target),
-            pO = (0, lD.b)({
-              x: XO.x,
-              y: XO.y,
-              text: xO
-            }, MO, this.viewport),
-            wO = !xO || pO.x !== XO.x || pO.y !== XO.y;
-          if (wO && this.touch && pO.y > 55 && (pO.x = Math.min(pO.x, 78)), wO) {
-            this.spreadOnEdge(pO);
-            const OO = Math.round(180 * Math.atan2((pO.y - 50) / 100 * this.viewport.height, (pO.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(QO) !== OO && (this.shownEdgeDeg.set(QO, OO), PO.marker.style.setProperty("--edgeDeg", 5 * OO + "deg"))
+        for (const Qe of se) {
+          const [Pe, se, xe, Re, Le, me] = this.store.markers[Qe], he = this.markers.get(Qe);
+          if (!he) continue;
+          this.target[0] = se, this.target[1] = xe + 3.3, this.target[2] = Re;
+          const ue = ee.projectWorldPosToViewport(this.target),
+            He = null !== ue && void 0 !== ue ? ue : ee.projectWorldPosToScreenPos(this.target),
+            Xe = (0, UP.b)({
+              x: He.x,
+              y: He.y,
+              text: ue
+            }, Ne, this.viewport),
+            de = !ue || Xe.x !== He.x || Xe.y !== He.y;
+          if (de && this.touch && Xe.y > 55 && (Xe.x = Math.min(Xe.x, 78)), de) {
+            this.spreadOnEdge(Xe);
+            const ee = Math.round(180 * Math.atan2((Xe.y - 50) / 100 * this.viewport.height, (Xe.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(Qe) !== ee && (this.shownEdgeDeg.set(Qe, ee), he.marker.style.setProperty("--edgeDeg", 5 * ee + "deg"))
           }
-          wO || this.spreadOnScreen(pO);
-          const CO = !wO && Math.hypot((pO.x - 50) / 100 * this.viewport.width, (pO.y - 50) / 100 * this.viewport.height) < kO;
-          if (this.showFlags(QO, PO.marker, wO, CO), (0, ND.d)(PO.marker, Math.round(100 * pO.x) / 100, Math.round(100 * pO.y) / 100), "frozenFriend" === DO) {
-            const DO = TO && !IO ? Math.hypot(TO[0] - aO, TO[2] - gO) : 1 / 0,
-              MO = this.runThaw(QO, PO, DO <= HO, zO, EO, SO);
-            DO <= HO && (uO = Math.max(uO, MO)), this.drawRing(QO, OO, aO, LO, gO, DO)
+          de || this.spreadOnScreen(Xe);
+          const Ve = !de && Math.hypot((Xe.x - 50) / 100 * this.viewport.width, (Xe.y - 50) / 100 * this.viewport.height) < le;
+          if (this.showFlags(Qe, he.marker, de, Ve), (0, nP.d)(he.marker, Math.round(100 * Xe.x) / 100, Math.round(100 * Xe.y) / 100), "frozenFriend" === Pe) {
+            const Pe = Me && !Ye ? Math.hypot(Me[0] - se, Me[2] - Re) : 1 / 0,
+              Ne = this.runThaw(Qe, he, Pe <= ye, Le, me, qe);
+            Pe <= ye && (te = Math.max(te, Ne)), this.drawRing(Qe, ee, se, xe, Re, Pe)
           }
         }
-        this.showBar(uO), this.turnArrow(OO.cameraHeading)
+        this.showBar(te), this.turnArrow(ee.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.Mw), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.cX), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(OO, DO, MO, TO, SO, HO) {
-        let uO = this.thaw.get(OO);
-        uO || (uO = {
+      runThaw(ee, Pe, Ne, Me, qe, ye) {
+        let te = this.thaw.get(ee);
+        te || (te = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(OO, uO)), MO && !uO.inRange && (uO.enteredAt = HO);
-        let kO = 0;
-        var aO;
-        (SO && (kO = TO + (HO - this.store.markersAt) / IO * 100), MO && (kO = Math.max(kO, (HO - uO.enteredAt) / IO * 100)), kO = MO || SO ? Math.min(100, Math.max(kO, uO.shownPct)) : 0, MO !== uO.inRange && (uO.inRange = MO, DO.marker.classList.toggle("InRange", MO)), Math.round(kO) !== Math.round(uO.shownPct)) && (null === (aO = DO.meter) || void 0 === aO || aO.style.setProperty("stroke-dashoffset", String(100 - Math.round(kO))));
-        uO.shownPct = kO;
-        const QO = rD(kO);
-        return DO.seconds && QO !== uO.seconds && (uO.seconds = QO, DO.seconds.textContent = QO), kO
+        }, this.thaw.set(ee, te)), Ne && !te.inRange && (te.enteredAt = ye);
+        let le = 0;
+        var se;
+        (qe && (le = Me + (ye - this.store.markersAt) / Ye * 100), Ne && (le = Math.max(le, (ye - te.enteredAt) / Ye * 100)), le = Ne || qe ? Math.min(100, Math.max(le, te.shownPct)) : 0, Ne !== te.inRange && (te.inRange = Ne, Pe.marker.classList.toggle("InRange", Ne)), Math.round(le) !== Math.round(te.shownPct)) && (null === (se = Pe.meter) || void 0 === se || se.style.setProperty("stroke-dashoffset", String(100 - Math.round(le))));
+        te.shownPct = le;
+        const Qe = oP(le);
+        return Pe.seconds && Qe !== te.seconds && (te.seconds = Qe, Pe.seconds.textContent = Qe), le
       }
-      showFlags(OO, DO, MO, TO) {
-        const SO = (MO ? 1 : 0) | (TO ? 2 : 0);
-        this.shownFlags.get(OO) === SO && this.shownMarkerEls.get(OO) === DO || (this.shownFlags.set(OO, SO), this.shownMarkerEls.set(OO, DO), DO.classList.toggle("AtEdge", MO), DO.classList.toggle("NearCentre", TO))
+      showFlags(ee, Pe, Ne, Me) {
+        const qe = (Ne ? 1 : 0) | (Me ? 2 : 0);
+        this.shownFlags.get(ee) === qe && this.shownMarkerEls.get(ee) === Pe || (this.shownFlags.set(ee, qe), this.shownMarkerEls.set(ee, Pe), Pe.classList.toggle("AtEdge", Ne), Pe.classList.toggle("NearCentre", Me))
       }
-      spreadOnScreen(OO) {
+      spreadOnScreen(ee) {
         const {
-          width: DO,
-          height: MO
+          width: Pe,
+          height: Ne
         } = this.viewport;
-        for (let TO = 0; TO < 4; TO++) {
-          const TO = this.screenPlaced.find((TO => Math.hypot((TO.x - OO.x) / 100 * DO, (TO.y - OO.y) / 100 * MO) < 52));
-          if (!TO) break;
-          const SO = OO.x >= TO.x ? 1 : -1;
-          OO.x = Math.max(2, Math.min(98, TO.x + SO * (60 / DO) * 100))
+        for (let Me = 0; Me < 4; Me++) {
+          const Me = this.screenPlaced.find((Me => Math.hypot((Me.x - ee.x) / 100 * Pe, (Me.y - ee.y) / 100 * Ne) < 52));
+          if (!Me) break;
+          const qe = ee.x >= Me.x ? 1 : -1;
+          ee.x = Math.max(2, Math.min(98, Me.x + qe * (60 / Pe) * 100))
         }
         this.screenPlaced.push({
-          x: OO.x,
-          y: OO.y
+          x: ee.x,
+          y: ee.y
         })
       }
-      spreadOnEdge(OO) {
+      spreadOnEdge(ee) {
         const {
-          width: DO,
-          height: MO
-        } = this.viewport, TO = Math.abs(OO.x - 50) / 100 >= Math.abs(OO.y - 50) / 100 - .001 && (OO.x < 10 || OO.x > 90);
-        for (let SO = 0; SO < 6; SO++) {
-          if (!this.edgePlaced.some((TO => Math.hypot((TO.x - OO.x) / 100 * DO, (TO.y - OO.y) / 100 * MO) < 48))) break;
-          TO ? OO.y = Math.min(90, OO.y + 48 / MO * 100) : OO.x = Math.min(90, OO.x + 48 / DO * 100)
+          width: Pe,
+          height: Ne
+        } = this.viewport, Me = Math.abs(ee.x - 50) / 100 >= Math.abs(ee.y - 50) / 100 - .001 && (ee.x < 10 || ee.x > 90);
+        for (let qe = 0; qe < 6; qe++) {
+          if (!this.edgePlaced.some((Me => Math.hypot((Me.x - ee.x) / 100 * Pe, (Me.y - ee.y) / 100 * Ne) < 48))) break;
+          Me ? ee.y = Math.min(90, ee.y + 48 / Ne * 100) : ee.x = Math.min(90, ee.x + 48 / Pe * 100)
         }
         this.edgePlaced.push({
-          x: OO.x,
-          y: OO.y
+          x: ee.x,
+          y: ee.y
         })
       }
-      showBar(OO) {
-        var DO;
+      showBar(ee) {
+        var Pe;
         if (!this.bar) return;
-        const MO = Math.round(OO);
-        if (MO === this.barShownPct) return;
-        const TO = MO >= 0;
-        if (TO !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", TO), this.barShownPct = MO, MO < 0) return;
-        null === (DO = this.bar.fill) || void 0 === DO || DO.style.setProperty("transform", `scaleX(${MO/100})`);
-        const SO = rD(OO);
-        this.bar.seconds && SO !== this.barSeconds && (this.barSeconds = SO, this.bar.seconds.textContent = SO)
+        const Ne = Math.round(ee);
+        if (Ne === this.barShownPct) return;
+        const Me = Ne >= 0;
+        if (Me !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", Me), this.barShownPct = Ne, Ne < 0) return;
+        null === (Pe = this.bar.fill) || void 0 === Pe || Pe.style.setProperty("transform", `scaleX(${Ne/100})`);
+        const qe = oP(ee);
+        this.bar.seconds && qe !== this.barSeconds && (this.barSeconds = qe, this.bar.seconds.textContent = qe)
       }
-      keepThawFor(OO) {
-        OO !== this.shownCount && (this.shownCount = OO, this.thaw.clear())
+      keepThawFor(ee) {
+        ee !== this.shownCount && (this.shownCount = ee, this.thaw.clear())
       }
-      drawRing(OO, DO, MO, TO, SO, IO) {
-        var uO;
-        const kO = this.rings.get(OO);
-        if (!kO) return;
-        const aO = IO <= HO;
-        kO.group.classList.contains("InRange") !== aO && kO.group.classList.toggle("InRange", aO);
-        let QO = "";
-        if (IO <= 24) {
-          let OO = !1;
-          for (let IO = 0; IO <= 40; IO++) {
-            const uO = IO / 40 * Math.PI * 2;
-            this.target[0] = MO + Math.cos(uO) * HO, this.target[1] = TO + .06, this.target[2] = SO + Math.sin(uO) * HO;
-            const kO = DO.projectWorldPosToViewport(this.target);
-            kO ? (QO += `${OO?"L":"M"}${kO.x.toFixed(2)} ${kO.y.toFixed(2)}`, OO = !0) : OO = !1
+      drawRing(ee, Pe, Ne, Me, qe, Ye) {
+        var te;
+        const le = this.rings.get(ee);
+        if (!le) return;
+        const se = Ye <= ye;
+        le.group.classList.contains("InRange") !== se && le.group.classList.toggle("InRange", se);
+        let Qe = "";
+        if (Ye <= 24) {
+          let ee = !1;
+          for (let Ye = 0; Ye <= 40; Ye++) {
+            const te = Ye / 40 * Math.PI * 2;
+            this.target[0] = Ne + Math.cos(te) * ye, this.target[1] = Me + .06, this.target[2] = qe + Math.sin(te) * ye;
+            const le = Pe.projectWorldPosToViewport(this.target);
+            le ? (Qe += `${ee?"L":"M"}${le.x.toFixed(2)} ${le.y.toFixed(2)}`, ee = !0) : ee = !1
           }
         }
-        if ((null === (uO = kO.paths[0]) || void 0 === uO ? void 0 : uO.getAttribute("d")) !== QO)
-          for (const HO of kO.paths) HO.setAttribute("d", QO)
+        if ((null === (te = le.paths[0]) || void 0 === te ? void 0 : te.getAttribute("d")) !== Qe)
+          for (const ye of le.paths) ye.setAttribute("d", Qe)
       }
-      turnArrow(OO) {
-        const [DO, MO, TO] = this.store.frozenBy;
-        if (!this.arrow || !DO || !this.api.checkValid(this.localPlayerId)) return;
-        const SO = this.api.gC(this.localPlayerId),
-          HO = Math.round(180 * (Math.atan2(MO - SO[0], TO - SO[2]) - OO) / Math.PI);
-        HO !== this.shownArrowDeg && (this.shownArrowDeg = HO, this.arrow.style.transform = `rotate(${HO}deg)`)
+      turnArrow(ee) {
+        const [Pe, Ne, Me] = this.store.frozenBy;
+        if (!this.arrow || !Pe || !this.api.checkValid(this.localPlayerId)) return;
+        const qe = this.api.oV(this.localPlayerId),
+          ye = Math.round(180 * (Math.atan2(Ne - qe[0], Me - qe[2]) - ee) / Math.PI);
+        ye !== this.shownArrowDeg && (this.shownArrowDeg = ye, this.arrow.style.transform = `rotate(${ye}deg)`)
       }
     }
-    const hD = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      rD = OO => `${Math.max(0,(100-OO)/100*1.5).toFixed(1)}s`;
-    var cD = MO(45611),
-      JD = MO(38897);
-    const BD = "FortsHudActive";
-    class mD {
-      constructor(OO, DO, MO) {
-        this.api = OO, this.localPlayerId = DO, this.store = MO, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const TP = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      oP = ee => `${Math.max(0,(100-ee)/100*1.5).toFixed(1)}s`;
+    var gP = Ne(45398),
+      GP = Ne(38843);
+    const rP = "FortsHudActive";
+    class BP {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.store = Ne, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = OO => {
-          this.element = OO, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = OO => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = ee => {
+          this.element = ee, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = ee => {
           let {
-            duration: DO
-          } = OO;
-          if (!(DO >= 300) || !this.holdsLauncher()) return;
-          const MO = performance.now();
-          this.firedAt = MO, this.readyAt = MO + DO, this.fireMs = DO
-        }, this.onTouchEnd = OO => {
-          const DO = OO.changedTouches[0];
-          DO && OO.target instanceof HTMLCanvasElement && (this.tap = {
-            x: DO.clientX,
-            y: DO.clientY,
+            duration: Pe
+          } = ee;
+          if (!(Pe >= 300) || !this.holdsLauncher()) return;
+          const Ne = performance.now();
+          this.firedAt = Ne, this.readyAt = Ne + Pe, this.fireMs = Pe
+        }, this.onTouchEnd = ee => {
+          const Pe = ee.changedTouches[0];
+          Pe && ee.target instanceof HTMLCanvasElement && (this.tap = {
+            x: Pe.clientX,
+            y: Pe.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(BD), this.barToken = CO.k.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(rP), this.barToken = Ve.l.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const OO = this.element;
-        if (!OO) return;
-        const DO = performance.now(),
-          MO = this.store.self.frozenEndsAt > DO,
-          TO = Math.max(0, this.readyAt - DO),
-          SO = Math.round(48 * (1 - Math.min(1, TO / this.fireMs))) / 48;
-        SO !== this.shownFill && (this.shownFill = SO, OO.style.setProperty("--fortsReload", String(SO)));
-        const HO = 0 === TO;
-        HO !== this.shownReady && (HO && !1 === this.shownReady && !MO && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = HO, OO.classList.toggle("Ready", HO)), MO !== this.shownFrozen && (this.shownFrozen = MO, OO.classList.toggle("Frozen", MO));
-        const IO = (0, JD.c)();
-        IO !== this.shownTapAim && (this.shownTapAim = IO, OO.classList.toggle("TapAim", IO)), HO || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const uO = IO && this.tapPlaced && DO < this.tapShownUntil;
-        uO !== this.shownTapVisible && (this.shownTapVisible = uO, OO.classList.toggle("TapShown", uO))
+        const ee = this.element;
+        if (!ee) return;
+        const Pe = performance.now(),
+          Ne = this.store.self.frozenEndsAt > Pe,
+          Me = Math.max(0, this.readyAt - Pe),
+          qe = Math.round(48 * (1 - Math.min(1, Me / this.fireMs))) / 48;
+        qe !== this.shownFill && (this.shownFill = qe, ee.style.setProperty("--fortsReload", String(qe)));
+        const ye = 0 === Me;
+        ye !== this.shownReady && (ye && !1 === this.shownReady && !Ne && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = ye, ee.classList.toggle("Ready", ye)), Ne !== this.shownFrozen && (this.shownFrozen = Ne, ee.classList.toggle("Frozen", Ne));
+        const Ye = (0, GP.d)();
+        Ye !== this.shownTapAim && (this.shownTapAim = Ye, ee.classList.toggle("TapAim", Ye)), ye || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const te = Ye && this.tapPlaced && Pe < this.tapShownUntil;
+        te !== this.shownTapVisible && (this.shownTapVisible = te, ee.classList.toggle("TapShown", te))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const OO = performance.now();
-        if (!(this.store.self.frozenEndsAt > OO) && this.holdsLauncher()) {
-          if ((0, JD.c)()) {
-            if (OO - this.tap.at > 150) return;
+        const ee = performance.now();
+        if (!(this.store.self.frozenEndsAt > ee) && this.holdsLauncher()) {
+          if ((0, GP.d)()) {
+            if (ee - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          OO >= this.readyAt - cD.d || OO - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          ee >= this.readyAt - gP.d || ee - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const OO of this.timers.values()) window.clearTimeout(OO);
-        CO.k.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const ee of this.timers.values()) window.clearTimeout(ee);
+        Ve.l.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(BD), this.element = null
+        }), document.body.classList.remove(rP), this.element = null
       }
       holdsLauncher() {
-        var OO;
-        return "Snowball Launcher" === (null === (OO = this.api.lN(this.localPlayerId)) || void 0 === OO ? void 0 : OO.name)
+        var ee;
+        return "Snowball Launcher" === (null === (ee = this.api.yE(this.localPlayerId)) || void 0 === ee ? void 0 : ee.name)
       }
       placeAtTap() {
-        const OO = this.element;
-        OO && (this.tapPlaced = !0, OO.style.setProperty("--fortsTapX", `${this.tap.x}px`), OO.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const ee = this.element;
+        ee && (this.tapPlaced = !0, ee.style.setProperty("--fortsTapX", `${this.tap.x}px`), ee.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(OO, DO) {
-        const MO = this.element;
-        MO && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + DO), MO.classList.remove(OO), MO.offsetWidth, MO.classList.add(OO), window.clearTimeout(this.timers.get(OO)), this.timers.set(OO, window.setTimeout((() => {
-          MO.classList.remove(OO)
-        }), DO)))
+      flash(ee, Pe) {
+        const Ne = this.element;
+        Ne && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + Pe), Ne.classList.remove(ee), Ne.offsetWidth, Ne.classList.add(ee), window.clearTimeout(this.timers.get(ee)), this.timers.set(ee, window.setTimeout((() => {
+          Ne.classList.remove(ee)
+        }), Pe)))
       }
     }
-    class FD {
-      constructor(OO) {
-        this.api = OO, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class CP {
+      constructor(ee) {
+        this.api = ee, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(OO, DO) {
-        const MO = document.createElement("div");
-        MO.className = "FortsSplat Froze", MO.hidden = !0;
-        for (let SO = 0; SO < 8; SO++) {
-          const OO = document.createElement("i");
-          OO.style.rotate = 45 * SO + "deg", MO.append(OO)
+      add(ee, Pe) {
+        const Ne = document.createElement("div");
+        Ne.className = "FortsSplat Froze", Ne.hidden = !0;
+        for (let qe = 0; qe < 8; qe++) {
+          const ee = document.createElement("i");
+          ee.style.rotate = 45 * qe + "deg", Ne.append(ee)
         }
-        const TO = document.createElement("b");
-        TO.textContent = "FROZEN!", MO.append(TO), this.root.append(MO), this.splats.push({
-          element: MO,
-          victimId: OO,
-          feet: DO,
+        const Me = document.createElement("b");
+        Me.textContent = "FROZEN!", Ne.append(Me), this.root.append(Ne), this.splats.push({
+          element: Ne,
+          victimId: ee,
+          feet: Pe,
           until: performance.now() + 800
         })
       }
-      frame(OO) {
+      frame(ee) {
         if (0 === this.splats.length) return;
-        const DO = performance.now();
-        this.splats = this.splats.filter((MO => {
-          var TO;
-          if (DO >= MO.until) return MO.element.remove(), !1;
-          const SO = null !== (TO = this.api.getPositionView(MO.victimId)) && void 0 !== TO ? TO : MO.feet;
-          this.target[0] = SO[0], this.target[1] = SO[1] + 1.1, this.target[2] = SO[2];
-          const HO = OO.projectWorldPosToViewport(this.target);
-          return (0, ND.g)(MO.element, !HO), HO && (0, ND.d)(MO.element, HO.x, HO.y), !0
+        const Pe = performance.now();
+        this.splats = this.splats.filter((Ne => {
+          var Me;
+          if (Pe >= Ne.until) return Ne.element.remove(), !1;
+          const qe = null !== (Me = this.api.getPositionView(Ne.victimId)) && void 0 !== Me ? Me : Ne.feet;
+          this.target[0] = qe[0], this.target[1] = qe[1] + 1.1, this.target[2] = qe[2];
+          const ye = ee.projectWorldPosToViewport(this.target);
+          return (0, nP.h)(Ne.element, !ye), ye && (0, nP.d)(Ne.element, ye.x, ye.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const tD = {
-      ...LO.f,
+    const fP = {
+      ...xe.g,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2229,236 +2229,236 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const oD = function(OO, DO, MO, TO) {
+    const IP = function(ee, Pe, Ne, Me) {
       let {
-        localPlayerId: SO
-      } = TO;
-      const HO = new JO;
-      let IO = null,
-        uO = null,
-        LO = null,
-        gO = null,
-        zO = null;
+        localPlayerId: qe
+      } = Me;
+      const ye = new Ge;
+      let Ye = null,
+        te = null,
+        xe = null,
+        Re = null,
+        Le = null;
       return {
-        onCreate: OO => {
-          IO = new mD(OO, SO, HO), uO = new qD(OO, SO, HO), LO = new FD(OO), gO = new QO.b(OO, tD), zO = (0, aO.P)((0, kO.createElement)(RD, {
-            store: HO,
-            reticle: IO,
-            markers: uO
+        onCreate: ee => {
+          Ye = new BP(ee, qe, ye), te = new EP(ee, qe, ye), xe = new CP(ee), Re = new Qe.e(ee, fP), Le = (0, se.P)((0, le.createElement)(zP, {
+            store: ye,
+            reticle: Ye,
+            markers: te
           }))
         },
         onClose: () => {
-          var OO, DO, MO, TO, SO;
-          null === (OO = zO) || void 0 === OO || OO(), null === (DO = IO) || void 0 === DO || DO.dispose(), IO = null, null === (MO = uO) || void 0 === MO || MO.dispose(), uO = null, null === (TO = LO) || void 0 === TO || TO.dispose(), LO = null, null === (SO = gO) || void 0 === SO || SO.dispose(), gO = null, HO.dispose()
+          var ee, Pe, Ne, Me, qe;
+          null === (ee = Le) || void 0 === ee || ee(), null === (Pe = Ye) || void 0 === Pe || Pe.dispose(), Ye = null, null === (Ne = te) || void 0 === Ne || Ne.dispose(), te = null, null === (Me = xe) || void 0 === Me || Me.dispose(), xe = null, null === (qe = Re) || void 0 === qe || qe.dispose(), Re = null, ye.dispose()
         },
-        onAfterRender: (OO, DO) => {
-          var MO, TO, SO, kO;
-          null === (MO = IO) || void 0 === MO || MO.frame(), null === (TO = uO) || void 0 === TO || TO.frame(DO), null === (SO = LO) || void 0 === SO || SO.frame(DO), null === (kO = gO) || void 0 === kO || kO.onAfterRender(DO.cameraPosition, function(OO) {
-            const DO = OO.round.wire;
-            return "round" !== DO[0] ? 0 : "blizzard" === DO[5] || "suddenDeath" === DO[5] ? 1 : .25
-          }(HO))
+        onAfterRender: (ee, Pe) => {
+          var Ne, Me, qe, le;
+          null === (Ne = Ye) || void 0 === Ne || Ne.frame(), null === (Me = te) || void 0 === Me || Me.frame(Pe), null === (qe = xe) || void 0 === qe || qe.frame(Pe), null === (le = Re) || void 0 === le || le.onAfterRender(Pe.cameraPosition, function(ee) {
+            const Pe = ee.round.wire;
+            return "round" !== Pe[0] ? 0 : "blizzard" === Pe[5] || "suddenDeath" === Pe[5] ? 1 : .25
+          }(ye))
         },
-        onPlayerClick: OO => {
-          var DO;
-          OO === SO && (null === (DO = IO) || void 0 === DO || DO.clicked())
+        onPlayerClick: ee => {
+          var Pe;
+          ee === qe && (null === (Pe = Ye) || void 0 === Pe || Pe.clicked())
         },
-        onReceivedMessageFromServer: (OO, DO) => {
-          switch (OO) {
+        onReceivedMessageFromServer: (ee, Pe) => {
+          switch (ee) {
             case "fortsRound":
-              HO.receiveRound(DO);
+              ye.receiveRound(Pe);
               break;
             case "fortsSelf":
-              HO.receiveSelf(DO);
+              ye.receiveSelf(Pe);
               break;
             case "fortsToast":
-              HO.receiveToast(DO);
+              ye.receiveToast(Pe);
               break;
             case "fortsIntro":
-              HO.receiveIntro(DO);
+              ye.receiveIntro(Pe);
               break;
             case "fortsHit": {
-              var MO, TO;
-              const [OO, SO, HO, uO] = DO;
-              null === (MO = IO) || void 0 === MO || MO.hit(), null === (TO = LO) || void 0 === TO || TO.add(OO, [SO, HO, uO]);
+              var Ne, Me;
+              const [ee, qe, ye, te] = Pe;
+              null === (Ne = Ye) || void 0 === Ne || Ne.hit(), null === (Me = xe) || void 0 === Me || Me.add(ee, [qe, ye, te]);
               break
             }
             case "fortsFrozenBy":
-              HO.receiveFrozenBy(DO);
+              ye.receiveFrozenBy(Pe);
               break;
             case "fortsMarkers":
-              HO.receiveMarkers(DO);
+              ye.receiveMarkers(Pe);
               break;
             case "fortsBoard":
-              HO.receiveBoard(DO);
+              ye.receiveBoard(Pe);
               break;
             case "fortsItem":
-              HO.receiveItem(DO);
+              ye.receiveItem(Pe);
               break;
             case "fortsRoundEnd":
-              HO.receiveRoundEnd(DO)
+              ye.receiveRoundEnd(Pe)
           }
         }
       }
     }
   },
-  66430: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      d: () => HO
+  65841: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      f: () => ye
     });
-    const TO = 1 / .6,
-      SO = {
+    const Me = 1 / .6,
+      qe = {
         kind: "smokePuff"
       };
-    class HO {
-      constructor(OO, DO, MO) {
-        this.style = OO, this.capacity = DO, this.half = MO, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class ye {
+      constructor(ee, Pe, Ne) {
+        this.style = ee, this.capacity = Pe, this.half = Ne, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(OO, DO, MO) {
-        var TO;
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (MO === this.lastFrame) return !1;
-        if (this.lastFrame = MO, this.hidden) return !0;
+      emit(ee, Pe, Ne) {
+        var Me;
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Ne === this.lastFrame) return !1;
+        if (this.lastFrame = Ne, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const HO = null !== (TO = this.particles) && void 0 !== TO ? TO : this.make(OO, DO, MO);
-        return HO && (HO.moveTo(DO, this.half), HO.emit(SO)), !0
+        const ye = null !== (Me = this.particles) && void 0 !== Me ? Me : this.make(ee, Pe, Ne);
+        return ye && (ye.moveTo(Pe, this.half), ye.emit(qe)), !0
       }
-      make(OO, DO, MO) {
-        if (MO - this.failedFrame < this.retryFrames && MO >= this.failedFrame) return null;
-        const HO = OO.createParticles(function(OO, DO) {
-          var MO;
+      make(ee, Pe, Ne) {
+        if (Ne - this.failedFrame < this.retryFrames && Ne >= this.failedFrame) return null;
+        const ye = ee.createParticles(function(ee, Pe) {
+          var Ne;
           const [
-            [HO, IO, uO],
-            [kO, aO, QO]
-          ] = OO.colours, [LO, gO] = "number" === typeof OO.alpha ? [OO.alpha, OO.alpha] : OO.alpha, zO = {
-            minColor: [HO, IO, uO, LO],
-            maxColor: [kO, aO, QO, gO]
-          }, EO = [{
+            [ye, Ye, te],
+            [le, se, Qe]
+          ] = ee.colours, [xe, Re] = "number" === typeof ee.alpha ? [ee.alpha, ee.alpha] : ee.alpha, Le = {
+            minColor: [ye, Ye, te, xe],
+            maxColor: [le, se, Qe, Re]
+          }, me = [{
             timeFraction: 0,
-            ...zO
+            ...Le
           }];
-          return OO.hold && EO.push({
-            timeFraction: OO.hold,
-            ...zO
-          }), EO.push({
+          return ee.hold && me.push({
+            timeFraction: ee.hold,
+            ...Le
+          }), me.push({
             timeFraction: 1,
-            minColor: [HO, IO, uO, 0],
-            maxColor: [kO, aO, QO, 0]
+            minColor: [ye, Ye, te, 0],
+            maxColor: [le, se, Qe, 0]
           }), {
-            texture: null !== (MO = OO.texture) && void 0 !== MO ? MO : OO.soft ? SO : "square_particle",
-            capacity: DO,
-            minLifeTime: OO.life[0] / TO,
-            maxLifeTime: OO.life[1] / TO,
-            minEmitPower: OO.power[0] * TO,
-            maxEmitPower: OO.power[1] * TO,
-            minSize: OO.size[0],
-            maxSize: OO.size[1],
+            texture: null !== (Ne = ee.texture) && void 0 !== Ne ? Ne : ee.soft ? qe : "square_particle",
+            capacity: Pe,
+            minLifeTime: ee.life[0] / Me,
+            maxLifeTime: ee.life[1] / Me,
+            minEmitPower: ee.power[0] * Me,
+            maxEmitPower: ee.power[1] * Me,
+            minSize: ee.size[0],
+            maxSize: ee.size[1],
             emitRate: 0,
-            gravity: [0, OO.lift * TO * TO, 0],
-            dir1: [-OO.spread, 1, -OO.spread],
-            dir2: [OO.spread, 1, OO.spread],
-            colorGradients: EO,
-            blendMode: OO.blendMode
+            gravity: [0, ee.lift * Me * Me, 0],
+            dir1: [-ee.spread, 1, -ee.spread],
+            dir2: [ee.spread, 1, ee.spread],
+            colorGradients: me,
+            blendMode: ee.blendMode
           }
         }(this.style, this.capacity), {
-          pos: DO,
+          pos: Pe,
           half: this.half
         });
-        return HO.isLive() ? (this.retryFrames = 0, this.particles = HO, HO) : (HO.dispose(), this.failedFrame = MO, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return ye.isLive() ? (this.retryFrames = 0, this.particles = ye, ye) : (ye.dispose(), this.failedFrame = Ne, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var OO;
-        null === (OO = this.particles) || void 0 === OO || OO.stop(), this.particles = null, this.retryFrames = 0
+        var ee;
+        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  66928: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO
+  66346: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe
     });
-    var TO = MO(96);
-    class SO {
-      constructor(OO, DO) {
-        this.api = OO, this.style = DO, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, TO.isMobile)() ? DO.touch : DO.desktop;
+    var Me = Ne(99);
+    class qe {
+      constructor(ee, Pe) {
+        this.api = ee, this.style = Pe, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Me.isMobile)() ? Pe.touch : Pe.desktop;
         const {
-          half: MO,
-          low: SO,
-          high: HO
-        } = DO.box;
-        this.boxHalfExtents = [MO, (HO - SO) / 2, MO]
+          half: Ne,
+          low: qe,
+          high: ye
+        } = Pe.box;
+        this.boxHalfExtents = [Ne, (ye - qe) / 2, Ne]
       }
-      onAfterRender(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const MO = performance.now(),
-          TO = 0 === this.lastMs ? 0 : Math.min(MO - this.lastMs, 250) / 1e3;
-        this.lastMs = MO;
+      onAfterRender(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Ne = performance.now(),
+          Me = 0 === this.lastMs ? 0 : Math.min(Ne - this.lastMs, 250) / 1e3;
+        this.lastMs = Ne;
         const {
-          half: SO,
-          low: HO,
-          high: IO
-        } = this.style.box, uO = Math.hypot(OO[0] - this.last[0], OO[1] - this.last[1], OO[2] - this.last[2]) > SO;
-        if (this.last[0] = OO[0], this.last[1] = OO[1], this.last[2] = OO[2], uO && this.dispose(), (uO || MO >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = MO + 250, this.roofed = this.hasRoof(OO)), !this.api.particlesEnabled()) return void this.dispose();
-        const kO = this.tier.perS * DO;
-        if (this.roofed || kO <= 0) return void(this.budget = 0);
-        const aO = this.at;
-        let QO;
-        aO[0] = OO[0], aO[1] = OO[1] + (HO + IO) / 2, aO[2] = OO[2], this.system ? (this.budget = Math.min(this.budget + kO * TO, kO / 4), QO = Math.floor(this.budget), this.budget -= QO) : (this.system = this.api.createParticles({
+          half: qe,
+          low: ye,
+          high: Ye
+        } = this.style.box, te = Math.hypot(ee[0] - this.last[0], ee[1] - this.last[1], ee[2] - this.last[2]) > qe;
+        if (this.last[0] = ee[0], this.last[1] = ee[1], this.last[2] = ee[2], te && this.dispose(), (te || Ne >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Ne + 250, this.roofed = this.hasRoof(ee)), !this.api.particlesEnabled()) return void this.dispose();
+        const le = this.tier.perS * Pe;
+        if (this.roofed || le <= 0) return void(this.budget = 0);
+        const se = this.at;
+        let Qe;
+        se[0] = ee[0], se[1] = ee[1] + (ye + Ye) / 2, se[2] = ee[2], this.system ? (this.budget = Math.min(this.budget + le * Me, le / 4), Qe = Math.floor(this.budget), this.budget -= Qe) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: aO,
+          pos: se,
           half: this.boxHalfExtents
-        }), QO = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), QO > 0 && (this.system.moveTo(aO, this.boxHalfExtents), this.system.emit(QO))
+        }), Qe = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Qe > 0 && (this.system.moveTo(se, this.boxHalfExtents), this.system.emit(Qe))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var OO;
-        null === (OO = this.system) || void 0 === OO || OO.dispose(), this.system = null
+        var ee;
+        null === (ee = this.system) || void 0 === ee || ee.dispose(), this.system = null
       }
-      hasRoof(OO) {
-        let [DO, MO, TO] = OO;
-        const SO = Math.floor(DO),
-          HO = Math.floor(TO);
-        let IO = 0;
-        for (let uO = Math.floor(MO) + 1; uO <= Math.floor(MO) + this.style.box.high; uO++)
-          if (IO = this.api.isSolidToPlayerBlockId(this.api.getBlockId(SO, uO, HO)) ? IO + 1 : 0, IO >= this.style.roofThickness) return !0;
+      hasRoof(ee) {
+        let [Pe, Ne, Me] = ee;
+        const qe = Math.floor(Pe),
+          ye = Math.floor(Me);
+        let Ye = 0;
+        for (let te = Math.floor(Ne) + 1; te <= Math.floor(Ne) + this.style.box.high; te++)
+          if (Ye = this.api.isSolidToPlayerBlockId(this.api.getBlockId(qe, te, ye)) ? Ye + 1 : 0, Ye >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  66937: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO,
-      f: () => kO
+  66349: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      g: () => le
     });
-    var TO = MO(3911),
-      SO = MO(66430);
+    var Me = Ne(3955),
+      qe = Ne(65841);
 
-    function HO(OO, DO, MO, TO) {
-      let [SO, HO, IO] = OO;
+    function ye(ee, Pe, Ne, Me) {
+      let [qe, ye, Ye] = ee;
       return [{
         timeFraction: 0,
-        minColor: [SO, HO, IO, 0]
+        minColor: [qe, ye, Ye, 0]
       }, {
-        timeFraction: MO,
-        minColor: [SO, HO, IO, DO]
+        timeFraction: Ne,
+        minColor: [qe, ye, Ye, Pe]
       }, {
-        timeFraction: TO,
-        minColor: [SO, HO, IO, DO]
+        timeFraction: Me,
+        minColor: [qe, ye, Ye, Pe]
       }, {
         timeFraction: 1,
-        minColor: [SO, HO, IO, 0]
+        minColor: [qe, ye, Ye, 0]
       }]
     }
-    const IO = [8, 12],
-      uO = .3,
-      kO = {
+    const Ye = [8, 12],
+      te = .3,
+      le = {
         box: {
           half: 20,
           low: -2,
@@ -2476,24 +2476,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: IO[0] / SO.c,
-          maxLifeTime: IO[1] / SO.c,
-          minEmitPower: 1.1 * SO.c * .8,
-          maxEmitPower: 1.1 * SO.c * 1.2,
+          minLifeTime: Ye[0] / qe.e,
+          maxLifeTime: Ye[1] / qe.e,
+          minEmitPower: 1.1 * qe.e * .8,
+          maxEmitPower: 1.1 * qe.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [uO, -1, uO],
-          colorGradients: HO([245, 250, 255], .9, .12, .85),
-          blendMode: TO.h.Standard
+          dir2: [te, -1, te],
+          colorGradients: ye([245, 250, 255], .9, .12, .85),
+          blendMode: Me.i.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      aO = [.9, 1.2],
-      QO = [.04, .1],
-      LO = {
+      se = [.9, 1.2],
+      Qe = [.04, .1],
+      xe = {
         box: {
           half: 16,
           low: -2,
@@ -2509,127 +2509,127 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: aO[0] / SO.c,
-          maxLifeTime: aO[1] / SO.c,
-          minEmitPower: 14 * SO.c * .9,
-          maxEmitPower: 14 * SO.c * 1.1,
+          minLifeTime: se[0] / qe.e,
+          maxLifeTime: se[1] / qe.e,
+          minEmitPower: 14 * qe.e * .9,
+          maxEmitPower: 14 * qe.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [QO[0], -1, QO[0]],
-          dir2: [QO[1], -1, QO[1]],
-          colorGradients: HO([190, 210, 235], .6, .08, .9),
-          blendMode: TO.h.Standard
+          dir1: [Qe[0], -1, Qe[0]],
+          dir2: [Qe[1], -1, Qe[1]],
+          colorGradients: ye([190, 210, 235], .6, .08, .9),
+          blendMode: Me.i.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  66611: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      g: () => HO
+  66031: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      h: () => ye
     });
-    const TO = new WeakMap;
+    const Me = new WeakMap;
 
-    function SO(OO) {
-      let DO = TO.get(OO);
-      return DO || (DO = {
-        hidden: OO.hidden,
+    function qe(ee) {
+      let Pe = Me.get(ee);
+      return Pe || (Pe = {
+        hidden: ee.hidden,
         x: NaN,
         y: NaN
-      }, TO.set(OO, DO)), DO
+      }, Me.set(ee, Pe)), Pe
     }
 
-    function HO(OO, DO) {
-      const MO = SO(OO);
-      MO.hidden !== DO && (MO.hidden = DO, OO.hidden = DO)
+    function ye(ee, Pe) {
+      const Ne = qe(ee);
+      Ne.hidden !== Pe && (Ne.hidden = Pe, ee.hidden = Pe)
     }
 
-    function IO(OO, DO, MO) {
-      const TO = SO(OO);
-      TO.x === DO && TO.y === MO || (TO.x = DO, TO.y = MO, OO.style.translate = `${DO}vw ${MO}vh`)
+    function Ye(ee, Pe, Ne) {
+      const Me = qe(ee);
+      Me.x === Pe && Me.y === Ne || (Me.x = Pe, Me.y = Ne, ee.style.translate = `${Pe}vw ${Ne}vh`)
     }
   },
-  45611: (OO, DO, MO) => {
-    function TO(OO) {
-      return void 0 !== OO && null !== OO && OO > 0 ? OO : void 0
+  45398: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return void 0 !== ee && null !== ee && ee > 0 ? ee : void 0
     }
 
-    function SO(OO, DO) {
-      var MO, SO;
-      const HO = OO.msPerRound,
-        IO = TO(DO.fireRate),
-        uO = void 0 === IO ? void 0 : 60 / IO * 1e3,
-        kO = null !== uO && void 0 !== uO ? uO : HO,
-        aO = TO(DO.fireRateWithHeldTouch),
-        QO = void 0 === aO ? kO : 60 / aO * 1e3,
-        LO = TO(DO.cadenceMs),
-        gO = null !== (MO = null !== (SO = null !== LO && void 0 !== LO ? LO : uO) && void 0 !== SO ? SO : OO.cadenceMs) && void 0 !== MO ? MO : HO,
-        zO = void 0 !== (EO = DO.equipDelay) && null !== EO && EO >= 0 ? EO : void 0;
-      var EO;
-      const PO = DO => null !== zO && void 0 !== zO ? zO : DO || void 0 !== LO ? void 0 : OO.equipDelay;
+    function qe(ee, Pe) {
+      var Ne, qe;
+      const ye = ee.msPerRound,
+        Ye = Me(Pe.fireRate),
+        te = void 0 === Ye ? void 0 : 60 / Ye * 1e3,
+        le = null !== te && void 0 !== te ? te : ye,
+        se = Me(Pe.fireRateWithHeldTouch),
+        Qe = void 0 === se ? le : 60 / se * 1e3,
+        xe = Me(Pe.cadenceMs),
+        Re = null !== (Ne = null !== (qe = null !== xe && void 0 !== xe ? xe : te) && void 0 !== qe ? qe : ee.cadenceMs) && void 0 !== Ne ? Ne : ye,
+        Le = void 0 !== (me = Pe.equipDelay) && null !== me && me >= 0 ? me : void 0;
+      var me;
+      const he = Pe => null !== Le && void 0 !== Le ? Le : Pe || void 0 !== xe ? void 0 : ee.equipDelay;
       return {
-        mouseMs: kO,
-        touchMs: QO,
-        cadenceMs: gO,
-        mouseEquipDelay: PO(void 0 !== IO),
-        touchEquipDelay: PO(void 0 !== IO || void 0 !== aO)
+        mouseMs: le,
+        touchMs: Qe,
+        cadenceMs: Re,
+        mouseEquipDelay: he(void 0 !== Ye),
+        touchEquipDelay: he(void 0 !== Ye || void 0 !== se)
       }
     }
 
-    function HO(OO, DO) {
-      return DO ? OO.touchMs : OO.mouseMs
+    function ye(ee, Pe) {
+      return Pe ? ee.touchMs : ee.mouseMs
     }
-    MO.d(DO, {
-      d: () => kO,
-      h: () => uO,
-      j: () => aO,
-      k: () => IO,
-      o: () => QO,
-      q: () => LO,
-      s: () => HO,
-      u: () => SO
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => te,
+      j: () => se,
+      l: () => Ye,
+      m: () => Qe,
+      n: () => xe,
+      o: () => ye,
+      s: () => qe
     });
-    const IO = 1e3 / MO(861).g.clientTicksPerSecond / 2,
-      uO = 70,
-      kO = 50,
-      aO = 1.2;
-    class QO {
-      constructor(OO) {
-        this.catchUpMs = OO, this.next = 0, this.restart = !0
+    const Ye = 1e3 / Ne(923).d.clientTicksPerSecond / 2,
+      te = 70,
+      le = 50,
+      se = 1.2;
+    class Qe {
+      constructor(ee) {
+        this.catchUpMs = ee, this.next = 0, this.restart = !0
       }
-      arm(OO) {
-        this.next = OO, this.restart = !0
+      arm(ee) {
+        this.next = ee, this.restart = !0
       }
       nextDue() {
         return this.next
       }
-      due(OO) {
-        return function(OO, DO) {
-          return DO > OO - IO
-        }(this.next, OO)
+      due(ee) {
+        return function(ee, Pe) {
+          return Pe > ee - Ye
+        }(this.next, ee)
       }
-      fired(OO, DO, MO) {
-        const TO = this.restart ? OO : function(OO, DO, MO, TO, SO) {
-          return !SO || DO - OO > Math.max(MO, TO) ? Math.max(OO, DO) : Math.max(OO, DO - (TO - IO))
-        }(this.next, OO, DO, this.catchUpMs, MO);
-        return this.follow(TO, DO), TO
+      fired(ee, Pe, Ne) {
+        const Me = this.restart ? ee : function(ee, Pe, Ne, Me, qe) {
+          return !qe || Pe - ee > Math.max(Ne, Me) ? Math.max(ee, Pe) : Math.max(ee, Pe - (Me - Ye))
+        }(this.next, ee, Pe, this.catchUpMs, Ne);
+        return this.follow(Me, Pe), Me
       }
-      follow(OO, DO) {
-        this.next = OO + DO, this.restart = !1
+      follow(ee, Pe) {
+        this.next = ee + Pe, this.restart = !1
       }
     }
 
-    function LO(OO, DO, MO) {
-      const TO = MO - .9 * OO.cadenceMs,
-        SO = DO ? OO.touchEquipDelay : OO.mouseEquipDelay;
+    function xe(ee, Pe, Ne) {
+      const Me = Ne - .9 * ee.cadenceMs,
+        qe = Pe ? ee.touchEquipDelay : ee.mouseEquipDelay;
       return {
-        firstShotDue: void 0 === SO ? TO + HO(OO, DO) + IO : MO + Math.max(SO, IO),
-        soundLastRoundFired: TO
+        firstShotDue: void 0 === qe ? Me + ye(ee, Pe) + Ye : Ne + Math.max(qe, Ye),
+        soundLastRoundFired: Me
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

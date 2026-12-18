@@ -1,232 +1,232 @@
 export const id = 55;
-export const ids = [55, 355];
+export const ids = [55, 357];
 export const modules = {
-  44212: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => PO,
-      defaultPackChunkKib: () => ZO,
-      sendJsHeapCutReport: () => KO,
-      startJsHeapCutReport: () => wO
+  44106: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => he,
+      defaultPackChunkKib: () => Fe,
+      sendJsHeapCutReport: () => Se,
+      startJsHeapCutReport: () => de
     });
-    var TO = MO(854),
-      SO = MO(1966),
-      HO = MO(1981),
-      IO = MO(1972),
-      uO = MO(1709),
-      kO = MO(1779),
-      aO = MO(2978),
-      QO = MO(5879),
-      LO = MO(18),
-      gO = MO(41160),
-      zO = MO(44090),
-      EO = MO(44206);
-    const PO = 9e4;
-    let xO, XO = !1;
-    const pO = new Map;
+    var Me = Ne(916),
+      qe = Ne(1995),
+      ye = Ne(2e3),
+      Ye = Ne(1998),
+      te = Ne(1747),
+      le = Ne(1818),
+      se = Ne(3053),
+      Qe = Ne(6005),
+      xe = Ne(29),
+      Re = Ne(41098),
+      Le = Ne(44008),
+      me = Ne(44098);
+    const he = 9e4;
+    let ue, He = !1;
+    const Xe = new Map;
 
-    function wO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      XO || (XO = !0, (0, QO.e)() && ((0, uO.c)("resource", (OO => {
-        CO(OO.name, OO.decodedBodySize)
-      })), LO.k.subscribe("gameJoined", (() => {
-        clearTimeout(xO)
-      })), LO.k.subscribe("gamePlayable", (() => {
-        clearTimeout(xO), xO = setTimeout(KO, PO)
-      })), null !== OO && (xO = setTimeout(KO, Math.max(0, PO - (performance.now() - OO))))))
+    function de() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      He || (He = !0, (0, Qe.l)() && ((0, te.d)("resource", (ee => {
+        Ve(ee.name, ee.decodedBodySize)
+      })), xe.l.subscribe("gameJoined", (() => {
+        clearTimeout(ue)
+      })), xe.l.subscribe("gamePlayable", (() => {
+        clearTimeout(ue), ue = setTimeout(Se, he)
+      })), null !== ee && (ue = setTimeout(Se, Math.max(0, he - (performance.now() - ee))))))
     }
 
-    function CO(OO, DO) {
-      const MO = OO.split("?")[0];
-      var TO;
-      MO.endsWith(".js") && void 0 !== DO && Number.isFinite(DO) && pO.set(MO, Math.max(null !== (TO = pO.get(MO)) && void 0 !== TO ? TO : 0, DO))
+    function Ve(ee, Pe) {
+      const Ne = ee.split("?")[0];
+      var Me;
+      Ne.endsWith(".js") && void 0 !== Pe && Number.isFinite(Pe) && Xe.set(Ne, Math.max(null !== (Me = Xe.get(Ne)) && void 0 !== Me ? Me : 0, Pe))
     }
 
-    function ZO() {
-      var OO;
-      if (null === (0, aO.q)()) return 0;
-      for (const TO of performance.getEntriesByType("resource")) CO(TO.name, TO.decodedBodySize);
-      const DO = (null !== (OO = (0, aO.d)()) && void 0 !== OO ? OO : []).filter((OO => OO.endsWith(".js")));
-      let MO = 0;
-      for (const [TO, SO] of pO) {
-        (DO.length > 0 ? DO.some((OO => TO.endsWith(OO))) : TO.includes("defaultTexturePack")) && (MO += SO)
+    function Fe() {
+      var ee;
+      if (null === (0, se.l)()) return 0;
+      for (const Me of performance.getEntriesByType("resource")) Ve(Me.name, Me.decodedBodySize);
+      const Pe = (null !== (ee = (0, se.c)()) && void 0 !== ee ? ee : []).filter((ee => ee.endsWith(".js")));
+      let Ne = 0;
+      for (const [Me, qe] of Xe) {
+        (Pe.length > 0 ? Pe.some((ee => Me.endsWith(ee))) : Me.includes("defaultTexturePack")) && (Ne += qe)
       }
-      return 0 === MO ? null : Math.round(MO / 1024)
+      return 0 === Ne ? null : Math.round(Ne / 1024)
     }
 
-    function KO() {
-      const OO = (0, zO.g)();
-      if (null === OO || null === (0, kO.b)().websocketUrl) return;
-      const DO = (0, SO.e)(),
-        MO = (OO, MO) => {
-          (0, HO.reportClientAnalyticsEvent)({
+    function Se() {
+      const ee = (0, Le.g)();
+      if (null === ee || null === (0, le.e)().websocketUrl) return;
+      const Pe = (0, qe.e)(),
+        Ne = (ee, Ne) => {
+          (0, ye.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: OO,
-            durationMs: (0, IO.c)(MO, TO.ob),
-            ...DO
+            milestone: ee,
+            durationMs: (0, Ye.b)(Ne, Me.nb),
+            ...Pe
           })
         },
-        uO = ZO();
-      null !== uO && MO("default_pack_chunk_kib", uO), MO("icon_pack_kib", (0, EO.iconPackKib)()), MO("footprint_estimate_mib", Math.round(OO / gO.d))
+        te = Fe();
+      null !== te && Ne("default_pack_chunk_kib", te), Ne("icon_pack_kib", (0, me.iconPackKib)()), Ne("footprint_estimate_mib", Math.round(ee / Re.d))
     }
   },
-  38882: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      f: () => HO,
-      h: () => IO
+  38832: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      f: () => ye,
+      g: () => Ye
     });
-    var TO = MO(38706);
-    let SO = null;
+    var Me = Ne(38650);
+    let qe = null;
 
-    function HO(OO) {
-      SO = null === OO ? null : {
-        ...OO
+    function ye(ee) {
+      qe = null === ee ? null : {
+        ...ee
       }
     }
 
-    function IO(OO) {
-      return null === SO ? OO : {
-        horizontal: Math.min(OO.horizontal, SO.horizontal),
-        vertical: Math.min(OO.vertical, SO.vertical)
+    function Ye(ee) {
+      return null === qe ? ee : {
+        horizontal: Math.min(ee.horizontal, qe.horizontal),
+        vertical: Math.min(ee.vertical, qe.vertical)
       }
     }
 
-    function uO(OO) {
-      const [DO, MO] = (0, TO.e)(OO);
-      return null === SO ? [DO, MO] : [Math.max(OO[0], Math.min(DO, SO.horizontal)), Math.max(OO[1], Math.min(MO, SO.vertical))]
+    function te(ee) {
+      const [Pe, Ne] = (0, Me.c)(ee);
+      return null === qe ? [Pe, Ne] : [Math.max(ee[0], Math.min(Pe, qe.horizontal)), Math.max(ee[1], Math.min(Ne, qe.vertical))]
     }
   },
-  41160: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => TO,
-      d: () => SO,
-      f: () => HO
+  41098: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      d: () => qe,
+      f: () => ye
     });
-    const TO = 1024,
-      SO = 1024 * TO;
+    const Me = 1024,
+      qe = 1024 * Me;
 
-    function HO(OO) {
-      return (OO / SO).toFixed(1)
+    function ye(ee) {
+      return (ee / qe).toFixed(1)
     }
   },
-  43999: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      f: () => uO,
-      g: () => QO,
-      h: () => IO,
-      i: () => kO,
-      k: () => LO
+  43924: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Re,
+      f: () => te,
+      h: () => Qe,
+      i: () => Ye,
+      j: () => le,
+      k: () => xe
     });
-    var TO = MO(5733);
-    let SO = null,
-      HO = null;
+    var Me = Ne(5858);
+    let qe = null,
+      ye = null;
 
-    function IO(OO, DO) {
-      return SO = OO, HO = null, kO(DO), () => {
-        SO === OO && (SO = null, HO = null)
+    function Ye(ee, Pe) {
+      return qe = ee, ye = null, le(Pe), () => {
+        qe === ee && (qe = null, ye = null)
       }
     }
 
-    function uO() {
-      return null === HO ? null : {
-        ...HO
+    function te() {
+      return null === ye ? null : {
+        ...ye
       }
     }
 
-    function kO(OO) {
-      var DO;
-      null !== (DO = SO) && void 0 !== DO && DO(OO) && (HO = {
-        ...OO
+    function le(ee) {
+      var Pe;
+      null !== (Pe = qe) && void 0 !== Pe && Pe(ee) && (ye = {
+        ...ee
       })
     }
-    const aO = 1;
+    const se = 1;
 
-    function QO() {
-      return function(OO, DO) {
-        return null === OO ? DO : null === DO ? OO : Math.min(OO, DO)
-      }("undefined" === typeof location ? null : function(OO) {
-        const DO = new URLSearchParams(OO).get("renderDistanceMax");
-        if (null === DO || !/^\d{1,2}$/.test(DO)) return null;
-        const MO = Number(DO);
-        return MO >= 1 && MO <= 64 ? MO : null
-      }(location.search), (0, TO.m)() ? aO : null)
+    function Qe() {
+      return function(ee, Pe) {
+        return null === ee ? Pe : null === Pe ? ee : Math.min(ee, Pe)
+      }("undefined" === typeof location ? null : function(ee) {
+        const Pe = new URLSearchParams(ee).get("renderDistanceMax");
+        if (null === Pe || !/^\d{1,2}$/.test(Pe)) return null;
+        const Ne = Number(Pe);
+        return Ne >= 1 && Ne <= 64 ? Ne : null
+      }(location.search), (0, Me.k)() ? se : null)
     }
 
-    function LO(OO, DO) {
-      return null === DO ? OO : {
-        horizontal: Math.min(OO.horizontal, DO),
-        vertical: OO.vertical
+    function xe(ee, Pe) {
+      return null === Pe ? ee : {
+        horizontal: Math.min(ee.horizontal, Pe),
+        vertical: ee.vertical
       }
     }
 
-    function gO(OO, DO) {
-      return null === DO ? OO : LO(null !== OO && void 0 !== OO ? OO : {
+    function Re(ee, Pe) {
+      return null === Pe ? ee : xe(null !== ee && void 0 !== ee ? ee : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, DO)
+      }, Pe)
     }
   },
-  41585: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      h: () => HO,
-      i: () => IO
+  41545: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      f: () => ye,
+      g: () => Ye
     });
-    var TO = MO(41160);
-    const SO = {
+    var Me = Ne(41098);
+    const qe = {
       horizontal: 2,
       vertical: 2
     };
 
-    function HO(OO) {
-      return OO()
+    function ye(ee) {
+      return ee()
     }
 
-    function IO(OO, DO) {
-      return null === DO ? OO : {
-        horizontal: Math.min(OO.horizontal, DO.horizontal),
-        vertical: Math.min(OO.vertical, DO.vertical)
+    function Ye(ee, Pe) {
+      return null === Pe ? ee : {
+        horizontal: Math.min(ee.horizontal, Pe.horizontal),
+        vertical: Math.min(ee.vertical, Pe.vertical)
       }
     }
-    class uO {
-      constructor(OO, DO, MO, TO) {
-        let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = OO, this.signals = DO, this.clock = MO, this.onCeiling = TO, this.log = HO, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = OO => this.pacing() || this.held ? new Promise(((DO, MO) => {
+    class te {
+      constructor(ee, Pe, Ne, Me) {
+        let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ee, this.signals = Pe, this.clock = Ne, this.onCeiling = Me, this.log = ye, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ee => this.pacing() || this.held ? new Promise(((Pe, Ne) => {
           this.queue.push((() => {
-            let TO;
+            let Me;
             try {
-              TO = OO()
-            } catch (SO) {
-              TO = Promise.reject(SO)
+              Me = ee()
+            } catch (qe) {
+              Me = Promise.reject(qe)
             }
-            return TO.then(DO, MO)
+            return Me.then(Pe, Ne)
           })), this.pump()
-        })) : OO(), this.ceiling = OO ? {
-          ...SO
+        })) : ee(), this.ceiling = ee ? {
+          ...qe
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const OO = this.reachableTarget();
-        this.setCeiling(null !== OO && kO(SO, OO) ? null : {
-          ...SO
+        const ee = this.reachableTarget();
+        this.setCeiling(null !== ee && le(qe, ee) ? null : {
+          ...qe
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (OO ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ee ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(OO) {
+      setTarget(ee) {
         this.target = {
-          ...OO
+          ...ee
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: OO
+          generation: ee
         } = this;
-        return DO => OO !== this.generation ? new Promise((() => {})) : this.pace(DO)
+        return Pe => ee !== this.generation ? new Promise((() => {})) : this.pace(Pe)
       }
       check() {
         if (null === this.joinedAt) return;
-        const OO = this.clock.now(),
-          DO = OO - this.joinedAt,
-          MO = DO >= 36e4,
-          TO = MO ? !this.gcHigh() : this.calm();
-        DO >= 3e4 && this.signals.markBaseline(), OO - this.lastLogAt >= 3e4 && (this.lastLogAt = OO, this.logState(DO)), !this.loadsReleased && DO >= 18e4 && TO && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(DO/1e3)} s after the join`), this.drainBacklog());
+        const ee = this.clock.now(),
+          Pe = ee - this.joinedAt,
+          Ne = Pe >= 36e4,
+          Me = Ne ? !this.gcHigh() : this.calm();
+        Pe >= 3e4 && this.signals.markBaseline(), ee - this.lastLogAt >= 3e4 && (this.lastLogAt = ee, this.logState(Pe)), !this.loadsReleased && Pe >= 18e4 && Me && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Pe/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: SO
-        } = this, HO = this.reachableTarget(), IO = this.signals.sheds() > this.shedsAtJoin;
-        if (IO && null !== SO && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(DO/1e3)} s after the join`)), null !== SO && null !== HO && !IO && TO && DO >= 9e4 && OO - this.lastStepAt >= 3e4) {
-          var uO;
-          const TO = function(OO, DO) {
-            return OO.horizontal < DO.horizontal ? {
-              horizontal: OO.horizontal + 1,
-              vertical: OO.vertical
-            } : OO.vertical < DO.vertical ? {
-              horizontal: OO.horizontal,
-              vertical: OO.vertical + 1
+          ceiling: qe
+        } = this, ye = this.reachableTarget(), Ye = this.signals.sheds() > this.shedsAtJoin;
+        if (Ye && null !== qe && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Pe/1e3)} s after the join`)), null !== qe && null !== ye && !Ye && Me && Pe >= 9e4 && ee - this.lastStepAt >= 3e4) {
+          var te;
+          const Me = function(ee, Pe) {
+            return ee.horizontal < Pe.horizontal ? {
+              horizontal: ee.horizontal + 1,
+              vertical: ee.vertical
+            } : ee.vertical < Pe.vertical ? {
+              horizontal: ee.horizontal,
+              vertical: ee.vertical + 1
             } : null
-          }(SO, HO);
-          null === TO ? (this.lastStepAt = OO, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(DO/1e3)} s after the join`)) : (MO || (null !== (uO = this.signals.headroomBytes()) && void 0 !== uO ? uO : 1) > 0) && (this.lastStepAt = OO, this.rings++, this.setCeiling(kO(TO, HO) ? null : TO), this.log(`ring ${this.rings} up: render distance [${TO.horizontal}, ${TO.vertical}] of [${HO.horizontal}, ${HO.vertical}], ${Math.round(DO/1e3)} s after the join${MO?" (backstop)":""}`))
+          }(qe, ye);
+          null === Me ? (this.lastStepAt = ee, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Pe/1e3)} s after the join`)) : (Ne || (null !== (te = this.signals.headroomBytes()) && void 0 !== te ? te : 1) > 0) && (this.lastStepAt = ee, this.rings++, this.setCeiling(le(Me, ye) ? null : Me), this.log(`ring ${this.rings} up: render distance [${Me.horizontal}, ${Me.vertical}] of [${ye.horizontal}, ${ye.vertical}], ${Math.round(Pe/1e3)} s after the join${Ne?" (backstop)":""}`))
         }
-        var aO;
-        if (this.loadsReleased && (null === this.ceiling || IO)) return this.log(`done ${Math.round(DO/1e3)} s after the join: rings ${this.rings}`), null === (aO = this.stopCheck) || void 0 === aO || aO.call(this), void(this.stopCheck = null);
+        var se;
+        if (this.loadsReleased && (null === this.ceiling || Ye)) return this.log(`done ${Math.round(Pe/1e3)} s after the join: rings ${this.rings}`), null === (se = this.stopCheck) || void 0 === se || se.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var OO;
-        null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ee;
+        null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(OO) {
-        const DO = this.signals.gc(),
-          MO = this.signals.headroomBytes(),
-          SO = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(OO/1e3)} s: rings ${this.rings}, ceiling ${SO}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===DO?"-":DO.full30s}${!0===(null===DO||void 0===DO?void 0:DO.high)?" high":""}, headroom ` + (null === MO ? "-" : `${Math.round(MO/TO.d)} MiB`))
+      logState(ee) {
+        const Pe = this.signals.gc(),
+          Ne = this.signals.headroomBytes(),
+          qe = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ee/1e3)} s: rings ${this.rings}, ceiling ${qe}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Pe?"-":Pe.full30s}${!0===(null===Pe||void 0===Pe?void 0:Pe.high)?" high":""}, headroom ` + (null === Ne ? "-" : `${Math.round(Ne/Me.d)} MiB`))
       }
       snapshot() {
-        var OO, DO;
+        var ee, Pe;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (OO = null === (DO = this.ceiling) || void 0 === DO ? void 0 : DO.horizontal) && void 0 !== OO ? OO : -1,
+          rampCeiling: null !== (ee = null === (Pe = this.ceiling) || void 0 === Pe ? void 0 : Pe.horizontal) && void 0 !== ee ? ee : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const OO = this.signals.gc();
-        return null === OO || OO.full30s <= 1 && !OO.high
+        const ee = this.signals.gc();
+        return null === ee || ee.full30s <= 1 && !ee.high
       }
       gcHigh() {
-        var OO;
-        return !0 === (null === (OO = this.signals.gc()) || void 0 === OO ? void 0 : OO.high)
+        var ee;
+        return !0 === (null === (ee = this.signals.gc()) || void 0 === ee ? void 0 : ee.high)
       }
-      setCeiling(OO) {
-        this.ceiling = OO, this.onCeiling(null === OO ? null : {
-          ...OO
+      setCeiling(ee) {
+        this.ceiling = ee, this.onCeiling(null === ee ? null : {
+          ...ee
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var OO, DO, MO;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = null, null !== this.ceiling && (DO = this.ceiling, MO = SO, DO.horizontal === MO.horizontal && DO.vertical === MO.vertical) || this.setCeiling({
-          ...SO
+        var ee, Pe, Ne;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = null, null !== this.ceiling && (Pe = this.ceiling, Ne = qe, Pe.horizontal === Ne.horizontal && Pe.vertical === Ne.vertical) || this.setCeiling({
+          ...qe
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const OO = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!OO || 0 === this.running);) {
+        const ee = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ee || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const OO = this.clock.now();
-            if (this.pressureSince ??= OO, OO - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ee = this.clock.now();
+            if (this.pressureSince ??= ee, ee - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const OO = this.queue.shift();
-          if (void 0 === OO) return;
-          this.start(OO)
+          const ee = this.queue.shift();
+          if (void 0 === ee) return;
+          this.start(ee)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var OO;
-        null === (OO = this.stopPump) || void 0 === OO || OO.call(this), this.stopPump = null
+        var ee;
+        null === (ee = this.stopPump) || void 0 === ee || ee.call(this), this.stopPump = null
       }
-      start(OO) {
+      start(ee) {
         this.running++;
         const {
-          generation: DO
+          generation: Pe
         } = this;
-        let MO = !1,
-          TO = null;
-        const SO = () => {
-          var OO;
-          MO || (MO = !0, null === (OO = TO) || void 0 === OO || OO(), DO === this.generation && (this.running--, this.pump()))
+        let Ne = !1,
+          Me = null;
+        const qe = () => {
+          var ee;
+          Ne || (Ne = !0, null === (ee = Me) || void 0 === ee || ee(), Pe === this.generation && (this.running--, this.pump()))
         };
-        TO = this.clock.after(1e4, SO), OO().finally(SO)
+        Me = this.clock.after(1e4, qe), ee().finally(qe)
       }
     }
 
-    function kO(OO, DO) {
-      return DO.horizontal <= OO.horizontal && DO.vertical <= OO.vertical
+    function le(ee, Pe) {
+      return Pe.horizontal <= ee.horizontal && Pe.vertical <= ee.vertical
     }
   },
-  44090: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => EO,
-      g: () => gO,
-      h: () => LO,
-      k: () => zO
+  44008: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => me,
+      g: () => Re,
+      i: () => xe,
+      j: () => Le
     });
-    var TO = MO(5923),
-      SO = MO(38882),
-      HO = MO(5898),
-      IO = MO(43999),
-      uO = MO(41585);
-    let kO = null,
-      aO = null,
-      QO = null;
+    var Me = Ne(6037),
+      qe = Ne(38832),
+      ye = Ne(6016),
+      Ye = Ne(43924),
+      te = Ne(41545);
+    let le = null,
+      se = null,
+      Qe = null;
 
-    function LO(OO) {
-      kO = OO, aO = null
+    function xe(ee) {
+      le = ee, se = null
     }
 
-    function gO() {
-      var OO, DO;
-      return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.footprint()) && void 0 !== OO ? OO : null
+    function Re() {
+      var ee, Pe;
+      return null !== (ee = null === (Pe = le) || void 0 === Pe ? void 0 : Pe.footprint()) && void 0 !== ee ? ee : null
     }
 
-    function zO() {
-      var OO;
-      kO = null, aO = null, null === (OO = QO) || void 0 === OO || OO.sessionStopped()
+    function Le() {
+      var ee;
+      le = null, se = null, null === (ee = Qe) || void 0 === ee || ee.sessionStopped()
     }
 
-    function EO() {
-      return QO ??= new uO.d((0, HO.n)(), {
+    function me() {
+      return Qe ??= new te.e((0, ye.o)(), {
         gc: () => {
-          const OO = (0, TO.e)();
-          return null === OO ? null : {
-            full30s: OO.fullGcs30s(),
-            high: null !== OO.highEpisode()
+          const ee = (0, Me.d)();
+          return null === ee ? null : {
+            full30s: ee.fullGcs30s(),
+            high: null !== ee.highEpisode()
           }
         },
         resetBaseline: () => {
-          aO = null
+          se = null
         },
         markBaseline: () => {
-          aO ??= gO()
+          se ??= Re()
         },
         headroomBytes: () => {
-          const OO = gO();
-          return null === OO || null === aO ? null : aO + (0, HO.k)() - OO
+          const ee = Re();
+          return null === ee || null === se ? null : se + (0, ye.l)() - ee
         },
         sheds: () => {
-          var OO, DO;
-          return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.sheds()) && void 0 !== OO ? OO : 0
+          var ee, Pe;
+          return null !== (ee = null === (Pe = le) || void 0 === Pe ? void 0 : Pe.sheds()) && void 0 !== ee ? ee : 0
         },
-        reachable: SO.h
+        reachable: qe.g
       }, {
         now: () => performance.now(),
-        after: (OO, DO) => {
-          const MO = setTimeout(DO, OO);
+        after: (ee, Pe) => {
+          const Ne = setTimeout(Pe, ee);
           return () => {
-            clearTimeout(MO)
+            clearTimeout(Ne)
           }
         }
       }, (() => {
-        const OO = (0, IO.f)();
-        null !== OO && (0, IO.i)(OO)
-      }), (OO => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${OO}`)
-      })), QO
+        const ee = (0, Ye.f)();
+        null !== ee && (0, Ye.j)(ee)
+      }), (ee => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${ee}`)
+      })), Qe
     }
   },
-  44206: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      iconPackKib: () => gO,
-      loadIconPack: () => kO,
-      packedBlockTexture: () => QO,
-      packedItemSprite: () => LO
+  44098: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      iconPackKib: () => Re,
+      loadIconPack: () => le,
+      packedBlockTexture: () => Qe,
+      packedItemSprite: () => xe
     });
-    let TO = null,
-      SO = null,
-      HO = null;
-    const IO = new Map,
-      uO = new Set;
+    let Me = null,
+      qe = null,
+      ye = null;
+    const Ye = new Map,
+      te = new Set;
 
-    function kO() {
-      const OO = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return HO ??= (async () => {
-        const DO = await fetch(`${MO.p}${OO}`, {
+    function le() {
+      const ee = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return ye ??= (async () => {
+        const Pe = await fetch(`${Ne.p}${ee}`, {
           priority: "low"
         });
-        if (!DO.ok) throw new Error(`HTTP ${DO.status}`);
-        const HO = await DO.blob(),
-          IO = new DataView(await HO.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          uO = JSON.parse(await HO.slice(4, 4 + IO).text());
-        let kO = 4 + IO;
-        const aO = OO => {
-            const DO = new Map;
-            for (const [MO, TO] of OO) DO.set(MO, {
-              start: kO,
-              end: kO + TO
-            }), kO += TO;
-            return DO
+        if (!Pe.ok) throw new Error(`HTTP ${Pe.status}`);
+        const ye = await Pe.blob(),
+          Ye = new DataView(await ye.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          te = JSON.parse(await ye.slice(4, 4 + Ye).text());
+        let le = 4 + Ye;
+        const se = ee => {
+            const Pe = new Map;
+            for (const [Ne, Me] of ee) Pe.set(Ne, {
+              start: le,
+              end: le + Me
+            }), le += Me;
+            return Pe
           },
-          QO = aO(uO.blocks),
-          LO = aO(uO.items);
-        if (kO !== HO.size) throw new Error(`its header lists ${kO} bytes of its ${HO.size}`);
-        return TO = HO, SO = {
-          blocks: QO,
-          items: LO
+          Qe = se(te.blocks),
+          xe = se(te.items);
+        if (le !== ye.size) throw new Error(`its header lists ${le} bytes of its ${ye.size}`);
+        return Me = ye, qe = {
+          blocks: Qe,
+          items: xe
         }, !0
-      })().catch((OO => (HO = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", OO), !1))), HO
+      })().catch((ee => (ye = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ee), !1))), ye
     }
 
-    function aO(OO, DO, MO) {
-      if (null === MO) return null;
-      const HO = `${OO}/${DO}`;
-      if (null === TO || null === SO) return uO.add(HO), MO;
-      const kO = IO.get(HO);
-      if (void 0 !== kO) return kO;
-      const aO = SO[OO].get(DO);
-      if (void 0 === aO || uO.has(HO)) return MO;
-      const QO = URL.createObjectURL(TO.slice(aO.start, aO.end, "image/png"));
-      return IO.set(HO, QO), QO
+    function se(ee, Pe, Ne) {
+      if (null === Ne) return null;
+      const ye = `${ee}/${Pe}`;
+      if (null === Me || null === qe) return te.add(ye), Ne;
+      const le = Ye.get(ye);
+      if (void 0 !== le) return le;
+      const se = qe[ee].get(Pe);
+      if (void 0 === se || te.has(ye)) return Ne;
+      const Qe = URL.createObjectURL(Me.slice(se.start, se.end, "image/png"));
+      return Ye.set(ye, Qe), Qe
     }
 
-    function QO(OO, DO) {
-      return aO("blocks", OO, DO)
+    function Qe(ee, Pe) {
+      return se("blocks", ee, Pe)
     }
 
-    function LO(OO, DO) {
-      return aO("items", OO, DO)
+    function xe(ee, Pe) {
+      return se("items", ee, Pe)
     }
 
-    function gO() {
-      return null === TO ? 0 : Math.round(TO.size / 1024)
+    function Re() {
+      return null === Me ? 0 : Math.round(Me.size / 1024)
     }
   },
-  38706: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  38650: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
     });
-    var TO = MO(861);
+    var Me = Ne(923);
 
-    function SO(OO) {
-      return [Math.max(TO.g.maxChunkHorizAddDistance, OO[0]), Math.max(TO.g.maxChunkVertAddDistance, OO[1])]
+    function qe(ee) {
+      return [Math.max(Me.d.maxChunkHorizAddDistance, ee[0]), Math.max(Me.d.maxChunkVertAddDistance, ee[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

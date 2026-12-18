@@ -1,720 +1,720 @@
 export const id = 224;
 export const ids = [224];
 export const modules = {
-  42057: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO,
-      h: () => pO,
-      j: () => zO,
-      l: () => CO,
-      m: () => gO,
-      o: () => wO,
-      p: () => XO
+  41984: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => Xe,
+      h: () => Le,
+      l: () => Ve,
+      p: () => Re,
+      q: () => de,
+      r: () => He
     });
-    var TO = MO(38945),
-      SO = MO(4260),
-      HO = MO(4269),
-      IO = MO(12540),
-      uO = MO(1926),
-      kO = MO(6643),
-      aO = MO(63),
-      QO = MO(80),
-      LO = MO(1386);
+    var Me = Ne(38885),
+      qe = Ne(4286),
+      ye = Ne(4295),
+      Ye = Ne(12690),
+      te = Ne(1966),
+      le = Ne(6700),
+      se = Ne(64),
+      Qe = Ne(80),
+      xe = Ne(1411);
 
-    function gO() {
-      var OO;
-      return (0, uO.g)(SO.d, (0, SO.B)()), (0, LO.jsx)(LO.Fragment, {
-        children: null === (OO = (0, SO.B)()) || void 0 === OO ? void 0 : OO.content
+    function Re() {
+      var ee;
+      return (0, te.k)(qe.d, (0, qe.A)()), (0, xe.jsx)(xe.Fragment, {
+        children: null === (ee = (0, qe.A)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function zO(OO) {
-      var DO;
+    function Le(ee) {
+      var Pe;
       let {
-        show: MO
-      } = OO;
-      (0, uO.g)(SO.d, (0, SO.B)());
-      const kO = null === (DO = (0, SO.B)()) || void 0 === DO ? void 0 : DO.menu;
-      return (0, aO.useEffect)((() => {
-        var OO;
-        MO || (null === kO || void 0 === kO || null === (OO = kO.onClose) || void 0 === OO || OO.call(kO), (0, HO.p)())
-      }), [MO, kO]), (0, aO.useEffect)((() => MO ? (0, IO.f)(HO.v, HO.h) : void 0), [MO]), (0, LO.jsx)(TO.b, {
-        showing: MO,
+        show: Ne
+      } = ee;
+      (0, te.k)(qe.d, (0, qe.A)());
+      const le = null === (Pe = (0, qe.A)()) || void 0 === Pe ? void 0 : Pe.menu;
+      return (0, se.useEffect)((() => {
+        var ee;
+        Ne || (null === le || void 0 === le || null === (ee = le.onClose) || void 0 === ee || ee.call(le), (0, ye.n)())
+      }), [Ne, le]), (0, se.useEffect)((() => Ne ? (0, Ye.f)(ye.v, ye.e) : void 0), [Ne]), (0, xe.jsx)(Me.d, {
+        showing: Ne,
         globallyUniqueKey: "clientGameMenu",
-        children: null === kO || void 0 === kO ? void 0 : kO.content
+        children: null === le || void 0 === le ? void 0 : le.content
       })
     }
-    const EO = new Map;
+    const me = new Map;
 
-    function PO(OO) {
-      let DO = EO.get(OO);
-      return DO || (DO = new kO.e, EO.set(OO, DO)), DO
+    function he(ee) {
+      let Pe = me.get(ee);
+      return Pe || (Pe = new le.e, me.set(ee, Pe)), Pe
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        placement: DO = "bottom"
-      } = OO;
-      const MO = (0, aO.useRef)(null);
-      return (0, aO.useLayoutEffect)((() => PO(DO).claim(MO.current)), [DO]), (0, LO.jsx)("div", {
-        ref: MO,
-        id: `clientGameHud-${DO}`,
+        placement: Pe = "bottom"
+      } = ee;
+      const Ne = (0, se.useRef)(null);
+      return (0, se.useLayoutEffect)((() => he(Pe).claim(Ne.current)), [Pe]), (0, xe.jsx)("div", {
+        ref: Ne,
+        id: `clientGameHud-${Pe}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function XO(OO) {
-      return (0, kO.i)(PO(OO))
+    function He(ee) {
+      return (0, le.h)(he(ee))
     }
 
-    function pO(OO) {
+    function Xe(ee) {
       let {
-        children: DO,
-        placement: MO = "bottom"
-      } = OO;
-      const TO = XO(MO);
-      return TO ? (0, QO.createPortal)(DO, TO) : null
+        children: Pe,
+        placement: Ne = "bottom"
+      } = ee;
+      const Me = He(Ne);
+      return Me ? (0, Qe.createPortal)(Pe, Me) : null
     }
-    const wO = new kO.e;
+    const de = new le.e;
 
-    function CO() {
-      const OO = (0, kO.i)(wO);
-      return (0, LO.jsx)("div", {
+    function Ve() {
+      const ee = (0, le.h)(de);
+      return (0, xe.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === OO ? void 0 : {
-          "--top-hud-floor": `${OO}px`
+        style: null === ee ? void 0 : {
+          "--top-hud-floor": `${ee}px`
         },
-        children: (0, LO.jsx)(xO, {
+        children: (0, xe.jsx)(ue, {
           placement: "topCentre"
         })
       })
     }
   },
-  42099: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => gO,
-      C: () => AO,
-      e: () => pO,
-      i: () => XO,
-      j: () => PO,
-      k: () => xO,
-      l: () => kO,
-      n: () => aO,
-      o: () => QO,
-      q: () => LO,
-      u: () => wO,
-      y: () => CO,
-      z: () => ZO
+  42034: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      D: () => Re,
+      E: () => Ke,
+      c: () => Xe,
+      d: () => He,
+      h: () => he,
+      i: () => ue,
+      j: () => le,
+      k: () => se,
+      m: () => Qe,
+      q: () => xe,
+      s: () => de,
+      v: () => Ve,
+      z: () => Fe
     });
-    var TO = MO(63),
-      SO = MO(4935),
-      HO = MO(4370),
-      IO = MO(18),
-      uO = MO(6626);
-    const kO = 8,
-      aO = "InGameHeaderContainer",
-      QO = "TopRightElements",
-      LO = "TopRightAlerts";
+    var Me = Ne(64),
+      qe = Ne(5008),
+      ye = Ne(4402),
+      Ye = Ne(29),
+      te = Ne(6684);
+    const le = 8,
+      se = "InGameHeaderContainer",
+      Qe = "TopRightElements",
+      xe = "TopRightAlerts";
 
-    function gO(OO) {
-      const [DO] = (0, SO.b)(), [MO, HO] = (0, TO.useState)(!1);
-      return (0, TO.useLayoutEffect)((() => {
-        if (!OO) return;
-        const DO = document.querySelector(`.${aO}`),
-          MO = document.querySelector(`.${QO}`),
-          TO = () => {
-            const TO = OO.getBoundingClientRect(),
-              SO = DO ? DO.getBoundingClientRect().right : 0,
-              IO = MO ? MO.getBoundingClientRect().left : window.innerWidth,
-              uO = TO.left < SO + kO,
-              aO = TO.right > IO - kO;
-            HO(uO || aO)
+    function Re(ee) {
+      const [Pe] = (0, qe.d)(), [Ne, ye] = (0, Me.useState)(!1);
+      return (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Pe = document.querySelector(`.${se}`),
+          Ne = document.querySelector(`.${Qe}`),
+          Me = () => {
+            const Me = ee.getBoundingClientRect(),
+              qe = Pe ? Pe.getBoundingClientRect().right : 0,
+              Ye = Ne ? Ne.getBoundingClientRect().left : window.innerWidth,
+              te = Me.left < qe + le,
+              se = Me.right > Ye - le;
+            ye(te || se)
           };
-        TO();
-        const SO = new ResizeObserver(TO);
-        return SO.observe(OO), DO && SO.observe(DO), MO && SO.observe(MO), () => {
-          SO.disconnect()
+        Me();
+        const qe = new ResizeObserver(Me);
+        return qe.observe(ee), Pe && qe.observe(Pe), Ne && qe.observe(Ne), () => {
+          qe.disconnect()
         }
-      }), [OO, DO]), MO
+      }), [ee, Pe]), Ne
     }
-    const zO = `.InGameUi .${aO}`,
-      EO = [zO, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      PO = `.InGameUi .${QO}`,
-      xO = `${PO} .${uO.e}`,
-      XO = "cornerPushed",
-      pO = 1e3;
+    const Le = `.InGameUi .${se}`,
+      me = [Le, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      he = `.InGameUi .${Qe}`,
+      ue = `${he} .${te.b}`,
+      He = "cornerPushed",
+      Xe = 1e3;
 
-    function wO(OO, DO, MO) {
-      for (const TO of MO) DO.includes(TO) || OO.observe(TO);
-      for (const TO of DO) MO.includes(TO) || OO.unobserve(TO);
-      return MO
-    }
-
-    function CO(OO, DO) {
-      return KO(OO).some((OO => UO(OO, DO)))
+    function de(ee, Pe, Ne) {
+      for (const Me of Ne) Pe.includes(Me) || ee.observe(Me);
+      for (const Me of Pe) Ne.includes(Me) || ee.unobserve(Me);
+      return Ne
     }
 
-    function ZO(OO, DO) {
-      return KO(OO).some((OO => {
-        var MO;
-        return OO.getBoundingClientRect().bottom > DO.top && 0 !== (null === (MO = OO.closest(`.${uO.j}-exit`)) || void 0 === MO ? void 0 : MO.getBoundingClientRect().height) && UO(OO, DO)
+    function Ve(ee, Pe) {
+      return Se(ee).some((ee => Ze(ee, Pe)))
+    }
+
+    function Fe(ee, Pe) {
+      return Se(ee).some((ee => {
+        var Ne;
+        return ee.getBoundingClientRect().bottom > Pe.top && 0 !== (null === (Ne = ee.closest(`.${te.j}-exit`)) || void 0 === Ne ? void 0 : Ne.getBoundingClientRect().height) && Ze(ee, Pe)
       }))
     }
 
-    function KO(OO) {
-      return Array.from(OO.querySelectorAll(`:scope > .${uO.j} .NotificationToast`))
+    function Se(ee) {
+      return Array.from(ee.querySelectorAll(`:scope > .${te.j} .NotificationToast`))
     }
 
-    function UO(OO, DO) {
-      const MO = OO.getBoundingClientRect(),
-        TO = new DOMMatrixReadOnly(getComputedStyle(OO).transform).m41;
-      return MO.width > 0 && DO.left < MO.right - TO + kO && DO.right > MO.left - TO - kO
+    function Ze(ee, Pe) {
+      const Ne = ee.getBoundingClientRect(),
+        Me = new DOMMatrixReadOnly(getComputedStyle(ee).transform).m41;
+      return Ne.width > 0 && Pe.left < Ne.right - Me + le && Pe.right > Ne.left - Me - le
     }
-    const sO = {
+    const je = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function AO(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO,
-        MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        SO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [uO, aO] = (0, TO.useState)(sO), QO = (0, TO.useRef)(null);
-      return (0, TO.useLayoutEffect)((() => {
-        if (!OO) return;
-        const TO = new ResizeObserver((() => {
-          KO()
+    function Ke(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [te, se] = (0, Me.useState)(je), Qe = (0, Me.useRef)(null);
+      return (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Me = new ResizeObserver((() => {
+          Se()
         }));
-        TO.observe(OO), DO && DO !== OO && TO.observe(DO);
-        let uO = [],
-          gO = null;
+        Me.observe(ee), Pe && Pe !== ee && Me.observe(Pe);
+        let te = [],
+          Re = null;
 
-        function XO(OO, DO, MO) {
-          aO((TO => TO.top === OO && TO.bottom === DO && TO.belowToasts === MO ? TO : {
-            top: OO,
-            bottom: DO,
-            belowToasts: MO
+        function He(ee, Pe, Ne) {
+          se((Me => Me.top === ee && Me.bottom === Pe && Me.belowToasts === Ne ? Me : {
+            top: ee,
+            bottom: Pe,
+            belowToasts: Ne
           }))
         }
 
-        function ZO(OO) {
-          var MO, TO;
-          const SO = null !== (MO = null === DO || void 0 === DO || null === (TO = DO.offsetParent) || void 0 === TO ? void 0 : TO.getBoundingClientRect().top) && void 0 !== MO ? MO : 0;
-          return Math.ceil(OO + kO / 2) - Math.round(SO)
+        function Fe(ee) {
+          var Ne, Me;
+          const qe = null !== (Ne = null === Pe || void 0 === Pe || null === (Me = Pe.offsetParent) || void 0 === Me ? void 0 : Me.getBoundingClientRect().top) && void 0 !== Ne ? Ne : 0;
+          return Math.ceil(ee + le / 2) - Math.round(qe)
         }
 
-        function KO() {
-          var DO;
-          const HO = OO.getBoundingClientRect(),
-            IO = Math.ceil(HO.bottom),
-            aO = function() {
-              var OO, DO;
-              const MO = EO.map((OO => document.querySelector(OO))).filter((OO => null !== OO));
-              gO = SO ? document.querySelector(xO) : null;
-              const HO = null === (OO = gO) || void 0 === OO ? void 0 : OO.closest(PO),
-                IO = null === (DO = gO) || void 0 === DO ? void 0 : DO.closest(`.${LO}`);
-              return uO = wO(TO, uO, gO && HO && IO ? [...MO, gO, HO, IO] : MO), MO
+        function Se() {
+          var Pe;
+          const ye = ee.getBoundingClientRect(),
+            Ye = Math.ceil(ye.bottom),
+            se = function() {
+              var ee, Pe;
+              const Ne = me.map((ee => document.querySelector(ee))).filter((ee => null !== ee));
+              Re = qe ? document.querySelector(ue) : null;
+              const ye = null === (ee = Re) || void 0 === ee ? void 0 : ee.closest(he),
+                Ye = null === (Pe = Re) || void 0 === Pe ? void 0 : Pe.closest(`.${xe}`);
+              return te = de(Me, te, Re && ye && Ye ? [...Ne, Re, ye, Ye] : Ne), Ne
             }(),
-            QO = function(OO) {
-              if (!gO) return null;
-              const DO = gO.getBoundingClientRect();
-              return DO.height <= 0 ? null : CO(gO, OO) ? ZO(DO.bottom) : null
-            }(HO),
-            pO = aO.filter((OO => {
-              const DO = OO.getBoundingClientRect();
-              return DO.width > 0 && DO.height > 0 && HO.left < DO.right + kO && HO.right > DO.left - kO
+            Qe = function(ee) {
+              if (!Re) return null;
+              const Pe = Re.getBoundingClientRect();
+              return Pe.height <= 0 ? null : Ve(Re, ee) ? Fe(Pe.bottom) : null
+            }(ye),
+            Xe = se.filter((ee => {
+              const Pe = ee.getBoundingClientRect();
+              return Pe.width > 0 && Pe.height > 0 && ye.left < Pe.right + le && ye.right > Pe.left - le
             }));
-          if (0 === pO.length && !MO) return void XO(null, IO, QO);
-          const KO = aO.find((OO => OO.matches(zO)));
-          XO(ZO(Math.max(null !== (DO = null === KO || void 0 === KO ? void 0 : KO.getBoundingClientRect().bottom) && void 0 !== DO ? DO : 0, ...pO.map((OO => OO.getBoundingClientRect().bottom)))), IO, QO)
+          if (0 === Xe.length && !Ne) return void He(null, Ye, Qe);
+          const Se = se.find((ee => ee.matches(Le)));
+          He(Fe(Math.max(null !== (Pe = null === Se || void 0 === Se ? void 0 : Se.getBoundingClientRect().bottom) && void 0 !== Pe ? Pe : 0, ...Xe.map((ee => ee.getBoundingClientRect().bottom)))), Ye, Qe)
         }
-        QO.current = KO;
-        const UO = setInterval(KO, pO);
-        KO(), window.addEventListener("resize", KO);
-        const sO = (0, IO.o)(HO.f, KO);
+        Qe.current = Se;
+        const Ze = setInterval(Se, Xe);
+        Se(), window.addEventListener("resize", Se);
+        const je = (0, Ye.m)(ye.f, Se);
         return () => {
-          QO.current = null, TO.disconnect(), clearInterval(UO), window.removeEventListener("resize", KO), sO()
+          Qe.current = null, Me.disconnect(), clearInterval(Ze), window.removeEventListener("resize", Se), je()
         }
-      }), [OO, DO, MO, SO]), (0, TO.useLayoutEffect)((() => {
-        var OO;
-        null === (OO = QO.current) || void 0 === OO || OO.call(QO)
-      }), [uO.top, uO.belowToasts]), uO
+      }), [ee, Pe, Ne, qe]), (0, Me.useLayoutEffect)((() => {
+        var ee;
+        null === (ee = Qe.current) || void 0 === ee || ee.call(Qe)
+      }), [te.top, te.belowToasts]), te
     }
   },
-  42081: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO,
-      f: () => SO,
-      i: () => HO
+  42015: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      g: () => qe,
+      j: () => ye
     });
-    var TO = MO(63);
+    var Me = Ne(64);
 
-    function SO(OO) {
-      return uO(OO, kO)
+    function qe(ee) {
+      return te(ee, le)
     }
 
-    function HO(OO) {
-      return uO(OO, aO)
+    function ye(ee) {
+      return te(ee, se)
     }
 
-    function IO(OO) {
-      return `${Math.floor(OO/60)}:${String(OO%60).padStart(2,"0")}`
+    function Ye(ee) {
+      return `${Math.floor(ee/60)}:${String(ee%60).padStart(2,"0")}`
     }
 
-    function uO(OO, DO) {
-      const [, MO] = (0, TO.useState)(null);
-      return (0, TO.useEffect)((() => {
-        if (0 === OO) return;
-        const TO = window.setInterval((() => {
-          const TO = DO(OO);
-          MO((DO => (null === DO || void 0 === DO ? void 0 : DO.endsAt) === OO && DO.value === TO ? DO : {
-            endsAt: OO,
-            value: TO
+    function te(ee, Pe) {
+      const [, Ne] = (0, Me.useState)(null);
+      return (0, Me.useEffect)((() => {
+        if (0 === ee) return;
+        const Me = window.setInterval((() => {
+          const Me = Pe(ee);
+          Ne((Pe => (null === Pe || void 0 === Pe ? void 0 : Pe.endsAt) === ee && Pe.value === Me ? Pe : {
+            endsAt: ee,
+            value: Me
           }))
         }), 250);
         return () => {
-          window.clearInterval(TO)
+          window.clearInterval(Me)
         }
-      }), [OO, DO]), DO(OO)
+      }), [ee, Pe]), Pe(ee)
     }
 
-    function kO(OO) {
-      return (OO - performance.now()) / 1e3
+    function le(ee) {
+      return (ee - performance.now()) / 1e3
     }
 
-    function aO(OO) {
-      return Math.max(0, Math.ceil(kO(OO)))
+    function se(ee) {
+      return Math.max(0, Math.ceil(le(ee)))
     }
   },
-  12540: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      f: () => SO
+  12690: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => qe
     });
-    let TO = null;
-    const SO = function(OO) {
-        const DO = {
-          cycle: OO,
+    let Me = null;
+    const qe = function(ee) {
+        const Pe = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return TO = DO, () => {
-          TO === DO && (TO = null)
+        return Me = Pe, () => {
+          Me === Pe && (Me = null)
         }
       },
-      HO = () => {
-        var OO;
-        return null !== (OO = TO) && void 0 !== OO && OO.canCycle() ? TO.cycle : null
+      ye = () => {
+        var ee;
+        return null !== (ee = Me) && void 0 !== ee && ee.canCycle() ? Me.cycle : null
       }
   },
-  66515: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  65923: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe
     });
-    const TO = 1e3;
+    const Me = 1e3;
 
-    function SO(OO, DO) {
-      const MO = performance.now() + OO;
-      return 0 !== DO && Math.abs(MO - DO) < TO ? DO : MO
+    function qe(ee, Pe) {
+      const Ne = performance.now() + ee;
+      return 0 !== Pe && Math.abs(Ne - Pe) < Me ? Pe : Ne
     }
   },
-  66522: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO
+  65928: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
     });
-    var TO = MO(2654),
-      SO = MO(66509),
-      HO = MO(1386);
+    var Me = Ne(2705),
+      qe = Ne(65913),
+      ye = Ne(1411);
 
-    function IO(OO) {
+    function Ye(ee) {
       let {
-        status: DO,
-        cards: MO
-      } = OO;
-      const IO = (0, TO.i)("localPlayerAlive");
-      return (0, SO.l)() ? null : (0, HO.jsxs)(HO.Fragment, {
-        children: [DO, IO && MO]
+        status: Pe,
+        cards: Ne
+      } = ee;
+      const Ye = (0, Me.m)("localPlayerAlive");
+      return (0, qe.j)() ? null : (0, ye.jsxs)(ye.Fragment, {
+        children: [Pe, Ye && Ne]
       })
     }
   },
-  66525: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => ZO,
-      e: () => UO,
-      g: () => wO,
-      i: () => KO
+  65935: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Fe,
+      g: () => Ze,
+      k: () => de,
+      m: () => Se
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1844),
-      uO = MO(1564),
-      kO = MO(42099),
-      aO = MO(1407),
-      QO = MO(42081),
-      LO = MO(1109),
-      gO = MO(13),
-      zO = MO(1489),
-      EO = MO(18),
-      PO = MO(66534),
-      xO = MO(66546),
-      XO = MO(1386);
-    const pO = 10;
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(1874),
+      te = Ne(1623),
+      le = Ne(42034),
+      se = Ne(1449),
+      Qe = Ne(42015),
+      xe = Ne(1159),
+      Re = Ne(23),
+      Le = Ne(1535),
+      me = Ne(29),
+      he = Ne(65942),
+      ue = Ne(65950),
+      He = Ne(1411);
+    const Xe = 10;
 
-    function wO(OO) {
+    function de(ee) {
       let {
-        waiting: DO,
-        waitingFor: MO,
-        startsAt: SO,
-        lead: HO,
-        children: IO
-      } = OO;
-      const [QO, zO] = (0, TO.useState)(null), [pO, wO] = (0, TO.useState)(null), {
-        isTouchScreen: ZO
-      } = (0, gO.n)(["isTouchScreen"]), KO = (0, LO.r)(aO.y) && ZO, {
-        top: UO,
-        belowToasts: sO
-      } = (0, kO.C)(QO, pO, !1, KO);
-      (0, PO.d)(KO ? null : QO, UO);
-      const AO = null === sO ? UO : Math.max(null !== UO && void 0 !== UO ? UO : 0, sO);
-      return (0, TO.useLayoutEffect)((() => {
-        EO.k.kL(xO.d)
-      }), [AO]), (0, XO.jsx)("div", {
-        ref: wO,
+        waiting: Pe,
+        waitingFor: Ne,
+        startsAt: qe,
+        lead: ye,
+        children: Ye
+      } = ee;
+      const [Qe, Le] = (0, Me.useState)(null), [Xe, de] = (0, Me.useState)(null), {
+        isTouchScreen: Fe
+      } = (0, Re.m)(["isTouchScreen"]), Se = (0, xe.l)(se.m) && Fe, {
+        top: Ze,
+        belowToasts: je
+      } = (0, le.E)(Qe, Xe, !1, Se);
+      (0, he.e)(Se ? null : Qe, Ze);
+      const Ke = null === je ? Ze : Math.max(null !== Ze && void 0 !== Ze ? Ze : 0, je);
+      return (0, Me.useLayoutEffect)((() => {
+        me.l.Dx(ue.c)
+      }), [Ke]), (0, He.jsx)("div", {
+        ref: de,
         className: "LobbyStatusContainer",
-        style: null === AO ? void 0 : {
-          top: AO
+        style: null === Ke ? void 0 : {
+          top: Ke
         },
-        children: (0, XO.jsxs)("div", {
-          ref: zO,
+        children: (0, He.jsxs)("div", {
+          ref: Le,
           className: "LobbyStatus",
-          children: [(0, XO.jsx)(CO, {
-            waiting: DO,
-            waitingFor: MO,
-            startsAt: SO,
-            lead: HO
-          }), void 0 !== IO && (0, XO.jsx)(uO.b, {
+          children: [(0, He.jsx)(Ve, {
+            waiting: Pe,
+            waitingFor: Ne,
+            startsAt: qe,
+            lead: ye
+          }), void 0 !== Ye && (0, He.jsx)(te.e, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: IO
+            children: Ye
           })]
         })
       })
     }
 
-    function CO(OO) {
+    function Ve(ee) {
       let {
-        waiting: DO,
-        waitingFor: MO,
-        startsAt: TO,
-        lead: SO
-      } = OO;
+        waiting: Pe,
+        waitingFor: Ne,
+        startsAt: Me,
+        lead: qe
+      } = ee;
       const {
-        t: IO
-      } = (0, zO.E)(), kO = (0, QO.i)(DO ? 0 : TO);
-      return (0, XO.jsxs)(uO.b, {
+        t: Ye
+      } = (0, Le.D)(), le = (0, Qe.j)(Pe ? 0 : Me);
+      return (0, He.jsxs)(te.e, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== SO && (0, XO.jsx)("span", {
+        children: [void 0 !== qe && (0, He.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: SO
-        }), DO && (0, XO.jsx)("span", {
+          children: qe
+        }), Pe && (0, He.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === MO ? IO("clientGameLobby:waiting") : IO(1 === MO ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: MO
+          children: void 0 === Ne ? Ye("clientGameLobby:waiting") : Ye(1 === Ne ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: Ne
           })
-        }), !DO && (0, XO.jsxs)(XO.Fragment, {
-          children: [(0, XO.jsx)("span", {
+        }), !Pe && (0, He.jsxs)(He.Fragment, {
+          children: [(0, He.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: IO("clientGameLobby:startingIn")
-          }), (0, XO.jsx)("span", {
-            className: HO()("LobbyCountdownTime", {
-              Soon: kO < pO
+            children: Ye("clientGameLobby:startingIn")
+          }), (0, He.jsx)("span", {
+            className: ye()("LobbyCountdownTime", {
+              Soon: le < Xe
             }),
-            children: (0, QO.d)(kO)
+            children: (0, Qe.d)(le)
           })]
         })]
       })
     }
 
-    function ZO(OO) {
+    function Fe(ee) {
       let {
-        count: DO,
-        cap: MO,
-        mine: TO,
-        style: SO,
-        label: IO,
-        className: uO,
-        title: kO
-      } = OO;
+        count: Pe,
+        cap: Ne,
+        mine: Me,
+        style: qe,
+        label: Ye,
+        className: te,
+        title: le
+      } = ee;
       const {
-        t: aO
-      } = (0, zO.E)();
-      return (0, XO.jsxs)("span", {
-        className: HO()("LobbyPad", uO, {
-          Mine: TO,
-          Full: DO >= MO
+        t: se
+      } = (0, Le.D)();
+      return (0, He.jsxs)("span", {
+        className: ye()("LobbyPad", te, {
+          Mine: Me,
+          Full: Pe >= Ne
         }),
-        style: SO,
-        title: kO,
-        children: [IO, (0, XO.jsx)("span", {
+        style: qe,
+        title: le,
+        children: [Ye, (0, He.jsx)("span", {
           className: "LobbyPadCount",
-          children: aO("clientGameLobby:teamCount", {
-            count: DO,
-            cap: MO
+          children: se("clientGameLobby:teamCount", {
+            count: Pe,
+            cap: Ne
           })
         })]
       })
     }
 
-    function KO(OO) {
+    function Se(ee) {
       let {
-        onPad: DO
-      } = OO;
+        onPad: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, zO.E)(), {
-        isTouchScreen: TO
-      } = (0, gO.n)(["isTouchScreen"]);
-      return (0, XO.jsx)("span", {
+        t: Ne
+      } = (0, Le.D)(), {
+        isTouchScreen: Me
+      } = (0, Re.m)(["isTouchScreen"]);
+      return (0, He.jsx)("span", {
         className: "LobbyTeamHint",
-        children: MO(TO ? "clientGameLobby:teamHintTouch" : DO ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: Ne(Me ? "clientGameLobby:teamHintTouch" : Pe ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function UO(OO) {
+    function Ze(ee) {
       let {
-        count: DO,
-        max: MO
-      } = OO;
+        count: Pe,
+        max: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, zO.E)();
-      return (0, XO.jsxs)("span", {
+        t: Me
+      } = (0, Le.D)();
+      return (0, He.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, XO.jsx)(IO.b, {
+        children: [(0, He.jsx)(Ye.b, {
           name: "user-group"
-        }), TO("clientGameLobby:players", {
-          count: DO,
-          max: MO
+        }), Me("clientGameLobby:players", {
+          count: Pe,
+          max: Ne
         })]
       })
     }
   },
-  66546: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => aO,
-      f: () => XO
+  65950: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      g: () => He
     });
-    var TO = MO(63),
-      SO = MO(4370),
-      HO = MO(2762),
-      IO = MO(6329),
-      uO = MO(1407),
-      kO = MO(18);
-    const aO = "lobbyStatusMoved",
-      QO = 4,
-      LO = 1e3,
-      gO = [".LobbyStatus"],
-      zO = [...gO, ".ChatIconWrapper", ".ChatInputWrapper"],
-      EO = [...zO, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      PO = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      xO = [...PO, ".HotBarContainer.Touch .TouchInventoryKey"];
+    var Me = Ne(64),
+      qe = Ne(4402),
+      ye = Ne(2830),
+      Ye = Ne(6426),
+      te = Ne(1449),
+      le = Ne(29);
+    const se = "lobbyStatusMoved",
+      Qe = 4,
+      xe = 1e3,
+      Re = [".LobbyStatus"],
+      Le = [...Re, ".ChatIconWrapper", ".ChatInputWrapper"],
+      me = [...Le, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      he = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      ue = [...he, ".HotBarContainer.Touch .TouchInventoryKey"];
 
-    function XO(OO, DO) {
-      const [MO, XO] = (0, TO.useState)(null);
-      return (0, TO.useLayoutEffect)((() => {
-        if (!OO) return;
-        const MO = () => {
-          const MO = OO.getBoundingClientRect(),
-            TO = OO => [...document.querySelectorAll(OO.join(","))].flatMap((OO => {
-              const DO = OO.getBoundingClientRect(),
-                TO = (DO.left + DO.right) / 2,
-                SO = (0, HO.e)(OO) && !OO.closest(".HudPreviewStage");
-              return DO.width > 0 && DO.height > 0 && TO > MO.left && TO < MO.right && SO ? [DO] : []
+    function He(ee, Pe) {
+      const [Ne, He] = (0, Me.useState)(null);
+      return (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Ne = () => {
+          const Ne = ee.getBoundingClientRect(),
+            Me = ee => [...document.querySelectorAll(ee.join(","))].flatMap((ee => {
+              const Pe = ee.getBoundingClientRect(),
+                Me = (Pe.left + Pe.right) / 2,
+                qe = (0, ye.b)(ee) && !ee.closest(".HudPreviewStage");
+              return Pe.width > 0 && Pe.height > 0 && Me > Ne.left && Me < Ne.right && qe ? [Pe] : []
             })),
-            SO = DO && matchMedia("(orientation: portrait)").matches,
-            IO = DO && ((0, uO.y)(window.innerWidth, window.innerHeight) || matchMedia(uO.d).matches);
-          let kO = SO ? zO : gO;
-          IO && (kO = EO);
-          let aO = 0;
-          for (const OO of TO(kO)) aO = Math.max(aO, OO.bottom);
-          let LO = SO && !IO ? window.innerHeight / 2 : window.innerHeight;
-          for (const OO of TO(IO ? PO : xO)) LO = Math.min(LO, OO.top);
-          const pO = {
-            top: aO + QO,
-            bottom: Math.max(aO + QO, LO - QO)
+            qe = Pe && matchMedia("(orientation: portrait)").matches,
+            Ye = Pe && ((0, te.m)(window.innerWidth, window.innerHeight) || matchMedia(te.c).matches);
+          let le = qe ? Le : Re;
+          Ye && (le = me);
+          let se = 0;
+          for (const ee of Me(le)) se = Math.max(se, ee.bottom);
+          let xe = qe && !Ye ? window.innerHeight / 2 : window.innerHeight;
+          for (const ee of Me(Ye ? he : ue)) xe = Math.min(xe, ee.top);
+          const Xe = {
+            top: se + Qe,
+            bottom: Math.max(se + Qe, xe - Qe)
           };
-          XO((OO => (null === OO || void 0 === OO ? void 0 : OO.top) === pO.top && OO.bottom === pO.bottom ? OO : pO))
+          He((ee => (null === ee || void 0 === ee ? void 0 : ee.top) === Xe.top && ee.bottom === Xe.bottom ? ee : Xe))
         };
-        let TO = 0;
-        const pO = () => {
-          cancelAnimationFrame(TO), TO = requestAnimationFrame(MO)
+        let Me = 0;
+        const Xe = () => {
+          cancelAnimationFrame(Me), Me = requestAnimationFrame(Ne)
         };
-        MO();
-        const wO = setInterval(MO, LO);
-        window.addEventListener("resize", pO);
-        const CO = [(0, kO.o)(SO.f, pO), (0, kO.o)(IO.e, pO), (0, kO.o)(aO, pO)];
+        Ne();
+        const de = setInterval(Ne, xe);
+        window.addEventListener("resize", Xe);
+        const Ve = [(0, le.m)(qe.f, Xe), (0, le.m)(Ye.e, Xe), (0, le.m)(se, Xe)];
         return () => {
-          clearInterval(wO), cancelAnimationFrame(TO), window.removeEventListener("resize", pO);
-          for (const OO of CO) OO()
+          clearInterval(de), cancelAnimationFrame(Me), window.removeEventListener("resize", Xe);
+          for (const ee of Ve) ee()
         }
-      }), [OO, DO]), MO
+      }), [ee, Pe]), Ne
     }
   },
-  66509: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO,
-      g: () => xO,
-      h: () => PO,
-      i: () => zO,
-      l: () => EO,
-      n: () => LO
+  65913: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Re,
+      d: () => ue,
+      e: () => he,
+      g: () => Le,
+      j: () => me,
+      l: () => xe
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(2654),
-      uO = MO(4189),
-      kO = MO(1564),
-      aO = MO(1548),
-      QO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(2705),
+      te = Ne(4205),
+      le = Ne(1623),
+      se = Ne(1600),
+      Qe = Ne(1411);
 
-    function LO() {
-      const OO = (0, IO.i)("hiddenPlayerNames");
-      return (0, TO.useCallback)((DO => "" === DO ? "" : (0, aO.h)(DO, OO)), [OO])
+    function xe() {
+      const ee = (0, Ye.m)("hiddenPlayerNames");
+      return (0, Me.useCallback)((Pe => "" === Pe ? "" : (0, se.g)(Pe, ee)), [ee])
     }
 
-    function gO(OO) {
-      var DO;
+    function Re(ee) {
+      var Pe;
       let {
-        playerId: MO
-      } = OO;
-      const TO = null === (DO = (0, IO.i)("players").byId[MO]) || void 0 === DO ? void 0 : DO.cosmetics;
-      return (0, QO.jsx)(uO.e, {
-        cosmetics: null !== TO && void 0 !== TO ? TO : {}
+        playerId: Ne
+      } = ee;
+      const Me = null === (Pe = (0, Ye.m)("players").byId[Ne]) || void 0 === Pe ? void 0 : Pe.cosmetics;
+      return (0, Qe.jsx)(te.e, {
+        cosmetics: null !== Me && void 0 !== Me ? Me : {}
       })
     }
 
-    function zO() {
-      return (0, IO.e)("players", (OO => OO.localId))
+    function Le() {
+      return (0, Ye.i)("players", (ee => ee.localId))
     }
 
-    function EO() {
-      return (0, IO.e)("connectedGame", (OO => OO.replay))
+    function me() {
+      return (0, Ye.i)("connectedGame", (ee => ee.replay))
     }
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        icon: DO,
-        value: MO,
-        label: TO,
-        gold: SO = !1,
-        surface: IO
-      } = OO;
-      return (0, QO.jsxs)(kO.b, {
+        icon: Pe,
+        value: Ne,
+        label: Me,
+        gold: qe = !1,
+        surface: Ye
+      } = ee;
+      return (0, Qe.jsxs)(le.e, {
         level: 2,
-        surface: IO,
+        surface: Ye,
         className: "MatchStat",
-        children: [(0, QO.jsxs)("b", {
-          className: HO()("FullyFancyText", {
-            Gold: SO
+        children: [(0, Qe.jsxs)("b", {
+          className: ye()("FullyFancyText", {
+            Gold: qe
           }),
-          children: [DO, MO]
-        }), (0, QO.jsx)("span", {
+          children: [Pe, Ne]
+        }), (0, Qe.jsx)("span", {
           className: "SmallTextBold",
-          children: TO
+          children: Me
         })]
       })
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        children: DO
-      } = OO;
-      return (0, QO.jsx)("div", {
+        children: Pe
+      } = ee;
+      return (0, Qe.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: DO
+        children: Pe
       })
     }
   },
-  66537: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => uO
+  65944: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te
     });
-    var TO = MO(63),
-      SO = MO(42099),
-      HO = MO(18),
-      IO = MO(2341);
+    var Me = Ne(64),
+      qe = Ne(42034),
+      ye = Ne(29),
+      Ye = Ne(2398);
 
-    function uO(OO, DO, MO, uO) {
-      const kO = (0, TO.useRef)(uO);
-      kO.current = uO, (0, TO.useLayoutEffect)((() => {
-        if (!OO) return;
+    function te(ee, Pe, Ne, te) {
+      const le = (0, Me.useRef)(te);
+      le.current = te, (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
         const {
-          offsetVar: DO,
-          gapRem: TO,
-          find: uO,
-          watch: aO
-        } = MO, QO = OO => {
-          const MO = null === OO ? "" : `${OO}px`;
-          document.body.style.getPropertyValue(DO) !== MO && (document.body.style.setProperty(DO, MO), HO.k.kL(SO.i))
-        }, LO = new ResizeObserver((() => {
-          zO()
+          offsetVar: Pe,
+          gapRem: Me,
+          find: te,
+          watch: se
+        } = Ne, Qe = ee => {
+          const Ne = null === ee ? "" : `${ee}px`;
+          document.body.style.getPropertyValue(Pe) !== Ne && (document.body.style.setProperty(Pe, Ne), ye.l.Dx(qe.d))
+        }, xe = new ResizeObserver((() => {
+          Le()
         }));
-        LO.observe(OO);
-        let gO = [];
-        const zO = () => {
-          var DO;
+        xe.observe(ee);
+        let Re = [];
+        const Le = () => {
+          var Pe;
           (() => {
-            const OO = [SO.j, ...void 0 === aO ? [] : [aO]].map((OO => document.querySelector(OO))).filter((OO => null !== OO));
-            gO = (0, SO.u)(LO, gO, OO)
+            const ee = [qe.h, ...void 0 === se ? [] : [se]].map((ee => document.querySelector(ee))).filter((ee => null !== ee));
+            Re = (0, qe.s)(xe, Re, ee)
           })();
-          const MO = OO.getBoundingClientRect(),
-            HO = uO(MO);
-          if (null === (DO = kO.current) || void 0 === DO || DO.call(kO, HO ? {
-              part: HO,
-              rect: MO
-            } : null), !HO) return void QO(null);
-          const zO = TO * (0, IO.getRemInPx)(),
-            EO = HO.getBoundingClientRect().top - parseFloat(getComputedStyle(HO).marginTop);
-          QO(Math.max(Math.ceil(zO), Math.ceil(MO.bottom + SO.l - EO)))
+          const Ne = ee.getBoundingClientRect(),
+            ye = te(Ne);
+          if (null === (Pe = le.current) || void 0 === Pe || Pe.call(le, ye ? {
+              part: ye,
+              rect: Ne
+            } : null), !ye) return void Qe(null);
+          const Le = Me * (0, Ye.getRemInPx)(),
+            me = ye.getBoundingClientRect().top - parseFloat(getComputedStyle(ye).marginTop);
+          Qe(Math.max(Math.ceil(Le), Math.ceil(Ne.bottom + qe.j - me)))
         };
-        zO(), window.addEventListener("resize", zO);
-        const EO = setInterval(zO, SO.e);
+        Le(), window.addEventListener("resize", Le);
+        const me = setInterval(Le, qe.c);
         return () => {
-          var OO;
-          clearInterval(EO), LO.disconnect(), window.removeEventListener("resize", zO), QO(null), null === (OO = kO.current) || void 0 === OO || OO.call(kO, null)
+          var ee;
+          clearInterval(me), xe.disconnect(), window.removeEventListener("resize", Le), Qe(null), null === (ee = le.current) || void 0 === ee || ee.call(le, null)
         }
-      }), [OO, DO, MO])
+      }), [ee, Pe, Ne])
     }
   },
-  66534: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO
+  65942: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var TO = MO(42099),
-      SO = MO(66537);
-    const HO = {
+    var Me = Ne(42034),
+      qe = Ne(65944);
+    const ye = {
       offsetVar: "--clientGameToastsOffset",
       gapRem: .6,
-      find: OO => {
-        const DO = document.querySelector(TO.k);
-        return DO && (0, TO.y)(DO, OO) ? DO : null
+      find: ee => {
+        const Pe = document.querySelector(Me.i);
+        return Pe && (0, Me.v)(Pe, ee) ? Pe : null
       },
-      watch: TO.k
+      watch: Me.i
     };
 
-    function IO(OO, DO, MO) {
-      (0, SO.b)(OO, DO, HO, MO && (OO => {
-        MO(null !== OO && (0, TO.z)(OO.part, OO.rect))
+    function Ye(ee, Pe, Ne) {
+      (0, qe.b)(ee, Pe, ye, Ne && (ee => {
+        Ne(null !== ee && (0, Me.z)(ee.part, ee.rect))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

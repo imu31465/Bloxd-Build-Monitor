@@ -1,62 +1,62 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  42454: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => xO
+  42385: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => ue
     });
-    MO(42446);
-    var TO = MO(63),
-      SO = MO(2037),
-      HO = MO(1489),
-      IO = MO(1804),
-      uO = MO(1487),
-      kO = MO(7290),
-      aO = MO(2005),
-      QO = MO(1564);
-    let LO;
+    Ne(42381);
+    var Me = Ne(64),
+      qe = Ne(2072),
+      ye = Ne(1535),
+      Ye = Ne(1834),
+      te = Ne(1530),
+      le = Ne(7371),
+      se = Ne(2028),
+      Qe = Ne(1623);
+    let xe;
 
-    function gO() {
-      var OO;
-      void 0 === LO && (LO = null !== (OO = window.bloxdGiftCardCode) && void 0 !== OO ? OO : null, delete window.bloxdGiftCardCode);
-      return LO
+    function Re() {
+      var ee;
+      void 0 === xe && (xe = null !== (ee = window.bloxdGiftCardCode) && void 0 !== ee ? ee : null, delete window.bloxdGiftCardCode);
+      return xe
     }
 
-    function zO() {
-      LO = null
+    function Le() {
+      xe = null
     }
-    var EO = MO(38793),
-      PO = MO(1386);
+    var me = Ne(38758),
+      he = Ne(1411);
 
-    function xO() {
+    function ue() {
       const {
-        t: OO
-      } = (0, HO.E)(), [DO] = (0, TO.useState)(gO);
-      return (0, TO.useEffect)((() => zO), []), (0, PO.jsxs)(kO.d, {
-        children: [(0, PO.jsxs)("main", {
+        t: ee
+      } = (0, ye.D)(), [Pe] = (0, Me.useState)(Re);
+      return (0, Me.useEffect)((() => Le), []), (0, he.jsxs)(le.c, {
+        children: [(0, he.jsxs)("main", {
           className: "GiftCardPageBody GiftCardRedeemPage",
-          children: [(0, PO.jsx)("header", {
+          children: [(0, he.jsx)("header", {
             className: "GiftCardPageHeader",
-            children: (0, PO.jsx)("h1", {
+            children: (0, he.jsx)("h1", {
               className: "FullyFancyText",
-              children: OO("giftCard:heading")
+              children: ee("giftCard:heading")
             })
-          }), (0, PO.jsx)(QO.b, {
+          }), (0, he.jsx)(Qe.e, {
             level: 2,
             surface: "panel",
             className: "GiftCardRedeemPanel",
-            children: (0, PO.jsx)(EO.b, {
-              initialCode: DO,
+            children: (0, he.jsx)(me.c, {
+              initialCode: Pe,
               onSpend: () => {
-                (0, aO.navigatePreserveSearch)(SO.l)
+                (0, se.navigatePreserveSearch)(qe.h)
               }
             })
           })]
-        }), (0, PO.jsx)(IO.PopupHost, {}), uO.c]
+        }), (0, he.jsx)(Ye.PopupHost, {}), te.d]
       })
     }
   },
-  42446: () => {}
+  42381: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

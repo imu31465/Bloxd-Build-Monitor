@@ -1,458 +1,458 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  39163: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => KO,
-      c: () => sO,
-      e: () => UO
+  39107: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Se,
+      e: () => je,
+      h: () => Ze
     });
-    var TO = MO(63),
-      SO = MO(383),
-      HO = MO(4238),
-      IO = MO(1564),
-      uO = MO(1940),
-      kO = MO(1844),
-      aO = MO(1489),
-      QO = MO(13),
-      LO = MO(1372),
-      gO = MO(39166),
-      zO = MO(39171),
-      EO = MO(39197);
-    const PO = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var Me = Ne(64),
+      qe = Ne(449),
+      ye = Ne(4262),
+      Ye = Ne(1623),
+      te = Ne(1974),
+      le = Ne(1874),
+      se = Ne(1535),
+      Qe = Ne(23),
+      xe = Ne(1389),
+      Re = Ne(39109),
+      Le = Ne(39111),
+      me = Ne(39135);
+    const he = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function xO(OO, DO) {
-      const MO = 0 === OO.kills ? null : DO(1 === OO.kills && OO.finalKill ? "postMatch:potgFinalKill" : PO[Math.min(OO.kills, PO.length - 1)]);
-      if (0 === OO.beds) return null !== MO && void 0 !== MO ? MO : "";
-      if (null === MO) return 1 === OO.beds ? DO("postMatch:potgBedBreak") : DO("postMatch:potgBedBreaks", {
-        count: String(OO.beds)
+    function ue(ee, Pe) {
+      const Ne = 0 === ee.kills ? null : Pe(1 === ee.kills && ee.finalKill ? "postMatch:potgFinalKill" : he[Math.min(ee.kills, he.length - 1)]);
+      if (0 === ee.beds) return null !== Ne && void 0 !== Ne ? Ne : "";
+      if (null === Ne) return 1 === ee.beds ? Pe("postMatch:potgBedBreak") : Pe("postMatch:potgBedBreaks", {
+        count: String(ee.beds)
       });
-      const TO = 1 === OO.beds ? DO("postMatch:potgBedBreakJoined") : DO("postMatch:potgBedBreaks", {
-        count: String(OO.beds)
+      const Me = 1 === ee.beds ? Pe("postMatch:potgBedBreakJoined") : Pe("postMatch:potgBedBreaks", {
+        count: String(ee.beds)
       });
-      return DO("postMatch:potgKillsAndBeds", {
-        kills: MO,
-        beds: TO
+      return Pe("postMatch:potgKillsAndBeds", {
+        kills: Ne,
+        beds: Me
       })
     }
-    var XO = MO(39203),
-      pO = MO(1386);
-    let wO = null;
-    const CO = new Set;
+    var He = Ne(39142),
+      Xe = Ne(1411);
+    let de = null;
+    const Ve = new Set;
 
-    function ZO() {
-      const OO = UO(),
-        DO = function() {
-          const [OO, DO] = (0, TO.useState)(wO);
-          return (0, TO.useEffect)((() => {
-            const OO = () => {
-              DO(wO)
+    function Fe() {
+      const ee = Ze(),
+        Pe = function() {
+          const [ee, Pe] = (0, Me.useState)(de);
+          return (0, Me.useEffect)((() => {
+            const ee = () => {
+              Pe(de)
             };
-            return CO.add(OO), OO(), () => {
-              CO.delete(OO)
+            return Ve.add(ee), ee(), () => {
+              Ve.delete(ee)
             }
-          }), []), OO
+          }), []), ee
         }(),
-        MO = (0, XO.l)(),
-        SO = (0, gO.d)(),
+        Ne = (0, He.j)(),
+        qe = (0, Re.b)(),
         {
-          isUiHidden: HO
-        } = (0, QO.n)(["isUiHidden"]);
-      return null === OO || DO === OO.key || MO || SO || HO ? null : OO
+          isUiHidden: ye
+        } = (0, Qe.m)(["isUiHidden"]);
+      return null === ee || Pe === ee.key || Ne || qe || ye ? null : ee
     }
 
-    function KO() {
-      const OO = ZO(),
-        DO = function() {
+    function Se() {
+      const ee = Fe(),
+        Pe = function() {
           const {
-            isTouchScreen: OO,
-            menuStack: DO
-          } = (0, QO.n)(["isTouchScreen", "menuStack"]);
-          return !OO && (0, LO.f)(DO) && !(0, LO.i)(DO, SO.s.SHOP) && !(0, LO.i)(DO, SO.s.WORLD_CODE)
+            isTouchScreen: ee,
+            menuStack: Pe
+          } = (0, Qe.m)(["isTouchScreen", "menuStack"]);
+          return !ee && (0, xe.g)(Pe) && !(0, xe.j)(Pe, qe.k.SHOP) && !(0, xe.j)(Pe, qe.k.WORLD_CODE)
         }(),
         {
-          crosshairGameView: MO
-        } = (0, QO.n)(["crosshairGameView"]);
-      return null === OO || !DO || MO ? null : (0, pO.jsx)("div", {
+          crosshairGameView: Ne
+        } = (0, Qe.m)(["crosshairGameView"]);
+      return null === ee || !Pe || Ne ? null : (0, Xe.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, pO.jsx)(sO, {
-          offer: OO,
+        children: (0, Xe.jsx)(je, {
+          offer: ee,
           close: () => {
-            ! function(OO) {
-              wO = OO;
-              for (const DO of CO) DO()
-            }(OO.key)
+            ! function(ee) {
+              de = ee;
+              for (const Pe of Ve) Pe()
+            }(ee.key)
           }
         })
       })
     }
 
-    function UO() {
-      const OO = (0, HO.i)("matchReplay");
-      return null !== OO && (0, zO.d)(OO.key) ? null : OO
+    function Ze() {
+      const ee = (0, ye.j)("matchReplay");
+      return null !== ee && (0, Le.e)(ee.key) ? null : ee
     }
 
-    function sO(OO) {
+    function je(ee) {
       let {
-        offer: DO,
-        close: MO
-      } = OO;
+        offer: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, aO.E)();
-      return (0, pO.jsxs)(IO.b, {
+        t: Me
+      } = (0, se.D)();
+      return (0, Xe.jsxs)(Ye.e, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== DO.play && (0, pO.jsxs)("div", {
+        children: [null !== Pe.play && (0, Xe.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, pO.jsx)("div", {
+          children: [(0, Xe.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: TO("postMatch:playOfTheGame", {
-              name: DO.play.name
+            children: Me("postMatch:playOfTheGame", {
+              name: Pe.play.name
             })
-          }), (0, pO.jsx)("div", {
+          }), (0, Xe.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: xO(DO.play, TO)
+            children: ue(Pe.play, Me)
           })]
-        }), (0, pO.jsxs)(uO.i, {
+        }), (0, Xe.jsxs)(te.i, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var OO, MO;
-            (0, zO.k)(DO.key, null !== (OO = null === (MO = DO.play) || void 0 === MO ? void 0 : MO.playerEntityId) && void 0 !== OO ? OO : null).catch(EO.g)
+            var ee, Ne;
+            (0, Le.k)(Pe.key, null !== (ee = null === (Ne = Pe.play) || void 0 === Ne ? void 0 : Ne.playerEntityId) && void 0 !== ee ? ee : null).catch(me.f)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, pO.jsx)(kO.b, {
+          children: [(0, Xe.jsx)(le.b, {
             name: "play"
-          }), " ", null !== DO.play ? TO("postMatch:watch") : TO("postMatch:watchMatch")]
-        }), void 0 !== MO && (0, pO.jsx)(uO.k, {
+          }), " ", null !== Pe.play ? Me("postMatch:watch") : Me("postMatch:watchMatch")]
+        }), void 0 !== Ne && (0, Xe.jsx)(te.l, {
           className: "MatchReplayCardClose",
-          onClick: MO,
+          onClick: Ne,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  42124: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO
+  42057: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
     });
-    var TO = MO(12559),
-      SO = MO(2654),
-      HO = MO(1926);
+    var Me = Ne(12713),
+      qe = Ne(2705),
+      ye = Ne(1966);
 
-    function IO(OO) {
-      (0, SO.b)("shotDamageToShow", OO);
-      const DO = (0, TO.h)(OO);
-      (0, HO.f)("yourAttackHit", DO), (0, HO.f)("localGunHitmarker", OO), (0, HO.f)("damagedByOtherPlayer", DO)
+    function Ye(ee) {
+      (0, qe.d)("shotDamageToShow", ee);
+      const Pe = (0, Me.j)(ee);
+      (0, ye.i)("yourAttackHit", Pe), (0, ye.i)("localGunHitmarker", ee), (0, ye.i)("damagedByOtherPlayer", Pe)
     }
   },
-  42066: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => kO
+  41988: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le
     });
-    var TO = MO(107),
-      SO = MO(13),
-      HO = MO(2654),
-      IO = MO(1770),
-      uO = MO(2005);
+    var Me = Ne(120),
+      qe = Ne(23),
+      ye = Ne(2705),
+      Ye = Ne(1802),
+      te = Ne(2028);
 
-    function kO() {
-      const OO = (0, uO.useNavigatePreserveSearch)(),
+    function le() {
+      const ee = (0, te.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: DO,
-          review: MO
-        } = (0, HO.i)("connectedGame");
+          gameNameWithVariation: Pe,
+          review: Ne
+        } = (0, ye.m)("connectedGame");
       return () => {
-        MO ? (0, uO.navigateToHomePage)() : (0, IO.mb)((() => {
-          (0, SO.l)("inGameReplay"), OO((0, TO.b)(DO))
+        Ne ? (0, te.navigateToHomePage)() : (0, Ye.sb)((() => {
+          (0, qe.l)("inGameReplay"), ee((0, Me.c)(Pe))
         }), "video_start")
       }
     }
   },
-  44762: (OO, DO, MO) => {
-    function TO(OO) {
-      return "CubeBlock" === OO || "SlabBlock" === OO || "StairsBlock" === OO
+  44637: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return "CubeBlock" === ee || "SlabBlock" === ee || "StairsBlock" === ee
     }
 
-    function SO(OO) {
-      return TO(OO) || "TwoDBlock" === OO
+    function qe(ee) {
+      return Me(ee) || "TwoDBlock" === ee
     }
-    MO.d(DO, {
-      e: () => TO,
-      f: () => SO
+    Ne.d(Pe, {
+      b: () => Me,
+      f: () => qe
     })
   },
-  66482: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => nD
+  65892: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => bP
     });
-    var TO = MO(63);
-    const SO = "bedwarsLobby";
-    var HO = MO(4260),
-      IO = MO(66484),
-      uO = MO(1348),
-      kO = MO.n(uO),
-      aO = MO(383),
-      QO = MO(372),
-      LO = MO(654),
-      gO = MO(1357),
-      zO = MO(12731),
-      EO = MO(2654),
-      PO = MO(1844),
-      xO = MO(2558),
-      XO = MO(1940),
-      pO = MO(1489),
-      wO = MO(66500),
-      CO = MO(66509),
-      ZO = MO(2743),
-      KO = MO(42081),
-      UO = MO(66511),
-      sO = MO(39008),
-      AO = MO(1386);
-    const RO = "bedwarsOverlays:",
-      jO = {
-        void: `${RO}diedVoid`,
-        fall: `${RO}diedFall`,
-        mob: `${RO}diedMob`,
+    var Me = Ne(64);
+    const qe = "bedwarsLobby";
+    var ye = Ne(4286),
+      Ye = Ne(65899),
+      te = Ne(1373),
+      le = Ne.n(te),
+      se = Ne(449),
+      Qe = Ne(437),
+      xe = Ne(738),
+      Re = Ne(1381),
+      Le = Ne(12851),
+      me = Ne(2705),
+      he = Ne(1874),
+      ue = Ne(2610),
+      He = Ne(1974),
+      Xe = Ne(1535),
+      de = Ne(65905),
+      Ve = Ne(65913),
+      Fe = Ne(2814),
+      Se = Ne(42015),
+      Ze = Ne(65917),
+      je = Ne(38947),
+      Ke = Ne(1411);
+    const ze = "bedwarsOverlays:",
+      We = {
+        void: `${ze}diedVoid`,
+        fall: `${ze}diedFall`,
+        mob: `${ze}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function eO(OO, DO) {
-      return OO(jO["player" === DO ? "other" : DO])
+    function ke(ee, Pe) {
+      return ee(We["player" === Pe ? "other" : Pe])
     }
 
-    function yO(OO, DO) {
-      const [, MO, TO, SO, HO] = DO;
-      return "spectated" === MO ? "" === SO ? OO(`${RO}matchOver`) : OO(`${RO}teamWins`, {
-        team: (0, sO.l)(OO, SO)
-      }) : "win" === MO ? OO(`${RO}victory`) : 0 === TO || HO.length <= 2 ? OO(`${RO}defeat`) : OO(`${RO}placeTitle`, {
-        place: String(TO)
+    function De(ee, Pe) {
+      const [, Ne, Me, qe, ye] = Pe;
+      return "spectated" === Ne ? "" === qe ? ee(`${ze}matchOver`) : ee(`${ze}teamWins`, {
+        team: (0, je.l)(ee, qe)
+      }) : "win" === Ne ? ee(`${ze}victory`) : 0 === Me || ye.length <= 2 ? ee(`${ze}defeat`) : ee(`${ze}placeTitle`, {
+        place: String(Me)
       })
     }
 
-    function iO(OO) {
-      var DO;
-      const MO = null === (DO = (0, UO.e)(OO, "hud").wire) || void 0 === DO ? void 0 : DO[0],
+    function Je(ee) {
+      var Pe;
+      const Ne = null === (Pe = (0, Ze.f)(ee, "hud").wire) || void 0 === Pe ? void 0 : Pe[0],
         {
-          wire: TO,
-          lobbyAt: SO
-        } = (0, UO.e)(OO, "roundEnd"),
-        HO = (0, KO.i)(SO) > 0;
-      return "ended" === MO && "roundEnd" === TO[0] && "spectated" !== TO[1] && HO ? TO : null
+          wire: Me,
+          lobbyAt: qe
+        } = (0, Ze.f)(ee, "roundEnd"),
+        ye = (0, Se.j)(qe) > 0;
+      return "ended" === Ne && "roundEnd" === Me[0] && "spectated" !== Me[1] && ye ? Me : null
     }
 
-    function YO(OO) {
+    function ve(ee) {
       let {
-        result: DO
-      } = OO;
+        result: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, pO.E)(), TO = DO[3];
-      return (0, AO.jsxs)("div", {
-        className: kO()("BedwarsResultHeading", {
-          Won: "win" === DO[1]
+        t: Ne
+      } = (0, Xe.D)(), Me = Pe[3];
+      return (0, Ke.jsxs)("div", {
+        className: le()("BedwarsResultHeading", {
+          Won: "win" === Pe[1]
         }),
-        children: [(0, AO.jsx)("div", {
+        children: [(0, Ke.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: yO(MO, DO)
-        }), "" !== TO && (0, AO.jsx)("div", {
+          children: De(Ne, Pe)
+        }), "" !== Me && (0, Ke.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, sO.m)(TO),
-          children: MO(`${RO}teamWins`, {
-            team: (0, sO.l)(MO, TO)
+          style: (0, je.m)(Me),
+          children: Ne(`${ze}teamWins`, {
+            team: (0, je.l)(Ne, Me)
           })
         })]
       })
     }
 
-    function WO(OO) {
+    function pe(ee) {
       let {
-        team: DO,
-        gone: MO = !1
-      } = OO;
-      return (0, AO.jsx)("span", {
-        className: kO()("BedwarsBedIcon", {
-          Gone: MO
+        team: Pe,
+        gone: Ne = !1
+      } = ee;
+      return (0, Ke.jsx)("span", {
+        className: le()("BedwarsBedIcon", {
+          Gone: Ne
         }),
-        children: (0, AO.jsx)(ZO.e, {
-          itemName: (0, sO.e)(DO),
+        children: (0, Ke.jsx)(Fe.c, {
+          itemName: (0, je.j)(Pe),
           amount: 0
         })
       })
     }
 
-    function fO(OO) {
-      var DO;
+    function Ae(ee) {
+      var Pe;
       let {
-        store: MO,
-        titleKey: TO
-      } = OO;
+        store: Ne,
+        titleKey: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, pO.E)(), IO = (0, UO.e)(MO, "leaderboard"), uO = (0, UO.e)(MO, "spectators"), QO = (0, CO.n)(), [, LO = "", EO = "", xO = "", , ZO = []] = null !== (DO = (0, UO.e)(MO, "hud").wire) && void 0 !== DO ? DO : [], KO = ZO.filter((OO => OO[3] > 0)), jO = (0, sO.C)(KO, xO);
-      return (0, AO.jsx)(wO.j, {
+        t: qe
+      } = (0, Xe.D)(), Ye = (0, Ze.f)(Ne, "leaderboard"), te = (0, Ze.f)(Ne, "spectators"), Qe = (0, Ve.l)(), [, xe = "", me = "", ue = "", , Fe = []] = null !== (Pe = (0, Ze.f)(Ne, "hud").wire) && void 0 !== Pe ? Pe : [], Se = Fe.filter((ee => ee[3] > 0)), We = (0, je.D)(Se, ue);
+      return (0, Ke.jsx)(de.h, {
         titleId: "bedwarsBoardTitle",
-        title: SO(`${RO}${TO}`),
-        className: kO()("BedwarsBoard", {
-          BedwarsBoardCols3: lO(ZO.length)
+        title: qe(`${ze}${Me}`),
+        className: le()("BedwarsBoard", {
+          BedwarsBoardCols3: Ue(Fe.length)
         }),
-        leading: (0, AO.jsxs)(XO.R, {
+        leading: (0, Ke.jsxs)(He.R, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, zO.b)()
+            (0, Le.b)()
           },
-          children: [(0, AO.jsx)(PO.b, {
+          children: [(0, Ke.jsx)(he.b, {
             name: "arrow-left"
-          }), " ", SO(`${RO}leave`)]
+          }), " ", qe(`${ze}leave`)]
         }),
-        meta: (0, AO.jsxs)(AO.Fragment, {
-          children: [LO && (0, AO.jsx)("span", {
-            children: LO
-          }), EO && (0, AO.jsx)("span", {
+        meta: (0, Ke.jsxs)(Ke.Fragment, {
+          children: [xe && (0, Ke.jsx)("span", {
+            children: xe
+          }), me && (0, Ke.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: EO
+            children: me
           })]
         }),
-        footer: (0, AO.jsxs)(AO.Fragment, {
-          children: [(0, AO.jsx)("span", {
+        footer: (0, Ke.jsxs)(Ke.Fragment, {
+          children: [(0, Ke.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: uO.length > 0 && (0, AO.jsxs)(AO.Fragment, {
-              children: [(0, AO.jsx)(PO.b, {
+            children: te.length > 0 && (0, Ke.jsxs)(Ke.Fragment, {
+              children: [(0, Ke.jsx)(he.b, {
                 name: "eye"
-              }), " ", SO(`${RO}watching`, {
-                count: uO.length
-              }), " ", (0, AO.jsx)("span", {
+              }), " ", qe(`${ze}watching`, {
+                count: te.length
+              }), " ", (0, Ke.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: uO.map(QO).join(", ")
+                children: te.map(Qe).join(", ")
               })]
             })
-          }), (0, AO.jsx)(XO.f, {
+          }), (0, Ke.jsx)(He.e, {
             onClick: () => {
-              (0, HO.l)(), gO.i.openPage(aO.s.LOBBY_LEADERBOARD)
+              (0, ye.n)(), Re.h.openPage(se.k.LOBBY_LEADERBOARD)
             },
-            children: SO(`${RO}lobbyAndPlayers`)
+            children: qe(`${ze}lobbyAndPlayers`)
           })]
         }),
-        children: jO.map((OO => (0, AO.jsx)(NO, {
-          team: OO,
-          mine: OO[0] === xO,
-          rows: IO.filter((DO => DO[2] === OO[0]))
-        }, OO[0])))
+        children: We.map((ee => (0, Ke.jsx)(ne, {
+          team: ee,
+          mine: ee[0] === ue,
+          rows: Ye.filter((Pe => Pe[2] === ee[0]))
+        }, ee[0])))
       })
     }
 
-    function NO(OO) {
+    function ne(ee) {
       let {
-        team: [DO, MO, TO, , SO],
-        mine: HO,
-        rows: IO
-      } = OO;
+        team: [Pe, Ne, Me, , qe],
+        mine: ye,
+        rows: Ye
+      } = ee;
       const {
-        t: uO
-      } = (0, pO.E)(), aO = (0, CO.n)(), QO = (0, CO.i)(), LO = (0, EO.i)("lobbyLeaderboardRows"), gO = (0, EO.i)("players"), zO = [{
+        t: te
+      } = (0, Xe.D)(), se = (0, Ve.l)(), Qe = (0, Ve.g)(), xe = (0, me.m)("lobbyLeaderboardRows"), Re = (0, me.m)("players"), Le = [{
         key: "name",
-        header: (0, AO.jsxs)("span", {
+        header: (0, Ke.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, AO.jsxs)("span", {
+          children: [(0, Ke.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, AO.jsx)(WO, {
-              team: DO,
-              gone: "gone" === MO
-            }), (0, sO.l)(uO, DO), HO && (0, AO.jsxs)("span", {
+            children: [(0, Ke.jsx)(pe, {
+              team: Pe,
+              gone: "gone" === Ne
+            }), (0, je.l)(te, Pe), ye && (0, Ke.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", uO(`${RO}you`)]
+              children: [" \xb7 ", te(`${ze}you`)]
             })]
-          }), (0, AO.jsxs)("span", {
+          }), (0, Ke.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== MO && (0, AO.jsxs)(AO.Fragment, {
-              children: [(0, AO.jsx)(PO.b, {
+            children: ["gone" !== Ne && (0, Ke.jsxs)(Ke.Fragment, {
+              children: [(0, Ke.jsx)(he.b, {
                 name: "check"
-              }), " ", uO(`${RO}bed`)]
-            }), "gone" === MO && !SO && uO(`${RO}alive`, {
-              players: String(TO)
-            }), "gone" === MO && SO && uO(`${RO}out`)]
+              }), " ", te(`${ze}bed`)]
+            }), "gone" === Ne && !qe && te(`${ze}alive`, {
+              players: String(Me)
+            }), "gone" === Ne && qe && te(`${ze}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, AO.jsx)("abbr", {
-          title: uO(`${RO}kills`),
-          children: uO(`${RO}killsShort`)
+        header: (0, Ke.jsx)("abbr", {
+          title: te(`${ze}kills`),
+          children: te(`${ze}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, AO.jsx)("abbr", {
-          title: uO(`${RO}finalKills`),
-          children: uO(`${RO}finalKillsShort`)
+        header: (0, Ke.jsx)("abbr", {
+          title: te(`${ze}finalKills`),
+          children: te(`${ze}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, AO.jsx)("abbr", {
-          title: uO(`${RO}bedsBroken`),
-          children: uO(`${RO}bedsShort`)
+        header: (0, Ke.jsx)("abbr", {
+          title: te(`${ze}bedsBroken`),
+          children: te(`${ze}bedsShort`)
         })
       }];
-      return (0, AO.jsx)(wO.g, {
+      return (0, Ke.jsx)(de.e, {
         card: !0,
-        className: kO()("BedwarsBoardCard", {
-          Mine: HO
+        className: le()("BedwarsBoardCard", {
+          Mine: ye
         }),
-        columns: zO,
-        teamStyle: (0, sO.m)(DO),
-        rows: IO,
-        getRowKey: OO => OO[0],
-        renderRow: OO => {
-          let [DO, MO, , TO, SO, HO, IO] = OO;
-          return (0, AO.jsx)(wO.e, {
-            playerId: DO,
-            name: dO(gO.byId[DO], aO(MO)),
-            mine: DO === QO,
-            dead: "alive" !== IO,
-            note: qO(LO[DO]),
-            values: [TO, SO, HO]
+        columns: Le,
+        teamStyle: (0, je.m)(Pe),
+        rows: Ye,
+        getRowKey: ee => ee[0],
+        renderRow: ee => {
+          let [Pe, Ne, , Me, qe, ye, Ye] = ee;
+          return (0, Ke.jsx)(de.c, {
+            playerId: Pe,
+            name: we(Re.byId[Pe], se(Ne)),
+            mine: Pe === Qe,
+            dead: "alive" !== Ye,
+            note: Ee(xe[Pe]),
+            values: [Me, qe, ye]
           })
         }
       })
     }
 
-    function lO(OO) {
-      return 3 === OO || 5 === OO || 6 === OO
+    function Ue(ee) {
+      return 3 === ee || 5 === ee || 6 === ee
     }
 
-    function dO(OO, DO) {
-      var MO;
-      if ((null === OO || void 0 === OO ? void 0 : OO.name) !== DO) return DO;
-      const TO = null === (MO = OO.cosmetics) || void 0 === MO ? void 0 : MO.nameColour;
-      return (0, AO.jsx)(xO.d, {
-        text: (0, QO.s)(OO.ranks, DO, TO === LO.c ? void 0 : TO)
+    function we(ee, Pe) {
+      var Ne;
+      if ((null === ee || void 0 === ee ? void 0 : ee.name) !== Pe) return Pe;
+      const Me = null === (Ne = ee.cosmetics) || void 0 === Ne ? void 0 : Ne.nameColour;
+      return (0, Ke.jsx)(ue.b, {
+        text: (0, Qe.l)(ee.ranks, Pe, Me === xe.c ? void 0 : Me)
       })
     }
 
-    function qO(OO) {
-      var DO, MO;
-      const TO = null === OO || void 0 === OO || null === (DO = OO.values) || void 0 === DO ? void 0 : DO.rank,
-        SO = null === OO || void 0 === OO || null === (MO = OO.values) || void 0 === MO ? void 0 : MO.mmrDisplay;
-      return void 0 === TO || void 0 === SO ? null : (0, AO.jsxs)(AO.Fragment, {
-        children: [(0, AO.jsx)(xO.d, {
-          text: TO
-        }), " \xb7 ", (0, AO.jsx)(xO.d, {
-          text: SO
+    function Ee(ee) {
+      var Pe, Ne;
+      const Me = null === ee || void 0 === ee || null === (Pe = ee.values) || void 0 === Pe ? void 0 : Pe.rank,
+        qe = null === ee || void 0 === ee || null === (Ne = ee.values) || void 0 === Ne ? void 0 : Ne.mmrDisplay;
+      return void 0 === Me || void 0 === qe ? null : (0, Ke.jsxs)(Ke.Fragment, {
+        children: [(0, Ke.jsx)(ue.b, {
+          text: Me
+        }), " \xb7 ", (0, Ke.jsx)(ue.b, {
+          text: qe
         })]
       })
     }
-    var hO = MO(66515);
-    const rO = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var Te = Ne(65923);
+    const oe = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function cO(OO) {
-      return `bedwars:${OO}`
+    function ge(ee) {
+      return `bedwars:${ee}`
     }
-    class JO extends UO.b {
+    class Ge extends Ze.c {
       constructor() {
-        super(cO, {
+        super(ge, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -478,1401 +478,1401 @@ export const modules = {
           death: null
         })
       }
-      iL(OO, DO) {
-        switch (OO) {
+      qR(ee, Pe) {
+        switch (ee) {
           case "bedwarsHud":
-            return this.receiveHud(DO), !0;
-          case SO: {
-            const OO = DO;
+            return this.receiveHud(Pe), !0;
+          case qe: {
+            const ee = Pe;
             return this.set("lobby", {
-              wire: OO,
-              startsAt: "lobby" === OO[0] ? (0, hO.e)(OO[2], this.get("lobby").startsAt) : 0
+              wire: ee,
+              startsAt: "lobby" === ee[0] ? (0, Te.b)(ee[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const OO = DO;
+            const ee = Pe;
             return this.set("roundEnd", {
-              wire: OO,
-              lobbyAt: "roundEnd" === OO[0] ? performance.now() + OO[9] : 0
+              wire: ee,
+              lobbyAt: "roundEnd" === ee[0] ? performance.now() + ee[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [OO, MO] = DO;
-            return this.set("leaderboard", OO), this.set("spectators", MO), !0
+            const [ee, Ne] = Pe;
+            return this.set("leaderboard", ee), this.set("spectators", Ne), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(DO), !0;
+            return this.receiveEvent(Pe), !0;
           default:
             return !1
         }
       }
-      receiveHud(OO) {
-        var DO, MO;
-        const TO = this.get("hud"),
-          SO = (null === (DO = TO.wire) || void 0 === DO ? void 0 : DO[0]) === OO[0];
-        if (TO.wire && !SO && "lobby" === OO[0]) {
-          for (const OO of rO) this.set(OO, null);
+      receiveHud(ee) {
+        var Pe, Ne;
+        const Me = this.get("hud"),
+          qe = (null === (Pe = Me.wire) || void 0 === Pe ? void 0 : Pe[0]) === ee[0];
+        if (Me.wire && !qe && "lobby" === ee[0]) {
+          for (const ee of oe) this.set(ee, null);
           this.set("eliminations", [])
         }
-        const HO = new Map(SO && TO.wire ? TO.wire[6].map(((OO, DO) => {
-            let [MO] = OO;
-            return [MO, TO.scheduleAt[DO]]
+        const ye = new Map(qe && Me.wire ? Me.wire[6].map(((ee, Pe) => {
+            let [Ne] = ee;
+            return [Ne, Me.scheduleAt[Pe]]
           })) : []),
-          [IO, uO] = OO[7],
-          kO = OO[8],
-          aO = SO ? null === (MO = TO.wire) || void 0 === MO ? void 0 : MO[8] : null,
-          QO = null !== kO && (null === aO || void 0 === aO ? void 0 : aO[0]) === kO[0] && aO[1] === kO[1];
+          [Ye, te] = ee[7],
+          le = ee[8],
+          se = qe ? null === (Ne = Me.wire) || void 0 === Ne ? void 0 : Ne[8] : null,
+          Qe = null !== le && (null === se || void 0 === se ? void 0 : se[0]) === le[0] && se[1] === le[1];
         this.set("hud", {
-          wire: OO,
-          scheduleAt: OO[6].map((OO => {
-            var DO;
-            let [MO, TO] = OO;
-            return (0, hO.e)(TO, null !== (DO = HO.get(MO)) && void 0 !== DO ? DO : 0)
+          wire: ee,
+          scheduleAt: ee[6].map((ee => {
+            var Pe;
+            let [Ne, Me] = ee;
+            return (0, Te.b)(Me, null !== (Pe = ye.get(Ne)) && void 0 !== Pe ? Pe : 0)
           })),
-          shrinkAt: "scheduled" === IO ? (0, hO.e)(uO, TO.shrinkAt) : 0,
-          matchEventAt: null === kO ? 0 : (0, hO.e)(kO[2], QO ? TO.matchEventAt : 0)
+          shrinkAt: "scheduled" === Ye ? (0, Te.b)(te, Me.shrinkAt) : 0,
+          matchEventAt: null === le ? 0 : (0, Te.b)(le[2], Qe ? Me.matchEventAt : 0)
         })
       }
-      receiveEvent(OO) {
-        switch (OO[0]) {
+      receiveEvent(ee) {
+        switch (ee[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(OO)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ee)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(OO));
+            this.set("bedDestroyed", this.entry(ee));
             break;
           case "teamEliminated": {
-            const DO = this.entry(OO);
-            this.set("teamEliminated", DO), this.set("eliminations", [...this.get("eliminations"), DO]);
+            const Pe = this.entry(ee);
+            this.set("teamEliminated", Pe), this.set("eliminations", [...this.get("eliminations"), Pe]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(OO));
+            this.set("upgrade", this.entry(ee));
             break;
           case "alarm":
-            this.set("alarm", this.entry(OO));
+            this.set("alarm", this.entry(ee));
             break;
           case "death":
-            this.set("death", this.entry(OO))
+            this.set("death", this.entry(ee))
         }
       }
     }
-    var BO = MO(66522),
-      mO = MO(66525),
-      FO = MO(66554);
+    var re = Ne(65928),
+      Be = Ne(65935),
+      Ce = Ne(65956);
 
-    function tO(OO) {
+    function fe(ee) {
       let {
-        store: DO,
-        votes: MO,
-        mode: TO
-      } = OO;
-      const SO = (0, UO.e)(DO, "lobby");
-      if ("lobby" !== SO.wire[0]) return null;
-      const HO = SO.wire;
-      return (0, AO.jsx)(BO.e, {
-        status: (0, AO.jsx)(oO, {
-          wire: HO,
-          startsAt: SO.startsAt
+        store: Pe,
+        votes: Ne,
+        mode: Me
+      } = ee;
+      const qe = (0, Ze.f)(Pe, "lobby");
+      if ("lobby" !== qe.wire[0]) return null;
+      const ye = qe.wire;
+      return (0, Ke.jsx)(re.b, {
+        status: (0, Ke.jsx)(Ie, {
+          wire: ye,
+          startsAt: qe.startsAt
         }),
-        cards: HO[7].length > 0 && (0, AO.jsx)(FO.c, {
-          maps: HO[7],
-          myVoteWeight: HO[8],
-          mapAdd: HO[9],
-          votes: MO,
-          imageDir: TO.mapImageDir,
+        cards: ye[7].length > 0 && (0, Ke.jsx)(Ce.d, {
+          maps: ye[7],
+          myVoteWeight: ye[8],
+          mapAdd: ye[9],
+          votes: Ne,
+          imageDir: Me.mapImageDir,
           className: "BedwarsVoteStrip",
-          mutationLabel: OO => "" === OO ? null : OO
+          mutationLabel: ee => "" === ee ? null : ee
         })
       })
     }
-    const oO = (0, TO.memo)((function(OO) {
+    const Ie = (0, Me.memo)((function(ee) {
       let {
-        wire: DO,
-        startsAt: MO
-      } = OO;
-      const [, TO, , SO, HO, IO, uO] = DO, {
-        t: kO
-      } = (0, pO.E)();
-      return (0, AO.jsxs)(mO.g, {
-        waiting: "waiting" === TO,
-        startsAt: MO,
-        children: [IO.length > 0 && (0, AO.jsxs)("span", {
+        wire: Pe,
+        startsAt: Ne
+      } = ee;
+      const [, Me, , qe, ye, Ye, te] = Pe, {
+        t: le
+      } = (0, Xe.D)();
+      return (0, Ke.jsxs)(Be.k, {
+        waiting: "waiting" === Me,
+        startsAt: Ne,
+        children: [Ye.length > 0 && (0, Ke.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, AO.jsx)("span", {
+          children: [(0, Ke.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: IO.map((OO => {
-              let [DO, MO, TO] = OO;
-              return (0, AO.jsx)(mO.c, {
+            children: Ye.map((ee => {
+              let [Pe, Ne, Me] = ee;
+              return (0, Ke.jsx)(Be.d, {
                 className: "BedwarsLobbyPad",
-                label: uO === DO ? (0, sO.l)(kO, DO) : void 0,
-                title: (0, sO.l)(kO, DO),
-                count: MO,
-                cap: TO,
-                mine: uO === DO,
-                style: (0, sO.m)(DO)
-              }, DO)
+                label: te === Pe ? (0, je.l)(le, Pe) : void 0,
+                title: (0, je.l)(le, Pe),
+                count: Ne,
+                cap: Me,
+                mine: te === Pe,
+                style: (0, je.m)(Pe)
+              }, Pe)
             }))
-          }), (0, AO.jsx)(mO.i, {
-            onPad: "" !== uO
+          }), (0, Ke.jsx)(Be.m, {
+            onPad: "" !== te
           })]
-        }), 0 === IO.length && (0, AO.jsx)(mO.e, {
-          count: SO,
-          max: HO
+        }), 0 === Ye.length && (0, Ke.jsx)(Be.g, {
+          count: qe,
+          max: ye
         })]
       })
     }));
-    var vO = MO(1926),
-      VO = MO(41864),
-      bO = MO(13),
-      GO = MO(2729),
-      nO = MO(1564),
-      OD = MO(42099),
-      DD = MO(1407),
-      MD = MO(1109),
-      TD = MO(66558),
-      SD = MO(66534),
-      HD = MO(66562);
+    var ie = Ne(1966),
+      Oe = Ne(41820),
+      ce = Ne(23),
+      ae = Ne(2793),
+      be = Ne(1623),
+      eP = Ne(42034),
+      PP = Ne(1449),
+      NP = Ne(1159),
+      MP = Ne(65964),
+      qP = Ne(65942),
+      yP = Ne(65967);
 
-    function ID(OO) {
+    function YP(ee) {
       let {
-        moments: DO
-      } = OO;
+        moments: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, pO.E)(), {
-        isTouchScreen: TO
-      } = (0, bO.n)(["isTouchScreen"]), {
-        bedLost: SO,
-        stamp: HO
-      } = DO;
-      return (0, AO.jsxs)(AO.Fragment, {
-        children: [null !== SO && (0, AO.jsx)("div", {
+        t: Ne
+      } = (0, Xe.D)(), {
+        isTouchScreen: Me
+      } = (0, ce.m)(["isTouchScreen"]), {
+        bedLost: qe,
+        stamp: ye
+      } = Pe;
+      return (0, Ke.jsxs)(Ke.Fragment, {
+        children: [null !== qe && (0, Ke.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, SO), null !== HO && (0, AO.jsx)(HD.e, {
-          place: TO ? "BelowCrosshair" : "OverHotbar",
-          children: (0, AO.jsxs)("div", {
+        }, qe), null !== ye && (0, Ke.jsx)(yP.d, {
+          place: Me ? "BelowCrosshair" : "OverHotbar",
+          children: (0, Ke.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, AO.jsxs)(nO.b, {
+            children: [(0, Ke.jsxs)(be.e, {
               as: "b",
               level: 3,
               className: "BedwarsFinalKillLabel SmallTextBold",
-              children: [(0, AO.jsx)(PO.b, {
+              children: [(0, Ke.jsx)(he.b, {
                 name: "skull"
-              }), MO(`${sO.d}finalKill`)]
-            }), (0, AO.jsx)("span", {
+              }), Ne(`${je.i}finalKill`)]
+            }), (0, Ke.jsx)("span", {
               className: "SmallTextBold",
-              children: HO.victimName
+              children: ye.victimName
             })]
-          }, HO.id)
+          }, ye.id)
         })]
       })
     }
 
-    function uD(OO) {
+    function tP(ee) {
       let {
-        myTeam: DO
-      } = OO;
+        myTeam: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, pO.E)();
-      return (0, AO.jsxs)("div", {
+        t: Ne
+      } = (0, Xe.D)();
+      return (0, Ke.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, AO.jsxs)("div", {
+        children: [(0, Ke.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, AO.jsx)("span", {
+          children: [(0, Ke.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, AO.jsx)(ZO.e, {
-              itemName: (0, sO.e)(DO),
+            children: (0, Ke.jsx)(Fe.c, {
+              itemName: (0, je.j)(Pe),
               amount: 0
             })
-          }), MO(`${sO.d}yourBedDestroyed`)]
-        }), (0, AO.jsx)("div", {
+          }), Ne(`${je.i}yourBedDestroyed`)]
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: MO(`${sO.d}noMoreRespawns`)
+          children: Ne(`${je.i}noMoreRespawns`)
         })]
       })
     }
 
-    function kD(OO) {
+    function lP(ee) {
       let {
-        hud: DO,
-        wire: MO,
-        moments: SO,
-        matchEvents: HO,
-        onToastsUnder: IO
-      } = OO;
-      const [uO, aO] = (0, TO.useState)(null), [QO, LO] = (0, TO.useState)(null), {
-        top: gO
-      } = (0, OD.C)(QO, uO), {
-        isTouchScreen: zO
-      } = (0, bO.n)(["isTouchScreen"]), EO = (0, MD.r)(DD.v) && zO;
-      (0, TD.b)(QO, gO), (0, SD.d)(QO, gO, IO);
-      const [, , , PO, , xO, XO, pO, wO] = MO, CO = null !== SO.toast && (0, AO.jsx)(ED, {
-        toast: SO.toast
-      }, `toast-${SO.toast.id}`), ZO = "scheduled" === pO[0] && (0 === XO.length || DO.shrinkAt < DO.scheduleAt[0]);
-      return (0, AO.jsxs)("div", {
-        ref: aO,
+        hud: Pe,
+        wire: Ne,
+        moments: qe,
+        matchEvents: ye,
+        onToastsUnder: Ye
+      } = ee;
+      const [te, se] = (0, Me.useState)(null), [Qe, xe] = (0, Me.useState)(null), {
+        top: Re
+      } = (0, eP.E)(Qe, te), {
+        isTouchScreen: Le
+      } = (0, ce.m)(["isTouchScreen"]), me = (0, NP.l)(PP.k) && Le;
+      (0, MP.c)(Qe, Re), (0, qP.e)(Qe, Re, Ye);
+      const [, , , he, , ue, He, Xe, de] = Ne, Ve = null !== qe.toast && (0, Ke.jsx)(mP, {
+        toast: qe.toast
+      }, `toast-${qe.toast.id}`), Fe = "scheduled" === Xe[0] && (0 === He.length || Pe.shrinkAt < Pe.scheduleAt[0]);
+      return (0, Ke.jsxs)("div", {
+        ref: se,
         className: "BedwarsTopHud",
-        style: null === gO ? void 0 : {
-          top: gO
+        style: null === Re ? void 0 : {
+          top: Re
         },
-        children: [(0, AO.jsxs)("div", {
-          ref: LO,
+        children: [(0, Ke.jsxs)("div", {
+          ref: xe,
           className: "BedwarsTopStatus",
-          children: [(0, AO.jsx)("div", {
+          children: [(0, Ke.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, sO.C)(xO, PO).map((OO => (0, AO.jsx)(aD, {
-              team: OO,
-              mine: OO[0] === PO,
-              flashing: SO.flashes.has(OO[0])
-            }, OO[0])))
-          }), (0, AO.jsxs)("div", {
-            className: kO()("BedwarsPhaseRow", {
-              Events: HO
+            children: (0, je.D)(ue, he).map((ee => (0, Ke.jsx)(sP, {
+              team: ee,
+              mine: ee[0] === he,
+              flashing: qe.flashes.has(ee[0])
+            }, ee[0])))
+          }), (0, Ke.jsxs)("div", {
+            className: le()("BedwarsPhaseRow", {
+              Events: ye
             }),
-            children: [XO.length > 0 && !ZO && (0, AO.jsx)(QD, {
-              phase: XO[0][0],
-              endsAt: DO.scheduleAt[0]
-            }), "collapsing" === pO[0] && (0, AO.jsx)(gD, {
+            children: [He.length > 0 && !Fe && (0, Ke.jsx)(QP, {
+              phase: He[0][0],
+              endsAt: Pe.scheduleAt[0]
+            }), "collapsing" === Xe[0] && (0, Ke.jsx)(RP, {
               endsAt: 0
-            }), ZO && (0, AO.jsx)(gD, {
-              endsAt: DO.shrinkAt
-            }), null !== wO && (0, AO.jsx)(LD, {
-              matchEvent: wO,
-              endsAt: DO.matchEventAt
+            }), Fe && (0, Ke.jsx)(RP, {
+              endsAt: Pe.shrinkAt
+            }), null !== de && (0, Ke.jsx)(xP, {
+              matchEvent: de,
+              endsAt: Pe.matchEventAt
             })]
-          }), EO && (0, AO.jsxs)("div", {
+          }), me && (0, Ke.jsxs)("div", {
             className: "BedwarsToastSlot",
-            children: [(0, AO.jsx)(ED, {
-              toast: zD,
+            children: [(0, Ke.jsx)(mP, {
+              toast: LP,
               sizer: !0
-            }), CO]
+            }), Ve]
           })]
-        }), null !== SO.bedLost && (0, AO.jsx)(uD, {
-          myTeam: PO
-        }, `bed-${SO.bedLost}`), !EO && CO]
+        }), null !== qe.bedLost && (0, Ke.jsx)(tP, {
+          myTeam: he
+        }, `bed-${qe.bedLost}`), !me && Ve]
       })
     }
 
-    function aD(OO) {
+    function sP(ee) {
       let {
-        team: DO,
-        mine: MO,
-        flashing: TO
-      } = OO;
+        team: Pe,
+        mine: Ne,
+        flashing: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, pO.E)(), {
-        isTouchScreen: HO
-      } = (0, bO.n)(["isTouchScreen"]), [IO, uO, aO, QO, LO] = DO, gO = "gone" !== uO;
-      return (0, AO.jsxs)(nO.b, {
+        t: qe
+      } = (0, Xe.D)(), {
+        isTouchScreen: ye
+      } = (0, ce.m)(["isTouchScreen"]), [Ye, te, se, Qe, xe] = Pe, Re = "gone" !== te;
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
-        className: kO()("BedwarsTeamChip", {
-          Mine: MO,
-          Out: LO,
-          NoBed: !gO && !LO,
-          Flash: TO
+        className: le()("BedwarsTeamChip", {
+          Mine: Ne,
+          Out: xe,
+          NoBed: !Re && !xe,
+          Flash: Me
         }),
-        style: (0, sO.m)(IO),
-        children: [LO && (0, AO.jsx)(PO.b, {
+        style: (0, je.m)(Ye),
+        children: [xe && (0, Ke.jsx)(he.b, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !LO && gO && (0, AO.jsx)("span", {
+        }), !xe && Re && (0, Ke.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, AO.jsx)(ZO.e, {
-            itemName: (0, sO.e)(IO),
+          children: (0, Ke.jsx)(Fe.c, {
+            itemName: (0, je.j)(Ye),
             amount: 0
           })
-        }), !LO && !gO && (0, AO.jsx)("span", {
+        }), !xe && !Re && (0, Ke.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: aO
-        }), !LO && QO > 1 && (0, AO.jsx)("span", {
+          children: se
+        }), !xe && Qe > 1 && (0, Ke.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: QO
-          }, ((OO, DO) => (0, AO.jsx)("i", {
-            className: kO()({
-              On: DO < aO
+            length: Qe
+          }, ((ee, Pe) => (0, Ke.jsx)("i", {
+            className: le()({
+              On: Pe < se
             })
-          }, DO)))
-        }), MO && !HO && (0, AO.jsx)("span", {
+          }, Pe)))
+        }), Ne && !ye && (0, Ke.jsx)("span", {
           className: "BedwarsYouTag",
-          children: SO(`${sO.d}you`)
+          children: qe(`${je.i}you`)
         })]
       })
     }
 
-    function QD(OO) {
+    function QP(ee) {
       let {
-        phase: DO,
-        endsAt: MO
-      } = OO;
+        phase: Pe,
+        endsAt: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, pO.E)(), SO = (0, KO.i)(MO), HO = (0, sO.w)(DO);
-      return (0, AO.jsxs)(nO.b, {
+        t: Me
+      } = (0, Xe.D)(), qe = (0, Se.j)(Ne), ye = (0, je.A)(Pe);
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
         surface: "hud",
-        className: kO()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === DO,
-          Pulse: SO <= 10
+        className: le()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === Pe,
+          Pulse: qe <= 10
         }),
-        children: [null !== HO && (0, AO.jsx)("span", {
+        children: [null !== ye && (0, Ke.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, AO.jsx)(ZO.e, {
-            itemName: HO,
+          children: (0, Ke.jsx)(Fe.c, {
+            itemName: ye,
             amount: 0
           })
-        }), null === HO && (0, AO.jsx)(PO.b, {
-          name: (0, sO.u)(DO),
+        }), null === ye && (0, Ke.jsx)(he.b, {
+          name: (0, je.w)(Pe),
           className: "BedwarsPhaseIcon"
-        }), (0, AO.jsx)("span", {
-          children: (0, sO.i)(TO, DO)
-        }), (0, AO.jsx)("b", {
-          children: (0, KO.d)(SO)
+        }), (0, Ke.jsx)("span", {
+          children: (0, je.k)(Me, Pe)
+        }), (0, Ke.jsx)("b", {
+          children: (0, Se.d)(qe)
         })]
       })
     }
 
-    function LD(OO) {
+    function xP(ee) {
       let {
-        matchEvent: DO,
-        endsAt: MO
-      } = OO;
+        matchEvent: Pe,
+        endsAt: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, pO.E)(), SO = (0, KO.i)(MO), [HO, IO, , uO, aO] = DO, QO = TO(`${sO.d}matchEvent_${HO}`), LO = "running" === IO;
-      return (0, AO.jsxs)(nO.b, {
+        t: Me
+      } = (0, Xe.D)(), qe = (0, Se.j)(Ne), [ye, Ye, , te, se] = Pe, Qe = Me(`${je.i}matchEvent_${ye}`), xe = "running" === Ye;
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
         surface: "hud",
-        className: kO()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !LO && SO <= 10
+        className: le()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !xe && qe <= 10
         }),
         style: {
-          "--event": aO
+          "--event": se
         },
-        children: [(0, AO.jsx)("span", {
+        children: [(0, Ke.jsx)("span", {
           className: "BedwarsEventIcon",
-          children: (0, AO.jsx)(GO.d, {
-            icon: uO,
+          children: (0, Ke.jsx)(ae.e, {
+            icon: te,
             style: {
-              color: aO,
+              color: se,
               fontSize: "1em"
             }
           })
-        }), !LO && (0, AO.jsx)("span", {
-          children: TO(`${sO.d}matchEventIn`, {
-            name: QO
+        }), !xe && (0, Ke.jsx)("span", {
+          children: Me(`${je.i}matchEventIn`, {
+            name: Qe
           })
-        }), LO && (0, AO.jsxs)(AO.Fragment, {
-          children: [(0, AO.jsx)("span", {
+        }), xe && (0, Ke.jsxs)(Ke.Fragment, {
+          children: [(0, Ke.jsx)("span", {
             className: "BedwarsEventName",
-            children: QO
-          }), (0, AO.jsx)(PO.b, {
+            children: Qe
+          }), (0, Ke.jsx)(he.b, {
             name: "shield-halved",
             className: "BedwarsEventSafeIcon"
-          }), (0, AO.jsx)("span", {
+          }), (0, Ke.jsx)("span", {
             className: "BedwarsEventSafe",
-            children: TO(`${sO.d}bedsSafe`)
+            children: Me(`${je.i}bedsSafe`)
           })]
-        }), (0, AO.jsx)("b", {
-          children: (0, KO.d)(SO)
+        }), (0, Ke.jsx)("b", {
+          children: (0, Se.d)(qe)
         })]
       })
     }
 
-    function gD(OO) {
+    function RP(ee) {
       let {
-        endsAt: DO
-      } = OO;
+        endsAt: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, pO.E)(), TO = (0, KO.i)(DO);
-      return (0, AO.jsxs)(nO.b, {
+        t: Ne
+      } = (0, Xe.D)(), Me = (0, Se.j)(Pe);
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
         surface: "hud",
-        className: kO()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== DO && TO <= 10
+        className: le()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== Pe && Me <= 10
         }),
-        children: [(0, AO.jsx)(PO.b, {
+        children: [(0, Ke.jsx)(he.b, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, AO.jsx)("span", {
-          children: MO(0 === DO ? `${sO.d}arenaCollapsing` : `${sO.d}arenaCollapse`)
-        }), 0 !== DO && (0, AO.jsx)("b", {
-          children: (0, KO.d)(TO)
+        }), (0, Ke.jsx)("span", {
+          children: Ne(0 === Pe ? `${je.i}arenaCollapsing` : `${je.i}arenaCollapse`)
+        }), 0 !== Pe && (0, Ke.jsx)("b", {
+          children: (0, Se.d)(Me)
         })]
       })
     }
-    const zD = {
+    const LP = {
       id: 0,
       at: 0,
       accent: {
         tone: "Red"
       },
-      iconItem: (0, sO.e)("Red"),
+      iconItem: (0, je.j)("Red"),
       title: "\xa0",
       sub: ""
     };
 
-    function ED(OO) {
+    function mP(ee) {
       let {
-        toast: DO,
-        sizer: MO = !1
-      } = OO;
+        toast: Pe,
+        sizer: Ne = !1
+      } = ee;
       const {
-        accent: TO,
-        iconItem: SO,
-        icon: HO = "arrow-up",
-        title: IO,
-        sub: uO
-      } = DO, aO = "team" in TO ? TO.team : null;
-      return (0, AO.jsxs)(nO.b, {
+        accent: Me,
+        iconItem: qe,
+        icon: ye = "arrow-up",
+        title: Ye,
+        sub: te
+      } = Pe, se = "team" in Me ? Me.team : null;
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
         surface: "hud",
-        className: kO()("BedwarsToast SmallTextBold", "tone" in TO ? TO.tone : "Team", {
-          BedwarsToastSizer: MO
+        className: le()("BedwarsToast SmallTextBold", "tone" in Me ? Me.tone : "Team", {
+          BedwarsToastSizer: Ne
         }),
-        style: null === aO ? void 0 : (0, sO.m)(aO),
-        "aria-hidden": MO || void 0,
-        children: [null !== SO && (0, AO.jsx)("span", {
+        style: null === se ? void 0 : (0, je.m)(se),
+        "aria-hidden": Ne || void 0,
+        children: [null !== qe && (0, Ke.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, AO.jsx)(ZO.e, {
-            itemName: SO,
+          children: (0, Ke.jsx)(Fe.c, {
+            itemName: qe,
             amount: 0
           })
-        }), null === SO && (0, AO.jsx)(PO.b, {
-          name: HO,
+        }), null === qe && (0, Ke.jsx)(he.b, {
+          name: ye,
           className: "BedwarsToastIcon"
-        }), (0, AO.jsx)("span", {
+        }), (0, Ke.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: IO
-        }), "" !== uO && (0, AO.jsx)("span", {
+          children: Ye
+        }), "" !== te && (0, Ke.jsx)("span", {
           className: "BedwarsToastSub",
-          children: uO
+          children: te
         })]
       })
     }
-    var PD = MO(1372),
-      xD = MO(4238),
-      XD = MO(42057),
-      pD = MO(66568);
-    const wD = "BedwarsWalletAboveBars";
-    let CD = 1;
+    var hP = Ne(1389),
+      uP = Ne(4262),
+      HP = Ne(41984),
+      XP = Ne(65973);
+    const dP = "BedwarsWalletAboveBars";
+    let VP = 1;
 
-    function ZD() {
-      const OO = (0, xD.i)("currencyAmounts");
-      return OO ? (0, AO.jsx)(XD.h, {
+    function FP() {
+      const ee = (0, uP.j)("currencyAmounts");
+      return ee ? (0, Ke.jsx)(HP.f, {
         placement: "statBars",
-        children: (0, AO.jsx)(KD, {
-          currencies: OO
+        children: (0, Ke.jsx)(SP, {
+          currencies: ee
         })
       }) : null
     }
 
-    function KD(OO) {
+    function SP(ee) {
       let {
-        currencies: DO
-      } = OO;
-      const [MO, SO] = (0, TO.useState)(null), [HO, IO] = (0, TO.useState)(null), uO = function(OO, DO) {
-        const [MO, SO] = (0, TO.useState)(!1);
-        return (0, TO.useLayoutEffect)((() => {
-          const MO = null === OO || void 0 === OO ? void 0 : OO.closest(".BottomScreenStatBarList");
-          if (!OO || !DO || !MO) return;
-          const TO = () => {
-            const TO = MO.getBoundingClientRect(),
-              HO = MO.querySelector(".BottomScreenStatBarWrapper"),
-              IO = TO.left + DO.getBoundingClientRect().width,
-              uO = HO ? HO.getBoundingClientRect().left - 8 : TO.right;
-            SO(uO - IO < OO.scrollWidth)
+        currencies: Pe
+      } = ee;
+      const [Ne, qe] = (0, Me.useState)(null), [ye, Ye] = (0, Me.useState)(null), te = function(ee, Pe) {
+        const [Ne, qe] = (0, Me.useState)(!1);
+        return (0, Me.useLayoutEffect)((() => {
+          const Ne = null === ee || void 0 === ee ? void 0 : ee.closest(".BottomScreenStatBarList");
+          if (!ee || !Pe || !Ne) return;
+          const Me = () => {
+            const Me = Ne.getBoundingClientRect(),
+              ye = Ne.querySelector(".BottomScreenStatBarWrapper"),
+              Ye = Me.left + Pe.getBoundingClientRect().width,
+              te = ye ? ye.getBoundingClientRect().left - 8 : Me.right;
+            qe(te - Ye < ee.scrollWidth)
           };
-          TO();
-          const HO = new ResizeObserver(TO);
-          HO.observe(MO), HO.observe(OO), HO.observe(DO);
-          const IO = new MutationObserver(TO);
-          return IO.observe(MO, {
+          Me();
+          const ye = new ResizeObserver(Me);
+          ye.observe(Ne), ye.observe(ee), ye.observe(Pe);
+          const Ye = new MutationObserver(Me);
+          return Ye.observe(Ne, {
             childList: !0
           }), () => {
-            HO.disconnect(), IO.disconnect()
+            ye.disconnect(), Ye.disconnect()
           }
-        }), [OO, DO]), (0, TO.useEffect)((() => (document.body.classList.toggle(wD, MO), () => {
-          document.body.classList.remove(wD)
-        })), [MO]), MO
-      }(MO, HO), QO = function(OO) {
-        const DO = (0, EO.e)("inventory", sO.p),
-          MO = (0, TO.useRef)(!1);
-        null === DO ? MO.current = !1 : !MO.current && (0, sO.t)(OO, DO) && (MO.current = !0);
-        const SO = MO.current ? DO : null;
-        return (0, TO.useMemo)((() => (0, sO.F)(OO, SO)), [OO, SO])
-      }(DO), LO = function(OO) {
-        var DO, MO;
-        const SO = (0, PD.i)((0, gO.n)(), aO.s.SHOP),
-          [HO, IO] = (0, TO.useState)([]),
-          uO = (0, TO.useRef)({}),
-          kO = (0, TO.useRef)({}),
-          QO = (0, TO.useRef)(0);
-        (0, TO.useEffect)((() => {
-          let DO = !1;
-          for (const TO of sO.c) {
-            const HO = OO[TO],
-              IO = uO.current[TO];
-            var MO;
-            if (uO.current[TO] = HO, void 0 !== IO && HO > IO && !SO) kO.current[TO] = (null !== (MO = kO.current[TO]) && void 0 !== MO ? MO : 0) + HO - IO, DO = !0
+        }), [ee, Pe]), (0, Me.useEffect)((() => (document.body.classList.toggle(dP, Ne), () => {
+          document.body.classList.remove(dP)
+        })), [Ne]), Ne
+      }(Ne, ye), Qe = function(ee) {
+        const Pe = (0, me.i)("inventory", je.u),
+          Ne = (0, Me.useRef)(!1);
+        null === Pe ? Ne.current = !1 : !Ne.current && (0, je.v)(ee, Pe) && (Ne.current = !0);
+        const qe = Ne.current ? Pe : null;
+        return (0, Me.useMemo)((() => (0, je.E)(ee, qe)), [ee, qe])
+      }(Pe), xe = function(ee) {
+        var Pe, Ne;
+        const qe = (0, hP.j)((0, Re.n)(), se.k.SHOP),
+          [ye, Ye] = (0, Me.useState)([]),
+          te = (0, Me.useRef)({}),
+          le = (0, Me.useRef)({}),
+          Qe = (0, Me.useRef)(0);
+        (0, Me.useEffect)((() => {
+          let Pe = !1;
+          for (const Me of je.e) {
+            const ye = ee[Me],
+              Ye = te.current[Me];
+            var Ne;
+            if (te.current[Me] = ye, void 0 !== Ye && ye > Ye && !qe) le.current[Me] = (null !== (Ne = le.current[Me]) && void 0 !== Ne ? Ne : 0) + ye - Ye, Pe = !0
           }
-          DO && (window.clearTimeout(QO.current), QO.current = window.setTimeout((() => {
-            const OO = performance.now(),
-              DO = sO.c.flatMap((DO => {
-                var MO;
-                const TO = null !== (MO = kO.current[DO]) && void 0 !== MO ? MO : 0;
-                return TO > 0 ? [{
-                  id: CD++,
-                  currency: DO,
-                  amount: TO,
-                  until: OO + 1200
+          Pe && (window.clearTimeout(Qe.current), Qe.current = window.setTimeout((() => {
+            const ee = performance.now(),
+              Pe = je.e.flatMap((Pe => {
+                var Ne;
+                const Me = null !== (Ne = le.current[Pe]) && void 0 !== Ne ? Ne : 0;
+                return Me > 0 ? [{
+                  id: VP++,
+                  currency: Pe,
+                  amount: Me,
+                  until: ee + 1200
                 }] : []
               }));
-            kO.current = {}, IO((MO => [...MO.filter((DO => {
+            le.current = {}, Ye((Ne => [...Ne.filter((Pe => {
               let {
-                until: MO
-              } = DO;
-              return MO > OO
-            })), ...DO]))
+                until: Ne
+              } = Pe;
+              return Ne > ee
+            })), ...Pe]))
           }), 600))
-        }), [OO, SO]), (0, TO.useEffect)((() => () => {
-          window.clearTimeout(QO.current)
+        }), [ee, qe]), (0, Me.useEffect)((() => () => {
+          window.clearTimeout(Qe.current)
         }), []);
-        const LO = performance.now(),
-          zO = HO.filter((OO => {
+        const xe = performance.now(),
+          Le = ye.filter((ee => {
             let {
-              until: DO
-            } = OO;
-            return DO > LO
+              until: Pe
+            } = ee;
+            return Pe > xe
           }));
-        return (0, pD.b)(null !== (DO = null === (MO = zO[0]) || void 0 === MO ? void 0 : MO.until) && void 0 !== DO ? DO : 0), zO
-      }((0, TO.useMemo)((() => (0, sO.F)(DO, null)), [DO]));
-      return (0, AO.jsxs)(AO.Fragment, {
-        children: [(0, AO.jsx)("span", {
-          ref: IO,
+        return (0, XP.c)(null !== (Pe = null === (Ne = Le[0]) || void 0 === Ne ? void 0 : Ne.until) && void 0 !== Pe ? Pe : 0), Le
+      }((0, Me.useMemo)((() => (0, je.E)(Pe, null)), [Pe]));
+      return (0, Ke.jsxs)(Ke.Fragment, {
+        children: [(0, Ke.jsx)("span", {
+          ref: Ye,
           className: "BedwarsWalletReach"
-        }), (0, AO.jsx)("div", {
-          ref: SO,
-          className: kO()("BedwarsWallet", {
-            AboveBars: uO
+        }), (0, Ke.jsx)("div", {
+          ref: qe,
+          className: le()("BedwarsWallet", {
+            AboveBars: te
           }),
-          children: sO.c.map((OO => {
-            const DO = QO[OO];
-            return (0, AO.jsxs)(nO.b, {
+          children: je.e.map((ee => {
+            const Pe = Qe[ee];
+            return (0, Ke.jsxs)(be.e, {
               level: 3,
               surface: "hud",
-              className: kO()("BedwarsWalletChip", {
-                Zero: 0 === DO
+              className: le()("BedwarsWalletChip", {
+                Zero: 0 === Pe
               }),
-              children: [(0, AO.jsx)("span", {
+              children: [(0, Ke.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, AO.jsx)(ZO.e, {
-                  itemName: OO,
+                children: (0, Ke.jsx)(Fe.c, {
+                  itemName: ee,
                   amount: 0
                 })
-              }), (0, AO.jsx)("span", {
+              }), (0, Ke.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: DO
-              }), LO.filter((DO => DO.currency === OO)).map((OO => (0, AO.jsx)("span", {
+                children: Pe
+              }), xe.filter((Pe => Pe.currency === ee)).map((ee => (0, Ke.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${OO.amount}`
-              }, OO.id)))]
-            }, OO)
+                children: `+${ee.amount}`
+              }, ee.id)))]
+            }, ee)
           }))
         })]
       })
     }
-    var UD = MO(42124),
-      sD = MO(66570);
-    const AD = {
+    var ZP = Ne(42057),
+      jP = Ne(65979);
+    const KP = {
       shown: null,
       waiting: []
     };
 
-    function RD(OO) {
-      if (OO.length <= 4) return OO;
-      const DO = OO.reduce(((OO, DO) => DO.at < OO.at ? DO : OO));
-      return OO.filter((OO => OO !== DO))
+    function zP(ee) {
+      if (ee.length <= 4) return ee;
+      const Pe = ee.reduce(((ee, Pe) => Pe.at < ee.at ? Pe : ee));
+      return ee.filter((ee => ee !== Pe))
     }
-    let jD = 1;
+    let WP = 1;
 
-    function eD(OO, DO) {
-      var MO, SO;
+    function kP(ee, Pe) {
+      var Ne, qe;
       const {
-        t: HO
-      } = (0, pO.E)(), IO = (0, CO.n)(), uO = (0, CO.i)(), [kO, aO] = (0, TO.useState)(AD), QO = (0, TO.useRef)(0), LO = (0, TO.useRef)(0);
-      (0, TO.useEffect)((() => {
-        if (DO) return () => {
-          LO.current = performance.now()
+        t: ye
+      } = (0, Xe.D)(), Ye = (0, Ve.l)(), te = (0, Ve.g)(), [le, se] = (0, Me.useState)(KP), Qe = (0, Me.useRef)(0), xe = (0, Me.useRef)(0);
+      (0, Me.useEffect)((() => {
+        if (Pe) return () => {
+          xe.current = performance.now()
         }
-      }), [DO]);
-      const [, gO] = (0, TO.useReducer)((OO => OO + 1), 0), [zO, PO] = (0, TO.useState)(new Map), [xO, XO] = (0, TO.useState)(null), [wO, ZO] = (0, TO.useState)(null), KO = (0, TO.useRef)(null);
-      KO.current ??= yD(OO.get("hud"));
-      const UO = OO => {
-        const DO = performance.now();
-        aO((MO => function(OO, DO) {
+      }), [Pe]);
+      const [, Re] = (0, Me.useReducer)((ee => ee + 1), 0), [Le, he] = (0, Me.useState)(new Map), [ue, He] = (0, Me.useState)(null), [de, Fe] = (0, Me.useState)(null), Se = (0, Me.useRef)(null);
+      Se.current ??= DP(ee.get("hud"));
+      const Ze = ee => {
+        const Pe = performance.now();
+        se((Ne => function(ee, Pe) {
           return {
-            ...OO,
-            waiting: RD([...OO.waiting, DO])
+            ...ee,
+            waiting: zP([...ee.waiting, Pe])
           }
-        }(MO, {
-          ...OO,
-          id: jD++,
-          at: DO
+        }(Ne, {
+          ...ee,
+          id: WP++,
+          at: Pe
         })))
       };
-      (0, UD.d)((() => {
-        const OO = performance.now(),
-          DO = QO.current <= OO;
-        QO.current = OO + 4e3, DO && gO()
+      (0, ZP.b)((() => {
+        const ee = performance.now(),
+          Pe = Qe.current <= ee;
+        Qe.current = ee + 4e3, Pe && Re()
       }));
-      const AO = OO => {
-          PO((DO => new Map(DO).set(OO, performance.now() + 1600)))
+      const Ke = ee => {
+          he((Pe => new Map(Pe).set(ee, performance.now() + 1600)))
         },
-        jO = (0, TO.useRef)(null);
-      (0, EO.b)("localPlayerAliveSet", (DO => {
-        var MO;
-        if (!DO) return void(jO.current ??= performance.now());
-        const TO = OO.get("death"),
-          SO = jO.current;
-        if (jO.current = null, null === SO || !TO || !(0, sD.b)(TO.at, SO)) return;
-        const [, uO, kO, LO, gO, zO, , , EO] = TO.wire;
-        if (EO || "match" !== (null === (MO = OO.get("hud").wire) || void 0 === MO ? void 0 : MO[0])) return;
-        const PO = "player" === uO && "" !== kO,
-          xO = {
-            id: jD++,
+        We = (0, Me.useRef)(null);
+      (0, me.d)("localPlayerAliveSet", (Pe => {
+        var Ne;
+        if (!Pe) return void(We.current ??= performance.now());
+        const Me = ee.get("death"),
+          qe = We.current;
+        if (We.current = null, null === qe || !Me || !(0, jP.d)(Me.at, qe)) return;
+        const [, te, le, xe, Re, Le, , , me] = Me.wire;
+        if (me || "match" !== (null === (Ne = ee.get("hud").wire) || void 0 === Ne ? void 0 : Ne[0])) return;
+        const he = "player" === te && "" !== le,
+          ue = {
+            id: WP++,
             at: performance.now(),
-            accent: PO ? {
-              team: gO
+            accent: he ? {
+              team: Re
             } : {
               tone: "Red"
             },
-            iconItem: PO && "" !== zO ? zO : null,
+            iconItem: he && "" !== Le ? Le : null,
             icon: "skull",
-            title: PO ? HO("respawnPage:killedBy", {
-              name: IO(LO)
-            }) : eO(HO, uO),
-            sub: PO ? zO : "" === LO ? "" : HO(`${RO}lastHitBy`, {
-              name: IO(LO)
+            title: he ? ye("respawnPage:killedBy", {
+              name: Ye(xe)
+            }) : ke(ye, te),
+            sub: he ? Le : "" === xe ? "" : ye(`${ze}lastHitBy`, {
+              name: Ye(xe)
             })
           };
-        QO.current = 0, aO((OO => function(OO, DO) {
+        Qe.current = 0, se((ee => function(ee, Pe) {
           return {
             shown: {
-              toast: DO,
-              until: DO.at + 3e3
+              toast: Pe,
+              until: Pe.at + 3e3
             },
-            waiting: OO.waiting
+            waiting: ee.waiting
           }
-        }(OO, xO)))
-      })), (0, vO.f)(cO("bedDestroyed"), (OO => {
-        if (!OO) return;
-        const [, DO, MO, , TO, , SO] = OO.wire;
-        SO ? XO({
+        }(ee, ue)))
+      })), (0, ie.i)(ge("bedDestroyed"), (ee => {
+        if (!ee) return;
+        const [, Pe, Ne, , Me, , qe] = ee.wire;
+        qe ? He({
           until: performance.now() + 2500,
-          value: OO.seq
-        }) : (AO(DO), "phase" !== MO && UO({
+          value: ee.seq
+        }) : (Ke(Pe), "phase" !== Ne && Ze({
           accent: {
-            team: DO
+            team: Pe
           },
-          iconItem: (0, sO.e)(DO),
-          title: HO(`${sO.d}bedDestroyed`, {
-            team: (0, sO.l)(HO, DO)
+          iconItem: (0, je.j)(Pe),
+          title: ye(`${je.i}bedDestroyed`, {
+            team: (0, je.l)(ye, Pe)
           }),
-          sub: "" === TO ? "" : HO(`${sO.d}byPlayer`, {
-            name: IO(TO)
+          sub: "" === Me ? "" : ye(`${je.i}byPlayer`, {
+            name: Ye(Me)
           })
         }))
-      })), (0, vO.f)(cO("teamEliminated"), (DO => {
-        var MO;
-        const TO = null === (MO = OO.get("hud").wire) || void 0 === MO ? void 0 : MO[3];
-        if (!DO || DO.wire[1] === TO) return;
-        const SO = DO.wire[1];
-        AO(SO), UO({
+      })), (0, ie.i)(ge("teamEliminated"), (Pe => {
+        var Ne;
+        const Me = null === (Ne = ee.get("hud").wire) || void 0 === Ne ? void 0 : Ne[3];
+        if (!Pe || Pe.wire[1] === Me) return;
+        const qe = Pe.wire[1];
+        Ke(qe), Ze({
           accent: {
-            team: SO
+            team: qe
           },
-          iconItem: (0, sO.e)(SO),
-          title: HO(`${sO.d}teamEliminated`, {
-            team: (0, sO.l)(HO, SO)
+          iconItem: (0, je.j)(qe),
+          title: ye(`${je.i}teamEliminated`, {
+            team: (0, je.l)(ye, qe)
           }),
           sub: ""
         })
-      })), (0, vO.f)(cO("finalKills"), (OO => {
-        const DO = OO.at(-1);
-        DO && DO.wire[1] === uO && ZO({
+      })), (0, ie.i)(ge("finalKills"), (ee => {
+        const Pe = ee.at(-1);
+        Pe && Pe.wire[1] === te && Fe({
           until: performance.now() + 1800,
           value: {
-            id: DO.seq,
-            victimName: IO(DO.wire[5])
+            id: Pe.seq,
+            victimName: Ye(Pe.wire[5])
           }
         })
-      })), (0, vO.f)(cO("upgrade"), (OO => {
-        if (!OO) return;
-        const [, DO, MO, TO, SO] = OO.wire;
-        if (DO === uO) return;
-        const kO = (0, sO.n)(HO, TO, SO);
-        UO({
+      })), (0, ie.i)(ge("upgrade"), (ee => {
+        if (!ee) return;
+        const [, Pe, Ne, Me, qe] = ee.wire;
+        if (Pe === te) return;
+        const le = (0, je.q)(ye, Me, qe);
+        Ze({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === DO ? HO(`${sO.d}upgradeFree`, {
-            upgrade: kO
-          }) : HO(`${sO.d}upgradeBought`, {
-            name: IO(MO),
-            upgrade: kO
+          title: "" === Pe ? ye(`${je.i}upgradeFree`, {
+            upgrade: le
+          }) : ye(`${je.i}upgradeBought`, {
+            name: Ye(Ne),
+            upgrade: le
           }),
           sub: ""
         })
-      })), (0, vO.f)(cO("hud"), (OO => {
-        var DO;
-        const MO = yD(OO),
-          TO = performance.now();
-        if ("match" === (null === (DO = OO.wire) || void 0 === DO ? void 0 : DO[0]))
-          for (const [IO, uO] of null !== (SO = KO.current) && void 0 !== SO ? SO : []) {
-            var SO;
-            !MO.has(IO) && uO <= TO + 2e3 && UO({
+      })), (0, ie.i)(ge("hud"), (ee => {
+        var Pe;
+        const Ne = DP(ee),
+          Me = performance.now();
+        if ("match" === (null === (Pe = ee.wire) || void 0 === Pe ? void 0 : Pe[0]))
+          for (const [Ye, te] of null !== (qe = Se.current) && void 0 !== qe ? qe : []) {
+            var qe;
+            !Ne.has(Ye) && te <= Me + 2e3 && Ze({
               accent: {
-                tone: "bedsGone" === IO ? "Red" : "Cyan"
+                tone: "bedsGone" === Ye ? "Red" : "Cyan"
               },
-              iconItem: (0, sO.w)(IO),
-              title: (0, sO.i)(HO, IO),
-              sub: HO(`${sO.d}phaseReached_${IO}`)
+              iconItem: (0, je.A)(Ye),
+              title: (0, je.k)(ye, Ye),
+              sub: ye(`${je.i}phaseReached_${Ye}`)
             })
           }
-        KO.current = MO
+        Se.current = Ne
       }));
-      const yO = performance.now(),
-        iO = QO.current > yO,
-        YO = iO || DO,
+      const De = performance.now(),
+        Je = Qe.current > De,
+        ve = Je || Pe,
         {
-          shown: WO
-        } = kO,
-        fO = null !== WO && WO.until > yO;
-      (0, TO.useEffect)((() => {
-        const OO = performance.now();
-        aO((MO => function(OO, DO, MO) {
+          shown: pe
+        } = le,
+        Ae = null !== pe && pe.until > De;
+      (0, Me.useEffect)((() => {
+        const ee = performance.now();
+        se((Ne => function(ee, Pe, Ne) {
           const {
-            shown: TO,
-            waiting: SO
-          } = OO, HO = null !== TO && TO.until > DO;
-          if (MO > DO) return HO ? {
+            shown: Me,
+            waiting: qe
+          } = ee, ye = null !== Me && Me.until > Pe;
+          if (Ne > Pe) return ye ? {
             shown: null,
-            waiting: RD([TO.toast, ...SO])
-          } : OO;
-          if (HO) return OO;
-          const IO = SO.filter((OO => {
+            waiting: zP([Me.toast, ...qe])
+          } : ee;
+          if (ye) return ee;
+          const Ye = qe.filter((ee => {
             let {
-              at: TO
-            } = OO;
-            return DO - Math.max(TO, MO) < 15e3
+              at: Me
+            } = ee;
+            return Pe - Math.max(Me, Ne) < 15e3
           }));
-          if (0 === IO.length) return null === TO && 0 === SO.length ? OO : AD;
-          const [uO, ...kO] = IO;
+          if (0 === Ye.length) return null === Me && 0 === qe.length ? ee : KP;
+          const [te, ...le] = Ye;
           return {
             shown: {
-              toast: uO,
-              until: DO + (kO.length > 0 ? 2e3 : 3e3)
+              toast: te,
+              until: Pe + (le.length > 0 ? 2e3 : 3e3)
             },
-            waiting: kO
+            waiting: le
           }
-        }(MO, OO, DO ? 1 / 0 : Math.max(QO.current, LO.current))))
-      }), [kO, fO, iO, DO]);
-      const NO = new Map([...zO].filter((OO => {
-          let [, DO] = OO;
-          return DO > yO
+        }(Ne, ee, Pe ? 1 / 0 : Math.max(Qe.current, xe.current))))
+      }), [le, Ae, Je, Pe]);
+      const ne = new Map([...Le].filter((ee => {
+          let [, Pe] = ee;
+          return Pe > De
         }))),
-        lO = [fO ? WO.until : 0, ...NO.values(), null !== (MO = null === xO || void 0 === xO ? void 0 : xO.until) && void 0 !== MO ? MO : 0, null !== (SO = null === wO || void 0 === wO ? void 0 : wO.until) && void 0 !== SO ? SO : 0, iO && kO.waiting.length > 0 ? QO.current : 0].filter((OO => OO > yO));
-      return (0, pD.b)(lO.length > 0 ? Math.min(...lO) : 0), {
-        toast: fO && !YO ? WO.toast : null,
-        flashes: NO,
-        bedLost: xO && xO.until > yO ? xO.value : null,
-        stamp: wO && wO.until > yO ? wO.value : null
+        Ue = [Ae ? pe.until : 0, ...ne.values(), null !== (Ne = null === ue || void 0 === ue ? void 0 : ue.until) && void 0 !== Ne ? Ne : 0, null !== (qe = null === de || void 0 === de ? void 0 : de.until) && void 0 !== qe ? qe : 0, Je && le.waiting.length > 0 ? Qe.current : 0].filter((ee => ee > De));
+      return (0, XP.c)(Ue.length > 0 ? Math.min(...Ue) : 0), {
+        toast: Ae && !ve ? pe.toast : null,
+        flashes: ne,
+        bedLost: ue && ue.until > De ? ue.value : null,
+        stamp: de && de.until > De ? de.value : null
       }
     }
 
-    function yD(OO) {
-      var DO, MO;
-      return new Map((null !== (DO = null === (MO = OO.wire) || void 0 === MO ? void 0 : MO[6]) && void 0 !== DO ? DO : []).map(((DO, MO) => {
-        let [TO] = DO;
-        return [TO, OO.scheduleAt[MO]]
+    function DP(ee) {
+      var Pe, Ne;
+      return new Map((null !== (Pe = null === (Ne = ee.wire) || void 0 === Ne ? void 0 : Ne[6]) && void 0 !== Pe ? Pe : []).map(((Pe, Ne) => {
+        let [Me] = Pe;
+        return [Me, ee.scheduleAt[Ne]]
       })))
     }
 
-    function iD(OO) {
+    function JP(ee) {
       let {
-        store: DO,
-        mode: MO
-      } = OO;
-      const SO = (0, UO.e)(DO, "hud"),
-        HO = (0, CO.l)(),
-        [IO, uO] = (0, TO.useState)(!1),
-        kO = eD(DO, IO),
+        store: Pe,
+        mode: Ne
+      } = ee;
+      const qe = (0, Ze.f)(Pe, "hud"),
+        ye = (0, Ve.j)(),
+        [Ye, te] = (0, Me.useState)(!1),
+        le = kP(Pe, Ye),
         {
-          t: aO
-        } = (0, pO.E)();
-      ! function(OO, DO) {
-        (0, TO.useEffect)((() => (0, VO.t)({
-          mark: (MO, TO) => function(OO, DO, MO, TO) {
-            const SO = null === DO.victim.id ? (0, sO.y)(DO.withItem) : null;
-            if (null !== SO) return {
+          t: se
+        } = (0, Xe.D)();
+      ! function(ee, Pe) {
+        (0, Me.useEffect)((() => (0, Oe.w)({
+          mark: (Ne, Me) => function(ee, Pe, Ne, Me) {
+            const qe = null === Pe.victim.id ? (0, je.C)(Pe.withItem) : null;
+            if (null !== qe) return {
               tag: null,
               className: "BedwarsBedRow",
-              victimName: TO(`${sO.d}bedRow`, {
-                team: (0, sO.l)(TO, SO)
+              victimName: Me(`${je.i}bedRow`, {
+                team: (0, je.l)(Me, qe)
               })
             };
-            const HO = DO.killer.id !== DO.victim.id && OO.get("leaderboard").some((OO => {
-              let [MO] = OO;
-              return MO === DO.killer.id
+            const ye = Pe.killer.id !== Pe.victim.id && ee.get("leaderboard").some((ee => {
+              let [Ne] = ee;
+              return Ne === Pe.killer.id
             }));
-            return OO.get("finalKills").some((OO => {
+            return ee.get("finalKills").some((ee => {
               let {
-                at: TO,
-                wire: SO
-              } = OO;
-              return SO[4] === DO.victim.id && (!HO || SO[1] === DO.killer.id) && Math.abs(TO - MO) < 1e3
+                at: Me,
+                wire: qe
+              } = ee;
+              return qe[4] === Pe.victim.id && (!ye || qe[1] === Pe.killer.id) && Math.abs(Me - Ne) < 1e3
             })) ? {
-              tag: TO(`${sO.d}finalTag`),
+              tag: Me(`${je.i}finalTag`),
               className: null,
               victimName: null
             } : null
-          }(OO, MO, TO, DO)
-        })), [OO, DO]), (0, vO.f)(cO("finalKills"), VO.p)
-      }(DO, aO);
-      const QO = SO.wire;
-      if (!QO || "match" !== QO[0] || HO) return null;
-      const LO = QO[4];
-      return (0, AO.jsxs)("div", {
+          }(ee, Ne, Me, Pe)
+        })), [ee, Pe]), (0, ie.i)(ge("finalKills"), Oe.p)
+      }(Pe, se);
+      const Qe = qe.wire;
+      if (!Qe || "match" !== Qe[0] || ye) return null;
+      const xe = Qe[4];
+      return (0, Ke.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, AO.jsx)(kD, {
-          hud: SO,
-          wire: QO,
-          moments: kO,
-          matchEvents: MO.matchEvents,
-          onToastsUnder: uO
-        }), !LO && (0, AO.jsxs)(AO.Fragment, {
-          children: [MO.wallet && (0, AO.jsx)(ZD, {}), (0, AO.jsx)(ID, {
-            moments: kO
+        children: [(0, Ke.jsx)(lP, {
+          hud: qe,
+          wire: Qe,
+          moments: le,
+          matchEvents: Ne.matchEvents,
+          onToastsUnder: te
+        }), !xe && (0, Ke.jsxs)(Ke.Fragment, {
+          children: [Ne.wallet && (0, Ke.jsx)(FP, {}), (0, Ke.jsx)(YP, {
+            moments: le
           })]
         })]
       })
     }
-    var YD = MO(66572),
-      WD = MO(39203),
-      fD = MO(66580);
+    var vP = Ne(65988),
+      pP = Ne(39142),
+      AP = Ne(65993);
 
-    function ND(OO) {
-      var DO;
+    function nP(ee) {
+      var Pe;
       let {
-        store: MO,
-        state: TO,
-        noTierLossKey: SO
-      } = OO;
+        store: Ne,
+        state: Me,
+        noTierLossKey: qe
+      } = ee;
       const {
-        t: HO
-      } = (0, pO.E)(), IO = (0, CO.n)(), uO = (0, sD.f)((0, UO.e)(MO, "death"), TO.alive), aO = (0, UO.e)(MO, "hud").wire, QO = iO(MO);
-      (0, WD.h)(TO.showing);
-      const [, LO = "other", gO = "", zO = "", EO = "", PO = "", xO = []] = null !== uO && void 0 !== uO ? uO : [], XO = "player" === LO && "" !== gO, wO = null === aO || void 0 === aO || null === (DO = aO[5].find((OO => {
-        let [DO] = OO;
-        return DO === aO[3]
-      }))) || void 0 === DO ? void 0 : DO[1], KO = XO && (0, AO.jsxs)(AO.Fragment, {
-        children: [PO && (0, AO.jsxs)(AO.Fragment, {
-          children: [(0, AO.jsx)("span", {
+        t: ye
+      } = (0, Xe.D)(), Ye = (0, Ve.l)(), te = (0, jP.f)((0, Ze.f)(Ne, "death"), Me.alive), se = (0, Ze.f)(Ne, "hud").wire, Qe = Je(Ne);
+      (0, pP.f)(Me.showing);
+      const [, xe = "other", Re = "", Le = "", me = "", he = "", ue = []] = null !== te && void 0 !== te ? te : [], He = "player" === xe && "" !== Re, de = null === se || void 0 === se || null === (Pe = se[5].find((ee => {
+        let [Pe] = ee;
+        return Pe === se[3]
+      }))) || void 0 === Pe ? void 0 : Pe[1], Se = He && (0, Ke.jsxs)(Ke.Fragment, {
+        children: [he && (0, Ke.jsxs)(Ke.Fragment, {
+          children: [(0, Ke.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, AO.jsx)(ZO.e, {
-              itemName: PO,
+            children: (0, Ke.jsx)(Fe.c, {
+              itemName: he,
               amount: 0
             })
-          }), (0, AO.jsx)("span", {
+          }), (0, Ke.jsx)("span", {
             className: "BedwarsDeathWeapon",
-            children: PO
-          }), (0, AO.jsx)("span", {
+            children: he
+          }), (0, Ke.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, AO.jsx)(WO, {
-          team: EO
-        }), (0, AO.jsx)("span", {
-          children: (0, sO.l)(HO, EO)
+        }), (0, Ke.jsx)(pe, {
+          team: me
+        }), (0, Ke.jsx)("span", {
+          children: (0, je.l)(ye, me)
         })]
-      }), jO = !XO && "" !== zO && HO(`${RO}lastHitBy`, {
-        name: IO(zO)
+      }), We = !He && "" !== Le && ye(`${ze}lastHitBy`, {
+        name: Ye(Le)
       });
-      return (0, AO.jsxs)("div", {
+      return (0, Ke.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: XO ? (0, sO.m)(EO) : void 0,
-        children: [QO && (0, AO.jsx)(nO.b, {
+        style: He ? (0, je.m)(me) : void 0,
+        children: [Qe && (0, Ke.jsx)(be.e, {
           level: 3,
           surface: "panel",
           className: "BedwarsDeathResult",
-          children: (0, AO.jsx)(YO, {
-            result: QO
+          children: (0, Ke.jsx)(ve, {
+            result: Qe
           })
-        }), (0, AO.jsx)(fD.c, {
-          killerId: XO ? gO : null,
-          eyebrow: XO && HO(`${RO}killedBy`),
-          title: XO ? IO(zO) : eO(HO, LO),
-          detail: KO || jO,
-          state: TO
-        }), (0, AO.jsxs)("div", {
+        }), (0, Ke.jsx)(AP.e, {
+          killerId: He ? Re : null,
+          eyebrow: He && ye(`${ze}killedBy`),
+          title: He ? Ye(Le) : ke(ye, xe),
+          detail: Se || We,
+          state: Me
+        }), (0, Ke.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [aO && wO && (0, AO.jsxs)(nO.b, {
+          children: [se && de && (0, Ke.jsxs)(be.e, {
             as: "span",
             level: 3,
             surface: "card",
-            className: kO()("BedwarsDeathChip SmallTextBold", "gone" === wO ? "Bad" : "Good"),
-            children: [(0, AO.jsx)(WO, {
-              team: aO[3],
-              gone: "gone" === wO
-            }), HO("gone" === wO ? `${RO}bedGoneLastLife` : `${RO}bedSafe`)]
-          }), uO && xO.map((OO => (0, AO.jsx)(lD, {
-            loss: OO
-          }, OO[0]))), uO && 0 === xO.length && (0, AO.jsx)(nO.b, {
+            className: le()("BedwarsDeathChip SmallTextBold", "gone" === de ? "Bad" : "Good"),
+            children: [(0, Ke.jsx)(pe, {
+              team: se[3],
+              gone: "gone" === de
+            }), ye("gone" === de ? `${ze}bedGoneLastLife` : `${ze}bedSafe`)]
+          }), te && ue.map((ee => (0, Ke.jsx)(UP, {
+            loss: ee
+          }, ee[0]))), te && 0 === ue.length && (0, Ke.jsx)(be.e, {
             as: "span",
             level: 3,
             surface: "card",
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: HO(`${RO}${SO}`)
+            children: ye(`${ze}${qe}`)
           })]
-        }), (0, AO.jsx)("div", {
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: TO.status
+          children: Me.status
         })]
       })
     }
 
-    function lD(OO) {
+    function UP(ee) {
       let {
-        loss: [DO, MO, TO]
-      } = OO;
+        loss: [Pe, Ne, Me]
+      } = ee;
       const {
-        t: SO
-      } = (0, pO.E)();
-      return (0, AO.jsxs)(nO.b, {
+        t: qe
+      } = (0, Xe.D)();
+      return (0, Ke.jsxs)(be.e, {
         as: "span",
         level: 3,
         surface: "card",
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== TO && (0, AO.jsx)("span", {
+        children: ["" !== Me && (0, Ke.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, AO.jsx)(ZO.e, {
-            itemName: `${TO} ${DO}`,
+          children: (0, Ke.jsx)(Fe.c, {
+            itemName: `${Me} ${Pe}`,
             amount: 0
           })
-        }), SO(`${RO}tool_${DO}`), ": ", (0, AO.jsx)("s", {
-          children: MO
-        }), "" !== TO && ` \u2192 ${TO}`]
+        }), qe(`${ze}tool_${Pe}`), ": ", (0, Ke.jsx)("s", {
+          children: Ne
+        }), "" !== Me && ` \u2192 ${Me}`]
       })
     }
 
-    function dD(OO) {
-      var DO;
+    function wP(ee) {
+      var Pe;
       let {
-        store: MO,
-        actions: SO,
-        showing: HO
-      } = OO;
+        store: Ne,
+        actions: qe,
+        showing: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, pO.E)(), uO = (0, UO.e)(MO, "hud").wire, kO = (0, UO.e)(MO, "eliminations"), aO = (0, UO.e)(MO, "leaderboard"), QO = iO(MO), LO = (0, CO.i)(), [gO, zO] = (0, TO.useState)(null);
-      (0, TO.useLayoutEffect)((() => {
-        const OO = null === gO || void 0 === gO ? void 0 : gO.parentElement;
-        if (!gO || !OO) return;
-        const DO = () => {
-          OO.style.setProperty("--bwCardWidth", `${gO.offsetWidth+1}px`);
-          const DO = [...OO.querySelectorAll(".RespawnActionLabel")].some((OO => OO.offsetHeight > 1.6 * parseFloat(getComputedStyle(OO).fontSize)));
-          OO.classList.toggle("BedwarsEliminatedWrapped", DO)
+        t: Ye
+      } = (0, Xe.D)(), te = (0, Ze.f)(Ne, "hud").wire, le = (0, Ze.f)(Ne, "eliminations"), se = (0, Ze.f)(Ne, "leaderboard"), Qe = Je(Ne), xe = (0, Ve.g)(), [Re, Le] = (0, Me.useState)(null);
+      (0, Me.useLayoutEffect)((() => {
+        const ee = null === Re || void 0 === Re ? void 0 : Re.parentElement;
+        if (!Re || !ee) return;
+        const Pe = () => {
+          ee.style.setProperty("--bwCardWidth", `${Re.offsetWidth+1}px`);
+          const Pe = [...ee.querySelectorAll(".RespawnActionLabel")].some((ee => ee.offsetHeight > 1.6 * parseFloat(getComputedStyle(ee).fontSize)));
+          ee.classList.toggle("BedwarsEliminatedWrapped", Pe)
         };
-        DO();
-        const MO = new ResizeObserver(DO);
-        MO.observe(gO), MO.observe(OO);
-        const TO = OO.querySelector(".BedwarsEliminatedActions");
-        return TO && MO.observe(TO), () => {
-          MO.disconnect()
+        Pe();
+        const Ne = new ResizeObserver(Pe);
+        Ne.observe(Re), Ne.observe(ee);
+        const Me = ee.querySelector(".BedwarsEliminatedActions");
+        return Me && Ne.observe(Me), () => {
+          Ne.disconnect()
         }
-      }), [gO]);
-      const EO = null !== uO && (null !== QO || "match" === uO[0] && uO[4]) && "" !== uO[3];
-      if ((0, WD.h)(HO && EO), !uO || !EO) return (0, AO.jsx)(AO.Fragment, {
-        children: SO
+      }), [Re]);
+      const me = null !== te && (null !== Qe || "match" === te[0] && te[4]) && "" !== te[3];
+      if ((0, pP.f)(ye && me), !te || !me) return (0, Ke.jsx)(Ke.Fragment, {
+        children: qe
       });
-      const xO = uO[3],
-        XO = null === (DO = kO.find((OO => OO.wire[1] === xO))) || void 0 === DO ? void 0 : DO.wire,
-        wO = aO.find((OO => OO[0] === LO));
-      return (0, AO.jsxs)("div", {
+      const ue = te[3],
+        He = null === (Pe = le.find((ee => ee.wire[1] === ue))) || void 0 === Pe ? void 0 : Pe.wire,
+        de = se.find((ee => ee[0] === xe));
+      return (0, Ke.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, AO.jsxs)(nO.b, {
+        children: [(0, Ke.jsxs)(be.e, {
           level: 3,
           surface: "panel",
-          ref: zO,
+          ref: Le,
           className: "BedwarsEliminatedCard",
-          children: [QO && (0, AO.jsx)(YO, {
-            result: QO
-          }), !QO && (0, AO.jsxs)(AO.Fragment, {
-            children: [(0, AO.jsxs)("div", {
+          children: [Qe && (0, Ke.jsx)(ve, {
+            result: Qe
+          }), !Qe && (0, Ke.jsxs)(Ke.Fragment, {
+            children: [(0, Ke.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, AO.jsx)(PO.b, {
+              children: [(0, Ke.jsx)(he.b, {
                 name: "skull"
-              }), IO(`${RO}eliminated`)]
-            }), (0, AO.jsxs)("div", {
+              }), Ye(`${ze}eliminated`)]
+            }), (0, Ke.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [XO && (0, AO.jsxs)(AO.Fragment, {
-                children: ["#", XO[2], " ", (0, AO.jsx)("span", {
-                  children: IO(`${RO}ofTeams`, {
-                    teams: String(XO[3])
+              children: [He && (0, Ke.jsxs)(Ke.Fragment, {
+                children: ["#", He[2], " ", (0, Ke.jsx)("span", {
+                  children: Ye(`${ze}ofTeams`, {
+                    teams: String(He[3])
                   })
                 })]
-              }), !XO && (0, AO.jsx)("span", {
-                children: IO(`${RO}teamPlaysOn`)
+              }), !He && (0, Ke.jsx)("span", {
+                children: Ye(`${ze}teamPlaysOn`)
               })]
             })]
-          }), wO && (0, AO.jsxs)("div", {
+          }), de && (0, Ke.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, AO.jsx)(CO.h, {
+            children: [(0, Ke.jsx)(Ve.e, {
               surface: "card",
-              value: String(wO[4]),
-              label: IO(`${RO}finalKills`)
-            }), (0, AO.jsx)(CO.h, {
+              value: String(de[4]),
+              label: Ye(`${ze}finalKills`)
+            }), (0, Ke.jsx)(Ve.e, {
               surface: "card",
-              value: String(wO[5]),
-              label: IO(`${RO}bedsBroken`)
-            }), (0, AO.jsx)(CO.h, {
+              value: String(de[5]),
+              label: Ye(`${ze}bedsBroken`)
+            }), (0, Ke.jsx)(Ve.e, {
               surface: "card",
-              value: String(wO[3]),
-              label: IO(`${RO}kills`)
+              value: String(de[3]),
+              label: Ye(`${ze}kills`)
             })]
           })]
-        }), (0, AO.jsx)("div", {
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: SO
+          children: qe
         })]
       })
     }
-    var qD = MO(2969),
-      hD = MO(39163),
-      rD = MO(6629),
-      cD = MO(42066),
-      JD = MO(38945),
-      BD = MO(6974),
-      mD = MO(66583);
+    var EP = Ne(3044),
+      TP = Ne(39107),
+      oP = Ne(6686),
+      gP = Ne(41988),
+      GP = Ne(38885),
+      rP = Ne(7031),
+      BP = Ne(66e3);
 
-    function FD(OO) {
-      var DO;
+    function CP(ee) {
+      var Pe;
       let {
-        store: MO
-      } = OO;
-      const SO = (0, UO.e)(MO, "roundEnd"),
-        [HO, , , IO = ""] = null !== (DO = (0, UO.e)(MO, "hud").wire) && void 0 !== DO ? DO : [],
-        uO = (0, EO.i)("localPlayerAlive"),
-        kO = (0, KO.i)(SO.lobbyAt),
-        aO = (0, CO.l)(),
-        [QO, LO] = (0, TO.useState)(0),
+        store: Ne
+      } = ee;
+      const qe = (0, Ze.f)(Ne, "roundEnd"),
+        [ye, , , Ye = ""] = null !== (Pe = (0, Ze.f)(Ne, "hud").wire) && void 0 !== Pe ? Pe : [],
+        te = (0, me.m)("localPlayerAlive"),
+        le = (0, Se.j)(qe.lobbyAt),
+        se = (0, Ve.j)(),
+        [Qe, xe] = (0, Me.useState)(0),
         {
-          isUiHidden: gO
-        } = (0, bO.n)(["isUiHidden"]),
-        zO = !1 === (0, rD.n)(),
-        PO = "roundEnd" === SO.wire[0] && "ended" === HO && uO && kO > 0 && !aO && QO !== SO.lobbyAt && !gO && zO;
-      return (0, WD.t)(PO), (0, AO.jsx)(JD.b, {
-        showing: PO,
+          isUiHidden: Re
+        } = (0, ce.m)(["isUiHidden"]),
+        Le = !1 === (0, oP.n)(),
+        he = "roundEnd" === qe.wire[0] && "ended" === ye && te && le > 0 && !se && Qe !== qe.lobbyAt && !Re && Le;
+      return (0, pP.p)(he), (0, Ke.jsx)(GP.d, {
+        showing: he,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === SO.wire[0] && (0, AO.jsx)(tD, {
-          wire: SO.wire,
-          myTeam: IO,
-          secondsLeft: kO,
+        children: "roundEnd" === qe.wire[0] && (0, Ke.jsx)(fP, {
+          wire: qe.wire,
+          myTeam: Ye,
+          secondsLeft: le,
           close: () => {
-            LO(SO.lobbyAt)
+            xe(qe.lobbyAt)
           }
         })
       })
     }
 
-    function tD(OO) {
+    function fP(ee) {
       let {
-        wire: DO,
-        myTeam: MO,
-        secondsLeft: SO,
-        close: HO
-      } = OO;
+        wire: Pe,
+        myTeam: Ne,
+        secondsLeft: qe,
+        close: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, pO.E)(), uO = (0, cD.e)(), aO = (0, hD.e)(), [QO] = (0, TO.useState)((() => performance.now())), LO = (0, WD.n)(QO), [, gO, , zO, EO, xO, wO, ZO, KO, UO] = DO;
-      return (0, AO.jsx)(BD.b, {
-        close: HO,
+        t: Ye
+      } = (0, Xe.D)(), te = (0, gP.d)(), se = (0, TP.h)(), [Qe] = (0, Me.useState)((() => performance.now())), xe = (0, pP.n)(Qe), [, Re, , Le, me, ue, de, Fe, Se, Ze] = Pe;
+      return (0, Ke.jsx)(rP.c, {
+        close: ye,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, AO.jsxs)("section", {
-          className: kO()("BedwarsResults", "win" === gO ? "Won" : "Lost"),
+        children: (0, Ke.jsxs)("section", {
+          className: le()("BedwarsResults", "win" === Re ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, AO.jsxs)("header", {
+          children: [(0, Ke.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, AO.jsx)(CO.g, {
-              children: yO(IO, DO)
-            }), "spectated" !== gO && "" !== zO && (0, AO.jsx)("div", {
+            children: [(0, Ke.jsx)(Ve.d, {
+              children: De(Ye, Pe)
+            }), "spectated" !== Re && "" !== Le && (0, Ke.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, sO.m)(zO),
-              children: IO(`${RO}teamWins`, {
-                team: (0, sO.l)(IO, zO)
+              style: (0, je.m)(Le),
+              children: Ye(`${ze}teamWins`, {
+                team: (0, je.l)(Ye, Le)
               })
             })]
-          }), (0, AO.jsxs)("div", {
+          }), (0, Ke.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [xO && (0, AO.jsx)(oD, {
-              mvp: xO
-            }), "spectated" !== gO && (0, AO.jsxs)("div", {
+            children: [ue && (0, Ke.jsx)(IP, {
+              mvp: ue
+            }), "spectated" !== Re && (0, Ke.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, AO.jsx)(CO.h, {
+              children: [(0, Ke.jsx)(Ve.e, {
                 surface: "hud",
-                value: String(ZO),
-                label: IO(`${RO}finalKills`)
-              }), (0, AO.jsx)(CO.h, {
+                value: String(Fe),
+                label: Ye(`${ze}finalKills`)
+              }), (0, Ke.jsx)(Ve.e, {
                 surface: "hud",
-                value: String(KO),
-                label: IO(`${RO}bedsBroken`)
-              }), (0, AO.jsx)(CO.h, {
+                value: String(Se),
+                label: Ye(`${ze}bedsBroken`)
+              }), (0, Ke.jsx)(Ve.e, {
                 surface: "hud",
-                value: String(wO),
-                label: IO(`${RO}kills`)
+                value: String(de),
+                label: Ye(`${ze}kills`)
               })]
-            }), EO.length > 0 && (0, AO.jsx)("ol", {
+            }), me.length > 0 && (0, Ke.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: EO.map((OO => (0, AO.jsx)(vD, {
-                entry: OO,
-                mine: OO[0] === MO && "spectated" !== gO
-              }, OO[0])))
+              children: me.map((ee => (0, Ke.jsx)(iP, {
+                entry: ee,
+                mine: ee[0] === Ne && "spectated" !== Re
+              }, ee[0])))
             })]
-          }), (0, AO.jsxs)("div", {
+          }), (0, Ke.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, AO.jsxs)(XO.R, {
-              onClick: qD.f,
-              disabled: !LO,
+            children: [(0, Ke.jsxs)(He.R, {
+              onClick: EP.g,
+              disabled: !xe,
               touchPressOn: "pointerup",
-              children: [(0, AO.jsx)(PO.b, {
+              children: [(0, Ke.jsx)(he.b, {
                 name: "door-open"
-              }), " ", IO(`${RO}leave`)]
-            }), (0, AO.jsx)(XO.f, {
-              onClick: HO,
-              disabled: !LO,
+              }), " ", Ye(`${ze}leave`)]
+            }), (0, Ke.jsx)(He.e, {
+              onClick: ye,
+              disabled: !xe,
               touchPressOn: "pointerup",
-              children: IO("sessionBasedGame:stayInLobby")
-            }), (0, AO.jsxs)(XO.m, {
+              children: Ye("sessionBasedGame:stayInLobby")
+            }), (0, Ke.jsxs)(He.m, {
               className: "BedwarsResultsPlayAgain",
-              onClick: uO,
-              disabled: !LO,
+              onClick: te,
+              disabled: !xe,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, AO.jsx)(mD.b, {
-                secondsLeft: SO,
-                totalSeconds: Math.round(UO / 1e3),
+              children: [(0, Ke.jsx)(BP.d, {
+                secondsLeft: qe,
+                totalSeconds: Math.round(Ze / 1e3),
                 done: !1
-              }), IO("respawnPage:playAgain")]
+              }), Ye("respawnPage:playAgain")]
             })]
-          }), null !== aO && (0, AO.jsx)(hD.c, {
-            offer: aO
+          }), null !== se && (0, Ke.jsx)(TP.e, {
+            offer: se
           })]
         })
       })
     }
 
-    function oD(OO) {
+    function IP(ee) {
       let {
-        mvp: [DO, MO, TO, , , SO, HO]
-      } = OO;
+        mvp: [Pe, Ne, Me, , , qe, ye]
+      } = ee;
       const {
-        t: IO
-      } = (0, pO.E)(), uO = (0, CO.n)();
-      return (0, AO.jsxs)(nO.b, {
+        t: Ye
+      } = (0, Xe.D)(), te = (0, Ve.l)();
+      return (0, Ke.jsxs)(be.e, {
         level: 3,
         surface: "panel",
         className: "BedwarsResultsMvp",
-        style: (0, sO.m)(TO),
-        children: [(0, AO.jsx)("span", {
+        style: (0, je.m)(Me),
+        children: [(0, Ke.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, AO.jsx)(PO.b, {
+          children: (0, Ke.jsx)(he.b, {
             name: "crown"
           })
-        }), (0, AO.jsx)("div", {
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, AO.jsx)(CO.e, {
-            playerId: DO
+          children: (0, Ke.jsx)(Ve.b, {
+            playerId: Pe
           })
-        }), (0, AO.jsx)("div", {
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: IO(`${RO}mvp`)
-        }), (0, AO.jsx)("div", {
+          children: Ye(`${ze}mvp`)
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: uO(MO)
-        }), (0, AO.jsx)("div", {
+          children: te(Ne)
+        }), (0, Ke.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: IO(`${RO}mvpStats`, {
-            finalKills: String(SO),
-            beds: String(HO)
+          children: Ye(`${ze}mvpStats`, {
+            finalKills: String(qe),
+            beds: String(ye)
           })
         })]
       })
     }
 
-    function vD(OO) {
+    function iP(ee) {
       let {
-        entry: [DO, MO],
-        mine: TO
-      } = OO;
+        entry: [Pe, Ne],
+        mine: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, pO.E)();
-      return (0, AO.jsxs)("li", {
-        className: kO()("BedwarsResultsPlace SmallTextBold", {
-          Mine: TO
+        t: qe
+      } = (0, Xe.D)();
+      return (0, Ke.jsxs)("li", {
+        className: le()("BedwarsResultsPlace SmallTextBold", {
+          Mine: Me
         }),
-        style: (0, sO.m)(DO),
-        children: [(0, AO.jsxs)("span", {
+        style: (0, je.m)(Pe),
+        children: [(0, Ke.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", MO]
-        }), (0, AO.jsx)(WO, {
-          team: DO
-        }), (0, AO.jsx)("span", {
+          children: ["#", Ne]
+        }), (0, Ke.jsx)(pe, {
+          team: Pe
+        }), (0, Ke.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, sO.l)(SO, DO)
+          children: (0, je.l)(qe, Pe)
         })]
       })
     }
 
-    function VD(OO) {
-      var DO, MO;
+    function OP(ee) {
+      var Pe, Ne;
       let {
-        store: SO,
-        mode: IO
-      } = OO;
-      const uO = "lobby" !== (null !== (DO = null === (MO = (0, UO.e)(SO, "hud").wire) || void 0 === MO ? void 0 : MO[0]) && void 0 !== DO ? DO : "lobby");
-      return (0, YD.e)(uO), (0, TO.useEffect)((() => {
-        const OO = (0, HO.N)((OO => (0, AO.jsx)(ND, {
-            store: SO,
-            state: OO,
-            noTierLossKey: IO.noTierLossKey
+        store: qe,
+        mode: Ye
+      } = ee;
+      const te = "lobby" !== (null !== (Pe = null === (Ne = (0, Ze.f)(qe, "hud").wire) || void 0 === Ne ? void 0 : Ne[0]) && void 0 !== Pe ? Pe : "lobby");
+      return (0, vP.b)(te), (0, Me.useEffect)((() => {
+        const ee = (0, ye.O)((ee => (0, Ke.jsx)(nP, {
+            store: qe,
+            state: ee,
+            noTierLossKey: Ye.noTierLossKey
           })), {
             closesOnRespawn: !0
           }),
-          DO = (0, HO.E)(((OO, DO) => (0, AO.jsx)(dD, {
-            store: SO,
-            actions: OO,
-            showing: DO
+          Pe = (0, ye.F)(((ee, Pe) => (0, Ke.jsx)(wP, {
+            store: qe,
+            actions: ee,
+            showing: Pe
           })));
         return () => {
-          OO(), DO()
+          ee(), Pe()
         }
-      }), [SO, IO.noTierLossKey]), (0, AO.jsx)(FD, {
-        store: SO
+      }), [qe, Ye.noTierLossKey]), (0, Ke.jsx)(CP, {
+        store: qe
       })
     }
 
-    function bD(OO) {
-      return (0, AO.jsxs)(AO.Fragment, {
-        children: [(0, AO.jsx)(iD, {
-          ...OO
-        }), (0, AO.jsx)(VD, {
-          ...OO
-        }), (0, AO.jsx)(tO, {
-          ...OO
+    function cP(ee) {
+      return (0, Ke.jsxs)(Ke.Fragment, {
+        children: [(0, Ke.jsx)(JP, {
+          ...ee
+        }), (0, Ke.jsx)(OP, {
+          ...ee
+        }), (0, Ke.jsx)(fe, {
+          ...ee
         })]
       })
     }
-    const GD = "BedwarsUi";
-    class nD {
-      constructor(OO) {
-        this.mode = OO, this.store = new JO, this.votes = null, this.unregisterUi = null
+    const aP = "BedwarsUi";
+    class bP {
+      constructor(ee) {
+        this.mode = ee, this.store = new Ge, this.votes = null, this.unregisterUi = null
       }
-      open(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(GD);
-        const MO = (0, IO.c)(OO);
-        this.votes = MO, this.unregisterUi = (0, HO.P)((0, TO.createElement)(TO.Fragment, null, (0, TO.createElement)(bD, {
+      open(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(aP);
+        const Ne = (0, Ye.f)(ee);
+        this.votes = Ne, this.unregisterUi = (0, ye.P)((0, Me.createElement)(Me.Fragment, null, (0, Me.createElement)(cP, {
           store: this.store,
-          votes: MO,
+          votes: Ne,
           mode: this.mode
-        }), DO), {
-          content: (0, TO.createElement)(fO, {
+        }), Pe), {
+          content: (0, Me.createElement)(Ae, {
             store: this.store,
             titleKey: this.mode.boardTitleKey
           })
         })
       }
       close() {
-        var OO, DO;
-        document.body.classList.remove(GD), null === (OO = this.unregisterUi) || void 0 === OO || OO.call(this), this.unregisterUi = null, null === (DO = this.votes) || void 0 === DO || DO.dispose(), this.votes = null
+        var ee, Pe;
+        document.body.classList.remove(aP), null === (ee = this.unregisterUi) || void 0 === ee || ee.call(this), this.unregisterUi = null, null === (Pe = this.votes) || void 0 === Pe || Pe.dispose(), this.votes = null
       }
-      iL(OO, DO) {
-        if (this.store.iL(OO, DO) && OO === SO) {
-          var MO;
-          const OO = this.store.get("lobby").wire;
-          null === (MO = this.votes) || void 0 === MO || MO.onCards("lobby" === OO[0] ? OO[7] : [])
+      qR(ee, Pe) {
+        if (this.store.qR(ee, Pe) && ee === qe) {
+          var Ne;
+          const ee = this.store.get("lobby").wire;
+          null === (Ne = this.votes) || void 0 === Ne || Ne.onCards("lobby" === ee[0] ? ee[7] : [])
         }
       }
     }
   },
-  39008: (OO, DO, MO) => {
-    MO.d(DO, {
-      C: () => QO,
-      F: () => pO,
-      c: () => HO,
-      d: () => SO,
-      e: () => uO,
-      i: () => LO,
-      l: () => aO,
-      m: () => IO,
-      n: () => PO,
-      p: () => xO,
-      t: () => wO,
-      u: () => zO,
-      w: () => gO,
-      y: () => kO
+  38947: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => Re,
+      C: () => le,
+      D: () => Qe,
+      E: () => Xe,
+      e: () => ye,
+      i: () => qe,
+      j: () => te,
+      k: () => xe,
+      l: () => se,
+      m: () => Ye,
+      q: () => he,
+      u: () => ue,
+      v: () => de,
+      w: () => Le
     });
-    var TO = MO(390);
-    const SO = "bedwarsHud:",
-      HO = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var Me = Ne(459);
+    const qe = "bedwarsHud:",
+      ye = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function IO(OO) {
-      if ("" !== OO) return {
-        "--team": (0, TO.$)(OO),
-        "--teamText": (0, TO.ab)(OO)
+    function Ye(ee) {
+      if ("" !== ee) return {
+        "--team": (0, Me.V)(ee),
+        "--teamText": (0, Me.W)(ee)
       }
     }
 
-    function uO(OO) {
-      return `${(0,TO._)(OO)} Bed`
+    function te(ee) {
+      return `${(0,Me.R)(ee)} Bed`
     }
 
-    function kO(OO) {
-      const DO = /^_?(\w+) Bed$/.exec(OO);
-      return DO ? (0, TO.N)(DO[1]) : null
+    function le(ee) {
+      const Pe = /^_?(\w+) Bed$/.exec(ee);
+      return Pe ? (0, Me.F)(Pe[1]) : null
     }
 
-    function aO(OO, DO) {
-      return OO(`${SO}team_${DO}`)
+    function se(ee, Pe) {
+      return ee(`${qe}team_${Pe}`)
     }
 
-    function QO(OO, DO) {
-      return [...OO.filter((OO => {
-        let [MO] = OO;
-        return MO === DO
-      })), ...OO.filter((OO => {
-        let [MO] = OO;
-        return MO !== DO
+    function Qe(ee, Pe) {
+      return [...ee.filter((ee => {
+        let [Ne] = ee;
+        return Ne === Pe
+      })), ...ee.filter((ee => {
+        let [Ne] = ee;
+        return Ne !== Pe
       }))]
     }
 
-    function LO(OO, DO) {
-      return OO(`${SO}phase_${DO}`)
+    function xe(ee, Pe) {
+      return ee(`${qe}phase_${Pe}`)
     }
 
-    function gO(OO) {
-      switch (OO) {
+    function Re(ee) {
+      switch (ee) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -1891,97 +1891,97 @@ export const modules = {
       }
     }
 
-    function zO(OO) {
-      return "slowerRespawns" === OO ? "hourglass" : "shield-halved"
+    function Le(ee) {
+      return "slowerRespawns" === ee ? "hourglass" : "shield-halved"
     }
-    const EO = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const me = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function PO(OO, DO, MO) {
-      return EO.has(DO) ? OO(`${SO}upgrade_${DO}`, {
-        level: (0, TO.R)(MO)
-      }) : OO("alarm" === DO && MO >= 2 ? `${SO}upgrade_recallAlarm` : `${SO}upgrade_${DO}`)
+    function he(ee, Pe, Ne) {
+      return me.has(Pe) ? ee(`${qe}upgrade_${Pe}`, {
+        level: (0, Me.H)(Ne)
+      }) : ee("alarm" === Pe && Ne >= 2 ? `${qe}upgrade_recallAlarm` : `${qe}upgrade_${Pe}`)
     }
 
-    function xO(OO) {
-      return OO.chest ? null : HO.map((DO => {
-        let MO = 0;
-        for (const SO of OO.player) {
-          var TO;
-          if ((null === SO || void 0 === SO ? void 0 : SO.name) === DO) MO += null !== (TO = SO.amount) && void 0 !== TO ? TO : 1
+    function ue(ee) {
+      return ee.chest ? null : ye.map((Pe => {
+        let Ne = 0;
+        for (const qe of ee.player) {
+          var Me;
+          if ((null === qe || void 0 === qe ? void 0 : qe.name) === Pe) Ne += null !== (Me = qe.amount) && void 0 !== Me ? Me : 1
         }
-        return MO
+        return Ne
       })).join(",")
     }
 
-    function XO(OO) {
-      return OO.split(",").map(Number)
+    function He(ee) {
+      return ee.split(",").map(Number)
     }
 
-    function pO(OO, DO) {
-      const MO = null === DO ? void 0 : XO(DO);
-      return Object.fromEntries(HO.map(((DO, TO) => {
-        var SO;
-        const HO = OO[DO],
-          IO = null !== (SO = null === HO || void 0 === HO ? void 0 : HO.amount) && void 0 !== SO ? SO : 0,
-          uO = null === HO || void 0 === HO ? void 0 : HO.inventoryAmount;
-        return [DO, MO && void 0 !== uO ? Math.max(0, IO + MO[TO] - uO) : IO]
+    function Xe(ee, Pe) {
+      const Ne = null === Pe ? void 0 : He(Pe);
+      return Object.fromEntries(ye.map(((Pe, Me) => {
+        var qe;
+        const ye = ee[Pe],
+          Ye = null !== (qe = null === ye || void 0 === ye ? void 0 : ye.amount) && void 0 !== qe ? qe : 0,
+          te = null === ye || void 0 === ye ? void 0 : ye.inventoryAmount;
+        return [Pe, Ne && void 0 !== te ? Math.max(0, Ye + Ne[Me] - te) : Ye]
       })))
     }
 
-    function wO(OO, DO) {
-      const MO = XO(DO);
-      return HO.every(((DO, TO) => {
-        var SO;
-        return (null === (SO = OO[DO]) || void 0 === SO ? void 0 : SO.inventoryAmount) === MO[TO]
+    function de(ee, Pe) {
+      const Ne = He(Pe);
+      return ye.every(((Pe, Me) => {
+        var qe;
+        return (null === (qe = ee[Pe]) || void 0 === qe ? void 0 : qe.inventoryAmount) === Ne[Me]
       }))
     }
   },
-  66479: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO
+  65889: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(390),
-      SO = MO(42369),
-      HO = MO(44762);
-    const IO = ["Leaf Bed", "_Leaf Bed Head", ...TO.Tc.flatMap((OO => [`${OO} Bed`, `_${OO} Bed Head`, `${OO} Strongbed`, `_${OO} Strongbed Head`]))];
+    var Me = Ne(459),
+      qe = Ne(42311),
+      ye = Ne(44637);
+    const Ye = ["Leaf Bed", "_Leaf Bed Head", ...Me.zc.flatMap((ee => [`${ee} Bed`, `_${ee} Bed Head`, `${ee} Strongbed`, `_${ee} Strongbed Head`]))];
 
-    function uO() {
-      let OO;
+    function te() {
+      let ee;
       return {
-        onCreate(DO) {
-          OO = DO
+        onCreate(Pe) {
+          ee = Pe
         },
-        altVetoBlocks: IO,
-        onPlayerAttemptAltAction(DO, MO, TO, IO, uO, kO) {
-          var aO;
-          if ((0, SO.b)(OO.getMetaInfo(uO).rootName) && !OO.isEntityInteractable(kO) && (0, HO.f)(null === (aO = OO.lN(DO)) || void 0 === aO ? void 0 : aO.typeObj.type)) return "preventAction"
+        altVetoBlocks: Ye,
+        onPlayerAttemptAltAction(Pe, Ne, Me, Ye, te, le) {
+          var se;
+          if ((0, qe.c)(ee.getMetaInfo(te).rootName) && !ee.isEntityInteractable(le) && (0, ye.f)(null === (se = ee.yE(Pe)) || void 0 === se ? void 0 : se.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  42369: (OO, DO, MO) => {
-    function TO(OO) {
-      return OO.includes("Leaf Bed")
+  42311: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return ee.includes("Leaf Bed")
     }
 
-    function SO(OO) {
-      return / Bed(?: Head)?(?:\||$)/.test(OO) && !TO(OO)
+    function qe(ee) {
+      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Me(ee)
     }
 
-    function HO(OO) {
-      return OO.includes(" Strongbed")
+    function ye(ee) {
+      return ee.includes(" Strongbed")
     }
 
-    function IO(OO) {
-      return TO(OO) || SO(OO) || HO(OO)
+    function Ye(ee) {
+      return Me(ee) || qe(ee) || ye(ee)
     }
-    MO.d(DO, {
-      b: () => IO,
-      d: () => TO,
-      e: () => HO,
-      i: () => SO
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => Me,
+      g: () => ye,
+      h: () => qe
     })
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

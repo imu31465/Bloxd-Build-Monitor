@@ -1,743 +1,743 @@
 export const id = 280;
 export const ids = [278, 280];
 export const modules = {
-  41733: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      openTeamRace: () => wD,
-      showTeamRaceResult: () => CD
+  41695: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      openTeamRace: () => dP,
+      showTeamRaceResult: () => VP
     });
-    MO(4616), MO(39140), MO(39148);
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(1489),
-      uO = MO(1804),
-      kO = MO(38521),
-      aO = MO(4101),
-      QO = MO(1844),
-      LO = MO(3204),
-      gO = MO(1940),
-      zO = (MO(5135), MO(2685)),
-      EO = MO(3936),
-      PO = MO(4780),
-      xO = MO(2918),
-      XO = MO(2048),
-      pO = MO(4925),
-      wO = MO(5034),
-      CO = MO(4203),
-      ZO = MO(3986),
-      KO = MO(39106),
-      UO = MO(3208),
-      sO = MO(4557),
-      AO = MO(1955),
-      RO = MO(7133),
-      jO = MO(1386);
+    Ne(4672), Ne(39082), Ne(39089);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(1535),
+      te = Ne(1834),
+      le = Ne(38478),
+      se = Ne(4123),
+      Qe = Ne(1874),
+      xe = Ne(3235),
+      Re = Ne(1974),
+      Le = (Ne(5214), Ne(2742)),
+      me = Ne(3988),
+      he = Ne(4857),
+      ue = Ne(3005),
+      He = Ne(2080),
+      Xe = Ne(4996),
+      de = Ne(5111),
+      Ve = Ne(4217),
+      Fe = Ne(4036),
+      Se = Ne(39058),
+      Ze = Ne(3237),
+      je = Ne(4609),
+      Ke = Ne(1986),
+      ze = Ne(7197),
+      We = Ne(1411);
 
-    function eO(OO, DO) {
-      return OO(`teamRace:team_${DO}`)
+    function ke(ee, Pe) {
+      return ee(`teamRace:team_${Pe}`)
     }
 
-    function yO(OO) {
-      return `TeamRaceTeam-${OO}`
+    function De(ee) {
+      return `TeamRaceTeam-${ee}`
     }
 
-    function iO(OO) {
+    function Je(ee) {
       let {
-        team: DO
-      } = OO;
+        team: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, IO.E)();
-      return (0, jO.jsxs)("span", {
-        className: SO()("TeamRaceTeamName", yO(DO)),
-        children: [(0, jO.jsx)(RO.c, {
-          team: DO
-        }), " ", eO(MO, DO)]
+        t: Ne
+      } = (0, Ye.D)();
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceTeamName", De(Pe)),
+        children: [(0, We.jsx)(ze.e, {
+          team: Pe
+        }), " ", ke(Ne, Pe)]
       })
     }
 
-    function YO(OO) {
-      const [DO, MO] = OO.teams, TO = DO.superGems + MO.superGems;
-      if (TO <= 0 || DO.superGems === MO.superGems) return [50, 50];
-      const SO = DO.superGems > MO.superGems,
-        [HO, IO] = SO ? [DO.superGems, MO.superGems] : [MO.superGems, DO.superGems],
-        uO = IO > 0 ? Math.min(Math.ceil(100 * HO / TO), 99) : 100;
-      return SO ? [uO, 100 - uO] : [100 - uO, uO]
+    function ve(ee) {
+      const [Pe, Ne] = ee.teams, Me = Pe.superGems + Ne.superGems;
+      if (Me <= 0 || Pe.superGems === Ne.superGems) return [50, 50];
+      const qe = Pe.superGems > Ne.superGems,
+        [ye, Ye] = qe ? [Pe.superGems, Ne.superGems] : [Ne.superGems, Pe.superGems],
+        te = Ye > 0 ? Math.min(Math.ceil(100 * ye / Me), 99) : 100;
+      return qe ? [te, 100 - te] : [100 - te, te]
     }
 
-    function WO(OO) {
+    function pe(ee) {
       let {
-        race: DO
-      } = OO;
+        race: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, IO.E)(), [TO, uO] = DO.teams, kO = YO(DO), aO = kO[0], [QO, LO] = (0, HO.useState)(50);
-      return (0, HO.useEffect)((() => {
-        const OO = requestAnimationFrame((() => {
-          LO(aO)
+        t: Ne
+      } = (0, Ye.D)(), [Me, te] = Pe.teams, le = ve(Pe), se = le[0], [Qe, xe] = (0, ye.useState)(50);
+      return (0, ye.useEffect)((() => {
+        const ee = requestAnimationFrame((() => {
+          xe(se)
         }));
         return () => {
-          cancelAnimationFrame(OO)
+          cancelAnimationFrame(ee)
         }
-      }), [aO]), (0, jO.jsxs)("div", {
+      }), [se]), (0, We.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, jO.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: DO.teams.map(((OO, TO) => {
+          children: Pe.teams.map(((ee, Me) => {
             let {
-              team: IO
-            } = OO;
-            return (0, jO.jsxs)(HO.Fragment, {
-              children: [1 === TO && (0, jO.jsx)("div", {
+              team: Ye
+            } = ee;
+            return (0, We.jsxs)(ye.Fragment, {
+              children: [1 === Me && (0, We.jsx)("div", {
                 className: "TeamRaceVs",
-                children: MO("teamRace:vs")
-              }), (0, jO.jsxs)("div", {
-                className: SO()("TeamRaceCrest", yO(IO), {
-                  TeamRaceCrestOwn: IO === DO.own.team
+                children: Ne("teamRace:vs")
+              }), (0, We.jsxs)("div", {
+                className: qe()("TeamRaceCrest", De(Ye), {
+                  TeamRaceCrestOwn: Ye === Pe.own.team
                 }),
-                children: [(0, jO.jsx)("div", {
+                children: [(0, We.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, jO.jsx)(RO.c, {
-                    team: IO,
+                  children: (0, We.jsx)(ze.e, {
+                    team: Ye,
                     large: !0
                   })
-                }), (0, jO.jsxs)("div", {
+                }), (0, We.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, jO.jsx)("span", {
+                  children: [(0, We.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: eO(MO, IO)
-                  }), (0, jO.jsx)("span", {
+                    children: ke(Ne, Ye)
+                  }), (0, We.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: MO("teamRace:share", {
-                      share: kO[TO]
+                    children: Ne("teamRace:share", {
+                      share: le[Me]
                     })
                   })]
                 })]
               })]
-            }, IO)
+            }, Ye)
           }))
-        }), (0, jO.jsxs)("div", {
-          className: SO()("TeamRaceTugBar", yO(uO.team)),
+        }), (0, We.jsxs)("div", {
+          className: qe()("TeamRaceTugBar", De(te.team)),
           role: "img",
-          "aria-label": MO("teamRace:sharesA11y", {
-            first: eO(MO, TO.team),
-            firstShare: kO[0],
-            second: eO(MO, uO.team),
-            secondShare: kO[1]
+          "aria-label": Ne("teamRace:sharesA11y", {
+            first: ke(Ne, Me.team),
+            firstShare: le[0],
+            second: ke(Ne, te.team),
+            secondShare: le[1]
           }),
-          children: [(0, jO.jsx)("div", {
-            className: SO()("TeamRaceTugFill", yO(TO.team)),
+          children: [(0, We.jsx)("div", {
+            className: qe()("TeamRaceTugFill", De(Me.team)),
             style: {
-              transform: `scaleX(${QO/100})`
+              transform: `scaleX(${Qe/100})`
             }
-          }), (0, jO.jsx)("div", {
+          }), (0, We.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${QO}%)`
+              transform: `translateX(${Qe}%)`
             }
           })]
         })]
       })
     }
 
-    function fO(OO) {
+    function Ae(ee) {
       let {
-        race: DO
-      } = OO;
+        race: Pe
+      } = ee;
       const {
-        t: MO,
-        selectedLanguage: TO
-      } = (0, IO.E)();
-      if (Date.now() >= DO.endsAtMs) {
-        const OO = (0, IO.g)(TO.code, "teamRace:raceOver", DO.fixAtMs, {
+        t: Ne,
+        selectedLanguage: Me
+      } = (0, Ye.D)();
+      if (Date.now() >= Pe.endsAtMs) {
+        const ee = (0, Ye.g)(Me.code, "teamRace:raceOver", Pe.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, jO.jsx)("span", {
+        return (0, We.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: MO("teamRace:raceOver", {
-            date: OO
+          children: Ne("teamRace:raceOver", {
+            date: ee
           })
         })
       }
-      return (0, jO.jsxs)("span", {
+      return (0, We.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, jO.jsx)(QO.b, {
+        children: [(0, We.jsx)(Qe.b, {
           name: "hourglass"
-        }), (0, jO.jsx)(sO.f, {
-          toTime: DO.endsAtMs,
+        }), (0, We.jsx)(je.e, {
+          toTime: Pe.endsAtMs,
           short: !0
         })]
       })
     }
-    const NO = "nova",
-      lO = "hands_0";
+    const ne = "nova",
+      Ue = "hands_0";
 
-    function dO(OO) {
-      var DO;
-      return null !== (DO = OO.hyperPack) && void 0 !== DO ? DO : null
+    function we(ee) {
+      var Pe;
+      return null !== (Pe = ee.hyperPack) && void 0 !== Pe ? Pe : null
     }
 
-    function qO(OO, DO) {
-      return "gloves" === DO ? {
-        pack: dO(OO),
+    function Ee(ee, Pe) {
+      return "gloves" === Pe ? {
+        pack: we(ee),
         cut: !1
-      } : "boots" === DO && null !== OO.restPack ? {
-        pack: OO.restPack,
+      } : "boots" === Pe && null !== ee.restPack ? {
+        pack: ee.restPack,
         cut: !1
       } : {
-        pack: OO.topPack,
-        cut: "boots" === DO
+        pack: ee.topPack,
+        cut: "boots" === Pe
       }
     }
 
-    function hO(OO, DO) {
-      return null === qO(OO, DO).pack
+    function Te(ee, Pe) {
+      return null === Ee(ee, Pe).pack
     }
 
-    function rO(OO, DO) {
-      var MO, TO;
-      if ("gloves" === DO) {
-        var SO, HO;
-        const DO = dO(OO);
-        return null !== (SO = null === DO ? null : null === (HO = (0, wO.k)(DO)) || void 0 === HO ? void 0 : HO.cosmetics) && void 0 !== SO ? SO : {
-          hands: lO
+    function oe(ee, Pe) {
+      var Ne, Me;
+      if ("gloves" === Pe) {
+        var qe, ye;
+        const Pe = we(ee);
+        return null !== (qe = null === Pe ? null : null === (ye = (0, de.l)(Pe)) || void 0 === ye ? void 0 : ye.cosmetics) && void 0 !== qe ? qe : {
+          hands: Ue
         }
       }
       const {
-        pack: IO,
-        cut: uO
-      } = qO(OO, DO), kO = null !== (MO = null === IO ? null : null === (TO = (0, wO.k)(IO)) || void 0 === TO ? void 0 : TO.cosmetics) && void 0 !== MO ? MO : XO.e[NO].cosmetics;
-      return uO ? {
-        shoes: kO.shoes
-      } : kO
+        pack: Ye,
+        cut: te
+      } = Ee(ee, Pe), le = null !== (Ne = null === Ye ? null : null === (Me = (0, de.l)(Ye)) || void 0 === Me ? void 0 : Me.cosmetics) && void 0 !== Ne ? Ne : He.e[ne].cosmetics;
+      return te ? {
+        shoes: le.shoes
+      } : le
     }
 
-    function cO(OO) {
-      var DO;
+    function ge(ee) {
+      var Pe;
       let {
-        prizes: MO,
-        piece: TO,
-        className: HO,
-        onOpen: uO
-      } = OO;
+        prizes: Ne,
+        piece: Me,
+        className: ye,
+        onOpen: te
+      } = ee;
       const {
-        t: kO
-      } = (0, IO.E)(), {
-        pack: aO,
-        cut: LO
-      } = qO(MO, TO), gO = "gloves" === TO ? function(OO) {
-        var DO, MO;
-        const TO = dO(OO);
-        return null !== (DO = null !== (MO = null === TO ? null : (0, pO.d)(TO)) && void 0 !== MO ? MO : (0, pO.e)("hands", lO)) && void 0 !== DO ? DO : (0, UO.h)(NO)
-      }(MO) : null !== (DO = null === aO ? null : (0, pO.d)(aO)) && void 0 !== DO ? DO : (0, UO.h)(NO), zO = SO()("TeamRaceArt", HO, {
-        TeamRaceArtFeet: LO
-      }), EO = (0, jO.jsx)("img", {
-        src: gO,
+        t: le
+      } = (0, Ye.D)(), {
+        pack: se,
+        cut: xe
+      } = Ee(Ne, Me), Re = "gloves" === Me ? function(ee) {
+        var Pe, Ne;
+        const Me = we(ee);
+        return null !== (Pe = null !== (Ne = null === Me ? null : (0, Xe.c)(Me)) && void 0 !== Ne ? Ne : (0, Xe.g)("hands", Ue)) && void 0 !== Pe ? Pe : (0, Ze.h)(ne)
+      }(Ne) : null !== (Pe = null === se ? null : (0, Xe.c)(se)) && void 0 !== Pe ? Pe : (0, Ze.h)(ne), Le = qe()("TeamRaceArt", ye, {
+        TeamRaceArtFeet: xe
+      }), me = (0, We.jsx)("img", {
+        src: Re,
         alt: "",
         draggable: !1
       });
-      return void 0 === uO ? (0, jO.jsx)("div", {
-        className: zO,
-        children: EO
-      }) : (0, jO.jsxs)("button", {
+      return void 0 === te ? (0, We.jsx)("div", {
+        className: Le,
+        children: me
+      }) : (0, We.jsxs)("button", {
         type: "button",
-        className: SO()(zO, "TeamRaceArtButton"),
-        "aria-label": kO("teamRace:seePrize"),
-        onClick: uO,
-        children: [EO, (0, jO.jsx)(QO.b, {
+        className: qe()(Le, "TeamRaceArtButton"),
+        "aria-label": le("teamRace:seePrize"),
+        onClick: te,
+        children: [me, (0, We.jsx)(Qe.b, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function JO(OO, DO) {
+    function Ge(ee, Pe) {
       const {
-        topPack: MO,
-        restPack: TO
-      } = OO, SO = dO(OO);
-      return (0, HO.useMemo)((() => ({
-        cosmetics: rO({
-          topPack: MO,
-          restPack: TO,
-          hyperPack: SO
-        }, DO),
+        topPack: Ne,
+        restPack: Me
+      } = ee, qe = we(ee);
+      return (0, ye.useMemo)((() => ({
+        cosmetics: oe({
+          topPack: Ne,
+          restPack: Me,
+          hyperPack: qe
+        }, Pe),
         emote: null
-      })), [MO, TO, SO, DO])
+      })), [Ne, Me, qe, Pe])
     }
 
-    function BO(OO) {
+    function re(ee) {
       let {
-        prizes: DO,
-        piece: MO,
-        name: TO
-      } = OO;
-      const SO = JO(DO, MO);
-      return (0, jO.jsx)("div", {
+        prizes: Pe,
+        piece: Ne,
+        name: Me
+      } = ee;
+      const qe = Ge(Pe, Ne);
+      return (0, We.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": TO,
-        children: (0, jO.jsx)(KO.e, {
-          outfit: SO,
-          fallback: (0, jO.jsx)(cO, {
-            prizes: DO,
-            piece: MO,
+        "aria-label": Me,
+        children: (0, We.jsx)(Se.c, {
+          outfit: qe,
+          fallback: (0, We.jsx)(ge, {
+            prizes: Pe,
+            piece: Ne,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function mO(OO, DO) {
-      return "gloves" === DO || "boots" === DO && (null !== OO.restPack || null === OO.topPack)
+    function Be(ee, Pe) {
+      return "gloves" === Pe || "boots" === Pe && (null !== ee.restPack || null === ee.topPack)
     }
 
-    function FO(OO) {
+    function Ce(ee) {
       let {
-        prizes: DO,
-        piece: MO,
-        reveal: TO = !1,
-        onOpen: uO,
-        name: kO = "",
-        children: aO
-      } = OO;
+        prizes: Pe,
+        piece: Ne,
+        reveal: Me = !1,
+        onOpen: te,
+        name: le = "",
+        children: se
+      } = ee;
       const {
-        t: QO
-      } = (0, IO.E)(), LO = (0, HO.useRef)(null);
-      return (0, AO.b)(LO), (0, jO.jsxs)("div", {
-        className: SO()("TeamRaceHero", {
-          TeamRaceHeroReveal: TO
+        t: Qe
+      } = (0, Ye.D)(), xe = (0, ye.useRef)(null);
+      return (0, Ke.e)(xe), (0, We.jsxs)("div", {
+        className: qe()("TeamRaceHero", {
+          TeamRaceHeroReveal: Me
         }),
-        children: [(0, jO.jsx)("div", {
-          ref: LO,
+        children: [(0, We.jsx)("div", {
+          ref: xe,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), TO && (0, jO.jsx)(tO, {}), TO && mO(DO, MO) ? (0, jO.jsx)(BO, {
-          prizes: DO,
-          piece: MO,
-          name: kO
-        }) : (0, jO.jsx)(cO, {
-          prizes: DO,
-          piece: MO,
+        }), Me && (0, We.jsx)(fe, {}), Me && Be(Pe, Ne) ? (0, We.jsx)(re, {
+          prizes: Pe,
+          piece: Ne,
+          name: le
+        }) : (0, We.jsx)(ge, {
+          prizes: Pe,
+          piece: Ne,
           className: "TeamRaceHeroArt",
-          onOpen: uO
-        }), hO(DO, MO) && (0, jO.jsx)("div", {
+          onOpen: te
+        }), Te(Pe, Ne) && (0, We.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: QO("teamRace:artComingSoon")
-        }), aO]
+          children: Qe("teamRace:artComingSoon")
+        }), se]
       })
     }
 
-    function tO() {
-      return (0, jO.jsx)("div", {
+    function fe() {
+      return (0, We.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((OO, DO) => (0, jO.jsx)("span", {
+        }, ((ee, Pe) => (0, We.jsx)("span", {
           style: {
-            transform: `rotate(${45*DO}deg)`
+            transform: `rotate(${45*Pe}deg)`
           }
-        }, DO)))
+        }, Pe)))
       })
     }
 
-    function oO(OO) {
+    function Ie(ee) {
       let {
-        team: DO
-      } = OO;
+        team: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, IO.E)();
-      return (0, jO.jsxs)("span", {
-        className: SO()("TeamRaceBadge", yO(DO)),
-        children: [(0, jO.jsx)(QO.b, {
+        t: Ne
+      } = (0, Ye.D)();
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceBadge", De(Pe)),
+        children: [(0, We.jsx)(Qe.b, {
           name: "award"
-        }), MO("teamRace:profileBadge")]
+        }), Ne("teamRace:profileBadge")]
       })
     }
 
-    function vO(OO) {
-      return "rest" === OO ? "boots" : "skin"
+    function ie(ee) {
+      return "rest" === ee ? "boots" : "skin"
     }
 
-    function VO(OO, DO, MO) {
-      return "gloves" === MO ? function(OO, DO) {
-        return null === DO ? OO("teamRace:skinGloves") : (0, ZO.g)(DO)
-      }(OO, dO(DO)) : "boots" === MO ? function(OO, DO) {
-        return null === DO ? OO("teamRace:skinBoots") : (0, ZO.g)(DO)
-      }(OO, DO.restPack) : function(OO, DO) {
-        return null === DO ? OO("teamRace:fullSkin") : (0, ZO.g)(DO)
-      }(OO, DO.topPack)
+    function Oe(ee, Pe, Ne) {
+      return "gloves" === Ne ? function(ee, Pe) {
+        return null === Pe ? ee("teamRace:skinGloves") : (0, Fe.j)(Pe)
+      }(ee, we(Pe)) : "boots" === Ne ? function(ee, Pe) {
+        return null === Pe ? ee("teamRace:skinBoots") : (0, Fe.j)(Pe)
+      }(ee, Pe.restPack) : function(ee, Pe) {
+        return null === Pe ? ee("teamRace:fullSkin") : (0, Fe.j)(Pe)
+      }(ee, Pe.topPack)
     }
-    const bO = "\0";
+    const ce = "\0";
 
-    function GO(OO) {
+    function ae(ee) {
       let {
-        labelKey: DO,
-        gems: MO,
-        options: TO
-      } = OO;
+        labelKey: Pe,
+        gems: Ne,
+        options: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, IO.E)(), [HO, uO = ""] = SO(DO, {
-        ...TO,
-        gems: bO
-      }).split(bO).map((OO => OO.replace(/^ | $/g, "\xa0")));
-      return (0, jO.jsxs)(jO.Fragment, {
-        children: [HO, void 0 === MO ? (0, jO.jsx)(CO.k, {}) : (0, jO.jsx)(CO.j, {
-          amount: MO
-        }), uO]
+        t: qe
+      } = (0, Ye.D)(), [ye, te = ""] = qe(Pe, {
+        ...Me,
+        gems: ce
+      }).split(ce).map((ee => ee.replace(/^ | $/g, "\xa0")));
+      return (0, We.jsxs)(We.Fragment, {
+        children: [ye, void 0 === Ne ? (0, We.jsx)(Ve.h, {}) : (0, We.jsx)(Ve.d, {
+          amount: Ne
+        }), te]
       })
     }
 
-    function nO(OO, DO) {
-      return null !== DO && DO <= OO.topPlaces ? "top" : null !== DO && DO <= OO.prizePlaces ? "skin" : "rest"
+    function be(ee, Pe) {
+      return null !== Pe && Pe <= ee.topPlaces ? "top" : null !== Pe && Pe <= ee.prizePlaces ? "skin" : "rest"
     }
 
-    function OD(OO) {
+    function eP(ee) {
       let {
-        race: DO,
-        team: MO,
-        openPrize: TO
-      } = OO;
+        race: Pe,
+        team: Ne,
+        openPrize: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, IO.E)(), HO = DO.prizes[MO], uO = eO(SO, MO), kO = null === DO.result && DO.own.team === MO && DO.own.superGems > 0 ? vO(nO(DO, DO.own.place)) : null, aO = [{
+        t: qe
+      } = (0, Ye.D)(), ye = Pe.prizes[Ne], te = ke(qe, Ne), le = null === Pe.result && Pe.own.team === Ne && Pe.own.superGems > 0 ? ie(be(Pe, Pe.own.place)) : null, se = [{
         piece: "skin",
-        title: SO("teamRace:topPlayers", {
-          places: DO.prizePlaces,
-          team: uO
+        title: qe("teamRace:topPlayers", {
+          places: Pe.prizePlaces,
+          team: te
         })
       }, {
         piece: "boots",
-        title: SO("teamRace:everyoneElse")
+        title: qe("teamRace:everyoneElse")
       }];
-      return (0, jO.jsxs)("div", {
+      return (0, We.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, jO.jsx)(FO, {
-          prizes: HO,
+        children: [(0, We.jsx)(Ce, {
+          prizes: ye,
           piece: "skin",
           onOpen: () => {
-            TO("skin")
+            Me("skin")
           },
-          children: (0, jO.jsxs)("div", {
+          children: (0, We.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, jO.jsx)(RO.c, {
-              team: MO
-            }), " ", SO("teamRace:ifTeamWins", {
-              team: uO
+            children: [(0, We.jsx)(ze.e, {
+              team: Ne
+            }), " ", qe("teamRace:ifTeamWins", {
+              team: te
             })]
           })
-        }), (0, jO.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "TeamRaceTiers",
-          children: aO.map((OO => {
+          children: se.map((ee => {
             let {
-              piece: DO,
-              title: MO
-            } = OO;
-            return (0, jO.jsx)(DD, {
-              prizes: HO,
-              piece: DO,
-              title: MO,
-              own: kO === DO,
-              onOpen: TO
-            }, DO)
+              piece: Pe,
+              title: Ne
+            } = ee;
+            return (0, We.jsx)(PP, {
+              prizes: ye,
+              piece: Pe,
+              title: Ne,
+              own: le === Pe,
+              onOpen: Me
+            }, Pe)
           }))
         })]
       })
     }
 
-    function DD(OO) {
+    function PP(ee) {
       let {
-        prizes: DO,
-        piece: MO,
-        title: TO,
-        own: HO = !1,
-        className: uO,
-        onOpen: kO
-      } = OO;
+        prizes: Pe,
+        piece: Ne,
+        title: Me,
+        own: ye = !1,
+        className: te,
+        onOpen: le
+      } = ee;
       const {
-        t: aO
-      } = (0, IO.E)(), LO = VO(aO, DO, MO);
-      return (0, jO.jsxs)("button", {
+        t: se
+      } = (0, Ye.D)(), xe = Oe(se, Pe, Ne);
+      return (0, We.jsxs)("button", {
         type: "button",
-        className: SO()("TeamRaceTier", `TeamRaceTier-${MO}`, uO, {
-          TeamRaceTierOwn: HO
+        className: qe()("TeamRaceTier", `TeamRaceTier-${Ne}`, te, {
+          TeamRaceTierOwn: ye
         }),
-        "aria-label": `${TO}: ${LO}. ${aO("teamRace:seePrize")}`,
+        "aria-label": `${Me}: ${xe}. ${se("teamRace:seePrize")}`,
         onClick: () => {
-          kO(MO)
+          le(Ne)
         },
-        children: [(0, jO.jsx)(cO, {
-          prizes: DO,
-          piece: MO
-        }), (0, jO.jsxs)("div", {
+        children: [(0, We.jsx)(ge, {
+          prizes: Pe,
+          piece: Ne
+        }), (0, We.jsxs)("div", {
           className: "TeamRaceTierText",
-          children: [(0, jO.jsx)("span", {
+          children: [(0, We.jsx)("span", {
             className: "TeamRaceTierRank SmallTextBold",
-            children: TO
-          }), (0, jO.jsx)("span", {
+            children: Me
+          }), (0, We.jsx)("span", {
             className: "TeamRaceTierPrize",
-            children: LO
+            children: xe
           })]
-        }), (0, jO.jsx)(QO.b, {
+        }), (0, We.jsx)(Qe.b, {
           className: "TeamRaceTierZoom",
           name: "magnifying-glass-plus"
-        }), HO && (0, jO.jsx)("span", {
+        }), ye && (0, We.jsx)("span", {
           className: "TeamRaceTierYou SmallTextBold",
-          children: aO("teamRace:you")
+          children: se("teamRace:you")
         })]
       })
     }
 
-    function MD(OO) {
-      var DO;
+    function NP(ee) {
+      var Pe;
       let {
-        race: MO,
-        close: TO
-      } = OO;
-      (0, zO.usePurchasesAllowed)(), (0, PO.d)();
-      const SO = null !== (DO = MO.hyperBonus) && void 0 !== DO ? DO : null;
-      return null === SO || Date.now() >= MO.endsAtMs ? null : SO.subscribed ? (0, jO.jsx)("div", {
+        race: Ne,
+        close: Me
+      } = ee;
+      (0, Le.usePurchasesAllowed)(), (0, he.h)();
+      const qe = null !== (Pe = Ne.hyperBonus) && void 0 !== Pe ? Pe : null;
+      return null === qe || Date.now() >= Ne.endsAtMs ? null : qe.subscribed ? (0, We.jsx)("div", {
         className: "TeamRaceHyperLine",
-        children: (0, jO.jsx)(GO, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:hyperYours",
-          gems: SO.dailySuperGems
+          gems: qe.dailySuperGems
         })
-      }) : (0, EO.i)() && (0, zO.subscriptionsSold)() ? (0, jO.jsx)(xO.b, {
+      }) : (0, me.j)() && (0, Le.subscriptionsSold)() ? (0, We.jsx)(ue.d, {
         className: "HyperRankOneOff TeamRaceHyperLine",
         analyticsClick: {
           id: "team_race.hyper_rank_subscribe"
         },
         onClick: () => {
-          TO(), (0, EO.p)(void 0, "teamRaceHyperRank")
+          Me(), (0, me.q)(void 0, "teamRaceHyperRank")
         },
-        children: (0, jO.jsx)(GO, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:hyperAdds",
-          gems: SO.dailySuperGems
+          gems: qe.dailySuperGems
         })
       }) : null
     }
 
-    function TD(OO) {
+    function MP(ee) {
       let {
-        prizes: DO,
-        openPrize: MO
-      } = OO;
+        prizes: Pe,
+        openPrize: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, IO.E)();
-      return (0, jO.jsx)(DD, {
-        prizes: DO,
+        t: Me
+      } = (0, Ye.D)();
+      return (0, We.jsx)(PP, {
+        prizes: Pe,
         piece: "gloves",
-        title: TO("teamRace:hyperPiece"),
+        title: Me("teamRace:hyperPiece"),
         className: "TeamRaceHyperPiece",
-        onOpen: MO
+        onOpen: Ne
       })
     }
-    var SD = MO(1951),
-      HD = MO(4848),
-      ID = MO(4987);
+    var qP = Ne(1982),
+      yP = Ne(4928),
+      YP = Ne(5060);
 
-    function uD(OO) {
+    function tP(ee) {
       let {
-        race: DO,
-        team: MO,
-        piece: TO,
-        back: HO
-      } = OO;
+        race: Pe,
+        team: Ne,
+        piece: Me,
+        back: ye
+      } = ee;
       const {
-        t: uO
-      } = (0, IO.E)(), kO = DO.prizes[MO], aO = eO(uO, MO), LO = JO(kO, TO);
-      return (0, jO.jsxs)("div", {
+        t: te
+      } = (0, Ye.D)(), le = Pe.prizes[Ne], se = ke(te, Ne), xe = Ge(le, Me);
+      return (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, jO.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-          children: VO(uO, kO, TO)
-        }), (0, jO.jsxs)("div", {
+          children: Oe(te, le, Me)
+        }), (0, We.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, jO.jsx)(KO.e, {
-            outfit: LO
-          }), hO(kO, TO) && (0, jO.jsx)("div", {
+          children: [(0, We.jsx)(Se.c, {
+            outfit: xe
+          }), Te(le, Me) && (0, We.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: uO("teamRace:artComingSoon")
+            children: te("teamRace:artComingSoon")
           })]
-        }), null === DO.result && (0, jO.jsxs)("div", {
+        }), null === Pe.result && (0, We.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === TO && uO("teamRace:bootsGoTo", {
-            team: aO
-          }), "skin" === TO && uO("teamRace:skinGoesTo", {
-            team: aO,
-            places: DO.prizePlaces
-          }), "skin" === TO && (0, jO.jsxs)("span", {
-            className: SO()("TeamRacePrizeDetailBadge", yO(MO)),
-            children: [(0, jO.jsx)(QO.b, {
+          children: ["boots" === Me && te("teamRace:bootsGoTo", {
+            team: se
+          }), "skin" === Me && te("teamRace:skinGoesTo", {
+            team: se,
+            places: Pe.prizePlaces
+          }), "skin" === Me && (0, We.jsxs)("span", {
+            className: qe()("TeamRacePrizeDetailBadge", De(Ne)),
+            children: [(0, We.jsx)(Qe.b, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, jO.jsxs)("span", {
+            }), (0, We.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, jO.jsx)("span", {
+              children: [(0, We.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: uO("teamRace:profileBadge")
-              }), uO("teamRace:badgeGoesTo", {
-                team: aO,
-                places: DO.topPlaces
+                children: te("teamRace:profileBadge")
+              }), te("teamRace:badgeGoesTo", {
+                team: se,
+                places: Pe.topPlaces
               })]
             })]
           })]
-        }), (0, jO.jsx)(gO.X, {
+        }), (0, We.jsx)(Re.Z, {
           className: "TeamRaceAction",
-          onClick: HO,
-          children: uO("teamRace:back")
+          onClick: ye,
+          children: te("teamRace:back")
         })]
       })
     }
 
-    function kD(OO, DO) {
-      const [MO, TO] = (0, HO.useState)(null);
-      return [null === MO ? null : (0, jO.jsx)(uD, {
-        race: OO,
-        team: MO.team,
-        piece: MO.piece,
+    function lP(ee, Pe) {
+      const [Ne, Me] = (0, ye.useState)(null);
+      return [null === Ne ? null : (0, We.jsx)(tP, {
+        race: ee,
+        team: Ne.team,
+        piece: Ne.piece,
         back: () => {
-          TO(null)
+          Me(null)
         }
-      }), function(OO) {
-        TO({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DO,
-          piece: OO
+      }), function(ee) {
+        Me({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pe,
+          piece: ee
         })
       }]
     }
 
-    function aD(OO) {
+    function sP(ee) {
       let {
-        race: DO
-      } = OO;
+        race: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, IO.E)(), {
-        team: TO,
-        place: SO,
-        prizeCutoff: HO,
-        superGems: uO
-      } = DO.own, kO = eO(MO, TO);
-      if (null !== DO.result) return null;
-      if (uO > 0 && "rest" !== nO(DO, SO) || null === HO) return null;
-      const aO = Math.max(HO - uO + 1, 1);
-      return (0, jO.jsx)("span", {
+        t: Ne
+      } = (0, Ye.D)(), {
+        team: Me,
+        place: qe,
+        prizeCutoff: ye,
+        superGems: te
+      } = Pe.own, le = ke(Ne, Me);
+      if (null !== Pe.result) return null;
+      if (te > 0 && "rest" !== be(Pe, qe) || null === ye) return null;
+      const se = Math.max(ye - te + 1, 1);
+      return (0, We.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, jO.jsx)(GO, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: aO,
+          gems: se,
           options: {
-            team: kO,
-            places: DO.prizePlaces
+            team: le,
+            places: Pe.prizePlaces
           }
         })
       })
     }
-    const QD = -1,
-      LD = ["gold", "silver", "bronze"];
+    const QP = -1,
+      xP = ["gold", "silver", "bronze"];
 
-    function gD(OO) {
+    function RP(ee) {
       let {
-        race: DO,
-        team: MO,
-        row: TO,
-        rowKey: HO,
-        open: uO,
-        toggle: kO,
-        openPrize: aO,
-        rowRef: LO
-      } = OO;
+        race: Pe,
+        team: Ne,
+        row: Me,
+        rowKey: ye,
+        open: te,
+        toggle: le,
+        openPrize: se,
+        rowRef: xe
+      } = ee;
       const {
-        t: gO
-      } = (0, IO.E)(), {
-        place: zO,
-        superGems: EO,
-        isOwn: PO,
-        player: xO
-      } = TO, XO = nO(DO, zO), pO = null !== zO && zO <= LD.length ? LD[zO - 1] : null, wO = null === DO.result, ZO = vO(XO), KO = DO.prizes[MO], UO = eO(gO, MO), sO = SO()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: PO,
-        SeasonGiftingOwnRow: null === xO
-      }), AO = (0, jO.jsxs)(jO.Fragment, {
-        children: [(0, jO.jsx)("span", {
-          className: SO()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== pO
-          }, null !== pO && `TeamRaceMedal-${pO}`),
-          children: null === zO ? "-" : zO.toLocaleString()
-        }), null === xO ? (0, jO.jsx)("span", {
+        t: Re
+      } = (0, Ye.D)(), {
+        place: Le,
+        superGems: me,
+        isOwn: he,
+        player: ue
+      } = Me, He = be(Pe, Le), Xe = null !== Le && Le <= xP.length ? xP[Le - 1] : null, de = null === Pe.result, Fe = ie(He), Se = Pe.prizes[Ne], Ze = ke(Re, Ne), je = qe()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: he,
+        SeasonGiftingOwnRow: null === ue
+      }), Ke = (0, We.jsxs)(We.Fragment, {
+        children: [(0, We.jsx)("span", {
+          className: qe()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== Xe
+          }, null !== Xe && `TeamRaceMedal-${Xe}`),
+          children: null === Le ? "-" : Le.toLocaleString()
+        }), null === ue ? (0, We.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: gO("teamRace:you")
-        }) : (0, jO.jsx)("div", {
+          children: Re("teamRace:you")
+        }) : (0, We.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, jO.jsx)(HD.h, {
+          children: (0, We.jsx)(yP.f, {
             playerSocialPreview: {
-              ...xO,
+              ...ue,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !wO
+            opensProfileCard: !de
           })
-        }), (0, jO.jsx)(CO.j, {
+        }), (0, We.jsx)(Ve.d, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: EO
+          amount: me
         })]
       });
-      return (0, jO.jsxs)("li", {
-        ref: LO,
-        className: SO()("TeamRaceRow", {
-          TeamRaceRowOpen: uO,
-          TeamRaceRowBadgePlace: "top" === XO,
-          TeamRaceRowLastBadgePlace: zO === DO.topPlaces
+      return (0, We.jsxs)("li", {
+        ref: xe,
+        className: qe()("TeamRaceRow", {
+          TeamRaceRowOpen: te,
+          TeamRaceRowBadgePlace: "top" === He,
+          TeamRaceRowLastBadgePlace: Le === Pe.topPlaces
         }),
-        children: [wO ? (0, jO.jsx)("button", {
+        children: [de ? (0, We.jsx)("button", {
           type: "button",
-          className: SO()(sO, "TeamRaceRowButton"),
-          "aria-expanded": uO,
+          className: qe()(je, "TeamRaceRowButton"),
+          "aria-expanded": te,
           onClick: () => {
-            kO(HO)
+            le(ye)
           },
-          children: AO
-        }) : (0, jO.jsx)("div", {
-          className: sO,
-          children: AO
-        }), wO && uO && (0, jO.jsxs)("div", {
+          children: Ke
+        }) : (0, We.jsx)("div", {
+          className: je,
+          children: Ke
+        }), de && te && (0, We.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, jO.jsx)(cO, {
-            prizes: KO,
-            piece: ZO,
+          children: [(0, We.jsx)(ge, {
+            prizes: Se,
+            piece: Fe,
             onOpen: () => {
-              aO(ZO, MO)
+              se(Fe, Ne)
             }
-          }), (0, jO.jsxs)("div", {
+          }), (0, We.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, jO.jsx)("span", {
+            children: [(0, We.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: VO(gO, KO, ZO)
-            }), "top" === XO && (0, jO.jsxs)("span", {
+              children: Oe(Re, Se, Fe)
+            }), "top" === He && (0, We.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, jO.jsx)(QO.b, {
+              children: [(0, We.jsx)(Qe.b, {
                 name: "award"
-              }), " ", gO("teamRace:profileBadge")]
-            }), (0, jO.jsx)("span", {
+              }), " ", Re("teamRace:profileBadge")]
+            }), (0, We.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: "rest" === XO ? gO("teamRace:bootsGoTo", {
-                team: UO
-              }) : gO("teamRace:skinGoesTo", {
-                team: UO,
-                places: "top" === XO ? DO.topPlaces : DO.prizePlaces
+              children: "rest" === He ? Re("teamRace:bootsGoTo", {
+                team: Ze
+              }) : Re("teamRace:skinGoesTo", {
+                team: Ze,
+                places: "top" === He ? Pe.topPlaces : Pe.prizePlaces
               })
-            }), "top" === XO && (0, jO.jsx)("span", {
+            }), "top" === He && (0, We.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: gO("teamRace:badgeEitherWay", {
-                team: UO,
-                places: DO.topPlaces
+              children: Re("teamRace:badgeEitherWay", {
+                team: Ze,
+                places: Pe.topPlaces
               })
             })]
           })]
@@ -745,678 +745,679 @@ export const modules = {
       })
     }
 
-    function zD(OO) {
+    function LP(ee) {
       let {
-        race: DO,
-        teamState: MO,
-        share: TO,
-        lists: uO,
-        shown: kO,
-        openPrize: aO,
-        openKey: QO,
-        setOpenKey: LO,
-        scrollMemory: gO
-      } = OO;
+        race: Pe,
+        teamState: Ne,
+        share: Me,
+        lists: te,
+        shown: le,
+        openPrize: se,
+        openKey: Qe,
+        setOpenKey: xe,
+        scrollMemory: Re
+      } = ee;
       const {
-        t: zO
-      } = (0, IO.E)(), {
-        team: EO,
-        top: PO
-      } = MO, xO = OO => {
-        LO(EO, QO === OO ? null : OO)
-      }, XO = "loaded" === uO, pO = XO && PO.some((OO => OO.isOwn)), wO = XO && DO.own.team === EO && !pO && DO.own.superGems > 0, CO = (0, HO.useRef)(null), ZO = (0, HO.useRef)(null), KO = (0, HO.useRef)(!1);
-      return (0, HO.useEffect)((() => {
-        const OO = CO.current,
-          DO = ZO.current;
-        if (KO.current || null === OO || 0 === OO.clientHeight) return;
-        const MO = gO[EO];
-        null !== MO ? (OO.scrollTop = MO, KO.current = !0) : null !== DO && (OO.scrollTop = DO.offsetTop - OO.offsetTop - OO.clientHeight / 2, KO.current = !0)
-      }), [pO, kO, XO, gO, EO]), (0, jO.jsxs)("section", {
-        className: SO()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", yO(EO)),
-        children: [(0, jO.jsxs)("h2", {
+        t: Le
+      } = (0, Ye.D)(), {
+        team: me,
+        top: he
+      } = Ne, ue = ee => {
+        xe(me, Qe === ee ? null : ee)
+      }, He = "loaded" === te, Xe = He && he.some((ee => ee.isOwn)), de = He && Pe.own.team === me && !Xe && Pe.own.superGems > 0, Ve = (0, ye.useRef)(null), Fe = (0, ye.useRef)(null), Se = (0, ye.useRef)(!1);
+      return (0, ye.useEffect)((() => {
+        const ee = Ve.current,
+          Pe = Fe.current;
+        if (Se.current || null === ee || 0 === ee.clientHeight) return;
+        const Ne = Re[me];
+        null !== Ne ? (ee.scrollTop = Ne, Se.current = !0) : null !== Pe && (ee.scrollTop = Pe.offsetTop - ee.offsetTop - ee.clientHeight / 2, Se.current = !0)
+      }), [Xe, le, He, Re, me]), (0, We.jsxs)("section", {
+        className: qe()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", De(me)),
+        children: [(0, We.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, jO.jsx)(iO, {
-            team: EO
-          }), (0, jO.jsx)("span", {
+          children: [(0, We.jsx)(Je, {
+            team: me
+          }), (0, We.jsx)("span", {
             className: "TeamRaceListShare",
-            children: zO("teamRace:share", {
-              share: TO
+            children: Le("teamRace:share", {
+              share: Me
             })
           })]
-        }), !XO && (0, jO.jsx)("div", {
+        }), !He && (0, We.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === uO ? zO("teamRace:leaderboardError") : (0, jO.jsx)(SD.c, {})
-        }), XO && 0 === PO.length && !wO && (0, jO.jsx)("p", {
+          children: "error" === te ? Le("teamRace:leaderboardError") : (0, We.jsx)(qP.b, {})
+        }), He && 0 === he.length && !de && (0, We.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: zO("teamRace:noScoreYet")
-        }), XO && PO.length > 0 && (0, jO.jsx)("ol", {
-          ref: CO,
+          children: Le("teamRace:noScoreYet")
+        }), He && he.length > 0 && (0, We.jsx)("ol", {
+          ref: Ve,
           className: "SeasonGiftingRows",
-          onScroll: OO => {
-            gO[EO] = OO.currentTarget.scrollTop
+          onScroll: ee => {
+            Re[me] = ee.currentTarget.scrollTop
           },
-          children: PO.map((OO => (0, jO.jsx)(gD, {
-            race: DO,
-            team: EO,
+          children: he.map((ee => (0, We.jsx)(RP, {
+            race: Pe,
+            team: me,
             row: {
-              place: OO.place,
-              superGems: OO.superGems,
-              isOwn: OO.isOwn,
-              player: OO.player
+              place: ee.place,
+              superGems: ee.superGems,
+              isOwn: ee.isOwn,
+              player: ee.player
             },
-            rowKey: OO.place,
-            open: QO === OO.place,
-            toggle: xO,
-            openPrize: aO,
-            rowRef: OO.isOwn ? ZO : void 0
-          }, OO.place)))
-        }), wO && (0, jO.jsxs)("div", {
+            rowKey: ee.place,
+            open: Qe === ee.place,
+            toggle: ue,
+            openPrize: se,
+            rowRef: ee.isOwn ? Fe : void 0
+          }, ee.place)))
+        }), de && (0, We.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, jO.jsx)("ol", {
+          children: [(0, We.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, jO.jsx)(gD, {
-              race: DO,
-              team: EO,
+            children: (0, We.jsx)(RP, {
+              race: Pe,
+              team: me,
               row: {
-                place: DO.own.place,
-                superGems: DO.own.superGems,
+                place: Pe.own.place,
+                superGems: Pe.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: QD,
-              open: QO === QD,
-              toggle: xO,
-              openPrize: aO
+              rowKey: QP,
+              open: Qe === QP,
+              toggle: ue,
+              openPrize: se
             })
-          }), (0, jO.jsx)(aD, {
-            race: DO
+          }), (0, We.jsx)(sP, {
+            race: Pe
           })]
         })]
       })
     }
 
-    function ED(OO) {
+    function mP(ee) {
       let {
-        race: DO,
-        lists: MO
-      } = OO;
+        race: Pe,
+        lists: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, IO.E)(), [uO, kO] = (0, HO.useState)(DO.own.team), [aO, QO] = kD(DO, DO.own.team), [LO, gO] = (0, HO.useState)({
+        t: Me
+      } = (0, Ye.D)(), [te, le] = (0, ye.useState)(Pe.own.team), [se, Qe] = lP(Pe, Pe.own.team), [xe, Re] = (0, ye.useState)({
         sun: null,
         moon: null
-      }), zO = (OO, DO) => {
-        gO((MO => ({
-          ...MO,
-          [OO]: DO
+      }), Le = (ee, Pe) => {
+        Re((Ne => ({
+          ...Ne,
+          [ee]: Pe
         })))
-      }, EO = (0, HO.useRef)({
+      }, me = (0, ye.useRef)({
         sun: null,
         moon: null
-      }), PO = YO(DO);
-      return null !== aO ? aO : (0, jO.jsxs)("div", {
+      }), he = ve(Pe);
+      return null !== se ? se : (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, jO.jsxs)("div", {
+        children: [(0, We.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, jO.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: TO("teamRace:leaderboard")
-          }), null === DO.result && (0, jO.jsx)(fO, {
-            race: DO
+            children: Me("teamRace:leaderboard")
+          }), null === Pe.result && (0, We.jsx)(Ae, {
+            race: Pe
           })]
-        }), (0, jO.jsx)(ID.c, {
+        }), (0, We.jsx)(YP.d, {
           className: "TeamRaceTabs",
-          ariaLabel: TO("teamRace:teamTabs"),
-          value: uO,
-          onChange: kO,
-          options: DO.teams.map(((OO, DO) => {
+          ariaLabel: Me("teamRace:teamTabs"),
+          value: te,
+          onChange: le,
+          options: Pe.teams.map(((ee, Pe) => {
             let {
-              team: MO
-            } = OO;
+              team: Ne
+            } = ee;
             return {
-              value: MO,
-              label: (0, jO.jsxs)(jO.Fragment, {
-                children: [(0, jO.jsx)(iO, {
-                  team: MO
-                }), " ", TO("teamRace:share", {
-                  share: PO[DO]
+              value: Ne,
+              label: (0, We.jsxs)(We.Fragment, {
+                children: [(0, We.jsx)(Je, {
+                  team: Ne
+                }), " ", Me("teamRace:share", {
+                  share: he[Pe]
                 })]
               })
             }
           }))
-        }), (0, jO.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: DO.teams.map(((OO, TO) => (0, jO.jsx)("div", {
-            className: SO()("TeamRaceListSlot", {
-              TeamRaceListShown: OO.team === uO
+          children: Pe.teams.map(((ee, Me) => (0, We.jsx)("div", {
+            className: qe()("TeamRaceListSlot", {
+              TeamRaceListShown: ee.team === te
             }),
-            children: (0, jO.jsx)(zD, {
-              race: DO,
-              teamState: OO,
-              share: PO[TO],
-              lists: MO,
-              shown: OO.team === uO,
-              openPrize: QO,
-              openKey: LO[OO.team],
-              setOpenKey: zO,
-              scrollMemory: EO.current
+            children: (0, We.jsx)(LP, {
+              race: Pe,
+              teamState: ee,
+              share: he[Me],
+              lists: Ne,
+              shown: ee.team === te,
+              openPrize: Qe,
+              openKey: xe[ee.team],
+              setOpenKey: Le,
+              scrollMemory: me.current
             })
-          }, OO.team)))
+          }, ee.team)))
         })]
       })
     }
-    var PD = MO(7138),
-      xD = MO(7147);
+    var hP = Ne(7199),
+      uP = Ne(7203);
 
-    function XD(OO) {
-      (0, HO.useEffect)((() => {
-        OO && kO.soundManager.play("exp_levelup", .6)
-      }), [OO])
+    function HP(ee) {
+      (0, ye.useEffect)((() => {
+        ee && le.soundManager.play("exp_levelup", .6)
+      }), [ee])
     }
 
-    function pD(OO) {
-      let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      uO.NotificationProvider.showCustomPopup({
-        body: OO,
-        middleScreenPopupClassName: SO()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: DO
+    function XP(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      te.NotificationProvider.showCustomPopup({
+        body: ee,
+        middleScreenPopupClassName: qe()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: Pe
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function wD(OO, DO) {
-      null !== OO.result ? ((0, PD.f)("result", OO.raceId, DO), CD(OO, OO.result, !0)) : (0, PD.e)("intro", OO.raceId, DO) ? ZD(OO) : ((0, PD.f)("intro", OO.raceId, DO), pD((DO => (0, jO.jsx)(UD, {
-        race: OO,
-        close: DO
+    function dP(ee, Pe) {
+      null !== ee.result ? ((0, hP.i)("result", ee.raceId, Pe), VP(ee, ee.result, !0)) : (0, hP.e)("intro", ee.raceId, Pe) ? FP(ee) : ((0, hP.i)("intro", ee.raceId, Pe), XP((Pe => (0, We.jsx)(ZP, {
+        race: ee,
+        close: Pe
       }))))
     }
 
-    function CD(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      pD((TO => (0, jO.jsx)(eD, {
-        race: OO,
-        result: DO,
-        close: TO,
-        sting: MO
+    function VP(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      XP((Me => (0, We.jsx)(kP, {
+        race: ee,
+        result: Pe,
+        close: Me,
+        sting: Ne
       })))
     }
 
-    function ZD(OO) {
-      pD((DO => (0, jO.jsx)(RD, {
-        opened: OO,
-        close: DO
+    function FP(ee) {
+      XP((Pe => (0, We.jsx)(zP, {
+        opened: ee,
+        close: Pe
       })))
     }
 
-    function KD(OO) {
+    function SP(ee) {
       let {
-        opened: DO
-      } = OO;
-      const MO = (0, xD.d)(!0, !0),
-        TO = "loaded" === MO.status && MO.race.raceId === DO.raceId;
-      return (0, jO.jsx)(ED, {
-        race: TO ? MO.race : DO,
-        lists: TO ? "loaded" : "loading" === MO.status ? "loading" : "error"
+        opened: Pe
+      } = ee;
+      const Ne = (0, uP.d)(!0, !0),
+        Me = "loaded" === Ne.status && Ne.race.raceId === Pe.raceId;
+      return (0, We.jsx)(mP, {
+        race: Me ? Ne.race : Pe,
+        lists: Me ? "loaded" : "loading" === Ne.status ? "loading" : "error"
       })
     }
 
-    function UD(OO) {
+    function ZP(ee) {
       let {
-        race: DO,
-        close: MO
-      } = OO;
+        race: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: TO,
-        selectedLanguage: HO
-      } = (0, IO.E)(), uO = DO.own.team, kO = eO(TO, uO), [aO, QO] = kD(DO, uO);
-      if (XD(!0), null !== aO) return aO;
-      const LO = OO => (0, IO.g)(HO.code, "teamRace:dates", OO, {
+        t: Me,
+        selectedLanguage: ye
+      } = (0, Ye.D)(), te = Pe.own.team, le = ke(Me, te), [se, Qe] = lP(Pe, te);
+      if (HP(!0), null !== se) return se;
+      const xe = ee => (0, Ye.g)(ye.code, "teamRace:dates", ee, {
         day: "numeric",
         month: "short"
       });
-      return (0, jO.jsxs)("div", {
+      return (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, jO.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "TeamRaceKicker SmallTextBold",
-          children: TO("teamRace:dates", {
-            from: LO(DO.startsAtMs),
-            to: LO(DO.endsAtMs)
+          children: Me("teamRace:dates", {
+            from: xe(Pe.startsAtMs),
+            to: xe(Pe.endsAtMs)
           })
-        }), (0, jO.jsxs)("div", {
-          className: SO()("TeamRaceReveal", yO(uO)),
-          children: [(0, jO.jsxs)("div", {
+        }), (0, We.jsxs)("div", {
+          className: qe()("TeamRaceReveal", De(te)),
+          children: [(0, We.jsxs)("div", {
             className: "TeamRaceRevealEmblem",
-            children: [(0, jO.jsx)(tO, {}), (0, jO.jsx)(RO.c, {
-              team: uO,
+            children: [(0, We.jsx)(fe, {}), (0, We.jsx)(ze.e, {
+              team: te,
               large: !0
             })]
-          }), (0, jO.jsx)("div", {
+          }), (0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
-            children: TO("teamRace:yourTeam", {
-              team: kO
+            children: Me("teamRace:yourTeam", {
+              team: le
             })
           })]
-        }), (0, jO.jsx)(WO, {
-          race: DO
-        }), (0, jO.jsx)("div", {
+        }), (0, We.jsx)(pe, {
+          race: Pe
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, jO.jsx)(GO, {
+          children: (0, We.jsx)(ae, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, jO.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: TO("teamRace:howItScores", {
-            team: kO
+          children: Me("teamRace:howItScores", {
+            team: le
           })
-        }), (0, jO.jsx)(OD, {
-          race: DO,
-          team: uO,
-          openPrize: QO
-        }), (0, jO.jsx)(gO.m, {
+        }), (0, We.jsx)(eP, {
+          race: Pe,
+          team: te,
+          openPrize: Qe
+        }), (0, We.jsx)(Re.m, {
           className: "TeamRaceAction",
           onClick: () => {
-            MO(), ZD(DO)
+            Ne(), FP(Pe)
           },
-          children: TO("teamRace:letsGo")
+          children: Me("teamRace:letsGo")
         })]
       })
     }
 
-    function sD(OO) {
+    function jP(ee) {
       let {
-        race: DO,
-        close: MO,
-        from: TO
-      } = OO;
+        race: Pe,
+        close: Ne,
+        from: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, IO.E)();
-      return (0, jO.jsxs)(gO.X, {
+        t: qe
+      } = (0, Ye.D)();
+      return (0, We.jsxs)(Re.Z, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: TO
+          value: Me
         },
         onClick: () => {
-          MO(),
-            function(OO) {
-              pD((() => (0, jO.jsx)(KD, {
-                opened: OO
+          Ne(),
+            function(ee) {
+              XP((() => (0, We.jsx)(SP, {
+                opened: ee
               })), !0)
-            }(DO)
+            }(Pe)
         },
-        children: [(0, jO.jsx)(QO.b, {
+        children: [(0, We.jsx)(Qe.b, {
           name: "ranking-star"
-        }), " ", SO("teamRace:leaderboard")]
+        }), " ", qe("teamRace:leaderboard")]
       })
     }
 
-    function AD(OO) {
+    function KP(ee) {
       let {
-        race: DO,
-        close: MO
-      } = OO;
+        race: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, IO.E)(), {
-        team: HO,
-        superGems: uO,
-        place: kO
-      } = DO.own, aO = eO(TO, HO);
-      return (0, jO.jsxs)("div", {
-        className: SO()("TeamRaceYou SmallTextBold", yO(HO)),
-        children: [(0, jO.jsxs)("span", {
+        t: Me
+      } = (0, Ye.D)(), {
+        team: ye,
+        superGems: te,
+        place: le
+      } = Pe.own, se = ke(Me, ye);
+      return (0, We.jsxs)("div", {
+        className: qe()("TeamRaceYou SmallTextBold", De(ye)),
+        children: [(0, We.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, jO.jsx)(RO.c, {
-            team: HO
-          }), 0 === uO && TO("teamRace:yourTeam", {
-            team: aO
-          }), uO > 0 && (0, jO.jsxs)(jO.Fragment, {
-            children: [(0, jO.jsx)(GO, {
+          children: [(0, We.jsx)(ze.e, {
+            team: ye
+          }), 0 === te && Me("teamRace:yourTeam", {
+            team: se
+          }), te > 0 && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(ae, {
               labelKey: "teamRace:yourScore",
-              gems: uO
-            }), null !== kO && (0, jO.jsx)("span", {
+              gems: te
+            }), null !== le && (0, We.jsx)("span", {
               className: "TeamRacePlace",
-              children: TO("teamRace:placeOnTeam", {
-                place: kO.toLocaleString(),
-                team: aO
+              children: Me("teamRace:placeOnTeam", {
+                place: le.toLocaleString(),
+                team: se
               })
             })]
           })]
-        }), (0, jO.jsx)(sD, {
-          race: DO,
-          close: MO,
+        }), (0, We.jsx)(jP, {
+          race: Pe,
+          close: Ne,
           from: "panel"
-        }), (0, jO.jsx)(aD, {
-          race: DO
+        }), (0, We.jsx)(sP, {
+          race: Pe
         })]
       })
     }
 
-    function RD(OO) {
+    function zP(ee) {
       let {
-        opened: DO,
-        close: MO
-      } = OO;
+        opened: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, IO.E)(), SO = function(OO) {
-        const DO = (0, xD.d)(!0);
-        return "loaded" === DO.status && DO.race.raceId === OO.raceId ? DO.race : OO
-      }(DO), [HO, uO] = kD(SO, SO.own.team);
-      return null !== HO ? HO : (0, jO.jsxs)("div", {
+        t: Me
+      } = (0, Ye.D)(), qe = function(ee) {
+        const Pe = (0, uP.d)(!0);
+        return "loaded" === Pe.status && Pe.race.raceId === ee.raceId ? Pe.race : ee
+      }(Pe), [ye, te] = lP(qe, qe.own.team);
+      return null !== ye ? ye : (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, jO.jsxs)("div", {
+        children: [(0, We.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, jO.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: TO("teamRace:title")
-          }), (0, jO.jsx)(fO, {
-            race: SO
+            children: Me("teamRace:title")
+          }), (0, We.jsx)(Ae, {
+            race: qe
           })]
-        }), (0, jO.jsx)(WO, {
-          race: SO
-        }), (0, jO.jsx)("div", {
+        }), (0, We.jsx)(pe, {
+          race: qe
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, jO.jsx)(GO, {
+          children: (0, We.jsx)(ae, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, jO.jsx)(AD, {
-          race: SO,
-          close: MO
-        }), (0, jO.jsx)(OD, {
-          race: SO,
-          team: SO.own.team,
-          openPrize: uO
-        }), Date.now() < SO.endsAtMs && (0, jO.jsx)(gO.m, {
+        }), (0, We.jsx)(KP, {
+          race: qe,
+          close: Ne
+        }), (0, We.jsx)(eP, {
+          race: qe,
+          team: qe.own.team,
+          openPrize: te
+        }), Date.now() < qe.endsAtMs && (0, We.jsx)(Re.m, {
           className: "TeamRaceAction",
           analyticsClick: {
             id: "team_race.open_store"
           },
           onClick: () => {
-            MO(), (0, LO.s)({
+            Ne(), (0, xe.o)({
               mode: "self",
               source: "teamRace"
             })
           },
-          children: TO("teamRace:openStore")
-        }), (0, jO.jsx)(MD, {
-          race: SO,
-          close: MO
+          children: Me("teamRace:openStore")
+        }), (0, We.jsx)(NP, {
+          race: qe,
+          close: Ne
         })]
       })
     }
 
-    function jD(OO) {
+    function WP(ee) {
       let {
-        race: DO,
-        result: MO,
-        className: TO
-      } = OO;
+        race: Pe,
+        result: Ne,
+        className: Me
+      } = ee;
       const {
-        t: HO
-      } = (0, IO.E)(), {
-        team: uO,
-        superGems: kO,
-        place: aO
-      } = DO.own, QO = MO.winningTeam === uO && "top" !== MO.ownPrize && "skin" !== MO.ownPrize && null !== aO && aO <= DO.prizePlaces, LO = null !== aO && !QO;
-      return (0, jO.jsxs)("span", {
-        className: SO()("TeamRaceFinalScore", TO, yO(uO)),
-        children: [(0, jO.jsx)(GO, {
+        t: ye
+      } = (0, Ye.D)(), {
+        team: te,
+        superGems: le,
+        place: se
+      } = Pe.own, Qe = Ne.winningTeam === te && "top" !== Ne.ownPrize && "skin" !== Ne.ownPrize && null !== se && se <= Pe.prizePlaces, xe = null !== se && !Qe;
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceFinalScore", Me, De(te)),
+        children: [(0, We.jsx)(ae, {
           labelKey: "teamRace:yourScore",
-          gems: kO
-        }), LO && (0, jO.jsx)("span", {
+          gems: le
+        }), xe && (0, We.jsx)("span", {
           className: "TeamRacePlace",
-          children: HO("teamRace:placeOnTeam", {
-            place: aO.toLocaleString(),
-            team: eO(HO, uO)
+          children: ye("teamRace:placeOnTeam", {
+            place: se.toLocaleString(),
+            team: ke(ye, te)
           })
         })]
       })
     }
 
-    function eD(OO) {
+    function kP(ee) {
       let {
-        race: DO,
-        result: MO,
-        close: TO,
-        sting: HO
-      } = OO;
+        race: Pe,
+        result: Ne,
+        close: Me,
+        sting: ye
+      } = ee;
       const {
-        t: uO
-      } = (0, IO.E)(), {
-        winningTeam: kO,
-        ownPrize: LO,
-        restPrizeTo: zO
-      } = MO, {
-        team: EO,
-        superGems: PO
-      } = DO.own, xO = kO === EO, XO = DO.prizes[EO], pO = eO(uO, EO), wO = vO(null !== LO && void 0 !== LO ? LO : "skin"), CO = VO(uO, XO, wO), ZO = null === LO ? null : "rest" === LO ? XO.restPack : XO.topPack, KO = "rest" === LO && !0 === MO.ownHyperPiece, [UO, sO] = kD(DO, EO);
-      return XD(HO && null !== LO), null !== UO ? UO : (0, jO.jsxs)("div", {
-        className: SO()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !xO,
-          TeamRaceWithHyperPiece: KO
+        t: te
+      } = (0, Ye.D)(), {
+        winningTeam: le,
+        ownPrize: xe,
+        restPrizeTo: Le
+      } = Ne, {
+        team: me,
+        superGems: he
+      } = Pe.own, ue = le === me, He = Pe.prizes[me], Xe = ke(te, me), de = ie(null !== xe && void 0 !== xe ? xe : "skin"), Ve = Oe(te, He, de), Fe = null === xe ? null : "rest" === xe ? He.restPack : He.topPack, Se = "rest" === xe && !0 === Ne.ownHyperPiece, [Ze, je] = lP(Pe, me);
+      return HP(ye && null !== xe), null !== Ze ? Ze : (0, We.jsxs)("div", {
+        className: qe()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !ue,
+          TeamRaceWithHyperPiece: Se
         }),
-        children: [(0, jO.jsxs)("div", {
-          className: SO()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", yO(kO)),
-          children: [xO && (0, jO.jsxs)(jO.Fragment, {
-            children: [(0, jO.jsx)(QO.b, {
+        children: [(0, We.jsxs)("div", {
+          className: qe()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", De(le)),
+          children: [ue && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(Qe.b, {
               name: "trophy"
-            }), " ", uO("teamRace:won", {
-              team: pO
+            }), " ", te("teamRace:won", {
+              team: Xe
             })]
-          }), !xO && (0, jO.jsxs)(jO.Fragment, {
-            children: [(0, jO.jsx)(RO.c, {
-              team: kO
-            }), " ", uO("teamRace:otherTeamWon", {
-              team: eO(uO, kO)
+          }), !ue && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(ze.e, {
+              team: le
+            }), " ", te("teamRace:otherTeamWon", {
+              team: ke(te, le)
             })]
           })]
-        }), null !== LO && (0, jO.jsxs)(FO, {
-          prizes: XO,
-          piece: wO,
+        }), null !== xe && (0, We.jsxs)(Ce, {
+          prizes: He,
+          piece: de,
           reveal: !0,
-          name: CO,
+          name: Ve,
           onOpen: () => {
-            sO(wO)
+            je(de)
           },
-          children: [(0, jO.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: uO("teamRace:youGot")
-          }), (0, jO.jsx)("div", {
+            children: te("teamRace:youGot")
+          }), (0, We.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: CO
-          }), "top" === LO && (0, jO.jsx)(oO, {
-            team: EO
-          }), PO > 0 && (0, jO.jsx)(jD, {
+            children: Ve
+          }), "top" === xe && (0, We.jsx)(Ie, {
+            team: me
+          }), he > 0 && (0, We.jsx)(WP, {
             className: "TeamRaceHeroScore",
-            race: DO,
-            result: MO
+            race: Pe,
+            result: Ne
           })]
-        }), KO && (0, jO.jsx)(TD, {
-          prizes: XO,
-          openPrize: sO
-        }), (0, jO.jsx)(WO, {
-          race: DO
-        }), xO && null === LO && (0, jO.jsx)("div", {
+        }), Se && (0, We.jsx)(MP, {
+          prizes: He,
+          openPrize: je
+        }), (0, We.jsx)(pe, {
+          race: Pe
+        }), ue && null === xe && (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: uO("spentDuringRace" === zO ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: pO
+          children: te("spentDuringRace" === Le ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: Xe
           })
-        }), !xO && (0, jO.jsx)("div", {
+        }), !ue && (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: uO("teamRace:lostThanks", {
-            team: pO
+          children: te("teamRace:lostThanks", {
+            team: Xe
           })
-        }), !xO && PO > 0 && (0, jO.jsx)(jD, {
+        }), !ue && he > 0 && (0, We.jsx)(WP, {
           className: "TeamRaceLine",
-          race: DO,
-          result: MO
-        }), !xO && (0, jO.jsx)("div", {
+          race: Pe,
+          result: Ne
+        }), !ue && (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: uO("teamRace:lostNoPrize")
-        }), !xO && MO.ownBadge && (0, jO.jsxs)("div", {
+          children: te("teamRace:lostNoPrize")
+        }), !ue && Ne.ownBadge && (0, We.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, jO.jsx)(oO, {
-            team: EO
-          }), uO("teamRace:lostBadge", {
-            team: pO,
-            places: DO.topPlaces
+          children: [(0, We.jsx)(Ie, {
+            team: me
+          }), te("teamRace:lostBadge", {
+            team: Xe,
+            places: Pe.topPlaces
           })]
-        }), (0, jO.jsxs)("div", {
+        }), (0, We.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, jO.jsx)(sD, {
-            race: DO,
-            close: TO,
+          children: [(0, We.jsx)(jP, {
+            race: Pe,
+            close: Me,
             from: "result"
-          }), (0, jO.jsx)(gO.m, {
+          }), (0, We.jsx)(Re.m, {
             className: "TeamRaceAction",
-            analyticsClick: null !== ZO ? {
+            analyticsClick: null !== Fe ? {
               id: "team_race.wear_it",
-              value: null !== LO && void 0 !== LO ? LO : void 0
+              value: null !== xe && void 0 !== xe ? xe : void 0
             } : void 0,
             onClick: () => {
-              TO(), null !== ZO && (0, aO.b)("packGranted")
+              Me(), null !== Fe && (0, se.c)("packGranted")
             },
-            children: uO(null !== ZO ? "teamRace:wearIt" : "general:ok")
+            children: te(null !== Fe ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  38531: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => SO
+  38488: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var TO = MO(3320);
+    var Me = Ne(3377);
 
-    function SO(OO) {
-      return OO === (0, TO.f)().pW ? (0, TO.f)().wW : OO
+    function qe(ee) {
+      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
     }
   },
-  38521: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      soundManager: () => jO,
-      soundVolumes: () => sO
+  38478: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      soundManager: () => ke,
+      soundVolumes: () => Ke
     });
-    var TO = MO(13260),
-      SO = MO(861),
-      HO = MO(7799),
-      IO = MO(13258),
-      uO = MO(38528),
-      kO = MO(38587),
-      aO = MO(38531),
-      QO = MO(398),
-      LO = MO.n(QO),
-      gO = MO(3320),
-      zO = MO(38582),
-      EO = MO(18),
-      PO = MO(13),
-      xO = MO(38538),
-      XO = MO(38543),
-      pO = MO(38551),
-      wO = MO(38559),
-      CO = MO(38565),
-      ZO = MO(38572),
-      KO = MO(38579);
-    const UO = new Set(["note"]),
-      sO = {
+    var Me = Ne(13351),
+      qe = Ne(923),
+      ye = Ne(7918),
+      Ye = Ne(13347),
+      te = Ne(38486),
+      le = Ne(38541),
+      se = Ne(38488),
+      Qe = Ne(468),
+      xe = Ne.n(Qe),
+      Re = Ne(3377),
+      Le = Ne(38536),
+      me = Ne(29),
+      he = Ne(23),
+      ue = Ne(38493),
+      He = Ne(38495),
+      Xe = Ne(38500),
+      de = Ne(38505),
+      Ve = Ne(38507),
+      Fe = Ne(38517),
+      Se = Ne(38526),
+      Ze = Ne(38529);
+    const je = new Set(["note"]),
+      Ke = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const AO = {
-      stop: () => AO,
-      fade: () => AO,
-      rate: () => AO,
+    const ze = {
+      stop: () => ze,
+      fade: () => ze,
+      rate: () => ze,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => AO,
-      setPannerAttr: () => AO,
-      setPosition: () => AO,
-      setMuffle: () => AO
+      setRelativeVolume: () => ze,
+      setPannerAttr: () => ze,
+      setPosition: () => ze,
+      setMuffle: () => ze
     };
-    class RO {
-      constructor(OO, DO) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kO.f, this._volumeMultiplier.setMultiplierType("globalVolume", DO), this._howl = (0, uO.countDecodesAs)(new HO.Howl({
-          src: [...(0, TO.x)(OO).src],
+    class We {
+      constructor(ee, Pe) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
+          src: [...(0, Me.q)(ee).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = this._howl.play(IO.e);
-        OO && this._howl.loop(!0, DO);
-        let MO = 1;
-        (0, IO.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), DO);
-        const TO = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = this._howl.play(Ye.d);
+        ee && this._howl.loop(!0, Pe);
+        let Ne = 1;
+        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
+        const Me = {
           stop: () => {
-            var OO;
-            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(DO), TO
+            var ee;
+            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
           },
-          fade: (OO, MO, SO) => {
-            var HO;
-            return null === (HO = this.liveHowl()) || void 0 === HO || HO.fade(OO, MO, SO, DO), TO
+          fade: (ee, Ne, qe) => {
+            var ye;
+            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
           },
-          rate: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.rate(OO, DO), TO
+          rate: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
           },
-          stopsAtOnce: () => this._howl.playing(DO) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
           isAlive: () => {
-            const OO = this._howl._soundById(DO);
-            return !this._loadFailed && !!OO && !OO._ended
+            const ee = this._howl._soundById(Pe);
+            return !this._loadFailed && !!ee && !ee._ended
           },
-          getDurationMs: () => this._howl._soundById(DO) ? 1e3 * this._howl.duration(DO) / this._howl.rate(DO) : 0,
-          getVolume: () => MO * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => MO,
-          setRelativeVolume: OO => {
-            if (OO > 1) throw new Error("Volume should be <= 1");
-            MO = PO.e.get("soundOnFromAd") ? OO : 0;
-            const SO = this.liveHowl();
-            return SO && (0, IO.h)(SO, Math.min(1, MO * this._volumeMultiplier.getTotalMultipliedVal()), DO), TO
+          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
+          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => Ne,
+          setRelativeVolume: ee => {
+            if (ee > 1) throw new Error("Volume should be <= 1");
+            Ne = he.d.get("soundOnFromAd") ? ee : 0;
+            const qe = this.liveHowl();
+            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
           },
-          setPannerAttr: OO => {
+          setPannerAttr: ee => {
             let {
-              coneInnerAngle: MO,
-              coneOuterAngle: SO = 360,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            } = OO;
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe = 360,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            } = ee;
             return this._setPannerAttr({
-              id: DO,
-              coneInnerAngle: MO,
-              coneOuterAngle: SO,
-              coneOuterGain: HO,
-              distanceModel: IO,
-              maxDistance: uO,
-              panningModel: kO,
-              refDistance: aO,
-              rolloffFactor: QO
-            }), TO
+              id: Pe,
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            }), Me
           },
-          setPosition: OO => {
-            var MO;
-            return null === (MO = this.liveHowl()) || void 0 === MO || MO.pos(OO[2], OO[1], OO[0], DO), TO
+          setPosition: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
           },
-          setMuffle: OO => {
-            const MO = this.liveHowl();
-            return MO && (0, KO.e)(MO, DO, OO), TO
+          setMuffle: ee => {
+            const Ne = this.liveHowl();
+            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
           }
         };
-        return TO
+        return Me
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1425,143 +1426,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, IO.k)(this._howl, (() => {
+        (0, Ye.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(OO) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
+      setGlobalVolume(ee) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
       }
-      _setPannerAttr(OO) {
+      _setPannerAttr(ee) {
         let {
-          id: DO,
-          coneInnerAngle: MO = 360,
-          coneOuterAngle: TO = 360,
-          coneOuterGain: SO = 0,
-          distanceModel: HO = "inverse",
-          maxDistance: IO = 1e3,
-          panningModel: uO = "HRTF",
-          refDistance: kO = zO.h,
-          rolloffFactor: aO = 1
-        } = OO;
-        const QO = this.liveHowl();
-        if (null === QO) return;
-        QO.pannerAttr({
-          coneOuterAngle: TO
-        }, DO);
-        const LO = {
-          coneInnerAngle: MO,
-          coneOuterAngle: TO,
-          coneOuterGain: SO,
-          distanceModel: HO,
-          maxDistance: IO,
-          panningModel: uO,
-          refDistance: kO,
-          rolloffFactor: aO
+          id: Pe,
+          coneInnerAngle: Ne = 360,
+          coneOuterAngle: Me = 360,
+          coneOuterGain: qe = 0,
+          distanceModel: ye = "inverse",
+          maxDistance: Ye = 1e3,
+          panningModel: te = "HRTF",
+          refDistance: le = Le.f,
+          rolloffFactor: se = 1
+        } = ee;
+        const Qe = this.liveHowl();
+        if (null === Qe) return;
+        Qe.pannerAttr({
+          coneOuterAngle: Me
+        }, Pe);
+        const xe = {
+          coneInnerAngle: Ne,
+          coneOuterAngle: Me,
+          coneOuterGain: qe,
+          distanceModel: ye,
+          maxDistance: Ye,
+          panningModel: te,
+          refDistance: le,
+          rolloffFactor: se
         };
-        QO.pannerAttr(LO, DO)
+        Qe.pannerAttr(xe, Pe)
       }
     }
-    const jO = new class {
+    const ke = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xO.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, EO.k.subscribe("appManagerUpdated|soundVolume", (OO => {
-          const DO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const MO of DO) MO.setGlobalVolume(OO)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
+          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const Ne of Pe) Ne.setGlobalVolume(ee)
         }))
       }
-      play(OO, DO) {
-        var MO;
-        let HO, IO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (MO = (0, gO.f)()) || void 0 === MO ? void 0 : MO.wW,
-          uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zO.e,
-          kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zO.h,
-          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var EO;
-        (0, gO.f)() ? HO = !!Array.isArray(IO) || (0, aO.e)(IO) !== (null === (EO = (0, gO.f)()) || void 0 === EO ? void 0 : EO.wW): HO = !1;
-        const PO = (0, TO.o)(OO),
-          XO = this.loadSound(HO ? this.spatialSounds : this.stereoSounds, OO);
-        if (!HO) {
-          const OO = XO.play(QO);
-          return OO.setRelativeVolume(DO), OO
+      play(ee, Pe) {
+        var Ne;
+        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
+          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
+          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var me;
+        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
+        const he = (0, Me.i)(ee),
+          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
+        if (!ye) {
+          const ee = He.play(Qe);
+          return ee.setRelativeVolume(Pe), ee
         }
-        const pO = (0, gO.f)(),
-          wO = Array.isArray(IO) ? IO : pO.pU.gC(IO),
-          CO = pO.pU.gC(pO.wW);
-        if (!wO || LO().sqrDist(wO, CO) > uO * uO) return AO;
-        let KO;
-        if (!QO) {
+        const Xe = (0, Re.g)(),
+          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
+          Ve = Xe.pW.oV(Xe.Ip);
+        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
+        let Fe;
+        if (!Qe) {
           if (!this.spatialVoices.admit({
-              group: UO.has(PO) ? null : (0, xO.j)(OO),
-              loudness: (0, xO.g)(DO, LO().KQ(wO, CO), kO),
+              group: je.has(he) ? null : (0, ue.j)(ee),
+              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
               startMs: performance.now(),
               getDurationMs: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.getDurationMs()) && void 0 !== OO ? OO : 0
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
               },
               isAlive: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.isAlive()) && void 0 !== OO && OO
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
               },
               canStop: () => {
-                var OO, DO;
-                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.stopsAtOnce()) && void 0 !== OO && OO
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
               },
               stop: () => {
-                var OO;
-                null === (OO = KO) || void 0 === OO || OO.stop()
+                var ee;
+                null === (ee = Fe) || void 0 === ee || ee.stop()
               }
-            })) return AO
+            })) return ze
         }
-        return KO = XO.play(QO), KO.setRelativeVolume(DO), KO.setPannerAttr({
-          refDistance: kO
-        }), KO.setPosition([wO[0], wO[1] + SO.g.mg * SO.g.playerEyeToHeightRatio, wO[2]]), !QO && (0, ZO.j)() && (0, ZO.f)(PO, OO, wO[0] - CO[0], wO[2] - CO[2]), KO
+        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
+          refDistance: le
+        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
       }
-      preload(OO) {
-        const DO = (0, TO.u)(OO) ? [OO] : (0, TO.B)(OO);
-        if (0 === DO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
-        for (const MO of DO) this.loadSound(this.stereoSounds, MO)
+      preload(ee) {
+        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
+        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
+        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
       }
-      preloadAtIdle(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO.b;
-        const MO = OO.filter((OO => !this.idlePreloads.has(OO)));
-        for (const SO of MO) this.idlePreloads.add(SO);
-        const TO = this.idlePreloadGeneration;
-        (0, pO.e)(MO, {
-          ...DO,
-          WO: () => TO !== this.idlePreloadGeneration,
-          fetchFile: OO => {
-            this.idlePreloads.delete(OO);
+      preloadAtIdle(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
+        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
+        for (const qe of Ne) this.idlePreloads.add(qe);
+        const Me = this.idlePreloadGeneration;
+        (0, Xe.b)(Ne, {
+          ...Pe,
+          fN: () => Me !== this.idlePreloadGeneration,
+          fetchFile: ee => {
+            this.idlePreloads.delete(ee);
             try {
-              return this.preload(OO), Promise.resolve()
-            } catch (DO) {
-              return Promise.reject(DO)
+              return this.preload(ee), Promise.resolve()
+            } catch (Pe) {
+              return Promise.reject(Pe)
             }
           }
         })
       }
-      loadSound(OO, DO) {
-        const MO = OO[DO];
-        if (MO) return MO;
-        const SO = this.makeSound(OO, DO);
-        for (const IO of null !== (HO = (0, TO.v)(DO)) && void 0 !== HO ? HO : []) {
-          var HO;
-          OO[IO] || this.makeSound(OO, IO)
+      loadSound(ee, Pe) {
+        const Ne = ee[Pe];
+        if (Ne) return Ne;
+        const qe = this.makeSound(ee, Pe);
+        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
+          var ye;
+          ee[Ye] || this.makeSound(ee, Ye)
         }
-        return SO
+        return qe
       }
-      makeSound(OO, DO) {
-        (0, wO.e)(DO);
-        const MO = new RO(DO, PO.e.get("soundVolume"));
-        return OO[DO] = MO, MO
+      makeSound(ee, Pe) {
+        (0, Ve.b)(Pe);
+        const Ne = new We(Pe, he.d.get("soundVolume"));
+        return ee[Pe] = Ne, Ne
       }
       freeSoundsAfterGame() {
-        (0, CO.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const OO of [this.stereoSounds, this.spatialSounds])
-          for (const [DO, MO] of Object.entries(OO)) !XO.c.has((0, TO.o)(DO)) && MO.loaded() && (MO.unloadOnceIdle(), delete OO[DO])
+        for (const ee of [this.stereoSounds, this.spatialSounds])
+          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

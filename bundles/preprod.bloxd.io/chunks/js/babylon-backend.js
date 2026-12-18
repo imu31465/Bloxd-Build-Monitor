@@ -1,46 +1,46 @@
 export const id = 0;
 export const ids = [0];
 export const modules = {
-  66340: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      addBabylonLights: () => aM,
-      createSceneParticleSystem: () => zM,
-      default: () => PM
+  65756: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      addBabylonLights: () => sN,
+      createSceneParticleSystem: () => LN,
+      default: () => hN
     });
-    var TO = MO(66348),
-      SO = (MO(43167), MO(45655), MO(43692), MO(66355)),
-      HO = MO(43621),
-      IO = MO(43627),
-      uO = MO(66364),
-      kO = MO(66372),
-      aO = MO(44891),
-      QO = (MO(45665), MO(66397)),
-      LO = MO(66386),
-      gO = MO(44813);
-    const zO = new Map([
-      [0, gO.d.ALPHA_ONEONE],
-      [1, gO.d.ALPHA_COMBINE],
-      [2, gO.d.ALPHA_ADD],
-      [3, gO.d.ALPHA_MULTIPLY],
-      [-1, gO.d.ALPHA_SUBTRACT]
+    var Me = Ne(65761),
+      qe = (Ne(43104), Ne(45435), Ne(43577), Ne(65765)),
+      ye = Ne(43520),
+      Ye = Ne(43529),
+      te = Ne(65770),
+      le = Ne(65773),
+      se = Ne(44775),
+      Qe = (Ne(45446), Ne(65796)),
+      xe = Ne(65783),
+      Re = Ne(44689);
+    const Le = new Map([
+      [0, Re.b.ALPHA_ONEONE],
+      [1, Re.b.ALPHA_COMBINE],
+      [2, Re.b.ALPHA_ADD],
+      [3, Re.b.ALPHA_MULTIPLY],
+      [-1, Re.b.ALPHA_SUBTRACT]
     ]);
 
-    function EO(OO) {
-      var DO;
-      return null !== (DO = zO.get(OO)) && void 0 !== DO ? DO : OO
+    function me(ee) {
+      var Pe;
+      return null !== (Pe = Le.get(ee)) && void 0 !== Pe ? Pe : ee
     }
-    const PO = [3, 2],
-      xO = new Map;
+    const he = [3, 2],
+      ue = new Map;
 
-    function XO(OO) {
-      if (4 === OO) return PO;
-      let DO = xO.get(OO);
-      return DO || (DO = [OO], xO.set(OO, DO)), DO
+    function He(ee) {
+      if (4 === ee) return he;
+      let Pe = ue.get(ee);
+      return Pe || (Pe = [ee], ue.set(ee, Pe)), Pe
     }
-    var pO = MO(43051);
-    const wO = 16,
-      CO = 256,
-      ZO = {
+    var Xe = Ne(42965);
+    const de = 16,
+      Ve = 256,
+      Fe = {
         position: 0,
         time: 3,
         direction: 4,
@@ -49,8 +49,8 @@ export const modules = {
         seed: 9,
         colour: 12
       },
-      KO = 256,
-      UO = {
+      Se = 256,
+      Ze = {
         gravity: 0,
         colorCount: 3,
         colorDead: 4,
@@ -60,32 +60,32 @@ export const modules = {
         colorPositions: 12,
         color1: 28,
         color2: 92,
-        Tx: 156,
+        Hu: 156,
         remap: 220
       },
-      sO = [UO.colorCount, UO.velocityCount, UO.remapCount, UO.ramp],
-      AO = "gpuParticles",
-      RO = "gpuParticlesSummed",
-      jO = UO,
-      eO = OO => OO / 4,
-      yO = (OO, DO, MO, TO) => Array.from({
-        length: DO
-      }, ((SO, HO) => `(${((OO,DO,MO)=>0===DO?`${OO} < 1`:DO===MO-1?`${OO} >= ${DO}`:`${OO} == ${DO}`)(OO,HO,DO)} ? ${MO(HO)} : ${TO})`)).join("\n\t\t+ "),
-      iO = (OO, DO, MO) => `vec4 ${OO}(int i) {\n\treturn ${yO("i",MO,(OO=>`gpuParticleSystem[${DO+OO}]`),"vec4(0.0)")};\n}\n`,
-      YO = `\n${iO("colorPositionsAt",eO(jO.colorPositions),4)}\n${iO("color1At",eO(jO.color1),wO)}\n${iO("color2At",eO(jO.color2),wO)}\n${iO("velocityAt",eO(jO.Tx),wO)}\n${iO("remapStopAt",eO(jO.remap),wO)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${yO("j",4,(OO=>`v[${OO}]`),"0.0")};\n}\n`,
-      WO = (OO, DO, MO, TO) => OO ? `${MO}(${TO})` : `gpuParticleSystem[${DO} + ${TO}]`,
-      fO = OO => `gpuParticleSystem[${OO>>2}].${"xyzw"[3&OO]}`,
-      NO = OO => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS 16\n#define COLOR_POSITIONS ${eO(jO.colorPositions)}\n#define COLOR1 ${eO(jO.color1)}\n#define COLOR2 ${eO(jO.color2)}\n#define VELOCITY ${eO(jO.Tx)}\n#define REMAP ${eO(jO.remap)}\n#define RECORDS_PER_ROW 256\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[71];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${fO(jO.gravity)}, ${fO(jO.gravity+1)}, ${fO(jO.gravity+2)}); }\nint colorCount() { return int(${fO(jO.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${eO(jO.colorDead)}]; }\nint velocityCount() { return int(${fO(jO.velocityCount)}); }\nint remapCount() { return int(${fO(jO.remapCount)}); }\n${OO?YO:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${OO?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${WO(OO,"COLOR1","color1At","i")}, ${WO(OO,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${WO(OO,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${WO(OO,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${WO(OO,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${WO(OO,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${WO(OO,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${WO(OO,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${WO(OO,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
-      lO = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
-    pO.e.ShadersStore[`${AO}VertexShader`] = NO(!1), pO.e.ShadersStore[`${AO}PixelShader`] = lO, pO.e.ShadersStore[`${RO}VertexShader`] = NO(!0), pO.e.ShadersStore[`${RO}PixelShader`] = lO;
-    const dO = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
-      qO = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
-    var hO = MO(43201);
-    class rO {
-      constructor(OO) {
-        this.capacity = OO, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
-        const DO = Math.max(1, OO);
-        this.records = new Float32Array(16 * DO), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(DO).fill(-1 / 0)
+      je = [Ze.colorCount, Ze.velocityCount, Ze.remapCount, Ze.ramp],
+      Ke = "gpuParticles",
+      ze = "gpuParticlesSummed",
+      We = Ze,
+      ke = ee => ee / 4,
+      De = (ee, Pe, Ne, Me) => Array.from({
+        length: Pe
+      }, ((qe, ye) => `(${((ee,Pe,Ne)=>0===Pe?`${ee} < 1`:Pe===Ne-1?`${ee} >= ${Pe}`:`${ee} == ${Pe}`)(ee,ye,Pe)} ? ${Ne(ye)} : ${Me})`)).join("\n\t\t+ "),
+      Je = (ee, Pe, Ne) => `vec4 ${ee}(int i) {\n\treturn ${De("i",Ne,(ee=>`gpuParticleSystem[${Pe+ee}]`),"vec4(0.0)")};\n}\n`,
+      ve = `\n${Je("colorPositionsAt",ke(We.colorPositions),4)}\n${Je("color1At",ke(We.color1),de)}\n${Je("color2At",ke(We.color2),de)}\n${Je("velocityAt",ke(We.Hu),de)}\n${Je("remapStopAt",ke(We.remap),de)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${De("j",4,(ee=>`v[${ee}]`),"0.0")};\n}\n`,
+      pe = (ee, Pe, Ne, Me) => ee ? `${Ne}(${Me})` : `gpuParticleSystem[${Pe} + ${Me}]`,
+      Ae = ee => `gpuParticleSystem[${ee>>2}].${"xyzw"[3&ee]}`,
+      ne = ee => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS 16\n#define COLOR_POSITIONS ${ke(We.colorPositions)}\n#define COLOR1 ${ke(We.color1)}\n#define COLOR2 ${ke(We.color2)}\n#define VELOCITY ${ke(We.Hu)}\n#define REMAP ${ke(We.remap)}\n#define RECORDS_PER_ROW 256\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[71];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${Ae(We.gravity)}, ${Ae(We.gravity+1)}, ${Ae(We.gravity+2)}); }\nint colorCount() { return int(${Ae(We.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${ke(We.colorDead)}]; }\nint velocityCount() { return int(${Ae(We.velocityCount)}); }\nint remapCount() { return int(${Ae(We.remapCount)}); }\n${ee?ve:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${ee?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${pe(ee,"COLOR1","color1At","i")}, ${pe(ee,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${pe(ee,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${pe(ee,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${pe(ee,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${pe(ee,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${pe(ee,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${pe(ee,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${pe(ee,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
+      Ue = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
+    Xe.e.ShadersStore[`${Ke}VertexShader`] = ne(!1), Xe.e.ShadersStore[`${Ke}PixelShader`] = Ue, Xe.e.ShadersStore[`${ze}VertexShader`] = ne(!0), Xe.e.ShadersStore[`${ze}PixelShader`] = Ue;
+    const we = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
+      Ee = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
+    var Te = Ne(43127);
+    class oe {
+      constructor(ee) {
+        this.capacity = ee, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
+        const Pe = Math.max(1, ee);
+        this.records = new Float32Array(16 * Pe), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(Pe).fill(-1 / 0)
       }
       restart() {
         this.cursor = 0, this.highWater = 0
@@ -93,30 +93,30 @@ export const modules = {
       clear() {
         this.deaths.fill(-1 / 0), this.restart(), this.uploadFrom = -1, this.wrapTo = 0
       }
-      freeSlot(OO) {
-        const DO = this.capacity;
-        for (let MO = 0; MO < DO; MO++) {
-          const MO = this.cursor;
-          if (this.cursor = MO + 1 === DO ? 0 : MO + 1, this.deaths[MO] <= OO) return MO
+      freeSlot(ee) {
+        const Pe = this.capacity;
+        for (let Ne = 0; Ne < Pe; Ne++) {
+          const Ne = this.cursor;
+          if (this.cursor = Ne + 1 === Pe ? 0 : Ne + 1, this.deaths[Ne] <= ee) return Ne
         }
         return -1
       }
-      written(OO, DO) {
-        this.deaths[OO] = DO, OO >= this.highWater && (this.highWater = OO + 1), this.uploadFrom < 0 ? (this.uploadFrom = OO, this.uploadTo = OO + 1) : OO >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, OO + 1) : this.wrapTo = Math.max(this.wrapTo, OO + 1)
+      written(ee, Pe) {
+        this.deaths[ee] = Pe, ee >= this.highWater && (this.highWater = ee + 1), this.uploadFrom < 0 ? (this.uploadFrom = ee, this.uploadTo = ee + 1) : ee >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, ee + 1) : this.wrapTo = Math.max(this.wrapTo, ee + 1)
       }
-      shiftTimes(OO) {
-        const DO = this.records,
-          MO = 16 * this.highWater;
-        for (let TO = ZO.time; TO < MO; TO += 16) DO[TO] -= OO;
+      shiftTimes(ee) {
+        const Pe = this.records,
+          Ne = 16 * this.highWater;
+        for (let Me = Fe.time; Me < Ne; Me += 16) Pe[Me] -= ee;
         this.highWater > 0 && (this.uploadFrom = 0, this.uploadTo = this.highWater, this.wrapTo = 0)
       }
-      takeUploads(OO) {
-        this.uploadFrom >= 0 && (OO(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && OO(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
+      takeUploads(ee) {
+        this.uploadFrom >= 0 && (ee(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && ee(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
       }
-      liveCount(OO) {
-        let DO = 0;
-        for (let MO = 0; MO < this.highWater; MO++) this.deaths[MO] > OO && DO++;
-        return DO
+      liveCount(ee) {
+        let Pe = 0;
+        for (let Ne = 0; Ne < this.highWater; Ne++) this.deaths[Ne] > ee && Pe++;
+        return Pe
       }
       drawCount() {
         return this.highWater
@@ -125,105 +125,105 @@ export const modules = {
         return this.cursor < this.highWater ? this.cursor : 0
       }
     }
-    var cO = MO(66378),
-      JO = MO(66392);
-    class BO {
+    var ge = Ne(65780),
+      Ge = Ne(65788);
+    class re {
       constructor() {
-        this.particleEmitterType = new JO.c, this.texture = null, this.blendMode = 0, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = IO.k.Zero(), this.worldOffset = new IO.k(0, 0, 0), this.color1 = new HO.e(1, 1, 1, 1), this.color2 = new HO.e(1, 1, 1, 1), this.colorDead = new HO.e(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
+        this.particleEmitterType = new Ge.c, this.texture = null, this.blendMode = 0, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = Ye.k.Zero(), this.worldOffset = new Ye.k(0, 0, 0), this.color1 = new ye.g(1, 1, 1, 1), this.color2 = new ye.g(1, 1, 1, 1), this.colorDead = new ye.g(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
       }
       get direction1() {
-        var OO;
-        return null !== (OO = mO(this).direction1) && void 0 !== OO ? OO : IO.k.Zero()
+        var ee;
+        return null !== (ee = Be(this).direction1) && void 0 !== ee ? ee : Ye.k.Zero()
       }
-      set direction1(OO) {
-        const DO = mO(this);
-        DO.direction1 && (DO.direction1 = OO)
+      set direction1(ee) {
+        const Pe = Be(this);
+        Pe.direction1 && (Pe.direction1 = ee)
       }
       get direction2() {
-        var OO;
-        return null !== (OO = mO(this).direction2) && void 0 !== OO ? OO : IO.k.Zero()
+        var ee;
+        return null !== (ee = Be(this).direction2) && void 0 !== ee ? ee : Ye.k.Zero()
       }
-      set direction2(OO) {
-        const DO = mO(this);
-        DO.direction2 && (DO.direction2 = OO)
+      set direction2(ee) {
+        const Pe = Be(this);
+        Pe.direction2 && (Pe.direction2 = ee)
       }
       get minEmitBox() {
-        var OO;
-        return null !== (OO = mO(this).minEmitBox) && void 0 !== OO ? OO : IO.k.Zero()
+        var ee;
+        return null !== (ee = Be(this).minEmitBox) && void 0 !== ee ? ee : Ye.k.Zero()
       }
-      set minEmitBox(OO) {
-        const DO = mO(this);
-        DO.minEmitBox && (DO.minEmitBox = OO)
+      set minEmitBox(ee) {
+        const Pe = Be(this);
+        Pe.minEmitBox && (Pe.minEmitBox = ee)
       }
       get maxEmitBox() {
-        var OO;
-        return null !== (OO = mO(this).maxEmitBox) && void 0 !== OO ? OO : IO.k.Zero()
+        var ee;
+        return null !== (ee = Be(this).maxEmitBox) && void 0 !== ee ? ee : Ye.k.Zero()
       }
-      set maxEmitBox(OO) {
-        const DO = mO(this);
-        DO.maxEmitBox && (DO.maxEmitBox = OO)
+      set maxEmitBox(ee) {
+        const Pe = Be(this);
+        Pe.maxEmitBox && (Pe.maxEmitBox = ee)
       }
-      createBoxEmitter(OO, DO, MO, TO) {
-        const SO = new JO.c;
-        return this.particleEmitterType = SO, SO.direction1 = OO, SO.direction2 = DO, SO.minEmitBox = MO, SO.maxEmitBox = TO, SO
+      createBoxEmitter(ee, Pe, Ne, Me) {
+        const qe = new Ge.c;
+        return this.particleEmitterType = qe, qe.direction1 = ee, qe.direction2 = Pe, qe.minEmitBox = Ne, qe.maxEmitBox = Me, qe
       }
-      addColorGradient(OO, DO, MO) {
-        return this.colorGradients ??= [], this.colorGradients.push(new cO.d(OO, DO, MO)), this.colorGradients.sort(FO), this
+      addColorGradient(ee, Pe, Ne) {
+        return this.colorGradients ??= [], this.colorGradients.push(new ge.c(ee, Pe, Ne)), this.colorGradients.sort(Ce), this
       }
-      removeColorGradient(OO) {
-        return tO(this.colorGradients, OO), this
+      removeColorGradient(ee) {
+        return fe(this.colorGradients, ee), this
       }
       getColorGradients() {
         return this.colorGradients
       }
-      addVelocityGradient(OO, DO, MO) {
-        return this.velocityGradients ??= [], this.velocityGradients.push(new cO.i(OO, DO, MO)), this.velocityGradients.sort(FO), this
+      addVelocityGradient(ee, Pe, Ne) {
+        return this.velocityGradients ??= [], this.velocityGradients.push(new ge.i(ee, Pe, Ne)), this.velocityGradients.sort(Ce), this
       }
       getVelocityGradients() {
         return this.velocityGradients
       }
-      addColorRemapGradient(OO, DO, MO) {
-        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new cO.i(OO, DO, MO)), this.colorRemapGradients.sort(FO), this
+      addColorRemapGradient(ee, Pe, Ne) {
+        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new ge.i(ee, Pe, Ne)), this.colorRemapGradients.sort(Ce), this
       }
       getColorRemapGradients() {
         return this.colorRemapGradients
       }
-      addRampGradient(OO, DO) {
-        return this.rampGradients ??= [], this.rampGradients.push(new cO.e(OO, DO)), this.rampGradients.sort(FO), this
+      addRampGradient(ee, Pe) {
+        return this.rampGradients ??= [], this.rampGradients.push(new ge.e(ee, Pe)), this.rampGradients.sort(Ce), this
       }
-      removeRampGradient(OO) {
-        return tO(this.rampGradients, OO), this
+      removeRampGradient(ee) {
+        return fe(this.rampGradients, ee), this
       }
       getRampGradients() {
         return this.rampGradients
       }
     }
 
-    function mO(OO) {
-      return OO.particleEmitterType
+    function Be(ee) {
+      return ee.particleEmitterType
     }
 
-    function FO(OO, DO) {
-      return OO.gradient < DO.gradient ? -1 : OO.gradient > DO.gradient ? 1 : 0
+    function Ce(ee, Pe) {
+      return ee.gradient < Pe.gradient ? -1 : ee.gradient > Pe.gradient ? 1 : 0
     }
 
-    function tO(OO, DO) {
-      const MO = OO ? OO.findIndex((OO => OO.gradient === DO)) : -1;
-      MO >= 0 && OO.splice(MO, 1)
+    function fe(ee, Pe) {
+      const Ne = ee ? ee.findIndex((ee => ee.gradient === Pe)) : -1;
+      Ne >= 0 && ee.splice(Ne, 1)
     }
-    class oO extends BO {
-      constructor(OO, DO, MO) {
-        super(), this.name = OO, this.host = MO, this.onDispose = vO, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = IO.k.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.Vg = !1, this.emitterMatrix = new IO.e, this.inverseEmitterMatrix = new IO.e, this.spawned = {
-          position: new IO.k,
-          direction: new IO.k
-        }, this.ring = new rO(DO)
+    class Ie extends re {
+      constructor(ee, Pe, Ne) {
+        super(), this.name = ee, this.host = Ne, this.onDispose = ie, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = Ye.k.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.DL = !1, this.emitterMatrix = new Ye.d, this.inverseEmitterMatrix = new Ye.d, this.spawned = {
+          position: new Ye.k,
+          direction: new Ye.k
+        }, this.ring = new oe(Pe)
       }
       get emitter() {
         return this.emitterValue
       }
-      set emitter(OO) {
-        var DO;
-        null === (DO = this.emitterDisposed) || void 0 === DO || DO.remove(), this.emitterDisposed = null, this.emitterValue = OO, OO && VO(OO) && (this.emitterDisposed = OO.mG.add((() => {
+      set emitter(ee) {
+        var Pe;
+        null === (Pe = this.emitterDisposed) || void 0 === Pe || Pe.remove(), this.emitterDisposed = null, this.emitterValue = ee, ee && Oe(ee) && (this.emitterDisposed = ee.K8.add((() => {
           this.emitterDisposed = null, this.dispose()
         })))
       }
@@ -243,12 +243,12 @@ export const modules = {
         return this.started && !this.stopped
       }
       isReady() {
-        return !this.Vg && null !== this.emitterValue && this.host.canDraw(this)
+        return !this.DL && null !== this.emitterValue && this.host.canDraw(this)
       }
       dispose() {
-        var OO;
-        let DO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this.Vg || (this.Vg = !0, null === (OO = this.emitterDisposed) || void 0 === OO || OO.remove(), this.emitterDisposed = null, DO && ((0, aO.r)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
+        var ee;
+        let Pe = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this.DL || (this.DL = !0, null === (ee = this.emitterDisposed) || void 0 === ee || ee.remove(), this.emitterDisposed = null, Pe && ((0, se.s)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
       }
       reset() {
         this.liveUntil = -1 / 0, this.alive = !1, this.ring.clear()
@@ -256,165 +256,165 @@ export const modules = {
       getActiveCount() {
         return this.ring.liveCount(this.time)
       }
-      animateIfActive(OO) {
-        const DO = this.emitter;
-        return !!DO && !(VO(DO) && !DO.isEnabled()) && this.animate(OO)
+      animateIfActive(ee) {
+        const Pe = this.emitter;
+        return !!Pe && !(Oe(Pe) && !Pe.isEnabled()) && this.animate(ee)
       }
-      animate(OO) {
+      animate(ee) {
         if (!this.started) return !1;
         if (!this.isReady()) return this.endIfSpent(), !1;
-        const DO = this.updateSpeed * OO;
-        let MO;
-        return this.manualEmitCount > -1 ? (MO = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (MO = this.emitRate * DO | 0, this.newPartsExcess += this.emitRate * DO - MO), this.newPartsExcess > 1 && (MO += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (MO = 0), this.alive = this.liveUntil > this.time, this.time += DO, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), MO > 0 && this.spawn(MO), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
+        const Pe = this.updateSpeed * ee;
+        let Ne;
+        return this.manualEmitCount > -1 ? (Ne = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (Ne = this.emitRate * Pe | 0, this.newPartsExcess += this.emitRate * Pe - Ne), this.newPartsExcess > 1 && (Ne += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (Ne = 0), this.alive = this.liveUntil > this.time, this.time += Pe, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), Ne > 0 && this.spawn(Ne), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
       }
       endIfSpent() {
-        this.started && this.stopped && !this.Vg && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
+        this.started && this.stopped && !this.DL && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
       }
       end() {
-        var OO;
-        return this.started = !1, null === (OO = this.onAnimationEnd) || void 0 === OO || OO.call(this), !!this.Vg || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
+        var ee;
+        return this.started = !1, null === (ee = this.onAnimationEnd) || void 0 === ee || ee.call(this), !!this.DL || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
       }
       hasLiveParticles() {
         return this.liveUntil > this.time
       }
-      drawOffset(OO, DO) {
-        OO[DO] = this.anchor[0] + this.shift[0] + this.worldOffset.x, OO[DO + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, OO[DO + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
+      drawOffset(ee, Pe) {
+        ee[Pe] = this.anchor[0] + this.shift[0] + this.worldOffset.x, ee[Pe + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, ee[Pe + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
       }
       drawTime() {
         return this.time - this.epoch
       }
-      sMO(OO, DO) {
-        this.emitterValue && VO(this.emitterValue) ? (this.shift[0] -= OO[0], this.shift[1] -= OO[1], this.shift[2] -= OO[2]) : this.worldOffset.set(-DO[0], -DO[1], -DO[2])
+      aNe(ee, Pe) {
+        this.emitterValue && Oe(this.emitterValue) ? (this.shift[0] -= ee[0], this.shift[1] -= ee[1], this.shift[2] -= ee[2]) : this.worldOffset.set(-Pe[0], -Pe[1], -Pe[2])
       }
-      spawn(OO) {
-        var DO, MO;
-        const TO = this.emitterValue,
-          SO = VO(TO) ? TO.getWorldMatrix() : IO.e.TranslationToRef(TO.x, TO.y, TO.z, this.emitterMatrix);
-        SO.invertToRef(this.inverseEmitterMatrix);
+      spawn(ee) {
+        var Pe, Ne;
+        const Me = this.emitterValue,
+          qe = Oe(Me) ? Me.getWorldMatrix() : Ye.d.TranslationToRef(Me.x, Me.y, Me.z, this.emitterMatrix);
+        qe.invertToRef(this.inverseEmitterMatrix);
         const {
-          position: HO,
-          direction: uO
-        } = this.spawned, kO = this.spawned, aO = this.ring, QO = this.liveUntil <= this.time;
-        QO && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, aO.restart());
+          position: ye,
+          direction: te
+        } = this.spawned, le = this.spawned, se = this.ring, Qe = this.liveUntil <= this.time;
+        Qe && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, se.restart());
         const {
-          records: LO,
-          recordBits: gO
-        } = aO, zO = ZO, EO = null === (DO = this.getColorGradients()) || void 0 === DO ? void 0 : DO[0], PO = EO ? EO.color1 : this.color1, xO = EO ? null !== (MO = EO.color2) && void 0 !== MO ? MO : EO.color1 : this.color2;
-        for (let IO = 0; IO < OO; IO++) {
-          const OO = aO.freeSlot(this.time);
-          if (OO < 0) break;
-          const DO = (0, hO.s)(this.minLifeTime, this.maxLifeTime),
-            MO = (0, hO.s)(this.minEmitPower, this.maxEmitPower);
-          this.particleEmitterType.startPositionFunction(SO, HO, kO, !1), this.particleEmitterType.startDirectionFunction(SO, uO, kO, !1, this.inverseEmitterMatrix), 0 === MO ? uO.set(0, 0, 0) : uO.scaleInPlace(MO);
-          const TO = (0, hO.s)(this.minSize, this.maxSize);
-          QO && 0 === IO && (this.anchor[0] = HO.x, this.anchor[1] = HO.y, this.anchor[2] = HO.z);
-          const EO = 16 * OO;
-          LO[EO + zO.position] = HO.x - this.anchor[0] - this.shift[0], LO[EO + zO.position + 1] = HO.y - this.anchor[1] - this.shift[1], LO[EO + zO.position + 2] = HO.z - this.anchor[2] - this.shift[2], LO[EO + zO.time] = this.time - this.epoch, LO[EO + zO.direction] = uO.x, LO[EO + zO.direction + 1] = uO.y, LO[EO + zO.direction + 2] = uO.z, LO[EO + zO.lifeTime] = DO, LO[EO + zO.size] = TO, gO[EO + zO.seed] = 4294967296 * Math.random() >>> 0;
-          const XO = Math.random();
-          LO[EO + zO.colour] = PO.r + (xO.r - PO.r) * XO, LO[EO + zO.colour + 1] = PO.g + (xO.g - PO.g) * XO, LO[EO + zO.colour + 2] = PO.b + (xO.b - PO.b) * XO, LO[EO + zO.colour + 3] = PO.a + (xO.a - PO.a) * XO;
-          const pO = this.time + DO;
-          pO > this.liveUntil && (this.liveUntil = pO), aO.written(OO, pO)
+          records: xe,
+          recordBits: Re
+        } = se, Le = Fe, me = null === (Pe = this.getColorGradients()) || void 0 === Pe ? void 0 : Pe[0], he = me ? me.color1 : this.color1, ue = me ? null !== (Ne = me.color2) && void 0 !== Ne ? Ne : me.color1 : this.color2;
+        for (let Ye = 0; Ye < ee; Ye++) {
+          const ee = se.freeSlot(this.time);
+          if (ee < 0) break;
+          const Pe = (0, Te.l)(this.minLifeTime, this.maxLifeTime),
+            Ne = (0, Te.l)(this.minEmitPower, this.maxEmitPower);
+          this.particleEmitterType.startPositionFunction(qe, ye, le, !1), this.particleEmitterType.startDirectionFunction(qe, te, le, !1, this.inverseEmitterMatrix), 0 === Ne ? te.set(0, 0, 0) : te.scaleInPlace(Ne);
+          const Me = (0, Te.l)(this.minSize, this.maxSize);
+          Qe && 0 === Ye && (this.anchor[0] = ye.x, this.anchor[1] = ye.y, this.anchor[2] = ye.z);
+          const me = 16 * ee;
+          xe[me + Le.position] = ye.x - this.anchor[0] - this.shift[0], xe[me + Le.position + 1] = ye.y - this.anchor[1] - this.shift[1], xe[me + Le.position + 2] = ye.z - this.anchor[2] - this.shift[2], xe[me + Le.time] = this.time - this.epoch, xe[me + Le.direction] = te.x, xe[me + Le.direction + 1] = te.y, xe[me + Le.direction + 2] = te.z, xe[me + Le.lifeTime] = Pe, xe[me + Le.size] = Me, Re[me + Le.seed] = 4294967296 * Math.random() >>> 0;
+          const He = Math.random();
+          xe[me + Le.colour] = he.r + (ue.r - he.r) * He, xe[me + Le.colour + 1] = he.g + (ue.g - he.g) * He, xe[me + Le.colour + 2] = he.b + (ue.b - he.b) * He, xe[me + Le.colour + 3] = he.a + (ue.a - he.a) * He;
+          const Xe = this.time + Pe;
+          Xe > this.liveUntil && (this.liveUntil = Xe), se.written(ee, Xe)
         }
       }
     }
 
-    function vO() {}
+    function ie() {}
 
-    function VO(OO) {
-      return void 0 !== OO.position
+    function Oe(ee) {
+      return void 0 !== ee.position
     }
 
-    function bO(OO, DO, MO, TO) {
-      const SO = UO;
-      DO.fill(0), OO.gravity.toArray(DO, SO.gravity), OO.colorDead.toArray(DO, SO.colorDead), MO[SO.ramp] = OO.useRampGradients ? 1 : 0;
-      const HO = OO.getColorGradients(),
-        IO = MD(OO, HO, "colour", TO);
-      MO[SO.colorCount] = IO;
-      for (let gO = 0; gO < IO; gO++) {
-        var uO;
-        const OO = HO[TD(HO, gO)];
-        DO[SO.colorPositions + gO] = OO.gradient, OO.color1.toArray(DO, SO.color1 + 4 * gO), (null !== (uO = OO.color2) && void 0 !== uO ? uO : OO.color1).toArray(DO, SO.color2 + 4 * gO)
+    function ce(ee, Pe, Ne, Me) {
+      const qe = Ze;
+      Pe.fill(0), ee.gravity.toArray(Pe, qe.gravity), ee.colorDead.toArray(Pe, qe.colorDead), Ne[qe.ramp] = ee.useRampGradients ? 1 : 0;
+      const ye = ee.getColorGradients(),
+        Ye = NP(ee, ye, "colour", Me);
+      Ne[qe.colorCount] = Ye;
+      for (let Re = 0; Re < Ye; Re++) {
+        var te;
+        const ee = ye[MP(ye, Re)];
+        Pe[qe.colorPositions + Re] = ee.gradient, ee.color1.toArray(Pe, qe.color1 + 4 * Re), (null !== (te = ee.color2) && void 0 !== te ? te : ee.color1).toArray(Pe, qe.color2 + 4 * Re)
       }
-      const kO = OO.getVelocityGradients(),
-        aO = MD(OO, kO, "Tx", TO);
-      MO[SO.velocityCount] = aO;
-      for (let gO = 0; gO < aO; gO++) ID(DO, SO.Tx + 4 * gO, kO[TD(kO, gO)]);
-      const QO = OO.useRampGradients ? OO.getColorRemapGradients() : null,
-        LO = MD(OO, QO, "colour remap", TO);
-      MO[SO.remapCount] = LO;
-      for (let gO = 0; gO < LO; gO++) ID(DO, SO.remap + 4 * gO, QO[TD(QO, gO)])
+      const le = ee.getVelocityGradients(),
+        se = NP(ee, le, "Hu", Me);
+      Ne[qe.velocityCount] = se;
+      for (let Re = 0; Re < se; Re++) YP(Pe, qe.Hu + 4 * Re, le[MP(le, Re)]);
+      const Qe = ee.useRampGradients ? ee.getColorRemapGradients() : null,
+        xe = NP(ee, Qe, "colour remap", Me);
+      Ne[qe.remapCount] = xe;
+      for (let Re = 0; Re < xe; Re++) YP(Pe, qe.remap + 4 * Re, Qe[MP(Qe, Re)])
     }
-    const GO = [];
+    const ae = [];
 
-    function nO(OO, DO) {
-      return OD(OO, GO), !HD(GO, DO.key) && (DO.key.length = 0, DO.key.push(...GO), DO.key.length > 0 && function(OO, DO) {
-        for (let MO = 0; MO < CO; MO++) cO.m.GetCurrentGradient(MO / CO, OO, ((OO, DO, MO) => {
-          HO.d.LerpToRef(OO.color, DO.color, MO, DD)
-        })), DO[4 * MO] = 255 * DD.r, DO[4 * MO + 1] = 255 * DD.g, DO[4 * MO + 2] = 255 * DD.b, DO[4 * MO + 3] = 255
-      }(OO.getRampGradients(), DO.texels), !0)
+    function be(ee, Pe) {
+      return eP(ee, ae), !yP(ae, Pe.key) && (Pe.key.length = 0, Pe.key.push(...ae), Pe.key.length > 0 && function(ee, Pe) {
+        for (let Ne = 0; Ne < Ve; Ne++) ge.l.GetCurrentGradient(Ne / Ve, ee, ((ee, Pe, Ne) => {
+          ye.d.LerpToRef(ee.color, Pe.color, Ne, PP)
+        })), Pe[4 * Ne] = 255 * PP.r, Pe[4 * Ne + 1] = 255 * PP.g, Pe[4 * Ne + 2] = 255 * PP.b, Pe[4 * Ne + 3] = 255
+      }(ee.getRampGradients(), Pe.texels), !0)
     }
 
-    function OD(OO, DO) {
-      DO.length = 0;
-      const MO = OO.useRampGradients ? OO.getRampGradients() : null;
-      if (null !== MO && void 0 !== MO && MO.length) {
-        DO.push(MO.length);
-        for (const OO of MO) DO.push(OO.gradient, OO.color.r, OO.color.g, OO.color.b)
+    function eP(ee, Pe) {
+      Pe.length = 0;
+      const Ne = ee.useRampGradients ? ee.getRampGradients() : null;
+      if (null !== Ne && void 0 !== Ne && Ne.length) {
+        Pe.push(Ne.length);
+        for (const ee of Ne) Pe.push(ee.gradient, ee.color.r, ee.color.g, ee.color.b)
       }
     }
-    const DD = new HO.d;
+    const PP = new ye.d;
 
-    function MD(OO, DO, MO, TO) {
-      return DO ? DO.length > wO ? (TO(`particleStops:${MO}`, `GPU particles use the first 2 and last 14 of more than 16 ${MO} gradient stops (${OO.name})`), wO) : DO.length : 0
+    function NP(ee, Pe, Ne, Me) {
+      return Pe ? Pe.length > de ? (Me(`particleStops:${Ne}`, `GPU particles use the first 2 and last 14 of more than 16 ${Ne} gradient stops (${ee.name})`), de) : Pe.length : 0
     }
 
-    function TD(OO, DO) {
-      return DO < 2 || OO.length <= wO ? DO : OO.length - wO + DO
+    function MP(ee, Pe) {
+      return Pe < 2 || ee.length <= de ? Pe : ee.length - de + Pe
     }
-    const SD = new Float32Array(284);
-    new Uint32Array(SD.buffer);
+    const qP = new Float32Array(284);
+    new Uint32Array(qP.buffer);
 
-    function HD(OO, DO) {
-      if (OO.length !== DO.length) return !1;
-      for (let MO = 0; MO < OO.length; MO++)
-        if (OO[MO] !== DO[MO]) return !1;
+    function yP(ee, Pe) {
+      if (ee.length !== Pe.length) return !1;
+      for (let Ne = 0; Ne < ee.length; Ne++)
+        if (ee[Ne] !== Pe[Ne]) return !1;
       return !0
     }
 
-    function ID(OO, DO, MO) {
-      var TO;
-      OO[DO] = MO.gradient, OO[DO + 1] = MO.factor1, OO[DO + 2] = null !== (TO = MO.factor2) && void 0 !== TO ? TO : MO.factor1
+    function YP(ee, Pe, Ne) {
+      var Me;
+      ee[Pe] = Ne.gradient, ee[Pe + 1] = Ne.factor1, ee[Pe + 2] = null !== (Me = Ne.factor2) && void 0 !== Me ? Me : Ne.factor1
     }
-    class uD extends oO {
-      constructor(OO, DO, MO, TO) {
-        super(OO, DO, MO), this.renderer = MO, this.TO = TO, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(284), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = {
+    class tP extends Ie {
+      constructor(ee, Pe, Ne, Me) {
+        super(ee, Pe, Ne), this.renderer = Ne, this.AN = Me, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(284), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = {
           key: [],
           texels: new Uint8Array(1024)
-        }, this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (OO, DO) => {
+        }, this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (ee, Pe) => {
           const {
-            engine: MO
-          } = this, TO = MO._gl;
-          MO._bindTextureDirectly(TO.TEXTURE_2D, this.records, !0), MO._unpackFlipY(!1);
-          const SO = this.ring.recordBits;
-          for (let HO = OO; HO < DO;) {
-            const OO = Math.floor(HO / KO),
-              MO = Math.min(DO, (OO + 1) * KO);
-            TO.texSubImage2D(TO.TEXTURE_2D, 0, HO % KO * 4, OO, 4 * (MO - HO), 1, TO.RGBA_INTEGER, TO.UNSIGNED_INT, SO, 16 * HO), HO = MO
+            engine: Ne
+          } = this, Me = Ne._gl;
+          Ne._bindTextureDirectly(Me.TEXTURE_2D, this.records, !0), Ne._unpackFlipY(!1);
+          const qe = this.ring.recordBits;
+          for (let ye = ee; ye < Pe;) {
+            const ee = Math.floor(ye / Se),
+              Ne = Math.min(Pe, (ee + 1) * Se);
+            Me.texSubImage2D(Me.TEXTURE_2D, 0, ye % Se * 4, ee, 4 * (Ne - ye), 1, Me.RGBA_INTEGER, Me.UNSIGNED_INT, qe, 16 * ye), ye = Ne
           }
-          MO._bindTextureDirectly(TO.TEXTURE_2D, null)
-        }, this.id = OO;
-        const SO = TO.Dp();
-        this.engine = SO;
-        const HO = Math.max(1, DO),
-          IO = Math.min(HO, KO);
-        this.records = SO.createRawTexture(null, 4 * IO, Math.ceil(HO / IO), QO.b.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, QO.b.TEXTURE_NEAREST_SAMPLINGMODE, null, QO.b.TEXTURETYPE_UNSIGNED_INTEGER)
+          Ne._bindTextureDirectly(Me.TEXTURE_2D, null)
+        }, this.id = ee;
+        const qe = Me.IH();
+        this.engine = qe;
+        const ye = Math.max(1, Pe),
+          Ye = Math.min(ye, Se);
+        this.records = qe.createRawTexture(null, 4 * Ye, Math.ceil(ye / Ye), Qe.d.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, Qe.d.TEXTURE_NEAREST_SAMPLINGMODE, null, Qe.d.TEXTURETYPE_UNSIGNED_INTEGER)
       }
       animate() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.TO.getAnimationRatio() || 1;
-        const DO = this.TO.getFrameId();
-        if (DO === this.animatedFrame) return !1;
-        const MO = super.animate(OO);
-        return MO && (this.animatedFrame = DO, this.ring.takeUploads(this.uploadSlots)), MO
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.AN.getAnimationRatio() || 1;
+        const Pe = this.AN.getFrameId();
+        if (Pe === this.animatedFrame) return !1;
+        const Ne = super.animate(ee);
+        return Ne && (this.animatedFrame = Pe, this.ring.takeUploads(this.uploadSlots)), Ne
       }
       render() {
         return this.renderer.render(this)
@@ -423,765 +423,765 @@ export const modules = {
       clone() {
         return null
       }
-      prepareDraw(OO) {
-        bO(this, this.uniforms, this.uniformBits, OO);
-        for (const MO of sO) this.uniforms[MO] = this.uniformBits[MO];
-        var DO;
-        nO(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (DO = this.ramp) || void 0 === DO || DO.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = LO.d.CreateRGBATexture(this.rampTexels.texels, CO, 1, this.TO, !1, !1, QO.b.TEXTURE_NEAREST_SAMPLINGMODE))
+      prepareDraw(ee) {
+        ce(this, this.uniforms, this.uniformBits, ee);
+        for (const Ne of je) this.uniforms[Ne] = this.uniformBits[Ne];
+        var Pe;
+        be(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (Pe = this.ramp) || void 0 === Pe || Pe.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = xe.d.CreateRGBATexture(this.rampTexels.texels, Ve, 1, this.AN, !1, !1, Qe.d.TEXTURE_NEAREST_SAMPLINGMODE))
       }
       releaseGl() {
-        var OO;
-        this.records.dispose(), null === (OO = this.ramp) || void 0 === OO || OO.dispose(), this.ramp = null
+        var ee;
+        this.records.dispose(), null === (ee = this.ramp) || void 0 === ee || ee.dispose(), this.ramp = null
       }
     }
-    const kD = "the context was lost before the programs linked";
-    class aD {
-      constructor(OO, DO) {
-        this.TO = OO, this.reportFailure = DO, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = AO, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const DO = new Set;
-          return (MO, TO) => {
-            DO.has(MO) || (DO.add(MO), console.warn(OO + TO))
+    const lP = "the context was lost before the programs linked";
+    class sP {
+      constructor(ee, Pe) {
+        this.AN = ee, this.reportFailure = Pe, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = Ke, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = function() {
+          let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const Pe = new Set;
+          return (Ne, Me) => {
+            Pe.has(Ne) || (Pe.add(Ne), console.warn(ee + Me))
           }
-        }(), this.engine = OO.Dp(), this.whiteRamp = LO.d.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, OO, !1, !1, QO.b.TEXTURE_NEAREST_SAMPLINGMODE);
-        const MO = this.linkPair(AO),
-          TO = null !== MO && MO !== kD ? this.linkPair(RO) : MO;
-        null === TO && null !== MO ? (console.warn(`GPU particles link their fallback here: ${MO}`), this.reportFailure(MO, !0)) : null !== TO && this.fail(TO === kD ? kD : null !== MO && void 0 !== MO ? MO : TO)
+        }(), this.engine = ee.IH(), this.whiteRamp = xe.d.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, ee, !1, !1, Qe.d.TEXTURE_NEAREST_SAMPLINGMODE);
+        const Ne = this.linkPair(Ke),
+          Me = null !== Ne && Ne !== lP ? this.linkPair(ze) : Ne;
+        null === Me && null !== Ne ? (console.warn(`GPU particles link their fallback here: ${Ne}`), this.reportFailure(Ne, !0)) : null !== Me && this.fail(Me === lP ? lP : null !== Ne && void 0 !== Ne ? Ne : Me)
       }
-      vF(OO, DO) {
-        const MO = KO * this.engine.getCaps().maxTextureSize;
-        DO > MO && this.warnOnce(`capacity:${OO}`, `particle system ${OO} holds ${MO} particles, not ${DO}: its records texture's limit`);
-        const TO = new uD(OO, Math.min(DO, MO), this, this.TO);
-        return this.TO.addParticleSystem(TO), TO
+      JC(ee, Pe) {
+        const Ne = Se * this.engine.getCaps().maxTextureSize;
+        Pe > Ne && this.warnOnce(`capacity:${ee}`, `particle system ${ee} holds ${Ne} particles, not ${Pe}: its records texture's limit`);
+        const Me = new tP(ee, Math.min(Pe, Ne), this, this.AN);
+        return this.AN.addParticleSystem(Me), Me
       }
-      canDraw(OO) {
-        var DO, MO;
-        if (this.failed || null === (DO = OO.texture) || void 0 === DO || null === (MO = DO.mirror) || void 0 === MO || !MO.isReady()) return !1;
-        for (const TO of XO(OO.blendMode))
-          if (!this.effectFor(TO).isReady()) return !1;
+      canDraw(ee) {
+        var Pe, Ne;
+        if (this.failed || null === (Pe = ee.texture) || void 0 === Pe || null === (Ne = Pe.mirror) || void 0 === Ne || !Ne.isReady()) return !1;
+        for (const Me of He(ee.blendMode))
+          if (!this.effectFor(Me).isReady()) return !1;
         return !0
       }
-      disposeStopped(OO) {
-        this.TO._toBeDisposed.push(OO)
+      disposeStopped(ee) {
+        this.AN._toBeDisposed.push(ee)
       }
-      remove(OO) {
-        this.TO.removeParticleSystem(OO), OO.releaseGl()
+      remove(ee) {
+        this.AN.removeParticleSystem(ee), ee.releaseGl()
       }
-      render(OO) {
-        var DO;
-        if (!OO.isReady() || !OO.hasLiveParticles()) return 0;
+      render(ee) {
+        var Pe;
+        if (!ee.isReady() || !ee.hasLiveParticles()) return 0;
         const {
-          engine: MO,
-          TO: TO,
-          frame: SO
+          engine: Ne,
+          AN: Me,
+          frame: qe
         } = this;
-        OO.prepareDraw(this.warnOnce), OO.drawOffset(SO, 0), SO[3] = OO.drawTime();
-        const HO = OO.ring.drawStart(),
-          IO = OO.ring.drawCount(),
-          uO = null !== (DO = OO.ramp) && void 0 !== DO ? DO : this.whiteRamp;
-        MO.setState(!1);
-        for (const kO of XO(OO.blendMode)) {
-          const DO = this.effectFor(kO);
-          MO.enableEffect(DO), DO.setTexture("gpuParticleTexture", OO.texture.mirror), DO.setTexture("gpuParticleRampTexture", uO), DO._bindTexture("gpuParticleRecords", OO.records), DO.setMatrix("gpuParticleView", TO.getViewMatrix()), DO.setMatrix("gpuParticleProjection", TO.getProjectionMatrix()), DO.setFloatArray4("gpuParticleSystem", OO.uniforms), DO.setFloat4("gpuParticleFrame", SO[0], SO[1], SO[2], SO[3]), DO.setFloat2("gpuParticleRange", HO, IO), DO.setFloat("gpuParticleRamp", OO.uniforms[UO.ramp]), MO.bindBuffers(this.vertexBuffers, null, DO), MO.setAlphaMode(EO(kO)), MO.drawArraysType(QO.b.MATERIAL_TriangleStripDrawMode, 0, 4, IO), DO._bindTexture("gpuParticleRecords", null)
+        ee.prepareDraw(this.warnOnce), ee.drawOffset(qe, 0), qe[3] = ee.drawTime();
+        const ye = ee.ring.drawStart(),
+          Ye = ee.ring.drawCount(),
+          te = null !== (Pe = ee.ramp) && void 0 !== Pe ? Pe : this.whiteRamp;
+        Ne.setState(!1);
+        for (const le of He(ee.blendMode)) {
+          const Pe = this.effectFor(le);
+          Ne.enableEffect(Pe), Pe.setTexture("gpuParticleTexture", ee.texture.mirror), Pe.setTexture("gpuParticleRampTexture", te), Pe._bindTexture("gpuParticleRecords", ee.records), Pe.setMatrix("gpuParticleView", Me.getViewMatrix()), Pe.setMatrix("gpuParticleProjection", Me.getProjectionMatrix()), Pe.setFloatArray4("gpuParticleSystem", ee.uniforms), Pe.setFloat4("gpuParticleFrame", qe[0], qe[1], qe[2], qe[3]), Pe.setFloat2("gpuParticleRange", ye, Ye), Pe.setFloat("gpuParticleRamp", ee.uniforms[Ze.ramp]), Ne.bindBuffers(this.vertexBuffers, null, Pe), Ne.setAlphaMode(me(le)), Ne.drawArraysType(Qe.d.MATERIAL_TriangleStripDrawMode, 0, 4, Ye), Pe._bindTexture("gpuParticleRecords", null)
         }
-        return MO.setAlphaMode(QO.b.ALPHA_DISABLE), IO
+        return Ne.setAlphaMode(Qe.d.ALPHA_DISABLE), Ye
       }
-      linkPair(OO) {
-        this.shader = OO, this.pairFailure = null, this.linkingPair = !0;
+      linkPair(ee) {
+        this.shader = ee, this.pairFailure = null, this.linkingPair = !0;
         try {
-          return this.effect = this.createEffect(OO, ""), this.multiplyEffect = this.createEffect(OO, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
+          return this.effect = this.createEffect(ee, ""), this.multiplyEffect = this.createEffect(ee, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
         } finally {
           this.linkingPair = !1
         }
       }
-      awaitLink(OO) {
-        const DO = OO.getPipelineContext(),
-          MO = this.gl();
-        MO && null === this.pairFailure && (!DO || DO.isParallelCompiled && !DO.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : DO.isParallelCompiled && DO.program && (MO.getProgramParameter(DO.program, MO.LINK_STATUS) || this.programFailed(function(OO, DO, MO) {
-          if (OO.isContextLost()) return kD;
-          for (const [TO, SO] of [
-              ["VERTEX SHADER", DO.vertexShader],
-              ["FRAGMENT SHADER", DO.fragmentShader]
+      awaitLink(ee) {
+        const Pe = ee.getPipelineContext(),
+          Ne = this.gl();
+        Ne && null === this.pairFailure && (!Pe || Pe.isParallelCompiled && !Pe.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : Pe.isParallelCompiled && Pe.program && (Ne.getProgramParameter(Pe.program, Ne.LINK_STATUS) || this.programFailed(function(ee, Pe, Ne) {
+          if (ee.isContextLost()) return lP;
+          for (const [Me, qe] of [
+              ["VERTEX SHADER", Pe.vertexShader],
+              ["FRAGMENT SHADER", Pe.fragmentShader]
             ]) {
-            const DO = SO && !OO.getShaderParameter(SO, OO.COMPILE_STATUS) ? OO.getShaderInfoLog(SO) : null;
-            if (DO) return `${TO} ${DO}`
+            const Pe = qe && !ee.getShaderParameter(qe, ee.COMPILE_STATUS) ? ee.getShaderInfoLog(qe) : null;
+            if (Pe) return `${Me} ${Pe}`
           }
-          return OO.getProgramInfoLog(MO) || "a program did not link"
-        }(MO, DO, DO.program))))
+          return ee.getProgramInfoLog(Ne) || "a program did not link"
+        }(Ne, Pe, Pe.program))))
       }
       gl() {
         return this.engine._gl
       }
-      effectFor(OO) {
-        return 3 === OO ? this.multiplyEffect : this.effect
+      effectFor(ee) {
+        return 3 === ee ? this.multiplyEffect : this.effect
       }
-      createEffect(OO, DO) {
-        return this.engine.createEffect(OO, [], dO, qO, DO, void 0, void 0, ((DO, MO) => {
-          var TO;
-          OO === this.shader && this.programFailed(null !== (TO = this.gl()) && void 0 !== TO && TO.isContextLost() ? kD : function(OO) {
-            const DO = OO.split("\n    at ")[0];
-            return /^\S*@\S*:\d+:\d+/.test(DO) ? "a program failed, its log not in this browser's stack" : DO.replace(/^Error: /, "")
-          }(MO))
+      createEffect(ee, Pe) {
+        return this.engine.createEffect(ee, [], we, Ee, Pe, void 0, void 0, ((Pe, Ne) => {
+          var Me;
+          ee === this.shader && this.programFailed(null !== (Me = this.gl()) && void 0 !== Me && Me.isContextLost() ? lP : function(ee) {
+            const Pe = ee.split("\n    at ")[0];
+            return /^\S*@\S*:\d+:\d+/.test(Pe) ? "a program failed, its log not in this browser's stack" : Pe.replace(/^Error: /, "")
+          }(Ne))
         }))
       }
-      programFailed(OO) {
-        this.linkingPair ? this.pairFailure ??= OO : this.fail(OO)
+      programFailed(ee) {
+        this.linkingPair ? this.pairFailure ??= ee : this.fail(ee)
       }
-      fail(OO) {
+      fail(ee) {
         if (!this.failed) {
-          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${OO}`), this.reportFailure(OO, !1);
-          for (const OO of this.TO.kU.slice()) OO instanceof uD && OO.disposeOnStop && OO.dispose()
+          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${ee}`), this.reportFailure(ee, !1);
+          for (const ee of this.AN.jW.slice()) ee instanceof tP && ee.disposeOnStop && ee.dispose()
         }
       }
     }
-    var QD = MO(43017);
-    class LD extends QD.d {
+    var QP = Ne(42924);
+    class xP extends QP.c {
       createEffect() {
-        const OO = super.createEffect(...arguments);
-        return zD(OO), gD.has(OO) || (gD.add(OO), OO.onCompileObservable.add((() => {
-          zD(OO)
-        }))), OO
+        const ee = super.createEffect(...arguments);
+        return LP(ee), RP.has(ee) || (RP.add(ee), ee.onCompileObservable.add((() => {
+          LP(ee)
+        }))), ee
       }
     }
-    const gD = new WeakSet;
+    const RP = new WeakSet;
 
-    function zD(OO) {
-      OO._vertexSourceCodeBeforeMigration = "", OO._fragmentSourceCodeBeforeMigration = ""
+    function LP(ee) {
+      ee._vertexSourceCodeBeforeMigration = "", ee._fragmentSourceCodeBeforeMigration = ""
     }
-    var ED = MO(43449),
-      PD = MO(44733),
-      xD = MO(43141),
-      XD = MO(43390),
-      pD = MO(43382),
-      wD = MO(43310),
-      CD = MO(45713),
-      ZD = MO(45071),
-      KD = MO(66399),
-      UD = MO(66401),
-      sD = MO(66409),
-      AD = MO(43336),
-      RD = MO(45033),
-      jD = MO(45029),
-      eD = MO(43556);
+    var mP = Ne(43358),
+      hP = Ne(44614),
+      uP = Ne(43079),
+      HP = Ne(43307),
+      XP = Ne(43304),
+      dP = Ne(43232),
+      VP = Ne(45492),
+      FP = Ne(44920),
+      SP = Ne(65799),
+      ZP = Ne(65808),
+      jP = Ne(65817),
+      KP = Ne(43258),
+      zP = Ne(44879),
+      WP = Ne(44875),
+      kP = Ne(43451);
     new Uint8Array(0), new Uint8Array(0);
-    const yD = "noa_terrain_material_override";
+    const DP = "noa_terrain_material_override";
     new WeakMap, new WeakMap;
     new Uint32Array(0);
 
-    function iD(OO) {
-      if (OO.visibility < 1 || !OO.isVisible || !OO.isEnabled() || OO.metadata[yD] || !OO.isReady()) return !0;
-      const DO = OO.IU;
-      if (!DO || 0 === DO.length) return !0;
-      for (let MO = 0; MO < DO.length; MO++) {
-        const TO = DO[MO],
-          SO = TO.WMO();
-        if (!SO || !SO.isReadyForSubMesh(OO, TO, !1)) return !0
+    function JP(ee) {
+      if (ee.visibility < 1 || !ee.isVisible || !ee.isEnabled() || ee.metadata[DP] || !ee.isReady()) return !0;
+      const Pe = ee.FW;
+      if (!Pe || 0 === Pe.length) return !0;
+      for (let Ne = 0; Ne < Pe.length; Ne++) {
+        const Me = Pe[Ne],
+          qe = Me.YMe();
+        if (!qe || !qe.isReadyForSubMesh(ee, Me, !1)) return !0
       }
       return !1
     }
-    class YD {
-      constructor(OO, DO) {
-        this.yg = OO, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, DO.onBeforeActiveMeshesEvaluationObservable.add((() => {
+    class vP {
+      constructor(ee, Pe) {
+        this.QL = ee, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, Pe.onBeforeActiveMeshesEvaluationObservable.add((() => {
           this.armed = !0
         }))
       }
-      AL(OO) {
-        var DO;
-        const MO = this.armed;
-        if (this.armed = !1, this.vis = null, !MO) return !1;
+      bx(ee) {
+        var Pe;
+        const Ne = this.armed;
+        if (this.armed = !1, this.vis = null, !Ne) return !1;
         this.culled = 0;
         const {
-          yg: TO
-        } = this, SO = null === (DO = TO.kR) || void 0 === DO ? void 0 : DO.visibility;
-        if (!SO || !OO || TO.YL.yR) return !1;
-        if (!(TO.qL.NMO[0] >= 4)) return !1;
-        const HO = OO.getProjectionMatrix().m;
-        if (0 !== HO[15]) return !1;
-        const IO = TO.YE,
-          uO = OO.globalPosition,
-          kO = this.eye;
-        return kO[0] = uO.x + IO[0], kO[1] = uO.y + IO[1], kO[2] = uO.z + IO[2], !!SO.eyeClear(kO[0], kO[1], kO[2], OO.minZ, HO, TO.qL) && (this.vis = SO, this.passable.clear(), this.count = 0, !0)
+          QL: Me
+        } = this, qe = null === (Pe = Me.iW) || void 0 === Pe ? void 0 : Pe.visibility;
+        if (!qe || !ee || Me.yR.Vk) return !1;
+        if (!(Me.xR.lMe[0] >= 4)) return !1;
+        const ye = ee.getProjectionMatrix().m;
+        if (0 !== ye[15]) return !1;
+        const Ye = Me.Gm,
+          te = ee.globalPosition,
+          le = this.eye;
+        return le[0] = te.x + Ye[0], le[1] = te.y + Ye[1], le[2] = te.z + Ye[2], !!qe.eyeClear(le[0], le[1], le[2], ee.minZ, ye, Me.xR) && (this.vis = qe, this.passable.clear(), this.count = 0, !0)
       }
-      see(OO, DO) {
-        const MO = this.count++;
-        if (MO === this.cellSlots.length) {
-          const OO = new Int32Array(2 * MO);
-          OO.set(this.cellSlots), this.cellSlots = OO
+      see(ee, Pe) {
+        const Ne = this.count++;
+        if (Ne === this.cellSlots.length) {
+          const ee = new Int32Array(2 * Ne);
+          ee.set(this.cellSlots), this.cellSlots = ee
         }
-        this.cellSlots[MO] = DO, this.meshes[MO] = OO
+        this.cellSlots[Ne] = Pe, this.meshes[Ne] = ee
       }
-      seeThrough(OO) {
-        this.passable.add(OO)
+      seeThrough(ee) {
+        this.passable.add(ee)
       }
-      finish(OO, DO) {
+      finish(ee, Pe) {
         const {
-          vis: MO,
-          eye: TO,
-          meshes: SO,
-          count: HO,
-          cellSlots: IO
+          vis: Ne,
+          eye: Me,
+          meshes: qe,
+          count: ye,
+          cellSlots: Ye
         } = this, {
-          qL: uO
-        } = this.yg, [kO, aO] = uO.NMO, QO = null !== MO && MO.update(TO[0], TO[1], TO[2], uO.sL, kO, aO, this.passable);
-        let LO = 0;
-        for (let gO = 0; gO < HO; gO++) {
-          const TO = SO[gO];
-          if (QO) {
-            const OO = 3 * IO[gO];
-            if (OO >= 0 && !MO.isDrawn(DO[OO], DO[OO + 1], DO[OO + 2])) {
-              LO++;
+          xR: te
+        } = this.QL, [le, se] = te.lMe, Qe = null !== Ne && Ne.update(Me[0], Me[1], Me[2], te.Ox, le, se, this.passable);
+        let xe = 0;
+        for (let Re = 0; Re < ye; Re++) {
+          const Me = qe[Re];
+          if (Qe) {
+            const ee = 3 * Ye[Re];
+            if (ee >= 0 && !Ne.isDrawn(Pe[ee], Pe[ee + 1], Pe[ee + 2])) {
+              xe++;
               continue
             }
           }
-          AD.h.prototype.push.call(OO, TO)
+          KP.d.prototype.push.call(ee, Me)
         }
-        SO.fill(null, 0, HO), this.count = 0, this.vis = null, this.culled = LO
+        qe.fill(null, 0, ye), this.count = 0, this.vis = null, this.culled = xe
       }
     }
-    const WD = [0, 2, 4, 1, 3, 5, 0, 2],
-      fD = [1, 0, 3, 2, 5, 4];
-    for (let xM = 6; xM < WD.length; xM++)
-      if (WD[xM] !== WD[xM - 6]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const ND = WD.length + 1;
+    const pP = [0, 2, 4, 1, 3, 5, 0, 2],
+      AP = [1, 0, 3, 2, 5, 4];
+    for (let uN = 6; uN < pP.length; uN++)
+      if (pP[uN] !== pP[uN - 6]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const nP = pP.length + 1;
     (() => {
-      const OO = [];
-      for (let DO = 0; DO < 6; DO++) OO[WD[DO]] = DO
+      const ee = [];
+      for (let Pe = 0; Pe < 6; Pe++) ee[pP[Pe]] = Pe
     })();
 
-    function lD(OO, DO) {
-      return .0625 + .015625 * OO * OO / DO
+    function UP(ee, Pe) {
+      return .0625 + .015625 * ee * ee / Pe
     }
 
-    function dD(OO, DO, MO, TO, SO) {
-      const HO = ND;
-      return function(OO, DO, MO, TO, SO, HO, IO, uO, kO, aO) {
-        return (IO <= OO - aO ? 0 : 1) | (IO >= DO + aO ? 0 : 2) | (uO <= MO - aO ? 0 : 4) | (uO >= TO + aO ? 0 : 8) | (kO <= SO - aO ? 0 : 16) | (kO >= HO + aO ? 0 : 32)
-      }(OO[HO], OO[HO + 1], OO[HO + 2], OO[HO + 3], OO[HO + 4], OO[HO + 5], DO, MO, TO, SO)
+    function wP(ee, Pe, Ne, Me, qe) {
+      const ye = nP;
+      return function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+        return (Ye <= ee - se ? 0 : 1) | (Ye >= Pe + se ? 0 : 2) | (te <= Ne - se ? 0 : 4) | (te >= Me + se ? 0 : 8) | (le <= qe - se ? 0 : 16) | (le >= ye + se ? 0 : 32)
+      }(ee[ye], ee[ye + 1], ee[ye + 2], ee[ye + 3], ee[ye + 4], ee[ye + 5], Pe, Ne, Me, qe)
     }(() => {
-      const OO = [];
-      for (let DO = 0; DO < WD.length; DO++) {
-        let MO = 0;
-        for (let TO = DO + 1; TO <= WD.length; TO++) {
-          const SO = 1 << WD[TO - 1];
-          if (MO & SO) break;
-          MO |= SO, OO.push({
-            start: DO,
-            end: TO,
-            XO: MO
+      const ee = [];
+      for (let Pe = 0; Pe < pP.length; Pe++) {
+        let Ne = 0;
+        for (let Me = Pe + 1; Me <= pP.length; Me++) {
+          const qe = 1 << pP[Me - 1];
+          if (Ne & qe) break;
+          Ne |= qe, ee.push({
+            start: Pe,
+            end: Me,
+            Ae: Ne
           })
         }
       }
     })();
-    let qD = 0;
+    let EP = 0;
 
-    function hD(OO, DO, MO) {
-      let TO = -1,
-        SO = 0;
-      for (let HO = 0; HO < 6; HO++) {
-        const MO = OO[HO],
-          IO = OO[HO + 1];
-        IO > MO && DO & 1 << fD[HO] && (TO < 0 && (TO = MO), SO = IO)
+    function TP(ee, Pe, Ne) {
+      let Me = -1,
+        qe = 0;
+      for (let ye = 0; ye < 6; ye++) {
+        const Ne = ee[ye],
+          Ye = ee[ye + 1];
+        Ye > Ne && Pe & 1 << AP[ye] && (Me < 0 && (Me = Ne), qe = Ye)
       }
-      return TO < 0 ? (MO[0] = 0, MO[1] = 0, 0) : (MO[0] = TO, MO[1] = SO - TO, SO - TO)
+      return Me < 0 ? (Ne[0] = 0, Ne[1] = 0, 0) : (Ne[0] = Me, Ne[1] = qe - Me, qe - Me)
     }
-    class rD {
-      constructor(OO, DO) {
-        this.UL = OO, this.engine = DO, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class oP {
+      constructor(ee, Pe) {
+        this.ix = ee, this.engine = Pe, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(OO, DO) {
-        if (!DO) return;
-        const MO = DO.getProjectionMatrix().m,
-          TO = 0 === qD && 0 === MO[15],
-          SO = DO.globalPosition,
+      apply(ee, Pe) {
+        if (!Pe) return;
+        const Ne = Pe.getProjectionMatrix().m,
+          Me = 0 === EP && 0 === Ne[15],
+          qe = Pe.globalPosition,
           {
-            engine: HO
+            engine: ye
           } = this,
-          IO = TO ? function(OO, DO, MO) {
-            return Math.min(Math.abs(OO[0] * DO), Math.abs(OO[5] * MO)) / 2
-          }(MO, HO.getRenderWidth(), HO.getRenderHeight()) : 0;
-        SO.x === this.eyeX && SO.y === this.eyeY && SO.z === this.eyeZ && IO === this.focalPx && TO === this.culling || (this.epoch++, this.eyeX = SO.x, this.eyeY = SO.y, this.eyeZ = SO.z, this.focalPx = IO, this.culling = TO);
+          Ye = Me ? function(ee, Pe, Ne) {
+            return Math.min(Math.abs(ee[0] * Pe), Math.abs(ee[5] * Ne)) / 2
+          }(Ne, ye.getRenderWidth(), ye.getRenderHeight()) : 0;
+        qe.x === this.eyeX && qe.y === this.eyeY && qe.z === this.eyeZ && Ye === this.focalPx && Me === this.culling || (this.epoch++, this.eyeX = qe.x, this.eyeY = qe.y, this.eyeZ = qe.z, this.focalPx = Ye, this.culling = Me);
         const {
-          epoch: uO,
-          range: kO
-        } = this, aO = this.UL / 2, QO = aO * Math.sqrt(3), LO = OO.data, gO = OO.length;
-        let zO = 0;
-        for (let PO = 0; PO < gO; PO++) {
-          const OO = LO[PO],
-            DO = OO._noaFaceGroups;
-          if (DO && (OO._noaFaceEpoch !== uO || OO._noaFaceMaterial !== OO.material)) {
-            OO._noaFaceEpoch = uO, OO._noaFaceMaterial = OO.material;
-            const MO = OO.IU,
-              HO = MO && 1 === MO.length ? MO[0] : null;
-            let LO = -1;
-            if (TO && HO && ((EO = OO.material) && EO.backFaceCulling && (0 === EO.transparencyMode || 1 === EO.transparencyMode))) {
-              const MO = OO.position,
-                TO = SO.x - MO.x,
-                HO = SO.y - MO.y,
-                uO = SO.z - MO.z,
-                kO = TO - aO,
-                gO = HO - aO,
-                zO = uO - aO;
-              LO = dD(DO, TO, HO, uO, lD(Math.sqrt(kO * kO + gO * gO + zO * zO) + QO, IO))
+          epoch: te,
+          range: le
+        } = this, se = this.ix / 2, Qe = se * Math.sqrt(3), xe = ee.data, Re = ee.length;
+        let Le = 0;
+        for (let he = 0; he < Re; he++) {
+          const ee = xe[he],
+            Pe = ee._noaFaceGroups;
+          if (Pe && (ee._noaFaceEpoch !== te || ee._noaFaceMaterial !== ee.material)) {
+            ee._noaFaceEpoch = te, ee._noaFaceMaterial = ee.material;
+            const Ne = ee.FW,
+              ye = Ne && 1 === Ne.length ? Ne[0] : null;
+            let xe = -1;
+            if (Me && ye && ((me = ee.material) && me.backFaceCulling && (0 === me.transparencyMode || 1 === me.transparencyMode))) {
+              const Ne = ee.position,
+                Me = qe.x - Ne.x,
+                ye = qe.y - Ne.y,
+                te = qe.z - Ne.z,
+                le = Me - se,
+                Re = ye - se,
+                Le = te - se;
+              xe = wP(Pe, Me, ye, te, UP(Math.sqrt(le * le + Re * Re + Le * Le) + Qe, Ye))
             }
-            if (HO && LO !== OO._noaFaceMask) {
-              OO._noaFaceMask = LO;
-              let MO = 0,
-                TO = DO[6]; - 1 !== LO && (TO = hD(DO, LO, kO), MO = kO[0]), OO._noaFaceCount = TO, HO.indexStart = 6 * MO, HO.indexCount = 6 * TO, HO.setBoundingInfo(OO.YG())
+            if (ye && xe !== ee._noaFaceMask) {
+              ee._noaFaceMask = xe;
+              let Ne = 0,
+                Me = Pe[6]; - 1 !== xe && (Me = TP(Pe, xe, le), Ne = le[0]), ee._noaFaceCount = Me, ye.indexStart = 6 * Ne, ye.indexCount = 6 * Me, ye.setBoundingInfo(ee.o4())
             }
           }
-          DO && 0 === OO._noaFaceCount || (LO[zO++] = OO)
+          Pe && 0 === ee._noaFaceCount || (xe[Le++] = ee)
         }
-        var EO;
-        OO.length = zO
+        var me;
+        ee.length = Le
       }
     }
-    var cD = MO(45044),
-      JD = MO(43531),
-      BD = MO(66412),
-      mD = MO(43539),
-      FD = MO(43467);
-    let tD = 1;
-    const oD = new WeakSet;
+    var gP = Ne(44893),
+      GP = Ne(43433),
+      rP = Ne(65820),
+      BP = Ne(43435),
+      CP = Ne(43372);
+    let fP = 1;
+    const IP = new WeakSet;
 
-    function vD() {
-      return tD
+    function iP() {
+      return fP
     }
 
-    function VD() {
-      tD = tD >= 1073741823 ? 1 : tD + 1
+    function OP() {
+      fP = fP >= 1073741823 ? 1 : fP + 1
     }
 
-    function bD(OO) {
-      const DO = OO.metadata;
-      if (!DO || !0 !== DO[jD.f]) return;
-      const MO = DO[jD.i],
-        TO = null === MO || void 0 === MO ? void 0 : MO._noaStamps;
-      if (!MO || !TO) return;
-      const SO = MO.entries.indexOf(OO);
-      SO >= 0 && (TO[SO] = 0)
+    function cP(ee) {
+      const Pe = ee.metadata;
+      if (!Pe || !0 !== Pe[WP.g]) return;
+      const Ne = Pe[WP.h],
+        Me = null === Ne || void 0 === Ne ? void 0 : Ne._noaStamps;
+      if (!Ne || !Me) return;
+      const qe = Ne.entries.indexOf(ee);
+      qe >= 0 && (Me[qe] = 0)
     }
 
-    function GD(OO) {
-      const DO = OO.IU;
-      for (let MO = 0; MO < DO.length; MO++) {
-        const OO = DO[MO].WMO();
-        if (OO && !OO.isFrozen) return !1
+    function aP(ee) {
+      const Pe = ee.FW;
+      for (let Ne = 0; Ne < Pe.length; Ne++) {
+        const ee = Pe[Ne].YMe();
+        if (ee && !ee.isFrozen) return !1
       }
-      for (let MO = 0; MO < DO.length; MO++) {
-        const OO = DO[MO].WMO();
-        OO && oD.add(OO)
+      for (let Ne = 0; Ne < Pe.length; Ne++) {
+        const ee = Pe[Ne].YMe();
+        ee && IP.add(ee)
       }
       return !0
     }
-    let nD = !1;
-    const OM = new WeakSet;
+    let bP = !1;
+    const eN = new WeakSet;
 
-    function DM(OO, DO) {
-      const MO = OO[DO];
-      if ("function" !== typeof MO) throw new Error(`terrainDrawState: Babylon has no ${DO} to hook`);
-      return MO
+    function PN(ee, Pe) {
+      const Ne = ee[Pe];
+      if ("function" !== typeof Ne) throw new Error(`terrainDrawState: Babylon has no ${Pe} to hook`);
+      return Ne
     }
 
-    function MM(OO, DO, MO, TO, SO) {
-      const HO = MO.qL.sL,
-        IO = new Map;
-      let uO = 0;
-      const kO = new YD(MO, OO),
-        aO = new rD(HO, OO.Dp());
-      ! function(OO) {
-        if (OM.has(OO) || (OM.add(OO), OO.onContextLostObservable.add(VD), OO.wMO.add(VD)), nD) return;
-        nD = !0;
-        const DO = BD.c.prototype,
-          MO = DM(DO, "_markSubMeshesAsDirty");
-        Object.assign(DO, {
-          _markSubMeshesAsDirty(OO) {
-            MO.call(this, OO), bD(this)
+    function NN(ee, Pe, Ne, Me, qe) {
+      const ye = Ne.xR.Ox,
+        Ye = new Map;
+      let te = 0;
+      const le = new vP(Ne, ee),
+        se = new oP(ye, ee.IH());
+      ! function(ee) {
+        if (eN.has(ee) || (eN.add(ee), ee.onContextLostObservable.add(OP), ee.fNe.add(OP)), bP) return;
+        bP = !0;
+        const Pe = rP.e.prototype,
+          Ne = PN(Pe, "_markSubMeshesAsDirty");
+        Object.assign(Pe, {
+          _markSubMeshesAsDirty(ee) {
+            Ne.call(this, ee), cP(this)
           }
         });
-        const TO = DM(FD.d.prototype, "_syncParentEnabledState");
-        Object.assign(FD.d.prototype, {
+        const Me = PN(CP.b.prototype, "_syncParentEnabledState");
+        Object.assign(CP.b.prototype, {
           _syncParentEnabledState() {
-            TO.call(this), bD(this)
+            Me.call(this), cP(this)
           }
         });
-        const SO = DM(mD.e.prototype, "resetDrawCache");
-        mD.e.prototype.resetDrawCache = function(OO, DO) {
-          SO.call(this, OO, DO), bD(this.getMesh())
+        const qe = PN(BP.c.prototype, "resetDrawCache");
+        BP.c.prototype.resetDrawCache = function(ee, Pe) {
+          qe.call(this, ee, Pe), cP(this.getMesh())
         };
-        const HO = JD.e.prototype,
-          IO = DM(HO, "markDirty");
-        HO.markDirty = function(OO) {
-          IO.call(this, OO), oD.has(this) && VD()
+        const ye = GP.d.prototype,
+          Ye = PN(ye, "markDirty");
+        ye.markDirty = function(ee) {
+          Ye.call(this, ee), IP.has(this) && OP()
         };
-        const uO = DM(HO, "_markAllSubMeshesAsDirty");
-        Object.assign(HO, {
-          _markAllSubMeshesAsDirty(OO) {
-            uO.call(this, OO), oD.has(this) && VD()
+        const te = PN(ye, "_markAllSubMeshesAsDirty");
+        Object.assign(ye, {
+          _markAllSubMeshesAsDirty(ee) {
+            te.call(this, ee), IP.has(this) && OP()
           }
         })
-      }(OO.Dp());
-      let QO = new Float64Array(384),
-        LO = new Int32Array(64),
-        gO = new Uint8Array(64),
-        zO = new Float64Array(64),
-        EO = new Int32Array(192),
-        PO = 0;
-      const xO = [],
-        XO = new Float64Array(24),
-        pO = () => {
-          const OO = xO.pop();
-          return void 0 !== OO ? (LO[OO] = 0, OO) : (PO === LO.length && (QO = TM(QO, new Float64Array(2 * QO.length)), LO = TM(LO, new Int32Array(2 * LO.length)), gO = TM(gO, new Uint8Array(2 * gO.length)), zO = TM(zO, new Float64Array(2 * zO.length)), EO = TM(EO, new Int32Array(2 * EO.length))), PO++)
+      }(ee.IH());
+      let Qe = new Float64Array(384),
+        xe = new Int32Array(64),
+        Re = new Uint8Array(64),
+        Le = new Float64Array(64),
+        me = new Int32Array(192),
+        he = 0;
+      const ue = [],
+        He = new Float64Array(24),
+        Xe = () => {
+          const ee = ue.pop();
+          return void 0 !== ee ? (xe[ee] = 0, ee) : (he === xe.length && (Qe = MN(Qe, new Float64Array(2 * Qe.length)), xe = MN(xe, new Int32Array(2 * xe.length)), Re = MN(Re, new Uint8Array(2 * Re.length)), Le = MN(Le, new Float64Array(2 * Le.length)), me = MN(me, new Int32Array(2 * me.length))), he++)
         },
-        wO = OO => {
-          const DO = 6 * OO._noaSlot,
-            MO = OO.BMO[0],
-            TO = OO.BMO[1];
-          QO[DO] = MO.x, QO[DO + 1] = MO.y, QO[DO + 2] = MO.z, QO[DO + 3] = TO.x, QO[DO + 4] = TO.y, QO[DO + 5] = TO.z
+        de = ee => {
+          const Pe = 6 * ee._noaSlot,
+            Ne = ee.uMe[0],
+            Me = ee.uMe[1];
+          Qe[Pe] = Ne.x, Qe[Pe + 1] = Ne.y, Qe[Pe + 2] = Ne.z, Qe[Pe + 3] = Me.x, Qe[Pe + 4] = Me.y, Qe[Pe + 5] = Me.z
         },
-        CO = (OO, DO, MO) => {
-          if (!MO) return kO.see(OO, -1), !1;
-          const TO = iD(OO);
-          return TO && kO.seeThrough(zO[DO]), kO.see(OO, DO), !TO
+        Ve = (ee, Pe, Ne) => {
+          if (!Ne) return le.see(ee, -1), !1;
+          const Me = JP(ee);
+          return Me && le.seeThrough(Le[Pe]), le.see(ee, Pe), !Me
         };
-      let ZO = -1;
-      return OO.getActiveMeshCandidates = () => {
-        const MO = OO.frustumPlanes,
-          TO = DO._selectionContent;
-        TO.reset(), (MO => {
-          const TO = OO.frustumPlanes;
-          uO = uO + 1 | 0 || 1;
-          const SO = DO.blocks,
-            HO = kO.AL(OO.activeCamera),
-            IO = HO && !0;
-          if (IO) {
-            const DO = OO.Dp().currentRenderPassId;
-            DO !== ZO && (ZO = DO, VD())
+      let Fe = -1;
+      return ee.getActiveMeshCandidates = () => {
+        const Ne = ee.frustumPlanes,
+          Me = Pe._selectionContent;
+        Me.reset(), (Ne => {
+          const Me = ee.frustumPlanes;
+          te = te + 1 | 0 || 1;
+          const qe = Pe.blocks,
+            ye = le.bx(ee.activeCamera),
+            Ye = ye && !0;
+          if (Ye) {
+            const Pe = ee.IH().currentRenderPassId;
+            Pe !== Fe && (Fe = Pe, OP())
           }
-          const aO = vD(),
-            zO = IO && !1;
-          SO.length > 0 && function(OO, DO) {
-            for (let MO = 0; MO < 6; MO++) {
-              const TO = OO[MO],
-                SO = TO.normal;
-              DO[4 * MO] = SO.x, DO[4 * MO + 1] = SO.y, DO[4 * MO + 2] = SO.z, DO[4 * MO + 3] = TO.d
+          const se = iP(),
+            Le = Ye && !1;
+          qe.length > 0 && function(ee, Pe) {
+            for (let Ne = 0; Ne < 6; Ne++) {
+              const Me = ee[Ne],
+                qe = Me.normal;
+              Pe[4 * Ne] = qe.x, Pe[4 * Ne + 1] = qe.y, Pe[4 * Ne + 2] = qe.z, Pe[4 * Ne + 3] = Me.d
             }
-          }(TO, XO);
-          const PO = QO,
-            xO = LO,
-            pO = gO;
-          for (let OO = 0; OO < SO.length; OO++) {
-            const DO = SO[OO];
-            if (!eD.c.IsInFrustum(DO.BMO, TO)) continue;
-            const QO = DO.entries;
+          }(Me, He);
+          const he = Qe,
+            ue = xe,
+            Xe = Re;
+          for (let ee = 0; ee < qe.length; ee++) {
+            const Pe = qe[ee];
+            if (!kP.c.IsInFrustum(Pe.uMe, Me)) continue;
+            const Qe = Pe.entries;
             {
-              const OO = DO._noaSlots,
-                TO = DO._noaStamps,
-                SO = DO._noaTerrain;
-              for (let DO = 0; DO < QO.length; DO++) {
-                const LO = OO[DO];
-                if (xO[LO] !== uO && (xO[LO] = uO, pO[LO] = SM(PO, 6 * LO, XO) ? 1 : 0), 0 === pO[LO]) continue;
-                const gO = QO[DO];
-                if (IO && TO[DO] === aO) zO && 1 === SO[DO] && iD(gO) && 0, kO.see(gO, 1 === SO[DO] ? LO : -1);
-                else if (IO) {
-                  TO[DO] = aO;
-                  const OO = !0 === gO.metadata[cD.e];
-                  SO[DO] = OO ? 1 : 0;
-                  const MO = CO(gO, LO, OO);
-                  !OO || MO && GD(gO) || (TO[DO] = 0)
-                } else HO ? CO(gO, LO, !0 === gO.metadata[cD.e]) : AD.h.prototype.push.call(MO, gO)
+              const ee = Pe._noaSlots,
+                Me = Pe._noaStamps,
+                qe = Pe._noaTerrain;
+              for (let Pe = 0; Pe < Qe.length; Pe++) {
+                const xe = ee[Pe];
+                if (ue[xe] !== te && (ue[xe] = te, Xe[xe] = qN(he, 6 * xe, He) ? 1 : 0), 0 === Xe[xe]) continue;
+                const Re = Qe[Pe];
+                if (Ye && Me[Pe] === se) Le && 1 === qe[Pe] && JP(Re) && 0, le.see(Re, 1 === qe[Pe] ? xe : -1);
+                else if (Ye) {
+                  Me[Pe] = se;
+                  const ee = !0 === Re.metadata[gP.c];
+                  qe[Pe] = ee ? 1 : 0;
+                  const Ne = Ve(Re, xe, ee);
+                  !ee || Ne && aP(Re) || (Me[Pe] = 0)
+                } else ye ? Ve(Re, xe, !0 === Re.metadata[gP.c]) : KP.d.prototype.push.call(Ne, Re)
               }
               continue
             }
           }
-          HO && kO.finish(MO, EO)
-        })(TO), aO.apply(TO, OO.activeCamera);
-        const HO = DO.JMO;
-        for (let OO = 0; OO < HO.length; OO++) {
-          const DO = HO[OO];
-          DO.isEnabled() && AD.h.prototype.push.call(TO, DO)
+          ye && le.finish(Ne, me)
+        })(Me), se.apply(Me, ee.activeCamera);
+        const ye = Pe.hMe;
+        for (let ee = 0; ee < ye.length; ee++) {
+          const Pe = ye[ee];
+          Pe.isEnabled() && KP.d.prototype.push.call(Me, Pe)
         }
-        return SO(TO, MO), TO
+        return qe(Me, Ne), Me
       }, {
-        FMO: () => kO.culled,
-        KMO: (OO, DO) => {
-          const SO = Math.floor(DO[0] / HO),
-            uO = Math.floor(DO[1] / HO),
-            kO = Math.floor(DO[2] / HO),
-            aO = `${SO}|${uO}|${kO}`;
-          let QO = IO.get(aO);
-          if (!QO) {
-            const OO = [0, 0, 0];
-            MO.tMO([SO * HO - 1, uO * HO - 1, kO * HO - 1], null, OO), QO = Object.assign(TO(OO, HO + 2), {
-              oMO: aO,
-              vMO: 0,
+        dMe: () => le.culled,
+        ONe: (ee, Pe) => {
+          const qe = Math.floor(Pe[0] / ye),
+            te = Math.floor(Pe[1] / ye),
+            le = Math.floor(Pe[2] / ye),
+            se = `${qe}|${te}|${le}`;
+          let Qe = Ye.get(se);
+          if (!Qe) {
+            const ee = [0, 0, 0];
+            Ne.VMe([qe * ye - 1, te * ye - 1, le * ye - 1], null, ee), Qe = Object.assign(Me(ee, ye + 2), {
+              FMe: se,
+              SMe: 0,
               _selectionId: 0,
               _inFrustum: !1,
-              _noaSlot: pO()
-            }), wO(QO), zO[QO._noaSlot] = (0, RD.i)(SO, uO, kO), EO[3 * QO._noaSlot] = SO, EO[3 * QO._noaSlot + 1] = uO, EO[3 * QO._noaSlot + 2] = kO, IO.set(aO, QO)
+              _noaSlot: Xe()
+            }), de(Qe), Le[Qe._noaSlot] = (0, zP.h)(qe, te, le), me[3 * Qe._noaSlot] = qe, me[3 * Qe._noaSlot + 1] = te, me[3 * Qe._noaSlot + 2] = le, Ye.set(se, Qe)
           }
-          QO.vMO++, OO.metadata[jD.j] = QO
+          Qe.SMe++, ee.metadata[WP.i] = Qe
         },
-        VMO: OO => {
-          const DO = OO.metadata[jD.j];
-          DO && (DO.vMO--, DO.vMO <= 0 && (IO.delete(DO.oMO), xO.push(DO._noaSlot)), OO.metadata[jD.j] = null)
+        ZMe: ee => {
+          const Pe = ee.metadata[WP.i];
+          Pe && (Pe.SMe--, Pe.SMe <= 0 && (Ye.delete(Pe.FMe), ue.push(Pe._noaSlot)), ee.metadata[WP.i] = null)
         },
-        cMO: (OO, DO) => {
-          const MO = OO,
-            TO = DO.metadata[jD.j];
-          (MO._noaSlots ??= []).push(TO._noaSlot), (MO._noaStamps ??= []).push(0), (MO._noaTerrain ??= []).push(0), MO.entries.push(DO)
+        mMe: (ee, Pe) => {
+          const Ne = ee,
+            Me = Pe.metadata[WP.i];
+          (Ne._noaSlots ??= []).push(Me._noaSlot), (Ne._noaStamps ??= []).push(0), (Ne._noaTerrain ??= []).push(0), Ne.entries.push(Pe)
         },
-        removeEntry: (OO, DO) => {
-          const MO = OO,
-            TO = MO.entries,
-            SO = TO.indexOf(DO);
-          if (SO < 0) return;
-          const HO = MO._noaSlots,
-            IO = MO._noaStamps,
-            uO = MO._noaTerrain,
-            kO = TO.length - 1;
-          TO[SO] = TO[kO], HO[SO] = HO[kO], IO[SO] = IO[kO], uO[SO] = uO[kO], TO.pop(), HO.pop(), IO.pop(), uO.pop()
+        removeEntry: (ee, Pe) => {
+          const Ne = ee,
+            Me = Ne.entries,
+            qe = Me.indexOf(Pe);
+          if (qe < 0) return;
+          const ye = Ne._noaSlots,
+            Ye = Ne._noaStamps,
+            te = Ne._noaTerrain,
+            le = Me.length - 1;
+          Me[qe] = Me[le], ye[qe] = ye[le], Ye[qe] = Ye[le], te[qe] = te[le], Me.pop(), ye.pop(), Ye.pop(), te.pop()
         },
-        sMO: OO => {
-          for (const DO of IO.values()) {
-            DO.gMO.GMO(OO), DO.LMO.GMO(OO);
-            for (const MO of DO.BMO) MO.GMO(OO);
-            wO(DO)
+        aNe: ee => {
+          for (const Pe of Ye.values()) {
+            Pe.TNe.KMe(ee), Pe.ENe.KMe(ee);
+            for (const Ne of Pe.uMe) Ne.KMe(ee);
+            de(Pe)
           }
         }
       }
     }
 
-    function TM(OO, DO) {
-      return DO.set(OO), DO
+    function MN(ee, Pe) {
+      return Pe.set(ee), Pe
     }
 
-    function SM(OO, DO, MO) {
-      const TO = OO[DO],
-        SO = OO[DO + 1],
-        HO = OO[DO + 2],
-        IO = OO[DO + 3],
-        uO = OO[DO + 4],
-        kO = OO[DO + 5];
-      for (let aO = 0; aO < 24; aO += 4) {
-        const OO = MO[aO],
-          DO = MO[aO + 1],
-          QO = MO[aO + 2];
-        if (!(OO * (OO >= 0 ? IO : TO) + DO * (DO >= 0 ? uO : SO) + QO * (QO >= 0 ? kO : HO) + MO[aO + 3] >= 0)) return !1
+    function qN(ee, Pe, Ne) {
+      const Me = ee[Pe],
+        qe = ee[Pe + 1],
+        ye = ee[Pe + 2],
+        Ye = ee[Pe + 3],
+        te = ee[Pe + 4],
+        le = ee[Pe + 5];
+      for (let se = 0; se < 24; se += 4) {
+        const ee = Ne[se],
+          Pe = Ne[se + 1],
+          Qe = Ne[se + 2];
+        if (!(ee * (ee >= 0 ? Ye : Me) + Pe * (Pe >= 0 ? te : qe) + Qe * (Qe >= 0 ? le : ye) + Ne[se + 3] >= 0)) return !1
       }
       return !0
     }
 
-    function HM(OO, DO) {
-      const MO = OO.yL,
-        TO = OO.metadata[jD.r] * Math.max(Math.abs(MO.x), Math.abs(MO.y), Math.abs(MO.z)),
-        SO = OO.position;
-      for (let HO = 0; HO < 6; HO++) {
-        const OO = DO[HO],
-          MO = OO.normal;
-        if (MO.x * SO.x + MO.y * SO.y + MO.z * SO.z + OO.d <= -TO) return !1
+    function yN(ee, Pe) {
+      const Ne = ee.MR,
+        Me = ee.metadata[WP.o] * Math.max(Math.abs(Ne.x), Math.abs(Ne.y), Math.abs(Ne.z)),
+        qe = ee.position;
+      for (let ye = 0; ye < 6; ye++) {
+        const ee = Pe[ye],
+          Ne = ee.normal;
+        if (Ne.x * qe.x + Ne.y * qe.y + Ne.z * qe.z + ee.d <= -Me) return !1
       }
       return !0
     }
-    class IM {
-      constructor(OO, DO) {
-        var MO = OO.TO;
-        MO.Yq(new sD.d(MO));
-        var TO = new KD.b(kO);
-        MO.DTO = TO, TO.blocks = [];
-        var SO, HO = {},
-          uO = [];
-        this.textPlanes = uO, this.FMO = () => SO.FMO(), this.sMO = OO => {
-          QO(TO, OO), SO.sMO(OO)
-        }, this.KMO = (DO, MO, IO) => {
-          if (!DO.metadata) throw new Error("Mesh should have mesh.metadata property");
-          if (!DO.metadata[jD.i] && !DO.metadata[jD.c]) {
-            if (!MO) {
-              var kO = TO.JMO;
-              if (DO.metadata[jD.p] && !DO.parent) {
-                kO = uO;
-                var QO = DO.YG().STO;
-                DO.metadata[jD.r] = QO.center.length() + QO.radius, DO.FW = !0
+    class YN {
+      constructor(ee, Pe) {
+        var Ne = ee.AN;
+        Ne.eT(new jP.c(Ne));
+        var Me = new SP.c(le);
+        Ne.kMe = Me, Me.blocks = [];
+        var qe, ye = {},
+          te = [];
+        this.textPlanes = te, this.dMe = () => qe.dMe(), this.aNe = ee => {
+          Qe(Me, ee), qe.aNe(ee)
+        }, this.ONe = (Pe, Ne, Ye) => {
+          if (!Pe.metadata) throw new Error("Mesh should have mesh.metadata property");
+          if (!Pe.metadata[WP.h] && !Pe.metadata[WP.d]) {
+            if (!Ne) {
+              var le = Me.hMe;
+              if (Pe.metadata[WP.n] && !Pe.parent) {
+                le = te;
+                var Qe = Pe.o4().vMe;
+                Pe.metadata[WP.o] = Qe.center.length() + Qe.radius, Pe.rU = !0
               }
-              return kO.push(DO), DO.metadata[jD.b] = kO, void(DO.metadata[jD.c] = !0)
+              return le.push(Pe), Pe.metadata[WP.c] = le, void(Pe.metadata[WP.d] = !0)
             }
-            var gO = Math.floor(IO[0] / aO),
-              zO = Math.floor(IO[1] / aO),
-              EO = Math.floor(IO[2] / aO),
-              PO = gO + "|" + zO + "|" + EO,
-              xO = HO[PO];
-            if (!xO) {
-              var XO = [gO * aO, zO * aO, EO * aO],
-                pO = [0, 0, 0];
-              OO.yg.tMO(XO, null, pO), xO = LO(pO, aO), TO.blocks.push(xO), HO[PO] = xO, xO.oMO = PO
+            var Re = Math.floor(Ye[0] / se),
+              Le = Math.floor(Ye[1] / se),
+              me = Math.floor(Ye[2] / se),
+              he = Re + "|" + Le + "|" + me,
+              ue = ye[he];
+            if (!ue) {
+              var He = [Re * se, Le * se, me * se],
+                Xe = [0, 0, 0];
+              ee.QL.VMe(He, null, Xe), ue = xe(Xe, se), Me.blocks.push(ue), ye[he] = ue, ue.FMe = he
             }
-            SO.KMO(DO, IO), SO.cMO(xO, DO), xO.vMO = (xO.vMO || 0) + 1, DO.metadata[jD.i] = xO, DO.metadata[jD.f] = !0, DO.FW = !0
+            qe.ONe(Pe, Ye), qe.mMe(ue, Pe), ue.SMe = (ue.SMe || 0) + 1, Pe.metadata[WP.h] = ue, Pe.metadata[WP.g] = !0, Pe.rU = !0
           }
-        }, this.VMO = OO => {
-          if (OO.metadata) {
-            OO.metadata[jD.c] && ((0, RD.n)(OO.metadata[jD.b], OO), OO.metadata[jD.c] = !1), OO.metadata[jD.b] === uO && (OO.FW = !1), OO.metadata[jD.b] = void 0, OO.metadata[jD.r] = void 0;
-            var DO = OO.metadata[jD.i];
-            DO && DO.entries && (OO.metadata[jD.f] && SO.removeEntry(DO, OO), DO.vMO--, DO.vMO <= 0 && (delete HO[DO.oMO], (0, RD.n)(TO.blocks, DO))), SO.VMO(OO), OO.metadata[jD.i] = null, OO.metadata[jD.f] = !1
+        }, this.ZMe = ee => {
+          if (ee.metadata) {
+            ee.metadata[WP.d] && ((0, zP.j)(ee.metadata[WP.c], ee), ee.metadata[WP.d] = !1), ee.metadata[WP.c] === te && (ee.rU = !1), ee.metadata[WP.c] = void 0, ee.metadata[WP.o] = void 0;
+            var Pe = ee.metadata[WP.h];
+            Pe && Pe.entries && (ee.metadata[WP.g] && qe.removeEntry(Pe, ee), Pe.SMe--, Pe.SMe <= 0 && (delete ye[Pe.FMe], (0, zP.j)(Me.blocks, Pe))), qe.ZMe(ee), ee.metadata[WP.h] = null, ee.metadata[WP.g] = !1
           }
-        }, this.MTO = function(OO) {
-          let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (OO.metadata[jD.i]) {
-            if (OO.metadata[jD.f] === DO) return;
-            var MO = OO.metadata[jD.i];
-            MO && MO.entries && (DO ? SO.cMO(MO, OO) : SO.removeEntry(MO, OO)), OO.metadata[jD.f] = DO
+        }, this.DMe = function(ee) {
+          let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (ee.metadata[WP.h]) {
+            if (ee.metadata[WP.g] === Pe) return;
+            var Ne = ee.metadata[WP.h];
+            Ne && Ne.entries && (Pe ? qe.mMe(Ne, ee) : qe.removeEntry(Ne, ee)), ee.metadata[WP.g] = Pe
           } else {
-            if (OO.metadata[jD.c] === DO) return;
-            var HO = OO.metadata[jD.b] || TO.JMO;
-            DO ? HO.push(OO) : (0, RD.n)(HO, OO), OO.metadata[jD.c] = DO
+            if (ee.metadata[WP.d] === Pe) return;
+            var ye = ee.metadata[WP.c] || Me.hMe;
+            Pe ? ye.push(ee) : (0, zP.j)(ye, ee), ee.metadata[WP.d] = Pe
           }
         };
-        var kO = () => {},
-          aO = DO * OO.yg.qL.sL,
-          QO = (OO, DO) => {
-            OO.blocks.forEach((OO => {
-              OO.gMO.GMO(DO), OO.LMO.GMO(DO), OO.BMO.forEach((OO => OO.GMO(DO))), OO.blocks && QO(OO, DO)
+        var le = () => {},
+          se = Pe * ee.QL.xR.Ox,
+          Qe = (ee, Pe) => {
+            ee.blocks.forEach((ee => {
+              ee.TNe.KMe(Pe), ee.ENe.KMe(Pe), ee.uMe.forEach((ee => ee.KMe(Pe))), ee.blocks && Qe(ee, Pe)
             }))
           },
-          LO = (OO, DO) => {
-            var MO = new IO.k(OO[0], OO[1], OO[2]),
-              TO = new IO.k(OO[0] + DO, OO[1] + DO, OO[2] + DO);
-            return new UD.c(MO, TO, void 0, void 0, void 0, kO)
+          xe = (ee, Pe) => {
+            var Ne = new Ye.k(ee[0], ee[1], ee[2]),
+              Me = new Ye.k(ee[0] + Pe, ee[1] + Pe, ee[2] + Pe);
+            return new ZP.d(Ne, Me, void 0, void 0, void 0, le)
           };
-        SO = MM(MO, TO, OO.yg, LO, ((OO, DO) => {
-          for (var MO = 0; MO < uO.length; MO++) {
-            var TO = uO[MO];
-            TO.isEnabled(!1) && (HM(TO, DO) && AD.h.prototype.push.call(OO, TO))
+        qe = NN(Ne, Me, ee.QL, xe, ((ee, Pe) => {
+          for (var Ne = 0; Ne < te.length; Ne++) {
+            var Me = te[Ne];
+            Me.isEnabled(!1) && (yN(Me, Pe) && KP.d.prototype.push.call(ee, Me))
           }
         }))
       }
     }
 
-    function uM(OO) {
+    function tN(ee) {
       const {
-        holderPosition: DO,
-        holderRotation: MO,
-        xG: TO,
-        fov: SO,
-        near: HO,
-        far: IO
-      } = OO.model.QG, uO = OO.QTO;
-      uO.position.EMO(DO[0], DO[1], DO[2]), uO.rotation.EMO(MO[0], MO[1], MO[2]);
-      const kO = OO.camera;
-      kO.position.EMO(TO[0], TO[1], TO[2]), kO.fov = SO, kO.minZ = HO, kO.maxZ = IO
+        holderPosition: Pe,
+        holderRotation: Ne,
+        E1: Me,
+        fov: qe,
+        near: ye,
+        far: Ye
+      } = ee.model.Y1, te = ee.EMe;
+      te.position.gNe(Pe[0], Pe[1], Pe[2]), te.rotation.gNe(Ne[0], Ne[1], Ne[2]);
+      const le = ee.camera;
+      le.position.gNe(Me[0], Me[1], Me[2]), le.fov = qe, le.minZ = ye, le.maxZ = Ye
     }
 
-    function kM(OO) {
-      const DO = OO.Dp(),
-        MO = DO,
-        TO = MO._gl;
-      if (!TO || MO.PU < 2 || DO.YF || TO.getParameter(TO.DEPTH_BITS) < 24) return !1;
-      const SO = OO._renderingManager,
-        HO = SO.getRenderingGroup(-1),
-        IO = SO.getRenderingGroup(0),
-        uO = XD.e.prototype.render;
-      return HO.render = function(OO, DO, MO, TO, SO, HO, kO, aO, QO) {
-        (OO || IO._empty) && uO.call(this, OO, DO, MO, TO, SO, HO, kO, aO, QO)
-      }, IO.render = function(OO, MO, SO, IO) {
-        let kO = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          aO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          LO = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          gO = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          zO = arguments.length > 8 ? arguments[8] : void 0;
-        OO ? uO.call(this, OO, MO, SO, IO, kO, aO, LO, gO, zO) : (DO.setAlphaMode(QO.b.ALPHA_DISABLE), uO.call(this, null, !1, !1, IO, kO, aO, LO, !1), HO._empty || (TO.depthRange(1, 1), uO.call(HO, null, MO, SO, IO, kO, aO, LO, gO, zO), TO.depthRange(0, 1)), uO.call(this, null, MO, SO, IO, !1, !1, !1, gO, zO))
+    function lN(ee) {
+      const Pe = ee.IH(),
+        Ne = Pe,
+        Me = Ne._gl;
+      if (!Me || Ne.DW < 2 || Pe.mC || Me.getParameter(Me.DEPTH_BITS) < 24) return !1;
+      const qe = ee._renderingManager,
+        ye = qe.getRenderingGroup(-1),
+        Ye = qe.getRenderingGroup(0),
+        te = HP.e.prototype.render;
+      return ye.render = function(ee, Pe, Ne, Me, qe, ye, le, se, Qe) {
+        (ee || Ye._empty) && te.call(this, ee, Pe, Ne, Me, qe, ye, le, se, Qe)
+      }, Ye.render = function(ee, Ne, qe, Ye) {
+        let le = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          se = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          xe = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          Re = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          Le = arguments.length > 8 ? arguments[8] : void 0;
+        ee ? te.call(this, ee, Ne, qe, Ye, le, se, xe, Re, Le) : (Pe.setAlphaMode(Qe.d.ALPHA_DISABLE), te.call(this, null, !1, !1, Ye, le, se, xe, !1), ye._empty || (Me.depthRange(1, 1), te.call(ye, null, Ne, qe, Ye, le, se, xe, Re, Le), Me.depthRange(0, 1)), te.call(this, null, Ne, qe, Ye, !1, !1, !1, Re, Le))
       }, !0
     }
 
-    function aM(OO, DO) {
-      return [DO, ZD.e].map(((DO, MO) => {
-        const TO = new SO.b("light", IO.k.FromArray(DO), OO);
-        return TO.diffuse = HO.d.FromArray([1, 1, 1]), TO.specular = HO.d.FromArray([1, 1, 1]), TO.intensity = ZD.d[MO], TO
+    function sN(ee, Pe) {
+      return [Pe, FP.h].map(((Pe, Ne) => {
+        const Me = new qe.d("light", Ye.k.FromArray(Pe), ee);
+        return Me.diffuse = ye.d.FromArray([1, 1, 1]), Me.specular = ye.d.FromArray([1, 1, 1]), Me.intensity = FP.e[Ne], Me
       }))
     }
-    class QM extends kO.b {
+    class QN extends le.e {
       constructor() {
         super(...arguments), this.heldTexture = null
       }
       get texture() {
         return this.heldTexture
       }
-      set texture(OO) {
-        var DO;
-        this.heldTexture = OO, this.particleTexture = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.mirror) && void 0 !== DO ? DO : null
+      set texture(ee) {
+        var Pe;
+        this.heldTexture = ee, this.particleTexture = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.mirror) && void 0 !== Pe ? Pe : null
       }
       isEmitting() {
         return this.isStarted() && !this._stopped
       }
       dispose() {
-        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        OO && (this.particleTexture = null, (0, aO.r)(this.heldTexture), this.heldTexture = null), super.dispose(OO, DO, MO)
+        let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        ee && (this.particleTexture = null, (0, se.s)(this.heldTexture), this.heldTexture = null), super.dispose(ee, Pe, Ne)
       }
     }
 
-    function LM(OO, DO, MO, TO) {
-      return DO && !DO.failed ? DO.vF(MO, TO) : new QM(MO, TO, OO)
+    function xN(ee, Pe, Ne, Me) {
+      return Pe && !Pe.failed ? Pe.JC(Ne, Me) : new QN(Ne, Me, ee)
     }
-    const gM = new WeakMap;
+    const RN = new WeakMap;
 
-    function zM(OO, DO, MO) {
-      var TO;
-      let SO = null !== (TO = gM.get(OO)) && void 0 !== TO ? TO : null;
-      return !SO && OO.Dp().PU >= 2 && (SO = new aD(OO, (DO => {
-        console.error(`Particle programs failed in scene ${OO.uid}: ${DO}`)
-      })), gM.set(OO, SO)), LM(OO, SO, DO, MO)
+    function LN(ee, Pe, Ne) {
+      var Me;
+      let qe = null !== (Me = RN.get(ee)) && void 0 !== Me ? Me : null;
+      return !qe && ee.IH().DW >= 2 && (qe = new sP(ee, (Pe => {
+        console.error(`Particle programs failed in scene ${ee.uid}: ${Pe}`)
+      })), RN.set(ee, qe)), xN(ee, qe, Pe, Ne)
     }
-    const EM = TO.d.Zero();
-    const PM = {
-      XTO: function(OO, DO) {
-        return new LD(OO, DO.iW, {
-          preserveDrawingBuffer: DO.preserveDrawingBuffer,
+    const mN = Me.e.Zero();
+    const hN = {
+      rMe: function(ee, Pe) {
+        return new xP(ee, Pe.KU, {
+          preserveDrawingBuffer: Pe.preserveDrawingBuffer,
           powerPreference: "high-performance",
           alpha: !1,
           stencil: !1
         })
       },
-      PTO: function(OO, DO) {
-        ! function(OO, DO, MO) {
-          const TO = new wD.e(OO.engine);
-          OO.TO = TO, TO.detachControl(), TO.autoClear = !1, pD.c.MIN_RENDERINGGROUPS = -1;
-          for (let HO = pD.c.MIN_RENDERINGGROUPS; HO <= 1; HO++) TO.setRenderingOrder(HO, XD.e.PainterSortCompare, XD.e.PainterSortCompare, XD.e.PainterSortCompare);
-          TO.setRenderingAutoClearDepthStencil(0, !1), xD.e.Enabled = !1, OO.uTO = new IM(OO, Math.round(DO.kTO)), OO.QTO = new PD.d("camHolder", TO), OO.camera = new ED.c("camera", new IO.k(0, 0, 0), TO), OO.camera.parent = OO.QTO, uM(OO), (0, ZD.f)(OO, ((OO, DO, MO) => (0, CD.i)(DO, MO, OO.TO))), TO.clearColor = HO.e.FromArray(DO.clearColor), TO.ambientColor = HO.d.FromArray(DO.ambientColor);
-          const SO = MO(TO, DO.zTO);
-          TO.onNewLightAddedObservable.add((OO => {
-            SO.some((DO => DO === OO)) || console.error(`Light "${OO.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
-          })), TO.skipPointerMovePicking = !0
-        }(OO, DO, aM), kM(OO.TO)
+      gMe: function(ee, Pe) {
+        ! function(ee, Pe, Ne) {
+          const Me = new dP.c(ee.engine);
+          ee.AN = Me, Me.detachControl(), Me.autoClear = !1, XP.b.MIN_RENDERINGGROUPS = -1;
+          for (let ye = XP.b.MIN_RENDERINGGROUPS; ye <= 1; ye++) Me.setRenderingOrder(ye, HP.e.PainterSortCompare, HP.e.PainterSortCompare, HP.e.PainterSortCompare);
+          Me.setRenderingAutoClearDepthStencil(0, !1), uP.d.Enabled = !1, ee.nMe = new YN(ee, Math.round(Pe.UMe)), ee.EMe = new hP.b("camHolder", Me), ee.camera = new mP.e("camera", new Ye.k(0, 0, 0), Me), ee.camera.parent = ee.EMe, tN(ee), (0, FP.k)(ee, ((ee, Pe, Ne) => (0, VP.j)(Pe, Ne, ee.AN))), Me.clearColor = ye.g.FromArray(Pe.clearColor), Me.ambientColor = ye.d.FromArray(Pe.ambientColor);
+          const qe = Ne(Me, Pe.oMe);
+          Me.onNewLightAddedObservable.add((ee => {
+            qe.some((Pe => Pe === ee)) || console.error(`Light "${ee.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
+          })), Me.skipPointerMovePicking = !0
+        }(ee, Pe, sN), lN(ee.AN)
       },
-      aTO: uM,
-      setBabylonFog: function(OO, DO, MO, TO) {
-        const SO = OO.TO;
-        SO.fogMode = 3, SO.fogStart = DO, SO.fogEnd = MO, SO.fogColor.set(TO[0], TO[1], TO[2])
+      wMe: tN,
+      setBabylonFog: function(ee, Pe, Ne, Me) {
+        const qe = ee.AN;
+        qe.fogMode = 3, qe.fogStart = Pe, qe.fogEnd = Ne, qe.fogColor.set(Me[0], Me[1], Me[2])
       },
-      pTO: function(OO, DO, MO) {
-        return OO.engine.PU >= 2 && !OO.wTO && (OO.wTO = new aD(OO.TO, OO.CTO)), LM(OO.TO, OO.wTO, DO, MO)
+      CMe: function(ee, Pe, Ne) {
+        return ee.engine.DW >= 2 && !ee.fMe && (ee.fMe = new sP(ee.AN, ee.IMe)), xN(ee.AN, ee.fMe, Pe, Ne)
       },
-      UTO: function(OO, DO) {
-        OO.TO.kU.forEach((MO => {
-          if (MO instanceof uD) return void MO.sMO(DO, OO.yg.YE);
-          const TO = MO;
-          if (TO.emitter.getConnectedParticleSystems)
-            for (const OO of TO._particles) OO.position.set(OO.position.x - DO[0], OO.position.y - DO[1], OO.position.z - DO[2]);
+      OMe: function(ee, Pe) {
+        ee.AN.jW.forEach((Ne => {
+          if (Ne instanceof tP) return void Ne.aNe(Pe, ee.QL.Gm);
+          const Me = Ne;
+          if (Me.emitter.getConnectedParticleSystems)
+            for (const ee of Me._particles) ee.position.set(ee.position.x - Pe[0], ee.position.y - Pe[1], ee.position.z - Pe[2]);
           else {
-            if (!TO.worldOffset) throw new Error("Particle system has no world offset");
-            TO.worldOffset.x = -OO.yg.YE[0], TO.worldOffset.y = -OO.yg.YE[1], TO.worldOffset.z = -OO.yg.YE[2]
+            if (!Me.worldOffset) throw new Error("Particle system has no world offset");
+            Me.worldOffset.x = -ee.QL.Gm[0], Me.worldOffset.y = -ee.QL.Gm[1], Me.worldOffset.z = -ee.QL.Gm[2]
           }
         }))
       },
-      linesFromArrays: function(OO, DO, MO) {
-        const TO = new uO.d(DO, OO.TO, null, void 0, void 0, !1);
-        return (0, CD.f)(DO, MO, OO.TO, TO), TO
+      linesFromArrays: function(ee, Pe, Ne) {
+        const Me = new te.b(Pe, ee.AN, null, void 0, void 0, !1);
+        return (0, VP.h)(Pe, Ne, ee.AN, Me), Me
       },
-      qMO: bD,
-      ZTO: function(OO, DO) {
-        return EM.origin.lF(DO.origin), EM.direction.lF(DO.direction), EM.length = DO.length, EM.epsilon = DO.epsilon, EM.ZTO(OO, !1, void 0, !1, void 0, !0).pickedPoint
+      xMe: cP,
+      iMe: function(ee, Pe) {
+        return mN.origin.hC(Pe.origin), mN.direction.hC(Pe.direction), mN.length = Pe.length, mN.epsilon = Pe.epsilon, mN.iMe(ee, !1, void 0, !1, void 0, !0).pickedPoint
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

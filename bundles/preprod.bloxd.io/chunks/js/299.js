@@ -1,158 +1,284 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  41771: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO
+  41143: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ze,
+      g: () => je,
+      j: () => ze
     });
-    var TO = MO(63),
-      SO = MO(5591);
-
-    function HO(OO, DO, MO) {
-      const HO = (0, TO.useRef)(null),
-        {
-          width: IO,
-          height: uO
-        } = (0, SO.b)(OO);
-      (0, TO.useEffect)((() => {
-        const MO = DO(OO.current);
-        return HO.current = MO, () => {
-          MO.close(), HO.current = null
-        }
-      }), [OO, DO]), (0, TO.useEffect)((() => {
-        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
-      }), [IO, uO]), (0, TO.useEffect)((() => {
-        HO.current.show(MO)
-      }), [MO])
-    }
-  },
-  41745: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => gO,
-      e: () => LO,
-      g: () => kO
+    var Me = Ne(41129),
+      qe = Ne(6479),
+      ye = Ne(41147),
+      Ye = Ne(6490);
+    const te = new(Ne(41152).c)(new URL(Ne.p + Ne.u(44), Ne.b), {
+      name: "figurePictureWorker",
+      type: "module"
     });
-    var TO = MO(41754),
-      SO = MO(41749);
+    var le = Ne(1136),
+      se = Ne(99);
+    const Qe = 3e4,
+      xe = 1e4;
+    let Re = null,
+      Le = !1,
+      me = 0;
+    const he = new Map;
+    const ue = !1;
 
-    function HO(OO, DO) {
-      let [MO, TO, SO] = OO;
-      return [0, .5, 1].map((OO => ({
-        timeFraction: OO,
-        rotation: {
-          zT: "catmull-rom-spline",
-          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
-        }
-      })))
+    function He() {
+      return !Le && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, se.isWebKit)()
     }
 
-    function IO(OO, DO, MO) {
-      return {
-        uT: 3200,
-        loop: !0,
-        aT: {
-          Root: {
-            timeline: [0, .5, 1].map((OO => ({
-              timeFraction: OO,
-              position: {
-                zT: "catmull-rom-spline",
-                point: [0, .5 === OO ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((OO => ({
-              timeFraction: OO,
-              rotation: {
-                zT: "catmull-rom-spline",
-                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: HO(OO, MO)
-          },
-          ArmRightMesh: {
-            timeline: HO(DO, -MO)
+    function Xe(ee) {
+      var Pe;
+      Le || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ee}`), Le = !0, null === (Pe = Re) || void 0 === Pe || Pe.then((ee => {
+        ee.terminate()
+      }), (() => {})), Re = null;
+      for (const Ne of he.values()) Ne("failed");
+      he.clear()
+    }
+
+    function de() {
+      return Re ??= (async () => {
+        const ee = await async function() {
+          return await te.ready(), te.start()
+        }(), Pe = new Promise(((Pe, Ne) => {
+          ee.onmessage = Ne => {
+            var Me;
+            let {
+              data: qe
+            } = Ne;
+            "started" !== qe.type ? "failed" !== qe.type ? (null === (Me = he.get(qe.id)) || void 0 === Me || Me(qe.url), he.delete(qe.id)) : Xe(`failed a picture (${qe.message})`) : Pe(ee)
+          }, ee.onerror = ee => {
+            ee.preventDefault();
+            const Pe = ee.message || "its script did not load or run";
+            Xe(`stopped (${Pe})`), Ne(new Error(Pe))
           }
-        }
-      }
+        }));
+        return (0, le.m)(Pe, Qe, `did not start in ${Qe/1e3} s`).catch((Pe => {
+          throw ee.terminate(), Pe
+        }))
+      })(), Re
     }
-    const uO = IO([0, 0, 0], [0, 0, 0], .07),
-      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
-      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
-      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
-  },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
-    });
-    const TO = new WeakMap;
+    const Ve = 480,
+      Fe = {
+        page: "bloxd-figure-picture-page",
+        snapshot: "bloxd-figure-picture-snapshot",
+        worker: "bloxd-figure-picture-worker",
+        keep: "bloxd-figure-picture-keep"
+      };
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function Se(ee, Pe) {
+      try {
+        performance.measure(ee, {
+          start: Pe,
+          end: performance.now()
+        })
+      } catch {}
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
-    }
-  },
-  39049: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => IO,
-      e: () => QO
-    });
-    var TO = MO(2048),
-      SO = MO(4811),
-      HO = MO(4823);
-
-    function IO(OO) {
-      var DO;
+    function Ze(ee) {
+      const Pe = Math.min(ee.width, Math.round(ee.height * qe.f));
       return {
-        ...SO.e.store,
-        yaw: SO.e.store.yaw + (null !== (DO = TO.e[OO].previewYaw) && void 0 !== DO ? DO : 0)
+        canvas: ee,
+        x: Math.round((ee.width - Pe) / 2),
+        width: Pe,
+        y: 0,
+        height: ee.height
       }
     }
 
-    function uO(OO, DO) {
-      OO instanceof Promise ? OO.then(DO).catch((OO => {
-        console.error("Couldn't open the preview", OO)
-      })) : DO(OO)
+    function je(ee, Pe, Ne, qe) {
+      return new Promise((ye => {
+        let te = !1;
+        const Qe = qe => {
+          (0, Me.c)((() => {
+            if (!Pe() || !ee.isConnected) return void ye();
+            const Me = Ze(ee),
+              Re = Ke(Me);
+            if (null === Re) return void ye();
+            if ("Ax" === Ne.wanted(Re.height)) return Ne.Ax(), void ye();
+            const Ve = (0, Ye.n)(),
+              je = () => {
+                qe > 1 && Pe() ? Qe(qe - 1) : ye()
+              },
+              We = ee => {
+                const Pe = performance.now();
+                Ne.taken(ee, Re.height, Ve), Se(Fe.keep, Pe)
+              },
+              ke = performance.now(),
+              De = !te && ue && He() ? function(ee, Pe) {
+                const {
+                  canvas: Ne,
+                  x: Me,
+                  width: qe
+                } = ee;
+                try {
+                  if ((0, se.isBlink)()) {
+                    const ee = {
+                      resizeWidth: Pe.width,
+                      resizeHeight: Pe.height,
+                      resizeQuality: "low"
+                    };
+                    return createImageBitmap(Ne, Me, 0, qe, Ne.height, ee).then((ee => ({
+                      bitmap: ee,
+                      crop: {
+                        x: 0,
+                        width: ee.width
+                      }
+                    })))
+                  }
+                  return createImageBitmap(Ne).then((ee => ({
+                    bitmap: ee,
+                    crop: {
+                      x: Me,
+                      width: qe
+                    }
+                  })))
+                } catch {
+                  return null
+                }
+              }(Me, Re) : null;
+            if (null === De) {
+              const ee = ze(Me);
+              return Se(Fe.page, ke), null === ee ? void je() : (We(ee), void ye())
+            }
+            Se(Fe.snapshot, ke);
+            (async () => {
+              let ee;
+              try {
+                ee = await De
+              } catch {
+                return te = !0, void je()
+              }
+              const Pe = await async function(ee, Pe, Ne, Me) {
+                let qe = null;
+                if (!Le) try {
+                  qe = await de()
+                } catch (Qe) {
+                  Xe(`did not start (${String(Qe)})`)
+                }
+                if (null === qe || Le) return ee.close(), "failed";
+                const ye = ++me,
+                  Ye = new Promise((ee => {
+                    he.set(ye, ee)
+                  })),
+                  te = {
+                    type: "picture",
+                    id: ye,
+                    bitmap: ee,
+                    crop: Pe,
+                    width: Ne,
+                    height: Me
+                  };
+                try {
+                  qe.postMessage(te, [ee])
+                } catch (Qe) {
+                  return he.delete(ye), ee.close(), Xe(`refused a picture (${String(Qe)})`), "failed"
+                }
+                const se = `did not answer in ${xe/1e3} s`;
+                return (0, le.m)(Ye, xe, se).catch((() => (Xe(se), "failed")))
+              }(ee.bitmap, ee.crop, Re.width, Re.height).catch((() => "failed"));
+              Se(Fe.worker, ke), null !== Pe && "failed" !== Pe ? (We(Pe), ye()) : je()
+            })()
+          }))
+        };
+        Qe(qe)
+      }))
     }
-    class kO {
-      constructor(OO) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, uO(OO, (OO => {
-          this.closed ? OO.close() : (this.opened = OO, null !== this.size && OO.resize(this.size.width, this.size.height), null !== this.view && OO.show(this.view))
+
+    function Ke(ee) {
+      let {
+        width: Pe,
+        height: Ne
+      } = ee;
+      if (Pe <= 0 || Ne <= 0) return null;
+      const Me = Math.min(1, Ve / Ne);
+      return {
+        width: Math.max(1, Math.round(Pe * Me)),
+        height: Math.max(1, Math.round(Ne * Me))
+      }
+    }
+
+    function ze(ee) {
+      const Pe = Ke(ee);
+      if (null === Pe) return null;
+      const {
+        canvas: Ne,
+        x: Me,
+        width: qe,
+        y: Ye,
+        height: te
+      } = ee, le = document.createElement("canvas");
+      le.width = Pe.width, le.height = Pe.height;
+      const se = le.getContext("2d", {
+        willReadFrequently: !0
+      });
+      return se ? (se.drawImage(Ne, Me, Ye, qe, te, 0, 0, le.width, le.height), (0, ye.d)(se.getImageData(0, 0, le.width, le.height).data) ? le.toDataURL("image/webp", .85) : null) : null
+    }
+  },
+  41147: (ee, Pe, Ne) => {
+    function Me(ee) {
+      for (let Pe = 3; Pe < ee.length; Pe += 4)
+        if (0 !== ee[Pe]) return !0;
+      return !1
+    }
+    Ne.d(Pe, {
+      d: () => Me
+    })
+  },
+  39e3: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      f: () => Qe
+    });
+    var Me = Ne(2080),
+      qe = Ne(4885),
+      ye = Ne(4900);
+
+    function Ye(ee) {
+      var Pe;
+      return {
+        ...qe.d.store,
+        yaw: qe.d.store.yaw + (null !== (Pe = Me.e[ee].previewYaw) && void 0 !== Pe ? Pe : 0)
+      }
+    }
+
+    function te(ee, Pe) {
+      ee instanceof Promise ? ee.then(Pe).catch((ee => {
+        console.error("Couldn't open the preview", ee)
+      })) : Pe(ee)
+    }
+    class le {
+      constructor(ee) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, te(ee, (ee => {
+          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
         }))
       }
-      show(OO) {
-        var DO;
-        this.view = OO, null === (DO = this.opened) || void 0 === DO || DO.show(OO)
+      show(ee) {
+        var Pe;
+        this.view = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.show(ee)
       }
-      resize(OO, DO) {
-        var MO;
+      resize(ee, Pe) {
+        var Ne;
         this.size = {
-          width: OO,
-          height: DO
-        }, null === (MO = this.opened) || void 0 === MO || MO.resize(OO, DO)
+          width: ee,
+          height: Pe
+        }, null === (Ne = this.opened) || void 0 === Ne || Ne.resize(ee, Pe)
       }
       close() {
-        var OO;
-        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    class aO {
-      constructor(OO) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(OO).then((OO => OO.ready)), uO(OO, (OO => {
-          if (this.closed) OO.close();
+    class se {
+      constructor(ee) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), te(ee, (ee => {
+          if (this.closed) ee.close();
           else {
-            this.opened = OO, null !== this.size && OO.resize(...this.size);
-            for (const [DO, MO] of this.cosmetics) OO.setCosmetic(DO, MO);
-            null !== this.armour && OO.setArmour(this.armour), this.still && OO.setStill(!0), this.parked && OO.setParked(!0)
+            this.opened = ee, null !== this.size && ee.resize(...this.size);
+            for (const [Pe, Ne] of this.cosmetics) ee.setCosmetic(Pe, Ne);
+            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.sceneShown && ee.showScene(!0), this.parked && ee.setParked(!0)
           }
         }))
       }
@@ -160,77 +286,81 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.opened) || void 0 === DO ? void 0 : DO.isReady()) && void 0 !== OO && OO
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.isReady()) && void 0 !== ee && ee
       }
-      setCosmetic(OO, DO) {
-        var MO;
-        this.cosmetics.set(OO, DO), null === (MO = this.opened) || void 0 === MO || MO.setCosmetic(OO, DO)
+      setCosmetic(ee, Pe) {
+        var Ne;
+        this.cosmetics.set(ee, Pe), null === (Ne = this.opened) || void 0 === Ne || Ne.setCosmetic(ee, Pe)
       }
-      setNametag(OO) {
-        var DO;
-        null === (DO = this.opened) || void 0 === DO || DO.setNametag(OO)
+      setNametag(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setNametag(ee)
       }
-      playEmote(OO) {
-        var DO;
-        null === (DO = this.opened) || void 0 === DO || DO.playEmote(OO)
+      playEmote(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.playEmote(ee)
       }
-      setArmour(OO) {
-        var DO;
-        this.armour = OO, null === (DO = this.opened) || void 0 === DO || DO.setArmour(OO)
+      setArmour(ee) {
+        var Pe;
+        this.armour = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setArmour(ee)
       }
-      setParked(OO) {
-        var DO;
-        this.parked = OO, null === (DO = this.opened) || void 0 === DO || DO.setParked(OO)
+      showScene(ee) {
+        var Pe;
+        this.sceneShown = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.showScene(ee)
       }
-      setStill(OO) {
-        var DO;
-        this.still = OO, null === (DO = this.opened) || void 0 === DO || DO.setStill(OO)
+      setParked(ee) {
+        var Pe;
+        this.parked = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setParked(ee)
       }
-      setOrbit(OO) {
-        var DO;
-        null === (DO = this.opened) || void 0 === DO || DO.setOrbit(OO)
+      setStill(ee) {
+        var Pe;
+        this.still = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setStill(ee)
+      }
+      setOrbit(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setOrbit(ee)
       }
       resetCamera() {
-        var OO;
-        null === (OO = this.opened) || void 0 === OO || OO.resetCamera()
+        var ee;
+        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
       }
-      setZoom(OO) {
-        var DO;
-        null === (DO = this.opened) || void 0 === DO || DO.setZoom(OO)
+      setZoom(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setZoom(ee)
       }
-      async untilDrawn(OO) {
-        var DO;
-        await this.ready, await (null === (DO = this.opened) || void 0 === DO ? void 0 : DO.untilDrawn(OO))
+      async untilDrawn(ee) {
+        var Pe;
+        await this.ready, await (null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.untilDrawn(ee))
       }
       drawWaitState() {
-        var OO, DO, MO;
+        var ee, Pe, Ne;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (OO = null === (DO = (MO = this.opened).drawWaitState) || void 0 === DO ? void 0 : DO.call(MO)) && void 0 !== OO ? OO : {}
+        } : null !== (ee = null === (Pe = (Ne = this.opened).drawWaitState) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : {}
       }
       cantDraw() {
-        var OO, DO, MO;
-        return null !== (OO = null === (DO = this.opened) || void 0 === DO || null === (MO = DO.cantDraw) || void 0 === MO ? void 0 : MO.call(DO)) && void 0 !== OO && OO
+        var ee, Pe, Ne;
+        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe || null === (Ne = Pe.cantDraw) || void 0 === Ne ? void 0 : Ne.call(Pe)) && void 0 !== ee && ee
       }
       resize() {
-        for (var OO, DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
-        this.size = MO, null === (OO = this.opened) || void 0 === OO || OO.resize(...MO)
+        for (var ee, Pe = arguments.length, Ne = new Array(Pe), Me = 0; Me < Pe; Me++) Ne[Me] = arguments[Me];
+        this.size = Ne, null === (ee = this.opened) || void 0 === ee || ee.resize(...Ne)
       }
       close() {
-        var OO;
-        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    const QO = new class {
+    const Qe = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(OO) {
-        this.host = OO
+      setHost(ee) {
+        this.host = ee
       }
-      setDefaultHost(OO) {
-        this.makeDefault = OO
+      setDefaultHost(ee) {
+        this.makeDefault = ee
       }
       current() {
         if (null === this.host) {
@@ -239,14 +369,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(OO) {
-        return new kO(this.current().openMob(OO))
+      openMob(ee) {
+        return new le(this.current().openMob(ee))
       }
-      openPet(OO) {
-        return new kO(this.current().openPet(OO))
+      openPet(ee) {
+        return new le(this.current().openPet(ee))
       }
-      openMobLineup(OO) {
-        return new kO(this.current().openMobLineup(OO))
+      openMobLineup(ee) {
+        return new le(this.current().openMobLineup(ee))
       }
       client() {
         return this.current().client
@@ -254,109 +384,259 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(OO, DO) {
-        return new aO(this.current().openCharacter(OO, DO))
+      openCharacter(ee, Pe) {
+        return new se(this.current().openCharacter(ee, Pe))
       }
     };
-    (0, HO.e)((() => QO.client()))
+    (0, ye.f)((() => Qe.client()))
   },
-  39046: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO.b,
-      h: () => IO,
-      i: () => TO.e
+  38992: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me.d,
+      e: () => Ye,
+      f: () => Me.f
     });
-    var TO = MO(39049);
-    class SO {
-      constructor(OO) {
-        this.load = OO, this.loaded = null, this.loading = null
+    var Me = Ne(39e3);
+    class qe {
+      constructor(ee) {
+        this.load = ee, this.loaded = null, this.loading = null
       }
-      run(OO) {
-        return null !== this.loaded ? OO(this.loaded) : (this.loading ??= this.load().then((OO => (this.loaded = OO, OO)), (OO => {
-          throw this.loading = null, OO
-        })), this.loading.then(OO))
+      run(ee) {
+        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
+          throw this.loading = null, ee
+        })), this.loading.then(ee))
       }
     }
-    class HO {
+    class ye {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new SO((() => Promise.all([MO.e(104), MO.e(139), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(364), MO.e(341), MO.e(340), MO.e(110), MO.e(262), MO.e(137), MO.e(328), MO.e(227), MO.e(178), MO.e(169), MO.e(363), MO.e(361), MO.e(109), MO.e(362), MO.e(127), MO.e(177)]).then((() => MO(44725))))), this.characterScene = new SO((() => Promise.all([MO.e(104), MO.e(139), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(219), MO.e(364), MO.e(341), MO.e(340), MO.e(110), MO.e(262), MO.e(296), MO.e(137), MO.e(328), MO.e(227), MO.e(132), MO.e(178), MO.e(169), MO.e(363), MO.e(361), MO.e(109), MO.e(362), MO.e(127), MO.e(226)]).then((() => MO(45725)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(177)]).then((() => Ne(44603))))), this.characterScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(219), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(132), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(226)]).then((() => Ne(45513)))))
       }
-      openMob(OO) {
-        return this.mobScene.run((DO => DO.openMobPreview(OO)))
+      openMob(ee) {
+        return this.mobScene.run((Pe => Pe.openMobPreview(ee)))
       }
-      openPet(OO) {
-        return this.mobScene.run((DO => DO.openPetPreview(OO)))
+      openPet(ee) {
+        return this.mobScene.run((Pe => Pe.openPetPreview(ee)))
       }
-      openMobLineup(OO) {
-        return this.mobScene.run((DO => DO.openMobLineupPreview(OO)))
+      openMobLineup(ee) {
+        return this.mobScene.run((Pe => Pe.openMobLineupPreview(ee)))
       }
-      openCharacter(OO, DO) {
-        return this.characterScene.run((MO => MO.openCharacterPreview(OO, DO)))
+      openCharacter(ee, Pe) {
+        return this.characterScene.run((Ne => Ne.openCharacterPreview(ee, Pe)))
       }
     }
 
-    function IO(OO) {
-      return TO.e.openMobLineup(OO)
+    function Ye(ee) {
+      return Me.f.openMobLineup(ee)
     }
-    TO.e.setDefaultHost((() => new HO))
+    Me.f.setDefaultHost((() => new ye))
   },
-  68964: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      FrontlineMvpLineup: () => QO
+  41129: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => We,
+      C: () => Se,
+      G: () => je,
+      c: () => ve,
+      d: () => de,
+      g: () => Je,
+      j: () => Ke,
+      n: () => Fe,
+      q: () => Ze,
+      s: () => Ve,
+      v: () => pe,
+      z: () => ze
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(39046),
-      uO = MO(41745),
-      kO = MO(41771),
-      aO = MO(1386);
-    const QO = (0, TO.memo)((function(OO) {
-      let {
-        players: DO,
-        className: MO
-      } = OO;
-      const SO = (0, TO.useRef)(null),
-        QO = (0, TO.useMemo)((() => DO.map((OO => {
-          let {
-            cosmetics: DO,
-            size: MO,
-            heldGun: TO
-          } = OO;
-          return {
-            cosmetics: DO,
-            size: MO,
-            lK: TO.name,
-            animation: TO.aimed ? uO.c : uO.e
+    var Me = Ne(7228);
+    const qe = 30,
+      ye = 4,
+      Ye = 10,
+      te = 5,
+      le = 3;
+    let se = 0,
+      Qe = [],
+      xe = !1,
+      Re = !1,
+      Le = null,
+      me = !1,
+      he = Number.NEGATIVE_INFINITY,
+      ue = [],
+      He = [],
+      Xe = [];
+
+    function de() {
+      0 === se && (xe = !1, Re = !1, Le = null, me = !1), se++;
+      let ee = !1;
+      return () => {
+        ee || (ee = !0, se--)
+      }
+    }
+
+    function Ve() {
+      var ee;
+      let Pe = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qe,
+        Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      se + Qe.length === 0 && (xe = !1);
+      const Me = {
+        fps: Pe,
+        costAware: null !== (ee = Ne.costAware) && void 0 !== ee && ee
+      };
+      return Me.costAware && !Qe.some(ke) && (He = []), Qe.push(Me), () => {
+        const ee = Qe.indexOf(Me);
+        ee >= 0 && Qe.splice(ee, 1)
+      }
+    }
+
+    function Fe(ee) {
+      ee && !Re && (Re = !0, Le = performance.now())
+    }
+
+    function Se() {
+      return Le
+    }
+
+    function Ze(ee) {
+      me = ee
+    }
+
+    function je() {
+      return me
+    }
+
+    function Ke(ee) {
+      xe = ee
+    }
+
+    function ze() {
+      return se > 0
+    }
+
+    function We(ee) {
+      if ((0, Me.c)(ee), se + Qe.length > 0) {
+        const Pe = De() ? He.length < le ? 0 : Math.min(...He) : 0;
+        if (xe || ee - he < function(ee, Pe) {
+            return Math.max(1e3 / ee, Ye * Pe)
+          }(Math.min(se > 0 ? qe : 1 / 0, ...Qe.map((ee => ee.fps))), Pe) - ye) return !1
+      }
+      return he = ee, !0
+    }
+
+    function ke(ee) {
+      return ee.costAware
+    }
+
+    function De() {
+      return 0 === se && Qe.length > 0 && Qe.every(ke)
+    }
+
+    function Je() {
+      const ee = {
+        draws: 0,
+        costMs: 0,
+        maxMs: 0
+      };
+      return Xe.push(ee), () => (Xe = Xe.filter((Pe => Pe !== ee)), ee)
+    }
+
+    function ve(ee) {
+      return ue.push(ee), () => {
+        ue = ue.filter((Pe => Pe !== ee))
+      }
+    }
+
+    function pe(ee) {
+      De() && (He.push(ee), He.length > te && He.shift());
+      for (const Me of Xe) Me.draws++, Me.costMs += ee, Me.maxMs = Math.max(Me.maxMs, ee);
+      if (0 === ue.length) return;
+      const Pe = ue;
+      ue = [];
+      for (const Me of Pe) try {
+        Me()
+      } catch (Ne) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Ne)
+      }
+    }
+  },
+  41152: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
+    });
+    const Me = {
+      wait: function(ee) {
+        return new Promise((Pe => {
+          setTimeout(Pe, ee)
+        }))
+      },
+      stallMs: 2e4
+    };
+    class qe {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me;
+        this.url = ee, this.options = Pe, this.timing = Ne, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
+      }
+      ready() {
+        if (null === this.fetched) {
+          const ee = new AbortController;
+          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Pe => (this.fetchAbort === ee && (this.fetchAbort = null), Pe)))
+        }
+        return this.fetched
+      }
+      cancel() {
+        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
+      }
+      forgetFailedFetch() {
+        this.fetched = null
+      }
+      get href() {
+        return this.url.href
+      }
+      start() {
+        return new Worker(this.scriptUrl, this.options)
+      }
+      async fetchWithRetries(ee) {
+        for (let Pe = 0;; Pe++) {
+          const Ne = new URL(this.url);
+          if (Pe > 0 && Ne.searchParams.set("cache-bust", `${Date.now()}-${Pe}`), await this.fetchWhole(Ne, ee)) return this.scriptUrl = Ne, !0;
+          if (Pe >= 3 || ee.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Pe), ee.aborted) return !1
+        }
+      }
+      async fetchWhole(ee, Pe) {
+        const Ne = new AbortController;
+        let Me;
+        const qe = () => {
+            clearTimeout(Me), Me = setTimeout((() => {
+              Ne.abort()
+            }), this.timing.stallMs)
+          },
+          ye = () => {
+            Ne.abort()
+          };
+        Pe.addEventListener("abort", ye, {
+          once: !0
+        }), qe();
+        try {
+          var Ye;
+          const Pe = await fetch(ee, {
+            signal: Ne.signal
+          });
+          if (!Pe.ok) return !1;
+          const Me = null === (Ye = Pe.body) || void 0 === Ye ? void 0 : Ye.getReader();
+          if (!Me) return !1;
+          for (;;) {
+            const {
+              done: ee
+            } = await Me.read();
+            if (ee) return !0;
+            qe()
           }
-        }))), [DO]),
-        LO = function(OO) {
-          const [DO, MO] = (0, TO.useState)([]);
-          return (0, TO.useEffect)((() => {
-            MO(OO.map((() => !1)));
-            const DO = OO.map(((OO, DO) => {
-              let {
-                showAfterMs: TO
-              } = OO;
-              return window.setTimeout((() => {
-                MO((OO => OO.map(((OO, MO) => OO || MO === DO))))
-              }), TO)
-            }));
-            return () => {
-              for (const OO of DO) window.clearTimeout(OO)
-            }
-          }), [OO]), DO
-        }(DO),
-        gO = (0, TO.useMemo)((() => ({
-          figures: QO,
-          shown: LO
-        })), [QO, LO]);
-      return (0, kO.b)(SO, IO.h, gO), (0, aO.jsx)("div", {
-        className: HO()("MobPreview", MO),
-        ref: SO
-      })
-    }))
+        } catch {
+          return !1
+        } finally {
+          clearTimeout(Me), Pe.removeEventListener("abort", ye)
+        }
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

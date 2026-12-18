@@ -1,229 +1,229 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  41220: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      rasterNametag: () => IO
+  41157: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      rasterNametag: () => Ye
     });
-    var TO = MO(41223),
-      SO = MO(41225),
-      HO = MO(41316);
-    async function IO(OO) {
-      var DO;
-      await HO.l.load();
-      const MO = {
-          name: OO.name,
+    var Me = Ne(41166),
+      qe = Ne(41175),
+      ye = Ne(41278);
+    async function Ye(ee) {
+      var Pe;
+      await ye.k.load();
+      const Ne = {
+          name: ee.name,
           info: null,
-          colour: null !== (DO = OO.nameColour) && void 0 !== DO ? DO : "default",
-          ranks: OO.ranks,
+          colour: null !== (Pe = ee.nameColour) && void 0 !== Pe ? Pe : "default",
+          ranks: ee.ranks,
           effects: [],
           health: null,
-          KQ: null,
+          sl: null,
           hideNameSeed: null,
-          player: !OO.isYou && void 0 === OO.relation
+          player: !ee.isYou && void 0 === ee.relation
         },
-        IO = document.createElement("canvas");
-      IO.getContext("2d", {
+        Ye = document.createElement("canvas");
+      Ye.getContext("2d", {
         willReadFrequently: !0
       });
-      const [uO, kO] = (0, SO.c)((0, SO.g)(TO.c.Nametag, MO), IO, !0);
-      return 0 === uO || 0 === kO ? null : {
-        src: IO.toDataURL("image/png"),
-        width: uO,
-        height: kO
+      const [te, le] = (0, qe.c)((0, qe.f)(Me.b.Nametag, Ne), Ye, !0);
+      return 0 === te || 0 === le ? null : {
+        src: Ye.toDataURL("image/png"),
+        width: te,
+        height: le
       }
     }
   },
-  41190: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      capturePreviewPicture: () => jO,
-      holdPreviewsLow: () => HO.f,
-      openLiveFigure: () => RO,
-      pageRenderBackend: () => CO.C,
-      rasterNametag: () => wO.rasterNametag,
-      yoursOnly: () => ZO
+  41121: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      capturePreviewPicture: () => We,
+      holdPreviewsLow: () => ye.d,
+      openLiveFigure: () => ze,
+      pageRenderBackend: () => Ve.Q,
+      rasterNametag: () => de.rasterNametag,
+      yoursOnly: () => Fe
     });
-    var TO = MO(4811),
-      SO = MO(39046),
-      HO = MO(41194),
-      IO = MO(41196),
-      uO = MO(5547),
-      kO = MO(6402);
-    var aO = MO(41204),
-      QO = MO(41211);
-    const LO = 16,
-      gO = 40;
-    let zO = null;
+    var Me = Ne(4885),
+      qe = Ne(38992),
+      ye = Ne(41129),
+      Ye = Ne(41137),
+      te = Ne(5667),
+      le = Ne(6479);
+    var se = Ne(41143),
+      Qe = Ne(41147);
+    const xe = 16,
+      Re = 40;
+    let Le = null;
 
-    function EO(OO, DO) {
+    function me(ee, Pe) {
       let {
-        canvas: MO,
-        x: TO,
-        width: SO
-      } = OO;
-      if (0 === SO || 0 === MO.height) return null;
-      if (zO ??= document.createElement("canvas").getContext("2d", {
+        canvas: Ne,
+        x: Me,
+        width: qe
+      } = ee;
+      if (0 === qe || 0 === Ne.height) return null;
+      if (Le ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === zO) return null;
-      const HO = zO.canvas;
-      HO.height = Math.min(MO.height, DO), HO.width = Math.max(1, Math.round(SO * HO.height / MO.height));
-      const IO = zO;
-      return IO.imageSmoothingQuality = "high", IO.drawImage(MO, TO, 0, SO, MO.height, 0, 0, HO.width, HO.height), {
-        cols: HO.width,
-        rows: HO.height,
-        pixels: IO.getImageData(0, 0, HO.width, HO.height).data
+        }), null === Le) return null;
+      const ye = Le.canvas;
+      ye.height = Math.min(Ne.height, Pe), ye.width = Math.max(1, Math.round(qe * ye.height / Ne.height));
+      const Ye = Le;
+      return Ye.imageSmoothingQuality = "high", Ye.drawImage(Ne, Me, 0, qe, Ne.height, 0, 0, ye.width, ye.height), {
+        cols: ye.width,
+        rows: ye.height,
+        pixels: Ye.getImageData(0, 0, ye.width, ye.height).data
       }
     }
-    var PO = MO(706),
-      xO = MO(4513);
-    const XO = 30,
-      pO = 1e4;
-    var wO = MO(41220),
-      CO = MO(41369);
-    const ZO = !1,
-      KO = (UO = {
-        joinedAt: HO.B,
-        playable: HO.E
+    var he = Ne(792),
+      ue = Ne(4578);
+    const He = 30,
+      Xe = 1e4;
+    var de = Ne(41157),
+      Ve = Ne(41307);
+    const Fe = !1,
+      Se = (Ze = {
+        joinedAt: ye.C,
+        playable: ye.G
       }, {
         minGapMs: () => {
-          const OO = UO.joinedAt();
-          return null !== OO && sO() - OO >= 1500 && !UO.playable() ? 1e3 : 250
+          const ee = Ze.joinedAt();
+          return null !== ee && je() - ee >= 1500 && !Ze.playable() ? 1e3 : 250
         },
-        now: sO = () => performance.now()
+        now: je = () => performance.now()
       });
-    var UO, sO;
-    const AO = IO.b * kO.c / kO.b;
+    var Ze, je;
+    const Ke = Ye.b * le.f / le.d;
 
-    function RO(OO, DO, MO, kO) {
-      const zO = SO.i.openCharacter(OO, "player");
-      let wO = !1,
-        CO = !1,
-        ZO = null,
-        UO = {
-          alpha: TO.e.player.yaw,
-          beta: TO.e.player.pitch
+    function ze(ee, Pe, Ne, le) {
+      const Le = qe.f.openCharacter(ee, "player");
+      let de = !1,
+        Ve = !1,
+        Fe = null,
+        Ze = {
+          alpha: Me.d.player.yaw,
+          beta: Me.d.player.pitch
         };
-      let sO = null,
-        RO = null;
-      const jO = async () => {
-        const OO = zO.dev.canvas(),
-          DO = await (TO = () => OO.isConnected && function(OO) {
-            const DO = EO((0, aO.d)(OO), LO);
-            return null !== DO && (0, QO.d)(DO.pixels)
-          }(OO), SO = HO.d, IO = () => !wO && zO.isReady(), uO = KO, new Promise((OO => {
-            let DO = Number.NEGATIVE_INFINITY;
-            const MO = () => {
-              SO((() => {
+      let je = null,
+        ze = null;
+      const We = async () => {
+        const ee = Le.dev.canvas(),
+          Pe = await (Me = () => ee.isConnected && function(ee) {
+            const Pe = me((0, se.d)(ee), xe);
+            return null !== Pe && (0, Qe.d)(Pe.pixels)
+          }(ee), qe = ye.c, Ye = () => !de && Le.isReady(), te = Se, new Promise((ee => {
+            let Pe = Number.NEGATIVE_INFINITY;
+            const Ne = () => {
+              qe((() => {
                 try {
-                  if (!IO()) return void OO(!1);
-                  const SO = uO.now(),
-                    HO = "function" === typeof uO.minGapMs ? uO.minGapMs() : uO.minGapMs;
-                  if (SO - DO >= HO && (DO = SO, TO())) return void OO(!0);
-                  MO()
-                } catch (SO) {
-                  console.warn("[loading-character] couldn't read a figure's frame", SO), OO(!1)
+                  if (!Ye()) return void ee(!1);
+                  const qe = te.now(),
+                    ye = "function" === typeof te.minGapMs ? te.minGapMs() : te.minGapMs;
+                  if (qe - Pe >= ye && (Pe = qe, Me())) return void ee(!0);
+                  Ne()
+                } catch (qe) {
+                  console.warn("[loading-character] couldn't read a figure's frame", qe), ee(!1)
                 }
               }))
             };
-            MO()
+            Ne()
           })));
-        var TO, SO, IO, uO;
-        return !DO || wO || CO || (CO = !0, MO(!0)), DO
+        var Me, qe, Ye, te;
+        return !Pe || de || Ve || (Ve = !0, Ne(!0)), Pe
       };
-      return zO.ready.then((() => !wO && function(OO, DO, MO) {
-        for (const IO of PO.s) {
-          var TO;
-          OO.setCosmetic(IO, null !== (TO = DO.cosmetics[IO]) && void 0 !== TO ? TO : (0, xO.e)(IO))
+      return Le.ready.then((() => !de && function(ee, Pe, Ne) {
+        for (const Ye of he.p) {
+          var Me;
+          ee.setCosmetic(Ye, null !== (Me = Pe.cosmetics[Ye]) && void 0 !== Me ? Me : (0, ue.b)(Ye))
         }
-        const SO = Promise.all(PO.s.map((DO => OO.untilDrawn(DO)))).then((() => !0)),
-          HO = new Promise((OO => {
+        const qe = Promise.all(he.p.map((Pe => ee.untilDrawn(Pe)))).then((() => !0)),
+          ye = new Promise((ee => {
             setTimeout((() => {
-              MO((() => {
-                OO(!1)
+              Ne((() => {
+                ee(!1)
               }))
-            }), pO)
+            }), Xe)
           }));
-        return Promise.race([SO, HO])
-      }(zO, DO, HO.d))).then((async OO => {
-        if (!wO && zO.isReady() && await jO() && OO) return (0, aO.f)(zO.dev.canvas(), (() => !wO && zO.isReady()), kO, XO)
-      })).catch((OO => {
-        console.warn("[loading-character] a figure couldn't draw", OO)
+        return Promise.race([qe, ye])
+      }(Le, Pe, ye.c))).then((async ee => {
+        if (!de && Le.isReady() && await We() && ee) return (0, se.g)(Le.dev.canvas(), (() => !de && Le.isReady()), le, He)
+      })).catch((ee => {
+        console.warn("[loading-character] a figure couldn't draw", ee)
       })), {
-        resize: (OO, DO) => {
-          const TO = (0, IO.c)(OO, DO, window.devicePixelRatio, void 0, AO),
-            SO = null !== ZO && (ZO[0] !== TO[0] || ZO[1] !== TO[1]);
-          ZO = TO, zO.resize(OO, DO, AO), SO && CO && (CO = !1, MO(!1), jO())
+        resize: (ee, Pe) => {
+          const Me = (0, Ye.d)(ee, Pe, window.devicePixelRatio, void 0, Ke),
+            qe = null !== Fe && (Fe[0] !== Me[0] || Fe[1] !== Me[1]);
+          Fe = Me, Le.resize(ee, Pe, Ke), qe && Ve && (Ve = !1, Ne(!1), We())
         },
-        turn: (OO, DO) => {
-          !wO && zO.isReady() && ((OO, DO) => {
-            UO = (0, uO.l)(UO, OO, DO), zO.setOrbit({
-              yaw: UO.alpha,
-              pitch: UO.beta
+        turn: (ee, Pe) => {
+          !de && Le.isReady() && ((ee, Pe) => {
+            Ze = (0, te.i)(Ze, ee, Pe), Le.setOrbit({
+              yaw: Ze.alpha,
+              pitch: Ze.beta
             })
-          })(OO, DO)
+          })(ee, Pe)
         },
         readHitMask: () => {
-          var OO;
-          null === (OO = RO) || void 0 === OO || OO();
-          const DO = OO => {
-            RO = (0, HO.d)((() => {
-              RO = null;
-              const MO = zO.dev.canvas(),
-                TO = !wO && zO.isReady() && MO.isConnected ? function(OO) {
-                  const DO = EO({
-                    canvas: OO,
+          var ee;
+          null === (ee = ze) || void 0 === ee || ee();
+          const Pe = ee => {
+            ze = (0, ye.c)((() => {
+              ze = null;
+              const Ne = Le.dev.canvas(),
+                Me = !de && Le.isReady() && Ne.isConnected ? function(ee) {
+                  const Pe = me({
+                    canvas: ee,
                     x: 0,
-                    width: OO.width
-                  }, gO);
-                  if (null === DO || !(0, QO.d)(DO.pixels)) return null;
-                  const MO = new Uint8Array(DO.cols * DO.rows);
-                  for (let TO = 0; TO < MO.length; TO++) MO[TO] = 0 !== DO.pixels[4 * TO + 3] ? 1 : 0;
+                    width: ee.width
+                  }, Re);
+                  if (null === Pe || !(0, Qe.d)(Pe.pixels)) return null;
+                  const Ne = new Uint8Array(Pe.cols * Pe.rows);
+                  for (let Me = 0; Me < Ne.length; Me++) Ne[Me] = 0 !== Pe.pixels[4 * Me + 3] ? 1 : 0;
                   return {
-                    cols: DO.cols,
-                    rows: DO.rows,
-                    drawn: MO
+                    cols: Pe.cols,
+                    rows: Pe.rows,
+                    drawn: Ne
                   }
-                }(MO) : null;
-              null !== TO ? sO = TO : OO > 1 && !wO && DO(OO - 1)
+                }(Ne) : null;
+              null !== Me ? je = Me : ee > 1 && !de && Pe(ee - 1)
             }))
           };
-          DO(XO)
+          Pe(He)
         },
-        hitMask: () => sO,
+        hitMask: () => je,
         close: () => {
-          var OO;
-          wO = !0, null === (OO = RO) || void 0 === OO || OO(), zO.close()
+          var ee;
+          de = !0, null === (ee = ze) || void 0 === ee || ee(), Le.close()
         }
       }
     }
 
-    function jO(OO, DO) {
-      return new Promise((MO => {
-        const TO = SO => {
-          (0, HO.d)((() => {
-            if (!DO()) return void MO(null);
-            const HO = OO.isConnected ? (0, aO.g)((0, aO.d)(OO)) : null;
-            null !== HO || SO <= 1 || !OO.isConnected ? MO(HO) : TO(SO - 1)
+    function We(ee, Pe) {
+      return new Promise((Ne => {
+        const Me = qe => {
+          (0, ye.c)((() => {
+            if (!Pe()) return void Ne(null);
+            const ye = ee.isConnected ? (0, se.j)((0, se.d)(ee)) : null;
+            null !== ye || qe <= 1 || !ee.isConnected ? Ne(ye) : Me(qe - 1)
           }))
         };
-        TO(XO)
+        Me(He)
       }))
     }
   },
-  41196: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO,
-      c: () => HO
+  41137: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      d: () => ye
     });
-    const TO = 4e5,
-      SO = 2;
+    const Me = 4e5,
+      qe = 2;
 
-    function HO(OO, DO, MO) {
-      let [HO, IO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, DO], uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TO, kO = Math.min(Number.isFinite(MO) && MO > 0 ? MO : 1, SO);
-      const aO = Math.max(0, HO, OO) * Math.max(0, IO, DO) * kO * kO;
-      return aO > uO && (kO *= Math.sqrt(uO / aO)), [Math.max(1, Math.floor(Math.max(0, OO) * kO)), Math.max(1, Math.floor(Math.max(0, DO) * kO))]
+    function ye(ee, Pe, Ne) {
+      let [ye, Ye] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Pe], te = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me, le = Math.min(Number.isFinite(Ne) && Ne > 0 ? Ne : 1, qe);
+      const se = Math.max(0, ye, ee) * Math.max(0, Ye, Pe) * le * le;
+      return se > te && (le *= Math.sqrt(te / se)), [Math.max(1, Math.floor(Math.max(0, ee) * le)), Math.max(1, Math.floor(Math.max(0, Pe) * le))]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

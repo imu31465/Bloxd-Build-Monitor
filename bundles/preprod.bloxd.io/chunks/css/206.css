@@ -421,6 +421,10 @@
   white-space: nowrap
 }
 
+.MenuBarTabIcon {
+  display: contents
+}
+
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)

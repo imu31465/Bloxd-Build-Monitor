@@ -1,141 +1,141 @@
 export const id = 257;
 export const ids = [257];
 export const modules = {
-  13110: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => jO
+  13218: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => We
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(2014),
-      uO = MO(1333),
-      kO = MO(111),
-      aO = MO(1489),
-      QO = MO(2622),
-      LO = MO(6557),
-      gO = MO(2005),
-      zO = MO(6537),
-      EO = MO(1844),
-      PO = MO(6472),
-      xO = MO(1386);
-    const XO = 2;
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(2034),
+      te = Ne(1363),
+      le = Ne(124),
+      se = Ne(1535),
+      Qe = Ne(2670),
+      xe = Ne(6617),
+      Re = Ne(2028),
+      Le = Ne(6599),
+      me = Ne(1874),
+      he = Ne(6541),
+      ue = Ne(1411);
+    const He = 2;
 
-    function pO(OO) {
-      return "firstPartyGame" === OO.type ? {
+    function Xe(ee) {
+      return "firstPartyGame" === ee.type ? {
         type: "game",
-        gameNameWithVariation: OO.gameNameWithVariation
+        gameNameWithVariation: ee.gameNameWithVariation
       } : {
         type: "preview",
-        preview: OO.preview
+        preview: ee.preview
       }
     }
 
-    function wO(OO) {
+    function de(ee) {
       let {
-        game: DO,
-        showPlaceholder: MO
-      } = OO;
-      return null !== DO ? (0, xO.jsx)(PO.h, {
-        source: pO(DO),
+        game: Pe,
+        showPlaceholder: Ne
+      } = ee;
+      return null !== Pe ? (0, ue.jsx)(he.h, {
+        source: Xe(Pe),
         gameWidth: "100%",
         useLongRatio: !0,
         entrySource: "customGamePlace"
-      }) : MO ? (0, xO.jsx)(PO.d, {
+      }) : Ne ? (0, ue.jsx)(he.d, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function CO(OO) {
-      var DO;
+    function Ve(ee) {
+      var Pe;
       let {
-        category: MO,
-        title: TO,
-        tintColour: SO,
-        layout: HO,
-        gameCount: IO,
-        games: uO,
-        landscape: kO = !1
-      } = OO;
-      const aO = null !== (DO = null === uO || void 0 === uO ? void 0 : uO.slice(0, IO)) && void 0 !== DO ? DO : [],
-        QO = {
-          "--custom-game-place-tint": SO
+        category: Ne,
+        title: Me,
+        tintColour: qe,
+        layout: ye,
+        gameCount: Ye,
+        games: te,
+        landscape: le = !1
+      } = ee;
+      const se = null !== (Pe = null === te || void 0 === te ? void 0 : te.slice(0, Ye)) && void 0 !== Pe ? Pe : [],
+        Qe = {
+          "--custom-game-place-tint": qe
         },
-        LO = HO.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        zO = HO.bigTiles ? 1 : XO;
-      return (0, xO.jsxs)("div", {
+        xe = ye.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        Le = ye.bigTiles ? 1 : He;
+      return (0, ue.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: QO,
-        children: [(0, xO.jsx)("h2", {
+        style: Qe,
+        children: [(0, ue.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, xO.jsxs)(gO.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(MO)}`,
+          children: (0, ue.jsxs)(Re.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(Ne)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, xO.jsx)("span", {
-              children: TO
-            }), (0, xO.jsx)(EO.b, {
+            children: [(0, ue.jsx)("span", {
+              children: Me
+            }), (0, ue.jsx)(me.b, {
               name: "arrow-up"
             })]
           })
-        }), (0, xO.jsx)("div", {
+        }), (0, ue.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${kO?HO.columnCount:zO}, ${kO?LO:"minmax(0, 1fr)"})`,
-            rowGap: kO && HO.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${le?ye.columnCount:Le}, ${le?xe:"minmax(0, 1fr)"})`,
+            rowGap: le && ye.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: IO
-          }, ((OO, DO) => {
-            var MO;
-            return (0, xO.jsx)(wO, {
-              game: null !== (MO = aO[DO]) && void 0 !== MO ? MO : null,
-              showPlaceholder: !uO
-            }, DO)
+            length: Ye
+          }, ((ee, Pe) => {
+            var Ne;
+            return (0, ue.jsx)(de, {
+              game: null !== (Ne = se[Pe]) && void 0 !== Ne ? Ne : null,
+              showPlaceholder: !te
+            }, Pe)
           }))
         })]
       })
     }
-    const ZO = {
-      parkourPlace: OO => (0, xO.jsxs)("div", {
+    const Fe = {
+      parkourPlace: ee => (0, ue.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, xO.jsxs)("div", {
+        children: [(0, ue.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, xO.jsxs)("div", {
+          children: [(0, ue.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, xO.jsxs)("div", {
+            children: [(0, ue.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [OO(0), OO(2)]
-            }), OO(1)]
-          }), OO(4)]
-        }), (0, xO.jsxs)("div", {
+              children: [ee(0), ee(2)]
+            }), ee(1)]
+          }), ee(4)]
+        }), (0, ue.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [OO(3), OO(5)]
+          children: [ee(3), ee(5)]
         })]
       }),
-      holidayPlace: OO => (0, xO.jsx)("div", {
+      holidayPlace: ee => (0, ue.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, xO.jsxs)("div", {
+        children: (0, ue.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [OO(0), OO(1)]
+          children: [ee(0), ee(1)]
         })
       })
     };
 
-    function KO(OO) {
+    function Se(ee) {
       let {
-        place: DO,
-        categories: MO
-      } = OO;
-      return ZO[DO]((OO => {
-        const DO = MO[OO];
-        return (0, xO.jsx)(CO, {
-          ...DO,
+        place: Pe,
+        categories: Ne
+      } = ee;
+      return Fe[Pe]((ee => {
+        const Pe = Ne[ee];
+        return (0, ue.jsx)(Ve, {
+          ...Pe,
           landscape: !0
-        }, DO.id)
+        }, Pe.id)
       }))
     }
-    const UO = {
+    const Ze = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -156,364 +156,364 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var sO = MO(1407),
-      AO = MO(13087);
-    const RO = !1;
+    var je = Ne(1449),
+      Ke = Ne(13193);
+    const ze = !1;
 
-    function jO() {
-      var OO;
+    function We() {
+      var ee;
       const {
-        t: DO
-      } = (0, aO.E)(), MO = (0, IO.z)(), TO = (0, sO.z)(), EO = (0, zO.d)({
+        t: Pe
+      } = (0, se.D)(), Ne = (0, Ye.C)(), Me = (0, je.q)(), me = (0, Le.c)({
         refresh: !0
-      }), PO = function(OO) {
-        const [DO, MO] = (0, HO.useState)((() => Date.now())), TO = (0, uO.v)(OO) ? (0, uO.k)(OO, DO) : null;
-        return (0, HO.useEffect)((() => {
-          if (null === TO) return;
-          const OO = setTimeout((() => {
-            MO(Date.now())
-          }), Math.min(TO, QO.e));
+      }), he = function(ee) {
+        const [Pe, Ne] = (0, ye.useState)((() => Date.now())), Me = (0, te.t)(ee) ? (0, te.i)(ee, Pe) : null;
+        return (0, ye.useEffect)((() => {
+          if (null === Me) return;
+          const ee = setTimeout((() => {
+            Ne(Date.now())
+          }), Math.min(Me, Qe.e));
           return () => {
-            clearTimeout(OO)
+            clearTimeout(ee)
           }
-        }), [TO]), RO && (0, uO.v)(OO) ? (0, uO.t)(OO, DO) : null
-      }(MO.customGamePlace), XO = MO.customGamePlace;
-      if (!(0, uO.v)(XO)) return (0, xO.jsx)(gO.NavigatePreserveSearch, {
+        }), [Me]), ze && (0, te.t)(ee) ? (0, te.p)(ee, Pe) : null
+      }(Ne.customGamePlace), He = Ne.customGamePlace;
+      if (!(0, te.t)(He)) return (0, ue.jsx)(Re.NavigatePreserveSearch, {
         to: "/"
       });
-      const pO = kO.c[XO],
-        wO = uO.d[XO],
-        ZO = null !== (OO = null === EO || void 0 === EO ? void 0 : EO[XO]) && void 0 !== OO ? OO : null,
-        jO = UO[XO],
-        eO = wO.map(((OO, MO) => {
-          var TO;
+      const Xe = le.d[He],
+        de = te.b[He],
+        Fe = null !== (ee = null === me || void 0 === me ? void 0 : me[He]) && void 0 !== ee ? ee : null,
+        We = Ze[He],
+        ke = de.map(((ee, Ne) => {
+          var Me;
           return {
-            id: OO.id,
-            category: OO.category,
-            title: DO(OO.displayTranslationKey),
-            tintColour: OO.tintColour,
-            layout: jO[MO],
-            gameCount: OO.maxGames,
-            games: null !== (TO = null === ZO || void 0 === ZO ? void 0 : ZO[OO.id]) && void 0 !== TO ? TO : null
+            id: ee.id,
+            category: ee.category,
+            title: Pe(ee.displayTranslationKey),
+            tintColour: ee.tintColour,
+            layout: We[Ne],
+            gameCount: ee.maxGames,
+            games: null !== (Me = null === Fe || void 0 === Fe ? void 0 : Fe[ee.id]) && void 0 !== Me ? Me : null
           }
         }));
-      return (0, xO.jsxs)("div", {
-        className: SO()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === XO
+      return (0, ue.jsxs)("div", {
+        className: qe()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === He
         }),
-        children: [(0, xO.jsx)("div", {
+        children: [(0, ue.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${XO}/${pO.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${He}/${Xe.largePicture}.png)`
           }
-        }), (0, xO.jsx)("h1", {
+        }), (0, ue.jsx)("h1", {
           className: "VisuallyHidden",
-          children: DO(pO.title)
-        }), (0, xO.jsx)("div", {
+          children: Pe(Xe.title)
+        }), (0, ue.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, xO.jsx)(LO.d, {
-            onClick: () => (0, gO.navigatePreserveSearch)("/"),
-            children: DO("homePage:backToGames")
+          children: (0, ue.jsx)(xe.b, {
+            onClick: () => (0, Re.navigatePreserveSearch)("/"),
+            children: Pe("homePage:backToGames")
           })
-        }), !TO && (0, xO.jsx)(KO, {
-          place: XO,
-          categories: eO
-        }), TO && (0, xO.jsx)("div", {
-          className: SO()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: eO.map((OO => (0, xO.jsx)(CO, {
-            ...OO
-          }, OO.id)))
-        }), null !== PO && (0, xO.jsx)(AO.b, {
-          eventName: PO,
+        }), !Me && (0, ue.jsx)(Se, {
+          place: He,
+          categories: ke
+        }), Me && (0, ue.jsx)("div", {
+          className: qe()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: ke.map((ee => (0, ue.jsx)(Ve, {
+            ...ee
+          }, ee.id)))
+        }), null !== he && (0, ue.jsx)(Ke.d, {
+          eventName: he,
           inPlace: !0
         })]
       })
     }
   },
-  13087: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => CO
+  13193: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ve
     });
-    var TO = MO(1564),
-      SO = MO(1339),
-      HO = MO(1348),
-      IO = MO.n(HO),
-      uO = MO(63),
-      kO = MO(1989),
-      aO = MO(4925),
-      QO = MO(1489),
-      LO = MO(3994),
-      gO = MO(1951),
-      zO = MO(4848),
-      EO = MO(4557),
-      PO = MO(4987),
-      xO = MO(1410),
-      XO = MO(1386);
-    const pO = 15e3,
-      wO = 2500;
+    var Me = Ne(1623),
+      qe = Ne(1368),
+      ye = Ne(1373),
+      Ye = Ne.n(ye),
+      te = Ne(64),
+      le = Ne(2006),
+      se = Ne(4996),
+      Qe = Ne(1535),
+      xe = Ne(4045),
+      Re = Ne(1982),
+      Le = Ne(4928),
+      me = Ne(4609),
+      he = Ne(5060),
+      ue = Ne(1458),
+      He = Ne(1411);
+    const Xe = 15e3,
+      de = 2500;
 
-    function CO(OO) {
-      var DO;
+    function Ve(ee) {
+      var Pe;
       let {
-        eventName: MO,
-        inPlace: HO = !1,
-        children: CO
-      } = OO;
+        eventName: Ne,
+        inPlace: ye = !1,
+        children: Ve
+      } = ee;
       const {
-        t: KO
-      } = (0, QO.E)(), UO = SO.e[MO], [sO, AO] = (0, uO.useState)((() => Date.now() >= UO.endsAt.getTime())), [RO, jO] = (0, uO.useState)("overall"), eO = function(OO, DO) {
+        t: Se
+      } = (0, Qe.D)(), Ze = qe.g[Ne], [je, Ke] = (0, te.useState)((() => Date.now() >= Ze.endsAt.getTime())), [ze, We] = (0, te.useState)("overall"), ke = function(ee, Pe) {
         const {
-          userContext: MO,
-          isUserContextUpdating: TO
-        } = (0, xO.d)(), SO = `${OO}:${DO}`, [HO, IO] = (0, uO.useState)({
-          requestKey: SO,
+          userContext: Ne,
+          isUserContextUpdating: Me
+        } = (0, ue.d)(), qe = `${ee}:${Pe}`, [ye, Ye] = (0, te.useState)({
+          requestKey: qe,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, uO.useEffect)((() => {
-          if (TO) return;
-          let HO, uO = !1;
-          const aO = async () => {
+        return (0, te.useEffect)((() => {
+          if (Me) return;
+          let ye, te = !1;
+          const se = async () => {
             if ("visible" === document.visibilityState) try {
-              const TO = await kO.d.getGameEventLeaderboard(MO, {
-                event: OO,
-                scope: DO
+              const Me = await le.c.getGameEventLeaderboard(Ne, {
+                event: ee,
+                scope: Pe
               });
-              uO || IO({
-                requestKey: SO,
+              te || Ye({
+                requestKey: qe,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: TO
+                  leaderboard: Me
                 }
               })
             } catch {
-              uO || IO((OO => OO.requestKey === SO && "loaded" === OO.leaderboard.status ? OO : {
-                requestKey: SO,
+              te || Ye((ee => ee.requestKey === qe && "loaded" === ee.leaderboard.status ? ee : {
+                requestKey: qe,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            uO || (HO = setTimeout(aO, pO))
+            te || (ye = setTimeout(se, Xe))
           };
-          return aO(), () => {
-            uO = !0, clearTimeout(HO)
+          return se(), () => {
+            te = !0, clearTimeout(ye)
           }
-        }), [OO, DO, SO, MO, TO]), HO.requestKey === SO ? HO.leaderboard : {
+        }), [ee, Pe, qe, Ne, Me]), ye.requestKey === qe ? ye.leaderboard : {
           status: "loading"
         }
-      }(MO, RO), yO = function(OO) {
-        const DO = (0, uO.useRef)(null),
-          MO = (0, uO.useRef)(0),
-          TO = (0, uO.useRef)(),
-          [SO, HO] = (0, uO.useState)({});
-        return (0, uO.useEffect)((() => {
-          const SO = null === OO || void 0 === OO ? void 0 : OO.entries;
-          if (!SO) return;
-          const IO = new Map(SO.map((OO => [OO.player.name, OO.value]))),
-            uO = DO.current;
-          if (DO.current = IO, null === uO) return;
-          const kO = {};
-          for (const [OO, DO] of IO) {
-            const TO = uO.get(OO);
-            void 0 !== TO && DO > TO && (kO[OO] = {
-              amount: DO - TO,
-              key: MO.current++
+      }(Ne, ze), De = function(ee) {
+        const Pe = (0, te.useRef)(null),
+          Ne = (0, te.useRef)(0),
+          Me = (0, te.useRef)(),
+          [qe, ye] = (0, te.useState)({});
+        return (0, te.useEffect)((() => {
+          const qe = null === ee || void 0 === ee ? void 0 : ee.entries;
+          if (!qe) return;
+          const Ye = new Map(qe.map((ee => [ee.player.name, ee.value]))),
+            te = Pe.current;
+          if (Pe.current = Ye, null === te) return;
+          const le = {};
+          for (const [ee, Pe] of Ye) {
+            const Me = te.get(ee);
+            void 0 !== Me && Pe > Me && (le[ee] = {
+              amount: Pe - Me,
+              key: Ne.current++
             })
           }
-          0 !== Object.keys(kO).length && (HO(kO), clearTimeout(TO.current), TO.current = setTimeout((() => {
-            HO({})
-          }), wO))
-        }), [OO]), (0, uO.useEffect)((() => () => {
-          clearTimeout(TO.current)
-        }), []), SO
-      }("loaded" === eO.status ? eO.leaderboard : null), iO = function(OO) {
-        const [DO, MO] = (0, uO.useState)(null), TO = "loaded" === OO.status ? OO.leaderboard.goalProgress : void 0;
-        return (0, uO.useEffect)((() => {
-          TO && MO(TO)
-        }), [TO]), DO
-      }(eO), YO = LO.f[`profileEffect_${UO.prizePack}`], WO = YO ? null : (0, aO.d)(UO.prizePack);
-      if (sO) return null;
-      const fO = "loaded" === eO.status ? eO.leaderboard : null,
-        NO = null !== (DO = null === fO || void 0 === fO ? void 0 : fO.entries) && void 0 !== DO ? DO : null,
-        lO = null !== fO && void 0 !== fO && fO.own && null !== NO && !NO.some((OO => OO.isOwn)) ? fO.own : null;
-      return (0, XO.jsx)("section", {
-        className: IO()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: HO
+          0 !== Object.keys(le).length && (ye(le), clearTimeout(Me.current), Me.current = setTimeout((() => {
+            ye({})
+          }), de))
+        }), [ee]), (0, te.useEffect)((() => () => {
+          clearTimeout(Me.current)
+        }), []), qe
+      }("loaded" === ke.status ? ke.leaderboard : null), Je = function(ee) {
+        const [Pe, Ne] = (0, te.useState)(null), Me = "loaded" === ee.status ? ee.leaderboard.goalProgress : void 0;
+        return (0, te.useEffect)((() => {
+          Me && Ne(Me)
+        }), [Me]), Pe
+      }(ke), ve = xe.e[`profileEffect_${Ze.prizePack}`], pe = ve ? null : (0, se.c)(Ze.prizePack);
+      if (je) return null;
+      const Ae = "loaded" === ke.status ? ke.leaderboard : null,
+        ne = null !== (Pe = null === Ae || void 0 === Ae ? void 0 : Ae.entries) && void 0 !== Pe ? Pe : null,
+        Ue = null !== Ae && void 0 !== Ae && Ae.own && null !== ne && !ne.some((ee => ee.isOwn)) ? Ae.own : null;
+      return (0, He.jsx)("section", {
+        className: Ye()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: ye
         }),
-        children: (0, XO.jsxs)(TO.b, {
+        children: (0, He.jsxs)(Me.e, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, XO.jsxs)("div", {
+          children: [(0, He.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, XO.jsxs)("div", {
+            children: [(0, He.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, XO.jsxs)("span", {
+              children: [(0, He.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, XO.jsx)("span", {
+                children: [(0, He.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), KO("gameEvents:live")]
-              }), (0, XO.jsxs)("span", {
+                }), Se("gameEvents:live")]
+              }), (0, He.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [KO("gameEvents:endsIn"), (0, XO.jsx)(EO.e, {
-                  toTime: UO.endsAt,
+                children: [Se("gameEvents:endsIn"), (0, He.jsx)(me.b, {
+                  toTime: Ze.endsAt,
                   onReachEndOfCountdown: () => {
-                    AO(!0)
+                    Ke(!0)
                   }
                 })]
               })]
-            }), (0, XO.jsx)("h2", {
+            }), (0, He.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: KO(UO.titleKey)
-            }), UO.descriptionKey && (0, XO.jsx)("p", {
+              children: Se(Ze.titleKey)
+            }), Ze.descriptionKey && (0, He.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: KO(UO.descriptionKey)
-            }), (0, XO.jsxs)("div", {
+              children: Se(Ze.descriptionKey)
+            }), (0, He.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, XO.jsxs)("div", {
+              children: [(0, He.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(YO || WO) && (0, XO.jsxs)("div", {
+                children: [(ve || pe) && (0, He.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [YO && (0, XO.jsx)(YO, {}), WO && (0, XO.jsx)("img", {
+                  children: [ve && (0, He.jsx)(ve, {}), pe && (0, He.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: WO,
+                    src: pe,
                     alt: ""
                   })]
-                }), (0, XO.jsxs)("div", {
+                }), (0, He.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, XO.jsx)("div", {
+                  children: [(0, He.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: KO("gameEvents:prize")
-                  }), (0, XO.jsx)("div", {
+                    children: Se("gameEvents:prize")
+                  }), (0, He.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: KO(UO.prizeNameKey)
+                    children: Se(Ze.prizeNameKey)
                   })]
                 })]
-              }), (0, XO.jsx)(ZO, {
-                event: UO,
-                progress: iO
+              }), (0, He.jsx)(Fe, {
+                event: Ze,
+                progress: Je
               })]
             })]
-          }), (0, XO.jsxs)("div", {
+          }), (0, He.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, XO.jsxs)("div", {
+            children: [(0, He.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, XO.jsx)("h3", {
+              children: [(0, He.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: KO(UO.leaderboard.titleKey)
-              }), (0, XO.jsx)(PO.c, {
-                ariaLabel: KO("gameEvents:leaderboardScope"),
-                options: SO.d.map((OO => ({
-                  value: OO,
-                  label: KO(`gameEvents:${OO}Scope`)
+                children: Se(Ze.leaderboard.titleKey)
+              }), (0, He.jsx)(he.d, {
+                ariaLabel: Se("gameEvents:leaderboardScope"),
+                options: qe.e.map((ee => ({
+                  value: ee,
+                  label: Se(`gameEvents:${ee}Scope`)
                 }))),
-                value: RO,
-                onChange: jO
+                value: ze,
+                onChange: We
               })]
-            }), "loading" === eO.status && (0, XO.jsx)("div", {
+            }), "loading" === ke.status && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, XO.jsx)(gO.c, {})
-            }), ("unavailable" === eO.status || "loaded" === eO.status && null === NO) && (0, XO.jsx)("div", {
+              children: (0, He.jsx)(Re.b, {})
+            }), ("unavailable" === ke.status || "loaded" === ke.status && null === ne) && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KO("gameEvents:leaderboardUnavailable")
-            }), null !== NO && 0 === NO.length && (0, XO.jsx)("div", {
+              children: Se("gameEvents:leaderboardUnavailable")
+            }), null !== ne && 0 === ne.length && (0, He.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KO("friends" === RO ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== NO && NO.length > 0 && (0, XO.jsx)("ol", {
+              children: Se("friends" === ze ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== ne && ne.length > 0 && (0, He.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: NO.map((OO => {
-                const DO = yO[OO.player.name];
-                return (0, XO.jsxs)("li", {
-                  className: IO()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: OO.isOwn,
-                    GameEventPanelRowTop: OO.rank <= 3
+              children: ne.map((ee => {
+                const Pe = De[ee.player.name];
+                return (0, He.jsxs)("li", {
+                  className: Ye()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: ee.isOwn,
+                    GameEventPanelRowTop: ee.rank <= 3
                   }),
-                  children: [(0, XO.jsxs)("span", {
+                  children: [(0, He.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", OO.rank]
-                  }), (0, XO.jsx)("div", {
+                    children: ["#", ee.rank]
+                  }), (0, He.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, XO.jsx)(zO.h, {
+                    children: (0, He.jsx)(Le.f, {
                       playerSocialPreview: {
-                        ...OO.player,
+                        ...ee.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== DO && (0, XO.jsxs)("span", {
+                  }), void 0 !== Pe && (0, He.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", DO.amount.toLocaleString()]
-                  }, DO.key), (0, XO.jsx)("span", {
+                    children: ["+", Pe.amount.toLocaleString()]
+                  }, Pe.key), (0, He.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: OO.value.toLocaleString()
+                    children: ee.value.toLocaleString()
                   })]
-                }, OO.player.name)
+                }, ee.player.name)
               }))
-            }), lO && (0, XO.jsxs)("div", {
+            }), Ue && (0, He.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, XO.jsxs)("span", {
+              children: [(0, He.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", lO.rank.toLocaleString()]
-              }), (0, XO.jsx)("span", {
+                children: ["#", Ue.rank.toLocaleString()]
+              }), (0, He.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: KO("gameEvents:yourPlace")
-              }), (0, XO.jsx)("span", {
+                children: Se("gameEvents:yourPlace")
+              }), (0, He.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: lO.value.toLocaleString()
+                children: Ue.value.toLocaleString()
               })]
             })]
-          }), CO]
+          }), Ve]
         })
       })
     }
 
-    function ZO(OO) {
+    function Fe(ee) {
       let {
-        event: DO,
-        progress: MO
-      } = OO;
+        event: Pe,
+        progress: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QO.E)(), SO = null !== MO && DO.prizeGoals.some(((OO, DO) => MO[DO] >= OO.target));
-      let HO = 1 === DO.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return SO && (HO = "gameEvents:prizeEarned"), (0, XO.jsxs)("div", {
+        t: Me
+      } = (0, Qe.D)(), qe = null !== Ne && Pe.prizeGoals.some(((ee, Pe) => Ne[Pe] >= ee.target));
+      let ye = 1 === Pe.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return qe && (ye = "gameEvents:prizeEarned"), (0, He.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, XO.jsx)("div", {
+        children: [(0, He.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: TO(HO)
-        }), (0, XO.jsx)("div", {
+          children: Me(ye)
+        }), (0, He.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: DO.prizeGoals.map(((OO, DO) => {
-            const SO = null === MO ? null : Math.min(MO[DO], OO.target);
-            return (0, XO.jsxs)(uO.Fragment, {
-              children: [DO > 0 && (0, XO.jsx)("div", {
+          children: Pe.prizeGoals.map(((ee, Pe) => {
+            const qe = null === Ne ? null : Math.min(Ne[Pe], ee.target);
+            return (0, He.jsxs)(te.Fragment, {
+              children: [Pe > 0 && (0, He.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: TO("gameEvents:goalsOr")
-              }), (0, XO.jsxs)("div", {
-                className: IO()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: SO === OO.target
+                children: Me("gameEvents:goalsOr")
+              }), (0, He.jsxs)("div", {
+                className: Ye()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: qe === ee.target
                 }),
-                children: [(0, XO.jsx)("span", {
+                children: [(0, He.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: TO(OO.labelKey)
-                }), (0, XO.jsxs)("div", {
+                  children: Me(ee.labelKey)
+                }), (0, He.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, XO.jsx)("div", {
+                  children: [(0, He.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== SO && void 0 !== SO ? SO : 0) / OO.target * 100 + "%"
+                      width: (null !== qe && void 0 !== qe ? qe : 0) / ee.target * 100 + "%"
                     }
-                  }), null !== SO && (0, XO.jsxs)("span", {
+                  }), null !== qe && (0, He.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [SO.toLocaleString(), " / ", OO.target.toLocaleString()]
+                    children: [qe.toLocaleString(), " / ", ee.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, OO.board)
+            }, ee.board)
           }))
         })]
       })
@@ -521,4 +521,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

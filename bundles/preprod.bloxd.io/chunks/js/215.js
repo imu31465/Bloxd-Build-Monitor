@@ -1,164 +1,152 @@
 export const id = 215;
 export const ids = [215];
 export const modules = {
-  10218: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      AdMobSdkAdaptor: () => fO
+  10400: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      AdMobSdkAdaptor: () => Ae
     });
-    var TO = MO(1774),
-      SO = MO(13),
-      HO = MO(7201),
-      IO = MO(2256),
-      uO = MO(2301),
-      kO = MO(854),
-      aO = MO(10226),
-      QO = MO(1966),
-      LO = MO(1981),
-      gO = MO(1972);
+    var Me = Ne(1811),
+      qe = Ne(23),
+      ye = Ne(7269),
+      Ye = Ne(2351),
+      te = Ne(2375),
+      le = Ne(916),
+      se = Ne(10403),
+      Qe = Ne(1995),
+      xe = Ne(2e3),
+      Re = Ne(1998);
 
-    function zO(OO, DO, MO) {
+    function Le(ee, Pe, Ne) {
       try {
-        (0, LO.reportClientAnalyticsEvent)({
+        (0, xe.reportClientAnalyticsEvent)({
           type: "milestone",
-          milestone: OO,
-          durationMs: (0, gO.c)(DO, kO.ob),
-          ...void 0 !== MO && {
-            elementValue: MO
+          milestone: ee,
+          durationMs: (0, Re.b)(Pe, le.nb),
+          ...void 0 !== Ne && {
+            elementValue: Ne
           },
-          ...(0, QO.e)()
+          ...(0, Qe.e)()
         })
-      } catch (TO) {
-        console.error("App ad milestones failed:", TO)
+      } catch (Me) {
+        console.error("App ad milestones failed:", Me)
       }
     }
-    const EO = new Set(["busy", "unsupported", "notInApp"]);
-    const PO = [];
-    let xO = !1;
+    const me = new Set(["busy", "unsupported", "notInApp"]);
+    const he = [];
+    let ue = !1;
 
-    function XO(OO) {
-      const DO = PO.find((DO => DO.requestName === OO));
-      void 0 === DO || DO.opened || (DO.opened = !0, zO("app_ad_opened", performance.now() - DO.requestedAtMs))
+    function He(ee) {
+      const Pe = he.find((Pe => Pe.requestName === ee));
+      void 0 === Pe || Pe.opened || (Pe.opened = !0, Le("app_ad_opened", performance.now() - Pe.requestedAtMs))
     }
 
-    function pO(OO, DO, MO, TO, SO) {
-      const HO = performance.now();
+    function Xe(ee, Pe, Ne, Me, qe) {
+      const ye = performance.now();
       queueMicrotask((() => {
-        ! function(OO, DO, MO, TO, SO, HO) {
-          zO("app_ad_requested", MO, OO), xO || (xO = !0, (0, IO.observeAppRequestProgress)(XO));
-          const kO = {
-            requestName: DO,
-            requestedAtMs: MO,
+        ! function(ee, Pe, Ne, Me, qe, ye) {
+          Le("app_ad_requested", Ne, ee), ue || (ue = !0, (0, Ye.observeAppRequestProgress)(He));
+          const le = {
+            requestName: Pe,
+            requestedAtMs: Ne,
             opened: !1
           };
-          PO.push(kO);
-          let aO = !1;
-          const QO = () => {
-            !aO && document.hidden && (aO = !0, zO("app_ad_hidden_proxy", performance.now() - MO))
+          he.push(le);
+          let se = !1;
+          const Qe = () => {
+            !se && document.hidden && (se = !0, Le("app_ad_hidden_proxy", performance.now() - Ne))
           };
-          document.addEventListener("visibilitychange", QO);
-          let LO = "error";
-          TO.then((OO => {
-            LO = HO(OO), wO(kO, QO)
-          }), (OO => {
-            LO = function(OO) {
-              return OO instanceof uO.e ? "timeout" === OO.code ? "timeout" : EO.has(OO.code) ? "refused" : "error" : "error"
-            }(OO), wO(kO, QO)
-          })), SO.finally((() => {
-            zO("app_ad_closed", performance.now() - MO, LO)
+          document.addEventListener("visibilitychange", Qe);
+          let xe = "error";
+          Me.then((ee => {
+            xe = ye(ee), de(le, Qe)
+          }), (ee => {
+            xe = function(ee) {
+              return ee instanceof te.b ? "timeout" === ee.code ? "timeout" : me.has(ee.code) ? "refused" : "error" : "error"
+            }(ee), de(le, Qe)
+          })), qe.finally((() => {
+            Le("app_ad_closed", performance.now() - Ne, xe)
           }))
-        }(OO, DO, HO, MO, TO, SO)
+        }(ee, Pe, ye, Ne, Me, qe)
       }))
     }
 
-    function wO(OO, DO) {
-      document.removeEventListener("visibilitychange", DO), PO.splice(PO.indexOf(OO), 1)
-    }(0, aO.e)((function(OO) {
-      return PO.some((DO => DO.opened || OO - DO.requestedAtMs < 15e3))
+    function de(ee, Pe) {
+      document.removeEventListener("visibilitychange", Pe), he.splice(he.indexOf(ee), 1)
+    }(0, se.f)((function(ee) {
+      return he.some((Pe => Pe.opened || ee - Pe.requestedAtMs < 15e3))
     }));
-    var CO = MO(761),
-      ZO = MO(6457),
-      KO = MO(390),
-      UO = MO(2324);
-    const sO = Math.random() < .25,
-      AO = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
-      RO = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
-      jO = new Set(kO.d);
-    class eO {
-      constructor(OO) {
+    var Ve = Ne(846),
+      Fe = Ne(6528),
+      Se = Ne(2391);
+    const Ze = Math.random() < .25,
+      je = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
+      Ke = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
+      ze = new Set(le.e);
+    class We {
+      constructor(ee) {
         this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
-        for (const [DO, MO] of Object.entries(OO)) void 0 !== MO && this.slotByPlacement.set(MO, DO)
+        for (const [Pe, Ne] of Object.entries(ee)) void 0 !== Ne && this.slotByPlacement.set(Ne, Pe)
       }
-      requested(OO, DO) {
-        DO ? this.xL(OO, "load", "superseded", null) : this.lastEventAtMs.set(OO, performance.now())
+      requested(ee, Pe) {
+        Pe ? this.Tx(ee, "load", "superseded", null) : this.lastEventAtMs.set(ee, performance.now())
       }
-      closed(OO, DO) {
-        DO && this.xL(OO, "load", "closed", null)
+      closed(ee, Pe) {
+        Pe && this.Tx(ee, "load", "closed", null)
       }
-      answered(OO, DO, MO, TO) {
+      answered(ee, Pe, Ne, Me) {
         let {
-          answersLoad: SO,
-          up: HO,
-          LL: IO
-        } = DO;
-        if (!HO && !SO) return;
-        let uO = "refresh";
-        HO ? SO ? uO = "load" : IO && (uO = "hidden") : uO = "late";
-        const kO = function(OO, DO) {
-          var MO, TO;
-          if (OO) return "filled";
-          if (null === DO) return "other";
-          if (AO.has(DO)) return "kept_dropped";
-          const SO = null === (MO = RO.exec(DO)) || void 0 === MO || null === (TO = MO[1]) || void 0 === TO ? void 0 : TO.replaceAll("-", "_");
-          return void 0 !== SO && jO.has(SO) ? SO : "other"
-        }(MO, TO);
-        this.xL(OO, uO, kO, TO), this.lastEventAtMs.set(OO, performance.now())
+          answersLoad: qe,
+          up: ye,
+          Ax: Ye
+        } = Pe;
+        if (!ye && !qe) return;
+        let te = "refresh";
+        ye ? qe ? te = "load" : Ye && (te = "hidden") : te = "late";
+        const le = function(ee, Pe) {
+          var Ne, Me;
+          if (ee) return "filled";
+          if (null === Pe) return "other";
+          if (je.has(Pe)) return "kept_dropped";
+          const qe = null === (Ne = Ke.exec(Pe)) || void 0 === Ne || null === (Me = Ne[1]) || void 0 === Me ? void 0 : Me.replaceAll("-", "_");
+          return void 0 !== qe && ze.has(qe) ? qe : "other"
+        }(Ne, Me);
+        this.Tx(ee, te, le, Me), this.lastEventAtMs.set(ee, performance.now())
       }
-      xL(OO, DO, TO, SO) {
-        const HO = this.slotByPlacement.get(OO);
-        var IO, uO;
-        if (sO && void 0 !== HO) try {
-          var aO;
-          const zO = performance.now();
-          (0, LO.reportClientAnalyticsEvent)({
+      Tx(ee, Pe, Me, qe) {
+        const ye = this.slotByPlacement.get(ee);
+        var Ye, te;
+        if (Ze && void 0 !== ye) try {
+          var se;
+          const Le = performance.now();
+          (0, xe.reportClientAnalyticsEvent)({
             type: "milestone",
             milestone: "app_banner_answer",
-            durationMs: (0, gO.c)(zO - (null !== (aO = this.lastEventAtMs.get(OO)) && void 0 !== aO ? aO : zO), kO.ob),
-            elementValue: `${HO}:${DO}:${TO}`,
-            ...(0, QO.e)()
-          }), null !== SO && "kept_dropped" !== TO && (IO = `${HO}_${TO}`, uO = SO, Promise.resolve().then((() => MO(2386))).then((OO => {
+            durationMs: (0, Re.b)(Le - (null !== (se = this.lastEventAtMs.get(ee)) && void 0 !== se ? se : Le), le.nb),
+            elementValue: `${ye}:${Pe}:${Me}`,
+            ...(0, Qe.e)()
+          }), null !== qe && "kept_dropped" !== Me && (Ye = `${ye}_${Me}`, te = qe, Promise.resolve().then((() => Ne(2429))).then((ee => {
             let {
-              reportClientError: DO
-            } = OO;
-            DO("app_banner", uO, IO, !1, 3)
-          }), (OO => {
-            console.warn("App banner answers: couldn't load the error reporter", OO)
+              reportClientError: Pe
+            } = ee;
+            Pe("app_banner", te, Ye, !1, 3)
+          }), (ee => {
+            console.warn("App banner answers: couldn't load the error reporter", ee)
           })))
-        } catch (zO) {
-          console.warn("App banner answers failed:", zO)
+        } catch (Le) {
+          console.warn("App banner answers failed:", Le)
         }
       }
     }
-    var yO = MO(5607);
-    const iO = [{
-        width: 300,
-        height: 250
-      }, {
-        width: 728,
-        height: 90
-      }, {
-        width: 320,
-        height: 100
-      }, {
-        width: 468,
-        height: 60
-      }, {
-        width: 320,
-        height: 50
-      }],
-      YO = new Map([
-        ["leaderboard_3", .01]
-      ]);
-    const WO = {
+    var ke = Ne(5735),
+      De = Ne(459),
+      Je = Ne(6119);
+
+    function ve(ee, Pe, Ne, Me) {
+      const qe = (ee + Pe - Ne) / 2,
+        ye = Ne >= Me ? (Me - Ne) / 2 : De.c.clamp(qe, 0, Me - Ne);
+      return De.c.clamp(ye, Math.min(ee, Pe - Ne), Math.max(ee, Pe - Ne))
+    }
+    const pe = {
       mobileAndroid: {
         banners: {
           leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
@@ -184,181 +172,200 @@ export const modules = {
         interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
     };
-    class fO extends TO.d {
-      constructor(OO) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = WO[OO], this.answers = new eO(this.adUnitIds.banners), (0, IO.observeAppRequestProgress)((OO => {
-          const DO = this.unsettledInterstitials[0];
-          var MO;
-          "ads.showInterstitial" !== OO || void 0 === DO || DO.opened || (DO.opened = !0, null === (MO = DO.onCovers) || void 0 === MO || MO.call(DO))
-        })), IO.appBridge.on("ads.bannerStatus", (OO => {
+    class Ae extends Me.e {
+      constructor(ee) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.loadedUnitByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = pe[ee], this.answers = new We(this.adUnitIds.banners), (0, Ye.observeAppRequestProgress)((ee => {
+          const Pe = this.unsettledInterstitials[0];
+          var Ne;
+          "ads.showInterstitial" !== ee || void 0 === Pe || Pe.opened || (Pe.opened = !0, null === (Ne = Pe.onCovers) || void 0 === Ne || Ne.call(Pe))
+        })), Ye.appBridge.on("ads.bannerStatus", (ee => {
           let {
-            placementId: DO,
-            shown: MO,
-            error: TO
-          } = OO;
-          const SO = this.loadsAwaitingAnswer.delete(DO),
-            HO = this.isPlacementUp(DO);
-          if (this.answers.answered(DO, {
-              answersLoad: SO,
-              up: HO,
-              LL: this.isPlacementKept(DO)
-            }, MO, TO), !this.isPlacementUp(DO)) return SO && (0, UO.l)(MO), void console.debug(`AD ${DO}: AdMob banner report for a banner no longer up, ignored: shown=${MO} ${TO}`);
-          const IO = !this.bannerFirstResponseSeen.has(DO);
-          this.bannerFirstResponseSeen.add(DO), MO ? this.filledPlacements.add(DO) : (this.filledPlacements.delete(DO), this.dropKeptAdsOf(DO, TO)), IO ? ((0, UO.l)(MO), MO ? console.log(`AD ${DO}: AdMob banner loaded`) : console.warn(`AD ${DO}: AdMob banner failed to load: ${TO}`)) : MO || console.warn(`AD ${DO}: AdMob banner not shown after its first load: ${TO}`)
+            placementId: Pe,
+            shown: Ne,
+            error: Me
+          } = ee;
+          const qe = this.loadsAwaitingAnswer.delete(Pe),
+            ye = this.isPlacementUp(Pe);
+          if (this.answers.answered(Pe, {
+              answersLoad: qe,
+              up: ye,
+              Ax: this.isPlacementKept(Pe)
+            }, Ne, Me), !this.isPlacementUp(Pe)) return qe && (0, Se.j)(Ne), void console.debug(`AD ${Pe}: AdMob banner report for a banner no longer up, ignored: shown=${Ne} ${Me}`);
+          const Ye = !this.bannerFirstResponseSeen.has(Pe);
+          this.bannerFirstResponseSeen.add(Pe), Ne ? this.filledPlacements.add(Pe) : (this.filledPlacements.delete(Pe), this.dropKeptAdsOf(Pe, Me)), Ye ? ((0, Se.j)(Ne), Ne ? console.log(`AD ${Pe}: AdMob banner loaded`) : console.warn(`AD ${Pe}: AdMob banner failed to load: ${Me}`)) : Ne || console.warn(`AD ${Pe}: AdMob banner not shown after its first load: ${Me}`)
         }))
       }
       static async setup() {
-        const OO = "mobileIos" === CO.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${OO}`), new fO(OO)
+        const ee = "mobileIos" === Ve.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${ee}`), new Ae(ee)
       }
-      muteGameDuring(OO) {
-        return this.fullScreenAdsInFlight++, SO.e.set({
+      muteGameDuring(ee) {
+        return this.fullScreenAdsInFlight++, qe.d.set({
           soundOnFromAd: !1
-        }), OO.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (SO.e.set({
+        }), ee.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (qe.d.set({
             soundOnFromAd: !0
-          }), HO.d.recoverAudio())
+          }), ye.e.recoverAudio())
         }))
       }
-      playRewarded(OO, DO) {
-        const MO = this.adUnitIds.rewarded,
-          TO = IO.appBridge.request("ads.showRewarded", {
-            placementId: MO
+      playRewarded(ee, Pe) {
+        const Ne = this.adUnitIds.rewarded,
+          Me = Ye.appBridge.request("ads.showRewarded", {
+            placementId: Ne
           });
-        pO("rewarded", "ads.showRewarded", TO, this.muteGameDuring(TO).then((MO => {
+        Xe("rewarded", "ads.showRewarded", Me, this.muteGameDuring(Me).then((Ne => {
           let {
-            rewarded: TO
-          } = MO;
-          TO ? OO() : DO()
-        }), (OO => {
-          console.warn(`AD ${MO}: AdMob rewarded failed:`, OO), DO()
-        })), (OO => {
+            rewarded: Me
+          } = Ne;
+          Me ? ee() : Pe()
+        }), (ee => {
+          console.warn(`AD ${Ne}: AdMob rewarded failed:`, ee), Pe()
+        })), (ee => {
           let {
-            rewarded: DO
-          } = OO;
-          return DO ? "rewarded" : "not_rewarded"
+            rewarded: Pe
+          } = ee;
+          return Pe ? "rewarded" : "not_rewarded"
         }))
       }
-      playVideoAd(OO, DO, MO) {
-        const TO = this.adUnitIds.interstitial,
-          SO = {
-            onCovers: MO,
+      playVideoAd(ee, Pe, Ne) {
+        const Me = this.adUnitIds.interstitial,
+          qe = {
+            onCovers: Ne,
             opened: !1
           };
-        this.unsettledInterstitials.push(SO);
-        const HO = IO.appBridge.request("ads.showInterstitial", {
-            placementId: TO
+        this.unsettledInterstitials.push(qe);
+        const ye = Ye.appBridge.request("ads.showInterstitial", {
+            placementId: Me
           }),
-          uO = () => {
-            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(SO), 1)
+          te = () => {
+            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(qe), 1)
           };
-        HO.then(uO, uO);
-        pO(DO, "ads.showInterstitial", HO, this.muteGameDuring(HO).then((() => {
-          OO()
-        }), (DO => {
-          console.warn(`AD ${TO}: AdMob interstitial failed:`, DO), OO()
-        })), (OO => {
+        ye.then(te, te);
+        Xe(Pe, "ads.showInterstitial", ye, this.muteGameDuring(ye).then((() => {
+          ee()
+        }), (Pe => {
+          console.warn(`AD ${Me}: AdMob interstitial failed:`, Pe), ee()
+        })), (ee => {
           let {
-            shown: DO
-          } = OO;
-          return DO ? "shown" : "not_shown"
+            shown: Pe
+          } = ee;
+          return Pe ? "shown" : "not_shown"
         }))
       }
-      renderBanner(OO) {
-        const DO = (0, ZO.c)(OO),
-          MO = this.adUnitIds.banners[DO];
-        if (void 0 === MO) return;
-        const TO = document.getElementById(OO.divId);
-        if (!TO) return console.warn(`AD ${DO}: AdMob renderBanner called but div ${OO.divId} is not in DOM`), void this.clearKeptBanner(OO);
-        const SO = TO.getBoundingClientRect(),
-          HO = window.innerWidth,
-          uO = window.innerHeight;
-        if (0 === HO || 0 === uO) return console.warn(`AD ${DO}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(OO);
-        const kO = function(OO, DO, MO) {
-          var TO;
-          const SO = 1 + (null !== (TO = YO.get(OO)) && void 0 !== TO ? TO : 0);
-          return iO.filter((OO => (0, yO.e)(OO, DO * SO, MO * SO)))
-        }(DO, SO.width, SO.height);
-        if (0 === kO.length) {
-          console.log(`AD ${DO}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${SO.width}x${SO.height} slot`);
-          const OO = this.bannerPlacementByBloxdId.get(DO);
-          return void(void 0 !== OO && this.dropBanner(DO, OO))
+      renderBanner(ee) {
+        var Pe;
+        const Ne = (0, Fe.c)(ee),
+          Me = this.adUnitIds.banners[Ne];
+        if (void 0 === Me) return;
+        const qe = document.getElementById(ee.divId);
+        if (!qe) return console.warn(`AD ${Ne}: AdMob renderBanner called but div ${ee.divId} is not in DOM`), void this.clearKeptBanner(ee);
+        const ye = qe.getBoundingClientRect(),
+          te = window.innerWidth,
+          le = window.innerHeight;
+        if (0 === te || 0 === le) return console.warn(`AD ${Ne}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(ee);
+        const se = (0, ke.i)(ee.alias, ye.width, ye.height);
+        if (0 === se.length) {
+          console.log(`AD ${Ne}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${ye.width}x${ye.height} slot`);
+          const ee = this.bannerPlacementByBloxdId.get(Ne);
+          return void(void 0 !== ee && this.dropBanner(Ne, ee))
         }
-        const aO = {
-            x1: KO.e.clamp(SO.left / HO * 100, 0, 100),
-            y1: KO.e.clamp(SO.top / uO * 100, 0, 100),
-            x2: KO.e.clamp(SO.right / HO * 100, 0, 100),
-            y2: KO.e.clamp(SO.bottom / uO * 100, 0, 100)
-          },
-          QO = this.bannerPlacementByBloxdId.get(DO) === MO,
-          LO = this.keptBloxdIds.has(DO) && QO;
-        this.keptBloxdIds.delete(DO), this.bannerPlacementByBloxdId.set(DO, MO), this.renderedDivByBloxdId.set(DO, OO.divId), console.log(`AD ${DO}: AdMob renderBanner placementId=${MO}${LO?" (kept ad)":""} box=`, aO, "sizes=", kO), LO || (this.filledPlacements.delete(MO), this.answers.requested(MO, QO && this.loadsAwaitingAnswer.has(MO)), this.loadsAwaitingAnswer.add(MO), (0, UO.j)("site_sdk")), IO.appBridge.emit("ads.showBanner", {
-          placementId: MO,
-          ...aO,
-          sizes: kO
+        const Qe = this.bannerPlacementByBloxdId.get(Ne) === Me,
+          xe = this.keptBloxdIds.has(Ne) && Qe,
+          Re = xe ? this.loadedUnitByBloxdId.get(Ne) : void 0,
+          Le = null !== (Pe = se.find((ee => ee.width === (null === Re || void 0 === Re ? void 0 : Re.width) && ee.height === Re.height))) && void 0 !== Pe ? Pe : se[0],
+          me = function(ee, Pe, Ne) {
+            let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+            const qe = ve(ee.left, ee.right, Pe.width, Ne.width),
+              ye = ve(ee.top, ee.bottom, Pe.height, Ne.height),
+              Ye = {
+                left: qe,
+                top: ye,
+                right: qe + Pe.width,
+                bottom: ye + Pe.height
+              };
+            return Ye.left >= -1 && Ye.top >= -1 && Ye.right <= Ne.width + 1 && Ye.bottom <= Ne.height + 1 ? (0, Je.k)(Ye, Pe.width * Me / 2, Pe.height * Me / 2) : {
+              left: De.c.clamp(ee.left, 0, Ne.width),
+              top: De.c.clamp(ee.top, 0, Ne.height),
+              right: De.c.clamp(ee.right, 0, Ne.width),
+              bottom: De.c.clamp(ee.bottom, 0, Ne.height)
+            }
+          }(ye, Le, {
+            width: te,
+            height: le
+          }, ke.e),
+          he = {
+            x1: me.left / te * 100,
+            y1: me.top / le * 100,
+            x2: me.right / te * 100,
+            y2: me.bottom / le * 100
+          };
+        this.keptBloxdIds.delete(Ne), this.bannerPlacementByBloxdId.set(Ne, Me), this.renderedDivByBloxdId.set(Ne, ee.divId), this.loadedUnitByBloxdId.set(Ne, Le), console.log(`AD ${Ne}: AdMob renderBanner placementId=${Me}${xe?" (kept ad)":""} unit=${Le.width}x${Le.height} box=`, he, "sizes=", se), xe || (this.filledPlacements.delete(Me), this.answers.requested(Me, Qe && this.loadsAwaitingAnswer.has(Me)), this.loadsAwaitingAnswer.add(Me), (0, Se.f)("site_sdk")), Ye.appBridge.emit("ads.showBanner", {
+          placementId: Me,
+          ...he,
+          sizes: se
         })
       }
-      clearBanner(OO) {
-        const DO = (0, ZO.c)(OO),
-          MO = this.bannerPlacementByBloxdId.get(DO);
-        if (void 0 === MO) return;
-        const TO = this.renderedDivByBloxdId.get(DO);
-        TO === OO.divId ? (console.log(`AD ${DO}: AdMob clearBanner placementId=${MO}`), this.dropBanner(DO, MO)) : console.log(`AD ${DO}: AdMob clearBanner for ${OO.divId} ignored: the slot's banner is ${TO}'s`)
+      clearBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        if (void 0 === Ne) return;
+        const Me = this.renderedDivByBloxdId.get(Pe);
+        Me === ee.divId ? (console.log(`AD ${Pe}: AdMob clearBanner placementId=${Ne}`), this.dropBanner(Pe, Ne)) : console.log(`AD ${Pe}: AdMob clearBanner for ${ee.divId} ignored: the slot's banner is ${Me}'s`)
       }
-      dropBanner(OO, DO) {
-        this.answers.closed(DO, this.loadsAwaitingAnswer.has(DO)), this.bannerPlacementByBloxdId.delete(OO), this.renderedDivByBloxdId.delete(OO), this.keptBloxdIds.delete(OO), this.bannerFirstResponseSeen.delete(DO), this.filledPlacements.delete(DO), IO.appBridge.emit("ads.hideBanner", {
-          placementId: DO
+      dropBanner(ee, Pe) {
+        this.answers.closed(Pe, this.loadsAwaitingAnswer.has(Pe)), this.bannerPlacementByBloxdId.delete(ee), this.renderedDivByBloxdId.delete(ee), this.loadedUnitByBloxdId.delete(ee), this.keptBloxdIds.delete(ee), this.bannerFirstResponseSeen.delete(Pe), this.filledPlacements.delete(Pe), Ye.appBridge.emit("ads.hideBanner", {
+          placementId: Pe
         })
       }
-      isBannerKept(OO) {
-        return this.keptBloxdIds.has((0, ZO.c)(OO))
+      isBannerKept(ee) {
+        return this.keptBloxdIds.has((0, Fe.c)(ee))
       }
-      hideKeepingBanner(OO) {
-        const DO = (0, ZO.c)(OO),
-          MO = this.bannerPlacementByBloxdId.get(DO);
-        return !(void 0 === MO || !this.filledPlacements.has(MO) || !IO.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(DO), console.log(`AD ${DO}: AdMob hides its banner, keeping the ad, placementId=${MO}`), IO.appBridge.emit("ads.hideBanner", {
-          placementId: MO,
+      hideKeepingBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        return !(void 0 === Ne || !this.filledPlacements.has(Ne) || !Ye.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(Pe), console.log(`AD ${Pe}: AdMob hides its banner, keeping the ad, placementId=${Ne}`), Ye.appBridge.emit("ads.hideBanner", {
+          placementId: Ne,
           keep: !0
         }), !0)
       }
-      clearKeptBanner(OO) {
-        const DO = (0, ZO.c)(OO),
-          MO = this.bannerPlacementByBloxdId.get(DO);
-        this.keptBloxdIds.has(DO) && void 0 !== MO && (console.log(`AD ${DO}: AdMob drops its kept ad, placementId=${MO}`), this.dropBanner(DO, MO))
+      clearKeptBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        this.keptBloxdIds.has(Pe) && void 0 !== Ne && (console.log(`AD ${Pe}: AdMob drops its kept ad, placementId=${Ne}`), this.dropBanner(Pe, Ne))
       }
-      isPlacementKept(OO) {
-        for (const DO of this.keptBloxdIds)
-          if (this.bannerPlacementByBloxdId.get(DO) === OO) return !0;
+      isPlacementKept(ee) {
+        for (const Pe of this.keptBloxdIds)
+          if (this.bannerPlacementByBloxdId.get(Pe) === ee) return !0;
         return !1
       }
-      isPlacementUp(OO) {
-        for (const DO of this.bannerPlacementByBloxdId.values())
-          if (DO === OO) return !0;
+      isPlacementUp(ee) {
+        for (const Pe of this.bannerPlacementByBloxdId.values())
+          if (Pe === ee) return !0;
         return !1
       }
-      dropKeptAdsOf(OO, DO) {
-        for (const MO of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(MO) === OO && (console.log(`AD ${MO}: AdMob drops its kept ad (${DO}), placementId=${OO}`), this.dropBanner(MO, OO))
+      dropKeptAdsOf(ee, Pe) {
+        for (const Ne of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(Ne) === ee && (console.log(`AD ${Ne}: AdMob drops its kept ad (${Pe}), placementId=${ee}`), this.dropBanner(Ne, ee))
       }
-      canShowBloxdAd(OO) {
+      canShowBloxdAd(ee) {
         return !1
       }
     }
   },
-  10226: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => HO,
-      e: () => SO
+  10403: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye,
+      f: () => qe
     });
-    let TO = null;
+    let Me = null;
 
-    function SO(OO) {
-      TO = OO
+    function qe(ee) {
+      Me = ee
     }
 
-    function HO(OO) {
-      return null !== TO && TO(OO)
+    function ye(ee) {
+      return null !== Me && Me(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

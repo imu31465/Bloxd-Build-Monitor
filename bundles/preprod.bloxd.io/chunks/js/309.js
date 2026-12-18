@@ -1,166 +1,166 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  39233: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      packDisplayName: () => PO,
-      packModelMessage: () => xO,
-      packModelSummary: () => pO,
-      refusedPackModels: () => XO
+  39166: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      packDisplayName: () => he,
+      packModelMessage: () => ue,
+      packModelSummary: () => Xe,
+      refusedPackModels: () => He
     });
-    var TO = MO(6105),
-      SO = MO(6113);
-    const HO = "DRACO",
-      IO = 0,
-      uO = 1,
-      kO = 0,
-      aO = 1,
-      QO = 32768;
+    var Me = Ne(6244),
+      qe = Ne(6251);
+    const ye = "DRACO",
+      Ye = 0,
+      te = 1,
+      le = 0,
+      se = 1,
+      Qe = 32768;
 
-    function LO(OO) {
-      const DO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      let MO = 0;
-      const TO = () => {
-          if (MO >= OO.byteLength) throw new RangeError("past the stream");
-          return OO[MO++]
+    function xe(ee) {
+      const Pe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      let Ne = 0;
+      const Me = () => {
+          if (Ne >= ee.byteLength) throw new RangeError("past the stream");
+          return ee[Ne++]
         },
-        SO = () => {
-          if (MO + 4 > OO.byteLength) throw new RangeError("past the stream");
-          const TO = DO.getUint32(MO, !0);
-          return MO += 4, TO
+        qe = () => {
+          if (Ne + 4 > ee.byteLength) throw new RangeError("past the stream");
+          const Me = Pe.getUint32(Ne, !0);
+          return Ne += 4, Me
         },
-        LO = () => {
-          let OO = 0;
-          for (let DO = 0; DO < 35; DO += 7) {
-            const MO = TO();
-            if (OO += (127 & MO) * 2 ** DO, 0 === (128 & MO)) return OO
+        xe = () => {
+          let ee = 0;
+          for (let Pe = 0; Pe < 35; Pe += 7) {
+            const Ne = Me();
+            if (ee += (127 & Ne) * 2 ** Pe, 0 === (128 & Ne)) return ee
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let OO = 0; OO < HO.length; OO++)
-          if (TO() !== HO.charCodeAt(OO)) return null;
-        const DO = TO(),
-          gO = TO(),
-          zO = TO(),
-          EO = TO(),
-          PO = TO() | TO() << 8;
-        if (2 !== DO) return null;
-        0 !== (PO & QO) && function(OO, DO, MO) {
-          const TO = () => {
-              DO(MO())
+        for (let ee = 0; ee < ye.length; ee++)
+          if (Me() !== ye.charCodeAt(ee)) return null;
+        const Pe = Me(),
+          Re = Me(),
+          Le = Me(),
+          me = Me(),
+          he = Me() | Me() << 8;
+        if (2 !== Pe) return null;
+        0 !== (he & Qe) && function(ee, Pe, Ne) {
+          const Me = () => {
+              Pe(Ne())
             },
-            SO = () => {
-              let MO = 1,
-                SO = !0;
-              for (; MO > 0;) {
-                MO--, SO || TO(), SO = !1;
-                const HO = OO();
-                for (let MO = 0; MO < HO; MO++) TO(), DO(OO());
-                MO += OO()
+            qe = () => {
+              let Ne = 1,
+                qe = !0;
+              for (; Ne > 0;) {
+                Ne--, qe || Me(), qe = !1;
+                const ye = ee();
+                for (let Ne = 0; Ne < ye; Ne++) Me(), Pe(ee());
+                Ne += ee()
               }
             },
-            HO = OO();
-          for (let IO = 0; IO < HO; IO++) OO(), SO();
-          SO()
-        }(LO, (DO => {
-          if (MO + DO > OO.byteLength) throw new RangeError("past the stream");
-          MO += DO
-        }), TO);
-        const xO = gO < 2 ? SO : LO;
-        if (zO === IO) return {
+            ye = ee();
+          for (let Ye = 0; Ye < ye; Ye++) ee(), qe();
+          qe()
+        }(xe, (Pe => {
+          if (Ne + Pe > ee.byteLength) throw new RangeError("past the stream");
+          Ne += Pe
+        }), Me);
+        const ue = Re < 2 ? qe : xe;
+        if (Le === Ye) return {
           faces: 0,
-          vertices: SO(),
-          minor: gO
+          vertices: qe(),
+          minor: Re
         };
-        if (zO !== uO) return null;
-        if (EO === kO) {
+        if (Le !== te) return null;
+        if (me === le) {
           return {
-            faces: xO(),
-            vertices: xO(),
-            minor: gO
+            faces: ue(),
+            vertices: ue(),
+            minor: Re
           }
         }
-        if (EO !== aO) return null;
-        TO(), gO < 2 && LO();
-        const XO = LO();
+        if (me !== se) return null;
+        Me(), Re < 2 && xe();
+        const He = xe();
         return {
-          faces: LO(),
-          vertices: XO,
-          minor: gO
+          faces: xe(),
+          vertices: He,
+          minor: Re
         }
       } catch {
         return null
       }
     }
 
-    function gO(OO, DO, MO) {
-      var TO, SO;
-      if (null === (TO = null === (SO = OO.extensionsUsed) || void 0 === SO ? void 0 : SO.includes("KHR_draco_mesh_compression")) || void 0 === TO || !TO) return null;
-      for (const PO of null !== (HO = OO.meshes) && void 0 !== HO ? HO : []) {
-        var HO;
-        for (const TO of PO.primitives) {
-          var IO, uO, kO, aO, QO, gO;
-          const SO = null === (IO = TO.extensions) || void 0 === IO ? void 0 : IO.KHR_draco_mesh_compression;
-          if ("object" !== typeof SO || null === SO) continue;
-          const HO = null === (uO = OO.bufferViews) || void 0 === uO ? void 0 : uO[SO.bufferView];
-          if (null === DO || void 0 === HO) return zO;
-          const PO = null !== (kO = HO.byteOffset) && void 0 !== kO ? kO : 0,
-            xO = LO(DO.subarray(PO, PO + HO.byteLength));
-          if (null === xO && !MO) continue;
-          const XO = null !== (aO = OO.accessors) && void 0 !== aO ? aO : [],
-            pO = null === (QO = XO[TO.attributes.POSITION]) || void 0 === QO ? void 0 : QO.count,
-            wO = void 0 === TO.indices ? 0 : null === (gO = XO[TO.indices]) || void 0 === gO ? void 0 : gO.count;
-          if (null === xO || void 0 === pO || void 0 === wO || 3 * xO.faces !== wO || xO.vertices > pO) return zO;
-          if (MO && xO.minor < 2) return EO
+    function Re(ee, Pe, Ne) {
+      var Me, qe;
+      if (null === (Me = null === (qe = ee.extensionsUsed) || void 0 === qe ? void 0 : qe.includes("KHR_draco_mesh_compression")) || void 0 === Me || !Me) return null;
+      for (const he of null !== (ye = ee.meshes) && void 0 !== ye ? ye : []) {
+        var ye;
+        for (const Me of he.primitives) {
+          var Ye, te, le, se, Qe, Re;
+          const qe = null === (Ye = Me.extensions) || void 0 === Ye ? void 0 : Ye.KHR_draco_mesh_compression;
+          if ("object" !== typeof qe || null === qe) continue;
+          const ye = null === (te = ee.bufferViews) || void 0 === te ? void 0 : te[qe.bufferView];
+          if (null === Pe || void 0 === ye) return Le;
+          const he = null !== (le = ye.byteOffset) && void 0 !== le ? le : 0,
+            ue = xe(Pe.subarray(he, he + ye.byteLength));
+          if (null === ue && !Ne) continue;
+          const He = null !== (se = ee.accessors) && void 0 !== se ? se : [],
+            Xe = null === (Qe = He[Me.attributes.POSITION]) || void 0 === Qe ? void 0 : Qe.count,
+            de = void 0 === Me.indices ? 0 : null === (Re = He[Me.indices]) || void 0 === Re ? void 0 : Re.count;
+          if (null === ue || void 0 === Xe || void 0 === de || 3 * ue.faces !== de || ue.vertices > Xe) return Le;
+          if (Ne && ue.minor < 2) return me
         }
       }
       return null
     }
-    const zO = "has a Draco stream whose counts don't match its accessors",
-      EO = "has a Draco stream too old to decode: export it again";
+    const Le = "has a Draco stream whose counts don't match its accessors",
+      me = "has a Draco stream too old to decode: export it again";
 
-    function PO(OO) {
-      var DO;
-      return null !== (DO = OO.name) && void 0 !== DO ? DO : OO.fromFolderName || OO.id
+    function he(ee) {
+      var Pe;
+      return null !== (Pe = ee.name) && void 0 !== Pe ? Pe : ee.fromFolderName || ee.id
     }
 
-    function xO(OO, DO, MO) {
-      return `Texture pack "${OO}": model "${DO}" was not loaded because it ${MO}. The default model is used instead.`
+    function ue(ee, Pe, Ne) {
+      return `Texture pack "${ee}": model "${Pe}" was not loaded because it ${Ne}. The default model is used instead.`
     }
 
-    function XO(OO, DO, MO) {
+    function He(ee, Pe, Ne) {
       let {
-        strictDraco: HO = !1
+        strictDraco: ye = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const IO = {};
-      for (const [uO, kO] of Object.entries(DO)) {
-        let DO;
-        if (kO.startsWith("data:")) try {
-          const OO = new Uint8Array((0, SO.t)(kO));
-          if (DO = (0, TO.c)(OO), null === DO) {
+      const Ye = {};
+      for (const [te, le] of Object.entries(Pe)) {
+        let Pe;
+        if (le.startsWith("data:")) try {
+          const ee = new Uint8Array((0, qe.w)(le));
+          if (Pe = (0, Me.d)(ee), null === Pe) {
             const {
-              json: MO,
-              bin: TO
-            } = (0, SO.A)(OO);
-            DO = gO(MO, TO, HO)
+              json: Ne,
+              bin: Me
+            } = (0, qe.B)(ee);
+            Pe = Re(Ne, Me, ye)
           }
         } catch {
-          DO = "is not a binary glTF 2.0 file"
-        } else DO = "loads data from outside the file";
-        DO && (IO[uO] = DO, MO && console.warn(xO(OO, uO, DO)))
+          Pe = "is not a binary glTF 2.0 file"
+        } else Pe = "loads data from outside the file";
+        Pe && (Ye[te] = Pe, Ne && console.warn(ue(ee, te, Pe)))
       }
-      return IO
+      return Ye
     }
 
-    function pO(OO, DO) {
-      const MO = Object.keys(DO);
-      if (0 === MO.length) return null;
-      if (1 === MO.length) return xO(OO, MO[0], DO[MO[0]]);
-      const TO = MO.map((OO => `"${OO}" ${DO[OO]}`)).join("; ");
-      return `Texture pack "${OO}": ${MO.length} models were not loaded (${TO}). The default models are used instead.`
+    function Xe(ee, Pe) {
+      const Ne = Object.keys(Pe);
+      if (0 === Ne.length) return null;
+      if (1 === Ne.length) return ue(ee, Ne[0], Pe[Ne[0]]);
+      const Me = Ne.map((ee => `"${ee}" ${Pe[ee]}`)).join("; ");
+      return `Texture pack "${ee}": ${Ne.length} models were not loaded (${Me}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

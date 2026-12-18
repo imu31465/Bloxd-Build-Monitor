@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var OO = __webpack_require__.u,
-        DO = __webpack_require__.e,
-        MO = {},
-        TO = {};
-      __webpack_require__.u = function(DO) {
-        return OO(DO) + (MO.hasOwnProperty(DO) ? "?" + MO[DO] : "")
-      }, __webpack_require__.e = function(SO) {
-        return DO(SO).catch((function(DO) {
-          var HO = TO.hasOwnProperty(SO) ? TO[SO] : 4;
-          if (HO < 1) {
-            var IO = OO(SO);
-            if (DO.message = "Loading chunk " + SO + " failed after 4 retries.\n(" + IO + ")", DO.request = IO, MO[SO] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete TO[SO]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === DO.code) {
-              var uO = __webpack_require__.miniCssF(SO);
-              DO.message = DO.message.replace("Loading chunk", "Loading CSS chunk").replace(IO, uO), DO.request = uO, "function" === typeof reportError ? reportError(DO) : console.error(DO);
-              var kO = [];
-              return __webpack_require__.f.j(SO, kO), Promise.all(kO)
+      var ee = __webpack_require__.u,
+        Pe = __webpack_require__.e,
+        Ne = {},
+        Me = {};
+      __webpack_require__.u = function(Pe) {
+        return ee(Pe) + (Ne.hasOwnProperty(Pe) ? "?" + Ne[Pe] : "")
+      }, __webpack_require__.e = function(qe) {
+        return Pe(qe).catch((function(Pe) {
+          var ye = Me.hasOwnProperty(qe) ? Me[qe] : 4;
+          if (ye < 1) {
+            var Ye = ee(qe);
+            if (Pe.message = "Loading chunk " + qe + " failed after 4 retries.\n(" + Ye + ")", Pe.request = Ye, Ne[qe] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Me[qe]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pe.code) {
+              var te = __webpack_require__.miniCssF(qe);
+              Pe.message = Pe.message.replace("Loading chunk", "Loading CSS chunk").replace(Ye, te), Pe.request = te, "function" === typeof reportError ? reportError(Pe) : console.error(Pe);
+              var le = [];
+              return __webpack_require__.f.j(qe, le), Promise.all(le)
             }
-            throw DO
+            throw Pe
           }
-          return new Promise((function(OO) {
-            var DO = 4 - HO + 1;
+          return new Promise((function(ee) {
+            var Pe = 4 - ye + 1;
             setTimeout((function() {
-              var DO = "cache-bust=" + Date.now();
-              MO[SO] = DO, TO[SO] = HO - 1, OO(__webpack_require__.e(SO))
-            }), function(OO) {
-              return 500 * Math.pow(2, OO)
-            }(DO))
+              var Pe = "cache-bust=" + Date.now();
+              Ne[qe] = Pe, Me[qe] = ye - 1, ee(__webpack_require__.e(qe))
+            }), function(ee) {
+              return 500 * Math.pow(2, ee)
+            }(Pe))
           }))
         }))
       }
     }
   })();
-  const OO = Math.SQRT1_2,
-    DO = Math.SQRT1_2 / 2,
-    MO = Math.sqrt(3) / 2,
-    TO = 2 * OO,
-    SO = 2 * DO + MO;
+  const ee = Math.SQRT1_2,
+    Pe = Math.SQRT1_2 / 2,
+    Ne = Math.sqrt(3) / 2,
+    Me = 2 * ee,
+    qe = 2 * Pe + Ne;
 
-  function HO(DO, MO) {
-    const TO = MO > 0 ? MO + 1 : 0,
-      HO = .6 * DO - MO / OO;
-    return Math.max(0, Math.min(HO, (DO - 2 * TO) / SO))
+  function ye(Pe, Ne) {
+    const Me = Ne > 0 ? Ne + 1 : 0,
+      ye = .6 * Pe - Ne / ee;
+    return Math.max(0, Math.min(ye, (Pe - 2 * Me) / qe))
   }
-  const IO = [15, 15, 15],
-    uO = {
+  const Ye = [15, 15, 15],
+    te = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function kO(OO, DO, MO, IO) {
+  function le(ee, Pe, Ne, Ye) {
     const {
-      vertices: uO,
-      uvs: kO,
-      indices: aO,
-      shades: QO
-    } = OO, gO = function(OO, DO) {
-      const MO = HO(OO, DO),
-        IO = TO * MO,
-        uO = SO * MO;
+      vertices: te,
+      uvs: le,
+      indices: se,
+      shades: Qe
+    } = ee, Re = function(ee, Pe) {
+      const Ne = ye(ee, Pe),
+        Ye = Me * Ne,
+        te = qe * Ne;
       return {
-        left: (OO - IO) / 2,
-        top: (OO - uO) / 2,
-        width: IO,
-        height: uO
+        left: (ee - Ye) / 2,
+        top: (ee - te) / 2,
+        width: Ye,
+        height: te
       }
-    }(MO, IO), zO = new Float32Array(uO.length);
-    for (let TO = 0; TO < uO.length; TO += 3) zO[TO] = gO.left + uO[TO] * gO.width, zO[TO + 1] = gO.top + uO[TO + 1] * gO.height, zO[TO + 2] = uO[TO + 2];
-    const EO = new Float32Array(MO * MO).fill(-1 / 0),
-      PO = new Uint8ClampedArray(MO * MO * 4),
-      xO = 255 * OO.alphaCutoff;
-    for (let TO = 0; TO < aO.length; TO += 3) {
-      const [OO, SO, HO] = [aO[TO], aO[TO + 1], aO[TO + 2]], [IO, uO, LO] = [3 * OO, 3 * SO, 3 * HO], [gO, XO, pO, wO, CO, ZO] = [zO[IO], zO[IO + 1], zO[uO], zO[uO + 1], zO[LO], zO[LO + 1]], KO = (pO - gO) * (ZO - XO) - (CO - gO) * (wO - XO);
-      if (Math.abs(KO) < 1e-9) continue;
-      const UO = QO[TO / 3],
-        [sO, AO, RO, jO, eO, yO] = [kO[2 * OO], kO[2 * OO + 1], kO[2 * SO], kO[2 * SO + 1], kO[2 * HO], kO[2 * HO + 1]],
-        iO = Math.max(0, Math.floor(Math.min(gO, pO, CO))),
-        YO = Math.min(MO - 1, Math.ceil(Math.max(gO, pO, CO))),
-        WO = Math.max(0, Math.floor(Math.min(XO, wO, ZO))),
-        fO = Math.min(MO - 1, Math.ceil(Math.max(XO, wO, ZO)));
-      for (let TO = WO; TO <= fO; TO++)
-        for (let OO = iO; OO <= YO; OO++) {
-          const [SO, HO] = [OO + .5, TO + .5], kO = ((SO - gO) * (ZO - XO) - (CO - gO) * (HO - XO)) / KO, aO = ((pO - gO) * (HO - XO) - (SO - gO) * (wO - XO)) / KO, QO = 1 - kO - aO;
-          if (QO < 0 || kO < 0 || aO < 0) continue;
-          const iO = QO * zO[IO + 2] + kO * zO[uO + 2] + aO * zO[LO + 2],
-            YO = TO * MO + OO;
-          if (iO <= EO[YO]) continue;
-          const WO = Math.max(0, Math.min(DO.width - 1, Math.floor((QO * sO + kO * RO + aO * eO) * DO.width))),
-            fO = 4 * (Math.max(0, Math.min(DO.height - 1, Math.floor((QO * AO + kO * jO + aO * yO) * DO.height))) * DO.width + WO);
-          DO.pixels[fO + 3] < xO || (EO[YO] = iO, PO[4 * YO] = DO.pixels[fO] * UO, PO[4 * YO + 1] = DO.pixels[fO + 1] * UO, PO[4 * YO + 2] = DO.pixels[fO + 2] * UO, PO[4 * YO + 3] = 255)
+    }(Ne, Ye), Le = new Float32Array(te.length);
+    for (let Me = 0; Me < te.length; Me += 3) Le[Me] = Re.left + te[Me] * Re.width, Le[Me + 1] = Re.top + te[Me + 1] * Re.height, Le[Me + 2] = te[Me + 2];
+    const me = new Float32Array(Ne * Ne).fill(-1 / 0),
+      he = new Uint8ClampedArray(Ne * Ne * 4),
+      ue = 255 * ee.alphaCutoff;
+    for (let Me = 0; Me < se.length; Me += 3) {
+      const [ee, qe, ye] = [se[Me], se[Me + 1], se[Me + 2]], [Ye, te, xe] = [3 * ee, 3 * qe, 3 * ye], [Re, He, Xe, de, Ve, Fe] = [Le[Ye], Le[Ye + 1], Le[te], Le[te + 1], Le[xe], Le[xe + 1]], Se = (Xe - Re) * (Fe - He) - (Ve - Re) * (de - He);
+      if (Math.abs(Se) < 1e-9) continue;
+      const Ze = Qe[Me / 3],
+        [je, Ke, ze, We, ke, De] = [le[2 * ee], le[2 * ee + 1], le[2 * qe], le[2 * qe + 1], le[2 * ye], le[2 * ye + 1]],
+        Je = Math.max(0, Math.floor(Math.min(Re, Xe, Ve))),
+        ve = Math.min(Ne - 1, Math.ceil(Math.max(Re, Xe, Ve))),
+        pe = Math.max(0, Math.floor(Math.min(He, de, Fe))),
+        Ae = Math.min(Ne - 1, Math.ceil(Math.max(He, de, Fe)));
+      for (let Me = pe; Me <= Ae; Me++)
+        for (let ee = Je; ee <= ve; ee++) {
+          const [qe, ye] = [ee + .5, Me + .5], le = ((qe - Re) * (Fe - He) - (Ve - Re) * (ye - He)) / Se, se = ((Xe - Re) * (ye - He) - (qe - Re) * (de - He)) / Se, Qe = 1 - le - se;
+          if (Qe < 0 || le < 0 || se < 0) continue;
+          const Je = Qe * Le[Ye + 2] + le * Le[te + 2] + se * Le[xe + 2],
+            ve = Me * Ne + ee;
+          if (Je <= me[ve]) continue;
+          const pe = Math.max(0, Math.min(Pe.width - 1, Math.floor((Qe * je + le * ze + se * ke) * Pe.width))),
+            Ae = 4 * (Math.max(0, Math.min(Pe.height - 1, Math.floor((Qe * Ke + le * We + se * De) * Pe.height))) * Pe.width + pe);
+          Pe.pixels[Ae + 3] < ue || (me[ve] = Je, he[4 * ve] = Pe.pixels[Ae] * Ze, he[4 * ve + 1] = Pe.pixels[Ae + 1] * Ze, he[4 * ve + 2] = Pe.pixels[Ae + 2] * Ze, he[4 * ve + 3] = 255)
         }
     }
-    return LO(PO, MO, IO), PO
+    return xe(he, Ne, Ye), he
   }
-  let aO = NaN,
-    QO = new Int32Array(0);
+  let se = NaN,
+    Qe = new Int32Array(0);
 
-  function LO(OO, DO, MO) {
-    let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DO => 0 !== OO[4 * DO + 3];
-    const SO = new Uint8Array(DO * DO);
-    for (let IO = 0; IO < DO * DO; IO++) SO[IO] = TO(IO) ? 1 : 0;
-    const HO = (OO, MO) => OO >= 0 && MO >= 0 && OO < DO && MO < DO && 0 === SO[MO * DO + OO],
-      uO = new Float32Array(DO * DO).fill(1 / 0),
-      kO = function(OO) {
-        if (OO !== aO) {
-          const DO = Math.ceil(OO + 1),
-            MO = [];
-          for (let TO = -DO; TO <= DO; TO++)
-            for (let SO = -DO; SO <= DO; SO++) {
-              const DO = SO * SO + TO * TO;
-              DO > 0 && DO < (OO + 1) ** 2 && MO.push(SO, TO, DO)
+  function xe(ee, Pe, Ne) {
+    let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pe => 0 !== ee[4 * Pe + 3];
+    const qe = new Uint8Array(Pe * Pe);
+    for (let Ye = 0; Ye < Pe * Pe; Ye++) qe[Ye] = Me(Ye) ? 1 : 0;
+    const ye = (ee, Ne) => ee >= 0 && Ne >= 0 && ee < Pe && Ne < Pe && 0 === qe[Ne * Pe + ee],
+      te = new Float32Array(Pe * Pe).fill(1 / 0),
+      le = function(ee) {
+        if (ee !== se) {
+          const Pe = Math.ceil(ee + 1),
+            Ne = [];
+          for (let Me = -Pe; Me <= Pe; Me++)
+            for (let qe = -Pe; qe <= Pe; qe++) {
+              const Pe = qe * qe + Me * Me;
+              Pe > 0 && Pe < (ee + 1) ** 2 && Ne.push(qe, Me, Pe)
             }
-          aO = OO, QO = Int32Array.from(MO)
+          se = ee, Qe = Int32Array.from(Ne)
         }
-        return QO
-      }(MO);
-    for (let IO = 0; IO < DO; IO++)
-      for (let OO = 0; OO < DO; OO++) {
-        if (1 === SO[IO * DO + OO] && (HO(OO - 1, IO) || HO(OO + 1, IO) || HO(OO, IO - 1) || HO(OO, IO + 1)))
-          for (let MO = 0; MO < kO.length; MO += 3) {
-            const TO = OO + kO[MO],
-              SO = IO + kO[MO + 1];
-            if (TO >= 0 && SO >= 0 && TO < DO && SO < DO) {
-              const OO = SO * DO + TO;
-              uO[OO] = Math.min(uO[OO], kO[MO + 2])
+        return Qe
+      }(Ne);
+    for (let Ye = 0; Ye < Pe; Ye++)
+      for (let ee = 0; ee < Pe; ee++) {
+        if (1 === qe[Ye * Pe + ee] && (ye(ee - 1, Ye) || ye(ee + 1, Ye) || ye(ee, Ye - 1) || ye(ee, Ye + 1)))
+          for (let Ne = 0; Ne < le.length; Ne += 3) {
+            const Me = ee + le[Ne],
+              qe = Ye + le[Ne + 1];
+            if (Me >= 0 && qe >= 0 && Me < Pe && qe < Pe) {
+              const ee = qe * Pe + Me;
+              te[ee] = Math.min(te[ee], le[Ne + 2])
             }
           }
       }
-    for (let aO = 0; aO < DO * DO; aO++) 1 !== SO[aO] && uO[aO] !== 1 / 0 && (OO.set(IO, 4 * aO), OO[4 * aO + 3] = Math.round(255 * Math.min(1, MO + 1 - Math.sqrt(uO[aO]))))
+    for (let se = 0; se < Pe * Pe; se++) 1 !== qe[se] && te[se] !== 1 / 0 && (ee.set(Ye, 4 * se), ee[4 * se + 3] = Math.round(255 * Math.min(1, Ne + 1 - Math.sqrt(te[se]))))
   }
-  const gO = {
+  const Re = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    zO = {
+    Le = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    EO = {
+    me = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const PO = 1e-6;
+  const he = 1e-6;
 
-  function xO(OO, DO, MO, TO) {
+  function ue(ee, Pe, Ne, Me) {
     let {
-      origin: SO,
-      across: HO,
-      down: IO,
-      texture: uO,
-      rect: [kO, aO, QO, LO],
-      shade: gO
-    } = TO;
-    const zO = HO.x * IO.y - HO.y * IO.x;
-    if (Math.abs(zO) < 1e-9) return;
-    const EO = [SO.x, SO.x + HO.x, SO.x + IO.x, SO.x + HO.x + IO.x],
-      xO = [SO.y, SO.y + HO.y, SO.y + IO.y, SO.y + HO.y + IO.y],
-      XO = Math.max(0, Math.floor(Math.min(...EO))),
-      pO = Math.min(MO - 1, Math.ceil(Math.max(...EO))),
-      wO = Math.max(0, Math.floor(Math.min(...xO))),
-      CO = Math.min(MO - 1, Math.ceil(Math.max(...xO)));
-    for (let ZO = wO; ZO <= CO; ZO++)
-      for (let TO = XO; TO <= pO; TO++) {
-        const EO = TO + .5 - SO.x,
-          xO = ZO + .5 - SO.y,
-          XO = (EO * IO.y - xO * IO.x) / zO,
-          pO = (HO.x * xO - HO.y * EO) / zO;
-        if (XO < -PO || XO > 1 + PO || pO < -PO || pO > 1 + PO) continue;
-        const wO = ZO * MO + TO;
-        DO[wO] = 1;
-        const CO = kO + Math.min(Math.max(XO, 0), 1) * (QO - kO),
-          KO = aO + Math.min(Math.max(pO, 0), 1) * (LO - aO),
-          UO = Math.min(uO.width - 1, Math.floor(CO * uO.width)),
-          sO = 4 * (Math.min(uO.height - 1, Math.floor(KO * uO.height)) * uO.width + UO),
-          AO = uO.pixels[sO + 3] / 255;
-        if (0 === AO) continue;
-        const RO = 4 * wO,
-          jO = OO[RO + 3] / 255 * (1 - AO),
-          eO = AO + jO;
-        for (let DO = 0; DO < 3; DO++) OO[RO + DO] = (uO.pixels[sO + DO] * gO * AO + OO[RO + DO] * jO) / eO;
-        OO[RO + 3] = 255 * eO
+      origin: qe,
+      across: ye,
+      down: Ye,
+      texture: te,
+      rect: [le, se, Qe, xe],
+      shade: Re
+    } = Me;
+    const Le = ye.x * Ye.y - ye.y * Ye.x;
+    if (Math.abs(Le) < 1e-9) return;
+    const me = [qe.x, qe.x + ye.x, qe.x + Ye.x, qe.x + ye.x + Ye.x],
+      ue = [qe.y, qe.y + ye.y, qe.y + Ye.y, qe.y + ye.y + Ye.y],
+      He = Math.max(0, Math.floor(Math.min(...me))),
+      Xe = Math.min(Ne - 1, Math.ceil(Math.max(...me))),
+      de = Math.max(0, Math.floor(Math.min(...ue))),
+      Ve = Math.min(Ne - 1, Math.ceil(Math.max(...ue)));
+    for (let Fe = de; Fe <= Ve; Fe++)
+      for (let Me = He; Me <= Xe; Me++) {
+        const me = Me + .5 - qe.x,
+          ue = Fe + .5 - qe.y,
+          He = (me * Ye.y - ue * Ye.x) / Le,
+          Xe = (ye.x * ue - ye.y * me) / Le;
+        if (He < -he || He > 1 + he || Xe < -he || Xe > 1 + he) continue;
+        const de = Fe * Ne + Me;
+        Pe[de] = 1;
+        const Ve = le + Math.min(Math.max(He, 0), 1) * (Qe - le),
+          Se = se + Math.min(Math.max(Xe, 0), 1) * (xe - se),
+          Ze = Math.min(te.width - 1, Math.floor(Ve * te.width)),
+          je = 4 * (Math.min(te.height - 1, Math.floor(Se * te.height)) * te.width + Ze),
+          Ke = te.pixels[je + 3] / 255;
+        if (0 === Ke) continue;
+        const ze = 4 * de,
+          We = ee[ze + 3] / 255 * (1 - Ke),
+          ke = Ke + We;
+        for (let Pe = 0; Pe < 3; Pe++) ee[ze + Pe] = (te.pixels[je + Pe] * Re * Ke + ee[ze + Pe] * We) / ke;
+        ee[ze + 3] = 255 * ke
       }
   }
 
-  function XO(OO, DO, MO) {
-    const TO = OO.get(DO);
-    if (void 0 === TO) throw new Error(`no ${MO} was sent for ${DO.slice(0,100)}`);
-    return TO
+  function He(ee, Pe, Ne) {
+    const Me = ee.get(Pe);
+    if (void 0 === Me) throw new Error(`no ${Ne} was sent for ${Pe.slice(0,100)}`);
+    return Me
   }
-  const pO = {
-      pixelsOf(OO) {
-        const DO = new OffscreenCanvas(OO.width, OO.height),
-          MO = DO.getContext("2d");
-        if (!MO) throw new Error("no 2D context");
-        return MO.drawImage(OO, 0, 0), OO.close(), {
-          width: DO.width,
-          height: DO.height,
-          pixels: MO.getImageData(0, 0, DO.width, DO.height).data
+  const Xe = {
+      pixelsOf(ee) {
+        const Pe = new OffscreenCanvas(ee.width, ee.height),
+          Ne = Pe.getContext("2d");
+        if (!Ne) throw new Error("no 2D context");
+        return Ne.drawImage(ee, 0, 0), ee.close(), {
+          width: Pe.width,
+          height: Pe.height,
+          pixels: Ne.getImageData(0, 0, Pe.width, Pe.height).data
         }
       },
-      async encode(OO, DO) {
-        const MO = new OffscreenCanvas(DO, DO),
-          TO = MO.getContext("2d");
-        if (!TO) throw new Error("no 2D context");
-        TO.putImageData(new ImageData(OO, DO, DO), 0, 0);
-        const SO = await MO.convertToBlob();
-        return new Promise(((OO, DO) => {
-          const MO = new FileReader;
-          MO.onload = () => {
-            OO(MO.result)
-          }, MO.onerror = () => {
-            var OO;
-            DO(null !== (OO = MO.error) && void 0 !== OO ? OO : new Error("the icon did not encode"))
-          }, MO.readAsDataURL(SO)
+      async encode(ee, Pe) {
+        const Ne = new OffscreenCanvas(Pe, Pe),
+          Me = Ne.getContext("2d");
+        if (!Me) throw new Error("no 2D context");
+        Me.putImageData(new ImageData(ee, Pe, Pe), 0, 0);
+        const qe = await Ne.convertToBlob();
+        return new Promise(((ee, Pe) => {
+          const Ne = new FileReader;
+          Ne.onload = () => {
+            ee(Ne.result)
+          }, Ne.onerror = () => {
+            var ee;
+            Pe(null !== (ee = Ne.error) && void 0 !== ee ? ee : new Error("the icon did not encode"))
+          }, Ne.readAsDataURL(qe)
         }))
       }
     },
-    wO = globalThis.WorkerGlobalScope;
-  void 0 !== wO && globalThis instanceof wO && function(TO, SO) {
-    const IO = new Map,
-      aO = new Map,
-      QO = (OO, DO, MO) => {
+    de = globalThis.WorkerGlobalScope;
+  void 0 !== de && globalThis instanceof de && function(Me, qe) {
+    const Ye = new Map,
+      se = new Map,
+      Qe = (ee, Pe, Ne) => {
         (async () => {
           try {
-            TO.postMessage({
+            Me.postMessage({
               type: "drawn",
-              id: OO,
-              url: await SO.encode(MO(), DO)
+              id: ee,
+              url: await qe.encode(Ne(), Pe)
             })
-          } catch (HO) {
-            TO.postMessage({
+          } catch (ye) {
+            Me.postMessage({
               type: "failed",
-              message: String(HO)
+              message: String(ye)
             })
           }
         })()
       };
-    TO.onmessage = TO => {
+    Me.onmessage = Me => {
       let {
-        data: PO
-      } = TO;
-      if ("texture" === PO.type) IO.set(PO.url, SO.pixelsOf(PO.bitmap));
-      else if ("model" === PO.type) aO.set(PO.name, {
-        geometry: PO.geometry,
-        texture: SO.pixelsOf(PO.bitmap)
+        data: he
+      } = Me;
+      if ("texture" === he.type) Ye.set(he.url, qe.pixelsOf(he.bitmap));
+      else if ("model" === he.type) se.set(he.name, {
+        geometry: he.geometry,
+        texture: qe.pixelsOf(he.bitmap)
       });
-      else if ("draw" === PO.type) {
+      else if ("draw" === he.type) {
         const {
-          id: TO,
-          top: SO,
-          left: kO,
-          right: aO,
-          itemType: pO,
-          size: wO,
-          outlineWidth: CO
-        } = PO;
-        QO(TO, wO, (() => function(TO, SO, IO, kO) {
-          const aO = HO(IO, kO),
-            QO = aO * OO,
-            gO = aO * DO,
-            zO = aO * MO,
-            EO = Math.max(...SO.boxes.map((OO => OO[4]))),
-            PO = IO / 2,
-            XO = gO + (IO - gO - gO - EO * zO) / 2,
-            pO = (OO, DO, MO) => ({
-              x: PO + (OO - MO) * QO,
-              y: XO - gO + (OO + MO) * gO + (EO - DO) * zO
+          id: Me,
+          top: qe,
+          left: le,
+          right: se,
+          itemType: Xe,
+          size: de,
+          outlineWidth: Ve
+        } = he;
+        Qe(Me, de, (() => function(Me, qe, Ye, le) {
+          const se = ye(Ye, le),
+            Qe = se * ee,
+            Re = se * Pe,
+            Le = se * Ne,
+            me = Math.max(...qe.boxes.map((ee => ee[4]))),
+            he = Ye / 2,
+            He = Re + (Ye - Re - Re - me * Le) / 2,
+            Xe = (ee, Pe, Ne) => ({
+              x: he + (ee - Ne) * Qe,
+              y: He - Re + (ee + Ne) * Re + (me - Pe) * Le
             }),
-            wO = (OO, DO, MO, TO, HO, IO) => ({
-              origin: OO,
+            de = (ee, Pe, Ne, Me, ye, Ye) => ({
+              origin: ee,
               across: {
-                x: DO.x - OO.x,
-                y: DO.y - OO.y
+                x: Pe.x - ee.x,
+                y: Pe.y - ee.y
               },
               down: {
-                x: MO.x - OO.x,
-                y: MO.y - OO.y
+                x: Ne.x - ee.x,
+                y: Ne.y - ee.y
               },
-              texture: TO,
-              rect: SO.cropFaces ? HO : [0, 0, 1, 1],
-              shade: IO
+              texture: Me,
+              rect: qe.cropFaces ? ye : [0, 0, 1, 1],
+              shade: Ye
             }),
-            CO = new Uint8ClampedArray(IO * IO * 4),
-            ZO = new Uint8Array(IO * IO),
-            KO = uO;
-          for (const [OO, DO, MO, HO, uO, LO] of SO.boxes) {
-            const SO = wO(pO(HO, uO, LO), pO(HO, uO, MO), pO(HO, DO, LO), TO.right, [1 - LO, 1 - uO, 1 - MO, 1 - DO], KO.right),
-              kO = wO(pO(OO, uO, LO), pO(HO, uO, LO), pO(OO, DO, LO), TO.left, [OO, 1 - uO, HO, 1 - DO], KO.left),
-              aO = wO(pO(OO, uO, MO), pO(HO, uO, MO), pO(OO, uO, LO), TO.top, [OO, MO, HO, LO], KO.top);
-            for (const OO of [SO, kO, aO]) xO(CO, ZO, IO, OO)
+            Ve = new Uint8ClampedArray(Ye * Ye * 4),
+            Fe = new Uint8Array(Ye * Ye),
+            Se = te;
+          for (const [ee, Pe, Ne, ye, te, xe] of qe.boxes) {
+            const qe = de(Xe(ye, te, xe), Xe(ye, te, Ne), Xe(ye, Pe, xe), Me.right, [1 - xe, 1 - te, 1 - Ne, 1 - Pe], Se.right),
+              le = de(Xe(ee, te, xe), Xe(ye, te, xe), Xe(ee, Pe, xe), Me.left, [ee, 1 - te, ye, 1 - Pe], Se.left),
+              se = de(Xe(ee, te, Ne), Xe(ye, te, Ne), Xe(ee, te, xe), Me.top, [ee, Ne, ye, xe], Se.top);
+            for (const ee of [qe, le, se]) ue(Ve, Fe, Ye, ee)
           }
-          return LO(CO, IO, kO, (OO => 1 === ZO[OO])), CO
+          return xe(Ve, Ye, le, (ee => 1 === Fe[ee])), Ve
         }({
-          top: XO(IO, SO, "texture"),
-          left: XO(IO, kO, "texture"),
-          right: XO(IO, aO, "texture")
-        }, function(OO) {
-          return "SlabBlock" === OO ? zO : "StairsBlock" === OO ? EO : gO
-        }(pO), wO, CO)))
+          top: He(Ye, qe, "texture"),
+          left: He(Ye, le, "texture"),
+          right: He(Ye, se, "texture")
+        }, function(ee) {
+          return "SlabBlock" === ee ? Le : "StairsBlock" === ee ? me : Re
+        }(Xe), de, Ve)))
       } else {
         const {
-          id: OO,
-          name: DO,
-          size: MO,
-          outlineWidth: TO
-        } = PO;
-        QO(OO, MO, (() => {
+          id: ee,
+          name: Pe,
+          size: Ne,
+          outlineWidth: Me
+        } = he;
+        Qe(ee, Ne, (() => {
           const {
-            geometry: OO,
-            texture: SO
-          } = XO(aO, DO, "model");
-          return kO(OO, SO, MO, TO)
+            geometry: ee,
+            texture: qe
+          } = He(se, Pe, "model");
+          return le(ee, qe, Ne, Me)
         }))
       }
-    }, TO.postMessage({
+    }, Me.postMessage({
       type: "started"
     })
-  }(globalThis, pO)
+  }(globalThis, Xe)
 })();

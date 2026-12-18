@@ -1,179 +1,179 @@
 export const id = 34;
 export const ids = [34, 72];
 export const modules = {
-  67090: (OO, DO, MO) => {
-    var TO = {
-      "./combat_1.png": 67096,
-      "./dungeon_crumbling_crypt.png": 67103,
-      "./dungeon_frozen_hollow.png": 67111,
-      "./dungeon_wildwood_grove.png": 67120,
-      "./dungeons.png": 67125,
-      "./farming_1.png": 67132,
-      "./fishing_1.png": 67137,
-      "./hub.png": 67142,
-      "./island.png": 67144,
-      "./mining_1.png": 67148,
-      "./mining_1_bridge.png": 67157,
-      "./mining_1_gallery.png": 67159,
-      "./mining_1_hollow.png": 67161,
-      "./mining_1_village.png": 67165
+  66508: (ee, Pe, Ne) => {
+    var Me = {
+      "./combat_1.png": 66510,
+      "./dungeon_crumbling_crypt.png": 66517,
+      "./dungeon_frozen_hollow.png": 66526,
+      "./dungeon_wildwood_grove.png": 66529,
+      "./dungeons.png": 66537,
+      "./farming_1.png": 66540,
+      "./fishing_1.png": 66548,
+      "./hub.png": 66550,
+      "./island.png": 66554,
+      "./mining_1.png": 66563,
+      "./mining_1_bridge.png": 66572,
+      "./mining_1_gallery.png": 66579,
+      "./mining_1_hollow.png": 66582,
+      "./mining_1_village.png": 66586
     };
 
-    function SO(OO) {
-      var DO = HO(OO);
-      return MO(DO)
+    function qe(ee) {
+      var Pe = ye(ee);
+      return Ne(Pe)
     }
 
-    function HO(OO) {
-      if (!MO.o(TO, OO)) {
-        var DO = new Error("Cannot find module '" + OO + "'");
-        throw DO.code = "MODULE_NOT_FOUND", DO
+    function ye(ee) {
+      if (!Ne.o(Me, ee)) {
+        var Pe = new Error("Cannot find module '" + ee + "'");
+        throw Pe.code = "MODULE_NOT_FOUND", Pe
       }
-      return TO[OO]
+      return Me[ee]
     }
-    SO.keys = function() {
-      return Object.keys(TO)
-    }, SO.resolve = HO, OO.exports = SO, SO.id = 67090
+    qe.keys = function() {
+      return Object.keys(Me)
+    }, qe.resolve = ye, ee.exports = qe, qe.id = 66508
   },
-  7774: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => xO,
-      g: () => XO
+  7889: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ue,
+      e: () => He
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(63),
-      IO = MO(1489),
-      uO = MO(7778),
-      kO = MO(2558),
-      aO = MO(4238),
-      QO = MO(7782),
-      LO = MO(1386);
-    const gO = new WeakMap;
-    let zO = 0;
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(1535),
+      te = Ne(7895),
+      le = Ne(2610),
+      se = Ne(4262),
+      Qe = Ne(7899),
+      xe = Ne(1411);
+    const Re = new WeakMap;
+    let Le = 0;
 
-    function EO(OO) {
-      let DO = gO.get(OO);
-      return void 0 === DO && (DO = zO++, gO.set(OO, DO)), DO
+    function me(ee) {
+      let Pe = Re.get(ee);
+      return void 0 === Pe && (Pe = Le++, Re.set(ee, Pe)), Pe
     }
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        piece: DO
-      } = OO;
-      return "space" === DO.kind ? (0, LO.jsx)(LO.Fragment, {
-        children: DO.text
-      }) : (0, LO.jsx)("span", {
+        piece: Pe
+      } = ee;
+      return "space" === Pe.kind ? (0, xe.jsx)(xe.Fragment, {
+        children: Pe.text
+      }) : (0, xe.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${DO.delayMs}ms`
+          "--word-delay": `${Pe.delayMs}ms`
         },
-        children: (0, LO.jsx)(uO.e, {
-          text: "icon" === DO.kind ? `[[${DO.icon}]]` : DO.text
+        children: (0, xe.jsx)(te.c, {
+          text: "icon" === Pe.kind ? `[[${Pe.icon}]]` : Pe.text
         })
       })
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        display: DO
-      } = OO;
+        display: Pe
+      } = ee;
       const {
-        selectedLanguage: MO
-      } = (0, IO.E)(), TO = (0, HO.useMemo)((() => (0, QO.b)((0, QO.f)(DO).plan.pieces)), [DO, MO.code]);
-      return (0, LO.jsxs)("div", {
-        className: SO()("Dialogue", {
-          DialogueAnimateIn: !1 !== DO.animateIn
+        selectedLanguage: Ne
+      } = (0, Ye.D)(), Me = (0, ye.useMemo)((() => (0, Qe.d)((0, Qe.h)(Pe).plan.pieces)), [Pe, Ne.code]);
+      return (0, xe.jsxs)("div", {
+        className: qe()("Dialogue", {
+          DialogueAnimateIn: !1 !== Pe.animateIn
         }),
-        children: [DO.speakerName && (0, LO.jsx)(kO.d, {
-          text: DO.speakerName,
+        children: [Pe.speakerName && (0, xe.jsx)(le.b, {
+          text: Pe.speakerName,
           className: "DialogueSpeaker"
-        }), (0, LO.jsx)("p", {
+        }), (0, xe.jsx)("p", {
           className: "DialogueLine",
-          children: TO.map(((OO, DO) => 1 === OO.length && "space" === OO[0].kind ? OO[0].text : (0, LO.jsx)("span", {
+          children: Me.map(((ee, Pe) => 1 === ee.length && "space" === ee[0].kind ? ee[0].text : (0, xe.jsx)("span", {
             className: "DialogueGlue",
-            children: OO.map(((OO, DO) => (0, LO.jsx)(PO, {
-              piece: OO
-            }, DO)))
-          }, DO)))
+            children: ee.map(((ee, Pe) => (0, xe.jsx)(he, {
+              piece: ee
+            }, Pe)))
+          }, Pe)))
         })]
       })
     }
-    const XO = (0, HO.memo)((function() {
-      const OO = (0, aO.i)("dialogue");
-      return (0, LO.jsx)("div", {
+    const He = (0, ye.memo)((function() {
+      const ee = (0, se.j)("dialogue");
+      return (0, xe.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: OO && (0, LO.jsx)(xO, {
-          display: OO
-        }, EO(OO))
+        children: ee && (0, xe.jsx)(ue, {
+          display: ee
+        }, me(ee))
       })
     }))
   },
-  7778: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO
+  7895: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(63),
-      SO = MO(383),
-      HO = MO(2743),
-      IO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(449),
+      ye = Ne(2814),
+      Ye = Ne(1411);
 
-    function uO(OO) {
+    function te(ee) {
       let {
-        text: DO
-      } = OO;
-      const MO = [];
-      let uO = "";
-      return (0, SO.zc)(DO).forEach(((OO, DO) => {
-        if ("string" === typeof OO || !(0, HO.i)(OO.icon)) return void(uO += "string" === typeof OO ? OO : OO.icon);
-        const SO = Math.max(0, uO.trimEnd().search(/\S{1,12}$/));
-        MO.push((0, IO.jsxs)(TO.Fragment, {
-          children: [uO.slice(0, SO), (0, IO.jsxs)("span", {
+        text: Pe
+      } = ee;
+      const Ne = [];
+      let te = "";
+      return (0, qe.dc)(Pe).forEach(((ee, Pe) => {
+        if ("string" === typeof ee || !(0, ye.e)(ee.icon)) return void(te += "string" === typeof ee ? ee : ee.icon);
+        const qe = Math.max(0, te.trimEnd().search(/\S{1,12}$/));
+        Ne.push((0, Ye.jsxs)(Me.Fragment, {
+          children: [te.slice(0, qe), (0, Ye.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [uO.slice(SO), (0, IO.jsx)("span", {
+            children: [te.slice(qe), (0, Ye.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": OO.icon,
-              children: (0, IO.jsx)(HO.e, {
-                itemName: OO.icon,
+              "aria-label": ee.icon,
+              children: (0, Ye.jsx)(ye.c, {
+                itemName: ee.icon,
                 amount: 0
               })
             })]
           })]
-        }, DO)), uO = ""
-      })), MO.push(uO), (0, IO.jsx)(IO.Fragment, {
-        children: MO
+        }, Pe)), te = ""
+      })), Ne.push(te), (0, Ye.jsx)(Ye.Fragment, {
+        children: Ne
       })
     }
   },
-  41749: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      e: () => HO
+  41709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => ye
     });
-    const TO = new WeakMap;
+    const Me = new WeakMap;
 
-    function SO(OO, DO) {
-      return TO.set(OO, DO), OO
+    function qe(ee, Pe) {
+      return Me.set(ee, Pe), ee
     }
 
-    function HO(OO) {
-      var DO;
-      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
+    function ye(ee) {
+      var Pe;
+      return null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : null
     }
   },
-  66796: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  66210: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me
     });
-    class TO {
-      constructor(OO, DO, MO) {
-        this.kL = OO, this.beforeOpen = DO, this.afterClose = MO, this.open = !1, this.Vg = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.Vg && (this.open = !0, this.beforeOpen(this), this.emit())
+    class Me {
+      constructor(ee, Pe, Ne) {
+        this.Dx = ee, this.beforeOpen = Pe, this.afterClose = Ne, this.open = !1, this.DL = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.DL && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -186,180 +186,180 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(OO) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(OO)
+      closePanel(ee) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(ee)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.Vg = !0
+        this.open = !1, this.emit(), this.DL = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.Vg || (this.snapshot = this.buildSnapshot(), this.kL(this.snapshot))
+        this.DL || (this.snapshot = this.buildSnapshot(), this.Dx(this.snapshot))
       }
     }
   },
-  66467: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      SkyblockEntityFacing: () => uO,
-      needsSkyblockEntityFacing: () => IO
+  65882: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      SkyblockEntityFacing: () => te,
+      needsSkyblockEntityFacing: () => Ye
     });
-    var TO = MO(672),
-      SO = MO(3911),
-      HO = MO(55414);
+    var Me = Ne(749),
+      qe = Ne(3955),
+      ye = Ne(54983);
 
-    function IO(OO, DO) {
-      if (OO.metaInfo === TO.b || "Iron Guardian" === OO.type || "Gold Guardian" === OO.type) return !0;
-      if ("Pig" === OO.type) return "sitting" === OO.pose;
-      if ("Person" !== OO.meshKind || void 0 === OO.meshOpts) return !1;
-      let MO = null === DO || void 0 === DO ? void 0 : DO.get(OO.meshOpts);
-      if (void 0 === MO) {
-        var HO, IO;
-        const TO = (0, SO.j)(OO);
-        MO = !1, "pig_napoleon" === (null === TO || void 0 === TO || null === (HO = TO.opts.textures) || void 0 === HO ? void 0 : HO.head) ? MO = !0 : "npc_pig_head" === (null === TO || void 0 === TO || null === (IO = TO.opts.textures) || void 0 === IO ? void 0 : IO.head) && (MO = "sitting" === TO.opts.pose || "sitting"), DO && (DO.size >= 256 && DO.clear(), DO.set(OO.meshOpts, MO))
+    function Ye(ee, Pe) {
+      if (ee.metaInfo === Me.e || "Iron Guardian" === ee.type || "Gold Guardian" === ee.type) return !0;
+      if ("Pig" === ee.type) return "sitting" === ee.pose;
+      if ("Person" !== ee.meshKind || void 0 === ee.meshOpts) return !1;
+      let Ne = null === Pe || void 0 === Pe ? void 0 : Pe.get(ee.meshOpts);
+      if (void 0 === Ne) {
+        var ye, Ye;
+        const Me = (0, qe.m)(ee);
+        Ne = !1, "pig_napoleon" === (null === Me || void 0 === Me || null === (ye = Me.opts.textures) || void 0 === ye ? void 0 : ye.head) ? Ne = !0 : "npc_pig_head" === (null === Me || void 0 === Me || null === (Ye = Me.opts.textures) || void 0 === Ye ? void 0 : Ye.head) && (Ne = "sitting" === Me.opts.pose || "sitting"), Pe && (Pe.size >= 256 && Pe.clear(), Pe.set(ee.meshOpts, Ne))
       }
-      return "sitting" === MO ? "sitting" === OO.pose : MO
-    }(0, HO.e)("skyblock", ((OO, DO) => {
-      DO.setFacingTolerance(IO(OO) ? 0 : null)
+      return "sitting" === Ne ? "sitting" === ee.pose : Ne
+    }(0, ye.g)("skyblock", ((ee, Pe) => {
+      Pe.setFacingTolerance(Ye(ee) ? 0 : null)
     }));
-    class uO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = OO, this.alsoVisit = DO, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = OO => {
-          var DO;
-          const MO = this.api.getEntityInfo(OO);
-          MO && (IO(MO, this.meshFacingCache) && (this.api.setFacingTolerance(OO, 0), this.nextFacing.add(OO)), null === (DO = this.alsoVisit) || void 0 === DO || DO.call(this, OO, MO))
+    class te {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = ee, this.alsoVisit = Pe, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = ee => {
+          var Pe;
+          const Ne = this.api.getEntityInfo(ee);
+          Ne && (Ye(Ne, this.meshFacingCache) && (this.api.setFacingTolerance(ee, 0), this.nextFacing.add(ee)), null === (Pe = this.alsoVisit) || void 0 === Pe || Pe.call(this, ee, Ne))
         }
       }
-      fL() {
+      tR() {
         const {
-          api: OO
-        } = this, DO = this.nextFacing;
-        OO.forEachEntity(this.visit);
-        for (const MO of this.facing) DO.has(MO) || OO.setFacingTolerance(MO, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = DO
+          api: ee
+        } = this, Pe = this.nextFacing;
+        ee.forEachEntity(this.visit);
+        for (const Ne of this.facing) Pe.has(Ne) || ee.setFacingTolerance(Ne, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = Pe
       }
       dispose() {
-        for (const OO of this.facing) this.api.setFacingTolerance(OO, null);
+        for (const ee of this.facing) this.api.setFacingTolerance(ee, null);
         this.facing.clear(), this.meshFacingCache.clear()
       }
     }
   },
-  67083: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      default: () => fu
+  66503: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => At
     });
-    var TO = MO(46444);
-    const SO = "island";
-    var HO = MO(67066);
+    var Me = Ne(46244);
+    const qe = "island";
+    var ye = Ne(66483);
 
-    function IO(OO, DO, MO) {
-      const TO = "local" === DO,
-        IO = OO.background,
-        kO = DO => IO ? (0, HO.d)(DO[0] - OO.mapOrigin[0], DO[2] - OO.mapOrigin[2], IO.bounds) : [50, 50],
-        aO = (OO.insideDungeon ? [] : OO.landmarks).map((OO => {
-          var DO, TO;
+    function Ye(ee, Pe, Ne) {
+      const Me = "local" === Pe,
+        Ye = ee.background,
+        le = Pe => Ye ? (0, ye.d)(Pe[0] - ee.mapOrigin[0], Pe[2] - ee.mapOrigin[2], Ye.bounds) : [50, 50],
+        se = (ee.insideDungeon ? [] : ee.landmarks).map((ee => {
+          var Pe, Me;
           return {
-            id: OO.id,
-            name: MO(OO.visited && OO.nameKey ? null !== (DO = OO.mapLabelKey) && void 0 !== DO ? DO : OO.nameKey : "skyblockGame:mapUnknown"),
-            icon: OO.visited && null !== (TO = OO.icon) && void 0 !== TO ? TO : "unknown",
-            visited: OO.visited,
+            id: ee.id,
+            name: Ne(ee.visited && ee.nameKey ? null !== (Pe = ee.mapLabelKey) && void 0 !== Pe ? Pe : ee.nameKey : "skyblockGame:mapUnknown"),
+            icon: ee.visited && null !== (Me = ee.icon) && void 0 !== Me ? Me : "unknown",
+            visited: ee.visited,
             current: !1,
-            position: kO(OO.position),
+            position: le(ee.position),
             travelKind: "landmark",
-            travelId: OO.id
+            travelId: ee.id
           }
         })),
-        QO = OO.zones.map((DO => {
-          var TO;
+        Qe = ee.zones.map((Pe => {
+          var Me;
           return {
-            id: DO.id,
-            name: MO(DO.visited && DO.nameKey ? DO.nameKey : "skyblockGame:mapUnknown"),
-            icon: DO.visited && null !== (TO = DO.icon) && void 0 !== TO ? TO : "unknown",
-            visited: DO.visited,
-            current: DO.id === OO.zoneId,
-            position: DO.position,
-            thumbnail: DO.visited ? DO.id : void 0,
+            id: Pe.id,
+            name: Ne(Pe.visited && Pe.nameKey ? Pe.nameKey : "skyblockGame:mapUnknown"),
+            icon: Pe.visited && null !== (Me = Pe.icon) && void 0 !== Me ? Me : "unknown",
+            visited: Pe.visited,
+            current: Pe.id === ee.zoneId,
+            position: Pe.position,
+            thumbnail: Pe.visited ? Pe.id : void 0,
             travelKind: "zone",
-            travelId: DO.id
+            travelId: Pe.id
           }
         })),
-        LO = OO.insideDungeon || !IO ? [] : OO.portals.map((OO => {
-          var DO;
+        xe = ee.insideDungeon || !Ye ? [] : ee.portals.map((ee => {
+          var Pe;
           return {
-            id: OO.id,
-            name: MO(null !== (DO = OO.nameKey) && void 0 !== DO ? DO : "skyblockGame:mapUnknown"),
-            icon: OO.visited ? "dungeons" === OO.destination ? "portal_orange" : "portal" : "unknown",
-            visited: OO.visited,
+            id: ee.id,
+            name: Ne(null !== (Pe = ee.nameKey) && void 0 !== Pe ? Pe : "skyblockGame:mapUnknown"),
+            icon: ee.visited ? "dungeons" === ee.destination ? "portal_orange" : "portal" : "unknown",
+            visited: ee.visited,
             current: !1,
-            position: kO(OO.position),
-            colour: OO.colour,
+            position: le(ee.position),
+            colour: ee.colour,
             travelKind: "zone",
-            travelId: OO.destination
+            travelId: ee.destination
           }
         })),
-        gO = TO ? aO : QO,
-        zO = gO.filter((OO => OO.visited)).length,
-        EO = IO ? (IO.bounds.mapMaxX - IO.bounds.mapMinX) / (IO.bounds.mapMaxZ - IO.bounds.mapMinZ) : 2,
-        PO = IO ? JSON.stringify([IO.bounds, OO.mapOrigin]) : "";
+        Re = Me ? se : Qe,
+        Le = Re.filter((ee => ee.visited)).length,
+        me = Ye ? (Ye.bounds.mapMaxX - Ye.bounds.mapMinX) / (Ye.bounds.mapMaxZ - Ye.bounds.mapMinZ) : 2,
+        he = Ye ? JSON.stringify([Ye.bounds, ee.mapOrigin]) : "";
       return {
-        local: TO,
-        points: gO,
-        portals: TO ? LO : [],
-        progress: gO.length ? MO("skyblockGame:mapDiscovered", {
-          current: String(zO),
-          total: String(gO.length)
+        local: Me,
+        points: Re,
+        portals: Me ? xe : [],
+        progress: Re.length ? Ne("skyblockGame:mapDiscovered", {
+          current: String(Le),
+          total: String(Re.length)
         }) : null,
-        percent: gO.length ? 100 * zO / gO.length : 0,
-        canTravel: [...gO, ...TO ? LO : []].some((OO => OO.visited && !OO.current)),
-        noLandmarks: TO && !OO.insideDungeon && 0 === aO.length,
-        background: IO ? {
-          imageKey: IO.imageKey,
-          fallbackImageKey: OO.zoneId,
-          geometryKey: PO,
-          label: MO(IO.labelKey),
-          colour: IO.backgroundColour,
-          ratio: EO
+        percent: Re.length ? 100 * Le / Re.length : 0,
+        canTravel: [...Re, ...Me ? xe : []].some((ee => ee.visited && !ee.current)),
+        noLandmarks: Me && !ee.insideDungeon && 0 === se.length,
+        background: Ye ? {
+          imageKey: Ye.imageKey,
+          fallbackImageKey: ee.zoneId,
+          geometryKey: he,
+          label: Ne(Ye.labelKey),
+          colour: Ye.backgroundColour,
+          ratio: me
         } : null,
-        connections: uO(OO.zones),
-        minimap: IO ? {
-          imageKey: IO.imageKey,
-          fallbackImageKey: OO.zoneId,
-          geometryKey: PO,
-          label: MO(IO.labelKey),
-          colour: IO.backgroundColour,
-          caption: MO(OO.zoneId === SO ? "skyblockGame:zoneIsland" : IO.labelKey),
-          width: (IO.bounds.mapMaxX - IO.bounds.mapMinX) / IO.minimapSpan * 100 + "%",
-          height: (IO.bounds.mapMaxZ - IO.bounds.mapMinZ) / IO.minimapSpan * 100 + "%",
-          markers: [...aO, ...LO]
+        connections: te(ee.zones),
+        minimap: Ye ? {
+          imageKey: Ye.imageKey,
+          fallbackImageKey: ee.zoneId,
+          geometryKey: he,
+          label: Ne(Ye.labelKey),
+          colour: Ye.backgroundColour,
+          caption: Ne(ee.zoneId === qe ? "skyblockGame:zoneIsland" : Ye.labelKey),
+          width: (Ye.bounds.mapMaxX - Ye.bounds.mapMinX) / Ye.minimapSpan * 100 + "%",
+          height: (Ye.bounds.mapMaxZ - Ye.bounds.mapMinZ) / Ye.minimapSpan * 100 + "%",
+          markers: [...se, ...xe]
         } : null
       }
     }
 
-    function uO(OO) {
-      const DO = new Set;
-      return OO.flatMap((MO => MO.connections.flatMap((TO => {
-        const SO = OO.find((OO => OO.id === TO)),
-          HO = [MO.id, TO].sort().join("|");
-        return !SO || DO.has(HO) ? [] : (DO.add(HO), [{
-          id: `${MO.id}-${TO}`,
-          start: MO.position,
-          end: SO.position,
-          explored: MO.visited && SO.visited
+    function te(ee) {
+      const Pe = new Set;
+      return ee.flatMap((Ne => Ne.connections.flatMap((Me => {
+        const qe = ee.find((ee => ee.id === Me)),
+          ye = [Ne.id, Me].sort().join("|");
+        return !qe || Pe.has(ye) ? [] : (Pe.add(ye), [{
+          id: `${Ne.id}-${Me}`,
+          start: Ne.position,
+          end: qe.position,
+          explored: Ne.visited && qe.visited
         }])
       }))))
     }
-    var kO = MO(66796);
-    class aO extends kO.e {}
-    const QO = "skyblockMapView";
-    class LO extends aO {
-      constructor(OO, DO, MO) {
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
-        super(OO, SO, HO), this.requestTravel = DO, this.translate = MO, this.now = IO, this.entities = [], this.map = null, this.tab = "local", this.pending = null, this.nextRequestId = 0, this.feedbackKey = "", this.snapshot = {
+    var le = Ne(66210);
+    class se extends le.c {}
+    const Qe = "skyblockMapView";
+    class xe extends se {
+      constructor(ee, Pe, Ne) {
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          Ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
+        super(ee, qe, ye), this.requestTravel = Pe, this.translate = Ne, this.now = Ye, this.entities = [], this.map = null, this.tab = "local", this.pending = null, this.nextRequestId = 0, this.feedbackKey = "", this.snapshot = {
           presentation: null,
           enabled: !1,
           open: !1,
@@ -369,25 +369,25 @@ export const modules = {
           feedback: ""
         }, this.showLocal = () => {
           this.selectTab("local"), this.show()
-        }, this.selectTab = OO => {
-          this.tab = OO, this.feedbackKey = "", this.emit()
-        }, this.travel = (OO, DO) => {
-          if (!this.map || this.pending || this.Vg) return;
-          const MO = ("zone" === OO ? this.map.zones : this.map.landmarks).find((OO => OO.id === DO));
-          if (MO) {
+        }, this.selectTab = ee => {
+          this.tab = ee, this.feedbackKey = "", this.emit()
+        }, this.travel = (ee, Pe) => {
+          if (!this.map || this.pending || this.DL) return;
+          const Ne = ("zone" === ee ? this.map.zones : this.map.landmarks).find((ee => ee.id === Pe));
+          if (Ne) {
             if (this.map.insideDungeon) this.feedbackKey = "skyblockGame:mapDungeonTravelDisabled";
-            else if ("fastTravelEnabled" in MO && !MO.fastTravelEnabled) this.feedbackKey = "skyblockGame:mapLandmarkTravelDisabled";
-            else if (MO.visited)
-              if ("zone" === OO && DO === this.map.zoneId) this.feedbackKey = "skyblockGame:mapAlreadyHere";
+            else if ("fastTravelEnabled" in Ne && !Ne.fastTravelEnabled) this.feedbackKey = "skyblockGame:mapLandmarkTravelDisabled";
+            else if (Ne.visited)
+              if ("zone" === ee && Pe === this.map.zoneId) this.feedbackKey = "skyblockGame:mapAlreadyHere";
               else {
-                const MO = ++this.nextRequestId;
+                const Ne = ++this.nextRequestId;
                 this.pending = {
-                  requestId: MO,
-                  expiresAt: this.now() + TO.d
+                  requestId: Ne,
+                  expiresAt: this.now() + Me.e
                 }, this.feedbackKey = "skyblockGame:mapTravelling", this.requestTravel({
-                  mapTravelKind: OO,
-                  mapTravelTargetId: DO,
-                  mapTravelRequestId: MO
+                  mapTravelKind: ee,
+                  mapTravelTargetId: Pe,
+                  mapTravelRequestId: Ne
                 })
               }
             else this.feedbackKey = "skyblockGame:mapVisitFirst";
@@ -398,28 +398,28 @@ export const modules = {
       getEntities() {
         return this.entities
       }
-      setTranslator(OO) {
-        this.translate = OO, this.emit()
+      setTranslator(ee) {
+        this.translate = ee, this.emit()
       }
-      iL(OO) {
-        var DO;
-        if (!this.Vg)
-          if ("entities" !== OO.kind)
-            if ("open" !== OO.kind) {
-              var MO, TO;
-              if ("snapshot" === OO.kind)(null === (MO = OO.snapshot) || void 0 === MO ? void 0 : MO.zoneId) !== (null === (TO = this.map) || void 0 === TO ? void 0 : TO.zoneId) && (this.pending = null, this.feedbackKey = ""), this.map = OO.snapshot, !this.map && this.open && this.close();
-              else if ("travelQueued" === OO.kind) {
-                var SO;
-                OO.requestId === (null === (SO = this.pending) || void 0 === SO ? void 0 : SO.requestId) && (this.pending.expiresAt = 1 / 0, this.close())
-              } else if (OO.requestId === (null === (DO = this.pending) || void 0 === DO ? void 0 : DO.requestId)) {
-                var HO;
-                this.pending = null, this.feedbackKey = null !== (HO = OO.errorKey) && void 0 !== HO ? HO : "", null === OO.errorKey && this.close()
+      qR(ee) {
+        var Pe;
+        if (!this.DL)
+          if ("entities" !== ee.kind)
+            if ("open" !== ee.kind) {
+              var Ne, Me;
+              if ("snapshot" === ee.kind)(null === (Ne = ee.snapshot) || void 0 === Ne ? void 0 : Ne.zoneId) !== (null === (Me = this.map) || void 0 === Me ? void 0 : Me.zoneId) && (this.pending = null, this.feedbackKey = ""), this.map = ee.snapshot, !this.map && this.open && this.close();
+              else if ("travelQueued" === ee.kind) {
+                var qe;
+                ee.requestId === (null === (qe = this.pending) || void 0 === qe ? void 0 : qe.requestId) && (this.pending.expiresAt = 1 / 0, this.close())
+              } else if (ee.requestId === (null === (Pe = this.pending) || void 0 === Pe ? void 0 : Pe.requestId)) {
+                var ye;
+                this.pending = null, this.feedbackKey = null !== (ye = ee.errorKey) && void 0 !== ye ? ye : "", null === ee.errorKey && this.close()
               }
               this.emit()
             } else this.show();
-        else this.entities = OO.entities
+        else this.entities = ee.entities
       }
-      fL() {
+      tR() {
         this.pending && this.now() >= this.pending.expiresAt && (this.pending = null, this.feedbackKey = "skyblockGame:mapTravelTimeout", this.emit())
       }
       dispose() {
@@ -430,7 +430,7 @@ export const modules = {
       }
       buildSnapshot() {
         return {
-          presentation: this.map ? IO(this.map, this.tab, this.translate) : null,
+          presentation: this.map ? Ye(this.map, this.tab, this.translate) : null,
           enabled: this.isEnabled(),
           open: this.open,
           tab: this.tab,
@@ -440,184 +440,184 @@ export const modules = {
         }
       }
     }
-    var gO = MO(390);
-    const zO = 67.5 * Math.PI / 180;
+    var Re = Ne(459);
+    const Le = 67.5 * Math.PI / 180;
 
-    function EO(OO, DO) {
-      const MO = Math.abs(OO);
-      if (MO > zO || DO.trackHalfWidth <= 0) return null;
-      const TO = DO.trackHalfWidth,
-        SO = DO.screenHalfWidth / (DO.tanHalfFovX * Math.max(.5, Math.cos(DO.pitch))),
-        HO = Math.min(Math.atan(.6 * TO / SO), .75 * zO),
-        IO = SO * Math.tan(HO);
-      let uO;
-      if (MO <= HO) uO = SO * Math.tan(MO);
+    function me(ee, Pe) {
+      const Ne = Math.abs(ee);
+      if (Ne > Le || Pe.trackHalfWidth <= 0) return null;
+      const Me = Pe.trackHalfWidth,
+        qe = Pe.screenHalfWidth / (Pe.tanHalfFovX * Math.max(.5, Math.cos(Pe.pitch))),
+        ye = Math.min(Math.atan(.6 * Me / qe), .75 * Le),
+        Ye = qe * Math.tan(ye);
+      let te;
+      if (Ne <= ye) te = qe * Math.tan(Ne);
       else {
-        const OO = zO - HO,
-          DO = Math.max(0, SO * OO / (Math.cos(HO) ** 2 * (TO - IO)) - 1),
-          kO = (MO - HO) / OO;
-        uO = IO + (TO - IO) * (1 + DO) * kO / (1 + DO * kO)
+        const ee = Le - ye,
+          Pe = Math.max(0, qe * ee / (Math.cos(ye) ** 2 * (Me - Ye)) - 1),
+          le = (Ne - ye) / ee;
+        te = Ye + (Me - Ye) * (1 + Pe) * le / (1 + Pe * le)
       }
-      return 50 + Math.sign(OO) * uO * 50 / TO
+      return 50 + Math.sign(ee) * te * 50 / Me
     }
-    class PO {
-      constructor(OO, DO) {
-        this.map = OO, this.visited = DO, this.id = void 0, this.enabled = !0, this.range = 96, this.limit = 40, this.id = DO ? "landmarks" : "unknownLandmarks"
+    class he {
+      constructor(ee, Pe) {
+        this.map = ee, this.visited = Pe, this.id = void 0, this.enabled = !0, this.range = 96, this.limit = 40, this.id = Pe ? "landmarks" : "unknownLandmarks"
       }
       getPoints() {
-        const OO = this.map.getSnapshot().map;
-        return !OO || OO.insideDungeon ? [] : OO.landmarks.filter((OO => OO.visited === this.visited)).map((OO => {
-          var DO, MO;
+        const ee = this.map.getSnapshot().map;
+        return !ee || ee.insideDungeon ? [] : ee.landmarks.filter((ee => ee.visited === this.visited)).map((ee => {
+          var Pe, Ne;
           return {
-            id: `landmark:${OO.id}`,
-            position: OO.position,
-            icon: null !== (DO = OO.icon) && void 0 !== DO ? DO : "unknown",
-            nameKey: null !== (MO = OO.nameKey) && void 0 !== MO ? MO : "skyblockGame:compassUnknown",
+            id: `landmark:${ee.id}`,
+            position: ee.position,
+            icon: null !== (Pe = ee.icon) && void 0 !== Pe ? Pe : "unknown",
+            nameKey: null !== (Ne = ee.nameKey) && void 0 !== Ne ? Ne : "skyblockGame:compassUnknown",
             kind: this.visited ? "landmark" : "unknown"
           }
         }))
       }
     }
-    class xO {
-      constructor(OO, DO, MO, TO) {
-        this.map = OO, this.kind = DO, this.position = MO, this.alive = TO, this.id = void 0, this.enabled = !0, this.range = void 0, this.limit = void 0, this.id = DO, this.range = "enemy" === DO ? 48 : 64, this.limit = 12
+    class ue {
+      constructor(ee, Pe, Ne, Me) {
+        this.map = ee, this.kind = Pe, this.position = Ne, this.alive = Me, this.id = void 0, this.enabled = !0, this.range = void 0, this.limit = void 0, this.id = Pe, this.range = "enemy" === Pe ? 48 : 64, this.limit = 12
       }
-      gC(OO) {
-        if ("enemy" !== this.kind || this.alive(OO.OT)) return this.position(OO.OT)
+      oV(ee) {
+        if ("enemy" !== this.kind || this.alive(ee.Ay)) return this.position(ee.Ay)
       }
       getPoints() {
-        const OO = [];
-        for (const TO of this.map.getEntities()) {
-          if (TO.kind !== this.kind || "enemy" === this.kind && !this.alive(TO.compassEntityId)) continue;
-          const SO = this.position(TO.compassEntityId);
-          var DO, MO;
-          if (SO) OO.push({
-            id: `${this.kind}:${TO.compassEntityId}`,
-            OT: TO.compassEntityId,
+        const ee = [];
+        for (const Me of this.map.getEntities()) {
+          if (Me.kind !== this.kind || "enemy" === this.kind && !this.alive(Me.compassEntityId)) continue;
+          const qe = this.position(Me.compassEntityId);
+          var Pe, Ne;
+          if (qe) ee.push({
+            id: `${this.kind}:${Me.compassEntityId}`,
+            Ay: Me.compassEntityId,
             kind: this.kind,
-            icon: null !== (DO = TO.icon) && void 0 !== DO ? DO : TO.npcSkin ? `npc_${TO.npcSkin}` : this.kind,
-            displayName: TO.displayName,
-            position: SO,
-            nameKey: null !== (MO = TO.nameKey) && void 0 !== MO ? MO : "enemy" === this.kind ? "skyblockGame:compassEnemy" : "skyblockGame:compassNpc"
+            icon: null !== (Pe = Me.icon) && void 0 !== Pe ? Pe : Me.npcSkin ? `npc_${Me.npcSkin}` : this.kind,
+            displayName: Me.displayName,
+            position: qe,
+            nameKey: null !== (Ne = Me.nameKey) && void 0 !== Ne ? Ne : "enemy" === this.kind ? "skyblockGame:compassEnemy" : "skyblockGame:compassNpc"
           })
         }
-        return OO
+        return ee
       }
     }
-    class XO {
-      constructor(OO) {
-        this.map = OO, this.id = "portals", this.enabled = !0, this.range = 96, this.limit = 12
+    class He {
+      constructor(ee) {
+        this.map = ee, this.id = "portals", this.enabled = !0, this.range = 96, this.limit = 12
       }
       getPoints() {
-        const OO = this.map.getSnapshot().map;
-        return !OO || OO.insideDungeon ? [] : OO.portals.map((OO => {
-          var DO;
+        const ee = this.map.getSnapshot().map;
+        return !ee || ee.insideDungeon ? [] : ee.portals.map((ee => {
+          var Pe;
           return {
-            id: "portal:" + OO.id,
+            id: "portal:" + ee.id,
             kind: "portal",
-            position: OO.position,
-            nameKey: null !== (DO = OO.nameKey) && void 0 !== DO ? DO : "skyblockGame:compassUnvisitedZone",
-            icon: OO.visited ? "dungeons" === OO.destination ? "portal_orange" : "portal" : "unknown",
-            colour: OO.colour
+            position: ee.position,
+            nameKey: null !== (Pe = ee.nameKey) && void 0 !== Pe ? Pe : "skyblockGame:compassUnvisitedZone",
+            icon: ee.visited ? "dungeons" === ee.destination ? "portal_orange" : "portal" : "unknown",
+            colour: ee.colour
           }
         }))
       }
     }
-    class pO {
-      constructor(OO) {
-        this.target = OO, this.id = "quest", this.enabled = !0, this.range = 1 / 0, this.limit = 1
+    class Xe {
+      constructor(ee) {
+        this.target = ee, this.id = "quest", this.enabled = !0, this.range = 1 / 0, this.limit = 1
       }
       getPoints() {
-        const OO = this.target();
-        return OO ? [{
+        const ee = this.target();
+        return ee ? [{
           id: "quest",
           kind: "quest",
           icon: "quest",
-          position: OO.position,
-          nameKey: OO.nameKey
+          position: ee.position,
+          nameKey: ee.nameKey
         }] : []
       }
     }
 
-    function wO(OO, DO, MO) {
-      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OO.position;
-      const SO = TO[0] - DO[0],
-        HO = TO[2] - DO[2];
+    function de(ee, Pe, Ne) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ee.position;
+      const qe = Me[0] - Pe[0],
+        ye = Me[2] - Pe[2];
       return {
-        ...OO,
-        position: TO,
-        offset: gO.e.computeShortestRotation(MO, (0, gO.Jb)([SO, 0, HO])),
-        distance: Math.hypot(SO, TO[1] - DO[1], HO)
+        ...ee,
+        position: Me,
+        offset: Re.c.computeShortestRotation(Ne, (0, Re.yb)([qe, 0, ye])),
+        distance: Math.hypot(qe, Me[1] - Pe[1], ye)
       }
     }
-    let CO;
+    let Ve;
 
-    function ZO(OO, DO) {
-      var MO;
-      return (null === (MO = CO) || void 0 === MO ? void 0 : MO.locale) !== DO && (CO = {
-        locale: DO,
-        near: new Intl.NumberFormat(DO, {
+    function Fe(ee, Pe) {
+      var Ne;
+      return (null === (Ne = Ve) || void 0 === Ne ? void 0 : Ne.locale) !== Pe && (Ve = {
+        locale: Pe,
+        near: new Intl.NumberFormat(Pe, {
           minimumFractionDigits: 1,
           maximumFractionDigits: 1
         }),
-        far: new Intl.NumberFormat(DO, {
+        far: new Intl.NumberFormat(Pe, {
           minimumFractionDigits: 0,
           maximumFractionDigits: 0
         })
-      }), (OO < 10 ? CO.near : CO.far).format(OO)
+      }), (ee < 10 ? Ve.near : Ve.far).format(ee)
     }
-    class KO {
+    class Se {
       constructor() {
         this.providers = new Map, this.candidates = [], this.refreshAt = 0
       }
-      register(OO) {
-        return this.providers.set(OO.id, OO), this.refreshAt = 0, () => {
-          this.providers.get(OO.id) === OO && (this.providers.delete(OO.id), this.refreshAt = 0)
+      register(ee) {
+        return this.providers.set(ee.id, ee), this.refreshAt = 0, () => {
+          this.providers.get(ee.id) === ee && (this.providers.delete(ee.id), this.refreshAt = 0)
         }
       }
-      frame(OO, DO, MO) {
-        if (MO >= this.refreshAt) {
-          this.refreshAt = MO + 200, this.candidates = [];
-          for (const DO of this.providers.values()) {
-            if (!DO.enabled) continue;
-            const MO = DO.getPoints().map((DO => {
-              const MO = DO.position;
+      frame(ee, Pe, Ne) {
+        if (Ne >= this.refreshAt) {
+          this.refreshAt = Ne + 200, this.candidates = [];
+          for (const Pe of this.providers.values()) {
+            if (!Pe.enabled) continue;
+            const Ne = Pe.getPoints().map((Pe => {
+              const Ne = Pe.position;
               return {
-                point: DO,
-                distance: Math.hypot(MO[0] - OO[0], MO[1] - OO[1], MO[2] - OO[2])
+                point: Pe,
+                distance: Math.hypot(Ne[0] - ee[0], Ne[1] - ee[1], Ne[2] - ee[2])
               }
-            })).filter((OO => OO.distance <= DO.range)).sort(((OO, DO) => OO.distance - DO.distance)).slice(0, DO.limit);
+            })).filter((ee => ee.distance <= Pe.range)).sort(((ee, Pe) => ee.distance - Pe.distance)).slice(0, Pe.limit);
             for (const {
-                point: OO
+                point: ee
               }
-              of MO) this.candidates.push({
-              provider: DO,
-              point: OO
+              of Ne) this.candidates.push({
+              provider: Pe,
+              point: ee
             })
           }
         }
-        const TO = [];
+        const Me = [];
         for (const {
-            point: SO,
-            provider: HO
+            point: qe,
+            provider: ye
           }
           of this.candidates) {
-          if (!HO.enabled) continue;
-          const MO = HO.gC ? HO.gC(SO) : SO.position;
-          if (MO) {
-            const HO = wO(SO, OO, DO, MO);
-            Math.abs(HO.offset) <= zO && TO.push(HO)
+          if (!ye.enabled) continue;
+          const Ne = ye.oV ? ye.oV(qe) : qe.position;
+          if (Ne) {
+            const ye = de(qe, ee, Pe, Ne);
+            Math.abs(ye.offset) <= Le && Me.push(ye)
           }
         }
-        return TO
+        return Me
       }
       dispose() {
         this.providers.clear(), this.candidates = []
       }
     }
-    var UO = MO(4269),
-      sO = MO(63);
-    const AO = [{
+    var Ze = Ne(4295),
+      je = Ne(64);
+    const Ke = [{
         dailyRewardCoins: 1e3,
         dailyRewardItems: []
       }, {
@@ -648,41 +648,41 @@ export const modules = {
           dailyRewardItemAmount: 1
         }]
       }],
-      RO = AO.length;
+      ze = Ke.length;
 
-    function jO(OO) {
-      return OO >= RO ? 1 : OO + 1
+    function We(ee) {
+      return ee >= ze ? 1 : ee + 1
     }
-    const eO = "skyblockQuests",
-      yO = Object.freeze({
+    const ke = "skyblockQuests",
+      De = Object.freeze({
         easy: "skyblockGame:difficultyEasy",
         medium: "skyblockGame:difficultyMedium",
         hard: "skyblockGame:difficultyHard",
         insane: "skyblockGame:difficultyInsane"
       }),
-      iO = Object.freeze({
+      Je = Object.freeze({
         easy: "#77b326",
         medium: "#eac03d",
         hard: "#df7622",
         insane: "#e74d4d"
       });
 
-    function YO(OO) {
-      let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      const MO = Math.max(0, Math.floor(OO)),
-        TO = Math.floor(MO % 1e3 / 100),
-        SO = Math.floor(MO / 1e3),
-        HO = SO % 60,
-        IO = Math.floor(SO / 60),
-        uO = IO % 60,
-        kO = Math.floor(IO / 60),
-        aO = OO => OO < 10 ? `0${OO}` : String(OO),
-        QO = DO ? `.${TO}` : "";
-      return kO > 0 ? `${kO}:${aO(uO)}:${aO(HO)}${QO}` : `${uO}:${aO(HO)}${QO}`
+    function ve(ee) {
+      let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      const Ne = Math.max(0, Math.floor(ee)),
+        Me = Math.floor(Ne % 1e3 / 100),
+        qe = Math.floor(Ne / 1e3),
+        ye = qe % 60,
+        Ye = Math.floor(qe / 60),
+        te = Ye % 60,
+        le = Math.floor(Ye / 60),
+        se = ee => ee < 10 ? `0${ee}` : String(ee),
+        Qe = Pe ? `.${Me}` : "";
+      return le > 0 ? `${le}:${se(te)}:${se(ye)}${Qe}` : `${te}:${se(ye)}${Qe}`
     }
-    const WO = "skyblockDevQuests",
-      fO = "none",
-      NO = {
+    const pe = "skyblockDevQuests",
+      Ae = "none",
+      ne = {
         hub: {
           farming_1: {
             min: [4, 16, 90],
@@ -720,8 +720,8 @@ export const modules = {
           }
         }
       },
-      lO = "Compressed Messy Stone",
-      dO = {
+      Ue = "Compressed Messy Stone",
+      we = {
         "Grass Block": "Useless Soil",
         "Pine Grass Block": "Useless Soil",
         "Jungle Grass Block": "Useless Soil",
@@ -734,121 +734,121 @@ export const modules = {
         Sand: "Sandstone",
         Gravel: "Smooth Andesite"
       },
-      qO = ["Stone", "Diorite", "Andesite", "Granite"],
-      hO = new Set(qO),
-      rO = (Object.keys(dO), {
+      Ee = ["Stone", "Diorite", "Andesite", "Granite"],
+      Te = new Set(Ee),
+      oe = (Object.keys(we), {
         "Pure Coal Ore": "Coal Ore",
         "Pure Iron Ore": "Iron Ore",
         "Pure Gold Ore": "Gold Ore",
         "Pure Diamond Ore": "Diamond Ore",
         "Pure Moonstone Ore": "Moonstone Ore"
       });
-    const cO = ["Magmasteel Helmet", "Magmasteel Chestplate", "Magmasteel Gauntlets", "Magmasteel Leggings", "Magmasteel Boots"];
+    const ge = ["Magmasteel Helmet", "Magmasteel Chestplate", "Magmasteel Gauntlets", "Magmasteel Leggings", "Magmasteel Boots"];
 
-    function JO(OO, DO) {
-      const MO = Math.floor(5 * OO / (2 * DO + 1));
-      return Math.min(4, Math.max(0, MO))
+    function Ge(ee, Pe) {
+      const Ne = Math.floor(5 * ee / (2 * Pe + 1));
+      return Math.min(4, Math.max(0, Ne))
     }
-    var BO = MO(706);
-    var mO = MO(13104);
-    var FO = MO(66437),
-      tO = MO(4260),
-      oO = MO(18),
-      vO = MO(12777);
-    const VO = ["foraging", "combat", "mining", "farming", "fishing", "exploration"],
-      bO = 1e3;
+    var re = Ne(792);
+    var Be = Ne(13210);
+    var Ce = Ne(65848),
+      fe = Ne(4286),
+      Ie = Ne(29),
+      ie = Ne(12887);
+    const Oe = ["foraging", "combat", "mining", "farming", "fishing", "exploration"],
+      ce = 1e3;
 
-    function GO(OO) {
-      return Math.max(0, OO)
-    }
-
-    function nO(OO) {
-      return 1 + .01 * GO(OO)
+    function ae(ee) {
+      return Math.max(0, ee)
     }
 
-    function OD(OO) {
-      return 1 + .005 * GO(OO)
+    function be(ee) {
+      return 1 + .01 * ae(ee)
     }
 
-    function DD(OO) {
-      return 1 + .005 * GO(OO)
+    function eP(ee) {
+      return 1 + .005 * ae(ee)
     }
 
-    function MD(OO) {
-      return .01 * GO(OO)
+    function PP(ee) {
+      return 1 + .005 * ae(ee)
     }
 
-    function TD(OO) {
-      return 150 / (150 + GO(OO))
+    function NP(ee) {
+      return .01 * ae(ee)
     }
 
-    function SD(OO) {
-      return 1 + .002 * GO(OO)
+    function MP(ee) {
+      return 150 / (150 + ae(ee))
     }
 
-    function HD(OO) {
-      return Math.round(10 * OO) / 10
+    function qP(ee) {
+      return 1 + .002 * ae(ee)
     }
 
-    function ID(OO, DO) {
-      switch (OO) {
+    function yP(ee) {
+      return Math.round(10 * ee) / 10
+    }
+
+    function YP(ee, Pe) {
+      switch (ee) {
         case "foraging":
           return {
-            translationKey: "skyblockGame:foragingBenefit", percent: HD(100 * (OD(DO) - 1))
+            translationKey: "skyblockGame:foragingBenefit", percent: yP(100 * (eP(Pe) - 1))
           };
         case "combat":
           return {
-            translationKey: "skyblockGame:combatBenefit", percent: HD(100 * (nO(DO) - 1))
+            translationKey: "skyblockGame:combatBenefit", percent: yP(100 * (be(Pe) - 1))
           };
         case "mining":
           return {
-            translationKey: "skyblockGame:miningBenefit", percent: HD(100 * (DD(DO) - 1))
+            translationKey: "skyblockGame:miningBenefit", percent: yP(100 * (PP(Pe) - 1))
           };
         case "farming":
           return {
-            translationKey: "skyblockGame:farmingBenefit", percent: HD(100 * MD(DO))
+            translationKey: "skyblockGame:farmingBenefit", percent: yP(100 * NP(Pe))
           };
         case "fishing":
           return {
-            translationKey: "skyblockGame:fishingBenefit", percent: HD(100 * (1 - TD(DO)))
+            translationKey: "skyblockGame:fishingBenefit", percent: yP(100 * (1 - MP(Pe)))
           };
         case "exploration":
           return {
-            translationKey: "skyblockGame:explorationBenefit", percent: HD(100 * (SD(DO) - 1))
+            translationKey: "skyblockGame:explorationBenefit", percent: yP(100 * (qP(Pe) - 1))
           }
       }
     }
 
-    function uD(OO) {
-      return "farming" === OO ? 200 : 100
+    function tP(ee) {
+      return "farming" === ee ? 200 : 100
     }
 
-    function kD(OO, DO) {
-      if (!Number.isSafeInteger(OO) || OO < 0) throw new Error("Skill XP must be a non-negative safe integer");
-      const MO = uD(DO),
-        TO = OO => function(OO, DO) {
-          return uD(OO) * DO * (DO + 1) / 2
-        }(DO, OO);
-      let SO = Math.min(bO, Math.floor((Math.sqrt(8 * OO / MO + 1) - 1) / 2));
-      return SO < bO && TO(SO + 1) <= OO ? SO++ : TO(SO) > OO && SO--, {
-        totalXp: OO,
-        level: SO,
-        xpIntoLevel: OO - TO(SO),
-        xpForNextLevel: SO === bO ? null : MO * (SO + 1)
+    function lP(ee, Pe) {
+      if (!Number.isSafeInteger(ee) || ee < 0) throw new Error("Skill XP must be a non-negative safe integer");
+      const Ne = tP(Pe),
+        Me = ee => function(ee, Pe) {
+          return tP(ee) * Pe * (Pe + 1) / 2
+        }(Pe, ee);
+      let qe = Math.min(ce, Math.floor((Math.sqrt(8 * ee / Ne + 1) - 1) / 2));
+      return qe < ce && Me(qe + 1) <= ee ? qe++ : Me(qe) > ee && qe--, {
+        totalXp: ee,
+        level: qe,
+        xpIntoLevel: ee - Me(qe),
+        xpForNextLevel: qe === ce ? null : Ne * (qe + 1)
       }
     }
-    const aD = new Set(["Apple Block", "Plum Block", "Coconut Block", "Pear Block", "Cherry Block", "Mango Block", "Banana Block"]);
+    const sP = new Set(["Apple Block", "Plum Block", "Coconut Block", "Pear Block", "Cherry Block", "Mango Block", "Banana Block"]);
 
-    function QD(OO) {
-      return aD.has(OO)
+    function QP(ee) {
+      return sP.has(ee)
     }
-    const LD = new Set(gO.xb);
+    const xP = new Set(Re.qb);
 
-    function gD(OO) {
-      return LD.has(OO)
+    function RP(ee) {
+      return xP.has(ee)
     }
     new Set(["Watermelon", "Melon", "Wheat|FreshlyGrown", "Rice|FreshlyGrown", "Corn Plant|FreshlyGrown", "Chili Pepper Plant|FreshlyGrown", "Chili Pepper Plant|Lava|FreshlyGrown", "Tomato Plant|FreshlyGrown", "Tomato Plant|Top|FreshlyGrown", "Carrot Plant|FreshlyGrown", "Potato Plant|FreshlyGrown", "Sugar Cane Plant|FreshlyGrown", "Sugar Cane Plant|Top|FreshlyGrown", "Coffee Plant|FreshlyGrown", "Lettuce Plant|FreshlyGrown", "Cauliflower Plant|FreshlyGrown", "Parsnip Plant|FreshlyGrown", "Red Cabbage Plant|FreshlyGrown", "Beetroot Plant|FreshlyGrown"]);
-    const zD = {
+    const LP = {
         "Maple Log": 10,
         "Pine Log": 10,
         "Plum Log": 10,
@@ -861,7 +861,7 @@ export const modules = {
         "Spectral Log": 10,
         "Mango Log": 10
       },
-      ED = {
+      mP = {
         Stone: 2,
         Diorite: 18,
         Granite: 18,
@@ -874,14 +874,14 @@ export const modules = {
         "Block of Coal": 15,
         "Block of Gold": 30
       },
-      PD = {
-        ...ED,
-        ...Object.fromEntries(Object.entries(rO).map((OO => {
-          let [DO, MO] = OO;
-          return [DO, 9 * ED[MO]]
+      hP = {
+        ...mP,
+        ...Object.fromEntries(Object.entries(oe).map((ee => {
+          let [Pe, Ne] = ee;
+          return [Pe, 9 * mP[Ne]]
         })))
       },
-      xD = {
+      uP = {
         Watermelon: 10,
         Melon: 10,
         "Wheat|FreshlyGrown": 10,
@@ -902,7 +902,7 @@ export const modules = {
         "Red Cabbage Plant|FreshlyGrown": 10,
         "Beetroot Plant|FreshlyGrown": 10
       },
-      XD = {
+      HP = {
         Wheatfish: 25,
         Darter: 25,
         "Sunset Minnow": 25,
@@ -966,7 +966,7 @@ export const modules = {
         "Pearlescent Moonfish": 300,
         "Game Dev Fish": 50
       };
-    const pD = {
+    const XP = {
         foraging: "Iron Axe",
         combat: "Iron Sword",
         mining: "Iron Pickaxe",
@@ -974,7 +974,7 @@ export const modules = {
         fishing: "Rusty Rod",
         exploration: "Compass"
       },
-      wD = {
+      dP = {
         foraging: [80, 220, 100],
         combat: [240, 70, 70],
         mining: [60, 220, 240],
@@ -983,112 +983,112 @@ export const modules = {
         exploration: [255, 180, 70]
       };
 
-    function CD(OO) {
-      return `rgb(${wD[OO].join(", ")})`
+    function VP(ee) {
+      return `rgb(${dP[ee].join(", ")})`
     }
 
-    function ZD(OO, DO, MO) {
-      if (!MO) return OO(DO);
-      const TO = {};
-      for (const [SO, HO] of Object.entries(MO)) TO[SO] = "string" === typeof HO ? HO : OO(HO.translationKey);
-      return OO(DO, TO)
+    function FP(ee, Pe, Ne) {
+      if (!Ne) return ee(Pe);
+      const Me = {};
+      for (const [qe, ye] of Object.entries(Ne)) Me[qe] = "string" === typeof ye ? ye : ee(ye.translationKey);
+      return ee(Pe, Me)
     }
-    class KD {
-      constructor(OO, DO) {
-        this.now = OO, this.getJournal = DO, this.pending = [], this.current = null, this.followUp = null, this.shownAt = 0, this.expiresAt = 0, this.token = 0, this.held = !1, this.onShown = () => {}
+    class SP {
+      constructor(ee, Pe) {
+        this.now = ee, this.getJournal = Pe, this.pending = [], this.current = null, this.followUp = null, this.shownAt = 0, this.expiresAt = 0, this.token = 0, this.held = !1, this.onShown = () => {}
       }
-      enqueue(OO) {
-        const DO = UD(OO);
-        if (DO) this.pending.push(OO);
+      enqueue(ee) {
+        const Pe = ZP(ee);
+        if (Pe) this.pending.push(ee);
         else {
-          const DO = this.pending.findIndex(UD);
-          this.pending.splice(-1 === DO ? this.pending.length : DO, 0, OO)
+          const Pe = this.pending.findIndex(ZP);
+          this.pending.splice(-1 === Pe ? this.pending.length : Pe, 0, ee)
         }
-        return (null === this.current || null !== this.followUp && !DO) && (this.advance(), !0)
+        return (null === this.current || null !== this.followUp && !Pe) && (this.advance(), !0)
       }
-      setHeld(OO) {
-        return this.held = OO, !OO && null === this.current && this.pending.length > 0 && (this.advance(), !0)
+      setHeld(ee) {
+        return this.held = ee, !ee && null === this.current && this.pending.length > 0 && (this.advance(), !0)
       }
-      fL() {
-        const OO = this.getJournal(),
-          DO = this.followUp;
-        if (null !== this.current && this.now() >= this.expiresAt) return this.showFollowUp(null === DO ? this.findFollowUp(this.current) : null), !0;
-        if ("explore" === (null === DO || void 0 === DO ? void 0 : DO.kind) && OO && OO.active.length > 0) return this.showFollowUp(this.findFollowUp(this.current)), !0;
-        if ("step" === (null === DO || void 0 === DO ? void 0 : DO.kind)) {
-          const OO = this.findFollowUp(this.current);
-          if ("step" !== (null === OO || void 0 === OO ? void 0 : OO.kind) || OO.questId !== DO.questId || OO.step.id !== DO.step.id) return this.showFollowUp(OO, this.expiresAt), !0
+      tR() {
+        const ee = this.getJournal(),
+          Pe = this.followUp;
+        if (null !== this.current && this.now() >= this.expiresAt) return this.showFollowUp(null === Pe ? this.findFollowUp(this.current) : null), !0;
+        if ("explore" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind) && ee && ee.active.length > 0) return this.showFollowUp(this.findFollowUp(this.current)), !0;
+        if ("step" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind)) {
+          const ee = this.findFollowUp(this.current);
+          if ("step" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || ee.questId !== Pe.questId || ee.step.id !== Pe.step.id) return this.showFollowUp(ee, this.expiresAt), !0
         }
         return !1
       }
       clear() {
         this.pending = [], this.current = null, this.followUp = null, this.expiresAt = 0
       }
-      getView(OO, DO, MO) {
-        var TO, SO, HO, IO;
+      getView(ee, Pe, Ne) {
+        var Me, qe, ye, Ye;
         if (null === this.current) return null;
-        if ("skillLevel" === this.current.questCompletionKind) return this.getSkillLevelView(this.current, OO, MO);
-        if ("landmark" === this.current.questCompletionKind) return this.getLandmarkView(this.current, OO);
-        if ("npcNote" === this.current.questCompletionKind) return this.getNpcNoteView(this.current, OO, DO);
+        if ("skillLevel" === this.current.questCompletionKind) return this.getSkillLevelView(this.current, ee, Ne);
+        if ("landmark" === this.current.questCompletionKind) return this.getLandmarkView(this.current, ee);
+        if ("npcNote" === this.current.questCompletionKind) return this.getNpcNoteView(this.current, ee, Pe);
         const {
-          questCompletionKind: uO,
-          questCompletionNameKey: kO
-        } = this.current, aO = "step" === this.current.questCompletionKind ? this.current.questCompletionNameParams : void 0, QO = "quest" === this.current.questCompletionKind ? this.current.questCompletionCoins : 0, LO = "step" === (null === (TO = this.followUp) || void 0 === TO ? void 0 : TO.kind) ? this.followUp : null, gO = "explore" === (null === (SO = this.followUp) || void 0 === SO ? void 0 : SO.kind);
-        let zO;
-        return zO = gO ? OO("skyblockGame:questExploreTitle") : null !== LO ? "quest" === uO ? OO("skyblockGame:questNextQuestTitle", {
-          quest: OO(LO.questNameKey)
-        }) : OO("skyblockGame:questNextStepTitle") : OO("started" === uO ? "skyblockGame:questStartedTitle" : "quest" === uO ? "skyblockGame:questCompletedTitle" : "skyblockGame:subquestCompletedTitle"), {
+          questCompletionKind: te,
+          questCompletionNameKey: le
+        } = this.current, se = "step" === this.current.questCompletionKind ? this.current.questCompletionNameParams : void 0, Qe = "quest" === this.current.questCompletionKind ? this.current.questCompletionCoins : 0, xe = "step" === (null === (Me = this.followUp) || void 0 === Me ? void 0 : Me.kind) ? this.followUp : null, Re = "explore" === (null === (qe = this.followUp) || void 0 === qe ? void 0 : qe.kind);
+        let Le;
+        return Le = Re ? ee("skyblockGame:questExploreTitle") : null !== xe ? "quest" === te ? ee("skyblockGame:questNextQuestTitle", {
+          quest: ee(xe.questNameKey)
+        }) : ee("skyblockGame:questNextStepTitle") : ee("started" === te ? "skyblockGame:questStartedTitle" : "quest" === te ? "skyblockGame:questCompletedTitle" : "skyblockGame:subquestCompletedTitle"), {
           token: this.token,
-          kind: null === this.followUp ? uO : "step",
+          kind: null === this.followUp ? te : "step",
           phase: null === this.followUp ? "completion" : "next",
-          title: zO,
-          name: gO ? DO("skyblockGame:questExploreName") : null !== LO ? ZD(DO, LO.step.nameKey, LO.step.nameParams) : ZD(DO, kO, aO),
-          description: gO ? DO("skyblockGame:questExploreDescription") : null === LO ? null : ZD(DO, LO.step.descriptionKey, LO.step.descriptionParams),
-          reward: null === this.followUp && QO > 0 ? DO("skyblockGame:questCoinRewardSuffix", {
-            amount: QO.toLocaleString(MO)
+          title: Le,
+          name: Re ? Pe("skyblockGame:questExploreName") : null !== xe ? FP(Pe, xe.step.nameKey, xe.step.nameParams) : FP(Pe, le, se),
+          description: Re ? Pe("skyblockGame:questExploreDescription") : null === xe ? null : FP(Pe, xe.step.descriptionKey, xe.step.descriptionParams),
+          reward: null === this.followUp && Qe > 0 ? Pe("skyblockGame:questCoinRewardSuffix", {
+            amount: Qe.toLocaleString(Ne)
           }) : null,
-          iconItem: null !== (HO = null === LO || void 0 === LO ? void 0 : LO.step.questIconItem) && void 0 !== HO ? HO : null,
+          iconItem: null !== (ye = null === xe || void 0 === xe ? void 0 : xe.step.questIconItem) && void 0 !== ye ? ye : null,
           accent: null,
           durationMs: this.expiresAt - this.shownAt,
-          waypointNameKey: null !== LO && (null === (IO = this.getJournal()) || void 0 === IO ? void 0 : IO.trackedQuestId) === LO.questId ? LO.step.nameKey : null
+          waypointNameKey: null !== xe && (null === (Ye = this.getJournal()) || void 0 === Ye ? void 0 : Ye.trackedQuestId) === xe.questId ? xe.step.nameKey : null
         }
       }
-      getSkillLevelView(OO, DO, MO) {
+      getSkillLevelView(ee, Pe, Ne) {
         let {
-          skill: TO,
-          beforeLevel: SO,
-          level: HO
-        } = OO;
-        const IO = ID(TO, SO),
-          uO = ID(TO, HO);
+          skill: Me,
+          beforeLevel: qe,
+          level: ye
+        } = ee;
+        const Ye = YP(Me, qe),
+          te = YP(Me, ye);
         return {
           token: this.token,
           kind: "skillLevel",
           phase: "completion",
-          title: DO(`skyblockGame:${TO}`),
-          name: DO("skyblockGame:skillLevelUp", {
-            to: HO.toLocaleString(MO)
+          title: Pe(`skyblockGame:${Me}`),
+          name: Pe("skyblockGame:skillLevelUp", {
+            to: ye.toLocaleString(Ne)
           }),
-          description: IO.percent === uO.percent ? null : DO(`${uO.translationKey}Change`, {
-            before: IO.percent.toLocaleString(MO),
-            after: uO.percent.toLocaleString(MO)
+          description: Ye.percent === te.percent ? null : Pe(`${te.translationKey}Change`, {
+            before: Ye.percent.toLocaleString(Ne),
+            after: te.percent.toLocaleString(Ne)
           }),
           reward: null,
-          iconItem: pD[TO],
-          accent: CD(TO),
+          iconItem: XP[Me],
+          accent: VP(Me),
           durationMs: this.expiresAt - this.shownAt,
           waypointNameKey: null
         }
       }
-      getLandmarkView(OO, DO) {
+      getLandmarkView(ee, Pe) {
         let {
-          landmarkNameKey: MO
-        } = OO;
+          landmarkNameKey: Ne
+        } = ee;
         return {
           token: this.token,
           kind: "landmark",
           phase: "completion",
-          title: DO("skyblockGame:landmarkDiscovered"),
-          name: DO(MO),
+          title: Pe("skyblockGame:landmarkDiscovered"),
+          name: Pe(Ne),
           description: null,
           reward: null,
           iconItem: null,
@@ -1097,36 +1097,36 @@ export const modules = {
           waypointNameKey: null
         }
       }
-      getNpcNoteView(OO, DO, MO) {
+      getNpcNoteView(ee, Pe, Ne) {
         let {
-          titleKey: TO,
-          textKey: SO,
-          params: HO = {},
-          nameKeys: IO = {},
-          iconItem: uO = null
-        } = OO;
-        const kO = {
-          ...HO
+          titleKey: Me,
+          textKey: qe,
+          params: ye = {},
+          nameKeys: Ye = {},
+          iconItem: te = null
+        } = ee;
+        const le = {
+          ...ye
         };
-        for (const [aO, QO] of Object.entries(IO)) kO[aO] = DO(QO);
+        for (const [se, Qe] of Object.entries(Ye)) le[se] = Pe(Qe);
         return {
           token: this.token,
           kind: "npcNote",
           phase: "completion",
-          title: DO(TO),
-          name: MO(SO, kO),
+          title: Pe(Me),
+          name: Ne(qe, le),
           description: null,
           reward: null,
-          iconItem: uO,
+          iconItem: te,
           accent: null,
           durationMs: this.expiresAt - this.shownAt,
           waypointNameKey: null
         }
       }
       durationMs() {
-        var OO;
+        var ee;
         if (null !== this.followUp) return 5600;
-        switch (null === (OO = this.current) || void 0 === OO ? void 0 : OO.questCompletionKind) {
+        switch (null === (ee = this.current) || void 0 === ee ? void 0 : ee.questCompletionKind) {
           case "quest":
             return 4800;
           case "started":
@@ -1141,48 +1141,48 @@ export const modules = {
             return 2400
         }
       }
-      showFollowUp(OO, DO) {
-        null === OO || this.held ? this.advance() : (this.followUp = OO, this.token++, this.shownAt = this.now(), this.expiresAt = null !== DO && void 0 !== DO ? DO : this.shownAt + this.durationMs())
+      showFollowUp(ee, Pe) {
+        null === ee || this.held ? this.advance() : (this.followUp = ee, this.token++, this.shownAt = this.now(), this.expiresAt = null !== Pe && void 0 !== Pe ? Pe : this.shownAt + this.durationMs())
       }
-      findFollowUp(OO) {
-        var DO;
-        const MO = this.getJournal();
-        if (!MO || this.hasPendingQuestPopup() || UD(OO)) return null;
-        const TO = "started" === OO.questCompletionKind ? MO.active.some((DO => DO.id === OO.questCompletionQuestId)) : "quest" === OO.questCompletionKind ? MO.completed.some((DO => DO.id === OO.questCompletionQuestId)) : [...MO.active, ...MO.completed].some((DO => DO.id === OO.questCompletionQuestId && DO.subquests.some((DO => DO.id === OO.questCompletionStepId && "completed" === DO.status))));
-        if (!TO) return null;
-        if ("quest" === OO.questCompletionKind && 0 === MO.active.length && !this.hasPendingQuestPopup()) return {
+      findFollowUp(ee) {
+        var Pe;
+        const Ne = this.getJournal();
+        if (!Ne || this.hasPendingQuestPopup() || ZP(ee)) return null;
+        const Me = "started" === ee.questCompletionKind ? Ne.active.some((Pe => Pe.id === ee.questCompletionQuestId)) : "quest" === ee.questCompletionKind ? Ne.completed.some((Pe => Pe.id === ee.questCompletionQuestId)) : [...Ne.active, ...Ne.completed].some((Pe => Pe.id === ee.questCompletionQuestId && Pe.subquests.some((Pe => Pe.id === ee.questCompletionStepId && "completed" === Pe.status))));
+        if (!Me) return null;
+        if ("quest" === ee.questCompletionKind && 0 === Ne.active.length && !this.hasPendingQuestPopup()) return {
           kind: "explore"
         };
-        const SO = MO.active.find((OO => OO.id === MO.trackedQuestId)),
-          HO = null !== (DO = null === SO || void 0 === SO ? void 0 : SO.subquests.find((OO => "ready" === OO.status))) && void 0 !== DO ? DO : null === SO || void 0 === SO ? void 0 : SO.subquests.find((OO => "active" === OO.status));
-        return HO ? {
+        const qe = Ne.active.find((ee => ee.id === Ne.trackedQuestId)),
+          ye = null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.subquests.find((ee => "ready" === ee.status))) && void 0 !== Pe ? Pe : null === qe || void 0 === qe ? void 0 : qe.subquests.find((ee => "active" === ee.status));
+        return ye ? {
           kind: "step",
-          questId: SO.id,
-          questNameKey: SO.nameKey,
-          step: HO
+          questId: qe.id,
+          questNameKey: qe.nameKey,
+          step: ye
         } : null
       }
       hasPendingQuestPopup() {
-        return this.pending.some((OO => !UD(OO)))
+        return this.pending.some((ee => !ZP(ee)))
       }
       advance() {
-        var OO;
-        this.current = this.held ? null : null !== (OO = this.pending.shift()) && void 0 !== OO ? OO : null, this.followUp = null, null !== this.current && (this.token++, this.shownAt = this.now(), this.expiresAt = this.shownAt + this.durationMs(), this.onShown(this.current.questCompletionKind))
+        var ee;
+        this.current = this.held ? null : null !== (ee = this.pending.shift()) && void 0 !== ee ? ee : null, this.followUp = null, null !== this.current && (this.token++, this.shownAt = this.now(), this.expiresAt = this.shownAt + this.durationMs(), this.onShown(this.current.questCompletionKind))
       }
     }
 
-    function UD(OO) {
-      return sD(OO.questCompletionKind)
+    function ZP(ee) {
+      return jP(ee.questCompletionKind)
     }
 
-    function sD(OO) {
-      return "skillLevel" === OO || "landmark" === OO || "npcNote" === OO
+    function jP(ee) {
+      return "skillLevel" === ee || "landmark" === ee || "npcNote" === ee
     }
-    var AD = MO(66825),
-      RD = MO(66883),
-      jD = MO(66627),
-      eD = MO(3925);
-    const yD = [{
+    var KP = Ne(66257),
+      zP = Ne(66319),
+      WP = Ne(66047),
+      kP = Ne(3979);
+    const DP = [{
       lobes: [3, 4],
       amount: [.04, .055]
     }, {
@@ -1190,53 +1190,53 @@ export const modules = {
       amount: [.025, .035]
     }];
 
-    function iD(OO) {
-      const DO = new eD.i(OO);
+    function JP(ee) {
+      const Pe = new kP.i(ee);
       return {
         radius: 45,
         squareness: 3,
-        wobbles: yD.map((OO => {
+        wobbles: DP.map((ee => {
           let {
-            lobes: MO,
-            amount: TO
-          } = OO;
+            lobes: Ne,
+            amount: Me
+          } = ee;
           return {
-            lobes: MO[Math.floor(DO.next() * MO.length)],
-            amount: TO[0] + DO.next() * (TO[1] - TO[0]),
-            phase: 2 * DO.next() * Math.PI
+            lobes: Ne[Math.floor(Pe.next() * Ne.length)],
+            amount: Me[0] + Pe.next() * (Me[1] - Me[0]),
+            phase: 2 * Pe.next() * Math.PI
           }
         })),
         samples: 160
       }
     }
 
-    function YD(OO) {
+    function vP(ee) {
       let {
-        radius: DO,
-        squareness: MO,
-        wobbles: TO,
-        samples: SO
-      } = OO;
-      const HO = [];
-      for (let IO = 0; IO < SO; IO++) {
-        const OO = 2 * Math.PI * IO / SO,
-          uO = Math.cos(OO),
-          kO = Math.sin(OO),
-          aO = DO * (Math.abs(uO) ** MO + Math.abs(kO) ** MO) ** (-1 / MO) * TO.reduce(((DO, MO) => {
+        radius: Pe,
+        squareness: Ne,
+        wobbles: Me,
+        samples: qe
+      } = ee;
+      const ye = [];
+      for (let Ye = 0; Ye < qe; Ye++) {
+        const ee = 2 * Math.PI * Ye / qe,
+          te = Math.cos(ee),
+          le = Math.sin(ee),
+          se = Pe * (Math.abs(te) ** Ne + Math.abs(le) ** Ne) ** (-1 / Ne) * Me.reduce(((Pe, Ne) => {
             let {
-              lobes: TO,
-              amount: SO,
-              phase: HO
-            } = MO;
-            return DO + SO * Math.sin(TO * OO + HO)
+              lobes: Me,
+              amount: qe,
+              phase: ye
+            } = Ne;
+            return Pe + qe * Math.sin(Me * ee + ye)
           }), 1);
-        HO.push(`${(50+aO*uO).toFixed(2)} ${(50+aO*kO).toFixed(2)}`)
+        ye.push(`${(50+se*te).toFixed(2)} ${(50+se*le).toFixed(2)}`)
       }
-      return `M${HO.join("L")}Z`
+      return `M${ye.join("L")}Z`
     }
-    var WD = MO(4733);
-    const fD = ".InGameHeaderContainer, .TopRightElementsLeft > :not(.TopRightAlerts), .TopRightAlerts > *, .TopRightElementsRight > *, .MiddleTextTopContainer";
-    class ND {
+    var pP = Ne(4803);
+    const AP = ".InGameHeaderContainer, .TopRightElementsLeft > :not(.TopRightAlerts), .TopRightAlerts > *, .TopRightElementsRight > *, .MiddleTextTopContainer";
+    class nP {
       constructor() {
         this.compassSpacing = 1, this.compassSize = {
           trackHalfWidth: 0,
@@ -1257,593 +1257,593 @@ export const modules = {
         }, this.viewport = {
           width: 0,
           height: 0
-        }, this.stopLayout = null, this.stopWaypoint = null, this.stopWaypointOrigin = null, this.waypointOriginToken = null, this.waypointLaunch = null, this.markers = new Map, this.cardinals = [], this.frame = null, this.Vg = !1, this.mountCompass = OO => {
-          var DO;
-          if (null === (DO = this.stopLayout) || void 0 === DO || DO.call(this), this.stopLayout = null, this.markers.clear(), this.cardinals = [], this.compass = null, !OO || this.Vg) return;
-          const MO = OO.querySelector(".SkyblockCompassTrack");
+        }, this.stopLayout = null, this.stopWaypoint = null, this.stopWaypointOrigin = null, this.waypointOriginToken = null, this.waypointLaunch = null, this.markers = new Map, this.cardinals = [], this.frame = null, this.DL = !1, this.mountCompass = ee => {
+          var Pe;
+          if (null === (Pe = this.stopLayout) || void 0 === Pe || Pe.call(this), this.stopLayout = null, this.markers.clear(), this.cardinals = [], this.compass = null, !ee || this.DL) return;
+          const Ne = ee.querySelector(".SkyblockCompassTrack");
           this.compass = {
-            root: OO,
-            track: MO,
-            label: OO.querySelector(".SkyblockCompassLabel")
-          }, MO.replaceChildren();
-          for (let SO = 0; SO < 4; SO++) {
-            const OO = document.createElement("span");
-            OO.className = "SkyblockCompassCardinal", MO.appendChild(OO), this.cardinals.push(OO)
+            root: ee,
+            track: Ne,
+            label: ee.querySelector(".SkyblockCompassLabel")
+          }, Ne.replaceChildren();
+          for (let qe = 0; qe < 4; qe++) {
+            const ee = document.createElement("span");
+            ee.className = "SkyblockCompassCardinal", Ne.appendChild(ee), this.cardinals.push(ee)
           }
-          const TO = (0, jD.d)(fD, [OO], this.layout);
+          const Me = (0, WP.c)(AP, [ee], this.layout);
           this.stopLayout = () => {
-            TO(), MO.replaceChildren()
+            Me(), Ne.replaceChildren()
           }, this.render(this.frame)
-        }, this.mountTerrain = OO => {
-          this.terrain = this.Vg ? null : OO, this.render(this.frame)
-        }, this.mountMinimapSearchArea = OO => {
-          this.mountSearchArea("minimap", OO)
-        }, this.mountMapSearchArea = OO => {
-          this.mountSearchArea("map", OO)
-        }, this.mountPlayer = OO => {
-          this.player = this.Vg ? null : OO, this.render(this.frame)
-        }, this.mountWaypoint = OO => {
-          var DO, MO;
-          if (null === (DO = this.stopWaypoint) || void 0 === DO || DO.call(this), this.stopWaypoint = null, this.waypoint = null, this.markerIcon = null, !OO || this.Vg) return;
-          const TO = OO.querySelector(".SkyblockQuestWaypointMarker");
-          TO.replaceChildren((0, RD.b)("quest")), this.markerIcon = "quest", this.waypoint = {
-            root: OO,
-            marker: TO,
-            clip: OO.querySelector(".SkyblockQuestWaypointTextClip"),
-            text: OO.querySelector(".SkyblockQuestWaypointText"),
-            label: OO.querySelector(".SkyblockQuestWaypointLabel"),
-            distance: OO.querySelector(".SkyblockQuestWaypointDistance"),
-            hint: OO.querySelector(".SkyblockQuestWaypointHint")
+        }, this.mountTerrain = ee => {
+          this.terrain = this.DL ? null : ee, this.render(this.frame)
+        }, this.mountMinimapSearchArea = ee => {
+          this.mountSearchArea("minimap", ee)
+        }, this.mountMapSearchArea = ee => {
+          this.mountSearchArea("map", ee)
+        }, this.mountPlayer = ee => {
+          this.player = this.DL ? null : ee, this.render(this.frame)
+        }, this.mountWaypoint = ee => {
+          var Pe, Ne;
+          if (null === (Pe = this.stopWaypoint) || void 0 === Pe || Pe.call(this), this.stopWaypoint = null, this.waypoint = null, this.markerIcon = null, !ee || this.DL) return;
+          const Me = ee.querySelector(".SkyblockQuestWaypointMarker");
+          Me.replaceChildren((0, zP.c)("quest")), this.markerIcon = "quest", this.waypoint = {
+            root: ee,
+            marker: Me,
+            clip: ee.querySelector(".SkyblockQuestWaypointTextClip"),
+            text: ee.querySelector(".SkyblockQuestWaypointText"),
+            label: ee.querySelector(".SkyblockQuestWaypointLabel"),
+            distance: ee.querySelector(".SkyblockQuestWaypointDistance"),
+            hint: ee.querySelector(".SkyblockQuestWaypointHint")
           };
-          const SO = () => {
+          const qe = () => {
               this.waypointMarkerSize = {
-                width: TO.offsetWidth,
-                height: TO.offsetHeight
+                width: Me.offsetWidth,
+                height: Me.offsetHeight
               }, this.waypointInset = {
-                x: TO.offsetWidth / 2 + 8,
-                top: TO.offsetHeight + 8,
+                x: Me.offsetWidth / 2 + 8,
+                top: Me.offsetHeight + 8,
                 bottom: 8
               }
             },
-            HO = new ResizeObserver((() => {
-              SO(), this.render(this.frame)
+            ye = new ResizeObserver((() => {
+              qe(), this.render(this.frame)
             }));
-          HO.observe(TO, {
+          ye.observe(Me, {
             box: "border-box"
           });
-          const IO = () => {
+          const Ye = () => {
             this.viewport = {
               width: window.innerWidth,
               height: window.innerHeight
             }
           };
-          window.addEventListener("resize", IO), null === (MO = window.visualViewport) || void 0 === MO || MO.addEventListener("resize", IO), this.stopWaypoint = () => {
-            var OO;
-            HO.disconnect(), window.removeEventListener("resize", IO), null === (OO = window.visualViewport) || void 0 === OO || OO.removeEventListener("resize", IO)
-          }, IO(), SO(), this.render(this.frame)
-        }, this.mountWaypointOrigin = OO => {
-          var DO;
-          if (null === (DO = this.stopWaypointOrigin) || void 0 === DO || DO.call(this), this.stopWaypointOrigin = null, this.waypointLaunch = null, this.waypointOriginToken = OO && !this.Vg ? Number(OO.dataset.notificationToken) : null, OO && !this.Vg && !(0, WD.c)()) {
-            const DO = {
-              nameKey: OO.dataset.waypointNameKey,
+          window.addEventListener("resize", Ye), null === (Ne = window.visualViewport) || void 0 === Ne || Ne.addEventListener("resize", Ye), this.stopWaypoint = () => {
+            var ee;
+            ye.disconnect(), window.removeEventListener("resize", Ye), null === (ee = window.visualViewport) || void 0 === ee || ee.removeEventListener("resize", Ye)
+          }, Ye(), qe(), this.render(this.frame)
+        }, this.mountWaypointOrigin = ee => {
+          var Pe;
+          if (null === (Pe = this.stopWaypointOrigin) || void 0 === Pe || Pe.call(this), this.stopWaypointOrigin = null, this.waypointLaunch = null, this.waypointOriginToken = ee && !this.DL ? Number(ee.dataset.notificationToken) : null, ee && !this.DL && !(0, pP.b)()) {
+            const Pe = {
+              nameKey: ee.dataset.waypointNameKey,
               x: 0,
               y: 0,
               startedAt: null
             };
-            this.waypointLaunch = DO;
-            const MO = () => {
-                const MO = OO.getBoundingClientRect();
-                DO.x = (MO.left + MO.width / 2) / window.innerWidth * 100, DO.y = (MO.top + MO.height / 2) / window.innerHeight * 100
+            this.waypointLaunch = Pe;
+            const Ne = () => {
+                const Ne = ee.getBoundingClientRect();
+                Pe.x = (Ne.left + Ne.width / 2) / window.innerWidth * 100, Pe.y = (Ne.top + Ne.height / 2) / window.innerHeight * 100
               },
-              TO = new ResizeObserver(MO);
-            TO.observe(OO.parentElement), TO.observe(OO), window.addEventListener("resize", MO), this.stopWaypointOrigin = () => {
-              TO.disconnect(), window.removeEventListener("resize", MO)
-            }, MO()
+              Me = new ResizeObserver(Ne);
+            Me.observe(ee.parentElement), Me.observe(ee), window.addEventListener("resize", Ne), this.stopWaypointOrigin = () => {
+              Me.disconnect(), window.removeEventListener("resize", Ne)
+            }, Ne()
           }
           this.render(this.frame)
         }, this.layout = () => {
           if (!this.compass) return;
-          const OO = this.compass.root,
-            DO = getComputedStyle(OO),
-            MO = getComputedStyle(document.documentElement),
-            TO = parseFloat(MO.fontSize),
-            SO = parseFloat(DO.getPropertyValue("--compass-icon-size")) * TO,
-            HO = "1" === DO.getPropertyValue("--compass-fit-top").trim(),
-            IO = HO ? 1 : 8,
-            uO = Array.from(document.querySelectorAll(fD), (OO => {
-              var DO;
-              return (null !== (DO = OO.querySelector(".MiddleTextTop")) && void 0 !== DO ? DO : OO).getBoundingClientRect()
-            })).filter((OO => OO.width > 0 && OO.height > 0));
-          let kO = (parseFloat(MO.getPropertyValue("--notchTop")) || 0) + IO,
-            aO = "";
-          if (HO) {
-            const DO = window.innerWidth / 2,
-              MO = OO.getBoundingClientRect().height,
-              HO = [kO, ...uO.map((OO => Math.max(kO, OO.bottom + IO)))].sort(((OO, DO) => OO - DO));
-            for (const OO of HO) {
-              let HO = DO - 8;
-              for (const TO of uO) TO.bottom + IO <= OO || TO.top >= OO + MO + IO || (HO = Math.min(HO, TO.right <= DO ? DO - TO.right - 8 : TO.left - DO - 8));
-              const QO = 2 * HO - SO;
-              if (QO >= 16 * TO) {
-                aO = `${QO}px`, kO = OO;
+          const ee = this.compass.root,
+            Pe = getComputedStyle(ee),
+            Ne = getComputedStyle(document.documentElement),
+            Me = parseFloat(Ne.fontSize),
+            qe = parseFloat(Pe.getPropertyValue("--compass-icon-size")) * Me,
+            ye = "1" === Pe.getPropertyValue("--compass-fit-top").trim(),
+            Ye = ye ? 1 : 8,
+            te = Array.from(document.querySelectorAll(AP), (ee => {
+              var Pe;
+              return (null !== (Pe = ee.querySelector(".MiddleTextTop")) && void 0 !== Pe ? Pe : ee).getBoundingClientRect()
+            })).filter((ee => ee.width > 0 && ee.height > 0));
+          let le = (parseFloat(Ne.getPropertyValue("--notchTop")) || 0) + Ye,
+            se = "";
+          if (ye) {
+            const Pe = window.innerWidth / 2,
+              Ne = ee.getBoundingClientRect().height,
+              ye = [le, ...te.map((ee => Math.max(le, ee.bottom + Ye)))].sort(((ee, Pe) => ee - Pe));
+            for (const ee of ye) {
+              let ye = Pe - 8;
+              for (const Me of te) Me.bottom + Ye <= ee || Me.top >= ee + Ne + Ye || (ye = Math.min(ye, Me.right <= Pe ? Pe - Me.right - 8 : Me.left - Pe - 8));
+              const Qe = 2 * ye - qe;
+              if (Qe >= 16 * Me) {
+                se = `${Qe}px`, le = ee;
                 break
               }
             }
           }
-          OO.style.maxWidth !== aO && (OO.style.maxWidth = aO);
-          const QO = OO.getBoundingClientRect(),
-            LO = this.compassSize.trackHalfWidth;
-          if (QO.width > 0) {
-            const OO = this.compass.track.getBoundingClientRect();
+          ee.style.maxWidth !== se && (ee.style.maxWidth = se);
+          const Qe = ee.getBoundingClientRect(),
+            xe = this.compassSize.trackHalfWidth;
+          if (Qe.width > 0) {
+            const ee = this.compass.track.getBoundingClientRect();
             this.compassSize = {
-              trackHalfWidth: OO.width / 2,
+              trackHalfWidth: ee.width / 2,
               screenHalfWidth: window.innerWidth / 2
-            }, this.compassSpacing = 4 * SO / OO.width
+            }, this.compassSpacing = 4 * qe / ee.width
           }
-          if (!aO)
-            for (const gO of uO) gO.right > QO.left - 8 && gO.left < QO.right + 8 && (kO = Math.max(kO, gO.bottom + IO));
-          OO.style.top = `${kO}px`, this.compassSize.trackHalfWidth !== LO && this.render(this.frame)
+          if (!se)
+            for (const Re of te) Re.right > Qe.left - 8 && Re.left < Qe.right + 8 && (le = Math.max(le, Re.bottom + Ye));
+          ee.style.top = `${le}px`, this.compassSize.trackHalfWidth !== xe && this.render(this.frame)
         }
       }
-      mountSearchArea(OO, DO) {
-        this.searchAreas[OO] = this.Vg ? null : DO, this.render(this.frame)
+      mountSearchArea(ee, Pe) {
+        this.searchAreas[ee] = this.DL ? null : Pe, this.render(this.frame)
       }
-      render(OO) {
-        if (this.Vg) return;
-        if (this.frame = OO, this.compass && (lD(this.compass.root, !OO), OO)) {
-          const DO = this.compassSize.trackHalfWidth / 50;
-          OO.compass.cardinals.forEach(((OO, MO) => {
-            const TO = this.cardinals[MO];
-            TO.textContent !== OO.name && (TO.textContent = OO.name), lD(TO, OO.hidden), TO.style.translate = OO.left * DO + "px"
+      render(ee) {
+        if (this.DL) return;
+        if (this.frame = ee, this.compass && (UP(this.compass.root, !ee), ee)) {
+          const Pe = this.compassSize.trackHalfWidth / 50;
+          ee.compass.cardinals.forEach(((ee, Ne) => {
+            const Me = this.cardinals[Ne];
+            Me.textContent !== ee.name && (Me.textContent = ee.name), UP(Me, ee.hidden), Me.style.translate = ee.left * Pe + "px"
           }));
-          const MO = new Set;
-          OO.compass.markers.forEach(((TO, SO) => {
-            var HO;
-            MO.add(TO.id);
-            let IO = this.markers.get(TO.id);
-            IO || (IO = document.createElement("span"), IO.className = "SkyblockCompassMarker", this.markers.set(TO.id, IO), this.compass.track.appendChild(IO)), IO.dataset.icon !== TO.icon && (IO.dataset.icon = TO.icon, IO.replaceChildren((0, RD.b)(TO.icon))), IO.style.color = null !== (HO = TO.colour) && void 0 !== HO ? HO : "", IO.style.translate = TO.left * DO + "px", IO.style.zIndex = String(OO.compass.markers.length - SO), IO.title !== TO.name && (IO.title = TO.name)
+          const Ne = new Set;
+          ee.compass.markers.forEach(((Me, qe) => {
+            var ye;
+            Ne.add(Me.id);
+            let Ye = this.markers.get(Me.id);
+            Ye || (Ye = document.createElement("span"), Ye.className = "SkyblockCompassMarker", this.markers.set(Me.id, Ye), this.compass.track.appendChild(Ye)), Ye.dataset.icon !== Me.icon && (Ye.dataset.icon = Me.icon, Ye.replaceChildren((0, zP.c)(Me.icon))), Ye.style.color = null !== (ye = Me.colour) && void 0 !== ye ? ye : "", Ye.style.translate = Me.left * Pe + "px", Ye.style.zIndex = String(ee.compass.markers.length - qe), Ye.title !== Me.name && (Ye.title = Me.name)
           }));
-          for (const [OO, TO] of this.markers) MO.has(OO) || (TO.remove(), this.markers.delete(OO));
-          this.compass.label.textContent !== OO.compass.label && (this.compass.label.textContent = OO.compass.label)
+          for (const [ee, Me] of this.markers) Ne.has(ee) || (Me.remove(), this.markers.delete(ee));
+          this.compass.label.textContent !== ee.compass.label && (this.compass.label.textContent = ee.compass.label)
         }
-        this.terrain && (lD(this.terrain, !(null !== OO && void 0 !== OO && OO.minimap)), null !== OO && void 0 !== OO && OO.minimap && (this.terrain.style.transform = OO.minimap.transform, this.terrain.style.setProperty("--minimap-icon-rotation", OO.minimap.iconRotation)));
-        const DO = null === OO || void 0 === OO ? void 0 : OO.searchArea;
-        for (const MO of [this.searchAreas.minimap, this.searchAreas.map])
-          if (MO && (lD(MO, !DO), DO)) {
-            if (this.searchAreaPath.seed !== DO.shapeSeed && (this.searchAreaPath = {
-                seed: DO.shapeSeed,
-                d: YD(iD(DO.shapeSeed))
-              }), MO.dataset.shapeSeed !== DO.shapeSeed) {
-              MO.dataset.shapeSeed = DO.shapeSeed;
-              for (const OO of MO.querySelectorAll("path")) OO.setAttribute("d", this.searchAreaPath.d)
+        this.terrain && (UP(this.terrain, !(null !== ee && void 0 !== ee && ee.minimap)), null !== ee && void 0 !== ee && ee.minimap && (this.terrain.style.transform = ee.minimap.transform, this.terrain.style.setProperty("--minimap-icon-rotation", ee.minimap.iconRotation)));
+        const Pe = null === ee || void 0 === ee ? void 0 : ee.searchArea;
+        for (const Ne of [this.searchAreas.minimap, this.searchAreas.map])
+          if (Ne && (UP(Ne, !Pe), Pe)) {
+            if (this.searchAreaPath.seed !== Pe.shapeSeed && (this.searchAreaPath = {
+                seed: Pe.shapeSeed,
+                d: vP(JP(Pe.shapeSeed))
+              }), Ne.dataset.shapeSeed !== Pe.shapeSeed) {
+              Ne.dataset.shapeSeed = Pe.shapeSeed;
+              for (const ee of Ne.querySelectorAll("path")) ee.setAttribute("d", this.searchAreaPath.d)
             }
-            MO.style.left = `${DO.left}%`, MO.style.top = `${DO.top}%`, MO.style.width = `${DO.width}%`, MO.style.height = `${DO.height}%`
-          } if (this.player && (lD(this.player, !(null !== OO && void 0 !== OO && OO.player) || OO.player.hidden), null !== OO && void 0 !== OO && OO.player && (this.player.style.left = `${OO.player.left}%`, this.player.style.top = `${OO.player.top}%`, this.player.style.setProperty("--map-player-rotation", OO.player.rotation))), this.waypoint) {
+            Ne.style.left = `${Pe.left}%`, Ne.style.top = `${Pe.top}%`, Ne.style.width = `${Pe.width}%`, Ne.style.height = `${Pe.height}%`
+          } if (this.player && (UP(this.player, !(null !== ee && void 0 !== ee && ee.player) || ee.player.hidden), null !== ee && void 0 !== ee && ee.player && (this.player.style.left = `${ee.player.left}%`, this.player.style.top = `${ee.player.top}%`, this.player.style.setProperty("--map-player-rotation", ee.player.rotation))), this.waypoint) {
           const {
-            root: DO,
-            marker: MO,
-            clip: TO,
-            text: SO,
-            label: HO,
-            distance: IO,
-            hint: uO
-          } = this.waypoint, kO = !(null !== OO && void 0 !== OO && OO.waypoint) || null !== OO.waypoint.popupToken && OO.waypoint.popupToken !== this.waypointOriginToken;
-          lD(DO, kO);
-          let aO = 1;
-          const QO = this.waypointLaunch;
-          if (!kO && QO && OO.waypoint.nameKey === QO.nameKey) {
-            const OO = performance.now();
-            QO.startedAt ??= OO, aO = Math.min(1, Math.max(0, (OO - QO.startedAt - 450) / 1e3)), MO.style.opacity = String(Math.min(1, (OO - QO.startedAt) / 150)), 1 === aO && (this.waypointLaunch = null)
-          } else MO.style.opacity = "", QO && null !== QO.startedAt && (this.waypointLaunch = null);
-          if (DO.classList.toggle("Launching", aO < 1), null !== OO && void 0 !== OO && OO.waypoint) {
-            const DO = this.waypointInset,
-              kO = "quest_talk" === OO.waypoint.markerIcon ? function(OO, DO, MO) {
-                if (!OO.text || null === OO.blockHeight || 0 === OO.nearness) return OO;
-                const TO = OO.blockHeight / 100 * MO.height,
-                  SO = -OO.nearness * (dD * TO + DO.width / 2),
-                  HO = OO.nearness * (qD * TO + DO.height / 2);
+            root: Pe,
+            marker: Ne,
+            clip: Me,
+            text: qe,
+            label: ye,
+            distance: Ye,
+            hint: te
+          } = this.waypoint, le = !(null !== ee && void 0 !== ee && ee.waypoint) || null !== ee.waypoint.popupToken && ee.waypoint.popupToken !== this.waypointOriginToken;
+          UP(Pe, le);
+          let se = 1;
+          const Qe = this.waypointLaunch;
+          if (!le && Qe && ee.waypoint.nameKey === Qe.nameKey) {
+            const ee = performance.now();
+            Qe.startedAt ??= ee, se = Math.min(1, Math.max(0, (ee - Qe.startedAt - 450) / 1e3)), Ne.style.opacity = String(Math.min(1, (ee - Qe.startedAt) / 150)), 1 === se && (this.waypointLaunch = null)
+          } else Ne.style.opacity = "", Qe && null !== Qe.startedAt && (this.waypointLaunch = null);
+          if (Pe.classList.toggle("Launching", se < 1), null !== ee && void 0 !== ee && ee.waypoint) {
+            const Pe = this.waypointInset,
+              le = "quest_talk" === ee.waypoint.markerIcon ? function(ee, Pe, Ne) {
+                if (!ee.text || null === ee.blockHeight || 0 === ee.nearness) return ee;
+                const Me = ee.blockHeight / 100 * Ne.height,
+                  qe = -ee.nearness * (wP * Me + Pe.width / 2),
+                  ye = ee.nearness * (EP * Me + Pe.height / 2);
                 return {
-                  ...OO,
+                  ...ee,
                   text: {
-                    x: OO.text.x + SO / MO.width * 100,
-                    y: OO.text.y + HO / MO.height * 100
+                    x: ee.text.x + qe / Ne.width * 100,
+                    y: ee.text.y + ye / Ne.height * 100
                   }
                 }
-              }(OO.waypoint, this.waypointMarkerSize, this.viewport) : OO.waypoint,
-              LO = (0, AD.b)(kO, DO, this.viewport),
-              gO = aO * aO * (3 - 2 * aO),
-              zO = aO < 1 ? QO.x + (LO.x - QO.x) * gO : LO.x,
-              EO = aO < 1 ? QO.y + (LO.y - QO.y) * gO : LO.y;
-            MO.style.translate = `${zO}vw ${EO}vh`, TO.style.clipPath = `inset(${DO.top}px ${DO.x}px ${DO.bottom}px)`, lD(SO, aO < 1 || !OO.waypoint.text), SO.style.opacity = String(1 - OO.waypoint.nearness), OO.waypoint.text && (SO.style.translate = `${OO.waypoint.text.x}vw ${OO.waypoint.text.y}vh`), HO.textContent !== OO.waypoint.name && (HO.textContent = OO.waypoint.name), this.markerIcon !== OO.waypoint.markerIcon && (this.markerIcon = OO.waypoint.markerIcon, MO.replaceChildren((0, RD.b)(this.markerIcon))), IO.textContent !== OO.waypoint.distance && (IO.textContent = OO.waypoint.distance), lD(uO, null === OO.waypoint.hint), null !== OO.waypoint.hint && uO.textContent !== OO.waypoint.hint && (uO.textContent = OO.waypoint.hint)
+              }(ee.waypoint, this.waypointMarkerSize, this.viewport) : ee.waypoint,
+              xe = (0, KP.b)(le, Pe, this.viewport),
+              Re = se * se * (3 - 2 * se),
+              Le = se < 1 ? Qe.x + (xe.x - Qe.x) * Re : xe.x,
+              me = se < 1 ? Qe.y + (xe.y - Qe.y) * Re : xe.y;
+            Ne.style.translate = `${Le}vw ${me}vh`, Me.style.clipPath = `inset(${Pe.top}px ${Pe.x}px ${Pe.bottom}px)`, UP(qe, se < 1 || !ee.waypoint.text), qe.style.opacity = String(1 - ee.waypoint.nearness), ee.waypoint.text && (qe.style.translate = `${ee.waypoint.text.x}vw ${ee.waypoint.text.y}vh`), ye.textContent !== ee.waypoint.name && (ye.textContent = ee.waypoint.name), this.markerIcon !== ee.waypoint.markerIcon && (this.markerIcon = ee.waypoint.markerIcon, Ne.replaceChildren((0, zP.c)(this.markerIcon))), Ye.textContent !== ee.waypoint.distance && (Ye.textContent = ee.waypoint.distance), UP(te, null === ee.waypoint.hint), null !== ee.waypoint.hint && te.textContent !== ee.waypoint.hint && (te.textContent = ee.waypoint.hint)
           }
         }
       }
       dispose() {
-        var OO, DO;
-        this.mountWaypointOrigin(null), this.render(null), null === (OO = this.stopLayout) || void 0 === OO || OO.call(this), this.stopLayout = null, null === (DO = this.stopWaypoint) || void 0 === DO || DO.call(this), this.stopWaypoint = null, this.compass = null, this.terrain = null, this.searchAreas = {
+        var ee, Pe;
+        this.mountWaypointOrigin(null), this.render(null), null === (ee = this.stopLayout) || void 0 === ee || ee.call(this), this.stopLayout = null, null === (Pe = this.stopWaypoint) || void 0 === Pe || Pe.call(this), this.stopWaypoint = null, this.compass = null, this.terrain = null, this.searchAreas = {
           minimap: null,
           map: null
-        }, this.player = null, this.waypoint = null, this.markers.clear(), this.cardinals = [], this.Vg = !0
+        }, this.player = null, this.waypoint = null, this.markers.clear(), this.cardinals = [], this.DL = !0
       }
     }
 
-    function lD(OO, DO) {
-      OO.hidden !== DO && (OO.hidden = DO)
+    function UP(ee, Pe) {
+      ee.hidden !== Pe && (ee.hidden = Pe)
     }
-    const dD = .55,
-      qD = .6;
-    var hD = MO(67061);
-    const rD = {
+    const wP = .55,
+      EP = .6;
+    var TP = Ne(66474);
+    const oP = {
       talk: "quest_talk",
       search: "quest_search"
     };
-    class cD {
-      constructor(OO, DO, MO, TO) {
-        this.map = OO, this.quests = DO, this.compass = MO, this.display = new ND, this.translate = void 0, this.locale = "en-GB", this.metresFormat = new Intl.NumberFormat(this.locale), this.Vg = !1, this.snapshot = null, this.texts = new Map, this.translate = TO
+    class gP {
+      constructor(ee, Pe, Ne, Me) {
+        this.map = ee, this.quests = Pe, this.compass = Ne, this.display = new nP, this.translate = void 0, this.locale = "en-GB", this.metresFormat = new Intl.NumberFormat(this.locale), this.DL = !1, this.snapshot = null, this.texts = new Map, this.translate = Me
       }
-      setTranslator(OO, DO) {
-        this.translate = OO, this.locale = DO, this.metresFormat = new Intl.NumberFormat(DO), this.texts.clear()
+      setTranslator(ee, Pe) {
+        this.translate = ee, this.locale = Pe, this.metresFormat = new Intl.NumberFormat(Pe), this.texts.clear()
       }
-      translateCached(OO, DO) {
-        const MO = void 0 === DO ? OO : `${OO} ${DO}`;
-        let TO = this.texts.get(MO);
-        return void 0 === TO && (this.texts.size >= 500 && this.texts.clear(), TO = this.translate(OO, void 0 === DO ? void 0 : {
-          distance: DO
-        }), this.texts.set(MO, TO)), TO
+      translateCached(ee, Pe) {
+        const Ne = void 0 === Pe ? ee : `${ee} ${Pe}`;
+        let Me = this.texts.get(Ne);
+        return void 0 === Me && (this.texts.size >= 500 && this.texts.clear(), Me = this.translate(ee, void 0 === Pe ? void 0 : {
+          distance: Pe
+        }), this.texts.set(Ne, Me)), Me
       }
       getSnapshot() {
         return this.snapshot
       }
-      afterRender(OO, DO, MO) {
-        if (this.Vg) return;
-        if (!OO) return this.snapshot = null, void this.display.render(null);
-        const TO = this.map.getSnapshot().map,
-          SO = MO.cameraHeading,
-          IO = {
+      afterRender(ee, Pe, Ne) {
+        if (this.DL) return;
+        if (!ee) return this.snapshot = null, void this.display.render(null);
+        const Me = this.map.getSnapshot().map,
+          qe = Ne.cameraHeading,
+          Ye = {
             ...this.display.compassSize,
-            tanHalfFovX: MO.tanHalfFovX,
-            pitch: MO.cameraPitch
+            tanHalfFovX: Ne.tanHalfFovX,
+            pitch: Ne.cameraPitch
           },
-          uO = [];
-        if (TO)
-          for (const HO of this.compass.frame(OO, SO, DO)) {
-            const OO = EO(HO.offset, IO);
-            null !== OO && uO.push({
-              ...HO,
-              left: OO
+          te = [];
+        if (Me)
+          for (const ye of this.compass.frame(ee, qe, Pe)) {
+            const ee = me(ye.offset, Ye);
+            null !== ee && te.push({
+              ...ye,
+              left: ee
             })
           }
-        const kO = function(OO, DO) {
-            const MO = [],
-              TO = OO => "quest" === OO.kind ? OO.distance - 1 : OO.distance,
-              SO = [...OO].sort(((OO, DO) => TO(OO) - TO(DO) || OO.id.localeCompare(DO.id)));
-            for (const HO of SO) {
-              let OO = !1;
-              if ("quest" !== HO.kind)
-                for (const TO of MO)
-                  if (Math.abs(TO.left - HO.left) < DO) {
-                    OO = !0;
+        const le = function(ee, Pe) {
+            const Ne = [],
+              Me = ee => "quest" === ee.kind ? ee.distance - 1 : ee.distance,
+              qe = [...ee].sort(((ee, Pe) => Me(ee) - Me(Pe) || ee.id.localeCompare(Pe.id)));
+            for (const ye of qe) {
+              let ee = !1;
+              if ("quest" !== ye.kind)
+                for (const Me of Ne)
+                  if (Math.abs(Me.left - ye.left) < Pe) {
+                    ee = !0;
                     break
-                  } OO || MO.push(HO)
+                  } ee || Ne.push(ye)
             }
-            return MO
-          }(uO, this.display.compassSpacing),
-          aO = function(OO) {
-            let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 36,
-              MO = null;
-            for (const TO of OO) Math.abs(TO.offset) <= DO && (!MO || TO.distance < MO.distance || TO.distance === MO.distance && Math.abs(TO.offset) < Math.abs(MO.offset)) && (MO = TO);
-            return MO
-          }(kO),
-          QO = OO => {
-            var DO;
-            return null !== (DO = OO.displayName) && void 0 !== DO ? DO : this.translateCached(OO.nameKey)
+            return Ne
+          }(te, this.display.compassSpacing),
+          se = function(ee) {
+            let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 36,
+              Ne = null;
+            for (const Me of ee) Math.abs(Me.offset) <= Pe && (!Ne || Me.distance < Ne.distance || Me.distance === Ne.distance && Math.abs(Me.offset) < Math.abs(Ne.offset)) && (Ne = Me);
+            return Ne
+          }(le),
+          Qe = ee => {
+            var Pe;
+            return null !== (Pe = ee.displayName) && void 0 !== Pe ? Pe : this.translateCached(ee.nameKey)
           },
-          LO = {
+          xe = {
             compass: {
-              markers: kO.map((OO => ({
-                id: OO.id,
-                icon: OO.icon,
-                colour: OO.colour,
-                name: QO(OO),
-                left: OO.left
+              markers: le.map((ee => ({
+                id: ee.id,
+                icon: ee.icon,
+                colour: ee.colour,
+                name: Qe(ee),
+                left: ee.left
               }))),
-              cardinals: hD.b.map((OO => {
+              cardinals: TP.d.map((ee => {
                 let {
-                  name: DO,
-                  bearing: MO
-                } = OO;
-                const TO = EO(gO.e.computeShortestRotation(SO, MO), IO);
+                  name: Pe,
+                  bearing: Ne
+                } = ee;
+                const Me = me(Re.c.computeShortestRotation(qe, Ne), Ye);
                 return {
-                  name: DO,
-                  left: null !== TO && void 0 !== TO ? TO : 0,
-                  hidden: null === TO
+                  name: Pe,
+                  left: null !== Me && void 0 !== Me ? Me : 0,
+                  hidden: null === Me
                 }
               })),
-              label: aO ? `${QO(aO)} \xb7 ${this.translateCached("skyblockGame:waypointDistance",ZO(aO.distance,this.locale))}` : ""
+              label: se ? `${Qe(se)} \xb7 ${this.translateCached("skyblockGame:waypointDistance",Fe(se.distance,this.locale))}` : ""
             },
             minimap: null,
             searchArea: null,
             player: null,
             waypoint: null
           };
-        if (null !== TO && void 0 !== TO && TO.background) {
-          const DO = OO[0] - TO.mapOrigin[0],
-            MO = OO[2] - TO.mapOrigin[2],
+        if (null !== Me && void 0 !== Me && Me.background) {
+          const Pe = ee[0] - Me.mapOrigin[0],
+            Ne = ee[2] - Me.mapOrigin[2],
             {
-              rotation: IO,
-              transform: uO
-            } = (0, HO.e)(DO, MO, SO, TO.background.bounds);
-          LO.minimap = {
-            transform: uO,
-            iconRotation: -IO + "rad"
+              rotation: Ye,
+              transform: te
+            } = (0, ye.h)(Pe, Ne, qe, Me.background.bounds);
+          xe.minimap = {
+            transform: te,
+            iconRotation: -Ye + "rad"
           };
-          const [kO, aO] = (0, HO.d)(DO, MO, TO.background.bounds);
-          LO.player = {
-            left: kO,
-            top: aO,
-            hidden: kO < 0 || aO < 0 || kO > 100 || aO > 100,
-            rotation: -IO + "rad"
+          const [le, se] = (0, ye.d)(Pe, Ne, Me.background.bounds);
+          xe.player = {
+            left: le,
+            top: se,
+            hidden: le < 0 || se < 0 || le > 100 || se > 100,
+            rotation: -Ye + "rad"
           }
         }
         const {
-          waypoint: zO
+          waypoint: Le
         } = this.quests.getSnapshot();
-        if ("search" === (null === zO || void 0 === zO ? void 0 : zO.questMarkerIcon) && null !== TO && void 0 !== TO && TO.background) {
+        if ("search" === (null === Le || void 0 === Le ? void 0 : Le.questMarkerIcon) && null !== Me && void 0 !== Me && Me.background) {
           const {
-            bounds: OO
-          } = TO.background, [DO, MO] = (0, HO.d)(zO.position[0] - TO.mapOrigin[0], zO.position[2] - TO.mapOrigin[2], OO);
-          LO.searchArea = {
-            left: DO,
-            top: MO,
-            width: 6400 / (OO.mapMaxX - OO.mapMinX),
-            height: 6400 / (OO.mapMaxZ - OO.mapMinZ),
-            shapeSeed: zO.nameKey
+            bounds: ee
+          } = Me.background, [Pe, Ne] = (0, ye.d)(Le.position[0] - Me.mapOrigin[0], Le.position[2] - Me.mapOrigin[2], ee);
+          xe.searchArea = {
+            left: Pe,
+            top: Ne,
+            width: 6400 / (ee.mapMaxX - ee.mapMinX),
+            height: 6400 / (ee.mapMaxZ - ee.mapMinZ),
+            shapeSeed: Le.nameKey
           }
         }
-        const PO = this.quests.getNotificationSnapshot(),
-          xO = "completion" === (null === PO || void 0 === PO ? void 0 : PO.phase) && !sD(PO.kind);
-        if (zO && !xO) {
-          const DO = Math.hypot(...zO.position.map(((DO, MO) => DO - OO[MO]))),
-            TO = Math.round(DO),
-            SO = "talk" === zO.questMarkerIcon ? Math.min(1, Math.max(0, (10 - DO) / 5)) : 0,
-            HO = MO.projectWorldPosToViewport(zO.position),
-            IO = HO && MO.projectWorldPosToViewport([zO.position[0], zO.position[1] - 1, zO.position[2]]);
-          LO.waypoint = {
-            ...MO.projectWorldPosToScreenPos(zO.position),
-            text: HO,
-            nearness: SO * SO * (3 - 2 * SO),
-            blockHeight: HO && IO ? IO.y - HO.y : null,
-            name: this.translateCached(zO.nameKey),
-            nameKey: zO.nameKey,
-            markerIcon: zO.questMarkerIcon ? rD[zO.questMarkerIcon] : "quest",
-            popupToken: (null === PO || void 0 === PO ? void 0 : PO.waypointNameKey) === zO.nameKey ? PO.token : null,
-            distance: this.translateCached("skyblockGame:waypointDistance", this.metresFormat.format(TO)),
-            hint: "search" === zO.questMarkerIcon && Math.hypot(zO.position[0] - OO[0], zO.position[2] - OO[2]) <= 32 ? this.translateCached("skyblockGame:waypointSearchHint") : null
+        const he = this.quests.getNotificationSnapshot(),
+          ue = "completion" === (null === he || void 0 === he ? void 0 : he.phase) && !jP(he.kind);
+        if (Le && !ue) {
+          const Pe = Math.hypot(...Le.position.map(((Pe, Ne) => Pe - ee[Ne]))),
+            Me = Math.round(Pe),
+            qe = "talk" === Le.questMarkerIcon ? Math.min(1, Math.max(0, (10 - Pe) / 5)) : 0,
+            ye = Ne.projectWorldPosToViewport(Le.position),
+            Ye = ye && Ne.projectWorldPosToViewport([Le.position[0], Le.position[1] - 1, Le.position[2]]);
+          xe.waypoint = {
+            ...Ne.projectWorldPosToScreenPos(Le.position),
+            text: ye,
+            nearness: qe * qe * (3 - 2 * qe),
+            blockHeight: ye && Ye ? Ye.y - ye.y : null,
+            name: this.translateCached(Le.nameKey),
+            nameKey: Le.nameKey,
+            markerIcon: Le.questMarkerIcon ? oP[Le.questMarkerIcon] : "quest",
+            popupToken: (null === he || void 0 === he ? void 0 : he.waypointNameKey) === Le.nameKey ? he.token : null,
+            distance: this.translateCached("skyblockGame:waypointDistance", this.metresFormat.format(Me)),
+            hint: "search" === Le.questMarkerIcon && Math.hypot(Le.position[0] - ee[0], Le.position[2] - ee[2]) <= 32 ? this.translateCached("skyblockGame:waypointSearchHint") : null
           }
         }
-        this.snapshot = LO, this.display.render(LO)
+        this.snapshot = xe, this.display.render(xe)
       }
       dispose() {
-        this.Vg = !0, this.snapshot = null, this.display.dispose()
+        this.DL = !0, this.snapshot = null, this.display.dispose()
       }
     }
-    const JD = "skyblockSkillsView";
-    class BD extends aO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          MO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OO => OO,
-          TO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
-          SO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : OO => OO;
-        super(OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.now = DO, this.translate = MO, this.locale = TO, this.itemName = SO, this.progress = null, this.selected = "foraging", this.pending = new Map, this.recent = null, this.nextLevelUpToken = 0, this.onLevelUp = () => {}, this.skillText = new Map, this.sourceText = new Map, this.numberFormat = void 0, this.snapshot = {
+    const GP = "skyblockSkillsView";
+    class rP extends se {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          Ne = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ee => ee,
+          Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
+          qe = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ee => ee;
+        super(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.now = Pe, this.translate = Ne, this.locale = Me, this.itemName = qe, this.progress = null, this.selected = "foraging", this.pending = new Map, this.recent = null, this.nextLevelUpToken = 0, this.onLevelUp = () => {}, this.skillText = new Map, this.sourceText = new Map, this.numberFormat = void 0, this.snapshot = {
           enabled: !1,
           open: !1,
           skills: [],
           detail: null,
           overallLevel: null,
           hud: null
-        }, this.select = OO => {
-          this.selected = OO, this.emit()
+        }, this.select = ee => {
+          this.selected = ee, this.emit()
         }, this.numberFormat = new Intl.NumberFormat(this.locale)
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, DO !== this.locale && (this.numberFormat = new Intl.NumberFormat(DO)), this.locale = DO, this.itemName = MO, this.skillText.clear(), this.sourceText.clear(), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, Pe !== this.locale && (this.numberFormat = new Intl.NumberFormat(Pe)), this.locale = Pe, this.itemName = Ne, this.skillText.clear(), this.sourceText.clear(), this.emit()
       }
-      text(OO) {
-        let DO = this.skillText.get(OO);
-        return DO || (DO = {
-          label: this.translate(`skyblockGame:${OO}`),
-          description: this.translate(`skyblockGame:${OO}Description`)
-        }, this.skillText.set(OO, DO)), DO
+      text(ee) {
+        let Pe = this.skillText.get(ee);
+        return Pe || (Pe = {
+          label: this.translate(`skyblockGame:${ee}`),
+          description: this.translate(`skyblockGame:${ee}Description`)
+        }, this.skillText.set(ee, Pe)), Pe
       }
-      sources(OO) {
-        if ("mining" === OO || "fishing" === OO) return this.buildSources(OO);
-        let DO = this.sourceText.get(OO);
-        return DO || (DO = this.buildSources(OO), this.sourceText.set(OO, DO)), DO
+      sources(ee) {
+        if ("mining" === ee || "fishing" === ee) return this.buildSources(ee);
+        let Pe = this.sourceText.get(ee);
+        return Pe || (Pe = this.buildSources(ee), this.sourceText.set(ee, Pe)), Pe
       }
-      buildSources(OO) {
-        const DO = this.translate;
-        return "exploration" === OO ? [DO("skyblockGame:explorationZoneSource", {
+      buildSources(ee) {
+        const Pe = this.translate;
+        return "exploration" === ee ? [Pe("skyblockGame:explorationZoneSource", {
           xp: this.number(100)
-        }), DO("skyblockGame:explorationLandmarkSource", {
+        }), Pe("skyblockGame:explorationLandmarkSource", {
           xp: this.number(50)
-        })] : "foraging" === OO ? [DO("skyblockGame:logSource", {
-          xp: this.number(zD["Maple Log"])
-        })] : "combat" === OO ? [DO("skyblockGame:creatureKillSource"), DO("skyblockGame:noEnvironmentalXp")] : "farming" === OO ? [DO("skyblockGame:cropSource", {
-          xp: this.number(xD["Wheat|FreshlyGrown"])
-        }), DO("skyblockGame:terrainFarmingSource", {
+        })] : "foraging" === ee ? [Pe("skyblockGame:logSource", {
+          xp: this.number(LP["Maple Log"])
+        })] : "combat" === ee ? [Pe("skyblockGame:creatureKillSource"), Pe("skyblockGame:noEnvironmentalXp")] : "farming" === ee ? [Pe("skyblockGame:cropSource", {
+          xp: this.number(uP["Wheat|FreshlyGrown"])
+        }), Pe("skyblockGame:terrainFarmingSource", {
           xp: this.number(2)
-        }), DO("skyblockGame:noYoungCropXp")] : Object.entries("mining" === OO ? PD : XD).map((OO => {
-          let [MO, TO] = OO;
-          return DO("skyblockGame:itemXpSource", {
-            item: this.itemName(MO),
-            xp: this.number(TO)
+        }), Pe("skyblockGame:noYoungCropXp")] : Object.entries("mining" === ee ? hP : HP).map((ee => {
+          let [Ne, Me] = ee;
+          return Pe("skyblockGame:itemXpSource", {
+            item: this.itemName(Ne),
+            xp: this.number(Me)
           })
         }))
       }
-      number(OO) {
-        return this.numberFormat.format(OO)
+      number(ee) {
+        return this.numberFormat.format(ee)
       }
-      benefit(OO, DO) {
-        const MO = ID(OO, DO);
-        return this.translate(MO.translationKey, {
-          bonus: this.number(MO.percent)
+      benefit(ee, Pe) {
+        const Ne = YP(ee, Pe);
+        return this.translate(Ne.translationKey, {
+          bonus: this.number(Ne.percent)
         })
       }
-      iL(OO) {
-        if (!this.Vg) {
-          if ("snapshot" === OO.kind) this.progress = OO.progress, this.pending.clear(), this.recent = null;
-          else if ("award" === OO.kind && this.progress) {
+      qR(ee) {
+        if (!this.DL) {
+          if ("snapshot" === ee.kind) this.progress = ee.progress, this.pending.clear(), this.recent = null;
+          else if ("award" === ee.kind && this.progress) {
             const {
-              award: DO
-            } = OO;
+              award: Pe
+            } = ee;
             this.progress = {
               ...this.progress,
-              [DO.skill]: DO.after
+              [Pe.skill]: Pe.after
             };
-            for (const [OO, TO] of this.pending) TO.skill === DO.skill && this.pending.delete(OO);
-            const MO = DO.after.level > DO.before.level;
-            this.recordGain(DO.skill, DO.amount, MO ? ++this.nextLevelUpToken : null), MO && this.onLevelUp({
+            for (const [ee, Me] of this.pending) Me.skill === Pe.skill && this.pending.delete(ee);
+            const Ne = Pe.after.level > Pe.before.level;
+            this.recordGain(Pe.skill, Pe.amount, Ne ? ++this.nextLevelUpToken : null), Ne && this.onLevelUp({
               questCompletionKind: "skillLevel",
-              skill: DO.skill,
-              beforeLevel: DO.before.level,
-              level: DO.after.level
+              skill: Pe.skill,
+              beforeLevel: Pe.before.level,
+              level: Pe.after.level
             })
           } else {
-            if ("rejectBlock" === OO.kind) return void this.rejectBlock(OO.position);
-            if ("open" === OO.kind) return void this.show()
+            if ("rejectBlock" === ee.kind) return void this.rejectBlock(ee.position);
+            if ("open" === ee.kind) return void this.show()
           }
           this.emit()
         }
       }
-      predictBlock(OO, DO, MO) {
-        if (!this.progress || this.Vg || MO) return;
-        const TO = function(OO, DO) {
-          const MO = OO.split("|")[0];
-          return "Air" === DO || DO === `Barkless ${OO}` ? Object.hasOwn(zD, MO) ? {
+      predictBlock(ee, Pe, Ne) {
+        if (!this.progress || this.DL || Ne) return;
+        const Me = function(ee, Pe) {
+          const Ne = ee.split("|")[0];
+          return "Air" === Pe || Pe === `Barkless ${ee}` ? Object.hasOwn(LP, Ne) ? {
             skill: "foraging",
-            amount: zD[MO]
-          } : "Air" !== DO ? null : Object.hasOwn(PD, OO) ? {
+            amount: LP[Ne]
+          } : "Air" !== Pe ? null : Object.hasOwn(hP, ee) ? {
             skill: "mining",
-            amount: PD[OO]
-          } : QD(OO) ? {
+            amount: hP[ee]
+          } : QP(ee) ? {
             skill: "farming",
             amount: 10
-          } : gD(OO) ? {
+          } : RP(ee) ? {
             skill: "foraging",
             amount: 2
-          } : Object.hasOwn(xD, OO) ? {
+          } : Object.hasOwn(uP, ee) ? {
             skill: "farming",
-            amount: xD[OO]
-          } : Object.hasOwn(dO, OO) ? {
+            amount: uP[ee]
+          } : Object.hasOwn(we, ee) ? {
             skill: "farming",
             amount: 2
           } : null : null
-        }(DO, "Air");
-        if (!TO) return;
-        const SO = OO.join(",");
-        if (this.pending.has(SO)) return;
-        const HO = this.predictedProgress(TO.skill).totalXp + TO.amount;
-        Number.isSafeInteger(HO) && (this.pending.set(SO, {
-          ...TO,
+        }(Pe, "Air");
+        if (!Me) return;
+        const qe = ee.join(",");
+        if (this.pending.has(qe)) return;
+        const ye = this.predictedProgress(Me.skill).totalXp + Me.amount;
+        Number.isSafeInteger(ye) && (this.pending.set(qe, {
+          ...Me,
           expires: this.now() + 2e3
-        }), this.recordGain(TO.skill, 0), this.emit())
+        }), this.recordGain(Me.skill, 0), this.emit())
       }
-      rejectBlock(OO) {
-        this.pending.delete(OO.join(",")) && this.emit()
+      rejectBlock(ee) {
+        this.pending.delete(ee.join(",")) && this.emit()
       }
-      fL() {
-        if (this.Vg) return;
-        let OO = !1;
-        for (const [DO, MO] of this.pending) MO.expires <= this.now() && (this.pending.delete(DO), OO = !0);
-        this.recent && this.recent.expires <= this.now() && (this.recent = null, OO = !0), OO && this.emit()
+      tR() {
+        if (this.DL) return;
+        let ee = !1;
+        for (const [Pe, Ne] of this.pending) Ne.expires <= this.now() && (this.pending.delete(Pe), ee = !0);
+        this.recent && this.recent.expires <= this.now() && (this.recent = null, ee = !0), ee && this.emit()
       }
       dispose() {
         this.progress = null, this.pending.clear(), this.recent = null, super.dispose()
       }
-      recordGain(OO, DO) {
-        var MO, TO;
-        let SO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const HO = (null === (MO = this.recent) || void 0 === MO ? void 0 : MO.skill) === OO && this.recent.expires > this.now() ? this.recent.confirmed : 0,
-          IO = (null === (TO = this.recent) || void 0 === TO ? void 0 : TO.skill) === OO && this.recent.expires > this.now() ? this.recent.levelUpToken : null;
+      recordGain(ee, Pe) {
+        var Ne, Me;
+        let qe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const ye = (null === (Ne = this.recent) || void 0 === Ne ? void 0 : Ne.skill) === ee && this.recent.expires > this.now() ? this.recent.confirmed : 0,
+          Ye = (null === (Me = this.recent) || void 0 === Me ? void 0 : Me.skill) === ee && this.recent.expires > this.now() ? this.recent.levelUpToken : null;
         this.recent = {
-          skill: OO,
-          confirmed: HO + DO,
+          skill: ee,
+          confirmed: ye + Pe,
           expires: this.now() + 3e3,
-          levelUpToken: null !== SO && void 0 !== SO ? SO : IO
+          levelUpToken: null !== qe && void 0 !== qe ? qe : Ye
         }
       }
-      pendingXp(OO) {
-        let DO = 0;
-        for (const MO of this.pending.values()) MO.skill === OO && (DO += MO.amount);
-        return DO
+      pendingXp(ee) {
+        let Pe = 0;
+        for (const Ne of this.pending.values()) Ne.skill === ee && (Pe += Ne.amount);
+        return Pe
       }
-      predictedProgress(OO) {
-        const DO = this.progress[OO],
-          MO = this.pendingXp(OO);
-        return MO ? kD(DO.totalXp + MO, OO) : DO
+      predictedProgress(ee) {
+        const Pe = this.progress[ee],
+          Ne = this.pendingXp(ee);
+        return Ne ? lP(Pe.totalXp + Ne, ee) : Pe
       }
       isEnabled() {
         return null !== this.progress
       }
       buildSnapshot() {
-        var OO, DO, MO;
-        const TO = this.progress ? VO.map((OO => {
-            const DO = this.predictedProgress(OO);
+        var ee, Pe, Ne;
+        const Me = this.progress ? Oe.map((ee => {
+            const Pe = this.predictedProgress(ee);
             return {
-              ...this.text(OO),
-              icon: pD[OO],
-              benefit: this.benefit(OO, DO.level),
-              sources: this.sources(OO),
-              id: OO,
-              selected: OO === this.selected,
+              ...this.text(ee),
+              icon: XP[ee],
+              benefit: this.benefit(ee, Pe.level),
+              sources: this.sources(ee),
+              id: ee,
+              selected: ee === this.selected,
               level: this.translate("skyblockGame:level", {
-                level: this.number(DO.level)
+                level: this.number(Pe.level)
               }),
-              xp: null === DO.xpForNextLevel ? this.translate("skyblockGame:max") : this.translate("skyblockGame:xpProgress", {
-                current: this.number(DO.xpIntoLevel),
-                target: this.number(DO.xpForNextLevel)
+              xp: null === Pe.xpForNextLevel ? this.translate("skyblockGame:max") : this.translate("skyblockGame:xpProgress", {
+                current: this.number(Pe.xpIntoLevel),
+                target: this.number(Pe.xpForNextLevel)
               }),
-              percent: null === DO.xpForNextLevel ? 100 : Math.min(100, DO.xpIntoLevel / DO.xpForNextLevel * 100)
+              percent: null === Pe.xpForNextLevel ? 100 : Math.min(100, Pe.xpIntoLevel / Pe.xpForNextLevel * 100)
             }
           })) : [],
-          SO = TO.find((OO => {
-            var DO;
-            return OO.id === (null === (DO = this.recent) || void 0 === DO ? void 0 : DO.skill)
+          qe = Me.find((ee => {
+            var Pe;
+            return ee.id === (null === (Pe = this.recent) || void 0 === Pe ? void 0 : Pe.skill)
           })),
-          HO = this.recent ? this.recent.confirmed + this.pendingXp(this.recent.skill) : 0;
+          ye = this.recent ? this.recent.confirmed + this.pendingXp(this.recent.skill) : 0;
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          skills: TO,
-          detail: null !== (OO = TO.find((OO => OO.selected))) && void 0 !== OO ? OO : null,
-          overallLevel: this.progress ? VO.reduce(((OO, DO) => OO + this.predictedProgress(DO).level), 0) : null,
-          hud: SO && HO > 0 ? {
-            skill: SO,
+          skills: Me,
+          detail: null !== (ee = Me.find((ee => ee.selected))) && void 0 !== ee ? ee : null,
+          overallLevel: this.progress ? Oe.reduce(((ee, Pe) => ee + this.predictedProgress(Pe).level), 0) : null,
+          hud: qe && ye > 0 ? {
+            skill: qe,
             gain: this.translate("skyblockGame:xpGain", {
-              xp: this.number(HO)
+              xp: this.number(ye)
             }),
-            levelUpToken: null !== (DO = null === (MO = this.recent) || void 0 === MO ? void 0 : MO.levelUpToken) && void 0 !== DO ? DO : null,
-            colour: CD(SO.id)
+            levelUpToken: null !== (Pe = null === (Ne = this.recent) || void 0 === Ne ? void 0 : Ne.levelUpToken) && void 0 !== Pe ? Pe : null,
+            colour: VP(qe.id)
           } : null
         }
       }
     }
-    const mD = Math.max(1600, 600, 950) + 400,
-      FD = {
+    const BP = Math.max(1600, 600, 950) + 400,
+      CP = {
         "--quest-step-flash": "1600ms",
         "--quest-step-pop": "600ms",
         "--quest-step-unlock": "500ms",
         "--quest-step-unlock-delay": "450ms"
       },
-      tD = "skyblockQuestsView",
-      oD = "skyblockQuestNotificationView";
-    class vD extends aO {
-      constructor(OO, DO, MO) {
-        let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now,
-          IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "en-GB",
-          uO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {};
-        super(OO, SO, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.requestTracking = DO, this.translate = MO, this.now = HO, this.locale = IO, this.publishNotification = uO, this.notifications = void 0, this.notificationSnapshot = null, this.authoritative = null, this.receivedAt = 0, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.compassTarget = null, this.waypoint = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, this.onTrackedStepFinished = () => {}, this.onViewDialogue = null, this.translateWithIcons = null, this.snapshot = {
+      fP = "skyblockQuestsView",
+      IP = "skyblockQuestNotificationView";
+    class iP extends se {
+      constructor(ee, Pe, Ne) {
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now,
+          Ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "en-GB",
+          te = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {};
+        super(ee, qe, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.requestTracking = Pe, this.translate = Ne, this.now = ye, this.locale = Ye, this.publishNotification = te, this.notifications = void 0, this.notificationSnapshot = null, this.authoritative = null, this.receivedAt = 0, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.compassTarget = null, this.waypoint = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, this.onTrackedStepFinished = () => {}, this.onViewDialogue = null, this.translateWithIcons = null, this.snapshot = {
           enabled: !1,
           open: !1,
           active: [],
@@ -1855,189 +1855,189 @@ export const modules = {
           waypoint: null,
           compassTarget: null
         }, this.getNotificationSnapshot = () => this.notificationSnapshot, this.showTracked = () => {
-          var OO, DO;
-          this.selected = null !== (OO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.trackedQuestId) && void 0 !== OO ? OO : null, this.show()
-        }, this.select = OO => {
-          this.selected = OO, this.emit()
+          var ee, Pe;
+          this.selected = null !== (ee = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.trackedQuestId) && void 0 !== ee ? ee : null, this.show()
+        }, this.select = ee => {
+          this.selected = ee, this.emit()
         }, this.toggleCompleted = () => {
           this.completedExpanded = !this.completedExpanded, this.emit()
         }, this.trackSelected = () => {
-          const OO = this.snapshot.detail;
-          !this.Vg && null !== OO && void 0 !== OO && OO.canTrack && (this.trackReplyDeadline = this.now() + TO.d, this.requestTracking(OO.id), this.emit())
+          const ee = this.snapshot.detail;
+          !this.DL && null !== ee && void 0 !== ee && ee.canTrack && (this.trackReplyDeadline = this.now() + Me.e, this.requestTracking(ee.id), this.emit())
         }, this.viewDialogue = () => {
-          const OO = this.snapshot.detail;
-          var DO;
-          OO && (null === (DO = this.onViewDialogue) || void 0 === DO || DO.call(this, OO.id))
-        }, this.notifications = new KD(HO, (() => this.authoritative))
+          const ee = this.snapshot.detail;
+          var Pe;
+          ee && (null === (Pe = this.onViewDialogue) || void 0 === Pe || Pe.call(this, ee.id))
+        }, this.notifications = new SP(ye, (() => this.authoritative))
       }
       getTrackedQuestId() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.trackedQuestId) && void 0 !== OO ? OO : null
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.trackedQuestId) && void 0 !== ee ? ee : null
       }
-      notify(OO) {
-        !this.Vg && this.notifications.enqueue(OO) && this.emitNotification()
+      notify(ee) {
+        !this.DL && this.notifications.enqueue(ee) && this.emitNotification()
       }
-      setNotificationsHeld(OO) {
-        (this.notifications.setHeld(OO) || OO) && this.emitNotification()
+      setNotificationsHeld(ee) {
+        (this.notifications.setHeld(ee) || ee) && this.emitNotification()
       }
-      fL() {
-        var OO, DO;
-        if (this.Vg) return;
-        this.notifications.fL() && this.emitNotification();
-        let MO = !1;
-        null !== this.trackReplyDeadline && this.now() >= this.trackReplyDeadline && (this.trackReplyDeadline = null, MO = !0), this.trackedChange && this.now() >= this.trackedChange.expiresAt && (this.trackedChange = null, MO = !0);
-        const TO = VD(this.authoritative);
-        null !== TO && void 0 !== TO && null !== (OO = TO.questClock) && void 0 !== OO && OO.running && this.clockText(TO) !== (null === (DO = this.snapshot.tracked) || void 0 === DO ? void 0 : DO.clock) && (MO = !0), MO && this.emit()
+      tR() {
+        var ee, Pe;
+        if (this.DL) return;
+        this.notifications.tR() && this.emitNotification();
+        let Ne = !1;
+        null !== this.trackReplyDeadline && this.now() >= this.trackReplyDeadline && (this.trackReplyDeadline = null, Ne = !0), this.trackedChange && this.now() >= this.trackedChange.expiresAt && (this.trackedChange = null, Ne = !0);
+        const Me = OP(this.authoritative);
+        null !== Me && void 0 !== Me && null !== (ee = Me.questClock) && void 0 !== ee && ee.running && this.clockText(Me) !== (null === (Pe = this.snapshot.tracked) || void 0 === Pe ? void 0 : Pe.clock) && (Ne = !0), Ne && this.emit()
       }
-      setTranslator(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.translate = OO, this.locale = DO, this.emitNotification(), this.emit()
+      setTranslator(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.translate = ee, this.locale = Pe, this.emitNotification(), this.emit()
       }
-      iL(OO) {
-        if (!this.Vg)
-          if ("completion" === OO.kind) this.notify(OO.questCompletion);
-          else if ("landmark" === OO.kind) this.notify({
+      qR(ee) {
+        if (!this.DL)
+          if ("completion" === ee.kind) this.notify(ee.questCompletion);
+          else if ("landmark" === ee.kind) this.notify({
           questCompletionKind: "landmark",
-          landmarkNameKey: OO.landmarkDiscoveredNameKey
+          landmarkNameKey: ee.landmarkDiscoveredNameKey
         });
-        else if ("npcNote" === OO.kind) {
-          var DO, MO, TO;
+        else if ("npcNote" === ee.kind) {
+          var Pe, Ne, Me;
           this.notify({
             questCompletionKind: "npcNote",
-            titleKey: OO.npcNoteTitleKey,
-            textKey: OO.npcNoteTextKey,
-            params: null !== (DO = OO.npcNoteParams) && void 0 !== DO ? DO : {},
-            nameKeys: null !== (MO = OO.npcNoteNameKeys) && void 0 !== MO ? MO : {},
-            iconItem: null !== (TO = OO.npcNoteIconItem) && void 0 !== TO ? TO : null
+            titleKey: ee.npcNoteTitleKey,
+            textKey: ee.npcNoteTextKey,
+            params: null !== (Pe = ee.npcNoteParams) && void 0 !== Pe ? Pe : {},
+            nameKeys: null !== (Ne = ee.npcNoteNameKeys) && void 0 !== Ne ? Ne : {},
+            iconItem: null !== (Me = ee.npcNoteIconItem) && void 0 !== Me ? Me : null
           })
-        } else if ("open" === OO.kind) this.show();
-        else if ("guidance" === OO.kind) this.waypoint = OO.waypoint, this.compassTarget = OO.compassTarget, this.snapshot = {
+        } else if ("open" === ee.kind) this.show();
+        else if ("guidance" === ee.kind) this.waypoint = ee.waypoint, this.compassTarget = ee.compassTarget, this.snapshot = {
           ...this.snapshot,
           waypoint: this.waypoint,
           compassTarget: this.compassTarget
         };
-        else if ("snapshot" === OO.kind) {
-          this.authoritative = OO.snapshot, this.notifications.fL() && this.emitNotification(), this.receivedAt = this.now(), this.trackReplyDeadline = null;
-          const DO = this.trackedStepPulse;
-          this.updateTrackedStepPulse(OO.snapshot), this.emit(), this.trackedStepPulse > DO && this.onTrackedStepFinished()
+        else if ("snapshot" === ee.kind) {
+          this.authoritative = ee.snapshot, this.notifications.tR() && this.emitNotification(), this.receivedAt = this.now(), this.trackReplyDeadline = null;
+          const Pe = this.trackedStepPulse;
+          this.updateTrackedStepPulse(ee.snapshot), this.emit(), this.trackedStepPulse > Pe && this.onTrackedStepFinished()
         }
       }
       dispose() {
         this.notifications.clear(), this.emitNotification(), this.authoritative = null, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.waypoint = null, this.compassTarget = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, super.dispose()
       }
       emitNotification() {
-        this.Vg || (this.notificationSnapshot = this.notifications.getView(this.translate, this.questTextTranslator(), this.locale), this.publishNotification(this.notificationSnapshot))
+        this.DL || (this.notificationSnapshot = this.notifications.getView(this.translate, this.questTextTranslator(), this.locale), this.publishNotification(this.notificationSnapshot))
       }
       questTextTranslator() {
-        var OO;
-        return null !== (OO = this.translateWithIcons) && void 0 !== OO ? OO : this.translate
+        var ee;
+        return null !== (ee = this.translateWithIcons) && void 0 !== ee ? ee : this.translate
       }
-      clockText(OO) {
-        const DO = OO.questClock;
-        if (!DO) return null;
-        const MO = DO.elapsedMs + (DO.running ? this.now() - this.receivedAt : 0);
-        return void 0 === DO.countdownFromMs ? YO(MO, !1) : YO(1e3 * Math.ceil(Math.max(0, DO.countdownFromMs - MO) / 1e3), !1)
+      clockText(ee) {
+        const Pe = ee.questClock;
+        if (!Pe) return null;
+        const Ne = Pe.elapsedMs + (Pe.running ? this.now() - this.receivedAt : 0);
+        return void 0 === Pe.countdownFromMs ? ve(Ne, !1) : ve(1e3 * Math.ceil(Math.max(0, Pe.countdownFromMs - Ne) / 1e3), !1)
       }
-      updateTrackedStepPulse(OO) {
-        var DO, MO, TO;
-        const SO = VD(OO);
-        if (!SO) return this.trackedSteps = null, this.trackedStepPulse = 0, void(this.trackedChange = null);
-        const HO = OO => SO.subquests.filter((DO => OO(DO.status))).map((OO => OO.id)),
-          IO = HO((OO => "completed" === OO || "skipped" === OO)),
-          uO = HO((OO => "locked" !== OO)),
-          kO = (null === (DO = this.trackedSteps) || void 0 === DO ? void 0 : DO.questId) === SO.id && SO.progress >= this.trackedSteps.progress ? this.trackedSteps : null;
-        if (kO) {
-          const OO = IO.filter((OO => !kO.finished.has(OO))),
-            DO = HO((OO => "active" === OO || "ready" === OO)).filter((OO => !kO.unlocked.has(OO)));
-          OO.length > 0 && this.trackedStepPulse++, (OO.length > 0 || DO.length > 0) && (this.trackedChange = {
-            finished: new Set(OO),
-            unlocked: new Set(DO),
-            expiresAt: this.now() + mD
+      updateTrackedStepPulse(ee) {
+        var Pe, Ne, Me;
+        const qe = OP(ee);
+        if (!qe) return this.trackedSteps = null, this.trackedStepPulse = 0, void(this.trackedChange = null);
+        const ye = ee => qe.subquests.filter((Pe => ee(Pe.status))).map((ee => ee.id)),
+          Ye = ye((ee => "completed" === ee || "skipped" === ee)),
+          te = ye((ee => "locked" !== ee)),
+          le = (null === (Pe = this.trackedSteps) || void 0 === Pe ? void 0 : Pe.questId) === qe.id && qe.progress >= this.trackedSteps.progress ? this.trackedSteps : null;
+        if (le) {
+          const ee = Ye.filter((ee => !le.finished.has(ee))),
+            Pe = ye((ee => "active" === ee || "ready" === ee)).filter((ee => !le.unlocked.has(ee)));
+          ee.length > 0 && this.trackedStepPulse++, (ee.length > 0 || Pe.length > 0) && (this.trackedChange = {
+            finished: new Set(ee),
+            unlocked: new Set(Pe),
+            expiresAt: this.now() + BP
           })
         } else {
-          var aO;
-          this.trackedStepPulse = (null === (aO = this.trackedSteps) || void 0 === aO ? void 0 : aO.questId) === SO.id ? this.trackedStepPulse : 0, this.trackedChange = null
+          var se;
+          this.trackedStepPulse = (null === (se = this.trackedSteps) || void 0 === se ? void 0 : se.questId) === qe.id ? this.trackedStepPulse : 0, this.trackedChange = null
         }
         this.trackedSteps = {
-          questId: SO.id,
-          progress: SO.progress,
-          finished: new Set([...null !== (MO = null === kO || void 0 === kO ? void 0 : kO.finished) && void 0 !== MO ? MO : [], ...IO]),
-          unlocked: new Set([...null !== (TO = null === kO || void 0 === kO ? void 0 : kO.unlocked) && void 0 !== TO ? TO : [], ...uO])
+          questId: qe.id,
+          progress: qe.progress,
+          finished: new Set([...null !== (Ne = null === le || void 0 === le ? void 0 : le.finished) && void 0 !== Ne ? Ne : [], ...Ye]),
+          unlocked: new Set([...null !== (Me = null === le || void 0 === le ? void 0 : le.unlocked) && void 0 !== Me ? Me : [], ...te])
         }
       }
-      entry(OO, DO) {
-        var MO, TO;
-        const SO = OO.id === (null === (MO = this.authoritative) || void 0 === MO ? void 0 : MO.trackedQuestId),
-          HO = null !== this.trackReplyDeadline,
-          IO = this.questTextTranslator(),
-          uO = OO.subquests.map((DO => {
-            var MO, TO, HO, uO, kO, aO;
-            const QO = null !== (MO = DO.handInNpcName) && void 0 !== MO ? MO : OO.giverName,
-              LO = this.translate("skyblockGame:progress", {
-                current: DO.progress.toLocaleString(this.locale),
-                target: DO.target.toLocaleString(this.locale)
+      entry(ee, Pe) {
+        var Ne, Me;
+        const qe = ee.id === (null === (Ne = this.authoritative) || void 0 === Ne ? void 0 : Ne.trackedQuestId),
+          ye = null !== this.trackReplyDeadline,
+          Ye = this.questTextTranslator(),
+          te = ee.subquests.map((Pe => {
+            var Ne, Me, ye, te, le, se;
+            const Qe = null !== (Ne = Pe.handInNpcName) && void 0 !== Ne ? Ne : ee.giverName,
+              xe = this.translate("skyblockGame:progress", {
+                current: Pe.progress.toLocaleString(this.locale),
+                target: Pe.target.toLocaleString(this.locale)
               }),
-              gO = {
+              Re = {
                 active: null,
                 locked: "skyblockGame:subquestLocked",
-                ready: QO ? "skyblockGame:subquestReady" : "skyblockGame:subquestReadyNoNpc",
+                ready: Qe ? "skyblockGame:subquestReady" : "skyblockGame:subquestReadyNoNpc",
                 completed: "skyblockGame:completed",
                 skipped: "skyblockGame:subquestSkipped"
-              } [DO.status],
-              zO = "active" === DO.status || "ready" === DO.status;
+              } [Pe.status],
+              Le = "active" === Pe.status || "ready" === Pe.status;
             return {
-              id: DO.id,
-              name: ZD(IO, DO.nameKey, DO.nameParams),
-              description: ZD(IO, DO.descriptionKey, DO.descriptionParams),
-              progress: LO,
-              status: DO.status,
-              statusLabel: gO ? this.translate(gO, {
-                npc: QO
-              }) : LO,
-              iconItem: zO && null !== (TO = DO.questIconItem) && void 0 !== TO ? TO : null,
-              barPercent: "active" === DO.status && DO.showsProgressBar ? Math.min(100, 100 * DO.progress / DO.target) : null,
-              justFinished: SO && null !== (HO = null === (uO = this.trackedChange) || void 0 === uO ? void 0 : uO.finished.has(DO.id)) && void 0 !== HO && HO,
-              justUnlocked: SO && null !== (kO = null === (aO = this.trackedChange) || void 0 === aO ? void 0 : aO.unlocked.has(DO.id)) && void 0 !== kO && kO
+              id: Pe.id,
+              name: FP(Ye, Pe.nameKey, Pe.nameParams),
+              description: FP(Ye, Pe.descriptionKey, Pe.descriptionParams),
+              progress: xe,
+              status: Pe.status,
+              statusLabel: Re ? this.translate(Re, {
+                npc: Qe
+              }) : xe,
+              iconItem: Le && null !== (Me = Pe.questIconItem) && void 0 !== Me ? Me : null,
+              barPercent: "active" === Pe.status && Pe.showsProgressBar ? Math.min(100, 100 * Pe.progress / Pe.target) : null,
+              justFinished: qe && null !== (ye = null === (te = this.trackedChange) || void 0 === te ? void 0 : te.finished.has(Pe.id)) && void 0 !== ye && ye,
+              justUnlocked: qe && null !== (le = null === (se = this.trackedChange) || void 0 === se ? void 0 : se.unlocked.has(Pe.id)) && void 0 !== le && le
             }
           }));
         return {
-          id: OO.id,
-          name: ZD(IO, OO.nameKey, OO.nameParams),
-          description: ZD(IO, OO.descriptionKey, OO.descriptionParams),
-          progress: DO ? this.translate("skyblockGame:completed") : this.translate("skyblockGame:stepsProgress", {
-            current: OO.progress.toLocaleString(this.locale),
-            target: OO.target.toLocaleString(this.locale)
+          id: ee.id,
+          name: FP(Ye, ee.nameKey, ee.nameParams),
+          description: FP(Ye, ee.descriptionKey, ee.descriptionParams),
+          progress: Pe ? this.translate("skyblockGame:completed") : this.translate("skyblockGame:stepsProgress", {
+            current: ee.progress.toLocaleString(this.locale),
+            target: ee.target.toLocaleString(this.locale)
           }),
-          completed: DO,
-          tracked: SO,
-          selected: OO.id === this.selected,
-          canTrack: !DO && !SO && !HO,
-          trackLabel: this.translate(SO ? "skyblockGame:trackingQuest" : HO ? "skyblockGame:updating" : "skyblockGame:trackQuest"),
-          canViewDialogue: null !== this.onViewDialogue && "dungeon_run" !== OO.id,
-          subquests: uO,
-          focusStep: null !== (TO = uO.find((OO => null !== OO.barPercent))) && void 0 !== TO ? TO : null,
-          clock: this.clockText(OO)
+          completed: Pe,
+          tracked: qe,
+          selected: ee.id === this.selected,
+          canTrack: !Pe && !qe && !ye,
+          trackLabel: this.translate(qe ? "skyblockGame:trackingQuest" : ye ? "skyblockGame:updating" : "skyblockGame:trackQuest"),
+          canViewDialogue: null !== this.onViewDialogue && "dungeon_run" !== ee.id,
+          subquests: te,
+          focusStep: null !== (Me = te.find((ee => null !== ee.barPercent))) && void 0 !== Me ? Me : null,
+          clock: this.clockText(ee)
         }
       }
       isEnabled() {
         return null !== this.authoritative
       }
       buildSnapshot() {
-        var OO, DO, MO, TO, SO, HO, IO, uO, kO, aO;
-        const QO = [...null !== (OO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.active) && void 0 !== OO ? OO : [], ...null !== (MO = null === (TO = this.authoritative) || void 0 === TO ? void 0 : TO.completed) && void 0 !== MO ? MO : []];
-        var LO, gO, zO, EO;
-        QO.some((OO => OO.id === this.selected)) || (this.selected = null !== (LO = null !== (gO = null === (zO = this.authoritative) || void 0 === zO ? void 0 : zO.trackedQuestId) && void 0 !== gO ? gO : null === (EO = QO[0]) || void 0 === EO ? void 0 : EO.id) && void 0 !== LO ? LO : null);
-        const PO = null !== (SO = null === (HO = this.authoritative) || void 0 === HO ? void 0 : HO.active.map((OO => this.entry(OO, !1)))) && void 0 !== SO ? SO : [];
-        PO.sort(((OO, DO) => Number(DO.tracked) - Number(OO.tracked)));
-        const xO = null !== (IO = null === (uO = this.authoritative) || void 0 === uO ? void 0 : uO.completed.map((OO => this.entry(OO, !0)))) && void 0 !== IO ? IO : [];
+        var ee, Pe, Ne, Me, qe, ye, Ye, te, le, se;
+        const Qe = [...null !== (ee = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.active) && void 0 !== ee ? ee : [], ...null !== (Ne = null === (Me = this.authoritative) || void 0 === Me ? void 0 : Me.completed) && void 0 !== Ne ? Ne : []];
+        var xe, Re, Le, me;
+        Qe.some((ee => ee.id === this.selected)) || (this.selected = null !== (xe = null !== (Re = null === (Le = this.authoritative) || void 0 === Le ? void 0 : Le.trackedQuestId) && void 0 !== Re ? Re : null === (me = Qe[0]) || void 0 === me ? void 0 : me.id) && void 0 !== xe ? xe : null);
+        const he = null !== (qe = null === (ye = this.authoritative) || void 0 === ye ? void 0 : ye.active.map((ee => this.entry(ee, !1)))) && void 0 !== qe ? qe : [];
+        he.sort(((ee, Pe) => Number(Pe.tracked) - Number(ee.tracked)));
+        const ue = null !== (Ye = null === (te = this.authoritative) || void 0 === te ? void 0 : te.completed.map((ee => this.entry(ee, !0)))) && void 0 !== Ye ? Ye : [];
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          active: PO,
-          completed: xO,
+          active: he,
+          completed: ue,
           completedExpanded: this.completedExpanded,
-          detail: null !== (kO = [...PO, ...xO].find((OO => OO.selected))) && void 0 !== kO ? kO : null,
-          tracked: null !== (aO = PO.find((OO => OO.tracked))) && void 0 !== aO ? aO : null,
+          detail: null !== (le = [...he, ...ue].find((ee => ee.selected))) && void 0 !== le ? le : null,
+          tracked: null !== (se = he.find((ee => ee.tracked))) && void 0 !== se ? se : null,
           trackedStepPulse: this.trackedStepPulse,
           waypoint: this.waypoint,
           compassTarget: this.compassTarget
@@ -2045,40 +2045,40 @@ export const modules = {
       }
     }
 
-    function VD(OO) {
-      var DO;
-      return null !== (DO = null === OO || void 0 === OO ? void 0 : OO.active.find((DO => DO.id === OO.trackedQuestId))) && void 0 !== DO ? DO : null
+    function OP(ee) {
+      var Pe;
+      return null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.active.find((Pe => Pe.id === ee.trackedQuestId))) && void 0 !== Pe ? Pe : null
     }
-    const bD = "skyblockDungeonsView";
-    class GD extends aO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB",
-          TO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {};
-        super(OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {}), this.translate = DO, this.locale = MO, this.requestEnter = TO, this.authoritative = null, this.selected = null, this.pickerDungeonId = null, this.pageIndex = 0, this.snapshot = {
+    const cP = "skyblockDungeonsView";
+    class aP extends se {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB",
+          Me = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {};
+        super(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {}), this.translate = Pe, this.locale = Ne, this.requestEnter = Me, this.authoritative = null, this.selected = null, this.pickerDungeonId = null, this.pageIndex = 0, this.snapshot = {
           enabled: !1,
           open: !1,
           dungeons: [],
           detail: null,
           picker: null
-        }, this.select = OO => {
-          this.selected = OO, this.emit()
+        }, this.select = ee => {
+          this.selected = ee, this.emit()
         }, this.previous = () => {
           this.turnTo(this.pageIndex - 1)
         }, this.next = () => {
           this.turnTo(this.pageIndex + 1)
         }, this.enter = () => {
-          const OO = this.pickerEntry(),
-            DO = null === OO || void 0 === OO ? void 0 : OO.difficulties[this.pageIndex];
-          void 0 !== DO && null !== DO.unlockedBoss && (this.close(), this.requestEnter(OO.id, DO.difficulty))
+          const ee = this.pickerEntry(),
+            Pe = null === ee || void 0 === ee ? void 0 : ee.difficulties[this.pageIndex];
+          void 0 !== Pe && null !== Pe.unlockedBoss && (this.close(), this.requestEnter(ee.id, Pe.difficulty))
         }
       }
-      setTranslator(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.translate = OO, this.locale = DO, this.emit()
+      setTranslator(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.translate = ee, this.locale = Pe, this.emit()
       }
-      iL(OO) {
-        var DO, MO;
-        if (!this.Vg) return "open" === OO.kind ? (this.pickerDungeonId = null, void this.show()) : void("choose" !== OO.kind ? "snapshot" === OO.kind && (this.authoritative = OO.snapshot, this.pageIndex = Math.min(this.pageIndex, Math.max(0, (null !== (DO = null === (MO = this.pickerEntry()) || void 0 === MO ? void 0 : MO.difficulties.length) && void 0 !== DO ? DO : 1) - 1)), null === OO.snapshot && this.open ? this.close() : this.emit()) : this.choose(OO.chooseDungeonId))
+      qR(ee) {
+        var Pe, Ne;
+        if (!this.DL) return "open" === ee.kind ? (this.pickerDungeonId = null, void this.show()) : void("choose" !== ee.kind ? "snapshot" === ee.kind && (this.authoritative = ee.snapshot, this.pageIndex = Math.min(this.pageIndex, Math.max(0, (null !== (Pe = null === (Ne = this.pickerEntry()) || void 0 === Ne ? void 0 : Ne.difficulties.length) && void 0 !== Pe ? Pe : 1) - 1)), null === ee.snapshot && this.open ? this.close() : this.emit()) : this.choose(ee.chooseDungeonId))
       }
       dispose() {
         this.authoritative = null, this.selected = null, this.pickerDungeonId = null, super.dispose()
@@ -2086,133 +2086,133 @@ export const modules = {
       onClosed() {
         this.pickerDungeonId = null
       }
-      choose(OO) {
-        var DO;
-        const MO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.dungeons.find((DO => DO.id === OO));
-        void 0 !== MO ? this.open && this.pickerDungeonId === OO || (this.pickerDungeonId = OO, this.pageIndex = Math.max(0, MO.difficulties.findLastIndex((OO => null !== OO.unlockedBoss))), this.showOrRefresh()) : console.warn(`Skyblock dungeons: asked to choose a boss in unknown dungeon ${OO}`)
+      choose(ee) {
+        var Pe;
+        const Ne = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.dungeons.find((Pe => Pe.id === ee));
+        void 0 !== Ne ? this.open && this.pickerDungeonId === ee || (this.pickerDungeonId = ee, this.pageIndex = Math.max(0, Ne.difficulties.findLastIndex((ee => null !== ee.unlockedBoss))), this.showOrRefresh()) : console.warn(`Skyblock dungeons: asked to choose a boss in unknown dungeon ${ee}`)
       }
-      turnTo(OO) {
-        var DO, MO;
-        const TO = null !== (DO = null === (MO = this.pickerEntry()) || void 0 === MO ? void 0 : MO.difficulties.length) && void 0 !== DO ? DO : 0;
-        OO < 0 || OO >= TO || OO === this.pageIndex || (this.pageIndex = OO, this.emit())
+      turnTo(ee) {
+        var Pe, Ne;
+        const Me = null !== (Pe = null === (Ne = this.pickerEntry()) || void 0 === Ne ? void 0 : Ne.difficulties.length) && void 0 !== Pe ? Pe : 0;
+        ee < 0 || ee >= Me || ee === this.pageIndex || (this.pageIndex = ee, this.emit())
       }
       pickerEntry() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.dungeons.find((OO => OO.id === this.pickerDungeonId))) && void 0 !== OO ? OO : null
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.dungeons.find((ee => ee.id === this.pickerDungeonId))) && void 0 !== ee ? ee : null
       }
-      difficulty(OO) {
-        const DO = OO.completions > 0,
-          MO = null === OO.bestMs ? null : YO(OO.bestMs);
+      difficulty(ee) {
+        const Pe = ee.completions > 0,
+          Ne = null === ee.bestMs ? null : ve(ee.bestMs);
         return {
-          difficulty: OO.difficulty,
-          label: this.translate(yO[OO.difficulty]),
-          colour: iO[OO.difficulty],
-          beaten: DO,
-          bestTime: MO,
-          completions: OO.completions,
-          summary: DO ? [null === MO ? null : this.translate("skyblockGame:dungeonBestTime", {
-            time: MO
+          difficulty: ee.difficulty,
+          label: this.translate(De[ee.difficulty]),
+          colour: Je[ee.difficulty],
+          beaten: Pe,
+          bestTime: Ne,
+          completions: ee.completions,
+          summary: Pe ? [null === Ne ? null : this.translate("skyblockGame:dungeonBestTime", {
+            time: Ne
           }), this.translate("skyblockGame:dungeonCompletions", {
-            completions: OO.completions.toLocaleString(this.locale)
-          })].filter((OO => null !== OO)).join(" \xb7 ") : this.translate("skyblockGame:dungeonNotCompleted")
+            completions: ee.completions.toLocaleString(this.locale)
+          })].filter((ee => null !== ee)).join(" \xb7 ") : this.translate("skyblockGame:dungeonNotCompleted")
         }
       }
-      entry(OO) {
-        const DO = OO.difficulties.map((OO => this.difficulty(OO))),
-          MO = DO.filter((OO => OO.beaten)).length;
+      entry(ee) {
+        const Pe = ee.difficulties.map((ee => this.difficulty(ee))),
+          Ne = Pe.filter((ee => ee.beaten)).length;
         return {
-          id: OO.id,
-          name: this.translate(OO.nameKey),
-          selected: OO.id === this.selected,
-          beatenSummary: `${MO} / ${DO.length}`,
-          difficulties: DO
+          id: ee.id,
+          name: this.translate(ee.nameKey),
+          selected: ee.id === this.selected,
+          beatenSummary: `${Ne} / ${Pe.length}`,
+          difficulties: Pe
         }
       }
       picker() {
-        const OO = this.pickerEntry();
-        if (null === OO || 0 === OO.difficulties.length) return null;
-        const DO = OO.difficulties.map(((DO, MO) => {
-          var TO, SO, HO, IO;
-          const uO = DO.unlockedBoss,
-            kO = null === uO ? this.lockedHint(OO, MO) : null;
+        const ee = this.pickerEntry();
+        if (null === ee || 0 === ee.difficulties.length) return null;
+        const Pe = ee.difficulties.map(((Pe, Ne) => {
+          var Me, qe, ye, Ye;
+          const te = Pe.unlockedBoss,
+            le = null === te ? this.lockedHint(ee, Ne) : null;
           return {
-            ...this.difficulty(DO),
-            unlocked: null !== uO,
-            bossName: null === uO ? null : this.translate(uO.bossNameKey),
-            bossMobType: null !== (TO = null === uO || void 0 === uO ? void 0 : uO.bossMobType) && void 0 !== TO ? TO : null,
-            bossMobVariation: null !== (SO = null === uO || void 0 === uO ? void 0 : uO.bossMobVariation) && void 0 !== SO ? SO : null,
-            lockedHint: null !== (HO = null === kO || void 0 === kO ? void 0 : kO.text) && void 0 !== HO ? HO : null,
-            lockedHintHighlight: null !== (IO = null === kO || void 0 === kO ? void 0 : kO.highlight) && void 0 !== IO ? IO : null,
-            current: MO === this.pageIndex
+            ...this.difficulty(Pe),
+            unlocked: null !== te,
+            bossName: null === te ? null : this.translate(te.bossNameKey),
+            bossMobType: null !== (Me = null === te || void 0 === te ? void 0 : te.bossMobType) && void 0 !== Me ? Me : null,
+            bossMobVariation: null !== (qe = null === te || void 0 === te ? void 0 : te.bossMobVariation) && void 0 !== qe ? qe : null,
+            lockedHint: null !== (ye = null === le || void 0 === le ? void 0 : le.text) && void 0 !== ye ? ye : null,
+            lockedHintHighlight: null !== (Ye = null === le || void 0 === le ? void 0 : le.highlight) && void 0 !== Ye ? Ye : null,
+            current: Ne === this.pageIndex
           }
         }));
         return {
-          dungeonName: this.translate(OO.nameKey),
-          pages: DO,
-          page: DO[this.pageIndex],
+          dungeonName: this.translate(ee.nameKey),
+          pages: Pe,
+          page: Pe[this.pageIndex],
           canPrevious: this.pageIndex > 0,
-          canNext: this.pageIndex < DO.length - 1
+          canNext: this.pageIndex < Pe.length - 1
         }
       }
-      lockedHint(OO, DO) {
-        var MO, TO, SO;
-        if (0 === DO && "number" === typeof OO.combatLevelLock) {
-          const DO = this.translate("skyblockGame:dungeonBossLockedCombatLevel", {
-            level: OO.combatLevelLock
+      lockedHint(ee, Pe) {
+        var Ne, Me, qe;
+        if (0 === Pe && "number" === typeof ee.combatLevelLock) {
+          const Pe = this.translate("skyblockGame:dungeonBossLockedCombatLevel", {
+            level: ee.combatLevelLock
           });
           return this.hintHighlighting("skyblockGame:dungeonBossLockedCombat", {}, "skill", {
-            name: DO,
-            colour: CD("combat"),
-            icon: pD.combat
+            name: Pe,
+            colour: VP("combat"),
+            icon: XP.combat
           })
         }
-        const HO = null !== (MO = null === (TO = this.authoritative) || void 0 === TO ? void 0 : TO.dungeons) && void 0 !== MO ? MO : [],
-          IO = DO > 0 ? OO : null !== (SO = HO[HO.indexOf(OO) - 1]) && void 0 !== SO ? SO : null,
-          uO = DO > 0 ? OO.difficulties[DO - 1] : null === IO || void 0 === IO ? void 0 : IO.difficulties[0];
-        if (null === IO || void 0 === uO) return null;
-        const kO = this.translate(IO.nameKey);
-        if (null === uO.unlockedBoss) return IO === OO ? this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseen", {}, uO.difficulty) : this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseenElsewhere", {
-          dungeon: kO
-        }, uO.difficulty);
-        const aO = this.translate(uO.unlockedBoss.bossNameKey);
-        return IO === OO ? this.hintNamingDifficulty("skyblockGame:dungeonBossLocked", {
-          boss: aO
-        }, uO.difficulty) : {
+        const ye = null !== (Ne = null === (Me = this.authoritative) || void 0 === Me ? void 0 : Me.dungeons) && void 0 !== Ne ? Ne : [],
+          Ye = Pe > 0 ? ee : null !== (qe = ye[ye.indexOf(ee) - 1]) && void 0 !== qe ? qe : null,
+          te = Pe > 0 ? ee.difficulties[Pe - 1] : null === Ye || void 0 === Ye ? void 0 : Ye.difficulties[0];
+        if (null === Ye || void 0 === te) return null;
+        const le = this.translate(Ye.nameKey);
+        if (null === te.unlockedBoss) return Ye === ee ? this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseen", {}, te.difficulty) : this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseenElsewhere", {
+          dungeon: le
+        }, te.difficulty);
+        const se = this.translate(te.unlockedBoss.bossNameKey);
+        return Ye === ee ? this.hintNamingDifficulty("skyblockGame:dungeonBossLocked", {
+          boss: se
+        }, te.difficulty) : {
           text: this.translate("skyblockGame:dungeonBossLockedElsewhere", {
-            boss: aO,
-            dungeon: kO
+            boss: se,
+            dungeon: le
           }),
           highlight: null
         }
       }
-      hintNamingDifficulty(OO, DO, MO) {
-        return this.hintHighlighting(OO, DO, "difficulty", {
-          name: this.translate(yO[MO]),
-          colour: iO[MO],
+      hintNamingDifficulty(ee, Pe, Ne) {
+        return this.hintHighlighting(ee, Pe, "difficulty", {
+          name: this.translate(De[Ne]),
+          colour: Je[Ne],
           icon: null
         })
       }
-      hintHighlighting(OO, DO, MO, TO) {
+      hintHighlighting(ee, Pe, Ne, Me) {
         let {
-          name: SO,
-          colour: HO,
-          icon: IO
-        } = TO;
-        const uO = this.translate(OO, {
-          ...DO,
-          [MO]: "\x01"
+          name: qe,
+          colour: ye,
+          icon: Ye
+        } = Me;
+        const te = this.translate(ee, {
+          ...Pe,
+          [Ne]: "\x01"
         }).split("\x01");
         return {
-          text: this.translate(OO, {
-            ...DO,
-            [MO]: SO
+          text: this.translate(ee, {
+            ...Pe,
+            [Ne]: qe
           }),
-          highlight: 2 === uO.length ? {
-            before: uO[0],
-            name: SO,
-            after: uO[1],
-            colour: HO,
-            icon: IO
+          highlight: 2 === te.length ? {
+            before: te[0],
+            name: qe,
+            after: te[1],
+            colour: ye,
+            icon: Ye
           } : null
         }
       }
@@ -2220,49 +2220,49 @@ export const modules = {
         return null !== this.authoritative
       }
       buildSnapshot() {
-        var OO, DO, MO;
-        const TO = null !== (OO = null === (DO = this.authoritative) || void 0 === DO ? void 0 : DO.dungeons) && void 0 !== OO ? OO : [];
-        var SO, HO;
-        TO.some((OO => OO.id === this.selected)) || (this.selected = null !== (SO = null === (HO = TO[0]) || void 0 === HO ? void 0 : HO.id) && void 0 !== SO ? SO : null);
-        const IO = TO.map((OO => this.entry(OO)));
+        var ee, Pe, Ne;
+        const Me = null !== (ee = null === (Pe = this.authoritative) || void 0 === Pe ? void 0 : Pe.dungeons) && void 0 !== ee ? ee : [];
+        var qe, ye;
+        Me.some((ee => ee.id === this.selected)) || (this.selected = null !== (qe = null === (ye = Me[0]) || void 0 === ye ? void 0 : ye.id) && void 0 !== qe ? qe : null);
+        const Ye = Me.map((ee => this.entry(ee)));
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          dungeons: IO,
-          detail: null !== (MO = IO.find((OO => OO.selected))) && void 0 !== MO ? MO : null,
+          dungeons: Ye,
+          detail: null !== (Ne = Ye.find((ee => ee.selected))) && void 0 !== Ne ? Ne : null,
           picker: null === this.pickerDungeonId ? null : this.picker()
         }
       }
     }
-    const nD = ["mining", "farming", "foraging", "fishing", "combat"],
-      OM = [25, 50, 100, 200, 400, 750, 1250, 2e3, 3e3],
-      DM = [20, 40, 80, 150, 300, 500, 800, 1200, 2e3];
+    const bP = ["mining", "farming", "foraging", "fishing", "combat"],
+      eN = [25, 50, 100, 200, 400, 750, 1250, 2e3, 3e3],
+      PN = [20, 40, 80, 150, 300, 500, 800, 1200, 2e3];
 
-    function MM() {
-      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-      return DO.map(((OO, DO) => ({
-        amount: OO,
-        coins: OM[DO],
-        xp: DM[DO]
+    function NN() {
+      for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
+      return Pe.map(((ee, Pe) => ({
+        amount: ee,
+        coins: eN[Pe],
+        xp: PN[Pe]
       })))
     }
-    const TM = MM(100, 250, 500, 1e3, 2500, 5e3, 1e4, 25e3, 5e4),
-      SM = MM(50, 100, 250, 1e3, 2500, 5e3, 1e4, 25e3),
-      HM = MM(50, 100, 250, 500, 1e3, 2500, 5e3),
-      IM = MM(25, 50, 100, 250, 500, 1e3),
-      uM = MM(10, 25, 50, 100, 250, 500, 1e3),
-      kM = MM(1, 5, 10, 25, 50);
+    const MN = NN(100, 250, 500, 1e3, 2500, 5e3, 1e4, 25e3, 5e4),
+      qN = NN(50, 100, 250, 1e3, 2500, 5e3, 1e4, 25e3),
+      yN = NN(50, 100, 250, 500, 1e3, 2500, 5e3),
+      YN = NN(25, 50, 100, 250, 500, 1e3),
+      tN = NN(10, 25, 50, 100, 250, 500, 1e3),
+      lN = NN(1, 5, 10, 25, 50);
 
-    function aM(OO, DO) {
+    function sN(ee, Pe) {
       return {
-        id: OO,
+        id: ee,
         category: "fishing",
-        item: DO,
-        drops: [DO],
-        tiers: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : uM
+        item: Pe,
+        drops: [Pe],
+        tiers: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN
       }
     }
-    const QM = [{
+    const QN = [{
         id: "coal",
         category: "mining",
         item: "Coal",
@@ -2271,7 +2271,7 @@ export const modules = {
           "Pure Coal Ore": 9,
           "Block of Coal": 3
         },
-        tiers: SM
+        tiers: qN
       }, {
         id: "iron",
         category: "mining",
@@ -2280,7 +2280,7 @@ export const modules = {
           "Iron Ore": 1,
           "Pure Iron Ore": 9
         },
-        tiers: HM
+        tiers: yN
       }, {
         id: "gold",
         category: "mining",
@@ -2289,7 +2289,7 @@ export const modules = {
           "Gold Ore": 1,
           "Pure Gold Ore": 9
         },
-        tiers: HM
+        tiers: yN
       }, {
         id: "diamond",
         category: "mining",
@@ -2298,7 +2298,7 @@ export const modules = {
           "Diamond Ore": 1,
           "Pure Diamond Ore": 9
         },
-        tiers: IM
+        tiers: YN
       }, {
         id: "moonstone",
         category: "mining",
@@ -2307,7 +2307,7 @@ export const modules = {
           "Moonstone Ore": 1,
           "Pure Moonstone Ore": 9
         },
-        tiers: IM
+        tiers: YN
       }, {
         id: "stone",
         category: "mining",
@@ -2315,7 +2315,7 @@ export const modules = {
         blocks: {
           Stone: 1
         },
-        tiers: SM
+        tiers: qN
       }, {
         id: "wheat",
         category: "farming",
@@ -2323,7 +2323,7 @@ export const modules = {
         blocks: {
           "Wheat|FreshlyGrown": 1
         },
-        tiers: TM
+        tiers: MN
       }, {
         id: "carrot",
         category: "farming",
@@ -2331,7 +2331,7 @@ export const modules = {
         blocks: {
           "Carrot Plant|FreshlyGrown": 1
         },
-        tiers: TM
+        tiers: MN
       }, {
         id: "potato",
         category: "farming",
@@ -2339,7 +2339,7 @@ export const modules = {
         blocks: {
           "Potato Plant|FreshlyGrown": 1
         },
-        tiers: TM
+        tiers: MN
       }, {
         id: "beetroot",
         category: "farming",
@@ -2347,7 +2347,7 @@ export const modules = {
         blocks: {
           "Beetroot Plant|FreshlyGrown": 1
         },
-        tiers: HM
+        tiers: yN
       }, {
         id: "melon",
         category: "farming",
@@ -2355,7 +2355,7 @@ export const modules = {
         blocks: {
           Melon: 1
         },
-        tiers: SM
+        tiers: qN
       }, {
         id: "watermelon",
         category: "farming",
@@ -2363,7 +2363,7 @@ export const modules = {
         blocks: {
           Watermelon: 1
         },
-        tiers: SM
+        tiers: qN
       }, {
         id: "maple_log",
         category: "foraging",
@@ -2371,7 +2371,7 @@ export const modules = {
         blocks: {
           "Maple Log": 1
         },
-        tiers: SM
+        tiers: qN
       }, {
         id: "pear_log",
         category: "foraging",
@@ -2379,7 +2379,7 @@ export const modules = {
         blocks: {
           "Pear Log": 1
         },
-        tiers: HM
+        tiers: yN
       }, {
         id: "palm_log",
         category: "foraging",
@@ -2387,78 +2387,78 @@ export const modules = {
         blocks: {
           "Palm Log": 1
         },
-        tiers: HM
-      }, aM("wheatfish", "Wheatfish"), aM("darter", "Darter"), aM("sunset_minnow", "Sunset Minnow"), aM("root_flounder", "Root Flounder"), aM("greenfin_loach", "Greenfin Loach"), aM("red_strongfish", "Red Strongfish"), aM("green_strongfish", "Green Strongfish"), aM("boomerang_fish", "Boomerang Fish"), aM("seahorse", "Seahorse"), aM("spined_stickleback", "Spined Stickleback"), aM("moon_strongfish", "Moon Strongfish"), aM("boulder_bass", "Boulder Bass"), aM("grass_snapper", "Grass Snapper"), aM("crystal_wheatfish", "Crystalized Wheatfish", kM), aM("moonstone_pupfish", "Moonstone Pupfish", kM), aM("reedglass_minnow", "Reedglass Minnow"), aM("mangrove_herring", "Mangrove Herring"), aM("mudline_perch", "Mudline Perch"), aM("coastal_mullet", "Coastal Mullet"), aM("reef_sardine", "Reef Sardine"), aM("root_perch", "Root Perch"), aM("driftwood_catfish", "Driftwood Catfish"), aM("aether_minnow", "Aether Minnow"), aM("needlefish", "Tri-Pointed Needlefish"), aM("threadfin_bream", "Threadfin Bream"), aM("mudbelly_tilapia", "Mudbelly Tilapia"), aM("rotslab_eel", "Rotslab Eel"), aM("polarflash_electron", "Polarflash Electron"), aM("mireback_carp", "Mireback Carp"), aM("blackwater_bream", "Blackwater Bream"), aM("stone_grouper", "Stone Grouper"), aM("shadeback_ray", "Shadeback Ray"), aM("glacial_silverfish", "Glacial Silverfish"), aM("hatchetfish", "Hatchetfish"), aM("moonlit_boomerang", "Moonlit Boomerang Fish"), aM("murkborne_ray", "Murkborne Ray"), aM("bamboo_catfish", "Bamboo Catfish"), aM("mossback_arapaima", "Mossback Arapaima"), aM("murk_stingray", "Murk Stingray"), aM("channel_sawfish", "Channel Sawfish"), aM("boned_sturgeon", "Boned Sturgeon"), aM("oarfish", "Oarfish"), aM("snakehead", "Snakehead", kM), aM("eldertide_leviathan", "Eldertide Leviathan", kM), aM("pithead", "Pithead"), aM("electric_eel", "Electric Eel"), aM("shadow_darter", "Shadow Darter"), aM("abyss_carp", "Abyss Carp"), aM("nomai_moray", "Nomai Moray"), aM("silver_dragonfish", "Silver Dragonfish"), aM("giant_moray", "Giant Moray"), aM("coelacanth", "Coelacanth", kM), aM("frost_herring", "Frost Herring"), aM("permafrost_halibut", "Permafrost Halibut"), aM("glacial_lanternfish", "Glacial Lanternfish"), aM("frozen_grenadier", "Frozen Grenadier"), aM("blackfin_icefish", "Blackfin Icefish"), aM("moonfish", "Moonfish"), aM("alpha_strongfish", "Alpha Moon Strongfish"), aM("deep_lanternfish", "Deepwater Lanternfish", kM), aM("pearlescent_moonfish", "Pearlescent Moonfish", kM), {
+        tiers: yN
+      }, sN("wheatfish", "Wheatfish"), sN("darter", "Darter"), sN("sunset_minnow", "Sunset Minnow"), sN("root_flounder", "Root Flounder"), sN("greenfin_loach", "Greenfin Loach"), sN("red_strongfish", "Red Strongfish"), sN("green_strongfish", "Green Strongfish"), sN("boomerang_fish", "Boomerang Fish"), sN("seahorse", "Seahorse"), sN("spined_stickleback", "Spined Stickleback"), sN("moon_strongfish", "Moon Strongfish"), sN("boulder_bass", "Boulder Bass"), sN("grass_snapper", "Grass Snapper"), sN("crystal_wheatfish", "Crystalized Wheatfish", lN), sN("moonstone_pupfish", "Moonstone Pupfish", lN), sN("reedglass_minnow", "Reedglass Minnow"), sN("mangrove_herring", "Mangrove Herring"), sN("mudline_perch", "Mudline Perch"), sN("coastal_mullet", "Coastal Mullet"), sN("reef_sardine", "Reef Sardine"), sN("root_perch", "Root Perch"), sN("driftwood_catfish", "Driftwood Catfish"), sN("aether_minnow", "Aether Minnow"), sN("needlefish", "Tri-Pointed Needlefish"), sN("threadfin_bream", "Threadfin Bream"), sN("mudbelly_tilapia", "Mudbelly Tilapia"), sN("rotslab_eel", "Rotslab Eel"), sN("polarflash_electron", "Polarflash Electron"), sN("mireback_carp", "Mireback Carp"), sN("blackwater_bream", "Blackwater Bream"), sN("stone_grouper", "Stone Grouper"), sN("shadeback_ray", "Shadeback Ray"), sN("glacial_silverfish", "Glacial Silverfish"), sN("hatchetfish", "Hatchetfish"), sN("moonlit_boomerang", "Moonlit Boomerang Fish"), sN("murkborne_ray", "Murkborne Ray"), sN("bamboo_catfish", "Bamboo Catfish"), sN("mossback_arapaima", "Mossback Arapaima"), sN("murk_stingray", "Murk Stingray"), sN("channel_sawfish", "Channel Sawfish"), sN("boned_sturgeon", "Boned Sturgeon"), sN("oarfish", "Oarfish"), sN("snakehead", "Snakehead", lN), sN("eldertide_leviathan", "Eldertide Leviathan", lN), sN("pithead", "Pithead"), sN("electric_eel", "Electric Eel"), sN("shadow_darter", "Shadow Darter"), sN("abyss_carp", "Abyss Carp"), sN("nomai_moray", "Nomai Moray"), sN("silver_dragonfish", "Silver Dragonfish"), sN("giant_moray", "Giant Moray"), sN("coelacanth", "Coelacanth", lN), sN("frost_herring", "Frost Herring"), sN("permafrost_halibut", "Permafrost Halibut"), sN("glacial_lanternfish", "Glacial Lanternfish"), sN("frozen_grenadier", "Frozen Grenadier"), sN("blackfin_icefish", "Blackfin Icefish"), sN("moonfish", "Moonfish"), sN("alpha_strongfish", "Alpha Moon Strongfish"), sN("deep_lanternfish", "Deepwater Lanternfish", lN), sN("pearlescent_moonfish", "Pearlescent Moonfish", lN), {
         id: "rotten_flesh",
         category: "combat",
         item: "Rotten Flesh",
         drops: ["Rotten Flesh"],
-        tiers: SM
+        tiers: qN
       }, {
         id: "rotten_brain",
         category: "combat",
         item: "Rotten Brain",
         drops: ["Rotten Brain"],
-        tiers: IM
+        tiers: YN
       }, {
         id: "iron_fragment",
         category: "combat",
         item: "Iron Fragment",
         drops: ["Iron Fragment"],
-        tiers: IM
+        tiers: YN
       }],
-      LM = (new Map(QM.map((OO => [OO.id, OO]))), new Map),
-      gM = new Map;
-    for (const Nu of QM) {
-      for (const [OO, DO] of Object.entries(null !== (zM = Nu.blocks) && void 0 !== zM ? zM : {})) {
-        var zM;
-        LM.set(OO, {
-          collection: Nu,
-          amount: DO
+      xN = (new Map(QN.map((ee => [ee.id, ee]))), new Map),
+      RN = new Map;
+    for (const nt of QN) {
+      for (const [ee, Pe] of Object.entries(null !== (LN = nt.blocks) && void 0 !== LN ? LN : {})) {
+        var LN;
+        xN.set(ee, {
+          collection: nt,
+          amount: Pe
         })
       }
-      for (const OO of null !== (EM = Nu.drops) && void 0 !== EM ? EM : []) {
-        var EM;
-        gM.set(OO, Nu)
+      for (const ee of null !== (mN = nt.drops) && void 0 !== mN ? mN : []) {
+        var mN;
+        RN.set(ee, nt)
       }
     }
 
-    function PM(OO, DO) {
-      let MO = 0;
-      for (; MO < OO.tiers.length && DO >= OO.tiers[MO].amount;) MO++;
-      return MO
+    function hN(ee, Pe) {
+      let Ne = 0;
+      for (; Ne < ee.tiers.length && Pe >= ee.tiers[Ne].amount;) Ne++;
+      return Ne
     }
-    const xM = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
+    const uN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
 
-    function XM(OO) {
-      return xM[OO - 1]
+    function HN(ee) {
+      return uN[ee - 1]
     }
-    const pM = "skyblockCollectionsView";
-    class wM extends aO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
-          TO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : OO => OO;
-        super(OO, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {}), this.translate = DO, this.locale = MO, this.itemName = TO, this.counts = null, this.category = "mining", this.selected = QM[0].id, this.snapshot = {
+    const XN = "skyblockCollectionsView";
+    class dN extends se {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
+          Me = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ee => ee;
+        super(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {}), this.translate = Pe, this.locale = Ne, this.itemName = Me, this.counts = null, this.category = "mining", this.selected = QN[0].id, this.snapshot = {
           enabled: !1,
           open: !1,
           categories: [],
           collections: [],
           detail: null,
           tiersUnlocked: ""
-        }, this.selectCategory = OO => {
-          this.category = OO, this.selected = this.inCategory(OO)[0].id, this.emit()
-        }, this.select = OO => {
-          this.selected = OO, this.emit()
+        }, this.selectCategory = ee => {
+          this.category = ee, this.selected = this.inCategory(ee)[0].id, this.emit()
+        }, this.select = ee => {
+          this.selected = ee, this.emit()
         }
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, this.locale = DO, this.itemName = MO, this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, this.locale = Pe, this.itemName = Ne, this.emit()
       }
-      iL(OO) {
-        if (!this.Vg)
-          if ("collOpen" !== OO.kind) {
-            (OO.collFull || null === this.counts) && (this.counts = new Map);
-            for (const [DO, MO] of OO.collCounts) this.counts.set(DO, MO);
+      qR(ee) {
+        if (!this.DL)
+          if ("collOpen" !== ee.kind) {
+            (ee.collFull || null === this.counts) && (this.counts = new Map);
+            for (const [Pe, Ne] of ee.collCounts) this.counts.set(Pe, Ne);
             this.emit()
           } else this.show()
       }
@@ -2469,7 +2469,7 @@ export const modules = {
         return null !== this.counts
       }
       buildSnapshot() {
-        var OO;
+        var ee;
         if (null === this.counts) return {
           enabled: !1,
           open: this.open,
@@ -2478,297 +2478,297 @@ export const modules = {
           detail: null,
           tiersUnlocked: ""
         };
-        const DO = this.inCategory(this.category).map((OO => this.collectionView(OO))),
-          MO = QM.reduce(((OO, DO) => OO + this.tierOf(DO)), 0);
+        const Pe = this.inCategory(this.category).map((ee => this.collectionView(ee))),
+          Ne = QN.reduce(((ee, Pe) => ee + this.tierOf(Pe)), 0);
         return {
           enabled: !0,
           open: this.open,
-          categories: nD.map((OO => this.categoryView(OO))),
-          collections: DO,
-          detail: null !== (OO = DO.find((OO => OO.selected))) && void 0 !== OO ? OO : null,
+          categories: bP.map((ee => this.categoryView(ee))),
+          collections: Pe,
+          detail: null !== (ee = Pe.find((ee => ee.selected))) && void 0 !== ee ? ee : null,
           tiersUnlocked: this.translate("skyblockGame:collectionTiersUnlocked", {
-            count: this.number(MO)
+            count: this.number(Ne)
           })
         }
       }
-      categoryView(OO) {
-        const DO = this.inCategory(OO),
-          MO = DO.reduce(((OO, DO) => OO + this.tierOf(DO)), 0),
-          TO = DO.reduce(((OO, DO) => OO + DO.tiers.length), 0);
+      categoryView(ee) {
+        const Pe = this.inCategory(ee),
+          Ne = Pe.reduce(((ee, Pe) => ee + this.tierOf(Pe)), 0),
+          Me = Pe.reduce(((ee, Pe) => ee + Pe.tiers.length), 0);
         return {
-          id: OO,
-          label: this.translate(`skyblockGame:${OO}`),
-          icon: pD[OO],
+          id: ee,
+          label: this.translate(`skyblockGame:${ee}`),
+          icon: XP[ee],
           tiers: this.translate("skyblockGame:collectionProgress", {
-            current: this.number(MO),
-            target: this.number(TO)
+            current: this.number(Ne),
+            target: this.number(Me)
           }),
-          selected: OO === this.category
+          selected: ee === this.category
         }
       }
-      collectionView(OO) {
-        var DO, MO;
-        const TO = null !== (DO = this.counts.get(OO.id)) && void 0 !== DO ? DO : 0,
-          SO = PM(OO, TO),
-          HO = null !== (MO = OO.tiers[SO]) && void 0 !== MO ? MO : null,
-          IO = 0 === SO ? 0 : OO.tiers[SO - 1].amount;
+      collectionView(ee) {
+        var Pe, Ne;
+        const Me = null !== (Pe = this.counts.get(ee.id)) && void 0 !== Pe ? Pe : 0,
+          qe = hN(ee, Me),
+          ye = null !== (Ne = ee.tiers[qe]) && void 0 !== Ne ? Ne : null,
+          Ye = 0 === qe ? 0 : ee.tiers[qe - 1].amount;
         return {
-          id: OO.id,
-          name: this.itemName(OO.item),
-          icon: OO.item,
-          selected: OO.id === this.selected,
-          locked: 0 === TO,
+          id: ee.id,
+          name: this.itemName(ee.item),
+          icon: ee.item,
+          selected: ee.id === this.selected,
+          locked: 0 === Me,
           count: this.translate("skyblockGame:collectionCount", {
-            count: this.number(TO)
+            count: this.number(Me)
           }),
-          tier: 0 === SO ? this.translate("skyblockGame:collectionNoTier") : this.tierLabel(SO),
-          percent: null === HO ? 100 : Math.min(100, (TO - IO) / (HO.amount - IO) * 100),
-          progress: null === HO ? this.translate("skyblockGame:max") : this.translate("skyblockGame:collectionProgress", {
-            current: this.number(TO),
-            target: this.number(HO.amount)
+          tier: 0 === qe ? this.translate("skyblockGame:collectionNoTier") : this.tierLabel(qe),
+          percent: null === ye ? 100 : Math.min(100, (Me - Ye) / (ye.amount - Ye) * 100),
+          progress: null === ye ? this.translate("skyblockGame:max") : this.translate("skyblockGame:collectionProgress", {
+            current: this.number(Me),
+            target: this.number(ye.amount)
           }),
-          nextReward: null === HO ? null : this.reward(OO, HO.coins, HO.xp)
+          nextReward: null === ye ? null : this.reward(ee, ye.coins, ye.xp)
         }
       }
-      reward(OO, DO, MO) {
+      reward(ee, Pe, Ne) {
         return this.translate("skyblockGame:collectionReward", {
-          coins: this.number(DO),
-          xp: this.number(MO),
-          skill: this.translate(`skyblockGame:${OO.category}`)
+          coins: this.number(Pe),
+          xp: this.number(Ne),
+          skill: this.translate(`skyblockGame:${ee.category}`)
         })
       }
-      tierLabel(OO) {
+      tierLabel(ee) {
         return this.translate("skyblockGame:collectionTier", {
-          tier: XM(OO)
+          tier: HN(ee)
         })
       }
-      tierOf(OO) {
-        var DO;
-        return PM(OO, null !== (DO = this.counts.get(OO.id)) && void 0 !== DO ? DO : 0)
+      tierOf(ee) {
+        var Pe;
+        return hN(ee, null !== (Pe = this.counts.get(ee.id)) && void 0 !== Pe ? Pe : 0)
       }
-      inCategory(OO) {
-        return QM.filter((DO => DO.category === OO))
+      inCategory(ee) {
+        return QN.filter((Pe => Pe.category === ee))
       }
-      number(OO) {
-        return OO.toLocaleString(this.locale)
+      number(ee) {
+        return ee.toLocaleString(this.locale)
       }
     }
-    const CM = "skyblockPortalTransitView",
-      ZM = "skyblockPortalArrival";
-    class KM {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.kL = OO, this.storage = DO, this.now = MO, this.view = null, this.token = 0, this.hideTimer = null
+    const VN = "skyblockPortalTransitView",
+      FN = "skyblockPortalArrival";
+    class SN {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.Dx = ee, this.storage = Pe, this.now = Ne, this.view = null, this.token = 0, this.hideTimer = null
       }
       getSnapshot() {
         return this.view
       }
-      iL(OO) {
-        const DO = {
-          zoneNameKey: OO.transitZoneNameKey,
-          variation: OO.transitZoneVariation,
-          colour: OO.transitColour,
+      qR(ee) {
+        const Pe = {
+          zoneNameKey: ee.transitZoneNameKey,
+          variation: ee.transitZoneVariation,
+          colour: ee.transitColour,
           departedAt: this.now()
         };
-        this.storage.setItem(ZM, DO), this.show("departure", DO.zoneNameKey, DO.colour, OO.transitDurationMs, OO.transitDurationMs + 1500, (() => {
-          this.storage.removeItem(ZM)
+        this.storage.setItem(FN, Pe), this.show("departure", Pe.zoneNameKey, Pe.colour, ee.transitDurationMs, ee.transitDurationMs + 1500, (() => {
+          this.storage.removeItem(FN)
         }))
       }
-      resumeArrival(OO) {
-        const DO = this.storage.getItem(ZM);
-        this.storage.removeItem(ZM), null === DO || DO.variation !== OO || this.now() - DO.departedAt > 3e4 || this.show("arrival", DO.zoneNameKey, DO.colour, 3200, 2e4)
+      resumeArrival(ee) {
+        const Pe = this.storage.getItem(FN);
+        this.storage.removeItem(FN), null === Pe || Pe.variation !== ee || this.now() - Pe.departedAt > 3e4 || this.show("arrival", Pe.zoneNameKey, Pe.colour, 3200, 2e4)
       }
-      finishArrival(OO) {
-        var DO;
-        "arrival" === (null === (DO = this.view) || void 0 === DO ? void 0 : DO.phase) && this.view.token === OO && (this.clearTimer(), this.view = null, this.kL(null))
+      finishArrival(ee) {
+        var Pe;
+        "arrival" === (null === (Pe = this.view) || void 0 === Pe ? void 0 : Pe.phase) && this.view.token === ee && (this.clearTimer(), this.view = null, this.Dx(null))
       }
       dispose() {
         this.clearTimer()
       }
-      show(OO, DO, MO, TO, SO, HO) {
+      show(ee, Pe, Ne, Me, qe, ye) {
         this.clearTimer(), this.view = {
           token: ++this.token,
-          phase: OO,
-          zoneNameKey: DO,
-          colour: MO,
-          durationMs: TO
-        }, this.kL(this.view), this.hideTimer = setTimeout((() => {
-          this.hideTimer = null, this.view = null, this.kL(null), null === HO || void 0 === HO || HO()
-        }), SO)
+          phase: ee,
+          zoneNameKey: Pe,
+          colour: Ne,
+          durationMs: Me
+        }, this.Dx(this.view), this.hideTimer = setTimeout((() => {
+          this.hideTimer = null, this.view = null, this.Dx(null), null === ye || void 0 === ye || ye()
+        }), qe)
       }
       clearTimer() {
         null !== this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    const UM = "skyblockDailyRewardView",
-      sM = "skyblockDailyRewardCoin";
-    class AM {
-      constructor(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
-          IO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {},
-          uO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {},
-          kO = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : performance.now.bind(performance);
-        this.kL = OO, this.isBusy = DO, this.holdQuestPopups = MO, this.onHeldCoinsChanged = TO, this.onCoinLanded = SO, this.onStarted = HO, this.onFinished = IO, this.onItemLanded = uO, this.now = kO, this.held = [], this.queue = [], this.playing = null, this.token = 0
+    const ZN = "skyblockDailyRewardView",
+      jN = "skyblockDailyRewardCoin";
+    class KN {
+      constructor(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
+          Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {},
+          te = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {},
+          le = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : performance.now.bind(performance);
+        this.Dx = ee, this.isBusy = Pe, this.holdQuestPopups = Ne, this.onHeldCoinsChanged = Me, this.onCoinLanded = qe, this.onStarted = ye, this.onFinished = Ye, this.onItemLanded = te, this.now = le, this.held = [], this.queue = [], this.playing = null, this.token = 0
       }
       getSnapshot() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.playing) || void 0 === DO ? void 0 : DO.view) && void 0 !== OO ? OO : null
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.playing) || void 0 === Pe ? void 0 : Pe.view) && void 0 !== ee ? ee : null
       }
       getHeldCoins() {
-        var OO, DO;
-        let MO = 0;
-        for (const TO of this.held) MO += TO.coins;
-        return MO - (null !== (OO = null === (DO = this.playing) || void 0 === DO ? void 0 : DO.released) && void 0 !== OO ? OO : 0)
+        var ee, Pe;
+        let Ne = 0;
+        for (const Me of this.held) Ne += Me.coins;
+        return Ne - (null !== (ee = null === (Pe = this.playing) || void 0 === Pe ? void 0 : Pe.released) && void 0 !== ee ? ee : 0)
       }
-      iL(OO) {
-        "dailyRewardClaimed" !== OO.kind ? (this.queue.push(OO), this.fL()) : this.held.push({
-          coins: OO.dailyRewardCoins,
+      qR(ee) {
+        "dailyRewardClaimed" !== ee.kind ? (this.queue.push(ee), this.tR()) : this.held.push({
+          coins: ee.dailyRewardCoins,
           receivedAt: this.now()
         })
       }
-      fL() {
-        const OO = this.now();
-        if (null === this.playing) return this.releaseUnshown(OO), void this.startNext(OO);
-        const DO = this.playing,
-          MO = OO - DO.startedAt,
-          TO = DO.view.flyingCoins,
-          SO = function(OO, DO) {
-            let MO = 0;
-            for (; MO < DO && jM(MO, DO) <= OO;) MO++;
-            return MO
-          }(MO, TO);
-        if (SO !== DO.landed) {
-          for (let OO = SO - DO.landed > 2 ? SO - 1 : DO.landed; OO < SO; OO++) this.onCoinLanded(OO, TO);
-          DO.landed = SO, DO.released = Math.round(DO.view.coins * SO / TO), this.onHeldCoinsChanged()
+      tR() {
+        const ee = this.now();
+        if (null === this.playing) return this.releaseUnshown(ee), void this.startNext(ee);
+        const Pe = this.playing,
+          Ne = ee - Pe.startedAt,
+          Me = Pe.view.flyingCoins,
+          qe = function(ee, Pe) {
+            let Ne = 0;
+            for (; Ne < Pe && WN(Ne, Pe) <= ee;) Ne++;
+            return Ne
+          }(Ne, Me);
+        if (qe !== Pe.landed) {
+          for (let ee = qe - Pe.landed > 2 ? qe - 1 : Pe.landed; ee < qe; ee++) this.onCoinLanded(ee, Me);
+          Pe.landed = qe, Pe.released = Math.round(Pe.view.coins * qe / Me), this.onHeldCoinsChanged()
         }
-        for (; DO.itemsLanded < DO.view.items.length && 2e3 + 160 * DO.itemsLanded + 630 <= MO;) this.onItemLanded(DO.itemsLanded), DO.itemsLanded++;
-        MO >= DO.view.durationMs && (this.finish(), this.startNext(OO))
+        for (; Pe.itemsLanded < Pe.view.items.length && 2e3 + 160 * Pe.itemsLanded + 630 <= Ne;) this.onItemLanded(Pe.itemsLanded), Pe.itemsLanded++;
+        Ne >= Pe.view.durationMs && (this.finish(), this.startNext(ee))
       }
       dispose() {
-        null !== this.playing && this.holdQuestPopups(!1), this.playing = null, this.queue = [], this.held = [], this.kL(null)
+        null !== this.playing && this.holdQuestPopups(!1), this.playing = null, this.queue = [], this.held = [], this.Dx(null)
       }
-      startNext(OO) {
+      startNext(ee) {
         if (0 === this.queue.length || this.isBusy()) return;
-        const DO = this.queue.shift();
+        const Pe = this.queue.shift();
         this.token++;
-        const MO = {
+        const Ne = {
           token: this.token,
-          day: DO.dailyRewardDay,
-          coins: DO.dailyRewardCoins,
-          items: DO.dailyRewardItems,
+          day: Pe.dailyRewardDay,
+          coins: Pe.dailyRewardCoins,
+          items: Pe.dailyRewardItems,
           durationMs: 5e3,
-          flyingCoins: DO.dailyRewardDay === RO ? 24 : 14
+          flyingCoins: Pe.dailyRewardDay === ze ? 24 : 14
         };
         this.playing = {
-          view: MO,
-          startedAt: OO,
+          view: Ne,
+          startedAt: ee,
           landed: 0,
           released: 0,
           itemsLanded: 0
-        }, this.holdQuestPopups(!0), this.kL(MO), this.onStarted(MO)
+        }, this.holdQuestPopups(!0), this.Dx(Ne), this.onStarted(Ne)
       }
       finish() {
-        this.held.shift(), this.playing = null, this.holdQuestPopups(!1), this.kL(null), this.onHeldCoinsChanged(), this.onFinished()
+        this.held.shift(), this.playing = null, this.holdQuestPopups(!1), this.Dx(null), this.onHeldCoinsChanged(), this.onFinished()
       }
-      releaseUnshown(OO) {
+      releaseUnshown(ee) {
         if (this.queue.length > 0 || 0 === this.held.length) return;
-        const DO = this.held.length;
-        this.held = this.held.filter((DO => OO - DO.receivedAt < 6e4)), this.held.length !== DO && this.onHeldCoinsChanged()
+        const Pe = this.held.length;
+        this.held = this.held.filter((Pe => ee - Pe.receivedAt < 6e4)), this.held.length !== Pe && this.onHeldCoinsChanged()
       }
     }
 
-    function RM(OO, DO) {
-      return 450 + 715 * OO / (DO - 1)
+    function zN(ee, Pe) {
+      return 450 + 715 * ee / (Pe - 1)
     }
 
-    function jM(OO, DO) {
-      return RM(OO, DO) + 650
+    function WN(ee, Pe) {
+      return zN(ee, Pe) + 650
     }
-    const eM = "skyblockMailboxView";
-    class yM {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : performance.now.bind(performance);
-        this.kL = OO, this.isBusy = DO, this.onStarted = MO, this.now = TO, this.waiting = [], this.playing = null, this.token = 0, this.itemName = OO => OO
+    const kN = "skyblockMailboxView";
+    class DN {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
+          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : performance.now.bind(performance);
+        this.Dx = ee, this.isBusy = Pe, this.onStarted = Ne, this.now = Me, this.waiting = [], this.playing = null, this.token = 0, this.itemName = ee => ee
       }
       getSnapshot() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.playing) || void 0 === DO ? void 0 : DO.view) && void 0 !== OO ? OO : null
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.playing) || void 0 === Pe ? void 0 : Pe.view) && void 0 !== ee ? ee : null
       }
-      setItemName(OO) {
-        this.itemName = OO
+      setItemName(ee) {
+        this.itemName = ee
       }
-      iL(OO) {
-        this.waiting.push(...OO.mailLetters), this.fL()
+      qR(ee) {
+        this.waiting.push(...ee.mailLetters), this.tR()
       }
-      fL() {
-        const OO = this.now();
-        null !== this.playing && OO - this.playing.startedAt >= this.playing.view.durationMs && (this.playing = null, this.kL(null)), null === this.playing && this.waiting.length > 0 && !this.isBusy() && this.start(OO)
+      tR() {
+        const ee = this.now();
+        null !== this.playing && ee - this.playing.startedAt >= this.playing.view.durationMs && (this.playing = null, this.Dx(null)), null === this.playing && this.waiting.length > 0 && !this.isBusy() && this.start(ee)
       }
       dispose() {
-        this.playing = null, this.waiting = [], this.kL(null)
+        this.playing = null, this.waiting = [], this.Dx(null)
       }
-      start(OO) {
-        const DO = this.waiting.slice(0, 3);
+      start(ee) {
+        const Pe = this.waiting.slice(0, 3);
         this.token++;
-        const MO = {
+        const Ne = {
           token: this.token,
-          letters: DO.map((OO => this.toView(OO))),
-          more: this.waiting.length - DO.length,
-          durationMs: 4500 + 700 * DO.length
+          letters: Pe.map((ee => this.toView(ee))),
+          more: this.waiting.length - Pe.length,
+          durationMs: 4500 + 700 * Pe.length
         };
         this.waiting = [], this.playing = {
-          view: MO,
-          startedAt: OO
-        }, this.kL(MO), this.onStarted(MO)
+          view: Ne,
+          startedAt: ee
+        }, this.Dx(Ne), this.onStarted(Ne)
       }
-      toView(OO) {
+      toView(ee) {
         return {
-          coins: OO.mailCoins,
-          items: OO.mailItems.map((OO => {
-            var DO;
+          coins: ee.mailCoins,
+          items: ee.mailItems.map((ee => {
+            var Pe;
             return {
-              itemName: OO.mailItemName,
-              amount: OO.mailItemAmount,
-              label: null !== (DO = OO.mailItemLabel) && void 0 !== DO ? DO : this.itemName(OO.mailItemName)
+              itemName: ee.mailItemName,
+              amount: ee.mailItemAmount,
+              label: null !== (Pe = ee.mailItemLabel) && void 0 !== Pe ? Pe : this.itemName(ee.mailItemName)
             }
           })),
-          reasonKey: OO.mailReasonKey,
-          reasonParams: OO.mailReasonParams
+          reasonKey: ee.mailReasonKey,
+          reasonParams: ee.mailReasonParams
         }
       }
     }
-    const iM = "skyblockQuestGraphView",
-      YM = "skyblockDevQuestJump";
+    const JN = "skyblockQuestGraphView",
+      vN = "skyblockDevQuestJump";
 
-    function WM(OO) {
-      if (0 === OO.length) return "";
-      const DO = [`M ${OO[0].x} ${OO[0].y}`];
-      for (let TO = 1; TO < OO.length - 1; TO++) {
-        const MO = OO[TO + 1];
-        DO.push(`Q ${OO[TO].x} ${OO[TO].y} ${(OO[TO].x+MO.x)/2} ${(OO[TO].y+MO.y)/2}`)
+    function pN(ee) {
+      if (0 === ee.length) return "";
+      const Pe = [`M ${ee[0].x} ${ee[0].y}`];
+      for (let Me = 1; Me < ee.length - 1; Me++) {
+        const Ne = ee[Me + 1];
+        Pe.push(`Q ${ee[Me].x} ${ee[Me].y} ${(ee[Me].x+Ne.x)/2} ${(ee[Me].y+Ne.y)/2}`)
       }
-      const MO = OO[OO.length - 1];
-      return DO.push(`L ${MO.x} ${MO.y}`), DO.join(" ")
+      const Ne = ee[ee.length - 1];
+      return Pe.push(`L ${Ne.x} ${Ne.y}`), Pe.join(" ")
     }
 
-    function fM(OO, DO) {
-      return OO < DO ? `${OO}|${DO}` : `${DO}|${OO}`
+    function AN(ee, Pe) {
+      return ee < Pe ? `${ee}|${Pe}` : `${Pe}|${ee}`
     }
-    class NM extends aO {
-      constructor(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
-          TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
-          IO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
+    class nN extends se {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
+          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
+          Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
             getItem: () => null,
             setItem: () => {},
             removeItem: () => {}
           },
-          uO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Date.now;
-        super(OO, MO, TO), this.translate = DO, this.requestJump = SO, this.requestArrive = HO, this.storage = IO, this.now = uO, this.layout = null, this.hoveredId = null, this.graphCount = 0, this.snapshot = {
+          te = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Date.now;
+        super(ee, Ne, Me), this.translate = Pe, this.requestJump = qe, this.requestArrive = ye, this.storage = Ye, this.now = te, this.layout = null, this.hoveredId = null, this.graphCount = 0, this.snapshot = {
           enabled: !1,
           open: !1,
           width: 0,
@@ -2776,89 +2776,89 @@ export const modules = {
           nodes: [],
           edges: [],
           planning: !1
-        }, this.hover = OO => {
-          OO !== this.hoveredId && (this.hoveredId = OO, this.emit())
-        }, this.jump = OO => {
-          this.close(), this.requestJump(OO)
+        }, this.hover = ee => {
+          ee !== this.hoveredId && (this.hoveredId = ee, this.emit())
+        }, this.jump = ee => {
+          this.close(), this.requestJump(ee)
         }
       }
-      iL(OO) {
-        if (!this.Vg)
-          if ("graph" !== OO.kind) {
-            if ("jumping" === OO.kind) {
-              const DO = {
-                questId: OO.graphQuestId,
-                variation: OO.graphVariation,
-                completes: OO.graphCompletesOnArrival,
+      qR(ee) {
+        if (!this.DL)
+          if ("graph" !== ee.kind) {
+            if ("jumping" === ee.kind) {
+              const Pe = {
+                questId: ee.graphQuestId,
+                variation: ee.graphVariation,
+                completes: ee.graphCompletesOnArrival,
                 departedAt: this.now()
               };
-              this.storage.setItem(YM, DO)
+              this.storage.setItem(vN, Pe)
             }
           } else {
-            const DO = ++this.graphCount;
-            MO.e(166).then((() => MO(9403))).then((MO => {
+            const Pe = ++this.graphCount;
+            Ne.e(166).then((() => Ne(9528))).then((Ne => {
               let {
-                default: TO
-              } = MO;
-              this.Vg || DO !== this.graphCount || (this.layout = function(OO, DO, MO) {
-                var TO, SO;
-                const HO = new OO.graphlib.Graph;
-                HO.setGraph({
+                default: Me
+              } = Ne;
+              this.DL || Pe !== this.graphCount || (this.layout = function(ee, Pe, Ne) {
+                var Me, qe;
+                const ye = new ee.graphlib.Graph;
+                ye.setGraph({
                   rankdir: "LR",
                   ranksep: 70,
                   nodesep: 14,
                   marginx: 24,
                   marginy: 24
-                }), HO.setDefaultEdgeLabel((() => ({})));
-                const IO = new Set;
-                for (const QO of DO) IO.add(QO.graphQuestId), HO.setNode(QO.graphQuestId, {
+                }), ye.setDefaultEdgeLabel((() => ({})));
+                const Ye = new Set;
+                for (const Qe of Pe) Ye.add(Qe.graphQuestId), ye.setNode(Qe.graphQuestId, {
                   width: 190,
                   height: 52
                 });
-                const uO = MO.filter((OO => IO.has(OO.graphFromId) && IO.has(OO.graphToId) && OO.graphFromId !== OO.graphToId)),
-                  kO = new Map;
-                for (const QO of [...uO].sort(((OO, DO) => Number("awaits" === OO.graphEdgeKind) - Number("awaits" === DO.graphEdgeKind)))) {
-                  const OO = fM(QO.graphFromId, QO.graphToId);
-                  kO.has(OO) || (kO.set(OO, QO), HO.setEdge(QO.graphFromId, QO.graphToId))
+                const te = Ne.filter((ee => Ye.has(ee.graphFromId) && Ye.has(ee.graphToId) && ee.graphFromId !== ee.graphToId)),
+                  le = new Map;
+                for (const Qe of [...te].sort(((ee, Pe) => Number("awaits" === ee.graphEdgeKind) - Number("awaits" === Pe.graphEdgeKind)))) {
+                  const ee = AN(Qe.graphFromId, Qe.graphToId);
+                  le.has(ee) || (le.set(ee, Qe), ye.setEdge(Qe.graphFromId, Qe.graphToId))
                 }
-                OO.layout(HO);
-                const aO = HO.graph();
+                ee.layout(ye);
+                const se = ye.graph();
                 return {
-                  width: Math.ceil(null !== (TO = aO.width) && void 0 !== TO ? TO : 0),
-                  height: Math.ceil(null !== (SO = aO.height) && void 0 !== SO ? SO : 0),
-                  nodes: DO.map((OO => {
-                    var DO, MO;
-                    const TO = HO.node(OO.graphQuestId);
+                  width: Math.ceil(null !== (Me = se.width) && void 0 !== Me ? Me : 0),
+                  height: Math.ceil(null !== (qe = se.height) && void 0 !== qe ? qe : 0),
+                  nodes: Pe.map((ee => {
+                    var Pe, Ne;
+                    const Me = ye.node(ee.graphQuestId);
                     return {
-                      node: OO,
-                      left: (null !== (DO = TO.x) && void 0 !== DO ? DO : 0) - 95,
-                      top: (null !== (MO = TO.y) && void 0 !== MO ? MO : 0) - 26
+                      node: ee,
+                      left: (null !== (Pe = Me.x) && void 0 !== Pe ? Pe : 0) - 95,
+                      top: (null !== (Ne = Me.y) && void 0 !== Ne ? Ne : 0) - 26
                     }
                   })),
-                  edges: uO.map((OO => {
-                    var DO;
-                    const MO = kO.get(fM(OO.graphFromId, OO.graphToId)),
-                      TO = null !== (DO = HO.edge(MO.graphFromId, MO.graphToId).points) && void 0 !== DO ? DO : [];
+                  edges: te.map((ee => {
+                    var Pe;
+                    const Ne = le.get(AN(ee.graphFromId, ee.graphToId)),
+                      Me = null !== (Pe = ye.edge(Ne.graphFromId, Ne.graphToId).points) && void 0 !== Pe ? Pe : [];
                     return {
-                      edge: OO,
-                      key: `${OO.graphFromId}|${OO.graphToId}|${OO.graphEdgeKind}`,
-                      path: WM(MO.graphFromId === OO.graphFromId ? TO : [...TO].reverse())
+                      edge: ee,
+                      key: `${ee.graphFromId}|${ee.graphToId}|${ee.graphEdgeKind}`,
+                      path: pN(Ne.graphFromId === ee.graphFromId ? Me : [...Me].reverse())
                     }
                   })),
-                  plans: new Map(DO.map((OO => [OO.graphQuestId, new Set([OO.graphQuestId, ...OO.graphPlanIds])])))
+                  plans: new Map(Pe.map((ee => [ee.graphQuestId, new Set([ee.graphQuestId, ...ee.graphPlanIds])])))
                 }
-              }(TO, OO.graphNodes, OO.graphEdges), this.show())
-            })).catch((OO => {
-              console.error("The quest graph could not be laid out", OO)
+              }(Me, ee.graphNodes, ee.graphEdges), this.show())
+            })).catch((ee => {
+              console.error("The quest graph could not be laid out", ee)
             }))
           }
       }
-      resumeJump(OO) {
-        const DO = this.storage.getItem(YM);
-        this.storage.removeItem(YM), null === DO || DO.variation !== OO || this.now() - DO.departedAt > 6e4 || this.requestArrive(DO.questId, DO.completes)
+      resumeJump(ee) {
+        const Pe = this.storage.getItem(vN);
+        this.storage.removeItem(vN), null === Pe || Pe.variation !== ee || this.now() - Pe.departedAt > 6e4 || this.requestArrive(Pe.questId, Pe.completes)
       }
-      setTranslator(OO) {
-        this.translate = OO, this.emit()
+      setTranslator(ee) {
+        this.translate = ee, this.emit()
       }
       dispose() {
         this.layout = null, this.hoveredId = null, super.dispose()
@@ -2870,12 +2870,12 @@ export const modules = {
         return null !== this.layout
       }
       getPlan() {
-        var OO, DO;
-        return null !== (OO = null === this.hoveredId || null === (DO = this.layout) || void 0 === DO ? void 0 : DO.plans.get(this.hoveredId)) && void 0 !== OO ? OO : new Set
+        var ee, Pe;
+        return null !== (ee = null === this.hoveredId || null === (Pe = this.layout) || void 0 === Pe ? void 0 : Pe.plans.get(this.hoveredId)) && void 0 !== ee ? ee : new Set
       }
       buildSnapshot() {
-        const OO = this.layout;
-        if (null === OO) return {
+        const ee = this.layout;
+        if (null === ee) return {
           enabled: !1,
           open: this.open,
           width: 0,
@@ -2884,228 +2884,228 @@ export const modules = {
           edges: [],
           planning: !1
         };
-        const DO = this.getPlan();
+        const Pe = this.getPlan();
         return {
           enabled: !0,
           open: this.open,
-          width: OO.width,
-          height: OO.height,
-          nodes: OO.nodes.map((OO => {
+          width: ee.width,
+          height: ee.height,
+          nodes: ee.nodes.map((ee => {
             let {
-              node: MO,
-              left: TO,
-              top: SO
-            } = OO;
+              node: Ne,
+              left: Me,
+              top: qe
+            } = ee;
             return {
-              id: MO.graphQuestId,
-              name: this.translate(MO.graphNameKey),
-              detail: null === MO.graphGiverName ? MO.graphZoneId : `${MO.graphGiverName} \xb7 ${MO.graphZoneId}`,
-              state: MO.graphState,
-              left: TO,
-              top: SO,
-              inPlan: DO.has(MO.graphQuestId),
-              hovered: MO.graphQuestId === this.hoveredId
+              id: Ne.graphQuestId,
+              name: this.translate(Ne.graphNameKey),
+              detail: null === Ne.graphGiverName ? Ne.graphZoneId : `${Ne.graphGiverName} \xb7 ${Ne.graphZoneId}`,
+              state: Ne.graphState,
+              left: Me,
+              top: qe,
+              inPlan: Pe.has(Ne.graphQuestId),
+              hovered: Ne.graphQuestId === this.hoveredId
             }
           })),
-          edges: OO.edges.map((OO => {
+          edges: ee.edges.map((ee => {
             let {
-              edge: MO,
-              key: TO,
-              path: SO
-            } = OO;
+              edge: Ne,
+              key: Me,
+              path: qe
+            } = ee;
             return {
-              key: TO,
-              kind: MO.graphEdgeKind,
-              path: SO,
-              inPlan: DO.has(MO.graphFromId) && DO.has(MO.graphToId)
+              key: Me,
+              kind: Ne.graphEdgeKind,
+              path: qe,
+              inPlan: Pe.has(Ne.graphFromId) && Pe.has(Ne.graphToId)
             }
           })),
-          planning: DO.size > 0
+          planning: Pe.size > 0
         }
       }
     }
-    var lM = MO(9755);
-    const dM = 250,
-      qM = 2150,
-      hM = -2.8,
-      rM = 2.2,
-      cM = -27,
-      JM = {
+    var UN = Ne(9917);
+    const wN = 250,
+      EN = 2150,
+      TN = -2.8,
+      oN = 2.2,
+      gN = -27,
+      GN = {
         zeta: .34,
         period: .7,
         lead: .1,
         rush: .04
       },
-      BM = {
+      rN = {
         zeta: .45,
         period: .55,
         delay: .12,
         to: 1.25
       },
-      mM = Math.round(50 + 1e3 * (BM.delay + BM.period / 2)),
-      FM = "\u16a0\u16a2\u16a6\u16a8\u16b1\u16b2\u16b7\u16b9\u16ba\u16be\u16c1\u16c3\u16c7\u16c8\u16c9\u16ca\u16cf\u16d2\u16d6\u16d7\u16da\u16dc\u16de\u16df",
-      tM = Array.from({
+      BN = Math.round(50 + 1e3 * (rN.delay + rN.period / 2)),
+      CN = "\u16a0\u16a2\u16a6\u16a8\u16b1\u16b2\u16b7\u16b9\u16ba\u16be\u16c1\u16c3\u16c7\u16c8\u16c9\u16ca\u16cf\u16d2\u16d6\u16d7\u16da\u16dc\u16de\u16df",
+      fN = Array.from({
         length: 26
-      }, ((OO, DO) => {
-        const MO = 2.39996 * DO,
-          TO = .5 + .618034 * DO % 1 * .23,
-          SO = DO % 3 !== 2;
+      }, ((ee, Pe) => {
+        const Ne = 2.39996 * Pe,
+          Me = .5 + .618034 * Pe % 1 * .23,
+          qe = Pe % 3 !== 2;
         return {
-          rune: SO ? FM[7 * DO % 24] : "",
+          rune: qe ? CN[7 * Pe % 24] : "",
           style: {
-            "--from-x": `calc(var(--sword-size) * ${(Math.cos(MO)*TO).toFixed(3)})`,
-            "--from-y": `calc(var(--sword-size) * ${(Math.sin(MO)*TO).toFixed(3)})`,
-            "--spin": 40 * (DO % 5 - 2) + "deg",
-            "--size": (SO ? 1 + DO % 4 * .2 : .3 + DO % 2 * .15) + "rem",
-            "--duration": `${(1.8+7*DO%5*.35).toFixed(2)}s`,
-            "--delay": `${(-.83*DO%3).toFixed(2)}s`
+            "--from-x": `calc(var(--sword-size) * ${(Math.cos(Ne)*Me).toFixed(3)})`,
+            "--from-y": `calc(var(--sword-size) * ${(Math.sin(Ne)*Me).toFixed(3)})`,
+            "--spin": 40 * (Pe % 5 - 2) + "deg",
+            "--size": (qe ? 1 + Pe % 4 * .2 : .3 + Pe % 2 * .15) + "rem",
+            "--duration": `${(1.8+7*Pe%5*.35).toFixed(2)}s`,
+            "--delay": `${(-.83*Pe%3).toFixed(2)}s`
           }
         }
       }));
 
-    function oM(OO, DO) {
+    function IN(ee, Pe) {
       return Array.from({
-        length: 30 + 3 * OO + (DO ? 10 : 0)
-      }, ((OO, DO) => {
-        const MO = DO < 4,
-          TO = MO ? "#fff" : Math.random() < .25 ? "#ff922b" : "#ffe08a",
-          SO = MO ? 7 + 3 * Math.random() : 3.5 + 5 * Math.random(),
-          HO = MO ? 2.2 : .6 + Math.random(),
-          IO = MO ? .3 : Math.random() < .5 ? .16 : .24,
-          uO = MO ? 600 + 100 * Math.random() : 280 + 280 * Math.random();
+        length: 30 + 3 * ee + (Pe ? 10 : 0)
+      }, ((ee, Pe) => {
+        const Ne = Pe < 4,
+          Me = Ne ? "#fff" : Math.random() < .25 ? "#ff922b" : "#ffe08a",
+          qe = Ne ? 7 + 3 * Math.random() : 3.5 + 5 * Math.random(),
+          ye = Ne ? 2.2 : .6 + Math.random(),
+          Ye = Ne ? .3 : Math.random() < .5 ? .16 : .24,
+          te = Ne ? 600 + 100 * Math.random() : 280 + 280 * Math.random();
         return {
-          "--c": TO,
+          "--c": Me,
           "--angle": `${Math.round(220*(Math.random()-.5)+15)}deg`,
-          "--distance": `${SO.toFixed(2)}rem`,
-          "--length": `${HO.toFixed(2)}rem`,
-          "--width": `${IO}rem`,
-          "--duration": `${Math.round(uO)}ms`,
+          "--distance": `${qe.toFixed(2)}rem`,
+          "--length": `${ye.toFixed(2)}rem`,
+          "--width": `${Ye}rem`,
+          "--duration": `${Math.round(te)}ms`,
           "--delay": `${Math.round(40*Math.random())}ms`,
           "--fall": `${(1+Math.random()).toFixed(2)}rem`
         }
       }))
     }
 
-    function vM(OO) {
+    function iN(ee) {
       let {
-        zeta: DO,
-        period: MO
-      } = OO;
-      const TO = 2 * Math.PI / MO;
+        zeta: Pe,
+        period: Ne
+      } = ee;
+      const Me = 2 * Math.PI / Ne;
       return {
-        w: TO,
-        decay: DO * TO / Math.sqrt(1 - DO * DO)
+        w: Me,
+        decay: Pe * Me / Math.sqrt(1 - Pe * Pe)
       }
     }
-    let VM = !1;
+    let ON = !1;
 
-    function bM() {
-      if (VM) return;
-      VM = !0;
-      const OO = document.createElement("style");
-      OO.textContent = function() {
-        const OO = vM(JM),
-          DO = vM(BM),
-          MO = DO => Math.exp(-OO.decay * DO) * Math.sin(OO.w * DO),
-          TO = MO(Math.atan(OO.w / OO.decay) / OO.w),
-          SO = .25,
-          HO = 2.15,
-          IO = Math.round(215),
-          uO = [];
-        for (let kO = 0; kO <= IO; kO++) {
-          const OO = kO / IO * HO;
-          let aO = Math.sin(Math.min(OO, SO) / SO * Math.PI / 2) ** 2,
-            QO = 0,
-            LO = 1,
-            gO = 1 - .2 * aO,
-            zO = 1;
-          if (OO >= SO) {
-            const IO = OO - SO,
-              uO = Math.max(0, IO - .05);
-            aO = Math.exp(-uO / .05), QO = MO(uO + JM.lead * (1 - Math.exp(-uO / JM.rush))) / TO;
-            const kO = uO - BM.delay,
-              EO = kO <= 0 ? 0 : 1 - Math.exp(-DO.decay * kO) * (Math.cos(DO.w * kO) + DO.decay / DO.w * Math.sin(DO.w * kO)),
-              PO = Math.max(0, (OO - 1.77) / (HO - 1.77));
-            LO = (1 + (BM.to - 1) * EO) * (1 + .08 * PO), gO = 1.1 + 1.5 * Math.exp(-IO / .07) + .3 * Math.exp(-(((1e3 * IO - mM) / 100) ** 2)) + .8 * PO, zO = 1 - PO ** 1.5
+    function cN() {
+      if (ON) return;
+      ON = !0;
+      const ee = document.createElement("style");
+      ee.textContent = function() {
+        const ee = iN(GN),
+          Pe = iN(rN),
+          Ne = Pe => Math.exp(-ee.decay * Pe) * Math.sin(ee.w * Pe),
+          Me = Ne(Math.atan(ee.w / ee.decay) / ee.w),
+          qe = .25,
+          ye = 2.15,
+          Ye = Math.round(215),
+          te = [];
+        for (let le = 0; le <= Ye; le++) {
+          const ee = le / Ye * ye;
+          let se = Math.sin(Math.min(ee, qe) / qe * Math.PI / 2) ** 2,
+            Qe = 0,
+            xe = 1,
+            Re = 1 - .2 * se,
+            Le = 1;
+          if (ee >= qe) {
+            const Ye = ee - qe,
+              te = Math.max(0, Ye - .05);
+            se = Math.exp(-te / .05), Qe = Ne(te + GN.lead * (1 - Math.exp(-te / GN.rush))) / Me;
+            const le = te - rN.delay,
+              me = le <= 0 ? 0 : 1 - Math.exp(-Pe.decay * le) * (Math.cos(Pe.w * le) + Pe.decay / Pe.w * Math.sin(Pe.w * le)),
+              he = Math.max(0, (ee - 1.77) / (ye - 1.77));
+            xe = (1 + (rN.to - 1) * me) * (1 + .08 * he), Re = 1.1 + 1.5 * Math.exp(-Ye / .07) + .3 * Math.exp(-(((1e3 * Ye - BN) / 100) ** 2)) + .8 * he, Le = 1 - he ** 1.5
           }
-          const EO = .15 * aO + hM * QO,
-            PO = -.1 * aO + rM * QO,
-            xO = 3 * aO + cM * QO;
-          uO.push(`${(kO/IO*100).toFixed(3)}% { opacity: ${zO.toFixed(3)}; transform: translate(${EO.toFixed(3)}rem, ${PO.toFixed(3)}rem) rotate(${xO.toFixed(2)}deg) scale(${LO.toFixed(3)}); filter: brightness(${gO.toFixed(2)}) drop-shadow(0 0 0.8rem color-mix(in srgb, var(--tier) 55%, transparent)); }`)
+          const me = .15 * se + TN * Qe,
+            he = -.1 * se + oN * Qe,
+            ue = 3 * se + gN * Qe;
+          te.push(`${(le/Ye*100).toFixed(3)}% { opacity: ${Le.toFixed(3)}; transform: translate(${me.toFixed(3)}rem, ${he.toFixed(3)}rem) rotate(${ue.toFixed(2)}deg) scale(${xe.toFixed(3)}); filter: brightness(${Re.toFixed(2)}) drop-shadow(0 0 0.8rem color-mix(in srgb, var(--tier) 55%, transparent)); }`)
         }
-        return `@keyframes SkyblockForgeSwordBurst { ${uO.join(" ")} }`
-      }(), document.head.append(OO)
+        return `@keyframes SkyblockForgeSwordBurst { ${te.join(" ")} }`
+      }(), document.head.append(ee)
     }
-    const GM = "skyblockForgeView",
-      nM = {
+    const aN = "skyblockForgeView",
+      bN = {
         Blade: "skyblockGame:forgeSlotBlade",
         Guard: "skyblockGame:forgeSlotGuard",
         Handle: "skyblockGame:forgeSlotHandle"
       };
-    class OT extends aO {
-      constructor(OO, DO, MO, SO, HO) {
-        super(OO, MO, SO), this.translate = DO, this.requestForge = HO, this.snapshot = void 0, this.owned = {}, this.coal = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.forging = null, this.forgeId = 0, this.arriving = null, this.selected = {
+    class eM extends se {
+      constructor(ee, Pe, Ne, qe, ye) {
+        super(ee, Ne, qe), this.translate = Pe, this.requestForge = ye, this.snapshot = void 0, this.owned = {}, this.coal = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.forging = null, this.forgeId = 0, this.arriving = null, this.selected = {
           Blade: null,
           Guard: null,
           Handle: null
-        }, this.onForgeStarted = null, this.onPartSelected = null, this.onOpened = null, this.select = (OO, DO) => {
-          var MO, TO;
-          null !== this.forging || (null !== (MO = this.owned[(0, lM.u)(DO, OO)]) && void 0 !== MO ? MO : 0) <= 0 || (this.selected[OO] = this.selected[OO] === DO ? null : DO, this.status = null, null === (TO = this.onPartSelected) || void 0 === TO || TO.call(this), this.emit())
-        }, this.forge = OO => {
-          var DO, MO;
-          const SO = this.selectedParts();
-          if (null === SO || this.awaitingReply || null !== this.forging || !this.open) return;
-          const HO = (0, lM.r)(SO);
-          if (null === HO || HO.coalCost > this.coal) return;
-          const IO = this.preview(HO),
-            uO = null !== (DO = null === (MO = this.onForgeStarted) || void 0 === MO ? void 0 : MO.call(this, IO.tier, IO.named, OO)) && void 0 !== DO ? DO : () => {};
-          if (this.dropArrival(), OO) {
-            const OO = {
+        }, this.onForgeStarted = null, this.onPartSelected = null, this.onOpened = null, this.select = (ee, Pe) => {
+          var Ne, Me;
+          null !== this.forging || (null !== (Ne = this.owned[(0, UN.p)(Pe, ee)]) && void 0 !== Ne ? Ne : 0) <= 0 || (this.selected[ee] = this.selected[ee] === Pe ? null : Pe, this.status = null, null === (Me = this.onPartSelected) || void 0 === Me || Me.call(this), this.emit())
+        }, this.forge = ee => {
+          var Pe, Ne;
+          const qe = this.selectedParts();
+          if (null === qe || this.awaitingReply || null !== this.forging || !this.open) return;
+          const ye = (0, UN.m)(qe);
+          if (null === ye || ye.coalCost > this.coal) return;
+          const Ye = this.preview(ye),
+            te = null !== (Pe = null === (Ne = this.onForgeStarted) || void 0 === Ne ? void 0 : Ne.call(this, Ye.tier, Ye.named, ee)) && void 0 !== Pe ? Pe : () => {};
+          if (this.dropArrival(), ee) {
+            const ee = {
               id: ++this.forgeId,
-              preview: IO,
+              preview: Ye,
               timers: [],
-              stopSounds: uO,
+              stopSounds: te,
               landed: !1,
               reply: null
             };
-            OO.timers.push(setTimeout((() => {
-              OO.landed = !0, null !== OO.reply && (this.apply(OO.reply), OO.reply = null, this.emit())
-            }), dM), setTimeout((() => {
-              this.finishForge(OO)
-            }), qM)), this.forging = OO
+            ee.timers.push(setTimeout((() => {
+              ee.landed = !0, null !== ee.reply && (this.apply(ee.reply), ee.reply = null, this.emit())
+            }), wN), setTimeout((() => {
+              this.finishForge(ee)
+            }), EN)), this.forging = ee
           }
           this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), TO.d), this.emit(), this.requestForge(SO)
+          }), Me.e), this.emit(), this.requestForge(qe)
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        var DO;
-        if (this.received = !0, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === OO.forgeMessageKind) return this.dropForge(), this.apply(OO), this.status = null, this.show(), void(null === (DO = this.onOpened) || void 0 === DO || DO.call(this));
-        const MO = this.forging;
-        if (null !== MO && null !== OO.forgeRefusalKey) this.dropForge();
-        else if (null !== MO && !MO.landed) return void(MO.reply = OO);
-        this.apply(OO), this.emit()
+      qR(ee) {
+        var Pe;
+        if (this.received = !0, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === ee.forgeMessageKind) return this.dropForge(), this.apply(ee), this.status = null, this.show(), void(null === (Pe = this.onOpened) || void 0 === Pe || Pe.call(this));
+        const Ne = this.forging;
+        if (null !== Ne && null !== ee.forgeRefusalKey) this.dropForge();
+        else if (null !== Ne && !Ne.landed) return void(Ne.reply = ee);
+        this.apply(ee), this.emit()
       }
-      apply(OO) {
-        if (this.owned = OO.forgeOwnedParts, this.coal = OO.forgeCoalOwned, this.keepSelectionOwned("open" === OO.forgeMessageKind), null !== OO.forgeForgedSwordId) {
-          var DO;
-          const MO = (0, lM.r)(OO.forgeForgedSwordId);
+      apply(ee) {
+        if (this.owned = ee.forgeOwnedParts, this.coal = ee.forgeCoalOwned, this.keepSelectionOwned("open" === ee.forgeMessageKind), null !== ee.forgeForgedSwordId) {
+          var Pe;
+          const Ne = (0, UN.m)(ee.forgeForgedSwordId);
           this.status = {
             tone: "forged",
             key: "skyblockGame:forgeForged",
             params: {
-              sword: null !== (DO = null === MO || void 0 === MO ? void 0 : MO.displayName) && void 0 !== DO ? DO : ""
+              sword: null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.displayName) && void 0 !== Pe ? Pe : ""
             }
           }
-        } else null !== OO.forgeRefusalKey && (this.status = {
+        } else null !== ee.forgeRefusalKey && (this.status = {
           tone: "refused",
-          key: OO.forgeRefusalKey,
+          key: ee.forgeRefusalKey,
           params: {}
         })
       }
-      setTranslator(OO) {
-        this.translate = OO, this.emit()
+      setTranslator(ee) {
+        this.translate = ee, this.emit()
       }
       isEnabled() {
         return this.received
@@ -3113,25 +3113,25 @@ export const modules = {
       onClosed() {
         this.dropForge(), this.dropArrival(), this.status = null, this.awaitingReply = !1, this.clearReplyTimeout()
       }
-      finishForge(OO) {
-        var DO;
+      finishForge(ee) {
+        var Pe;
         this.forging = null;
-        const MO = this.selectedParts(),
-          TO = setTimeout((() => {
+        const Ne = this.selectedParts(),
+          Me = setTimeout((() => {
             this.arriving = null, this.emit()
           }), 400);
         this.arriving = {
-          id: OO.id,
-          sameSword: null !== MO && (null === (DO = (0, lM.r)(MO)) || void 0 === DO ? void 0 : DO.displayName) === OO.preview.name,
-          timer: TO
+          id: ee.id,
+          sameSword: null !== Ne && (null === (Pe = (0, UN.m)(Ne)) || void 0 === Pe ? void 0 : Pe.displayName) === ee.preview.name,
+          timer: Me
         }, this.emit()
       }
       dropForge() {
-        const OO = this.forging;
-        if (null !== OO) {
+        const ee = this.forging;
+        if (null !== ee) {
           this.forging = null;
-          for (const DO of OO.timers) clearTimeout(DO);
-          OO.stopSounds(), null !== OO.reply && this.apply(OO.reply)
+          for (const Pe of ee.timers) clearTimeout(Pe);
+          ee.stopSounds(), null !== ee.reply && this.apply(ee.reply)
         }
       }
       dropArrival() {
@@ -3141,23 +3141,23 @@ export const modules = {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
       }
       buildSnapshot() {
-        var OO, DO, MO;
-        const TO = this.selectedParts(),
-          SO = null === TO ? null : (0, lM.r)(TO),
-          HO = null !== (OO = null === (DO = this.forging) || void 0 === DO ? void 0 : DO.preview) && void 0 !== OO ? OO : null === SO ? null : this.preview(SO);
+        var ee, Pe, Ne;
+        const Me = this.selectedParts(),
+          qe = null === Me ? null : (0, UN.m)(Me),
+          ye = null !== (ee = null === (Pe = this.forging) || void 0 === Pe ? void 0 : Pe.preview) && void 0 !== ee ? ee : null === qe ? null : this.preview(qe);
         return {
           enabled: this.received,
           open: this.open,
-          slots: lM.n.map((OO => ({
-            kind: OO,
-            label: this.translate(nM[OO]),
-            parts: this.partsFor(OO)
+          slots: UN.k.map((ee => ({
+            kind: ee,
+            label: this.translate(bN[ee]),
+            parts: this.partsFor(ee)
           }))),
           coalOwned: this.coal,
-          preview: HO,
-          unformedSword: lM.m[null !== (MO = this.selected.Blade) && void 0 !== MO ? MO : "Iron"].baseSword,
-          anyParts: Object.values(this.owned).some((OO => OO > 0)),
-          canForge: null !== HO && !HO.coalShort && !this.awaitingReply && null === this.forging,
+          preview: ye,
+          unformedSword: UN.g[null !== (Ne = this.selected.Blade) && void 0 !== Ne ? Ne : "Iron"].baseSword,
+          anyParts: Object.values(this.owned).some((ee => ee > 0)),
+          canForge: null !== ye && !ye.coalShort && !this.awaitingReply && null === this.forging,
           status: null === this.status ? null : {
             tone: this.status.tone,
             text: this.translate(this.status.key, this.status.params)
@@ -3172,142 +3172,142 @@ export const modules = {
           }
         }
       }
-      preview(OO) {
+      preview(ee) {
         return {
-          name: OO.displayName,
-          lore: OO.lore,
-          baseSword: OO.baseSword,
-          enchantmentTier: OO.enchantmentTier,
-          tier: Number(OO.enchantmentTier.slice(-1)),
-          named: OO.named,
-          stats: this.stats(OO),
-          effects: OO.effects,
-          coalCost: OO.coalCost,
-          coalShort: null === this.forging && OO.coalCost > this.coal
+          name: ee.displayName,
+          lore: ee.lore,
+          baseSword: ee.baseSword,
+          enchantmentTier: ee.enchantmentTier,
+          tier: Number(ee.enchantmentTier.slice(-1)),
+          named: ee.named,
+          stats: this.stats(ee),
+          effects: ee.effects,
+          coalCost: ee.coalCost,
+          coalShort: null === this.forging && ee.coalCost > this.coal
         }
       }
-      partsFor(OO) {
-        const DO = [];
-        for (const TO of lM.i) {
-          var MO;
-          const SO = (0, lM.u)(TO, OO),
-            HO = null !== (MO = this.owned[SO]) && void 0 !== MO ? MO : 0;
-          HO > 0 && DO.push({
-            material: TO,
-            itemName: SO,
-            owned: HO,
-            selected: this.selected[OO] === TO,
+      partsFor(ee) {
+        const Pe = [];
+        for (const Me of UN.e) {
+          var Ne;
+          const qe = (0, UN.p)(Me, ee),
+            ye = null !== (Ne = this.owned[qe]) && void 0 !== Ne ? Ne : 0;
+          ye > 0 && Pe.push({
+            material: Me,
+            itemName: qe,
+            owned: ye,
+            selected: this.selected[ee] === Me,
             placeholder: !1
           })
         }
-        if (0 === DO.length) {
-          const MO = lM.i[0];
-          DO.push({
-            material: MO,
-            itemName: (0, lM.u)(MO, OO),
+        if (0 === Pe.length) {
+          const Ne = UN.e[0];
+          Pe.push({
+            material: Ne,
+            itemName: (0, UN.p)(Ne, ee),
             owned: 0,
             selected: !1,
             placeholder: !0
           })
         }
-        return DO
+        return Pe
       }
-      stats(OO) {
-        const DO = [{
+      stats(ee) {
+        const Pe = [{
           label: this.translate("skyblockGame:forgeStatPower"),
-          value: `\xd7${OO.powerMultiplier.toFixed(2)}`,
-          better: OO.powerMultiplier > 1
+          value: `\xd7${ee.powerMultiplier.toFixed(2)}`,
+          better: ee.powerMultiplier > 1
         }, {
           label: this.translate("skyblockGame:forgeStatDamage"),
-          value: `\xd7${OO.damageMultiplier.toFixed(2)}`,
-          better: OO.damageMultiplier > 1
+          value: `\xd7${ee.damageMultiplier.toFixed(2)}`,
+          better: ee.damageMultiplier > 1
         }, {
           label: this.translate("skyblockGame:forgeStatSpeed"),
-          value: `\xd7${(1/OO.cooldownMultiplier).toFixed(2)}`,
-          better: OO.cooldownMultiplier < 1
+          value: `\xd7${(1/ee.cooldownMultiplier).toFixed(2)}`,
+          better: ee.cooldownMultiplier < 1
         }, {
           label: this.translate("skyblockGame:forgeStatKnockback"),
-          value: `\xd7${OO.knockbackMultiplier.toFixed(2)}`,
-          better: OO.knockbackMultiplier > 1
+          value: `\xd7${ee.knockbackMultiplier.toFixed(2)}`,
+          better: ee.knockbackMultiplier > 1
         }];
-        return OO.reachBonus > 0 && DO.push({
+        return ee.reachBonus > 0 && Pe.push({
           label: this.translate("skyblockGame:forgeStatReach"),
-          value: `+${OO.reachBonus.toFixed(1)}`,
+          value: `+${ee.reachBonus.toFixed(1)}`,
           better: !0
-        }), OO.damageReduction > 0 && DO.push({
+        }), ee.damageReduction > 0 && Pe.push({
           label: this.translate("skyblockGame:forgeStatDefence"),
-          value: `${Math.round(100*OO.damageReduction)}%`,
+          value: `${Math.round(100*ee.damageReduction)}%`,
           better: !0
-        }), DO
+        }), Pe
       }
       selectedParts() {
         const {
-          Blade: OO,
-          Guard: DO,
-          Handle: MO
+          Blade: ee,
+          Guard: Pe,
+          Handle: Ne
         } = this.selected;
-        return null === OO || null === DO || null === MO ? null : {
-          blade: OO,
-          guard: DO,
-          handle: MO
+        return null === ee || null === Pe || null === Ne ? null : {
+          blade: ee,
+          guard: Pe,
+          handle: Ne
         }
       }
-      keepSelectionOwned(OO) {
-        for (const MO of lM.n) {
-          var DO;
-          const TO = this.selected[MO];
-          if (null !== TO && (null !== (DO = this.owned[(0, lM.u)(TO, MO)]) && void 0 !== DO ? DO : 0) > 0) continue;
-          if (!OO) {
-            this.selected[MO] = null;
+      keepSelectionOwned(ee) {
+        for (const Ne of UN.k) {
+          var Pe;
+          const Me = this.selected[Ne];
+          if (null !== Me && (null !== (Pe = this.owned[(0, UN.p)(Me, Ne)]) && void 0 !== Pe ? Pe : 0) > 0) continue;
+          if (!ee) {
+            this.selected[Ne] = null;
             continue
           }
-          const SO = [...lM.i].reverse().find((OO => {
-            var DO;
-            return (null !== (DO = this.owned[(0, lM.u)(OO, MO)]) && void 0 !== DO ? DO : 0) > 0
+          const qe = [...UN.e].reverse().find((ee => {
+            var Pe;
+            return (null !== (Pe = this.owned[(0, UN.p)(ee, Ne)]) && void 0 !== Pe ? Pe : 0) > 0
           }));
-          this.selected[MO] = null !== SO && void 0 !== SO ? SO : null
+          this.selected[Ne] = null !== qe && void 0 !== qe ? qe : null
         }
       }
       dispose() {
         this.received = !1, this.dropForge(), this.dropArrival(), this.clearReplyTimeout(), super.dispose()
       }
     }
-    const DT = "skyblockSmugglerView",
-      MT = {
+    const PM = "skyblockSmugglerView",
+      NM = {
         "Red Firecracker Pebble": "skyblockGame:mortarStrike",
         "Purple Firecracker Pebble": "skyblockGame:interdimensionalStrike"
       };
-    class TT extends aO {
-      constructor(OO, DO, MO, SO, HO) {
-        super(OO, MO, SO), this.translate = DO, this.requestBuy = HO, this.snapshot = void 0, this.day = 0, this.deals = [], this.rivets = 0, this.crests = 0, this.soldOut = new Set, this.rotatesAtMs = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.boughtSlot = null, this.boughtCount = 0, this.itemName = OO => OO, this.onBought = null, this.buy = OO => {
-          const DO = this.deals[OO];
-          void 0 !== DO && !this.awaitingReply && this.open && !this.soldOut.has(OO) && this.canAfford(DO) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
+    class MM extends se {
+      constructor(ee, Pe, Ne, qe, ye) {
+        super(ee, Ne, qe), this.translate = Pe, this.requestBuy = ye, this.snapshot = void 0, this.day = 0, this.deals = [], this.rivets = 0, this.crests = 0, this.soldOut = new Set, this.rotatesAtMs = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.boughtSlot = null, this.boughtCount = 0, this.itemName = ee => ee, this.onBought = null, this.buy = ee => {
+          const Pe = this.deals[ee];
+          void 0 !== Pe && !this.awaitingReply && this.open && !this.soldOut.has(ee) && this.canAfford(Pe) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), TO.d), this.emit(), this.requestBuy(this.day, OO))
+          }), Me.e), this.emit(), this.requestBuy(this.day, ee))
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        if (this.received = !0, this.day = OO.smugglerDay, this.deals = OO.smugglerDeals, this.rivets = OO.smugglerRivetsOwned, this.crests = OO.smugglerCrestsOwned, this.soldOut = new Set(OO.smugglerSoldOutSlots), this.rotatesAtMs = Date.now() + OO.smugglerRotatesInMs, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === OO.smugglerMessageKind) return this.status = null, this.boughtSlot = null, void this.show();
-        if (this.boughtSlot = OO.smugglerBoughtSlot, null !== OO.smugglerBoughtSlot) {
-          var DO, MO;
-          const TO = this.deals[OO.smugglerBoughtSlot];
+      qR(ee) {
+        if (this.received = !0, this.day = ee.smugglerDay, this.deals = ee.smugglerDeals, this.rivets = ee.smugglerRivetsOwned, this.crests = ee.smugglerCrestsOwned, this.soldOut = new Set(ee.smugglerSoldOutSlots), this.rotatesAtMs = Date.now() + ee.smugglerRotatesInMs, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === ee.smugglerMessageKind) return this.status = null, this.boughtSlot = null, void this.show();
+        if (this.boughtSlot = ee.smugglerBoughtSlot, null !== ee.smugglerBoughtSlot) {
+          var Pe, Ne;
+          const Me = this.deals[ee.smugglerBoughtSlot];
           this.status = {
             tone: "bought",
             key: "skyblockGame:smugglerBought",
             params: {
-              item: void 0 === TO ? "" : this.dealName(TO),
-              amount: String(null !== (DO = null === TO || void 0 === TO ? void 0 : TO.smugglerDealAmount) && void 0 !== DO ? DO : 0)
+              item: void 0 === Me ? "" : this.dealName(Me),
+              amount: String(null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.smugglerDealAmount) && void 0 !== Pe ? Pe : 0)
             }
-          }, this.boughtCount++, null === (MO = this.onBought) || void 0 === MO || MO.call(this)
-        } else null !== OO.smugglerRefusalKey && (this.status = {
+          }, this.boughtCount++, null === (Ne = this.onBought) || void 0 === Ne || Ne.call(this)
+        } else null !== ee.smugglerRefusalKey && (this.status = {
           tone: "refused",
-          key: OO.smugglerRefusalKey,
+          key: ee.smugglerRefusalKey,
           params: {}
         });
         this.emit()
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, void 0 !== MO && (this.itemName = MO), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, void 0 !== Ne && (this.itemName = Ne), this.emit()
       }
       isEnabled() {
         return this.received
@@ -3315,13 +3315,13 @@ export const modules = {
       onClosed() {
         this.status = null, this.boughtSlot = null, this.awaitingReply = !1, this.clearReplyTimeout(), this.boughtCount = 0
       }
-      dealName(OO) {
-        if (null !== OO.smugglerDealUniqueName) return OO.smugglerDealUniqueName;
-        const DO = MT[OO.smugglerDealItem];
-        return void 0 === DO ? this.itemName(OO.smugglerDealItem) : this.translate(DO)
+      dealName(ee) {
+        if (null !== ee.smugglerDealUniqueName) return ee.smugglerDealUniqueName;
+        const Pe = NM[ee.smugglerDealItem];
+        return void 0 === Pe ? this.itemName(ee.smugglerDealItem) : this.translate(Pe)
       }
-      canAfford(OO) {
-        return OO.smugglerDealRivets <= this.rivets && OO.smugglerDealCrests <= this.crests
+      canAfford(ee) {
+        return ee.smugglerDealRivets <= this.rivets && ee.smugglerDealCrests <= this.crests
       }
       clearReplyTimeout() {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
@@ -3330,16 +3330,16 @@ export const modules = {
         return {
           enabled: this.received,
           open: this.open,
-          deals: this.deals.map(((OO, DO) => ({
-            slot: DO,
-            itemName: OO.smugglerDealItem,
-            displayName: this.dealName(OO),
-            enchantmentTier: OO.smugglerDealEnchantmentTier,
-            amount: OO.smugglerDealAmount,
-            rivets: OO.smugglerDealRivets,
-            crests: OO.smugglerDealCrests,
-            soldOut: this.soldOut.has(DO),
-            justBought: this.boughtSlot === DO
+          deals: this.deals.map(((ee, Pe) => ({
+            slot: Pe,
+            itemName: ee.smugglerDealItem,
+            displayName: this.dealName(ee),
+            enchantmentTier: ee.smugglerDealEnchantmentTier,
+            amount: ee.smugglerDealAmount,
+            rivets: ee.smugglerDealRivets,
+            crests: ee.smugglerDealCrests,
+            soldOut: this.soldOut.has(Pe),
+            justBought: this.boughtSlot === Pe
           }))),
           rivetsOwned: this.rivets,
           crestsOwned: this.crests,
@@ -3356,56 +3356,56 @@ export const modules = {
         this.received = !1, this.clearReplyTimeout(), super.dispose()
       }
     }
-    const ST = "skyblockPassageView",
-      HT = {
+    const qM = "skyblockPassageView",
+      yM = {
         new: "skyblockGame:passagePhaseNew",
         waxing: "skyblockGame:passagePhaseWaxing",
         full: "skyblockGame:passagePhaseFull",
         waning: "skyblockGame:passagePhaseWaning"
       };
 
-    function IT(OO, DO) {
-      return OO(HT[DO])
+    function YM(ee, Pe) {
+      return ee(yM[Pe])
     }
 
-    function uT(OO, DO, MO, TO) {
-      const SO = Math.ceil((MO - TO) / 864e5),
-        HO = IT(OO, DO);
-      return SO > 1 ? OO("skyblockGame:passageNextDays", {
-        phase: HO,
-        days: String(SO)
-      }) : OO("skyblockGame:passageNextSoon", {
-        phase: HO
+    function tM(ee, Pe, Ne, Me) {
+      const qe = Math.ceil((Ne - Me) / 864e5),
+        ye = YM(ee, Pe);
+      return qe > 1 ? ee("skyblockGame:passageNextDays", {
+        phase: ye,
+        days: String(qe)
+      }) : ee("skyblockGame:passageNextSoon", {
+        phase: ye
       })
     }
-    class kT extends aO {
-      constructor(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
-        super(OO, MO, TO), this.translate = DO, this.now = SO, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.itemName = OO => OO, this.toggle = () => {
+    class lM extends se {
+      constructor(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
+        super(ee, Ne, Me), this.translate = Pe, this.now = qe, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.itemName = ee => ee, this.toggle = () => {
           this.open ? this.dismiss() : this.show()
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        this.message = OO, this.receivedAtMs = this.now(), this.emit()
+      qR(ee) {
+        this.message = ee, this.receivedAtMs = this.now(), this.emit()
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, void 0 !== MO && (this.itemName = MO), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, void 0 !== Ne && (this.itemName = Ne), this.emit()
       }
       isEnabled() {
         return null !== this.message
       }
-      describe(OO) {
+      describe(ee) {
         return {
-          itemName: OO.passageFish,
-          displayName: this.itemName(OO.passageFish),
+          itemName: ee.passageFish,
+          displayName: this.itemName(ee.passageFish),
           where: this.translate("skyblockGame:passageInWater", {
-            water: this.translate(OO.passageFishWaterKey)
+            water: this.translate(ee.passageFishWaterKey)
           })
         }
       }
       buildSnapshot() {
-        const OO = this.message;
-        return null === OO ? {
+        const ee = this.message;
+        return null === ee ? {
           enabled: !1,
           open: !1,
           phase: "new",
@@ -3417,39 +3417,39 @@ export const modules = {
         } : {
           enabled: !0,
           open: this.open,
-          phase: OO.passagePhase,
-          phaseName: IT(this.translate, OO.passagePhase),
-          visitors: OO.passageVisitors.map((OO => this.describe(OO))),
-          resting: this.describe(OO.passageResting),
-          nextPhase: OO.passageNextPhase,
-          next: uT(this.translate, OO.passageNextPhase, OO.passageTurnsInMs, this.now() - this.receivedAtMs)
+          phase: ee.passagePhase,
+          phaseName: YM(this.translate, ee.passagePhase),
+          visitors: ee.passageVisitors.map((ee => this.describe(ee))),
+          resting: this.describe(ee.passageResting),
+          nextPhase: ee.passageNextPhase,
+          next: tM(this.translate, ee.passageNextPhase, ee.passageTurnsInMs, this.now() - this.receivedAtMs)
         }
       }
       dispose() {
         this.message = null, super.dispose()
       }
     }
-    const aT = "skyblockKeepersChairView";
-    class QT extends aO {
-      constructor(OO, DO, MO, SO, HO) {
-        let IO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
-        super(OO, MO, SO), this.translate = DO, this.requestAim = HO, this.now = IO, this.snapshot = void 0, this.islands = [], this.favoured = null, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.aimedCount = 0, this.passage = null, this.passageReceivedAtMs = 0, this.atChair = !0, this.itemName = OO => OO, this.aim = OO => {
-          !this.awaitingReply && this.open && this.atChair && OO !== this.favoured && (null === OO || this.islands.some((DO => DO.keepersChairIslandId === OO && DO.keepersChairIslandRelit))) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
+    const sM = "skyblockKeepersChairView";
+    class QM extends se {
+      constructor(ee, Pe, Ne, qe, ye) {
+        let Ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
+        super(ee, Ne, qe), this.translate = Pe, this.requestAim = ye, this.now = Ye, this.snapshot = void 0, this.islands = [], this.favoured = null, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.aimedCount = 0, this.passage = null, this.passageReceivedAtMs = 0, this.atChair = !0, this.itemName = ee => ee, this.aim = ee => {
+          !this.awaitingReply && this.open && this.atChair && ee !== this.favoured && (null === ee || this.islands.some((Pe => Pe.keepersChairIslandId === ee && Pe.keepersChairIslandRelit))) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), TO.d), this.emit(), this.requestAim(OO))
+          }), Me.e), this.emit(), this.requestAim(ee))
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        var DO, MO;
+      qR(ee) {
+        var Pe, Ne;
         this.received = !0;
-        const TO = this.favoured,
-          SO = this.atChair;
-        var HO;
-        return this.islands = OO.keepersChairIslands, this.favoured = OO.keepersChairFavoured, this.passage = null !== (DO = OO.keepersChairPassage) && void 0 !== DO ? DO : null, this.passageReceivedAtMs = this.now(), this.atChair = null === (MO = OO.keepersChairAtChair) || void 0 === MO || MO, "place" === OO.keepersChairMessageKind ? (!SO && this.atChair && "refused" === (null === (HO = this.status) || void 0 === HO ? void 0 : HO.tone) && (this.status = null), void this.emit()) : (this.awaitingReply = !1, this.clearReplyTimeout(), "open" === OO.keepersChairMessageKind ? (this.status = null, void this.show()) : void(this.open ? (null !== OO.keepersChairRefusalKey ? this.status = {
+        const Me = this.favoured,
+          qe = this.atChair;
+        var ye;
+        return this.islands = ee.keepersChairIslands, this.favoured = ee.keepersChairFavoured, this.passage = null !== (Pe = ee.keepersChairPassage) && void 0 !== Pe ? Pe : null, this.passageReceivedAtMs = this.now(), this.atChair = null === (Ne = ee.keepersChairAtChair) || void 0 === Ne || Ne, "place" === ee.keepersChairMessageKind ? (!qe && this.atChair && "refused" === (null === (ye = this.status) || void 0 === ye ? void 0 : ye.tone) && (this.status = null), void this.emit()) : (this.awaitingReply = !1, this.clearReplyTimeout(), "open" === ee.keepersChairMessageKind ? (this.status = null, void this.show()) : void(this.open ? (null !== ee.keepersChairRefusalKey ? this.status = {
           tone: "refused",
-          key: OO.keepersChairRefusalKey,
+          key: ee.keepersChairRefusalKey,
           island: null
-        } : this.favoured !== TO && (this.status = null === this.favoured ? {
+        } : this.favoured !== Me && (this.status = null === this.favoured ? {
           tone: "aimed",
           key: "skyblockGame:keepersChairRestedStatus",
           island: null
@@ -3462,11 +3462,11 @@ export const modules = {
       isAtChair() {
         return this.atChair
       }
-      receivePassage(OO) {
-        this.received && (this.passage = OO, this.passageReceivedAtMs = this.now(), this.emit())
+      receivePassage(ee) {
+        this.received && (this.passage = ee, this.passageReceivedAtMs = this.now(), this.emit())
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, void 0 !== MO && (this.itemName = MO), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, void 0 !== Ne && (this.itemName = Ne), this.emit()
       }
       isEnabled() {
         return this.received
@@ -3477,47 +3477,47 @@ export const modules = {
       clearReplyTimeout() {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
       }
-      islandName(OO) {
-        const DO = this.islands.find((DO => DO.keepersChairIslandId === OO));
-        return void 0 === DO ? OO : this.translate(DO.keepersChairIslandNameKey)
+      islandName(ee) {
+        const Pe = this.islands.find((Pe => Pe.keepersChairIslandId === ee));
+        return void 0 === Pe ? ee : this.translate(Pe.keepersChairIslandNameKey)
       }
       buildSnapshot() {
-        const OO = this.atChair ? this.status : {
+        const ee = this.atChair ? this.status : {
             tone: "refused",
             key: "skyblockGame:keepersChairTooFar",
             island: null
           },
-          DO = this.passage;
+          Pe = this.passage;
         return {
           enabled: this.received,
           open: this.open,
-          islands: this.islands.map((OO => {
-            const DO = OO.keepersChairFeaturedFish;
+          islands: this.islands.map((ee => {
+            const Pe = ee.keepersChairFeaturedFish;
             return {
-              id: OO.keepersChairIslandId,
-              name: this.translate(OO.keepersChairIslandNameKey),
-              relit: OO.keepersChairIslandRelit,
-              featuredFish: null === DO ? null : {
-                itemName: DO,
-                displayName: this.itemName(DO)
+              id: ee.keepersChairIslandId,
+              name: this.translate(ee.keepersChairIslandNameKey),
+              relit: ee.keepersChairIslandRelit,
+              featuredFish: null === Pe ? null : {
+                itemName: Pe,
+                displayName: this.itemName(Pe)
               },
-              favoured: OO.keepersChairIslandId === this.favoured
+              favoured: ee.keepersChairIslandId === this.favoured
             }
           })),
           aimed: null !== this.favoured,
           canAim: this.atChair && !this.awaitingReply,
-          status: null === OO ? null : {
-            tone: OO.tone,
-            text: this.translate(OO.key, null === OO.island ? void 0 : {
-              island: this.islandName(OO.island)
+          status: null === ee ? null : {
+            tone: ee.tone,
+            text: this.translate(ee.key, null === ee.island ? void 0 : {
+              island: this.islandName(ee.island)
             })
           },
           aimedCount: this.aimedCount,
-          almanac: null === DO ? null : {
-            phase: DO.keepersChairPassagePhase,
-            phaseName: IT(this.translate, DO.keepersChairPassagePhase),
-            nextPhase: DO.keepersChairPassageNextPhase,
-            next: uT(this.translate, DO.keepersChairPassageNextPhase, DO.keepersChairPassageTurnsInMs, this.now() - this.passageReceivedAtMs)
+          almanac: null === Pe ? null : {
+            phase: Pe.keepersChairPassagePhase,
+            phaseName: YM(this.translate, Pe.keepersChairPassagePhase),
+            nextPhase: Pe.keepersChairPassageNextPhase,
+            next: tM(this.translate, Pe.keepersChairPassageNextPhase, Pe.keepersChairPassageTurnsInMs, this.now() - this.passageReceivedAtMs)
           }
         }
       }
@@ -3525,60 +3525,60 @@ export const modules = {
         this.received = !1, this.passage = null, this.atChair = !0, this.clearReplyTimeout(), super.dispose()
       }
     }
-    const LT = "skyblockReachLogView",
-      gT = ["skyblockGame:reachLogBronze", "skyblockGame:reachLogSilver", "skyblockGame:reachLogGold"],
-      zT = "Caught Fish",
-      ET = [1, 2, 4];
+    const xM = "skyblockReachLogView",
+      RM = ["skyblockGame:reachLogBronze", "skyblockGame:reachLogSilver", "skyblockGame:reachLogGold"],
+      LM = "Caught Fish",
+      mM = [1, 2, 4];
 
-    function PT(OO, DO) {
-      return OO.map((OO => ({
-        ...OO,
-        reachLogPageFish: OO.reachLogPageFish.map((OO => ({
-          ...OO,
-          reachLogFishFresh: DO(OO)
+    function hM(ee, Pe) {
+      return ee.map((ee => ({
+        ...ee,
+        reachLogPageFish: ee.reachLogPageFish.map((ee => ({
+          ...ee,
+          reachLogFishFresh: Pe(ee)
         })))
       })))
     }
-    class xT extends aO {
-      constructor(OO, DO, MO, SO, HO) {
-        super(OO, MO, SO), this.translate = DO, this.requestOpen = HO, this.snapshot = void 0, this.pages = [], this.pagesCurrent = !1, this.serverFresh = 0, this.passagePhase = null, this.heldFresh = new Set, this.shown = !1, this.received = !1, this.selected = null, this.letGoShown = !1, this.awaitingReply = !1, this.replyTimeout = null, this.newsToken = 0, this.news = !1, this.pageViews = null, this.newsTimeout = null, this.itemName = OO => OO, this.ask = () => {
+    class uM extends se {
+      constructor(ee, Pe, Ne, qe, ye) {
+        super(ee, Ne, qe), this.translate = Pe, this.requestOpen = ye, this.snapshot = void 0, this.pages = [], this.pagesCurrent = !1, this.serverFresh = 0, this.passagePhase = null, this.heldFresh = new Set, this.shown = !1, this.received = !1, this.selected = null, this.letGoShown = !1, this.awaitingReply = !1, this.replyTimeout = null, this.newsToken = 0, this.news = !1, this.pageViews = null, this.newsTimeout = null, this.itemName = ee => ee, this.ask = () => {
           !this.received || this.open || this.awaitingReply || (this.pagesCurrent && 0 === this.serverFresh ? this.showPages() : (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), TO.d), this.emit(), this.requestOpen()))
-        }, this.selectPage = OO => {
-          this.pages.some((DO => DO.reachLogIslandId === OO)) && (this.selected = OO, this.emit())
+          }), Me.e), this.emit(), this.requestOpen()))
+        }, this.selectPage = ee => {
+          this.pages.some((Pe => Pe.reachLogIslandId === ee)) && (this.selected = ee, this.emit())
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        if (this.received = !0, "status" === OO.reachLogMessageKind) return !0 === OO.reachLogNews && this.markNews(), this.serverFresh = OO.reachLogFreshCount, this.pagesCurrent = !1, void this.emit();
-        const DO = this.awaitingReply;
-        if (this.awaitingReply = !1, this.clearReplyTimeout(), "unavailable" !== OO.reachLogMessageKind)
-          if (this.pageViews = null, this.pages = PT(OO.reachLogPages, (OO => OO.reachLogFishFresh || this.heldFresh.has(OO.reachLogFishItem))), this.letGoShown = OO.reachLogLetGoRibbonShown, this.pagesCurrent = !0, this.serverFresh = 0, DO) this.showPages();
+      qR(ee) {
+        if (this.received = !0, "status" === ee.reachLogMessageKind) return !0 === ee.reachLogNews && this.markNews(), this.serverFresh = ee.reachLogFreshCount, this.pagesCurrent = !1, void this.emit();
+        const Pe = this.awaitingReply;
+        if (this.awaitingReply = !1, this.clearReplyTimeout(), "unavailable" !== ee.reachLogMessageKind)
+          if (this.pageViews = null, this.pages = hM(ee.reachLogPages, (ee => ee.reachLogFishFresh || this.heldFresh.has(ee.reachLogFishItem))), this.letGoShown = ee.reachLogLetGoRibbonShown, this.pagesCurrent = !0, this.serverFresh = 0, Pe) this.showPages();
           else {
-            for (const OO of this.pages)
-              for (const DO of OO.reachLogPageFish) DO.reachLogFishFresh && this.heldFresh.add(DO.reachLogFishItem);
+            for (const ee of this.pages)
+              for (const Pe of ee.reachLogPageFish) Pe.reachLogFishFresh && this.heldFresh.add(Pe.reachLogFishItem);
             this.emit()
           }
         else this.emit()
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, this.pageViews = null, void 0 !== MO && (this.itemName = MO), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, this.pageViews = null, void 0 !== Ne && (this.itemName = Ne), this.emit()
       }
       isEnabled() {
         return this.received
       }
       onClosed() {
-        this.shown && (this.shown = !1, this.pageViews = null, this.pages = PT(this.pages, (() => !1)))
+        this.shown && (this.shown = !1, this.pageViews = null, this.pages = hM(this.pages, (() => !1)))
       }
       showPages() {
         this.heldFresh.clear(), this.selected = this.pickPage(), this.show(), this.shown = this.isOpen()
       }
       pickPage() {
-        var OO, DO, MO, TO;
-        const SO = this.pages.find((OO => OO.reachLogPageFish.some((OO => OO.reachLogFishFresh))));
-        if (void 0 !== SO) return SO.reachLogIslandId;
-        if (null !== this.selected && this.pages.some((OO => OO.reachLogIslandId === this.selected))) return this.selected;
-        return null !== (OO = null !== (DO = null === (MO = this.pages.filter((OO => OO.reachLogIslandAwake)).at(-1)) || void 0 === MO ? void 0 : MO.reachLogIslandId) && void 0 !== DO ? DO : null === (TO = this.pages[0]) || void 0 === TO ? void 0 : TO.reachLogIslandId) && void 0 !== OO ? OO : null
+        var ee, Pe, Ne, Me;
+        const qe = this.pages.find((ee => ee.reachLogPageFish.some((ee => ee.reachLogFishFresh))));
+        if (void 0 !== qe) return qe.reachLogIslandId;
+        if (null !== this.selected && this.pages.some((ee => ee.reachLogIslandId === this.selected))) return this.selected;
+        return null !== (ee = null !== (Pe = null === (Ne = this.pages.filter((ee => ee.reachLogIslandAwake)).at(-1)) || void 0 === Ne ? void 0 : Ne.reachLogIslandId) && void 0 !== Pe ? Pe : null === (Me = this.pages[0]) || void 0 === Me ? void 0 : Me.reachLogIslandId) && void 0 !== ee ? ee : null
       }
       markNews() {
         this.newsToken++, this.news = !0, this.clearNewsTimeout(), this.newsTimeout = setTimeout((() => {
@@ -3605,116 +3605,116 @@ export const modules = {
         }
       }
       buildPages() {
-        return this.pages.map((OO => {
-          var DO;
+        return this.pages.map((ee => {
+          var Pe;
           return {
-            id: OO.reachLogIslandId,
-            name: this.translate(OO.reachLogIslandNameKey),
-            awake: OO.reachLogIslandAwake,
-            gold: OO.reachLogPageGold,
-            caught: OO.reachLogPageFish.filter((OO => OO.reachLogFishCaught && !OO.reachLogFishVisitor)).length,
-            total: OO.reachLogPageFish.filter((OO => !OO.reachLogFishVisitor)).length,
-            fish: OO.reachLogPageFish.map((OO => {
-              const DO = OO.reachLogFishBestKg;
+            id: ee.reachLogIslandId,
+            name: this.translate(ee.reachLogIslandNameKey),
+            awake: ee.reachLogIslandAwake,
+            gold: ee.reachLogPageGold,
+            caught: ee.reachLogPageFish.filter((ee => ee.reachLogFishCaught && !ee.reachLogFishVisitor)).length,
+            total: ee.reachLogPageFish.filter((ee => !ee.reachLogFishVisitor)).length,
+            fish: ee.reachLogPageFish.map((ee => {
+              const Pe = ee.reachLogFishBestKg;
               return {
-                itemName: OO.reachLogFishItem,
-                name: OO.reachLogFishCaught ? this.itemName(OO.reachLogFishItem) : this.translate("skyblockGame:reachLogUnknownFish"),
-                caught: OO.reachLogFishCaught,
+                itemName: ee.reachLogFishItem,
+                name: ee.reachLogFishCaught ? this.itemName(ee.reachLogFishItem) : this.translate("skyblockGame:reachLogUnknownFish"),
+                caught: ee.reachLogFishCaught,
                 chance: this.translate("skyblockGame:reachLogChance", {
-                  count: Math.max(1, Math.round(1 / OO.reachLogFishChance))
+                  count: Math.max(1, Math.round(1 / ee.reachLogFishChance))
                 }),
-                best: OO.reachLogFishCaught ? null === DO ? this.translate("skyblockGame:reachLogNoSize") : this.translate("skyblockGame:reachLogBest", {
-                  kg: DO.toFixed(1)
+                best: ee.reachLogFishCaught ? null === Pe ? this.translate("skyblockGame:reachLogNoSize") : this.translate("skyblockGame:reachLogBest", {
+                  kg: Pe.toFixed(1)
                 }) : this.translate("skyblockGame:reachLogNotCaught"),
-                marks: OO.reachLogFishMarks,
-                ribbons: ET.map((DO => 0 !== (OO.reachLogFishRibbons & DO))),
-                glimmer: 0 !== (8 & OO.reachLogFishRibbons),
-                halo: 0 !== (32 & OO.reachLogFishRibbons),
-                fresh: OO.reachLogFishFresh,
-                visitor: OO.reachLogFishVisitor
+                marks: ee.reachLogFishMarks,
+                ribbons: mM.map((Pe => 0 !== (ee.reachLogFishRibbons & Pe))),
+                glimmer: 0 !== (8 & ee.reachLogFishRibbons),
+                halo: 0 !== (32 & ee.reachLogFishRibbons),
+                fresh: ee.reachLogFishFresh,
+                visitor: ee.reachLogFishVisitor
               }
             })),
-            returner: this.buildReturner(null !== (DO = OO.reachLogPageReturner) && void 0 !== DO ? DO : null)
+            returner: this.buildReturner(null !== (Pe = ee.reachLogPageReturner) && void 0 !== Pe ? Pe : null)
           }
         }))
       }
-      buildReturner(OO) {
-        return null === OO ? null : {
-          itemName: OO.reachLogReturnerFishItem,
-          line: this.translate(OO.reachLogReturnerLineKey, {
-            name: this.translate(OO.reachLogReturnerNameKey),
-            trinket: this.translate(OO.reachLogReturnerTrinketKey)
+      buildReturner(ee) {
+        return null === ee ? null : {
+          itemName: ee.reachLogReturnerFishItem,
+          line: this.translate(ee.reachLogReturnerLineKey, {
+            name: this.translate(ee.reachLogReturnerNameKey),
+            trinket: this.translate(ee.reachLogReturnerTrinketKey)
           }),
-          back: OO.reachLogReturnerBack
+          back: ee.reachLogReturnerBack
         }
       }
-      receivePassagePhase(OO) {
-        null !== this.passagePhase && this.passagePhase !== OO && (this.pagesCurrent = !1), this.passagePhase = OO
+      receivePassagePhase(ee) {
+        null !== this.passagePhase && this.passagePhase !== ee && (this.pagesCurrent = !1), this.passagePhase = ee
       }
       dispose() {
         this.received = !1, this.pagesCurrent = !1, this.passagePhase = null, this.heldFresh.clear(), this.clearReplyTimeout(), this.clearNewsTimeout(), super.dispose()
       }
     }
-    const XT = "skyblockLampLightView";
-    class pT {
-      constructor(OO, DO, MO) {
-        this.kL = OO, this.translate = DO, this.requestCommand = MO, this.snapshot = void 0, this.message = null, this.shop = null, this.situation = "open", this.pending = null, this.pendingOff = null, this.lastTag = 0, this.refusalKey = null, this.gainedCount = 0, this.lastGained = 0, this.atChair = !0, this.sparkle = null, this.locale = "en", this.Vg = !1, this.getSnapshot = () => this.snapshot, this.setRelease = OO => {
-          OO ? this.send("releaseCatches", "on") : null === this.pendingOff && (this.pendingOff = this.request("releaseCatches", "off", (() => {
+    const HM = "skyblockLampLightView";
+    class XM {
+      constructor(ee, Pe, Ne) {
+        this.Dx = ee, this.translate = Pe, this.requestCommand = Ne, this.snapshot = void 0, this.message = null, this.shop = null, this.situation = "open", this.pending = null, this.pendingOff = null, this.lastTag = 0, this.refusalKey = null, this.gainedCount = 0, this.lastGained = 0, this.atChair = !0, this.sparkle = null, this.locale = "en", this.DL = !1, this.getSnapshot = () => this.snapshot, this.setRelease = ee => {
+          ee ? this.send("releaseCatches", "on") : null === this.pendingOff && (this.pendingOff = this.request("releaseCatches", "off", (() => {
             this.pendingOff = null
           })), this.emit())
-        }, this.buy = OO => {
-          this.send("buy", OO)
-        }, this.socket = OO => {
-          this.send("socket", null !== OO && void 0 !== OO ? OO : fO)
-        }, this.wearTint = OO => {
-          this.send("tint", null !== OO && void 0 !== OO ? OO : fO)
-        }, this.setSituation = OO => {
-          this.situation = OO, this.emit()
+        }, this.buy = ee => {
+          this.send("buy", ee)
+        }, this.socket = ee => {
+          this.send("socket", null !== ee && void 0 !== ee ? ee : Ae)
+        }, this.wearTint = ee => {
+          this.send("tint", null !== ee && void 0 !== ee ? ee : Ae)
+        }, this.setSituation = ee => {
+          this.situation = ee, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        if (this.message = OO, null !== OO.lampLightShop && (this.shop = OO.lampLightShop), "open" === OO.lampLightKind && (this.refusalKey = null), "reply" === OO.lampLightKind) {
-          var DO, MO;
-          const HO = OO.lampLightReplyTag,
-            IO = null !== HO && HO === (null === (DO = this.pendingOff) || void 0 === DO ? void 0 : DO.tag);
-          var TO, SO;
-          if (IO ? this.settleOff() : null !== HO && HO === (null === (MO = this.pending) || void 0 === MO ? void 0 : MO.tag) && this.settleReply(), this.refusalKey = OO.lampLightRefusalKey, null !== OO.lampLightBought && !IO) this.sparkle = {
-            id: OO.lampLightBought,
-            count: (null !== (TO = null === (SO = this.sparkle) || void 0 === SO ? void 0 : SO.count) && void 0 !== TO ? TO : 0) + 1
+      qR(ee) {
+        if (this.message = ee, null !== ee.lampLightShop && (this.shop = ee.lampLightShop), "open" === ee.lampLightKind && (this.refusalKey = null), "reply" === ee.lampLightKind) {
+          var Pe, Ne;
+          const ye = ee.lampLightReplyTag,
+            Ye = null !== ye && ye === (null === (Pe = this.pendingOff) || void 0 === Pe ? void 0 : Pe.tag);
+          var Me, qe;
+          if (Ye ? this.settleOff() : null !== ye && ye === (null === (Ne = this.pending) || void 0 === Ne ? void 0 : Ne.tag) && this.settleReply(), this.refusalKey = ee.lampLightRefusalKey, null !== ee.lampLightBought && !Ye) this.sparkle = {
+            id: ee.lampLightBought,
+            count: (null !== (Me = null === (qe = this.sparkle) || void 0 === qe ? void 0 : qe.count) && void 0 !== Me ? Me : 0) + 1
           }
         }
-        OO.lampLightReleasing || (this.settleOff(), this.gainedCount = 0), "released" === OO.lampLightKind && (this.lastGained = OO.lampLightGained, this.gainedCount++), this.emit()
+        ee.lampLightReleasing || (this.settleOff(), this.gainedCount = 0), "released" === ee.lampLightKind && (this.lastGained = ee.lampLightGained, this.gainedCount++), this.emit()
       }
-      setAtChair(OO) {
-        OO !== this.atChair && (this.atChair = OO, OO && (this.refusalKey = null), this.emit())
+      setAtChair(ee) {
+        ee !== this.atChair && (this.atChair = ee, ee && (this.refusalKey = null), this.emit())
       }
-      setTranslator(OO, DO) {
-        this.translate = OO, this.locale = null !== DO && void 0 !== DO ? DO : this.locale, this.emit()
+      setTranslator(ee, Pe) {
+        this.translate = ee, this.locale = null !== Pe && void 0 !== Pe ? Pe : this.locale, this.emit()
       }
       onChairClosed() {
         this.refusalKey = null, this.emit()
       }
       dispose() {
-        this.settleReply(), this.settleOff(), this.message = null, this.shop = null, this.emit(), this.Vg = !0
+        this.settleReply(), this.settleOff(), this.message = null, this.shop = null, this.emit(), this.DL = !0
       }
-      send(OO, DO) {
-        var MO;
-        null === this.pending && "ready" === (null === (MO = this.message) || void 0 === MO ? void 0 : MO.lampLightStatus) && this.atChair && (this.pending = this.request(OO, DO, (() => {
+      send(ee, Pe) {
+        var Ne;
+        null === this.pending && "ready" === (null === (Ne = this.message) || void 0 === Ne ? void 0 : Ne.lampLightStatus) && this.atChair && (this.pending = this.request(ee, Pe, (() => {
           this.pending = null
         })), this.emit())
       }
-      request(OO, DO, MO) {
-        const SO = ++this.lastTag,
-          HO = setTimeout((() => {
-            MO(), this.emit()
-          }), TO.d);
+      request(ee, Pe, Ne) {
+        const qe = ++this.lastTag,
+          ye = setTimeout((() => {
+            Ne(), this.emit()
+          }), Me.e);
         return this.requestCommand({
-          lampLightVerb: OO,
-          lampLightChoice: DO,
-          lampLightCommandTag: SO
+          lampLightVerb: ee,
+          lampLightChoice: Pe,
+          lampLightCommandTag: qe
         }), {
-          tag: SO,
-          timeout: HO
+          tag: qe,
+          timeout: ye
         }
       }
       settleOff() {
@@ -3724,427 +3724,427 @@ export const modules = {
         null !== this.pending && (clearTimeout(this.pending.timeout), this.pending = null)
       }
       emit() {
-        this.Vg || (this.snapshot = this.buildSnapshot(), this.kL(this.snapshot))
+        this.DL || (this.snapshot = this.buildSnapshot(), this.Dx(this.snapshot))
       }
-      formatLight(OO) {
-        return Math.floor(OO).toLocaleString(this.locale)
+      formatLight(ee) {
+        return Math.floor(ee).toLocaleString(this.locale)
       }
-      formatPercent(OO) {
-        const DO = 100 * OO;
-        return DO >= 10 ? Math.round(DO).toLocaleString(this.locale) : DO.toLocaleString(this.locale, {
+      formatPercent(ee) {
+        const Pe = 100 * ee;
+        return Pe >= 10 ? Math.round(Pe).toLocaleString(this.locale) : Pe.toLocaleString(this.locale, {
           maximumFractionDigits: 1
         })
       }
-      formatOdds(OO, DO) {
-        if ("bite" === OO) return this.translate("skyblockGame:lampLightBite", {
-          seconds: (DO.lampLightBiteMs / 1e3).toLocaleString(this.locale, {
+      formatOdds(ee, Pe) {
+        if ("bite" === ee) return this.translate("skyblockGame:lampLightBite", {
+          seconds: (Pe.lampLightBiteMs / 1e3).toLocaleString(this.locale, {
             maximumFractionDigits: 1
           })
         });
-        if ("rare" === OO) return this.translate("skyblockGame:lampLightRare", {
-          percent: this.formatPercent(DO.lampLightRareChance)
+        if ("rare" === ee) return this.translate("skyblockGame:lampLightRare", {
+          percent: this.formatPercent(Pe.lampLightRareChance)
         });
-        if ("notice" === OO) return null === DO.lampLightNoticeChance ? null : this.translate("skyblockGame:lampLightNotice", {
-          percent: this.formatPercent(DO.lampLightNoticeChance)
+        if ("notice" === ee) return null === Pe.lampLightNoticeChance ? null : this.translate("skyblockGame:lampLightNotice", {
+          percent: this.formatPercent(Pe.lampLightNoticeChance)
         });
-        const MO = "meter" === OO ? DO.lampLightMeterCatches : DO.lampLightBloomCatches;
-        return null === MO ? null : this.translate("meter" === OO ? "skyblockGame:lampLightMeter" : "skyblockGame:lampLightBloomLasts", {
-          catches: String(Math.round(MO))
+        const Ne = "meter" === ee ? Pe.lampLightMeterCatches : Pe.lampLightBloomCatches;
+        return null === Ne ? null : this.translate("meter" === ee ? "skyblockGame:lampLightMeter" : "skyblockGame:lampLightBloomLasts", {
+          catches: String(Math.round(Ne))
         })
       }
-      oddsLines(OO, DO) {
-        const MO = (OO, DO) => {
-            var MO;
-            return null !== (MO = {
-              bite: DO.lampLightBiteMs,
-              rare: DO.lampLightRareChance,
-              meter: DO.lampLightMeterCatches,
-              bloom: DO.lampLightBloomCatches,
-              notice: DO.lampLightNoticeChance
-            } [OO]) && void 0 !== MO ? MO : 0
+      oddsLines(ee, Pe) {
+        const Ne = (ee, Pe) => {
+            var Ne;
+            return null !== (Ne = {
+              bite: Pe.lampLightBiteMs,
+              rare: Pe.lampLightRareChance,
+              meter: Pe.lampLightMeterCatches,
+              bloom: Pe.lampLightBloomCatches,
+              notice: Pe.lampLightNoticeChance
+            } [ee]) && void 0 !== Ne ? Ne : 0
           },
-          TO = {
+          Me = {
             bite: !0,
             rare: !1,
             meter: !0,
             bloom: !1,
             notice: !1
           },
-          SO = [];
-        for (const HO of ["bite", "rare", "meter", "bloom", "notice"]) {
-          const IO = this.formatOdds(HO, OO),
-            uO = this.formatOdds(HO, DO);
-          if (null === IO || null === uO || "bite" !== HO && "rare" !== HO && IO === uO) continue;
-          const kO = MO(HO, DO) - MO(HO, OO),
-            aO = TO[HO] ? kO < 0 : kO > 0;
-          SO.push({
-            label: HO,
-            before: IO,
-            after: uO,
-            tone: IO === uO ? "same" : aO ? "better" : "worse"
+          qe = [];
+        for (const ye of ["bite", "rare", "meter", "bloom", "notice"]) {
+          const Ye = this.formatOdds(ye, ee),
+            te = this.formatOdds(ye, Pe);
+          if (null === Ye || null === te || "bite" !== ye && "rare" !== ye && Ye === te) continue;
+          const le = Ne(ye, Pe) - Ne(ye, ee),
+            se = Me[ye] ? le < 0 : le > 0;
+          qe.push({
+            label: ye,
+            before: Ye,
+            after: te,
+            tone: Ye === te ? "same" : se ? "better" : "worse"
           })
         }
-        return SO
+        return qe
       }
-      charmView(OO, DO, MO) {
-        const TO = OO.lampLightCharmId.charAt(0).toUpperCase() + OO.lampLightCharmId.slice(1),
-          SO = "bloom" === this.situation;
+      charmView(ee, Pe, Ne) {
+        const Me = ee.lampLightCharmId.charAt(0).toUpperCase() + ee.lampLightCharmId.slice(1),
+          qe = "bloom" === this.situation;
         return {
-          id: OO.lampLightCharmId,
-          name: this.translate(`skyblockGame:lampLightCharm${TO}`),
-          effect: this.translate(`skyblockGame:lampLightCharm${TO}Effect`),
+          id: ee.lampLightCharmId,
+          name: this.translate(`skyblockGame:lampLightCharm${Me}`),
+          effect: this.translate(`skyblockGame:lampLightCharm${Me}Effect`),
           cost: this.translate("skyblockGame:lampLightCost", {
-            light: this.formatLight(OO.lampLightCharmCost)
+            light: this.formatLight(ee.lampLightCharmCost)
           }),
-          owned: OO.lampLightCharmOwned,
-          affordable: MO >= OO.lampLightCharmCost,
-          socketed: DO.lampLightSocketed === OO.lampLightCharmId,
-          lines: this.oddsLines(SO ? DO.lampLightBareBloom : DO.lampLightBareOpen, SO ? OO.lampLightCharmBloom : OO.lampLightCharmOpen)
+          owned: ee.lampLightCharmOwned,
+          affordable: Ne >= ee.lampLightCharmCost,
+          socketed: Pe.lampLightSocketed === ee.lampLightCharmId,
+          lines: this.oddsLines(qe ? Pe.lampLightBareBloom : Pe.lampLightBareOpen, qe ? ee.lampLightCharmBloom : ee.lampLightCharmOpen)
         }
       }
       buildSnapshot() {
-        var OO, DO, MO, TO;
-        const SO = this.message,
-          HO = "ready" === (null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) ? this.shop : null,
-          IO = null !== (OO = null === SO || void 0 === SO ? void 0 : SO.lampLightBalance) && void 0 !== OO ? OO : 0,
-          uO = this.atChair,
-          kO = "loading" === (null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) ? "skyblockGame:lampLightLoading" : "unreadable" === (null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) ? "skyblockGame:lampLightUnreadable" : null,
-          aO = "ready" !== (null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) || uO ? null !== (DO = this.refusalKey) && void 0 !== DO ? DO : kO : "skyblockGame:lampLightTooFar";
+        var ee, Pe, Ne, Me;
+        const qe = this.message,
+          ye = "ready" === (null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) ? this.shop : null,
+          Ye = null !== (ee = null === qe || void 0 === qe ? void 0 : qe.lampLightBalance) && void 0 !== ee ? ee : 0,
+          te = this.atChair,
+          le = "loading" === (null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) ? "skyblockGame:lampLightLoading" : "unreadable" === (null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) ? "skyblockGame:lampLightUnreadable" : null,
+          se = "ready" !== (null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) || te ? null !== (Pe = this.refusalKey) && void 0 !== Pe ? Pe : le : "skyblockGame:lampLightTooFar";
         return {
-          enabled: null !== SO && "locked" !== SO.lampLightStatus,
-          status: null !== (MO = null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) && void 0 !== MO ? MO : "loading",
+          enabled: null !== qe && "locked" !== qe.lampLightStatus,
+          status: null !== (Ne = null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) && void 0 !== Ne ? Ne : "loading",
           balance: this.translate("skyblockGame:lampLightBalance", {
-            light: this.formatLight(IO)
+            light: this.formatLight(Ye)
           }),
-          releasing: null !== (TO = null === SO || void 0 === SO ? void 0 : SO.lampLightReleasing) && void 0 !== TO && TO,
-          gained: null === SO || 0 === this.gainedCount ? null : {
+          releasing: null !== (Me = null === qe || void 0 === qe ? void 0 : qe.lampLightReleasing) && void 0 !== Me && Me,
+          gained: null === qe || 0 === this.gainedCount ? null : {
             text: this.translate("skyblockGame:lampLightGained", {
               light: this.formatLight(this.lastGained)
             }),
             count: this.gainedCount
           },
-          canCommand: "ready" === (null === SO || void 0 === SO ? void 0 : SO.lampLightStatus) && uO && null === this.pending,
+          canCommand: "ready" === (null === qe || void 0 === qe ? void 0 : qe.lampLightStatus) && te && null === this.pending,
           situation: this.situation,
-          shop: null === HO ? null : {
+          shop: null === ye ? null : {
             oddsFor: this.translate("skyblockGame:lampLightOddsFor", {
-              rod: HO.lampLightOddsRod,
-              island: this.translate(HO.lampLightIslandNameKey)
+              rod: ye.lampLightOddsRod,
+              island: this.translate(ye.lampLightIslandNameKey)
             }),
-            heldRod: null !== HO.lampLightHeldRod,
-            charms: HO.lampLightCharms.map((OO => this.charmView(OO, HO, IO))),
-            tints: HO.lampLightTints.map((OO => {
-              const DO = OO.lampLightTintId,
-                [MO, TO, SO] = OO.lampLightTintColour;
+            heldRod: null !== ye.lampLightHeldRod,
+            charms: ye.lampLightCharms.map((ee => this.charmView(ee, ye, Ye))),
+            tints: ye.lampLightTints.map((ee => {
+              const Pe = ee.lampLightTintId,
+                [Ne, Me, qe] = ee.lampLightTintColour;
               return {
-                id: DO,
-                name: this.translate(`skyblockGame:lampLightTint${DO.charAt(0).toUpperCase()}${DO.slice(1)}`),
+                id: Pe,
+                name: this.translate(`skyblockGame:lampLightTint${Pe.charAt(0).toUpperCase()}${Pe.slice(1)}`),
                 cost: this.translate("skyblockGame:lampLightCost", {
-                  light: this.formatLight(OO.lampLightTintCost)
+                  light: this.formatLight(ee.lampLightTintCost)
                 }),
-                owned: OO.lampLightTintOwned,
-                affordable: IO >= OO.lampLightTintCost,
-                wearing: HO.lampLightTint === DO,
-                colour: `rgb(${MO}, ${TO}, ${SO})`
+                owned: ee.lampLightTintOwned,
+                affordable: Ye >= ee.lampLightTintCost,
+                wearing: ye.lampLightTint === Pe,
+                colour: `rgb(${Ne}, ${Me}, ${qe})`
               }
             })),
-            wearingIslandColours: null === HO.lampLightTint
+            wearingIslandColours: null === ye.lampLightTint
           },
-          notice: null === aO ? null : this.translate(aO),
+          notice: null === se ? null : this.translate(se),
           sparkle: this.sparkle
         }
       }
     }
-    const wT = "skyblockMagmawardView";
-    class CT {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.kL = OO, this.now = DO, this.snapshot = null, this.pulseToken = 0, this.pulseAt = -1 / 0, this.flareToken = 0, this.flareAt = -1 / 0, this.setLitToken = 0, this.setLitAt = -1 / 0, this.wornTokens = cO.map((() => 0)), this.wornAt = cO.map((() => -1 / 0))
+    const dM = "skyblockMagmawardView";
+    class VM {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.Dx = ee, this.now = Pe, this.snapshot = null, this.pulseToken = 0, this.pulseAt = -1 / 0, this.flareToken = 0, this.flareAt = -1 / 0, this.setLitToken = 0, this.setLitAt = -1 / 0, this.wornTokens = ge.map((() => 0)), this.wornAt = ge.map((() => -1 / 0))
       }
       getSnapshot() {
         return this.snapshot
       }
-      iL(OO) {
-        var DO, MO;
-        const TO = cO.map(((DO, MO) => !0 === OO.magmawardPiecesWorn[MO]));
-        if (!TO.includes(!0)) return this.snapshot = null, void this.kL(null);
-        const SO = this.now(),
-          HO = this.snapshot;
-        null === HO && (this.wornTokens.fill(0), this.wornAt.fill(-1 / 0), this.setLitAt = -1 / 0);
-        const IO = OO.magmawardFuelCarried,
-          uO = !TO.includes(!1);
-        let kO = null !== (DO = null === HO || void 0 === HO ? void 0 : HO.pulse) && void 0 !== DO ? DO : null,
-          aO = null !== (MO = null === HO || void 0 === HO ? void 0 : HO.flare) && void 0 !== MO ? MO : null;
-        OO.magmawardFuelBurned ? (kO = "burn", aO = "burn", this.pulseToken++, this.flareToken++, this.pulseAt = SO, this.flareAt = SO) : null !== HO && IO > HO.fuel && (kO = "gain", this.pulseToken++, this.pulseAt = SO), uO && null !== HO && !HO.fullSet && (aO = "fullSet", this.flareToken++, this.setLitToken++, this.flareAt = SO, this.setLitAt = SO);
-        const QO = cO.map(((OO, DO) => (TO[DO] && null !== HO && !HO.pieces[DO].worn && (this.wornTokens[DO]++, this.wornAt[DO] = SO), {
-          itemName: OO,
-          worn: TO[DO],
-          wornToken: this.wornTokens[DO],
-          justWorn: TO[DO] && this.isPlaying(this.wornAt[DO], SO)
+      qR(ee) {
+        var Pe, Ne;
+        const Me = ge.map(((Pe, Ne) => !0 === ee.magmawardPiecesWorn[Ne]));
+        if (!Me.includes(!0)) return this.snapshot = null, void this.Dx(null);
+        const qe = this.now(),
+          ye = this.snapshot;
+        null === ye && (this.wornTokens.fill(0), this.wornAt.fill(-1 / 0), this.setLitAt = -1 / 0);
+        const Ye = ee.magmawardFuelCarried,
+          te = !Me.includes(!1);
+        let le = null !== (Pe = null === ye || void 0 === ye ? void 0 : ye.pulse) && void 0 !== Pe ? Pe : null,
+          se = null !== (Ne = null === ye || void 0 === ye ? void 0 : ye.flare) && void 0 !== Ne ? Ne : null;
+        ee.magmawardFuelBurned ? (le = "burn", se = "burn", this.pulseToken++, this.flareToken++, this.pulseAt = qe, this.flareAt = qe) : null !== ye && Ye > ye.fuel && (le = "gain", this.pulseToken++, this.pulseAt = qe), te && null !== ye && !ye.fullSet && (se = "fullSet", this.flareToken++, this.setLitToken++, this.flareAt = qe, this.setLitAt = qe);
+        const Qe = ge.map(((ee, Pe) => (Me[Pe] && null !== ye && !ye.pieces[Pe].worn && (this.wornTokens[Pe]++, this.wornAt[Pe] = qe), {
+          itemName: ee,
+          worn: Me[Pe],
+          wornToken: this.wornTokens[Pe],
+          justWorn: Me[Pe] && this.isPlaying(this.wornAt[Pe], qe)
         })));
         this.snapshot = {
-          pieces: QO,
-          wornCount: TO.filter(Boolean).length,
-          fullSet: uO,
-          fuel: IO,
-          fuelState: IO <= 0 ? "empty" : IO <= 3 ? "low" : "ok",
-          pulse: this.isPlaying(this.pulseAt, SO) ? kO : null,
+          pieces: Qe,
+          wornCount: Me.filter(Boolean).length,
+          fullSet: te,
+          fuel: Ye,
+          fuelState: Ye <= 0 ? "empty" : Ye <= 3 ? "low" : "ok",
+          pulse: this.isPlaying(this.pulseAt, qe) ? le : null,
           pulseToken: this.pulseToken,
-          flare: this.isPlaying(this.flareAt, SO) ? aO : null,
+          flare: this.isPlaying(this.flareAt, qe) ? se : null,
           flareToken: this.flareToken,
-          setLit: uO && this.isPlaying(this.setLitAt, SO),
+          setLit: te && this.isPlaying(this.setLitAt, qe),
           setLitToken: this.setLitToken
-        }, this.kL(this.snapshot)
+        }, this.Dx(this.snapshot)
       }
       dispose() {
-        this.snapshot = null, this.kL(null)
+        this.snapshot = null, this.Dx(null)
       }
-      isPlaying(OO, DO) {
-        return DO - OO < 1200
+      isPlaying(ee, Pe) {
+        return Pe - ee < 1200
       }
     }
-    const ZT = "skyblockGlowtideView";
-    class KT {
-      constructor(OO) {
-        this.kL = OO, this.bloom = null, this.snapshot = null, this.inRangeToken = 0, this.arrow = null, this.arrowTurn = NaN, this.mountArrow = OO => {
-          this.arrow = OO, this.arrowTurn = NaN
+    const FM = "skyblockGlowtideView";
+    class SM {
+      constructor(ee) {
+        this.Dx = ee, this.bloom = null, this.snapshot = null, this.inRangeToken = 0, this.arrow = null, this.arrowTurn = NaN, this.mountArrow = ee => {
+          this.arrow = ee, this.arrowTurn = NaN
         }
       }
       getSnapshot() {
         return this.snapshot
       }
-      iL(OO) {
-        this.bloom = OO.glowtideBloom, null === this.bloom && null !== this.snapshot && (this.snapshot = null, this.kL(null))
+      qR(ee) {
+        this.bloom = ee.glowtideBloom, null === this.bloom && null !== this.snapshot && (this.snapshot = null, this.Dx(null))
       }
-      afterRender(OO, DO) {
-        const MO = this.bloom;
-        if (null === MO || null === OO) return;
-        const TO = MO.glowtideBloomX - OO[0],
-          SO = MO.glowtideBloomZ - OO[2],
-          HO = Math.hypot(TO, SO),
-          IO = this.snapshot,
-          uO = null !== IO && void 0 !== IO && IO.inRange ? 1 : 0,
-          kO = HO <= 12.5 + uO && OO[1] - MO.glowtideBloomY <= 10 + uO;
-        !kO || null !== IO && void 0 !== IO && IO.inRange || this.inRangeToken++;
-        const aO = {
-          colour: MO.glowtideBloomColour,
-          inRange: kO,
-          distance: Math.round(HO),
+      afterRender(ee, Pe) {
+        const Ne = this.bloom;
+        if (null === Ne || null === ee) return;
+        const Me = Ne.glowtideBloomX - ee[0],
+          qe = Ne.glowtideBloomZ - ee[2],
+          ye = Math.hypot(Me, qe),
+          Ye = this.snapshot,
+          te = null !== Ye && void 0 !== Ye && Ye.inRange ? 1 : 0,
+          le = ye <= 12.5 + te && ee[1] - Ne.glowtideBloomY <= 10 + te;
+        !le || null !== Ye && void 0 !== Ye && Ye.inRange || this.inRangeToken++;
+        const se = {
+          colour: Ne.glowtideBloomColour,
+          inRange: le,
+          distance: Math.round(ye),
           inRangeToken: this.inRangeToken
         };
-        (null === IO || aO.colour !== IO.colour || aO.inRange !== IO.inRange || !kO && aO.distance !== IO.distance) && (this.snapshot = aO, this.kL(aO));
-        const QO = gO.e.computeShortestRotation(DO, (0, gO.Jb)([TO, 0, SO]));
-        null === this.arrow || Math.abs(QO - this.arrowTurn) < .01 || (this.arrow.style.transform = `rotate(${QO}rad)`, this.arrowTurn = QO)
+        (null === Ye || se.colour !== Ye.colour || se.inRange !== Ye.inRange || !le && se.distance !== Ye.distance) && (this.snapshot = se, this.Dx(se));
+        const Qe = Re.c.computeShortestRotation(Pe, (0, Re.yb)([Me, 0, qe]));
+        null === this.arrow || Math.abs(Qe - this.arrowTurn) < .01 || (this.arrow.style.transform = `rotate(${Qe}rad)`, this.arrowTurn = Qe)
       }
       dispose() {
-        this.bloom = null, this.arrow = null, this.snapshot = null, this.kL(null)
+        this.bloom = null, this.arrow = null, this.snapshot = null, this.Dx(null)
       }
     }
-    const UT = "skyblockGlowMeterView";
-    class sT {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.kL = OO, this.now = DO, this.snapshot = null, this.fullToken = 0, this.fullAt = -1 / 0, this.burstToken = 0, this.burstAt = -1 / 0, this.gainToken = 0, this.gainAt = -1 / 0
+    const ZM = "skyblockGlowMeterView";
+    class jM {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.Dx = ee, this.now = Pe, this.snapshot = null, this.fullToken = 0, this.fullAt = -1 / 0, this.burstToken = 0, this.burstAt = -1 / 0, this.gainToken = 0, this.gainAt = -1 / 0
       }
       getSnapshot() {
         return this.snapshot
       }
-      iL(OO) {
-        const DO = this.now(),
+      qR(ee) {
+        const Pe = this.now(),
           {
-            glowMeterFill: MO,
-            glowMeterCapacity: TO
-          } = OO,
-          SO = MO >= TO,
-          HO = this.snapshot;
-        null !== HO && (SO && !HO.full && (this.fullToken++, this.fullAt = DO), HO.full && !SO ? (this.burstToken++, this.burstAt = DO) : MO > HO.fill && (this.gainToken++, this.gainAt = DO)), this.snapshot = {
-          fill: MO,
-          capacity: TO,
-          ratio: Math.min(1, Math.max(0, MO / TO)),
-          full: SO,
-          rares: OO.glowMeterRares,
-          ready: SO && this.isPlaying(this.fullAt, DO),
+            glowMeterFill: Ne,
+            glowMeterCapacity: Me
+          } = ee,
+          qe = Ne >= Me,
+          ye = this.snapshot;
+        null !== ye && (qe && !ye.full && (this.fullToken++, this.fullAt = Pe), ye.full && !qe ? (this.burstToken++, this.burstAt = Pe) : Ne > ye.fill && (this.gainToken++, this.gainAt = Pe)), this.snapshot = {
+          fill: Ne,
+          capacity: Me,
+          ratio: Math.min(1, Math.max(0, Ne / Me)),
+          full: qe,
+          rares: ee.glowMeterRares,
+          ready: qe && this.isPlaying(this.fullAt, Pe),
           fullToken: this.fullToken,
-          burst: this.isPlaying(this.burstAt, DO),
+          burst: this.isPlaying(this.burstAt, Pe),
           burstToken: this.burstToken,
-          gained: this.isPlaying(this.gainAt, DO),
+          gained: this.isPlaying(this.gainAt, Pe),
           gainToken: this.gainToken
-        }, this.kL(this.snapshot)
+        }, this.Dx(this.snapshot)
       }
       dispose() {
-        this.snapshot = null, this.kL(null)
+        this.snapshot = null, this.Dx(null)
       }
-      isPlaying(OO, DO) {
-        return DO - OO < 2e3
+      isPlaying(ee, Pe) {
+        return Pe - ee < 2e3
       }
     }
-    const AT = "skyblockHushWaitView";
-    class RT {
-      constructor(OO) {
-        this.kL = OO, this.snapshot = null, this.token = 0, this.timers = []
+    const KM = "skyblockHushWaitView";
+    class zM {
+      constructor(ee) {
+        this.Dx = ee, this.snapshot = null, this.token = 0, this.timers = []
       }
       getSnapshot() {
         return this.snapshot
       }
-      iL(OO) {
+      qR(ee) {
         let {
-          hushWaitMs: DO,
-          hushWaitTotalMs: MO,
-          hushWaitLines: TO
-        } = OO;
-        if (this.clearTimers(), this.token++, 0 === TO.length) return console.warn("Skyblock: a Hush wait message came without a line"), void this.show(null);
-        if (DO <= 0) return this.show({
+          hushWaitMs: Pe,
+          hushWaitTotalMs: Ne,
+          hushWaitLines: Me
+        } = ee;
+        if (this.clearTimers(), this.token++, 0 === Me.length) return console.warn("Skyblock: a Hush wait message came without a line"), void this.show(null);
+        if (Pe <= 0) return this.show({
           token: this.token,
           phase: "abandoned",
           waitMs: 3500,
           elapsedMs: 0,
-          line: TO[0],
+          line: Me[0],
           lineIndex: 0
         }), void this.later(3500, (() => {
           this.show(null)
         }));
-        const SO = Math.max(null !== MO && void 0 !== MO ? MO : DO, DO),
-          HO = SO - DO,
-          IO = OO => SO * OO / TO.length,
-          uO = OO => {
+        const qe = Math.max(null !== Ne && void 0 !== Ne ? Ne : Pe, Pe),
+          ye = qe - Pe,
+          Ye = ee => qe * ee / Me.length,
+          te = ee => {
             this.show({
               token: this.token,
               phase: "waiting",
-              waitMs: SO,
-              elapsedMs: HO,
-              line: TO[OO],
-              lineIndex: OO
+              waitMs: qe,
+              elapsedMs: ye,
+              line: Me[ee],
+              lineIndex: ee
             })
           };
-        let kO = 0;
-        for (; kO + 1 < TO.length && IO(kO + 1) <= HO;) kO++;
-        uO(kO);
-        for (let aO = kO + 1; aO < TO.length; aO++) this.later(IO(aO) - HO, (() => {
-          uO(aO)
+        let le = 0;
+        for (; le + 1 < Me.length && Ye(le + 1) <= ye;) le++;
+        te(le);
+        for (let se = le + 1; se < Me.length; se++) this.later(Ye(se) - ye, (() => {
+          te(se)
         }));
-        this.later(DO, (() => {
+        this.later(Pe, (() => {
           this.show(null)
         }))
       }
       dispose() {
         this.clearTimers(), this.show(null)
       }
-      show(OO) {
-        this.snapshot = OO, this.kL(OO)
+      show(ee) {
+        this.snapshot = ee, this.Dx(ee)
       }
-      later(OO, DO) {
-        this.timers.push(setTimeout(DO, OO))
+      later(ee, Pe) {
+        this.timers.push(setTimeout(Pe, ee))
       }
       clearTimers() {
-        for (const OO of this.timers) clearTimeout(OO);
+        for (const ee of this.timers) clearTimeout(ee);
         this.timers = []
       }
     }
-    const jT = "skyblockTideChartsView",
-      eT = 36e5,
-      yT = 864e5;
+    const WM = "skyblockTideChartsView",
+      kM = 36e5,
+      DM = 864e5;
 
-    function iT(OO, DO, MO) {
-      const [TO, SO, HO, IO] = OO.tideChartArea, uO = Math.floor(DO), kO = Math.floor(MO);
-      return uO >= TO && uO <= HO && kO >= SO && kO <= IO
+    function JM(ee, Pe, Ne) {
+      const [Me, qe, ye, Ye] = ee.tideChartArea, te = Math.floor(Pe), le = Math.floor(Ne);
+      return te >= Me && te <= ye && le >= qe && le <= Ye
     }
 
-    function YT(OO, DO, MO) {
-      const [TO, SO, HO, IO] = OO.tideChartWater;
-      return function(OO, DO, MO, TO, SO, HO) {
-        const IO = 4 - JO(Math.floor(SO) - (OO - MO), MO);
-        return 5 * JO(Math.floor(HO) - (DO - TO), TO) + IO
-      }(TO, SO, HO, IO, DO, MO)
+    function vM(ee, Pe, Ne) {
+      const [Me, qe, ye, Ye] = ee.tideChartWater;
+      return function(ee, Pe, Ne, Me, qe, ye) {
+        const Ye = 4 - Ge(Math.floor(qe) - (ee - Ne), Ne);
+        return 5 * Ge(Math.floor(ye) - (Pe - Me), Me) + Ye
+      }(Me, qe, ye, Ye, Pe, Ne)
     }
 
-    function WT(OO, DO, MO) {
-      const TO = OO.tideCharts;
-      for (let SO = 0; SO < TO.length; SO++)
-        if (iT(TO[SO], DO, MO)) return TO[SO];
+    function pM(ee, Pe, Ne) {
+      const Me = ee.tideCharts;
+      for (let qe = 0; qe < Me.length; qe++)
+        if (JM(Me[qe], Pe, Ne)) return Me[qe];
       return null
     }
 
-    function fT(OO, DO, MO) {
-      const TO = Math.max(0, DO - MO);
-      return TO > yT ? OO("skyblockGame:tideChartsTurnDays", {
-        days: String(Math.ceil(TO / yT))
-      }) : TO > eT ? OO("skyblockGame:tideChartsTurnHours", {
-        hours: String(Math.ceil(TO / eT))
-      }) : OO("skyblockGame:tideChartsTurnSoon")
+    function AM(ee, Pe, Ne) {
+      const Me = Math.max(0, Pe - Ne);
+      return Me > DM ? ee("skyblockGame:tideChartsTurnDays", {
+        days: String(Math.ceil(Me / DM))
+      }) : Me > kM ? ee("skyblockGame:tideChartsTurnHours", {
+        hours: String(Math.ceil(Me / kM))
+      }) : ee("skyblockGame:tideChartsTurnSoon")
     }
-    class NT extends aO {
-      constructor(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
-        super(OO, MO, TO), this.translate = DO, this.now = SO, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.hereIsland = null, this.hereCell = -1, this.lastX = Number.NaN, this.lastZ = Number.NaN, this.picked = null, this.lastIsland = null, this.pulse = {
+    class nM extends se {
+      constructor(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
+        super(ee, Ne, Me), this.translate = Pe, this.now = qe, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.hereIsland = null, this.hereCell = -1, this.lastX = Number.NaN, this.lastZ = Number.NaN, this.picked = null, this.lastIsland = null, this.pulse = {
           island: "",
           cells: 0,
           token: 0,
           atMs: 0
         }, this.cast = null, this.castToken = 0, this.turnsCheckedAtMs = 0, this.toggle = () => {
           this.open ? this.dismiss() : (this.picked = null, this.show())
-        }, this.bg = OO => {
-          this.picked = OO, this.emit()
+        }, this.JL = ee => {
+          this.picked = ee, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        const DO = this.message;
-        if (null !== DO)
-          for (const TO of OO.tideCharts) {
-            var MO;
-            const OO = DO.tideCharts.find((OO => OO.tideChartIsland === TO.tideChartIsland)),
-              SO = TO.tideChartLit & ~(null !== (MO = null === OO || void 0 === OO ? void 0 : OO.tideChartLit) && void 0 !== MO ? MO : 0);
-            void 0 !== OO && 0 !== SO && (this.pulse = {
-              island: TO.tideChartIsland,
-              cells: SO,
+      qR(ee) {
+        const Pe = this.message;
+        if (null !== Pe)
+          for (const Me of ee.tideCharts) {
+            var Ne;
+            const ee = Pe.tideCharts.find((ee => ee.tideChartIsland === Me.tideChartIsland)),
+              qe = Me.tideChartLit & ~(null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.tideChartLit) && void 0 !== Ne ? Ne : 0);
+            void 0 !== ee && 0 !== qe && (this.pulse = {
+              island: Me.tideChartIsland,
+              cells: qe,
               token: this.pulse.token + 1,
               atMs: this.now()
             })
           }
-        this.message = OO, this.receivedAtMs = this.now(), this.locate(this.lastX, this.lastZ), this.emit()
+        this.message = ee, this.receivedAtMs = this.now(), this.locate(this.lastX, this.lastZ), this.emit()
       }
-      locate(OO, DO) {
-        var MO;
-        const TO = null === this.message || Number.isNaN(OO) ? null : WT(this.message, OO, DO),
-          SO = null !== (MO = null === TO || void 0 === TO ? void 0 : TO.tideChartIsland) && void 0 !== MO ? MO : null,
-          HO = null === TO ? -1 : function(OO, DO, MO) {
-            const [TO, SO, HO, IO] = OO.tideChartWater;
-            return function(OO, DO, MO, TO, SO, HO, IO) {
-              return ((SO - OO) / (MO + IO)) ** 2 + ((HO - DO) / (TO + IO)) ** 2 <= 1
-            }(TO, SO, HO, IO, DO, MO, 2) ? YT(OO, DO, MO) : -1
-          }(TO, OO, DO);
-        return (SO !== this.hereIsland || HO !== this.hereCell) && (this.hereIsland = SO, this.hereCell = HO, null !== SO && (this.lastIsland = SO), !0)
+      locate(ee, Pe) {
+        var Ne;
+        const Me = null === this.message || Number.isNaN(ee) ? null : pM(this.message, ee, Pe),
+          qe = null !== (Ne = null === Me || void 0 === Me ? void 0 : Me.tideChartIsland) && void 0 !== Ne ? Ne : null,
+          ye = null === Me ? -1 : function(ee, Pe, Ne) {
+            const [Me, qe, ye, Ye] = ee.tideChartWater;
+            return function(ee, Pe, Ne, Me, qe, ye, Ye) {
+              return ((qe - ee) / (Ne + Ye)) ** 2 + ((ye - Pe) / (Me + Ye)) ** 2 <= 1
+            }(Me, qe, ye, Ye, Pe, Ne, 2) ? vM(ee, Pe, Ne) : -1
+          }(Me, ee, Pe);
+        return (qe !== this.hereIsland || ye !== this.hereCell) && (this.hereIsland = qe, this.hereCell = ye, null !== qe && (this.lastIsland = qe), !0)
       }
-      afterRender(OO) {
+      afterRender(ee) {
         if (null === this.message) return;
-        this.lastX = null === OO ? Number.NaN : OO[0], this.lastZ = null === OO ? Number.NaN : OO[2];
-        const DO = this.locate(this.lastX, this.lastZ),
-          MO = this.expirePulses();
-        (DO || MO || this.turnsChanged()) && this.emit()
+        this.lastX = null === ee ? Number.NaN : ee[0], this.lastZ = null === ee ? Number.NaN : ee[2];
+        const Pe = this.locate(this.lastX, this.lastZ),
+          Ne = this.expirePulses();
+        (Pe || Ne || this.turnsChanged()) && this.emit()
       }
       turnsChanged() {
-        const OO = this.now();
-        return !(!this.open || OO - this.turnsCheckedAtMs < 3e4 || null === this.message) && (this.turnsCheckedAtMs = OO, fT(this.translate, this.message.tideChartTurnsInMs, OO - this.receivedAtMs) !== this.snapshot.turnsText)
+        const ee = this.now();
+        return !(!this.open || ee - this.turnsCheckedAtMs < 3e4 || null === this.message) && (this.turnsCheckedAtMs = ee, AM(this.translate, this.message.tideChartTurnsInMs, ee - this.receivedAtMs) !== this.snapshot.turnsText)
       }
-      castLanded(OO, DO) {
-        const MO = null === this.message ? null : WT(this.message, OO, DO);
-        if (null === MO) return;
-        const TO = YT(MO, OO, DO);
-        0 === (MO.tideChartPreBlank & 1 << TO) && (this.cast = {
-          island: MO.tideChartIsland,
-          cell: TO,
+      castLanded(ee, Pe) {
+        const Ne = null === this.message ? null : pM(this.message, ee, Pe);
+        if (null === Ne) return;
+        const Me = vM(Ne, ee, Pe);
+        0 === (Ne.tideChartPreBlank & 1 << Me) && (this.cast = {
+          island: Ne.tideChartIsland,
+          cell: Me,
           token: ++this.castToken,
           atMs: this.now()
         }, this.emit())
       }
       expirePulses() {
-        const OO = this.now();
-        let DO = !1;
-        return 0 !== this.pulse.cells && OO - this.pulse.atMs >= 1500 && (this.pulse = {
+        const ee = this.now();
+        let Pe = !1;
+        return 0 !== this.pulse.cells && ee - this.pulse.atMs >= 1500 && (this.pulse = {
           ...this.pulse,
           cells: 0
-        }, DO = !0), null !== this.cast && OO - this.cast.atMs >= 1500 && (this.cast = null, DO = !0), DO
+        }, Pe = !0), null !== this.cast && ee - this.cast.atMs >= 1500 && (this.cast = null, Pe = !0), Pe
       }
-      setTranslator(OO) {
-        this.translate = OO, this.emit()
+      setTranslator(ee) {
+        this.translate = ee, this.emit()
       }
       isEnabled() {
         return null !== this.message && this.message.tideCharts.length > 0
@@ -4152,62 +4152,62 @@ export const modules = {
       onClosed() {
         this.picked = null
       }
-      findChart(OO, DO) {
-        var MO;
-        return null !== (MO = OO.tideCharts.find((OO => OO.tideChartIsland === DO))) && void 0 !== MO ? MO : null
+      findChart(ee, Pe) {
+        var Ne;
+        return null !== (Ne = ee.tideCharts.find((ee => ee.tideChartIsland === Pe))) && void 0 !== Ne ? Ne : null
       }
-      describe(OO) {
-        var DO, MO, TO;
-        const SO = OO.tideChartIsland,
-          HO = [];
-        for (let zO = 0; zO < 25; zO++) {
-          const DO = 1 << zO;
-          0 !== (OO.tideChartLit & DO) ? HO.push("lit") : 0 !== (OO.tideChartClear & DO) ? HO.push("clear") : 0 !== (OO.tideChartPreBlank & DO) ? HO.push("shore") : HO.push("water")
+      describe(ee) {
+        var Pe, Ne, Me;
+        const qe = ee.tideChartIsland,
+          ye = [];
+        for (let Le = 0; Le < 25; Le++) {
+          const Pe = 1 << Le;
+          0 !== (ee.tideChartLit & Pe) ? ye.push("lit") : 0 !== (ee.tideChartClear & Pe) ? ye.push("clear") : 0 !== (ee.tideChartPreBlank & Pe) ? ye.push("shore") : ye.push("water")
         }
-        const IO = function(OO) {
-            let DO = 0;
-            for (let MO = OO >>> 0; 0 !== MO; MO &= MO - 1) DO++;
-            return DO
-          }(OO.tideChartLit),
-          uO = OO.tideChartInkCount,
-          kO = this.translate(OO.tideChartIslandNameKey),
-          aO = this.translate("skyblockGame:tideChartsLit", {
-            lit: String(IO),
-            ink: String(uO)
+        const Ye = function(ee) {
+            let Pe = 0;
+            for (let Ne = ee >>> 0; 0 !== Ne; Ne &= Ne - 1) Pe++;
+            return Pe
+          }(ee.tideChartLit),
+          te = ee.tideChartInkCount,
+          le = this.translate(ee.tideChartIslandNameKey),
+          se = this.translate("skyblockGame:tideChartsLit", {
+            lit: String(Ye),
+            ink: String(te)
           }),
-          QO = null === OO.tideChartPictureNameKey ? null : this.translate(OO.tideChartPictureNameKey),
-          LO = this.hereIsland === SO && -1 !== this.hereCell ? this.hereCell : null,
-          gO = [`${kO}: ${aO}.`];
-        if (null !== QO && gO.push(this.translate("skyblockGame:tideChartsPictureRevealed", {
-            picture: QO
-          })), null !== LO) {
-          const OO = Math.floor(LO / 5) + 1,
-            DO = LO % 5 + 1;
-          gO.push(this.translate("skyblockGame:tideChartsHereCell", {
-            row: String(OO),
-            column: String(DO)
+          Qe = null === ee.tideChartPictureNameKey ? null : this.translate(ee.tideChartPictureNameKey),
+          xe = this.hereIsland === qe && -1 !== this.hereCell ? this.hereCell : null,
+          Re = [`${le}: ${se}.`];
+        if (null !== Qe && Re.push(this.translate("skyblockGame:tideChartsPictureRevealed", {
+            picture: Qe
+          })), null !== xe) {
+          const ee = Math.floor(xe / 5) + 1,
+            Pe = xe % 5 + 1;
+          Re.push(this.translate("skyblockGame:tideChartsHereCell", {
+            row: String(ee),
+            column: String(Pe)
           }))
         }
         return {
-          island: SO,
-          islandName: kO,
-          cells: HO,
-          hereCell: LO,
-          lit: IO,
-          ink: uO,
-          litText: aO,
-          pictureName: QO,
-          gridLabel: gO.join(" "),
-          pulseCells: this.pulse.island === SO ? this.pulse.cells : 0,
+          island: qe,
+          islandName: le,
+          cells: ye,
+          hereCell: xe,
+          lit: Ye,
+          ink: te,
+          litText: se,
+          pictureName: Qe,
+          gridLabel: Re.join(" "),
+          pulseCells: this.pulse.island === qe ? this.pulse.cells : 0,
           pulseToken: this.pulse.token,
-          castCell: (null === (DO = this.cast) || void 0 === DO ? void 0 : DO.island) === SO ? this.cast.cell : null,
-          castToken: null !== (MO = null === (TO = this.cast) || void 0 === TO ? void 0 : TO.token) && void 0 !== MO ? MO : 0
+          castCell: (null === (Pe = this.cast) || void 0 === Pe ? void 0 : Pe.island) === qe ? this.cast.cell : null,
+          castToken: null !== (Ne = null === (Me = this.cast) || void 0 === Me ? void 0 : Me.token) && void 0 !== Ne ? Ne : 0
         }
       }
       buildSnapshot() {
-        var OO, DO, MO;
-        const TO = this.message;
-        if (null === TO || 0 === TO.tideCharts.length) return {
+        var ee, Pe, Ne;
+        const Me = this.message;
+        if (null === Me || 0 === Me.tideCharts.length) return {
           enabled: !1,
           open: !1,
           chip: null,
@@ -4216,22 +4216,22 @@ export const modules = {
           bookText: "",
           tabs: []
         };
-        const SO = this.findChart(TO, this.hereIsland),
-          HO = null !== (OO = null !== (DO = null !== (MO = this.findChart(TO, this.open ? this.picked : null)) && void 0 !== MO ? MO : SO) && void 0 !== DO ? DO : this.findChart(TO, this.lastIsland)) && void 0 !== OO ? OO : TO.tideCharts[0],
-          IO = null === SO ? null : this.describe(SO);
+        const qe = this.findChart(Me, this.hereIsland),
+          ye = null !== (ee = null !== (Pe = null !== (Ne = this.findChart(Me, this.open ? this.picked : null)) && void 0 !== Ne ? Ne : qe) && void 0 !== Pe ? Pe : this.findChart(Me, this.lastIsland)) && void 0 !== ee ? ee : Me.tideCharts[0],
+          Ye = null === qe ? null : this.describe(qe);
         return this.turnsCheckedAtMs = this.now(), {
           enabled: !0,
           open: this.open,
-          chip: IO,
-          card: HO === SO ? IO : this.describe(HO),
-          turnsText: fT(this.translate, TO.tideChartTurnsInMs, this.now() - this.receivedAtMs),
+          chip: Ye,
+          card: ye === qe ? Ye : this.describe(ye),
+          turnsText: AM(this.translate, Me.tideChartTurnsInMs, this.now() - this.receivedAtMs),
           bookText: this.translate("skyblockGame:tideChartsBook", {
-            count: String(TO.tideChartBookCount)
+            count: String(Me.tideChartBookCount)
           }),
-          tabs: TO.tideCharts.map((OO => ({
-            island: OO.tideChartIsland,
-            name: this.translate(OO.tideChartIslandNameKey),
-            selected: OO.tideChartIsland === HO.tideChartIsland
+          tabs: Me.tideCharts.map((ee => ({
+            island: ee.tideChartIsland,
+            name: this.translate(ee.tideChartIslandNameKey),
+            selected: ee.tideChartIsland === ye.tideChartIsland
           })))
         }
       }
@@ -4239,172 +4239,172 @@ export const modules = {
         this.message = null, this.hereIsland = null, this.hereCell = -1, this.cast = null, super.dispose()
       }
     }
-    const lT = "skyblockRegularsView",
-      dT = {
+    const UM = "skyblockRegularsView",
+      wM = {
         goal: "skyblockGame:regularsGiftTint",
         given: "skyblockGame:regularsGiftTint",
         owed: "skyblockGame:regularsGiftTintOwed"
       },
-      qT = {
+      EM = {
         goal: "skyblockGame:regularsCharmGoal",
         given: "skyblockGame:regularsCharmGiven",
         owed: "skyblockGame:regularsCharmOwed"
       };
 
-    function hT(OO, DO) {
-      return "given" === OO ? DO.given : "owed" === OO ? DO.owed : DO.goal
+    function TM(ee, Pe) {
+      return "given" === ee ? Pe.given : "owed" === ee ? Pe.owed : Pe.goal
     }
-    class rT extends aO {
-      constructor(OO, DO, MO, TO) {
-        super(OO, MO, TO), this.translate = DO, this.snapshot = void 0, this.message = null, this.selected = "", this.openedFromReachLog = !1, this.itemName = OO => OO, this.openIsland = OO => {
-          this.selected = OO, this.openedFromReachLog = !0, this.show()
-        }, this.selectIsland = OO => {
-          this.selected = OO, this.emit()
+    class oM extends se {
+      constructor(ee, Pe, Ne, Me) {
+        super(ee, Ne, Me), this.translate = Pe, this.snapshot = void 0, this.message = null, this.selected = "", this.openedFromReachLog = !1, this.itemName = ee => ee, this.openIsland = ee => {
+          this.selected = ee, this.openedFromReachLog = !0, this.show()
+        }, this.selectIsland = ee => {
+          this.selected = ee, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        this.message = OO, this.emit()
+      qR(ee) {
+        this.message = ee, this.emit()
       }
       isOverReachLog() {
         return this.open && this.openedFromReachLog
       }
       takeReturnToReachLog() {
-        const OO = this.openedFromReachLog;
-        return this.openedFromReachLog = !1, OO
+        const ee = this.openedFromReachLog;
+        return this.openedFromReachLog = !1, ee
       }
-      setTranslator(OO, DO, MO) {
-        this.translate = OO, void 0 !== MO && (this.itemName = MO), this.emit()
+      setTranslator(ee, Pe, Ne) {
+        this.translate = ee, void 0 !== Ne && (this.itemName = Ne), this.emit()
       }
       isEnabled() {
         return null !== this.message
       }
-      describeGift(OO, DO, MO) {
+      describeGift(ee, Pe, Ne) {
         return {
-          text: this.translate(hT(OO, DO), MO),
-          given: "given" === OO
+          text: this.translate(TM(ee, Pe), Ne),
+          given: "given" === ee
         }
       }
-      describeRegular(OO, DO) {
-        const MO = this.translate,
-          TO = null !== OO.regularKg,
-          SO = OO.regularMeetings,
-          HO = TO ? 0 === SO ? MO("skyblockGame:regularsNotMet") : 1 === SO ? MO("skyblockGame:regularsMeetingsOne") : MO("skyblockGame:regularsMeetings", {
-            count: SO
+      describeRegular(ee, Pe) {
+        const Ne = this.translate,
+          Me = null !== ee.regularKg,
+          qe = ee.regularMeetings,
+          ye = Me ? 0 === qe ? Ne("skyblockGame:regularsNotMet") : 1 === qe ? Ne("skyblockGame:regularsMeetingsOne") : Ne("skyblockGame:regularsMeetings", {
+            count: qe
           }) : "";
         return {
-          id: OO.regularId,
-          name: MO(OO.regularNameKey),
-          line: MO(OO.regularLineKey),
-          itemName: OO.regularFishItem,
-          fishName: this.itemName(OO.regularFishItem),
-          tagged: TO,
-          size: null === OO.regularKg ? MO("skyblockGame:regularsNotTagged") : MO("skyblockGame:regularsSize", {
-            kg: OO.regularKg.toFixed(1)
+          id: ee.regularId,
+          name: Ne(ee.regularNameKey),
+          line: Ne(ee.regularLineKey),
+          itemName: ee.regularFishItem,
+          fishName: this.itemName(ee.regularFishItem),
+          tagged: Me,
+          size: null === ee.regularKg ? Ne("skyblockGame:regularsNotTagged") : Ne("skyblockGame:regularsSize", {
+            kg: ee.regularKg.toFixed(1)
           }),
-          meetings: HO,
-          chance: MO("skyblockGame:regularsChance", {
-            count: OO.regularOneInCasts
+          meetings: ye,
+          chance: Ne("skyblockGame:regularsChance", {
+            count: ee.regularOneInCasts
           }),
-          resting: OO.regularRestingToday,
+          resting: ee.regularRestingToday,
           gifts: [{
-            text: MO("skyblockGame:regularsGiftFlare"),
-            given: SO >= 3
-          }, this.describeGift(OO.regularTintGift, dT, {
-            tint: MO(OO.regularTintNameKey)
+            text: Ne("skyblockGame:regularsGiftFlare"),
+            given: qe >= 3
+          }, this.describeGift(ee.regularTintGift, wM, {
+            tint: Ne(ee.regularTintNameKey)
           })],
-          history: [...OO.regularHistory].reverse().map((OO => {
-            const TO = OO.regularMeetingKg.toFixed(1),
-              SO = DO - OO.regularMeetingDay;
-            return SO <= 0 ? MO("skyblockGame:regularsToday", {
-              kg: TO
-            }) : MO("skyblockGame:regularsDaysAgo", {
-              days: SO,
-              kg: TO
+          history: [...ee.regularHistory].reverse().map((ee => {
+            const Me = ee.regularMeetingKg.toFixed(1),
+              qe = Pe - ee.regularMeetingDay;
+            return qe <= 0 ? Ne("skyblockGame:regularsToday", {
+              kg: Me
+            }) : Ne("skyblockGame:regularsDaysAgo", {
+              days: qe,
+              kg: Me
             })
           }))
         }
       }
-      describeIsland(OO, DO) {
+      describeIsland(ee, Pe) {
         return {
-          id: OO.regularsIslandId,
-          name: this.translate(OO.regularsIslandNameKey),
-          charm: this.describeGift(OO.regularsCharmGift, qT, {
-            charm: this.translate(OO.regularsCharmNameKey)
+          id: ee.regularsIslandId,
+          name: this.translate(ee.regularsIslandNameKey),
+          charm: this.describeGift(ee.regularsCharmGift, EM, {
+            charm: this.translate(ee.regularsCharmNameKey)
           }),
-          regulars: OO.regularsList.map((OO => this.describeRegular(OO, DO)))
+          regulars: ee.regularsList.map((ee => this.describeRegular(ee, Pe)))
         }
       }
       buildSnapshot() {
-        var OO, DO, MO, TO;
-        const SO = this.message;
-        if (null === SO) return {
+        var ee, Pe, Ne, Me;
+        const qe = this.message;
+        if (null === qe) return {
           enabled: !1,
           open: !1,
           selected: "",
           islands: []
         };
-        const HO = SO.regularsIslands.map((OO => this.describeIsland(OO, SO.regularsToday))),
-          IO = null !== (OO = null !== (DO = null === (MO = HO.find((OO => OO.id === this.selected))) || void 0 === MO ? void 0 : MO.id) && void 0 !== DO ? DO : null === (TO = HO[0]) || void 0 === TO ? void 0 : TO.id) && void 0 !== OO ? OO : "";
+        const ye = qe.regularsIslands.map((ee => this.describeIsland(ee, qe.regularsToday))),
+          Ye = null !== (ee = null !== (Pe = null === (Ne = ye.find((ee => ee.id === this.selected))) || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : null === (Me = ye[0]) || void 0 === Me ? void 0 : Me.id) && void 0 !== ee ? ee : "";
         return {
           enabled: !0,
           open: this.open,
-          selected: IO,
-          islands: HO
+          selected: Ye,
+          islands: ye
         }
       }
       dispose() {
         this.message = null, super.dispose()
       }
     }
-    const cT = "skyblockHiddenWatersView";
-    class JT {
-      constructor(OO) {
-        this.kL = OO, this.snapshot = null
+    const gM = "skyblockHiddenWatersView";
+    class GM {
+      constructor(ee) {
+        this.Dx = ee, this.snapshot = null
       }
       getSnapshot() {
         return this.snapshot
       }
-      iL(OO) {
-        this.snapshot = function(OO) {
-          const [DO, MO] = OO.hiddenWatersMapSize, TO = (OO, TO) => ({
-            left: 1 - OO / DO,
-            top: TO / MO
-          }), SO = new Map;
-          for (const [IO, uO] of OO.hiddenWatersGlimpses) {
-            var HO;
-            const OO = null !== (HO = SO.get(IO)) && void 0 !== HO ? HO : [];
-            OO.push(uO), SO.set(IO, OO)
+      qR(ee) {
+        this.snapshot = function(ee) {
+          const [Pe, Ne] = ee.hiddenWatersMapSize, Me = (ee, Me) => ({
+            left: 1 - ee / Pe,
+            top: Me / Ne
+          }), qe = new Map;
+          for (const [Ye, te] of ee.hiddenWatersGlimpses) {
+            var ye;
+            const ee = null !== (ye = qe.get(Ye)) && void 0 !== ye ? ye : [];
+            ee.push(te), qe.set(Ye, ee)
           }
           return {
-            found: OO.hiddenWatersFound,
-            total: OO.hiddenWatersTotal,
-            aspect: MO / DO,
-            pins: OO.hiddenWatersPins.map((OO => {
-              let [DO, MO] = OO;
-              return TO(DO, MO)
+            found: ee.hiddenWatersFound,
+            total: ee.hiddenWatersTotal,
+            aspect: Ne / Pe,
+            pins: ee.hiddenWatersPins.map((ee => {
+              let [Pe, Ne] = ee;
+              return Me(Pe, Ne)
             })),
-            islands: OO.hiddenWatersIslands.map((OO => {
-              let [SO, HO, IO, uO] = OO;
+            islands: ee.hiddenWatersIslands.map((ee => {
+              let [qe, ye, Ye, te] = ee;
               const {
-                left: kO,
-                top: aO
-              } = TO(IO + 1, HO);
+                left: le,
+                top: se
+              } = Me(Ye + 1, ye);
               return {
-                left: kO,
-                top: aO,
-                width: (IO + 1 - SO) / DO,
-                height: (uO + 1 - HO) / MO
+                left: le,
+                top: se,
+                width: (Ye + 1 - qe) / Pe,
+                height: (te + 1 - ye) / Ne
               }
             })),
-            glimpses: SO
+            glimpses: qe
           }
-        }(OO), this.kL(this.snapshot)
+        }(ee), this.Dx(this.snapshot)
       }
     }
-    const BT = "skyblockDialogueView";
-    class mT extends aO {
-      constructor(OO, DO, MO, TO, SO) {
-        super(OO, MO, TO), this.translate = DO, this.requestDialogue = SO, this.snapshot = void 0, this.enabled = !1, this.scripts = [], this.speakers = new Map, this.received = !1, this.selection = {
+    const rM = "skyblockDialogueView";
+    class BM extends se {
+      constructor(ee, Pe, Ne, Me, qe) {
+        super(ee, Ne, Me), this.translate = Pe, this.requestDialogue = qe, this.snapshot = void 0, this.enabled = !1, this.scripts = [], this.speakers = new Map, this.received = !1, this.selection = {
           kind: "character",
           npcId: null
         }, this.showCharacters = () => {
@@ -4412,118 +4412,118 @@ export const modules = {
             kind: "character",
             npcId: "character" === this.selection.kind ? this.selection.npcId : null
           }, this.requestDialogue(), this.show()
-        }, this.showQuest = OO => {
+        }, this.showQuest = ee => {
           this.selection = {
             kind: "quest",
-            questId: OO
+            questId: ee
           }, this.requestDialogue(), this.show()
-        }, this.selectCharacter = OO => {
+        }, this.selectCharacter = ee => {
           this.selection = {
             kind: "character",
-            npcId: OO
+            npcId: ee
           }, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      iL(OO) {
-        this.received = !0, this.scripts = OO.questDialogueScripts, this.speakers = new Map(OO.questDialogueSpeakers.map((OO => [OO.dialogueSpeakerId, OO]))), this.emit()
+      qR(ee) {
+        this.received = !0, this.scripts = ee.questDialogueScripts, this.speakers = new Map(ee.questDialogueSpeakers.map((ee => [ee.dialogueSpeakerId, ee]))), this.emit()
       }
-      setTranslator(OO) {
-        this.translate = OO, this.emit()
+      setTranslator(ee) {
+        this.translate = ee, this.emit()
       }
       isEnabled() {
         return this.enabled
       }
       buildSnapshot() {
-        var OO;
-        const DO = {
+        var ee;
+        const Pe = {
           enabled: this.enabled,
           open: this.open,
           loading: !this.received,
           completedLabel: this.translate("skyblockDialogue:completed")
         };
         if (!this.open) return {
-          ...DO,
+          ...Pe,
           characters: [],
           questFocus: null,
           conversations: []
         };
-        const MO = this.selection;
-        if ("quest" === MO.kind) {
-          const OO = this.scripts.find((OO => OO.dialogueQuestId === MO.questId));
+        const Ne = this.selection;
+        if ("quest" === Ne.kind) {
+          const ee = this.scripts.find((ee => ee.dialogueQuestId === Ne.questId));
           return {
-            ...DO,
+            ...Pe,
             characters: [],
-            questFocus: MO.questId,
-            conversations: OO ? [this.conversation(OO)] : []
+            questFocus: Ne.questId,
+            conversations: ee ? [this.conversation(ee)] : []
           }
         }
-        const TO = [];
-        for (let HO = this.scripts.length - 1; HO >= 0; HO--) {
-          const OO = this.scripts[HO].dialogueLines;
-          for (let DO = OO.length - 1; DO >= 0; DO--) TO.includes(OO[DO].dialogueSpeakerId) || TO.push(OO[DO].dialogueSpeakerId)
+        const Me = [];
+        for (let ye = this.scripts.length - 1; ye >= 0; ye--) {
+          const ee = this.scripts[ye].dialogueLines;
+          for (let Pe = ee.length - 1; Pe >= 0; Pe--) Me.includes(ee[Pe].dialogueSpeakerId) || Me.push(ee[Pe].dialogueSpeakerId)
         }
-        const SO = null !== MO.npcId && TO.includes(MO.npcId) ? MO.npcId : null !== (OO = TO[0]) && void 0 !== OO ? OO : null;
+        const qe = null !== Ne.npcId && Me.includes(Ne.npcId) ? Ne.npcId : null !== (ee = Me[0]) && void 0 !== ee ? ee : null;
         return {
-          ...DO,
-          characters: TO.map((OO => {
-            var DO, MO;
+          ...Pe,
+          characters: Me.map((ee => {
+            var Pe, Ne;
             return {
-              id: OO,
-              styling: null !== (DO = null === (MO = this.speakers.get(OO)) || void 0 === MO ? void 0 : MO.dialogueSpeakerStyling) && void 0 !== DO ? DO : OO,
-              selected: OO === SO
+              id: ee,
+              styling: null !== (Pe = null === (Ne = this.speakers.get(ee)) || void 0 === Ne ? void 0 : Ne.dialogueSpeakerStyling) && void 0 !== Pe ? Pe : ee,
+              selected: ee === qe
             }
           })),
           questFocus: null,
-          conversations: this.scripts.filter((OO => OO.dialogueLines.some((OO => OO.dialogueSpeakerId === SO)))).map((OO => this.conversation(OO))).reverse()
+          conversations: this.scripts.filter((ee => ee.dialogueLines.some((ee => ee.dialogueSpeakerId === qe)))).map((ee => this.conversation(ee))).reverse()
         }
       }
-      conversation(OO) {
-        let DO = null;
+      conversation(ee) {
+        let Pe = null;
         return {
-          questId: OO.dialogueQuestId,
-          questName: this.translate(OO.dialogueQuestNameKey),
-          completed: OO.dialogueQuestCompleted,
-          lines: OO.dialogueLines.map(((OO, MO) => {
-            var TO;
-            const SO = OO.dialogueSpeakerId === DO || null === (TO = this.speakers.get(OO.dialogueSpeakerId)) || void 0 === TO ? void 0 : TO.dialogueSpeakerStyling;
-            return DO = OO.dialogueSpeakerId, {
-              key: MO,
+          questId: ee.dialogueQuestId,
+          questName: this.translate(ee.dialogueQuestNameKey),
+          completed: ee.dialogueQuestCompleted,
+          lines: ee.dialogueLines.map(((ee, Ne) => {
+            var Me;
+            const qe = ee.dialogueSpeakerId === Pe || null === (Me = this.speakers.get(ee.dialogueSpeakerId)) || void 0 === Me ? void 0 : Me.dialogueSpeakerStyling;
+            return Pe = ee.dialogueSpeakerId, {
+              key: Ne,
               display: {
                 line: {
-                  translationKey: OO.dialogueLineKey,
-                  params: this.params(OO.dialogueLineParams)
+                  translationKey: ee.dialogueLineKey,
+                  params: this.params(ee.dialogueLineParams)
                 },
-                speakerName: SO,
+                speakerName: qe,
                 animateIn: !1
               }
             }
           }))
         }
       }
-      params(OO) {
-        if (void 0 !== OO) return Object.fromEntries(Object.entries(OO).map((OO => {
-          let [DO, MO] = OO;
-          return [DO, "string" === typeof MO ? MO : this.translate(MO.translationKey)]
+      params(ee) {
+        if (void 0 !== ee) return Object.fromEntries(Object.entries(ee).map((ee => {
+          let [Pe, Ne] = ee;
+          return [Pe, "string" === typeof Ne ? Ne : this.translate(Ne.translationKey)]
         })))
       }
     }
-    var FT = MO(654),
-      tT = MO(1552),
-      oT = MO(96);
-    const vT = "skyblockAutographsView";
+    var CM = Ne(738),
+      fM = Ne(1609),
+      IM = Ne(99);
+    const iM = "skyblockAutographsView";
 
-    function VT(OO) {
-      const DO = FT.n[OO];
+    function OM(ee) {
+      const Pe = CM.g[ee];
       return {
-        label: DO.chatTag.map((OO => OO.str)).join(""),
-        icon: DO.icon,
-        colour: DO.mainRGB
+        label: Pe.chatTag.map((ee => ee.str)).join(""),
+        icon: Pe.icon,
+        colour: Pe.mainRGB
       }
     }
-    class bT extends aO {
-      constructor(OO) {
-        let DO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB";
-        super(OO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {}, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}), this.locale = DO, this.signatures = null, this.snapshot = {
+    class cM extends se {
+      constructor(ee) {
+        let Pe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB";
+        super(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {}, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}), this.locale = Pe, this.signatures = null, this.snapshot = {
           enabled: !1,
           open: !1,
           entries: [],
@@ -4531,12 +4531,12 @@ export const modules = {
           rankTotal: 0
         }
       }
-      iL(OO) {
-        this.signatures = OO.autographSignatures, OO.autographOpen ? this.show() : this.emit()
+      qR(ee) {
+        this.signatures = ee.autographSignatures, ee.autographOpen ? this.show() : this.emit()
       }
-      setTranslator(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.locale = DO, this.emit()
+      setTranslator(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.locale = Pe, this.emit()
       }
       dispose() {
         this.signatures = null, super.dispose()
@@ -4545,256 +4545,256 @@ export const modules = {
         return null !== this.signatures
       }
       buildSnapshot() {
-        var OO;
-        const DO = null !== (OO = this.signatures) && void 0 !== OO ? OO : [],
-          MO = new Intl.DateTimeFormat(this.locale, {
+        var ee;
+        const Pe = null !== (ee = this.signatures) && void 0 !== ee ? ee : [],
+          Ne = new Intl.DateTimeFormat(this.locale, {
             dateStyle: "medium"
           }),
-          TO = [...DO].sort(((OO, DO) => Number(null !== DO.autographRank) - Number(null !== OO.autographRank) || DO.autographSignedAtMs - OO.autographSignedAtMs)).map((OO => ({
-            key: `${OO.autographSignedAtMs}|${OO.autographSignerName}`,
-            name: (0, tT.c)(OO.autographSignerName, !oT.featureFlags.canSeeRealPlayerNames),
-            rank: null === OO.autographRank ? null : VT(OO.autographRank),
-            signedOn: MO.format(OO.autographSignedAtMs)
+          Me = [...Pe].sort(((ee, Pe) => Number(null !== Pe.autographRank) - Number(null !== ee.autographRank) || Pe.autographSignedAtMs - ee.autographSignedAtMs)).map((ee => ({
+            key: `${ee.autographSignedAtMs}|${ee.autographSignerName}`,
+            name: (0, fM.d)(ee.autographSignerName, !IM.featureFlags.canSeeRealPlayerNames),
+            rank: null === ee.autographRank ? null : OM(ee.autographRank),
+            signedOn: Ne.format(ee.autographSignedAtMs)
           })));
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          entries: TO,
-          total: TO.length,
-          rankTotal: TO.filter((OO => null !== OO.rank)).length
+          entries: Me,
+          total: Me.length,
+          rankTotal: Me.filter((ee => null !== ee.rank)).length
         }
       }
     }
-    const GT = "skyblockHudView",
-      nT = () => {},
-      OS = {
+    const aM = "skyblockHudView",
+      bM = () => {},
+      eq = {
         getItem: () => null,
-        setItem: nT,
-        removeItem: nT
+        setItem: bM,
+        removeItem: bM
       };
-    class DS {
-      constructor(OO) {
+    class Pq {
+      constructor(ee) {
         let {
-          translate: DO,
-          translateWithIcons: MO,
-          setMenuOpen: TO = nT,
-          dismissMenu: SO = () => {
-            TO(!1)
+          translate: Pe,
+          translateWithIcons: Ne,
+          setMenuOpen: Me = bM,
+          dismissMenu: qe = () => {
+            Me(!1)
           },
-          publishSkills: HO = nT,
-          publishQuests: IO = nT,
-          publishQuestNotification: uO = nT,
-          publishDungeons: kO = nT,
-          publishCollections: aO = nT,
-          publishMap: QO = nT,
-          publishHud: gO = nT,
-          publishPortalTransit: zO = nT,
-          publishDailyReward: EO = nT,
-          publishMailbox: PO = nT,
-          publishQuestGraph: xO = nT,
-          publishForge: XO = nT,
-          publishSmuggler: pO = nT,
-          publishKeepersChair: wO = nT,
-          publishReachLog: CO = nT,
-          publishLampLight: ZO = nT,
-          publishMagmaward: UO = nT,
-          publishGlowtide: sO = nT,
-          publishGlowMeter: AO = nT,
-          publishHushWait: RO = nT,
-          publishPassage: jO = nT,
-          publishTideCharts: eO = nT,
-          publishRegulars: yO = nT,
-          publishHiddenWaters: iO = nT,
-          publishDialogue: YO = nT,
-          publishAutographs: WO = nT,
-          isLoadingScreenUp: fO = () => !1,
-          onDailyRewardCoinLanded: NO = nT,
-          onDailyRewardStarted: lO = nT,
-          onDailyRewardFinished: dO = nT,
-          onDailyRewardItemLanded: qO = nT,
-          onMailboxStarted: hO = nT,
-          journeyStorage: rO = OS,
-          requestTracking: cO = nT,
-          requestTravel: JO = nT,
-          requestDungeonEnter: BO = nT,
-          requestQuestJump: mO = nT,
-          requestQuestArrive: FO = nT,
-          requestForge: tO = nT,
-          requestSmuggle: oO = nT,
-          requestKeepersChairAim: vO = nT,
-          requestReachLogOpen: VO = nT,
-          requestLampLight: bO = nT,
-          requestDialogue: GO = nT
-        } = OO;
-        this.navigation = void 0, this.map = void 0, this.compass = new KO, this.skills = void 0, this.quests = void 0, this.dungeons = void 0, this.collections = void 0, this.questGraph = void 0, this.forge = void 0, this.smuggler = void 0, this.keepersChair = void 0, this.reachLog = void 0, this.lampLight = void 0, this.passage = void 0, this.tideCharts = void 0, this.regulars = void 0, this.hiddenWaters = void 0, this.autographs = void 0, this.portalTransit = void 0, this.dailyReward = void 0, this.mailbox = void 0, this.magmaward = void 0, this.glowtide = void 0, this.glowMeter = void 0, this.hushWait = void 0, this.dialogue = void 0, this.panels = void 0, this.setMenuOpen = void 0, this.hudSnapshot = null, this.openingPanel = null, this.publishHud = void 0, this.resolveItemName = OO => OO, this.close = () => {
-          for (const OO of this.panels) OO.close()
-        }, this.setMenuOpen = TO, this.publishHud = gO, this.portalTransit = new KM(zO, rO), this.magmaward = new CT(UO), this.glowtide = new KT(sO), this.glowMeter = new sT(AO), this.hushWait = new RT(RO), this.dailyReward = new AM(EO, (() => fO() || null !== this.portalTransit.getSnapshot() || null !== this.quests.getNotificationSnapshot() || null !== this.mailbox.getSnapshot()), (OO => {
-          this.quests.setNotificationsHeld(OO)
+          publishSkills: ye = bM,
+          publishQuests: Ye = bM,
+          publishQuestNotification: te = bM,
+          publishDungeons: le = bM,
+          publishCollections: se = bM,
+          publishMap: Qe = bM,
+          publishHud: Re = bM,
+          publishPortalTransit: Le = bM,
+          publishDailyReward: me = bM,
+          publishMailbox: he = bM,
+          publishQuestGraph: ue = bM,
+          publishForge: He = bM,
+          publishSmuggler: Xe = bM,
+          publishKeepersChair: de = bM,
+          publishReachLog: Ve = bM,
+          publishLampLight: Fe = bM,
+          publishMagmaward: Ze = bM,
+          publishGlowtide: je = bM,
+          publishGlowMeter: Ke = bM,
+          publishHushWait: ze = bM,
+          publishPassage: We = bM,
+          publishTideCharts: ke = bM,
+          publishRegulars: De = bM,
+          publishHiddenWaters: Je = bM,
+          publishDialogue: ve = bM,
+          publishAutographs: pe = bM,
+          isLoadingScreenUp: Ae = () => !1,
+          onDailyRewardCoinLanded: ne = bM,
+          onDailyRewardStarted: Ue = bM,
+          onDailyRewardFinished: we = bM,
+          onDailyRewardItemLanded: Ee = bM,
+          onMailboxStarted: Te = bM,
+          journeyStorage: oe = eq,
+          requestTracking: ge = bM,
+          requestTravel: Ge = bM,
+          requestDungeonEnter: re = bM,
+          requestQuestJump: Be = bM,
+          requestQuestArrive: Ce = bM,
+          requestForge: fe = bM,
+          requestSmuggle: Ie = bM,
+          requestKeepersChairAim: ie = bM,
+          requestReachLogOpen: Oe = bM,
+          requestLampLight: ce = bM,
+          requestDialogue: ae = bM
+        } = ee;
+        this.navigation = void 0, this.map = void 0, this.compass = new Se, this.skills = void 0, this.quests = void 0, this.dungeons = void 0, this.collections = void 0, this.questGraph = void 0, this.forge = void 0, this.smuggler = void 0, this.keepersChair = void 0, this.reachLog = void 0, this.lampLight = void 0, this.passage = void 0, this.tideCharts = void 0, this.regulars = void 0, this.hiddenWaters = void 0, this.autographs = void 0, this.portalTransit = void 0, this.dailyReward = void 0, this.mailbox = void 0, this.magmaward = void 0, this.glowtide = void 0, this.glowMeter = void 0, this.hushWait = void 0, this.dialogue = void 0, this.panels = void 0, this.setMenuOpen = void 0, this.hudSnapshot = null, this.openingPanel = null, this.publishHud = void 0, this.resolveItemName = ee => ee, this.close = () => {
+          for (const ee of this.panels) ee.close()
+        }, this.setMenuOpen = Me, this.publishHud = Re, this.portalTransit = new SN(Le, oe), this.magmaward = new VM(Ze), this.glowtide = new SM(je), this.glowMeter = new jM(Ke), this.hushWait = new zM(ze), this.dailyReward = new KN(me, (() => Ae() || null !== this.portalTransit.getSnapshot() || null !== this.quests.getNotificationSnapshot() || null !== this.mailbox.getSnapshot()), (ee => {
+          this.quests.setNotificationsHeld(ee)
         }), (() => {
           null !== this.hudSnapshot && this.publishHud(this.getHudSnapshot())
-        }), NO, lO, dO, qO);
-        const nO = OO => {
-          this.panels.some((OO => OO.isOpen())) || (OO ? SO() : this.setMenuOpen(!1))
+        }), ne, Ue, we, Ee);
+        const be = ee => {
+          this.panels.some((ee => ee.isOpen())) || (ee ? qe() : this.setMenuOpen(!1))
         };
-        this.skills = new BD(HO, Date.now, (() => {
+        this.skills = new rP(ye, Date.now, (() => {
           this.beforePanelOpen(this.skills)
-        }), DO, void 0, void 0, nO), this.quests = new vD(IO, cO, DO, (() => {
+        }), Pe, void 0, void 0, be), this.quests = new iP(Ye, ge, Pe, (() => {
           this.beforePanelOpen(this.quests)
-        }), void 0, void 0, nO, uO), this.dungeons = new GD(kO, DO, (() => {
+        }), void 0, void 0, be, te), this.dungeons = new aP(le, Pe, (() => {
           this.beforePanelOpen(this.dungeons)
-        }), void 0, nO, BO), this.collections = new wM(aO, DO, (() => {
+        }), void 0, be, re), this.collections = new dN(se, Pe, (() => {
           this.beforePanelOpen(this.collections)
-        }), nO), this.map = new LO(QO, JO, DO, (() => {
+        }), be), this.map = new xe(Qe, Ge, Pe, (() => {
           this.beforePanelOpen(this.map)
-        }), nO), this.questGraph = new NM(xO, DO, (() => {
+        }), be), this.questGraph = new nN(ue, Pe, (() => {
           this.beforePanelOpen(this.questGraph)
-        }), nO, mO, FO, rO), this.forge = new OT(XO, DO, (() => {
+        }), be, Be, Ce, oe), this.forge = new eM(He, Pe, (() => {
           this.beforePanelOpen(this.forge)
-        }), nO, tO), this.smuggler = new TT(pO, DO, (() => {
+        }), be, fe), this.smuggler = new MM(Xe, Pe, (() => {
           this.beforePanelOpen(this.smuggler)
-        }), nO, oO), this.lampLight = new pT(ZO, DO, bO), this.keepersChair = new QT(wO, DO, (() => {
+        }), be, Ie), this.lampLight = new XM(Fe, Pe, ce), this.keepersChair = new QM(de, Pe, (() => {
           this.beforePanelOpen(this.keepersChair)
-        }), (OO => {
-          this.lampLight.onChairClosed(), nO(OO)
-        }), vO), this.reachLog = new xT(CO, DO, (() => {
+        }), (ee => {
+          this.lampLight.onChairClosed(), be(ee)
+        }), ie), this.reachLog = new uM(Ve, Pe, (() => {
           this.beforePanelOpen(this.reachLog)
-        }), nO, VO), this.passage = new kT(jO, DO, (() => {
+        }), be, Oe), this.passage = new lM(We, Pe, (() => {
           this.beforePanelOpen(this.passage)
-        }), nO), this.tideCharts = new NT(eO, DO, (() => {
+        }), be), this.tideCharts = new nM(ke, Pe, (() => {
           this.beforePanelOpen(this.tideCharts)
-        }), nO), this.regulars = new rT(yO, DO, (() => {
+        }), be), this.regulars = new oM(De, Pe, (() => {
           this.beforePanelOpen(this.regulars)
-        }), (OO => {
-          this.regulars.takeReturnToReachLog() && !OO && null === this.openingPanel && this.reachLog.isOpen() && this.reachLog.close(), nO(OO)
-        })), this.hiddenWaters = new JT(iO), this.dialogue = new mT(YO, DO, (() => {
+        }), (ee => {
+          this.regulars.takeReturnToReachLog() && !ee && null === this.openingPanel && this.reachLog.isOpen() && this.reachLog.close(), be(ee)
+        })), this.hiddenWaters = new GM(Je), this.dialogue = new BM(ve, Pe, (() => {
           this.beforePanelOpen(this.dialogue)
-        }), nO, GO), this.autographs = new bT(WO, (() => {
+        }), be, ae), this.autographs = new cM(pe, (() => {
           this.beforePanelOpen(this.autographs)
-        }), nO), this.mailbox = new yM(PO, (() => fO() || null !== this.portalTransit.getSnapshot() || null !== this.dailyReward.getSnapshot()), hO), this.quests.translateWithIcons = null !== MO && void 0 !== MO ? MO : null, this.skills.onLevelUp = OO => {
-          this.quests.notify(OO)
-        }, this.panels = [this.map, this.skills, this.quests, this.dungeons, this.collections, this.questGraph, this.forge, this.smuggler, this.keepersChair, this.reachLog, this.passage, this.tideCharts, this.regulars, this.dialogue, this.autographs], this.navigation = new cD(this.map, this.quests, this.compass, DO)
+        }), be), this.mailbox = new DN(he, (() => Ae() || null !== this.portalTransit.getSnapshot() || null !== this.dailyReward.getSnapshot()), Te), this.quests.translateWithIcons = null !== Ne && void 0 !== Ne ? Ne : null, this.skills.onLevelUp = ee => {
+          this.quests.notify(ee)
+        }, this.panels = [this.map, this.skills, this.quests, this.dungeons, this.collections, this.questGraph, this.forge, this.smuggler, this.keepersChair, this.reachLog, this.passage, this.tideCharts, this.regulars, this.dialogue, this.autographs], this.navigation = new gP(this.map, this.quests, this.compass, Pe)
       }
       getHudSnapshot() {
-        const OO = this.hudSnapshot,
-          DO = this.dailyReward.getHeldCoins();
-        return null === OO || DO <= 0 || !("hudPurseCoins" in OO) ? OO : {
-          ...OO,
-          hudPurseCoins: Math.max(0, OO.hudPurseCoins - DO)
+        const ee = this.hudSnapshot,
+          Pe = this.dailyReward.getHeldCoins();
+        return null === ee || Pe <= 0 || !("hudPurseCoins" in ee) ? ee : {
+          ...ee,
+          hudPurseCoins: Math.max(0, ee.hudPurseCoins - Pe)
         }
       }
-      receiveHud(OO) {
-        this.hudSnapshot = OO, this.publishHud(this.getHudSnapshot())
+      receiveHud(ee) {
+        this.hudSnapshot = ee, this.publishHud(this.getHudSnapshot())
       }
-      beforePanelOpen(OO) {
+      beforePanelOpen(ee) {
         this.setMenuOpen(!0);
-        const DO = OO === this.regulars && this.regulars.isOverReachLog();
-        this.openingPanel = OO;
-        for (const MO of this.panels) MO === OO || DO && MO === this.reachLog || MO.close();
+        const Pe = ee === this.regulars && this.regulars.isOverReachLog();
+        this.openingPanel = ee;
+        for (const Ne of this.panels) Ne === ee || Pe && Ne === this.reachLog || Ne.close();
         this.openingPanel = null
       }
-      setTranslator(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DO => this.resolveItemName(DO, OO);
-        this.quests.translateWithIcons = null !== MO && void 0 !== MO ? MO : null, this.navigation.setTranslator(OO, DO), this.lampLight.setTranslator(OO, DO), this.mailbox.setItemName(TO);
-        for (const SO of this.panels) SO.setTranslator(OO, DO, TO)
+      setTranslator(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pe => this.resolveItemName(Pe, ee);
+        this.quests.translateWithIcons = null !== Ne && void 0 !== Ne ? Ne : null, this.navigation.setTranslator(ee, Pe), this.lampLight.setTranslator(ee, Pe), this.mailbox.setItemName(Me);
+        for (const qe of this.panels) qe.setTranslator(ee, Pe, Me)
       }
       dispose() {
         this.navigation.dispose(), this.compass.dispose(), this.portalTransit.dispose(), this.dailyReward.dispose(), this.mailbox.dispose(), this.magmaward.dispose(), this.glowtide.dispose(), this.glowMeter.dispose(), this.hushWait.dispose(), this.lampLight.dispose();
-        for (const OO of this.panels) OO.dispose()
+        for (const ee of this.panels) ee.dispose()
       }
     }
-    var MS = MO(1348),
-      TS = MO.n(MS),
-      SS = MO(13),
-      HS = MO(42057),
-      IS = MO(6329),
-      uS = MO(2743),
-      kS = MO(2558),
-      aS = MO(39017),
-      QS = MO(1489),
-      LS = MO(1926),
-      gS = MO(1386);
+    var Nq = Ne(1373),
+      Mq = Ne.n(Nq),
+      qq = Ne(23),
+      yq = Ne(41984),
+      Yq = Ne(6426),
+      tq = Ne(2814),
+      lq = Ne(2610),
+      sq = Ne(38953),
+      Qq = Ne(1535),
+      xq = Ne(1966),
+      Rq = Ne(1411);
 
-    function zS(OO) {
+    function Lq(ee) {
       let {
-        controller: DO,
-        minimap: MO,
-        children: TO
-      } = OO;
-      const SO = (0, LS.g)(GT, DO.getHudSnapshot()),
-        [HO, IO] = (0, sO.useState)(DO.skills.getSnapshot().overallLevel);
-      (0, LS.f)(JD, (OO => {
-        IO(OO.overallLevel)
+        controller: Pe,
+        minimap: Ne,
+        children: Me
+      } = ee;
+      const qe = (0, xq.k)(aM, Pe.getHudSnapshot()),
+        [ye, Ye] = (0, je.useState)(Pe.skills.getSnapshot().overallLevel);
+      (0, xq.i)(GP, (ee => {
+        Ye(ee.overallLevel)
       }));
-      const uO = (0, sO.useRef)(null);
-      (0, LS.f)(sM, (OO => {
-        ! function(OO, DO) {
-          if (null === OO || "function" !== typeof OO.animate) return;
-          const MO = DO ? 1.35 : 1.15;
-          OO.animate([{
+      const te = (0, je.useRef)(null);
+      (0, xq.i)(jN, (ee => {
+        ! function(ee, Pe) {
+          if (null === ee || "function" !== typeof ee.animate) return;
+          const Ne = Pe ? 1.35 : 1.15;
+          ee.animate([{
             transform: "scale(1)"
           }, {
-            transform: `scale(${MO})`
+            transform: `scale(${Ne})`
           }, {
             transform: "scale(1)"
           }], {
-            duration: DO ? 320 : 160,
+            duration: Pe ? 320 : 160,
             easing: "ease-out"
-          }), OO.classList.toggle("Receiving", !DO), DO && (OO.classList.remove("Shine"), OO.offsetWidth, OO.classList.add("Shine"))
-        }(uO.current, OO)
+          }), ee.classList.toggle("Receiving", !Pe), Pe && (ee.classList.remove("Shine"), ee.offsetWidth, ee.classList.add("Shine"))
+        }(te.current, ee)
       }));
       const {
-        t: kO
-      } = (0, QS.E)(), {
-        isTouchScreen: aO
-      } = (0, SS.n)(["isTouchScreen"]), [QO, LO] = (0, sO.useState)(null);
-      return (0, IS.r)(QO, ".SkyblockRightHud"), null !== SO || MO ? (0, gS.jsx)(HS.h, {
+        t: le
+      } = (0, Qq.D)(), {
+        isTouchScreen: se
+      } = (0, qq.m)(["isTouchScreen"]), [Qe, xe] = (0, je.useState)(null);
+      return (0, Yq.n)(Qe, ".SkyblockRightHud"), null !== qe || Ne ? (0, Rq.jsx)(yq.f, {
         placement: "topRight",
-        children: (0, gS.jsxs)("div", {
-          className: TS()("SkyblockRightHud", {
-            TouchScreen: aO
+        children: (0, Rq.jsxs)("div", {
+          className: Mq()("SkyblockRightHud", {
+            TouchScreen: se
           }),
-          children: [MO, null !== SO && (0, gS.jsxs)("div", {
-            ref: LO,
+          children: [Ne, null !== qe && (0, Rq.jsxs)("div", {
+            ref: xe,
             className: "SkyblockRightHudCard",
-            children: ["hudHelpText" in SO ? (0, gS.jsx)("div", {
+            children: ["hudHelpText" in qe ? (0, Rq.jsx)("div", {
               className: "SkyblockHudHelp",
-              children: SO.hudHelpText
-            }) : (0, gS.jsxs)(gS.Fragment, {
-              children: [(0, gS.jsxs)("div", {
+              children: qe.hudHelpText
+            }) : (0, Rq.jsxs)(Rq.Fragment, {
+              children: [(0, Rq.jsxs)("div", {
                 className: "SkyblockHudStatus",
-                children: [(0, gS.jsxs)("span", {
+                children: [(0, Rq.jsxs)("span", {
                   className: "SkyblockHudIdentity",
-                  children: [(0, gS.jsx)("strong", {
+                  children: [(0, Rq.jsx)("strong", {
                     style: {
-                      color: gO.H.cyanUiText
+                      color: Re.x.cyanUiText
                     },
-                    children: kO(SO.hudZoneNameKey)
-                  }), null !== HO && (0, gS.jsx)("span", {
+                    children: le(qe.hudZoneNameKey)
+                  }), null !== ye && (0, Rq.jsx)("span", {
                     style: {
-                      color: gO.H.goldUiText
+                      color: Re.x.goldUiText
                     },
-                    children: kO("skyblockGame:level", {
-                      level: (0, aS.f)(HO)
+                    children: le("skyblockGame:level", {
+                      level: (0, sq.e)(ye)
                     })
                   })]
-                }), (0, gS.jsxs)("span", {
+                }), (0, Rq.jsxs)("span", {
                   className: "SkyblockHudCoins",
-                  ref: uO,
-                  children: [(0, gS.jsx)("span", {
+                  ref: te,
+                  children: [(0, Rq.jsx)("span", {
                     "aria-hidden": "true",
-                    children: (0, gS.jsx)(uS.e, {
+                    children: (0, Rq.jsx)(tq.c, {
                       itemName: "Gold Coin",
                       amount: 0
                     })
-                  }), (0, aS.f)(SO.hudPurseCoins)]
+                  }), (0, sq.e)(qe.hudPurseCoins)]
                 })]
-              }), SO.hudClockText.length > 0 && (0, gS.jsx)("div", {
+              }), qe.hudClockText.length > 0 && (0, Rq.jsx)("div", {
                 className: "SkyblockHudClock",
-                children: (0, gS.jsx)(kS.d, {
-                  text: SO.hudClockText
+                children: (0, Rq.jsx)(lq.b, {
+                  text: qe.hudClockText
                 })
               })]
-            }), TO, "hudZoneNameKey" in SO && (0, gS.jsx)("div", {
+            }), Me, "hudZoneNameKey" in qe && (0, Rq.jsx)("div", {
               className: "SkyblockHudAddress",
               children: "www.bloxd.io"
             })]
@@ -4802,663 +4802,663 @@ export const modules = {
         })
       }) : null
     }
-    var ES = MO(66878);
+    var mq = Ne(66312);
 
-    function PS(OO) {
+    function hq(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)();
-      return (0, gS.jsx)("div", {
+        t: Ne
+      } = (0, Qq.D)();
+      return (0, Rq.jsx)("div", {
         className: "SkyblockMapPlayer",
-        ref: DO.display.mountPlayer,
-        title: MO("skyblockGame:mapYouAreHere"),
-        children: (0, gS.jsx)(ES.d, {
+        ref: Pe.display.mountPlayer,
+        title: Ne("skyblockGame:mapYouAreHere"),
+        children: (0, Rq.jsx)(mq.c, {
           icon: "player"
         })
       })
     }
-    const xS = MO(67090),
-      XS = Object.fromEntries(xS.keys().map((OO => [OO.replace(/^\.\/(.*)\.png$/, "$1"), xS(OO)])));
+    const uq = Ne(66508),
+      Hq = Object.fromEntries(uq.keys().map((ee => [ee.replace(/^\.\/(.*)\.png$/, "$1"), uq(ee)])));
 
-    function pS(OO, DO) {
-      var MO;
-      return null !== (MO = XS[OO]) && void 0 !== MO ? MO : XS[DO]
+    function Xq(ee, Pe) {
+      var Ne;
+      return null !== (Ne = Hq[ee]) && void 0 !== Ne ? Ne : Hq[Pe]
     }
 
-    function wS(OO) {
+    function dq(ee) {
       let {
-        imageKey: DO,
-        fallbackImageKey: MO,
-        geometryKey: TO,
-        alt: SO,
-        className: HO
-      } = OO;
-      const [IO, uO] = (0, sO.useState)((() => function(OO, DO) {
+        imageKey: Pe,
+        fallbackImageKey: Ne,
+        geometryKey: Me,
+        alt: qe,
+        className: ye
+      } = ee;
+      const [Ye, te] = (0, je.useState)((() => function(ee, Pe) {
         return [{
           id: 0,
-          imageKey: OO,
-          geometryKey: DO,
+          imageKey: ee,
+          geometryKey: Pe,
           phase: "shown"
         }]
-      }(DO, TO))), kO = function(OO, DO, MO) {
-        const TO = OO[OO.length - 1];
-        if (TO.imageKey === DO && TO.geometryKey === MO) return OO;
-        const SO = {
-          id: TO.id + 1,
-          imageKey: DO,
-          geometryKey: MO,
+      }(Pe, Me))), le = function(ee, Pe, Ne) {
+        const Me = ee[ee.length - 1];
+        if (Me.imageKey === Pe && Me.geometryKey === Ne) return ee;
+        const qe = {
+          id: Me.id + 1,
+          imageKey: Pe,
+          geometryKey: Ne,
           phase: "entering"
         };
-        return TO.geometryKey === MO ? [{
-          ...TO,
+        return Me.geometryKey === Ne ? [{
+          ...Me,
           phase: "leaving"
-        }, SO] : [SO]
-      }(IO, DO, TO);
-      return kO !== IO && uO(kO), (0, gS.jsx)(gS.Fragment, {
-        children: kO.map((OO => (0, gS.jsx)("img", {
-          className: TS()("SkyblockMapTerrainImage", HO, {
-            Entering: "entering" === OO.phase,
-            Leaving: "leaving" === OO.phase
+        }, qe] : [qe]
+      }(Ye, Pe, Me);
+      return le !== Ye && te(le), (0, Rq.jsx)(Rq.Fragment, {
+        children: le.map((ee => (0, Rq.jsx)("img", {
+          className: Mq()("SkyblockMapTerrainImage", ye, {
+            Entering: "entering" === ee.phase,
+            Leaving: "leaving" === ee.phase
           }),
-          src: pS(OO.imageKey, MO),
-          alt: "leaving" === OO.phase ? "" : SO,
+          src: Xq(ee.imageKey, Ne),
+          alt: "leaving" === ee.phase ? "" : qe,
           onAnimationEnd: () => {
-            uO((DO => function(OO, DO) {
-              return OO.flatMap((OO => OO.id !== DO ? [OO] : "leaving" === OO.phase ? [] : [{
-                ...OO,
+            te((Pe => function(ee, Pe) {
+              return ee.flatMap((ee => ee.id !== Pe ? [ee] : "leaving" === ee.phase ? [] : [{
+                ...ee,
                 phase: "shown"
               }]))
-            }(DO, OO.id)))
+            }(Pe, ee.id)))
           }
-        }, OO.id)))
+        }, ee.id)))
       })
     }
-    var CS = MO(6974),
-      ZS = MO(1940);
+    var Vq = Ne(7031),
+      Fq = Ne(1974);
 
-    function KS(OO) {
-      if ("Tab" !== OO.key) return;
-      const DO = Array.from(OO.currentTarget.querySelectorAll('[role="button"][tabindex="0"], button:not(:disabled)')),
-        MO = DO.indexOf(document.activeElement);
-      var TO;
-      if (OO.shiftKey && MO <= 0) OO.preventDefault(), null === (TO = DO.at(-1)) || void 0 === TO || TO.focus();
-      else if (!OO.shiftKey && (-1 === MO || MO === DO.length - 1)) {
-        var SO;
-        OO.preventDefault(), null === (SO = DO[0]) || void 0 === SO || SO.focus()
+    function Sq(ee) {
+      if ("Tab" !== ee.key) return;
+      const Pe = Array.from(ee.currentTarget.querySelectorAll('[role="button"][tabindex="0"], button:not(:disabled)')),
+        Ne = Pe.indexOf(document.activeElement);
+      var Me;
+      if (ee.shiftKey && Ne <= 0) ee.preventDefault(), null === (Me = Pe.at(-1)) || void 0 === Me || Me.focus();
+      else if (!ee.shiftKey && (-1 === Ne || Ne === Pe.length - 1)) {
+        var qe;
+        ee.preventDefault(), null === (qe = Pe[0]) || void 0 === qe || qe.focus()
       }
     }
 
-    function US() {
-      const OO = (0, sO.useRef)(null);
-      return (0, sO.useCallback)((DO => {
-        var MO;
-        DO ? (OO.current = document.activeElement, DO.focus()) : null === (MO = OO.current) || void 0 === MO || MO.focus()
+    function Zq() {
+      const ee = (0, je.useRef)(null);
+      return (0, je.useCallback)((Pe => {
+        var Ne;
+        Pe ? (ee.current = document.activeElement, Pe.focus()) : null === (Ne = ee.current) || void 0 === Ne || Ne.focus()
       }), [])
     }
 
-    function sS(OO) {
+    function jq(ee) {
       let {
-        percent: DO,
-        label: MO,
-        levelUpToken: TO,
-        colour: SO
-      } = OO;
-      return (0, gS.jsxs)("div", {
+        percent: Pe,
+        label: Ne,
+        levelUpToken: Me,
+        colour: qe
+      } = ee;
+      return (0, Rq.jsxs)("div", {
         className: "SkillProgressBar",
         role: "progressbar",
-        "aria-label": MO,
+        "aria-label": Ne,
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": DO,
-        "aria-valuetext": MO,
-        children: [(0, gS.jsx)("div", {
+        "aria-valuenow": Pe,
+        "aria-valuetext": Ne,
+        children: [(0, Rq.jsx)("div", {
           className: "SkillProgressBarFill",
           style: {
-            transform: `scaleX(${DO/100})`
+            transform: `scaleX(${Pe/100})`
           }
-        }), null !== TO && void 0 !== TO && (0, gS.jsx)("div", {
+        }), null !== Me && void 0 !== Me && (0, Rq.jsx)("div", {
           className: "SkillProgressBarLevelUp",
           style: {
-            "--skill-colour": SO
+            "--skill-colour": qe
           }
-        }, TO)]
+        }, Me)]
       })
     }
 
-    function AS(OO) {
+    function Kq(ee) {
       let {
-        mount: DO
-      } = OO;
-      return (0, gS.jsx)("div", {
+        mount: Pe
+      } = ee;
+      return (0, Rq.jsx)("div", {
         className: "SkyblockSearchArea",
-        ref: DO,
+        ref: Pe,
         hidden: !0,
-        children: (0, gS.jsxs)("svg", {
+        children: (0, Rq.jsxs)("svg", {
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: [(0, gS.jsx)("path", {
+          children: [(0, Rq.jsx)("path", {
             className: "SkyblockSearchAreaShadow"
-          }), (0, gS.jsx)("path", {
+          }), (0, Rq.jsx)("path", {
             className: "SkyblockSearchAreaDashes"
           })]
         })
       })
     }
 
-    function RS(OO, DO, MO, TO) {
-      (0, sO.useLayoutEffect)((() => {
-        const SO = OO.current;
-        if (!MO || null === DO || void 0 === DO || !DO.local || !SO) return;
-        const HO = Array.from(SO.querySelectorAll(".SkyblockMapNode")),
-          IO = [...DO.points, ...DO.portals],
-          uO = () => {
-            const OO = SO.clientWidth,
-              MO = SO.clientHeight,
-              uO = HO.map(((SO, HO) => {
-                const uO = IO[HO];
+    function zq(ee, Pe, Ne, Me) {
+      (0, je.useLayoutEffect)((() => {
+        const qe = ee.current;
+        if (!Ne || null === Pe || void 0 === Pe || !Pe.local || !qe) return;
+        const ye = Array.from(qe.querySelectorAll(".SkyblockMapNode")),
+          Ye = [...Pe.points, ...Pe.portals],
+          te = () => {
+            const ee = qe.clientWidth,
+              Ne = qe.clientHeight,
+              te = ye.map(((qe, ye) => {
+                const te = Ye[ye];
                 return {
-                  id: uO.id,
-                  portal: HO >= DO.points.length,
-                  x: uO.position[0] * OO / 100,
-                  y: uO.position[1] * MO / 100,
-                  width: SO.offsetWidth / TO,
-                  height: SO.offsetHeight / TO
+                  id: te.id,
+                  portal: ye >= Pe.points.length,
+                  x: te.position[0] * ee / 100,
+                  y: te.position[1] * Ne / 100,
+                  width: qe.offsetWidth / Me,
+                  height: qe.offsetHeight / Me
                 }
               })),
-              kO = new Map(IO.map(((OO, DO) => [OO.id, HO[DO]])));
-            for (const DO of function(OO, DO, MO) {
-                const TO = [],
-                  SO = [...OO].sort(((OO, DO) => Number(DO.portal) - Number(OO.portal) || OO.id.localeCompare(DO.id)));
-                for (const HO of SO) {
-                  const OO = OO => Math.max(HO.width / 2, Math.min(DO - HO.width / 2, OO)),
-                    SO = OO => Math.max(HO.height / 2, Math.min(MO - HO.height / 2, OO)),
-                    IO = [OO(HO.x)],
-                    uO = [SO(HO.y)];
-                  for (const DO of TO) IO.push(OO(DO.x - (DO.width + HO.width) / 2 - 4), OO(DO.x + (DO.width + HO.width) / 2 + 4)), uO.push(SO(DO.y - (DO.height + HO.height) / 2 - 4), SO(DO.y + (DO.height + HO.height) / 2 + 4));
-                  let kO = {
-                      ...HO,
-                      x: IO[0],
-                      y: uO[0]
+              le = new Map(Ye.map(((ee, Pe) => [ee.id, ye[Pe]])));
+            for (const Pe of function(ee, Pe, Ne) {
+                const Me = [],
+                  qe = [...ee].sort(((ee, Pe) => Number(Pe.portal) - Number(ee.portal) || ee.id.localeCompare(Pe.id)));
+                for (const ye of qe) {
+                  const ee = ee => Math.max(ye.width / 2, Math.min(Pe - ye.width / 2, ee)),
+                    qe = ee => Math.max(ye.height / 2, Math.min(Ne - ye.height / 2, ee)),
+                    Ye = [ee(ye.x)],
+                    te = [qe(ye.y)];
+                  for (const Pe of Me) Ye.push(ee(Pe.x - (Pe.width + ye.width) / 2 - 4), ee(Pe.x + (Pe.width + ye.width) / 2 + 4)), te.push(qe(Pe.y - (Pe.height + ye.height) / 2 - 4), qe(Pe.y + (Pe.height + ye.height) / 2 + 4));
+                  let le = {
+                      ...ye,
+                      x: Ye[0],
+                      y: te[0]
                     },
-                    aO = 1 / 0,
-                    QO = 1 / 0;
-                  for (const DO of new Set(IO))
-                    for (const OO of new Set(uO)) {
-                      let MO = 0;
-                      for (const IO of TO) MO += Math.max(0, (HO.width + IO.width) / 2 + 4 - Math.abs(DO - IO.x)) * Math.max(0, (HO.height + IO.height) / 2 + 4 - Math.abs(OO - IO.y));
-                      const SO = (DO - HO.x) ** 2 + (OO - HO.y) ** 2;
-                      (MO < aO || MO === aO && SO < QO) && (kO = {
-                        ...HO,
-                        x: DO,
-                        y: OO
-                      }, aO = MO, QO = SO)
+                    se = 1 / 0,
+                    Qe = 1 / 0;
+                  for (const Pe of new Set(Ye))
+                    for (const ee of new Set(te)) {
+                      let Ne = 0;
+                      for (const Ye of Me) Ne += Math.max(0, (ye.width + Ye.width) / 2 + 4 - Math.abs(Pe - Ye.x)) * Math.max(0, (ye.height + Ye.height) / 2 + 4 - Math.abs(ee - Ye.y));
+                      const qe = (Pe - ye.x) ** 2 + (ee - ye.y) ** 2;
+                      (Ne < se || Ne === se && qe < Qe) && (le = {
+                        ...ye,
+                        x: Pe,
+                        y: ee
+                      }, se = Ne, Qe = qe)
                     }
-                  TO.push(kO)
+                  Me.push(le)
                 }
-                return TO
-              }(uO, OO, MO)) {
-              const OO = kO.get(DO.id);
-              OO.style.left = `${DO.x}px`, OO.style.top = `${DO.y}px`
+                return Me
+              }(te, ee, Ne)) {
+              const ee = le.get(Pe.id);
+              ee.style.left = `${Pe.x}px`, ee.style.top = `${Pe.y}px`
             }
           };
-        uO();
-        const kO = new ResizeObserver(uO);
-        kO.observe(SO);
-        for (const OO of HO) kO.observe(OO);
+        te();
+        const le = new ResizeObserver(te);
+        le.observe(qe);
+        for (const ee of ye) le.observe(ee);
         return () => {
-          kO.disconnect()
+          le.disconnect()
         }
-      }), [OO, DO, MO, TO])
+      }), [ee, Pe, Ne, Me])
     }
-    var jS = MO(66865),
-      eS = MO(66852);
+    var Wq = Ne(66299),
+      kq = Ne(66285);
 
-    function yS(OO) {
-      var DO, MO, TO, SO;
+    function Dq(ee) {
+      var Pe, Ne, Me, qe;
       let {
-        controller: HO,
-        navigation: IO
-      } = OO;
-      const uO = (0, LS.g)(QO, HO.getSnapshot()),
+        controller: ye,
+        navigation: Ye
+      } = ee;
+      const te = (0, xq.k)(Qe, ye.getSnapshot()),
         {
-          t: kO
-        } = (0, QS.E)(),
-        aO = US(),
-        LO = uO.presentation,
-        gO = (0, sO.useRef)(null),
-        zO = (0, sO.useRef)(null),
-        EO = Boolean(uO.open && (null === LO || void 0 === LO ? void 0 : LO.local) && LO.background),
-        PO = (0, jS.b)(gO, EO, `${uO.open}|${uO.tab}|${null===LO||void 0===LO||null===(DO=LO.background)||void 0===DO?void 0:DO.geometryKey}`, null !== (MO = null === LO || void 0 === LO || null === (TO = LO.background) || void 0 === TO ? void 0 : TO.ratio) && void 0 !== MO ? MO : 2);
-      if (RS(zO, LO, uO.open, PO.view.zoom), !LO || !uO.open) return null;
-      const xO = LO.local ? LO.background : null,
-        XO = {
-          "--map-ratio": String(null !== (SO = null === xO || void 0 === xO ? void 0 : xO.ratio) && void 0 !== SO ? SO : 2),
-          backgroundColor: null === xO || void 0 === xO ? void 0 : xO.colour
+          t: le
+        } = (0, Qq.D)(),
+        se = Zq(),
+        xe = te.presentation,
+        Re = (0, je.useRef)(null),
+        Le = (0, je.useRef)(null),
+        me = Boolean(te.open && (null === xe || void 0 === xe ? void 0 : xe.local) && xe.background),
+        he = (0, Wq.c)(Re, me, `${te.open}|${te.tab}|${null===xe||void 0===xe||null===(Pe=xe.background)||void 0===Pe?void 0:Pe.geometryKey}`, null !== (Ne = null === xe || void 0 === xe || null === (Me = xe.background) || void 0 === Me ? void 0 : Me.ratio) && void 0 !== Ne ? Ne : 2);
+      if (zq(Le, xe, te.open, he.view.zoom), !xe || !te.open) return null;
+      const ue = xe.local ? xe.background : null,
+        He = {
+          "--map-ratio": String(null !== (qe = null === ue || void 0 === ue ? void 0 : ue.ratio) && void 0 !== qe ? qe : 2),
+          backgroundColor: null === ue || void 0 === ue ? void 0 : ue.colour
         },
-        pO = {
-          "--map-zoom": String(PO.view.zoom),
-          transform: `translate(${100*PO.view.x}%, ${100*PO.view.y}%) scale(${PO.view.zoom})`
+        Xe = {
+          "--map-zoom": String(he.view.zoom),
+          transform: `translate(${100*he.view.x}%, ${100*he.view.y}%) scale(${he.view.zoom})`
         };
-      return (0, gS.jsx)(CS.b, {
-        show: uO.open,
-        close: HO.dismiss,
+      return (0, Rq.jsx)(Vq.c, {
+        show: te.open,
+        close: ye.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockMapPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockMapTitle",
           tabIndex: -1,
-          ref: aO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: se,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
+            children: [(0, Rq.jsxs)("div", {
               className: "SkyblockMapTitle",
-              children: [(0, gS.jsx)("h2", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockMapTitle",
-                children: kO("skyblockGame:map")
-              }), LO.minimap && (0, gS.jsx)("p", {
-                children: LO.minimap.caption
+                children: le("skyblockGame:map")
+              }), xe.minimap && (0, Rq.jsx)("p", {
+                children: xe.minimap.caption
               })]
-            }), (0, gS.jsx)("div", {
+            }), (0, Rq.jsx)("div", {
               className: "SkyblockMapTabs",
               "data-pad-tabs": "1",
-              children: ["local", "world"].map((OO => (0, gS.jsx)("button", {
+              children: ["local", "world"].map((ee => (0, Rq.jsx)("button", {
                 type: "button",
                 "data-pad-tab": !0,
-                "data-pad-selected": OO === uO.tab ? "true" : void 0,
-                className: TS()({
-                  Selected: OO === uO.tab
+                "data-pad-selected": ee === te.tab ? "true" : void 0,
+                className: Mq()({
+                  Selected: ee === te.tab
                 }),
-                "aria-pressed": OO === uO.tab,
+                "aria-pressed": ee === te.tab,
                 onClick: () => {
-                  HO.selectTab(OO)
+                  ye.selectTab(ee)
                 },
-                children: kO("local" === OO ? "skyblockGame:mapLocal" : "skyblockGame:mapWorld")
-              }, OO)))
-            }), (0, gS.jsx)(ZS.k, {
+                children: le("local" === ee ? "skyblockGame:mapLocal" : "skyblockGame:mapWorld")
+              }, ee)))
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: HO.dismiss
+              onClick: ye.dismiss
             })]
-          }), (0, gS.jsx)("div", {
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockMapBody",
             "data-pad-tab-panel": !0,
-            children: (0, gS.jsxs)("div", {
-              ref: gO,
-              className: TS()("SkyblockMapCanvas", {
-                Local: LO.local,
-                Overview: !LO.local,
-                Zoomed: PO.view.zoom > 1
+            children: (0, Rq.jsxs)("div", {
+              ref: Re,
+              className: Mq()("SkyblockMapCanvas", {
+                Local: xe.local,
+                Overview: !xe.local,
+                Zoomed: he.view.zoom > 1
               }),
-              style: XO,
-              children: [(0, gS.jsx)("div", {
+              style: He,
+              children: [(0, Rq.jsx)("div", {
                 className: "SkyblockMapZoomLayer",
-                style: EO ? pO : void 0,
-                children: (0, gS.jsxs)("div", {
+                style: me ? Xe : void 0,
+                children: (0, Rq.jsxs)("div", {
                   className: "SkyblockMapArea",
-                  ref: zO,
-                  children: [xO && (0, gS.jsx)(wS, {
+                  ref: Le,
+                  children: [ue && (0, Rq.jsx)(dq, {
                     className: "SkyblockMapTerrain",
-                    imageKey: xO.imageKey,
-                    fallbackImageKey: xO.fallbackImageKey,
-                    geometryKey: xO.geometryKey,
-                    alt: xO.label
-                  }), LO.local && (0, gS.jsx)(AS, {
-                    mount: IO.display.mountMapSearchArea
-                  }), !LO.local && (0, gS.jsx)("svg", {
+                    imageKey: ue.imageKey,
+                    fallbackImageKey: ue.fallbackImageKey,
+                    geometryKey: ue.geometryKey,
+                    alt: ue.label
+                  }), xe.local && (0, Rq.jsx)(Kq, {
+                    mount: Ye.display.mountMapSearchArea
+                  }), !xe.local && (0, Rq.jsx)("svg", {
                     className: "SkyblockMapConnections",
                     viewBox: "0 0 100 100",
                     preserveAspectRatio: "none",
                     "aria-hidden": "true",
-                    children: LO.connections.map((OO => (0, gS.jsx)("line", {
-                      className: TS()({
-                        Explored: OO.explored
+                    children: xe.connections.map((ee => (0, Rq.jsx)("line", {
+                      className: Mq()({
+                        Explored: ee.explored
                       }),
-                      x1: OO.start[0],
-                      y1: OO.start[1],
-                      x2: OO.end[0],
-                      y2: OO.end[1]
-                    }, OO.id)))
-                  }), LO.points.map((OO => {
-                    const DO = !LO.local && OO.thumbnail ? XS[OO.thumbnail] : void 0;
-                    return (0, gS.jsxs)("div", {
-                      className: TS()("SkyblockMapNode", {
-                        Current: OO.current
+                      x1: ee.start[0],
+                      y1: ee.start[1],
+                      x2: ee.end[0],
+                      y2: ee.end[1]
+                    }, ee.id)))
+                  }), xe.points.map((ee => {
+                    const Pe = !xe.local && ee.thumbnail ? Hq[ee.thumbnail] : void 0;
+                    return (0, Rq.jsxs)("div", {
+                      className: Mq()("SkyblockMapNode", {
+                        Current: ee.current
                       }),
                       style: {
-                        left: `${OO.position[0]}%`,
-                        top: `${OO.position[1]}%`
+                        left: `${ee.position[0]}%`,
+                        top: `${ee.position[1]}%`
                       },
-                      children: [(0, gS.jsxs)(ZS.f, {
-                        className: TS()("SkyblockMapPin", {
-                          Unknown: !OO.visited,
-                          Current: OO.current
+                      children: [(0, Rq.jsxs)(Fq.e, {
+                        className: Mq()("SkyblockMapPin", {
+                          Unknown: !ee.visited,
+                          Current: ee.current
                         }),
-                        disabled: uO.pending,
+                        disabled: te.pending,
                         onClick: () => {
-                          HO.travel(OO.travelKind, OO.travelId)
+                          ye.travel(ee.travelKind, ee.travelId)
                         },
-                        children: [DO && (0, gS.jsx)("img", {
+                        children: [Pe && (0, Rq.jsx)("img", {
                           className: "SkyblockMapZoneThumbnail",
-                          src: DO,
+                          src: Pe,
                           alt: ""
-                        }), !DO && (0, gS.jsx)("span", {
+                        }), !Pe && (0, Rq.jsx)("span", {
                           className: "SkyblockMapPinSymbol",
                           "aria-hidden": "true",
-                          children: (0, gS.jsx)(ES.d, {
-                            icon: OO.icon
+                          children: (0, Rq.jsx)(mq.c, {
+                            icon: ee.icon
                           })
-                        }), (0, gS.jsx)("span", {
+                        }), (0, Rq.jsx)("span", {
                           className: "SkyblockMapPinName",
-                          children: OO.name
+                          children: ee.name
                         })]
-                      }), OO.current && (0, gS.jsx)("span", {
-                        className: TS()("SkyblockMapHereBadge", {
-                          Above: OO.position[1] > 50
+                      }), ee.current && (0, Rq.jsx)("span", {
+                        className: Mq()("SkyblockMapHereBadge", {
+                          Above: ee.position[1] > 50
                         }),
-                        children: kO("skyblockGame:mapYouAreHere")
+                        children: le("skyblockGame:mapYouAreHere")
                       })]
-                    }, OO.id)
-                  })), LO.portals.map((OO => (0, gS.jsx)("div", {
+                    }, ee.id)
+                  })), xe.portals.map((ee => (0, Rq.jsx)("div", {
                     className: "SkyblockMapNode",
                     style: {
-                      left: `clamp(3rem, ${OO.position[0]}%, calc(100% - 3rem))`,
-                      top: `clamp(2rem, ${OO.position[1]}%, calc(100% - 2rem))`
+                      left: `clamp(3rem, ${ee.position[0]}%, calc(100% - 3rem))`,
+                      top: `clamp(2rem, ${ee.position[1]}%, calc(100% - 2rem))`
                     },
-                    children: (0, gS.jsxs)(ZS.f, {
+                    children: (0, Rq.jsxs)(Fq.e, {
                       className: "SkyblockMapPin",
-                      disabled: uO.pending,
+                      disabled: te.pending,
                       onClick: () => {
-                        HO.travel(OO.travelKind, OO.travelId)
+                        ye.travel(ee.travelKind, ee.travelId)
                       },
-                      children: [(0, gS.jsx)("span", {
+                      children: [(0, Rq.jsx)("span", {
                         className: "SkyblockMapPinSymbol",
                         style: {
-                          color: OO.colour
+                          color: ee.colour
                         },
                         "aria-hidden": "true",
-                        children: (0, gS.jsx)(ES.d, {
-                          icon: OO.icon
+                        children: (0, Rq.jsx)(mq.c, {
+                          icon: ee.icon
                         })
-                      }), (0, gS.jsx)("span", {
+                      }), (0, Rq.jsx)("span", {
                         className: "SkyblockMapPinName",
-                        children: OO.name
+                        children: ee.name
                       })]
                     })
-                  }, OO.id))), LO.local && (0, gS.jsx)(PS, {
-                    controller: IO
+                  }, ee.id))), xe.local && (0, Rq.jsx)(hq, {
+                    controller: Ye
                   })]
                 })
-              }), EO && (0, gS.jsx)(eS.b, {
-                zoom: PO,
-                zoomInLabel: kO("skyblockGame:mapZoomIn"),
-                zoomOutLabel: kO("skyblockGame:mapZoomOut")
-              }), (0, gS.jsx)("div", {
+              }), me && (0, Rq.jsx)(kq.e, {
+                zoom: he,
+                zoomInLabel: le("skyblockGame:mapZoomIn"),
+                zoomOutLabel: le("skyblockGame:mapZoomOut")
+              }), (0, Rq.jsx)("div", {
                 className: "SkyblockMapFeedback",
                 role: "status",
                 "aria-live": "polite",
-                children: uO.feedback
+                children: te.feedback
               })]
             })
-          }), (0, gS.jsxs)("footer", {
+          }), (0, Rq.jsxs)("footer", {
             className: "SkyblockMapFooter",
-            children: [LO.progress && (0, gS.jsxs)("div", {
+            children: [xe.progress && (0, Rq.jsxs)("div", {
               className: "SkyblockMapProgress",
-              children: [(0, gS.jsx)("span", {
-                children: LO.progress
-              }), (0, gS.jsx)(sS, {
-                percent: LO.percent,
-                label: LO.progress
+              children: [(0, Rq.jsx)("span", {
+                children: xe.progress
+              }), (0, Rq.jsx)(jq, {
+                percent: xe.percent,
+                label: xe.progress
               })]
-            }), LO.noLandmarks && (0, gS.jsx)("span", {
-              children: kO("skyblockGame:mapNoLandmarks")
-            }), LO.canTravel && (0, gS.jsx)("span", {
+            }), xe.noLandmarks && (0, Rq.jsx)("span", {
+              children: le("skyblockGame:mapNoLandmarks")
+            }), xe.canTravel && (0, Rq.jsx)("span", {
               className: "SkyblockMapHint",
-              children: kO("skyblockGame:mapTravelHint")
+              children: le("skyblockGame:mapTravelHint")
             })]
           })]
         })
       })
     }
 
-    function iS(OO) {
+    function Jq(ee) {
       let {
-        view: DO,
-        controller: MO,
-        navigation: TO
-      } = OO;
+        view: Pe,
+        controller: Ne,
+        navigation: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, QS.E)(), {
-        isTouchScreen: HO
-      } = (0, SS.n)(["isTouchScreen"]);
-      return (0, gS.jsxs)("aside", {
+        t: qe
+      } = (0, Qq.D)(), {
+        isTouchScreen: ye
+      } = (0, qq.m)(["isTouchScreen"]);
+      return (0, Rq.jsxs)("aside", {
         className: "SkyblockMinimap",
-        "aria-label": SO("skyblockGame:mapLocal"),
-        children: [HO && (0, gS.jsx)(ZS.f, {
+        "aria-label": qe("skyblockGame:mapLocal"),
+        children: [ye && (0, Rq.jsx)(Fq.e, {
           className: "SkyblockMinimapOpen",
-          onClick: MO.showLocal,
-          children: SO("skyblockGame:map")
-        }), (0, gS.jsxs)("div", {
+          onClick: Ne.showLocal,
+          children: qe("skyblockGame:map")
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockMinimapFrame",
           style: {
-            backgroundColor: DO.colour
+            backgroundColor: Pe.colour
           },
-          children: [(0, gS.jsxs)("div", {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockMinimapTerrain",
-            ref: TO.display.mountTerrain,
+            ref: Me.display.mountTerrain,
             style: {
-              width: DO.width,
-              height: DO.height
+              width: Pe.width,
+              height: Pe.height
             },
-            children: [(0, gS.jsx)(wS, {
-              imageKey: DO.imageKey,
-              fallbackImageKey: DO.fallbackImageKey,
-              geometryKey: DO.geometryKey,
-              alt: DO.label
-            }), (0, gS.jsx)(AS, {
-              mount: TO.display.mountMinimapSearchArea
-            }), DO.markers.map((OO => (0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)(dq, {
+              imageKey: Pe.imageKey,
+              fallbackImageKey: Pe.fallbackImageKey,
+              geometryKey: Pe.geometryKey,
+              alt: Pe.label
+            }), (0, Rq.jsx)(Kq, {
+              mount: Me.display.mountMinimapSearchArea
+            }), Pe.markers.map((ee => (0, Rq.jsx)("span", {
               className: "SkyblockMinimapLandmark",
               style: {
-                left: `${OO.position[0]}%`,
-                top: `${OO.position[1]}%`,
-                color: OO.colour
+                left: `${ee.position[0]}%`,
+                top: `${ee.position[1]}%`,
+                color: ee.colour
               },
-              title: OO.name,
-              children: (0, gS.jsx)(ES.d, {
-                icon: OO.icon
+              title: ee.name,
+              children: (0, Rq.jsx)(mq.c, {
+                icon: ee.icon
               })
-            }, OO.id)))]
-          }), (0, gS.jsx)("div", {
+            }, ee.id)))]
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockMinimapPlayer",
-            title: SO("skyblockGame:mapYouAreHere"),
-            children: (0, gS.jsx)(ES.d, {
+            title: qe("skyblockGame:mapYouAreHere"),
+            children: (0, Rq.jsx)(mq.c, {
               icon: "player"
             })
           })]
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockMinimapCaption",
-          children: DO.caption
+          children: Pe.caption
         })]
       })
     }
 
-    function YS(OO) {
+    function vq(ee) {
       let {
-        controller: DO
-      } = OO;
-      return (0, gS.jsxs)("div", {
+        controller: Pe
+      } = ee;
+      return (0, Rq.jsxs)("div", {
         className: "SkyblockCompass",
-        ref: DO.display.mountCompass,
-        children: [(0, gS.jsx)("span", {
+        ref: Pe.display.mountCompass,
+        children: [(0, Rq.jsx)("span", {
           className: "SkyblockCompassArrow",
           "aria-hidden": "true",
           children: "\u25bc"
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockCompassTrack",
           "aria-hidden": "true"
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockCompassLabel"
         })]
       })
     }
 
-    function WS(OO) {
+    function pq(ee) {
       let {
-        controller: DO,
-        surface: MO
-      } = OO;
+        controller: Pe,
+        surface: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)(), SO = (0, LS.g)(JD, DO.getSnapshot()), HO = US();
-      return SO.enabled ? (0, gS.jsxs)(gS.Fragment, {
-        children: ["hud" === MO && (0, gS.jsx)(HS.h, {
+        t: Me
+      } = (0, Qq.D)(), qe = (0, xq.k)(GP, Pe.getSnapshot()), ye = Zq();
+      return qe.enabled ? (0, Rq.jsxs)(Rq.Fragment, {
+        children: ["hud" === Ne && (0, Rq.jsx)(yq.f, {
           placement: "statBars",
-          children: SO.hud && (0, gS.jsxs)("div", {
+          children: qe.hud && (0, Rq.jsxs)("div", {
             className: "SkyblockSkillsHudCompact",
             style: {
-              "--skill-colour": SO.hud.colour
+              "--skill-colour": qe.hud.colour
             },
-            children: [(0, gS.jsx)(sS, {
-              percent: SO.hud.skill.percent,
-              label: SO.hud.skill.xp,
-              levelUpToken: SO.hud.levelUpToken,
-              colour: SO.hud.colour
-            }), (0, gS.jsxs)("div", {
+            children: [(0, Rq.jsx)(jq, {
+              percent: qe.hud.skill.percent,
+              label: qe.hud.skill.xp,
+              levelUpToken: qe.hud.levelUpToken,
+              colour: qe.hud.colour
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockSkillsHudCompactText SmallTextBold",
-              children: [(0, gS.jsxs)("span", {
-                children: [SO.hud.skill.label, " \xb7 ", SO.hud.skill.level]
-              }), (0, gS.jsx)("span", {
-                children: SO.hud.gain
+              children: [(0, Rq.jsxs)("span", {
+                children: [qe.hud.skill.label, " \xb7 ", qe.hud.skill.level]
+              }), (0, Rq.jsx)("span", {
+                children: qe.hud.gain
               })]
             })]
           })
-        }), "hud" === MO && (0, gS.jsx)(HS.h, {
-          children: SO.hud && (0, gS.jsxs)("div", {
+        }), "hud" === Ne && (0, Rq.jsx)(yq.f, {
+          children: qe.hud && (0, Rq.jsxs)("div", {
             className: "SkyblockSkillsHud",
-            children: [(0, gS.jsxs)("div", {
+            children: [(0, Rq.jsxs)("div", {
               className: "SkyblockSkillsHudHeading",
-              children: [(0, gS.jsx)("strong", {
-                children: SO.hud.skill.label
-              }), (0, gS.jsx)("span", {
-                children: SO.hud.gain
+              children: [(0, Rq.jsx)("strong", {
+                children: qe.hud.skill.label
+              }), (0, Rq.jsx)("span", {
+                children: qe.hud.gain
               })]
-            }), (0, gS.jsx)(sS, {
-              percent: SO.hud.skill.percent,
-              label: SO.hud.skill.xp,
-              levelUpToken: SO.hud.levelUpToken,
-              colour: SO.hud.colour
-            }), (0, gS.jsxs)("div", {
+            }), (0, Rq.jsx)(jq, {
+              percent: qe.hud.skill.percent,
+              label: qe.hud.skill.xp,
+              levelUpToken: qe.hud.levelUpToken,
+              colour: qe.hud.colour
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockSkillsHudProgress",
-              children: [(0, gS.jsx)("span", {
-                children: SO.hud.skill.level
-              }), (0, gS.jsx)("span", {
-                children: SO.hud.skill.xp
+              children: [(0, Rq.jsx)("span", {
+                children: qe.hud.skill.level
+              }), (0, Rq.jsx)("span", {
+                children: qe.hud.skill.xp
               })]
             })]
           })
-        }), "menu" === MO && (0, gS.jsx)(CS.b, {
-          show: SO.open,
-          close: DO.dismiss,
+        }), "menu" === Ne && (0, Rq.jsx)(Vq.c, {
+          show: qe.open,
+          close: Pe.dismiss,
           togglePointerLock: !1,
           className: "SkyblockSkillsOverlay",
-          children: (0, gS.jsxs)("section", {
+          children: (0, Rq.jsxs)("section", {
             className: "SkyblockSkillsPanel",
             role: "dialog",
             "aria-modal": "true",
             "aria-labelledby": "skyblockSkillsTitle",
             tabIndex: -1,
-            ref: HO,
-            onKeyDown: KS,
-            children: [(0, gS.jsxs)("header", {
+            ref: ye,
+            onKeyDown: Sq,
+            children: [(0, Rq.jsxs)("header", {
               className: "SkyblockSkillsHeader",
-              children: [(0, gS.jsxs)("div", {
-                children: [(0, gS.jsx)("h2", {
+              children: [(0, Rq.jsxs)("div", {
+                children: [(0, Rq.jsx)("h2", {
                   id: "skyblockSkillsTitle",
-                  children: TO("skyblockGame:skills")
-                }), (0, gS.jsx)("p", {
-                  children: TO("skyblockGame:skillsIntro")
+                  children: Me("skyblockGame:skills")
+                }), (0, Rq.jsx)("p", {
+                  children: Me("skyblockGame:skillsIntro")
                 })]
-              }), (0, gS.jsx)(ZS.k, {
+              }), (0, Rq.jsx)(Fq.l, {
                 padIgnore: !0,
-                onClick: DO.dismiss
+                onClick: Pe.dismiss
               })]
-            }), (0, gS.jsxs)("div", {
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockSkillsBody",
-              children: [(0, gS.jsx)("div", {
+              children: [(0, Rq.jsx)("div", {
                 className: "SkyblockSkillsList",
                 "data-pad-select-on-focus": !0,
-                children: SO.skills.map((OO => (0, gS.jsxs)(ZS.f, {
-                  className: TS()("SkyblockSkillCard", {
-                    Selected: OO.selected
+                children: qe.skills.map((ee => (0, Rq.jsxs)(Fq.e, {
+                  className: Mq()("SkyblockSkillCard", {
+                    Selected: ee.selected
                   }),
-                  ariaPressed: OO.selected,
+                  ariaPressed: ee.selected,
                   onClick: () => {
-                    DO.select(OO.id)
+                    Pe.select(ee.id)
                   },
-                  children: [(0, gS.jsx)("div", {
+                  children: [(0, Rq.jsx)("div", {
                     className: "SkyblockSkillIcon",
-                    children: (0, gS.jsx)(uS.e, {
-                      itemName: OO.icon,
+                    children: (0, Rq.jsx)(tq.c, {
+                      itemName: ee.icon,
                       amount: 0
                     })
-                  }), (0, gS.jsxs)("div", {
+                  }), (0, Rq.jsxs)("div", {
                     className: "SkyblockSkillSummary",
-                    children: [(0, gS.jsxs)("div", {
+                    children: [(0, Rq.jsxs)("div", {
                       className: "SkyblockSkillTitle",
-                      children: [(0, gS.jsx)("strong", {
-                        children: OO.label
-                      }), (0, gS.jsx)("span", {
-                        children: OO.level
+                      children: [(0, Rq.jsx)("strong", {
+                        children: ee.label
+                      }), (0, Rq.jsx)("span", {
+                        children: ee.level
                       })]
-                    }), (0, gS.jsx)(sS, {
-                      percent: OO.percent,
-                      label: `${OO.label}: ${OO.xp}`
-                    }), (0, gS.jsx)("span", {
+                    }), (0, Rq.jsx)(jq, {
+                      percent: ee.percent,
+                      label: `${ee.label}: ${ee.xp}`
+                    }), (0, Rq.jsx)("span", {
                       className: "SkyblockSkillXp",
-                      children: OO.xp
+                      children: ee.xp
                     })]
                   })]
-                }, OO.id)))
-              }), SO.detail && (0, gS.jsxs)("div", {
+                }, ee.id)))
+              }), qe.detail && (0, Rq.jsxs)("div", {
                 className: "SkyblockSkillDetail",
-                children: [(0, gS.jsx)("div", {
+                children: [(0, Rq.jsx)("div", {
                   className: "SkyblockSkillDetailIcon",
-                  children: (0, gS.jsx)(uS.e, {
-                    itemName: SO.detail.icon,
+                  children: (0, Rq.jsx)(tq.c, {
+                    itemName: qe.detail.icon,
                     amount: 0
                   })
-                }), (0, gS.jsx)("h3", {
-                  children: SO.detail.label
-                }), (0, gS.jsx)("strong", {
+                }), (0, Rq.jsx)("h3", {
+                  children: qe.detail.label
+                }), (0, Rq.jsx)("strong", {
                   className: "SkyblockSkillDetailLevel",
-                  children: SO.detail.level
-                }), (0, gS.jsx)("p", {
-                  children: SO.detail.description
-                }), (0, gS.jsxs)("div", {
+                  children: qe.detail.level
+                }), (0, Rq.jsx)("p", {
+                  children: qe.detail.description
+                }), (0, Rq.jsxs)("div", {
                   className: "SkyblockSkillBenefit",
-                  children: [(0, gS.jsx)("strong", {
-                    children: TO("skyblockGame:currentBenefit")
-                  }), (0, gS.jsx)("span", {
-                    children: SO.detail.benefit
+                  children: [(0, Rq.jsx)("strong", {
+                    children: Me("skyblockGame:currentBenefit")
+                  }), (0, Rq.jsx)("span", {
+                    children: qe.detail.benefit
                   })]
-                }), (0, gS.jsx)(sS, {
-                  percent: SO.detail.percent,
-                  label: SO.detail.xp
-                }), (0, gS.jsx)("p", {
-                  children: SO.detail.xp
-                }), (0, gS.jsx)("h4", {
-                  children: TO("skyblockGame:earnXp")
-                }), (0, gS.jsx)("ul", {
-                  children: SO.detail.sources.map((OO => (0, gS.jsx)("li", {
-                    children: OO
-                  }, OO)))
+                }), (0, Rq.jsx)(jq, {
+                  percent: qe.detail.percent,
+                  label: qe.detail.xp
+                }), (0, Rq.jsx)("p", {
+                  children: qe.detail.xp
+                }), (0, Rq.jsx)("h4", {
+                  children: Me("skyblockGame:earnXp")
+                }), (0, Rq.jsx)("ul", {
+                  children: qe.detail.sources.map((ee => (0, Rq.jsx)("li", {
+                    children: ee
+                  }, ee)))
                 })]
               })]
             })]
@@ -5466,274 +5466,274 @@ export const modules = {
         })]
       }) : null
     }
-    var fS = MO(1812),
-      NS = MO(7778),
-      lS = MO(383);
+    var Aq = Ne(1847),
+      nq = Ne(7895),
+      Uq = Ne(449);
 
-    function dS(OO) {
+    function wq(ee) {
       let {
-        item: DO
-      } = OO;
-      return (0, gS.jsx)("span", {
+        item: Pe
+      } = ee;
+      return (0, Rq.jsx)("span", {
         className: "SkyblockQuestStepIcon",
         "aria-hidden": "true",
-        children: (0, gS.jsx)(uS.e, {
-          itemName: DO,
+        children: (0, Rq.jsx)(tq.c, {
+          itemName: Pe,
           amount: 0
         })
       })
     }
 
-    function qS(OO) {
+    function Eq(ee) {
       let {
-        name: DO,
-        percent: MO,
-        progress: TO
-      } = OO;
-      return (0, gS.jsxs)("span", {
+        name: Pe,
+        percent: Ne,
+        progress: Me
+      } = ee;
+      return (0, Rq.jsxs)("span", {
         className: "SkyblockQuestStepBar",
-        children: [(0, gS.jsx)(sS, {
-          percent: MO,
-          label: `${(0,lS.Mb)(DO)}: ${TO}`
-        }), (0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)(jq, {
+          percent: Ne,
+          label: `${(0,Uq.ob)(Pe)}: ${Me}`
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockQuestStepBarLabel",
-          children: TO
+          children: Me
         })]
       })
     }
 
-    function hS(OO) {
+    function Tq(ee) {
       let {
-        subquests: DO,
-        showDescriptions: MO = !1
-      } = OO;
-      return (0, gS.jsx)("ul", {
+        subquests: Pe,
+        showDescriptions: Ne = !1
+      } = ee;
+      return (0, Rq.jsx)("ul", {
         className: "SkyblockQuestChecklist",
-        children: DO.map((OO => {
-          const DO = MO && "completed" === OO.status,
-            TO = (0, gS.jsxs)("li", {
-              className: TS()("SkyblockQuestStep", OO.status, {
-                JustFinished: OO.justFinished,
-                JustUnlocked: OO.justUnlocked
+        children: Pe.map((ee => {
+          const Pe = Ne && "completed" === ee.status,
+            Me = (0, Rq.jsxs)("li", {
+              className: Mq()("SkyblockQuestStep", ee.status, {
+                JustFinished: ee.justFinished,
+                JustUnlocked: ee.justUnlocked
               }),
-              tabIndex: DO ? 0 : void 0,
-              children: [null !== OO.iconItem && (0, gS.jsx)(dS, {
-                item: OO.iconItem
-              }), null === OO.iconItem && (0, gS.jsx)("span", {
+              tabIndex: Pe ? 0 : void 0,
+              children: [null !== ee.iconItem && (0, Rq.jsx)(wq, {
+                item: ee.iconItem
+              }), null === ee.iconItem && (0, Rq.jsx)("span", {
                 className: "SkyblockQuestStepMark",
                 "aria-hidden": "true",
-                children: "completed" === OO.status ? "\u2713" : "skipped" === OO.status ? "\u2212" : "\u25cb"
-              }), (0, gS.jsxs)("span", {
+                children: "completed" === ee.status ? "\u2713" : "skipped" === ee.status ? "\u2212" : "\u25cb"
+              }), (0, Rq.jsxs)("span", {
                 className: "SkyblockQuestStepBody",
-                children: [(0, gS.jsx)("strong", {
-                  children: (0, gS.jsx)(NS.e, {
-                    text: OO.name
+                children: [(0, Rq.jsx)("strong", {
+                  children: (0, Rq.jsx)(nq.c, {
+                    text: ee.name
                   })
-                }), MO && !DO && (0, gS.jsx)("span", {
-                  children: (0, gS.jsx)(NS.e, {
-                    text: OO.description
+                }), Ne && !Pe && (0, Rq.jsx)("span", {
+                  children: (0, Rq.jsx)(nq.c, {
+                    text: ee.description
                   })
-                }), null !== OO.barPercent && (0, gS.jsx)(qS, {
-                  name: OO.name,
-                  percent: OO.barPercent,
-                  progress: OO.progress
-                }), null === OO.barPercent && !DO && (0, gS.jsx)("span", {
+                }), null !== ee.barPercent && (0, Rq.jsx)(Eq, {
+                  name: ee.name,
+                  percent: ee.barPercent,
+                  progress: ee.progress
+                }), null === ee.barPercent && !Pe && (0, Rq.jsx)("span", {
                   className: "SkyblockQuestStepStatus",
-                  children: OO.statusLabel
+                  children: ee.statusLabel
                 })]
               })]
-            }, OO.id);
-          return DO ? (0, gS.jsx)(fS.d, {
+            }, ee.id);
+          return Pe ? (0, Rq.jsx)(Aq.i, {
             delayShow: 200,
-            tooltipInner: (0, gS.jsxs)("div", {
+            tooltipInner: (0, Rq.jsxs)("div", {
               className: "SkyblockQuestStepTooltip",
-              children: [(0, gS.jsx)("span", {
-                children: (0, gS.jsx)(NS.e, {
-                  text: OO.description
+              children: [(0, Rq.jsx)("span", {
+                children: (0, Rq.jsx)(nq.c, {
+                  text: ee.description
                 })
-              }), (0, gS.jsx)("strong", {
-                children: OO.statusLabel
+              }), (0, Rq.jsx)("strong", {
+                children: ee.statusLabel
               })]
             }),
-            children: TO
-          }, OO.id) : TO
+            children: Me
+          }, ee.id) : Me
         }))
       })
     }
 
-    function rS(OO) {
+    function oq(ee) {
       let {
-        quest: DO,
-        select: MO
-      } = OO;
+        quest: Pe,
+        select: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)(), SO = DO.focusStep;
-      return (0, gS.jsxs)(ZS.f, {
-        className: TS()("SkyblockQuestCard", {
-          Selected: DO.selected,
-          Tracked: DO.tracked
+        t: Me
+      } = (0, Qq.D)(), qe = Pe.focusStep;
+      return (0, Rq.jsxs)(Fq.e, {
+        className: Mq()("SkyblockQuestCard", {
+          Selected: Pe.selected,
+          Tracked: Pe.tracked
         }),
         onClick: () => {
-          MO(DO.id)
+          Ne(Pe.id)
         },
-        children: [(0, gS.jsxs)("div", {
+        children: [(0, Rq.jsxs)("div", {
           className: "SkyblockQuestCardTitle",
-          children: [(0, gS.jsx)("strong", {
-            children: (0, gS.jsx)(NS.e, {
-              text: DO.name
+          children: [(0, Rq.jsx)("strong", {
+            children: (0, Rq.jsx)(nq.c, {
+              text: Pe.name
             })
-          }), DO.tracked && (0, gS.jsx)("span", {
+          }), Pe.tracked && (0, Rq.jsx)("span", {
             className: "SkyblockQuestTrackingBadge",
-            children: TO("skyblockGame:currentQuest")
+            children: Me("skyblockGame:currentQuest")
           })]
-        }), SO && (0, gS.jsxs)("div", {
+        }), qe && (0, Rq.jsxs)("div", {
           className: "SkyblockQuestCardStep",
-          children: [null !== SO.iconItem && (0, gS.jsx)(dS, {
-            item: SO.iconItem
-          }), (0, gS.jsx)(qS, {
-            name: SO.name,
-            percent: SO.barPercent,
-            progress: SO.progress
+          children: [null !== qe.iconItem && (0, Rq.jsx)(wq, {
+            item: qe.iconItem
+          }), (0, Rq.jsx)(Eq, {
+            name: qe.name,
+            percent: qe.barPercent,
+            progress: qe.progress
           })]
-        }), (0, gS.jsx)("span", {
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockQuestProgress",
-          children: DO.progress
+          children: Pe.progress
         })]
       })
     }
 
-    function cS(OO) {
+    function gq(ee) {
       let {
-        controller: DO,
-        surface: MO
-      } = OO;
-      const TO = (0, LS.g)(tD, DO.getSnapshot()),
+        controller: Pe,
+        surface: Ne
+      } = ee;
+      const Me = (0, xq.k)(fP, Pe.getSnapshot()),
         {
-          t: SO
-        } = (0, QS.E)(),
-        HO = US();
-      return TO.enabled ? (0, gS.jsxs)(gS.Fragment, {
-        children: ["hud" === MO && (0, gS.jsx)(gS.Fragment, {
-          children: TO.tracked && (0, gS.jsx)("div", {
+          t: qe
+        } = (0, Qq.D)(),
+        ye = Zq();
+      return Me.enabled ? (0, Rq.jsxs)(Rq.Fragment, {
+        children: ["hud" === Ne && (0, Rq.jsx)(Rq.Fragment, {
+          children: Me.tracked && (0, Rq.jsx)("div", {
             className: "SkyblockQuestTracker",
-            style: FD,
-            children: (0, gS.jsxs)("div", {
+            style: CP,
+            children: (0, Rq.jsxs)("div", {
               className: "SkyblockQuestTrackerBody",
-              children: [TO.trackedStepPulse > 0 && (0, gS.jsx)("span", {
+              children: [Me.trackedStepPulse > 0 && (0, Rq.jsx)("span", {
                 className: "SkyblockQuestTrackerPulse",
                 "aria-hidden": "true"
-              }, TO.trackedStepPulse), (0, gS.jsx)("span", {
+              }, Me.trackedStepPulse), (0, Rq.jsx)("span", {
                 className: "SkyblockQuestEyebrow",
-                children: SO("skyblockGame:currentQuest")
-              }), (0, gS.jsxs)("span", {
+                children: qe("skyblockGame:currentQuest")
+              }), (0, Rq.jsxs)("span", {
                 className: "SkyblockQuestTrackerTitle",
-                children: [(0, gS.jsx)("strong", {
-                  children: (0, gS.jsx)(NS.e, {
-                    text: TO.tracked.name
+                children: [(0, Rq.jsx)("strong", {
+                  children: (0, Rq.jsx)(nq.c, {
+                    text: Me.tracked.name
                   })
-                }), null !== TO.tracked.clock && (0, gS.jsx)("span", {
+                }), null !== Me.tracked.clock && (0, Rq.jsx)("span", {
                   className: "SkyblockQuestClock",
-                  children: TO.tracked.clock
+                  children: Me.tracked.clock
                 })]
-              }), (0, gS.jsx)(hS, {
-                subquests: TO.tracked.subquests
+              }), (0, Rq.jsx)(Tq, {
+                subquests: Me.tracked.subquests
               })]
             })
           })
-        }), "menu" === MO && (0, gS.jsx)(CS.b, {
-          show: TO.open,
-          close: DO.dismiss,
+        }), "menu" === Ne && (0, Rq.jsx)(Vq.c, {
+          show: Me.open,
+          close: Pe.dismiss,
           togglePointerLock: !1,
           className: "SkyblockSkillsOverlay",
-          children: (0, gS.jsxs)("section", {
+          children: (0, Rq.jsxs)("section", {
             className: "SkyblockSkillsPanel SkyblockQuestsPanel",
             role: "dialog",
             "aria-modal": "true",
             "aria-labelledby": "skyblockQuestsTitle",
             tabIndex: -1,
-            ref: HO,
-            onKeyDown: KS,
-            children: [(0, gS.jsxs)("header", {
+            ref: ye,
+            onKeyDown: Sq,
+            children: [(0, Rq.jsxs)("header", {
               className: "SkyblockSkillsHeader",
-              children: [(0, gS.jsx)("div", {
-                children: (0, gS.jsx)("h2", {
+              children: [(0, Rq.jsx)("div", {
+                children: (0, Rq.jsx)("h2", {
                   id: "skyblockQuestsTitle",
-                  children: SO("skyblockGame:quests")
+                  children: qe("skyblockGame:quests")
                 })
-              }), (0, gS.jsx)(ZS.k, {
+              }), (0, Rq.jsx)(Fq.l, {
                 padIgnore: !0,
-                onClick: DO.dismiss
+                onClick: Pe.dismiss
               })]
-            }), (0, gS.jsxs)("div", {
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockSkillsBody SkyblockQuestsBody",
-              children: [(0, gS.jsxs)("div", {
+              children: [(0, Rq.jsxs)("div", {
                 className: "SkyblockQuestList",
-                children: [(0, gS.jsx)("h3", {
-                  children: SO("skyblockGame:current")
-                }), 0 === TO.active.length && (0, gS.jsx)("p", {
+                children: [(0, Rq.jsx)("h3", {
+                  children: qe("skyblockGame:current")
+                }), 0 === Me.active.length && (0, Rq.jsx)("p", {
                   className: "SkyblockQuestEmpty",
-                  children: SO("skyblockGame:noActiveQuests")
-                }), TO.active.map((OO => (0, gS.jsx)(rS, {
-                  quest: OO,
-                  select: DO.select
-                }, OO.id))), (0, gS.jsx)("h3", {
-                  children: (0, gS.jsxs)("button", {
+                  children: qe("skyblockGame:noActiveQuests")
+                }), Me.active.map((ee => (0, Rq.jsx)(oq, {
+                  quest: ee,
+                  select: Pe.select
+                }, ee.id))), (0, Rq.jsx)("h3", {
+                  children: (0, Rq.jsxs)("button", {
                     type: "button",
-                    className: TS()("SkyblockQuestSectionToggle", {
-                      Expanded: TO.completedExpanded
+                    className: Mq()("SkyblockQuestSectionToggle", {
+                      Expanded: Me.completedExpanded
                     }),
-                    "aria-expanded": TO.completedExpanded,
-                    onClick: DO.toggleCompleted,
-                    children: [(0, gS.jsx)("span", {
+                    "aria-expanded": Me.completedExpanded,
+                    onClick: Pe.toggleCompleted,
+                    children: [(0, Rq.jsx)("span", {
                       className: "SkyblockQuestSectionCaret",
                       "aria-hidden": "true"
-                    }), SO("skyblockGame:completed"), (0, gS.jsx)("span", {
+                    }), qe("skyblockGame:completed"), (0, Rq.jsx)("span", {
                       className: "SkyblockQuestSectionCount",
-                      children: TO.completed.length
+                      children: Me.completed.length
                     })]
                   })
-                }), TO.completedExpanded && 0 === TO.completed.length && (0, gS.jsx)("p", {
+                }), Me.completedExpanded && 0 === Me.completed.length && (0, Rq.jsx)("p", {
                   className: "SkyblockQuestEmpty",
-                  children: SO("skyblockGame:noCompletedQuests")
-                }), TO.completedExpanded && TO.completed.map((OO => (0, gS.jsx)(rS, {
-                  quest: OO,
-                  select: DO.select
-                }, OO.id)))]
-              }), TO.detail && (0, gS.jsxs)("div", {
+                  children: qe("skyblockGame:noCompletedQuests")
+                }), Me.completedExpanded && Me.completed.map((ee => (0, Rq.jsx)(oq, {
+                  quest: ee,
+                  select: Pe.select
+                }, ee.id)))]
+              }), Me.detail && (0, Rq.jsxs)("div", {
                 className: "SkyblockQuestDetail",
-                children: [TO.detail.completed && (0, gS.jsx)("span", {
+                children: [Me.detail.completed && (0, Rq.jsx)("span", {
                   className: "SkyblockQuestEyebrow",
-                  children: SO("skyblockGame:completedQuest")
-                }), (0, gS.jsx)("h3", {
-                  children: (0, gS.jsx)(NS.e, {
-                    text: TO.detail.name
+                  children: qe("skyblockGame:completedQuest")
+                }), (0, Rq.jsx)("h3", {
+                  children: (0, Rq.jsx)(nq.c, {
+                    text: Me.detail.name
                   })
-                }), (0, gS.jsx)("p", {
+                }), (0, Rq.jsx)("p", {
                   className: "SkyblockQuestDescription",
-                  children: (0, gS.jsx)(NS.e, {
-                    text: TO.detail.description
+                  children: (0, Rq.jsx)(nq.c, {
+                    text: Me.detail.description
                   })
-                }), (0, gS.jsxs)("p", {
+                }), (0, Rq.jsxs)("p", {
                   className: "SkyblockQuestProgress",
-                  children: [TO.detail.progress, null !== TO.detail.clock && (0, gS.jsx)("span", {
+                  children: [Me.detail.progress, null !== Me.detail.clock && (0, Rq.jsx)("span", {
                     className: "SkyblockQuestClock",
-                    children: TO.detail.clock
+                    children: Me.detail.clock
                   })]
-                }), (0, gS.jsx)(hS, {
-                  subquests: TO.detail.subquests,
+                }), (0, Rq.jsx)(Tq, {
+                  subquests: Me.detail.subquests,
                   showDescriptions: !0
-                }), TO.detail.tracked && (0, gS.jsx)("p", {
+                }), Me.detail.tracked && (0, Rq.jsx)("p", {
                   className: "SkyblockQuestTrackingStatus",
-                  children: TO.detail.trackLabel
-                }), !TO.detail.completed && !TO.detail.tracked && (0, gS.jsx)(ZS.m, {
-                  onClick: DO.trackSelected,
-                  disabled: !TO.detail.canTrack,
-                  children: TO.detail.trackLabel
-                }), TO.detail.canViewDialogue && (0, gS.jsx)(ZS.f, {
+                  children: Me.detail.trackLabel
+                }), !Me.detail.completed && !Me.detail.tracked && (0, Rq.jsx)(Fq.m, {
+                  onClick: Pe.trackSelected,
+                  disabled: !Me.detail.canTrack,
+                  children: Me.detail.trackLabel
+                }), Me.detail.canViewDialogue && (0, Rq.jsx)(Fq.e, {
                   className: "SkyblockQuestViewDialogue",
-                  onClick: DO.viewDialogue,
-                  children: SO("skyblockDialogue:viewDialogue")
+                  onClick: Pe.viewDialogue,
+                  children: qe("skyblockDialogue:viewDialogue")
                 })]
               })]
             })]
@@ -5741,35 +5741,35 @@ export const modules = {
         })]
       }) : null
     }
-    var JS = MO(1844),
-      BS = MO(4832);
+    var Gq = Ne(1874),
+      rq = Ne(4915);
 
-    function mS(OO, DO, MO, TO, SO) {
-      const HO = OO => "linear" === SO ? OO : {
-          zT: SO,
-          point: OO
+    function Bq(ee, Pe, Ne, Me, qe) {
+      const ye = ee => "linear" === qe ? ee : {
+          iy: qe,
+          point: ee
         },
-        IO = {};
-      for (const [uO, kO] of TO)
-        for (const [DO, MO] of Object.entries(OO(uO, kO, HO))) IO[DO] ??= {
+        Ye = {};
+      for (const [te, le] of Me)
+        for (const [Pe, Ne] of Object.entries(ee(te, le, ye))) Ye[Pe] ??= {
           timeline: []
-        }, IO[DO].timeline.push(MO);
+        }, Ye[Pe].timeline.push(Ne);
       return {
-        uT: DO,
-        loop: MO,
-        aT: IO
+        gy: Pe,
+        loop: Ne,
+        By: Ye
       }
     }
-    const FS = .547,
-      tS = .022,
-      oS = {
+    const Cq = .547,
+      fq = .022,
+      Iq = {
         drop: -.03,
         torso: -.28,
         nod: -.4,
         arms: -2.85,
         spread: .18
       },
-      vS = {
+      iq = {
         drop: .22,
         torso: .7,
         nod: -.25,
@@ -5778,167 +5778,167 @@ export const modules = {
         spread: .12
       };
 
-    function VS(OO, DO, MO) {
+    function Oq(ee, Pe, Ne) {
       const {
-        drop: TO = 0,
-        shift: SO = 0,
-        torso: HO = 0,
-        nod: IO = 0,
-        tilt: uO = 0,
-        legs: kO = [0, 0],
-        arms: aO = 0,
-        spread: QO = 0
-      } = DO, LO = FS * Math.cos(HO) - tS * Math.sin(HO), gO = FS * Math.sin(HO) + tS * Math.cos(HO), zO = MO([0, -TO, SO]);
+        drop: Me = 0,
+        shift: qe = 0,
+        torso: ye = 0,
+        nod: Ye = 0,
+        tilt: te = 0,
+        legs: le = [0, 0],
+        arms: se = 0,
+        spread: Qe = 0
+      } = Pe, xe = Cq * Math.cos(ye) - fq * Math.sin(ye), Re = Cq * Math.sin(ye) + fq * Math.cos(ye), Le = Ne([0, -Me, qe]);
       return {
         LowerBody: {
-          timeFraction: OO,
-          position: zO,
-          rotation: MO([0, 0, 0])
+          timeFraction: ee,
+          position: Le,
+          rotation: Ne([0, 0, 0])
         },
         UpperBody: {
-          timeFraction: OO,
-          position: zO,
-          rotation: MO([HO, 0, uO])
+          timeFraction: ee,
+          position: Le,
+          rotation: Ne([ye, 0, te])
         },
         HeadMesh: {
-          timeFraction: OO,
-          position: MO([0, LO - FS - TO, gO - tS + SO]),
-          rotation: MO([HO + IO, 0, uO])
+          timeFraction: ee,
+          position: Ne([0, xe - Cq - Me, Re - fq + qe]),
+          rotation: Ne([ye + Ye, 0, te])
         },
         LegLeftMesh: {
-          timeFraction: OO,
-          rotation: MO([kO[0], 0, 0])
+          timeFraction: ee,
+          rotation: Ne([le[0], 0, 0])
         },
         LegRightMesh: {
-          timeFraction: OO,
-          rotation: MO([kO[1], 0, 0])
+          timeFraction: ee,
+          rotation: Ne([le[1], 0, 0])
         },
         ArmLeftMesh: {
-          timeFraction: OO,
-          rotation: MO([aO, 0, QO])
+          timeFraction: ee,
+          rotation: Ne([se, 0, Qe])
         },
         ArmRightMesh: {
-          timeFraction: OO,
-          rotation: MO([aO, 0, -QO])
+          timeFraction: ee,
+          rotation: Ne([se, 0, -Qe])
         }
       }
     }
 
-    function bS(OO, DO, MO) {
-      return mS(VS, OO, DO, MO, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+    function cq(ee, Pe, Ne) {
+      return Bq(Oq, ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
     }
 
-    function GS(OO) {
-      return "number" === typeof OO ? [OO, OO] : OO
+    function aq(ee) {
+      return "number" === typeof ee ? [ee, ee] : ee
     }
 
-    function nS(OO, DO, MO) {
+    function bq(ee, Pe, Ne) {
       const {
-        rise: TO = 0,
-        shift: SO = 0,
-        torso: HO = 0,
-        twist: IO = 0,
-        tilt: uO = 0,
-        nod: kO = 0,
-        cock: aO = 0,
-        arms: QO = 0,
-        spread: LO = 0
-      } = DO, [gO, zO] = GS(QO), [EO, PO] = GS(LO);
+        rise: Me = 0,
+        shift: qe = 0,
+        torso: ye = 0,
+        twist: Ye = 0,
+        tilt: te = 0,
+        nod: le = 0,
+        cock: se = 0,
+        arms: Qe = 0,
+        spread: xe = 0
+      } = Pe, [Re, Le] = aq(Qe), [me, he] = aq(xe);
       return {
         TorsoNode: {
-          timeFraction: OO,
-          position: MO([0, TO, SO]),
-          rotation: MO([HO, IO, uO])
+          timeFraction: ee,
+          position: Ne([0, Me, qe]),
+          rotation: Ne([ye, Ye, te])
         },
         HeadMesh: {
-          timeFraction: OO,
-          rotation: MO([kO, 0, aO])
+          timeFraction: ee,
+          rotation: Ne([le, 0, se])
         },
         ArmLeftMesh: {
-          timeFraction: OO,
-          rotation: MO([gO, 0, EO])
+          timeFraction: ee,
+          rotation: Ne([Re, 0, me])
         },
         ArmRightMesh: {
-          timeFraction: OO,
-          rotation: MO([zO, 0, -PO])
+          timeFraction: ee,
+          rotation: Ne([Le, 0, -he])
         }
       }
     }
-    const OH = [1.0625, -1, 0];
+    const ey = [1.0625, -1, 0];
 
-    function DH(OO) {
-      return "number" === typeof OO ? [OO, OO] : OO
+    function Py(ee) {
+      return "number" === typeof ee ? [ee, ee] : ee
     }
 
-    function MH(OO, DO, MO) {
+    function Ny(ee, Pe, Ne) {
       const {
-        drop: TO = 0,
-        shift: SO = 0,
-        torso: HO = 0,
-        tilt: IO = 0,
-        nod: uO = 0,
-        cock: kO = 0,
-        legs: aO = [0, 0],
-        arms: QO = 0,
-        spread: LO = 0
-      } = DO, [gO, zO] = DH(QO), [EO, PO] = DH(LO), xO = -HO, XO = -IO, [pO, wO, CO] = function(OO, DO) {
-        const [MO, TO, SO] = [-OH[0], OH[1], -OH[2]], HO = MO * Math.cos(DO) - TO * Math.sin(DO), IO = MO * Math.sin(DO) + TO * Math.cos(DO);
-        return [HO - MO, -(IO * Math.cos(OO) - SO * Math.sin(OO) - TO), IO * Math.sin(OO) + SO * Math.cos(OO) - SO]
-      }(xO, XO), ZO = MO([0, -TO, SO]);
+        drop: Me = 0,
+        shift: qe = 0,
+        torso: ye = 0,
+        tilt: Ye = 0,
+        nod: te = 0,
+        cock: le = 0,
+        legs: se = [0, 0],
+        arms: Qe = 0,
+        spread: xe = 0
+      } = Pe, [Re, Le] = Py(Qe), [me, he] = Py(xe), ue = -ye, He = -Ye, [Xe, de, Ve] = function(ee, Pe) {
+        const [Ne, Me, qe] = [-ey[0], ey[1], -ey[2]], ye = Ne * Math.cos(Pe) - Me * Math.sin(Pe), Ye = Ne * Math.sin(Pe) + Me * Math.cos(Pe);
+        return [ye - Ne, -(Ye * Math.cos(ee) - qe * Math.sin(ee) - Me), Ye * Math.sin(ee) + qe * Math.cos(ee) - qe]
+      }(ue, He), Fe = Ne([0, -Me, qe]);
       return {
         TorsoNode: {
-          timeFraction: OO,
-          position: MO([pO, wO - TO, CO + SO]),
-          rotation: MO([xO, 0, XO])
+          timeFraction: ee,
+          position: Ne([Xe, de - Me, Ve + qe]),
+          rotation: Ne([ue, 0, He])
         },
         HeadMesh: {
-          timeFraction: OO,
-          rotation: MO([-uO, 0, -kO])
+          timeFraction: ee,
+          rotation: Ne([-te, 0, -le])
         },
         ArmLeftMesh: {
-          timeFraction: OO,
-          rotation: MO([-gO, 0, -EO])
+          timeFraction: ee,
+          rotation: Ne([-Re, 0, -me])
         },
         ArmRightMesh: {
-          timeFraction: OO,
-          rotation: MO([-zO, 0, PO])
+          timeFraction: ee,
+          rotation: Ne([-Le, 0, he])
         },
         LegLeftMesh: {
-          timeFraction: OO,
-          position: ZO,
-          rotation: MO([-aO[0], 0, 0])
+          timeFraction: ee,
+          position: Fe,
+          rotation: Ne([-se[0], 0, 0])
         },
         LegRightMesh: {
-          timeFraction: OO,
-          position: ZO,
-          rotation: MO([-aO[1], 0, 0])
+          timeFraction: ee,
+          position: Fe,
+          rotation: Ne([-se[1], 0, 0])
         }
       }
     }
-    var TH = MO(41754),
-      SH = MO(45634),
-      HH = MO(41749);
+    var My = Ne(41715),
+      qy = Ne(45424),
+      yy = Ne(41709);
 
-    function IH(OO, DO, MO) {
-      var TO, SO;
-      const HO = function() {
-          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          return OO + ((arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0) - OO) * MO
+    function Yy(ee, Pe, Ne) {
+      var Me, qe;
+      const ye = function() {
+          let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          return ee + ((arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0) - ee) * Ne
         },
-        [IO, uO] = null !== (TO = OO.legs) && void 0 !== TO ? TO : [0, 0],
-        [kO, aO] = null !== (SO = DO.legs) && void 0 !== SO ? SO : [0, 0];
+        [Ye, te] = null !== (Me = ee.legs) && void 0 !== Me ? Me : [0, 0],
+        [le, se] = null !== (qe = Pe.legs) && void 0 !== qe ? qe : [0, 0];
       return {
-        drop: HO(OO.drop, DO.drop),
-        shift: HO(OO.shift, DO.shift),
-        torso: HO(OO.torso, DO.torso),
-        nod: HO(OO.nod, DO.nod),
-        tilt: HO(OO.tilt, DO.tilt),
-        legs: [HO(IO, kO), HO(uO, aO)],
-        arms: HO(OO.arms, DO.arms),
-        spread: HO(OO.spread, DO.spread)
+        drop: ye(ee.drop, Pe.drop),
+        shift: ye(ee.shift, Pe.shift),
+        torso: ye(ee.torso, Pe.torso),
+        nod: ye(ee.nod, Pe.nod),
+        tilt: ye(ee.tilt, Pe.tilt),
+        legs: [ye(Ye, le), ye(te, se)],
+        arms: ye(ee.arms, Pe.arms),
+        spread: ye(ee.spread, Pe.spread)
       }
     }
-    const uH = {
+    const ty = {
         drop: .1,
         torso: .22,
         nod: -.32,
@@ -5946,44 +5946,44 @@ export const modules = {
         arms: -.75,
         spread: .32
       },
-      kH = bS(4400, !0, [
-        [0, uH],
+      ly = cq(4400, !0, [
+        [0, ty],
         [.16, {
-          ...uH,
+          ...ty,
           drop: .06,
           torso: .16,
           arms: -.85
         }],
-        [.3, uH],
+        [.3, ty],
         [.44, {
-          ...uH,
+          ...ty,
           drop: .06,
           torso: .16,
           arms: -.85
         }],
-        [.56, IH(uH, oS, .7)],
-        [.66, IH(uH, oS, .78)],
-        [.74, IH(uH, vS, .65)],
+        [.56, Yy(ty, Iq, .7)],
+        [.66, Yy(ty, Iq, .78)],
+        [.74, Yy(ty, iq, .65)],
         [.86, {
-          ...uH,
+          ...ty,
           drop: .14
         }],
-        [1, uH]
+        [1, ty]
       ], "catmull-rom-spline"),
-      aH = {
-        ...uH,
+      sy = {
+        ...ty,
         drop: .14,
         torso: .3,
         spread: .4
       },
-      QH = {
+      Qy = {
         rise: .15,
         torso: .15,
         nod: -.25,
         arms: -.6,
         spread: .35
       },
-      LH = {
+      xy = {
         drop: .06,
         torso: .18,
         nod: -.25,
@@ -5991,62 +5991,62 @@ export const modules = {
         arms: -.45,
         spread: .45
       },
-      gH = {
-        caveGolem: kH,
-        magmaGolem: bS(3600, !0, [
-          [0, aH],
+      Ry = {
+        caveGolem: ly,
+        magmaGolem: cq(3600, !0, [
+          [0, sy],
           [.12, {
-            ...aH,
+            ...sy,
             tilt: .08,
             drop: .11
           }],
           [.26, {
-            ...aH,
+            ...sy,
             tilt: -.08
           }],
           [.4, {
-            ...aH,
+            ...sy,
             tilt: .06,
             drop: .11
           }],
-          [.52, IH(aH, oS, .9)],
-          [.62, IH(aH, vS, .8)],
-          [.7, IH(aH, vS, .45)],
-          [.78, IH(aH, vS, .85)],
+          [.52, Yy(sy, Iq, .9)],
+          [.62, Yy(sy, iq, .8)],
+          [.7, Yy(sy, iq, .45)],
+          [.78, Yy(sy, iq, .85)],
           [.9, {
-            ...aH,
+            ...sy,
             drop: .17
           }],
-          [1, aH]
+          [1, sy]
         ], "catmull-rom-spline"),
-        frostWraith: function(OO, DO, MO) {
-          return mS(nS, OO, DO, MO, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+        frostWraith: function(ee, Pe, Ne) {
+          return Bq(bq, ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
         }(4800, !0, [
-          [0, QH],
+          [0, Qy],
           [.14, {
-            ...QH,
+            ...Qy,
             rise: .25,
             tilt: .06
           }],
           [.28, {
-            ...QH,
+            ...Qy,
             rise: .12,
             tilt: -.04
           }],
           [.42, {
-            ...QH,
+            ...Qy,
             rise: .24,
             tilt: .04
           }],
           [.54, {
-            ...QH,
+            ...Qy,
             rise: .22,
             twist: .2,
             arms: [-.3, -1.6],
             spread: [.4, .05]
           }],
           [.64, {
-            ...QH,
+            ...Qy,
             rise: .26,
             twist: .2,
             torso: .05,
@@ -6054,7 +6054,7 @@ export const modules = {
             spread: [.4, .05]
           }],
           [.72, {
-            ...QH,
+            ...Qy,
             rise: .1,
             twist: .22,
             torso: .35,
@@ -6063,26 +6063,26 @@ export const modules = {
             spread: [.4, -.05]
           }],
           [.86, {
-            ...QH,
+            ...Qy,
             rise: .16,
             tilt: -.04
           }],
-          [1, QH]
+          [1, Qy]
         ], "catmull-rom-spline"),
-        tikiTerror: function(OO, DO, MO) {
-          return mS(MH, OO, DO, MO, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+        tikiTerror: function(ee, Pe, Ne) {
+          return Bq(Ny, ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
         }(4400, !0, [
-          [0, LH],
+          [0, xy],
           [.16, {
-            ...LH,
+            ...xy,
             drop: .02,
             torso: .12,
             arms: -.55,
             spread: .52
           }],
-          [.3, LH],
+          [.3, xy],
           [.44, {
-            ...LH,
+            ...xy,
             drop: .02,
             torso: .12,
             arms: -.55,
@@ -6115,271 +6115,271 @@ export const modules = {
             spread: 1.1
           }],
           [.86, {
-            ...LH,
+            ...xy,
             drop: .1
           }],
-          [1, LH]
+          [1, xy]
         ], "catmull-rom-spline")
       },
-      zH = {
+      Ly = {
         golem: "caveGolem",
         wraith: "frostWraith",
         tiki: "tikiTerror"
       },
-      EH = {
+      my = {
         "Cave Golem": "caveGolem",
         "Magma Golem": "magmaGolem"
       },
-      PH = Object.fromEntries(Object.entries(gH).map((OO => {
-        let [DO, MO] = OO;
-        return [DO, (0, HH.b)((0, TH.g)(MO), DO)]
+      hy = Object.fromEntries(Object.entries(Ry).map((ee => {
+        let [Pe, Ne] = ee;
+        return [Pe, (0, yy.e)((0, My.d)(Ne), Pe)]
       })));
 
-    function xH(OO) {
-      const DO = function(OO) {
-        var DO;
-        const MO = (0, SH.e)(OO).poseRig;
-        return null !== (DO = EH[OO]) && void 0 !== DO ? DO : void 0 === MO ? null : zH[MO]
-      }(OO);
-      return null === DO ? null : PH[DO]
+    function uy(ee) {
+      const Pe = function(ee) {
+        var Pe;
+        const Ne = (0, qy.d)(ee).poseRig;
+        return null !== (Pe = my[ee]) && void 0 !== Pe ? Pe : void 0 === Ne ? null : Ly[Ne]
+      }(ee);
+      return null === Pe ? null : hy[Pe]
     }
 
-    function XH(OO) {
+    function Hy(ee) {
       return {
-        "--difficulty-colour": OO
+        "--difficulty-colour": ee
       }
     }
-    const pH = (0, sO.lazy)((() => (0, BS.e)(MO.e(300).then((() => MO(68969))), (OO => OO.MobPreview))));
+    const Xy = (0, je.lazy)((() => (0, rq.c)(Ne.e(301).then((() => Ne(68519))), (ee => ee.MobPreview))));
 
-    function wH(OO) {
-      var DO, MO, TO;
+    function dy(ee) {
+      var Pe, Ne, Me;
       let {
-        picker: SO,
-        controller: HO
-      } = OO;
+        picker: qe,
+        controller: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, QS.E)(), uO = US(), {
-        page: kO
-      } = SO;
-      return (0, gS.jsxs)("section", {
+        t: Ye
+      } = (0, Qq.D)(), te = Zq(), {
+        page: le
+      } = qe;
+      return (0, Rq.jsxs)("section", {
         className: "SkyblockSkillsPanel SkyblockBossPicker",
         role: "dialog",
         "aria-modal": "true",
         "aria-labelledby": "skyblockBossPickerTitle",
         tabIndex: -1,
-        ref: uO,
-        onKeyDown: OO => {
-          "ArrowLeft" === OO.key ? (OO.preventDefault(), OO.stopPropagation(), HO.previous()) : "ArrowRight" === OO.key ? (OO.preventDefault(), OO.stopPropagation(), HO.next()) : KS(OO)
+        ref: te,
+        onKeyDown: ee => {
+          "ArrowLeft" === ee.key ? (ee.preventDefault(), ee.stopPropagation(), ye.previous()) : "ArrowRight" === ee.key ? (ee.preventDefault(), ee.stopPropagation(), ye.next()) : Sq(ee)
         },
-        style: XH(kO.colour),
-        children: [(0, gS.jsxs)("header", {
+        style: Hy(le.colour),
+        children: [(0, Rq.jsxs)("header", {
           className: "SkyblockSkillsHeader",
-          children: [(0, gS.jsx)("h2", {
+          children: [(0, Rq.jsx)("h2", {
             id: "skyblockBossPickerTitle",
-            children: SO.dungeonName
-          }), (0, gS.jsx)(ZS.k, {
+            children: qe.dungeonName
+          }), (0, Rq.jsx)(Fq.l, {
             padIgnore: !0,
-            onClick: HO.dismiss
+            onClick: ye.dismiss
           })]
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockBossPickerBody",
-          children: [(0, gS.jsxs)("div", {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockBossPickerStage",
-            children: [(0, gS.jsx)(ZS.f, {
+            children: [(0, Rq.jsx)(Fq.e, {
               className: "SkyblockBossPickerTurn Previous",
-              disabled: !SO.canPrevious,
-              onClick: HO.previous,
-              children: (0, gS.jsx)("span", {
+              disabled: !qe.canPrevious,
+              onClick: ye.previous,
+              children: (0, Rq.jsx)("span", {
                 className: "SkyblockBossPickerChevron",
-                children: (0, gS.jsx)(JS.b, {
+                children: (0, Rq.jsx)(Gq.b, {
                   name: "angle-up"
                 })
               })
-            }), (0, gS.jsxs)("div", {
-              className: TS()("SkyblockBossPickerBoss", {
-                Locked: !kO.unlocked
+            }), (0, Rq.jsxs)("div", {
+              className: Mq()("SkyblockBossPickerBoss", {
+                Locked: !le.unlocked
               }),
-              children: [null !== kO.bossMobType && (0, gS.jsx)(sO.Suspense, {
-                fallback: (0, gS.jsx)("div", {
+              children: [null !== le.bossMobType && (0, Rq.jsx)(je.Suspense, {
+                fallback: (0, Rq.jsx)("div", {
                   className: "SkyblockBossPickerModel"
                 }),
-                children: (0, gS.jsx)(pH, {
+                children: (0, Rq.jsx)(Xy, {
                   className: "SkyblockBossPickerModel",
-                  mobType: kO.bossMobType,
-                  variation: kO.bossMobVariation,
-                  animation: null !== (DO = xH(kO.bossMobType)) && void 0 !== DO ? DO : void 0
+                  mobType: le.bossMobType,
+                  variation: le.bossMobVariation,
+                  animation: null !== (Pe = uy(le.bossMobType)) && void 0 !== Pe ? Pe : void 0
                 })
-              }), null === kO.bossMobType && (0, gS.jsx)("div", {
+              }), null === le.bossMobType && (0, Rq.jsx)("div", {
                 className: "SkyblockBossPickerModel SkyblockBossPickerUnknown",
                 "aria-hidden": "true",
                 children: "?"
               })]
-            }), (0, gS.jsx)(ZS.f, {
+            }), (0, Rq.jsx)(Fq.e, {
               className: "SkyblockBossPickerTurn Next",
-              disabled: !SO.canNext,
-              onClick: HO.next,
-              children: (0, gS.jsx)("span", {
+              disabled: !qe.canNext,
+              onClick: ye.next,
+              children: (0, Rq.jsx)("span", {
                 className: "SkyblockBossPickerChevron",
-                children: (0, gS.jsx)(JS.b, {
+                children: (0, Rq.jsx)(Gq.b, {
                   name: "angle-up"
                 })
               })
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockBossPickerCaption",
-            children: [(0, gS.jsxs)("span", {
+            children: [(0, Rq.jsxs)("span", {
               className: "SkyblockBossPickerDifficulty",
-              children: [kO.beaten && (0, gS.jsx)("span", {
+              children: [le.beaten && (0, Rq.jsx)("span", {
                 "aria-hidden": "true",
                 children: "\u2713 "
-              }), kO.label]
-            }), (0, gS.jsx)("strong", {
+              }), le.label]
+            }), (0, Rq.jsx)("strong", {
               className: "SkyblockBossPickerName",
-              children: null !== (MO = kO.bossName) && void 0 !== MO ? MO : "???"
-            }), (0, gS.jsxs)("span", {
-              className: TS()("SkyblockBossPickerRecord", {
-                Locked: null !== kO.lockedHint
+              children: null !== (Ne = le.bossName) && void 0 !== Ne ? Ne : "???"
+            }), (0, Rq.jsxs)("span", {
+              className: Mq()("SkyblockBossPickerRecord", {
+                Locked: null !== le.lockedHint
               }),
-              children: [null !== kO.lockedHintHighlight && (0, gS.jsxs)(gS.Fragment, {
-                children: [kO.lockedHintHighlight.before, (0, gS.jsxs)("span", {
+              children: [null !== le.lockedHintHighlight && (0, Rq.jsxs)(Rq.Fragment, {
+                children: [le.lockedHintHighlight.before, (0, Rq.jsxs)("span", {
                   className: "SkyblockDifficulty",
-                  style: XH(kO.lockedHintHighlight.colour),
-                  children: [null !== kO.lockedHintHighlight.icon && (0, gS.jsx)("span", {
+                  style: Hy(le.lockedHintHighlight.colour),
+                  children: [null !== le.lockedHintHighlight.icon && (0, Rq.jsx)("span", {
                     className: "SkyblockBossPickerHintIcon",
                     "aria-hidden": "true",
-                    children: (0, gS.jsx)(uS.e, {
-                      itemName: kO.lockedHintHighlight.icon,
+                    children: (0, Rq.jsx)(tq.c, {
+                      itemName: le.lockedHintHighlight.icon,
                       amount: 0
                     })
-                  }), kO.lockedHintHighlight.name]
-                }), kO.lockedHintHighlight.after]
-              }), null === kO.lockedHintHighlight && (null !== (TO = kO.lockedHint) && void 0 !== TO ? TO : kO.summary)]
+                  }), le.lockedHintHighlight.name]
+                }), le.lockedHintHighlight.after]
+              }), null === le.lockedHintHighlight && (null !== (Me = le.lockedHint) && void 0 !== Me ? Me : le.summary)]
             })]
-          }), (0, gS.jsx)("div", {
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockBossPickerDots",
             "aria-hidden": "true",
-            children: SO.pages.map((OO => (0, gS.jsx)("span", {
-              className: TS()("SkyblockBossPickerDot", {
-                Current: OO.current,
-                Locked: !OO.unlocked
+            children: qe.pages.map((ee => (0, Rq.jsx)("span", {
+              className: Mq()("SkyblockBossPickerDot", {
+                Current: ee.current,
+                Locked: !ee.unlocked
               }),
-              style: XH(OO.colour)
-            }, OO.difficulty)))
-          }), (0, gS.jsx)(ZS.r, {
+              style: Hy(ee.colour)
+            }, ee.difficulty)))
+          }), (0, Rq.jsx)(Fq.r, {
             className: "SkyblockBossPickerFight",
-            disabled: !kO.unlocked,
-            onClick: HO.enter,
-            children: IO("skyblockGame:dungeonFight")
+            disabled: !le.unlocked,
+            onClick: ye.enter,
+            children: Ye("skyblockGame:dungeonFight")
           })]
         })]
       })
     }
 
-    function CH(OO) {
+    function Vy(ee) {
       let {
-        dungeon: DO,
-        select: MO
-      } = OO;
-      return (0, gS.jsxs)(ZS.f, {
-        className: TS()("SkyblockDungeonCard", {
-          Selected: DO.selected
+        dungeon: Pe,
+        select: Ne
+      } = ee;
+      return (0, Rq.jsxs)(Fq.e, {
+        className: Mq()("SkyblockDungeonCard", {
+          Selected: Pe.selected
         }),
         onClick: () => {
-          MO(DO.id)
+          Ne(Pe.id)
         },
-        children: [(0, gS.jsxs)("div", {
+        children: [(0, Rq.jsxs)("div", {
           className: "SkyblockDungeonCardTitle",
-          children: [(0, gS.jsx)("strong", {
-            children: DO.name
-          }), (0, gS.jsx)("span", {
-            children: DO.beatenSummary
+          children: [(0, Rq.jsx)("strong", {
+            children: Pe.name
+          }), (0, Rq.jsx)("span", {
+            children: Pe.beatenSummary
           })]
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockDungeonChips",
-          children: DO.difficulties.map((OO => (0, gS.jsxs)("span", {
-            className: TS()("SkyblockDungeonChip", "SkyblockDifficulty", {
-              Beaten: OO.beaten
+          children: Pe.difficulties.map((ee => (0, Rq.jsxs)("span", {
+            className: Mq()("SkyblockDungeonChip", "SkyblockDifficulty", {
+              Beaten: ee.beaten
             }),
-            style: XH(OO.colour),
-            title: OO.summary,
-            children: [OO.beaten && (0, gS.jsx)("span", {
+            style: Hy(ee.colour),
+            title: ee.summary,
+            children: [ee.beaten && (0, Rq.jsx)("span", {
               "aria-hidden": "true",
               children: "\u2713 "
-            }), OO.label]
-          }, OO.difficulty)))
+            }), ee.label]
+          }, ee.difficulty)))
         })]
       })
     }
 
-    function ZH(OO) {
+    function Fy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(bD, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(cP, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US();
-      return MO.enabled ? (0, gS.jsxs)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq();
+      return Ne.enabled ? (0, Rq.jsxs)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: [MO.picker && (0, gS.jsx)(wH, {
-          picker: MO.picker,
-          controller: DO
-        }), !MO.picker && (0, gS.jsxs)("section", {
+        children: [Ne.picker && (0, Rq.jsx)(dy, {
+          picker: Ne.picker,
+          controller: Pe
+        }), !Ne.picker && (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockDungeonsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockDungeonsTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockDungeonsTitle",
-                children: TO("skyblockGame:dungeons")
-              }), (0, gS.jsx)("p", {
-                children: TO("skyblockGame:dungeonsIntro")
+                children: Me("skyblockGame:dungeons")
+              }), (0, Rq.jsx)("p", {
+                children: Me("skyblockGame:dungeonsIntro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: DO.dismiss
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockSkillsBody SkyblockDungeonsBody",
-            children: [(0, gS.jsx)("div", {
+            children: [(0, Rq.jsx)("div", {
               className: "SkyblockDungeonList",
-              children: MO.dungeons.map((OO => (0, gS.jsx)(CH, {
-                dungeon: OO,
-                select: DO.select
-              }, OO.id)))
-            }), MO.detail && (0, gS.jsxs)("div", {
+              children: Ne.dungeons.map((ee => (0, Rq.jsx)(Vy, {
+                dungeon: ee,
+                select: Pe.select
+              }, ee.id)))
+            }), Ne.detail && (0, Rq.jsxs)("div", {
               className: "SkyblockDungeonDetail",
-              children: [(0, gS.jsx)("h3", {
-                children: MO.detail.name
-              }), (0, gS.jsx)("ul", {
+              children: [(0, Rq.jsx)("h3", {
+                children: Ne.detail.name
+              }), (0, Rq.jsx)("ul", {
                 className: "SkyblockDungeonRecords",
-                children: MO.detail.difficulties.map((OO => (0, gS.jsxs)("li", {
-                  className: TS()("SkyblockDungeonRecord", {
-                    Beaten: OO.beaten
+                children: Ne.detail.difficulties.map((ee => (0, Rq.jsxs)("li", {
+                  className: Mq()("SkyblockDungeonRecord", {
+                    Beaten: ee.beaten
                   }),
-                  children: [(0, gS.jsxs)("span", {
+                  children: [(0, Rq.jsxs)("span", {
                     className: "SkyblockDungeonRecordName SkyblockDifficulty",
-                    style: XH(OO.colour),
-                    children: [OO.beaten && (0, gS.jsx)("span", {
+                    style: Hy(ee.colour),
+                    children: [ee.beaten && (0, Rq.jsx)("span", {
                       "aria-hidden": "true",
                       children: "\u2713 "
-                    }), OO.label]
-                  }), (0, gS.jsx)("span", {
+                    }), ee.label]
+                  }), (0, Rq.jsx)("span", {
                     className: "SkyblockDungeonRecordSummary",
-                    children: OO.summary
+                    children: ee.summary
                   })]
-                }, OO.difficulty)))
+                }, ee.difficulty)))
               })]
             })]
           })]
@@ -6387,237 +6387,237 @@ export const modules = {
       }) : null
     }
 
-    function KH(OO) {
+    function Sy(ee) {
       let {
-        collection: DO,
-        select: MO
-      } = OO;
-      return (0, gS.jsxs)(ZS.f, {
-        className: TS()("SkyblockSkillCard", "SkyblockCollectionCard", {
-          Selected: DO.selected,
-          Locked: DO.locked
+        collection: Pe,
+        select: Ne
+      } = ee;
+      return (0, Rq.jsxs)(Fq.e, {
+        className: Mq()("SkyblockSkillCard", "SkyblockCollectionCard", {
+          Selected: Pe.selected,
+          Locked: Pe.locked
         }),
-        ariaPressed: DO.selected,
+        ariaPressed: Pe.selected,
         onClick: () => {
-          MO(DO.id)
+          Ne(Pe.id)
         },
-        children: [(0, gS.jsx)("div", {
+        children: [(0, Rq.jsx)("div", {
           className: "SkyblockSkillIcon",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: DO.icon,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: Pe.icon,
             amount: 0
           })
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockSkillSummary",
-          children: [(0, gS.jsxs)("div", {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockSkillTitle",
-            children: [(0, gS.jsx)("strong", {
-              children: DO.name
-            }), (0, gS.jsx)("span", {
-              children: DO.tier
+            children: [(0, Rq.jsx)("strong", {
+              children: Pe.name
+            }), (0, Rq.jsx)("span", {
+              children: Pe.tier
             })]
-          }), (0, gS.jsx)(sS, {
-            percent: DO.percent,
-            label: `${DO.name}: ${DO.progress}`
-          }), (0, gS.jsx)("span", {
+          }), (0, Rq.jsx)(jq, {
+            percent: Pe.percent,
+            label: `${Pe.name}: ${Pe.progress}`
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockSkillXp",
-            children: DO.progress
+            children: Pe.progress
           })]
         })]
       })
     }
 
-    function UH(OO) {
+    function Zy(ee) {
       let {
-        collection: DO
-      } = OO;
+        collection: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("div", {
+        t: Ne
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("div", {
         className: "SkyblockSkillDetail SkyblockCollectionDetail",
-        children: [(0, gS.jsx)("div", {
+        children: [(0, Rq.jsx)("div", {
           className: "SkyblockSkillDetailIcon",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: DO.icon,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: Pe.icon,
             amount: 0
           })
-        }), (0, gS.jsx)("h3", {
-          children: DO.name
-        }), (0, gS.jsx)("strong", {
+        }), (0, Rq.jsx)("h3", {
+          children: Pe.name
+        }), (0, Rq.jsx)("strong", {
           className: "SkyblockSkillDetailLevel",
-          children: DO.tier
-        }), (0, gS.jsx)("p", {
-          children: DO.locked ? MO("skyblockGame:collectionLocked") : DO.count
-        }), null !== DO.nextReward && (0, gS.jsxs)("div", {
+          children: Pe.tier
+        }), (0, Rq.jsx)("p", {
+          children: Pe.locked ? Ne("skyblockGame:collectionLocked") : Pe.count
+        }), null !== Pe.nextReward && (0, Rq.jsxs)("div", {
           className: "SkyblockSkillBenefit",
-          children: [(0, gS.jsx)("strong", {
-            children: MO("skyblockGame:collectionNextReward")
-          }), (0, gS.jsx)("span", {
-            children: DO.nextReward
+          children: [(0, Rq.jsx)("strong", {
+            children: Ne("skyblockGame:collectionNextReward")
+          }), (0, Rq.jsx)("span", {
+            children: Pe.nextReward
           })]
-        }), (0, gS.jsx)(sS, {
-          percent: DO.percent,
-          label: DO.progress
-        }), (0, gS.jsx)("p", {
-          children: DO.progress
+        }), (0, Rq.jsx)(jq, {
+          percent: Pe.percent,
+          label: Pe.progress
+        }), (0, Rq.jsx)("p", {
+          children: Pe.progress
         })]
       })
     }
 
-    function sH(OO) {
+    function jy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(pM, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(XN, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US();
-      return MO.enabled ? (0, gS.jsx)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq();
+      return Ne.enabled ? (0, Rq.jsx)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockCollectionsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockCollectionsTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockCollectionsTitle",
-                children: TO("skyblockGame:collections")
-              }), (0, gS.jsxs)("p", {
-                children: [TO("skyblockGame:collectionsIntro"), " ", MO.tiersUnlocked]
+                children: Me("skyblockGame:collections")
+              }), (0, Rq.jsxs)("p", {
+                children: [Me("skyblockGame:collectionsIntro"), " ", Ne.tiersUnlocked]
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: DO.dismiss
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsx)("div", {
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockCollectionCategories",
             "data-pad-tabs": "1",
-            children: MO.categories.map((OO => (0, gS.jsxs)(ZS.f, {
-              className: TS()("SkyblockCollectionCategory", {
-                Selected: OO.selected
+            children: Ne.categories.map((ee => (0, Rq.jsxs)(Fq.e, {
+              className: Mq()("SkyblockCollectionCategory", {
+                Selected: ee.selected
               }),
-              ariaPressed: OO.selected,
-              padTabSelected: OO.selected,
+              ariaPressed: ee.selected,
+              padTabSelected: ee.selected,
               onClick: () => {
-                DO.selectCategory(OO.id)
+                Pe.selectCategory(ee.id)
               },
-              children: [(0, gS.jsx)("span", {
+              children: [(0, Rq.jsx)("span", {
                 className: "SkyblockCollectionCategoryIcon",
-                children: (0, gS.jsx)(uS.e, {
-                  itemName: OO.icon,
+                children: (0, Rq.jsx)(tq.c, {
+                  itemName: ee.icon,
                   amount: 0
                 })
-              }), (0, gS.jsxs)("span", {
+              }), (0, Rq.jsxs)("span", {
                 className: "SkyblockCollectionCategoryText",
-                children: [(0, gS.jsx)("strong", {
-                  children: OO.label
-                }), (0, gS.jsx)("span", {
-                  children: OO.tiers
+                children: [(0, Rq.jsx)("strong", {
+                  children: ee.label
+                }), (0, Rq.jsx)("span", {
+                  children: ee.tiers
                 })]
               })]
-            }, OO.id)))
-          }), (0, gS.jsxs)("div", {
+            }, ee.id)))
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockSkillsBody",
             "data-pad-tab-panel": !0,
-            children: [(0, gS.jsx)("div", {
+            children: [(0, Rq.jsx)("div", {
               className: "SkyblockSkillsList",
               "data-pad-select-on-focus": !0,
-              children: MO.collections.map((OO => (0, gS.jsx)(KH, {
-                collection: OO,
-                select: DO.select
-              }, OO.id)))
-            }), MO.detail && (0, gS.jsx)(UH, {
-              collection: MO.detail
+              children: Ne.collections.map((ee => (0, Rq.jsx)(Sy, {
+                collection: ee,
+                select: Pe.select
+              }, ee.id)))
+            }), Ne.detail && (0, Rq.jsx)(Zy, {
+              collection: Ne.detail
             })]
           })]
         })
       }) : null
     }
-    const AH = ["completed", "active", "available", "locked"],
-      RH = ["prerequisite", "acceptFirst", "sends", "awaits"];
+    const Ky = ["completed", "active", "available", "locked"],
+      zy = ["prerequisite", "acceptFirst", "sends", "awaits"];
 
-    function jH(OO) {
+    function Wy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(iM, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(JN, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US();
-      return MO.enabled ? (0, gS.jsx)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq();
+      return Ne.enabled ? (0, Rq.jsx)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockQuestGraphPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockQuestGraphTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockQuestGraphTitle",
-                children: TO("skyblockDevQuests:title")
-              }), (0, gS.jsx)("p", {
-                children: TO("skyblockDevQuests:intro")
+                children: Me("skyblockDevQuests:title")
+              }), (0, Rq.jsx)("p", {
+                children: Me("skyblockDevQuests:intro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
-              onClick: DO.dismiss
+            }), (0, Rq.jsx)(Fq.l, {
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockQuestGraphLegend",
-            children: [AH.map((OO => (0, gS.jsx)("span", {
-              className: TS()("SkyblockQuestGraphLegendState", OO),
-              children: TO(`skyblockDevQuests:state_${OO}`)
-            }, OO))), RH.map((OO => (0, gS.jsxs)("span", {
+            children: [Ky.map((ee => (0, Rq.jsx)("span", {
+              className: Mq()("SkyblockQuestGraphLegendState", ee),
+              children: Me(`skyblockDevQuests:state_${ee}`)
+            }, ee))), zy.map((ee => (0, Rq.jsxs)("span", {
               className: "SkyblockQuestGraphLegendEdge",
-              children: [(0, gS.jsx)("svg", {
+              children: [(0, Rq.jsx)("svg", {
                 width: "28",
                 height: "8",
                 "aria-hidden": "true",
-                children: (0, gS.jsx)("line", {
-                  className: TS()("SkyblockQuestGraphEdge", OO),
+                children: (0, Rq.jsx)("line", {
+                  className: Mq()("SkyblockQuestGraphEdge", ee),
                   x1: "0",
                   y1: "4",
                   x2: "28",
                   y2: "4"
                 })
-              }), TO(`skyblockDevQuests:edge_${OO}`)]
-            }, OO)))]
-          }), (0, gS.jsx)("div", {
+              }), Me(`skyblockDevQuests:edge_${ee}`)]
+            }, ee)))]
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockQuestGraphScroll",
-            children: (0, gS.jsxs)("div", {
-              className: TS()("SkyblockQuestGraphCanvas", {
-                Planning: MO.planning
+            children: (0, Rq.jsxs)("div", {
+              className: Mq()("SkyblockQuestGraphCanvas", {
+                Planning: Ne.planning
               }),
               style: {
-                width: MO.width,
-                height: MO.height
+                width: Ne.width,
+                height: Ne.height
               },
-              children: [(0, gS.jsxs)("svg", {
+              children: [(0, Rq.jsxs)("svg", {
                 className: "SkyblockQuestGraphEdges",
-                width: MO.width,
-                height: MO.height,
+                width: Ne.width,
+                height: Ne.height,
                 "aria-hidden": "true",
-                children: [(0, gS.jsx)("defs", {
-                  children: (0, gS.jsx)("marker", {
+                children: [(0, Rq.jsx)("defs", {
+                  children: (0, Rq.jsx)("marker", {
                     id: "skyblockQuestGraphArrow",
                     viewBox: "0 0 8 8",
                     refX: "7",
@@ -6625,580 +6625,580 @@ export const modules = {
                     markerWidth: "6",
                     markerHeight: "6",
                     orient: "auto-start-reverse",
-                    children: (0, gS.jsx)("path", {
+                    children: (0, Rq.jsx)("path", {
                       className: "SkyblockQuestGraphArrow",
                       d: "M 0 0 L 8 4 L 0 8 z"
                     })
                   })
-                }), MO.edges.map((OO => (0, gS.jsx)("path", {
-                  className: TS()("SkyblockQuestGraphEdge", OO.kind, {
-                    InPlan: OO.inPlan
+                }), Ne.edges.map((ee => (0, Rq.jsx)("path", {
+                  className: Mq()("SkyblockQuestGraphEdge", ee.kind, {
+                    InPlan: ee.inPlan
                   }),
-                  d: OO.path,
+                  d: ee.path,
                   markerEnd: "url(#skyblockQuestGraphArrow)"
-                }, OO.key)))]
-              }), MO.nodes.map((OO => (0, gS.jsxs)("button", {
+                }, ee.key)))]
+              }), Ne.nodes.map((ee => (0, Rq.jsxs)("button", {
                 type: "button",
-                className: TS()("SkyblockQuestGraphNode", OO.state, {
-                  InPlan: OO.inPlan,
-                  Hovered: OO.hovered
+                className: Mq()("SkyblockQuestGraphNode", ee.state, {
+                  InPlan: ee.inPlan,
+                  Hovered: ee.hovered
                 }),
                 style: {
-                  left: OO.left,
-                  top: OO.top,
+                  left: ee.left,
+                  top: ee.top,
                   width: 190,
                   height: 52
                 },
-                title: OO.id,
+                title: ee.id,
                 onMouseEnter: () => {
-                  DO.hover(OO.id)
+                  Pe.hover(ee.id)
                 },
                 onMouseLeave: () => {
-                  DO.hover(null)
+                  Pe.hover(null)
                 },
                 onFocus: () => {
-                  DO.hover(OO.id)
+                  Pe.hover(ee.id)
                 },
                 onBlur: () => {
-                  DO.hover(null)
+                  Pe.hover(null)
                 },
                 onClick: () => {
-                  DO.jump(OO.id)
+                  Pe.jump(ee.id)
                 },
-                children: [(0, gS.jsx)("strong", {
-                  children: OO.name
-                }), (0, gS.jsx)("span", {
-                  children: OO.detail
+                children: [(0, Rq.jsx)("strong", {
+                  children: ee.name
+                }), (0, Rq.jsx)("span", {
+                  children: ee.detail
                 })]
-              }, OO.id)))]
+              }, ee.id)))]
             })
           })]
         })
       }) : null
     }
-    const eH = ["skyblockGame:forgeStatPower", "skyblockGame:forgeStatDamage", "skyblockGame:forgeStatSpeed", "skyblockGame:forgeStatKnockback"],
-      yH = {
+    const ky = ["skyblockGame:forgeStatPower", "skyblockGame:forgeStatDamage", "skyblockGame:forgeStatSpeed", "skyblockGame:forgeStatKnockback"],
+      Dy = {
         "--impact": "250ms",
         "--hold": "50ms",
-        "--pop-at": `${mM}ms`,
+        "--pop-at": `${BN}ms`,
         "--forge-duration": "2150ms"
       },
-      iH = Array.from({
+      Jy = Array.from({
         length: 18
-      }, ((OO, DO) => ({
-        "--ember-left": `${(4+92*(.618034*DO%1)).toFixed(1)}%`,
-        "--ember-size": 3 + DO % 3 * 2 + "px",
-        "--ember-drift": 14 * (DO % 5 - 2) + "px",
-        "--ember-duration": `${(5.5+7*DO%5*.9).toFixed(1)}s`,
-        "--ember-delay": `${(-1.37*DO%8).toFixed(2)}s`
+      }, ((ee, Pe) => ({
+        "--ember-left": `${(4+92*(.618034*Pe%1)).toFixed(1)}%`,
+        "--ember-size": 3 + Pe % 3 * 2 + "px",
+        "--ember-drift": 14 * (Pe % 5 - 2) + "px",
+        "--ember-duration": `${(5.5+7*Pe%5*.9).toFixed(1)}s`,
+        "--ember-delay": `${(-1.37*Pe%8).toFixed(2)}s`
       })));
 
-    function YH(OO) {
-      if (OO.style.removeProperty("--part-size"), null === OO.parentElement || "wrap" === getComputedStyle(OO.parentElement).flexWrap) return;
-      const DO = [...OO.children],
-        MO = getComputedStyle(OO),
-        TO = parseFloat(MO.getPropertyValue("--part-size")) * parseFloat(getComputedStyle(document.documentElement).fontSize),
-        SO = (OO.clientHeight - parseFloat(MO.rowGap) * (DO.length - 1)) / DO.length,
-        HO = DO.map((OO => {
-          const DO = getComputedStyle(OO),
-            MO = OO.querySelector("h3"),
-            HO = OO.querySelector(".SkyblockForgeParts");
-          if (null === MO || null === HO) return TO;
-          const IO = SO - parseFloat(DO.paddingTop) - parseFloat(DO.paddingBottom) - MO.offsetHeight - parseFloat(getComputedStyle(MO).marginBottom),
-            uO = parseFloat(getComputedStyle(HO).columnGap),
-            kO = HO.children.length;
-          let aO = 0;
-          for (let TO = 1; TO <= kO; TO++) {
-            const OO = Math.ceil(kO / TO);
-            aO = Math.max(aO, Math.min((HO.clientWidth - uO * (TO - 1)) / TO, (IO - uO * (OO - 1)) / OO))
+    function vy(ee) {
+      if (ee.style.removeProperty("--part-size"), null === ee.parentElement || "wrap" === getComputedStyle(ee.parentElement).flexWrap) return;
+      const Pe = [...ee.children],
+        Ne = getComputedStyle(ee),
+        Me = parseFloat(Ne.getPropertyValue("--part-size")) * parseFloat(getComputedStyle(document.documentElement).fontSize),
+        qe = (ee.clientHeight - parseFloat(Ne.rowGap) * (Pe.length - 1)) / Pe.length,
+        ye = Pe.map((ee => {
+          const Pe = getComputedStyle(ee),
+            Ne = ee.querySelector("h3"),
+            ye = ee.querySelector(".SkyblockForgeParts");
+          if (null === Ne || null === ye) return Me;
+          const Ye = qe - parseFloat(Pe.paddingTop) - parseFloat(Pe.paddingBottom) - Ne.offsetHeight - parseFloat(getComputedStyle(Ne).marginBottom),
+            te = parseFloat(getComputedStyle(ye).columnGap),
+            le = ye.children.length;
+          let se = 0;
+          for (let Me = 1; Me <= le; Me++) {
+            const ee = Math.ceil(le / Me);
+            se = Math.max(se, Math.min((ye.clientWidth - te * (Me - 1)) / Me, (Ye - te * (ee - 1)) / ee))
           }
-          return aO
+          return se
         }));
-      OO.style.setProperty("--part-size", `${Math.floor(Math.max(TO,Math.min(...HO)))}px`)
+      ee.style.setProperty("--part-size", `${Math.floor(Math.max(Me,Math.min(...ye)))}px`)
     }
 
-    function WH(OO) {
-      var DO, MO, TO, SO, HO;
+    function py(ee) {
+      var Pe, Ne, Me, qe, ye;
       let {
-        controller: IO
-      } = OO;
-      const uO = (0, LS.g)(GM, IO.getSnapshot()),
+        controller: Ye
+      } = ee;
+      const te = (0, xq.k)(aN, Ye.getSnapshot()),
         {
-          t: kO
-        } = (0, QS.E)(),
-        aO = US(),
-        QO = function() {
-          const OO = (0, sO.useRef)(null),
-            DO = (0, sO.useRef)(null);
-          return (0, sO.useLayoutEffect)((() => {
-            null !== OO.current && YH(OO.current)
-          })), (0, sO.useCallback)((MO => {
-            var TO;
-            null === (TO = DO.current) || void 0 === TO || TO.disconnect(), DO.current = null, OO.current = MO, null !== MO && (DO.current = new ResizeObserver((() => {
-              YH(MO)
-            })), DO.current.observe(MO))
+          t: le
+        } = (0, Qq.D)(),
+        se = Zq(),
+        Qe = function() {
+          const ee = (0, je.useRef)(null),
+            Pe = (0, je.useRef)(null);
+          return (0, je.useLayoutEffect)((() => {
+            null !== ee.current && vy(ee.current)
+          })), (0, je.useCallback)((Ne => {
+            var Me;
+            null === (Me = Pe.current) || void 0 === Me || Me.disconnect(), Pe.current = null, ee.current = Ne, null !== Ne && (Pe.current = new ResizeObserver((() => {
+              vy(Ne)
+            })), Pe.current.observe(Ne))
           }), [])
         }(),
-        LO = function(OO) {
-          const DO = (0, sO.useRef)(null);
-          return (0, sO.useLayoutEffect)((() => {
-            const OO = DO.current;
-            if (null !== OO) {
-              OO.style.removeProperty("font-size");
-              for (let DO = 1.7; DO > 1.1 && OO.scrollWidth > OO.clientWidth; DO -= .1) OO.style.fontSize = DO - .1 + "rem"
+        xe = function(ee) {
+          const Pe = (0, je.useRef)(null);
+          return (0, je.useLayoutEffect)((() => {
+            const ee = Pe.current;
+            if (null !== ee) {
+              ee.style.removeProperty("font-size");
+              for (let Pe = 1.7; Pe > 1.1 && ee.scrollWidth > ee.clientWidth; Pe -= .1) ee.style.fontSize = Pe - .1 + "rem"
             }
-          }), [OO]), (0, sO.useCallback)((OO => {
-            DO.current = OO
+          }), [ee]), (0, je.useCallback)((ee => {
+            Pe.current = ee
           }), [])
-        }(null === (DO = uO.preview) || void 0 === DO ? void 0 : DO.name),
-        zO = (0, sO.useRef)(null),
-        EO = (0, sO.useRef)({}),
-        PO = uO.forging,
-        xO = null !== (MO = null === PO || void 0 === PO ? void 0 : PO.preview.tier) && void 0 !== MO ? MO : 0,
-        XO = null !== (TO = null === PO || void 0 === PO ? void 0 : PO.preview.named) && void 0 !== TO && TO,
-        pO = (0, sO.useMemo)((() => {
-          return null === PO ? null : {
-            flames: (OO = xO, DO = XO, Array.from({
-              length: 26 + 6 * OO + (DO ? 20 : 0)
-            }, ((OO, DO) => {
-              const MO = DO < 6,
-                TO = Math.random() * Math.PI * 2,
-                SO = MO ? 5 + 3 * Math.random() : 6 + Math.random() ** 1.3 * 8,
-                HO = Math.cos(TO) * SO,
-                IO = Math.sin(TO) * SO - 2 - 3 * Math.random(),
-                uO = Math.random(),
-                [kO, aO, QO] = MO ? ["var(--ember-glow)", .8 + .2 * Math.random(), 1100 + 200 * Math.random()] : uO < .15 ? ["#fff6c2", .3 + .2 * Math.random(), 350 + 150 * Math.random()] : uO < .45 ? ["var(--tier)", .35 + .45 * Math.random(), 500 + 300 * Math.random()] : [uO < .7 ? "var(--ember)" : "var(--ember-glow)", .35 + .5 * Math.random(), 500 + 300 * Math.random()];
+        }(null === (Pe = te.preview) || void 0 === Pe ? void 0 : Pe.name),
+        Le = (0, je.useRef)(null),
+        me = (0, je.useRef)({}),
+        he = te.forging,
+        ue = null !== (Ne = null === he || void 0 === he ? void 0 : he.preview.tier) && void 0 !== Ne ? Ne : 0,
+        He = null !== (Me = null === he || void 0 === he ? void 0 : he.preview.named) && void 0 !== Me && Me,
+        Xe = (0, je.useMemo)((() => {
+          return null === he ? null : {
+            flames: (ee = ue, Pe = He, Array.from({
+              length: 26 + 6 * ee + (Pe ? 20 : 0)
+            }, ((ee, Pe) => {
+              const Ne = Pe < 6,
+                Me = Math.random() * Math.PI * 2,
+                qe = Ne ? 5 + 3 * Math.random() : 6 + Math.random() ** 1.3 * 8,
+                ye = Math.cos(Me) * qe,
+                Ye = Math.sin(Me) * qe - 2 - 3 * Math.random(),
+                te = Math.random(),
+                [le, se, Qe] = Ne ? ["var(--ember-glow)", .8 + .2 * Math.random(), 1100 + 200 * Math.random()] : te < .15 ? ["#fff6c2", .3 + .2 * Math.random(), 350 + 150 * Math.random()] : te < .45 ? ["var(--tier)", .35 + .45 * Math.random(), 500 + 300 * Math.random()] : [te < .7 ? "var(--ember)" : "var(--ember-glow)", .35 + .5 * Math.random(), 500 + 300 * Math.random()];
               return {
-                "--c": kO,
-                "--x0": `${(.15*HO).toFixed(2)}rem`,
-                "--y0": `${(.15*IO).toFixed(2)}rem`,
-                "--x": `${HO.toFixed(2)}rem`,
-                "--y": `${IO.toFixed(2)}rem`,
+                "--c": le,
+                "--x0": `${(.15*ye).toFixed(2)}rem`,
+                "--y0": `${(.15*Ye).toFixed(2)}rem`,
+                "--x": `${ye.toFixed(2)}rem`,
+                "--y": `${Ye.toFixed(2)}rem`,
                 "--spin": `${Math.round(360*(Math.random()-.5))}deg`,
-                "--size": `${aO.toFixed(2)}rem`,
-                "--duration": `${Math.round(QO)}ms`,
+                "--size": `${se.toFixed(2)}rem`,
+                "--duration": `${Math.round(Qe)}ms`,
                 "--delay": `${Math.round(80*Math.random())}ms`
               }
             }))),
-            sparks: oM(xO, XO)
+            sparks: IN(ue, He)
           };
-          var OO, DO
-        }), [null === PO || void 0 === PO ? void 0 : PO.id]);
-      if (!uO.enabled) return null;
-      const wO = uO.preview,
-        CO = uO.arriving,
-        ZO = null !== CO && !CO.sameSword,
-        KO = null !== wO && (0, gS.jsx)(uS.e, {
-          itemName: wO.baseSword,
+          var ee, Pe
+        }), [null === he || void 0 === he ? void 0 : he.id]);
+      if (!te.enabled) return null;
+      const de = te.preview,
+        Ve = te.arriving,
+        Fe = null !== Ve && !Ve.sameSword,
+        Se = null !== de && (0, Rq.jsx)(tq.c, {
+          itemName: de.baseSword,
           amount: 0,
-          enchantmentTier: wO.enchantmentTier
+          enchantmentTier: de.enchantmentTier
         });
-      return (0, gS.jsx)(CS.b, {
-        show: uO.open,
-        close: IO.dismiss,
+      return (0, Rq.jsx)(Vq.c, {
+        show: te.open,
+        close: Ye.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockForgePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockForgeTitle",
           tabIndex: -1,
-          ref: aO,
-          onKeyDown: KS,
-          children: [(0, gS.jsx)("div", {
+          ref: se,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsx)("div", {
             className: "SkyblockForgeEmbers",
             "aria-hidden": "true",
-            children: iH.map(((OO, DO) => (0, gS.jsx)("span", {
-              style: OO
-            }, DO)))
-          }), (0, gS.jsxs)("header", {
+            children: Jy.map(((ee, Pe) => (0, Rq.jsx)("span", {
+              style: ee
+            }, Pe)))
+          }), (0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockForgeTitle",
-                children: kO("skyblockGame:forgeTitle")
-              }), (0, gS.jsx)("p", {
-                children: kO("skyblockGame:forgeIntro")
+                children: le("skyblockGame:forgeTitle")
+              }), (0, Rq.jsx)("p", {
+                children: le("skyblockGame:forgeIntro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
-              onClick: IO.dismiss
+            }), (0, Rq.jsx)(Fq.l, {
+              onClick: Ye.dismiss
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockForgeBody",
-            children: [(0, gS.jsx)("div", {
-              ref: QO,
-              className: TS()("SkyblockForgeSlots", {
-                Locked: null !== PO
+            children: [(0, Rq.jsx)("div", {
+              ref: Qe,
+              className: Mq()("SkyblockForgeSlots", {
+                Locked: null !== he
               }),
-              children: uO.slots.map((OO => (0, gS.jsxs)("div", {
+              children: te.slots.map((ee => (0, Rq.jsxs)("div", {
                 className: "SkyblockForgeSlot",
-                children: [(0, gS.jsx)("h3", {
-                  children: OO.label
-                }), (0, gS.jsx)("div", {
+                children: [(0, Rq.jsx)("h3", {
+                  children: ee.label
+                }), (0, Rq.jsx)("div", {
                   className: "SkyblockForgeParts",
-                  children: OO.parts.map((DO => (0, gS.jsx)("button", {
+                  children: ee.parts.map((Pe => (0, Rq.jsx)("button", {
                     type: "button",
-                    className: TS()("SkyblockForgePart", {
-                      Selected: DO.selected,
-                      Missing: DO.placeholder
+                    className: Mq()("SkyblockForgePart", {
+                      Selected: Pe.selected,
+                      Missing: Pe.placeholder
                     }),
-                    disabled: DO.placeholder,
-                    title: DO.placeholder ? kO("skyblockGame:forgePickParts") : DO.itemName,
-                    "aria-pressed": DO.selected,
+                    disabled: Pe.placeholder,
+                    title: Pe.placeholder ? le("skyblockGame:forgePickParts") : Pe.itemName,
+                    "aria-pressed": Pe.selected,
                     onClick: () => {
-                      IO.select(OO.kind, DO.material)
+                      Ye.select(ee.kind, Pe.material)
                     },
-                    children: (0, gS.jsx)(uS.e, {
-                      itemName: DO.itemName,
-                      amount: DO.owned
+                    children: (0, Rq.jsx)(tq.c, {
+                      itemName: Pe.itemName,
+                      amount: Pe.owned
                     })
-                  }, DO.material)))
+                  }, Pe.material)))
                 })]
-              }, OO.kind)))
-            }), (0, gS.jsxs)("div", {
-              className: TS()("SkyblockForgeAnvil", {
-                Named: null === wO || void 0 === wO ? void 0 : wO.named
+              }, ee.kind)))
+            }), (0, Rq.jsxs)("div", {
+              className: Mq()("SkyblockForgeAnvil", {
+                Named: null === de || void 0 === de ? void 0 : de.named
               }),
               style: {
-                "--tier": null === wO ? "transparent" : gO.sb[wO.enchantmentTier]
+                "--tier": null === de ? "transparent" : Re.lb[de.enchantmentTier]
               },
-              children: [(0, gS.jsxs)("div", {
-                className: TS()("SkyblockForgeAltar", {
-                  Forging: null !== PO
+              children: [(0, Rq.jsxs)("div", {
+                className: Mq()("SkyblockForgeAltar", {
+                  Forging: null !== he
                 }),
-                style: null === PO ? void 0 : yH,
-                children: [(0, gS.jsxs)("div", {
-                  className: TS()("SkyblockForgeMount", {
-                    Arrive: null !== CO
+                style: null === he ? void 0 : Dy,
+                children: [(0, Rq.jsxs)("div", {
+                  className: Mq()("SkyblockForgeMount", {
+                    Arrive: null !== Ve
                   }),
-                  children: [null === wO && (0, gS.jsx)("div", {
+                  children: [null === de && (0, Rq.jsx)("div", {
                     className: "SkyblockForgeSword Unformed",
-                    children: (0, gS.jsx)(uS.e, {
-                      itemName: uO.unformedSword,
+                    children: (0, Rq.jsx)(tq.c, {
+                      itemName: te.unformedSword,
                       amount: 0
                     })
-                  }), null !== wO && (0, gS.jsx)("div", {
+                  }), null !== de && (0, Rq.jsx)("div", {
                     className: "SkyblockForgeGlow"
-                  }), null !== wO && null === PO && (0, gS.jsx)("div", {
-                    ref: zO,
+                  }), null !== de && null === he && (0, Rq.jsx)("div", {
+                    ref: Le,
                     className: "SkyblockForgeFloat",
-                    children: (0, gS.jsx)("div", {
+                    children: (0, Rq.jsx)("div", {
                       className: "SkyblockForgeSword",
-                      children: KO
+                      children: Se
                     })
-                  }), null !== wO && (0, gS.jsx)("div", {
+                  }), null !== de && (0, Rq.jsx)("div", {
                     className: "SkyblockForgeAura",
                     "aria-hidden": "true",
-                    children: tM.map(((OO, DO) => (0, gS.jsx)("span", {
-                      className: TS()({
-                        Rune: "" !== OO.rune
+                    children: fN.map(((ee, Pe) => (0, Rq.jsx)("span", {
+                      className: Mq()({
+                        Rune: "" !== ee.rune
                       }),
-                      style: OO.style,
-                      children: OO.rune
-                    }, DO)))
-                  }), null !== PO && null !== pO && (0, gS.jsxs)(gS.Fragment, {
-                    children: [(0, gS.jsx)("div", {
+                      style: ee.style,
+                      children: ee.rune
+                    }, Pe)))
+                  }), null !== he && null !== Xe && (0, Rq.jsxs)(Rq.Fragment, {
+                    children: [(0, Rq.jsx)("div", {
                       className: "SkyblockForgeFlash"
-                    }), (0, gS.jsx)("div", {
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeFlames",
-                      children: pO.flames.map(((OO, DO) => (0, gS.jsx)("span", {
-                        style: OO
-                      }, DO)))
-                    }), (0, gS.jsx)("div", {
+                      children: Xe.flames.map(((ee, Pe) => (0, Rq.jsx)("span", {
+                        style: ee
+                      }, Pe)))
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeSettle",
-                      style: EO.current,
-                      children: (0, gS.jsx)("div", {
+                      style: me.current,
+                      children: (0, Rq.jsx)("div", {
                         className: "SkyblockForgeSword",
-                        children: KO
+                        children: Se
                       })
-                    }), (0, gS.jsx)("div", {
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeHitFlash"
-                    }), (0, gS.jsx)("div", {
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeShock"
-                    }), (xO >= 4 || XO) && (0, gS.jsx)("div", {
+                    }), (ue >= 4 || He) && (0, Rq.jsx)("div", {
                       className: "SkyblockForgeShock Echo"
-                    }), (0, gS.jsx)("div", {
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeSparks",
-                      children: pO.sparks.map(((OO, DO) => (0, gS.jsx)("span", {
-                        style: OO
-                      }, DO)))
-                    }), (0, gS.jsx)("div", {
+                      children: Xe.sparks.map(((ee, Pe) => (0, Rq.jsx)("span", {
+                        style: ee
+                      }, Pe)))
+                    }), (0, Rq.jsx)("div", {
                       className: "SkyblockForgeSwing"
                     })]
                   })]
-                }), (0, gS.jsx)("p", {
-                  className: TS()("SkyblockForgeStatus", null === (SO = uO.status) || void 0 === SO ? void 0 : SO.tone),
-                  children: null === (HO = uO.status) || void 0 === HO ? void 0 : HO.text
+                }), (0, Rq.jsx)("p", {
+                  className: Mq()("SkyblockForgeStatus", null === (qe = te.status) || void 0 === qe ? void 0 : qe.tone),
+                  children: null === (ye = te.status) || void 0 === ye ? void 0 : ye.text
                 })]
-              }), null === wO && (0, gS.jsx)("p", {
-                className: TS()("SkyblockForgeName Waiting", {
-                  ArriveText: ZO
+              }), null === de && (0, Rq.jsx)("p", {
+                className: Mq()("SkyblockForgeName Waiting", {
+                  ArriveText: Fe
                 }),
-                children: kO(uO.anyParts ? "skyblockGame:forgePickToPreview" : "skyblockGame:forgePickParts")
-              }), null !== wO && (0, gS.jsx)("h3", {
-                ref: LO,
-                className: TS()("SkyblockForgeName", {
-                  ArriveText: ZO
+                children: le(te.anyParts ? "skyblockGame:forgePickToPreview" : "skyblockGame:forgePickParts")
+              }), null !== de && (0, Rq.jsx)("h3", {
+                ref: xe,
+                className: Mq()("SkyblockForgeName", {
+                  ArriveText: Fe
                 }),
-                title: wO.name,
-                children: wO.name
-              }), (null === wO || void 0 === wO ? void 0 : wO.named) && (0, gS.jsx)("span", {
+                title: de.name,
+                children: de.name
+              }), (null === de || void 0 === de ? void 0 : de.named) && (0, Rq.jsx)("span", {
                 className: "SkyblockForgeSecret",
-                children: kO("skyblockGame:forgeSecret")
-              }), (0, gS.jsxs)(ZS.r, {
+                children: le("skyblockGame:forgeSecret")
+              }), (0, Rq.jsxs)(Fq.r, {
                 className: "SkyblockForgeButton",
-                disabled: !uO.canForge,
-                title: null === wO ? void 0 : kO("skyblockGame:forgeCoalOwned", {
-                  owned: String(uO.coalOwned)
+                disabled: !te.canForge,
+                title: null === de ? void 0 : le("skyblockGame:forgeCoalOwned", {
+                  owned: String(te.coalOwned)
                 }),
                 onClick: () => {
-                  EO.current = function(OO) {
-                    const DO = null === OO ? "none" : getComputedStyle(OO).transform,
-                      MO = new DOMMatrixReadOnly("none" === DO ? void 0 : DO);
+                  me.current = function(ee) {
+                    const Pe = null === ee ? "none" : getComputedStyle(ee).transform,
+                      Ne = new DOMMatrixReadOnly("none" === Pe ? void 0 : Pe);
                     return {
-                      "--settle-y": `${MO.f.toFixed(2)}px`,
-                      "--settle-turn": `${(180*Math.atan2(MO.b,MO.a)/Math.PI).toFixed(2)}deg`
+                      "--settle-y": `${Ne.f.toFixed(2)}px`,
+                      "--settle-turn": `${(180*Math.atan2(Ne.b,Ne.a)/Math.PI).toFixed(2)}deg`
                     }
-                  }(zO.current), bM(), IO.forge(!(0, WD.c)())
+                  }(Le.current), cN(), Ye.forge(!(0, pP.b)())
                 },
-                children: [kO("skyblockGame:forgeButton"), null !== wO && (0, gS.jsxs)("span", {
-                  className: TS()("SkyblockForgeCost", {
-                    Short: wO.coalShort
+                children: [le("skyblockGame:forgeButton"), null !== de && (0, Rq.jsxs)("span", {
+                  className: Mq()("SkyblockForgeCost", {
+                    Short: de.coalShort
                   }),
-                  children: [(0, gS.jsx)("span", {
+                  children: [(0, Rq.jsx)("span", {
                     className: "SkyblockForgeCoal",
-                    children: (0, gS.jsx)(uS.e, {
-                      itemName: lM.e,
+                    children: (0, Rq.jsx)(tq.c, {
+                      itemName: UN.c,
                       amount: 0
                     })
-                  }), wO.coalCost]
+                  }), de.coalCost]
                 })]
               })]
-            }), (0, gS.jsxs)("div", {
-              className: TS()("SkyblockForgeDetails", {
-                Named: null === wO || void 0 === wO ? void 0 : wO.named
+            }), (0, Rq.jsxs)("div", {
+              className: Mq()("SkyblockForgeDetails", {
+                Named: null === de || void 0 === de ? void 0 : de.named
               }),
-              children: [(0, gS.jsx)("p", {
-                className: TS()("SkyblockForgeLore", {
-                  ArriveText: ZO
+              children: [(0, Rq.jsx)("p", {
+                className: Mq()("SkyblockForgeLore", {
+                  ArriveText: Fe
                 }),
-                title: null === wO || void 0 === wO ? void 0 : wO.lore,
-                children: null === wO || void 0 === wO ? void 0 : wO.lore
-              }), (0, gS.jsxs)("dl", {
-                className: TS()("SkyblockForgeStats", {
-                  ArriveText: ZO
+                title: null === de || void 0 === de ? void 0 : de.lore,
+                children: null === de || void 0 === de ? void 0 : de.lore
+              }), (0, Rq.jsxs)("dl", {
+                className: Mq()("SkyblockForgeStats", {
+                  ArriveText: Fe
                 }),
-                children: [null === wO && eH.map((OO => (0, gS.jsxs)("div", {
+                children: [null === de && ky.map((ee => (0, Rq.jsxs)("div", {
                   className: "SkyblockForgeStat Empty",
-                  children: [(0, gS.jsx)("dt", {
-                    children: kO(OO)
-                  }), (0, gS.jsx)("dd", {
+                  children: [(0, Rq.jsx)("dt", {
+                    children: le(ee)
+                  }), (0, Rq.jsx)("dd", {
                     children: "\u2013"
                   })]
-                }, OO))), null === wO || void 0 === wO ? void 0 : wO.stats.map((OO => (0, gS.jsxs)("div", {
-                  className: TS()("SkyblockForgeStat", {
-                    Better: OO.better
+                }, ee))), null === de || void 0 === de ? void 0 : de.stats.map((ee => (0, Rq.jsxs)("div", {
+                  className: Mq()("SkyblockForgeStat", {
+                    Better: ee.better
                   }),
-                  children: [(0, gS.jsx)("dt", {
-                    children: OO.label
-                  }), (0, gS.jsx)("dd", {
-                    children: OO.value
+                  children: [(0, Rq.jsx)("dt", {
+                    children: ee.label
+                  }), (0, Rq.jsx)("dd", {
+                    children: ee.value
                   })]
-                }, OO.label)))]
-              }), (0, gS.jsx)("ul", {
-                className: TS()("SkyblockForgeEffects", {
-                  ArriveText: ZO
+                }, ee.label)))]
+              }), (0, Rq.jsx)("ul", {
+                className: Mq()("SkyblockForgeEffects", {
+                  ArriveText: Fe
                 }),
-                children: null === wO || void 0 === wO ? void 0 : wO.effects.map((OO => (0, gS.jsx)("li", {
-                  children: OO
-                }, OO)))
+                children: null === de || void 0 === de ? void 0 : de.effects.map((ee => (0, Rq.jsx)("li", {
+                  children: ee
+                }, ee)))
               })]
             })]
           })]
         })
       })
     }
-    var fH = MO(66923);
+    var Ay = Ne(66344);
 
-    function NH(OO) {
+    function ny(ee) {
       let {
-        itemName: DO,
-        amount: MO,
-        owned: TO
-      } = OO;
-      return (0, gS.jsxs)("span", {
-        className: TS()("SmugglerPackPrice", {
-          Short: MO > TO
+        itemName: Pe,
+        amount: Ne,
+        owned: Me
+      } = ee;
+      return (0, Rq.jsxs)("span", {
+        className: Mq()("SmugglerPackPrice", {
+          Short: Ne > Me
         }),
-        children: [(0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)("span", {
           className: "SmugglerPackPriceIcon",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: DO,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: Pe,
             amount: 0
           })
-        }), (0, gS.jsx)("span", {
-          children: (0, aS.f)(MO)
+        }), (0, Rq.jsx)("span", {
+          children: (0, sq.e)(Ne)
         })]
       })
     }
 
-    function lH(OO, DO) {
-      return DO.justBought ? OO.justBought : DO.soldOut ? OO.soldOut : OO.buy
+    function Uy(ee, Pe) {
+      return Pe.justBought ? ee.justBought : Pe.soldOut ? ee.soldOut : ee.buy
     }
 
-    function dH(OO) {
+    function wy(ee) {
       let {
-        keys: DO,
-        deal: MO,
-        pending: TO,
-        boughtCount: SO,
-        onBuy: HO
-      } = OO;
+        keys: Pe,
+        deal: Ne,
+        pending: Me,
+        boughtCount: qe,
+        onBuy: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, QS.E)(), uO = function(OO) {
-        return OO.prices.every((OO => {
+        t: Ye
+      } = (0, Qq.D)(), te = function(ee) {
+        return ee.prices.every((ee => {
           let {
-            amount: DO,
-            owned: MO
-          } = OO;
-          return DO <= MO
+            amount: Pe,
+            owned: Ne
+          } = ee;
+          return Pe <= Ne
         }))
-      }(MO);
-      return (0, gS.jsxs)("div", {
-        className: TS()("SmugglerPackPocket", {
-          Bought: MO.justBought,
-          Unaffordable: !uO,
-          SoldOut: MO.soldOut && !MO.justBought
+      }(Ne);
+      return (0, Rq.jsxs)("div", {
+        className: Mq()("SmugglerPackPocket", {
+          Bought: Ne.justBought,
+          Unaffordable: !te,
+          SoldOut: Ne.soldOut && !Ne.justBought
         }),
-        children: [(0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)("span", {
           className: "SmugglerPackBuckle",
           "aria-hidden": "true"
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsxs)("div", {
           className: "SmugglerPackGoods",
-          children: [(0, gS.jsx)(uS.e, {
-            itemName: MO.itemName,
+          children: [(0, Rq.jsx)(tq.c, {
+            itemName: Ne.itemName,
             amount: 0,
-            enchantmentTier: MO.enchantmentTier
-          }), MO.amount > 1 && (0, gS.jsx)("span", {
+            enchantmentTier: Ne.enchantmentTier
+          }), Ne.amount > 1 && (0, Rq.jsx)("span", {
             className: "SmugglerPackAmount",
-            children: IO(DO.amount, {
-              amount: MO.amount
+            children: Ye(Pe.amount, {
+              amount: Ne.amount
             })
           })]
-        }), (0, gS.jsx)("h3", {
-          children: MO.displayName
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsx)("h3", {
+          children: Ne.displayName
+        }), (0, Rq.jsxs)("div", {
           className: "SmugglerPackDeal",
-          children: [(0, gS.jsx)("div", {
+          children: [(0, Rq.jsx)("div", {
             className: "SmugglerPackPrices",
-            children: MO.prices.map((OO => (0, gS.jsx)(NH, {
-              ...OO
-            }, OO.itemName)))
-          }), (0, gS.jsx)(ZS.f, {
+            children: Ne.prices.map((ee => (0, Rq.jsx)(ny, {
+              ...ee
+            }, ee.itemName)))
+          }), (0, Rq.jsx)(Fq.e, {
             className: "SmugglerPackBuy",
-            disabled: MO.soldOut || !uO || TO,
+            disabled: Ne.soldOut || !te || Me,
             onClick: () => {
-              HO(MO.slot)
+              ye(Ne.slot)
             },
-            children: IO(lH(DO, MO))
+            children: Ye(Uy(Pe, Ne))
           })]
         })]
-      }, MO.justBought ? SO : 0)
+      }, Ne.justBought ? qe : 0)
     }
 
-    function qH(OO) {
+    function Ey(ee) {
       let {
-        keys: DO,
-        open: MO,
-        onDismiss: TO,
-        wallet: SO,
-        deals: HO,
-        rotatesAtMs: IO,
-        status: uO,
-        pending: kO,
-        boughtCount: aO,
-        onBuy: QO,
-        panelRef: LO,
-        onKeyDown: gO
-      } = OO;
+        keys: Pe,
+        open: Ne,
+        onDismiss: Me,
+        wallet: qe,
+        deals: ye,
+        rotatesAtMs: Ye,
+        status: te,
+        pending: le,
+        boughtCount: se,
+        onBuy: Qe,
+        panelRef: xe,
+        onKeyDown: Re
+      } = ee;
       const {
-        t: zO
-      } = (0, QS.E)(), EO = (0, fH.e)(DO, IO, MO);
-      return (0, gS.jsx)(CS.b, {
-        show: MO,
-        close: TO,
+        t: Le
+      } = (0, Qq.D)(), me = (0, Ay.e)(Pe, Ye, Ne);
+      return (0, Rq.jsx)(Vq.c, {
+        show: Ne,
+        close: Me,
         togglePointerLock: !1,
         ignorePressesAsShown: !0,
         className: "SmugglerPackOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SmugglerPackPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "smugglerPackTitle",
           tabIndex: -1,
-          ref: LO,
-          onKeyDown: gO,
-          children: [(0, gS.jsx)("span", {
+          ref: xe,
+          onKeyDown: Re,
+          children: [(0, Rq.jsx)("span", {
             className: "SmugglerPackStrap Left",
             "aria-hidden": "true"
-          }), (0, gS.jsx)("span", {
+          }), (0, Rq.jsx)("span", {
             className: "SmugglerPackStrap Right",
             "aria-hidden": "true"
-          }), (0, gS.jsxs)("header", {
+          }), (0, Rq.jsxs)("header", {
             className: "SmugglerPackFlap",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "smugglerPackTitle",
-                children: zO(DO.title)
-              }), (0, gS.jsx)("p", {
-                children: zO(DO.intro)
+                children: Le(Pe.title)
+              }), (0, Rq.jsx)("p", {
+                children: Le(Pe.intro)
               })]
-            }), (0, gS.jsxs)("div", {
+            }), (0, Rq.jsxs)("div", {
               className: "SmugglerPackFlapActions",
-              children: [(0, gS.jsx)("div", {
+              children: [(0, Rq.jsx)("div", {
                 className: "SmugglerPackWallet",
-                children: SO.map((OO => {
+                children: qe.map((ee => {
                   let {
-                    itemName: DO,
-                    amount: MO
-                  } = OO;
-                  return (0, gS.jsx)(NH, {
-                    itemName: DO,
-                    amount: MO,
-                    owned: MO
-                  }, DO)
+                    itemName: Pe,
+                    amount: Ne
+                  } = ee;
+                  return (0, Rq.jsx)(ny, {
+                    itemName: Pe,
+                    amount: Ne,
+                    owned: Ne
+                  }, Pe)
                 }))
-              }), (0, gS.jsx)(ZS.k, {
-                onClick: TO
+              }), (0, Rq.jsx)(Fq.l, {
+                onClick: Me
               })]
             })]
-          }), (0, gS.jsx)("div", {
+          }), (0, Rq.jsx)("div", {
             className: "SmugglerPackPockets",
-            children: HO.map((OO => (0, gS.jsx)(dH, {
-              keys: DO,
-              deal: OO,
-              pending: kO,
-              boughtCount: aO,
-              onBuy: QO
-            }, OO.slot)))
-          }), (0, gS.jsxs)("footer", {
+            children: ye.map((ee => (0, Rq.jsx)(wy, {
+              keys: Pe,
+              deal: ee,
+              pending: le,
+              boughtCount: se,
+              onBuy: Qe
+            }, ee.slot)))
+          }), (0, Rq.jsxs)("footer", {
             className: "SmugglerPackBedroll",
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SmugglerPackRotates",
-              children: EO
-            }), null !== uO && (0, gS.jsx)("span", {
-              className: TS()("SmugglerPackStatus", uO.tone),
-              children: uO.text
+              children: me
+            }), null !== te && (0, Rq.jsx)("span", {
+              className: Mq()("SmugglerPackStatus", te.tone),
+              children: te.text
             })]
           })]
         })
       })
     }
-    const hH = "Doom Rivet",
-      rH = "Doom Crest",
-      cH = {
+    const Ty = "Doom Rivet",
+      oy = "Doom Crest",
+      gy = {
         title: "skyblockGame:smugglerTitle",
         intro: "skyblockGame:smugglerIntro",
         buy: "skyblockGame:smugglerBuy",
@@ -7210,188 +7210,188 @@ export const modules = {
         rotatesHours: "skyblockGame:smugglerRotatesHours"
       };
 
-    function JH(OO) {
+    function Gy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(DT, DO.getSnapshot()),
-        TO = US();
-      return MO.enabled ? (0, gS.jsx)(qH, {
-        keys: cH,
-        open: MO.open,
-        onDismiss: DO.dismiss,
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(PM, Pe.getSnapshot()),
+        Me = Zq();
+      return Ne.enabled ? (0, Rq.jsx)(Ey, {
+        keys: gy,
+        open: Ne.open,
+        onDismiss: Pe.dismiss,
         wallet: [{
-          itemName: hH,
-          amount: MO.rivetsOwned
+          itemName: Ty,
+          amount: Ne.rivetsOwned
         }, {
-          itemName: rH,
-          amount: MO.crestsOwned
+          itemName: oy,
+          amount: Ne.crestsOwned
         }],
-        deals: MO.deals.map((OO => ({
-          ...OO,
+        deals: Ne.deals.map((ee => ({
+          ...ee,
           prices: [{
-            itemName: hH,
-            amount: OO.rivets,
-            owned: MO.rivetsOwned
+            itemName: Ty,
+            amount: ee.rivets,
+            owned: Ne.rivetsOwned
           }, {
-            itemName: rH,
-            amount: OO.crests,
-            owned: MO.crestsOwned
-          }].filter((OO => {
+            itemName: oy,
+            amount: ee.crests,
+            owned: Ne.crestsOwned
+          }].filter((ee => {
             let {
-              amount: DO
-            } = OO;
-            return DO > 0
+              amount: Pe
+            } = ee;
+            return Pe > 0
           }))
         }))),
-        rotatesAtMs: MO.rotatesAtMs,
-        status: MO.status,
-        pending: MO.pending,
-        boughtCount: MO.boughtCount,
-        onBuy: DO.buy,
-        panelRef: TO,
-        onKeyDown: KS
+        rotatesAtMs: Ne.rotatesAtMs,
+        status: Ne.status,
+        pending: Ne.pending,
+        boughtCount: Ne.boughtCount,
+        onBuy: Pe.buy,
+        panelRef: Me,
+        onKeyDown: Sq
       }) : null
     }
 
-    function BH(OO) {
+    function ry(ee) {
       let {
-        phase: DO,
-        className: MO
-      } = OO;
-      return (0, gS.jsx)("span", {
-        className: TS()("SkyblockMoon", `Moon-${DO}`, MO),
+        phase: Pe,
+        className: Ne
+      } = ee;
+      return (0, Rq.jsx)("span", {
+        className: Mq()("SkyblockMoon", `Moon-${Pe}`, Ne),
         "aria-hidden": "true"
       })
     }
 
-    function mH(OO) {
+    function By(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(ST, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(qM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)();
-      return MO.enabled ? (0, gS.jsx)(HS.h, {
+          t: Me
+        } = (0, Qq.D)();
+      return Ne.enabled ? (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsx)("button", {
+        children: (0, Rq.jsx)("button", {
           type: "button",
           tabIndex: -1,
-          className: TS()("SkyblockPassageChip", MO.open && "Open"),
-          "aria-label": TO("skyblockGame:passageChipLabel", {
-            phase: MO.phaseName
+          className: Mq()("SkyblockPassageChip", Ne.open && "Open"),
+          "aria-label": Me("skyblockGame:passageChipLabel", {
+            phase: Ne.phaseName
           }),
-          title: TO("skyblockGame:passageChipLabel", {
-            phase: MO.phaseName
+          title: Me("skyblockGame:passageChipLabel", {
+            phase: Ne.phaseName
           }),
-          onMouseDown: OO => {
-            OO.preventDefault()
+          onMouseDown: ee => {
+            ee.preventDefault()
           },
-          onClick: DO.toggle,
-          children: (0, gS.jsx)(BH, {
-            phase: MO.phase
-          }, MO.phase)
+          onClick: Pe.toggle,
+          children: (0, Rq.jsx)(ry, {
+            phase: Ne.phase
+          }, Ne.phase)
         })
       }) : null
     }
 
-    function FH(OO) {
+    function Cy(ee) {
       let {
-        fish: DO
-      } = OO;
-      return (0, gS.jsxs)("li", {
+        fish: Pe
+      } = ee;
+      return (0, Rq.jsxs)("li", {
         className: "SkyblockPassageFish",
-        children: [(0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)("span", {
           className: "SkyblockPassageFishIcon",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: DO.itemName,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: Pe.itemName,
             amount: 0
           })
-        }), (0, gS.jsxs)("span", {
+        }), (0, Rq.jsxs)("span", {
           className: "SkyblockPassageFishText",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockPassageFishName",
-            children: DO.displayName
-          }), (0, gS.jsx)("span", {
+            children: Pe.displayName
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockPassageFishWhere",
-            children: DO.where
+            children: Pe.where
           })]
         })]
       })
     }
 
-    function tH(OO) {
+    function fy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(ST, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(qM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US();
-      return MO.enabled ? (0, gS.jsx)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq();
+      return Ne.enabled ? (0, Rq.jsx)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockPassagePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockPassageTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockPassageHeader",
-            children: [(0, gS.jsx)(BH, {
-              phase: MO.phase,
+            children: [(0, Rq.jsx)(ry, {
+              phase: Ne.phase,
               className: "SkyblockPassageHeaderMoon"
-            }), (0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            }), (0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockPassageTitle",
-                children: TO("skyblockGame:passageTitle")
-              }), (0, gS.jsx)("p", {
+                children: Me("skyblockGame:passageTitle")
+              }), (0, Rq.jsx)("p", {
                 className: "SkyblockPassagePhase",
-                children: MO.phaseName
+                children: Ne.phaseName
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: DO.dismiss
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsx)("p", {
+          }), (0, Rq.jsx)("p", {
             className: "SkyblockPassageIntro",
-            children: TO("skyblockGame:passageIntro")
-          }), (0, gS.jsxs)("div", {
+            children: Me("skyblockGame:passageIntro")
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockPassageBody",
-            children: [(0, gS.jsxs)("section", {
+            children: [(0, Rq.jsxs)("section", {
               className: "SkyblockPassageColumn",
-              children: [(0, gS.jsx)("h3", {
-                children: TO("skyblockGame:passageVisiting")
-              }), (0, gS.jsx)("ul", {
+              children: [(0, Rq.jsx)("h3", {
+                children: Me("skyblockGame:passageVisiting")
+              }), (0, Rq.jsx)("ul", {
                 className: "SkyblockPassageList",
-                children: MO.visitors.map((OO => (0, gS.jsx)(FH, {
-                  fish: OO
-                }, OO.itemName)))
+                children: Ne.visitors.map((ee => (0, Rq.jsx)(Cy, {
+                  fish: ee
+                }, ee.itemName)))
               })]
-            }), (0, gS.jsxs)("section", {
+            }), (0, Rq.jsxs)("section", {
               className: "SkyblockPassageColumn",
-              children: [null !== MO.resting && (0, gS.jsxs)(gS.Fragment, {
-                children: [(0, gS.jsx)("h3", {
-                  children: TO("skyblockGame:passageResting")
-                }), (0, gS.jsx)("ul", {
+              children: [null !== Ne.resting && (0, Rq.jsxs)(Rq.Fragment, {
+                children: [(0, Rq.jsx)("h3", {
+                  children: Me("skyblockGame:passageResting")
+                }), (0, Rq.jsx)("ul", {
                   className: "SkyblockPassageList Resting",
-                  children: (0, gS.jsx)(FH, {
-                    fish: MO.resting
+                  children: (0, Rq.jsx)(Cy, {
+                    fish: Ne.resting
                   })
                 })]
-              }), (0, gS.jsxs)("p", {
+              }), (0, Rq.jsxs)("p", {
                 className: "SkyblockPassageNext",
-                children: [(0, gS.jsx)(BH, {
-                  phase: MO.nextPhase
-                }), (0, gS.jsx)("span", {
-                  children: MO.next
+                children: [(0, Rq.jsx)(ry, {
+                  phase: Ne.nextPhase
+                }), (0, Rq.jsx)("span", {
+                  children: Ne.next
                 })]
               })]
             })]
@@ -7400,669 +7400,669 @@ export const modules = {
       }) : null
     }
 
-    function oH() {
-      return (0, gS.jsx)("span", {
+    function Iy() {
+      return (0, Rq.jsx)("span", {
         className: "SkyblockLampLightSparkle",
         "aria-hidden": "true",
-        children: [0, 1, 2, 3, 4, 5].map((OO => (0, gS.jsx)("i", {
+        children: [0, 1, 2, 3, 4, 5].map((ee => (0, Rq.jsx)("i", {
           style: {
-            "--sparkle-index": OO
+            "--sparkle-index": ee
           }
-        }, OO)))
+        }, ee)))
       })
     }
 
-    function vH(OO) {
-      var DO;
+    function iy(ee) {
+      var Pe;
       let {
-        charm: MO,
-        view: TO,
-        controller: SO
-      } = OO;
+        charm: Ne,
+        view: Me,
+        controller: qe
+      } = ee;
       const {
-        t: HO
-      } = (0, QS.E)(), IO = TO.shop, uO = (null === (DO = TO.sparkle) || void 0 === DO ? void 0 : DO.id) === MO.id;
-      return (0, gS.jsxs)("li", {
-        className: TS()("SkyblockLampLightCharm", MO.owned && "Owned", MO.socketed && "Socketed"),
-        children: [uO && (0, gS.jsx)(oH, {}, TO.sparkle.count), (0, gS.jsx)("h4", {
-          children: MO.name
-        }), (0, gS.jsx)("p", {
+        t: ye
+      } = (0, Qq.D)(), Ye = Me.shop, te = (null === (Pe = Me.sparkle) || void 0 === Pe ? void 0 : Pe.id) === Ne.id;
+      return (0, Rq.jsxs)("li", {
+        className: Mq()("SkyblockLampLightCharm", Ne.owned && "Owned", Ne.socketed && "Socketed"),
+        children: [te && (0, Rq.jsx)(Iy, {}, Me.sparkle.count), (0, Rq.jsx)("h4", {
+          children: Ne.name
+        }), (0, Rq.jsx)("p", {
           className: "SkyblockLampLightEffect",
-          children: MO.effect
-        }), (0, gS.jsx)("ul", {
+          children: Ne.effect
+        }), (0, Rq.jsx)("ul", {
           className: "SkyblockLampLightOdds",
-          children: MO.lines.map((OO => (0, gS.jsxs)("li", {
-            className: TS()("SkyblockLampLightOddsLine", "better" === OO.tone ? "Better" : "worse" === OO.tone ? "Worse" : "Same"),
-            children: [(0, gS.jsx)("span", {
+          children: Ne.lines.map((ee => (0, Rq.jsxs)("li", {
+            className: Mq()("SkyblockLampLightOddsLine", "better" === ee.tone ? "Better" : "worse" === ee.tone ? "Worse" : "Same"),
+            children: [(0, Rq.jsx)("span", {
               className: "Before",
-              children: OO.before
-            }), (0, gS.jsx)("span", {
+              children: ee.before
+            }), (0, Rq.jsx)("span", {
               className: "Arrow",
               children: "\u2192"
-            }), (0, gS.jsx)("span", {
+            }), (0, Rq.jsx)("span", {
               className: "After",
-              children: OO.after
+              children: ee.after
             })]
-          }, OO.label)))
-        }), (0, gS.jsx)("div", {
+          }, ee.label)))
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockLampLightCharmAction",
-          children: MO.owned ? MO.socketed ? (0, gS.jsxs)(gS.Fragment, {
-            children: [(0, gS.jsx)("span", {
+          children: Ne.owned ? Ne.socketed ? (0, Rq.jsxs)(Rq.Fragment, {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockLampLightBadge",
-              children: HO("skyblockGame:lampLightSocketed")
-            }), (0, gS.jsx)(ZS.X, {
-              disabled: !TO.canCommand,
-              ariaLabel: HO("skyblockGame:lampLightRemoveLabel", {
-                charm: MO.name
+              children: ye("skyblockGame:lampLightSocketed")
+            }), (0, Rq.jsx)(Fq.Z, {
+              disabled: !Me.canCommand,
+              ariaLabel: ye("skyblockGame:lampLightRemoveLabel", {
+                charm: Ne.name
               }),
               onClick: () => {
-                SO.socket(null)
+                qe.socket(null)
               },
-              children: HO("skyblockGame:lampLightRemove")
+              children: ye("skyblockGame:lampLightRemove")
             })]
-          }) : (0, gS.jsx)(ZS.f, {
-            disabled: !TO.canCommand || !IO.heldRod,
-            ariaLabel: HO("skyblockGame:lampLightSocketLabel", {
-              charm: MO.name
+          }) : (0, Rq.jsx)(Fq.e, {
+            disabled: !Me.canCommand || !Ye.heldRod,
+            ariaLabel: ye("skyblockGame:lampLightSocketLabel", {
+              charm: Ne.name
             }),
             onClick: () => {
-              SO.socket(MO.id)
+              qe.socket(Ne.id)
             },
-            children: HO("skyblockGame:lampLightSocket")
-          }) : (0, gS.jsx)(ZS.f, {
-            disabled: !TO.canCommand || !MO.affordable,
-            ariaLabel: HO("skyblockGame:lampLightBuyLabel", {
-              item: MO.name,
-              cost: MO.cost
+            children: ye("skyblockGame:lampLightSocket")
+          }) : (0, Rq.jsx)(Fq.e, {
+            disabled: !Me.canCommand || !Ne.affordable,
+            ariaLabel: ye("skyblockGame:lampLightBuyLabel", {
+              item: Ne.name,
+              cost: Ne.cost
             }),
             onClick: () => {
-              SO.buy(MO.id)
+              qe.buy(Ne.id)
             },
-            children: MO.cost
+            children: Ne.cost
           })
         })]
       })
     }
 
-    function VH(OO) {
-      var DO;
+    function Oy(ee) {
+      var Pe;
       let {
-        tint: MO,
-        view: TO,
-        controller: SO
-      } = OO;
+        tint: Ne,
+        view: Me,
+        controller: qe
+      } = ee;
       const {
-        t: HO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("li", {
-        className: TS()("SkyblockLampLightTint", MO.wearing && "Wearing"),
+        t: ye
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("li", {
+        className: Mq()("SkyblockLampLightTint", Ne.wearing && "Wearing"),
         style: {
-          "--tint-colour": MO.colour
+          "--tint-colour": Ne.colour
         },
-        children: [(null === (DO = TO.sparkle) || void 0 === DO ? void 0 : DO.id) === MO.id && (0, gS.jsx)(oH, {}, TO.sparkle.count), (0, gS.jsx)("span", {
+        children: [(null === (Pe = Me.sparkle) || void 0 === Pe ? void 0 : Pe.id) === Ne.id && (0, Rq.jsx)(Iy, {}, Me.sparkle.count), (0, Rq.jsx)("span", {
           className: "SkyblockLampLightSwatch",
           "aria-hidden": "true"
-        }), (0, gS.jsx)("span", {
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockLampLightTintName",
-          children: MO.name
-        }), MO.wearing ? (0, gS.jsx)("span", {
+          children: Ne.name
+        }), Ne.wearing ? (0, Rq.jsx)("span", {
           className: "SkyblockLampLightBadge",
-          children: HO("skyblockGame:lampLightWearing")
-        }) : (0, gS.jsx)(ZS.f, {
-          disabled: !TO.canCommand || !MO.owned && !MO.affordable,
-          ariaLabel: MO.owned ? HO("skyblockGame:lampLightWearLabel", {
-            tint: MO.name
-          }) : HO("skyblockGame:lampLightBuyLabel", {
-            item: MO.name,
-            cost: MO.cost
+          children: ye("skyblockGame:lampLightWearing")
+        }) : (0, Rq.jsx)(Fq.e, {
+          disabled: !Me.canCommand || !Ne.owned && !Ne.affordable,
+          ariaLabel: Ne.owned ? ye("skyblockGame:lampLightWearLabel", {
+            tint: Ne.name
+          }) : ye("skyblockGame:lampLightBuyLabel", {
+            item: Ne.name,
+            cost: Ne.cost
           }),
           onClick: () => {
-            MO.owned ? SO.wearTint(MO.id) : SO.buy(MO.id)
+            Ne.owned ? qe.wearTint(Ne.id) : qe.buy(Ne.id)
           },
-          children: MO.owned ? HO("skyblockGame:lampLightWear") : MO.cost
+          children: Ne.owned ? ye("skyblockGame:lampLightWear") : Ne.cost
         })]
       })
     }
 
-    function bH(OO) {
+    function cy(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(XT, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(HM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = MO.shop;
-      return (0, gS.jsxs)("div", {
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Ne.shop;
+      return (0, Rq.jsxs)("div", {
         className: "SkyblockLampLightTab",
-        children: [(0, gS.jsxs)("div", {
+        children: [(0, Rq.jsxs)("div", {
           className: "SkyblockLampLightTop",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockLampLightBalance",
-            children: MO.balance
-          }), (0, gS.jsxs)("button", {
+            children: Ne.balance
+          }), (0, Rq.jsxs)("button", {
             type: "button",
             role: "switch",
-            "aria-checked": MO.releasing,
-            className: TS()("SkyblockLampLightSwitch", MO.releasing && "On"),
-            disabled: MO.releasing ? "ready" !== MO.status : !MO.canCommand,
+            "aria-checked": Ne.releasing,
+            className: Mq()("SkyblockLampLightSwitch", Ne.releasing && "On"),
+            disabled: Ne.releasing ? "ready" !== Ne.status : !Ne.canCommand,
             onClick: () => {
-              DO.setRelease(!MO.releasing)
+              Pe.setRelease(!Ne.releasing)
             },
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockLampLightSwitchTrack",
               "aria-hidden": "true",
-              children: (0, gS.jsx)("span", {
+              children: (0, Rq.jsx)("span", {
                 className: "SkyblockLampLightSwitchKnob"
               })
-            }), TO("skyblockGame:lampLightRelease")]
-          }), (0, gS.jsx)("span", {
+            }), Me("skyblockGame:lampLightRelease")]
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockLampLightHint",
-            children: TO("skyblockGame:lampLightReleaseHint")
+            children: Me("skyblockGame:lampLightReleaseHint")
           })]
-        }), null !== MO.notice && (0, gS.jsx)("p", {
+        }), null !== Ne.notice && (0, Rq.jsx)("p", {
           className: "SkyblockLampLightNotice",
           role: "status",
-          children: MO.notice
-        }), null !== SO && (0, gS.jsxs)(gS.Fragment, {
-          children: [(0, gS.jsxs)("div", {
+          children: Ne.notice
+        }), null !== qe && (0, Rq.jsxs)(Rq.Fragment, {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockLampLightSectionHead",
-            children: [(0, gS.jsx)("h3", {
-              children: TO("skyblockGame:lampLightCharms")
-            }), (0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("h3", {
+              children: Me("skyblockGame:lampLightCharms")
+            }), (0, Rq.jsx)("span", {
               className: "SkyblockLampLightOddsFor",
-              children: SO.oddsFor
-            }), (0, gS.jsx)("div", {
+              children: qe.oddsFor
+            }), (0, Rq.jsx)("div", {
               className: "SkyblockLampLightSituations",
               role: "group",
-              children: ["open", "bloom"].map((OO => (0, gS.jsx)("button", {
+              children: ["open", "bloom"].map((ee => (0, Rq.jsx)("button", {
                 type: "button",
-                "aria-pressed": MO.situation === OO,
-                className: TS()("SkyblockLampLightSituation", MO.situation === OO && "Selected"),
+                "aria-pressed": Ne.situation === ee,
+                className: Mq()("SkyblockLampLightSituation", Ne.situation === ee && "Selected"),
                 onClick: () => {
-                  DO.setSituation(OO)
+                  Pe.setSituation(ee)
                 },
-                children: TO("open" === OO ? "skyblockGame:lampLightOpenWater" : "skyblockGame:lampLightInBloom")
-              }, OO)))
+                children: Me("open" === ee ? "skyblockGame:lampLightOpenWater" : "skyblockGame:lampLightInBloom")
+              }, ee)))
             })]
-          }), !SO.heldRod && (0, gS.jsx)("p", {
+          }), !qe.heldRod && (0, Rq.jsx)("p", {
             className: "SkyblockLampLightHoldRod",
-            children: TO("skyblockGame:lampLightHoldRod")
-          }), (0, gS.jsx)("ul", {
+            children: Me("skyblockGame:lampLightHoldRod")
+          }), (0, Rq.jsx)("ul", {
             className: "SkyblockLampLightCharms",
-            children: SO.charms.map((OO => (0, gS.jsx)(vH, {
-              charm: OO,
-              view: MO,
-              controller: DO
-            }, OO.id)))
-          }), (0, gS.jsx)("div", {
+            children: qe.charms.map((ee => (0, Rq.jsx)(iy, {
+              charm: ee,
+              view: Ne,
+              controller: Pe
+            }, ee.id)))
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockLampLightSectionHead",
-            children: (0, gS.jsx)("h3", {
-              children: TO("skyblockGame:lampLightTints")
+            children: (0, Rq.jsx)("h3", {
+              children: Me("skyblockGame:lampLightTints")
             })
-          }), (0, gS.jsxs)("ul", {
+          }), (0, Rq.jsxs)("ul", {
             className: "SkyblockLampLightTints",
-            children: [(0, gS.jsxs)("li", {
-              className: TS()("SkyblockLampLightTint", "Islands", SO.wearingIslandColours && "Wearing"),
-              children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsxs)("li", {
+              className: Mq()("SkyblockLampLightTint", "Islands", qe.wearingIslandColours && "Wearing"),
+              children: [(0, Rq.jsx)("span", {
                 className: "SkyblockLampLightSwatch",
                 "aria-hidden": "true"
-              }), (0, gS.jsx)("span", {
+              }), (0, Rq.jsx)("span", {
                 className: "SkyblockLampLightTintName",
-                children: TO("skyblockGame:lampLightIslandColours")
-              }), SO.wearingIslandColours ? (0, gS.jsx)("span", {
+                children: Me("skyblockGame:lampLightIslandColours")
+              }), qe.wearingIslandColours ? (0, Rq.jsx)("span", {
                 className: "SkyblockLampLightBadge",
-                children: TO("skyblockGame:lampLightWearing")
-              }) : (0, gS.jsx)(ZS.f, {
-                disabled: !MO.canCommand,
-                ariaLabel: TO("skyblockGame:lampLightWearLabel", {
-                  tint: TO("skyblockGame:lampLightIslandColours")
+                children: Me("skyblockGame:lampLightWearing")
+              }) : (0, Rq.jsx)(Fq.e, {
+                disabled: !Ne.canCommand,
+                ariaLabel: Me("skyblockGame:lampLightWearLabel", {
+                  tint: Me("skyblockGame:lampLightIslandColours")
                 }),
                 onClick: () => {
-                  DO.wearTint(null)
+                  Pe.wearTint(null)
                 },
-                children: TO("skyblockGame:lampLightWear")
+                children: Me("skyblockGame:lampLightWear")
               })]
-            }), SO.tints.map((OO => (0, gS.jsx)(VH, {
-              tint: OO,
-              view: MO,
-              controller: DO
-            }, OO.id)))]
+            }), qe.tints.map((ee => (0, Rq.jsx)(Oy, {
+              tint: ee,
+              view: Ne,
+              controller: Pe
+            }, ee.id)))]
           })]
         })]
       })
     }
 
-    function GH(OO) {
+    function ay(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(XT, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(HM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)();
-      return MO.releasing ? (0, gS.jsx)(HS.h, {
-        children: (0, gS.jsxs)("button", {
+          t: Me
+        } = (0, Qq.D)();
+      return Ne.releasing ? (0, Rq.jsx)(yq.f, {
+        children: (0, Rq.jsxs)("button", {
           type: "button",
           className: "SkyblockLampLightPill",
           onClick: () => {
-            DO.setRelease(!1)
+            Pe.setRelease(!1)
           },
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockLampLightPillOrb",
             "aria-hidden": "true"
-          }), (0, gS.jsxs)("span", {
+          }), (0, Rq.jsxs)("span", {
             className: "SkyblockLampLightPillText SmallTextBold",
-            children: [TO("skyblockGame:lampLightReleasing"), " \xb7 ", MO.balance]
-          }), (0, gS.jsx)("span", {
+            children: [Me("skyblockGame:lampLightReleasing"), " \xb7 ", Ne.balance]
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockLampLightPillStop SmallTextBold",
-            children: TO("skyblockGame:lampLightKeepCatches")
-          }), null !== MO.gained && (0, gS.jsx)("span", {
+            children: Me("skyblockGame:lampLightKeepCatches")
+          }), null !== Ne.gained && (0, Rq.jsx)("span", {
             className: "SkyblockLampLightPillGain SmallTextBold",
             "aria-hidden": "true",
-            children: MO.gained.text
-          }, MO.gained.count)]
+            children: Ne.gained.text
+          }, Ne.gained.count)]
         })
       }) : null
     }
 
-    function nH(OO) {
+    function by(ee) {
       let {
-        island: DO,
-        view: MO,
-        aim: TO
-      } = OO;
+        island: Pe,
+        view: Ne,
+        aim: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, QS.E)(), HO = DO.featuredFish;
-      return (0, gS.jsxs)("li", {
-        className: TS()("SkyblockKeepersChairIsland", `Island-${DO.id}`, DO.favoured && "Aimed", !DO.relit && "Dark"),
-        children: [(0, gS.jsx)("h3", {
-          children: DO.name
-        }), DO.relit && null !== HO ? (0, gS.jsxs)("div", {
+        t: qe
+      } = (0, Qq.D)(), ye = Pe.featuredFish;
+      return (0, Rq.jsxs)("li", {
+        className: Mq()("SkyblockKeepersChairIsland", `Island-${Pe.id}`, Pe.favoured && "Aimed", !Pe.relit && "Dark"),
+        children: [(0, Rq.jsx)("h3", {
+          children: Pe.name
+        }), Pe.relit && null !== ye ? (0, Rq.jsxs)("div", {
           className: "SkyblockKeepersChairNotice",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairNoticeLabel",
-            children: SO("skyblockGame:keepersChairTideNotice")
-          }), (0, gS.jsx)("span", {
+            children: qe("skyblockGame:keepersChairTideNotice")
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairFish",
-            children: (0, gS.jsx)(uS.e, {
-              itemName: HO.itemName,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: ye.itemName,
               amount: 0
             })
-          }), (0, gS.jsx)("span", {
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairFishName",
-            children: HO.displayName
+            children: ye.displayName
           })]
-        }) : (0, gS.jsx)("div", {
+        }) : (0, Rq.jsx)("div", {
           className: "SkyblockKeepersChairNotice",
-          children: (0, gS.jsx)("span", {
+          children: (0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairDarkLens",
-            children: SO("skyblockGame:keepersChairDark")
+            children: qe("skyblockGame:keepersChairDark")
           })
-        }), DO.relit && (DO.favoured ? (0, gS.jsx)("span", {
+        }), Pe.relit && (Pe.favoured ? (0, Rq.jsx)("span", {
           className: "SkyblockKeepersChairAimedBadge",
-          children: SO("skyblockGame:keepersChairAimed")
-        }) : (0, gS.jsx)(ZS.f, {
+          children: qe("skyblockGame:keepersChairAimed")
+        }) : (0, Rq.jsx)(Fq.e, {
           className: "SkyblockKeepersChairAim",
-          disabled: !MO.canAim,
-          ariaLabel: SO("skyblockGame:keepersChairAimLabel", {
-            island: DO.name
+          disabled: !Ne.canAim,
+          ariaLabel: qe("skyblockGame:keepersChairAimLabel", {
+            island: Pe.name
           }),
           onClick: () => {
-            TO(DO.id)
+            Me(Pe.id)
           },
-          children: SO("skyblockGame:keepersChairAim")
+          children: qe("skyblockGame:keepersChairAim")
         }))]
-      }, DO.favoured ? MO.aimedCount : 0)
+      }, Pe.favoured ? Ne.aimedCount : 0)
     }
 
-    function OI(OO) {
+    function eY(ee) {
       let {
-        controller: DO,
-        lampLight: MO
-      } = OO;
-      const TO = (0, LS.g)(aT, DO.getSnapshot()),
-        SO = (0, LS.g)(XT, MO.getSnapshot()),
-        [HO, IO] = (0, sO.useState)("lamp"),
+        controller: Pe,
+        lampLight: Ne
+      } = ee;
+      const Me = (0, xq.k)(sM, Pe.getSnapshot()),
+        qe = (0, xq.k)(HM, Ne.getSnapshot()),
+        [ye, Ye] = (0, je.useState)("lamp"),
         {
-          t: uO
-        } = (0, QS.E)(),
-        kO = US();
-      if (!TO.enabled) return null;
-      const aO = "light" === HO && SO.enabled;
-      return (0, gS.jsx)(CS.b, {
-        show: TO.open,
-        close: DO.dismiss,
+          t: te
+        } = (0, Qq.D)(),
+        le = Zq();
+      if (!Me.enabled) return null;
+      const se = "light" === ye && qe.enabled;
+      return (0, Rq.jsx)(Vq.c, {
+        show: Me.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
-          className: TS()("SkyblockSkillsPanel", "SkyblockKeepersChairPanel", aO && "OnLampLight"),
+        children: (0, Rq.jsxs)("section", {
+          className: Mq()("SkyblockSkillsPanel", "SkyblockKeepersChairPanel", se && "OnLampLight"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockKeepersChairTitle",
           tabIndex: -1,
-          ref: kO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: le,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockKeepersChairHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockKeepersChairTitle",
-                children: uO("skyblockGame:keepersChairTitle")
-              }), (0, gS.jsx)("p", {
-                children: uO(aO ? "skyblockGame:keeperWickLampLightWelcome" : "skyblockGame:keeperWickKeepersChairWelcome")
+                children: te("skyblockGame:keepersChairTitle")
+              }), (0, Rq.jsx)("p", {
+                children: te(se ? "skyblockGame:keeperWickLampLightWelcome" : "skyblockGame:keeperWickKeepersChairWelcome")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              ariaLabel: uO("skyblockGame:keepersChairClose"),
-              onClick: DO.dismiss
+              ariaLabel: te("skyblockGame:keepersChairClose"),
+              onClick: Pe.dismiss
             })]
-          }), SO.enabled && (0, gS.jsx)("div", {
+          }), qe.enabled && (0, Rq.jsx)("div", {
             className: "SkyblockKeepersChairTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: ["lamp", "light"].map((OO => (0, gS.jsxs)("button", {
+            children: ["lamp", "light"].map((ee => (0, Rq.jsxs)("button", {
               type: "button",
               role: "tab",
-              "aria-selected": "light" === OO === aO,
+              "aria-selected": "light" === ee === se,
               "data-pad-tab": !0,
-              "data-pad-selected": "light" === OO === aO ? "true" : void 0,
-              className: TS()("SkyblockKeepersChairTab", "light" === OO === aO && "Selected"),
+              "data-pad-selected": "light" === ee === se ? "true" : void 0,
+              className: Mq()("SkyblockKeepersChairTab", "light" === ee === se && "Selected"),
               onClick: () => {
-                IO(OO)
+                Ye(ee)
               },
-              children: [uO("lamp" === OO ? "skyblockGame:lampLightChairTab" : "skyblockGame:lampLightTab"), "light" === OO && (0, gS.jsx)("span", {
+              children: [te("lamp" === ee ? "skyblockGame:lampLightChairTab" : "skyblockGame:lampLightTab"), "light" === ee && (0, Rq.jsx)("span", {
                 className: "SkyblockKeepersChairTabBalance",
-                children: SO.balance
+                children: qe.balance
               })]
-            }, OO)))
-          }), (0, gS.jsx)("div", {
+            }, ee)))
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockKeepersChairTabPanel",
             "data-pad-tab-panel": !0,
-            children: aO ? (0, gS.jsx)(bH, {
-              controller: MO
-            }) : (0, gS.jsx)(DI, {
-              view: TO,
-              controller: DO
+            children: se ? (0, Rq.jsx)(cy, {
+              controller: Ne
+            }) : (0, Rq.jsx)(PY, {
+              view: Me,
+              controller: Pe
             })
           })]
         })
       })
     }
 
-    function DI(OO) {
+    function PY(ee) {
       let {
-        view: DO,
-        controller: MO
-      } = OO;
+        view: Pe,
+        controller: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)(gS.Fragment, {
-        children: [(0, gS.jsx)("ul", {
+        t: Me
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)(Rq.Fragment, {
+        children: [(0, Rq.jsx)("ul", {
           className: "SkyblockKeepersChairIslands",
-          children: DO.islands.map((OO => (0, gS.jsx)(nH, {
-            island: OO,
-            view: DO,
-            aim: MO.aim
-          }, OO.id)))
-        }), null !== DO.almanac && (0, gS.jsxs)("div", {
+          children: Pe.islands.map((ee => (0, Rq.jsx)(by, {
+            island: ee,
+            view: Pe,
+            aim: Ne.aim
+          }, ee.id)))
+        }), null !== Pe.almanac && (0, Rq.jsxs)("div", {
           className: "SkyblockKeepersChairAlmanac",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairAlmanacLabel",
-            children: TO("skyblockGame:passageTitle")
-          }), (0, gS.jsxs)("span", {
+            children: Me("skyblockGame:passageTitle")
+          }), (0, Rq.jsxs)("span", {
             className: "SkyblockKeepersChairAlmanacWeek",
-            children: [(0, gS.jsx)(BH, {
-              phase: DO.almanac.phase
-            }), DO.almanac.phaseName]
-          }), (0, gS.jsxs)("span", {
+            children: [(0, Rq.jsx)(ry, {
+              phase: Pe.almanac.phase
+            }), Pe.almanac.phaseName]
+          }), (0, Rq.jsxs)("span", {
             className: "SkyblockKeepersChairAlmanacWeek Next",
-            children: [(0, gS.jsx)(BH, {
-              phase: DO.almanac.nextPhase
-            }), DO.almanac.next]
+            children: [(0, Rq.jsx)(ry, {
+              phase: Pe.almanac.nextPhase
+            }), Pe.almanac.next]
           })]
-        }), (0, gS.jsxs)("footer", {
+        }), (0, Rq.jsxs)("footer", {
           className: "SkyblockKeepersChairFooter",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockKeepersChairFavour",
-            children: TO("skyblockGame:keepersChairFavour")
-          }), DO.aimed && (0, gS.jsx)(ZS.X, {
+            children: Me("skyblockGame:keepersChairFavour")
+          }), Pe.aimed && (0, Rq.jsx)(Fq.Z, {
             className: "SkyblockKeepersChairRest",
-            disabled: !DO.canAim,
+            disabled: !Pe.canAim,
             onClick: () => {
-              MO.aim(null)
+              Ne.aim(null)
             },
-            children: TO("skyblockGame:keepersChairRest")
+            children: Me("skyblockGame:keepersChairRest")
           })]
-        }), null !== DO.status && (0, gS.jsx)("p", {
-          className: TS()("SkyblockKeepersChairStatus", "refused" === DO.status.tone ? "Refused" : "Shines"),
+        }), null !== Pe.status && (0, Rq.jsx)("p", {
+          className: Mq()("SkyblockKeepersChairStatus", "refused" === Pe.status.tone ? "Refused" : "Shines"),
           role: "status",
-          children: DO.status.text
+          children: Pe.status.text
         })]
       })
     }
 
-    function MI(OO) {
+    function NY(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(LT, DO.getSnapshot());
-      if (!TO.enabled) return null;
-      const SO = TO.freshCount > 0 ? MO("skyblockGame:reachLogOpenNews", {
-        count: TO.freshCount
-      }) : MO("skyblockGame:reachLogOpen");
-      return (0, gS.jsx)(HS.h, {
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(xM, Pe.getSnapshot());
+      if (!Me.enabled) return null;
+      const qe = Me.freshCount > 0 ? Ne("skyblockGame:reachLogOpenNews", {
+        count: Me.freshCount
+      }) : Ne("skyblockGame:reachLogOpen");
+      return (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsxs)("button", {
+        children: (0, Rq.jsxs)("button", {
           type: "button",
-          className: TS()("SkyblockReachLogButton", TO.freshCount > 0 && "HasNews", TO.pending && "Pending"),
-          "aria-label": SO,
-          title: SO,
-          onClick: DO.ask,
-          children: [TO.news && (0, gS.jsx)("span", {
+          className: Mq()("SkyblockReachLogButton", Me.freshCount > 0 && "HasNews", Me.pending && "Pending"),
+          "aria-label": qe,
+          title: qe,
+          onClick: Pe.ask,
+          children: [Me.news && (0, Rq.jsx)("span", {
             className: "SkyblockReachLogPulse",
             "aria-hidden": "true"
-          }, `pulse:${TO.newsToken}`), (0, gS.jsx)("span", {
-            className: TS()("SkyblockReachLogIcon", TO.news && "Jump"),
+          }, `pulse:${Me.newsToken}`), (0, Rq.jsx)("span", {
+            className: Mq()("SkyblockReachLogIcon", Me.news && "Jump"),
             "aria-hidden": "true",
-            children: (0, gS.jsx)(uS.e, {
-              itemName: zT,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: LM,
               amount: 0
             })
-          }, `icon:${TO.newsToken}`), TO.freshCount > 0 && (0, gS.jsx)("span", {
+          }, `icon:${Me.newsToken}`), Me.freshCount > 0 && (0, Rq.jsx)("span", {
             className: "SkyblockReachLogBadge",
-            children: TO.freshCount
+            children: Me.freshCount
           })]
         })
       })
     }
 
-    function TI(OO) {
+    function MY(ee) {
       let {
-        gift: DO
-      } = OO;
-      return (0, gS.jsx)("li", {
-        className: TS()("SkyblockRegularsGift", DO.given && "Given"),
-        children: DO.text
+        gift: Pe
+      } = ee;
+      return (0, Rq.jsx)("li", {
+        className: Mq()("SkyblockRegularsGift", Pe.given && "Given"),
+        children: Pe.text
       })
     }
 
-    function SI(OO) {
+    function qY(ee) {
       let {
-        regular: DO
-      } = OO;
+        regular: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("li", {
-        className: TS()("SkyblockRegularsCard", DO.tagged ? "Tagged" : "Untagged", DO.resting && "Resting"),
-        children: [(0, gS.jsxs)("div", {
+        t: Ne
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("li", {
+        className: Mq()("SkyblockRegularsCard", Pe.tagged ? "Tagged" : "Untagged", Pe.resting && "Resting"),
+        children: [(0, Rq.jsxs)("div", {
           className: "SkyblockRegularsCardTop",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockRegularsIcon",
-            title: DO.fishName,
-            children: (0, gS.jsx)(uS.e, {
-              itemName: DO.itemName,
+            title: Pe.fishName,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: Pe.itemName,
               amount: 0
             })
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockRegularsNames",
-            children: [(0, gS.jsx)("h3", {
-              children: DO.name
-            }), (0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("h3", {
+              children: Pe.name
+            }), (0, Rq.jsx)("span", {
               className: "SkyblockRegularsFish",
-              children: DO.fishName
+              children: Pe.fishName
             })]
           })]
-        }), (0, gS.jsx)("p", {
+        }), (0, Rq.jsx)("p", {
           className: "SkyblockRegularsLine",
-          children: DO.line
-        }), (0, gS.jsxs)("p", {
+          children: Pe.line
+        }), (0, Rq.jsxs)("p", {
           className: "SkyblockRegularsStats",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockRegularsSize",
-            children: DO.size
-          }), DO.tagged && (0, gS.jsx)("span", {
+            children: Pe.size
+          }), Pe.tagged && (0, Rq.jsx)("span", {
             className: "SkyblockRegularsMeetings",
-            children: DO.resting ? MO("skyblockGame:regularsResting") : DO.meetings
+            children: Pe.resting ? Ne("skyblockGame:regularsResting") : Pe.meetings
           })]
-        }), (0, gS.jsx)("p", {
+        }), (0, Rq.jsx)("p", {
           className: "SkyblockRegularsChance",
-          children: DO.chance
-        }), (0, gS.jsx)("ul", {
+          children: Pe.chance
+        }), (0, Rq.jsx)("ul", {
           className: "SkyblockRegularsGifts",
-          children: DO.gifts.map((OO => (0, gS.jsx)(TI, {
-            gift: OO
-          }, OO.text)))
-        }), DO.history.length > 0 && (0, gS.jsx)("ul", {
+          children: Pe.gifts.map((ee => (0, Rq.jsx)(MY, {
+            gift: ee
+          }, ee.text)))
+        }), Pe.history.length > 0 && (0, Rq.jsx)("ul", {
           className: "SkyblockRegularsHistory",
-          children: DO.history.map(((OO, DO) => (0, gS.jsx)("li", {
-            children: OO
-          }, DO)))
+          children: Pe.history.map(((ee, Pe) => (0, Rq.jsx)("li", {
+            children: ee
+          }, Pe)))
         })]
       })
     }
 
-    function HI(OO) {
+    function yY(ee) {
       let {
-        controller: DO,
-        island: MO
-      } = OO;
+        controller: Pe,
+        island: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)(), SO = (0, LS.g)(lT, DO.getSnapshot()), HO = SO.islands.find((OO => OO.id === MO));
-      if (!SO.enabled || void 0 === HO) return null;
-      const IO = TO("skyblockGame:regularsOpen");
-      return (0, gS.jsxs)("button", {
+        t: Me
+      } = (0, Qq.D)(), qe = (0, xq.k)(UM, Pe.getSnapshot()), ye = qe.islands.find((ee => ee.id === Ne));
+      if (!qe.enabled || void 0 === ye) return null;
+      const Ye = Me("skyblockGame:regularsOpen");
+      return (0, Rq.jsxs)("button", {
         type: "button",
         className: "SkyblockRegularsStrip",
-        "aria-label": IO,
-        title: IO,
+        "aria-label": Ye,
+        title: Ye,
         onClick: () => {
-          DO.openIsland(MO)
+          Pe.openIsland(Ne)
         },
-        children: [(0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)("span", {
           className: "SkyblockRegularsStripTitle",
-          children: TO("skyblockGame:regularsTitle")
-        }), HO.regulars.map((OO => (0, gS.jsx)("span", {
-          className: TS()("SkyblockRegularsStripIcon", OO.tagged && "Tagged"),
-          title: OO.name,
-          children: (0, gS.jsx)(uS.e, {
-            itemName: OO.itemName,
+          children: Me("skyblockGame:regularsTitle")
+        }), ye.regulars.map((ee => (0, Rq.jsx)("span", {
+          className: Mq()("SkyblockRegularsStripIcon", ee.tagged && "Tagged"),
+          title: ee.name,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: ee.itemName,
             amount: 0
           })
-        }, OO.id)))]
+        }, ee.id)))]
       })
     }
 
-    function II(OO) {
-      var DO;
+    function YY(ee) {
+      var Pe;
       let {
-        controller: MO
-      } = OO;
-      const TO = (0, LS.g)(lT, MO.getSnapshot()),
+        controller: Ne
+      } = ee;
+      const Me = (0, xq.k)(UM, Ne.getSnapshot()),
         {
-          t: SO
-        } = (0, QS.E)(),
-        HO = US();
-      if (!TO.enabled) return null;
-      const IO = null !== (DO = TO.islands.find((OO => OO.id === TO.selected))) && void 0 !== DO ? DO : null;
-      return (0, gS.jsx)(CS.b, {
-        show: TO.open,
-        close: MO.dismiss,
+          t: qe
+        } = (0, Qq.D)(),
+        ye = Zq();
+      if (!Me.enabled) return null;
+      const Ye = null !== (Pe = Me.islands.find((ee => ee.id === Me.selected))) && void 0 !== Pe ? Pe : null;
+      return (0, Rq.jsx)(Vq.c, {
+        show: Me.open,
+        close: Ne.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockReachLogPanel SkyblockRegularsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockRegularsTitle",
           tabIndex: -1,
-          ref: HO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: ye,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockReachLogHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockRegularsTitle",
-                children: SO("skyblockGame:regularsTitle")
-              }), (0, gS.jsx)("p", {
-                children: SO("skyblockGame:pimRegularsLedgerWelcome")
+                children: qe("skyblockGame:regularsTitle")
+              }), (0, Rq.jsx)("p", {
+                children: qe("skyblockGame:pimRegularsLedgerWelcome")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: MO.dismiss
+              onClick: Ne.dismiss
             })]
-          }), (0, gS.jsx)("nav", {
+          }), (0, Rq.jsx)("nav", {
             className: "SkyblockReachLogTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: TO.islands.map((OO => {
-              const DO = OO.id === TO.selected;
-              return (0, gS.jsx)("button", {
+            children: Me.islands.map((ee => {
+              const Pe = ee.id === Me.selected;
+              return (0, Rq.jsx)("button", {
                 type: "button",
                 role: "tab",
-                "aria-selected": DO,
+                "aria-selected": Pe,
                 "data-pad-tab": !0,
-                "data-pad-selected": DO ? "true" : void 0,
-                className: TS()("SkyblockReachLogTab", `Island-${OO.id}`, DO && "Selected", OO.charm.given && "GoldPage"),
+                "data-pad-selected": Pe ? "true" : void 0,
+                className: Mq()("SkyblockReachLogTab", `Island-${ee.id}`, Pe && "Selected", ee.charm.given && "GoldPage"),
                 onClick: () => {
-                  MO.selectIsland(OO.id)
+                  Ne.selectIsland(ee.id)
                 },
-                children: (0, gS.jsx)("span", {
+                children: (0, Rq.jsx)("span", {
                   className: "SkyblockReachLogTabName",
-                  children: OO.name
+                  children: ee.name
                 })
-              }, OO.id)
+              }, ee.id)
             }))
-          }), (0, gS.jsxs)("div", {
-            className: TS()("SkyblockRegularsPage", null !== IO && `Island-${IO.id}`),
+          }), (0, Rq.jsxs)("div", {
+            className: Mq()("SkyblockRegularsPage", null !== Ye && `Island-${Ye.id}`),
             role: "tabpanel",
             "data-pad-tab-panel": !0,
-            children: [(0, gS.jsx)("p", {
+            children: [(0, Rq.jsx)("p", {
               className: "SkyblockRegularsHow",
-              children: SO("skyblockGame:regularsHow")
-            }), null !== IO && (0, gS.jsx)("ul", {
+              children: qe("skyblockGame:regularsHow")
+            }), null !== Ye && (0, Rq.jsx)("ul", {
               className: "SkyblockRegularsGrid",
-              children: IO.regulars.map((OO => (0, gS.jsx)(SI, {
-                regular: OO
-              }, OO.id)))
+              children: Ye.regulars.map((ee => (0, Rq.jsx)(qY, {
+                regular: ee
+              }, ee.id)))
             })]
-          }), null !== IO && (0, gS.jsx)("footer", {
+          }), null !== Ye && (0, Rq.jsx)("footer", {
             className: "SkyblockRegularsFooter",
-            children: (0, gS.jsx)("span", {
-              className: TS()("SkyblockRegularsCharm", IO.charm.given && "Given"),
-              children: IO.charm.text
+            children: (0, Rq.jsx)("span", {
+              className: Mq()("SkyblockRegularsCharm", Ye.charm.given && "Given"),
+              children: Ye.charm.text
             })
           })]
         })
       })
     }
-    const uI = [{
+    const tY = [{
         "--left": "12%",
         "--tilt": "14deg",
         "--duration": "11s",
@@ -8073,120 +8073,120 @@ export const modules = {
         "--duration": "14s",
         "--delay": "-9s"
       }],
-      kI = Array.from({
+      lY = Array.from({
         length: 6
-      }, ((OO, DO) => ({
-        "--x": `${(88*(.618034*DO%1)).toFixed(1)}%`,
-        "--y": `${(10+37*DO%70).toFixed(1)}%`,
-        "--size": 7 + DO % 3 * 3 + "rem",
-        "--drift-x": 3 * (DO % 3 - 1) + "rem",
-        "--drift-y": 2 * (DO % 2 === 0 ? -1 : 1) + "rem",
-        "--duration": 14 + DO % 4 * 3 + "s",
-        "--delay": 2.5 * -DO + "s"
+      }, ((ee, Pe) => ({
+        "--x": `${(88*(.618034*Pe%1)).toFixed(1)}%`,
+        "--y": `${(10+37*Pe%70).toFixed(1)}%`,
+        "--size": 7 + Pe % 3 * 3 + "rem",
+        "--drift-x": 3 * (Pe % 3 - 1) + "rem",
+        "--drift-y": 2 * (Pe % 2 === 0 ? -1 : 1) + "rem",
+        "--duration": 14 + Pe % 4 * 3 + "s",
+        "--delay": 2.5 * -Pe + "s"
       }))),
-      aI = Array.from({
+      sY = Array.from({
         length: 14
-      }, ((OO, DO) => ({
-        "--left": `${(3+94*((.618034*DO+.3)%1)).toFixed(1)}%`,
-        "--size": 4 + DO % 4 * 2 + "px",
-        "--sway": DO % 3 * 3 + 3 + "px",
-        "--duration": `${(8+7*DO%6*1.1).toFixed(1)}s`,
-        "--delay": `${(-1.73*DO%12).toFixed(2)}s`
+      }, ((ee, Pe) => ({
+        "--left": `${(3+94*((.618034*Pe+.3)%1)).toFixed(1)}%`,
+        "--size": 4 + Pe % 4 * 2 + "px",
+        "--sway": Pe % 3 * 3 + 3 + "px",
+        "--duration": `${(8+7*Pe%6*1.1).toFixed(1)}s`,
+        "--delay": `${(-1.73*Pe%12).toFixed(2)}s`
       }))),
-      QI = (0, sO.memo)((function(OO) {
+      QY = (0, je.memo)((function(ee) {
         let {
-          island: DO
-        } = OO;
-        return (0, gS.jsxs)("div", {
-          className: TS()("SkyblockReachLogDepths", null !== DO && `Island-${DO}`),
+          island: Pe
+        } = ee;
+        return (0, Rq.jsxs)("div", {
+          className: Mq()("SkyblockReachLogDepths", null !== Pe && `Island-${Pe}`),
           "aria-hidden": "true",
-          children: [uI.map(((OO, DO) => (0, gS.jsx)("span", {
+          children: [tY.map(((ee, Pe) => (0, Rq.jsx)("span", {
             className: "SkyblockReachLogShaft",
-            style: OO
-          }, `shaft${DO}`))), kI.map(((OO, DO) => (0, gS.jsx)("span", {
-            className: TS()("SkyblockReachLogMote", DO % 2 === 1 && "Violet"),
-            style: OO
-          }, `mote${DO}`))), aI.map(((OO, DO) => (0, gS.jsx)("span", {
+            style: ee
+          }, `shaft${Pe}`))), lY.map(((ee, Pe) => (0, Rq.jsx)("span", {
+            className: Mq()("SkyblockReachLogMote", Pe % 2 === 1 && "Violet"),
+            style: ee
+          }, `mote${Pe}`))), sY.map(((ee, Pe) => (0, Rq.jsx)("span", {
             className: "SkyblockReachLogBubble",
-            style: OO
-          }, `bubble${DO}`)))]
+            style: ee
+          }, `bubble${Pe}`)))]
         })
       })),
-      LI = 100;
+      xY = 100;
 
-    function gI(OO) {
+    function RY(ee) {
       let {
-        view: DO
-      } = OO;
+        view: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)();
-      if (null === DO || 0 === DO.total) return null;
-      const TO = LI * DO.aspect,
-        SO = MO("skyblockGame:hiddenWatersCount", {
-          found: DO.found,
-          total: DO.total
+        t: Ne
+      } = (0, Qq.D)();
+      if (null === Pe || 0 === Pe.total) return null;
+      const Me = xY * Pe.aspect,
+        qe = Ne("skyblockGame:hiddenWatersCount", {
+          found: Pe.found,
+          total: Pe.total
         });
-      return (0, gS.jsxs)("div", {
+      return (0, Rq.jsxs)("div", {
         className: "SkyblockHiddenWatersStrip",
-        title: `${MO("skyblockGame:hiddenWatersTitle")}: ${SO}`,
-        children: [(0, gS.jsxs)("svg", {
+        title: `${Ne("skyblockGame:hiddenWatersTitle")}: ${qe}`,
+        children: [(0, Rq.jsxs)("svg", {
           className: "SkyblockHiddenWatersOutline",
-          viewBox: `0 0 100 ${TO}`,
+          viewBox: `0 0 100 ${Me}`,
           "aria-hidden": "true",
-          children: [DO.islands.map(((OO, DO) => (0, gS.jsx)("ellipse", {
+          children: [Pe.islands.map(((ee, Pe) => (0, Rq.jsx)("ellipse", {
             className: "SkyblockHiddenWatersIsland",
-            cx: (OO.left + OO.width / 2) * LI,
-            cy: (OO.top + OO.height / 2) * TO,
-            rx: OO.width / 2 * LI,
-            ry: OO.height / 2 * TO
-          }, DO))), DO.pins.map(((OO, DO) => (0, gS.jsx)("circle", {
+            cx: (ee.left + ee.width / 2) * xY,
+            cy: (ee.top + ee.height / 2) * Me,
+            rx: ee.width / 2 * xY,
+            ry: ee.height / 2 * Me
+          }, Pe))), Pe.pins.map(((ee, Pe) => (0, Rq.jsx)("circle", {
             className: "SkyblockHiddenWatersPin",
-            cx: OO.left * LI,
-            cy: OO.top * TO,
+            cx: ee.left * xY,
+            cy: ee.top * Me,
             r: 13
-          }, DO)))]
-        }), (0, gS.jsxs)("span", {
+          }, Pe)))]
+        }), (0, Rq.jsxs)("span", {
           className: "SkyblockHiddenWatersText",
-          children: [(0, gS.jsx)("span", {
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockHiddenWatersTitle",
-            children: MO("skyblockGame:hiddenWatersTitle")
-          }), (0, gS.jsx)("span", {
-            className: DO.found === DO.total ? "SkyblockHiddenWatersCount AllFound" : "SkyblockHiddenWatersCount",
-            children: SO
+            children: Ne("skyblockGame:hiddenWatersTitle")
+          }), (0, Rq.jsx)("span", {
+            className: Pe.found === Pe.total ? "SkyblockHiddenWatersCount AllFound" : "SkyblockHiddenWatersCount",
+            children: qe
           })]
         })]
       })
     }
 
-    function zI(OO) {
+    function LY(ee) {
       let {
-        view: DO,
-        island: MO
-      } = OO;
+        view: Pe,
+        island: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)(), SO = null === DO || void 0 === DO ? void 0 : DO.glimpses.get(MO);
-      return void 0 === SO || 0 === SO.length ? null : (0, gS.jsxs)("div", {
+        t: Me
+      } = (0, Qq.D)(), qe = null === Pe || void 0 === Pe ? void 0 : Pe.glimpses.get(Ne);
+      return void 0 === qe || 0 === qe.length ? null : (0, Rq.jsxs)("div", {
         className: "SkyblockHiddenWatersGlimpses",
-        children: [(0, gS.jsx)("span", {
+        children: [(0, Rq.jsx)("span", {
           className: "SkyblockHiddenWatersGlimpsesTitle",
-          children: TO("skyblockGame:hiddenWatersGlimpsed")
-        }), (0, gS.jsx)("span", {
+          children: Me("skyblockGame:hiddenWatersGlimpsed")
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockHiddenWatersGlimpsesRow",
-          children: SO.map((OO => (0, gS.jsx)("span", {
+          children: qe.map((ee => (0, Rq.jsx)("span", {
             className: "SkyblockHiddenWatersSilhouette",
             "aria-hidden": "true",
-            children: (0, gS.jsx)(uS.e, {
-              itemName: OO,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: ee,
               amount: 0
             })
-          }, OO)))
+          }, ee)))
         })]
       })
     }
-    const EI = ["Bronze", "Silver", "Gold"],
-      PI = [{
+    const mY = ["Bronze", "Silver", "Gold"],
+      hY = [{
         className: "Bloom",
         titleKey: "skyblockGame:reachLogRibbonBloomTitle",
         legendKey: "skyblockGame:reachLogLegendBloom"
@@ -8199,482 +8199,482 @@ export const modules = {
         titleKey: "skyblockGame:reachLogRibbonLetGoTitle",
         legendKey: "skyblockGame:reachLogLegendLetGo"
       }],
-      xI = PI.slice(0, 2);
+      uY = hY.slice(0, 2);
 
-    function XI(OO) {
-      return OO ? PI : xI
+    function HY(ee) {
+      return ee ? hY : uY
     }
 
-    function pI(OO) {
+    function XY(ee) {
       let {
-        fish: DO,
-        letGoShown: MO
-      } = OO;
+        fish: Pe,
+        letGoShown: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("span", {
+        t: Me
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("span", {
         className: "SkyblockReachLogMarks",
-        children: [EI.map(((OO, MO) => {
-          const SO = MO < DO.marks;
-          return (0, gS.jsx)("span", {
-            className: TS()("SkyblockReachLogPip", OO, SO && "Earned", SO && DO.fresh && MO === DO.marks - 1 && "Newest"),
-            title: TO(gT[MO])
-          }, OO)
-        })), (0, gS.jsx)("span", {
+        children: [mY.map(((ee, Ne) => {
+          const qe = Ne < Pe.marks;
+          return (0, Rq.jsx)("span", {
+            className: Mq()("SkyblockReachLogPip", ee, qe && "Earned", qe && Pe.fresh && Ne === Pe.marks - 1 && "Newest"),
+            title: Me(RM[Ne])
+          }, ee)
+        })), (0, Rq.jsx)("span", {
           className: "SkyblockReachLogDivider"
-        }), XI(MO).map(((OO, MO) => (0, gS.jsx)("span", {
-          className: TS()("SkyblockReachLogRibbon", OO.className, !0 === DO.ribbons[MO] && "Earned"),
-          title: TO(OO.titleKey)
-        }, OO.className)))]
+        }), HY(Ne).map(((ee, Ne) => (0, Rq.jsx)("span", {
+          className: Mq()("SkyblockReachLogRibbon", ee.className, !0 === Pe.ribbons[Ne] && "Earned"),
+          title: Me(ee.titleKey)
+        }, ee.className)))]
       })
     }
 
-    function wI(OO) {
+    function dY(ee) {
       let {
-        letGoShown: DO,
-        haloShown: MO
-      } = OO;
+        letGoShown: Pe,
+        haloShown: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("span", {
+        t: Me
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("span", {
         className: "SkyblockReachLogLegend",
-        children: [(0, gS.jsxs)("span", {
+        children: [(0, Rq.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: TO("skyblockGame:reachLogMarks"),
-          children: [(0, gS.jsx)("span", {
+          title: Me("skyblockGame:reachLogMarks"),
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockReachLogPip Gold Earned"
-          }), TO("skyblockGame:reachLogLegendMarks")]
-        }), XI(DO).map((OO => (0, gS.jsxs)("span", {
+          }), Me("skyblockGame:reachLogLegendMarks")]
+        }), HY(Pe).map((ee => (0, Rq.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: TO(OO.titleKey),
-          children: [(0, gS.jsx)("span", {
-            className: TS()("SkyblockReachLogRibbon", OO.className, "Earned")
-          }), TO(OO.legendKey)]
-        }, OO.className))), (0, gS.jsxs)("span", {
+          title: Me(ee.titleKey),
+          children: [(0, Rq.jsx)("span", {
+            className: Mq()("SkyblockReachLogRibbon", ee.className, "Earned")
+          }), Me(ee.legendKey)]
+        }, ee.className))), (0, Rq.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: TO("skyblockGame:reachLogGlimmerTitle"),
-          children: [(0, gS.jsx)("span", {
+          title: Me("skyblockGame:reachLogGlimmerTitle"),
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockReachLogGlimmer"
-          }), TO("skyblockGame:reachLogLegendGlimmer")]
-        }), MO && (0, gS.jsxs)("span", {
+          }), Me("skyblockGame:reachLogLegendGlimmer")]
+        }), Ne && (0, Rq.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: TO("skyblockGame:reachLogHaloTitle"),
-          children: [(0, gS.jsx)("span", {
+          title: Me("skyblockGame:reachLogHaloTitle"),
+          children: [(0, Rq.jsx)("span", {
             className: "SkyblockReachLogHalo"
-          }), TO("skyblockGame:reachLogLegendHalo")]
+          }), Me("skyblockGame:reachLogLegendHalo")]
         })]
       })
     }
 
-    function CI(OO) {
+    function VY(ee) {
       let {
-        returner: DO
-      } = OO;
-      return (0, gS.jsxs)("div", {
-        className: TS()("SkyblockReachLogReturner", DO.back && "Back"),
-        children: [(0, gS.jsx)("span", {
+        returner: Pe
+      } = ee;
+      return (0, Rq.jsxs)("div", {
+        className: Mq()("SkyblockReachLogReturner", Pe.back && "Back"),
+        children: [(0, Rq.jsx)("span", {
           className: "SkyblockReachLogReturnerIcon",
           "aria-hidden": "true",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: DO.itemName,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: Pe.itemName,
             amount: 0
           })
-        }), (0, gS.jsx)("span", {
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockReachLogReturnerLine",
-          children: DO.line
+          children: Pe.line
         })]
       })
     }
 
-    function ZI(OO) {
+    function FY(ee) {
       let {
-        fish: DO,
-        letGoShown: MO
-      } = OO;
+        fish: Pe,
+        letGoShown: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, QS.E)();
-      return (0, gS.jsxs)("li", {
-        className: TS()("SkyblockReachLogCard", DO.caught ? "Caught" : "Unknown", DO.marks >= 3 && "GoldCard", DO.fresh && "Fresh", DO.visitor && "Visitor"),
-        children: [DO.visitor && (0, gS.jsx)("span", {
+        t: Me
+      } = (0, Qq.D)();
+      return (0, Rq.jsxs)("li", {
+        className: Mq()("SkyblockReachLogCard", Pe.caught ? "Caught" : "Unknown", Pe.marks >= 3 && "GoldCard", Pe.fresh && "Fresh", Pe.visitor && "Visitor"),
+        children: [Pe.visitor && (0, Rq.jsx)("span", {
           className: "SkyblockReachLogVisitorTag",
-          children: TO("skyblockGame:reachLogVisitor")
-        }), DO.fresh && Array.from({
+          children: Me("skyblockGame:reachLogVisitor")
+        }), Pe.fresh && Array.from({
           length: 4
-        }, ((OO, DO) => (0, gS.jsx)("span", {
+        }, ((ee, Pe) => (0, Rq.jsx)("span", {
           className: "SkyblockReachLogSparkle"
-        }, DO))), (0, gS.jsxs)("span", {
+        }, Pe))), (0, Rq.jsxs)("span", {
           className: "SkyblockReachLogFishIcon",
           "aria-hidden": "true",
-          children: [DO.halo && (0, gS.jsx)("span", {
+          children: [Pe.halo && (0, Rq.jsx)("span", {
             className: "SkyblockReachLogHalo",
-            title: TO("skyblockGame:reachLogHaloTitle")
-          }), (0, gS.jsx)(uS.e, {
-            itemName: DO.itemName,
+            title: Me("skyblockGame:reachLogHaloTitle")
+          }), (0, Rq.jsx)(tq.c, {
+            itemName: Pe.itemName,
             amount: 0
-          }), DO.glimmer && (0, gS.jsx)("span", {
+          }), Pe.glimmer && (0, Rq.jsx)("span", {
             className: "SkyblockReachLogGlimmer",
-            title: TO("skyblockGame:reachLogGlimmerTitle")
+            title: Me("skyblockGame:reachLogGlimmerTitle")
           })]
-        }), (0, gS.jsx)("span", {
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockReachLogFishName",
-          children: DO.name
-        }), (0, gS.jsx)("span", {
+          children: Pe.name
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockReachLogFishChance",
-          children: DO.chance
-        }), (0, gS.jsx)("span", {
+          children: Pe.chance
+        }), (0, Rq.jsx)("span", {
           className: "SkyblockReachLogFishBest",
-          children: DO.best
-        }), (0, gS.jsx)(pI, {
-          fish: DO,
-          letGoShown: MO
+          children: Pe.best
+        }), (0, Rq.jsx)(XY, {
+          fish: Pe,
+          letGoShown: Ne
         })]
       })
     }
 
-    function KI(OO) {
+    function SY(ee) {
       let {
-        page: DO,
-        letGoShown: MO,
-        hiddenWaters: TO
-      } = OO;
+        page: Pe,
+        letGoShown: Ne,
+        hiddenWaters: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, QS.E)();
-      return DO.awake ? (0, gS.jsx)("ul", {
+        t: qe
+      } = (0, Qq.D)();
+      return Pe.awake ? (0, Rq.jsx)("ul", {
         className: "SkyblockReachLogGrid",
-        children: DO.fish.map((OO => (0, gS.jsx)(ZI, {
-          fish: OO,
-          letGoShown: MO
-        }, OO.itemName)))
-      }) : (0, gS.jsxs)(gS.Fragment, {
-        children: [(0, gS.jsx)("p", {
+        children: Pe.fish.map((ee => (0, Rq.jsx)(FY, {
+          fish: ee,
+          letGoShown: Ne
+        }, ee.itemName)))
+      }) : (0, Rq.jsxs)(Rq.Fragment, {
+        children: [(0, Rq.jsx)("p", {
           className: "SkyblockReachLogAsleep",
-          children: SO("skyblockGame:reachLogAsleep")
-        }), (0, gS.jsx)(zI, {
-          view: TO,
-          island: DO.id
+          children: qe("skyblockGame:reachLogAsleep")
+        }), (0, Rq.jsx)(LY, {
+          view: Me,
+          island: Pe.id
         })]
       })
     }
 
-    function UI(OO) {
-      var DO, MO;
+    function ZY(ee) {
+      var Pe, Ne;
       let {
-        controller: TO,
-        regulars: SO,
-        hiddenWaters: HO
-      } = OO;
-      const IO = (0, LS.g)(LT, TO.getSnapshot()),
-        uO = function(OO) {
-          return (0, LS.g)(cT, OO.getSnapshot())
-        }(HO),
-        kO = (0, LS.g)(lT, SO.getSnapshot()),
+        controller: Me,
+        regulars: qe,
+        hiddenWaters: ye
+      } = ee;
+      const Ye = (0, xq.k)(xM, Me.getSnapshot()),
+        te = function(ee) {
+          return (0, xq.k)(gM, ee.getSnapshot())
+        }(ye),
+        le = (0, xq.k)(UM, qe.getSnapshot()),
         {
-          t: aO
-        } = (0, QS.E)(),
-        QO = US();
-      if (!IO.enabled) return null;
-      const LO = null !== (DO = IO.pages.find((OO => OO.id === IO.selected))) && void 0 !== DO ? DO : null;
-      return (0, gS.jsx)(CS.b, {
-        show: IO.open,
-        close: TO.dismiss,
+          t: se
+        } = (0, Qq.D)(),
+        Qe = Zq();
+      if (!Ye.enabled) return null;
+      const xe = null !== (Pe = Ye.pages.find((ee => ee.id === Ye.selected))) && void 0 !== Pe ? Pe : null;
+      return (0, Rq.jsx)(Vq.c, {
+        show: Ye.open,
+        close: Me.dismiss,
         togglePointerLock: !1,
-        className: TS()("SkyblockSkillsOverlay", kO.open && "SkyblockReachLogUnderLedger"),
-        children: (0, gS.jsxs)("section", {
+        className: Mq()("SkyblockSkillsOverlay", le.open && "SkyblockReachLogUnderLedger"),
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockReachLogPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockReachLogTitle",
           tabIndex: -1,
-          ref: QO,
-          onKeyDown: KS,
-          children: [(0, gS.jsx)(QI, {
-            island: null !== (MO = null === LO || void 0 === LO ? void 0 : LO.id) && void 0 !== MO ? MO : null
-          }), (0, gS.jsxs)("header", {
+          ref: Qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsx)(QY, {
+            island: null !== (Ne = null === xe || void 0 === xe ? void 0 : xe.id) && void 0 !== Ne ? Ne : null
+          }), (0, Rq.jsxs)("header", {
             className: "SkyblockReachLogHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockReachLogTitle",
-                children: aO("skyblockGame:reachLogTitle")
-              }), (0, gS.jsx)("p", {
-                children: aO("skyblockGame:keeperWickReachLogWelcome")
+                children: se("skyblockGame:reachLogTitle")
+              }), (0, Rq.jsx)("p", {
+                children: se("skyblockGame:keeperWickReachLogWelcome")
               })]
-            }), (0, gS.jsx)(gI, {
-              view: uO
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(RY, {
+              view: te
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: TO.dismiss
+              onClick: Me.dismiss
             })]
-          }), (0, gS.jsx)("nav", {
+          }), (0, Rq.jsx)("nav", {
             className: "SkyblockReachLogTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: IO.pages.map((OO => {
-              const DO = OO.id === IO.selected,
-                MO = OO.fish.some((OO => OO.fresh));
-              return (0, gS.jsxs)("button", {
+            children: Ye.pages.map((ee => {
+              const Pe = ee.id === Ye.selected,
+                Ne = ee.fish.some((ee => ee.fresh));
+              return (0, Rq.jsxs)("button", {
                 type: "button",
                 role: "tab",
-                "aria-selected": DO,
+                "aria-selected": Pe,
                 "data-pad-tab": !0,
-                "data-pad-selected": DO ? "true" : void 0,
-                className: TS()("SkyblockReachLogTab", `Island-${OO.id}`, DO && "Selected", !OO.awake && "Asleep", OO.gold && "GoldPage", MO && "HasNews"),
+                "data-pad-selected": Pe ? "true" : void 0,
+                className: Mq()("SkyblockReachLogTab", `Island-${ee.id}`, Pe && "Selected", !ee.awake && "Asleep", ee.gold && "GoldPage", Ne && "HasNews"),
                 onClick: () => {
-                  TO.selectPage(OO.id)
+                  Me.selectPage(ee.id)
                 },
-                children: [(0, gS.jsx)("span", {
+                children: [(0, Rq.jsx)("span", {
                   className: "SkyblockReachLogTabName",
-                  children: OO.name
-                }), OO.awake && (0, gS.jsx)("span", {
+                  children: ee.name
+                }), ee.awake && (0, Rq.jsx)("span", {
                   className: "SkyblockReachLogTabCount",
-                  children: aO("skyblockGame:reachLogCaughtCount", {
-                    caught: OO.caught,
-                    total: OO.total
+                  children: se("skyblockGame:reachLogCaughtCount", {
+                    caught: ee.caught,
+                    total: ee.total
                   })
                 })]
-              }, OO.id)
+              }, ee.id)
             }))
-          }), (0, gS.jsxs)("div", {
-            className: TS()("SkyblockReachLogPage", null !== LO && `Island-${LO.id}`),
+          }), (0, Rq.jsxs)("div", {
+            className: Mq()("SkyblockReachLogPage", null !== xe && `Island-${xe.id}`),
             role: "tabpanel",
             "data-pad-tab-panel": !0,
-            children: [null !== LO && (0, gS.jsx)(KI, {
-              page: LO,
-              letGoShown: IO.letGoShown,
-              hiddenWaters: uO
-            }), !0 === (null === LO || void 0 === LO ? void 0 : LO.awake) && null !== LO.returner && (0, gS.jsx)(CI, {
-              returner: LO.returner
-            }), !0 === (null === LO || void 0 === LO ? void 0 : LO.awake) && (0, gS.jsx)(HI, {
-              controller: SO,
-              island: LO.id
+            children: [null !== xe && (0, Rq.jsx)(SY, {
+              page: xe,
+              letGoShown: Ye.letGoShown,
+              hiddenWaters: te
+            }), !0 === (null === xe || void 0 === xe ? void 0 : xe.awake) && null !== xe.returner && (0, Rq.jsx)(VY, {
+              returner: xe.returner
+            }), !0 === (null === xe || void 0 === xe ? void 0 : xe.awake) && (0, Rq.jsx)(yY, {
+              controller: qe,
+              island: xe.id
             })]
-          }), (0, gS.jsx)("footer", {
-            className: TS()("SkyblockReachLogFooter", null !== LO && `Island-${LO.id}`, !0 === (null === LO || void 0 === LO ? void 0 : LO.gold) && "GoldPage"),
-            children: !0 === (null === LO || void 0 === LO ? void 0 : LO.gold) ? (0, gS.jsx)("span", {
+          }), (0, Rq.jsx)("footer", {
+            className: Mq()("SkyblockReachLogFooter", null !== xe && `Island-${xe.id}`, !0 === (null === xe || void 0 === xe ? void 0 : xe.gold) && "GoldPage"),
+            children: !0 === (null === xe || void 0 === xe ? void 0 : xe.gold) ? (0, Rq.jsx)("span", {
               className: "SkyblockReachLogGoldLine",
-              children: aO("skyblockGame:keeperWickReachLogPageGold")
-            }) : (0, gS.jsxs)(gS.Fragment, {
-              children: [(0, gS.jsx)(wI, {
-                letGoShown: IO.letGoShown,
-                haloShown: !0 === (null === LO || void 0 === LO ? void 0 : LO.fish.some((OO => OO.halo)))
-              }), (0, gS.jsx)("span", {
+              children: se("skyblockGame:keeperWickReachLogPageGold")
+            }) : (0, Rq.jsxs)(Rq.Fragment, {
+              children: [(0, Rq.jsx)(dY, {
+                letGoShown: Ye.letGoShown,
+                haloShown: !0 === (null === xe || void 0 === xe ? void 0 : xe.fish.some((ee => ee.halo)))
+              }), (0, Rq.jsx)("span", {
                 className: "SkyblockReachLogReward",
-                children: aO("skyblockGame:reachLogPageReward")
+                children: se("skyblockGame:reachLogPageReward")
               })]
             })
           })]
         })
       })
     }
-    var sI = MO(7774);
+    var jY = Ne(7889);
 
-    function AI(OO) {
+    function KY(ee) {
       let {
-        conversation: DO,
-        completedLabel: MO
-      } = OO;
-      return (0, gS.jsxs)("article", {
+        conversation: Pe,
+        completedLabel: Ne
+      } = ee;
+      return (0, Rq.jsxs)("article", {
         className: "SkyblockDialogueConversation",
-        children: [(0, gS.jsxs)("header", {
-          children: [(0, gS.jsx)("h3", {
-            children: DO.questName
-          }), DO.completed && (0, gS.jsx)("span", {
+        children: [(0, Rq.jsxs)("header", {
+          children: [(0, Rq.jsx)("h3", {
+            children: Pe.questName
+          }), Pe.completed && (0, Rq.jsx)("span", {
             className: "SkyblockDialogueCompleted",
-            children: MO
+            children: Ne
           })]
-        }), DO.lines.map((OO => (0, gS.jsx)(sI.e, {
-          display: OO.display
-        }, OO.key)))]
+        }), Pe.lines.map((ee => (0, Rq.jsx)(jY.b, {
+          display: ee.display
+        }, ee.key)))]
       })
     }
 
-    function RI(OO) {
+    function zY(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(BT, DO.getSnapshot()), SO = US();
-      if (!TO.enabled) return null;
-      const HO = !TO.loading && 0 === TO.conversations.length;
-      return (0, gS.jsx)(CS.b, {
-        show: TO.open,
-        close: DO.dismiss,
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(rM, Pe.getSnapshot()), qe = Zq();
+      if (!Me.enabled) return null;
+      const ye = !Me.loading && 0 === Me.conversations.length;
+      return (0, Rq.jsx)(Vq.c, {
+        show: Me.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockDialoguePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockDialogueTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockDialogueTitle",
-                children: MO("skyblockDialogue:title")
-              }), (0, gS.jsx)("p", {
-                children: MO("skyblockDialogue:intro")
+                children: Ne("skyblockDialogue:title")
+              }), (0, Rq.jsx)("p", {
+                children: Ne("skyblockDialogue:intro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: DO.dismiss
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsxs)("div", {
-            className: TS()("SkyblockDialogueBody", {
-              SingleColumn: null !== TO.questFocus || 0 === TO.characters.length
+          }), (0, Rq.jsxs)("div", {
+            className: Mq()("SkyblockDialogueBody", {
+              SingleColumn: null !== Me.questFocus || 0 === Me.characters.length
             }),
-            children: [null === TO.questFocus && TO.characters.length > 0 && (0, gS.jsx)("nav", {
+            children: [null === Me.questFocus && Me.characters.length > 0 && (0, Rq.jsx)("nav", {
               className: "SkyblockDialogueCharacters",
-              children: TO.characters.map((OO => (0, gS.jsx)(ZS.f, {
-                className: TS()("SkyblockDialogueCharacter", {
-                  Selected: OO.selected
+              children: Me.characters.map((ee => (0, Rq.jsx)(Fq.e, {
+                className: Mq()("SkyblockDialogueCharacter", {
+                  Selected: ee.selected
                 }),
                 onClick: () => {
-                  DO.selectCharacter(OO.id)
+                  Pe.selectCharacter(ee.id)
                 },
-                children: (0, gS.jsx)(kS.d, {
-                  text: OO.styling
+                children: (0, Rq.jsx)(lq.b, {
+                  text: ee.styling
                 })
-              }, OO.id)))
-            }), (0, gS.jsxs)("div", {
+              }, ee.id)))
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockDialogueConversations",
-              children: [null !== TO.questFocus && (0, gS.jsx)(ZS.f, {
+              children: [null !== Me.questFocus && (0, Rq.jsx)(Fq.e, {
                 className: "SkyblockDialogueBack",
-                onClick: DO.showCharacters,
-                children: MO("skyblockDialogue:allCharacters")
-              }), TO.loading && (0, gS.jsx)("p", {
+                onClick: Pe.showCharacters,
+                children: Ne("skyblockDialogue:allCharacters")
+              }), Me.loading && (0, Rq.jsx)("p", {
                 className: "SkyblockDialogueEmpty",
-                children: MO("skyblockDialogue:loading")
-              }), HO && (0, gS.jsx)("p", {
+                children: Ne("skyblockDialogue:loading")
+              }), ye && (0, Rq.jsx)("p", {
                 className: "SkyblockDialogueEmpty",
-                children: MO(null === TO.questFocus ? "skyblockDialogue:empty" : "skyblockDialogue:questEmpty")
-              }), TO.conversations.map((OO => (0, gS.jsx)(AI, {
-                conversation: OO,
-                completedLabel: TO.completedLabel
-              }, OO.questId)))]
+                children: Ne(null === Me.questFocus ? "skyblockDialogue:empty" : "skyblockDialogue:questEmpty")
+              }), Me.conversations.map((ee => (0, Rq.jsx)(KY, {
+                conversation: ee,
+                completedLabel: Me.completedLabel
+              }, ee.questId)))]
             })]
           })]
         })
       })
     }
 
-    function jI(OO) {
+    function WY(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(vT, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(iM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US();
-      return MO.enabled ? (0, gS.jsx)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq();
+      return Ne.enabled ? (0, Rq.jsx)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockAutographsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockAutographsTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockAutographsTitle",
-                children: TO("skyblockGame:autographBook")
-              }), (0, gS.jsx)("p", {
-                children: TO("skyblockGame:autographBookIntro")
+                children: Me("skyblockGame:autographBook")
+              }), (0, Rq.jsx)("p", {
+                children: Me("skyblockGame:autographBookIntro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              onClick: DO.dismiss
+              onClick: Pe.dismiss
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockAutographsBody",
-            children: [(0, gS.jsxs)("div", {
+            children: [(0, Rq.jsxs)("div", {
               className: "SkyblockAutographTotals",
-              children: [(0, gS.jsxs)("div", {
+              children: [(0, Rq.jsxs)("div", {
                 className: "SkyblockAutographTotal",
-                children: [(0, gS.jsx)("strong", {
-                  children: MO.total
-                }), (0, gS.jsx)("span", {
-                  children: TO("skyblockGame:autographTotal")
+                children: [(0, Rq.jsx)("strong", {
+                  children: Ne.total
+                }), (0, Rq.jsx)("span", {
+                  children: Me("skyblockGame:autographTotal")
                 })]
-              }), (0, gS.jsxs)("div", {
+              }), (0, Rq.jsxs)("div", {
                 className: "SkyblockAutographTotal Ranked",
-                children: [(0, gS.jsx)("strong", {
-                  children: MO.rankTotal
-                }), (0, gS.jsx)("span", {
-                  children: TO("skyblockGame:autographRankTotal")
+                children: [(0, Rq.jsx)("strong", {
+                  children: Ne.rankTotal
+                }), (0, Rq.jsx)("span", {
+                  children: Me("skyblockGame:autographRankTotal")
                 })]
               })]
-            }), 0 === MO.entries.length ? (0, gS.jsx)("p", {
+            }), 0 === Ne.entries.length ? (0, Rq.jsx)("p", {
               className: "SkyblockAutographsEmpty",
-              children: TO("skyblockGame:autographBookEmpty")
-            }) : (0, gS.jsx)("ul", {
+              children: Me("skyblockGame:autographBookEmpty")
+            }) : (0, Rq.jsx)("ul", {
               className: "SkyblockAutographList",
-              children: MO.entries.map((OO => (0, gS.jsxs)("li", {
-                className: TS()("SkyblockAutograph", {
-                  Ranked: null !== OO.rank
+              children: Ne.entries.map((ee => (0, Rq.jsxs)("li", {
+                className: Mq()("SkyblockAutograph", {
+                  Ranked: null !== ee.rank
                 }),
-                style: null === OO.rank ? void 0 : {
-                  color: OO.rank.colour
+                style: null === ee.rank ? void 0 : {
+                  color: ee.rank.colour
                 },
-                children: [null !== OO.rank && (0, gS.jsx)(JS.b, {
+                children: [null !== ee.rank && (0, Rq.jsx)(Gq.b, {
                   className: "SkyblockAutographRankIcon",
-                  name: OO.rank.icon,
-                  kit: (0, JS.e)(OO.rank.icon)
-                }), (0, gS.jsxs)("div", {
+                  name: ee.rank.icon,
+                  kit: (0, Gq.c)(ee.rank.icon)
+                }), (0, Rq.jsxs)("div", {
                   className: "SkyblockAutographText",
-                  children: [(0, gS.jsx)("span", {
+                  children: [(0, Rq.jsx)("span", {
                     className: "SkyblockAutographName",
-                    children: OO.name
-                  }), (0, gS.jsxs)("span", {
+                    children: ee.name
+                  }), (0, Rq.jsxs)("span", {
                     className: "SkyblockAutographDetails",
-                    children: [null !== OO.rank && (0, gS.jsx)("span", {
+                    children: [null !== ee.rank && (0, Rq.jsx)("span", {
                       className: "SkyblockAutographRank",
-                      children: OO.rank.label
-                    }), (0, gS.jsx)("span", {
+                      children: ee.rank.label
+                    }), (0, Rq.jsx)("span", {
                       className: "SkyblockAutographDate",
-                      children: OO.signedOn
+                      children: ee.signedOn
                     })]
                   })]
                 })]
-              }, OO.key)))
+              }, ee.key)))
             })]
           })]
         })
       }) : null
     }
-    const eI = (0, sO.memo)((function(OO) {
+    const kY = (0, je.memo)((function(ee) {
         let {
-          controller: DO
-        } = OO;
-        return (0, gS.jsxs)("div", {
+          controller: Pe
+        } = ee;
+        return (0, Rq.jsxs)("div", {
           className: "SkyblockQuestWaypoint",
-          ref: DO.display.mountWaypoint,
-          children: [(0, gS.jsx)("div", {
+          ref: Pe.display.mountWaypoint,
+          children: [(0, Rq.jsx)("div", {
             className: "SkyblockQuestWaypointMarker"
-          }), (0, gS.jsx)("div", {
+          }), (0, Rq.jsx)("div", {
             className: "SkyblockQuestWaypointTextClip",
-            children: (0, gS.jsxs)("div", {
+            children: (0, Rq.jsxs)("div", {
               className: "SkyblockQuestWaypointText",
-              children: [(0, gS.jsx)("span", {
+              children: [(0, Rq.jsx)("span", {
                 className: "SkyblockQuestWaypointLabel"
-              }), (0, gS.jsx)("span", {
+              }), (0, Rq.jsx)("span", {
                 className: "SkyblockQuestWaypointDistance"
-              }), (0, gS.jsx)("span", {
+              }), (0, Rq.jsx)("span", {
                 className: "SkyblockQuestWaypointHint",
                 hidden: !0
               })]
@@ -8682,7 +8682,7 @@ export const modules = {
           })]
         })
       })),
-      yI = {
+      DY = {
         started: "!",
         quest: "\u2605",
         step: "\u2713",
@@ -8691,627 +8691,627 @@ export const modules = {
         npcNote: "\u2709\ufe0e"
       };
 
-    function iI(OO) {
-      return "next" === OO.phase ? "\u2192" : yI[OO.kind]
+    function JY(ee) {
+      return "next" === ee.phase ? "\u2192" : DY[ee.kind]
     }
-    const YI = (0, sO.memo)((function(OO) {
+    const vY = (0, je.memo)((function(ee) {
       let {
-        controller: DO,
-        display: MO
-      } = OO;
-      const TO = (0, LS.g)(oD, DO.getNotificationSnapshot()),
-        [SO, HO] = (0, sO.useState)(!1);
-      return (0, LS.f)("qteStateUpdated", (OO => {
-        HO(OO.isActive)
-      })), (0, gS.jsxs)("div", {
-        className: "SkyblockQuestNotificationAnchor" + (SO ? " UnderQte" : ""),
+        controller: Pe,
+        display: Ne
+      } = ee;
+      const Me = (0, xq.k)(IP, Pe.getNotificationSnapshot()),
+        [qe, ye] = (0, je.useState)(!1);
+      return (0, xq.i)("qteStateUpdated", (ee => {
+        ye(ee.isActive)
+      })), (0, Rq.jsxs)("div", {
+        className: "SkyblockQuestNotificationAnchor" + (qe ? " UnderQte" : ""),
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: [TO && (0, gS.jsxs)("div", {
-          className: `SkyblockQuestNotification ${TO.kind} ${TO.phase}`,
+        children: [Me && (0, Rq.jsxs)("div", {
+          className: `SkyblockQuestNotification ${Me.kind} ${Me.phase}`,
           style: {
-            "--quest-notification-duration": `${TO.durationMs}ms`,
-            ...TO.accent && {
-              "--quest-notification-accent": TO.accent
+            "--quest-notification-duration": `${Me.durationMs}ms`,
+            ...Me.accent && {
+              "--quest-notification-accent": Me.accent
             }
           },
-          children: [(0, gS.jsxs)("div", {
-            className: "SkyblockQuestNotificationSymbols" + (TO.iconItem ? " WithIcon" : ""),
+          children: [(0, Rq.jsxs)("div", {
+            className: "SkyblockQuestNotificationSymbols" + (Me.iconItem ? " WithIcon" : ""),
             "aria-hidden": "true",
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockQuestNotificationMark",
-              children: iI(TO)
-            }), TO.iconItem && (0, gS.jsx)("span", {
+              children: JY(Me)
+            }), Me.iconItem && (0, Rq.jsx)("span", {
               className: "SkyblockQuestNotificationIcon",
-              children: (0, gS.jsx)(uS.e, {
-                itemName: TO.iconItem,
+              children: (0, Rq.jsx)(tq.c, {
+                itemName: Me.iconItem,
                 amount: 0
               })
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockQuestNotificationText",
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockQuestNotificationTitle",
-              children: TO.title
-            }), (0, gS.jsx)("strong", {
+              children: Me.title
+            }), (0, Rq.jsx)("strong", {
               className: "SkyblockQuestNotificationName",
-              children: (0, gS.jsx)(NS.e, {
-                text: TO.name
+              children: (0, Rq.jsx)(nq.c, {
+                text: Me.name
               })
-            }), TO.description && (0, gS.jsx)("span", {
+            }), Me.description && (0, Rq.jsx)("span", {
               className: "SkyblockQuestNotificationDescription",
-              children: (0, gS.jsx)(NS.e, {
-                text: TO.description
+              children: (0, Rq.jsx)(nq.c, {
+                text: Me.description
               })
-            }), TO.reward && (0, gS.jsx)("span", {
+            }), Me.reward && (0, Rq.jsx)("span", {
               className: "SkyblockQuestNotificationReward",
-              children: (0, gS.jsx)(NS.e, {
-                text: TO.reward
+              children: (0, Rq.jsx)(nq.c, {
+                text: Me.reward
               })
             })]
           })]
-        }, TO.token), (null === TO || void 0 === TO ? void 0 : TO.waypointNameKey) && (0, gS.jsx)("div", {
+        }, Me.token), (null === Me || void 0 === Me ? void 0 : Me.waypointNameKey) && (0, Rq.jsx)("div", {
           className: "SkyblockQuestNotificationWaypointOrigin",
-          "data-waypoint-name-key": TO.waypointNameKey,
-          "data-notification-token": TO.token,
-          ref: MO.mountWaypointOrigin,
+          "data-waypoint-name-key": Me.waypointNameKey,
+          "data-notification-token": Me.token,
+          ref: Ne.mountWaypointOrigin,
           "aria-hidden": "true"
-        }, `waypoint-${TO.token}`)]
+        }, `waypoint-${Me.token}`)]
       })
     }));
 
-    function WI(OO) {
-      const DO = parseInt(OO.replace("#", ""), 16);
-      return `${DO>>16&255}, ${DO>>8&255}, ${255&DO}`
+    function pY(ee) {
+      const Pe = parseInt(ee.replace("#", ""), 16);
+      return `${Pe>>16&255}, ${Pe>>8&255}, ${255&Pe}`
     }
-    const fI = (0, sO.memo)((function(OO) {
+    const AY = (0, je.memo)((function(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(CM, DO.getSnapshot());
-      if (!TO) return null;
-      const SO = "arrival" === TO.phase;
-      return (0, gS.jsxs)("div", {
-        className: TS()("SkyblockPortalTransit", {
-          Departure: !SO,
-          Arrival: SO
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(VN, Pe.getSnapshot());
+      if (!Me) return null;
+      const qe = "arrival" === Me.phase;
+      return (0, Rq.jsxs)("div", {
+        className: Mq()("SkyblockPortalTransit", {
+          Departure: !qe,
+          Arrival: qe
         }),
         style: {
-          "--portal-rgb": WI(TO.colour),
-          "--portal-duration": `${TO.durationMs}ms`
+          "--portal-rgb": pY(Me.colour),
+          "--portal-duration": `${Me.durationMs}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: [(0, gS.jsx)("div", {
+        children: [(0, Rq.jsx)("div", {
           className: "SkyblockPortalTransitVeil",
           "aria-hidden": "true"
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockPortalTransitRim",
           "aria-hidden": "true",
           onAnimationEnd: () => {
-            DO.finishArrival(TO.token)
+            Pe.finishArrival(Me.token)
           }
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockPortalTransitTitle",
-          children: [(0, gS.jsx)("div", {
+          children: [(0, Rq.jsx)("div", {
             className: "SkyblockPortalTransitBand",
             "aria-hidden": "true"
-          }), !SO && (0, gS.jsx)("span", {
+          }), !qe && (0, Rq.jsx)("span", {
             className: "SkyblockPortalTransitEyebrow",
-            children: MO("skyblockGame:portalTransitHeading")
-          }), (0, gS.jsx)("strong", {
+            children: Ne("skyblockGame:portalTransitHeading")
+          }), (0, Rq.jsx)("strong", {
             className: "SkyblockPortalTransitZone",
-            children: MO(TO.zoneNameKey)
+            children: Ne(Me.zoneNameKey)
           })]
         })]
-      }, TO.token)
+      }, Me.token)
     }));
 
-    function NI() {
-      const OO = document.querySelector(".SkyblockHudCoins"),
-        DO = null === OO || void 0 === OO ? void 0 : OO.getBoundingClientRect();
-      return DO && DO.width > 0 ? {
-        x: DO.left + Math.min(DO.width, 24) / 2,
-        y: DO.top + DO.height / 2
+    function nY() {
+      const ee = document.querySelector(".SkyblockHudCoins"),
+        Pe = null === ee || void 0 === ee ? void 0 : ee.getBoundingClientRect();
+      return Pe && Pe.width > 0 ? {
+        x: Pe.left + Math.min(Pe.width, 24) / 2,
+        y: Pe.top + Pe.height / 2
       } : {
         x: window.innerWidth - 48,
         y: 48
       }
     }
 
-    function lI(OO) {
+    function UY(ee) {
       return {
-        x: OO.left + OO.width / 2,
-        y: OO.top + OO.height / 2
+        x: ee.left + ee.width / 2,
+        y: ee.top + ee.height / 2
       }
     }
 
-    function dI() {
-      var OO;
-      const DO = null === (OO = document.querySelector(".HotBar")) || void 0 === OO ? void 0 : OO.getBoundingClientRect();
-      return DO && DO.width > 0 ? lI(DO) : {
+    function wY() {
+      var ee;
+      const Pe = null === (ee = document.querySelector(".HotBar")) || void 0 === ee ? void 0 : ee.getBoundingClientRect();
+      return Pe && Pe.width > 0 ? UY(Pe) : {
         x: window.innerWidth / 2,
         y: window.innerHeight - 40
       }
     }
 
-    function qI(OO) {
+    function EY(ee) {
       let {
-        items: DO,
-        origins: MO,
-        target: TO
-      } = OO;
-      return (0, gS.jsx)("div", {
+        items: Pe,
+        origins: Ne,
+        target: Me
+      } = ee;
+      return (0, Rq.jsx)("div", {
         className: "SkyblockDailyRewardFlyingItems",
-        children: DO.map(((OO, DO) => {
-          const SO = MO[DO];
-          return (0, gS.jsx)("span", {
+        children: Pe.map(((ee, Pe) => {
+          const qe = Ne[Pe];
+          return (0, Rq.jsx)("span", {
             className: "SkyblockDailyRewardFlyingItem",
             style: {
-              left: `${SO.x}px`,
-              top: `${SO.y}px`,
-              "--item-dx": TO.x - SO.x + "px",
-              "--item-dy": TO.y - SO.y + "px",
-              "--item-delay": 2e3 + 160 * DO + "ms",
+              left: `${qe.x}px`,
+              top: `${qe.y}px`,
+              "--item-dx": Me.x - qe.x + "px",
+              "--item-dy": Me.y - qe.y + "px",
+              "--item-delay": 2e3 + 160 * Pe + "ms",
               "--item-flight": "700ms"
             },
-            children: (0, gS.jsx)(uS.e, {
-              itemName: OO.dailyRewardItemName,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: ee.dailyRewardItemName,
               amount: 0
             })
-          }, OO.dailyRewardItemName)
+          }, ee.dailyRewardItemName)
         }))
       })
     }
 
-    function hI(OO, DO) {
-      const MO = -Math.PI / 2 + 1.25 * (OO / (DO - 1) * 2 - 1),
-        TO = 70 + OO % 3 * 22;
+    function TY(ee, Pe) {
+      const Ne = -Math.PI / 2 + 1.25 * (ee / (Pe - 1) * 2 - 1),
+        Me = 70 + ee % 3 * 22;
       return {
-        x: Math.cos(MO) * TO,
-        y: Math.sin(MO) * TO * .7
+        x: Math.cos(Ne) * Me,
+        y: Math.sin(Ne) * Me * .7
       }
     }
 
-    function rI(OO) {
+    function oY(ee) {
       let {
-        origin: DO,
-        target: MO,
-        count: TO
-      } = OO;
-      const SO = [];
-      for (let HO = 0; HO < TO; HO++) {
-        const OO = hI(HO, TO);
-        SO.push((0, gS.jsx)("span", {
+        origin: Pe,
+        target: Ne,
+        count: Me
+      } = ee;
+      const qe = [];
+      for (let ye = 0; ye < Me; ye++) {
+        const ee = TY(ye, Me);
+        qe.push((0, Rq.jsx)("span", {
           className: "SkyblockDailyRewardCoin",
           style: {
-            left: `${DO.x}px`,
-            top: `${DO.y}px`,
-            "--coin-bx": `${OO.x}px`,
-            "--coin-by": `${OO.y}px`,
-            "--coin-dx": MO.x - DO.x + "px",
-            "--coin-dy": MO.y - DO.y + "px",
-            "--coin-delay": `${RM(HO,TO)}ms`,
+            left: `${Pe.x}px`,
+            top: `${Pe.y}px`,
+            "--coin-bx": `${ee.x}px`,
+            "--coin-by": `${ee.y}px`,
+            "--coin-dx": Ne.x - Pe.x + "px",
+            "--coin-dy": Ne.y - Pe.y + "px",
+            "--coin-delay": `${zN(ye,Me)}ms`,
             "--coin-flight": "650ms"
           },
-          children: (0, gS.jsx)(uS.e, {
+          children: (0, Rq.jsx)(tq.c, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }, HO))
+        }, ye))
       }
-      return (0, gS.jsx)("div", {
+      return (0, Rq.jsx)("div", {
         className: "SkyblockDailyRewardCoins",
-        children: SO
+        children: qe
       })
     }
 
-    function cI(OO) {
+    function gY(ee) {
       let {
-        day: DO
-      } = OO;
-      const MO = AO[DO - 1];
-      return (0, gS.jsxs)(gS.Fragment, {
-        children: [(0, gS.jsxs)("span", {
+        day: Pe
+      } = ee;
+      const Ne = Ke[Pe - 1];
+      return (0, Rq.jsxs)(Rq.Fragment, {
+        children: [(0, Rq.jsxs)("span", {
           className: "SkyblockDailyRewardFooterReward",
-          children: [(0, gS.jsx)(uS.e, {
+          children: [(0, Rq.jsx)(tq.c, {
             itemName: "Gold Coin",
             amount: 0
-          }), (0, aS.f)(MO.dailyRewardCoins)]
-        }), MO.dailyRewardItems.map((OO => (0, gS.jsxs)("span", {
+          }), (0, sq.e)(Ne.dailyRewardCoins)]
+        }), Ne.dailyRewardItems.map((ee => (0, Rq.jsxs)("span", {
           className: "SkyblockDailyRewardFooterReward",
-          children: [(0, gS.jsx)(uS.e, {
-            itemName: OO.dailyRewardItemName,
+          children: [(0, Rq.jsx)(tq.c, {
+            itemName: ee.dailyRewardItemName,
             amount: 0
-          }), "\xd7", OO.dailyRewardItemAmount]
-        }, OO.dailyRewardItemName)))]
+          }), "\xd7", ee.dailyRewardItemAmount]
+        }, ee.dailyRewardItemName)))]
       })
     }
 
-    function JI(OO) {
+    function GY(ee) {
       let {
-        day: DO
-      } = OO;
-      const MO = jO(DO);
-      return (0, gS.jsx)("ol", {
+        day: Pe
+      } = ee;
+      const Ne = We(Pe);
+      return (0, Rq.jsx)("ol", {
         className: "SkyblockDailyRewardStrip",
-        children: AO.map(((OO, TO) => {
-          const SO = TO + 1;
-          return (0, gS.jsxs)("li", {
-            className: TS()("SkyblockDailyRewardTile", {
-              Claimed: SO < DO && SO !== MO,
-              Today: SO === DO,
-              Tomorrow: SO === MO,
-              Jackpot: SO === RO
+        children: Ke.map(((ee, Me) => {
+          const qe = Me + 1;
+          return (0, Rq.jsxs)("li", {
+            className: Mq()("SkyblockDailyRewardTile", {
+              Claimed: qe < Pe && qe !== Ne,
+              Today: qe === Pe,
+              Tomorrow: qe === Ne,
+              Jackpot: qe === ze
             }),
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockDailyRewardTileDay",
-              children: SO
-            }), (0, gS.jsxs)("span", {
+              children: qe
+            }), (0, Rq.jsxs)("span", {
               className: "SkyblockDailyRewardTileReward SkyblockDailyRewardTileCoins",
-              children: [(0, gS.jsx)(uS.e, {
+              children: [(0, Rq.jsx)(tq.c, {
                 itemName: "Gold Coin",
                 amount: 0
-              }), (0, aS.f)(OO.dailyRewardCoins)]
-            }), OO.dailyRewardItems.map((OO => (0, gS.jsxs)("span", {
+              }), (0, sq.e)(ee.dailyRewardCoins)]
+            }), ee.dailyRewardItems.map((ee => (0, Rq.jsxs)("span", {
               className: "SkyblockDailyRewardTileReward",
-              children: [(0, gS.jsx)(uS.e, {
-                itemName: OO.dailyRewardItemName,
+              children: [(0, Rq.jsx)(tq.c, {
+                itemName: ee.dailyRewardItemName,
                 amount: 0
-              }), "\xd7", OO.dailyRewardItemAmount]
-            }, OO.dailyRewardItemName)))]
-          }, SO)
+              }), "\xd7", ee.dailyRewardItemAmount]
+            }, ee.dailyRewardItemName)))]
+          }, qe)
         }))
       })
     }
 
-    function BI(OO) {
+    function rY(ee) {
       let {
-        view: DO
-      } = OO;
+        view: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, sO.useRef)(null), SO = (0, sO.useRef)(null), [HO, IO] = (0, sO.useState)(null);
-      (0, sO.useLayoutEffect)((() => {
-        var OO;
-        const DO = null === (OO = TO.current) || void 0 === OO ? void 0 : OO.getBoundingClientRect();
-        if (DO) {
-          var MO, HO;
-          const OO = Array.from(null !== (MO = null === (HO = SO.current) || void 0 === HO ? void 0 : HO.children) && void 0 !== MO ? MO : [], (OO => lI(OO.getBoundingClientRect())));
-          IO({
-            origin: lI(DO),
-            target: NI(),
-            itemOrigins: OO,
-            itemTarget: dI()
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, je.useRef)(null), qe = (0, je.useRef)(null), [ye, Ye] = (0, je.useState)(null);
+      (0, je.useLayoutEffect)((() => {
+        var ee;
+        const Pe = null === (ee = Me.current) || void 0 === ee ? void 0 : ee.getBoundingClientRect();
+        if (Pe) {
+          var Ne, ye;
+          const ee = Array.from(null !== (Ne = null === (ye = qe.current) || void 0 === ye ? void 0 : ye.children) && void 0 !== Ne ? Ne : [], (ee => UY(ee.getBoundingClientRect())));
+          Ye({
+            origin: UY(Pe),
+            target: nY(),
+            itemOrigins: ee,
+            itemTarget: wY()
           })
         }
       }), []);
-      const uO = jO(DO.day),
-        kO = function(OO, DO) {
-          const [MO, TO] = (0, sO.useState)((() => (0, WD.c)() ? OO : 0));
-          return (0, sO.useEffect)((() => {
-            if ((0, WD.c)()) return;
-            const MO = performance.now();
-            let SO = 0;
-            const HO = IO => {
-              const uO = Math.min(Math.max((IO - MO) / DO, 0), 1);
-              TO(Math.round(OO * (1 - (1 - uO) ** 3))), uO < 1 && (SO = requestAnimationFrame(HO))
+      const te = We(Pe.day),
+        le = function(ee, Pe) {
+          const [Ne, Me] = (0, je.useState)((() => (0, pP.b)() ? ee : 0));
+          return (0, je.useEffect)((() => {
+            if ((0, pP.b)()) return;
+            const Ne = performance.now();
+            let qe = 0;
+            const ye = Ye => {
+              const te = Math.min(Math.max((Ye - Ne) / Pe, 0), 1);
+              Me(Math.round(ee * (1 - (1 - te) ** 3))), te < 1 && (qe = requestAnimationFrame(ye))
             };
-            return SO = requestAnimationFrame(HO), () => {
-              cancelAnimationFrame(SO)
+            return qe = requestAnimationFrame(ye), () => {
+              cancelAnimationFrame(qe)
             }
-          }), [OO, DO]), MO
-        }(DO.coins, 450);
-      return (0, gS.jsxs)("div", {
-        className: TS()("SkyblockDailyReward", {
-          Jackpot: DO.day === RO
+          }), [ee, Pe]), Ne
+        }(Pe.coins, 450);
+      return (0, Rq.jsxs)("div", {
+        className: Mq()("SkyblockDailyReward", {
+          Jackpot: Pe.day === ze
         }),
         style: {
-          "--daily-duration": `${DO.durationMs}ms`
+          "--daily-duration": `${Pe.durationMs}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: [(0, gS.jsx)("div", {
+        children: [(0, Rq.jsx)("div", {
           className: "SkyblockDailyRewardGlow",
           "aria-hidden": "true"
-        }), (0, gS.jsxs)("div", {
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockDailyRewardCard",
-          children: [(0, gS.jsxs)("div", {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockDailyRewardHeading",
-            children: [(0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)("span", {
               className: "SkyblockDailyRewardTitle",
-              children: MO("skyblockGame:dailyRewardTitle")
-            }), (0, gS.jsx)("span", {
+              children: Ne("skyblockGame:dailyRewardTitle")
+            }), (0, Rq.jsx)("span", {
               className: "SkyblockDailyRewardDay",
-              children: MO("skyblockGame:dailyRewardDay", {
-                day: String(DO.day)
+              children: Ne("skyblockGame:dailyRewardDay", {
+                day: String(Pe.day)
               })
             })]
-          }), (0, gS.jsxs)("div", {
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockDailyRewardAmount",
-            ref: TO,
-            children: [(0, gS.jsx)(uS.e, {
+            ref: Me,
+            children: [(0, Rq.jsx)(tq.c, {
               itemName: "Gold Coin",
               amount: 0
-            }), (0, gS.jsxs)("span", {
-              children: ["+", (0, aS.f)(kO)]
+            }), (0, Rq.jsxs)("span", {
+              children: ["+", (0, sq.e)(le)]
             })]
-          }), DO.items.length > 0 && (0, gS.jsx)("div", {
+          }), Pe.items.length > 0 && (0, Rq.jsx)("div", {
             className: "SkyblockDailyRewardItems",
-            ref: SO,
-            children: DO.items.map((OO => (0, gS.jsxs)("span", {
+            ref: qe,
+            children: Pe.items.map((ee => (0, Rq.jsxs)("span", {
               className: "SkyblockDailyRewardItem",
-              children: [(0, gS.jsx)(uS.e, {
-                itemName: OO.dailyRewardItemName,
+              children: [(0, Rq.jsx)(tq.c, {
+                itemName: ee.dailyRewardItemName,
                 amount: 0
-              }), "\xd7", OO.dailyRewardItemAmount]
-            }, OO.dailyRewardItemName)))
-          }), (0, gS.jsx)(JI, {
-            day: DO.day
-          }), (0, gS.jsxs)("div", {
+              }), "\xd7", ee.dailyRewardItemAmount]
+            }, ee.dailyRewardItemName)))
+          }), (0, Rq.jsx)(GY, {
+            day: Pe.day
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockDailyRewardFooter",
-            children: [MO("skyblockGame:dailyRewardComeBack"), (0, gS.jsx)(cI, {
-              day: uO
+            children: [Ne("skyblockGame:dailyRewardComeBack"), (0, Rq.jsx)(gY, {
+              day: te
             })]
           })]
-        }), null !== HO && (0, gS.jsx)(rI, {
-          origin: HO.origin,
-          target: HO.target,
-          count: DO.flyingCoins
-        }), null !== HO && HO.itemOrigins.length === DO.items.length && (0, gS.jsx)(qI, {
-          items: DO.items,
-          origins: HO.itemOrigins,
-          target: HO.itemTarget
+        }), null !== ye && (0, Rq.jsx)(oY, {
+          origin: ye.origin,
+          target: ye.target,
+          count: Pe.flyingCoins
+        }), null !== ye && ye.itemOrigins.length === Pe.items.length && (0, Rq.jsx)(EY, {
+          items: Pe.items,
+          origins: ye.itemOrigins,
+          target: ye.itemTarget
         })]
       })
     }
-    const mI = (0, sO.memo)((function(OO) {
+    const BY = (0, je.memo)((function(ee) {
         let {
-          controller: DO
-        } = OO;
-        const MO = (0, LS.g)(UM, DO.getSnapshot());
-        return MO ? (0, gS.jsx)(BI, {
-          view: MO
-        }, MO.token) : null
+          controller: Pe
+        } = ee;
+        const Ne = (0, xq.k)(ZN, Pe.getSnapshot());
+        return Ne ? (0, Rq.jsx)(rY, {
+          view: Ne
+        }, Ne.token) : null
       })),
-      FI = "Gold Coin";
+      CY = "Gold Coin";
 
-    function tI(OO) {
-      return 650 + 220 * OO
+    function fY(ee) {
+      return 650 + 220 * ee
     }
 
-    function oI(OO) {
+    function IY(ee) {
       return {
-        "--letter-delay": `${tI(OO)}ms`,
-        "--letter-land": `${tI(OO)+300}ms`
+        "--letter-delay": `${fY(ee)}ms`,
+        "--letter-land": `${fY(ee)+300}ms`
       }
     }
 
-    function vI(OO) {
+    function iY(ee) {
       let {
-        letterCount: DO
-      } = OO;
-      return (0, gS.jsxs)("div", {
+        letterCount: Pe
+      } = ee;
+      return (0, Rq.jsxs)("div", {
         className: "SkyblockMailboxArt",
         "aria-hidden": "true",
-        children: [(0, gS.jsx)("img", {
+        children: [(0, Rq.jsx)("img", {
           className: "SkyblockMailboxFrame",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgGBTgPxbMgKHoU7Y/Cr7hqI9VMVji8yqV//8veYHxPC0l7ApBEugYp/UgXBNljteN6BrIBwC4hzWhsgbVSgAAAABJRU5ErkJggg==",
           alt: ""
-        }), (0, gS.jsx)("img", {
+        }), (0, Rq.jsx)("img", {
           className: "SkyblockMailboxFrame SkyblockMailboxFrameFlag",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgIBP8h2L8iv5f8gJjQor/f16lAlOEU/H/T9n+YIUgGoRvOOpjVQyWACkE0SA8T0sJu0KQBDrGaT0I10SZ43UjugbyAQAsw0ABFINz6QAAAABJRU5ErkJggg==",
           alt: ""
-        }), (0, gS.jsx)("img", {
+        }), (0, Rq.jsx)("img", {
           className: "SkyblockMailboxFrame SkyblockMailboxFrameOpen",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8h2L8iv5f8gJjQor/f16lAlOEjBlQFH3K9gcrBNEgHGyt9P//rwMYiv/fcNQHKwTRIPzh8SEwxlA4T0sJBYNMBJmM1XoQrokyx+tGdA3kAwD3jUzPjfodhAAAAABJRU5ErkJggg==",
           alt: ""
         }), Array.from({
-          length: DO
-        }, ((OO, DO) => (0, gS.jsx)("img", {
+          length: Pe
+        }, ((ee, Pe) => (0, Rq.jsx)("img", {
           className: "SkyblockMailboxFlyingLetter",
-          style: oI(DO),
+          style: IY(Pe),
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoCX4jwOjgP//fx1AwZ+y/f/fcNTHUPz/w+NDKBikaJ6WEnaFa7qCwBhZA0ETcSkEKybGM9QDAOtbYxX7UuH5AAAAAElFTkSuQmCC",
           alt: ""
-        }, DO)))]
+        }, Pe)))]
       })
     }
 
-    function VI(OO) {
-      var DO, MO, TO;
+    function OY(ee) {
+      var Pe, Ne, Me;
       let {
-        letter: SO,
-        index: HO
-      } = OO;
+        letter: qe,
+        index: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, QS.E)(), uO = null !== (DO = null === (MO = SO.items[0]) || void 0 === MO ? void 0 : MO.itemName) && void 0 !== DO ? DO : FI;
-      return (0, gS.jsxs)("li", {
+        t: Ye
+      } = (0, Qq.D)(), te = null !== (Pe = null === (Ne = qe.items[0]) || void 0 === Ne ? void 0 : Ne.itemName) && void 0 !== Pe ? Pe : CY;
+      return (0, Rq.jsxs)("li", {
         className: "SkyblockMailboxLetter",
-        style: oI(HO),
-        children: [(0, gS.jsx)("div", {
+        style: IY(ye),
+        children: [(0, Rq.jsx)("div", {
           className: "SkyblockMailboxStamp",
           "aria-hidden": "true",
-          children: (0, gS.jsx)(uS.e, {
-            itemName: uO,
+          children: (0, Rq.jsx)(tq.c, {
+            itemName: te,
             amount: 0
           })
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockMailboxReason",
-          children: IO(SO.reasonKey, null !== (TO = SO.reasonParams) && void 0 !== TO ? TO : void 0)
-        }), (0, gS.jsxs)("div", {
+          children: Ye(qe.reasonKey, null !== (Me = qe.reasonParams) && void 0 !== Me ? Me : void 0)
+        }), (0, Rq.jsxs)("div", {
           className: "SkyblockMailboxContents",
-          children: [SO.coins > 0 && (0, gS.jsxs)("span", {
+          children: [qe.coins > 0 && (0, Rq.jsxs)("span", {
             className: "SkyblockMailboxGift SkyblockMailboxCoins",
-            children: [(0, gS.jsx)(uS.e, {
-              itemName: FI,
+            children: [(0, Rq.jsx)(tq.c, {
+              itemName: CY,
               amount: 0
-            }), "+", (0, aS.f)(SO.coins)]
-          }), SO.items.map(((OO, DO) => (0, gS.jsxs)("span", {
+            }), "+", (0, sq.e)(qe.coins)]
+          }), qe.items.map(((ee, Pe) => (0, Rq.jsxs)("span", {
             className: "SkyblockMailboxGift",
-            children: [(0, gS.jsx)(uS.e, {
-              itemName: OO.itemName,
+            children: [(0, Rq.jsx)(tq.c, {
+              itemName: ee.itemName,
               amount: 0
-            }), OO.label, " \xd7", OO.amount]
-          }, DO)))]
+            }), ee.label, " \xd7", ee.amount]
+          }, Pe)))]
         })]
       })
     }
 
-    function bI(OO) {
+    function cY(ee) {
       let {
-        view: DO
-      } = OO;
+        view: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)();
-      return (0, gS.jsx)("div", {
+        t: Ne
+      } = (0, Qq.D)();
+      return (0, Rq.jsx)("div", {
         className: "SkyblockMailbox",
         style: {
-          "--mail-duration": `${DO.durationMs}ms`,
+          "--mail-duration": `${Pe.durationMs}ms`,
           "--flag-up": "300ms",
           "--door-open": "500ms",
-          "--more-land": `${tI(DO.letters.length)+300}ms`
+          "--more-land": `${fY(Pe.letters.length)+300}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: (0, gS.jsxs)("div", {
+        children: (0, Rq.jsxs)("div", {
           className: "SkyblockMailboxCard",
-          children: [(0, gS.jsxs)("div", {
+          children: [(0, Rq.jsxs)("div", {
             className: "SkyblockMailboxHeading",
-            children: [(0, gS.jsx)(vI, {
-              letterCount: DO.letters.length
-            }), (0, gS.jsx)("span", {
+            children: [(0, Rq.jsx)(iY, {
+              letterCount: Pe.letters.length
+            }), (0, Rq.jsx)("span", {
               className: "SkyblockMailboxTitle",
-              children: MO("skyblockGame:mailboxTitle")
+              children: Ne("skyblockGame:mailboxTitle")
             })]
-          }), (0, gS.jsx)("ol", {
+          }), (0, Rq.jsx)("ol", {
             className: "SkyblockMailboxLetters",
-            children: DO.letters.map(((OO, DO) => (0, gS.jsx)(VI, {
-              letter: OO,
-              index: DO
-            }, DO)))
-          }), DO.more > 0 && (0, gS.jsx)("div", {
+            children: Pe.letters.map(((ee, Pe) => (0, Rq.jsx)(OY, {
+              letter: ee,
+              index: Pe
+            }, Pe)))
+          }), Pe.more > 0 && (0, Rq.jsx)("div", {
             className: "SkyblockMailboxMore",
-            children: MO("skyblockGame:mailboxMore", {
-              count: String(DO.more)
+            children: Ne("skyblockGame:mailboxMore", {
+              count: String(Pe.more)
             })
           })]
         })
       })
     }
-    const GI = (0, sO.memo)((function(OO) {
+    const aY = (0, je.memo)((function(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(eM, DO.getSnapshot());
-      return MO ? (0, gS.jsx)(bI, {
-        view: MO
-      }, MO.token) : null
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(kN, Pe.getSnapshot());
+      return Ne ? (0, Rq.jsx)(cY, {
+        view: Ne
+      }, Ne.token) : null
     }));
 
-    function nI(OO) {
+    function bY(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(wT, DO.getSnapshot());
-      if (null === TO) return null;
-      const SO = TO.fullSet ? "empty" === TO.fuelState ? {
-        text: MO("skyblockGame:magmawardHudNoFuel"),
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(dM, Pe.getSnapshot());
+      if (null === Me) return null;
+      const qe = Me.fullSet ? "empty" === Me.fuelState ? {
+        text: Ne("skyblockGame:magmawardHudNoFuel"),
         tone: "empty"
       } : null : {
-        text: MO("skyblockGame:magmawardHudFullSet", {
-          worn: String(TO.wornCount)
+        text: Ne("skyblockGame:magmawardHudFullSet", {
+          worn: String(Me.wornCount)
         }),
         tone: "partial"
       };
-      return (0, gS.jsx)(HS.h, {
+      return (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsxs)("div", {
-          className: TS()("SkyblockMagmawardHud", `SkyblockMagmawardHud-${TO.fuelState}`, {
-            "SkyblockMagmawardHud-partial": !TO.fullSet,
-            "SkyblockMagmawardHud-armed": TO.fullSet && "empty" !== TO.fuelState
+        children: (0, Rq.jsxs)("div", {
+          className: Mq()("SkyblockMagmawardHud", `SkyblockMagmawardHud-${Me.fuelState}`, {
+            "SkyblockMagmawardHud-partial": !Me.fullSet,
+            "SkyblockMagmawardHud-armed": Me.fullSet && "empty" !== Me.fuelState
           }),
-          children: [null !== TO.flare && (0, gS.jsx)("div", {
-            className: `SkyblockMagmawardFlare SkyblockMagmawardFlare-${TO.flare}`
-          }, `flare:${TO.flareToken}`), (0, gS.jsx)("div", {
-            className: TS()("SkyblockMagmawardPieces", {
-              SkyblockMagmawardPiecesComplete: TO.setLit
+          children: [null !== Me.flare && (0, Rq.jsx)("div", {
+            className: `SkyblockMagmawardFlare SkyblockMagmawardFlare-${Me.flare}`
+          }, `flare:${Me.flareToken}`), (0, Rq.jsx)("div", {
+            className: Mq()("SkyblockMagmawardPieces", {
+              SkyblockMagmawardPiecesComplete: Me.setLit
             }),
-            children: TO.pieces.map(((OO, DO) => (0, gS.jsx)("div", {
-              className: TS()("SkyblockMagmawardPiece", {
-                SkyblockMagmawardPieceWorn: OO.worn,
-                SkyblockMagmawardPieceJustWorn: OO.justWorn
+            children: Me.pieces.map(((ee, Pe) => (0, Rq.jsx)("div", {
+              className: Mq()("SkyblockMagmawardPiece", {
+                SkyblockMagmawardPieceWorn: ee.worn,
+                SkyblockMagmawardPieceJustWorn: ee.justWorn
               }),
-              children: (0, gS.jsx)(uS.e, {
-                itemName: OO.itemName,
+              children: (0, Rq.jsx)(tq.c, {
+                itemName: ee.itemName,
                 amount: 0
               })
-            }, `${DO}:${OO.wornToken}`)))
-          }, `pieces:${TO.setLitToken}`), (0, gS.jsxs)("div", {
+            }, `${Pe}:${ee.wornToken}`)))
+          }, `pieces:${Me.setLitToken}`), (0, Rq.jsxs)("div", {
             className: "SkyblockMagmawardFuel",
-            children: [(0, gS.jsx)("div", {
+            children: [(0, Rq.jsx)("div", {
               className: "SkyblockMagmawardLowGlow"
-            }), (0, gS.jsxs)("div", {
-              className: TS()("SkyblockMagmawardFuelCounter", TO.pulse && `SkyblockMagmawardFuelCounter-${TO.pulse}`),
-              children: [(0, gS.jsx)("div", {
+            }), (0, Rq.jsxs)("div", {
+              className: Mq()("SkyblockMagmawardFuelCounter", Me.pulse && `SkyblockMagmawardFuelCounter-${Me.pulse}`),
+              children: [(0, Rq.jsx)("div", {
                 className: "SkyblockMagmawardFuelIcon",
-                children: (0, gS.jsx)(uS.e, {
+                children: (0, Rq.jsx)(tq.c, {
                   itemName: "Magmaward Fuel",
                   amount: 0
                 })
-              }), (0, gS.jsx)("span", {
+              }), (0, Rq.jsx)("span", {
                 className: "SkyblockMagmawardFuelCount SmallTextBold",
-                children: TO.fuel
+                children: Me.fuel
               })]
-            }, `counter:${TO.pulseToken}`), "burn" === TO.pulse && (0, gS.jsx)("span", {
+            }, `counter:${Me.pulseToken}`), "burn" === Me.pulse && (0, Rq.jsx)("span", {
               className: "SkyblockMagmawardEmber SmallTextBold",
               children: "-1"
-            }, `ember:${TO.pulseToken}`)]
-          }), SO && (0, gS.jsx)("div", {
-            className: `SkyblockMagmawardCaption SkyblockMagmawardCaption-${SO.tone} SmallTextBold`,
-            children: SO.text
+            }, `ember:${Me.pulseToken}`)]
+          }), qe && (0, Rq.jsx)("div", {
+            className: `SkyblockMagmawardCaption SkyblockMagmawardCaption-${qe.tone} SmallTextBold`,
+            children: qe.text
           })]
         })
       })
     }
 
-    function Ou(OO) {
+    function et(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO,
-        selectedLanguage: TO
-      } = (0, QS.E)(), SO = (0, LS.g)(ZT, DO.getSnapshot());
-      return null === SO ? null : (0, gS.jsx)(HS.h, {
+        t: Ne,
+        selectedLanguage: Me
+      } = (0, Qq.D)(), qe = (0, xq.k)(FM, Pe.getSnapshot());
+      return null === qe ? null : (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsxs)("div", {
-          className: TS()("SkyblockGlowtideChip", {
-            SkyblockGlowtideChipInRange: SO.inRange
+        children: (0, Rq.jsxs)("div", {
+          className: Mq()("SkyblockGlowtideChip", {
+            SkyblockGlowtideChipInRange: qe.inRange
           }),
           style: {
-            "--glowtide-colour": SO.colour
+            "--glowtide-colour": qe.colour
           },
-          "aria-label": MO("skyblockGame:glowtideChipLabel"),
-          children: [(0, gS.jsx)("div", {
+          "aria-label": Ne("skyblockGame:glowtideChipLabel"),
+          children: [(0, Rq.jsx)("div", {
             className: "SkyblockGlowtideChipOrb"
-          }), SO.inRange ? (0, gS.jsx)("span", {
+          }), qe.inRange ? (0, Rq.jsx)("span", {
             className: "SkyblockGlowtideChipCall SmallTextBold",
-            children: MO("skyblockGame:glowtideChipInRange")
-          }, `call:${SO.inRangeToken}`) : (0, gS.jsxs)(gS.Fragment, {
-            children: [(0, gS.jsx)("div", {
-              ref: DO.mountArrow,
+            children: Ne("skyblockGame:glowtideChipInRange")
+          }, `call:${qe.inRangeToken}`) : (0, Rq.jsxs)(Rq.Fragment, {
+            children: [(0, Rq.jsx)("div", {
+              ref: Pe.mountArrow,
               className: "SkyblockGlowtideChipArrow"
-            }), (0, gS.jsx)("span", {
+            }), (0, Rq.jsx)("span", {
               className: "SkyblockGlowtideChipDistance SmallTextBold",
-              children: MO("skyblockGame:waypointDistance", {
-                distance: ZO(SO.distance, TO.code)
+              children: Ne("skyblockGame:waypointDistance", {
+                distance: Fe(qe.distance, Me.code)
               })
             })]
           })]
@@ -9319,266 +9319,266 @@ export const modules = {
       })
     }
 
-    function Du(OO) {
+    function Pt(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(UT, DO.getSnapshot());
-      return null === TO ? null : (0, gS.jsx)(HS.h, {
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(ZM, Pe.getSnapshot());
+      return null === Me ? null : (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsxs)("div", {
-          className: TS()("SkyblockGlowMeter", {
-            SkyblockGlowMeterFull: TO.full
+        children: (0, Rq.jsxs)("div", {
+          className: Mq()("SkyblockGlowMeter", {
+            SkyblockGlowMeterFull: Me.full
           }),
-          "aria-label": MO("skyblockGame:glowMeterLabel", {
-            fill: String(TO.fill),
-            capacity: String(TO.capacity)
+          "aria-label": Ne("skyblockGame:glowMeterLabel", {
+            fill: String(Me.fill),
+            capacity: String(Me.capacity)
           }),
-          children: [TO.burst && (0, gS.jsx)("div", {
+          children: [Me.burst && (0, Rq.jsx)("div", {
             className: "SkyblockGlowMeterBurst"
-          }, `burst:${TO.burstToken}`), (0, gS.jsxs)("div", {
+          }, `burst:${Me.burstToken}`), (0, Rq.jsxs)("div", {
             className: "SkyblockGlowMeterVial",
-            children: [(0, gS.jsx)("div", {
+            children: [(0, Rq.jsx)("div", {
               className: "SkyblockGlowMeterLiquid",
               style: {
-                transform: `scaleX(${TO.ratio})`
+                transform: `scaleX(${Me.ratio})`
               }
-            }), TO.gained && (0, gS.jsx)("div", {
+            }), Me.gained && (0, Rq.jsx)("div", {
               className: "SkyblockGlowMeterGlint"
-            }, `gain:${TO.gainToken}`), TO.full && Array.from({
+            }, `gain:${Me.gainToken}`), Me.full && Array.from({
               length: 5
-            }, ((OO, DO) => (0, gS.jsx)("span", {
+            }, ((ee, Pe) => (0, Rq.jsx)("span", {
               className: "SkyblockGlowMeterSparkle"
-            }, DO)))]
-          }), TO.full && TO.rares.map((OO => (0, gS.jsx)("div", {
+            }, Pe)))]
+          }), Me.full && Me.rares.map((ee => (0, Rq.jsx)("div", {
             className: "SkyblockGlowMeterRare",
-            children: (0, gS.jsx)(uS.e, {
-              itemName: OO,
+            children: (0, Rq.jsx)(tq.c, {
+              itemName: ee,
               amount: 0
             })
-          }, OO))), TO.ready && (0, gS.jsx)("div", {
+          }, ee))), Me.ready && (0, Rq.jsx)("div", {
             className: "SkyblockGlowMeterReady SmallTextBold",
-            children: (0, gS.jsx)("span", {
-              children: MO("skyblockGame:glowMeterReady")
+            children: (0, Rq.jsx)("span", {
+              children: Ne("skyblockGame:glowMeterReady")
             })
-          }, `ready:${TO.fullToken}`)]
+          }, `ready:${Me.fullToken}`)]
         })
       })
     }
 
-    function Mu(OO) {
+    function Nt(ee) {
       let {
-        controller: DO
-      } = OO;
+        controller: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, QS.E)(), TO = (0, LS.g)(AT, DO.getSnapshot());
-      if (null === TO) return null;
-      const SO = "waiting" === TO.phase,
-        HO = {
-          animationDuration: `${TO.waitMs}ms`,
-          animationDelay: -TO.elapsedMs + "ms"
+        t: Ne
+      } = (0, Qq.D)(), Me = (0, xq.k)(KM, Pe.getSnapshot());
+      if (null === Me) return null;
+      const qe = "waiting" === Me.phase,
+        ye = {
+          animationDuration: `${Me.waitMs}ms`,
+          animationDelay: -Me.elapsedMs + "ms"
         },
-        IO = SO ? void 0 : {
-          animationDuration: `${TO.waitMs}ms`
+        Ye = qe ? void 0 : {
+          animationDuration: `${Me.waitMs}ms`
         };
-      return (0, gS.jsxs)("div", {
-        className: SO ? "SkyblockHushWait" : "SkyblockHushWait SkyblockHushWaitAbandoned",
-        children: [SO && (0, gS.jsxs)("div", {
+      return (0, Rq.jsxs)("div", {
+        className: qe ? "SkyblockHushWait" : "SkyblockHushWait SkyblockHushWaitAbandoned",
+        children: [qe && (0, Rq.jsxs)("div", {
           className: "SkyblockHushWaitRing",
           children: [Array.from({
             length: 3
-          }, ((OO, DO) => (0, gS.jsx)("span", {
+          }, ((ee, Pe) => (0, Rq.jsx)("span", {
             className: "SkyblockHushWaitRipple"
-          }, DO))), (0, gS.jsx)("span", {
+          }, Pe))), (0, Rq.jsx)("span", {
             className: "SkyblockHushWaitClosing",
-            style: HO
-          }), (0, gS.jsxs)("svg", {
+            style: ye
+          }), (0, Rq.jsxs)("svg", {
             className: "SkyblockHushWaitProgress",
             viewBox: "0 0 100 100",
-            children: [(0, gS.jsx)("circle", {
+            children: [(0, Rq.jsx)("circle", {
               className: "SkyblockHushWaitTrack",
               cx: "50",
               cy: "50",
               r: 46
-            }), (0, gS.jsx)("circle", {
+            }), (0, Rq.jsx)("circle", {
               className: "SkyblockHushWaitArc",
               cx: "50",
               cy: "50",
               r: 46,
               pathLength: 100,
-              style: HO
+              style: ye
             })]
-          }), (0, gS.jsx)("span", {
+          }), (0, Rq.jsx)("span", {
             className: "SkyblockHushWaitMoon"
           })]
-        }), (0, gS.jsx)("div", {
+        }), (0, Rq.jsx)("div", {
           className: "SkyblockHushWaitLine SmallTextBold",
-          style: IO,
-          children: MO(TO.line)
-        }, TO.lineIndex)]
-      }, TO.token)
+          style: Ye,
+          children: Ne(Me.line)
+        }, Me.lineIndex)]
+      }, Me.token)
     }
 
-    function Tu(OO) {
+    function Mt(ee) {
       let {
-        chart: DO,
-        showHere: MO,
-        className: TO
-      } = OO;
-      return (0, gS.jsx)("div", {
-        className: TS()("SkyblockTideChartGrid", TO, null !== DO.pictureName && "Complete"),
+        chart: Pe,
+        showHere: Ne,
+        className: Me
+      } = ee;
+      return (0, Rq.jsx)("div", {
+        className: Mq()("SkyblockTideChartGrid", Me, null !== Pe.pictureName && "Complete"),
         "aria-hidden": "true",
-        children: DO.cells.map(((OO, TO) => {
-          const SO = 0 !== (DO.pulseCells & 1 << TO),
-            HO = DO.castCell === TO;
-          return (0, gS.jsx)("span", {
-            className: TS()("SkyblockTideChartCell", `Cell-${OO}`, SO && "Pulse", HO && "Cast", MO && DO.hereCell === TO && "Here")
-          }, `${TO}:${SO?`p${DO.pulseToken}`:""}:${HO?`c${DO.castToken}`:""}`)
+        children: Pe.cells.map(((ee, Me) => {
+          const qe = 0 !== (Pe.pulseCells & 1 << Me),
+            ye = Pe.castCell === Me;
+          return (0, Rq.jsx)("span", {
+            className: Mq()("SkyblockTideChartCell", `Cell-${ee}`, qe && "Pulse", ye && "Cast", Ne && Pe.hereCell === Me && "Here")
+          }, `${Me}:${qe?`p${Pe.pulseToken}`:""}:${ye?`c${Pe.castToken}`:""}`)
         }))
       })
     }
 
-    function Su(OO) {
+    function qt(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(jT, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(WM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = MO.chip;
-      if (!MO.enabled || null === SO) return null;
-      const HO = TO("skyblockGame:tideChartsChipLabel", {
-        island: SO.islandName,
-        lit: String(SO.lit),
-        ink: String(SO.ink)
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Ne.chip;
+      if (!Ne.enabled || null === qe) return null;
+      const ye = Me("skyblockGame:tideChartsChipLabel", {
+        island: qe.islandName,
+        lit: String(qe.lit),
+        ink: String(qe.ink)
       });
-      return (0, gS.jsx)(HS.h, {
+      return (0, Rq.jsx)(yq.f, {
         placement: "statBars",
-        children: (0, gS.jsxs)("button", {
+        children: (0, Rq.jsxs)("button", {
           type: "button",
           tabIndex: -1,
-          className: TS()("SkyblockTideChartsChip", MO.open && "Open", null !== SO.pictureName && "Complete"),
-          "aria-label": HO,
-          title: HO,
-          onMouseDown: OO => {
-            OO.preventDefault()
+          className: Mq()("SkyblockTideChartsChip", Ne.open && "Open", null !== qe.pictureName && "Complete"),
+          "aria-label": ye,
+          title: ye,
+          onMouseDown: ee => {
+            ee.preventDefault()
           },
-          onClick: DO.toggle,
-          children: [(0, gS.jsx)(Tu, {
-            chart: SO,
+          onClick: Pe.toggle,
+          children: [(0, Rq.jsx)(Mt, {
+            chart: qe,
             showHere: !1,
             className: "Mini"
-          }), (0, gS.jsxs)("span", {
+          }), (0, Rq.jsxs)("span", {
             className: "SkyblockTideChartsChipCount SmallTextBold",
-            children: [SO.lit, "/", SO.ink]
+            children: [qe.lit, "/", qe.ink]
           })]
         })
       })
     }
 
-    function Hu(OO) {
+    function yt(ee) {
       let {
-        controller: DO
-      } = OO;
-      const MO = (0, LS.g)(jT, DO.getSnapshot()),
+        controller: Pe
+      } = ee;
+      const Ne = (0, xq.k)(WM, Pe.getSnapshot()),
         {
-          t: TO
-        } = (0, QS.E)(),
-        SO = US(),
-        HO = MO.card;
-      return MO.enabled && null !== HO ? (0, gS.jsx)(CS.b, {
-        show: MO.open,
-        close: DO.dismiss,
+          t: Me
+        } = (0, Qq.D)(),
+        qe = Zq(),
+        ye = Ne.card;
+      return Ne.enabled && null !== ye ? (0, Rq.jsx)(Vq.c, {
+        show: Ne.open,
+        close: Pe.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, gS.jsxs)("section", {
+        children: (0, Rq.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockTideChartsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockTideChartsTitle",
           tabIndex: -1,
-          ref: SO,
-          onKeyDown: KS,
-          children: [(0, gS.jsxs)("header", {
+          ref: qe,
+          onKeyDown: Sq,
+          children: [(0, Rq.jsxs)("header", {
             className: "SkyblockTideChartsHeader",
-            children: [(0, gS.jsxs)("div", {
-              children: [(0, gS.jsx)("h2", {
+            children: [(0, Rq.jsxs)("div", {
+              children: [(0, Rq.jsx)("h2", {
                 id: "skyblockTideChartsTitle",
-                children: TO("skyblockGame:tideChartsTitle")
-              }), (0, gS.jsx)("p", {
+                children: Me("skyblockGame:tideChartsTitle")
+              }), (0, Rq.jsx)("p", {
                 className: "SkyblockTideChartsIntro",
-                children: TO("skyblockGame:tideChartsIntro")
+                children: Me("skyblockGame:tideChartsIntro")
               })]
-            }), (0, gS.jsx)(ZS.k, {
+            }), (0, Rq.jsx)(Fq.l, {
               padIgnore: !0,
-              ariaLabel: TO("skyblockGame:tideChartsClose"),
-              onClick: DO.dismiss
+              ariaLabel: Me("skyblockGame:tideChartsClose"),
+              onClick: Pe.dismiss
             })]
-          }), MO.tabs.length > 1 && (0, gS.jsx)("div", {
+          }), Ne.tabs.length > 1 && (0, Rq.jsx)("div", {
             className: "SkyblockTideChartsTabs",
             role: "group",
-            "aria-label": TO("skyblockGame:tideChartsIslands"),
-            children: MO.tabs.map((OO => (0, gS.jsx)("button", {
+            "aria-label": Me("skyblockGame:tideChartsIslands"),
+            children: Ne.tabs.map((ee => (0, Rq.jsx)("button", {
               type: "button",
-              className: TS()("SkyblockTideChartsTab", OO.selected && "Selected"),
-              "aria-pressed": OO.selected,
+              className: Mq()("SkyblockTideChartsTab", ee.selected && "Selected"),
+              "aria-pressed": ee.selected,
               onClick: () => {
-                DO.bg(OO.island)
+                Pe.JL(ee.island)
               },
-              children: OO.name
-            }, OO.island)))
-          }), (0, gS.jsxs)("div", {
+              children: ee.name
+            }, ee.island)))
+          }), (0, Rq.jsxs)("div", {
             className: "SkyblockTideChartsBody",
-            children: [(0, gS.jsx)("div", {
+            children: [(0, Rq.jsx)("div", {
               className: "SkyblockTideChartsMap",
               role: "img",
-              "aria-label": HO.gridLabel,
-              children: (0, gS.jsx)(Tu, {
-                chart: HO,
+              "aria-label": ye.gridLabel,
+              children: (0, Rq.jsx)(Mt, {
+                chart: ye,
                 showHere: !0,
                 className: "Large"
               })
-            }), (0, gS.jsxs)("div", {
+            }), (0, Rq.jsxs)("div", {
               className: "SkyblockTideChartsInfo",
-              children: [(0, gS.jsx)("h3", {
-                children: HO.islandName
-              }), (0, gS.jsx)("p", {
+              children: [(0, Rq.jsx)("h3", {
+                children: ye.islandName
+              }), (0, Rq.jsx)("p", {
                 className: "SkyblockTideChartsLit",
-                children: HO.litText
-              }), null === HO.pictureName ? (0, gS.jsx)("p", {
+                children: ye.litText
+              }), null === ye.pictureName ? (0, Rq.jsx)("p", {
                 className: "SkyblockTideChartsPicture",
-                children: TO("skyblockGame:tideChartsPictureHidden")
-              }) : (0, gS.jsx)("p", {
+                children: Me("skyblockGame:tideChartsPictureHidden")
+              }) : (0, Rq.jsx)("p", {
                 className: "SkyblockTideChartsPicture Revealed",
-                children: TO("skyblockGame:tideChartsPictureRevealed", {
-                  picture: HO.pictureName
+                children: Me("skyblockGame:tideChartsPictureRevealed", {
+                  picture: ye.pictureName
                 })
-              }, HO.pictureName), (0, gS.jsxs)("ul", {
+              }, ye.pictureName), (0, Rq.jsxs)("ul", {
                 className: "SkyblockTideChartsLegend",
                 "aria-hidden": "true",
-                children: [(0, gS.jsxs)("li", {
-                  children: [(0, gS.jsx)("span", {
+                children: [(0, Rq.jsxs)("li", {
+                  children: [(0, Rq.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-lit"
-                  }), TO("skyblockGame:tideChartsLegendLit")]
-                }), (0, gS.jsxs)("li", {
-                  children: [(0, gS.jsx)("span", {
+                  }), Me("skyblockGame:tideChartsLegendLit")]
+                }), (0, Rq.jsxs)("li", {
+                  children: [(0, Rq.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-clear"
-                  }), TO("skyblockGame:tideChartsLegendClear")]
-                }), null !== HO.hereCell && (0, gS.jsxs)("li", {
-                  children: [(0, gS.jsx)("span", {
+                  }), Me("skyblockGame:tideChartsLegendClear")]
+                }), null !== ye.hereCell && (0, Rq.jsxs)("li", {
+                  children: [(0, Rq.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-water Here"
-                  }), TO("skyblockGame:tideChartsLegendHere")]
+                  }), Me("skyblockGame:tideChartsLegendHere")]
                 })]
-              }), (0, gS.jsxs)("p", {
+              }), (0, Rq.jsxs)("p", {
                 className: "SkyblockTideChartsFooter",
-                children: [(0, gS.jsx)("span", {
-                  children: MO.turnsText
-                }), (0, gS.jsx)("span", {
-                  children: MO.bookText
+                children: [(0, Rq.jsx)("span", {
+                  children: Ne.turnsText
+                }), (0, Rq.jsx)("span", {
+                  children: Ne.bookText
                 })]
               })]
             })]
@@ -9586,144 +9586,144 @@ export const modules = {
         })
       }) : null
     }
-    var Iu = MO(1357);
+    var Yt = Ne(1381);
 
-    function uu(OO) {
-      var DO;
+    function tt(ee) {
+      var Pe;
       let {
-        controller: MO
-      } = OO;
+        controller: Ne
+      } = ee;
       const {
-        selectedLanguage: TO
-      } = (0, QS.E)(), SO = TO.code;
-      (0, sO.useEffect)((() => {
-        MO.setTranslator(((OO, DO) => (0, QS.z)(SO, OO, DO)), SO, ((OO, DO) => (0, QS.s)(SO, OO, DO)))
-      }), [MO, SO]);
-      const HO = (0, LS.g)(QO, MO.map.getSnapshot()),
-        IO = null !== (0, Iu.u)();
-      return (0, gS.jsxs)(gS.Fragment, {
-        children: [(0, gS.jsx)(YI, {
-          controller: MO.quests,
-          display: MO.navigation.display
-        }), HO.enabled && !IO && (0, gS.jsx)(YS, {
-          controller: MO.navigation
-        }), (0, gS.jsx)(zS, {
-          controller: MO,
-          minimap: HO.enabled && (null === (DO = HO.presentation) || void 0 === DO ? void 0 : DO.minimap) && (0, gS.jsx)(iS, {
-            view: HO.presentation.minimap,
-            navigation: MO.navigation,
-            controller: MO.map
+        selectedLanguage: Me
+      } = (0, Qq.D)(), qe = Me.code;
+      (0, je.useEffect)((() => {
+        Ne.setTranslator(((ee, Pe) => (0, Qq.z)(qe, ee, Pe)), qe, ((ee, Pe) => (0, Qq.u)(qe, ee, Pe)))
+      }), [Ne, qe]);
+      const ye = (0, xq.k)(Qe, Ne.map.getSnapshot()),
+        Ye = null !== (0, Yt.v)();
+      return (0, Rq.jsxs)(Rq.Fragment, {
+        children: [(0, Rq.jsx)(vY, {
+          controller: Ne.quests,
+          display: Ne.navigation.display
+        }), ye.enabled && !Ye && (0, Rq.jsx)(vq, {
+          controller: Ne.navigation
+        }), (0, Rq.jsx)(Lq, {
+          controller: Ne,
+          minimap: ye.enabled && (null === (Pe = ye.presentation) || void 0 === Pe ? void 0 : Pe.minimap) && (0, Rq.jsx)(Jq, {
+            view: ye.presentation.minimap,
+            navigation: Ne.navigation,
+            controller: Ne.map
           }),
-          children: (0, gS.jsx)(cS, {
-            controller: MO.quests,
+          children: (0, Rq.jsx)(gq, {
+            controller: Ne.quests,
             surface: "hud"
           })
-        }), (0, gS.jsx)(eI, {
-          controller: MO.navigation
-        }), (0, gS.jsx)(fI, {
-          controller: MO.portalTransit
-        }), (0, gS.jsx)(mI, {
-          controller: MO.dailyReward
-        }), (0, gS.jsx)(GI, {
-          controller: MO.mailbox
-        }), (0, gS.jsx)(nI, {
-          controller: MO.magmaward
-        }), (0, gS.jsx)(Ou, {
-          controller: MO.glowtide
-        }), (0, gS.jsx)(mH, {
-          controller: MO.passage
-        }), (0, gS.jsx)(Su, {
-          controller: MO.tideCharts
-        }), (0, gS.jsx)(Du, {
-          controller: MO.glowMeter
-        }), (0, gS.jsx)(MI, {
-          controller: MO.reachLog
-        }), (0, gS.jsx)(Mu, {
-          controller: MO.hushWait
-        }), (0, gS.jsx)(GH, {
-          controller: MO.lampLight
-        }), (0, gS.jsx)(WS, {
-          controller: MO.skills,
+        }), (0, Rq.jsx)(kY, {
+          controller: Ne.navigation
+        }), (0, Rq.jsx)(AY, {
+          controller: Ne.portalTransit
+        }), (0, Rq.jsx)(BY, {
+          controller: Ne.dailyReward
+        }), (0, Rq.jsx)(aY, {
+          controller: Ne.mailbox
+        }), (0, Rq.jsx)(bY, {
+          controller: Ne.magmaward
+        }), (0, Rq.jsx)(et, {
+          controller: Ne.glowtide
+        }), (0, Rq.jsx)(By, {
+          controller: Ne.passage
+        }), (0, Rq.jsx)(qt, {
+          controller: Ne.tideCharts
+        }), (0, Rq.jsx)(Pt, {
+          controller: Ne.glowMeter
+        }), (0, Rq.jsx)(NY, {
+          controller: Ne.reachLog
+        }), (0, Rq.jsx)(Nt, {
+          controller: Ne.hushWait
+        }), (0, Rq.jsx)(ay, {
+          controller: Ne.lampLight
+        }), (0, Rq.jsx)(pq, {
+          controller: Ne.skills,
           surface: "hud"
         })]
       })
     }
 
-    function ku(OO) {
+    function lt(ee) {
       let {
-        controller: DO
-      } = OO;
-      return (0, gS.jsxs)(gS.Fragment, {
-        children: [(0, gS.jsx)(yS, {
-          controller: DO.map,
-          navigation: DO.navigation
-        }), (0, gS.jsx)(WS, {
-          controller: DO.skills,
+        controller: Pe
+      } = ee;
+      return (0, Rq.jsxs)(Rq.Fragment, {
+        children: [(0, Rq.jsx)(Dq, {
+          controller: Pe.map,
+          navigation: Pe.navigation
+        }), (0, Rq.jsx)(pq, {
+          controller: Pe.skills,
           surface: "menu"
-        }), (0, gS.jsx)(cS, {
-          controller: DO.quests,
+        }), (0, Rq.jsx)(gq, {
+          controller: Pe.quests,
           surface: "menu"
-        }), (0, gS.jsx)(ZH, {
-          controller: DO.dungeons
-        }), (0, gS.jsx)(sH, {
-          controller: DO.collections
-        }), (0, gS.jsx)(jH, {
-          controller: DO.questGraph
-        }), (0, gS.jsx)(WH, {
-          controller: DO.forge
-        }), (0, gS.jsx)(JH, {
-          controller: DO.smuggler
-        }), (0, gS.jsx)(OI, {
-          controller: DO.keepersChair,
-          lampLight: DO.lampLight
-        }), (0, gS.jsx)(UI, {
-          controller: DO.reachLog,
-          regulars: DO.regulars,
-          hiddenWaters: DO.hiddenWaters
-        }), (0, gS.jsx)(II, {
-          controller: DO.regulars
-        }), (0, gS.jsx)(tH, {
-          controller: DO.passage
-        }), (0, gS.jsx)(Hu, {
-          controller: DO.tideCharts
-        }), (0, gS.jsx)(RI, {
-          controller: DO.dialogue
-        }), (0, gS.jsx)(jI, {
-          controller: DO.autographs
+        }), (0, Rq.jsx)(Fy, {
+          controller: Pe.dungeons
+        }), (0, Rq.jsx)(jy, {
+          controller: Pe.collections
+        }), (0, Rq.jsx)(Wy, {
+          controller: Pe.questGraph
+        }), (0, Rq.jsx)(py, {
+          controller: Pe.forge
+        }), (0, Rq.jsx)(Gy, {
+          controller: Pe.smuggler
+        }), (0, Rq.jsx)(eY, {
+          controller: Pe.keepersChair,
+          lampLight: Pe.lampLight
+        }), (0, Rq.jsx)(ZY, {
+          controller: Pe.reachLog,
+          regulars: Pe.regulars,
+          hiddenWaters: Pe.hiddenWaters
+        }), (0, Rq.jsx)(YY, {
+          controller: Pe.regulars
+        }), (0, Rq.jsx)(fy, {
+          controller: Pe.passage
+        }), (0, Rq.jsx)(yt, {
+          controller: Pe.tideCharts
+        }), (0, Rq.jsx)(zY, {
+          controller: Pe.dialogue
+        }), (0, Rq.jsx)(WY, {
+          controller: Pe.autographs
         })]
       })
     }
-    var au = MO(13260);
-    const Qu = dM + mM;
+    var st = Ne(13351);
+    const Qt = wN + BN;
 
-    function Lu(OO, DO) {
-      const MO = [{
+    function xt(ee, Pe) {
+      const Ne = [{
         sound: "rpgKnifeSlice1",
-        beat: dM,
+        beat: wN,
         lead: 260,
         volume: .5,
         rate: 1
       }, {
         sound: "sweep6",
-        beat: dM,
+        beat: wN,
         lead: 140,
         volume: .35,
         rate: .85
       }, {
         sound: "rpgMetalPot1",
-        beat: dM,
+        beat: wN,
         lead: 100,
         volume: 1,
         rate: .78 + .04 * Math.random()
       }, {
         sound: "hit1",
-        beat: dM,
+        beat: wN,
         lead: 0,
         volume: .8,
         rate: .7
       }, {
         sound: "lowDrum1",
-        beat: dM,
+        beat: wN,
         lead: 60,
         volume: .6,
         rate: 1
@@ -9735,7 +9735,7 @@ export const modules = {
         rate: 1.3
       }, {
         sound: "firecracker",
-        bg: !0,
+        JL: !0,
         beat: 420,
         lead: 160,
         volume: .25,
@@ -9743,103 +9743,103 @@ export const modules = {
         cutAfter: 500
       }, {
         sound: "fireBurn",
-        beat: Qu + 150,
+        beat: Qt + 150,
         lead: 400,
         volume: .6,
         rate: 1.2
       }, {
         sound: "bigDrumSwish",
-        bg: !0,
-        beat: Qu + 80,
+        JL: !0,
+        beat: Qt + 80,
         lead: 480,
         volume: .35,
         rate: 1,
         cutAfter: 1400
       }, {
         sound: "magicAccent2",
-        beat: Qu + 60,
+        beat: Qt + 60,
         lead: 180,
-        volume: .5 + .06 * OO,
-        rate: .82 + .07 * OO
+        volume: .5 + .06 * ee,
+        rate: .82 + .07 * ee
       }];
-      return OO >= 4 && MO.push({
+      return ee >= 4 && Ne.push({
         sound: "exp_levelup",
-        beat: Qu + 120,
+        beat: Qt + 120,
         lead: 60,
         volume: .35,
         rate: 1
-      }), DO && MO.push({
+      }), Pe && Ne.push({
         sound: "trumpetFlare",
-        beat: Qu + 40,
+        beat: Qt + 40,
         lead: 20,
         volume: .8,
         rate: 1
-      }), MO.push({
+      }), Ne.push({
         sound: "harp_pling",
-        beat: qM,
+        beat: EN,
         lead: 40,
         volume: .2,
         rate: 1.5
-      }), MO
+      }), Ne
     }
-    class gu {
-      constructor(OO) {
-        this.deps = OO, this.pending = new Map, this.localHook = null
+    class Rt {
+      constructor(ee) {
+        this.deps = ee, this.pending = new Map, this.localHook = null
       }
-      hookWaiting(OO, DO) {
-        this.pending.delete(OO);
-        const MO = this.deps.now();
-        if (null === DO) {
-          var TO;
-          if ((null === (TO = this.localHook) || void 0 === TO ? void 0 : TO.hookId) === OO) {
-            const OO = MO >= this.localHook.biteAtMs - 300;
-            this.localHook = null, this.deps.onLocalWaitEnded(OO)
+      hookWaiting(ee, Pe) {
+        this.pending.delete(ee);
+        const Ne = this.deps.now();
+        if (null === Pe) {
+          var Me;
+          if ((null === (Me = this.localHook) || void 0 === Me ? void 0 : Me.hookId) === ee) {
+            const ee = Ne >= this.localHook.biteAtMs - 300;
+            this.localHook = null, this.deps.onLocalWaitEnded(ee)
           }
           return
         }
-        const SO = MO + DO;
-        this.settle(OO, SO) || (this.pending.size >= 16 && this.pending.delete(this.pending.keys().next().value), this.pending.set(OO, {
-          untilMs: MO + 1e3,
-          biteAtMs: SO
+        const qe = Ne + Pe;
+        this.settle(ee, qe) || (this.pending.size >= 16 && this.pending.delete(this.pending.keys().next().value), this.pending.set(ee, {
+          untilMs: Ne + 1e3,
+          biteAtMs: qe
         }))
       }
       getLocalHook() {
-        var OO, DO;
-        return null !== (OO = null === (DO = this.localHook) || void 0 === DO ? void 0 : DO.hookId) && void 0 !== OO ? OO : null
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.localHook) || void 0 === Pe ? void 0 : Pe.hookId) && void 0 !== ee ? ee : null
       }
       afterRender() {
         if (0 === this.pending.size) return;
-        const OO = this.deps.now();
-        for (const [DO, {
-            untilMs: MO,
-            biteAtMs: TO
-          }] of this.pending)(this.settle(DO, TO) || OO > MO) && this.pending.delete(DO)
+        const ee = this.deps.now();
+        for (const [Pe, {
+            untilMs: Ne,
+            biteAtMs: Me
+          }] of this.pending)(this.settle(Pe, Me) || ee > Ne) && this.pending.delete(Pe)
       }
       dispose() {
         this.pending.clear(), this.localHook = null
       }
-      settle(OO, DO) {
-        const MO = this.deps.getLineOwner(OO);
-        if (null === MO) return !1;
-        if (!this.deps.isLocalPlayer(MO)) return !0;
+      settle(ee, Pe) {
+        const Ne = this.deps.getLineOwner(ee);
+        if (null === Ne) return !1;
+        if (!this.deps.isLocalPlayer(Ne)) return !0;
         if (this.localHook = {
-            hookId: OO,
-            biteAtMs: DO
+            hookId: ee,
+            biteAtMs: Pe
           }, !this.deps.isHushWaiting()) {
-          const [DO, MO] = this.deps.getHookPosition(OO);
-          this.deps.onCastLanded(DO, MO)
+          const [Pe, Ne] = this.deps.getHookPosition(ee);
+          this.deps.onCastLanded(Pe, Ne)
         }
         return this.deps.onLocalHookSettled(), !0
       }
     }
-    var zu = MO(3911);
-    const Eu = {
+    var Lt = Ne(3955);
+    const mt = {
         0: [15],
         1: [40, 60, 40],
         2: [40, 60, 40, 60, 60],
         3: [30, 50, 30, 50, 90]
       },
-      Pu = {
+      ht = {
         1: {
           count: 24,
           rise: 2.5,
@@ -9856,16 +9856,16 @@ export const modules = {
           colour: [206, 145, 206]
         }
       };
-    class xu {
-      constructor(OO) {
-        this.deps = OO, this.tell = null
+    class ut {
+      constructor(ee) {
+        this.deps = ee, this.tell = null
       }
-      receiveTell(OO) {
+      receiveTell(ee) {
         let {
-          biteTellTier: DO
-        } = OO;
+          biteTellTier: Pe
+        } = ee;
         this.tell = {
-          tier: DO,
+          tier: Pe,
           atMs: this.deps.now(),
           burst: !1
         }, this.burstAtHook()
@@ -9873,35 +9873,35 @@ export const modules = {
       onLocalHookSettled() {
         null !== this.tell && this.deps.now() - this.tell.atMs <= 500 && this.burstAtHook()
       }
-      onLocalWaitEnded(OO) {
-        const DO = this.tell;
-        if (this.tell = null, !OO) return;
-        const MO = null !== DO && this.deps.now() - DO.atMs <= 3e3 ? DO.tier : 0;
-        this.deps.vibrate(Eu[MO])
+      onLocalWaitEnded(ee) {
+        const Pe = this.tell;
+        if (this.tell = null, !ee) return;
+        const Ne = null !== Pe && this.deps.now() - Pe.atMs <= 3e3 ? Pe.tier : 0;
+        this.deps.vibrate(mt[Ne])
       }
       burstAtHook() {
-        const OO = this.tell,
-          DO = this.deps.getLocalHookPosition();
-        null === OO || OO.burst || null === DO || (OO.burst = !0, this.deps.playParticles(function(OO, DO) {
-          let [MO, TO, SO] = DO;
+        const ee = this.tell,
+          Pe = this.deps.getLocalHookPosition();
+        null === ee || ee.burst || null === Pe || (ee.burst = !0, this.deps.playParticles(function(ee, Pe) {
+          let [Ne, Me, qe] = Pe;
           const {
-            count: HO,
-            rise: IO,
-            colour: uO
-          } = Pu[OO], [kO, aO, QO] = uO;
+            count: ye,
+            rise: Ye,
+            colour: te
+          } = ht[ee], [le, se, Qe] = te;
           return {
             texture: "glint",
-            pos1: [MO - .3, TO, SO - .3],
-            pos2: [MO + .3, TO + .2, SO + .3],
-            dir1: [-.6, IO, -.6],
-            dir2: [.6, 1.4 * IO, .6],
+            pos1: [Ne - .3, Me, qe - .3],
+            pos2: [Ne + .3, Me + .2, qe + .3],
+            dir1: [-.6, Ye, -.6],
+            dir2: [.6, 1.4 * Ye, .6],
             minLifeTime: .5,
             maxLifeTime: .9,
             minEmitPower: 1,
             maxEmitPower: 1.6,
             minSize: .12,
             maxSize: .3,
-            manualEmitCount: HO,
+            manualEmitCount: ye,
             gravity: [0, -4, 0],
             velocityGradients: [{
               timeFraction: 0,
@@ -9914,95 +9914,95 @@ export const modules = {
             }],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [kO, aO, QO, 1],
+              minColor: [le, se, Qe, 1],
               maxColor: [255, 255, 255, 1]
             }, {
               timeFraction: 1,
-              minColor: [kO, aO, QO, 0],
-              maxColor: [kO, aO, QO, 0]
+              minColor: [le, se, Qe, 0],
+              maxColor: [le, se, Qe, 0]
             }],
-            blendMode: zu.h.Add,
+            blendMode: Lt.i.Add,
             hideDist: 48
           }
-        }(OO.tier, DO)))
+        }(ee.tier, Pe)))
       }
     }
-    var Xu = MO(1540),
-      pu = MO(2605),
-      wu = MO(27),
-      Cu = MO(66838),
-      Zu = MO(861);
-    const Ku = Zu.g.mg * Zu.g.playerEyeToHeightRatio;
-    class Uu {
-      constructor(OO) {
-        this.host = OO, this.lava = [], this.loop = null, this.nextUpdateAt = 0
+    var Ht = Ne(1590),
+      Xt = Ne(2645),
+      dt = Ne(37),
+      Vt = Ne(66277),
+      Ft = Ne(923);
+    const St = Ft.d.jL * Ft.d.playerEyeToHeightRatio;
+    class Zt {
+      constructor(ee) {
+        this.host = ee, this.lava = [], this.loop = null, this.nextUpdateAt = 0
       }
       get listsLava() {
         return this.lava.length > 0
       }
-      iL(OO) {
-        this.lava = OO, this.nextUpdateAt = 0
+      qR(ee) {
+        this.lava = ee, this.nextUpdateAt = 0
       }
-      fL() {
-        var OO;
-        const DO = this.host.now();
-        if (DO < this.nextUpdateAt) return;
-        this.nextUpdateAt = DO + 250;
-        const MO = this.host.playerPosition(),
-          TO = MO && this.findNearest([MO[0], MO[1] + Ku, MO[2]]);
-        if (!TO || TO.distance >= 40) return void this.stop();
-        const SO = .5 * Math.min(1, (40 - TO.distance) / 8);
-        this.loop ? this.loop.setRelativeVolume(SO) : this.loop = this.host.play("lavaFlow", SO, TO.position, 40 + Ku, 9, !0), null === (OO = this.loop) || void 0 === OO || OO.setPosition(TO.position)
+      tR() {
+        var ee;
+        const Pe = this.host.now();
+        if (Pe < this.nextUpdateAt) return;
+        this.nextUpdateAt = Pe + 250;
+        const Ne = this.host.playerPosition(),
+          Me = Ne && this.findNearest([Ne[0], Ne[1] + St, Ne[2]]);
+        if (!Me || Me.distance >= 40) return void this.stop();
+        const qe = .5 * Math.min(1, (40 - Me.distance) / 8);
+        this.loop ? this.loop.setRelativeVolume(qe) : this.loop = this.host.play("lavaFlow", qe, Me.position, 40 + St, 9, !0), null === (ee = this.loop) || void 0 === ee || ee.setPosition(Me.position)
       }
       dispose() {
         this.stop(), this.lava = []
       }
       stop() {
-        var OO;
-        null === (OO = this.loop) || void 0 === OO || OO.stop(), this.loop = null
+        var ee;
+        null === (ee = this.loop) || void 0 === ee || ee.stop(), this.loop = null
       }
-      findNearest(OO) {
-        let DO = -1,
-          MO = 1 / 0;
-        for (let TO = 0; TO < this.lava.length; TO += 3) {
-          const SO = this.lava[TO] - OO[0],
-            HO = this.lava[TO + 1] - OO[1],
-            IO = this.lava[TO + 2] - OO[2],
-            uO = SO * SO + HO * HO + IO * IO;
-          uO < MO && (MO = uO, DO = TO)
+      findNearest(ee) {
+        let Pe = -1,
+          Ne = 1 / 0;
+        for (let Me = 0; Me < this.lava.length; Me += 3) {
+          const qe = this.lava[Me] - ee[0],
+            ye = this.lava[Me + 1] - ee[1],
+            Ye = this.lava[Me + 2] - ee[2],
+            te = qe * qe + ye * ye + Ye * Ye;
+          te < Ne && (Ne = te, Pe = Me)
         }
-        return DO < 0 ? null : {
-          position: [this.lava[DO], this.lava[DO + 1], this.lava[DO + 2]],
-          distance: Math.sqrt(MO)
+        return Pe < 0 ? null : {
+          position: [this.lava[Pe], this.lava[Pe + 1], this.lava[Pe + 2]],
+          distance: Math.sqrt(Ne)
         }
       }
     }
-    var su = MO(2738),
-      Au = MO(66467);
-    const Ru = {
+    var jt = Ne(2807),
+      Kt = Ne(65882);
+    const zt = {
       "Grey Portal": "Gray"
     };
-    for (const Nu of gO.Tc) Ru[`${Nu} Portal`] = Nu;
-    const ju = Object.keys(Ru),
-      eu = Object.fromEntries(ju.map((OO => [OO, (0, gO.X)(gO.H[`${(0,gO.Qd)(Ru[OO])}Team`])])));
-    Object.fromEntries(ju.map((OO => [OO, gO.H[`${(0,gO.Qd)(Ru[OO])}UiText`]])));
-    class yu {
-      constructor(OO, DO) {
-        this.presentation = OO, this.portal = DO, this.unlocked = void 0
+    for (const nt of Re.zc) zt[`${nt} Portal`] = nt;
+    const Wt = Object.keys(zt),
+      kt = Object.fromEntries(Wt.map((ee => [ee, (0, Re.O)(Re.x[`${(0,Re.td)(zt[ee])}Team`])])));
+    Object.fromEntries(Wt.map((ee => [ee, Re.x[`${(0,Re.td)(zt[ee])}UiText`]])));
+    class Dt {
+      constructor(ee, Pe) {
+        this.presentation = ee, this.portal = Pe, this.unlocked = void 0
       }
-      iL(OO) {
-        const DO = !1 === this.unlocked && OO;
-        this.unlocked = OO, this.fL();
+      qR(ee) {
+        const Pe = !1 === this.unlocked && ee;
+        this.unlocked = ee, this.tR();
         const {
-          min: MO,
-          max: TO,
-          unlockedBlock: SO
+          min: Ne,
+          max: Me,
+          unlockedBlock: qe
         } = this.portal;
-        if (DO && this.presentation.hasChunk(...MO)) {
-          const [OO, DO, HO] = eu[SO];
+        if (Pe && this.presentation.hasChunk(...Ne)) {
+          const [ee, Pe, ye] = kt[qe];
           this.presentation.playParticles({
-            pos1: [...MO],
-            pos2: TO.map((OO => OO + 1)),
+            pos1: [...Ne],
+            pos2: Me.map((ee => ee + 1)),
             dir1: [-1, 0, -1],
             dir2: [1, 1, 1],
             texture: "glint",
@@ -10017,8 +10017,8 @@ export const modules = {
             gravity: [0, .5, 0],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [OO, DO, HO, 1],
-              maxColor: [Math.min(255, OO + 55), Math.min(255, DO + 55), Math.min(255, HO + 90), 1]
+              minColor: [ee, Pe, ye, 1],
+              maxColor: [Math.min(255, ee + 55), Math.min(255, Pe + 55), Math.min(255, ye + 90), 1]
             }],
             velocityGradients: [{
               timeFraction: 0,
@@ -10029,350 +10029,350 @@ export const modules = {
           })
         }
       }
-      fL() {
-        var OO;
-        const DO = this.unlocked ? this.portal.unlockedBlock : null !== (OO = this.portal.lockedBlock) && void 0 !== OO ? OO : "Light Gray Portal",
+      tR() {
+        var ee;
+        const Pe = this.unlocked ? this.portal.unlockedBlock : null !== (ee = this.portal.lockedBlock) && void 0 !== ee ? ee : "Light Gray Portal",
           {
-            min: MO,
-            max: TO
+            min: Ne,
+            max: Me
           } = this.portal;
-        for (let SO = MO[0]; SO <= TO[0]; SO++)
-          for (let OO = MO[1]; OO <= TO[1]; OO++)
-            for (let HO = MO[2]; HO <= TO[2]; HO++) this.presentation.hasChunk(SO, OO, HO) && this.presentation.Xp(SO, OO, HO) !== DO && this.presentation.Tg(SO, OO, HO, DO)
+        for (let qe = Ne[0]; qe <= Me[0]; qe++)
+          for (let ee = Ne[1]; ee <= Me[1]; ee++)
+            for (let ye = Ne[2]; ye <= Me[2]; ye++) this.presentation.hasChunk(qe, ee, ye) && this.presentation.lX(qe, ee, ye) !== Pe && this.presentation.KR(qe, ee, ye, Pe)
       }
     }
-    var iu = MO(1372),
-      Yu = MO(66906);
-    MO(66892);
-    const Wu = {
+    var Jt = Ne(1389),
+      vt = Ne(66336);
+    Ne(66322);
+    const pt = {
         farming_1: {
-          raises: OO => "NPC" === OO.type && "chef" === OO.variation,
+          raises: ee => "NPC" === ee.type && "chef" === ee.variation,
           rise: .4
         },
         fishing_1: {
-          raises: OO => "Draugr Warper" === OO.type,
+          raises: ee => "Draugr Warper" === ee.type,
           rise: .4
         }
       },
-      fu = (OO, DO, MO, TO) => {
+      At = (ee, Pe, Ne, Me) => {
         let {
-          localPlayerId: HO
-        } = TO;
-        const IO = new DS({
-          translate: (OO, DO) => (0, QS.z)(Xu.d.get().getCurrentLanguageCode(), OO, DO),
-          translateWithIcons: (OO, DO) => (0, QS.s)(Xu.d.get().getCurrentLanguageCode(), OO, DO),
-          setMenuOpen: OO => {
-            OO ? (0, tO.D)() : (0, tO.l)()
+          localPlayerId: ye
+        } = Me;
+        const Ye = new Pq({
+          translate: (ee, Pe) => (0, Qq.z)(Ht.h.get().getCurrentLanguageCode(), ee, Pe),
+          translateWithIcons: (ee, Pe) => (0, Qq.u)(Ht.h.get().getCurrentLanguageCode(), ee, Pe),
+          setMenuOpen: ee => {
+            ee ? (0, fe.B)() : (0, fe.n)()
           },
-          dismissMenu: tO.o,
-          publishSkills: OO => {
-            oO.k.kL(JD, OO, !0)
+          dismissMenu: fe.o,
+          publishSkills: ee => {
+            Ie.l.Dx(GP, ee, !0)
           },
-          publishQuests: OO => {
-            oO.k.kL(tD, OO, !0)
+          publishQuests: ee => {
+            Ie.l.Dx(fP, ee, !0)
           },
-          publishQuestNotification: OO => {
-            oO.k.kL(oD, OO, !0)
+          publishQuestNotification: ee => {
+            Ie.l.Dx(IP, ee, !0)
           },
-          publishDungeons: OO => {
-            oO.k.kL(bD, OO, !0)
+          publishDungeons: ee => {
+            Ie.l.Dx(cP, ee, !0)
           },
-          publishCollections: OO => {
-            oO.k.kL(pM, OO, !0)
+          publishCollections: ee => {
+            Ie.l.Dx(XN, ee, !0)
           },
-          publishMap: OO => {
-            oO.k.kL(QO, OO, !0)
+          publishMap: ee => {
+            Ie.l.Dx(Qe, ee, !0)
           },
-          publishHud: OO => {
-            oO.k.kL(GT, OO, !0)
+          publishHud: ee => {
+            Ie.l.Dx(aM, ee, !0)
           },
-          publishPortalTransit: OO => {
-            oO.k.kL(CM, OO, !0)
+          publishPortalTransit: ee => {
+            Ie.l.Dx(VN, ee, !0)
           },
-          isLoadingScreenUp: () => SS.e.get("loadingOverlayVisible"),
-          publishDailyReward: OO => {
-            oO.k.kL(UM, OO, !0)
+          isLoadingScreenUp: () => qq.d.get("loadingOverlayVisible"),
+          publishDailyReward: ee => {
+            Ie.l.Dx(ZN, ee, !0)
           },
-          publishMailbox: OO => {
-            oO.k.kL(eM, OO, !0)
+          publishMailbox: ee => {
+            Ie.l.Dx(kN, ee, !0)
           },
-          publishQuestGraph: OO => {
-            oO.k.kL(iM, OO, !0)
+          publishQuestGraph: ee => {
+            Ie.l.Dx(JN, ee, !0)
           },
-          publishForge: OO => {
-            oO.k.kL(GM, OO, !0)
+          publishForge: ee => {
+            Ie.l.Dx(aN, ee, !0)
           },
-          publishSmuggler: OO => {
-            oO.k.kL(DT, OO, !0)
+          publishSmuggler: ee => {
+            Ie.l.Dx(PM, ee, !0)
           },
-          publishKeepersChair: OO => {
-            oO.k.kL(aT, OO, !0)
+          publishKeepersChair: ee => {
+            Ie.l.Dx(sM, ee, !0)
           },
-          publishReachLog: OO => {
-            oO.k.kL(LT, OO, !0)
+          publishReachLog: ee => {
+            Ie.l.Dx(xM, ee, !0)
           },
-          publishLampLight: OO => {
-            oO.k.kL(XT, OO, !0)
+          publishLampLight: ee => {
+            Ie.l.Dx(HM, ee, !0)
           },
-          publishMagmaward: OO => {
-            oO.k.kL(wT, OO, !0)
+          publishMagmaward: ee => {
+            Ie.l.Dx(dM, ee, !0)
           },
-          publishGlowtide: OO => {
-            oO.k.kL(ZT, OO, !0)
+          publishGlowtide: ee => {
+            Ie.l.Dx(FM, ee, !0)
           },
-          publishGlowMeter: OO => {
-            oO.k.kL(UT, OO, !0)
+          publishGlowMeter: ee => {
+            Ie.l.Dx(ZM, ee, !0)
           },
-          publishHushWait: OO => {
-            oO.k.kL(AT, OO, !0)
+          publishHushWait: ee => {
+            Ie.l.Dx(KM, ee, !0)
           },
-          publishPassage: OO => {
-            oO.k.kL(ST, OO, !0)
+          publishPassage: ee => {
+            Ie.l.Dx(qM, ee, !0)
           },
-          publishTideCharts: OO => {
-            oO.k.kL(jT, OO, !0)
+          publishTideCharts: ee => {
+            Ie.l.Dx(WM, ee, !0)
           },
-          publishRegulars: OO => {
-            oO.k.kL(lT, OO, !0)
+          publishRegulars: ee => {
+            Ie.l.Dx(UM, ee, !0)
           },
-          publishHiddenWaters: OO => {
-            oO.k.kL(cT, OO, !0)
+          publishHiddenWaters: ee => {
+            Ie.l.Dx(gM, ee, !0)
           },
-          publishDialogue: OO => {
-            oO.k.kL(BT, OO, !0)
+          publishDialogue: ee => {
+            Ie.l.Dx(rM, ee, !0)
           },
-          publishAutographs: OO => {
-            oO.k.kL(vT, OO, !0)
+          publishAutographs: ee => {
+            Ie.l.Dx(iM, ee, !0)
           },
-          onDailyRewardStarted: OO => {
-            iO.playSound(HO, OO.day === RO ? "trumpetFlare" : "chestOpen", .8, 1)
+          onDailyRewardStarted: ee => {
+            Je.playSound(ye, ee.day === ze ? "trumpetFlare" : "chestOpen", .8, 1)
           },
-          onDailyRewardCoinLanded: (OO, DO) => {
-            iO.playSound(HO, "exp_collect", .35, 1 + .6 * OO / (DO - 1)), oO.k.kL(sM, OO === DO - 1)
+          onDailyRewardCoinLanded: (ee, Pe) => {
+            Je.playSound(ye, "exp_collect", .35, 1 + .6 * ee / (Pe - 1)), Ie.l.Dx(jN, ee === Pe - 1)
           },
-          onDailyRewardItemLanded: OO => {
-            iO.playSound(HO, "pickUp", .6, 1 + .15 * OO)
+          onDailyRewardItemLanded: ee => {
+            Je.playSound(ye, "pickUp", .6, 1 + .15 * ee)
           },
           onMailboxStarted: () => {
-            iO.playSound(HO, "rpgMetalClick", .6, 1), iO.playSound(HO, "rpgBookFlip1", .7, 1)
+            Je.playSound(ye, "rpgMetalClick", .6, 1), Je.playSound(ye, "rpgBookFlip1", .7, 1)
           },
           onDailyRewardFinished: () => {
-            iO.sendMessageToServer("skyblockDailyRewardDone", null)
+            Je.sendMessageToServer("skyblockDailyRewardDone", null)
           },
-          journeyStorage: wu.i,
-          requestTracking: OO => {
-            iO.sendMessageToServer("skyblockQuestTrack", {
-              questTrackId: OO
+          journeyStorage: dt.n,
+          requestTracking: ee => {
+            Je.sendMessageToServer("skyblockQuestTrack", {
+              questTrackId: ee
             })
           },
-          requestDungeonEnter: (OO, DO) => {
-            iO.sendMessageToServer("skyblockDungeonEnter", {
-              dungeonEnterId: OO,
-              dungeonEnterDifficulty: DO
+          requestDungeonEnter: (ee, Pe) => {
+            Je.sendMessageToServer("skyblockDungeonEnter", {
+              dungeonEnterId: ee,
+              dungeonEnterDifficulty: Pe
             })
           },
-          requestQuestJump: OO => {
-            iO.sendMessageToServer(WO, {
+          requestQuestJump: ee => {
+            Je.sendMessageToServer(pe, {
               devQuestsAction: "jump",
-              devQuestsQuestId: OO
+              devQuestsQuestId: ee
             })
           },
-          requestQuestArrive: (OO, DO) => {
-            iO.sendMessageToServer(WO, {
+          requestQuestArrive: (ee, Pe) => {
+            Je.sendMessageToServer(pe, {
               devQuestsAction: "arrive",
-              devQuestsQuestId: OO,
-              devQuestsCompletes: DO
+              devQuestsQuestId: ee,
+              devQuestsCompletes: Pe
             })
           },
-          requestForge: OO => {
+          requestForge: ee => {
             let {
-              blade: DO,
-              guard: MO,
-              handle: TO
-            } = OO;
-            iO.sendMessageToServer("skyblockForgeSword", {
-              forgeBlade: DO,
-              forgeGuard: MO,
-              forgeHandle: TO
+              blade: Pe,
+              guard: Ne,
+              handle: Me
+            } = ee;
+            Je.sendMessageToServer("skyblockForgeSword", {
+              forgeBlade: Pe,
+              forgeGuard: Ne,
+              forgeHandle: Me
             })
           },
           requestDialogue: () => {
-            iO.sendMessageToServer("skyblockQuestDialogue", null)
+            Je.sendMessageToServer("skyblockQuestDialogue", null)
           },
-          requestSmuggle: (OO, DO) => {
-            iO.sendMessageToServer("skyblockSmugglerBuy", {
-              smugglerDay: OO,
-              smugglerSlot: DO
+          requestSmuggle: (ee, Pe) => {
+            Je.sendMessageToServer("skyblockSmugglerBuy", {
+              smugglerDay: ee,
+              smugglerSlot: Pe
             })
           },
-          requestKeepersChairAim: OO => {
-            iO.sendMessageToServer("skyblockKeepersChairAim", {
-              keepersChairAimIsland: OO
+          requestKeepersChairAim: ee => {
+            Je.sendMessageToServer("skyblockKeepersChairAim", {
+              keepersChairAimIsland: ee
             })
           },
           requestReachLogOpen: () => {
-            iO.sendMessageToServer("skyblockReachLogOpen", null)
+            Je.sendMessageToServer("skyblockReachLogOpen", null)
           },
-          requestLampLight: OO => {
-            iO.sendMessageToServer("skyblockLampLightCommand", OO)
+          requestLampLight: ee => {
+            Je.sendMessageToServer("skyblockLampLightCommand", ee)
           },
-          requestTravel: OO => {
-            iO.sendMessageToServer("skyblockMapTravel", OO)
+          requestTravel: ee => {
+            Je.sendMessageToServer("skyblockMapTravel", ee)
           }
         });
-        let uO, kO, aO, LO, zO, EO, wO, CO, ZO, KO, AO, jO, yO, iO, YO = null;
-        const fO = Wu[null !== MO && void 0 !== MO ? MO : ""],
-          qO = (OO, DO) => {
-            null !== fO && void 0 !== fO && fO.raises(DO) && iO.setNametagOffset(OO, fO.rise)
+        let te, le, se, xe, Le, me, de, Ve, Fe, Se, Ke, We, De, Je, ve = null;
+        const Ae = pt[null !== Ne && void 0 !== Ne ? Ne : ""],
+          Ee = (ee, Pe) => {
+            null !== Ae && void 0 !== Ae && Ae.raises(Pe) && Je.setNametagOffset(ee, Ae.rise)
           },
-          cO = new xu({
+          ge = new ut({
             getLocalHookPosition: () => {
-              const OO = JO.getLocalHook();
-              return null !== OO && iO.checkValid(OO) ? iO.gC(OO) : null
+              const ee = Ge.getLocalHook();
+              return null !== ee && Je.checkValid(ee) ? Je.oV(ee) : null
             },
-            playParticles: OO => {
-              iO.playParticleEffect(OO)
+            playParticles: ee => {
+              Je.playParticleEffect(ee)
             },
-            vibrate: OO => {
-              vO.f.play("fishBite", OO)
+            vibrate: ee => {
+              ie.e.play("fishBite", ee)
             },
             now: () => performance.now()
           }),
-          JO = new gu({
-            getLineOwner: OO => iO.checkValid(OO) ? iO.getLineOwner(OO) : null,
-            isLocalPlayer: OO => iO.isLocalPlayer(OO),
-            getHookPosition: OO => {
-              const [DO, , MO] = iO.gC(OO);
-              return [DO, MO]
+          Ge = new Rt({
+            getLineOwner: ee => Je.checkValid(ee) ? Je.getLineOwner(ee) : null,
+            isLocalPlayer: ee => Je.isLocalPlayer(ee),
+            getHookPosition: ee => {
+              const [Pe, , Ne] = Je.oV(ee);
+              return [Pe, Ne]
             },
             isHushWaiting: () => {
-              var OO;
-              return "waiting" === (null === (OO = IO.hushWait.getSnapshot()) || void 0 === OO ? void 0 : OO.phase)
+              var ee;
+              return "waiting" === (null === (ee = Ye.hushWait.getSnapshot()) || void 0 === ee ? void 0 : ee.phase)
             },
-            onCastLanded: (OO, DO) => {
-              IO.tideCharts.castLanded(OO, DO)
+            onCastLanded: (ee, Pe) => {
+              Ye.tideCharts.castLanded(ee, Pe)
             },
             onLocalHookSettled: () => {
-              cO.onLocalHookSettled()
+              ge.onLocalHookSettled()
             },
-            onLocalWaitEnded: OO => {
-              cO.onLocalWaitEnded(OO)
+            onLocalWaitEnded: ee => {
+              ge.onLocalWaitEnded(ee)
             },
             now: () => performance.now()
           }),
-          VO = new Uu({
+          Oe = new Zt({
             now: () => performance.now(),
-            playerPosition: () => iO.checkValid(HO) ? iO.gC(HO) : null,
-            play: (OO, DO, MO, TO, SO, IO) => iO.playSound(HO, OO, DO, 1, {
-              mD: MO,
-              maxHearDist: TO,
-              refDistance: SO
-            }, IO)
+            playerPosition: () => Je.checkValid(ye) ? Je.oV(ye) : null,
+            play: (ee, Pe, Ne, Me, qe, Ye) => Je.playSound(ye, ee, Pe, 1, {
+              Ze: Ne,
+              maxHearDist: Me,
+              refDistance: qe
+            }, Ye)
           }),
-          bO = new Map;
-        let GO;
+          ce = new Map;
+        let ae;
         return {
           plugins: {
-            lavaParticles: (0, FO.d)(HO, (() => !VO.listsLava))
+            lavaParticles: (0, Ce.c)(ye, (() => !Oe.listsLava))
           },
-          onCreate: OO => {
-            iO = OO, YO = new Au.SkyblockEntityFacing(OO, fO ? qO : null), IO.portalTransit.resumeArrival(null !== MO && void 0 !== MO ? MO : null), (null !== MO && void 0 !== MO ? MO : SO) === SO && (GO = oO.k.subscribe("appManagerUpdated|menuStack", (OO => {
-              const DO = (0, iu.y)(OO);
-              "inventory" === (null === DO || void 0 === DO ? void 0 : DO.menu) && "Workbench" === DO.opt && "cross_to_hub" === IO.quests.getTrackedQuestId() && iO.sendMessageToServer("skyblockWorkbenchOpened", null)
+          onCreate: ee => {
+            Je = ee, ve = new Kt.SkyblockEntityFacing(ee, Ae ? Ee : null), Ye.portalTransit.resumeArrival(null !== Ne && void 0 !== Ne ? Ne : null), (null !== Ne && void 0 !== Ne ? Ne : qe) === qe && (ae = Ie.l.subscribe("appManagerUpdated|menuStack", (ee => {
+              const Pe = (0, Jt.I)(ee);
+              "inventory" === (null === Pe || void 0 === Pe ? void 0 : Pe.menu) && "Workbench" === Pe.opt && "cross_to_hub" === Ye.quests.getTrackedQuestId() && Je.sendMessageToServer("skyblockWorkbenchOpened", null)
             })));
-            for (const [TO, SO] of Object.entries(null !== (DO = NO[null !== MO && void 0 !== MO ? MO : ""]) && void 0 !== DO ? DO : {})) {
-              var DO;
-              bO.set(TO, new yu({
-                hasChunk: (DO, MO, TO) => OO.isBlockInLoadedChunk(DO, MO, TO),
-                Xp: (DO, MO, TO) => OO.blockIdToBlockName(OO.getBlockId(DO, MO, TO)),
-                Tg: (DO, MO, TO, SO) => {
-                  OO.Tg(DO, MO, TO, SO)
+            for (const [Me, qe] of Object.entries(null !== (Pe = ne[null !== Ne && void 0 !== Ne ? Ne : ""]) && void 0 !== Pe ? Pe : {})) {
+              var Pe;
+              ce.set(Me, new Dt({
+                hasChunk: (Pe, Ne, Me) => ee.isBlockInLoadedChunk(Pe, Ne, Me),
+                lX: (Pe, Ne, Me) => ee.blockIdToBlockName(ee.getBlockId(Pe, Ne, Me)),
+                KR: (Pe, Ne, Me, qe) => {
+                  ee.KR(Pe, Ne, Me, qe)
                 },
-                playParticles: DO => {
-                  OO.playParticleEffect(DO)
+                playParticles: Pe => {
+                  ee.playParticleEffect(Pe)
                 }
-              }, SO))
+              }, qe))
             }
-            yO = (0, su.e)((OO => (0, RD.d)(OO) ? (0, RD.b)(OO) : null)), IO.resolveItemName = (DO, MO) => {
-              const TO = OO.getItemStat(HO, DO, "displayName");
-              return TO && "object" === typeof TO && "translationKey" in TO ? MO(TO.translationKey, (0, QS.r)(TO.params, pu.d.shown)) : "string" === typeof TO ? MO(TO) : DO
-            }, IO.quests.notifications.onShown = OO => {
-              "quest" === OO ? iO.playSound(HO, "magicAccent1", 1, 1) : "skillLevel" === OO ? iO.playSound(HO, "magicAccent1", 1, .6) : "landmark" === OO ? iO.playSound(HO, "trumpetFlare", 1, .6) : "npcNote" === OO ? iO.playSound(HO, "magicAccent2", .8, 1.1) : "started" === OO ? iO.playSound(HO, (0, au.i)("bigDrumSwish"), 1, 1) : iO.playSound(HO, (0, au.i)("rpgHandleSmallLeather"), 1, 1)
-            }, IO.forge.onPartSelected = () => {
-              iO.playSound(HO, "rpgMetalClick", .6, .9 + .2 * Math.random())
-            }, IO.forge.onOpened = () => {
-              ! function(OO) {
-                OO.preloadSounds(Lu(4, !0).map((OO => OO.sound)))
-              }(OO)
-            }, IO.forge.onForgeStarted = (DO, MO, TO) => function(OO, DO, MO, TO, SO) {
-              const HO = [],
-                IO = [],
-                uO = MO => {
-                  const TO = OO.playSound(DO, MO.bg ? (0, au.i)(MO.sound) : MO.sound, MO.volume, MO.rate);
-                  TO && (IO.push(TO), void 0 !== MO.cutAfter && HO.push(setTimeout((() => {
-                    TO.fade(TO.getVolume(), 0, 300)
-                  }), MO.cutAfter)))
+            De = (0, jt.g)((ee => (0, zP.g)(ee) ? (0, zP.c)(ee) : null)), Ye.resolveItemName = (Pe, Ne) => {
+              const Me = ee.getItemStat(ye, Pe, "displayName");
+              return Me && "object" === typeof Me && "translationKey" in Me ? Ne(Me.translationKey, (0, Qq.t)(Me.params, Xt.d.shown)) : "string" === typeof Me ? Ne(Me) : Pe
+            }, Ye.quests.notifications.onShown = ee => {
+              "quest" === ee ? Je.playSound(ye, "magicAccent1", 1, 1) : "skillLevel" === ee ? Je.playSound(ye, "magicAccent1", 1, .6) : "landmark" === ee ? Je.playSound(ye, "trumpetFlare", 1, .6) : "npcNote" === ee ? Je.playSound(ye, "magicAccent2", .8, 1.1) : "started" === ee ? Je.playSound(ye, (0, st.e)("bigDrumSwish"), 1, 1) : Je.playSound(ye, (0, st.e)("rpgHandleSmallLeather"), 1, 1)
+            }, Ye.forge.onPartSelected = () => {
+              Je.playSound(ye, "rpgMetalClick", .6, .9 + .2 * Math.random())
+            }, Ye.forge.onOpened = () => {
+              ! function(ee) {
+                ee.preloadSounds(xt(4, !0).map((ee => ee.sound)))
+              }(ee)
+            }, Ye.forge.onForgeStarted = (Pe, Ne, Me) => function(ee, Pe, Ne, Me, qe) {
+              const ye = [],
+                Ye = [],
+                te = Ne => {
+                  const Me = ee.playSound(Pe, Ne.JL ? (0, st.e)(Ne.sound) : Ne.sound, Ne.volume, Ne.rate);
+                  Me && (Ye.push(Me), void 0 !== Ne.cutAfter && ye.push(setTimeout((() => {
+                    Me.fade(Me.getVolume(), 0, 300)
+                  }), Ne.cutAfter)))
                 };
-              for (const kO of Lu(MO, TO)) SO ? HO.push(setTimeout((() => {
-                uO(kO)
-              }), Math.max(0, kO.beat - kO.lead / kO.rate))) : kO.beat !== dM && "magicAccent2" !== kO.sound && "trumpetFlare" !== kO.sound || uO(kO);
+              for (const le of xt(Ne, Me)) qe ? ye.push(setTimeout((() => {
+                te(le)
+              }), Math.max(0, le.beat - le.lead / le.rate))) : le.beat !== wN && "magicAccent2" !== le.sound && "trumpetFlare" !== le.sound || te(le);
               return () => {
-                for (const OO of HO) clearTimeout(OO);
-                for (const OO of IO) OO.fade(OO.getVolume(), 0, 120)
+                for (const ee of ye) clearTimeout(ee);
+                for (const ee of Ye) ee.fade(ee.getVolume(), 0, 120)
               }
-            }(OO, HO, DO, MO, TO), IO.smuggler.onBought = () => {
-              (0, Cu.e)(iO, HO)
-            }, IO.compass.register(new PO(IO.map, !0)), IO.compass.register(new PO(IO.map, !1)), IO.compass.register(new XO(IO.map)), IO.compass.register(new pO((() => IO.quests.getSnapshot().compassTarget)));
-            for (const MO of ["enemy", "npc"]) IO.compass.register(new xO(IO.map, MO, (DO => OO.checkValid(DO) ? OO.gC(DO) : void 0), (DO => OO.isAlive(DO))))
+            }(ee, ye, Pe, Ne, Me), Ye.smuggler.onBought = () => {
+              (0, Vt.e)(Je, ye)
+            }, Ye.compass.register(new he(Ye.map, !0)), Ye.compass.register(new he(Ye.map, !1)), Ye.compass.register(new He(Ye.map)), Ye.compass.register(new Xe((() => Ye.quests.getSnapshot().compassTarget)));
+            for (const Ne of ["enemy", "npc"]) Ye.compass.register(new ue(Ye.map, Ne, (Pe => ee.checkValid(Pe) ? ee.oV(Pe) : void 0), (Pe => ee.isAlive(Pe))))
           },
-          onAfterRender: (OO, DO) => {
-            const MO = iO.checkValid(HO) ? iO.gC(HO) : null;
-            IO.navigation.afterRender(MO, performance.now(), DO), IO.glowtide.afterRender(MO, DO.cameraHeading), IO.tideCharts.afterRender(MO), JO.afterRender()
+          onAfterRender: (ee, Pe) => {
+            const Ne = Je.checkValid(ye) ? Je.oV(ye) : null;
+            Ye.navigation.afterRender(Ne, performance.now(), Pe), Ye.glowtide.afterRender(Ne, Pe.cameraHeading), Ye.tideCharts.afterRender(Ne), Ge.afterRender()
           },
           onClose: () => {
-            var OO, DO, MO, TO, SO, HO, QO, gO, EO, PO, xO, XO, pO, UO, sO;
-            GO && oO.k.unsubscribe(GO), null === (OO = yO) || void 0 === OO || OO(), VO.dispose(), null === (DO = YO) || void 0 === DO || DO.dispose(), JO.dispose(), IO.dispose(), null === (MO = uO) || void 0 === MO || MO(), null === (TO = kO) || void 0 === TO || TO(), null === (SO = aO) || void 0 === SO || SO(), null === (HO = LO) || void 0 === HO || HO(), null === (QO = zO) || void 0 === QO || QO(), null === (gO = wO) || void 0 === gO || gO(), null === (EO = undefined) || void 0 === EO || EO(), null === (PO = CO) || void 0 === PO || PO(), null === (xO = ZO) || void 0 === xO || xO(), null === (XO = KO) || void 0 === XO || XO(), null === (pO = AO) || void 0 === pO || pO(), null === (UO = undefined) || void 0 === UO || UO(), null === (sO = jO) || void 0 === sO || sO()
+            var ee, Pe, Ne, Me, qe, ye, Qe, Re, me, he, ue, He, Xe, Ze, je;
+            ae && Ie.l.unsubscribe(ae), null === (ee = De) || void 0 === ee || ee(), Oe.dispose(), null === (Pe = ve) || void 0 === Pe || Pe.dispose(), Ge.dispose(), Ye.dispose(), null === (Ne = te) || void 0 === Ne || Ne(), null === (Me = le) || void 0 === Me || Me(), null === (qe = se) || void 0 === qe || qe(), null === (ye = xe) || void 0 === ye || ye(), null === (Qe = Le) || void 0 === Qe || Qe(), null === (Re = de) || void 0 === Re || Re(), null === (me = undefined) || void 0 === me || me(), null === (he = Ve) || void 0 === he || he(), null === (ue = Fe) || void 0 === ue || ue(), null === (He = Se) || void 0 === He || He(), null === (Xe = Ke) || void 0 === Xe || Xe(), null === (Ze = undefined) || void 0 === Ze || Ze(), null === (je = We) || void 0 === je || je()
           },
-          onPlayerChangeBlock: (OO, DO, TO, SO, uO, kO) => {
-            if (OO === HO && "Air" === kO) {
-              const OO = iO.getClientOption(HO, "creative");
-              IO.skills.predictBlock([DO, TO, SO], uO, OO);
-              const kO = function(OO, DO) {
-                  if ("hub" === DO || "farming_1" === DO || "mining_1" === DO) return !hO.has(OO) || "hub" !== DO && "mining_1" !== DO ? Object.hasOwn(dO, OO) ? dO[OO] : void 0 : lO
-                }(uO, MO),
-                aO = ("hub" === MO || "mining_1" === MO) && (gO.hd.some((OO => OO === uO)) || Object.hasOwn(rO, uO) || "mining_1" === MO && "Block of Coal" === uO);
-              OO || void 0 === kO && !aO || iO.Tg(DO, TO, SO, null !== kO && void 0 !== kO ? kO : lO)
+          onPlayerChangeBlock: (ee, Pe, Me, qe, te, le) => {
+            if (ee === ye && "Air" === le) {
+              const ee = Je.getClientOption(ye, "creative");
+              Ye.skills.predictBlock([Pe, Me, qe], te, ee);
+              const le = function(ee, Pe) {
+                  if ("hub" === Pe || "farming_1" === Pe || "mining_1" === Pe) return !Te.has(ee) || "hub" !== Pe && "mining_1" !== Pe ? Object.hasOwn(we, ee) ? we[ee] : void 0 : Ue
+                }(te, Ne),
+                se = ("hub" === Ne || "mining_1" === Ne) && (Re.Rc.some((ee => ee === te)) || Object.hasOwn(oe, te) || "mining_1" === Ne && "Block of Coal" === te);
+              ee || void 0 === le && !se || Je.KR(Pe, Me, qe, null !== le && void 0 !== le ? le : Ue)
             }
           },
-          onPlayerAttackEntity: (OO, DO) => {
-            if (OO !== HO || "Player" !== iO.getEntityType(DO)) return;
-            const [MO, TO, SO] = iO.gC(DO);
-            iO.burstParticlePreset("critical", [MO, TO + 1, SO], 10)
+          onPlayerAttackEntity: (ee, Pe) => {
+            if (ee !== ye || "Player" !== Je.getEntityType(Pe)) return;
+            const [Ne, Me, qe] = Je.oV(Pe);
+            Je.burstParticlePreset("critical", [Ne, Me + 1, qe], 10)
           },
-          onChangeBlockFail: OO => {
+          onChangeBlockFail: ee => {
             for (const {
-                sO: DO
+                ne: Pe
               }
-              of OO) IO.skills.rejectBlock(DO)
+              of ee) Ye.skills.rejectBlock(Pe)
           },
-          onReceivedMessageFromServer: (OO, DO) => {
-            if ("skyblockGatedPortal" === OO) {
-              var MO;
-              const [OO, TO] = DO;
-              return void(null === (MO = bO.get(OO)) || void 0 === MO || MO.iL(TO))
+          onReceivedMessageFromServer: (ee, Pe) => {
+            if ("skyblockGatedPortal" === ee) {
+              var Ne;
+              const [ee, Me] = Pe;
+              return void(null === (Ne = ce.get(ee)) || void 0 === Ne || Ne.qR(Me))
             }
-            if ("skyblockDailyReward" === OO) return void IO.dailyReward.iL(DO);
-            if ("skyblockMailbox" === OO) return void IO.mailbox.iL(DO);
-            if ("skyblockPortalTransit" === OO) return void IO.portalTransit.iL(DO);
-            if ("skyblockLava" === OO) return void VO.iL(DO);
-            if ("skyblockForge" === OO) return void IO.forge.iL(DO);
-            if ("skyblockMagmaward" === OO) return void IO.magmaward.iL(DO);
-            if ("skyblockGlowtide" === OO) return void IO.glowtide.iL(DO);
-            if ("skyblockGlowMeter" === OO) return void IO.glowMeter.iL(DO);
-            if ("skyblockHushWait" === OO) return void IO.hushWait.iL(DO);
-            if ("skyblockPassage" === OO) {
-              const OO = DO;
-              return IO.passage.iL(OO), IO.reachLog.receivePassagePhase(OO.passagePhase), KO ??= (0, UO.t)({
+            if ("skyblockDailyReward" === ee) return void Ye.dailyReward.qR(Pe);
+            if ("skyblockMailbox" === ee) return void Ye.mailbox.qR(Pe);
+            if ("skyblockPortalTransit" === ee) return void Ye.portalTransit.qR(Pe);
+            if ("skyblockLava" === ee) return void Oe.qR(Pe);
+            if ("skyblockForge" === ee) return void Ye.forge.qR(Pe);
+            if ("skyblockMagmaward" === ee) return void Ye.magmaward.qR(Pe);
+            if ("skyblockGlowtide" === ee) return void Ye.glowtide.qR(Pe);
+            if ("skyblockGlowMeter" === ee) return void Ye.glowMeter.qR(Pe);
+            if ("skyblockHushWait" === ee) return void Ye.hushWait.qR(Pe);
+            if ("skyblockPassage" === ee) {
+              const ee = Pe;
+              return Ye.passage.qR(ee), Ye.reachLog.receivePassagePhase(ee.passagePhase), Se ??= (0, Ze.u)({
                 id: "skyblockPassage",
                 order: 5,
                 labelKey: "skyblockGame:passageButton",
@@ -10381,16 +10381,16 @@ export const modules = {
                   name: "Moonfish"
                 },
                 panel: !0,
-                onClick: IO.passage.show
-              }), void IO.keepersChair.receivePassage({
-                keepersChairPassagePhase: OO.passagePhase,
-                keepersChairPassageNextPhase: OO.passageNextPhase,
-                keepersChairPassageTurnsInMs: OO.passageTurnsInMs
+                onClick: Ye.passage.show
+              }), void Ye.keepersChair.receivePassage({
+                keepersChairPassagePhase: ee.passagePhase,
+                keepersChairPassageNextPhase: ee.passageNextPhase,
+                keepersChairPassageTurnsInMs: ee.passageTurnsInMs
               })
             }
-            if ("skyblockTideCharts" === OO) {
-              const OO = DO;
-              return IO.tideCharts.iL(OO), void(OO.tideCharts.length > 0 && (AO ??= (0, UO.t)({
+            if ("skyblockTideCharts" === ee) {
+              const ee = Pe;
+              return Ye.tideCharts.qR(ee), void(ee.tideCharts.length > 0 && (Ke ??= (0, Ze.u)({
                 id: "skyblockTideCharts",
                 order: 8,
                 labelKey: "skyblockGame:tideChartsTitle",
@@ -10399,24 +10399,24 @@ export const modules = {
                   name: "Chunk Map"
                 },
                 panel: !0,
-                onClick: IO.tideCharts.show
+                onClick: Ye.tideCharts.show
               })))
             }
-            if (OO === BO.z) {
-              var TO;
+            if (ee === re.u) {
+              var Me;
               const {
-                hookId: OO,
-                waiting: MO
-              } = DO;
-              return void JO.hookWaiting(OO, null !== (TO = null === MO || void 0 === MO ? void 0 : MO.remainingMs) && void 0 !== TO ? TO : null)
+                hookId: ee,
+                waiting: Ne
+              } = Pe;
+              return void Ge.hookWaiting(ee, null !== (Me = null === Ne || void 0 === Ne ? void 0 : Ne.remainingMs) && void 0 !== Me ? Me : null)
             }
-            if ("skyblockBiteTell" === OO) return void cO.receiveTell(DO);
-            if ("skyblockSmuggler" === OO) return void IO.smuggler.iL(DO);
-            if ("skyblockKeepersChair" === OO) return IO.keepersChair.iL(DO), void IO.lampLight.setAtChair(IO.keepersChair.isAtChair());
-            if ("skyblockLampLight" === OO) {
-              const OO = DO;
-              var SO;
-              if (IO.lampLight.iL(OO), OO.lampLightReleasing) ZO ??= (0, UO.t)({
+            if ("skyblockBiteTell" === ee) return void ge.receiveTell(Pe);
+            if ("skyblockSmuggler" === ee) return void Ye.smuggler.qR(Pe);
+            if ("skyblockKeepersChair" === ee) return Ye.keepersChair.qR(Pe), void Ye.lampLight.setAtChair(Ye.keepersChair.isAtChair());
+            if ("skyblockLampLight" === ee) {
+              const ee = Pe;
+              var qe;
+              if (Ye.lampLight.qR(ee), ee.lampLightReleasing) Fe ??= (0, Ze.u)({
                 id: "skyblockLampLightKeepCatches",
                 order: 7,
                 labelKey: "skyblockGame:lampLightKeepCatches",
@@ -10425,42 +10425,42 @@ export const modules = {
                   name: "Bucket"
                 },
                 onClick: () => {
-                  IO.lampLight.setRelease(!1)
+                  Ye.lampLight.setRelease(!1)
                 }
               });
-              else null === (SO = ZO) || void 0 === SO || SO(), ZO = void 0;
+              else null === (qe = Fe) || void 0 === qe || qe(), Fe = void 0;
               return
             }
-            if ("skyblockRegulars" === OO) return void IO.regulars.iL(DO);
-            if ("skyblockHiddenWaters" === OO) return void IO.hiddenWaters.iL(DO);
-            if ("skyblockReachLog" === OO) return IO.reachLog.iL(DO), void(CO ??= (0, UO.t)({
+            if ("skyblockRegulars" === ee) return void Ye.regulars.qR(Pe);
+            if ("skyblockHiddenWaters" === ee) return void Ye.hiddenWaters.qR(Pe);
+            if ("skyblockReachLog" === ee) return Ye.reachLog.qR(Pe), void(Ve ??= (0, Ze.u)({
               id: "skyblockReachLog",
               order: 6,
               labelKey: "skyblockGame:reachLogTitle",
               icon: {
                 kind: "item",
-                name: zT
+                name: LM
               },
-              onClick: IO.reachLog.ask
+              onClick: Ye.reachLog.ask
             }));
-            if ("skyblockBurrowDoor" === OO) {
-              for (const [OO, MO, TO, SO] of DO) iO.Tg(OO, MO, TO, SO);
+            if ("skyblockBurrowDoor" === ee) {
+              for (const [ee, Ne, Me, qe] of Pe) Je.KR(ee, Ne, Me, qe);
               return
             }
-            if ("skyblockHud" === OO) IO.receiveHud(DO);
-            else if ("skyblockMap" === OO) IO.map.iL(DO);
-            else if (OO === mO.f) IO.skills.iL(DO);
-            else if (OO === eO && "dialogue" === DO.kind) IO.dialogue.iL(DO);
-            else if (OO === eO) IO.quests.iL(DO);
-            else if ("skyblockDungeons" === OO) IO.dungeons.iL(DO);
-            else if ("sbCollections" === OO) IO.collections.iL(DO);
-            else if ("skyblockQuestGraph" === OO) IO.questGraph.iL(DO);
+            if ("skyblockHud" === ee) Ye.receiveHud(Pe);
+            else if ("skyblockMap" === ee) Ye.map.qR(Pe);
+            else if (ee === Be.h) Ye.skills.qR(Pe);
+            else if (ee === ke && "dialogue" === Pe.kind) Ye.dialogue.qR(Pe);
+            else if (ee === ke) Ye.quests.qR(Pe);
+            else if ("skyblockDungeons" === ee) Ye.dungeons.qR(Pe);
+            else if ("sbCollections" === ee) Ye.collections.qR(Pe);
+            else if ("skyblockQuestGraph" === ee) Ye.questGraph.qR(Pe);
             else {
-              if ("skyblockAutographs" !== OO) return;
-              IO.autographs.iL(DO)
+              if ("skyblockAutographs" !== ee) return;
+              Ye.autographs.qR(Pe)
             }
-            if (!kO && IO.map.getSnapshot().enabled) {
-              const OO = (0, UO.t)({
+            if (!le && Ye.map.getSnapshot().enabled) {
+              const ee = (0, Ze.u)({
                   id: "skyblockMap",
                   order: 3,
                   labelKey: "skyblockGame:map",
@@ -10469,13 +10469,13 @@ export const modules = {
                     name: "Compass"
                   },
                   panel: !0,
-                  onClick: IO.map.show
+                  onClick: Ye.map.show
                 }),
-                DO = (0, tO.K)(IO.map.show);
-              kO = () => {
-                OO(), DO()
+                Pe = (0, fe.N)(Ye.map.show);
+              le = () => {
+                ee(), Pe()
               }
-            }!aO && IO.skills.getSnapshot().enabled && (aO = (0, UO.t)({
+            }!se && Ye.skills.getSnapshot().enabled && (se = (0, Ze.u)({
               id: "skyblockSkills",
               order: 0,
               labelKey: "skyblockGame:skills",
@@ -10484,8 +10484,8 @@ export const modules = {
                 name: "Iron Sword"
               },
               panel: !0,
-              onClick: IO.skills.show
-            })), !wO && IO.collections.getSnapshot().enabled && (wO = (0, UO.t)({
+              onClick: Ye.skills.show
+            })), !de && Ye.collections.getSnapshot().enabled && (de = (0, Ze.u)({
               id: "skyblockCollections",
               order: 2.5,
               labelKey: "skyblockGame:collections",
@@ -10494,8 +10494,8 @@ export const modules = {
                 name: "Coal"
               },
               panel: !0,
-              onClick: IO.collections.show
-            })), !LO && IO.quests.getSnapshot().enabled && (LO = (0, UO.t)({
+              onClick: Ye.collections.show
+            })), !xe && Ye.quests.getSnapshot().enabled && (xe = (0, Ze.u)({
               id: "skyblockQuests",
               order: 1,
               labelKey: "skyblockGame:quests",
@@ -10504,8 +10504,8 @@ export const modules = {
                 name: "Book"
               },
               panel: !0,
-              onClick: IO.quests.show
-            })), !jO && IO.autographs.getSnapshot().enabled && (jO = (0, UO.t)({
+              onClick: Ye.quests.show
+            })), !We && Ye.autographs.getSnapshot().enabled && (We = (0, Ze.u)({
               id: "skyblockAutographs",
               order: 5,
               labelKey: "skyblockGame:autographs",
@@ -10514,127 +10514,127 @@ export const modules = {
                 name: "Name Tag"
               },
               panel: !0,
-              onClick: IO.autographs.show
+              onClick: Ye.autographs.show
             }));
-            const HO = IO.dungeons.getSnapshot().enabled;
-            var QO;
-            (aO || LO || HO) && EO !== HO && (EO = HO, null === (QO = zO) || void 0 === QO || QO(), zO = (0, UO.t)({
+            const ye = Ye.dungeons.getSnapshot().enabled;
+            var Qe;
+            (se || xe || ye) && me !== ye && (me = ye, null === (Qe = Le) || void 0 === Qe || Qe(), Le = (0, Ze.u)({
               id: "skyblockDungeons",
               order: 2,
               labelKey: "skyblockGame:dungeons",
               icon: {
                 kind: "image",
-                src: Yu
+                src: vt
               },
-              disabled: !HO,
+              disabled: !ye,
               panel: !0,
-              onClick: IO.dungeons.show
+              onClick: Ye.dungeons.show
             }));
-            uO || (uO = (0, tO.P)((0, sO.createElement)(uu, {
-              controller: IO
+            te || (te = (0, fe.P)((0, je.createElement)(tt, {
+              controller: Ye
             }), {
-              content: (0, sO.createElement)(ku, {
-                controller: IO
+              content: (0, je.createElement)(lt, {
+                controller: Ye
               }),
-              onClose: IO.close
+              onClose: Ye.close
             }))
           },
-          fL: () => {
-            var OO;
-            for (const DO of bO.values()) DO.fL();
-            VO.fL(), null === (OO = YO) || void 0 === OO || OO.fL(), IO.skills.fL(), IO.quests.fL(), IO.dailyReward.fL(), IO.mailbox.fL(), IO.map.fL()
+          tR: () => {
+            var ee;
+            for (const Pe of ce.values()) Pe.tR();
+            Oe.tR(), null === (ee = ve) || void 0 === ee || ee.tR(), Ye.skills.tR(), Ye.quests.tR(), Ye.dailyReward.tR(), Ye.mailbox.tR(), Ye.map.tR()
           }
         }
       }
   },
-  67061: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => HO,
-      c: () => SO
+  66474: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye,
+      g: () => qe
     });
-    var TO = MO(390);
-    const SO = (0, TO.Jb)([0, 0, -1]),
-      HO = [{
+    var Me = Ne(459);
+    const qe = (0, Me.yb)([0, 0, -1]),
+      ye = [{
         name: "S",
-        bearing: (0, TO.Jb)([0, 0, 1])
+        bearing: (0, Me.yb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, TO.Jb)([-1, 0, 0])
+        bearing: (0, Me.yb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: SO
+        bearing: qe
       }, {
         name: "W",
-        bearing: (0, TO.Jb)([1, 0, 0])
+        bearing: (0, Me.yb)([1, 0, 0])
       }]
   },
-  66627: (OO, DO, MO) => {
-    function TO(OO, DO, MO) {
-      const TO = new Set,
-        SO = new ResizeObserver(MO),
-        HO = () => {
-          const DO = new Set(document.querySelectorAll(OO));
-          let HO = !1;
-          for (const OO of TO) DO.has(OO) || (SO.unobserve(OO), TO.delete(OO), HO = !0);
-          for (const OO of DO) TO.has(OO) || (SO.observe(OO), IO.observe(OO, {
+  66047: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      const Me = new Set,
+        qe = new ResizeObserver(Ne),
+        ye = () => {
+          const Pe = new Set(document.querySelectorAll(ee));
+          let ye = !1;
+          for (const ee of Me) Pe.has(ee) || (qe.unobserve(ee), Me.delete(ee), ye = !0);
+          for (const ee of Pe) Me.has(ee) || (qe.observe(ee), Ye.observe(ee, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), TO.add(OO));
-          HO && MO()
+          }), Me.add(ee));
+          ye && Ne()
         },
-        IO = new MutationObserver((DO => {
-          DO.some((OO => "attributes" === OO.type)) && MO(), DO.some((DO => function(OO, DO, MO) {
-            if ("childList" !== OO.type) return !1;
-            for (const TO of OO.addedNodes)
-              if (TO instanceof Element && (TO.matches(DO) || TO.querySelector(DO))) return !0;
-            for (const TO of OO.removedNodes)
-              if (TO instanceof Element)
-                for (const OO of MO)
-                  if (TO.contains(OO)) return !0;
+        Ye = new MutationObserver((Pe => {
+          Pe.some((ee => "attributes" === ee.type)) && Ne(), Pe.some((Pe => function(ee, Pe, Ne) {
+            if ("childList" !== ee.type) return !1;
+            for (const Me of ee.addedNodes)
+              if (Me instanceof Element && (Me.matches(Pe) || Me.querySelector(Pe))) return !0;
+            for (const Me of ee.removedNodes)
+              if (Me instanceof Element)
+                for (const ee of Ne)
+                  if (Me.contains(ee)) return !0;
             return !1
-          }(DO, OO, TO))) && HO()
+          }(Pe, ee, Me))) && ye()
         }));
-      IO.observe(document.body, {
+      Ye.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const uO of DO) SO.observe(uO);
-      return window.addEventListener("resize", MO), HO(), MO(), () => {
-        SO.disconnect(), IO.disconnect(), window.removeEventListener("resize", MO)
+      for (const te of Pe) qe.observe(te);
+      return window.addEventListener("resize", Ne), ye(), Ne(), () => {
+        qe.disconnect(), Ye.disconnect(), window.removeEventListener("resize", Ne)
       }
     }
-    MO.d(DO, {
-      d: () => TO
+    Ne.d(Pe, {
+      c: () => Me
     })
   },
-  67066: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO,
-      e: () => HO
+  66483: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      h: () => ye
     });
-    var TO = MO(67061);
+    var Me = Ne(66474);
 
-    function SO(OO, DO, MO) {
-      return [100 * (MO.mapMaxX - OO) / (MO.mapMaxX - MO.mapMinX), 100 * (DO - MO.mapMinZ) / (MO.mapMaxZ - MO.mapMinZ)]
+    function qe(ee, Pe, Ne) {
+      return [100 * (Ne.mapMaxX - ee) / (Ne.mapMaxX - Ne.mapMinX), 100 * (Pe - Ne.mapMinZ) / (Ne.mapMaxZ - Ne.mapMinZ)]
     }
 
-    function HO(OO, DO, MO, HO) {
-      const [IO, uO] = SO(OO, DO, HO), kO = TO.c - MO;
+    function ye(ee, Pe, Ne, ye) {
+      const [Ye, te] = qe(ee, Pe, ye), le = Me.g - Ne;
       return {
-        rotation: kO,
-        transform: `rotate(${kO}rad) translate(-${IO}%, -${uO}%)`
+        rotation: le,
+        transform: `rotate(${le}rad) translate(-${Ye}%, -${te}%)`
       }
     }
   },
-  12777: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => uO,
-      f: () => kO
+  12887: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te,
+      e: () => le
     });
-    var TO = MO(13),
-      SO = MO(1779),
-      HO = MO(96);
-    const IO = {
+    var Me = Ne(23),
+      qe = Ne(1818),
+      ye = Ne(99);
+    const Ye = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -10682,38 +10682,38 @@ export const modules = {
       }
     };
 
-    function uO() {
-      return (0, HO.isMobile)() && "function" === typeof navigator.vibrate
+    function te() {
+      return (0, ye.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const kO = new class {
-      constructor(OO) {
-        this.deps = OO, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const le = new class {
+      constructor(ee) {
+        this.deps = ee, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(OO, DO) {
-        var MO;
+      play(ee, Pe) {
+        var Ne;
         if (!this.deps.enabled()) return;
-        const TO = IO[OO],
-          SO = null !== DO && void 0 !== DO ? DO : TO.pattern;
-        if (null === SO) return void console.warn("No vibration pattern for", OO);
-        const HO = this.deps.now();
-        HO - this.lastAnyAt < 40 && TO.priority < this.playingPriority || HO - (null !== (MO = this.lastAt.get(OO)) && void 0 !== MO ? MO : -1 / 0) < TO.minGapMs || HO < this.playingUntil && TO.priority < this.playingPriority || (this.lastAt.set(OO, HO), this.lastAnyAt = HO, this.playingUntil = HO + SO.reduce(((OO, DO) => OO + DO), 0), this.playingPriority = TO.priority, this.deps.vibrate(SO))
+        const Me = Ye[ee],
+          qe = null !== Pe && void 0 !== Pe ? Pe : Me.pattern;
+        if (null === qe) return void console.warn("No vibration pattern for", ee);
+        const ye = this.deps.now();
+        ye - this.lastAnyAt < 40 && Me.priority < this.playingPriority || ye - (null !== (Ne = this.lastAt.get(ee)) && void 0 !== Ne ? Ne : -1 / 0) < Me.minGapMs || ye < this.playingUntil && Me.priority < this.playingPriority || (this.lastAt.set(ee, ye), this.lastAnyAt = ye, this.playingUntil = ye + qe.reduce(((ee, Pe) => ee + Pe), 0), this.playingPriority = Me.priority, this.deps.vibrate(qe))
       }
     }({
-      vibrate: OO => {
-        navigator.vibrate([...OO])
+      vibrate: ee => {
+        navigator.vibrate([...ee])
       },
       now: () => performance.now(),
-      enabled: () => uO() && TO.e.get("isTouchScreen") && TO.e.get("clientEscMenuOptions").vibration && !(0, SO.c)()
+      enabled: () => te() && Me.d.get("isTouchScreen") && Me.d.get("clientEscMenuOptions").vibration && !(0, qe.f)()
     })
   },
-  45634: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => EO
+  45424: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => me
     });
-    var TO = MO(861),
-      SO = MO(45425);
-    const HO = 1.2,
-      IO = {
+    var Me = Ne(923),
+      qe = Ne(45237);
+    const ye = 1.2,
+      Ye = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -10725,10 +10725,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      uO = {
+      te = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -10739,24 +10739,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      kO = {
+      le = {
         physicsBodyDimensions: {
-          width: TO.g.Bg,
-          height: TO.g.mg
+          width: Me.d.ZL,
+          height: Me.d.jL
         },
         hitBoxDimensions: {
-          width: TO.g.Bg + .4,
-          height: TO.g.mg + .6
+          width: Me.d.ZL + .4,
+          height: Me.d.jL + .6
         },
-        eyeHeight: TO.g.mg * TO.g.playerEyeToHeightRatio,
-        rideHeight: TO.g.mg - .3,
-        IQ: .5,
-        RTO: !1
+        eyeHeight: Me.d.jL * Me.d.playerEyeToHeightRatio,
+        rideHeight: Me.d.jL - .3,
+        Nx: .5,
+        bMe: !1
       },
-      aO = {
+      se = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -10767,10 +10767,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      QO = {
+      Qe = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -10781,10 +10781,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      LO = {
+      xe = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -10795,10 +10795,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      gO = {
+      Re = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -10809,24 +10809,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        IQ: .5,
-        RTO: !1
+        Nx: .5,
+        bMe: !1
       },
-      zO = {
+      Le = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: TO.g.Bg,
-            height: TO.g.mg
+            width: Me.d.ZL,
+            height: Me.d.jL
           },
           hitBoxDimensions: {
-            width: TO.g.Bg + .4,
-            height: TO.g.mg + .6
+            width: Me.d.ZL + .4,
+            height: Me.d.jL + .6
           },
-          eyeHeight: TO.g.mg * TO.g.playerEyeToHeightRatio,
-          rideHeight: TO.g.mg - .1,
-          IQ: SO.d.IQ,
-          RTO: !0
+          eyeHeight: Me.d.jL * Me.d.playerEyeToHeightRatio,
+          rideHeight: Me.d.jL - .1,
+          Nx: qe.e.Nx,
+          bMe: !0
         },
         Pig: {
           poseNameRise: {
@@ -10842,8 +10842,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -10856,8 +10856,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -10870,8 +10870,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -10884,11 +10884,11 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Camel: {
-          modelScale: HO,
+          modelScale: ye,
           physicsBodyDimensions: {
             width: .6,
             height: 2.52
@@ -10899,8 +10899,8 @@ export const modules = {
           },
           eyeHeight: 2.52,
           rideHeight: 1.7999999999999998,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -10913,37 +10913,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        "Cave Golem": IO,
+        "Cave Golem": Ye,
         "Draugr Zombie": {
-          ...kO,
+          ...le,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": kO,
-        "Frost Golem": IO,
+        "Draugr Skeleton": le,
+        "Frost Golem": Ye,
         "Frost Zombie": {
-          ...kO,
+          ...le,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": kO,
+        "Frost Skeleton": le,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: TO.g.Bg,
-            height: TO.g.mg
+            width: Me.d.ZL,
+            height: Me.d.jL
           },
           hitBoxDimensions: {
-            width: TO.g.Bg + .4,
+            width: Me.d.ZL + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        Wolf: aO,
-        Bear: QO,
+        Wolf: se,
+        Bear: Qe,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -10955,10 +10955,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        Stag: LO,
+        Stag: xe,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -10970,10 +10970,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        Gorilla: gO,
+        Gorilla: Re,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -10985,16 +10985,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        "Draugr Huntress": kO,
-        "Magma Golem": IO,
-        "Spirit Golem": IO,
-        "Spirit Wolf": aO,
-        "Spirit Bear": QO,
-        "Spirit Stag": LO,
-        "Spirit Gorilla": gO,
+        "Draugr Huntress": le,
+        "Magma Golem": Ye,
+        "Spirit Golem": Ye,
+        "Spirit Wolf": se,
+        "Spirit Bear": Qe,
+        "Spirit Stag": xe,
+        "Spirit Gorilla": Re,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -11006,8 +11006,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -11021,8 +11021,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -11035,22 +11035,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: TO.g.Bg,
-            height: TO.g.mg
+            width: Me.d.ZL,
+            height: Me.d.jL
           },
           hitBoxDimensions: {
-            width: TO.g.Bg + .4,
-            height: TO.g.mg + .6
+            width: Me.d.ZL + .4,
+            height: Me.d.jL + .6
           },
-          eyeHeight: TO.g.mg * TO.g.playerEyeToHeightRatio,
-          rideHeight: TO.g.mg - .1,
-          IQ: .5,
-          RTO: !1
+          eyeHeight: Me.d.jL * Me.d.playerEyeToHeightRatio,
+          rideHeight: Me.d.jL - .1,
+          Nx: .5,
+          bMe: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -11063,22 +11063,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: TO.g.Bg,
-            height: TO.g.mg
+            width: Me.d.ZL,
+            height: Me.d.jL
           },
           hitBoxDimensions: {
-            width: TO.g.Bg + .4,
-            height: TO.g.mg + .6
+            width: Me.d.ZL + .4,
+            height: Me.d.jL + .6
           },
-          eyeHeight: TO.g.mg * TO.g.playerEyeToHeightRatio,
-          rideHeight: TO.g.mg - .1,
-          IQ: .5,
-          RTO: !1
+          eyeHeight: Me.d.jL * Me.d.playerEyeToHeightRatio,
+          rideHeight: Me.d.jL - .1,
+          Nx: .5,
+          bMe: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -11091,8 +11091,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -11105,8 +11105,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -11119,8 +11119,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -11133,8 +11133,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -11147,8 +11147,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -11161,8 +11161,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -11175,8 +11175,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -11189,16 +11189,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Zombie: {
-          ...kO,
+          ...le,
           defaultPose: "zombie"
         },
-        Skeleton: kO,
+        Skeleton: le,
         Mummy: {
-          ...kO,
+          ...le,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -11212,8 +11212,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -11226,8 +11226,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -11240,8 +11240,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -11254,8 +11254,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -11268,8 +11268,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -11283,17 +11283,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         },
-        "Iron Guardian": uO,
-        "Gold Guardian": uO,
-        "Diamond Guardian": uO,
-        "Moonstone Guardian": uO,
-        "Iron Goofy Golem": uO,
-        "Gold Goofy Golem": uO,
-        "Diamond Goofy Golem": uO,
-        "Moonstone Goofy Golem": uO,
+        "Iron Guardian": te,
+        "Gold Guardian": te,
+        "Diamond Guardian": te,
+        "Moonstone Guardian": te,
+        "Iron Goofy Golem": te,
+        "Gold Goofy Golem": te,
+        "Diamond Goofy Golem": te,
+        "Moonstone Goofy Golem": te,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -11306,20 +11306,20 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          IQ: .5,
-          RTO: !1
+          Nx: .5,
+          bMe: !1
         }
       };
 
-    function EO(OO) {
-      return zO[OO]
+    function me(ee) {
+      return Le[ee]
     }
   },
-  9758: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO
+  9924: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me
     });
-    const TO = {
+    const Me = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -11479,56 +11479,56 @@ export const modules = {
       }
     }
   },
-  13104: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => SO,
-      f: () => TO
+  13210: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     });
-    const TO = "skyblockSkills",
-      SO = "skills_test_gym"
+    const Me = "skyblockSkills",
+      qe = "skills_test_gym"
   },
-  67096: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/combat_1.72ac23641446e4f80923.png"
+  66510: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/combat_1.72ac23641446e4f80923.png"
   },
-  67103: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/dungeon_crumbling_crypt.39389aef74bd36e64180.png"
+  66517: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/dungeon_crumbling_crypt.39389aef74bd36e64180.png"
   },
-  67111: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/dungeon_frozen_hollow.042bf06d2cfd2c68c7e6.png"
+  66526: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/dungeon_frozen_hollow.042bf06d2cfd2c68c7e6.png"
   },
-  67120: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/dungeon_wildwood_grove.d5115bf7a4d3fc811ff4.png"
+  66529: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/dungeon_wildwood_grove.d5115bf7a4d3fc811ff4.png"
   },
-  67125: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/dungeons.6836b40c30687755a545.png"
+  66537: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/dungeons.6836b40c30687755a545.png"
   },
-  67132: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/farming_1.88c6a10630aed3ef8195.png"
+  66540: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/farming_1.88c6a10630aed3ef8195.png"
   },
-  67137: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/fishing_1.c63e97744abce5bb9af7.png"
+  66548: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/fishing_1.c63e97744abce5bb9af7.png"
   },
-  67142: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/hub.2531ead8f8a327f34b1c.png"
+  66550: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/hub.2531ead8f8a327f34b1c.png"
   },
-  67144: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/island.205bb9973a65f87b60a3.png"
+  66554: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/island.205bb9973a65f87b60a3.png"
   },
-  67148: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/mining_1.98c7a7e3424532a89b98.png"
+  66563: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/mining_1.98c7a7e3424532a89b98.png"
   },
-  67157: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/mining_1_bridge.65d4e676030492359993.png"
+  66572: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/mining_1_bridge.65d4e676030492359993.png"
   },
-  67159: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/mining_1_gallery.f9f2baffc0a921cd9ffe.png"
+  66579: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/mining_1_gallery.f9f2baffc0a921cd9ffe.png"
   },
-  67161: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/mining_1_hollow.82ed2e9c753519918230.png"
+  66582: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/mining_1_hollow.82ed2e9c753519918230.png"
   },
-  67165: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/mining_1_village.855cb5fdab046ca65e04.png"
+  66586: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/mining_1_village.855cb5fdab046ca65e04.png"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

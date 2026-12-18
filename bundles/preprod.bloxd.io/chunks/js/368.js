@@ -1,2150 +1,2093 @@
 export const id = 368;
 export const ids = [368];
 export const modules = {
-  55481: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => pD,
-      e: () => YO,
-      ChangeSet: () => WO,
-      g: () => yD,
-      i: () => cO,
-      k: () => fD,
-      l: () => mO,
-      m: () => iO,
-      n: () => SD,
-      u: () => cD,
-      r: () => JD,
-      v: () => lD,
-      y: () => ZD,
-      A: () => GO,
-      B: () => PO,
-      C: () => KD,
-      G: () => RO,
-      K: () => eO,
-      M: () => ND,
-      Q: () => OM,
-      U: () => AO,
-      X: () => DM,
-      Z: () => jO
+  55050: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => MM
     });
-    let TO = [],
-      SO = [];
-
-    function HO(OO) {
-      if (OO < 768) return !1;
-      for (let DO = 0, MO = TO.length;;) {
-        let HO = DO + MO >> 1;
-        if (OO < TO[HO]) MO = HO;
-        else {
-          if (!(OO >= SO[HO])) return !0;
-          DO = HO + 1
+    var Me = Ne(55056),
+      qe = Ne(55097),
+      ye = Ne(55105),
+      Ye = Ne(64),
+      te = Ne(80),
+      le = Ne(55123),
+      se = Ne(55130),
+      Qe = Ne(7814),
+      xe = Ne(55132),
+      Re = Ne(2610),
+      Le = Ne(55137),
+      me = Ne(55151),
+      he = Ne.n(me),
+      ue = Ne(55107),
+      He = Ne(55115),
+      Xe = Ne(1982),
+      de = Ne(42191),
+      Ve = Ne(792),
+      Fe = Ne(4256),
+      Se = Ne(41276),
+      Ze = Ne(1966),
+      je = Ne(755),
+      Ke = Ne(1583),
+      ze = Ne(55214),
+      We = Ne(55060),
+      ke = Ne(55064),
+      De = Ne(2640),
+      Je = Ne(3472),
+      ve = Ne(29),
+      pe = Ne(1464),
+      Ae = Ne(42280);
+    const ne = 1e4,
+      Ue = 250,
+      we = 250;
+    var Ee = Ne(55088);
+    const Te = 50,
+      oe = 100;
+    const ge = 2e3,
+      Ge = We.L.define(),
+      re = We.L.define(),
+      Be = We.L.define();
+    class Ce extends ke.q {
+      constructor(ee, Pe, Ne) {
+        super(), this.colour = ee, this.playerName = Pe, this.showName = Ne
+      }
+      toDOM() {
+        const ee = document.createElement("span");
+        ee.className = "cm-remote-cursor-wrapper", ee.style.borderLeftColor = this.colour;
+        const Pe = document.createElement("span");
+        if (Pe.className = "cm-remote-cursor", Pe.style.borderLeftColor = this.colour, ee.appendChild(Pe), this.showName) {
+          const Pe = document.createElement("span");
+          Pe.className = "cm-remote-cursor-name", Pe.style.backgroundColor = this.colour, Pe.textContent = this.playerName, ee.appendChild(Pe)
         }
-        if (DO == MO) return !1
+        return ee
       }
-    }
-
-    function IO(OO) {
-      return OO >= 127462 && OO <= 127487
-    }(() => {
-      let OO = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((OO => OO ? parseInt(OO, 36) : 1));
-      for (let DO = 0, MO = 0; DO < OO.length; DO++)(DO % 2 ? SO : TO).push(MO += OO[DO])
-    })();
-    const uO = 8205;
-
-    function kO(OO, DO) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? aO : QO)(OO, DO, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
-    }
-
-    function aO(OO, DO, MO) {
-      if (DO == OO.length) return DO;
-      DO && gO(OO.charCodeAt(DO)) && zO(OO.charCodeAt(DO - 1)) && DO--;
-      let TO = LO(OO, DO);
-      for (DO += EO(TO); DO < OO.length;) {
-        let SO = LO(OO, DO);
-        if (TO == uO || SO == uO || MO && HO(SO)) DO += EO(SO), TO = SO;
-        else {
-          if (!IO(SO)) break;
-          {
-            let MO = 0,
-              TO = DO - 2;
-            for (; TO >= 0 && IO(LO(OO, TO));) MO++, TO -= 2;
-            if (MO % 2 == 0) break;
-            DO += 2
-          }
-        }
+      eq(ee) {
+        return this.colour === ee.colour && this.playerName === ee.playerName && this.showName === ee.showName
       }
-      return DO
-    }
-
-    function QO(OO, DO, MO) {
-      for (; DO > 0;) {
-        let TO = aO(OO, DO - 2, MO);
-        if (TO < DO) return TO;
-        DO--
+      get estimatedHeight() {
+        return -1
       }
-      return 0
-    }
-
-    function LO(OO, DO) {
-      let MO = OO.charCodeAt(DO);
-      if (!zO(MO) || DO + 1 == OO.length) return MO;
-      let TO = OO.charCodeAt(DO + 1);
-      return gO(TO) ? TO - 56320 + (MO - 55296 << 10) + 65536 : MO
-    }
-
-    function gO(OO) {
-      return OO >= 56320 && OO < 57344
-    }
-
-    function zO(OO) {
-      return OO >= 55296 && OO < 56320
-    }
-
-    function EO(OO) {
-      return OO < 65536 ? 1 : 2
-    }
-    class PO {
-      lineAt(OO) {
-        if (OO < 0 || OO > this.length) throw new RangeError(`Invalid position ${OO} in document of length ${this.length}`);
-        return this.lineInner(OO, !1, 1, 0)
-      }
-      line(OO) {
-        if (OO < 1 || OO > this.lines) throw new RangeError(`Invalid line number ${OO} in ${this.lines}-line document`);
-        return this.lineInner(OO, !0, 1, 0)
-      }
-      replace(OO, DO, MO) {
-        [OO, DO] = sO(this, OO, DO);
-        let TO = [];
-        return this.decompose(0, OO, TO, 2), MO.length && MO.decompose(0, MO.length, TO, 3), this.decompose(DO, this.length, TO, 1), XO.from(TO, this.length - (DO - OO) + MO.length)
-      }
-      append(OO) {
-        return this.replace(this.length, this.length, OO)
-      }
-      slice(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [OO, DO] = sO(this, OO, DO);
-        let MO = [];
-        return this.decompose(OO, DO, MO, 0), XO.from(MO, DO - OO)
-      }
-      eq(OO) {
-        if (OO == this) return !0;
-        if (OO.length != this.length || OO.lines != this.lines) return !1;
-        let DO = this.scanIdentical(OO, 1),
-          MO = this.length - this.scanIdentical(OO, -1),
-          TO = new CO(this),
-          SO = new CO(OO);
-        for (let HO = DO, IO = DO;;) {
-          if (TO.next(HO), SO.next(HO), HO = 0, TO.lineBreak != SO.lineBreak || TO.done != SO.done || TO.value != SO.value) return !1;
-          if (IO += TO.value.length, TO.done || IO >= MO) return !0
-        }
-      }
-      iter() {
-        return new CO(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
-      }
-      iterRange(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new ZO(this, OO, DO)
-      }
-      iterLines(OO, DO) {
-        let MO;
-        if (null == OO) MO = this.iter();
-        else {
-          null == DO && (DO = this.lines + 1);
-          let TO = this.line(OO).from;
-          MO = this.iterRange(TO, Math.max(TO, DO == this.lines + 1 ? this.length : DO <= 1 ? 0 : this.line(DO - 1).to))
-        }
-        return new KO(MO)
-      }
-      toString() {
-        return this.sliceString(0)
-      }
-      toJSON() {
-        let OO = [];
-        return this.flatten(OO), OO
-      }
-      constructor() {}
-      static of (OO) {
-        if (0 == OO.length) throw new RangeError("A document must have at least one line");
-        return 1 != OO.length || OO[0] ? OO.length <= 32 ? new xO(OO) : XO.from(xO.split(OO, [])) : PO.empty
-      }
-    }
-    class xO extends PO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(OO) {
-          let DO = -1;
-          for (let MO of OO) DO += MO.length + 1;
-          return DO
-        }(OO);
-        super(), this.text = OO, this.length = DO
-      }
-      get lines() {
-        return this.text.length
-      }
-      get children() {
-        return null
-      }
-      lineInner(OO, DO, MO, TO) {
-        for (let SO = 0;; SO++) {
-          let HO = this.text[SO],
-            IO = TO + HO.length;
-          if ((DO ? MO : IO) >= OO) return new UO(TO, IO, MO, HO);
-          TO = IO + 1, MO++
-        }
-      }
-      decompose(OO, DO, MO, TO) {
-        let SO = OO <= 0 && DO >= this.length ? this : new xO(wO(this.text, OO, DO), Math.min(DO, this.length) - Math.max(0, OO));
-        if (1 & TO) {
-          let OO = MO.pop(),
-            DO = pO(SO.text, OO.text.slice(), 0, SO.length);
-          if (DO.length <= 32) MO.push(new xO(DO, OO.length + SO.length));
-          else {
-            let OO = DO.length >> 1;
-            MO.push(new xO(DO.slice(0, OO)), new xO(DO.slice(OO)))
-          }
-        } else MO.push(SO)
-      }
-      replace(OO, DO, MO) {
-        if (!(MO instanceof xO)) return super.replace(OO, DO, MO);
-        [OO, DO] = sO(this, OO, DO);
-        let TO = pO(this.text, pO(MO.text, wO(this.text, 0, OO)), DO),
-          SO = this.length + MO.length - (DO - OO);
-        return TO.length <= 32 ? new xO(TO, SO) : XO.from(xO.split(TO, []), SO)
-      }
-      sliceString(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [OO, DO] = sO(this, OO, DO);
-        let TO = "";
-        for (let SO = 0, HO = 0; SO <= DO && HO < this.text.length; HO++) {
-          let IO = this.text[HO],
-            uO = SO + IO.length;
-          SO > OO && HO && (TO += MO), OO < uO && DO > SO && (TO += IO.slice(Math.max(0, OO - SO), DO - SO)), SO = uO + 1
-        }
-        return TO
-      }
-      flatten(OO) {
-        for (let DO of this.text) OO.push(DO)
-      }
-      scanIdentical() {
-        return 0
-      }
-      static split(OO, DO) {
-        let MO = [],
-          TO = -1;
-        for (let SO of OO) MO.push(SO), TO += SO.length + 1, 32 == MO.length && (DO.push(new xO(MO, TO)), MO = [], TO = -1);
-        return TO > -1 && DO.push(new xO(MO, TO)), DO
-      }
-    }
-    class XO extends PO {
-      constructor(OO, DO) {
-        super(), this.children = OO, this.length = DO, this.lines = 0;
-        for (let MO of OO) this.lines += MO.lines
-      }
-      lineInner(OO, DO, MO, TO) {
-        for (let SO = 0;; SO++) {
-          let HO = this.children[SO],
-            IO = TO + HO.length,
-            uO = MO + HO.lines - 1;
-          if ((DO ? uO : IO) >= OO) return HO.lineInner(OO, DO, MO, TO);
-          TO = IO + 1, MO = uO + 1
-        }
-      }
-      decompose(OO, DO, MO, TO) {
-        for (let SO = 0, HO = 0; HO <= DO && SO < this.children.length; SO++) {
-          let IO = this.children[SO],
-            uO = HO + IO.length;
-          if (OO <= uO && DO >= HO) {
-            let SO = TO & ((HO <= OO ? 1 : 0) | (uO >= DO ? 2 : 0));
-            HO >= OO && uO <= DO && !SO ? MO.push(IO) : IO.decompose(OO - HO, DO - HO, MO, SO)
-          }
-          HO = uO + 1
-        }
-      }
-      replace(OO, DO, MO) {
-        if ([OO, DO] = sO(this, OO, DO), MO.lines < this.lines)
-          for (let TO = 0, SO = 0; TO < this.children.length; TO++) {
-            let HO = this.children[TO],
-              IO = SO + HO.length;
-            if (OO >= SO && DO <= IO) {
-              let uO = HO.replace(OO - SO, DO - SO, MO),
-                kO = this.lines - HO.lines + uO.lines;
-              if (uO.lines < kO >> 4 && uO.lines > kO >> 6) {
-                let SO = this.children.slice();
-                return SO[TO] = uO, new XO(SO, this.length - (DO - OO) + MO.length)
-              }
-              return super.replace(SO, IO, uO)
-            }
-            SO = IO + 1
-          }
-        return super.replace(OO, DO, MO)
-      }
-      sliceString(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [OO, DO] = sO(this, OO, DO);
-        let TO = "";
-        for (let SO = 0, HO = 0; SO < this.children.length && HO <= DO; SO++) {
-          let IO = this.children[SO],
-            uO = HO + IO.length;
-          HO > OO && SO && (TO += MO), OO < uO && DO > HO && (TO += IO.sliceString(OO - HO, DO - HO, MO)), HO = uO + 1
-        }
-        return TO
-      }
-      flatten(OO) {
-        for (let DO of this.children) DO.flatten(OO)
-      }
-      scanIdentical(OO, DO) {
-        if (!(OO instanceof XO)) return 0;
-        let MO = 0,
-          [TO, SO, HO, IO] = DO > 0 ? [0, 0, this.children.length, OO.children.length] : [this.children.length - 1, OO.children.length - 1, -1, -1];
-        for (;; TO += DO, SO += DO) {
-          if (TO == HO || SO == IO) return MO;
-          let uO = this.children[TO],
-            kO = OO.children[SO];
-          if (uO != kO) return MO + uO.scanIdentical(kO, DO);
-          MO += uO.length + 1
-        }
-      }
-      static from(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO.reduce(((OO, DO) => OO + DO.length + 1), -1),
-          MO = 0;
-        for (let gO of OO) MO += gO.lines;
-        if (MO < 32) {
-          let MO = [];
-          for (let DO of OO) DO.flatten(MO);
-          return new xO(MO, DO)
-        }
-        let TO = Math.max(32, MO >> 5),
-          SO = TO << 1,
-          HO = TO >> 1,
-          IO = [],
-          uO = 0,
-          kO = -1,
-          aO = [];
-
-        function QO(OO) {
-          let DO;
-          if (OO.lines > SO && OO instanceof XO)
-            for (let MO of OO.children) QO(MO);
-          else OO.lines > HO && (uO > HO || !uO) ? (LO(), IO.push(OO)) : OO instanceof xO && uO && (DO = aO[aO.length - 1]) instanceof xO && OO.lines + DO.lines <= 32 ? (uO += OO.lines, kO += OO.length + 1, aO[aO.length - 1] = new xO(DO.text.concat(OO.text), DO.length + 1 + OO.length)) : (uO + OO.lines > TO && LO(), uO += OO.lines, kO += OO.length + 1, aO.push(OO))
-        }
-
-        function LO() {
-          0 != uO && (IO.push(1 == aO.length ? aO[0] : XO.from(aO, kO)), kO = -1, uO = aO.length = 0)
-        }
-        for (let gO of OO) QO(gO);
-        return LO(), 1 == IO.length ? IO[0] : new XO(IO, DO)
-      }
-    }
-
-    function pO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let SO = 0, HO = 0, IO = !0; HO < OO.length && SO <= TO; HO++) {
-        let uO = OO[HO],
-          kO = SO + uO.length;
-        kO >= MO && (kO > TO && (uO = uO.slice(0, TO - SO)), SO < MO && (uO = uO.slice(MO - SO)), IO ? (DO[DO.length - 1] += uO, IO = !1) : DO.push(uO)), SO = kO + 1
-      }
-      return DO
-    }
-
-    function wO(OO, DO, MO) {
-      return pO(OO, [""], DO, MO)
-    }
-    PO.empty = new xO([""], 0);
-    class CO {
-      constructor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = DO, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [OO], this.offsets = [DO > 0 ? 1 : (OO instanceof xO ? OO.text.length : OO.children.length) << 1]
-      }
-      nextInner(OO, DO) {
-        for (this.done = this.lineBreak = !1;;) {
-          let MO = this.nodes.length - 1,
-            TO = this.nodes[MO],
-            SO = this.offsets[MO],
-            HO = SO >> 1,
-            IO = TO instanceof xO ? TO.text.length : TO.children.length;
-          if (HO == (DO > 0 ? IO : 0)) {
-            if (0 == MO) return this.done = !0, this.value = "", this;
-            DO > 0 && this.offsets[MO - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & SO) == (DO > 0 ? 0 : 1)) {
-            if (this.offsets[MO] += DO, 0 == OO) return this.lineBreak = !0, this.value = "\n", this;
-            OO--
-          } else if (TO instanceof xO) {
-            let SO = TO.text[HO + (DO < 0 ? -1 : 0)];
-            if (this.offsets[MO] += DO, SO.length > Math.max(0, OO)) return this.value = 0 == OO ? SO : DO > 0 ? SO.slice(OO) : SO.slice(0, SO.length - OO), this;
-            OO -= SO.length
-          } else {
-            let SO = TO.children[HO + (DO < 0 ? -1 : 0)];
-            OO > SO.length ? (OO -= SO.length, this.offsets[MO] += DO) : (DO < 0 && this.offsets[MO]--, this.nodes.push(SO), this.offsets.push(DO > 0 ? 1 : (SO instanceof xO ? SO.text.length : SO.children.length) << 1))
-          }
-        }
-      }
-      next() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return OO < 0 && (this.nextInner(-OO, -this.dir), OO = this.value.length), this.nextInner(OO, this.dir)
-      }
-    }
-    class ZO {
-      constructor(OO, DO, MO) {
-        this.value = "", this.done = !1, this.cursor = new CO(OO, DO > MO ? -1 : 1), this.pos = DO > MO ? OO.length : 0, this.from = Math.min(DO, MO), this.to = Math.max(DO, MO)
-      }
-      nextInner(OO, DO) {
-        if (DO < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        OO += Math.max(0, DO < 0 ? this.pos - this.to : this.from - this.pos);
-        let MO = DO < 0 ? this.pos - this.from : this.to - this.pos;
-        OO > MO && (OO = MO), MO -= OO;
-        let {
-          value: TO
-        } = this.cursor.next(OO);
-        return this.pos += (TO.length + OO) * DO, this.value = TO.length <= MO ? TO : DO < 0 ? TO.slice(TO.length - MO) : TO.slice(0, MO), this.done = !this.value, this
-      }
-      next() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return OO < 0 ? OO = Math.max(OO, this.from - this.pos) : OO > 0 && (OO = Math.min(OO, this.to - this.pos)), this.nextInner(OO, this.cursor.dir)
-      }
-      get lineBreak() {
-        return this.cursor.lineBreak && "" != this.value
-      }
-    }
-    class KO {
-      constructor(OO) {
-        this.inner = OO, this.afterBreak = !0, this.value = "", this.done = !1
-      }
-      next() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          {
-            done: DO,
-            lineBreak: MO,
-            value: TO
-          } = this.inner.next(OO);
-        return DO && this.afterBreak ? (this.value = "", this.afterBreak = !1) : DO ? (this.done = !0, this.value = "") : MO ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = TO, this.afterBreak = !1), this
-      }
-      get lineBreak() {
-        return !1
-      }
-    }
-    "undefined" != typeof Symbol && (PO.prototype[Symbol.iterator] = function() {
-      return this.iter()
-    }, CO.prototype[Symbol.iterator] = ZO.prototype[Symbol.iterator] = KO.prototype[Symbol.iterator] = function() {
-      return this
-    });
-    class UO {
-      constructor(OO, DO, MO, TO) {
-        this.from = OO, this.to = DO, this.number = MO, this.text = TO
-      }
-      get length() {
-        return this.to - this.from
-      }
-    }
-
-    function sO(OO, DO, MO) {
-      return [DO = Math.max(0, Math.min(OO.length, DO)), Math.max(DO, Math.min(OO.length, MO))]
-    }
-
-    function AO(OO, DO) {
-      return kO(OO, DO, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
-    }
-
-    function RO(OO, DO) {
-      let MO = OO.charCodeAt(DO);
-      if (!((TO = MO) >= 55296 && TO < 56320) || DO + 1 == OO.length) return MO;
-      var TO;
-      let SO = OO.charCodeAt(DO + 1);
-      return function(OO) {
-        return OO >= 56320 && OO < 57344
-      }(SO) ? SO - 56320 + (MO - 55296 << 10) + 65536 : MO
-    }
-
-    function jO(OO) {
-      return OO <= 65535 ? String.fromCharCode(OO) : (OO -= 65536, String.fromCharCode(55296 + (OO >> 10), 56320 + (1023 & OO)))
-    }
-
-    function eO(OO) {
-      return OO < 65536 ? 1 : 2
-    }
-    const yO = /\r\n?|\n/;
-    var iO = function(OO) {
-      return OO[OO.Simple = 0] = "Simple", OO[OO.TrackDel = 1] = "TrackDel", OO[OO.TrackBefore = 2] = "TrackBefore", OO[OO.TrackAfter = 3] = "TrackAfter", OO
-    }(iO || (iO = {}));
-    class YO {
-      constructor(OO) {
-        this.sections = OO
-      }
-      get length() {
-        let OO = 0;
-        for (let DO = 0; DO < this.sections.length; DO += 2) OO += this.sections[DO];
-        return OO
-      }
-      get newLength() {
-        let OO = 0;
-        for (let DO = 0; DO < this.sections.length; DO += 2) {
-          let MO = this.sections[DO + 1];
-          OO += MO < 0 ? this.sections[DO] : MO
-        }
-        return OO
-      }
-      get empty() {
-        return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
-      }
-      iterGaps(OO) {
-        for (let DO = 0, MO = 0, TO = 0; DO < this.sections.length;) {
-          let SO = this.sections[DO++],
-            HO = this.sections[DO++];
-          HO < 0 ? (OO(MO, TO, SO), TO += SO) : TO += HO, MO += SO
-        }
-      }
-      iterChangedRanges(OO) {
-        lO(this, OO, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
-      }
-      get invertedDesc() {
-        let OO = [];
-        for (let DO = 0; DO < this.sections.length;) {
-          let MO = this.sections[DO++],
-            TO = this.sections[DO++];
-          TO < 0 ? OO.push(MO, TO) : OO.push(TO, MO)
-        }
-        return new YO(OO)
-      }
-      composeDesc(OO) {
-        return this.empty ? OO : OO.empty ? this : qO(this, OO)
-      }
-      mapDesc(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return OO.empty ? this : dO(this, OO, DO)
-      }
-      mapPos(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : iO.Simple,
-          TO = 0,
-          SO = 0;
-        for (let HO = 0; HO < this.sections.length;) {
-          let IO = this.sections[HO++],
-            uO = this.sections[HO++],
-            kO = TO + IO;
-          if (uO < 0) {
-            if (kO > OO) return SO + (OO - TO);
-            SO += IO
-          } else {
-            if (MO != iO.Simple && kO >= OO && (MO == iO.TrackDel && TO < OO && kO > OO || MO == iO.TrackBefore && TO < OO || MO == iO.TrackAfter && kO > OO)) return null;
-            if (kO > OO || kO == OO && DO < 0 && !IO) return OO == TO || DO < 0 ? SO : SO + uO;
-            SO += uO
-          }
-          TO = kO
-        }
-        if (OO > TO) throw new RangeError(`Position ${OO} is out of range for changeset of length ${TO}`);
-        return SO
-      }
-      touchesRange(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO;
-        for (let MO = 0, TO = 0; MO < this.sections.length && TO <= DO;) {
-          let SO = TO + this.sections[MO++];
-          if (this.sections[MO++] >= 0 && TO <= DO && SO >= OO) return !(TO < OO && SO > DO) || "cover";
-          TO = SO
-        }
-        return !1
-      }
-      toString() {
-        let OO = "";
-        for (let DO = 0; DO < this.sections.length;) {
-          let MO = this.sections[DO++],
-            TO = this.sections[DO++];
-          OO += (OO ? " " : "") + MO + (TO >= 0 ? ":" + TO : "")
-        }
-        return OO
-      }
-      toJSON() {
-        return this.sections
-      }
-      static fromJSON(OO) {
-        if (!Array.isArray(OO) || OO.length % 2 || OO.some((OO => "number" != typeof OO))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new YO(OO)
-      }
-      static create(OO) {
-        return new YO(OO)
-      }
-    }
-    class WO extends YO {
-      constructor(OO, DO) {
-        super(OO), this.inserted = DO
-      }
-      apply(OO) {
-        if (this.length != OO.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return lO(this, ((DO, MO, TO, SO, HO) => OO = OO.replace(TO, TO + (MO - DO), HO)), !1), OO
-      }
-      mapDesc(OO) {
-        return dO(this, OO, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
-      }
-      invert(OO) {
-        let DO = this.sections.slice(),
-          MO = [];
-        for (let TO = 0, SO = 0; TO < DO.length; TO += 2) {
-          let HO = DO[TO],
-            IO = DO[TO + 1];
-          if (IO >= 0) {
-            DO[TO] = IO, DO[TO + 1] = HO;
-            let uO = TO >> 1;
-            for (; MO.length < uO;) MO.push(PO.empty);
-            MO.push(HO ? OO.slice(SO, SO + HO) : PO.empty)
-          }
-          SO += HO
-        }
-        return new WO(DO, MO)
-      }
-      compose(OO) {
-        return this.empty ? OO : OO.empty ? this : qO(this, OO, !0)
-      }
-      map(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return OO.empty ? this : dO(this, OO, DO, !0)
-      }
-      iterChanges(OO) {
-        lO(this, OO, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
-      }
-      get desc() {
-        return YO.create(this.sections)
-      }
-      filter(OO) {
-        let DO = [],
-          MO = [],
-          TO = [],
-          SO = new hO(this);
-        OO: for (let HO = 0, IO = 0;;) {
-          let uO = HO == OO.length ? 1e9 : OO[HO++];
-          for (; IO < uO || IO == uO && 0 == SO.len;) {
-            if (SO.done) break OO;
-            let OO = Math.min(SO.len, uO - IO);
-            fO(TO, OO, -1);
-            let HO = -1 == SO.ins ? -1 : 0 == SO.off ? SO.ins : 0;
-            fO(DO, OO, HO), HO > 0 && NO(MO, DO, SO.text), SO.forward(OO), IO += OO
-          }
-          let kO = OO[HO++];
-          for (; IO < kO;) {
-            if (SO.done) break OO;
-            let OO = Math.min(SO.len, kO - IO);
-            fO(DO, OO, -1), fO(TO, OO, -1 == SO.ins ? -1 : 0 == SO.off ? SO.ins : 0), SO.forward(OO), IO += OO
-          }
-        }
-        return {
-          changes: new WO(DO, MO),
-          filtered: YO.create(TO)
-        }
-      }
-      toJSON() {
-        let OO = [];
-        for (let DO = 0; DO < this.sections.length; DO += 2) {
-          let MO = this.sections[DO],
-            TO = this.sections[DO + 1];
-          TO < 0 ? OO.push(MO) : 0 == TO ? OO.push([MO]) : OO.push([MO].concat(this.inserted[DO >> 1].toJSON()))
-        }
-        return OO
-      }
-      static of (OO, DO, MO) {
-        let TO = [],
-          SO = [],
-          HO = 0,
-          IO = null;
-
-        function uO() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !TO.length) return;
-          HO < DO && fO(TO, DO - HO, -1);
-          let OO = new WO(TO, SO);
-          IO = IO ? IO.compose(OO.map(IO)) : OO, TO = [], SO = [], HO = 0
-        }
-        return function OO(kO) {
-          if (Array.isArray(kO))
-            for (let DO of kO) OO(DO);
-          else if (kO instanceof WO) {
-            if (kO.length != DO) throw new RangeError(`Mismatched change set length (got ${kO.length}, expected ${DO})`);
-            uO(), IO = IO ? IO.compose(kO.map(IO)) : kO
-          } else {
-            let {
-              from: OO,
-              to: IO = OO,
-              insert: aO
-            } = kO;
-            if (OO > IO || OO < 0 || IO > DO) throw new RangeError(`Invalid change range ${OO} to ${IO} (in doc of length ${DO})`);
-            let QO = aO ? "string" == typeof aO ? PO.of(aO.split(MO || yO)) : aO : PO.empty,
-              LO = QO.length;
-            if (OO == IO && 0 == LO) return;
-            OO < HO && uO(), OO > HO && fO(TO, OO - HO, -1), fO(TO, IO - OO, LO), NO(SO, TO, QO), HO = IO
-          }
-        }(OO), uO(!IO), IO
-      }
-      static empty(OO) {
-        return new WO(OO ? [OO, -1] : [], [])
-      }
-      static fromJSON(OO) {
-        if (!Array.isArray(OO)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let DO = [],
-          MO = [];
-        for (let TO = 0; TO < OO.length; TO++) {
-          let SO = OO[TO];
-          if ("number" == typeof SO) DO.push(SO, -1);
-          else {
-            if (!Array.isArray(SO) || "number" != typeof SO[0] || SO.some(((OO, DO) => DO && "string" != typeof OO))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == SO.length) DO.push(SO[0], 0);
-            else {
-              for (; MO.length < TO;) MO.push(PO.empty);
-              MO[TO] = PO.of(SO.slice(1)), DO.push(SO[0], MO[TO].length)
-            }
-          }
-        }
-        return new WO(DO, MO)
-      }
-      static createSet(OO, DO) {
-        return new WO(OO, DO)
-      }
-    }
-
-    function fO(OO, DO, MO) {
-      let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == DO && MO <= 0) return;
-      let SO = OO.length - 2;
-      SO >= 0 && MO <= 0 && MO == OO[SO + 1] ? OO[SO] += DO : SO >= 0 && 0 == DO && 0 == OO[SO] ? OO[SO + 1] += MO : TO ? (OO[SO] += DO, OO[SO + 1] += MO) : OO.push(DO, MO)
-    }
-
-    function NO(OO, DO, MO) {
-      if (0 == MO.length) return;
-      let TO = DO.length - 2 >> 1;
-      if (TO < OO.length) OO[OO.length - 1] = OO[OO.length - 1].append(MO);
-      else {
-        for (; OO.length < TO;) OO.push(PO.empty);
-        OO.push(MO)
-      }
-    }
-
-    function lO(OO, DO, MO) {
-      let TO = OO.inserted;
-      for (let SO = 0, HO = 0, IO = 0; IO < OO.sections.length;) {
-        let uO = OO.sections[IO++],
-          kO = OO.sections[IO++];
-        if (kO < 0) SO += uO, HO += uO;
-        else {
-          let aO = SO,
-            QO = HO,
-            LO = PO.empty;
-          for (; aO += uO, QO += kO, kO && TO && (LO = LO.append(TO[IO - 2 >> 1])), !(MO || IO == OO.sections.length || OO.sections[IO + 1] < 0);) uO = OO.sections[IO++], kO = OO.sections[IO++];
-          DO(SO, aO, HO, QO, LO), SO = aO, HO = QO
-        }
-      }
-    }
-
-    function dO(OO, DO, MO) {
-      let TO = [],
-        SO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        HO = new hO(OO),
-        IO = new hO(DO),
-        uO = 0;
-      for (let kO = -1;;) {
-        if (++uO > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (HO.done && IO.len || IO.done && HO.len) throw new Error("Mismatched change set lengths");
-        if (-1 == HO.ins && -1 == IO.ins) {
-          let OO = Math.min(HO.len, IO.len);
-          fO(TO, OO, -1), HO.forward(OO), IO.forward(OO)
-        } else if (IO.ins >= 0 && (HO.ins < 0 || kO == HO.i || 0 == HO.off && (IO.len < HO.len || IO.len == HO.len && !MO))) {
-          let OO = IO.len;
-          for (fO(TO, IO.ins, -1); OO;) {
-            if (++uO > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let DO = Math.min(HO.len, OO);
-            HO.ins >= 0 && kO < HO.i && HO.len <= DO && (fO(TO, 0, HO.ins), SO && NO(SO, TO, HO.text), kO = HO.i), HO.forward(DO), OO -= DO
-          }
-          IO.next()
-        } else {
-          if (!(HO.ins >= 0)) {
-            if (HO.done && IO.done) return SO ? WO.createSet(TO, SO) : YO.create(TO);
-            throw new Error("Mismatched change set lengths")
-          } {
-            let OO = 0,
-              DO = HO.len;
-            for (; DO;) {
-              if (++uO > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == IO.ins) {
-                let MO = Math.min(DO, IO.len);
-                OO += MO, DO -= MO, IO.forward(MO)
-              } else {
-                if (!(0 == IO.ins && IO.len < DO)) break;
-                DO -= IO.len, IO.next()
-              }
-            }
-            fO(TO, OO, kO < HO.i ? HO.ins : 0), SO && kO < HO.i && NO(SO, TO, HO.text), kO = HO.i, HO.forward(HO.len - DO)
-          }
-        }
-      }
-    }
-
-    function qO(OO, DO) {
-      let MO = [],
-        TO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        SO = new hO(OO),
-        HO = new hO(DO),
-        IO = 0;
-      for (let uO = !1;;) {
-        if (++IO > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (SO.done && HO.done) return TO ? WO.createSet(MO, TO) : YO.create(MO);
-        if (0 == SO.ins) fO(MO, SO.len, 0, uO), SO.next();
-        else if (0 != HO.len || HO.done) {
-          if (SO.done || HO.done) throw new Error("Mismatched change set lengths");
-          {
-            let OO = Math.min(SO.len2, HO.len),
-              DO = MO.length;
-            if (-1 == SO.ins) {
-              let DO = -1 == HO.ins ? -1 : HO.off ? 0 : HO.ins;
-              fO(MO, OO, DO, uO), TO && DO && NO(TO, MO, HO.text)
-            } else - 1 == HO.ins ? (fO(MO, SO.off ? 0 : SO.len, OO, uO), TO && NO(TO, MO, SO.textBit(OO))) : (fO(MO, SO.off ? 0 : SO.len, HO.off ? 0 : HO.ins, uO), TO && !HO.off && NO(TO, MO, HO.text));
-            uO = (SO.ins > OO || HO.ins >= 0 && HO.len > OO) && (uO || MO.length > DO), SO.forward2(OO), HO.forward(OO)
-          }
-        } else fO(MO, 0, HO.ins, uO), TO && NO(TO, MO, HO.text), HO.next()
-      }
-    }
-    class hO {
-      constructor(OO) {
-        this.set = OO, this.i = 0, this.next()
-      }
-      next() {
-        let {
-          sections: OO
-        } = this.set;
-        this.i < OO.length ? (this.len = OO[this.i++], this.ins = OO[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
-      }
-      get done() {
-        return -2 == this.ins
-      }
-      get len2() {
-        return this.ins < 0 ? this.len : this.ins
-      }
-      get text() {
-        let {
-          inserted: OO
-        } = this.set, DO = this.i - 2 >> 1;
-        return DO >= OO.length ? PO.empty : OO[DO]
-      }
-      textBit(OO) {
-        let {
-          inserted: DO
-        } = this.set, MO = this.i - 2 >> 1;
-        return MO >= DO.length && !OO ? PO.empty : DO[MO].slice(this.off, null == OO ? void 0 : this.off + OO)
-      }
-      forward(OO) {
-        OO == this.len ? this.next() : (this.len -= OO, this.off += OO)
-      }
-      forward2(OO) {
-        -1 == this.ins ? this.forward(OO) : OO == this.ins ? this.next() : (this.ins -= OO, this.off += OO)
-      }
-    }
-    class rO {
-      constructor(OO, DO, MO) {
-        this.from = OO, this.to = DO, this.flags = MO
-      }
-      get anchor() {
-        return 32 & this.flags ? this.to : this.from
-      }
-      get head() {
-        return 32 & this.flags ? this.from : this.to
-      }
-      get empty() {
-        return this.from == this.to
-      }
-      get assoc() {
-        return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
-      }
-      get bidiLevel() {
-        let OO = 7 & this.flags;
-        return 7 == OO ? null : OO
-      }
-      get goalColumn() {
-        let OO = this.flags >> 6;
-        return 16777215 == OO ? void 0 : OO
-      }
-      map(OO) {
-        let DO, MO, TO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? DO = MO = OO.mapPos(this.from, TO) : (DO = OO.mapPos(this.from, 1), MO = OO.mapPos(this.to, -1)), DO == this.from && MO == this.to ? this : new rO(DO, MO, this.flags)
-      }
-      extend(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (OO <= this.anchor && DO >= this.anchor) return cO.range(OO, DO, void 0, void 0, MO);
-        let TO = Math.abs(OO - this.anchor) > Math.abs(DO - this.anchor) ? OO : DO;
-        return cO.range(this.anchor, TO, void 0, void 0, MO)
-      }
-      eq(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == OO.anchor && this.head == OO.head && this.goalColumn == OO.goalColumn && (!DO || !this.empty || this.assoc == OO.assoc)
-      }
-      toJSON() {
-        return {
-          anchor: this.anchor,
-          head: this.head
-        }
-      }
-      static fromJSON(OO) {
-        if (!OO || "number" != typeof OO.anchor || "number" != typeof OO.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return cO.range(OO.anchor, OO.head)
-      }
-      static create(OO, DO, MO) {
-        return new rO(OO, DO, MO)
-      }
-    }
-    class cO {
-      constructor(OO, DO) {
-        this.nL = OO, this.mainIndex = DO
-      }
-      map(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return OO.empty ? this : cO.create(this.nL.map((MO => MO.map(OO, DO))), this.mainIndex)
-      }
-      eq(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.nL.length != OO.nL.length || this.mainIndex != OO.mainIndex) return !1;
-        for (let MO = 0; MO < this.nL.length; MO++)
-          if (!this.nL[MO].eq(OO.nL[MO], DO)) return !1;
+      ignoreEvent() {
         return !0
       }
-      get main() {
-        return this.nL[this.mainIndex]
-      }
-      asSingle() {
-        return 1 == this.nL.length ? this : new cO([this.main], 0)
-      }
-      addRange(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return cO.create([OO].concat(this.nL), DO ? 0 : this.mainIndex + 1)
-      }
-      replaceRange(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          MO = this.nL.slice();
-        return MO[DO] = OO, cO.create(MO, this.mainIndex)
-      }
-      toJSON() {
-        return {
-          nL: this.nL.map((OO => OO.toJSON())),
-          main: this.mainIndex
-        }
-      }
-      static fromJSON(OO) {
-        if (!OO || !Array.isArray(OO.nL) || "number" != typeof OO.main || OO.main >= OO.nL.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new cO(OO.nL.map((OO => rO.fromJSON(OO))), OO.main)
-      }
-      static single(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO;
-        return new cO([cO.range(OO, DO)], 0)
-      }
-      static create(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == OO.length) throw new RangeError("A selection needs at least one range");
-        for (let MO = 0, TO = 0; TO < OO.length; TO++) {
-          let SO = OO[TO];
-          if (SO.empty ? SO.from <= MO : SO.from < MO) return cO.normalized(OO.slice(), DO);
-          MO = SO.to
-        }
-        return new cO(OO, DO)
-      }
-      static cursor(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = arguments.length > 2 ? arguments[2] : void 0,
-          TO = arguments.length > 3 ? arguments[3] : void 0;
-        return rO.create(OO, OO, (0 == DO ? 0 : DO < 0 ? 8 : 16) | (null == MO ? 7 : Math.min(6, MO)) | (null !== TO && void 0 !== TO ? TO : 16777215) << 6)
-      }
-      static range(OO, DO, MO, TO, SO) {
-        let HO = (null !== MO && void 0 !== MO ? MO : 16777215) << 6 | (null == TO ? 7 : Math.min(6, TO));
-        return SO || OO == DO || (SO = DO < OO ? 1 : -1), DO < OO ? rO.create(DO, OO, 48 | HO) : rO.create(OO, DO, (SO ? SO < 0 ? 8 : 16 : 0) | HO)
-      }
-      static normalized(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          MO = OO[DO];
-        OO.sort(((OO, DO) => OO.from - DO.from)), DO = OO.indexOf(MO);
-        for (let TO = 1; TO < OO.length; TO++) {
-          let MO = OO[TO],
-            SO = OO[TO - 1];
-          if (MO.empty ? MO.from <= SO.to : MO.from < SO.to) {
-            let HO = SO.from,
-              IO = Math.max(MO.to, SO.to);
-            TO <= DO && DO--, OO.splice(--TO, 2, MO.anchor > MO.head ? cO.range(IO, HO) : cO.range(HO, IO))
-          }
-        }
-        return new cO(OO, DO)
-      }
     }
 
-    function JO(OO, DO) {
-      for (let MO of OO.nL)
-        if (MO.to > DO) throw new RangeError("Selection points outside of document")
+    function fe(ee, Pe) {
+      const Ne = [],
+        Me = [];
+      for (const [, Ye] of ee) {
+        const ee = Pe - Ye.lastMoved < ge;
+        if (Ne.push({
+            pos: Ye.head,
+            decoration: ke.c.widget({
+              widget: new Ce(Ye.colour, Ye.playerName, ee),
+              side: 1
+            })
+          }), Ye.anchor !== Ye.head) {
+          const ee = Math.min(Ye.anchor, Ye.head),
+            Pe = Math.max(Ye.anchor, Ye.head);
+          Me.push({
+            from: ee,
+            to: Pe,
+            decoration: ke.c.mark({
+              class: "cm-remote-selection",
+              attributes: {
+                style: `background-color: ${Ye.colour}33`
+              }
+            })
+          })
+        }
+      }
+      const qe = new We.E,
+        ye = [];
+      for (const Ye of Ne) ye.push({
+        bias: 1,
+        deco: Ye.decoration,
+        from: Ye.pos,
+        to: Ye.pos
+      });
+      for (const Ye of Me) ye.push({
+        bias: 0,
+        deco: Ye.decoration,
+        from: Ye.from,
+        to: Ye.to
+      });
+      ye.sort(((ee, Pe) => ee.from - Pe.from || ee.deco.startSide - Pe.deco.startSide || ee.bias - Pe.bias));
+      for (const Ye of ye) qe.add(Ye.from, Ye.to, Ye.deco);
+      return qe.finish()
     }
-    let BO = 0;
-    class mO {
-      constructor(OO, DO, MO, TO, SO) {
-        this.combine = OO, this.compareInput = DO, this.compare = MO, this.isStatic = TO, this.id = BO++, this.default = OO([]), this.extensions = "function" == typeof SO ? SO(this) : SO
-      }
-      get reader() {
-        return this
-      }
-      static define() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new mO(OO.combine || (OO => OO), OO.compareInput || ((OO, DO) => OO === DO), OO.compare || (OO.combine ? (OO, DO) => OO === DO : FO), !!OO.static, OO.enables)
-      }
-      of(OO) {
-        return new tO([], this, 0, OO)
-      }
-      compute(OO, DO) {
-        if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new tO(OO, this, 1, DO)
-      }
-      computeN(OO, DO) {
-        if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new tO(OO, this, 2, DO)
-      }
-      from(OO, DO) {
-        return DO || (DO = OO => OO), this.compute([OO], (MO => DO(MO.field(OO))))
-      }
-    }
-
-    function FO(OO, DO) {
-      return OO == DO || OO.length == DO.length && OO.every(((OO, MO) => OO === DO[MO]))
-    }
-    class tO {
-      constructor(OO, DO, MO, TO) {
-        this.dependencies = OO, this.facet = DO, this.type = MO, this.value = TO, this.id = BO++
-      }
-      dynamicSlot(OO) {
-        var DO;
-        let MO = this.value,
-          TO = this.facet.compareInput,
-          SO = this.id,
-          HO = OO[SO] >> 1,
-          IO = 2 == this.type,
-          uO = !1,
-          kO = !1,
-          aO = [];
-        for (let QO of this.dependencies) "doc" == QO ? uO = !0 : "selection" == QO ? kO = !0 : 0 == (1 & (null !== (DO = OO[QO.id]) && void 0 !== DO ? DO : 1)) && aO.push(OO[QO.id]);
-        return {
-          create: OO => (OO.values[HO] = MO(OO), 1),
-          update(OO, DO) {
-            if (uO && DO.docChanged || kO && (DO.docChanged || DO.selection) || vO(OO, aO)) {
-              let DO = MO(OO);
-              if (IO ? !oO(DO, OO.values[HO], TO) : !TO(DO, OO.values[HO])) return OO.values[HO] = DO, 1
+    const Ie = We.M.define({
+      create: () => ({
+        cursors: new Map,
+        IP: ke.c.none
+      }),
+      update(ee, Pe) {
+        let Ne = ee.cursors,
+          Me = !1;
+        if (Pe.docChanged) {
+          const ee = new Map;
+          for (const [Me, qe] of Ne) ee.set(Me, {
+            ...qe,
+            anchor: Pe.changes.mapPos(qe.anchor, 1),
+            head: Pe.changes.mapPos(qe.head, 1)
+          });
+          Ne = ee, Me = !0
+        }
+        for (const qe of Pe.effects)
+          if (qe.is(Ge)) {
+            if (!Number.isInteger(qe.value.anchor) || !Number.isInteger(qe.value.head)) {
+              console.warn(`Code Editor: ignored player ${qe.value.playerId}'s cursor at ${qe.value.anchor}-${qe.value.head}`);
+              continue
             }
-            return 0
-          },
-          reconfigure: (OO, DO) => {
-            let uO, kO = DO.config.address[SO];
-            if (null != kO) {
-              let SO = QD(DO, kO);
-              if (this.dependencies.every((MO => MO instanceof mO ? DO.facet(MO) === OO.facet(MO) : !(MO instanceof GO) || DO.field(MO, !1) == OO.field(MO, !1))) || (IO ? oO(uO = MO(OO), SO, TO) : TO(uO = MO(OO), SO))) return OO.values[HO] = SO, 0
-            } else uO = MO(OO);
-            return OO.values[HO] = uO, 1
-          }
+            const ye = Pe.state.doc.length,
+              Ye = {
+                ...qe.value,
+                anchor: Math.min(qe.value.anchor, ye),
+                head: Math.min(qe.value.head, ye)
+              };
+            Ne === ee.cursors && (Ne = new Map(Ne)), Ne.set(Ye.playerId, Ye), Me = !0
+          } else qe.is(re) ? Ne.has(qe.value) && (Ne === ee.cursors && (Ne = new Map(Ne)), Ne.delete(qe.value), Me = !0) : qe.is(Be) && (Me = !0);
+        return Me ? {
+          cursors: Ne,
+          IP: fe(Ne, Date.now())
+        } : ee
+      },
+      provide: ee => ke.i.IP.from(ee, (ee => ee.IP))
+    });
+    const ie = We.L.define(),
+      Oe = ke.c.mark({
+        class: "CodeInsertFlash"
+      }),
+      ce = We.M.define({
+        create: () => ke.c.none,
+        update(ee, Pe) {
+          let Ne = ee.map(Pe.changes);
+          for (const Me of Pe.effects) Me.is(ie) && (Ne = Me.value ? ke.c.set(Oe.range(Me.value.from, Me.value.to)) : ke.c.none);
+          return Ne
+        },
+        provide: ee => ke.i.IP.from(ee)
+      }),
+      ae = We.M.define({
+        create: () => !1,
+        update: (ee, Pe) => ee || void 0 !== Pe.annotation(We.S.userEvent) && !Pe.annotation(We.S.remote)
+      }),
+      be = [ce, ae];
+
+    function eP(ee) {
+      return ee.field(ae)
+    }
+    const PP = We.L.define(),
+      NP = ["CodeLineFlash", "CodeLineFlashAgain"].map((ee => ke.c.line({
+        class: "CodeLineFlash",
+        attributes: {
+          style: `animation: ${ee} 1500ms ease-out`
         }
+      }))),
+      MP = [We.M.define({
+        create: () => ke.c.none,
+        update(ee, Pe) {
+          let Ne = ee.map(Pe.changes);
+          for (const Me of Pe.effects)
+            if (Me.is(PP)) {
+              const ee = NP[Ne.iter().value === NP[0] ? 1 : 0];
+              Ne = null === Me.value ? ke.c.none : ke.c.set(ee.range(Me.value))
+            } return Ne
+        },
+        provide: ee => ke.i.IP.from(ee)
+      }), ke.n.fromClass(class {
+        constructor(ee) {
+          this.view = ee, this.timer = void 0
+        }
+        update(ee) {
+          ee.transactions.some((ee => ee.effects.some((ee => ee.is(PP) && null !== ee.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+            this.view.dispatch({
+              effects: PP.of(null)
+            })
+          }), 1500))
+        }
+        destroy() {
+          window.clearTimeout(this.timer)
+        }
+      })],
+      qP = 3e4;
+
+    function yP(ee, Pe) {
+      const Ne = (0, Ye.useRef)(null);
+      (0, Ye.useEffect)((() => {
+        var ee;
+        (null === (ee = Ne.current) || void 0 === ee ? void 0 : ee.path) !== Pe && (Ne.current = null)
+      }), [Pe]);
+      const Me = ee => {
+        var Me;
+        const qe = Ne.current;
+        if (null === ee || void 0 === ee || !ee.dom.isConnected || !qe || qe.path !== Pe) return;
+        Ne.current = null;
+        const {
+          Ax: Ye
+        } = qe;
+        if (Ye && null !== Ye.text && performance.now() - Ye.at < qP) {
+          const Pe = function(ee, Pe) {
+            if (ee === Pe) return null;
+            const Ne = Math.min(ee.length, Pe.length);
+            let Me = 0;
+            for (; Me < Ne && ee[Me] === Pe[Me];) Me++;
+            let qe = 0;
+            for (; qe < Ne - Me && ee[ee.length - 1 - qe] === Pe[Pe.length - 1 - qe];) qe++;
+            return {
+              from: Me,
+              to: ee.length - qe,
+              insert: Pe.slice(Me, Pe.length - qe)
+            }
+          }(ee.state.doc.toString(), Ye.text);
+          null !== Pe && ee.dispatch({
+            changes: Pe,
+            userEvent: Ye.placed ? "input" : void 0
+          })
+        }
+        const {
+          doc: te
+        } = ee.state, le = te.line(Math.min(Math.max(qe.line, 1), te.lines)), se = le.from + Math.min(null !== (Me = qe.column) && void 0 !== Me ? Me : 0, le.length), Qe = [ye.b.scrollIntoView(se, {
+          y: "center"
+        }), ...Ye ? [] : [PP.of(le.from)]];
+        ee.dispatch({
+          selection: {
+            anchor: se
+          },
+          effects: Qe,
+          userEvent: null !== Ye && void 0 !== Ye && Ye.placed ? "select" : void 0
+        }), !1 !== (null === Ye || void 0 === Ye ? void 0 : Ye.focused) && ee.focus()
+      };
+      return (0, Ze.i)("CodeEditorGoToLine", (Pe => {
+        Ne.current = Pe, Me(ee.current)
+      })), (0, Ze.i)("CodeEditorKeepEdits", (() => {
+        const Me = ee.current;
+        if (null === Me || !Me.dom.isConnected || null === Pe) return;
+        const {
+          doc: qe,
+          selection: ye
+        } = Me.state, {
+          head: Ye
+        } = ye.main, te = qe.lineAt(Ye), le = {
+          text: (0, ze.k)(Me.state).length > 0 ? qe.toString() : null,
+          at: performance.now(),
+          focused: Me.hasFocus,
+          placed: eP(Me.state)
+        };
+        Ne.current = {
+          path: Pe,
+          line: te.number,
+          column: Ye - te.from,
+          Ax: le
+        }
+      })), ee => {
+        var qe;
+        const ye = Ne.current;
+        !1 === (null === ye || void 0 === ye || null === (qe = ye.Ax) || void 0 === qe ? void 0 : qe.focused) && ye.path === Pe || ee.focus(), Me(ee)
+      }
+    }
+    var YP = Ne(5398),
+      tP = Ne(1535);
+
+    function lP(ee, Pe) {
+      const {
+        t: Ne
+      } = (0, tP.D)();
+      (0, Ze.i)("CodeEditorInsertText", (Me => {
+        let {
+          text: qe,
+          focus: ye
+        } = Me;
+        const Ye = ee.current,
+          te = null !== Ye && void 0 !== Ye && Ye.dom.isConnected ? function(ee, Pe) {
+            if (!eP(ee)) return null;
+            const {
+              from: Ne,
+              to: Me
+            } = ee.selection.main, qe = Ne + Pe.length;
+            return {
+              changes: {
+                from: Ne,
+                to: Me,
+                insert: Pe
+              },
+              selection: {
+                anchor: qe
+              },
+              effects: [ke.i.scrollIntoView(qe, {
+                y: "center"
+              }), ie.of({
+                from: Ne,
+                to: qe
+              })],
+              userEvent: "input"
+            }
+          }(Ye.state, qe) : null;
+        null !== Ye && null !== te ? (Ye.dispatch(te), ye && Ye.focus(), setTimeout((() => {
+          Ye.dom.isConnected && Ye.dispatch({
+            effects: ie.of(null)
+          })
+        }), 1500)) : (0, YP.h)(qe).then((() => {
+          Pe({
+            message: Ne("codeEditorWorld:pickCopied", {
+              coords: qe
+            }),
+            type: "success"
+          })
+        }), (ee => {
+          console.error("Pick could not copy the coordinates", ee), Pe({
+            message: Ne("codeEditorWorld:pickPlaceCursor", {
+              coords: qe
+            }),
+            type: "warning"
+          })
+        }))
+      }))
+    }
+    var sP = Ne(42274);
+
+    function QP(ee, Pe) {
+      var Ne;
+      if ("ExportDeclaration" === ee.name) {
+        var Me;
+        const Ne = null !== (Me = ee.getChild("FunctionDeclaration")) && void 0 !== Me ? Me : ee.getChild("VariableDeclaration");
+        return Ne ? QP(Ne, Pe) : []
+      }
+      if ("FunctionDeclaration" === ee.name || "VariableDeclaration" === ee.name) return ee.getChildren("VariableDefinition");
+      const qe = "ExpressionStatement" === ee.name ? null === (Ne = ee.getChild("AssignmentExpression")) || void 0 === Ne ? void 0 : Ne.firstChild : null;
+      return "VariableName" === (null === qe || void 0 === qe ? void 0 : qe.name) ? [qe] : "MemberExpression" === (null === qe || void 0 === qe ? void 0 : qe.name) && "globalThis." === Pe(qe.from, qe.from + 11) && qe.lastChild ? [qe.lastChild] : []
+    }
+    var xP = Ne(42166);
+    const RP = 3e3;
+
+    function LP(ee) {
+      return ee >= 10 ? 5 * Math.round(ee / 5) : Math.max(1, Math.round(ee))
+    }
+
+    function mP(ee) {
+      return ee < 10 ? Math.round(10 * ee) / 10 : ee < 1e3 ? Math.round(ee) : 100 * Math.round(ee / 100)
+    }
+
+    function hP(ee) {
+      const Pe = Math.floor(ee / 1e3);
+      return Pe < 60 ? {
+        unit: "s",
+        count: Pe
+      } : {
+        unit: "min",
+        count: Math.floor(Pe / 60)
+      }
+    }
+    var uP = Ne(9566),
+      HP = Ne(1590);
+
+    function XP(ee, Pe) {
+      return (0, tP.z)(HP.h.get().getCurrentLanguageCode(), ee, Pe)
+    }
+
+    function dP() {
+      return HP.h.get().getCurrentLanguageCode() === HP.d.ENGLISH ? uP.p : new Map
+    }
+
+    function VP(ee, Pe) {
+      let {
+        agoMs: Ne
+      } = ee;
+      if (null === Ne || Ne < 1e3) return Pe("codeEditorWhatRan:justNow");
+      const {
+        unit: Me,
+        count: qe
+      } = hP(Ne);
+      return Pe("s" === Me ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(qe)
+      })
+    }
+
+    function FP(ee, Pe) {
+      let {
+        errors: Ne
+      } = ee;
+      return 1 === Ne ? Pe("codeEditorConsole:activityErrorsOne") : Pe("codeEditorConsole:activityErrors", {
+        count: String(Ne)
+      })
+    }
+
+    function SP(ee, Pe) {
+      let {
+        ms: Ne
+      } = ee;
+      const Me = mP(Ne);
+      return Me < 1e3 ? Pe("codeEditorWhatRan:msTotal", {
+        ms: String(Me)
+      }) : Pe("codeEditorWhatRan:secondsTotal", {
+        seconds: (Me / 1e3).toFixed(1)
+      })
+    }
+
+    function ZP(ee, Pe) {
+      let Ne;
+      return "waiting" === ee.state ? Pe("codeEditorWhatRan:notYet") : (Ne = "running" === ee.state ? Pe("codeEditorWhatRan:running", {
+        count: String(LP(ee.perSecond))
+      }) : 1 === ee.runs ? Pe("codeEditorWhatRan:ranOnce", {
+        ago: VP(ee, Pe)
+      }) : Pe("codeEditorWhatRan:ranTimes", {
+        count: String(ee.runs),
+        ago: VP(ee, Pe)
+      }), Ne = Pe("codeEditorWhatRan:withTotal", {
+        label: Ne,
+        total: SP(ee, Pe)
+      }), ee.errors > 0 ? Pe("codeEditorWhatRan:withErrors", {
+        label: Ne,
+        errors: FP(ee, Pe)
+      }) : Ne)
+    }
+
+    function jP(ee, Pe, Ne) {
+      const Me = Ne.get(ee);
+      return void 0 === Me ? Pe("codeEditorWhatRan:waitsForUnknown") : Pe("codeEditorWhatRan:waitsFor", {
+        when: Me
+      })
+    }
+    const KP = 1e3,
+      zP = 3e3,
+      WP = We.L.define(),
+      kP = We.M.define({
+        create: () => null,
+        update(ee, Pe) {
+          for (const Ne of Pe.effects) Ne.is(WP) && (ee = Ne.value);
+          return ee
+        }
+      });
+
+    function DP(ee) {
+      var Pe;
+      return JSON.stringify(null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.map((ee => {
+        let {
+          callback: Pe,
+          state: Ne,
+          runs: Me,
+          errors: qe,
+          ms: ye,
+          fresh: Ye,
+          perSecond: te,
+          agoMs: le
+        } = ee;
+        return [Pe, Ne, Me, qe, mP(ye), Ye, LP(te), null === le ? null : hP(le)]
+      }))) && void 0 !== Pe ? Pe : null)
+    }
+
+    function JP(ee) {
+      var Pe;
+      let {
+        source: Ne,
+        now: Me
+      } = ee;
+      const {
+        activity: qe,
+        runs: ye
+      } = Ne.getState();
+      return null === qe || "notStarted" === (null === (Pe = (0, sP.k)(ye)) || void 0 === Pe ? void 0 : Pe.verdict) ? null : function(ee, Pe) {
+        const Ne = Math.max(1, ee.windowMs / 1e3);
+        return ee.callbacks.filter((ee => {
+          let {
+            callback: Pe
+          } = ee;
+          return Pe !== xP.f
+        })).map((ee => {
+          let {
+            callback: Me,
+            runs: qe,
+            recentRuns: ye,
+            errors: Ye,
+            ms: te,
+            lastRanAt: le
+          } = ee;
+          const se = null === le ? null : Math.max(0, Pe - le),
+            Qe = ye / Ne;
+          let xe = "waiting";
+          return null !== se && (xe = Qe > 1 ? "running" : "ran"), {
+            callback: Me,
+            state: xe,
+            runs: qe,
+            errors: Ye,
+            ms: te,
+            fresh: null !== se && se <= RP,
+            perSecond: Qe,
+            agoMs: se
+          }
+        }))
+      }(qe, Me())
+    }
+
+    function vP(ee) {
+      return ke.n.fromClass(class {
+        constructor(Pe) {
+          this.view = Pe, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = DP(Pe.state.field(kP)), this.unsubscribe = ee.source.subscribe((() => {
+            this.refresh()
+          })), this.clock = window.setInterval((() => {
+            this.refresh()
+          }), KP)
+        }
+        refresh() {
+          let Pe = JP(ee);
+          const Ne = this.view.state.field(kP);
+          null === Pe && null !== Ne ? (this.clearedAt ??= ee.now(), ee.now() - this.clearedAt < zP && (Pe = Ne)) : this.clearedAt = null;
+          const Me = DP(Pe);
+          Me !== this.shown && (this.shown = Me, this.view.dispatch({
+            effects: WP.of(Pe)
+          }))
+        }
+        destroy() {
+          this.unsubscribe(), window.clearInterval(this.clock)
+        }
+      })
+    }
+    class pP extends ke.q {
+      constructor(ee, Pe) {
+        super(), this.text = ee, this.className = Pe
+      }
+      eq(ee) {
+        return ee.text === this.text && ee.className === this.className
+      }
+      toDOM() {
+        const ee = document.createElement("span");
+        return ee.className = this.className, ee.textContent = this.text, ee
+      }
+    }
+    class AP extends ke.q {
+      constructor(ee, Pe) {
+        super(), this.title = ee, this.text = Pe
+      }
+      eq(ee) {
+        return ee.title === this.title && ee.text === this.text
+      }
+      toDOM() {
+        const ee = document.createElement("div");
+        ee.className = "WhatRanWaitingBox";
+        const Pe = document.createElement("strong");
+        return Pe.textContent = this.title, ee.append(Pe, ` ${this.text}`), ee
       }
     }
 
-    function oO(OO, DO, MO) {
-      if (OO.length != DO.length) return !1;
-      for (let TO = 0; TO < OO.length; TO++)
-        if (!MO(OO[TO], DO[TO])) return !1;
-      return !0
+    function nP(ee) {
+      let {
+        state: Pe,
+        fresh: Ne,
+        errors: Me
+      } = ee;
+      return `WhatRan-${Pe}${Ne?" WhatRanFresh":""}${Me>0?" WhatRanErrors":""}`
     }
 
-    function vO(OO, DO) {
-      let MO = !1;
-      for (let TO of DO) 1 & aD(OO, TO) && (MO = !0);
-      return MO
-    }
-
-    function VO(OO, DO, MO) {
-      let TO = MO.map((DO => OO[DO.id])),
-        SO = MO.map((OO => OO.type)),
-        HO = TO.filter((OO => !(1 & OO))),
-        IO = OO[DO.id] >> 1;
-
-      function uO(OO) {
-        let MO = [];
-        for (let DO = 0; DO < TO.length; DO++) {
-          let HO = QD(OO, TO[DO]);
-          if (2 == SO[DO])
-            for (let OO of HO) MO.push(OO);
-          else MO.push(HO)
+    function UP(ee, Pe) {
+      let {
+        translate: Ne,
+        plainWords: Me
+      } = Pe;
+      const qe = ee.field(kP);
+      if (null === qe) return ke.c.none;
+      const ye = new Map(qe.map((ee => [ee.callback, ee]))),
+        Ye = (Pe, Ne) => ee.sliceDoc(Pe, Ne),
+        te = Me(),
+        le = [];
+      for (const {
+          callback: se,
+          from: Qe,
+          to: xe
         }
-        return DO.combine(MO)
+        of
+        function(ee, Pe, Ne) {
+          const Me = new Map;
+          for (let qe = ee.topNode.firstChild; null !== qe; qe = qe.nextSibling)
+            for (const ee of QP(qe, Pe)) {
+              const ye = Pe(ee.from, ee.to);
+              Ne.has(ye) && (Me.delete(ye), Me.set(ye, {
+                callback: ye,
+                from: qe.from,
+                to: qe.to
+              }))
+            }
+          return [...Me.values()]
+        }((0, Ee.nb)(ee), Ye, new Set(ye.keys()))) {
+        const Pe = ye.get(se),
+          Me = nP(Pe),
+          qe = ke.c.line({
+            class: `WhatRanLine ${Me}`
+          }),
+          Ye = ee.doc.lineAt(Qe),
+          Re = ee.doc.lineAt(xe);
+        for (let Ne = Ye.number; Ne <= Re.number; Ne++) le.push(qe.range(ee.doc.line(Ne).from));
+        const Le = new pP(ZP(Pe, Ne), `WhatRanLabel ${Me}`);
+        if (le.push(ke.c.widget({
+            widget: Le,
+            side: 1
+          }).range(Ye.to)), "waiting" === Pe.state) {
+          const ee = new AP(Ne("codeEditorWhatRan:waitingTitle"), jP(se, Ne, te));
+          le.push(ke.c.widget({
+            widget: ee,
+            block: !0,
+            side: 2
+          }).range(Ye.to))
+        }
+      }
+      return ke.c.set(le, !0)
+    }
+
+    function wP(ee) {
+      return We.M.define({
+        create: Pe => UP(Pe, ee),
+        update: (Pe, Ne) => Ne.state.field(kP) !== Ne.startState.field(kP, !1) || Ne.docChanged || (0, Ee.nb)(Ne.state) !== (0, Ee.nb)(Ne.startState) ? UP(Ne.state, ee) : Pe,
+        provide: ee => ke.i.IP.from(ee)
+      })
+    }
+    var EP = Ne(55095);
+    const TP = "#e45649",
+      oP = "#383a42",
+      gP = "#696c77",
+      GP = "#986801",
+      rP = "#e5e5e6",
+      BP = "#fafafa",
+      CP = "#eaeaeb",
+      fP = "#526fff",
+      IP = ke.i.theme({
+        "&": {
+          color: oP,
+          backgroundColor: BP
+        },
+        ".cm-content": {
+          caretColor: fP
+        },
+        ".cm-cursor, .cm-dropCursor": {
+          borderLeftColor: fP
+        },
+        "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
+          backgroundColor: "#d7d8de"
+        },
+        ".cm-panels": {
+          backgroundColor: "#f0f0f1",
+          color: oP
+        },
+        ".cm-panels.cm-panels-top": {
+          borderBottom: "2px solid #d4d4d6"
+        },
+        ".cm-panels.cm-panels-bottom": {
+          borderTop: "2px solid #d4d4d6"
+        },
+        ".cm-searchMatch": {
+          backgroundColor: "#72a1ff40",
+          outline: "1px solid #457dff"
+        },
+        ".cm-searchMatch.cm-searchMatch-selected": {
+          backgroundColor: "#6199ff2f"
+        },
+        ".cm-activeLine": {
+          backgroundColor: "#383a420a"
+        },
+        ".cm-selectionMatch": {
+          backgroundColor: "#50a14f26"
+        },
+        "&.cm-focused .cm-matchingBracket, &.cm-focused .cm-nonmatchingBracket": {
+          backgroundColor: "#4078f233"
+        },
+        ".cm-gutters": {
+          backgroundColor: BP,
+          color: gP,
+          border: "none"
+        },
+        ".cm-activeLineGutter": {
+          backgroundColor: rP
+        },
+        ".cm-foldPlaceholder": {
+          backgroundColor: "transparent",
+          border: "none",
+          color: "#555"
+        },
+        ".cm-tooltip": {
+          border: "none",
+          backgroundColor: CP
+        },
+        ".cm-tooltip .cm-tooltip-arrow:before": {
+          borderTopColor: "transparent",
+          borderBottomColor: "transparent"
+        },
+        ".cm-tooltip .cm-tooltip-arrow:after": {
+          borderTopColor: CP,
+          borderBottomColor: CP
+        },
+        ".cm-tooltip-autocomplete": {
+          "& > ul > li[aria-selected]": {
+            backgroundColor: rP,
+            color: oP
+          }
+        }
+      }, {
+        dark: !1
+      }),
+      iP = Ee.c.define([{
+        tag: EP.l.keyword,
+        color: "#a626a4"
+      }, {
+        tag: [EP.l.name, EP.l.deleted, EP.l.character, EP.l.propertyName, EP.l.macroName],
+        color: TP
+      }, {
+        tag: [EP.l.function(EP.l.variableName), EP.l.labelName],
+        color: "#4078f2"
+      }, {
+        tag: [EP.l.color, EP.l.constant(EP.l.name), EP.l.standard(EP.l.name)],
+        color: GP
+      }, {
+        tag: [EP.l.definition(EP.l.name), EP.l.separator],
+        color: oP
+      }, {
+        tag: [EP.l.typeName, EP.l.className, EP.l.number, EP.l.changed, EP.l.annotation, EP.l.modifier, EP.l.self, EP.l.namespace],
+        color: "#c18401"
+      }, {
+        tag: [EP.l.operator, EP.l.operatorKeyword, EP.l.url, EP.l.escape, EP.l.regexp, EP.l.link, EP.l.special(EP.l.string)],
+        color: "#0184bc"
+      }, {
+        tag: [EP.l.meta, EP.l.comment],
+        color: gP
+      }, {
+        tag: EP.l.strong,
+        fontWeight: "bold"
+      }, {
+        tag: EP.l.emphasis,
+        fontStyle: "italic"
+      }, {
+        tag: EP.l.strikethrough,
+        textDecoration: "line-through"
+      }, {
+        tag: EP.l.link,
+        color: gP,
+        textDecoration: "underline"
+      }, {
+        tag: EP.l.heading,
+        fontWeight: "bold",
+        color: TP
+      }, {
+        tag: [EP.l.atom, EP.l.bool, EP.l.special(EP.l.variableName)],
+        color: GP
+      }, {
+        tag: [EP.l.processingInstruction, EP.l.string, EP.l.inserted],
+        color: "#50a14f"
+      }, {
+        tag: EP.l.invalid,
+        color: "#000000"
+      }]),
+      OP = [IP, (0, Ee.jb)(iP)];
+    var cP = Ne(42291),
+      aP = Ne(55221);
+    const bP = ye.g.define(),
+      eN = ye.h.define({
+        create: () => !1,
+        update(ee, Pe) {
+          for (const Ne of Pe.effects) Ne.is(bP) && (ee = Ne.value);
+          return ee
+        }
+      }),
+      PN = [{
+        action: "explain",
+        label: "Explain this"
+      }, {
+        action: "fix",
+        label: "Fix this"
+      }, {
+        action: "change",
+        label: "Change this\u2026"
+      }];
+
+    function NN(ee, Pe) {
+      return [eN, ye.j.fromClass(class {
+        constructor(ee) {
+          this.view = ee, this.onDown = ee => {
+            const Pe = ee.target instanceof Element && null !== ee.target.closest(".cm-tooltip");
+            0 !== ee.button || Pe || this.view.state.field(eN) || this.view.dispatch({
+              effects: bP.of(!0)
+            })
+          }, this.onUp = () => {
+            this.view.state.field(eN) && this.view.dispatch({
+              effects: bP.of(!1)
+            })
+          }, ee.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+        }
+        destroy() {
+          this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
+        }
+      }), ye.p.compute(["selection", eN], (Ne => function(ee, Pe, Ne) {
+        const Me = ee.selection.main;
+        return Me.empty || ee.field(eN) || ee.sliceDoc(Me.from, Me.to).trim().length < 2 ? null : {
+          pos: Me.from,
+          above: !0,
+          create: ee => {
+            const Me = document.createElement("div");
+            Me.className = "CodeSelectionActions", Me.setAttribute("role", "toolbar"), Me.setAttribute("aria-label", "AI Helper: picked code");
+            for (const {
+                action: qe,
+                label: ye
+              }
+              of PN) {
+              if (!Ne && "explain" !== qe) continue;
+              const Ye = document.createElement("button");
+              Ye.type = "button", Ye.textContent = ye, "change" !== qe && (Ye.title = aP.e, Ye.dataset.asksAi = "true"), Ye.addEventListener("mousedown", (ee => {
+                ee.preventDefault()
+              })), Ye.addEventListener("click", (() => {
+                const Ne = ee.state.selection.main;
+                if (Ne.empty) return;
+                const Me = {
+                  action: qe,
+                  path: Pe,
+                  fromLine: ee.state.doc.lineAt(Ne.from).number,
+                  toLine: ee.state.doc.lineAt(Ne.to > Ne.from && ee.state.doc.lineAt(Ne.to).from === Ne.to ? Ne.to - 1 : Ne.to).number,
+                  text: ee.state.sliceDoc(Ne.from, Ne.to)
+                };
+                ve.l.Dx("WorldCodeAiSelection", Me), ee.dispatch({
+                  selection: {
+                    anchor: Ne.to
+                  }
+                })
+              })), Me.appendChild(Ye)
+            }
+            return {
+              dom: Me
+            }
+          }
+        }
+      }(Ne, ee, Pe)))]
+    }
+    var MN = Ne(42265);
+    const qN = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      yN = {
+        n: "\n",
+        t: "\t",
+        r: "\r"
+      };
+
+    function YN(ee, Pe) {
+      const Ne = ee[Pe];
+      let Me = "",
+        qe = !1,
+        ye = Pe + 1;
+      for (; ye < ee.length && ee[ye] !== Ne && ("`" === Ne || "\n" !== ee[ye]);)
+        if ("\\" !== ee[ye]) "`" === Ne && "$" === ee[ye] && "{" === ee[ye + 1] && (qe = !0), qe || (Me += ee[ye]), ye++;
+        else {
+          var Ye;
+          const Pe = null !== (Ye = ee[ye + 1]) && void 0 !== Ye ? Ye : "";
+          var te;
+          qe || (Me += null !== (te = yN[Pe]) && void 0 !== te ? te : Pe), ye += 2
+        } return {
+        end: ye + 1,
+        text: Me,
+        dynamic: qe
+      }
+    }
+
+    function tN(ee) {
+      const Pe = [],
+        Ne = new Map,
+        Me = [];
+      let qe = 1,
+        ye = 0;
+      for (; ye < ee.length;) {
+        const te = ee[ye];
+        if ("\n" === te) qe++, ye++;
+        else if ("/" === te && "/" === ee[ye + 1]) ye = ee.indexOf("\n", ye), ye = -1 === ye ? ee.length : ye;
+        else if ("/" === te && "*" === ee[ye + 1]) {
+          const Pe = ee.indexOf("*/", ye + 2),
+            Ne = -1 === Pe ? ee.length : Pe + 2;
+          qe += ee.slice(ye, Ne).split("\n").length - 1, ye = Ne
+        } else if ("'" === te || '"' === te || "`" === te) {
+          const {
+            end: Pe
+          } = YN(ee, ye);
+          qe += ee.slice(ye, Pe).split("\n").length - 1, ye = Pe
+        } else if ("{" === te) Me.push(ye++);
+        else if ("}" === te) {
+          const ee = Me.pop();
+          void 0 !== ee && Ne.set(ee, ye), ye++
+        } else {
+          var Ye;
+          qN.lastIndex = ye;
+          if (!(/[\w$.]/.test(null !== (Ye = ee[ye - 1]) && void 0 !== Ye ? Ye : "") ? null : qN.exec(ee))) {
+            ye++;
+            continue
+          }
+          const Ne = qN.lastIndex,
+            Me = ee[Ne],
+            te = "'" === Me || '"' === Me || "`" === Me ? YN(ee, Ne).text : "";
+          Pe.push({
+            pos: ye,
+            line: qe,
+            literal: "" === te ? null : te
+          }), ye = Ne
+        }
       }
       return {
-        create(OO) {
-          for (let DO of TO) aD(OO, DO);
-          return OO.values[IO] = uO(OO), 1
-        },
-        update(OO, MO) {
-          if (!vO(OO, HO)) return 0;
-          let TO = uO(OO);
-          return DO.compare(TO, OO.values[IO]) ? 0 : (OO.values[IO] = TO, 1)
-        },
-        reconfigure(OO, SO) {
-          let HO = vO(OO, TO),
-            kO = SO.config.facets[DO.id],
-            aO = SO.facet(DO);
-          if (kO && !HO && FO(MO, kO)) return OO.values[IO] = aO, 0;
-          let QO = uO(OO);
-          return DO.compare(QO, aO) ? (OO.values[IO] = aO, 0) : (OO.values[IO] = QO, 1)
-        }
+        code: ee,
+        logCalls: Pe,
+        closingBrace: Ne
       }
     }
-    const bO = mO.define({
-      static: !0
-    });
-    class GO {
-      constructor(OO, DO, MO, TO, SO) {
-        this.id = OO, this.createF = DO, this.updateF = MO, this.compareF = TO, this.spec = SO, this.provides = void 0
-      }
-      static define(OO) {
-        let DO = new GO(BO++, OO.create, OO.update, OO.compare || ((OO, DO) => OO === DO), OO);
-        return OO.provide && (DO.provides = OO.provide(DO)), DO
-      }
-      create(OO) {
-        let DO = OO.facet(bO).find((OO => OO.field == this));
-        return ((null === DO || void 0 === DO ? void 0 : DO.create) || this.createF)(OO)
-      }
-      slot(OO) {
-        let DO = OO[this.id] >> 1;
-        return {
-          create: OO => (OO.values[DO] = this.create(OO), 1),
-          update: (OO, MO) => {
-            let TO = OO.values[DO],
-              SO = this.updateF(TO, MO);
-            return this.compareF(TO, SO) ? 0 : (OO.values[DO] = SO, 1)
-          },
-          reconfigure: (OO, MO) => {
-            let TO, SO = OO.facet(bO),
-              HO = MO.facet(bO);
-            return (TO = SO.find((OO => OO.field == this))) && TO != HO.find((OO => OO.field == this)) ? (OO.values[DO] = TO.create(OO), 1) : null != MO.config.address[this.id] ? (OO.values[DO] = MO.field(this), 0) : (OO.values[DO] = this.create(OO), 1)
-          }
-        }
-      }
-      init(OO) {
-        return [this, bO.of({
-          field: this,
-          create: OO
-        })]
-      }
-      get extension() {
-        return this
-      }
-    }
-    const nO = 4,
-      OD = 3,
-      DD = 2,
-      MD = 1;
 
-    function TD(OO) {
-      return DO => new HD(DO, OO)
-    }
-    const SD = {
-      highest: TD(0),
-      high: TD(MD),
-      default: TD(DD),
-      low: TD(OD),
-      lowest: TD(nO)
-    };
-    class HD {
-      constructor(OO, DO) {
-        this.inner = OO, this.prec = DO
+    function lN(ee, Pe) {
+      const Ne = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${Me=Pe,Me.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var Me;
+      const qe = [...ee.matchAll(Ne)];
+      if (1 !== qe.length) return;
+      const {
+        index: ye
+      } = qe[0];
+      return {
+        line: ee.slice(0, ye).split("\n").length,
+        index: ye,
+        end: ye + qe[0][0].length
       }
     }
-    class ID {
-      of(OO) {
-        return new uD(this, OO)
-      }
-      reconfigure(OO) {
-        return ID.reconfigure.of({
-          compartment: this,
-          extension: OO
-        })
-      }
-      get(OO) {
-        return OO.config.compartments.get(this)
-      }
-    }
-    class uD {
-      constructor(OO, DO) {
-        this.compartment = OO, this.inner = DO
-      }
-    }
-    class kD {
-      constructor(OO, DO, MO, TO, SO, HO) {
-        for (this.base = OO, this.compartments = DO, this.dynamicSlots = MO, this.address = TO, this.staticValues = SO, this.facets = HO, this.statusTemplate = []; this.statusTemplate.length < MO.length;) this.statusTemplate.push(0)
-      }
-      staticFacet(OO) {
-        let DO = this.address[OO.id];
-        return null == DO ? OO.default : this.staticValues[DO >> 1]
-      }
-      static resolve(OO, DO, MO) {
-        let TO = [],
-          SO = Object.create(null),
-          HO = new Map;
-        for (let LO of function(OO, DO, MO) {
-            let TO = [
-                [],
-                [],
-                [],
-                [],
-                []
-              ],
-              SO = new Map;
 
-            function HO(OO, IO) {
-              let uO = SO.get(OO);
-              if (null != uO) {
-                if (uO <= IO) return;
-                let DO = TO[uO].indexOf(OO);
-                DO > -1 && TO[uO].splice(DO, 1), OO instanceof uD && MO.delete(OO.compartment)
-              }
-              if (SO.set(OO, IO), Array.isArray(OO))
-                for (let DO of OO) HO(DO, IO);
-              else if (OO instanceof uD) {
-                if (MO.has(OO.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let TO = DO.get(OO.compartment) || OO.inner;
-                MO.set(OO.compartment, TO), HO(TO, IO)
-              } else if (OO instanceof HD) HO(OO.inner, OO.prec);
-              else if (OO instanceof GO) TO[IO].push(OO), OO.provides && HO(OO.provides, IO);
-              else if (OO instanceof tO) TO[IO].push(OO), OO.facet.extensions && HO(OO.facet.extensions, DD);
-              else {
-                let DO = OO.extension;
-                if (!DO) throw new Error(`Unrecognized extension value in extension set (${OO}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                HO(DO, IO)
-              }
+    function sN(ee, Pe) {
+      var Ne;
+      return null === (Ne = lN(ee, Pe)) || void 0 === Ne ? void 0 : Ne.line
+    }
+
+    function QN(ee, Pe) {
+      const Ne = lN(ee.code, Pe);
+      if (!Ne) return;
+      const Me = ee.code.indexOf("\n", ee.code.indexOf("\n", Ne.end) + 1),
+        qe = -1 === Me ? ee.code.length : Me;
+      for (const [ye, Ye] of ee.closingBrace)
+        if (ye >= Ne.end && ye < qe) return {
+          from: ye,
+          to: Ye
+        }
+    }
+
+    function xN(ee, Pe, Ne, Me) {
+      const qe = new Map;
+      for (const Ye of new Set([...Me, Ne])) {
+        const Pe = QN(ee, Ye);
+        Pe && qe.set(Ye, Pe)
+      }
+      if (Ne !== xP.f && !qe.has(Ne)) return;
+      const ye = ee.logCalls.filter((ee => {
+        if (null !== ee.literal && !Pe.startsWith(`"${ee.literal}`)) return !1;
+        for (const [Pe, Me] of qe)
+          if (Pe !== Ne && ee.pos > Me.from && ee.pos < Me.to) return !1;
+        return !0
+      }));
+      return 1 === ye.length ? ye[0].line : void 0
+    }
+
+    function RN(ee) {
+      var Pe;
+      const Ne = ee.runs.at(-1);
+      return "pending" === (null === Ne || void 0 === Ne ? void 0 : Ne.verdict) ? null : null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : 0
+    }
+
+    function LN(ee, Pe) {
+      return "notStarted" === ee.kind || "notStarted" !== (null === Pe || void 0 === Pe ? void 0 : Pe.verdict) && ("error" === ee.kind || "log" === ee.kind)
+    }
+
+    function mN(ee, Pe, Ne) {
+      const Me = (0, xP.m)(ee.kind);
+      return {
+        line: Pe,
+        kind: Me ? "error" : "log",
+        anchor: Ne,
+        ...void 0 !== ee.callback ? {
+          callback: ee.callback
+        } : {},
+        text: Me ? (0, MN.c)(ee.text).text : ee.text,
+        raw: ee.text,
+        count: ee.count,
+        lastAt: ee.lastAt,
+        emptyValue: Me && /\b(?:undefined|null)\b/.test(ee.text),
+        entryIds: [ee.id]
+      }
+    }
+
+    function hN(ee) {
+      return ("error" === ee.kind ? 2 : 0) + ("line" === ee.anchor ? 1 : 0)
+    }
+
+    function uN(ee, Pe, Ne, Me) {
+      var qe;
+      const ye = ee.runs.at(-1),
+        Ye = null !== (qe = null === ye || void 0 === ye ? void 0 : ye.callbacks) && void 0 !== qe ? qe : [],
+        te = new Map,
+        le = ee => {
+          const Pe = te.get(ee.line);
+          te.set(ee.line, Pe ? function(ee, Pe) {
+            const [Ne, Me] = hN(Pe) > hN(ee) || hN(Pe) === hN(ee) && Pe.lastAt >= ee.lastAt ? [Pe, ee] : [ee, Pe];
+            return {
+              ...Ne,
+              count: Ne.kind === Me.kind ? Ne.count + Me.count : Ne.count,
+              lastAt: Math.max(Ne.lastAt, Me.lastAt),
+              entryIds: [...Ne.entryIds, ...Me.entryIds]
             }
-            return HO(OO, DD), TO.reduce(((OO, DO) => OO.concat(DO)))
-          }(OO, DO, HO)) LO instanceof GO ? TO.push(LO) : (SO[LO.facet.id] || (SO[LO.facet.id] = [])).push(LO);
-        let IO = Object.create(null),
-          uO = [],
-          kO = [];
-        for (let LO of TO) IO[LO.id] = kO.length << 1, kO.push((OO => LO.slot(OO)));
-        let aO = null === MO || void 0 === MO ? void 0 : MO.config.facets;
-        for (let LO in SO) {
-          let OO = SO[LO],
-            DO = OO[0].facet,
-            TO = aO && aO[LO] || [];
-          if (OO.every((OO => 0 == OO.type)))
-            if (IO[DO.id] = uO.length << 1 | 1, FO(TO, OO)) uO.push(MO.facet(DO));
-            else {
-              let TO = DO.combine(OO.map((OO => OO.value)));
-              uO.push(MO && DO.compare(TO, MO.facet(DO)) ? MO.facet(DO) : TO)
-            }
-          else {
-            for (let DO of OO) 0 == DO.type ? (IO[DO.id] = uO.length << 1 | 1, uO.push(DO.value)) : (IO[DO.id] = kO.length << 1, kO.push((OO => DO.dynamicSlot(OO))));
-            IO[DO.id] = kO.length << 1, kO.push((MO => VO(MO, DO, OO)))
+          }(Pe, ee) : ee)
+        };
+      let se;
+      for (const Qe of function(ee) {
+          const Pe = RN(ee);
+          return ee.entries.filter((ee => ee.runId === Pe))
+        }(ee)) {
+        if (!LN(Qe, ye) || !((0, xP.m)(Qe.kind) ? Me.errors : Me.logs)) continue;
+        if (Qe.location) {
+          Qe.location.path === Pe && le(mN(Qe, Qe.location.line, "line"));
+          continue
+        }
+        const ee = Qe.codeBlock && Pe === cP.d ? xP.f : Qe.callback;
+        if (void 0 === ee) continue;
+        if ("log" === Qe.kind) {
+          se ??= tN(Ne);
+          const Pe = xN(se, Qe.text, ee, Ye);
+          void 0 !== Pe && le(mN(Qe, Pe, "line"));
+          continue
+        }
+        const qe = ee === xP.f ? void 0 : sN(Ne, ee);
+        void 0 !== qe && le(mN(Qe, qe, "callback"))
+      }
+      return [...te.values()].sort(((ee, Pe) => ee.line - Pe.line))
+    }
+
+    function HN(ee, Pe) {
+      return (0, tP.z)(HP.h.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ee}`, Pe)
+    }
+
+    function XN(ee, Pe, Ne) {
+      const Me = document.createElement(ee);
+      return Me.className = Pe, Ne.appendChild(Me), Me
+    }
+    class dN {
+      constructor(ee) {
+        this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
+        const Pe = XN("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = XN("strong", "cm-codeNotePopoverTitle", Pe);
+        const Ne = XN("button", "cm-codeNotePopoverClose", Pe);
+        Ne.type = "button", Ne.textContent = "\xd7", Ne.setAttribute("aria-label", HN("close")), Ne.addEventListener("mousedown", (ee => {
+          ee.preventDefault()
+        })), Ne.addEventListener("click", ee), this.value = XN("pre", "cm-codeNotePopoverValue", this.dom), this.count = XN("div", "cm-codeNotePopoverCount", this.dom), this.where = XN("div", "cm-codeNotePopoverWhere", this.dom), this.stale = XN("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = HN("stale"), this.raw = XN("details", "cm-codeNotePopoverRaw", this.dom), XN("summary", "", this.raw).textContent = HN("raw"), this.rawText = XN("pre", "", this.raw)
+      }
+      show(ee) {
+        var Pe;
+        const Ne = "error" === ee.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", Ne), this.title.textContent = Ne ? ee.text : HN("logTitle"), this.value.hidden = Ne, this.value.textContent = Ne ? "" : ee.text, this.count.hidden = ee.count < 2, this.count.textContent = HN(Ne ? "happened" : "printed", {
+          count: String(ee.count)
+        }), this.where.textContent = HN(function(ee) {
+          return "log" === ee.kind ? "whereLog" : "callback" === ee.anchor ? "whereCallback" : ee.emptyValue ? "whereEmpty" : "whereLine"
+        }(ee), {
+          callback: null !== (Pe = ee.callback) && void 0 !== Pe ? Pe : ""
+        }), this.stale.hidden = !ee.stale, this.raw.hidden = !Ne || ee.raw === ee.text, this.rawText.textContent = ee.raw
+      }
+    }
+    const VN = 3,
+      FN = 250,
+      SN = new WeakMap,
+      ZN = We.L.define(),
+      jN = We.L.define();
+
+    function KN(ee, Pe, Ne) {
+      return Pe.notes.flatMap((Me => {
+        const qe = function(ee, Pe, Ne) {
+          if (Ne < 1 || Ne > ee.lines) return null;
+          const {
+            from: Me,
+            to: qe
+          } = ee.line(Ne);
+          return {
+            pos: Pe.mapPos(Me, 1),
+            stale: !1 !== Pe.touchesRange(Me, qe)
           }
+        }(Pe.ran, Pe.changes, Me.line);
+        return qe ? [{
+          ...Me,
+          path: ee,
+          lineNow: Ne.lineAt(qe.pos).number,
+          stale: qe.stale || Pe.lostEdits
+        }] : []
+      }))
+    }
+
+    function zN(ee) {
+      return JSON.stringify(ee.map((ee => {
+        let {
+          line: Pe,
+          kind: Ne,
+          anchor: Me,
+          count: qe,
+          text: ye
+        } = ee;
+        return [Pe, Ne, Me, qe, ye]
+      })))
+    }
+    class WN extends ke.q {
+      constructor(ee, Pe) {
+        super(), this.note = ee, this.toggle = Pe
+      }
+      eq(ee) {
+        const [Pe, Ne] = [this.note, ee.note];
+        return Pe.line === Ne.line && Pe.kind === Ne.kind && Pe.anchor === Ne.anchor && Pe.text === Ne.text && Pe.count === Ne.count && Pe.stale === Ne.stale
+      }
+      toDOM() {
+        const {
+          note: ee
+        } = this, Pe = document.createElement("span");
+        Pe.className = `cm-codeNoteChip cm-codeNote-${ee.kind}`, Pe.classList.toggle("cm-codeNoteSomewhere", "callback" === ee.anchor), Pe.classList.toggle("cm-codeNoteStale", ee.stale), Pe.setAttribute("role", "button"), Pe.title = ee.text;
+        const Ne = document.createElement("span");
+        if (Ne.className = "cm-codeNoteChipText", Ne.textContent = function(ee) {
+            return "log" === ee.kind ? ee.text : (0, MN.c)(ee.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(ee), Pe.appendChild(Ne), ee.count > 1) {
+          const Ne = document.createElement("span");
+          Ne.className = "cm-codeNoteChipCount", Ne.textContent = `\xd7${ee.count}`, Pe.appendChild(Ne)
         }
-        let QO = kO.map((OO => OO(IO)));
-        return new kD(OO, HO, QO, IO, uO, SO)
+        return Pe.addEventListener("mousedown", (ee => {
+          ee.preventDefault()
+        })), Pe.addEventListener("click", (() => {
+          this.toggle(ee.line)
+        })), Pe
       }
     }
-
-    function aD(OO, DO) {
-      if (1 & DO) return 2;
-      let MO = DO >> 1,
-        TO = OO.status[MO];
-      if (4 == TO) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & TO) return TO;
-      OO.status[MO] = 4;
-      let SO = OO.computeSlot(OO, OO.config.dynamicSlots[MO]);
-      return OO.status[MO] = 2 | SO
-    }
-
-    function QD(OO, DO) {
-      return 1 & DO ? OO.config.staticValues[DO >> 1] : OO.values[DO >> 1]
-    }
-    const LD = mO.define(),
-      gD = mO.define({
-        combine: OO => OO.some((OO => OO)),
-        static: !0
-      }),
-      zD = mO.define({
-        combine: OO => OO.length ? OO[0] : void 0,
-        static: !0
-      }),
-      ED = mO.define(),
-      PD = mO.define(),
-      xD = mO.define(),
-      XD = mO.define({
-        combine: OO => !!OO.length && OO[0]
-      });
-    class pD {
-      constructor(OO, DO) {
-        this.type = OO, this.value = DO
+    class kN extends ke.j {
+      constructor(ee) {
+        super(), this.note = ee
       }
-      static define() {
-        return new wD
+      eq(ee) {
+        var Pe, Ne, Me, qe, ye, Ye;
+        return (null === (Pe = this.note) || void 0 === Pe ? void 0 : Pe.kind) === (null === (Ne = ee.note) || void 0 === Ne ? void 0 : Ne.kind) && (null === (Me = this.note) || void 0 === Me ? void 0 : Me.anchor) === (null === (qe = ee.note) || void 0 === qe ? void 0 : qe.anchor) && (null === (ye = this.note) || void 0 === ye ? void 0 : ye.stale) === (null === (Ye = ee.note) || void 0 === Ye ? void 0 : Ye.stale)
       }
-    }
-    class wD {
-      of(OO) {
-        return new pD(this, OO)
-      }
-    }
-    class CD {
-      constructor(OO) {
-        this.map = OO
-      }
-      of(OO) {
-        return new ZD(this, OO)
-      }
-    }
-    class ZD {
-      constructor(OO, DO) {
-        this.type = OO, this.value = DO
-      }
-      map(OO) {
-        let DO = this.type.map(this.value, OO);
-        return void 0 === DO ? void 0 : DO == this.value ? this : new ZD(this.type, DO)
-      }
-      is(OO) {
-        return this.type == OO
-      }
-      static define() {
-        return new CD((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (OO => OO))
-      }
-      static mapEffects(OO, DO) {
-        if (!OO.length) return OO;
-        let MO = [];
-        for (let TO of OO) {
-          let OO = TO.map(DO);
-          OO && MO.push(OO)
-        }
-        return MO
-      }
-    }
-    ZD.reconfigure = ZD.define(), ZD.appendConfig = ZD.define();
-    class KD {
-      constructor(OO, DO, MO, TO, SO, HO) {
-        this.startState = OO, this.changes = DO, this.selection = MO, this.effects = TO, this.annotations = SO, this.scrollIntoView = HO, this._doc = null, this._state = null, MO && JO(MO, DO.newLength), SO.some((OO => OO.type == KD.time)) || (this.annotations = SO.concat(KD.time.of(Date.now())))
-      }
-      static create(OO, DO, MO, TO, SO, HO) {
-        return new KD(OO, DO, MO, TO, SO, HO)
-      }
-      get newDoc() {
-        return this._doc || (this._doc = this.changes.apply(this.startState.doc))
-      }
-      get newSelection() {
-        return this.selection || this.startState.selection.map(this.changes)
-      }
-      get state() {
-        return this._state || this.startState.applyTransaction(this), this._state
-      }
-      annotation(OO) {
-        for (let DO of this.annotations)
-          if (DO.type == OO) return DO.value
-      }
-      get docChanged() {
-        return !this.changes.empty
-      }
-      get reconfigured() {
-        return this.startState.config != this.state.config
-      }
-      isUserEvent(OO) {
-        let DO = this.annotation(KD.userEvent);
-        return !(!DO || !(DO == OO || DO.length > OO.length && DO.slice(0, OO.length) == OO && "." == DO[OO.length]))
-      }
-    }
-
-    function UD(OO, DO) {
-      let MO = [];
-      for (let TO = 0, SO = 0;;) {
-        let HO, IO;
-        if (TO < OO.length && (SO == DO.length || DO[SO] >= OO[TO])) HO = OO[TO++], IO = OO[TO++];
-        else {
-          if (!(SO < DO.length)) return MO;
-          HO = DO[SO++], IO = DO[SO++]
-        }!MO.length || MO[MO.length - 1] < HO ? MO.push(HO, IO) : MO[MO.length - 1] < IO && (MO[MO.length - 1] = IO)
-      }
-    }
-
-    function sD(OO, DO, MO) {
-      var TO;
-      let SO, HO, IO;
-      return MO ? (SO = DO.changes, HO = WO.empty(DO.changes.length), IO = OO.changes.compose(DO.changes)) : (SO = DO.changes.map(OO.changes), HO = OO.changes.mapDesc(DO.changes, !0), IO = OO.changes.compose(SO)), {
-        changes: IO,
-        selection: DO.selection ? DO.selection.map(HO) : null === (TO = OO.selection) || void 0 === TO ? void 0 : TO.map(SO),
-        effects: ZD.mapEffects(OO.effects, SO).concat(ZD.mapEffects(DO.effects, HO)),
-        annotations: OO.annotations.length ? OO.annotations.concat(DO.annotations) : DO.annotations,
-        scrollIntoView: OO.scrollIntoView || DO.scrollIntoView
-      }
-    }
-
-    function AD(OO, DO, MO) {
-      let TO = DO.selection,
-        SO = eD(DO.annotations);
-      return DO.userEvent && (SO = SO.concat(KD.userEvent.of(DO.userEvent))), {
-        changes: DO.changes instanceof WO ? DO.changes : WO.of(DO.changes || [], MO, OO.facet(zD)),
-        selection: TO && (TO instanceof cO ? TO : cO.single(TO.anchor, TO.head)),
-        effects: eD(DO.effects),
-        annotations: SO,
-        scrollIntoView: !!DO.scrollIntoView
-      }
-    }
-
-    function RD(OO, DO, MO) {
-      let TO = AD(OO, DO.length ? DO[0] : {}, OO.doc.length);
-      DO.length && !1 === DO[0].filter && (MO = !1);
-      for (let HO = 1; HO < DO.length; HO++) {
-        !1 === DO[HO].filter && (MO = !1);
-        let SO = !!DO[HO].sequential;
-        TO = sD(TO, AD(OO, DO[HO], SO ? TO.changes.newLength : OO.doc.length), SO)
-      }
-      let SO = KD.create(OO, TO.changes, TO.selection, TO.effects, TO.annotations, TO.scrollIntoView);
-      return function(OO) {
-        let DO = OO.startState,
-          MO = DO.facet(xD),
-          TO = OO;
-        for (let SO = MO.length - 1; SO >= 0; SO--) {
-          let HO = MO[SO](OO);
-          HO && Object.keys(HO).length && (TO = sD(TO, AD(DO, HO, OO.changes.newLength), !0))
-        }
-        return TO == OO ? OO : KD.create(DO, OO.changes, OO.selection, TO.effects, TO.annotations, TO.scrollIntoView)
-      }(MO ? function(OO) {
-        let DO = OO.startState,
-          MO = !0;
-        for (let SO of DO.facet(ED)) {
-          let DO = SO(OO);
-          if (!1 === DO) {
-            MO = !1;
-            break
-          }
-          Array.isArray(DO) && (MO = !0 === MO ? DO : UD(MO, DO))
-        }
-        if (!0 !== MO) {
-          let TO, SO;
-          if (!1 === MO) SO = OO.changes.invertedDesc, TO = WO.empty(DO.doc.length);
-          else {
-            let DO = OO.changes.filter(MO);
-            TO = DO.changes, SO = DO.filtered.mapDesc(DO.changes).invertedDesc
-          }
-          OO = KD.create(DO, TO, OO.selection && OO.selection.map(SO), ZD.mapEffects(OO.effects, SO), OO.annotations, OO.scrollIntoView)
-        }
-        let TO = DO.facet(PD);
-        for (let SO = TO.length - 1; SO >= 0; SO--) {
-          let MO = TO[SO](OO);
-          OO = MO instanceof KD ? MO : Array.isArray(MO) && 1 == MO.length && MO[0] instanceof KD ? MO[0] : RD(DO, eD(MO), !1)
-        }
-        return OO
-      }(SO) : SO)
-    }
-    KD.time = pD.define(), KD.userEvent = pD.define(), KD.addToHistory = pD.define(), KD.remote = pD.define();
-    const jD = [];
-
-    function eD(OO) {
-      return null == OO ? jD : Array.isArray(OO) ? OO : [OO]
-    }
-    var yD = function(OO) {
-      return OO[OO.Word = 0] = "Word", OO[OO.Space = 1] = "Space", OO[OO.Other = 2] = "Other", OO
-    }(yD || (yD = {}));
-    const iD = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let YD;
-    try {
-      YD = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (MM) {}
-
-    function WD(OO) {
-      return DO => {
-        if (!/\S/.test(DO)) return yD.Space;
-        if (function(OO) {
-            if (YD) return YD.test(OO);
-            for (let DO = 0; DO < OO.length; DO++) {
-              let MO = OO[DO];
-              if (/\w/.test(MO) || MO > "\x80" && (MO.toUpperCase() != MO.toLowerCase() || iD.test(MO))) return !0
-            }
-            return !1
-          }(DO)) return yD.Word;
-        for (let MO = 0; MO < OO.length; MO++)
-          if (DO.indexOf(OO[MO]) > -1) return yD.Word;
-        return yD.Other
-      }
-    }
-    class fD {
-      constructor(OO, DO, MO, TO, SO, HO) {
-        this.config = OO, this.doc = DO, this.selection = MO, this.values = TO, this.status = OO.statusTemplate.slice(), this.computeSlot = SO, HO && (HO._state = this);
-        for (let IO = 0; IO < this.config.dynamicSlots.length; IO++) aD(this, IO << 1);
-        this.computeSlot = null
-      }
-      field(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          MO = this.config.address[OO.id];
-        if (null != MO) return aD(this, MO), QD(this, MO);
-        if (DO) throw new RangeError("Field is not present in this state")
-      }
-      update() {
-        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
-        return RD(this, DO, !0)
-      }
-      applyTransaction(OO) {
-        let DO, MO = this.config,
+      toDOM() {
+        const ee = document.createElement("span"),
           {
-            base: TO,
-            compartments: SO
-          } = MO;
-        for (let IO of OO.effects) IO.is(ID.reconfigure) ? (MO && (SO = new Map, MO.compartments.forEach(((OO, DO) => SO.set(DO, OO))), MO = null), SO.set(IO.value.compartment, IO.value.extension)) : IO.is(ZD.reconfigure) ? (MO = null, TO = IO.value) : IO.is(ZD.appendConfig) && (MO = null, TO = eD(TO).concat(IO.value));
-        if (MO) DO = OO.startState.values.slice();
-        else {
-          MO = kD.resolve(TO, SO, this), DO = new fD(MO, this.doc, this.selection, MO.dynamicSlots.map((() => null)), ((OO, DO) => DO.reconfigure(OO, this)), null).values
-        }
-        let HO = OO.startState.facet(gD) ? OO.newSelection : OO.newSelection.asSingle();
-        new fD(MO, OO.newDoc, HO, DO, ((DO, MO) => MO.update(DO, OO)), OO)
+            note: Pe
+          } = this;
+        return ee.className = Pe ? `cm-codeNoteDot cm-codeNote-${Pe.kind}` : "cm-codeNoteDot", ee.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === Pe || void 0 === Pe ? void 0 : Pe.anchor)), ee.classList.toggle("cm-codeNoteStale", !0 === (null === Pe || void 0 === Pe ? void 0 : Pe.stale)), ee
       }
-      replaceSelection(OO) {
-        return "string" == typeof OO && (OO = this.toText(OO)), this.changeByRange((DO => ({
-          changes: {
-            from: DO.from,
-            to: DO.to,
-            insert: OO
+    }
+
+    function DN(ee, Pe, Ne) {
+      var Me;
+      if (!Pe.errors && !Pe.logs) return [];
+      const qe = null !== (Me = SN.get(Ne)) && void 0 !== Me ? Me : new Map;
+      SN.set(Ne, qe);
+      const ye = We.M.define({
+          create(Me) {
+            const ye = Ne.getState(),
+              Ye = RN(ye),
+              te = qe.get(ee),
+              le = {
+                ran: Me.doc,
+                changes: We.ChangeSet.empty(Me.doc.length),
+                lostEdits: !1
+              };
+            let se = le;
+            te && te.runKey === Ye && (se = te.changes.apply(te.ran).eq(Me.doc) ? te : {
+              ...le,
+              lostEdits: !0
+            });
+            const Qe = null === Ye ? [] : uN(ye, ee, se.ran.toString(), Pe),
+              xe = {
+                runKey: Ye,
+                ran: se.ran,
+                changes: se.changes,
+                lostEdits: se.lostEdits,
+                notes: Qe,
+                openLine: null
+              };
+            return {
+              ...xe,
+              placed: KN(ee, xe, Me.doc)
+            }
           },
-          range: cO.cursor(DO.from + OO.length)
+          update(Pe, Ne) {
+            let Me = Pe;
+            Ne.docChanged && (Me = {
+              ...Me,
+              changes: Me.changes.compose(Ne.changes)
+            });
+            for (const ee of Ne.effects)
+              if (ee.is(ZN)) {
+                const {
+                  runKey: Pe,
+                  notes: qe
+                } = ee.value, ye = Pe !== Me.runKey;
+                ye && null !== Me.runKey && (Me = {
+                  ...Me,
+                  ran: Ne.state.doc,
+                  changes: We.ChangeSet.empty(Ne.state.doc.length),
+                  lostEdits: !1
+                }), Me = {
+                  ...Me,
+                  runKey: Pe,
+                  notes: qe,
+                  openLine: ye ? null : Me.openLine
+                }
+              } else ee.is(jN) && (Me = {
+                ...Me,
+                openLine: ee.value
+              });
+            return Me === Pe ? Pe : {
+              ...Me,
+              placed: KN(ee, Me, Ne.state.doc)
+            }
+          },
+          provide: ee => ke.hb.compute([ee], (Pe => {
+            const {
+              openLine: Ne,
+              placed: Me
+            } = Pe.field(ee), qe = Me.find((ee => ee.line === Ne));
+            return qe ? {
+              pos: Pe.doc.line(qe.lineNow).to,
+              above: !1,
+              create: te(qe.line)
+            } : null
+          }))
+        }),
+        Ye = new Map;
+
+      function te(ee) {
+        let Pe = Ye.get(ee);
+        return Pe || (Pe = Pe => {
+          const Ne = new dN((() => {
+              Pe.dispatch({
+                effects: jN.of(null)
+              })
+            })),
+            Me = Pe => {
+              const Me = Pe.field(ye).placed.find((Pe => Pe.line === ee));
+              Me && Ne.show(Me)
+            };
+          return Me(Pe.state), {
+            dom: Ne.dom,
+            update: ee => {
+              Me(ee.state)
+            }
+          }
+        }, Ye.set(ee, Pe)), Pe
+      }
+      const le = ke.n.fromClass(class {
+        constructor(ee) {
+          this.view = ee, this.IP = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ee => {
+            const Pe = this.view.state.field(ye).openLine;
+            this.view.dispatch({
+              effects: jN.of(Pe === ee ? null : ee)
+            })
+          }, this.IP = this.chips(), this.unsubscribe = Ne.subscribe((() => {
+            this.schedule()
+          }))
+        }
+        update(Pe) {
+          const Ne = Pe.state.field(ye);
+          (Pe.docChanged || Pe.viewportChanged || Pe.startState.field(ye) !== Ne) && (this.IP = this.chips()), Pe.docChanged && this.schedule(), qe.set(ee, Ne)
+        }
+        destroy() {
+          var ee;
+          window.clearTimeout(null !== (ee = this.timer) && void 0 !== ee ? ee : void 0), this.unsubscribe()
+        }
+        chips() {
+          const {
+            state: ee
+          } = this.view, Pe = [... function(ee, Pe, Ne) {
+            const Me = ee.filter(Pe).sort(((ee, Pe) => hN(Pe) - hN(ee) || ee.line - Pe.line));
+            return new Set(Me.slice(0, Ne))
+          }(ee.field(ye).placed, (Pe => {
+            const {
+              from: Ne,
+              to: Me
+            } = ee.doc.line(Pe.lineNow);
+            return this.view.pNe.some((ee => ee.from <= Me && ee.to >= Ne))
+          }), VN)].map((Pe => ke.c.widget({
+            widget: new WN(Pe, this.toggle),
+            side: 1
+          }).range(ee.doc.line(Pe.lineNow).to)));
+          return ke.c.set(Pe, !0)
+        }
+        schedule() {
+          null === this.timer && (this.timer = window.setTimeout((() => {
+            this.timer = null, this.refresh()
+          }), FN))
+        }
+        refresh() {
+          const Me = Ne.getState(),
+            qe = RN(Me),
+            Ye = this.view.state.field(ye),
+            te = qe !== Ye.runKey && null !== Ye.runKey ? this.view.state.doc : Ye.ran,
+            le = null === qe ? [] : uN(Me, ee, te.toString(), Pe);
+          qe === Ye.runKey && zN(le) === zN(Ye.notes) || this.view.dispatch({
+            effects: ZN.of({
+              runKey: qe,
+              notes: le
+            })
+          })
+        }
+      }, {
+        provide: ee => ke.i.IP.of((Pe => {
+          var Ne, Me;
+          return null !== (Ne = null === (Me = Pe.plugin(ee)) || void 0 === Me ? void 0 : Me.IP) && void 0 !== Ne ? Ne : ke.c.none
+        }))
+      });
+      return [ye, le, (0, ke.D)({
+        class: "cm-codeNotesGutter",
+        markers: ee => {
+          const {
+            doc: Pe
+          } = ee.state, Ne = ee.state.field(ye).placed.map((ee => new kN(ee).range(Pe.line(ee.lineNow).from)));
+          return We.H.of(Ne, !0)
+        },
+        initialSpacer: () => new kN(null),
+        domEventHandlers: {
+          mousedown: (ee, Pe, Ne) => {
+            const Me = ((ee, Pe) => {
+              const {
+                placed: Ne,
+                openLine: Me
+              } = ee.state.field(ye), qe = Ne.find((ee => ee.lineNow === Pe));
+              return !!qe && (ee.dispatch({
+                effects: jN.of(Me === qe.line ? null : qe.line)
+              }), !0)
+            })(ee, ee.state.doc.lineAt(Pe.from).number);
+            return Me && Ne.preventDefault(), Me
+          }
+        }
+      })]
+    }
+    var JN = Ne(42242);
+
+    function vN(ee, Pe, Ne) {
+      const Me = Ne || "\n",
+        qe = ee.getSourceFile(Pe);
+      (null === qe || void 0 === qe ? void 0 : qe.text) !== Me && (qe && ee.deleteFile(Pe), ee.createFile(Pe, Me))
+    }
+    const pN = new WeakMap;
+
+    function AN(ee, Pe) {
+      let Ne;
+      const Me = new Map;
+      return qe => {
+        var ye, Ye, te;
+        null === (ye = Ne) || void 0 === ye || ye.disconnect(), Ne = new UN;
+        const le = Ne.whenVisible,
+          se = ee.languageService.getCompletionsAtPosition(Pe, qe.pos, {}),
+          Qe = ee.getSourceFile(Pe);
+        if (!se) return {
+          from: qe.pos,
+          options: []
+        };
+        let xe = null !== (Ye = null === (te = se.optionalReplacementSpan) || void 0 === te ? void 0 : te.start) && void 0 !== Ye ? Ye : qe.pos;
+        if (!se.optionalReplacementSpan) {
+          const ee = qe.state.doc.sliceString(0, qe.pos);
+          for (; xe > 0 && /[\w$]/.test(ee[xe - 1]);) xe--
+        }
+        const Re = se.entries.filter((ee => ee.kind !== he().ScriptElementKind.warning));
+        return {
+          from: xe,
+          options: Re.map((Ne => {
+            var ye, Ye, te, se;
+            const Re = null !== (ye = null === (Ye = Ne.replacementSpan) || void 0 === Ye ? void 0 : Ye.start) && void 0 !== ye ? ye : xe,
+              Le = Ne.replacementSpan ? Ne.replacementSpan.start + Ne.replacementSpan.length : qe.pos,
+              me = null !== (te = Ne.insertText) && void 0 !== te ? te : Ne.name;
+            let ue;
+            const He = () => (ue || ee.getSourceFile(Pe) !== Qe || (ue = ee.languageService.getCompletionEntryDetails(Pe, qe.pos, Ne.name, {}, Ne.source, {}, Ne.data)), ue),
+              Xe = {
+                label: Ne.name,
+                info: () => {
+                  var ee;
+                  const Pe = he().displayPartsToString(null === (ee = He()) || void 0 === ee ? void 0 : ee.documentation);
+                  return Pe ? document.createTextNode(Pe) : null
+                },
+                apply: ee => {
+                  ee.dispatch({
+                    changes: {
+                      from: Re,
+                      to: Le,
+                      insert: me
+                    },
+                    selection: {
+                      anchor: Re + me.length
+                    }
+                  })
+                }
+              };
+            return pN.set(Xe, {
+              details: He,
+              whenVisible: le,
+              knownType: Me,
+              typeKey: `${Ne.name}\0${null!==(se=Ne.source)&&void 0!==se?se:""}`
+            }), Xe
+          }))
+        }
+      }
+    }
+    const nN = {
+      position: 80,
+      render(ee) {
+        const Pe = pN.get(ee);
+        if (!Pe) return null;
+        const Ne = document.createElement("span");
+        return Ne.className = "cm-completionDetail", Ne.textContent = Pe.knownType.get(Pe.typeKey) || "\xa0", Pe.whenVisible(Ne, (() => {
+          const ee = Pe.details();
+          if (ee) {
+            const Me = he().displayPartsToString(ee.displayParts);
+            Pe.knownType.set(Pe.typeKey, Me), Ne.textContent = Me || "\xa0"
+          }
+        })), Ne
+      }
+    };
+    class UN {
+      constructor() {
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ee => {
+          for (const Me of ee) {
+            var Pe, Ne;
+            if (Me.isIntersecting) null === (Pe = this.observer) || void 0 === Pe || Pe.unobserve(Me.target), null === (Ne = this.callbacks.get(Me.target)) || void 0 === Ne || Ne()
+          }
+        })), this.whenVisible = (ee, Pe) => {
+          this.observer ? (this.callbacks.set(ee, Pe), this.observer.observe(ee)) : Pe()
+        }
+      }
+      disconnect() {
+        var ee;
+        null === (ee = this.observer) || void 0 === ee || ee.disconnect()
+      }
+    }
+    var wN = Ne(1411);
+    const EN = new Set(["(", "{", "[", "<"]),
+      TN = new Set([")", "}", "]", ">"]),
+      oN = {
+        text: "var(--codeTooltipText, white)",
+        parameterName: "var(--codeTooltipParameterName, orange)",
+        parameter: "var(--codeTooltipParameter, cyan)",
+        suffix: "var(--codeTooltipSuffix, pink)",
+        docs: "var(--codeTooltipDocs, gray)"
+      };
+
+    function gN(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+
+      function Ne(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Me = [];
+        for (const qe of ee) {
+          let ee;
+          ee = "punctuation" === qe.kind ? oN.text : "parameterName" === qe.kind ? oN.parameterName : Pe, Me.push({
+            str: qe.text,
+            style: {
+              color: ee,
+              opacity: Ne ? .5 : void 0
+            }
+          })
+        }
+        return Me
+      }
+      const Me = [];
+      if (Me.push(...Ne(ee.prefixDisplayParts, oN.text)), ee.parameters.length > 0) {
+        Me.push("\n");
+        for (let qe = 0; qe < ee.parameters.length; qe++) {
+          const ye = ee.parameters[qe];
+          Me.push("\t"), Me.push(...Ne(ye.displayParts, oN.parameter, null !== Pe && qe !== Pe)), Me.push("\n")
+        }
+      }
+      return Me.push(...Ne(ee.suffixDisplayParts, oN.suffix)), ee.documentation && (Me.push("\n\n"), Me.push(...Ne(ee.documentation, oN.docs))), Me
+    }
+    var GN = function(ee) {
+      return ee[ee.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ee[ee.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ee
+    }(GN || {});
+    const rN = new Set([GN.DuplicateIdentifier]),
+      BN = new Set([GN.VariableDefinedElsewhere]),
+      CN = new Set([]),
+      fN = "/index.js";
+
+    function IN(ee) {
+      return "/" + ee
+    }
+
+    function iN(ee) {
+      return !!ee && ((0, Fe.r)(ee) || (0, Fe.n)(ee))
+    }
+
+    function ON(ee, Pe, Ne) {
+      return () => {
+        let Me = [...Pe.languageService.getSemanticDiagnostics(Ne), ...Pe.languageService.getSyntacticDiagnostics(Ne)];
+        return Me = Me.filter((ee => !(0, je.B)(ee.start) && !(0, je.B)(ee.length) && !rN.has(ee.code))), ee || (Me = Me.filter((ee => !BN.has(ee.code)))), Me.map((ee => ({
+          from: ee.start,
+          to: ee.start + ee.length,
+          message: "string" === typeof ee.messageText ? ee.messageText : ee.messageText.messageText,
+          severity: CN.has(ee.code) ? "warning" : "error"
         })))
       }
-      changeByRange(OO) {
-        let DO = this.selection,
-          MO = OO(DO.nL[0]),
-          TO = this.changes(MO.changes),
-          SO = [MO.range],
-          HO = eD(MO.effects);
-        for (let IO = 1; IO < DO.nL.length; IO++) {
-          let MO = OO(DO.nL[IO]),
-            uO = this.changes(MO.changes),
-            kO = uO.map(TO);
-          for (let OO = 0; OO < IO; OO++) SO[OO] = SO[OO].map(kO);
-          let aO = TO.mapDesc(uO, !0);
-          SO.push(MO.range.map(aO)), TO = TO.compose(kO), HO = ZD.mapEffects(HO, kO).concat(ZD.mapEffects(eD(MO.effects), aO))
-        }
-        return {
-          changes: TO,
-          selection: cO.create(SO, DO.mainIndex),
-          effects: HO
-        }
-      }
-      changes() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return OO instanceof WO ? OO : WO.of(OO, this.doc.length, this.facet(fD.lineSeparator))
-      }
-      toText(OO) {
-        return PO.of(OO.split(this.facet(fD.lineSeparator) || yO))
-      }
-      sliceDoc() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(OO, DO, this.lineBreak)
-      }
-      facet(OO) {
-        let DO = this.config.address[OO.id];
-        return null == DO ? OO.default : (aD(this, DO), QD(this, DO))
-      }
-      toJSON(OO) {
-        let DO = {
-          doc: this.sliceDoc(),
-          selection: this.selection.toJSON()
-        };
-        if (OO)
-          for (let MO in OO) {
-            let TO = OO[MO];
-            TO instanceof GO && null != this.config.address[TO.id] && (DO[MO] = TO.spec.toJSON(this.field(OO[MO]), this))
+    }
+
+    function cN(ee) {
+      return Pe => {
+        const Ne = document.createElement("div");
+        Ne.className = "CodeEditorTooltip";
+        let Me = !1;
+        return queueMicrotask((() => {
+          Me || (te.render((0, wN.jsx)(Re.b, {
+            text: ee
+          }), Ne), Pe.requestMeasure())
+        })), {
+          dom: Ne,
+          destroy() {
+            Me = !0, queueMicrotask((() => {
+              te.unmountComponentAtNode(Ne)
+            }))
           }
-        return DO
-      }
-      static fromJSON(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          MO = arguments.length > 2 ? arguments[2] : void 0;
-        if (!OO || "string" != typeof OO.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let TO = [];
-        if (MO)
-          for (let SO in MO)
-            if (Object.prototype.hasOwnProperty.call(OO, SO)) {
-              let DO = MO[SO],
-                HO = OO[SO];
-              TO.push(DO.init((OO => DO.spec.fromJSON(HO, OO))))
-            } return fD.create({
-          doc: OO.doc,
-          selection: cO.fromJSON(OO.selection),
-          extensions: DO.extensions ? TO.concat([DO.extensions]) : TO
-        })
-      }
-      static create() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          DO = kD.resolve(OO.extensions || [], new Map),
-          MO = OO.doc instanceof PO ? OO.doc : PO.of((OO.doc || "").split(DO.staticFacet(fD.lineSeparator) || yO)),
-          TO = OO.selection ? OO.selection instanceof cO ? OO.selection : cO.single(OO.selection.anchor, OO.selection.head) : cO.single(0);
-        return JO(TO, MO.length), DO.staticFacet(gD) || (TO = TO.asSingle()), new fD(DO, MO, TO, DO.dynamicSlots.map((() => null)), ((OO, DO) => DO.create(OO)), null)
-      }
-      get tabSize() {
-        return this.facet(fD.tabSize)
-      }
-      get lineBreak() {
-        return this.facet(fD.lineSeparator) || "\n"
-      }
-      get readOnly() {
-        return this.facet(XD)
-      }
-      phrase(OO) {
-        for (var DO = arguments.length, MO = new Array(DO > 1 ? DO - 1 : 0), TO = 1; TO < DO; TO++) MO[TO - 1] = arguments[TO];
-        for (let SO of this.facet(fD.phrases))
-          if (Object.prototype.hasOwnProperty.call(SO, OO)) {
-            OO = SO[OO];
-            break
-          } return MO.length && (OO = OO.replace(/\$(\$|\d*)/g, ((OO, DO) => {
-          if ("$" == DO) return "$";
-          let TO = +(DO || 1);
-          return !TO || TO > MO.length ? OO : MO[TO - 1]
-        }))), OO
-      }
-      languageDataAt(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          TO = [];
-        for (let SO of this.facet(LD))
-          for (let HO of SO(this, DO, MO)) Object.prototype.hasOwnProperty.call(HO, OO) && TO.push(HO[OO]);
-        return TO
-      }
-      charCategorizer(OO) {
-        let DO = this.languageDataAt("wordChars", OO);
-        return WD(DO.length ? DO[0] : "")
-      }
-      wordAt(OO) {
-        let {
-          text: DO,
-          from: MO,
-          length: TO
-        } = this.doc.lineAt(OO), SO = this.charCategorizer(OO), HO = OO - MO, IO = OO - MO;
-        for (; HO > 0;) {
-          let OO = AO(DO, HO, !1);
-          if (SO(DO.slice(OO, HO)) != yD.Word) break;
-          HO = OO
         }
-        for (; IO < TO;) {
-          let OO = AO(DO, IO);
-          if (SO(DO.slice(IO, OO)) != yD.Word) break;
-          IO = OO
-        }
-        return HO == IO ? null : cO.range(HO + MO, IO + MO)
       }
     }
 
-    function ND(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        TO = {};
-      for (let SO of OO)
-        for (let OO of Object.keys(SO)) {
-          let DO = SO[OO],
-            HO = TO[OO];
-          if (void 0 === HO) TO[OO] = DO;
-          else if (HO === DO || void 0 === DO);
-          else {
-            if (!Object.hasOwnProperty.call(MO, OO)) throw new Error("Config merge conflict for field " + OO);
-            TO[OO] = MO[OO](HO, DO)
-          }
-        }
-      for (let SO in DO) void 0 === TO[SO] && (TO[SO] = DO[SO]);
-      return TO
-    }
-    fD.allowMultipleSelections = gD, fD.tabSize = mO.define({
-      combine: OO => OO.length ? OO[0] : 4
-    }), fD.lineSeparator = zD, fD.readOnly = XD, fD.phrases = mO.define({
-      compare(OO, DO) {
-        let MO = Object.keys(OO),
-          TO = Object.keys(DO);
-        return MO.length == TO.length && MO.every((MO => OO[MO] == DO[MO]))
-      }
-    }), fD.languageData = LD, fD.changeFilter = ED, fD.transactionFilter = PD, fD.transactionExtender = xD, ID.reconfigure = ZD.define();
-    class lD {
-      eq(OO) {
-        return this == OO
-      }
-      range(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO;
-        return qD.create(OO, DO, this)
+    function aN(ee, Pe, Ne) {
+      return Me => {
+        var qe;
+        if (!Pe) return [];
+        const ye = null === (qe = Me.selection.FR[0]) || void 0 === qe ? void 0 : qe.head;
+        if (void 0 === ye) return [];
+        const Ye = ee.languageService.getSignatureHelpItems(Ne, ye, {});
+        if (!Ye || !Ye.items.length) return [];
+        const te = Ye.applicableSpan.start - Ye.items[0].prefixDisplayParts.map((ee => ee.text)).join("").length,
+          le = Ye.applicableSpan.start,
+          se = Me.doc.lineAt(ye),
+          Qe = se.from,
+          xe = Math.min(se.to, ye);
+        let Re, Le;
+        return te < Qe ? (Re = Qe, Le = xe) : (Re = te, Le = le), [{
+          pos: Re,
+          end: Le,
+          above: !1,
+          create: cN(gN(Ye.items[0], Ye.argumentIndex))
+        }]
       }
     }
 
-    function dD(OO, DO) {
-      return OO == DO || OO.constructor == DO.constructor && OO.eq(DO)
-    }
-    lD.prototype.startSide = lD.prototype.endSide = 0, lD.prototype.point = !1, lD.prototype.mapMode = iO.TrackDel;
-    class qD {
-      constructor(OO, DO, MO) {
-        this.from = OO, this.to = DO, this.value = MO
+    function bN(ee, Pe) {
+      return (Ne, Me, qe) => {
+        const ye = ee.languageService.getQuickInfoAtPosition(Pe, Me);
+        if (!ye) return [];
+        const Ye = ye.textSpan.start,
+          te = ye.textSpan.start + ye.textSpan.length;
+        if (Me < Ye || Me >= te) return [];
+        if (ye.kind === he().ScriptElementKind.memberFunctionElement || ye.kind === he().ScriptElementKind.variableElement && "declare" === ye.kindModifiers) {
+          const ee = ye.displayParts.findIndex((ee => "space" === ee.kind)); - 1 !== ee && (ye.displayParts = ye.displayParts.slice(ee));
+          const Pe = {
+              prefixDisplayParts: [],
+              parameters: [],
+              suffixDisplayParts: [],
+              documentation: []
+            },
+            Ne = ye.displayParts.findIndex((ee => "punctuation" === ee.kind && "(" === ee.text)); - 1 !== Ne && (Pe.prefixDisplayParts = ye.displayParts.slice(0, Ne + 1), ye.displayParts = ye.displayParts.slice(Ne + 1));
+          const Me = ye.displayParts.findLastIndex((ee => "punctuation" === ee.kind && ")" === ee.text)); - 1 !== Me && (Pe.suffixDisplayParts = ye.displayParts.slice(Me), ye.displayParts = ye.displayParts.slice(0, Me));
+          let qe = 0,
+            le = [];
+          for (const Ye of ye.displayParts)
+            if (EN.has(Ye.text) ? qe++ : TN.has(Ye.text) && qe--, "lineBreak" !== Ye.kind) {
+              if ("space" === Ye.kind) {
+                if (0 === le.length) continue;
+                le.push({
+                  kind: "space",
+                  text: " "
+                })
+              } else le.push(Ye);
+              0 === qe && "," === Ye.text && (Pe.parameters.push({
+                displayParts: le
+              }), le = [])
+            } return le.length > 0 && Pe.parameters.push({
+            displayParts: le
+          }), Pe.documentation = ye.documentation, [{
+            pos: Ye,
+            end: te,
+            above: !0,
+            create: cN(gN(Pe))
+          }]
+        }
+        const le = [];
+        for (const ee of ye.displayParts) le.push({
+          str: ee.text,
+          style: {
+            color: oN.text
+          }
+        });
+        if (ye.documentation) {
+          le.push("\n\n");
+          for (const ee of ye.documentation) le.push({
+            str: ee.text,
+            style: {
+              color: oN.docs
+            }
+          })
+        }
+        return [{
+          pos: Ye,
+          end: te,
+          above: !0,
+          create: cN(le)
+        }]
       }
-      static create(OO, DO, MO) {
-        return new qD(OO, DO, MO)
-      }
     }
+    const eM = {
+      indentSize: 4,
+      tabSize: 4,
+      newLineCharacter: "\n",
+      convertTabsToSpaces: !0,
+      insertSpaceAfterCommaDelimiter: !0,
+      insertSpaceAfterSemicolonInForStatements: !0,
+      insertSpaceBeforeAndAfterBinaryOperators: !0,
+      insertSpaceAfterKeywordsInControlFlowStatements: !0,
+      insertSpaceAfterFunctionKeywordForAnonymousFunctions: !0,
+      insertSpaceBeforeFunctionParenthesis: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces: !0,
+      insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces: !1,
+      insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces: !1,
+      insertSpaceAfterTypeAssertion: !1,
+      placeOpenBraceOnNewLineForFunctions: !1,
+      placeOpenBraceOnNewLineForControlBlocks: !1,
+      semicolons: he().SemicolonPreference.Insert
+    };
+    const PM = ye.g.define(),
+      NM = {
+        lineNumbers: !0,
+        tabSize: 4
+      };
 
-    function hD(OO, DO) {
-      return OO.from - DO.from || OO.value.startSide - DO.value.startSide
-    }
-    class rD {
-      constructor(OO, DO, MO, TO) {
-        this.from = OO, this.to = DO, this.value = MO, this.LMO = TO
-      }
-      get length() {
-        return this.to[this.to.length - 1]
-      }
-      findIndex(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          SO = MO ? this.to : this.from;
-        for (let HO = TO, IO = SO.length;;) {
-          if (HO == IO) return HO;
-          let TO = HO + IO >> 1,
-            uO = SO[TO] - OO || (MO ? this.value[TO].endSide : this.value[TO].startSide) - DO;
-          if (TO == HO) return uO >= 0 ? HO : IO;
-          uO >= 0 ? IO = TO : HO = TO + 1
-        }
-      }
-      between(OO, DO, MO, TO) {
-        for (let SO = this.findIndex(DO, -1e9, !0), HO = this.findIndex(MO, 1e9, !1, SO); SO < HO; SO++)
-          if (!1 === TO(this.from[SO] + OO, this.to[SO] + OO, this.value[SO])) return !1
-      }
-      map(OO, DO) {
-        let MO = [],
-          TO = [],
-          SO = [],
-          HO = -1,
-          IO = -1;
-        for (let uO = 0; uO < this.value.length; uO++) {
-          let kO, aO, QO = this.value[uO],
-            LO = this.from[uO] + OO,
-            gO = this.to[uO] + OO;
-          if (LO == gO) {
-            let OO = DO.mapPos(LO, QO.startSide, QO.mapMode);
-            if (null == OO) continue;
-            if (kO = aO = OO, QO.startSide != QO.endSide && (aO = DO.mapPos(LO, QO.endSide), aO < kO)) continue
-          } else if (kO = DO.mapPos(LO, QO.startSide), aO = DO.mapPos(gO, QO.endSide), kO > aO || kO == aO && QO.startSide > 0 && QO.endSide <= 0) continue;
-          (aO - kO || QO.endSide - QO.startSide) < 0 || (HO < 0 && (HO = kO), QO.point && (IO = Math.max(IO, aO - kO)), MO.push(QO), TO.push(kO - HO), SO.push(aO - HO))
-        }
-        return {
-          mapped: MO.length ? new rD(TO, SO, MO, IO) : null,
-          pos: HO
-        }
-      }
-    }
-    class cD {
-      constructor(OO, DO, MO, TO) {
-        this.chunkPos = OO, this.chunk = DO, this.nextLayer = MO, this.LMO = TO
-      }
-      static create(OO, DO, MO, TO) {
-        return new cD(OO, DO, MO, TO)
-      }
-      get length() {
-        let OO = this.chunk.length - 1;
-        return OO < 0 ? 0 : Math.max(this.chunkEnd(OO), this.nextLayer.length)
-      }
-      get size() {
-        if (this.isEmpty) return 0;
-        let OO = this.nextLayer.size;
-        for (let DO of this.chunk) OO += DO.value.length;
-        return OO
-      }
-      chunkEnd(OO) {
-        return this.chunkPos[OO] + this.chunk[OO].length
-      }
-      update(OO) {
-        let {
-          add: DO = [],
-          sort: MO = !1,
-          filterFrom: TO = 0,
-          filterTo: SO = this.length
-        } = OO, HO = OO.filter;
-        if (0 == DO.length && !HO) return this;
-        if (MO && (DO = DO.slice().sort(hD)), this.isEmpty) return DO.length ? cD.of(DO) : this;
-        let IO = new mD(this, null, -1).goto(0),
-          uO = 0,
-          kO = [],
-          aO = new JD;
-        for (; IO.value || uO < DO.length;)
-          if (uO < DO.length && (IO.from - DO[uO].from || IO.startSide - DO[uO].value.startSide) >= 0) {
-            let OO = DO[uO++];
-            aO.addInner(OO.from, OO.to, OO.value) || kO.push(OO)
-          } else 1 == IO.rangeIndex && IO.chunkIndex < this.chunk.length && (uO == DO.length || this.chunkEnd(IO.chunkIndex) < DO[uO].from) && (!HO || TO > this.chunkEnd(IO.chunkIndex) || SO < this.chunkPos[IO.chunkIndex]) && aO.addChunk(this.chunkPos[IO.chunkIndex], this.chunk[IO.chunkIndex]) ? IO.nextChunk() : ((!HO || TO > IO.to || SO < IO.from || HO(IO.from, IO.to, IO.value)) && (aO.addInner(IO.from, IO.to, IO.value) || kO.push(qD.create(IO.from, IO.to, IO.value))), IO.next());
-        return aO.finishInner(this.nextLayer.isEmpty && !kO.length ? cD.empty : this.nextLayer.update({
-          add: kO,
-          filter: HO,
-          filterFrom: TO,
-          filterTo: SO
-        }))
-      }
-      map(OO) {
-        if (OO.empty || this.isEmpty) return this;
-        let DO = [],
-          MO = [],
-          TO = -1;
-        for (let HO = 0; HO < this.chunk.length; HO++) {
-          let SO = this.chunkPos[HO],
-            IO = this.chunk[HO],
-            uO = OO.touchesRange(SO, SO + IO.length);
-          if (!1 === uO) TO = Math.max(TO, IO.LMO), DO.push(IO), MO.push(OO.mapPos(SO));
-          else if (!0 === uO) {
-            let {
-              mapped: HO,
-              pos: uO
-            } = IO.map(SO, OO);
-            HO && (TO = Math.max(TO, HO.LMO), DO.push(HO), MO.push(uO))
-          }
-        }
-        let SO = this.nextLayer.map(OO);
-        return 0 == DO.length ? SO : new cD(MO, DO, SO || cD.empty, TO)
-      }
-      between(OO, DO, MO) {
-        if (!this.isEmpty) {
-          for (let TO = 0; TO < this.chunk.length; TO++) {
-            let SO = this.chunkPos[TO],
-              HO = this.chunk[TO];
-            if (DO >= SO && OO <= SO + HO.length && !1 === HO.between(SO, OO - SO, DO - SO, MO)) return
-          }
-          this.nextLayer.between(OO, DO, MO)
-        }
-      }
-      iter() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return FD.from([this]).goto(OO)
-      }
-      get isEmpty() {
-        return this.nextLayer == this
-      }
-      static iter(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return FD.from(OO).goto(DO)
-      }
-      static compare(OO, DO, MO, TO) {
-        let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          HO = OO.filter((OO => OO.LMO > 0 || !OO.isEmpty && OO.LMO >= SO)),
-          IO = DO.filter((OO => OO.LMO > 0 || !OO.isEmpty && OO.LMO >= SO)),
-          uO = BD(HO, IO, MO),
-          kO = new oD(HO, uO, SO),
-          aO = new oD(IO, uO, SO);
-        MO.iterGaps(((OO, DO, MO) => vD(kO, OO, aO, DO, MO, TO))), MO.empty && 0 == MO.length && vD(kO, 0, aO, 0, 0, TO)
-      }
-      static eq(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          TO = arguments.length > 3 ? arguments[3] : void 0;
-        null == TO && (TO = 999999999);
-        let SO = OO.filter((OO => !OO.isEmpty && DO.indexOf(OO) < 0)),
-          HO = DO.filter((DO => !DO.isEmpty && OO.indexOf(DO) < 0));
-        if (SO.length != HO.length) return !1;
-        if (!SO.length) return !0;
-        let IO = BD(SO, HO),
-          uO = new oD(SO, IO, 0).goto(MO),
-          kO = new oD(HO, IO, 0).goto(MO);
-        for (;;) {
-          if (uO.to != kO.to || !VD(uO.active, kO.active) || uO.point && (!kO.point || !dD(uO.point, kO.point))) return !1;
-          if (uO.to > TO) return !0;
-          uO.next(), kO.next()
-        }
-      }
-      static spans(OO, DO, MO, TO) {
-        let SO = new oD(OO, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(DO),
-          HO = DO,
-          IO = SO.openStart;
-        for (;;) {
-          let OO = Math.min(SO.to, MO);
-          if (SO.point) {
-            let MO = SO.activeForPoint(SO.to),
-              uO = SO.pointFrom < DO ? MO.length + 1 : SO.point.startSide < 0 ? MO.length : Math.min(MO.length, IO);
-            TO.point(HO, OO, SO.point, MO, uO, SO.pointRank), IO = Math.min(SO.openEnd(OO), MO.length)
-          } else OO > HO && (TO.span(HO, OO, SO.active, IO), IO = SO.openEnd(OO));
-          if (SO.to > MO) return IO + (SO.point && SO.to > MO ? 1 : 0);
-          HO = SO.to, SO.next()
-        }
-      }
-      static of (OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = new JD;
-        for (let TO of OO instanceof qD ? [OO] : DO ? function(OO) {
-            if (OO.length > 1)
-              for (let DO = OO[0], MO = 1; MO < OO.length; MO++) {
-                let TO = OO[MO];
-                if (hD(DO, TO) > 0) return OO.slice().sort(hD);
-                DO = TO
+    function MM(ee) {
+      let {
+        isLobbyCode: Pe,
+        code: Ne,
+        onChange: te,
+        canEditCode: Re,
+        setTemporaryMessage: me,
+        onEscape: je,
+        showTooltips: Ce,
+        lightMode: fe,
+        collabState: ie,
+        onRemoteDocChange: Oe,
+        files: ce,
+        activePath: ae,
+        pluginName: eP,
+        pluginFile: PP,
+        pluginSource: NP,
+        setActiveDocReplacer: qP,
+        showAiHints: YP,
+        canAiChangeCode: tP = Re,
+        consoleStore: sP
+      } = ee;
+      const [QP, xP] = (0, Ye.useState)(null), RP = null === ie || void 0 === ie ? void 0 : ie.version, LP = null === ie || void 0 === ie ? void 0 : ie.clientID, mP = (0, Ye.useRef)({
+        isLobbyCode: Pe,
+        files: ce,
+        code: Ne,
+        activePath: ae
+      }), hP = (0, Ye.useRef)(Oe);
+      hP.current = Oe;
+      const uP = (0, Ye.useRef)(null),
+        HP = (0, Ye.useRef)(ie);
+      HP.current = ie;
+      const VP = (0, Ye.useRef)(null),
+        FP = (0, Ye.useRef)(null),
+        SP = (0, Ye.useRef)(null),
+        ZP = (0, Ye.useRef)(je);
+      ZP.current = je;
+      const jP = (0, Ye.useRef)(Ne);
+      jP.current = Ne;
+      const KP = (0, Ye.useRef)(NP);
+      KP.current = NP;
+      const [zP] = (0, JN.C)(JN.p), [WP] = (0, JN.C)(JN.x), [DP] = (0, JN.C)(JN.A), pP = function(ee, Pe, Ne, Me) {
+        return Ne ? `/plugin-preview/${Ne}/${null!==Me&&void 0!==Me?Me:"index.ts"}` : ee ? IN(null !== Pe && void 0 !== Pe ? Pe : Ve.c) : fN
+      }(Pe, ae, eP, PP);
+      (0, Ye.useEffect)((() => {
+        !async function() {
+          const {
+            isLobbyCode: ee,
+            files: Pe,
+            code: Ne,
+            activePath: Me
+          } = mP.current, qe = {
+            allowJs: !0,
+            checkJs: !1,
+            noLib: !0,
+            strict: !1,
+            module: he().ModuleKind.ESNext,
+            moduleResolution: he().ModuleResolutionKind.Bundler,
+            target: he().ScriptTarget.ES2015,
+            paths: {
+              "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
+              ...Object.fromEntries(Object.values(de.f).map((ee => [ee.specifier, [ee.typesVfsPath]])))
+            }
+          }, ye = new Map, Ye = [];
+          if (ee) {
+            const ee = null !== Pe && void 0 !== Pe ? Pe : {
+              [Ve.c]: Ne || "\n"
+            };
+            for (const [Pe, Ne] of Object.entries(ee)) {
+              const ee = IN(Pe);
+              ye.set(ee, Ne || "\n"), Ye.push(ee)
+            }
+            const qe = IN(null !== Me && void 0 !== Me ? Me : Ve.c);
+            ye.has(qe) ? ye.set(qe, Ne || "\n") : (ye.set(qe, Ne || "\n"), Ye.push(qe)), ye.set("/node_modules/@bloxd/index.d.ts", Qe.default), Ye.push("/node_modules/@bloxd/index.d.ts");
+            for (const Pe of Object.values(de.f)) {
+              ye.set(Pe.typesVfsPath, Pe.types), Ye.push(Pe.typesVfsPath);
+              for (const [ee, Ne] of Object.entries(Pe.files)) {
+                const Me = `/plugin-preview/${Pe.name}/${ee}`;
+                ye.set(Me, Ne || "\n"), Ye.push(Me)
               }
-            return OO
-          }(OO) : OO) MO.add(TO.from, TO.to, TO.value);
-        return MO.finish()
-      }
-      static join(OO) {
-        if (!OO.length) return cD.empty;
-        let DO = OO[OO.length - 1];
-        for (let MO = OO.length - 2; MO >= 0; MO--)
-          for (let TO = OO[MO]; TO != cD.empty; TO = TO.nextLayer) DO = new cD(TO.chunkPos, TO.chunk, DO, Math.max(TO.LMO, DO.LMO));
-        return DO
-      }
-    }
-    cD.empty = new cD([], [], null, -1), cD.empty.nextLayer = cD.empty;
-    class JD {
-      finishChunk(OO) {
-        this.chunks.push(new rD(this.from, this.to, this.value, this.LMO)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.LMO), this.LMO = -1, OO && (this.from = [], this.to = [], this.value = [])
-      }
-      constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.LMO = -1, this.setMaxPoint = -1, this.nextLayer = null
-      }
-      add(OO, DO, MO) {
-        this.addInner(OO, DO, MO) || (this.nextLayer || (this.nextLayer = new JD)).add(OO, DO, MO)
-      }
-      addInner(OO, DO, MO) {
-        let TO = OO - this.lastTo || MO.startSide - this.last.endSide;
-        if (TO <= 0 && (OO - this.lastFrom || MO.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(TO < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = OO), this.from.push(OO - this.chunkStart), this.to.push(DO - this.chunkStart), this.last = MO, this.lastFrom = OO, this.lastTo = DO, this.value.push(MO), MO.point && (this.LMO = Math.max(this.LMO, DO - OO)), !0)
-      }
-      addChunk(OO, DO) {
-        if ((OO - this.lastTo || DO.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, DO.LMO), this.chunks.push(DO), this.chunkPos.push(OO);
-        let MO = DO.value.length - 1;
-        return this.last = DO.value[MO], this.lastFrom = DO.from[MO] + OO, this.lastTo = DO.to[MO] + OO, !0
-      }
-      finish() {
-        return this.finishInner(cD.empty)
-      }
-      finishInner(OO) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return OO;
-        let DO = cD.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(OO) : OO, this.setMaxPoint);
-        return this.from = null, DO
-      }
-    }
-
-    function BD(OO, DO, MO) {
-      let TO = new Map;
-      for (let HO of OO)
-        for (let OO = 0; OO < HO.chunk.length; OO++) HO.chunk[OO].LMO <= 0 && TO.set(HO.chunk[OO], HO.chunkPos[OO]);
-      let SO = new Set;
-      for (let HO of DO)
-        for (let OO = 0; OO < HO.chunk.length; OO++) {
-          let DO = TO.get(HO.chunk[OO]);
-          null == DO || (MO ? MO.mapPos(DO) : DO) != HO.chunkPos[OO] || (null === MO || void 0 === MO ? void 0 : MO.touchesRange(DO, DO + HO.chunk[OO].length)) || SO.add(HO.chunk[OO])
-        }
-      return SO
-    }
-    class mD {
-      constructor(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = OO, this.skip = DO, this.gMO = MO, this.rank = TO
-      }
-      get startSide() {
-        return this.value ? this.value.startSide : 0
-      }
-      get endSide() {
-        return this.value ? this.value.endSide : 0
-      }
-      goto(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(OO, DO, !1), this
-      }
-      gotoInner(OO, DO, MO) {
-        for (; this.chunkIndex < this.layer.chunk.length;) {
-          let DO = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(DO) || this.layer.chunkEnd(this.chunkIndex) < OO || DO.LMO < this.gMO)) break;
-          this.chunkIndex++, MO = !1
-        }
-        if (this.chunkIndex < this.layer.chunk.length) {
-          let TO = this.layer.chunk[this.chunkIndex].findIndex(OO - this.layer.chunkPos[this.chunkIndex], DO, !0);
-          (!MO || this.rangeIndex < TO) && this.setRangeIndex(TO)
-        }
-        this.next()
-      }
-      forward(OO, DO) {
-        (this.to - OO || this.endSide - DO) < 0 && this.gotoInner(OO, DO, !0)
-      }
-      next() {
-        for (;;) {
-          if (this.chunkIndex == this.layer.chunk.length) {
-            this.from = this.to = 1e9, this.value = null;
-            break
-          } {
-            let OO = this.layer.chunkPos[this.chunkIndex],
-              DO = this.layer.chunk[this.chunkIndex],
-              MO = OO + DO.from[this.rangeIndex];
-            if (this.from = MO, this.to = OO + DO.to[this.rangeIndex], this.value = DO.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.gMO < 0 || this.value.point && this.to - this.from >= this.gMO) break
+            }
+          } else ye.set(fN, Ne || "\n"), Ye.push(fN);
+          ye.set("/globals.d.ts", ee ? se.d : le.e), ye.set("/lib.d.ts", xe.c), Ye.push("/globals.d.ts", "/lib.d.ts");
+          const te = Le.e(ye),
+            Re = Le.i(te, Ye, he(), qe);
+          xP({
+            eR: Re,
+            fsMap: ye
+          })
+        }()
+      }), []), (0, Ye.useEffect)((() => {
+        var ee, Me;
+        if (!QP || !Pe) return;
+        const {
+          eR: qe,
+          fsMap: ye
+        } = QP;
+        if (function(ee, Pe, Ne) {
+            const Me = new Set;
+            for (const [qe, ye] of Object.entries(Ne)) {
+              const Ne = IN(qe);
+              Me.add(Ne);
+              const Ye = ye || "\n";
+              Pe.get(Ne) !== Ye && (Pe.set(Ne, Ye), vN(ee, Ne, Ye))
+            }
+            for (const qe of [...Pe.keys()]) "/globals.d.ts" === qe || "/lib.d.ts" === qe || qe.startsWith("/node_modules/") || qe.startsWith("/plugin-preview/") || Me.has(qe) || (Pe.delete(qe), ee.getSourceFile(qe) && ee.deleteFile(qe))
+          }(qe, ye, null !== ce && void 0 !== ce ? ce : {
+            [Ve.c]: Ne || "\n"
+          }), eP) return void vN(qe, pP, NP || "\n");
+        const Ye = null !== (ee = null === (Me = uP.current) || void 0 === Me ? void 0 : Me.state.doc.toString()) && void 0 !== ee ? ee : Ne;
+        vN(qe, pP, Ye || "\n")
+      }), [ce, ae, QP, eP, NP, pP, Ne, Pe]), (0, Ye.useEffect)((() => {
+        if (!QP) return;
+        const {
+          eR: ee
+        } = QP;
+        vN(ee, pP, (eP ? NP : Ne) || "\n")
+      }), [Ne, eP, NP, pP, QP]), (0, Ye.useEffect)((() => () => {
+        FP.current && (FP.current(), FP.current = null)
+      }), []), (0, Ye.useEffect)((() => (qP(((ee, Pe) => {
+        if (eP) return !1;
+        const Ne = uP.current,
+          Me = HP.current,
+          qe = Me ? (0, Fe.A)(Me.docKey) : null;
+        if (!Ne || !Me || VP.current !== Me.clientID || ee !== qe) return !1;
+        const ye = Ne.state.doc.toString();
+        return ye !== Pe && Ne.dispatch({
+          changes: {
+            from: 0,
+            to: ye.length,
+            insert: Pe
           }
-        }
-      }
-      setRangeIndex(OO) {
-        if (OO == this.layer.chunk[this.chunkIndex].value.length) {
-          if (this.chunkIndex++, this.skip)
-            for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
-          this.rangeIndex = 0
-        } else this.rangeIndex = OO
-      }
-      nextChunk() {
-        this.chunkIndex++, this.rangeIndex = 0, this.next()
-      }
-      compare(OO) {
-        return this.from - OO.from || this.startSide - OO.startSide || this.rank - OO.rank || this.to - OO.to || this.endSide - OO.endSide
-      }
-    }
-    class FD {
-      constructor(OO) {
-        this.heap = OO
-      }
-      static from(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          TO = [];
-        for (let SO = 0; SO < OO.length; SO++)
-          for (let HO = OO[SO]; !HO.isEmpty; HO = HO.nextLayer) HO.LMO >= MO && TO.push(new mD(HO, DO, MO, SO));
-        return 1 == TO.length ? TO[0] : new FD(TO)
-      }
-      get startSide() {
-        return this.value ? this.value.startSide : 0
-      }
-      goto(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let MO of this.heap) MO.goto(OO, DO);
-        for (let MO = this.heap.length >> 1; MO >= 0; MO--) tD(this.heap, MO);
-        return this.next(), this
-      }
-      forward(OO, DO) {
-        for (let MO of this.heap) MO.forward(OO, DO);
-        for (let MO = this.heap.length >> 1; MO >= 0; MO--) tD(this.heap, MO);
-        (this.to - OO || this.value.endSide - DO) < 0 && this.next()
-      }
-      next() {
-        if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
-        else {
-          let OO = this.heap[0];
-          this.from = OO.from, this.to = OO.to, this.value = OO.value, this.rank = OO.rank, OO.value && OO.next(), tD(this.heap, 0)
-        }
-      }
-    }
-
-    function tD(OO, DO) {
-      for (let MO = OO[DO];;) {
-        let TO = 1 + (DO << 1);
-        if (TO >= OO.length) break;
-        let SO = OO[TO];
-        if (TO + 1 < OO.length && SO.compare(OO[TO + 1]) >= 0 && (SO = OO[TO + 1], TO++), MO.compare(SO) < 0) break;
-        OO[TO] = MO, OO[DO] = SO, DO = TO
-      }
-    }
-    class oD {
-      constructor(OO, DO, MO) {
-        this.gMO = MO, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = FD.from(OO, DO, MO)
-      }
-      goto(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(OO, DO), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = OO, this.endSide = DO, this.openStart = -1, this.next(), this
-      }
-      forward(OO, DO) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - OO || this.active[this.minActive].endSide - DO) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(OO, DO)
-      }
-      removeActive(OO) {
-        bD(this.active, OO), bD(this.activeTo, OO), bD(this.activeRank, OO), this.minActive = nD(this.active, this.activeTo)
-      }
-      addActive(OO) {
-        let DO = 0,
-          {
-            value: MO,
-            to: TO,
-            rank: SO
-          } = this.cursor;
-        for (; DO < this.activeRank.length && (SO - this.activeRank[DO] || TO - this.activeTo[DO]) > 0;) DO++;
-        GD(this.active, DO, MO), GD(this.activeTo, DO, TO), GD(this.activeRank, DO, SO), OO && GD(OO, DO, this.cursor.from), this.minActive = nD(this.active, this.activeTo)
-      }
-      next() {
-        let OO = this.to,
-          DO = this.point;
-        this.point = null;
-        let MO = this.openStart < 0 ? [] : null;
-        for (;;) {
-          let TO = this.minActive;
-          if (TO > -1 && (this.activeTo[TO] - this.cursor.from || this.active[TO].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[TO] > OO) {
-              this.to = this.activeTo[TO], this.endSide = this.active[TO].endSide;
-              break
+        }), !0
+      })), () => {
+        uP.current = null, VP.current = null, qP(null)
+      })), [qP, eP]);
+      const AP = Pe ? eP ? null : null !== ae && void 0 !== ae ? ae : Ve.c : cP.d,
+        nP = yP(uP, AP);
+      lP(uP, me), (0, Ze.i)("FormatCode", (() => {
+        if (!QP || !uP.current || eP) return;
+        const {
+          eR: ee,
+          fsMap: Ne
+        } = QP, Me = ee.getSourceFile(pP).getFullText();
+        let qe = 0;
+        if (Pe && ce)
+          for (const [Pe, te] of Object.entries(ce)) Pe !== (null !== ae && void 0 !== ae ? ae : Ve.c) && (qe += te.length);
+        const ye = function(ee, Pe, Ne, Me, qe) {
+          const ye = ee.languageService.getFormattingEditsForDocument(Me, eM);
+          if (!ye.length) return Ke.e.error("Code is already formatted.");
+          ye.sort(((ee, Pe) => Pe.span.start - ee.span.start));
+          let Ye = ee.getSourceFile(Me).getFullText();
+          for (const te of ye) Ye = Ye.slice(0, te.span.start) + te.ft + Ye.slice(te.span.start + te.span.length);
+          return Ye !== (Ne ? (0, Se.m)(Ye, qe) : (0, Se.l)(Ye)) ? Ke.e.error("Formatting the code will go beyond the character limit.") : Ke.e.value(Ye)
+        }(ee, 0, Pe, pP, qe);
+        if (ye.isError()) return void me({
+          message: ye.asError().message,
+          type: "warning"
+        });
+        const Ye = ye.getValue();
+        Ye && (uP.current.dispatch({
+          changes: {
+            from: 0,
+            to: Me.length,
+            insert: Ye
+          },
+          selection: {
+            anchor: Ye.length
+          }
+        }), vN(ee, pP, Ye), te(Ye))
+      }));
+      const UP = (0, Ye.useMemo)((() => {
+        if (!QP) return [];
+        const {
+          eR: ee,
+          fsMap: Ne
+        } = QP;
+        ! function(ee, Pe, Ne, Me) {
+          if (ee.getSourceFile(Ne)) return;
+          const qe = Me || "\n";
+          Pe.set(Ne, qe), ee.createFile(Ne, qe)
+        }(ee, Ne, pP, (eP ? KP.current : jP.current) || "\n");
+        const Ye = Pe && iN(eP ? null !== PP && void 0 !== PP ? PP : "index.ts" : ae),
+          te = [(0, qe.c)({
+            jsx: !1,
+            typescript: Ye
+          }), ye.d.highest(ye.b.domEventHandlers({
+            keydown: ee => (ee.stopPropagation(), !1)
+          })), ye.d.lowest(ye.b.domEventHandlers({
+            keydown: ee => "Escape" === ee.key && (ZP.current(), !0)
+          })), (0, Me.d)({
+            override: [AN(ee, pP)],
+            addToOptions: [nN]
+          }), ke.n.fromClass(class {
+            constructor(ee) {
+              this.view = ee, this.timeout = null, this.scheduleParse()
             }
-            this.removeActive(TO), MO && bD(MO, TO)
-          } else {
-            if (!this.cursor.value) {
-              this.to = this.endSide = 1e9;
-              break
+            update(ee) {
+              (ee.docChanged || ee.viewportChanged) && this.scheduleParse()
             }
-            if (this.cursor.from > OO) {
-              this.to = this.cursor.from, this.endSide = this.cursor.startSide;
-              break
-            } {
-              let OO = this.cursor.value;
-              if (OO.point) {
-                if (!(DO && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = OO, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = OO.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
-                  break
+            destroy() {
+              null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
+            }
+            scheduleParse() {
+              null === this.timeout && (this.timeout = setTimeout((() => {
+                this.timeout = null;
+                const ee = this.view.viewport.to;
+                (0, Ee.lb)(this.view.state, ee) || (0, Ee.K)(this.view, ee, Te) || this.scheduleParse()
+              }), oe))
+            }
+          }), ...be, ...MP, ye.b.lineWrapping, ye.h.define({
+            create: aN(ee, Ce, pP),
+            update(Pe, Ne) {
+              const Me = Ne.effects.some((ee => ee.is(PM)));
+              return Ne.docChanged || Ne.selection || Me ? (vN(ee, pP, Ne.state.doc.toString()), aN(ee, Ce, pP)(Ne.state)) : Pe
+            },
+            provide: ee => ye.p.computeN([ee], (Pe => Pe.field(ee)))
+          }), (0, ye.o)(bN(ee, pP)), (0, He.c)(ON(Pe, ee, pP)), ye.j.fromClass(class {
+            constructor(ee) {
+              this.view = ee, this.searchPanel = null
+            }
+            update(ee) {
+              const Pe = ee.view.dom.querySelector(".cm-search");
+              if (Pe !== this.searchPanel) {
+                if (this.searchPanel = Pe, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ee => {
+                  "Escape" === ee.key && (0, ue.c)(this.view), ee.stopPropagation()
+                }))
+              }
+            }
+          })];
+        var le;
+        Pe && !eP && DP && te.push((le = {
+          source: Ae.d,
+          now: Date.now,
+          translate: XP,
+          plainWords: dP
+        }, [kP.init((() => JP(le))), vP(le), wP(le)])), YP && !eP && te.push(NN(Pe ? null !== ae && void 0 !== ae ? ae : Ve.c : cP.d, tP)), sP && !eP && te.push(DN(Pe ? null !== ae && void 0 !== ae ? ae : Ve.c : cP.d, {
+          errors: zP,
+          logs: WP
+        }, sP));
+        const se = HP.current;
+        if (se && !eP) {
+          te.push(... function(ee, Pe, Ne, Me, qe) {
+            let ye = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const Ye = (0, Fe.A)(Ne),
+              te = ke.n.fromClass(class {
+                constructor(ee) {
+                  this.view = ee, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = ve.l.subscribe("codeCollab", (ee => {
+                    ee.docKey === Ye && ee.type === Fe.i.Updates && (ee.updates ? this.applyUpdates(ee.updates) : this.pull())
+                  })), this.runToken = ve.l.subscribe("codeCollabRun", (ee => {
+                    ee.docKey === Ye && (this.queuedRuns.push({
+                      runId: ee.runId,
+                      queuedAt: Date.now()
+                    }), this.sendRuns())
+                  })), this.pull()
                 }
-                this.cursor.next()
-              } else this.addActive(MO), this.cursor.next()
+                sendRuns() {
+                  if ((0, ze.k)(this.view.state).length > 0) return;
+                  const ee = Date.now() - Ae.c / 2;
+                  for (const {
+                      runId: Pe,
+                      queuedAt: Ne
+                    }
+                    of this.queuedRuns) Ne >= ee && De.gameBridge.send("sendCodeCollab", {
+                    Aq: Fe.e.Run,
+                    nq: Ye,
+                    Uq: Pe
+                  });
+                  this.queuedRuns = []
+                }
+                applyUpdates(ee) {
+                  const Pe = JSON.parse(ee).map((ee => ({
+                    clientID: ee.clientID,
+                    changes: We.ChangeSet.fromJSON(ee.changes)
+                  })));
+                  Pe.length > 0 && (this.view.dispatch((0, ze.g)(this.view.state, Pe)), qe && qe(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                }
+                clearPushState() {
+                  this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
+                }
+                update(ee) {
+                  ye && (ee.docChanged && this.push(), this.sendCursor())
+                }
+                push() {
+                  const ee = (0, ze.k)(this.view.state);
+                  if (this.pushing || !ee.length) return;
+                  const Pe = Date.now() - this.lastPushTime;
+                  if (Pe < we) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                    this.pushDelayTimeout = null, this.push()
+                  }), we - Pe)));
+                  this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
+                    this.clearPushState(), this.push()
+                  }), ne);
+                  const Ne = (0, ze.e)(this.view.state),
+                    qe = ee.map((ee => ({
+                      clientID: ee.clientID,
+                      changes: ee.changes.toJSON()
+                    }))),
+                    ye = JSON.stringify(qe);
+                  ye.length <= Fe.j ? De.gameBridge.send("sendCodeCollab", {
+                    Aq: Fe.e.Push,
+                    nq: Ye,
+                    Uq: Ne,
+                    Tq: ye
+                  }) : (0, pe.postJsonWithMetricsCookiesAndJsonResponse)(`${Me.gsUrl}/code/collab-push`, Je.k["collab-push"].toBuffer({
+                    gameNameWithVariation: Me.gameNameWithVariation,
+                    lobbyName: Me.lobbyName,
+                    docKey: Ye,
+                    version: Ne,
+                    updates: ye
+                  }), {
+                    retries: 0
+                  }).catch((ee => {
+                    console.error("[CodeCollab] HTTP push failed", ee)
+                  }))
+                }
+                pull() {
+                  if (this.destroyed) return;
+                  if (this.pulling) return void(this.pullPending = !0);
+                  this.pulling = !0, this.pullPending = !1;
+                  const ee = (0, ze.e)(this.view.state);
+                  (0, pe.postJsonWithMetricsCookiesAndJsonResponse)(`${Me.gsUrl}/code/collab-pull`, Je.k["collab-pull"].toBuffer({
+                    gameNameWithVariation: Me.gameNameWithVariation,
+                    lobbyName: Me.lobbyName,
+                    docKey: Ye,
+                    fromVersion: ee
+                  }), {
+                    retries: 1
+                  }).then((ee => {
+                    this.destroyed || (ee.fullDoc ? ve.l.Dx("codeCollabRejoin", {
+                      docKey: Ye,
+                      doc: ee.fullDoc,
+                      version: ee.version
+                    }) : this.applyUpdates(ee.updates))
+                  })).catch((ee => {
+                    console.error("[CodeCollab] Pull failed", ee)
+                  })).finally((() => {
+                    this.pulling = !1, this.pullPending && this.pull()
+                  }))
+                }
+                sendCursor() {
+                  const ee = Date.now();
+                  if (ee - this.lastCursorSent < Ue) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                    this.cursorTimeout = null, this.sendCursor()
+                  }), Ue)));
+                  this.lastCursorSent = ee;
+                  const Pe = this.view.state.selection.main;
+                  De.gameBridge.send("sendCodeCollab", {
+                    Aq: Fe.e.Cursor,
+                    nq: Ye,
+                    rq: Pe.anchor,
+                    Bq: Pe.head
+                  })
+                }
+                destroy() {
+                  this.destroyed = !0, ve.l.unsubscribe(this.subToken), ve.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                }
+              });
+            return [(0, ze.c)({
+              startVersion: ee,
+              clientID: Pe
+            }), te]
+          }(RP, LP, se.docKey, se.httpConfig, (ee => {
+            var Pe;
+            null === (Pe = hP.current) || void 0 === Pe || Pe.call(hP, ee)
+          }), Re));
+          const ee = function(ee, Pe) {
+            const Ne = (0, Fe.A)(ee);
+            return {
+              extensions: [Ie],
+              connect(ee) {
+                if (Pe) {
+                  const Ne = Pe.map((ee => Ge.of({
+                    playerId: ee.playerId,
+                    playerName: ee.playerName,
+                    colour: ee.colour,
+                    anchor: ee.anchor,
+                    head: ee.head,
+                    lastMoved: Date.now()
+                  })));
+                  Ne.length > 0 && ee.dispatch({
+                    effects: Ne
+                  })
+                }
+                const Me = ve.l.subscribe("codeCollab", (Pe => {
+                    if (Pe.docKey === Ne)
+                      if (Pe.type === Fe.i.RemoteCursor) ee.dispatch({
+                        effects: Ge.of({
+                          playerId: Pe.playerId,
+                          playerName: Pe.playerName,
+                          colour: Pe.colour,
+                          anchor: Pe.anchor,
+                          head: Pe.head,
+                          lastMoved: Date.now()
+                        })
+                      });
+                      else if (Pe.type === Fe.i.Presence) {
+                      const Ne = JSON.parse(Pe.peers),
+                        Me = new Set(Ne.map((ee => ee.playerId))),
+                        qe = ee.state.field(Ie),
+                        ye = [];
+                      for (const [ee] of qe.cursors) Me.has(ee) || ye.push(re.of(ee));
+                      ye.length > 0 && ee.dispatch({
+                        effects: ye
+                      })
+                    }
+                  })),
+                  qe = setInterval((() => {
+                    ee.dom.isConnected ? ee.dispatch({
+                      effects: Be.of(Date.now())
+                    }) : clearInterval(qe)
+                  }), ge);
+                return () => {
+                  ve.l.unsubscribe(Me), clearInterval(qe)
+                }
+              }
             }
-          }
+          }(se.docKey, se.existingCursors);
+          te.push(...ee.extensions), SP.current = ee.connect
+        } else SP.current = null;
+        return te
+      }), [Pe, QP, Ce, RP, LP, pP, ae, eP, PP, Re, YP, tP, zP, WP, DP, sP]);
+      if (!QP || !ie && !eP) return (0, wN.jsx)("div", {
+        className: "CodeEditorContent",
+        children: (0, wN.jsx)(Xe.b, {})
+      });
+      const EP = eP ? `plugin-${eP}-${null!==PP&&void 0!==PP?PP:"index.ts"}` : ie ? `collab-${ie.clientID}` : `local-${Pe}`;
+      return (0, wN.jsx)(ye.m, {
+        value: eP ? null !== NP && void 0 !== NP ? NP : "" : Ne,
+        onChange: te,
+        extensions: UP,
+        className: "CodeEditorContent",
+        theme: fe ? OP : "dark",
+        editable: Re && !eP,
+        basicSetup: NM,
+        onCreateEditor: ee => {
+          var Pe;
+          uP.current = ee, VP.current = null !== (Pe = null === ie || void 0 === ie ? void 0 : ie.clientID) && void 0 !== Pe ? Pe : null, nP(ee), FP.current && FP.current(), SP.current && (FP.current = SP.current(ee))
         }
-        if (MO) {
-          this.openStart = 0;
-          for (let DO = MO.length - 1; DO >= 0 && MO[DO] < OO; DO--) this.openStart++
-        }
-      }
-      activeForPoint(OO) {
-        if (!this.active.length) return this.active;
-        let DO = [];
-        for (let MO = this.active.length - 1; MO >= 0 && !(this.activeRank[MO] < this.pointRank); MO--)(this.activeTo[MO] > OO || this.activeTo[MO] == OO && this.active[MO].endSide >= this.point.endSide) && DO.push(this.active[MO]);
-        return DO.reverse()
-      }
-      openEnd(OO) {
-        let DO = 0;
-        for (let MO = this.activeTo.length - 1; MO >= 0 && this.activeTo[MO] > OO; MO--) DO++;
-        return DO
-      }
-    }
-
-    function vD(OO, DO, MO, TO, SO, HO) {
-      OO.goto(DO), MO.goto(TO);
-      let IO = TO + SO,
-        uO = TO,
-        kO = TO - DO,
-        aO = !!HO.boundChange;
-      for (let QO = !1;;) {
-        let DO = OO.to + kO - MO.to,
-          TO = DO || OO.endSide - MO.endSide,
-          SO = TO < 0 ? OO.to + kO : MO.to,
-          LO = Math.min(SO, IO);
-        if (OO.point || MO.point ? (OO.point && MO.point && dD(OO.point, MO.point) && VD(OO.activeForPoint(OO.to), MO.activeForPoint(MO.to)) || HO.comparePoint(uO, LO, OO.point, MO.point), QO = !1) : (QO && HO.boundChange(uO), LO > uO && !VD(OO.active, MO.active) && HO.compareRange(uO, LO, OO.active, MO.active), aO && LO < IO && (DO || OO.openEnd(SO) != MO.openEnd(SO)) && (QO = !0)), SO > IO) break;
-        uO = SO, TO <= 0 && OO.next(), TO >= 0 && MO.next()
-      }
-    }
-
-    function VD(OO, DO) {
-      if (OO.length != DO.length) return !1;
-      for (let MO = 0; MO < OO.length; MO++)
-        if (OO[MO] != DO[MO] && !dD(OO[MO], DO[MO])) return !1;
-      return !0
-    }
-
-    function bD(OO, DO) {
-      for (let MO = DO, TO = OO.length - 1; MO < TO; MO++) OO[MO] = OO[MO + 1];
-      OO.pop()
-    }
-
-    function GD(OO, DO, MO) {
-      for (let TO = OO.length - 1; TO >= DO; TO--) OO[TO + 1] = OO[TO];
-      OO[DO] = MO
-    }
-
-    function nD(OO, DO) {
-      let MO = -1,
-        TO = 1e9;
-      for (let SO = 0; SO < DO.length; SO++)(DO[SO] - TO || OO[SO].endSide - OO[MO].endSide) < 0 && (MO = SO, TO = DO[SO]);
-      return MO
-    }
-
-    function OM(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : OO.length,
-        TO = 0;
-      for (let SO = 0; SO < MO && SO < OO.length;) 9 == OO.charCodeAt(SO) ? (TO += DO - TO % DO, SO++) : (TO++, SO = AO(OO, SO));
-      return TO
-    }
-
-    function DM(OO, DO, MO, TO) {
-      for (let SO = 0, HO = 0;;) {
-        if (HO >= DO) return SO;
-        if (SO == OO.length) break;
-        HO += 9 == OO.charCodeAt(SO) ? MO - HO % MO : 1, SO = AO(OO, SO)
-      }
-      return !0 === TO ? -1 : OO.length
+      }, EP)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

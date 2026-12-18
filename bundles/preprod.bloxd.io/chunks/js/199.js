@@ -1,566 +1,566 @@
 export const id = 199;
 export const ids = [199];
 export const modules = {
-  43880: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => uO,
-      e: () => kO
+  43788: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => le
     });
-    var TO = MO(41168),
-      SO = MO(43887),
-      HO = MO(5872),
-      IO = MO(3099);
+    var Me = Ne(41106),
+      qe = Ne(43797),
+      ye = Ne(6e3),
+      Ye = Ne(3152);
 
-    function uO() {
-      (0, IO.k)() && (0, TO.j)()
+    function te() {
+      (0, Ye.i)() && (0, Me.p)()
     }
 
-    function kO() {
-      (0, HO.g)() && (0, SO.j)()
+    function le() {
+      (0, ye.g)() && (0, qe.j)()
     }
   },
-  43900: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => aO,
-      e: () => QO
+  43815: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      f: () => Qe
     });
-    var TO = MO(43905),
-      SO = MO(43866),
-      HO = MO(6857),
-      IO = MO(957),
-      uO = MO(41428),
-      kO = MO(43880);
-    async function aO(OO, DO) {
-      return await Promise.all([(0, HO.k)(void 0, !0), (0, IO.j)()]), (0, kO.d)(), (0, kO.e)(), (0, TO.p)(OO, SO.g, {
-        ...DO,
-        memoryMaximumBytes: (0, uO.l)()
+    var Me = Ne(43820),
+      qe = Ne(43766),
+      ye = Ne(6891),
+      Ye = Ne(1014),
+      te = Ne(41374),
+      le = Ne(43788);
+    async function se(ee, Pe) {
+      return await Promise.all([(0, ye.f)(void 0, !0), (0, Ye.n)()]), (0, le.c)(), (0, le.f)(), (0, Me.u)(ee, qe.i, {
+        ...Pe,
+        memoryMaximumBytes: (0, te.k)()
       })
     }
-    async function QO() {
-      return await (0, HO.k)(void 0, !0), (0, TO.u)((0, uO.l)())
+    async function Qe() {
+      return await (0, ye.f)(void 0, !0), (0, Me.A)((0, te.k)())
     }
   },
-  43876: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/bloxd_wasm_models_bg.236e9f5d19e9b67db3be.wasm"
+  43779: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/bloxd_wasm_models_bg.2ef6bb0149c6add17a24.wasm"
   },
-  43873: (OO, DO, MO) => {
-    OO.exports = MO.p + "static/media/bloxd_wasm_workers_bg.50db57e7149f5599172c.wasm"
+  43772: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/bloxd_wasm_workers_bg.25cf80aace9e4102e934.wasm"
   },
-  43905: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => XO,
-      g: () => ZO,
-      k: () => AO,
-      l: () => PO,
-      n: () => UO,
-      p: () => xO,
-      q: () => pO,
-      u: () => CO
+  43820: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => Ve,
+      d: () => He,
+      g: () => Fe,
+      j: () => Ke,
+      m: () => he,
+      q: () => Ze,
+      u: () => ue,
+      x: () => Xe
     });
-    var TO = MO(3330),
-      SO = MO(3353),
-      HO = MO(41168),
-      IO = MO(10066),
-      uO = MO(7561),
-      kO = MO(43887);
-    let aO = null,
-      QO = !1;
-    const LO = new Map,
-      gO = new Map;
-    let zO = null;
+    var Me = Ne(3393),
+      qe = Ne(3412),
+      ye = Ne(41106),
+      Ye = Ne(10224),
+      te = Ne(7653),
+      le = Ne(43797);
+    let se = null,
+      Qe = !1;
+    const xe = new Map,
+      Re = new Map;
+    let Le = null;
 
-    function EO(OO) {
-      const DO = DO => OO.filter((OO => LO.get(OO)?.state === DO)).length,
-        MO = DO("compiled");
-      return MO > 0 && MO === OO.length ? "compiled" : MO + DO("compiling") > 0 ? "compiling" : "none"
+    function me(ee) {
+      const Pe = Pe => ee.filter((ee => xe.get(ee)?.state === Pe)).length,
+        Ne = Pe("compiled");
+      return Ne > 0 && Ne === ee.length ? "compiled" : Ne + Pe("compiling") > 0 ? "compiling" : "none"
     }
 
-    function PO() {
-      return zO ?? EO([...LO.keys()])
+    function he() {
+      return Le ?? me([...xe.keys()])
     }
 
-    function xO(OO, DO, MO) {
-      if (null === aO) aO = KO(OO, DO, MO?.memoryMaximumBytes);
-      else if (function(OO, DO, MO) {
-          DO !== OO.build ? console.warn(`Bloxd wasm: ${DO.name} was asked for after ${OO.build.name} started loading, which this thread keeps`) : MO.name !== OO.workers.name && console.warn(`Bloxd wasm: ${MO.name} was asked for workers after ${OO.workers.name}, which this thread keeps`)
-        }(aO, OO, DO), aO.recycled && null !== aO.LL.compiled) return aO = wO(aO.build, aO.workers, aO.LL.compiled, MO?.memoryMaximumBytes ?? aO.memoryMaximumBytes), aO.loaded;
-      return MO?.reloadFailedDownload && !QO && (0, TO.W)() && (QO = !0, aO = KO(aO.build, aO.workers, aO.memoryMaximumBytes)), aO.loaded
+    function ue(ee, Pe, Ne) {
+      if (null === se) se = Se(ee, Pe, Ne?.memoryMaximumBytes);
+      else if (function(ee, Pe, Ne) {
+          Pe !== ee.build ? console.warn(`Bloxd wasm: ${Pe.name} was asked for after ${ee.build.name} started loading, which this thread keeps`) : Ne.name !== ee.workers.name && console.warn(`Bloxd wasm: ${Ne.name} was asked for workers after ${ee.workers.name}, which this thread keeps`)
+        }(se, ee, Pe), se.recycled && null !== se.Ax.compiled) return se = de(se.build, se.workers, se.Ax.compiled, Ne?.memoryMaximumBytes ?? se.memoryMaximumBytes), se.loaded;
+      return Ne?.reloadFailedDownload && !Qe && (0, Me.X)() && (Qe = !0, se = Se(se.build, se.workers, se.memoryMaximumBytes)), se.loaded
     }
 
-    function XO() {
-      return null !== aO && !aO.recycled && null !== aO.LL.compiled && "ready" === (0, TO.w)() && (0, TO.l)() === aO.build && "function" === typeof aO.build.bindings.pg
+    function He() {
+      return null !== se && !se.recycled && null !== se.Ax.compiled && "ready" === (0, Me.w)() && (0, Me.l)() === se.build && "function" === typeof se.build.bindings.iR
     }
 
-    function pO() {
-      return !(null === aO || !XO()) && (aO.build.bindings.pg(), (0, TO.Z)(), gO.clear(), aO = {
-        ...aO,
-        loaded: (0, SO.h)((OO => {
-          OO(!1)
+    function Xe() {
+      return !(null === se || !He()) && (se.build.bindings.iR(), (0, Me.Z)(), Re.clear(), se = {
+        ...se,
+        loaded: (0, qe.i)((ee => {
+          ee(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function wO(OO, DO, MO, SO) {
-      const HO = (0, TO.C)((() => ((0, uO.m)(), gO.clear(), gO.set(OO.name, {
-        path: "LL",
+    function de(ee, Pe, Ne, qe) {
+      const ye = (0, Me.D)((() => ((0, te.p)(), Re.clear(), Re.set(ee.name, {
+        path: "Ax",
         ms: 0
-      }), gO.set(DO.name, {
-        path: "LL",
+      }), Re.set(Pe.name, {
+        path: "Ax",
         ms: 0
-      }), Promise.resolve(MO))), OO, SO);
+      }), Promise.resolve(Ne))), ee, qe);
       return {
-        build: OO,
-        workers: DO,
-        memoryMaximumBytes: SO,
-        loaded: HO,
-        LL: {
-          compiled: MO
+        build: ee,
+        workers: Pe,
+        memoryMaximumBytes: qe,
+        loaded: ye,
+        Ax: {
+          compiled: Ne
         },
         recycled: !1
       }
     }
 
-    function CO(OO) {
-      if (null === aO) return (0, SO.h)((OO => {
-        OO(!1)
+    function Ve(ee) {
+      if (null === se) return (0, qe.i)((ee => {
+        ee(!1)
       }));
-      if (!aO.recycled && (0, TO.S)()) {
+      if (!se.recycled && (0, Me.T)()) {
         const {
-          build: DO,
-          workers: MO,
-          LL: TO
-        } = aO, SO = OO ?? aO.memoryMaximumBytes;
-        aO = null === TO.compiled ? KO(DO, MO, SO) : wO(DO, MO, TO.compiled, SO)
+          build: Pe,
+          workers: Ne,
+          Ax: Me
+        } = se, qe = ee ?? se.memoryMaximumBytes;
+        se = null === Me.compiled ? Se(Pe, Ne, qe) : de(Pe, Ne, Me.compiled, qe)
       }
-      return aO.loaded
+      return se.loaded
     }
 
-    function ZO(OO, DO) {
-      if (null !== aO) return (0, SO.e)([]);
-      const MO = OO.filter((OO => !LO.has(OO.name))).map((OO => {
-        const MO = new AbortController,
-          TO = () => {
-            uO.downloaded = !1, null !== aO && MO.abort()
+    function Fe(ee, Pe) {
+      if (null !== se) return (0, qe.f)([]);
+      const Ne = ee.filter((ee => !xe.has(ee.name))).map((ee => {
+        const Ne = new AbortController,
+          Me = () => {
+            te.downloaded = !1, null !== se && Ne.abort()
           },
-          uO = {
-            compiled: (0, HO.d)((() => (0, kO.d)(OO, (0, IO.d)(OO.name, "ahead"), {
-              priority: DO,
-              WO: MO.signal,
+          te = {
+            compiled: (0, ye.e)((() => (0, le.d)(ee, (0, Ye.e)(ee.name, "ahead"), {
+              priority: Pe,
+              fN: Ne.signal,
               onDownloaded: () => {
-                uO.downloaded = !0
+                te.downloaded = !0
               },
-              onRefetch: TO,
+              onRefetch: Me,
               retries: {
-                onRetry: TO
+                onRetry: Me
               }
             }))),
-            cancel: MO,
+            cancel: Ne,
             downloaded: !1,
             state: "compiling"
           };
-        return LO.set(OO.name, uO), (0, SO.h)((DO => {
-          (0, SO.r)(uO.compiled, (() => {
-            uO.downloaded = !0, uO.state = "compiled", DO()
-          }), (TO => {
-            uO.state = "failed", MO.signal.aborted || console.warn(`Bloxd wasm: ${OO.name}'s compile ahead of the load failed: the load compiles it afresh`, TO), DO()
+        return xe.set(ee.name, te), (0, qe.i)((Pe => {
+          (0, qe.t)(te.compiled, (() => {
+            te.downloaded = !0, te.state = "compiled", Pe()
+          }), (Me => {
+            te.state = "failed", Ne.signal.aborted || console.warn(`Bloxd wasm: ${ee.name}'s compile ahead of the load failed: the load compiles it afresh`, Me), Pe()
           }))
         }))
       }));
-      return (0, SO.e)(MO)
+      return (0, qe.f)(Ne)
     }
 
-    function KO(OO, DO, MO) {
-      zO ??= EO(DO.name === OO.name ? [OO.name] : [OO.name, DO.name]);
-      const HO = {
+    function Se(ee, Pe, Ne) {
+      Le ??= me(Pe.name === ee.name ? [ee.name] : [ee.name, Pe.name]);
+      const ye = {
           compiled: null
         },
-        IO = (0, TO.C)((async () => {
-          (0, uO.m)(), gO.clear();
-          const MO = sO(OO),
-            TO = DO.name === OO.name ? MO : sO(DO);
+        Ye = (0, Me.D)((async () => {
+          (0, te.p)(), Re.clear();
+          const Ne = je(ee),
+            Me = Pe.name === ee.name ? Ne : je(Pe);
           for (const {
-              cancel: OO
+              cancel: ee
             }
-            of LO.values()) OO.abort();
-          LO.clear(), await (0, SO.e)([MO, TO]);
-          const IO = await MO,
-            kO = await TO;
-          return (0, uO.m)(), HO.compiled = {
-            module: IO,
-            workerModule: kO
-          }, HO.compiled
-        }), OO, MO);
+            of xe.values()) ee.abort();
+          xe.clear(), await (0, qe.f)([Ne, Me]);
+          const Ye = await Ne,
+            le = await Me;
+          return (0, te.p)(), ye.compiled = {
+            module: Ye,
+            workerModule: le
+          }, ye.compiled
+        }), ee, Ne);
       return {
-        build: OO,
-        workers: DO,
-        memoryMaximumBytes: MO,
-        loaded: IO,
-        LL: HO,
+        build: ee,
+        workers: Pe,
+        memoryMaximumBytes: Ne,
+        loaded: Ye,
+        Ax: ye,
         recycled: !1
       }
     }
 
-    function UO(OO) {
-      return gO.get(OO)
+    function Ze(ee) {
+      return Re.get(ee)
     }
 
-    function sO(OO) {
-      let DO = performance.now();
-      const MO = LO.get(OO.name);
-      LO.delete(OO.name);
-      const TO = !0 === MO?.downloaded ? MO : void 0;
-      return void 0 !== MO && void 0 === TO && MO.cancel.abort(), (0, SO.h)(((MO, IO) => {
-        const uO = (TO, SO) => {
-            gO.set(OO.name, {
-              path: SO,
-              ms: performance.now() - DO
-            }), MO(TO)
+    function je(ee) {
+      let Pe = performance.now();
+      const Ne = xe.get(ee.name);
+      xe.delete(ee.name);
+      const Me = !0 === Ne?.downloaded ? Ne : void 0;
+      return void 0 !== Ne && void 0 === Me && Ne.cancel.abort(), (0, qe.i)(((Ne, Ye) => {
+        const te = (Me, qe) => {
+            Re.set(ee.name, {
+              path: qe,
+              ms: performance.now() - Pe
+            }), Ne(Me)
           },
-          kO = () => {
-            (0, SO.r)(RO(OO, "load", {}, (() => {
-              (0, HO.h)() && (DO = performance.now())
-            })), (OO => {
+          le = () => {
+            (0, qe.t)(ze(ee, "load", {}, (() => {
+              (0, ye.l)() && (Pe = performance.now())
+            })), (ee => {
               let {
-                module: DO,
-                path: MO
-              } = OO;
-              uO(DO, MO)
-            }), IO)
+                module: Pe,
+                path: Ne
+              } = ee;
+              te(Pe, Ne)
+            }), Ye)
           };
-        void 0 === TO ? kO() : (0, SO.r)(TO.compiled, (OO => {
-          uO(OO, "ahead")
-        }), kO)
+        void 0 === Me ? le() : (0, qe.t)(Me.compiled, (ee => {
+          te(ee, "ahead")
+        }), le)
       }))
     }
-    async function AO(OO, DO) {
+    async function Ke(ee, Pe) {
       const {
-        module: MO
-      } = await RO(OO, "optional", {
-        retries: DO
+        module: Ne
+      } = await ze(ee, "optional", {
+        retries: Pe
       });
-      return MO
+      return Ne
     }
-    async function RO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        TO = arguments.length > 3 ? arguments[3] : void 0;
-      const SO = () => (TO?.(), (0, kO.g)(OO, (0, IO.d)(OO.name, DO), MO));
-      return await ("optional" === DO ? (0, HO.g)(SO) : (0, HO.d)(SO))
+    async function ze(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Me = arguments.length > 3 ? arguments[3] : void 0;
+      const qe = () => (Me?.(), (0, le.g)(ee, (0, Ye.e)(ee.name, Pe), Ne));
+      return await ("optional" === Pe ? (0, ye.i)(qe) : (0, ye.e)(qe))
     }
   },
-  43866: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => SO,
-      g: () => TO
+  43766: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => Me
     });
-    const TO = {
+    const Me = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new MO.U(MO(43873))
+        return new Ne.U(Ne(43772))
       }
     };
-    const SO = {
+    const qe = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new MO.U(MO(43876))
+        return new Ne.U(Ne(43779))
       }
     }
   },
-  41168: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO,
-      g: () => aO,
-      h: () => QO,
-      j: () => HO
+  41106: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      i: () => se,
+      l: () => Qe,
+      p: () => ye
     });
-    var TO = MO(3353);
-    let SO = null;
+    var Me = Ne(3412);
+    let qe = null;
 
-    function HO() {
-      if (null === SO) {
-        const OO = (0, TO.h)((OO => {
-          OO()
+    function ye() {
+      if (null === qe) {
+        const ee = (0, Me.i)((ee => {
+          ee()
         }));
-        SO = {
-          core: OO,
-          optional: OO
+        qe = {
+          core: ee,
+          optional: ee
         }
       }
     }
 
-    function IO(OO) {
-      return (0, TO.h)((DO => {
-        const MO = () => {
-          DO()
+    function Ye(ee) {
+      return (0, Me.i)((Pe => {
+        const Ne = () => {
+          Pe()
         };
-        (0, TO.r)(OO, MO, MO)
+        (0, Me.t)(ee, Ne, Ne)
       }))
     }
 
-    function uO(OO, DO) {
-      return (0, TO.h)(((MO, SO) => {
-        const HO = () => {
-          let OO;
+    function te(ee, Pe) {
+      return (0, Me.i)(((Ne, qe) => {
+        const ye = () => {
+          let ee;
           try {
-            OO = DO()
-          } catch (HO) {
-            return void SO(HO)
-          }(0, TO.r)(OO, MO, SO)
+            ee = Pe()
+          } catch (ye) {
+            return void qe(ye)
+          }(0, Me.t)(ee, Ne, qe)
         };
-        (0, TO.r)(OO, HO, HO)
+        (0, Me.t)(ee, ye, ye)
       }))
     }
 
-    function kO(OO) {
-      if (null === SO) return OO();
-      const DO = uO(SO.core, OO);
-      return SO.core = IO(DO), DO
+    function le(ee) {
+      if (null === qe) return ee();
+      const Pe = te(qe.core, ee);
+      return qe.core = Ye(Pe), Pe
     }
 
-    function aO(OO) {
-      if (null === SO) return OO();
-      const DO = SO.optional,
-        MO = uO((0, TO.h)((OO => {
-          const MO = () => {
-              OO()
+    function se(ee) {
+      if (null === qe) return ee();
+      const Pe = qe.optional,
+        Ne = te((0, Me.i)((ee => {
+          const Ne = () => {
+              ee()
             },
-            HO = () => {
-              (0, TO.r)((0, TO.h)((OO => {
-                const DO = () => {
-                  const MO = SO?.core;
-                  if (void 0 === MO) return void OO();
-                  const HO = () => {
-                    SO?.core === MO ? OO() : DO()
+            ye = () => {
+              (0, Me.t)((0, Me.i)((ee => {
+                const Pe = () => {
+                  const Ne = qe?.core;
+                  if (void 0 === Ne) return void ee();
+                  const ye = () => {
+                    qe?.core === Ne ? ee() : Pe()
                   };
-                  (0, TO.r)(MO, HO, HO)
+                  (0, Me.t)(Ne, ye, ye)
                 };
-                DO()
-              })), MO, MO)
+                Pe()
+              })), Ne, Ne)
             };
-          (0, TO.r)(DO, HO, HO)
-        })), OO);
-      return SO.optional = IO(MO), MO
+          (0, Me.t)(Pe, ye, ye)
+        })), ee);
+      return qe.optional = Ye(Ne), Ne
     }
 
-    function QO() {
-      return null !== SO
+    function Qe() {
+      return null !== qe
     }
   },
-  10066: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => IO
+  10224: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var TO = MO(3338);
-    const SO = {
-      bloxd_wasm: () => "ac1745b812854f0245e4dcaecd6c4517fd34a0e5cbeae62ae3e5cec2370aef3a",
-      bloxd_wasm_client: () => "b1c62058b6a79b6b6644665e1932d10904aa00b788782516418e1ff72c8403bc",
-      bloxd_wasm_workers: () => "9853c6fa86f7854c166d9d9e5a39c811b2f80ab8466d7158e2fad80ea8bbe1e8",
-      bloxd_wasm_models: () => "0d3fbdd92dc27435d571b4b74c5849530612d424ea837582d540e6c81e273d56",
-      bloxd_wasm_webgpu: () => "67f3d75cfd8aaea5f644c931408cf25c9f5881d164f4b76ffc151d3c0f37b330",
-      bloxd_wasm_webgl: () => "ff98888c91b51657836efeeb58e2e156a8f03b1c854ae285d72b6e318b3f271b",
-      bloxd_wasm_webgl1: () => "fd9a6fc279e51830e6dcfff114425a93a87333cce9e041a85543f48c69f21bea",
-      bloxd_wasm_replay: () => "9b458f53173693283834334c54eec1452c8b1ab08b5037ab7e0bb63432e448dd",
-      bloxd_wasm_recorder: () => "ed4d8434053a4a196614a191a1205d787e6fbd104524fa8ea6471a7ef73a27b8",
-      bloxd_wasm_anim: () => "09f46ac75827827d12893959684881e172a509d0a94435ed90fe37d6b26d4e79",
-      bloxd_wasm_textures: () => "d8e9d184ecdfe946d645e3db58b025e2ec122932639ce3af04d7ffab2d4b6052",
-      bloxd_wasm_shader_pack: () => "ebe393651b15beec8c3cf5761f276cfafe08920002ee98b58dda610998232c77"
+    var Me = Ne(3402);
+    const qe = {
+      bloxd_wasm: () => "c29cda870fbf8c68c4256b5ea72c13b2b67e5c4b2c167cb6036a7d371e065595",
+      bloxd_wasm_client: () => "e316433488805d2c497b619a72c7156abb244aa0cbda935575250f61e6eaa7a0",
+      bloxd_wasm_workers: () => "75ca46cf634e7522200aaee11e0b239c751595852561419e0b5d56ef324ede15",
+      bloxd_wasm_models: () => "582077d26572e56e7d3c9e2508b97855fc7be2d66b4c521816999b25488b41f6",
+      bloxd_wasm_webgpu: () => "57b2d91ff87d1aff48dc696717bdcd8d7b7ccb35eb8152b2dde6821631eb8485",
+      bloxd_wasm_webgl: () => "8fe1c74ae90d84f7e5375da766bd11e224e46319ae201902e24cfd85479b9654",
+      bloxd_wasm_webgl1: () => "912866e0401b143afb6a5802dd7ca9929468b4b5719dc50ee5dfea682124d788",
+      bloxd_wasm_replay: () => "55ea8e13478fe8dc94e9e6b85ec53a948345dbe69be24487aad2d226e2922c34",
+      bloxd_wasm_recorder: () => "cdc35545851eb7158cd0db0608dd14827d974fac57bfd0ad96ea36b6da1285d3",
+      bloxd_wasm_anim: () => "28862d2ce78c0e16fd17d8ffad415700c021be7f74cdf5781334f547f3d9dd28",
+      bloxd_wasm_textures: () => "d457f62bb4b60a6db8d02b7fe0bdfaf67d1383190520ce5b200519f9c93caec7",
+      bloxd_wasm_shader_pack: () => "2a1dce98d16f0b33e67c473e7d2d51459807c035552048d268c09d8e34da63b2"
     };
-    var HO = MO(7561);
+    var ye = Ne(7653);
 
-    function IO(OO, DO) {
-      const MO = Object.prototype.hasOwnProperty.call(SO, OO) ? SO[OO]() : void 0;
-      if (void 0 !== MO) return {
-        sha256: MO,
+    function Ye(ee, Pe) {
+      const Ne = Object.prototype.hasOwnProperty.call(qe, ee) ? qe[ee]() : void 0;
+      if (void 0 !== Ne) return {
+        sha256: Ne,
         onMismatch: () => {
-          (0, HO.l)(OO, DO)
+          (0, ye.n)(ee, Pe)
         },
         onReloaded: () => {
-          (0, HO.l)(OO, "reload")
+          (0, ye.n)(ee, "reload")
         }
       };
-      throw new TO.k(`${OO} has no release digest, so this build refuses it`)
+      throw new Me.e(`${ee} has no release digest, so this build refuses it`)
     }
   },
-  43891: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => QO,
-      h: () => LO,
-      l: () => aO,
-      o: () => kO
+  43803: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Qe,
+      g: () => xe,
+      k: () => se,
+      l: () => le
     });
-    var TO = MO(3344),
-      SO = MO(3338),
-      HO = MO(43896);
-    const IO = new Map;
-    let uO = null;
+    var Me = Ne(3408),
+      qe = Ne(3402),
+      ye = Ne(43811);
+    const Ye = new Map;
+    let te = null;
 
-    function kO(OO) {
-      const DO = OO.url();
-      IO.set(DO.href, {
-        url: DO,
-        replace: !0 === IO.get(DO.href)?.replace
+    function le(ee) {
+      const Pe = ee.url();
+      Ye.set(Pe.href, {
+        url: Pe,
+        replace: !0 === Ye.get(Pe.href)?.replace
       })
     }
 
-    function aO(OO) {
-      const DO = OO.url();
-      (0, HO.j)(DO), IO.set(DO.href, {
-        url: DO,
+    function se(ee) {
+      const Pe = ee.url();
+      (0, ye.i)(Pe), Ye.set(Pe.href, {
+        url: Pe,
         replace: !0
       })
     }
 
-    function QO() {
-      let OO = 0;
+    function Qe() {
+      let ee = 0;
       for (const {
-          url: DO,
-          replace: MO
+          url: Pe,
+          replace: Ne
         }
-        of IO.values())(0, HO.i)(DO, MO) && OO++;
+        of Ye.values())(0, ye.f)(Pe, Ne) && ee++;
       return {
-        due: IO.size - OO,
-        filledBefore: OO
+        due: Ye.size - ee,
+        filledBefore: ee
       }
     }
 
-    function LO() {
-      return uO ??= async function() {
-        const OO = {
+    function xe() {
+      return te ??= async function() {
+        const ee = {
           downloaded: 0,
           failed: 0
         };
-        for (const [MO, {
-            url: uO,
-            replace: kO
-          }] of [...IO])
-          if ((0, HO.i)(uO, kO)) IO.delete(MO);
+        for (const [Ne, {
+            url: te,
+            replace: le
+          }] of [...Ye])
+          if ((0, ye.f)(te, le)) Ye.delete(Ne);
           else {
             try {
-              await (0, SO.F)(uO, {
+              await (0, qe.y)(te, {
                 priority: "low",
-                cache: kO ? "reload" : "default",
+                cache: le ? "reload" : "default",
                 keep: !1
               })
-            } catch (DO) {
-              console.warn(`Bloxd wasm: ${MO} didn't download for the HTTP cache: its next load takes its copy again: ${(0,TO.g)(DO)}`), OO.failed++;
+            } catch (Pe) {
+              console.warn(`Bloxd wasm: ${Ne} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Me.g)(Pe)}`), ee.failed++;
               continue
             }
-            IO.delete(MO), (0, HO.q)(uO, kO), OO.downloaded++
-          } return OO
+            Ye.delete(Ne), (0, ye.q)(te, le), ee.downloaded++
+          } return ee
       }().finally((() => {
-        uO = null
-      })), uO
+        te = null
+      })), te
     }
   },
-  43896: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => LO,
-      i: () => PO,
-      j: () => zO,
-      m: () => gO,
-      q: () => xO
+  43811: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      f: () => he,
+      i: () => Le,
+      m: () => Re,
+      q: () => ue
     });
-    const TO = "bloxd-wasmDownloaded",
-      SO = "bloxd-wasmFilled",
-      HO = 12;
+    const Me = "bloxd-wasmDownloaded",
+      qe = "bloxd-wasmFilled",
+      ye = 12;
 
-    function IO(OO) {
-      return OO.pathname.slice(OO.pathname.lastIndexOf("/") + 1)
+    function Ye(ee) {
+      return ee.pathname.slice(ee.pathname.lastIndexOf("/") + 1)
     }
 
-    function uO(OO) {
+    function te(ee) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const DO = JSON.parse(localStorage.getItem(OO) ?? "[]");
-        return Array.isArray(DO) ? DO.filter((OO => "string" === typeof OO)) : []
-      } catch (DO) {
-        return console.warn(`Bloxd wasm: the record ${OO} could not be read: taking it as empty`, DO), null
+        const Pe = JSON.parse(localStorage.getItem(ee) ?? "[]");
+        return Array.isArray(Pe) ? Pe.filter((ee => "string" === typeof ee)) : []
+      } catch (Pe) {
+        return console.warn(`Bloxd wasm: the record ${ee} could not be read: taking it as empty`, Pe), null
       }
     }
 
-    function kO(OO, DO, MO) {
+    function le(ee, Pe, Ne) {
       try {
-        localStorage.setItem(OO, JSON.stringify(DO.slice(-HO)))
-      } catch (TO) {
-        console.warn(`Bloxd wasm: ${MO}`, TO)
+        localStorage.setItem(ee, JSON.stringify(Pe.slice(-ye)))
+      } catch (Me) {
+        console.warn(`Bloxd wasm: ${Ne}`, Me)
       }
     }
 
-    function aO(OO, DO) {
-      return OO.filter((OO => OO !== DO))
+    function se(ee, Pe) {
+      return ee.filter((ee => ee !== Pe))
     }
 
-    function QO(OO, DO, MO) {
-      const TO = uO(OO);
-      null !== TO && kO(OO, [...aO(TO, DO), DO], MO)
+    function Qe(ee, Pe, Ne) {
+      const Me = te(ee);
+      null !== Me && le(ee, [...se(Me, Pe), Pe], Ne)
     }
 
-    function LO(OO) {
-      return function(OO, DO) {
-        return uO(OO)?.includes(IO(DO)) ?? !1
-      }(TO, OO)
+    function xe(ee) {
+      return function(ee, Pe) {
+        return te(ee)?.includes(Ye(Pe)) ?? !1
+      }(Me, ee)
     }
 
-    function gO(OO) {
-      QO(TO, IO(OO), `${IO(OO)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function Re(ee) {
+      Qe(Me, Ye(ee), `${Ye(ee)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function zO(OO) {
-      const DO = uO(TO),
-        MO = IO(OO);
-      !0 === DO?.includes(MO) && kO(TO, aO(DO, MO), `${MO} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function Le(ee) {
+      const Pe = te(Me),
+        Ne = Ye(ee);
+      !0 === Pe?.includes(Ne) && le(Me, se(Pe, Ne), `${Ne} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function EO(OO, DO) {
-      return DO ? `${IO(OO)}#replace` : IO(OO)
+    function me(ee, Pe) {
+      return Pe ? `${Ye(ee)}#replace` : Ye(ee)
     }
 
-    function PO(OO, DO) {
-      return uO(SO)?.includes(EO(OO, DO)) ?? !1
+    function he(ee, Pe) {
+      return te(qe)?.includes(me(ee, Pe)) ?? !1
     }
 
-    function xO(OO, DO) {
-      QO(SO, EO(OO, DO), `${IO(OO)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), gO(OO)
+    function ue(ee, Pe) {
+      Qe(qe, me(ee, Pe), `${Ye(ee)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Re(ee)
     }
   },
-  43887: (OO, DO, MO) => {
-    MO.d(DO, {
-      g: () => dO,
-      d: () => cO,
-      i: () => qO,
-      j: () => fO
+  43797: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      g: () => we,
+      d: () => ge,
+      i: () => Ee,
+      j: () => Ae
     });
-    var TO = MO(3344),
-      SO = MO(3338),
-      HO = MO(3353),
-      IO = MO(43891),
-      uO = MO(43896),
-      kO = MO(7561);
-    const aO = Reflect.apply,
-      QO = "undefined" === typeof Worker ? void 0 : Worker,
-      LO = QO?.prototype.postMessage,
-      gO = QO?.prototype.terminate,
-      zO = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      EO = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      PO = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      xO = function() {
+    var Me = Ne(3408),
+      qe = Ne(3402),
+      ye = Ne(3412),
+      Ye = Ne(43803),
+      te = Ne(43811),
+      le = Ne(7653);
+    const se = Reflect.apply,
+      Qe = "undefined" === typeof Worker ? void 0 : Worker,
+      xe = Qe?.prototype.postMessage,
+      Re = Qe?.prototype.terminate,
+      Le = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      me = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      he = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      ue = function() {
         try {
-          return (0, kO.f)(QO, "Worker", !0) && (0, kO.f)(LO, "postMessage") && (0, kO.f)(gO, "terminate") && (0, kO.f)(PO, "buffer") && void 0 !== zO && void 0 !== EO
+          return (0, le.i)(Qe, "Worker", !0) && (0, le.i)(xe, "postMessage") && (0, le.i)(Re, "terminate") && (0, le.i)(he, "buffer") && void 0 !== Le && void 0 !== me
         } catch {
           return !1
         }
       }();
-    let XO = !1;
+    let He = !1;
 
-    function pO() {
-      return xO && !XO
+    function Xe() {
+      return ue && !He
     }
-    class wO {
+    class de {
       worker = null;
       failed = !1;
       constructor() {
-        if (pO()) try {
-          this.worker = ZO(), aO(zO, this.worker, ["error", () => {
+        if (Xe()) try {
+          this.worker = Fe(), se(Le, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -568,125 +568,125 @@ export const modules = {
         }
       }
       take() {
-        const OO = this.worker;
-        if (this.worker = null, null !== OO && this.failed) throw aO(gO, OO, []), new Error("it did not run");
-        return OO
+        const ee = this.worker;
+        if (this.worker = null, null !== ee && this.failed) throw se(Re, ee, []), new Error("it did not run");
+        return ee
       }
       stop() {
-        const OO = this.worker;
-        this.worker = null, null !== OO && aO(gO, OO, [])
+        const ee = this.worker;
+        this.worker = null, null !== ee && se(Re, ee, [])
       }
     }
-    class CO {
+    class Ve {
       decoded;
       worker;
       reject;
-      constructor(OO, DO, MO, IO, uO) {
+      constructor(ee, Pe, Ne, Ye, te) {
         try {
-          this.worker = uO?.take() ?? ZO()
-        } catch (QO) {
-          throw XO = !0, new Error(`The zstd decoder's worker did not start: ${(0,TO.g)(QO)}`)
+          this.worker = te?.take() ?? Fe()
+        } catch (Qe) {
+          throw He = !0, new Error(`The zstd decoder's worker did not start: ${(0,Me.g)(Qe)}`)
         }
-        const kO = this.worker;
-        this.decoded = (0, HO.h)(((DO, HO) => {
-          this.reject = HO;
-          const uO = (OO, DO) => {
-            aO(zO, kO, [OO, DO])
+        const le = this.worker;
+        this.decoded = (0, ye.i)(((Pe, ye) => {
+          this.reject = ye;
+          const te = (ee, Pe) => {
+            se(Le, le, [ee, Pe])
           };
-          uO("message", (OO => {
-            IO();
+          te("message", (ee => {
+            Ye();
             try {
-              const HO = aO(EO, OO, []);
-              if (!0 === HO) DO();
+              const ye = se(me, ee, []);
+              if (!0 === ye) Pe();
               else {
-                if ("string" === typeof HO) throw HO.startsWith(TO.e) && (XO = !0), new Error(HO);
-                MO(HO, aO(SO.p, HO, []))
+                if ("string" === typeof ye) throw ye.startsWith(Me.c) && (He = !0), new Error(ye);
+                Ne(ye, se(qe.j, ye, []))
               }
-            } catch (QO) {
-              HO(QO)
+            } catch (Qe) {
+              ye(Qe)
             }
-          })), uO("error", (() => {
-            XO = !0, HO(new Error("The zstd decoder's worker did not run"))
-          })), uO("messageerror", (() => {
-            HO(new Error(`${OO}'s decoder sent a piece that could not be read`))
+          })), te("error", (() => {
+            He = !0, ye(new Error("The zstd decoder's worker did not run"))
+          })), te("messageerror", (() => {
+            ye(new Error(`${ee}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, SO.T)(this.decoded), aO(LO, kO, [
-          [OO, DO]
+        })), (0, qe.H)(this.decoded), se(xe, le, [
+          [ee, Pe]
         ])
       }
-      push(OO) {
-        aO(LO, this.worker, [OO, [aO(PO, OO, [])]])
+      push(ee) {
+        se(xe, this.worker, [ee, [se(he, ee, [])]])
       }
       end() {
-        aO(LO, this.worker, [null])
+        se(xe, this.worker, [null])
       }
       markWorkerFailed() {
-        XO = !0
+        He = !0
       }
-      fail(OO) {
-        this.reject(OO), this.terminate()
+      fail(ee) {
+        this.reject(ee), this.terminate()
       }
       terminate() {
-        aO(gO, this.worker, [])
+        se(Re, this.worker, [])
       }
     }
 
-    function ZO() {
-      if (globalThis.Worker !== QO) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(MO.p + MO.u(97), MO.b), {
+    function Fe() {
+      if (globalThis.Worker !== Qe) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(Ne.p + Ne.u(97), Ne.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const KO = Reflect.apply,
-      UO = ArrayBuffer,
-      sO = "undefined" === typeof Response ? void 0 : Response,
-      AO = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      RO = function() {
-        let OO;
-        void 0 !== AO && new AO({
+    const Se = Reflect.apply,
+      Ze = ArrayBuffer,
+      je = "undefined" === typeof Response ? void 0 : Response,
+      Ke = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      ze = function() {
+        let ee;
+        void 0 !== Ke && new Ke({
           __proto__: null,
-          start(DO) {
+          start(Pe) {
             const {
-              enqueue: MO,
-              close: TO,
-              error: SO
-            } = Object.getPrototypeOf(DO);
-            OO = {
-              enqueue: MO,
-              close: TO,
-              error: SO
+              enqueue: Ne,
+              close: Me,
+              error: qe
+            } = Object.getPrototypeOf(Pe);
+            ee = {
+              enqueue: Ne,
+              close: Me,
+              error: qe
             }
           }
         }, {
           __proto__: null
         });
-        return OO
+        return ee
       }(),
-      jO = function() {
+      We = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== RO && (0, kO.f)(sO, "Response", !0) && (0, kO.f)(AO, "ReadableStream", !0) && (0, kO.f)(RO.enqueue, "enqueue") && (0, kO.f)(RO.close, "close") && (0, kO.f)(RO.error, "error") && (0, kO.f)(SO.X, "body") && (0, kO.f)(SO.L, "getReader") && (0, kO.f)(SO.W, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== ze && (0, le.i)(je, "Response", !0) && (0, le.i)(Ke, "ReadableStream", !0) && (0, le.i)(ze.enqueue, "enqueue") && (0, le.i)(ze.close, "close") && (0, le.i)(ze.error, "error") && (0, le.i)(qe.O, "body") && (0, le.i)(qe.C, "getReader") && (0, le.i)(qe.L, "read")
         } catch {
           return !1
         }
       }();
-    async function eO(OO, DO, MO, IO, uO, kO, aO) {
-      const QO = new UO(DO),
+    async function ke(ee, Pe, Ne, Ye, te, le, se) {
+      const Qe = new Ze(Pe),
         {
-          controller: LO,
-          compiled: gO
-        } = function(OO) {
+          controller: xe,
+          compiled: Re
+        } = function(ee) {
           try {
-            let OO;
-            const DO = new AO({
+            let ee;
+            const Pe = new Ke({
                 __proto__: null,
-                start(DO) {
-                  OO = DO
+                start(Pe) {
+                  ee = Pe
                 }
               }, {
                 __proto__: null
               }),
-              MO = new sO(DO, {
+              Ne = new je(Pe, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -694,233 +694,233 @@ export const modules = {
                 }
               });
             return {
-              controller: OO,
-              compiled: (0, SO.T)((0, SO.x)((0, SO.gb)(MO)))
+              controller: ee,
+              compiled: (0, qe.H)((0, qe.n)((0, qe.Y)(Ne)))
             }
-          } catch (DO) {
-            throw new Error(`${OO} could not be streamed into a compile: ${(0,TO.g)(DO)}`)
+          } catch (Pe) {
+            throw new Error(`${ee} could not be streamed into a compile: ${(0,Me.g)(Pe)}`)
           }
-        }(OO),
+        }(ee),
         {
-          enqueue: zO,
-          close: EO,
-          error: PO
-        } = RO,
-        xO = OO => {
+          enqueue: Le,
+          close: me,
+          error: he
+        } = ze,
+        ue = ee => {
           try {
-            KO(PO, LO, [OO])
+            Se(he, xe, [ee])
           } catch {}
         };
-      let XO = 0;
-      const pO = (MO, TO) => {
-        if (XO + TO > DO) throw new Error(`${OO} decoded past its module's ${DO} bytes`);
-        KO(SO._, new SO.n(QO), [new SO.n(MO), XO]);
+      let He = 0;
+      const Xe = (Ne, Me) => {
+        if (He + Me > Pe) throw new Error(`${ee} decoded past its module's ${Pe} bytes`);
+        Se(qe.S, new qe.f(Qe), [new qe.f(Ne), He]);
         try {
-          KO(zO, LO, [new SO.n(QO, XO, TO)])
+          Se(Le, xe, [new qe.f(Qe, He, Me)])
         } catch {}
-        XO += TO
+        He += Me
       };
-      let wO, ZO;
+      let de, Fe;
       try {
-        wO = new CO(OO, DO, pO, IO, aO)
-      } catch (YO) {
-        throw xO(YO), YO
+        de = new Ve(ee, Pe, Xe, Ye, se)
+      } catch (ve) {
+        throw ue(ve), ve
       }
-      const jO = OO => {
-        wO.fail(OO), void 0 !== ZO && yO(ZO)
+      const We = ee => {
+        de.fail(ee), void 0 !== Fe && De(Fe)
       };
-      let eO = !1;
-      MO.addEventListener("abort", (() => {
-        eO && wO.markWorkerFailed(), jO(new Error(`${OO} stalled`))
+      let ke = !1;
+      Ne.addEventListener("abort", (() => {
+        ke && de.markWorkerFailed(), We(new Error(`${ee} stalled`))
       }), {
         once: !0
-      }), (0, HO.r)(gO, (() => {}), jO);
+      }), (0, ye.t)(Re, (() => {}), We);
       try {
-        let kO;
+        let le;
         try {
-          kO = await fetch(OO, {
-            signal: MO
+          le = await fetch(ee, {
+            signal: Ne
           })
-        } catch (YO) {
-          throw new Error(`Fetching ${OO} failed: ${(0,TO.g)(YO)}`)
+        } catch (ve) {
+          throw new Error(`Fetching ${ee} failed: ${(0,Me.g)(ve)}`)
         }
         const {
-          ok: aO,
-          status: QO,
-          body: LO
-        } = function(OO, DO) {
+          ok: se,
+          status: Qe,
+          body: xe
+        } = function(ee, Pe) {
           try {
             const {
-              ok: OO,
-              status: MO
-            } = DO;
+              ok: ee,
+              status: Ne
+            } = Pe;
             return {
-              ok: OO,
-              status: MO,
-              body: KO(SO.X, DO, [])
+              ok: ee,
+              status: Ne,
+              body: Se(qe.O, Pe, [])
             }
           } catch {
-            throw new Error(`${OO} came in a response a page script made`)
+            throw new Error(`${ee} came in a response a page script made`)
           }
-        }(OO, kO);
-        if (!aO) throw new Error(`Fetching ${OO} failed: HTTP ${QO}`);
-        IO();
-        const gO = KO(SO.L, LO, []);
-        ZO = gO;
-        const zO = () => {
-          yO(gO)
+        }(ee, le);
+        if (!se) throw new Error(`Fetching ${ee} failed: HTTP ${Qe}`);
+        Ye();
+        const Re = Se(qe.C, xe, []);
+        Fe = Re;
+        const Le = () => {
+          De(Re)
         };
-        for ((0, HO.r)(wO.decoded, zO, zO);;) {
-          let DO;
+        for ((0, ye.t)(de.decoded, Le, Le);;) {
+          let Pe;
           try {
-            DO = await KO(SO.W, gO, [])
-          } catch (YO) {
-            throw new Error(`Downloading ${OO} failed: ${(0,TO.g)(YO)}`)
+            Pe = await Se(qe.L, Re, [])
+          } catch (ve) {
+            throw new Error(`Downloading ${ee} failed: ${(0,Me.g)(ve)}`)
           }
-          if (DO.done) break;
-          IO(), wO.push(DO.value)
+          if (Pe.done) break;
+          Ye(), de.push(Pe.value)
         }
-        if (eO = !0, wO.end(), await wO.decoded, uO(), XO !== DO) throw new Error(`${OO} ended before its module did`)
-      } catch (YO) {
-        throw xO(YO), jO(YO), YO
+        if (ke = !0, de.end(), await de.decoded, te(), He !== Pe) throw new Error(`${ee} ended before its module did`)
+      } catch (ve) {
+        throw ue(ve), We(ve), ve
       }
-      wO.terminate();
+      de.terminate();
       try {
-        KO(EO, LO, [])
+        Se(me, xe, [])
       } catch {}
-      const iO = await gO;
-      return void 0 !== kO && await (0, SO.t)(OO, new SO.n(QO), {
-        sha256: kO.sha256,
+      const Je = await Re;
+      return void 0 !== le && await (0, qe.k)(ee, new qe.f(Qe), {
+        sha256: le.sha256,
         onMismatch: () => {}
-      }), iO
+      }), Je
     }
 
-    function yO(OO) {
+    function De(ee) {
       try {
-        (0, SO.T)(OO.cancel())
+        (0, qe.H)(ee.cancel())
       } catch {}
     }
-    const iO = ".zst.bin",
-      YO = 1e3;
-    let WO = !1;
+    const Je = ".zst.bin",
+      ve = 1e3;
+    let pe = !1;
 
-    function fO() {
-      WO = !0
+    function Ae() {
+      pe = !0
     }
-    let NO = null;
+    let ne = null;
 
-    function lO(OO) {
-      return NO ??= function() {
-        const OO = new Map,
-          DO = "bloxd_wasm_webgpu:6122630,bloxd_wasm_webgl:6594386,bloxd_wasm_webgl1:5305896,bloxd_wasm_workers:222745,bloxd_wasm_models:479530,bloxd_wasm_client:3889548";
-        for (const MO of DO?.split(",") ?? []) {
-          const [DO = "", TO] = MO.split(":"), SO = Number(TO);
-          Number.isInteger(SO) && SO > 0 && OO.set(DO, SO)
+    function Ue(ee) {
+      return ne ??= function() {
+        const ee = new Map,
+          Pe = "bloxd_wasm_webgpu:6132461,bloxd_wasm_webgl:6605639,bloxd_wasm_webgl1:5321678,bloxd_wasm_workers:222745,bloxd_wasm_models:479536,bloxd_wasm_client:3895983";
+        for (const Ne of Pe?.split(",") ?? []) {
+          const [Pe = "", Me] = Ne.split(":"), qe = Number(Me);
+          Number.isInteger(qe) && qe > 0 && ee.set(Pe, qe)
         }
-        return OO
-      }(), NO.get(OO)
+        return ee
+      }(), ne.get(ee)
     }
-    async function dO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const kO = lO(OO.name);
-      if (void 0 === kO) return rO(await cO(OO, DO, MO), "cold-wasm");
-      const aO = jO && !WO ? new wO : null;
-      let QO;
+    async function we(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const le = Ue(ee.name);
+      if (void 0 === le) return oe(await ge(ee, Pe, Ne), "cold-wasm");
+      const se = We && !pe ? new de : null;
+      let Qe;
       try {
-        if ((0, uO.e)(OO.url()) && await async function(OO) {
-            const DO = new AbortController;
-            let MO;
-            const TO = (0, HO.h)((OO => {
-              MO = setTimeout((() => {
-                DO.abort(), OO(null)
-              }), YO)
+        if ((0, te.c)(ee.url()) && await async function(ee) {
+            const Pe = new AbortController;
+            let Ne;
+            const Me = (0, ye.i)((ee => {
+              Ne = setTimeout((() => {
+                Pe.abort(), ee(null)
+              }), ve)
             }));
             try {
-              const MO = fetch(OO.href, {
+              const Ne = fetch(ee.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: DO.signal
+                  signal: Pe.signal
                 }),
-                IO = await (0, HO.p)([MO, TO]);
-              return !!IO?.ok && ((0, SO.T)(IO.body.cancel()), !0)
+                Ye = await (0, ye.r)([Ne, Me]);
+              return !!Ye?.ok && ((0, qe.H)(Ye.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(MO)
+              clearTimeout(Ne)
             }
-          }(OO.url())) return aO?.stop(), await async function(OO, DO, MO, SO) {
-          let HO = !1;
-          const uO = MO && {
-            sha256: MO.sha256,
+          }(ee.url())) return se?.stop(), await async function(ee, Pe, Ne, qe) {
+          let ye = !1;
+          const te = Ne && {
+            sha256: Ne.sha256,
             onMismatch: () => {
-              HO = !0
+              ye = !0
             }
           };
           try {
-            return rO(await cO(OO, uO, {
-              ...SO,
+            return oe(await ge(ee, te, {
+              ...qe,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (kO) {
-            const uO = await JO(OO, DO, MO, null);
-            if (null === uO) {
-              if (!HO) throw kO;
-              console.warn(`${(0,TO.g)(kO)}: downloading it again past the HTTP cache`);
-              const DO = await cO(OO, MO, {
-                ...SO,
+          } catch (le) {
+            const te = await Ge(ee, Pe, Ne, null);
+            if (null === te) {
+              if (!ye) throw le;
+              console.warn(`${(0,Me.g)(le)}: downloading it again past the HTTP cache`);
+              const Pe = await ge(ee, Ne, {
+                ...qe,
                 reload: !0
               });
-              return MO?.onReloaded?.(), rO(DO, "warm-reloaded")
+              return Ne?.onReloaded?.(), oe(Pe, "warm-reloaded")
             }
-            return console.warn(`${OO.url().href} from the HTTP cache failed: ${(0,TO.g)(kO)}: loaded its copy instead`), (0, IO.l)(OO), rO(uO, HO ? "warm-refused" : "warm-broken")
+            return console.warn(`${ee.url().href} from the HTTP cache failed: ${(0,Me.g)(le)}: loaded its copy instead`), (0, Ye.k)(ee), oe(te, ye ? "warm-refused" : "warm-broken")
           }
-        }(OO, kO, DO, MO);
-        QO = await JO(OO, kO, DO, aO)
+        }(ee, le, Pe, Ne);
+        Qe = await Ge(ee, le, Pe, se)
       } finally {
-        aO?.stop()
+        se?.stop()
       }
-      return null !== QO ? ((0, IO.o)(OO), rO(QO, "cold-worker")) : rO(await cO(OO, DO, MO), "cold-wasm")
+      return null !== Qe ? ((0, Ye.l)(ee), oe(Qe, "cold-worker")) : oe(await ge(ee, Pe, Ne), "cold-wasm")
     }
-    async function qO(OO) {
-      const DO = OO.url(),
-        MO = void 0 !== lO(OO.name);
-      MO && (0, uO.e)(DO) || await (0, SO.F)((MO ? hO(OO) : null) ?? DO, {
+    async function Ee(ee) {
+      const Pe = ee.url(),
+        Ne = void 0 !== Ue(ee.name);
+      Ne && (0, te.c)(Pe) || await (0, qe.y)((Ne ? Te(ee) : null) ?? Pe, {
         priority: "low",
         keep: !1
       })
     }
 
-    function hO(OO) {
-      return !WO && jO && pO() ? `${OO.url().href}${iO}` : null
+    function Te(ee) {
+      return !pe && We && Xe() ? `${ee.url().href}${Je}` : null
     }
 
-    function rO(OO, DO) {
+    function oe(ee, Pe) {
       return {
         __proto__: null,
-        module: OO,
-        path: DO
+        module: ee,
+        path: Pe
       }
     }
 
-    function cO(OO, DO, MO) {
-      return void 0 === lO(OO.name) ? (0, SO.C)(OO.url(), DO, MO) : (0, SO.C)(OO.url(), DO, {
-        ...MO,
+    function ge(ee, Pe, Ne) {
+      return void 0 === Ue(ee.name) ? (0, qe.v)(ee.url(), Pe, Ne) : (0, qe.v)(ee.url(), Pe, {
+        ...Ne,
         hideThen: !0,
         onDownloaded: () => {
-          (0, uO.m)(OO.url()), MO.onDownloaded?.()
+          (0, te.m)(ee.url()), Ne.onDownloaded?.()
         }
       })
     }
-    async function JO(OO, DO, MO, HO) {
-      const IO = hO(OO);
-      if (null === IO) return null;
+    async function Ge(ee, Pe, Ne, ye) {
+      const Ye = Te(ee);
+      if (null === Ye) return null;
       try {
-        return await (0, SO.cb)(IO, ((OO, TO, SO) => eO(IO, DO, OO, TO, SO, MO, HO)))
-      } catch (uO) {
-        return console.warn(`${(0,TO.g)(uO)}: loading ${OO.url().href} instead`), null
+        return await (0, qe.W)(Ye, ((ee, Me, qe) => ke(Ye, Pe, ee, Me, qe, Ne, ye)))
+      } catch (te) {
+        return console.warn(`${(0,Me.g)(te)}: loading ${ee.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

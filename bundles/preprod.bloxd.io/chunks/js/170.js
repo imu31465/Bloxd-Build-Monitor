@@ -1,132 +1,132 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  42363: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => ZO,
-      g: () => CO
+  42301: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Fe,
+      g: () => Ve
     });
-    var TO = MO(3944),
-      SO = MO(1926),
-      HO = MO(63),
-      IO = MO(9426),
-      uO = MO(3913),
-      kO = MO(1609),
-      aO = MO(2601),
-      QO = MO(2558),
-      LO = MO(1940),
-      gO = MO(1489),
-      zO = MO(42365),
-      EO = MO(1348),
-      PO = MO.n(EO),
-      xO = MO(1770),
-      XO = MO(1844),
-      pO = MO(1579),
-      wO = MO(1386);
-    const CO = "SleepingOverlay";
+    var Me = Ne(3993),
+      qe = Ne(1966),
+      ye = Ne(64),
+      Ye = Ne(9560),
+      te = Ne(3963),
+      le = Ne(1663),
+      se = Ne(2640),
+      Qe = Ne(2610),
+      xe = Ne(1974),
+      Re = Ne(1535),
+      Le = Ne(42305),
+      me = Ne(1373),
+      he = Ne.n(me),
+      ue = Ne(1802),
+      He = Ne(1874),
+      Xe = Ne(1639),
+      de = Ne(1411);
+    const Ve = "SleepingOverlay";
 
-    function ZO() {
+    function Fe() {
       const {
-        t: OO
-      } = (0, gO.E)(), [DO, MO] = (0, HO.useState)(!1), [EO, ZO] = (0, HO.useState)(null), [UO, sO] = (0, HO.useState)(1), [AO, RO] = (0, HO.useState)(!1), [jO, eO] = (0, HO.useState)(!1), yO = (0, HO.useRef)(0), iO = (0, HO.useRef)(!1), YO = (0, HO.useRef)(!1), WO = (0, HO.useRef)(), fO = (0, HO.useRef)(null);
+        t: ee
+      } = (0, Re.D)(), [Pe, Ne] = (0, ye.useState)(!1), [me, Fe] = (0, ye.useState)(null), [Ze, je] = (0, ye.useState)(1), [Ke, ze] = (0, ye.useState)(!1), [We, ke] = (0, ye.useState)(!1), De = (0, ye.useRef)(0), Je = (0, ye.useRef)(!1), ve = (0, ye.useRef)(!1), pe = (0, ye.useRef)(), Ae = (0, ye.useRef)(null);
 
-      function NO() {
-        const OO = null !== EO && void 0 !== EO ? EO : "Rested Speed";
-        aO.gameBridge.send("wakeUp", jO ? OO : null), fO.current = null, MO(!1), ZO(null), sO(1), RO(!1), eO(!1)
+      function ne() {
+        const ee = null !== me && void 0 !== me ? me : "Rested Speed";
+        se.gameBridge.send("wakeUp", We ? ee : null), Ae.current = null, Ne(!1), Fe(null), je(1), ze(!1), ke(!1)
       }
 
-      function lO() {
-        return !AO && (NO(), !0)
+      function Ue() {
+        return !Ke && (ne(), !0)
       }
-      return (0, SO.f)("PlayerPhysicsTypeUpdate", (OO => {
-        OO !== fO.current && (fO.current = OO, OO === IO.q.SLEEPING ? (YO.current || (yO.current = aO.gameBridge.lookup("cameraZoom", null), YO.current = !0), iO.current = !0, aO.gameBridge.send("setCameraZoom", 3), MO(!0), sO(function() {
-          for (const OO of aO.gameBridge.lookup("blocksStandingOn", null)) {
-            if (zO.c.leafBeds.includes(OO)) return console.log(`Found leaf bed: ${OO}`), 1;
-            if (zO.c.woolBeds.includes(OO)) return console.log(`Found woold bed: ${OO}`), 2;
-            if (zO.c.strongBeds.includes(OO)) return console.log(`Found strong bed ${OO}`), 3
+      return (0, qe.i)("PlayerPhysicsTypeUpdate", (ee => {
+        ee !== Ae.current && (Ae.current = ee, ee === Ye.n.SLEEPING ? (ve.current || (De.current = se.gameBridge.lookup("cameraZoom", null), ve.current = !0), Je.current = !0, se.gameBridge.send("setCameraZoom", 3), Ne(!0), je(function() {
+          for (const ee of se.gameBridge.lookup("blocksStandingOn", null)) {
+            if (Le.c.leafBeds.includes(ee)) return console.log(`Found leaf bed: ${ee}`), 1;
+            if (Le.c.woolBeds.includes(ee)) return console.log(`Found woold bed: ${ee}`), 2;
+            if (Le.c.strongBeds.includes(ee)) return console.log(`Found strong bed ${ee}`), 3
           }
           return 1
-        }())) : (YO.current = !1, MO(!1), ZO(null), sO(1)))
-      })), (0, HO.useEffect)((() => () => {
-        (0, kO.p)(CO)
-      }), []), (0, HO.useEffect)((() => {
-        DO ? (0, kO.s)(CO) : ((0, kO.p)(CO), iO.current && (aO.gameBridge.send("setCameraZoom", yO.current), iO.current = !1))
-      }), [DO]), (0, pO.r)("overlay", WO, lO, DO), (0, wO.jsx)(TO.b, {
+        }())) : (ve.current = !1, Ne(!1), Fe(null), je(1)))
+      })), (0, ye.useEffect)((() => () => {
+        (0, le.w)(Ve)
+      }), []), (0, ye.useEffect)((() => {
+        Pe ? (0, le.A)(Ve) : ((0, le.w)(Ve), Je.current && (se.gameBridge.send("setCameraZoom", De.current), Je.current = !1))
+      }), [Pe]), (0, Xe.m)("overlay", pe, Ue, Pe), (0, de.jsx)(Me.c, {
         className: "SleepingOverlay",
         "data-camera-keeper": "",
-        in: DO,
+        in: Pe,
         timeout: 300,
-        nodeRef: WO,
+        nodeRef: pe,
         unmountOnExit: !0,
-        children: (0, wO.jsx)("div", {
-          ref: WO,
-          onClick: OO => {
-            lO() && OO.stopPropagation()
+        children: (0, de.jsx)("div", {
+          ref: pe,
+          onClick: ee => {
+            Ue() && ee.stopPropagation()
           },
-          children: (0, wO.jsxs)("div", {
+          children: (0, de.jsxs)("div", {
             className: "SleepingOverlayBody",
-            children: [(0, wO.jsx)("div", {
+            children: [(0, de.jsx)("div", {
               className: "SleepingOverlayPerkList",
-              children: uO.h.map((DO => (0, wO.jsxs)(KO, {
-                restedEffect: DO,
-                ha: EO,
-                setChosenRestedEffect: ZO,
-                children: [(0, wO.jsxs)("div", {
+              children: te.l.map((Pe => (0, de.jsxs)(Se, {
+                restedEffect: Pe,
+                TQ: me,
+                setChosenRestedEffect: Fe,
+                children: [(0, de.jsxs)("div", {
                   className: "SleepingOverlayPerkTitle",
-                  children: [(0, wO.jsx)(QO.d, {
+                  children: [(0, de.jsx)(Qe.b, {
                     text: [{
-                      icon: DO
+                      icon: Pe
                     }]
-                  }), uO.g[DO].shortName]
-                }), (0, wO.jsx)("div", {
+                  }), te.i[Pe].shortName]
+                }), (0, de.jsx)("div", {
                   className: "SleepingOverlayPerkDescription",
-                  children: OO(uO.g[DO].description, {
-                    time: uO.g[DO].effectLevelDurations[UO] / 6e4
+                  children: ee(te.i[Pe].description, {
+                    time: te.i[Pe].effectLevelDurations[Ze] / 6e4
                   })
                 })]
-              }, DO)))
-            }), (0, wO.jsxs)("div", {
+              }, Pe)))
+            }), (0, de.jsxs)("div", {
               className: "SleepingOverlayPerkBottom",
-              children: [(0, wO.jsx)("div", {
+              children: [(0, de.jsx)("div", {
                 className: "SleepingOverlayPerkBottomSide"
-              }), (0, wO.jsxs)(LO.f, {
+              }), (0, de.jsxs)(xe.e, {
                 className: "SleepingOverlayWakeUpButton",
-                onClick: OO => {
-                  jO ? NO() : (RO(!0), (0, xO.ib)((() => {
-                    RO(!1), eO(!0)
-                  }), !0)), OO.stopPropagation()
+                onClick: ee => {
+                  We ? ne() : (ze(!0), (0, ue.ob)((() => {
+                    ze(!1), ke(!0)
+                  }), !0)), ee.stopPropagation()
                 },
-                loading: AO,
-                children: [!jO && (0, wO.jsxs)(wO.Fragment, {
-                  children: [(0, wO.jsx)(XO.b, {
+                loading: Ke,
+                children: [!We && (0, de.jsxs)(de.Fragment, {
+                  children: [(0, de.jsx)(He.b, {
                     name: "film"
-                  }), " ", OO("classicGame:watchAdToGetRestedPerk")]
-                }), jO && OO("classicGame:wakeUp")]
-              }), (0, wO.jsxs)("div", {
+                  }), " ", ee("classicGame:watchAdToGetRestedPerk")]
+                }), We && ee("classicGame:wakeUp")]
+              }), (0, de.jsxs)("div", {
                 className: "SleepingOverlayPerkBottomSide",
-                children: [(0, wO.jsx)("div", {
-                  className: PO()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 1 === UO
+                children: [(0, de.jsx)("div", {
+                  className: he()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === Ze
                   }),
-                  children: (0, wO.jsx)(QO.d, {
+                  children: (0, de.jsx)(Qe.b, {
                     text: [{
                       icon: "Leaf Bed"
                     }]
                   })
-                }), (0, wO.jsx)("div", {
-                  className: PO()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 2 === UO
+                }), (0, de.jsx)("div", {
+                  className: he()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === Ze
                   }),
-                  children: (0, wO.jsx)(QO.d, {
+                  children: (0, de.jsx)(Qe.b, {
                     text: [{
                       icon: "Red Bed"
                     }]
                   })
-                }), (0, wO.jsx)("div", {
-                  className: PO()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 3 === UO
+                }), (0, de.jsx)("div", {
+                  className: he()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === Ze
                   }),
-                  children: (0, wO.jsx)(QO.d, {
+                  children: (0, de.jsx)(Qe.b, {
                     text: [{
                       icon: "Red Strongbed"
                     }]
@@ -138,174 +138,174 @@ export const modules = {
         })
       })
     }
-    const KO = (0, HO.memo)((function(OO) {
+    const Se = (0, ye.memo)((function(ee) {
       let {
-        children: DO,
-        restedEffect: MO,
-        ha: TO,
-        setChosenRestedEffect: SO
-      } = OO;
-      return MO === TO ? (0, wO.jsx)(LO.m, {
-        onClick: OO => {
-          OO.stopPropagation()
+        children: Pe,
+        restedEffect: Ne,
+        TQ: Me,
+        setChosenRestedEffect: qe
+      } = ee;
+      return Ne === Me ? (0, de.jsx)(xe.m, {
+        onClick: ee => {
+          ee.stopPropagation()
         },
-        children: DO
-      }) : (0, wO.jsx)(LO.i, {
-        onClick: OO => {
-          SO(MO), OO.stopPropagation()
+        children: Pe
+      }) : (0, de.jsx)(xe.i, {
+        onClick: ee => {
+          qe(Ne), ee.stopPropagation()
         },
-        children: DO
+        children: Pe
       })
     }))
   },
-  43777: (OO, DO, MO) => {
-    MO.r(DO), MO.d(DO, {
-      startWasmPadGameplay: () => FD
+  43661: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      startWasmPadGameplay: () => CP
     });
-    var TO = MO(12744);
-    var SO = MO(18),
-      HO = MO(12632),
-      IO = MO(12642),
-      uO = MO(11978),
-      kO = MO(12010),
-      aO = MO(11992),
-      QO = MO(11950);
-    class LO {
+    var Me = Ne(12857);
+    var qe = Ne(29),
+      ye = Ne(12781),
+      Ye = Ne(12792),
+      te = Ne(12141),
+      le = Ne(12174),
+      se = Ne(12157),
+      Qe = Ne(12110);
+    class xe {
       constructor() {
         this.fullTiltSinceMs = null
       }
-      update(OO, DO, MO) {
-        const TO = (0, QO.k)(OO, DO.lookDeadzone);
-        if (Math.hypot(TO.x, TO.y) < .9 || Math.abs(TO.x) < Math.abs(TO.y)) return this.fullTiltSinceMs = null, 1;
-        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = MO);
-        const SO = (HO = DO.lookSensitivityX, Math.min(1, 100 / HO));
-        var HO;
-        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (MO - this.fullTiltSinceMs - 250 * SO) / (200 * SO)))
+      update(ee, Pe, Ne) {
+        const Me = (0, Qe.h)(ee, Pe.lookDeadzone);
+        if (Math.hypot(Me.x, Me.y) < .9 || Math.abs(Me.x) < Math.abs(Me.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Ne);
+        const qe = (ye = Pe.lookSensitivityX, Math.min(1, 100 / ye));
+        var ye;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Ne - this.fullTiltSinceMs - 250 * qe) / (200 * qe)))
       }
       reset() {
         this.fullTiltSinceMs = null
       }
     }
-    const gO = (OO, DO, MO, TO, SO) => {
-        let HO = 1;
-        return "boost" === MO.lookCurve ? HO = OO.update(DO, MO, SO) : OO.reset(),
-          function(OO, DO) {
+    const Re = (ee, Pe, Ne, Me, qe) => {
+        let ye = 1;
+        return "boost" === Ne.lookCurve ? ye = ee.update(Pe, Ne, qe) : ee.reset(),
+          function(ee, Pe) {
             let {
-              yawBoost: MO = 1,
-              aiming: TO = !1
+              yawBoost: Ne = 1,
+              aiming: Me = !1
             } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            const SO = (0, QO.g)((0, QO.k)(OO, DO.lookDeadzone), DO.lookCurve),
-              HO = 220 * Math.PI / 180,
-              IO = TO ? DO.aimLookSensitivity / 100 : 1,
-              uO = DO.lookSensitivityX / 100 * IO,
-              kO = DO.lookSensitivityY / 100 * IO;
+            const qe = (0, Qe.g)((0, Qe.h)(ee, Pe.lookDeadzone), Pe.lookCurve),
+              ye = 220 * Math.PI / 180,
+              Ye = Me ? Pe.aimLookSensitivity / 100 : 1,
+              te = Pe.lookSensitivityX / 100 * Ye,
+              le = Pe.lookSensitivityY / 100 * Ye;
             return {
-              yawRadPerSec: SO.x * HO * uO * MO * (DO.invertLookX ? -1 : 1),
-              pitchRadPerSec: SO.y * HO * .7 * kO * (DO.invertLookY ? -1 : 1)
+              yawRadPerSec: qe.x * ye * te * Ne * (Pe.invertLookX ? -1 : 1),
+              pitchRadPerSec: qe.y * ye * .7 * le * (Pe.invertLookY ? -1 : 1)
             }
-          }(DO, MO, {
-            yawBoost: HO,
-            aiming: TO
+          }(Pe, Ne, {
+            yawBoost: ye,
+            aiming: Me
           })
       },
-      zO = (OO, DO) => DO ? {
-        move: OO.rightStick,
-        look: OO.leftStick
+      Le = (ee, Pe) => Pe ? {
+        move: ee.rightStick,
+        look: ee.leftStick
       } : {
-        move: OO.leftStick,
-        look: OO.rightStick
+        move: ee.leftStick,
+        look: ee.rightStick
       };
-    var EO = MO(1609),
-      PO = MO(6610),
-      xO = MO(42363),
-      XO = MO(2310),
-      pO = MO(1487),
-      wO = MO(12022),
-      CO = MO(12536),
-      ZO = MO(12667);
-    const KO = {
-        emoteWheel: HO.g,
-        quickChatWheel: CO.c,
-        actionWheel: ZO.r
+    var me = Ne(1663),
+      he = Ne(6654),
+      ue = Ne(42301),
+      He = Ne(2380),
+      Xe = Ne(1530),
+      de = Ne(12190),
+      Ve = Ne(12685),
+      Fe = Ne(12812);
+    const Se = {
+        emoteWheel: ye.d,
+        quickChatWheel: Ve.b,
+        actionWheel: Fe.n
       },
-      UO = Object.keys(KO),
-      sO = "dead",
-      AO = OO => (0, EO.o)().includes(OO),
-      RO = [{
-        isOpen: HO.j,
-        openButton: () => (0, uO.i)("emoteWheel"),
-        aim: OO => {
-          SO.k.kL("emoteWheelPadAim", OO)
+      Ze = Object.keys(Se),
+      je = "dead",
+      Ke = ee => (0, me.v)().includes(ee),
+      ze = [{
+        isOpen: ye.g,
+        openButton: () => (0, te.i)("emoteWheel"),
+        aim: ee => {
+          qe.l.Dx("emoteWheelPadAim", ee)
         },
-        commit: OO => {
-          SO.k.kL("requestEmoteWheelPadCommit", OO)
+        commit: ee => {
+          qe.l.Dx("requestEmoteWheelPadCommit", ee)
         },
         close: () => {
-          SO.k.kL("requestEmoteWheelClose")
+          qe.l.Dx("requestEmoteWheelClose")
         }
       }, {
-        isOpen: CO.c,
-        openButton: () => (0, uO.i)("chat"),
-        aim: OO => {
-          SO.k.kL(CO.g, OO)
+        isOpen: Ve.b,
+        openButton: () => (0, te.i)("chat"),
+        aim: ee => {
+          qe.l.Dx(Ve.e, ee)
         },
-        commit: OO => {
-          SO.k.kL(CO.m, OO)
+        commit: ee => {
+          qe.l.Dx(Ve.k, ee)
         },
         close: () => {
-          SO.k.kL(CO.k)
+          qe.l.Dx(Ve.g)
         },
-        keptOpenBy: [sO]
+        keptOpenBy: [je]
       }, {
-        isOpen: ZO.r,
-        openButton: () => (0, uO.i)("actionButton"),
-        aim: OO => {
-          SO.k.kL(ZO.d, OO)
+        isOpen: Fe.n,
+        openButton: () => (0, te.i)("actionButton"),
+        aim: ee => {
+          qe.l.Dx(Fe.d, ee)
         },
-        commit: OO => {
-          SO.k.kL(ZO.i, OO)
+        commit: ee => {
+          qe.l.Dx(Fe.i, ee)
         },
         close: () => {
-          SO.k.kL(ZO.g)
+          qe.l.Dx(Fe.e)
         }
       }],
-      jO = () => {
-        var OO;
-        return null !== (OO = RO.find((OO => OO.isOpen()))) && void 0 !== OO ? OO : null
+      We = () => {
+        var ee;
+        return null !== (ee = ze.find((ee => ee.isOpen()))) && void 0 !== ee ? ee : null
       },
-      eO = OO => (0, uO.N)(OO.openButton()),
-      yO = (OO, DO) => !(0, QO.F)(OO.frame.values, DO);
-    var iO = MO(13),
-      YO = MO(2146),
-      WO = MO(6623),
-      fO = MO(12514),
-      NO = MO(12019),
-      lO = MO(1856),
-      dO = MO(2240),
-      qO = MO(12461),
-      hO = MO(12658),
-      rO = MO(2601),
-      cO = MO(12573),
-      JO = MO(12567),
-      BO = MO(12528);
-    class mO {
+      ke = ee => (0, te.I)(ee.openButton()),
+      De = (ee, Pe) => !(0, Qe.F)(ee.frame.values, Pe);
+    var Je = Ne(23),
+      ve = Ne(2197),
+      pe = Ne(6681),
+      Ae = Ne(12667),
+      ne = Ne(12182),
+      Ue = Ne(1889),
+      we = Ne(2336),
+      Ee = Ne(12619),
+      Te = Ne(12808),
+      oe = Ne(2640),
+      ge = Ne(12733),
+      Ge = Ne(12725),
+      re = Ne(12677);
+    class Be {
       constructor() {
         this.lostAtMs = null
       }
-      update(OO, DO) {
-        return OO ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= DO, DO - this.lostAtMs >= 250)
+      update(ee, Pe) {
+        return ee ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= Pe, Pe - this.lostAtMs >= 250)
       }
       reset() {
         this.lostAtMs = null
       }
     }
-    class FO {
-      constructor(OO, DO) {
-        this.press = OO, this.release = DO, this.downAtMs = null, this.token = null, this.latched = !1
+    class Ce {
+      constructor(ee, Pe) {
+        this.press = ee, this.release = Pe, this.downAtMs = null, this.token = null, this.latched = !1
       }
-      update(OO, DO, MO, TO) {
-        if (OO && null === this.downAtMs) return this.downAtMs = MO, this.latched = TO, void(this.token = this.press(TO));
-        null !== this.downAtMs && (this.latched ? OO && this.end() : !DO && MO - this.downAtMs >= 40 && this.end())
+      update(ee, Pe, Ne, Me) {
+        if (ee && null === this.downAtMs) return this.downAtMs = Ne, this.latched = Me, void(this.token = this.press(Me));
+        null !== this.downAtMs && (this.latched ? ee && this.end() : !Pe && Ne - this.downAtMs >= 40 && this.end())
       }
       isLatched() {
         return null !== this.downAtMs && this.latched
@@ -317,147 +317,147 @@ export const modules = {
         null !== this.downAtMs && this.end()
       }
       end() {
-        const OO = this.token;
-        this.downAtMs = null, this.token = null, this.latched = !1, this.release(OO)
+        const ee = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(ee)
       }
     }
-    const tO = {
+    const fe = {
         kind: "specialAction",
         action: "SpecialAction2"
       },
-      oO = OO => {
-        let DO = null;
-        const MO = new BO.d,
-          TO = () => {
-            DO && (((OO, DO, MO) => {
-              switch (MO.kind) {
+      Ie = ee => {
+        let Pe = null;
+        const Ne = new re.e,
+          Me = () => {
+            Pe && (((ee, Pe, Ne) => {
+              switch (Ne.kind) {
                 case "reload":
-                  return void DO.specialActionUp("SpecialAction1");
+                  return void Pe.specialActionUp("SpecialAction1");
                 case "specialAction":
-                  return void DO.specialActionUp(MO.action);
+                  return void Pe.specialActionUp(Ne.action);
                 case "customButton":
-                  return void rO.gameBridge.send("pressCustomButton", {
-                    id: MO.id,
+                  return void oe.gameBridge.send("pressCustomButton", {
+                    id: Ne.id,
                     down: !1
                   });
                 case "touchButton":
-                  OO.pressTouchButton(!1)
+                  ee.pressTouchButton(!1)
               }
-            })(OO, DO.bodies, DO.action), DO = null)
+            })(ee, Pe.bodies, Pe.action), Pe = null)
           },
-          HO = (MO, SO, HO, IO) => {
-            TO(), DO = {
-              action: SO,
-              bodies: MO,
-              heldBy: HO,
-              atMs: IO
-            }, ((OO, DO, MO) => {
-              switch (MO.kind) {
+          ye = (Ne, qe, ye, Ye) => {
+            Me(), Pe = {
+              action: qe,
+              bodies: Ne,
+              heldBy: ye,
+              atMs: Ye
+            }, ((ee, Pe, Ne) => {
+              switch (Ne.kind) {
                 case "reload":
-                  return DO.reloadGun(), void DO.specialActionDown("SpecialAction1");
+                  return Pe.reloadGun(), void Pe.specialActionDown("SpecialAction1");
                 case "specialAction":
-                  return void DO.specialActionDown(MO.action);
+                  return void Pe.specialActionDown(Ne.action);
                 case "customButton":
-                  return void rO.gameBridge.send("pressCustomButton", {
-                    id: MO.id,
+                  return void oe.gameBridge.send("pressCustomButton", {
+                    id: Ne.id,
                     down: !0
                   });
                 case "touchButton":
-                  OO.pressTouchButton(!0)
+                  ee.pressTouchButton(!0)
               }
-            })(OO, MO, SO)
+            })(ee, Ne, qe)
           };
         return {
-          update: (IO, aO, LO, gO) => {
-            var zO;
-            const EO = (0, cO.o)(OO.contextActionInputs()),
-              PO = null !== (zO = EO[0]) && void 0 !== zO ? zO : tO;
-            (0, JO.c)((0, cO.h)(PO) ? PO : null);
-            const xO = (0, cO.d)(EO);
-            (0, JO.d)(xO);
-            const XO = (0, uO.i)("actionButton");
-            if (xO) {
-              const OO = MO.update(aO.wasPressed(XO), aO.isHeld(XO), LO, gO);
-              "tap" === OO ? HO(IO, PO, [XO], LO) : "hold" === OO && (kO.c.consumeButton(XO), SO.k.kL(ZO.m, EO))
-            } else MO.release(), aO.wasPressed(XO) && HO(IO, PO, [XO], LO);
-            DO && LO - DO.atMs >= 40 && !DO.heldBy.some((OO => (0, QO.F)(aO.frame.values, OO))) && TO()
+          update: (Ye, se, xe, Re) => {
+            var Le;
+            const me = (0, ge.k)(ee.contextActionInputs()),
+              he = null !== (Le = me[0]) && void 0 !== Le ? Le : fe;
+            (0, Ge.e)((0, ge.g)(he) ? he : null);
+            const ue = (0, ge.e)(me);
+            (0, Ge.i)(ue);
+            const He = (0, te.i)("actionButton");
+            if (ue) {
+              const ee = Ne.update(se.wasPressed(He), se.isHeld(He), xe, Re);
+              "tap" === ee ? ye(Ye, he, [He], xe) : "hold" === ee && (le.e.consumeButton(He), qe.l.Dx(Fe.j, me))
+            } else Ne.release(), se.wasPressed(He) && ye(Ye, he, [He], xe);
+            Pe && xe - Pe.atMs >= 40 && !Pe.heldBy.some((ee => (0, Qe.F)(se.frame.values, ee))) && Me()
           },
-          pressPicked: (OO, DO) => {
-            HO(OO, DO, [(0, uO.i)("menuConfirm"), (0, uO.i)("actionButton")], performance.now())
+          pressPicked: (ee, Pe) => {
+            ye(ee, Pe, [(0, te.i)("menuConfirm"), (0, te.i)("actionButton")], performance.now())
           },
           release: () => {
-            MO.release(), TO(), (0, JO.c)(null), (0, JO.d)(!1)
+            Ne.release(), Me(), (0, Ge.e)(null), (0, Ge.i)(!1)
           }
         }
       };
-    var vO = MO(11945);
-    var VO = MO(12585),
-      bO = MO(383),
-      GO = MO(4260),
-      nO = MO(12005),
-      OD = MO(12736);
-    class DD {
+    var ie = Ne(12108);
+    var Oe = Ne(12743),
+      ce = Ne(449),
+      ae = Ne(4286),
+      be = Ne(12171),
+      eP = Ne(12855);
+    class PP {
       constructor() {
         this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
       }
       lostToPadScreen() {
         this.regainPending = !0
       }
-      filter(OO, DO) {
-        this.regainPending && (this.regainPending = !1, this.regainedAtMs = DO, this.graceEndsMs = DO + 500);
-        const MO = DO < this.graceEndsMs;
-        return MO && (OO.sneakPressed || OO.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, DO + 300))), OO.sneakHeld ? MO && OO.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
-          sneakHeld: OO.sneakHeld && !this.ignoringHeld,
-          sneakPressed: OO.sneakPressed && !this.ignoringHeld,
-          sneakTogglePressed: OO.sneakTogglePressed && !MO
+      filter(ee, Pe) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = Pe, this.graceEndsMs = Pe + 500);
+        const Ne = Pe < this.graceEndsMs;
+        return Ne && (ee.sneakPressed || ee.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, Pe + 300))), ee.sneakHeld ? Ne && ee.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: ee.sneakHeld && !this.ignoringHeld,
+          sneakPressed: ee.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: ee.sneakTogglePressed && !Ne
         }
       }
     }
-    var MD = MO(12719),
-      TD = MO(12587),
-      SD = MO(12596),
-      HD = MO(12602);
-    class ID {
-      constructor(OO) {
-        this.bodies = OO, this.gesture = new BO.d, this.zoomBodies = null
+    var NP = Ne(12845),
+      MP = Ne(12747),
+      qP = Ne(12749),
+      yP = Ne(12758);
+    class YP {
+      constructor(ee) {
+        this.bodies = ee, this.gesture = new re.e, this.zoomBodies = null
       }
-      update(OO, DO, MO, TO, SO) {
-        if (!SO) return this.release(), OO.wasPressed(DO);
-        if (null !== this.zoomBodies) return OO.isHeld(DO) || this.endZoom(), !1;
-        const HO = this.gesture.update(OO.wasPressed(DO), OO.isHeld(DO), MO, TO);
-        return "hold" === HO && OO.isHeld(DO) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === HO
+      update(ee, Pe, Ne, Me, qe) {
+        if (!qe) return this.release(), ee.wasPressed(Pe);
+        if (null !== this.zoomBodies) return ee.isHeld(Pe) || this.endZoom(), !1;
+        const ye = this.gesture.update(ee.wasPressed(Pe), ee.isHeld(Pe), Ne, Me);
+        return "hold" === ye && ee.isHeld(Pe) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === ye
       }
       release() {
         this.gesture.release(), this.endZoom()
       }
       endZoom() {
-        var OO;
-        null === (OO = this.zoomBodies) || void 0 === OO || OO.zoom(!1), this.zoomBodies = null
+        var ee;
+        null === (ee = this.zoomBodies) || void 0 === ee || ee.zoom(!1), this.zoomBodies = null
       }
     }
-    var uD = MO(12465),
-      kD = MO(12542);
-    const aD = () => uD.b[(0, aO.i)().tapHoldTime].wheelMs,
-      QD = () => ((0, fO.d)(), (0, kD.d)("controllerMenuKey")),
-      LD = (OO, DO, MO) => new FO((MO => {
-        const TO = OO.bodies();
+    var tP = Ne(12627),
+      lP = Ne(12697);
+    const sP = () => tP.d[(0, se.g)().tapHoldTime].wheelMs,
+      QP = () => ((0, Ae.d)(), (0, lP.c)("controllerMenuKey")),
+      xP = (ee, Pe, Ne) => new Ce((Ne => {
+        const Me = ee.bodies();
         return {
-          bodies: TO,
-          press: DO(TO, MO)
+          bodies: Me,
+          press: Pe(Me, Ne)
         }
-      }), (OO => {
+      }), (ee => {
         let {
-          bodies: DO,
-          press: TO
-        } = OO;
-        MO(DO, TO)
+          bodies: Pe,
+          press: Me
+        } = ee;
+        Ne(Pe, Me)
       })),
-      gD = {
+      RP = {
         running: !1,
         latchedAtMs: -1 / 0
       },
-      zD = OO => {
-        const DO = {
+      LP = ee => {
+        const Pe = {
           x: 0,
           y: 0,
           magnitude: 0,
@@ -467,46 +467,46 @@ export const modules = {
           running: !1,
           sprintHeld: !1
         };
-        let MO = gD;
-        const HO = new DD,
-          IO = SO.k.subscribe("appManagerUpdated|activeInputDevice", (DO => {
-            OO.deviceChanged(DO)
+        let Ne = RP;
+        const ye = new PP,
+          Ye = qe.l.subscribe("appManagerUpdated|activeInputDevice", (Pe => {
+            ee.deviceChanged(Pe)
           }));
-        let LO = null,
-          gO = 0;
-        const EO = () => {
-          LO = null, (0, TD.e)(null)
+        let xe = null,
+          Re = 0;
+        const me = () => {
+          xe = null, (0, MP.e)(null)
         };
-        let RO = !1;
-        const jO = new mO,
-          eO = OO.look,
-          yO = new BO.d,
-          fO = new BO.d,
-          rO = oO(OO),
-          cO = SO.k.subscribe(ZO.n, (DO => {
-            rO.pressPicked(OO.bodies(), DO)
+        let ze = !1;
+        const We = new Be,
+          ke = ee.look,
+          De = new re.e,
+          Ae = new re.e,
+          oe = Ie(ee),
+          ge = qe.l.subscribe(Fe.k, (Pe => {
+            oe.pressPicked(ee.bodies(), Pe)
           })),
-          JO = LD(OO, ((OO, DO) => OO.primaryFireDown(!DO)), ((OO, DO) => {
-            OO.primaryFireUp(DO)
+          Ge = xP(ee, ((ee, Pe) => ee.primaryFireDown(!Pe)), ((ee, Pe) => {
+            ee.primaryFireUp(Pe)
           })),
-          FO = LD(OO, (OO => OO.altFireDown()), ((OO, DO) => {
-            OO.altFireUp(DO)
+          Ce = xP(ee, (ee => ee.altFireDown()), ((ee, Pe) => {
+            ee.altFireUp(Pe)
           }));
-        let tO = !1,
-          kD = -1 / 0,
-          zD = !1,
-          ED = !1;
-        const PD = (0, qO.b)(QO.S),
-          xD = (0, qO.b)(QO.S),
-          XD = new BO.d;
-        let pD = !1;
-        const wD = new ID((() => OO.bodies())),
-          CD = () => {
-            PD.reset(), xD.reset(), XD.release(), wD.release(), (0, HD.g)(!1), eO.release(), JO.cancel(), (0, SD.g)(!1), FO.cancel(), rO.release(), yO.release(), fO.release(), EO()
+        let fe = !1,
+          lP = -1 / 0,
+          LP = !1,
+          mP = !1;
+        const hP = (0, Ee.e)(Qe._),
+          uP = (0, Ee.e)(Qe._),
+          HP = new re.e;
+        let XP = !1;
+        const dP = new YP((() => ee.bodies())),
+          VP = () => {
+            hP.reset(), uP.reset(), HP.release(), dP.release(), (0, yP.g)(!1), ke.release(), Ge.cancel(), (0, qP.f)(!1), Ce.cancel(), oe.release(), De.release(), Ae.release(), me()
           },
-          ZD = function() {
-            let TO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            CD(), zD = !1, TO || (tO = !1, MO = gD, Object.assign(DO, {
+          FP = function() {
+            let Me = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            VP(), LP = !1, Me || (fe = !1, Ne = RP, Object.assign(Pe, {
               x: 0,
               y: 0,
               magnitude: 0,
@@ -515,155 +515,155 @@ export const modules = {
               jumpPressed: !1,
               running: !1,
               sprintHeld: !1
-            }), OO.stopMoving())
+            }), ee.stopMoving())
           };
-        let KD = !1;
-        const UD = function(TO, IO, kO) {
-            let LO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (!(0, lO.k)()) return void(KD || (KD = !0, tO = !1, OO.stopMoving()));
-            KD = !1;
-            const gO = (0, aO.i)(),
-              zO = ((OO, DO) => {
-                const MO = (0, QO.k)(OO, DO),
-                  TO = Math.min(1, Math.hypot(MO.x, MO.y));
+        let SP = !1;
+        const ZP = function(Me, Ye, le) {
+            let xe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, Ue.g)()) return void(SP || (SP = !0, fe = !1, ee.stopMoving()));
+            SP = !1;
+            const Re = (0, se.g)(),
+              Le = ((ee, Pe) => {
+                const Ne = (0, Qe.h)(ee, Pe),
+                  Me = Math.min(1, Math.hypot(Ne.x, Ne.y));
                 return {
-                  magnitude: TO,
-                  speed: Math.min(1, TO / .8),
-                  headingOffset: 0 === TO ? 0 : Math.atan2(MO.x, -MO.y),
-                  x: MO.x,
-                  y: MO.y
+                  magnitude: Me,
+                  speed: Math.min(1, Me / .8),
+                  headingOffset: 0 === Me ? 0 : Math.atan2(Ne.x, -Ne.y),
+                  x: Ne.x,
+                  y: Ne.y
                 }
-              })(IO, gO.moveDeadzone),
-              EO = (0, uO.i)("sprint");
-            MO = ((OO, DO) => {
+              })(Ye, Re.moveDeadzone),
+              me = (0, te.i)("sprint");
+            Ne = ((ee, Pe) => {
               let {
-                sprintPressed: MO,
-                magnitude: TO,
-                autoSprint: SO,
-                nowMs: HO
-              } = DO;
-              const IO = MO ? HO : OO.latchedAtMs,
-                uO = (OO => {
+                sprintPressed: Ne,
+                magnitude: Me,
+                autoSprint: qe,
+                nowMs: ye
+              } = Pe;
+              const Ye = Ne ? ye : ee.latchedAtMs,
+                te = (ee => {
                   let {
-                    running: DO,
-                    magnitude: MO,
-                    sprintPressed: TO,
-                    autoSprint: SO
-                  } = OO;
-                  return !(MO < .5) && (!!TO || !!(SO && MO >= .9) || DO)
+                    running: Pe,
+                    magnitude: Ne,
+                    sprintPressed: Me,
+                    autoSprint: qe
+                  } = ee;
+                  return !(Ne < .5) && (!!Me || !!(qe && Ne >= .9) || Pe)
                 })({
-                  running: OO.running,
-                  magnitude: TO,
-                  sprintPressed: HO - IO <= 1e3,
-                  autoSprint: SO
+                  running: ee.running,
+                  magnitude: Me,
+                  sprintPressed: ye - Ye <= 1e3,
+                  autoSprint: qe
                 });
               return {
-                running: uO,
-                latchedAtMs: uO ? -1 / 0 : IO
+                running: te,
+                latchedAtMs: te ? -1 / 0 : Ye
               }
-            })(MO, {
-              sprintPressed: TO.wasPressed(EO),
-              magnitude: zO.magnitude,
-              autoSprint: gO.autoSprint,
-              nowMs: kO
-            }), DO.running = MO.running, DO.sprintHeld = TO.isHeld(EO), DO.x = zO.x, DO.y = zO.y, DO.magnitude = zO.speed, DO.headingOffset = zO.headingOffset, zO.magnitude > 0 && (!tO || kO - kD >= 1e3) && (kD = kO, SO.k.kL("stickMoved")), tO = zO.magnitude > 0;
-            const PO = (0, uO.i)("jump");
-            if (DO.jumpHeld = TO.isHeld(PO), DO.jumpPressed = TO.wasPressed(PO), DO.jumpPressed && OO.bodies().jumpDown(), LO) return void OO.move(DO, null);
-            const xO = (0, uO.i)("sneak"),
-              XO = HO.filter({
-                sneakHeld: TO.isHeld(xO),
-                sneakPressed: TO.wasPressed(xO),
-                sneakTogglePressed: wD.update(TO, (0, uO.i)("sneakToggle"), kO, aD(), OO.zoomAllowed())
-              }, kO);
-            OO.move(DO, {
-              ...XO,
-              mode: gO.sneakMode
+            })(Ne, {
+              sprintPressed: Me.wasPressed(me),
+              magnitude: Le.magnitude,
+              autoSprint: Re.autoSprint,
+              nowMs: le
+            }), Pe.running = Ne.running, Pe.sprintHeld = Me.isHeld(me), Pe.x = Le.x, Pe.y = Le.y, Pe.magnitude = Le.speed, Pe.headingOffset = Le.headingOffset, Le.magnitude > 0 && (!fe || le - lP >= 1e3) && (lP = le, qe.l.Dx("stickMoved")), fe = Le.magnitude > 0;
+            const he = (0, te.i)("jump");
+            if (Pe.jumpHeld = Me.isHeld(he), Pe.jumpPressed = Me.wasPressed(he), Pe.jumpPressed && ee.bodies().jumpDown(), xe) return void ee.move(Pe, null);
+            const ue = (0, te.i)("sneak"),
+              He = ye.filter({
+                sneakHeld: Me.isHeld(ue),
+                sneakPressed: Me.wasPressed(ue),
+                sneakTogglePressed: dP.update(Me, (0, te.i)("sneakToggle"), le, sP(), ee.zoomAllowed())
+              }, le);
+            ee.move(Pe, {
+              ...He,
+              mode: Re.sneakMode
             })
           },
-          sD = (OO, DO) => {
-            const MO = (0, uO.i)("chat");
-            if ("off" === (0, aO.i)().quickChat) return void(OO.wasPressed(MO) && (kO.c.consumeButton(MO), SO.k.kL(VO.c)));
-            const TO = yO.update(OO.wasPressed(MO), OO.isHeld(MO), DO, aD());
-            "tap" === TO || "hold" === TO && null === (0, dO.c)() ? SO.k.kL(VO.c) : "hold" === TO && (kO.c.consumeButton(MO), SO.k.kL(CO.o))
+          jP = (ee, Pe) => {
+            const Ne = (0, te.i)("chat");
+            if ("off" === (0, se.g)().quickChat) return void(ee.wasPressed(Ne) && (le.e.consumeButton(Ne), qe.l.Dx(Oe.c)));
+            const Me = De.update(ee.wasPressed(Ne), ee.isHeld(Ne), Pe, sP());
+            "tap" === Me || "hold" === Me && null === (0, we.d)() ? qe.l.Dx(Oe.c) : "hold" === Me && (le.e.consumeButton(Ne), qe.l.Dx(Ve.o))
           },
-          AD = (DO, MO) => {
-            ((OO, DO) => {
-              const MO = (0, hO.b)(),
-                TO = (0, uO.i)("emoteWheel");
-              if ("wheel" === (0, aO.i)().emoteButton) return OO.wasPressed(TO) && (kO.c.consumeButton(TO), SO.k.kL("requestEmoteWheelPadOpen", !0)), (0, hO.b)() !== MO;
-              const HO = fO.update(OO.wasPressed(TO), OO.isHeld(TO), DO, aD());
-              return "tap" === HO ? SO.k.kL("requestEmoteRepeatLast") : "hold" === HO && (kO.c.consumeButton(TO), SO.k.kL("requestEmoteWheelPadOpen", !1)), (0, hO.b)() !== MO
-            })(DO, MO) || sD(DO, MO), DO.wasPressed((0, uO.i)("inventory")) && (kO.c.consumeButton((0, uO.i)("inventory")), (0, YO.L)(QD(), "inventory", OO.hasFullInventory())), DO.wasPressed((0, uO.i)("pause")) && (kO.c.consumeButton((0, uO.i)("pause")), (0, WO.h)(QD())), DO.wasPressed((0, uO.i)("leaderboard")) && !(0, PO.h)() && (kO.c.consumeButton((0, uO.i)("leaderboard")), ((OO, DO) => {
-              if ("shop" === (0, nO.e)()) return SO.k.kL(OD.l), void(0, YO.R)(OO, bO.s.SHOP, !0);
-              (0, YO.V)(OO, DO, (0, GO.s)())
-            })(QD(), OO.hasLobbyTab()))
+          KP = (Pe, Ne) => {
+            ((ee, Pe) => {
+              const Ne = (0, Te.e)(),
+                Me = (0, te.i)("emoteWheel");
+              if ("wheel" === (0, se.g)().emoteButton) return ee.wasPressed(Me) && (le.e.consumeButton(Me), qe.l.Dx("requestEmoteWheelPadOpen", !0)), (0, Te.e)() !== Ne;
+              const ye = Ae.update(ee.wasPressed(Me), ee.isHeld(Me), Pe, sP());
+              return "tap" === ye ? qe.l.Dx("requestEmoteRepeatLast") : "hold" === ye && (le.e.consumeButton(Me), qe.l.Dx("requestEmoteWheelPadOpen", !1)), (0, Te.e)() !== Ne
+            })(Pe, Ne) || jP(Pe, Ne), Pe.wasPressed((0, te.i)("inventory")) && (le.e.consumeButton((0, te.i)("inventory")), (0, ve.M)(QP(), "inventory", ee.hasFullInventory())), Pe.wasPressed((0, te.i)("pause")) && (le.e.consumeButton((0, te.i)("pause")), (0, pe.i)(QP())), Pe.wasPressed((0, te.i)("leaderboard")) && !(0, he.e)() && (le.e.consumeButton((0, te.i)("leaderboard")), ((ee, Pe) => {
+              if ("shop" === (0, be.c)()) return qe.l.Dx(eP.i), void(0, ve.Q)(ee, ce.k.SHOP, !0);
+              (0, ve.U)(ee, Pe, (0, ae.u)())
+            })(QP(), ee.hasLobbyTab()))
           },
-          RD = (DO, MO) => {
-            const TO = OO.bodies();
-            ((DO, MO) => {
-              const TO = (0, uO.i)("attack"),
-                SO = DO.wasPressed(TO);
-              SO && !JO.isLatched() && (RO = OO.targetsBlock()), JO.update(SO, DO.isHeld(TO), MO, "toggle" === (0, aO.i)().attackMode), JO.isLatched() && RO ? jO.update(OO.targetsBlock(), MO) && JO.unlatch() : jO.reset(), (0, SD.g)(JO.isLatched())
-            })(DO, MO), FO.update(DO.wasPressed((0, uO.i)("use")), DO.isHeld((0, uO.i)("use")), MO, !1), PD.update(DO.isHeld((0, uO.i)("hotbarPrevious")), MO) && OO.scrollHotbar(-1), xD.update(DO.isHeld((0, uO.i)("hotbarNext")), MO) && OO.scrollHotbar(1), ((DO, MO, TO) => {
-              const SO = (0, uO.i)("perspective"),
-                HO = (0, uO.i)("pickBlock"),
-                IO = OO.pickBlockAllowed();
-              (0, HD.g)(IO && !pD && OO.targetsBlock());
-              const kO = () => {
-                MO.pickBlock() && (pD = !0, (0, HD.g)(!1))
+          zP = (Pe, Ne) => {
+            const Me = ee.bodies();
+            ((Pe, Ne) => {
+              const Me = (0, te.i)("attack"),
+                qe = Pe.wasPressed(Me);
+              qe && !Ge.isLatched() && (ze = ee.targetsBlock()), Ge.update(qe, Pe.isHeld(Me), Ne, "toggle" === (0, se.g)().attackMode), Ge.isLatched() && ze ? We.update(ee.targetsBlock(), Ne) && Ge.unlatch() : We.reset(), (0, qP.f)(Ge.isLatched())
+            })(Pe, Ne), Ce.update(Pe.wasPressed((0, te.i)("use")), Pe.isHeld((0, te.i)("use")), Ne, !1), hP.update(Pe.isHeld((0, te.i)("hotbarPrevious")), Ne) && ee.scrollHotbar(-1), uP.update(Pe.isHeld((0, te.i)("hotbarNext")), Ne) && ee.scrollHotbar(1), ((Pe, Ne, Me) => {
+              const qe = (0, te.i)("perspective"),
+                ye = (0, te.i)("pickBlock"),
+                Ye = ee.pickBlockAllowed();
+              (0, yP.g)(Ye && !XP && ee.targetsBlock());
+              const le = () => {
+                Ne.pickBlock() && (XP = !0, (0, yP.g)(!1))
               };
-              if (!IO || HO !== SO) return XD.release(), DO.wasPressed(SO) && MO.swapCameraZoom(), void(IO && DO.wasPressed(HO) && kO());
-              const aO = XD.update(DO.wasPressed(HO), DO.isHeld(HO), TO, aD());
-              "tap" === aO ? kO() : "hold" === aO && MO.swapCameraZoom()
-            })(DO, TO, MO), ((DO, MO, TO) => {
-              const SO = (0, uO.i)("drop");
-              if (DO.wasPressed(SO)) {
-                MO.dropItem(!1);
-                const OO = (0, aO.i)();
-                "off" !== OO.buttonRepeat && (LO = TO, gO = uD.b[OO.tapHoldTime].dropStackMs, (0, TD.e)(gO))
+              if (!Ye || ye !== qe) return HP.release(), Pe.wasPressed(qe) && Ne.swapCameraZoom(), void(Ye && Pe.wasPressed(ye) && le());
+              const se = HP.update(Pe.wasPressed(ye), Pe.isHeld(ye), Me, sP());
+              "tap" === se ? le() : "hold" === se && Ne.swapCameraZoom()
+            })(Pe, Me, Ne), ((Pe, Ne, Me) => {
+              const qe = (0, te.i)("drop");
+              if (Pe.wasPressed(qe)) {
+                Ne.dropItem(!1);
+                const ee = (0, se.g)();
+                "off" !== ee.buttonRepeat && (xe = Me, Re = tP.d[ee.tapHoldTime].dropStackMs, (0, MP.e)(Re))
               }
-              null !== LO && (!DO.isHeld(SO) || OO.selectedSlotEmpty() ? EO() : TO - LO >= gO && (EO(), MO.dropItem(!0)))
-            })(DO, TO, MO), rO.update(TO, DO, MO, aD()), AD(DO, MO)
+              null !== xe && (!Pe.isHeld(qe) || ee.selectedSlotEmpty() ? me() : Me - xe >= Re && (me(), Ne.dropItem(!0)))
+            })(Pe, Me, Ne), oe.update(Me, Pe, Ne, sP()), KP(Pe, Ne)
           },
-          jD = kO.c.register({
+          WP = le.e.register({
             name: "gameplay",
             isActive: () => {
-              const DO = tO && "keyboardMouse" === iO.e.get("activeInputDevice") && !(0, NO.N)(),
-                MO = (0, NO.j)() ? [sO] : [];
-              return ((0, NO.j)() || DO) && (0, wO.f)(MO) && OO.hasPlayer()
+              const Pe = fe && "keyboardMouse" === Je.d.get("activeInputDevice") && !(0, ne.I)(),
+                Ne = (0, ne.j)() ? [je] : [];
+              return ((0, ne.j)() || Pe) && (0, de.e)(Ne) && ee.hasPlayer()
             },
-            onFrame: OO => {
-              const DO = performance.now(),
-                MO = (0, aO.i)(),
-                SO = ((OO, DO) => DO ? {
-                  ...OO,
-                  isHeld: MO => MO !== DO && OO.isHeld(MO),
-                  wasPressed: MO => MO !== DO && OO.wasPressed(MO),
-                  wasReleased: MO => MO !== DO && OO.wasReleased(MO),
-                  value: MO => MO === DO ? 0 : OO.value(MO)
-                } : OO)(OO, ((OO, DO, MO) => MO && OO.gyroAiming && "button" === OO.gyroActivation && OO.gyroButton !== DO ? OO.gyroButton : null)(MO, (0, uO.i)("pause"), (0, TO.b)().isSupported())),
-                IO = zO(SO, MO.swapSticks);
-              return (0, NO.j)() ? (zD = !1, (0, wO.f)() ? (ED = !1, eO.update(IO.look, MO, SO.isHeld((0, uO.i)("use"))), UD(SO, IO.move, DO), void RD(SO, DO)) : (ED || (ED = !0, HO.lostToPadScreen(), ZD()), void sD(SO, DO))) : (zD || (CD(), zD = !0), void UD(SO, IO.move, DO))
+            onFrame: ee => {
+              const Pe = performance.now(),
+                Ne = (0, se.g)(),
+                qe = ((ee, Pe) => Pe ? {
+                  ...ee,
+                  isHeld: Ne => Ne !== Pe && ee.isHeld(Ne),
+                  wasPressed: Ne => Ne !== Pe && ee.wasPressed(Ne),
+                  wasReleased: Ne => Ne !== Pe && ee.wasReleased(Ne),
+                  value: Ne => Ne === Pe ? 0 : ee.value(Ne)
+                } : ee)(ee, ((ee, Pe, Ne) => Ne && ee.gyroAiming && "button" === ee.gyroActivation && ee.gyroButton !== Pe ? ee.gyroButton : null)(Ne, (0, te.i)("pause"), (0, Me.d)().isSupported())),
+                Ye = Le(qe, Ne.swapSticks);
+              return (0, ne.j)() ? (LP = !1, (0, de.e)() ? (mP = !1, ke.update(Ye.look, Ne, qe.isHeld((0, te.i)("use"))), ZP(qe, Ye.move, Pe), void zP(qe, Pe)) : (mP || (mP = !0, ye.lostToPadScreen(), FP()), void jP(qe, Pe))) : (LP || (VP(), LP = !0), void ZP(qe, Ye.move, Pe))
             },
-            onDeactivate: OO => {
-              (0, NO.j)() && HO.lostToPadScreen(), ZD(OO)
+            onDeactivate: ee => {
+              (0, ne.j)() && ye.lostToPadScreen(), FP(ee)
             },
-            onPeekFrame: DO => {
-              (0, NO.j)() && (0, wO.f)(UO) && OO.hasPlayer() ? UD(DO, zO(DO, (0, aO.i)().swapSticks).move, performance.now(), !0) : ZD()
+            onPeekFrame: Pe => {
+              (0, ne.j)() && (0, de.e)(Ze) && ee.hasPlayer() ? ZP(Pe, Le(Pe, (0, se.g)().swapSticks).move, performance.now(), !0) : FP()
             }
           }),
-          eD = (OO => {
-            const DO = [(0, wO.m)(sO, (() => OO.hasPlayer() && OO.isPlayerDead())), (0, wO.m)("sleeping", (() => AO(xO.g))), (0, wO.m)("turnstile", (() => AO(pO.j))), (0, wO.m)("videoAd", XO.f), (0, wO.m)("replay", (() => (0, PO.h)() || OO.isReplayMode())), (0, wO.m)("freeCamera", (() => OO.isFreeCameraOn())), ...Object.entries(KO).map((OO => {
-              let [DO, MO] = OO;
-              return (0, wO.m)(DO, MO)
+          kP = (ee => {
+            const Pe = [(0, de.l)(je, (() => ee.hasPlayer() && ee.isPlayerDead())), (0, de.l)("sleeping", (() => Ke(ue.g))), (0, de.l)("turnstile", (() => Ke(Xe.i))), (0, de.l)("videoAd", He.h), (0, de.l)("replay", (() => (0, he.e)() || ee.isReplayMode())), (0, de.l)("freeCamera", (() => ee.isFreeCameraOn())), ...Object.entries(Se).map((ee => {
+              let [Pe, Ne] = ee;
+              return (0, de.l)(Pe, Ne)
             }))];
             return () => {
-              for (const OO of DO) OO()
+              for (const ee of Pe) ee()
             }
-          })(OO),
-          yD = (() => {
-            const OO = SO.k.subscribe(vO.c, (OO => {
-              !OO && (0, NO.j)() && "inGame" === iO.e.get("gameState") && SO.k.kL("showBottomMessage", {
+          })(ee),
+          DP = (() => {
+            const ee = qe.l.subscribe(ie.e, (ee => {
+              !ee && (0, ne.j)() && "inGame" === Je.d.get("gameState") && qe.l.Dx("showBottomMessage", {
                 message: [{
                   translationKey: "controller:disconnected"
                 }],
@@ -672,297 +672,297 @@ export const modules = {
               })
             }));
             return () => {
-              SO.k.unsubscribe(OO)
+              qe.l.unsubscribe(ee)
             }
           })();
         return () => {
-          ZD(), OO.uninstall(), (0, MD.g)(!1), (0, HD.g)(!1), SO.k.unsubscribe(IO), SO.k.unsubscribe(cO), jD(), eD(), yD(), eO.uninstall()
+          FP(), ee.uninstall(), (0, NP.g)(!1), (0, yP.g)(!1), qe.l.unsubscribe(Ye), qe.l.unsubscribe(ge), WP(), kP(), DP(), ke.uninstall()
         }
       };
-    var ED = MO(2627),
-      PD = MO(43782),
-      xD = MO(7740),
-      XD = MO(7725),
-      pD = MO(43786),
-      wD = MO(41535),
-      CD = MO(7749),
-      ZD = MO(43856),
-      KD = MO(4209),
-      UD = MO(12521);
-    const sD = OO => {
-        const DO = CD.e.indexOf(OO);
-        if (DO < 0) throw new Error(`No core action "${OO}"`);
-        return DO
+    var mP = Ne(2676),
+      hP = Ne(43666),
+      uP = Ne(7850),
+      HP = Ne(7832),
+      XP = Ne(43675),
+      dP = Ne(41496),
+      VP = Ne(7864),
+      FP = Ne(43752),
+      SP = Ne(4231),
+      ZP = Ne(12669);
+    const jP = ee => {
+        const Pe = VP.d.indexOf(ee);
+        if (Pe < 0) throw new Error(`No core action "${ee}"`);
+        return Pe
       },
-      AD = sD("primary-fire"),
-      RD = sD("alt-fire"),
-      jD = sD("mid-fire"),
-      eD = sD("jump"),
-      yD = sD("ReloadGun"),
-      iD = sD("SwapCameraZoom"),
-      YD = sD("Zoom"),
-      WD = sD("TouchAction1"),
-      fD = {
-        SpecialAction1: sD("SpecialAction1"),
-        SpecialAction2: sD("SpecialAction2")
+      KP = jP("primary-fire"),
+      zP = jP("alt-fire"),
+      WP = jP("mid-fire"),
+      kP = jP("jump"),
+      DP = jP("ReloadGun"),
+      JP = jP("SwapCameraZoom"),
+      vP = jP("Zoom"),
+      pP = jP("TouchAction1"),
+      AP = {
+        SpecialAction1: jP("SpecialAction1"),
+        SpecialAction2: jP("SpecialAction2")
       },
-      ND = (OO, DO) => {
-        (0, KD.p)(xD.L.PadAction, OO, 0, 0, (0, KD.m)(DO, performance.now()))
+      nP = (ee, Pe) => {
+        (0, SP.s)(uP.M.PadAction, ee, 0, 0, (0, SP.q)(Pe, performance.now()))
       },
-      lD = OO => {
-        ND(OO, PD.ud.Down)
+      UP = ee => {
+        nP(ee, hP.rd.Down)
       },
-      dD = OO => {
-        ND(OO, 0)
+      wP = ee => {
+        nP(ee, 0)
       },
-      qD = OO => {
-        lD(OO), dD(OO)
+      EP = ee => {
+        UP(ee), wP(ee)
       },
-      hD = () => {
-        const OO = (0, wD.l)();
-        return null !== OO && void 0 !== OO && OO.isCoreRunning ? OO : null
+      TP = () => {
+        const ee = (0, dP.i)();
+        return null !== ee && void 0 !== ee && ee.isCoreRunning ? ee : null
       },
-      rD = OO => PD.q.playerFlags(OO.api.apiView, 0),
-      cD = OO => null !== OO && PD.q.targetBlockId(OO.api.apiView, 0) !== PD.Uc,
-      JD = () => {
-        const OO = (0, TO.b)(),
-          DO = new LO;
-        let MO = !1;
-        const SO = (OO, DO) => {
-            (0, KD.p)(xD.L.PadLook, PD.Ad.Rate, OO, DO, 0)
+      oP = ee => hP.u.playerFlags(ee.api.apiView, 0),
+      gP = ee => null !== ee && hP.u.targetBlockId(ee.api.apiView, 0) !== hP.bd,
+      GP = () => {
+        const ee = (0, Me.d)(),
+          Pe = new xe;
+        let Ne = !1;
+        const qe = (ee, Pe) => {
+            (0, SP.s)(uP.M.PadLook, hP.Ad.Rate, ee, Pe, 0)
           },
-          HO = () => {
-            MO = !1, DO.reset(), SO(0, 0)
+          ye = () => {
+            Ne = !1, Pe.reset(), qe(0, 0)
           };
         return {
-          update: (TO, HO, IO) => {
-            MO || (OO.discardPending(), MO = !0);
-            const uO = gO(DO, TO, HO, IO, performance.now());
-            SO(uO.yawRadPerSec, uO.pitchRadPerSec);
-            const kO = OO.drainLookDelta();
-            0 === kO.mY && 0 === kO.FY || (0, KD.p)(xD.L.PadLook, PD.Ad.Gyro, kO.mY, kO.FY, 0)
+          update: (Me, ye, Ye) => {
+            Ne || (ee.discardPending(), Ne = !0);
+            const te = Re(Pe, Me, ye, Ye, performance.now());
+            qe(te.yawRadPerSec, te.pitchRadPerSec);
+            const le = ee.drainLookDelta();
+            0 === le.gJ && 0 === le.iJ || (0, SP.s)(uP.M.PadLook, hP.Ad.Gyro, le.gJ, le.iJ, 0)
           },
-          release: HO,
-          uninstall: HO
+          release: ye,
+          uninstall: ye
         }
       },
-      BD = () => {
-        const OO = hD();
-        return null !== OO && 0 !== (rD(OO) & PD.Fd.PadSneakToggled)
+      rP = () => {
+        const ee = TP();
+        return null !== ee && 0 !== (oP(ee) & hP.Hd.PadSneakToggled)
       },
-      mD = () => {
-        const OO = (OO => {
-          const DO = OO => function() {
-            return (0, ZD.e)(), OO(...arguments)
+      BP = () => {
+        const ee = (ee => {
+          const Pe = ee => function() {
+            return (0, FP.b)(), ee(...arguments)
           };
           return {
-            primaryFireDown: DO((OO => (ND(AD, PD.ud.Down | (OO ? PD.ud.Repeat : 0)), 0))),
-            primaryFireUp: DO((() => {
-              dD(AD)
+            primaryFireDown: Pe((ee => (nP(KP, hP.rd.Down | (ee ? hP.rd.Repeat : 0)), 0))),
+            primaryFireUp: Pe((() => {
+              wP(KP)
             })),
-            altFireDown: DO((() => (lD(RD), 0))),
-            altFireUp: DO((() => {
-              dD(RD)
+            altFireDown: Pe((() => (UP(zP), 0))),
+            altFireUp: Pe((() => {
+              wP(zP)
             })),
-            jumpDown: DO((() => {
-              qD(eD)
+            jumpDown: Pe((() => {
+              EP(kP)
             })),
-            specialActionDown: DO((OO => {
-              lD(fD[OO])
+            specialActionDown: Pe((ee => {
+              UP(AP[ee])
             })),
-            specialActionUp: DO((OO => {
-              dD(fD[OO])
+            specialActionUp: Pe((ee => {
+              wP(AP[ee])
             })),
-            reloadGun: DO((() => {
-              qD(yD)
+            reloadGun: Pe((() => {
+              EP(DP)
             })),
-            dropItem: DO((OO => {
-              ND(PD.vd.Drop, PD.ud.Down | (OO ? PD.ud.Stack : 0))
+            dropItem: Pe((ee => {
+              nP(hP.vd.Drop, hP.rd.Down | (ee ? hP.rd.Stack : 0))
             })),
-            swapCameraZoom: DO((() => {
-              qD(iD)
+            swapCameraZoom: Pe((() => {
+              EP(JP)
             })),
-            zoom: DO((OO => {
-              OO ? lD(YD) : dD(YD)
+            zoom: Pe((ee => {
+              ee ? UP(vP) : wP(vP)
             })),
-            pickBlock: DO((() => (qD(jD), cD(OO()))))
+            pickBlock: Pe((() => (EP(WP), gP(ee()))))
           }
-        })(hD);
-        let DO = !1,
-          MO = null;
-        const TO = () => {
-          var OO;
-          null === (OO = MO) || void 0 === OO || OO(), MO = null
+        })(TP);
+        let Pe = !1,
+          Ne = null;
+        const Me = () => {
+          var ee;
+          null === (ee = Ne) || void 0 === ee || ee(), Ne = null
         };
         return {
-          bodies: () => OO,
-          look: JD(),
-          move: (OO, MO) => {
-            var SO;
-            TO();
+          bodies: () => ee,
+          look: GP(),
+          move: (ee, Ne) => {
+            var qe;
+            Me();
             const {
-              bits: HO,
-              flips: IO
-            } = (OO => {
-              if (null === OO) return {
-                bits: PD.zd.Peek,
+              bits: ye,
+              flips: Ye
+            } = (ee => {
+              if (null === ee) return {
+                bits: hP.zd.Peek,
                 flips: 0
               };
-              const DO = OO.sneakHeld ? PD.zd.SneakHeld : 0;
-              return "hold" === OO.mode ? {
-                bits: DO | PD.zd.SneakHoldMode,
-                flips: OO.sneakTogglePressed ? 1 : 0
+              const Pe = ee.sneakHeld ? hP.zd.SneakHeld : 0;
+              return "hold" === ee.mode ? {
+                bits: Pe | hP.zd.SneakHoldMode,
+                flips: ee.sneakTogglePressed ? 1 : 0
               } : {
-                bits: DO,
-                flips: OO.sneakPressed || OO.sneakTogglePressed ? 1 : 0
+                bits: Pe,
+                flips: ee.sneakPressed || ee.sneakTogglePressed ? 1 : 0
               }
-            })(MO);
-            null !== (SO = hD()) && void 0 !== SO && SO.padMove(OO.x, OO.y, OO.magnitude, OO.headingOffset, (OO => PD.zd.Active | (OO.jumpHeld ? PD.zd.JumpHeld : 0) | (OO.jumpPressed ? PD.zd.JumpPressed : 0) | (OO.running ? PD.zd.Running : 0) | (OO.sprintHeld ? PD.zd.SprintHeld : 0))(OO) | HO, IO) && (DO = !0), (0, MD.g)(BD())
+            })(Ne);
+            null !== (qe = TP()) && void 0 !== qe && qe.padMove(ee.x, ee.y, ee.magnitude, ee.headingOffset, (ee => hP.zd.Active | (ee.jumpHeld ? hP.zd.JumpHeld : 0) | (ee.jumpPressed ? hP.zd.JumpPressed : 0) | (ee.running ? hP.zd.Running : 0) | (ee.sprintHeld ? hP.zd.SprintHeld : 0))(ee) | ye, Ye) && (Pe = !0), (0, NP.g)(rP())
           },
           stopMoving: () => {
-            var OO;
-            DO && (DO = !(null !== (OO = hD()) && void 0 !== OO && OO.padMove(0, 0, 0, 0, 0, 0)), TO(), MO = (0, XD.r)((() => {
-              TO(), (0, MD.g)(BD())
+            var ee;
+            Pe && (Pe = !(null !== (ee = TP()) && void 0 !== ee && ee.padMove(0, 0, 0, 0, 0, 0)), Me(), Ne = (0, HP.w)((() => {
+              Me(), (0, NP.g)(rP())
             })))
           },
-          uninstall: TO,
-          deviceChanged: OO => {
-            var MO;
-            "touch" === OO ? ((0, MD.g)(!1), null !== (MO = hD()) && void 0 !== MO && MO.padMove(0, 0, 0, 0, PD.zd.EndToggle, 0) && (DO = !1)) : "gamepad" === OO && (0, MD.g)(BD())
+          uninstall: Me,
+          deviceChanged: ee => {
+            var Ne;
+            "touch" === ee ? ((0, NP.g)(!1), null !== (Ne = TP()) && void 0 !== Ne && Ne.padMove(0, 0, 0, 0, hP.zd.EndToggle, 0) && (Pe = !1)) : "gamepad" === ee && (0, NP.g)(rP())
           },
-          hasPlayer: () => null !== hD(),
+          hasPlayer: () => null !== TP(),
           isPlayerDead: () => {
-            var OO;
-            return !1 === (null === (OO = hD()) || void 0 === OO ? void 0 : OO.localPlayerAlive())
+            var ee;
+            return !1 === (null === (ee = TP()) || void 0 === ee ? void 0 : ee.localPlayerAlive())
           },
           isReplayMode: () => {
-            const OO = hD();
-            return null !== OO && 0 !== (rD(OO) & PD.Fd.Replay)
+            const ee = TP();
+            return null !== ee && 0 !== (oP(ee) & hP.Hd.Replay)
           },
           isFreeCameraOn: () => {
-            const OO = hD();
-            return null !== OO && 0 !== (rD(OO) & PD.Fd.FreeCam)
+            const ee = TP();
+            return null !== ee && 0 !== (oP(ee) & hP.Hd.FreeCam)
           },
-          targetsBlock: () => cD(hD()),
+          targetsBlock: () => gP(TP()),
           selectedSlotEmpty: () => {
-            var OO;
-            return !(null !== (OO = hD()) && void 0 !== OO && OO.items.held())
+            var ee;
+            return !(null !== (ee = TP()) && void 0 !== ee && ee.items.held())
           },
-          pickBlockAllowed: () => !!ED.c.get("creative") && !!ED.c.get("canPickBlocks"),
-          zoomAllowed: () => !!ED.c.get("canUseZoomKey"),
-          scrollHotbar: OO => {
-            ND(PD.vd.Hotbar, PD.ud.Down | (OO > 0 ? PD.ud.Next : 0))
+          pickBlockAllowed: () => !!mP.b.get("creative") && !!mP.b.get("canPickBlocks"),
+          zoomAllowed: () => !!mP.b.get("canUseZoomKey"),
+          scrollHotbar: ee => {
+            nP(hP.vd.Hotbar, hP.rd.Down | (ee > 0 ? hP.rd.Next : 0))
           },
-          hasFullInventory: pD.n,
-          hasLobbyTab: () => (0, UD.b)({
-            lobbyLeaderboardInfo: ED.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: ED.c.get("lobbyManage")
+          hasFullInventory: XP.k,
+          hasLobbyTab: () => (0, ZP.e)({
+            lobbyLeaderboardInfo: mP.b.get("lobbyLeaderboardInfo"),
+            lobbyManage: mP.b.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var OO, DO, MO, TO;
-            const SO = hD();
+            var ee, Pe, Ne, Me;
+            const qe = TP();
             return {
-              holdingGun: !1 !== (null === SO || void 0 === SO ? void 0 : SO.localPlayerAlive()) && "Gun" === (null === SO || void 0 === SO || null === (OO = SO.items.held()) || void 0 === OO || null === (DO = OO.typeObj) || void 0 === DO ? void 0 : DO.type),
-              customButtons: null !== (MO = ED.c.get("customButtons")) && void 0 !== MO ? MO : null,
-              touchscreenActionButton: null !== (TO = ED.c.get("touchscreenActionButton")) && void 0 !== TO ? TO : null
+              holdingGun: !1 !== (null === qe || void 0 === qe ? void 0 : qe.localPlayerAlive()) && "Gun" === (null === qe || void 0 === qe || null === (ee = qe.items.held()) || void 0 === ee || null === (Pe = ee.typeObj) || void 0 === Pe ? void 0 : Pe.type),
+              customButtons: null !== (Ne = mP.b.get("customButtons")) && void 0 !== Ne ? Ne : null,
+              touchscreenActionButton: null !== (Me = mP.b.get("touchscreenActionButton")) && void 0 !== Me ? Me : null
             }
           },
-          pressTouchButton: OO => {
-            OO ? lD(WD) : dD(WD)
+          pressTouchButton: ee => {
+            ee ? UP(pP) : wP(pP)
           }
         }
       },
-      FD = () => {
-        const OO = zD(mD()),
-          DO = (() => {
-            let OO = null,
-              DO = !1,
-              MO = !1;
-            return kO.c.register({
+      CP = () => {
+        const ee = LP(BP()),
+          Pe = (() => {
+            let ee = null,
+              Pe = !1,
+              Ne = !1;
+            return le.e.register({
               name: "wheel",
-              isActive: () => null !== jO(),
+              isActive: () => null !== We(),
               peek: () => {
-                const OO = jO();
-                return OO && eO(OO) ? null : {
+                const ee = We();
+                return ee && ke(ee) ? null : {
                   over: "gameplay",
-                  stick: (0, aO.i)().swapSticks ? "right" : "left"
+                  stick: (0, se.g)().swapSticks ? "right" : "left"
                 }
               },
-              onFrame: TO => {
-                var SO;
-                const HO = jO();
-                if (!HO) return;
-                if (null !== (0, wO.b)([...UO, ...null !== (SO = HO.keptOpenBy) && void 0 !== SO ? SO : []])) return void HO.close();
-                const QO = HO.openButton(),
-                  LO = zO(TO.frame, (0, aO.i)().swapSticks),
-                  gO = eO(HO) ? LO.move : LO.look;
-                OO !== HO ? (OO = HO, DO = !yO(TO, QO) || Math.hypot(gO.x, gO.y) >= IO.F, MO = !1) : MO && (MO = !1, yO(TO, QO) && (DO = !1)), HO.aim(gO);
-                const EO = (0, uO.i)("menuConfirm"),
-                  PO = (0, uO.i)("menuBack");
-                return TO.wasPressed(PO) ? (kO.c.consumeButton(PO), void HO.close()) : TO.wasPressed(EO) || TO.wasPressed(QO) ? (kO.c.consumeButton(EO), kO.c.consumeButton(QO), void HO.commit(!1)) : void(DO && yO(TO, QO) && (DO = !1, HO.commit(!0)))
+              onFrame: Me => {
+                var qe;
+                const ye = We();
+                if (!ye) return;
+                if (null !== (0, de.c)([...Ze, ...null !== (qe = ye.keptOpenBy) && void 0 !== qe ? qe : []])) return void ye.close();
+                const Qe = ye.openButton(),
+                  xe = Le(Me.frame, (0, se.g)().swapSticks),
+                  Re = ke(ye) ? xe.move : xe.look;
+                ee !== ye ? (ee = ye, Pe = !De(Me, Qe) || Math.hypot(Re.x, Re.y) >= Ye.A, Ne = !1) : Ne && (Ne = !1, De(Me, Qe) && (Pe = !1)), ye.aim(Re);
+                const me = (0, te.i)("menuConfirm"),
+                  he = (0, te.i)("menuBack");
+                return Me.wasPressed(he) ? (le.e.consumeButton(he), void ye.close()) : Me.wasPressed(me) || Me.wasPressed(Qe) ? (le.e.consumeButton(me), le.e.consumeButton(Qe), void ye.commit(!1)) : void(Pe && De(Me, Qe) && (Pe = !1, ye.commit(!0)))
               },
               onDeactivate: () => {
-                MO = null !== OO && jO() === OO, MO || (OO = null, DO = !1)
+                Ne = null !== ee && We() === ee, Ne || (ee = null, Pe = !1)
               }
             })
           })(),
-          MO = null;
+          Ne = null;
         return () => {
-          OO(), DO(), null === MO || void 0 === MO || MO()
+          ee(), Pe(), null === Ne || void 0 === Ne || Ne()
         }
       }
   },
-  43856: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      f: () => HO,
-      i: () => SO
+  43752: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      f: () => ye,
+      g: () => qe
     });
-    let TO = null;
+    let Me = null;
 
-    function SO(OO) {
-      TO = OO
+    function qe(ee) {
+      Me = ee
     }
 
-    function HO(OO) {
-      TO === OO && (TO = null)
+    function ye(ee) {
+      Me === ee && (Me = null)
     }
 
-    function IO() {
-      var OO;
-      null === (OO = TO) || void 0 === OO || OO()
+    function Ye() {
+      var ee;
+      null === (ee = Me) || void 0 === ee || ee()
     }
   },
-  43789: (OO, DO, MO) => {
-    MO.d(DO, {
-      B: () => NO,
-      C: () => jO,
-      F: () => AO,
-      J: () => UO,
-      K: () => yO,
-      N: () => CO,
-      O: () => ZO,
-      R: () => xO,
-      V: () => RO,
-      Z: () => YO,
-      _: () => EO,
-      ab: () => dO,
-      bb: () => pO,
-      cb: () => XO,
-      d: () => SO,
-      eb: () => wO,
-      f: () => fO,
-      fb: () => KO,
-      g: () => WO,
-      h: () => iO,
-      l: () => zO,
-      n: () => PO,
-      r: () => eO,
-      v: () => lO,
-      x: () => sO
+  43677: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      $: () => He,
+      B: () => Ke,
+      D: () => Ze,
+      F: () => De,
+      G: () => Ve,
+      I: () => Fe,
+      L: () => ue,
+      O: () => ze,
+      R: () => ve,
+      U: () => me,
+      V: () => we,
+      Y: () => Xe,
+      ab: () => de,
+      db: () => Se,
+      e: () => qe,
+      h: () => Ae,
+      i: () => pe,
+      m: () => Je,
+      o: () => Le,
+      q: () => he,
+      r: () => ke,
+      s: () => Ue,
+      t: () => je,
+      w: () => ne,
+      x: () => We
     });
-    var TO = MO(3881);
-    const SO = {
+    var Me = Ne(3928);
+    const qe = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -994,246 +994,246 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function HO(OO, DO) {
-      return !ArrayBuffer.isView(OO) || OO instanceof DataView ? Array.isArray(OO) ? OO.map((OO => DO(OO))) : OO : Array.from(OO, (OO => DO(OO)))
+    function ye(ee, Pe) {
+      return !ArrayBuffer.isView(ee) || ee instanceof DataView ? Array.isArray(ee) ? ee.map((ee => Pe(ee))) : ee : Array.from(ee, (ee => Pe(ee)))
     }
 
-    function IO(OO) {
-      if ("string" !== typeof OO) return OO;
-      for (let DO = 0; DO < OO.length; DO++) {
-        const MO = OO.charCodeAt(DO);
-        if (MO >= 55296 && MO <= 57343) return kO.decode(uO.encode(OO))
+    function Ye(ee) {
+      if ("string" !== typeof ee) return ee;
+      for (let Pe = 0; Pe < ee.length; Pe++) {
+        const Ne = ee.charCodeAt(Pe);
+        if (Ne >= 55296 && Ne <= 57343) return le.decode(te.encode(ee))
       }
-      return OO
+      return ee
     }
-    const uO = new TextEncoder,
-      kO = new TextDecoder;
+    const te = new TextEncoder,
+      le = new TextDecoder;
 
-    function aO(OO) {
-      return OO
+    function se(ee) {
+      return ee
     }
-    let QO;
+    let Qe;
 
-    function LO(OO) {
-      return null === OO || "object" !== typeof OO ? OO : [IO(OO.policy), IO(OO.Ku)]
-    }
-
-    function gO(OO) {
-      return null === OO || "object" !== typeof OO ? OO : [HO(OO.WM, aO), HO(OO.AI, aO)]
+    function xe(ee) {
+      return null === ee || "object" !== typeof ee ? ee : [Ye(ee.policy), Ye(ee.sY)]
     }
 
-    function zO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.xu), IO(DO.Xu)];
-      var DO
+    function Re(ee) {
+      return null === ee || "object" !== typeof ee ? ee : [ye(ee.jP, se), ye(ee.XY, se)]
     }
 
-    function EO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.id, DO.accepted];
-      var DO
+    function Le(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.Rt), Ye(Pe.Lt)];
+      var Pe
     }
 
-    function PO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.sT, IO(DO.AT), DO.RT, IO(DO.yT), DO.fT, DO.NT, DO.sQ, IO(DO.AQ), IO(DO.RQ)];
-      var DO
+    function me(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Pe.id, Pe.accepted];
+      var Pe
     }
 
-    function xO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.lQ, aO), DO.dQ];
-      var DO
+    function he(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Pe.Aq, Ye(Pe.nq), Pe.Uq, Ye(Pe.Tq), Pe.rq, Pe.Bq, Pe.jt, Ye(Pe.Kt), Ye(Pe.zt)];
+      var Pe
     }
 
-    function XO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.XI, (OO => IO(OO))), IO(DO.pI), DO.wI];
-      var DO
+    function ue(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [ye(Pe.Qt, se), Pe.xt];
+      var Pe
     }
 
-    function pO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.Su, aO), IO(DO.Hu), IO(DO.Iu), DO.uu];
-      var DO
+    function He(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [ye(Pe.Xx, (ee => Ye(ee))), Ye(Pe.Vx), Pe.Fx];
+      var Pe
     }
 
-    function wO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.lD), IO(DO.dD)];
-      var DO
+    function Xe(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [ye(Pe.Ct, se), Ye(Pe.ft), Ye(Pe.Ot), Pe.ct];
+      var Pe
     }
 
-    function CO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.sa)];
-      var DO
+    function de(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.KN), Ye(Pe.zN)];
+      var Pe
     }
 
-    function ZO(OO) {
-      return IO(OO)
+    function Ve(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.zx)];
+      var Pe
     }
 
-    function KO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.ta), IO(DO.oa), IO(DO.policy), IO(DO.Ku), HO(DO.va, (OO => IO(OO)))];
-      var DO
+    function Fe(ee) {
+      return Ye(ee)
     }
 
-    function UO(OO) {
-      return LO(OO)
+    function Se(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.xY), Ye(Pe.RY), Ye(Pe.policy), Ye(Pe.sY), ye(Pe.LY, (ee => Ye(ee)))];
+      var Pe
     }
 
-    function sO(OO) {
-      return LO(OO)
+    function Ze(ee) {
+      return xe(ee)
     }
 
-    function AO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.QQ)];
-      var DO
+    function je(ee) {
+      return xe(ee)
     }
 
-    function RO(OO) {
-      return OO
+    function Ke(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.vQ)];
+      var Pe
     }
 
-    function jO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.YI), IO(DO.WI)];
-      var DO
+    function ze(ee) {
+      return ee
     }
 
-    function eO(OO) {
-      return IO(OO)
+    function We(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.Wx), Ye(Pe.kx)];
+      var Pe
     }
 
-    function yO(OO) {
-      return gO(OO)
+    function ke(ee) {
+      return Ye(ee)
     }
 
-    function iO(OO) {
-      return gO(OO)
+    function De(ee) {
+      return Re(ee)
     }
 
-    function YO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.ha)];
-      var DO
+    function Je(ee) {
+      return Re(ee)
     }
 
-    function WO(OO) {
-      return (QO ??= (0, TO.g)().map((OO => OO.name)), QO).map((DO => {
-        return "string" === typeof(MO = OO[DO]) ? IO(MO) : HO(MO, aO);
-        var MO
+    function ve(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.TQ)];
+      var Pe
+    }
+
+    function pe(ee) {
+      return (Qe ??= (0, Me.g)().map((ee => ee.name)), Qe).map((Pe => {
+        return "string" === typeof(Ne = ee[Pe]) ? Ye(Ne) : ye(Ne, se);
+        var Ne
       }))
     }
 
-    function fO(OO) {
-      return IO(OO)
+    function Ae(ee) {
+      return Ye(ee)
     }
 
-    function NO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.gQ), IO(DO.zQ)];
-      var DO
+    function ne(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.xl), Ye(Pe.Rl)];
+      var Pe
     }
 
-    function lO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.rI), DO.accepted, DO.cI];
-      var DO
+    function Ue(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Ye(Pe.pQ), Pe.accepted, Pe.AQ];
+      var Pe
     }
 
-    function dO(OO) {
-      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.dI, DO.qI, DO.hI];
-      var DO
+    function we(ee) {
+      return null === (Pe = ee) || "object" !== typeof Pe ? Pe : [Pe.Qx, Pe.Rx, Pe.Lx];
+      var Pe
     }
   },
-  42369: (OO, DO, MO) => {
-    function TO(OO) {
-      return OO.includes("Leaf Bed")
+  42311: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return ee.includes("Leaf Bed")
     }
 
-    function SO(OO) {
-      return / Bed(?: Head)?(?:\||$)/.test(OO) && !TO(OO)
+    function qe(ee) {
+      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Me(ee)
     }
 
-    function HO(OO) {
-      return OO.includes(" Strongbed")
+    function ye(ee) {
+      return ee.includes(" Strongbed")
     }
 
-    function IO(OO) {
-      return TO(OO) || SO(OO) || HO(OO)
+    function Ye(ee) {
+      return Me(ee) || qe(ee) || ye(ee)
     }
-    MO.d(DO, {
-      b: () => IO,
-      d: () => TO,
-      e: () => HO,
-      i: () => SO
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => Me,
+      g: () => ye,
+      h: () => qe
     })
   },
-  42365: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO
+  42305: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var TO = MO(42369),
-      SO = MO(9579);
-    let HO = null;
+    var Me = Ne(42311),
+      qe = Ne(9736);
+    let ye = null;
 
-    function IO() {
-      if (null !== HO) return HO;
-      const OO = [],
-        DO = [],
-        MO = [],
-        IO = [];
-      for (const HO of Object.keys(SO.m))(0, TO.d)(HO) ? OO.push(HO) : (0, TO.i)(HO) && DO.push(HO), (0, TO.e)(HO) && MO.push(HO), (HO.includes(" Bed Head") || HO.includes(" Strongbed Head")) && IO.push(HO);
-      return HO = {
-        leafBeds: OO,
-        woolBeds: DO,
-        strongBeds: MO,
-        beds: [...OO, ...DO, ...MO],
-        bedHeads: IO
-      }, HO
+    function Ye() {
+      if (null !== ye) return ye;
+      const ee = [],
+        Pe = [],
+        Ne = [],
+        Ye = [];
+      for (const ye of Object.keys(qe.j))(0, Me.f)(ye) ? ee.push(ye) : (0, Me.h)(ye) && Pe.push(ye), (0, Me.g)(ye) && Ne.push(ye), (ye.includes(" Bed Head") || ye.includes(" Strongbed Head")) && Ye.push(ye);
+      return ye = {
+        leafBeds: ee,
+        woolBeds: Pe,
+        strongBeds: Ne,
+        beds: [...ee, ...Pe, ...Ne],
+        bedHeads: Ye
+      }, ye
     }
-    const uO = {
+    const te = {
       get leafBeds() {
-        return IO().leafBeds
+        return Ye().leafBeds
       },
       get woolBeds() {
-        return IO().woolBeds
+        return Ye().woolBeds
       },
       get strongBeds() {
-        return IO().strongBeds
+        return Ye().strongBeds
       },
       get beds() {
-        return IO().beds
+        return Ye().beds
       },
       get bedHeads() {
-        return IO().bedHeads
+        return Ye().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  9426: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      h: () => SO,
-      i: () => kO,
-      j: () => HO,
-      m: () => aO,
-      q: () => TO,
-      s: () => uO
+  9560: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      e: () => qe,
+      f: () => le,
+      i: () => ye,
+      j: () => se,
+      n: () => Me,
+      p: () => te
     });
-    let TO = function(OO) {
-        return OO[OO.DEFAULT = 0] = "DEFAULT", OO[OO.BOAT = 1] = "BOAT", OO[OO.GLIDER = 2] = "GLIDER", OO[OO.BALLOON = 3] = "BALLOON", OO[OO.SLEEPING = 4] = "SLEEPING", OO[OO.RIDING_MOB = 5] = "RIDING_MOB", OO[OO.CAR = 6] = "CAR", OO[OO.HOVERCRAFT = 7] = "HOVERCRAFT", OO
+    let Me = function(ee) {
+        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
       }({}),
-      SO = function(OO) {
-        return OO[OO.WOOD = 0] = "WOOD", OO[OO.OBSIDIAN = 1] = "OBSIDIAN", OO[OO.SPEED = 2] = "SPEED", OO
+      qe = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
       }({}),
-      HO = function(OO) {
-        return OO[OO.WOOD = 0] = "WOOD", OO[OO.IRON = 1] = "IRON", OO[OO.GOLD = 2] = "GOLD", OO[OO.DIAMOND = 3] = "DIAMOND", OO
+      ye = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
       }({}),
-      IO = function(OO) {
-        return OO[OO.YELLOW = 0] = "YELLOW", OO[OO.WHITE = 1] = "WHITE", OO[OO.RED = 2] = "RED", OO[OO.PURPLE = 3] = "PURPLE", OO[OO.PINK = 4] = "PINK", OO[OO.ORANGE = 5] = "ORANGE", OO[OO.MAGENTA = 6] = "MAGENTA", OO[OO.LIME = 7] = "LIME", OO[OO.LIGHT_GRAY = 8] = "LIGHT_GRAY", OO[OO.LIGHT_BLUE = 9] = "LIGHT_BLUE", OO[OO.GREEN = 10] = "GREEN", OO[OO.GRAY = 11] = "GRAY", OO[OO.CYAN = 12] = "CYAN", OO[OO.BROWN = 13] = "BROWN", OO[OO.BLUE = 14] = "BLUE", OO[OO.BLACK = 15] = "BLACK", OO
+      Ye = function(ee) {
+        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
       }({}),
-      uO = function(OO) {
-        return OO[OO.ROTATION_1 = 0] = "ROTATION_1", OO[OO.ROTATION_2 = 1] = "ROTATION_2", OO[OO.ROTATION_3 = 2] = "ROTATION_3", OO[OO.ROTATION_4 = 3] = "ROTATION_4", OO
+      te = function(ee) {
+        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
       }({}),
-      kO = function(OO) {
-        return OO[OO.KART = 0] = "KART", OO[OO.OFF_ROADER = 1] = "OFF_ROADER", OO[OO.CAR = 2] = "CAR", OO[OO.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", OO[OO.ARMORED_CAR = 4] = "ARMORED_CAR", OO[OO.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", OO[OO.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", OO[OO.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", OO
+      le = function(ee) {
+        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
       }({});
-    TO.DEFAULT, TO.BOAT, SO.SPEED, TO.GLIDER, HO.DIAMOND, TO.BALLOON, IO.BLACK, TO.SLEEPING, uO.ROTATION_4, TO.RIDING_MOB, TO.CAR, kO.MOONSTONE_MINING_DRILL, TO.HOVERCRAFT;
-    let aO = function(OO) {
-      return OO[OO.NORMAL = 0] = "NORMAL", OO[OO.GLIDING = 1] = "GLIDING", OO[OO.FLOATING = 2] = "FLOATING", OO
+    Me.DEFAULT, Me.BOAT, qe.SPEED, Me.GLIDER, ye.DIAMOND, Me.BALLOON, Ye.BLACK, Me.SLEEPING, te.ROTATION_4, Me.RIDING_MOB, Me.CAR, le.MOONSTONE_MINING_DRILL, Me.HOVERCRAFT;
+    let se = function(ee) {
+      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
     }({})
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

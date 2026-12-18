@@ -1,1603 +1,1603 @@
-/*! For license information please see kq0h7.340.15a5f887.chunk.js.LICENSE.txt */
+/*! For license information please see wnn0nb.340.bb517da9.chunk.js.LICENSE.txt */
 export const id = 340;
 export const ids = [340];
 export const modules = {
-  45497: OO => {
-    OO.exports = function(OO) {
-      return null != OO && null != OO.constructor && "function" === typeof OO.constructor.isBuffer && OO.constructor.isBuffer(OO)
+  45303: ee => {
+    ee.exports = function(ee) {
+      return null != ee && null != ee.constructor && "function" === typeof ee.constructor.isBuffer && ee.constructor.isBuffer(ee)
     }
   },
-  45479: (OO, DO, MO) => {
-    var TO = MO(45481),
-      SO = MO(45490),
-      HO = MO(45497);
-    MO.g.__TYPEDARRAY_POOL || (MO.g.__TYPEDARRAY_POOL = {
-      UINT8: SO([32, 0]),
-      UINT16: SO([32, 0]),
-      UINT32: SO([32, 0]),
-      INT8: SO([32, 0]),
-      INT16: SO([32, 0]),
-      INT32: SO([32, 0]),
-      FLOAT: SO([32, 0]),
-      DOUBLE: SO([32, 0]),
-      DATA: SO([32, 0]),
-      UINT8C: SO([32, 0]),
-      BUFFER: SO([32, 0])
+  45291: (ee, Pe, Ne) => {
+    var Me = Ne(45295),
+      qe = Ne(45301),
+      ye = Ne(45303);
+    Ne.g.__TYPEDARRAY_POOL || (Ne.g.__TYPEDARRAY_POOL = {
+      UINT8: qe([32, 0]),
+      UINT16: qe([32, 0]),
+      UINT32: qe([32, 0]),
+      INT8: qe([32, 0]),
+      INT16: qe([32, 0]),
+      INT32: qe([32, 0]),
+      FLOAT: qe([32, 0]),
+      DOUBLE: qe([32, 0]),
+      DATA: qe([32, 0]),
+      UINT8C: qe([32, 0]),
+      BUFFER: qe([32, 0])
     });
-    var IO = "undefined" !== typeof Uint8ClampedArray,
-      uO = MO.g.__TYPEDARRAY_POOL;
-    uO.UINT8C || (uO.UINT8C = SO([32, 0])), uO.BUFFER || (uO.BUFFER = SO([32, 0]));
-    var kO = uO.DATA,
-      aO = uO.BUFFER;
+    var Ye = "undefined" !== typeof Uint8ClampedArray,
+      te = Ne.g.__TYPEDARRAY_POOL;
+    te.UINT8C || (te.UINT8C = qe([32, 0])), te.BUFFER || (te.BUFFER = qe([32, 0]));
+    var le = te.DATA,
+      se = te.BUFFER;
 
-    function QO(OO) {
-      if (OO) {
-        var DO = OO.length || OO.byteLength,
-          MO = TO.log2(DO);
-        kO[MO].push(OO)
+    function Qe(ee) {
+      if (ee) {
+        var Pe = ee.length || ee.byteLength,
+          Ne = Me.log2(Pe);
+        le[Ne].push(ee)
       }
     }
 
-    function LO(OO) {
-      OO = TO.nextPow2(OO);
-      var DO = TO.log2(OO),
-        MO = kO[DO];
-      return MO.length > 0 ? MO.pop() : new ArrayBuffer(OO)
+    function xe(ee) {
+      ee = Me.nextPow2(ee);
+      var Pe = Me.log2(ee),
+        Ne = le[Pe];
+      return Ne.length > 0 ? Ne.pop() : new ArrayBuffer(ee)
     }
 
-    function gO(OO) {
-      return new Uint8Array(LO(OO), 0, OO)
+    function Re(ee) {
+      return new Uint8Array(xe(ee), 0, ee)
     }
 
-    function zO(OO) {
-      return new Uint16Array(LO(2 * OO), 0, OO)
+    function Le(ee) {
+      return new Uint16Array(xe(2 * ee), 0, ee)
     }
 
-    function EO(OO) {
-      return new Uint32Array(LO(4 * OO), 0, OO)
+    function me(ee) {
+      return new Uint32Array(xe(4 * ee), 0, ee)
     }
 
-    function PO(OO) {
-      return new Int8Array(LO(OO), 0, OO)
+    function he(ee) {
+      return new Int8Array(xe(ee), 0, ee)
     }
 
-    function xO(OO) {
-      return new Int16Array(LO(2 * OO), 0, OO)
+    function ue(ee) {
+      return new Int16Array(xe(2 * ee), 0, ee)
     }
 
-    function XO(OO) {
-      return new Int32Array(LO(4 * OO), 0, OO)
+    function He(ee) {
+      return new Int32Array(xe(4 * ee), 0, ee)
     }
 
-    function pO(OO) {
-      return new Float32Array(LO(4 * OO), 0, OO)
+    function Xe(ee) {
+      return new Float32Array(xe(4 * ee), 0, ee)
     }
 
-    function wO(OO) {
-      return new Float64Array(LO(8 * OO), 0, OO)
+    function de(ee) {
+      return new Float64Array(xe(8 * ee), 0, ee)
     }
 
-    function CO(OO) {
-      return IO ? new Uint8ClampedArray(LO(OO), 0, OO) : gO(OO)
+    function Ve(ee) {
+      return Ye ? new Uint8ClampedArray(xe(ee), 0, ee) : Re(ee)
     }
 
-    function ZO(OO) {
-      return new DataView(LO(OO), 0, OO)
+    function Fe(ee) {
+      return new DataView(xe(ee), 0, ee)
     }
-    DO.free = function(OO) {
-      if (HO(OO)) aO[TO.log2(OO.length)].push(OO);
+    Pe.free = function(ee) {
+      if (ye(ee)) se[Me.log2(ee.length)].push(ee);
       else {
-        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(OO) && (OO = OO.buffer), !OO) return;
-        var DO = OO.length || OO.byteLength,
-          MO = 0 | TO.log2(DO);
-        kO[MO].push(OO)
+        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(ee) && (ee = ee.buffer), !ee) return;
+        var Pe = ee.length || ee.byteLength,
+          Ne = 0 | Me.log2(Pe);
+        le[Ne].push(ee)
       }
-    }, DO.freeUint8 = DO.freeUint16 = DO.freeUint32 = DO.freeInt8 = DO.freeInt16 = DO.freeInt32 = DO.freeFloat32 = DO.freeFloat = DO.freeFloat64 = DO.freeDouble = DO.freeUint8Clamped = DO.freeDataView = function(OO) {
-      QO(OO.buffer)
-    }, DO.freeArrayBuffer = QO, DO.freeBuffer = function(OO) {
-      aO[TO.log2(OO.length)].push(OO)
-    }, DO.malloc = function(OO, DO) {
-      if (void 0 === DO || "arraybuffer" === DO) return LO(OO);
-      switch (DO) {
+    }, Pe.freeUint8 = Pe.freeUint16 = Pe.freeUint32 = Pe.freeInt8 = Pe.freeInt16 = Pe.freeInt32 = Pe.freeFloat32 = Pe.freeFloat = Pe.freeFloat64 = Pe.freeDouble = Pe.freeUint8Clamped = Pe.freeDataView = function(ee) {
+      Qe(ee.buffer)
+    }, Pe.freeArrayBuffer = Qe, Pe.freeBuffer = function(ee) {
+      se[Me.log2(ee.length)].push(ee)
+    }, Pe.malloc = function(ee, Pe) {
+      if (void 0 === Pe || "arraybuffer" === Pe) return xe(ee);
+      switch (Pe) {
         case "uint8":
-          return gO(OO);
+          return Re(ee);
         case "uint16":
-          return zO(OO);
+          return Le(ee);
         case "uint32":
-          return EO(OO);
+          return me(ee);
         case "int8":
-          return PO(OO);
+          return he(ee);
         case "int16":
-          return xO(OO);
+          return ue(ee);
         case "int32":
-          return XO(OO);
+          return He(ee);
         case "float":
         case "float32":
-          return pO(OO);
+          return Xe(ee);
         case "double":
         case "float64":
-          return wO(OO);
+          return de(ee);
         case "uint8_clamped":
-          return CO(OO);
+          return Ve(ee);
         case "buffer":
           throw "Buffer not supported";
         case "data":
         case "dataview":
-          return ZO(OO);
+          return Fe(ee);
         default:
           return null
       }
       return null
-    }, DO.mallocArrayBuffer = LO, DO.mallocUint8 = gO, DO.mallocUint16 = zO, DO.mallocUint32 = EO, DO.mallocInt8 = PO, DO.mallocInt16 = xO, DO.mallocInt32 = XO, DO.mallocFloat32 = DO.mallocFloat = pO, DO.mallocFloat64 = DO.mallocDouble = wO, DO.mallocUint8Clamped = CO, DO.mallocDataView = ZO, DO.clearCache = function() {
-      for (var OO = 0; OO < 32; ++OO) uO.UINT8[OO].length = 0, uO.UINT16[OO].length = 0, uO.UINT32[OO].length = 0, uO.INT8[OO].length = 0, uO.INT16[OO].length = 0, uO.INT32[OO].length = 0, uO.FLOAT[OO].length = 0, uO.DOUBLE[OO].length = 0, uO.UINT8C[OO].length = 0, kO[OO].length = 0, aO[OO].length = 0
+    }, Pe.mallocArrayBuffer = xe, Pe.mallocUint8 = Re, Pe.mallocUint16 = Le, Pe.mallocUint32 = me, Pe.mallocInt8 = he, Pe.mallocInt16 = ue, Pe.mallocInt32 = He, Pe.mallocFloat32 = Pe.mallocFloat = Xe, Pe.mallocFloat64 = Pe.mallocDouble = de, Pe.mallocUint8Clamped = Ve, Pe.mallocDataView = Fe, Pe.clearCache = function() {
+      for (var ee = 0; ee < 32; ++ee) te.UINT8[ee].length = 0, te.UINT16[ee].length = 0, te.UINT32[ee].length = 0, te.INT8[ee].length = 0, te.INT16[ee].length = 0, te.INT32[ee].length = 0, te.FLOAT[ee].length = 0, te.DOUBLE[ee].length = 0, te.UINT8C[ee].length = 0, le[ee].length = 0, se[ee].length = 0
     }
   },
-  45481: (OO, DO) => {
-    function MO(OO) {
-      var DO = 32;
-      return (OO &= -OO) && DO--, 65535 & OO && (DO -= 16), 16711935 & OO && (DO -= 8), 252645135 & OO && (DO -= 4), 858993459 & OO && (DO -= 2), 1431655765 & OO && (DO -= 1), DO
+  45295: (ee, Pe) => {
+    function Ne(ee) {
+      var Pe = 32;
+      return (ee &= -ee) && Pe--, 65535 & ee && (Pe -= 16), 16711935 & ee && (Pe -= 8), 252645135 & ee && (Pe -= 4), 858993459 & ee && (Pe -= 2), 1431655765 & ee && (Pe -= 1), Pe
     }
-    DO.INT_BITS = 32, DO.INT_MAX = 2147483647, DO.INT_MIN = -1 << 31, DO.sign = function(OO) {
-      return (OO > 0) - (OO < 0)
-    }, DO.abs = function(OO) {
-      var DO = OO >> 31;
-      return (OO ^ DO) - DO
-    }, DO.min = function(OO, DO) {
-      return DO ^ (OO ^ DO) & -(OO < DO)
-    }, DO.max = function(OO, DO) {
-      return OO ^ (OO ^ DO) & -(OO < DO)
-    }, DO.isPow2 = function(OO) {
-      return !(OO & OO - 1) && !!OO
-    }, DO.log2 = function(OO) {
-      var DO, MO;
-      return DO = (OO > 65535) << 4, DO |= MO = ((OO >>>= DO) > 255) << 3, DO |= MO = ((OO >>>= MO) > 15) << 2, (DO |= MO = ((OO >>>= MO) > 3) << 1) | (OO >>>= MO) >> 1
-    }, DO.log10 = function(OO) {
-      return OO >= 1e9 ? 9 : OO >= 1e8 ? 8 : OO >= 1e7 ? 7 : OO >= 1e6 ? 6 : OO >= 1e5 ? 5 : OO >= 1e4 ? 4 : OO >= 1e3 ? 3 : OO >= 100 ? 2 : OO >= 10 ? 1 : 0
-    }, DO.popCount = function(OO) {
-      return 16843009 * ((OO = (858993459 & (OO -= OO >>> 1 & 1431655765)) + (OO >>> 2 & 858993459)) + (OO >>> 4) & 252645135) >>> 24
-    }, DO.countTrailingZeros = MO, DO.nextPow2 = function(OO) {
-      return OO += 0 === OO, --OO, OO |= OO >>> 1, OO |= OO >>> 2, OO |= OO >>> 4, OO |= OO >>> 8, (OO |= OO >>> 16) + 1
-    }, DO.prevPow2 = function(OO) {
-      return OO |= OO >>> 1, OO |= OO >>> 2, OO |= OO >>> 4, OO |= OO >>> 8, (OO |= OO >>> 16) - (OO >>> 1)
-    }, DO.parity = function(OO) {
-      return OO ^= OO >>> 16, OO ^= OO >>> 8, OO ^= OO >>> 4, 27030 >>> (OO &= 15) & 1
+    Pe.INT_BITS = 32, Pe.INT_MAX = 2147483647, Pe.INT_MIN = -1 << 31, Pe.sign = function(ee) {
+      return (ee > 0) - (ee < 0)
+    }, Pe.abs = function(ee) {
+      var Pe = ee >> 31;
+      return (ee ^ Pe) - Pe
+    }, Pe.min = function(ee, Pe) {
+      return Pe ^ (ee ^ Pe) & -(ee < Pe)
+    }, Pe.max = function(ee, Pe) {
+      return ee ^ (ee ^ Pe) & -(ee < Pe)
+    }, Pe.isPow2 = function(ee) {
+      return !(ee & ee - 1) && !!ee
+    }, Pe.log2 = function(ee) {
+      var Pe, Ne;
+      return Pe = (ee > 65535) << 4, Pe |= Ne = ((ee >>>= Pe) > 255) << 3, Pe |= Ne = ((ee >>>= Ne) > 15) << 2, (Pe |= Ne = ((ee >>>= Ne) > 3) << 1) | (ee >>>= Ne) >> 1
+    }, Pe.log10 = function(ee) {
+      return ee >= 1e9 ? 9 : ee >= 1e8 ? 8 : ee >= 1e7 ? 7 : ee >= 1e6 ? 6 : ee >= 1e5 ? 5 : ee >= 1e4 ? 4 : ee >= 1e3 ? 3 : ee >= 100 ? 2 : ee >= 10 ? 1 : 0
+    }, Pe.popCount = function(ee) {
+      return 16843009 * ((ee = (858993459 & (ee -= ee >>> 1 & 1431655765)) + (ee >>> 2 & 858993459)) + (ee >>> 4) & 252645135) >>> 24
+    }, Pe.countTrailingZeros = Ne, Pe.nextPow2 = function(ee) {
+      return ee += 0 === ee, --ee, ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) + 1
+    }, Pe.prevPow2 = function(ee) {
+      return ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) - (ee >>> 1)
+    }, Pe.parity = function(ee) {
+      return ee ^= ee >>> 16, ee ^= ee >>> 8, ee ^= ee >>> 4, 27030 >>> (ee &= 15) & 1
     };
-    var TO = new Array(256);
-    ! function(OO) {
-      for (var DO = 0; DO < 256; ++DO) {
-        var MO = DO,
-          TO = DO,
-          SO = 7;
-        for (MO >>>= 1; MO; MO >>>= 1) TO <<= 1, TO |= 1 & MO, --SO;
-        OO[DO] = TO << SO & 255
+    var Me = new Array(256);
+    ! function(ee) {
+      for (var Pe = 0; Pe < 256; ++Pe) {
+        var Ne = Pe,
+          Me = Pe,
+          qe = 7;
+        for (Ne >>>= 1; Ne; Ne >>>= 1) Me <<= 1, Me |= 1 & Ne, --qe;
+        ee[Pe] = Me << qe & 255
       }
-    }(TO), DO.reverse = function(OO) {
-      return TO[255 & OO] << 24 | TO[OO >>> 8 & 255] << 16 | TO[OO >>> 16 & 255] << 8 | TO[OO >>> 24 & 255]
-    }, DO.interleave2 = function(OO, DO) {
-      return (OO = 1431655765 & ((OO = 858993459 & ((OO = 252645135 & ((OO = 16711935 & ((OO &= 65535) | OO << 8)) | OO << 4)) | OO << 2)) | OO << 1)) | (DO = 1431655765 & ((DO = 858993459 & ((DO = 252645135 & ((DO = 16711935 & ((DO &= 65535) | DO << 8)) | DO << 4)) | DO << 2)) | DO << 1)) << 1
-    }, DO.deinterleave2 = function(OO, DO) {
-      return (OO = 65535 & ((OO = 16711935 & ((OO = 252645135 & ((OO = 858993459 & ((OO = OO >>> DO & 1431655765) | OO >>> 1)) | OO >>> 2)) | OO >>> 4)) | OO >>> 16)) << 16 >> 16
-    }, DO.interleave3 = function(OO, DO, MO) {
-      return OO = 1227133513 & ((OO = 3272356035 & ((OO = 251719695 & ((OO = 4278190335 & ((OO &= 1023) | OO << 16)) | OO << 8)) | OO << 4)) | OO << 2), (OO |= (DO = 1227133513 & ((DO = 3272356035 & ((DO = 251719695 & ((DO = 4278190335 & ((DO &= 1023) | DO << 16)) | DO << 8)) | DO << 4)) | DO << 2)) << 1) | (MO = 1227133513 & ((MO = 3272356035 & ((MO = 251719695 & ((MO = 4278190335 & ((MO &= 1023) | MO << 16)) | MO << 8)) | MO << 4)) | MO << 2)) << 2
-    }, DO.deinterleave3 = function(OO, DO) {
-      return (OO = 1023 & ((OO = 4278190335 & ((OO = 251719695 & ((OO = 3272356035 & ((OO = OO >>> DO & 1227133513) | OO >>> 2)) | OO >>> 4)) | OO >>> 8)) | OO >>> 16)) << 22 >> 22
-    }, DO.nextCombination = function(OO) {
-      var DO = OO | OO - 1;
-      return DO + 1 | (~DO & -~DO) - 1 >>> MO(OO) + 1
+    }(Me), Pe.reverse = function(ee) {
+      return Me[255 & ee] << 24 | Me[ee >>> 8 & 255] << 16 | Me[ee >>> 16 & 255] << 8 | Me[ee >>> 24 & 255]
+    }, Pe.interleave2 = function(ee, Pe) {
+      return (ee = 1431655765 & ((ee = 858993459 & ((ee = 252645135 & ((ee = 16711935 & ((ee &= 65535) | ee << 8)) | ee << 4)) | ee << 2)) | ee << 1)) | (Pe = 1431655765 & ((Pe = 858993459 & ((Pe = 252645135 & ((Pe = 16711935 & ((Pe &= 65535) | Pe << 8)) | Pe << 4)) | Pe << 2)) | Pe << 1)) << 1
+    }, Pe.deinterleave2 = function(ee, Pe) {
+      return (ee = 65535 & ((ee = 16711935 & ((ee = 252645135 & ((ee = 858993459 & ((ee = ee >>> Pe & 1431655765) | ee >>> 1)) | ee >>> 2)) | ee >>> 4)) | ee >>> 16)) << 16 >> 16
+    }, Pe.interleave3 = function(ee, Pe, Ne) {
+      return ee = 1227133513 & ((ee = 3272356035 & ((ee = 251719695 & ((ee = 4278190335 & ((ee &= 1023) | ee << 16)) | ee << 8)) | ee << 4)) | ee << 2), (ee |= (Pe = 1227133513 & ((Pe = 3272356035 & ((Pe = 251719695 & ((Pe = 4278190335 & ((Pe &= 1023) | Pe << 16)) | Pe << 8)) | Pe << 4)) | Pe << 2)) << 1) | (Ne = 1227133513 & ((Ne = 3272356035 & ((Ne = 251719695 & ((Ne = 4278190335 & ((Ne &= 1023) | Ne << 16)) | Ne << 8)) | Ne << 4)) | Ne << 2)) << 2
+    }, Pe.deinterleave3 = function(ee, Pe) {
+      return (ee = 1023 & ((ee = 4278190335 & ((ee = 251719695 & ((ee = 3272356035 & ((ee = ee >>> Pe & 1227133513) | ee >>> 2)) | ee >>> 4)) | ee >>> 8)) | ee >>> 16)) << 22 >> 22
+    }, Pe.nextCombination = function(ee) {
+      var Pe = ee | ee - 1;
+      return Pe + 1 | (~Pe & -~Pe) - 1 >>> Ne(ee) + 1
     }
   },
-  45477: (OO, DO, MO) => {
-    OO.exports = function(OO, DO, MO) {
+  45282: (ee, Pe, Ne) => {
+    ee.exports = function(ee, Pe, Ne) {
       switch (arguments.length) {
         case 1:
-          return TO = [], aO(SO = OO, SO, QO, !0), TO;
+          return Me = [], se(qe = ee, qe, Qe, !0), Me;
         case 2:
-          return "function" === typeof DO ? aO(OO, OO, DO, !0) : function(OO, DO) {
-            return TO = [], aO(OO, DO, QO, !1), TO
-          }(OO, DO);
+          return "function" === typeof Pe ? se(ee, ee, Pe, !0) : function(ee, Pe) {
+            return Me = [], se(ee, Pe, Qe, !1), Me
+          }(ee, Pe);
         case 3:
-          return aO(OO, DO, MO, !1);
+          return se(ee, Pe, Ne, !1);
         default:
           throw new Error("box-intersect: Invalid arguments")
       }
-      var SO
+      var qe
     };
-    var TO, SO = MO(45479),
-      HO = MO(45505),
-      IO = MO(45515);
+    var Me, qe = Ne(45291),
+      ye = Ne(45310),
+      Ye = Ne(45319);
 
-    function uO(OO, DO) {
-      for (var MO = 0; MO < OO; ++MO)
-        if (!(DO[MO] <= DO[MO + OO])) return !0;
+    function te(ee, Pe) {
+      for (var Ne = 0; Ne < ee; ++Ne)
+        if (!(Pe[Ne] <= Pe[Ne + ee])) return !0;
       return !1
     }
 
-    function kO(OO, DO, MO, TO) {
-      for (var SO = 0, HO = 0, IO = 0, kO = OO.length; IO < kO; ++IO) {
-        var aO = OO[IO];
-        if (!uO(DO, aO)) {
-          for (var QO = 0; QO < 2 * DO; ++QO) MO[SO++] = aO[QO];
-          TO[HO++] = IO
+    function le(ee, Pe, Ne, Me) {
+      for (var qe = 0, ye = 0, Ye = 0, le = ee.length; Ye < le; ++Ye) {
+        var se = ee[Ye];
+        if (!te(Pe, se)) {
+          for (var Qe = 0; Qe < 2 * Pe; ++Qe) Ne[qe++] = se[Qe];
+          Me[ye++] = Ye
         }
       }
-      return HO
+      return ye
     }
 
-    function aO(OO, DO, MO, TO) {
-      var uO = OO.length,
-        aO = DO.length;
-      if (!(uO <= 0 || aO <= 0)) {
-        var QO = OO[0].length >>> 1;
-        if (!(QO <= 0)) {
-          var LO, gO = SO.mallocDouble(2 * QO * uO),
-            zO = SO.mallocInt32(uO);
-          if ((uO = kO(OO, QO, gO, zO)) > 0) {
-            if (1 === QO && TO) HO.init(uO), LO = HO.sweepComplete(QO, MO, 0, uO, gO, zO, 0, uO, gO, zO);
+    function se(ee, Pe, Ne, Me) {
+      var te = ee.length,
+        se = Pe.length;
+      if (!(te <= 0 || se <= 0)) {
+        var Qe = ee[0].length >>> 1;
+        if (!(Qe <= 0)) {
+          var xe, Re = qe.mallocDouble(2 * Qe * te),
+            Le = qe.mallocInt32(te);
+          if ((te = le(ee, Qe, Re, Le)) > 0) {
+            if (1 === Qe && Me) ye.init(te), xe = ye.sweepComplete(Qe, Ne, 0, te, Re, Le, 0, te, Re, Le);
             else {
-              var EO = SO.mallocDouble(2 * QO * aO),
-                PO = SO.mallocInt32(aO);
-              (aO = kO(DO, QO, EO, PO)) > 0 && (HO.init(uO + aO), LO = 1 === QO ? HO.sweepBipartite(QO, MO, 0, uO, gO, zO, 0, aO, EO, PO) : IO(QO, MO, TO, uO, gO, zO, aO, EO, PO), SO.free(EO), SO.free(PO))
+              var me = qe.mallocDouble(2 * Qe * se),
+                he = qe.mallocInt32(se);
+              (se = le(Pe, Qe, me, he)) > 0 && (ye.init(te + se), xe = 1 === Qe ? ye.sweepBipartite(Qe, Ne, 0, te, Re, Le, 0, se, me, he) : Ye(Qe, Ne, Me, te, Re, Le, se, me, he), qe.free(me), qe.free(he))
             }
-            SO.free(gO), SO.free(zO)
+            qe.free(Re), qe.free(Le)
           }
-          return LO
+          return xe
         }
       }
     }
 
-    function QO(OO, DO) {
-      TO.push([OO, DO])
+    function Qe(ee, Pe) {
+      Me.push([ee, Pe])
     }
   },
-  45519: (OO, DO) => {
-    var MO = "d",
-      TO = "ax",
-      SO = "fp",
-      HO = "es",
-      IO = "rs",
-      uO = "re",
-      kO = "rb",
-      aO = "bs",
-      QO = "be",
-      LO = "bb",
-      gO = [MO, TO, "vv", IO, uO, kO, "ri", aO, QO, LO, "bi"];
+  45323: (ee, Pe) => {
+    var Ne = "d",
+      Me = "ax",
+      qe = "fp",
+      ye = "es",
+      Ye = "rs",
+      te = "re",
+      le = "rb",
+      se = "bs",
+      Qe = "be",
+      xe = "bb",
+      Re = [Ne, Me, "vv", Ye, te, le, "ri", se, Qe, xe, "bi"];
 
-    function zO(OO) {
-      var DO = "bruteForce" + (OO ? "Full" : "Partial"),
-        TO = [],
-        IO = gO.slice();
-      OO || IO.splice(3, 0, SO);
-      var uO = ["function " + DO + "(" + IO.join() + "){"];
+    function Le(ee) {
+      var Pe = "bruteForce" + (ee ? "Full" : "Partial"),
+        Me = [],
+        Ye = Re.slice();
+      ee || Ye.splice(3, 0, qe);
+      var te = ["function " + Pe + "(" + Ye.join() + "){"];
 
-      function kO(DO, SO) {
-        var IO = function(OO, DO, TO) {
-          var SO = "bruteForce" + (OO ? "Red" : "Blue") + (DO ? "Flip" : "") + (TO ? "Full" : ""),
-            IO = ["function ", SO, "(", gO.join(), "){", "var ", HO, "=2*", MO, ";"],
-            uO = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
-            kO = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (TO ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
-          return OO ? IO.push(uO, "Q", ":", kO) : IO.push(kO, "Q", ":", uO), TO ? IO.push("if(y1<x0||x1<y0)continue;") : DO ? IO.push("if(y0<=x0||x1<y0)continue;") : IO.push("if(y0<x0||x1<y0)continue;"), IO.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), DO ? IO.push("yi,xi") : IO.push("xi,yi"), IO.push(");if(rv!==void 0)return rv;}}}"), {
-            name: SO,
-            code: IO.join("")
+      function le(Pe, qe) {
+        var Ye = function(ee, Pe, Me) {
+          var qe = "bruteForce" + (ee ? "Red" : "Blue") + (Pe ? "Flip" : "") + (Me ? "Full" : ""),
+            Ye = ["function ", qe, "(", Re.join(), "){", "var ", ye, "=2*", Ne, ";"],
+            te = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
+            le = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (Me ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
+          return ee ? Ye.push(te, "Q", ":", le) : Ye.push(le, "Q", ":", te), Me ? Ye.push("if(y1<x0||x1<y0)continue;") : Pe ? Ye.push("if(y0<=x0||x1<y0)continue;") : Ye.push("if(y0<x0||x1<y0)continue;"), Ye.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), Pe ? Ye.push("yi,xi") : Ye.push("xi,yi"), Ye.push(");if(rv!==void 0)return rv;}}}"), {
+            name: qe,
+            code: Ye.join("")
           }
-        }(DO, SO, OO);
-        TO.push(IO.code), uO.push("return " + IO.name + "(" + gO.join() + ");")
+        }(Pe, qe, ee);
+        Me.push(Ye.code), te.push("return " + Ye.name + "(" + Re.join() + ");")
       }
-      uO.push("if(re-rs>be-bs){"), OO ? (kO(!0, !1), uO.push("}else{"), kO(!1, !1)) : (uO.push("if(fp){"), kO(!0, !0), uO.push("}else{"), kO(!0, !1), uO.push("}}else{if(fp){"), kO(!1, !0), uO.push("}else{"), kO(!1, !1), uO.push("}")), uO.push("}}return " + DO);
-      var aO = TO.join("") + uO.join("");
-      return new Function(aO)()
+      te.push("if(re-rs>be-bs){"), ee ? (le(!0, !1), te.push("}else{"), le(!1, !1)) : (te.push("if(fp){"), le(!0, !0), te.push("}else{"), le(!0, !1), te.push("}}else{if(fp){"), le(!1, !0), te.push("}else{"), le(!1, !1), te.push("}")), te.push("}}return " + Pe);
+      var se = Me.join("") + te.join("");
+      return new Function(se)()
     }
-    DO.partial = zO(!1), DO.full = zO(!0)
+    Pe.partial = Le(!1), Pe.full = Le(!0)
   },
-  45515: (OO, DO, MO) => {
-    OO.exports = function(OO, DO, MO, HO, QO, jO, eO, yO, iO) {
-      ! function(OO, DO) {
-        var MO = 8 * SO.log2(DO + 1) * (OO + 1) | 0,
-          HO = SO.nextPow2(CO * MO);
-        KO.length < HO && (TO.free(KO), KO = TO.mallocInt32(HO));
-        var IO = SO.nextPow2(ZO * MO);
-        UO.length < IO && (TO.free(UO), UO = TO.mallocDouble(IO))
-      }(OO, HO + eO);
-      var YO, WO = 0,
-        fO = 2 * OO;
-      sO(WO++, 0, 0, HO, 0, eO, MO ? 16 : 0, -1 / 0, 1 / 0), MO || sO(WO++, 0, 0, eO, 0, HO, 1, -1 / 0, 1 / 0);
-      for (; WO > 0;) {
-        var NO = (WO -= 1) * CO,
-          lO = KO[NO],
-          dO = KO[NO + 1],
-          qO = KO[NO + 2],
-          hO = KO[NO + 3],
-          rO = KO[NO + 4],
-          cO = KO[NO + 5],
-          JO = WO * ZO,
-          BO = UO[JO],
-          mO = UO[JO + 1],
-          FO = 1 & cO,
-          tO = !!(16 & cO),
-          oO = QO,
-          vO = jO,
-          VO = yO,
-          bO = iO;
-        if (FO && (oO = yO, vO = iO, VO = QO, bO = jO), !(2 & cO && dO >= (qO = xO(OO, lO, dO, qO, oO, vO, mO))) && !(4 & cO && (dO = XO(OO, lO, dO, qO, oO, vO, BO)) >= qO)) {
-          var GO = qO - dO,
-            nO = rO - hO;
-          if (tO) {
-            if (OO * GO * (GO + nO) < zO) {
-              if (void 0 !== (YO = kO.scanComplete(OO, lO, DO, dO, qO, oO, vO, hO, rO, VO, bO))) return YO;
+  45319: (ee, Pe, Ne) => {
+    ee.exports = function(ee, Pe, Ne, ye, Qe, We, ke, De, Je) {
+      ! function(ee, Pe) {
+        var Ne = 8 * qe.log2(Pe + 1) * (ee + 1) | 0,
+          ye = qe.nextPow2(Ve * Ne);
+        Se.length < ye && (Me.free(Se), Se = Me.mallocInt32(ye));
+        var Ye = qe.nextPow2(Fe * Ne);
+        Ze.length < Ye && (Me.free(Ze), Ze = Me.mallocDouble(Ye))
+      }(ee, ye + ke);
+      var ve, pe = 0,
+        Ae = 2 * ee;
+      je(pe++, 0, 0, ye, 0, ke, Ne ? 16 : 0, -1 / 0, 1 / 0), Ne || je(pe++, 0, 0, ke, 0, ye, 1, -1 / 0, 1 / 0);
+      for (; pe > 0;) {
+        var ne = (pe -= 1) * Ve,
+          Ue = Se[ne],
+          we = Se[ne + 1],
+          Ee = Se[ne + 2],
+          Te = Se[ne + 3],
+          oe = Se[ne + 4],
+          ge = Se[ne + 5],
+          Ge = pe * Fe,
+          re = Ze[Ge],
+          Be = Ze[Ge + 1],
+          Ce = 1 & ge,
+          fe = !!(16 & ge),
+          Ie = Qe,
+          ie = We,
+          Oe = De,
+          ce = Je;
+        if (Ce && (Ie = De, ie = Je, Oe = Qe, ce = We), !(2 & ge && we >= (Ee = ue(ee, Ue, we, Ee, Ie, ie, Be))) && !(4 & ge && (we = He(ee, Ue, we, Ee, Ie, ie, re)) >= Ee)) {
+          var ae = Ee - we,
+            be = oe - Te;
+          if (fe) {
+            if (ee * ae * (ae + be) < Le) {
+              if (void 0 !== (ve = le.scanComplete(ee, Ue, Pe, we, Ee, Ie, ie, Te, oe, Oe, ce))) return ve;
               continue
             }
           } else {
-            if (OO * Math.min(GO, nO) < LO) {
-              if (void 0 !== (YO = IO(OO, lO, DO, FO, dO, qO, oO, vO, hO, rO, VO, bO))) return YO;
+            if (ee * Math.min(ae, be) < xe) {
+              if (void 0 !== (ve = Ye(ee, Ue, Pe, Ce, we, Ee, Ie, ie, Te, oe, Oe, ce))) return ve;
               continue
             }
-            if (OO * GO * nO < gO) {
-              if (void 0 !== (YO = kO.scanBipartite(OO, lO, DO, FO, dO, qO, oO, vO, hO, rO, VO, bO))) return YO;
+            if (ee * ae * be < Re) {
+              if (void 0 !== (ve = le.scanBipartite(ee, Ue, Pe, Ce, we, Ee, Ie, ie, Te, oe, Oe, ce))) return ve;
               continue
             }
           }
-          var OD = EO(OO, lO, dO, qO, oO, vO, BO, mO);
-          if (dO < OD)
-            if (OO * (OD - dO) < LO) {
-              if (void 0 !== (YO = uO(OO, lO + 1, DO, dO, OD, oO, vO, hO, rO, VO, bO))) return YO
-            } else if (lO === OO - 2) {
-            if (void 0 !== (YO = FO ? kO.sweepBipartite(OO, DO, hO, rO, VO, bO, dO, OD, oO, vO) : kO.sweepBipartite(OO, DO, dO, OD, oO, vO, hO, rO, VO, bO))) return YO
-          } else sO(WO++, lO + 1, dO, OD, hO, rO, FO, -1 / 0, 1 / 0), sO(WO++, lO + 1, hO, rO, dO, OD, 1 ^ FO, -1 / 0, 1 / 0);
-          if (OD < qO) {
-            var DD = aO(OO, lO, hO, rO, VO, bO),
-              MD = VO[fO * DD + lO],
-              TD = PO(OO, lO, DD, rO, VO, bO, MD);
-            if (TD < rO && sO(WO++, lO, OD, qO, TD, rO, (4 | FO) + (tO ? 16 : 0), MD, mO), hO < DD && sO(WO++, lO, OD, qO, hO, DD, (2 | FO) + (tO ? 16 : 0), BO, MD), DD + 1 === TD) {
-              if (void 0 !== (YO = tO ? RO(OO, lO, DO, OD, qO, oO, vO, DD, VO, bO[DD]) : AO(OO, lO, DO, FO, OD, qO, oO, vO, DD, VO, bO[DD]))) return YO
-            } else if (DD < TD) {
-              var SD;
-              if (tO) {
-                if (OD < (SD = pO(OO, lO, OD, qO, oO, vO, MD))) {
-                  var HD = PO(OO, lO, OD, SD, oO, vO, MD);
-                  if (lO === OO - 2) {
-                    if (OD < HD && void 0 !== (YO = kO.sweepComplete(OO, DO, OD, HD, oO, vO, DD, TD, VO, bO))) return YO;
-                    if (HD < SD && void 0 !== (YO = kO.sweepBipartite(OO, DO, HD, SD, oO, vO, DD, TD, VO, bO))) return YO
-                  } else OD < HD && sO(WO++, lO + 1, OD, HD, DD, TD, 16, -1 / 0, 1 / 0), HD < SD && (sO(WO++, lO + 1, HD, SD, DD, TD, 0, -1 / 0, 1 / 0), sO(WO++, lO + 1, DD, TD, HD, SD, 1, -1 / 0, 1 / 0))
+          var eP = me(ee, Ue, we, Ee, Ie, ie, re, Be);
+          if (we < eP)
+            if (ee * (eP - we) < xe) {
+              if (void 0 !== (ve = te(ee, Ue + 1, Pe, we, eP, Ie, ie, Te, oe, Oe, ce))) return ve
+            } else if (Ue === ee - 2) {
+            if (void 0 !== (ve = Ce ? le.sweepBipartite(ee, Pe, Te, oe, Oe, ce, we, eP, Ie, ie) : le.sweepBipartite(ee, Pe, we, eP, Ie, ie, Te, oe, Oe, ce))) return ve
+          } else je(pe++, Ue + 1, we, eP, Te, oe, Ce, -1 / 0, 1 / 0), je(pe++, Ue + 1, Te, oe, we, eP, 1 ^ Ce, -1 / 0, 1 / 0);
+          if (eP < Ee) {
+            var PP = se(ee, Ue, Te, oe, Oe, ce),
+              NP = Oe[Ae * PP + Ue],
+              MP = he(ee, Ue, PP, oe, Oe, ce, NP);
+            if (MP < oe && je(pe++, Ue, eP, Ee, MP, oe, (4 | Ce) + (fe ? 16 : 0), NP, Be), Te < PP && je(pe++, Ue, eP, Ee, Te, PP, (2 | Ce) + (fe ? 16 : 0), re, NP), PP + 1 === MP) {
+              if (void 0 !== (ve = fe ? ze(ee, Ue, Pe, eP, Ee, Ie, ie, PP, Oe, ce[PP]) : Ke(ee, Ue, Pe, Ce, eP, Ee, Ie, ie, PP, Oe, ce[PP]))) return ve
+            } else if (PP < MP) {
+              var qP;
+              if (fe) {
+                if (eP < (qP = Xe(ee, Ue, eP, Ee, Ie, ie, NP))) {
+                  var yP = he(ee, Ue, eP, qP, Ie, ie, NP);
+                  if (Ue === ee - 2) {
+                    if (eP < yP && void 0 !== (ve = le.sweepComplete(ee, Pe, eP, yP, Ie, ie, PP, MP, Oe, ce))) return ve;
+                    if (yP < qP && void 0 !== (ve = le.sweepBipartite(ee, Pe, yP, qP, Ie, ie, PP, MP, Oe, ce))) return ve
+                  } else eP < yP && je(pe++, Ue + 1, eP, yP, PP, MP, 16, -1 / 0, 1 / 0), yP < qP && (je(pe++, Ue + 1, yP, qP, PP, MP, 0, -1 / 0, 1 / 0), je(pe++, Ue + 1, PP, MP, yP, qP, 1, -1 / 0, 1 / 0))
                 }
-              } else OD < (SD = FO ? wO(OO, lO, OD, qO, oO, vO, MD) : pO(OO, lO, OD, qO, oO, vO, MD)) && (lO === OO - 2 ? YO = FO ? kO.sweepBipartite(OO, DO, DD, TD, VO, bO, OD, SD, oO, vO) : kO.sweepBipartite(OO, DO, OD, SD, oO, vO, DD, TD, VO, bO) : (sO(WO++, lO + 1, OD, SD, DD, TD, FO, -1 / 0, 1 / 0), sO(WO++, lO + 1, DD, TD, OD, SD, 1 ^ FO, -1 / 0, 1 / 0)))
+              } else eP < (qP = Ce ? de(ee, Ue, eP, Ee, Ie, ie, NP) : Xe(ee, Ue, eP, Ee, Ie, ie, NP)) && (Ue === ee - 2 ? ve = Ce ? le.sweepBipartite(ee, Pe, PP, MP, Oe, ce, eP, qP, Ie, ie) : le.sweepBipartite(ee, Pe, eP, qP, Ie, ie, PP, MP, Oe, ce) : (je(pe++, Ue + 1, eP, qP, PP, MP, Ce, -1 / 0, 1 / 0), je(pe++, Ue + 1, PP, MP, eP, qP, 1 ^ Ce, -1 / 0, 1 / 0)))
             }
           }
         }
       }
     };
-    var TO = MO(45479),
-      SO = MO(45481),
-      HO = MO(45519),
-      IO = HO.partial,
-      uO = HO.full,
-      kO = MO(45505),
-      aO = MO(45526),
-      QO = MO(45531),
-      LO = 128,
-      gO = 1 << 22,
-      zO = 1 << 22,
-      EO = QO("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
-      PO = QO("lo===p0", ["p0"]),
-      xO = QO("lo<p0", ["p0"]),
-      XO = QO("hi<=p0", ["p0"]),
-      pO = QO("lo<=p0&&p0<=hi", ["p0"]),
-      wO = QO("lo<p0&&p0<=hi", ["p0"]),
-      CO = 6,
-      ZO = 2,
-      KO = TO.mallocInt32(1024),
-      UO = TO.mallocDouble(1024);
+    var Me = Ne(45291),
+      qe = Ne(45295),
+      ye = Ne(45323),
+      Ye = ye.partial,
+      te = ye.full,
+      le = Ne(45310),
+      se = Ne(45326),
+      Qe = Ne(45328),
+      xe = 128,
+      Re = 1 << 22,
+      Le = 1 << 22,
+      me = Qe("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
+      he = Qe("lo===p0", ["p0"]),
+      ue = Qe("lo<p0", ["p0"]),
+      He = Qe("hi<=p0", ["p0"]),
+      Xe = Qe("lo<=p0&&p0<=hi", ["p0"]),
+      de = Qe("lo<p0&&p0<=hi", ["p0"]),
+      Ve = 6,
+      Fe = 2,
+      Se = Me.mallocInt32(1024),
+      Ze = Me.mallocDouble(1024);
 
-    function sO(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
-      var aO = CO * OO;
-      KO[aO] = DO, KO[aO + 1] = MO, KO[aO + 2] = TO, KO[aO + 3] = SO, KO[aO + 4] = HO, KO[aO + 5] = IO;
-      var QO = ZO * OO;
-      UO[QO] = uO, UO[QO + 1] = kO
+    function je(ee, Pe, Ne, Me, qe, ye, Ye, te, le) {
+      var se = Ve * ee;
+      Se[se] = Pe, Se[se + 1] = Ne, Se[se + 2] = Me, Se[se + 3] = qe, Se[se + 4] = ye, Se[se + 5] = Ye;
+      var Qe = Fe * ee;
+      Ze[Qe] = te, Ze[Qe + 1] = le
     }
 
-    function AO(OO, DO, MO, TO, SO, HO, IO, uO, kO, aO, QO) {
-      var LO = 2 * OO,
-        gO = kO * LO,
-        zO = aO[gO + DO];
-      OO: for (var EO = SO, PO = SO * LO; EO < HO; ++EO, PO += LO) {
-        var xO = IO[PO + DO],
-          XO = IO[PO + DO + OO];
-        if (!(zO < xO || XO < zO) && (!TO || zO !== xO)) {
-          for (var pO, wO = uO[EO], CO = DO + 1; CO < OO; ++CO) {
-            xO = IO[PO + CO], XO = IO[PO + CO + OO];
-            var ZO = aO[gO + CO],
-              KO = aO[gO + CO + OO];
-            if (XO < ZO || KO < xO) continue OO
+    function Ke(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe) {
+      var xe = 2 * ee,
+        Re = le * xe,
+        Le = se[Re + Pe];
+      ee: for (var me = qe, he = qe * xe; me < ye; ++me, he += xe) {
+        var ue = Ye[he + Pe],
+          He = Ye[he + Pe + ee];
+        if (!(Le < ue || He < Le) && (!Me || Le !== ue)) {
+          for (var Xe, de = te[me], Ve = Pe + 1; Ve < ee; ++Ve) {
+            ue = Ye[he + Ve], He = Ye[he + Ve + ee];
+            var Fe = se[Re + Ve],
+              Se = se[Re + Ve + ee];
+            if (He < Fe || Se < ue) continue ee
           }
-          if (void 0 !== (pO = TO ? MO(QO, wO) : MO(wO, QO))) return pO
+          if (void 0 !== (Xe = Me ? Ne(Qe, de) : Ne(de, Qe))) return Xe
         }
       }
     }
 
-    function RO(OO, DO, MO, TO, SO, HO, IO, uO, kO, aO) {
-      var QO = 2 * OO,
-        LO = uO * QO,
-        gO = kO[LO + DO];
-      OO: for (var zO = TO, EO = TO * QO; zO < SO; ++zO, EO += QO) {
-        var PO = IO[zO];
-        if (PO !== aO) {
-          var xO = HO[EO + DO],
-            XO = HO[EO + DO + OO];
-          if (!(gO < xO || XO < gO)) {
-            for (var pO = DO + 1; pO < OO; ++pO) {
-              xO = HO[EO + pO], XO = HO[EO + pO + OO];
-              var wO = kO[LO + pO],
-                CO = kO[LO + pO + OO];
-              if (XO < wO || CO < xO) continue OO
+    function ze(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+      var Qe = 2 * ee,
+        xe = te * Qe,
+        Re = le[xe + Pe];
+      ee: for (var Le = Me, me = Me * Qe; Le < qe; ++Le, me += Qe) {
+        var he = Ye[Le];
+        if (he !== se) {
+          var ue = ye[me + Pe],
+            He = ye[me + Pe + ee];
+          if (!(Re < ue || He < Re)) {
+            for (var Xe = Pe + 1; Xe < ee; ++Xe) {
+              ue = ye[me + Xe], He = ye[me + Xe + ee];
+              var de = le[xe + Xe],
+                Ve = le[xe + Xe + ee];
+              if (He < de || Ve < ue) continue ee
             }
-            var ZO = MO(PO, aO);
-            if (void 0 !== ZO) return ZO
+            var Fe = Ne(he, se);
+            if (void 0 !== Fe) return Fe
           }
         }
       }
     }
   },
-  45526: (OO, DO, MO) => {
-    OO.exports = function(OO, DO, MO, IO, uO, kO) {
-      if (IO <= MO + 1) return MO;
-      var aO = MO,
-        QO = IO,
-        LO = IO + MO >>> 1,
-        gO = 2 * OO,
-        zO = LO,
-        EO = uO[gO * LO + DO];
-      for (; aO < QO;) {
-        if (QO - aO < SO) {
-          HO(OO, DO, aO, QO, uO, kO), EO = uO[gO * LO + DO];
+  45326: (ee, Pe, Ne) => {
+    ee.exports = function(ee, Pe, Ne, Ye, te, le) {
+      if (Ye <= Ne + 1) return Ne;
+      var se = Ne,
+        Qe = Ye,
+        xe = Ye + Ne >>> 1,
+        Re = 2 * ee,
+        Le = xe,
+        me = te[Re * xe + Pe];
+      for (; se < Qe;) {
+        if (Qe - se < qe) {
+          ye(ee, Pe, se, Qe, te, le), me = te[Re * xe + Pe];
           break
         }
-        var PO = QO - aO,
-          xO = Math.random() * PO + aO | 0,
-          XO = uO[gO * xO + DO],
-          pO = Math.random() * PO + aO | 0,
-          wO = uO[gO * pO + DO],
-          CO = Math.random() * PO + aO | 0,
-          ZO = uO[gO * CO + DO];
-        XO <= wO ? ZO >= wO ? (zO = pO, EO = wO) : XO >= ZO ? (zO = xO, EO = XO) : (zO = CO, EO = ZO) : wO >= ZO ? (zO = pO, EO = wO) : ZO >= XO ? (zO = xO, EO = XO) : (zO = CO, EO = ZO);
-        for (var KO = gO * (QO - 1), UO = gO * zO, sO = 0; sO < gO; ++sO, ++KO, ++UO) {
-          var AO = uO[KO];
-          uO[KO] = uO[UO], uO[UO] = AO
+        var he = Qe - se,
+          ue = Math.random() * he + se | 0,
+          He = te[Re * ue + Pe],
+          Xe = Math.random() * he + se | 0,
+          de = te[Re * Xe + Pe],
+          Ve = Math.random() * he + se | 0,
+          Fe = te[Re * Ve + Pe];
+        He <= de ? Fe >= de ? (Le = Xe, me = de) : He >= Fe ? (Le = ue, me = He) : (Le = Ve, me = Fe) : de >= Fe ? (Le = Xe, me = de) : Fe >= He ? (Le = ue, me = He) : (Le = Ve, me = Fe);
+        for (var Se = Re * (Qe - 1), Ze = Re * Le, je = 0; je < Re; ++je, ++Se, ++Ze) {
+          var Ke = te[Se];
+          te[Se] = te[Ze], te[Ze] = Ke
         }
-        var RO = kO[QO - 1];
-        kO[QO - 1] = kO[zO], kO[zO] = RO;
-        for (KO = gO * (QO - 1), UO = gO * (zO = TO(OO, DO, aO, QO - 1, uO, kO, EO)), sO = 0; sO < gO; ++sO, ++KO, ++UO) {
-          AO = uO[KO];
-          uO[KO] = uO[UO], uO[UO] = AO
+        var ze = le[Qe - 1];
+        le[Qe - 1] = le[Le], le[Le] = ze;
+        for (Se = Re * (Qe - 1), Ze = Re * (Le = Me(ee, Pe, se, Qe - 1, te, le, me)), je = 0; je < Re; ++je, ++Se, ++Ze) {
+          Ke = te[Se];
+          te[Se] = te[Ze], te[Ze] = Ke
         }
-        RO = kO[QO - 1];
-        if (kO[QO - 1] = kO[zO], kO[zO] = RO, LO < zO) {
-          for (QO = zO - 1; aO < QO && uO[gO * (QO - 1) + DO] === EO;) QO -= 1;
-          QO += 1
+        ze = le[Qe - 1];
+        if (le[Qe - 1] = le[Le], le[Le] = ze, xe < Le) {
+          for (Qe = Le - 1; se < Qe && te[Re * (Qe - 1) + Pe] === me;) Qe -= 1;
+          Qe += 1
         } else {
-          if (!(zO < LO)) break;
-          for (aO = zO + 1; aO < QO && uO[gO * aO + DO] === EO;) aO += 1
+          if (!(Le < xe)) break;
+          for (se = Le + 1; se < Qe && te[Re * se + Pe] === me;) se += 1
         }
       }
-      return TO(OO, DO, MO, LO, uO, kO, uO[gO * LO + DO])
+      return Me(ee, Pe, Ne, xe, te, le, te[Re * xe + Pe])
     };
-    var TO = MO(45531)("lo<p0", ["p0"]),
-      SO = 8;
+    var Me = Ne(45328)("lo<p0", ["p0"]),
+      qe = 8;
 
-    function HO(OO, DO, MO, TO, SO, HO) {
-      for (var IO = 2 * OO, uO = IO * (MO + 1) + DO, kO = MO + 1; kO < TO; ++kO, uO += IO)
-        for (var aO = SO[uO], QO = kO, LO = IO * (kO - 1); QO > MO && SO[LO + DO] > aO; --QO, LO -= IO) {
-          for (var gO = LO, zO = LO + IO, EO = 0; EO < IO; ++EO, ++gO, ++zO) {
-            var PO = SO[gO];
-            SO[gO] = SO[zO], SO[zO] = PO
+    function ye(ee, Pe, Ne, Me, qe, ye) {
+      for (var Ye = 2 * ee, te = Ye * (Ne + 1) + Pe, le = Ne + 1; le < Me; ++le, te += Ye)
+        for (var se = qe[te], Qe = le, xe = Ye * (le - 1); Qe > Ne && qe[xe + Pe] > se; --Qe, xe -= Ye) {
+          for (var Re = xe, Le = xe + Ye, me = 0; me < Ye; ++me, ++Re, ++Le) {
+            var he = qe[Re];
+            qe[Re] = qe[Le], qe[Le] = he
           }
-          var xO = HO[QO];
-          HO[QO] = HO[QO - 1], HO[QO - 1] = xO
+          var ue = ye[Qe];
+          ye[Qe] = ye[Qe - 1], ye[Qe - 1] = ue
         }
     }
   },
-  45531: OO => {
-    OO.exports = function(OO, MO) {
-      var TO = "abcdef".split("").concat(MO),
-        SO = [];
-      OO.indexOf("lo") >= 0 && SO.push("lo=e[k+n]");
-      OO.indexOf("hi") >= 0 && SO.push("hi=e[k+o]");
-      return TO.push(DO.replace("_", SO.join()).replace("$", OO)), Function.apply(void 0, TO)
+  45328: ee => {
+    ee.exports = function(ee, Ne) {
+      var Me = "abcdef".split("").concat(Ne),
+        qe = [];
+      ee.indexOf("lo") >= 0 && qe.push("lo=e[k+n]");
+      ee.indexOf("hi") >= 0 && qe.push("hi=e[k+o]");
+      return Me.push(Pe.replace("_", qe.join()).replace("$", ee)), Function.apply(void 0, Me)
     };
-    var DO = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
+    var Pe = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
   },
-  45511: OO => {
-    OO.exports = function(OO, TO) {
-      TO <= 4 * DO ? MO(0, TO - 1, OO) : aO(0, TO - 1, OO)
+  45317: ee => {
+    ee.exports = function(ee, Me) {
+      Me <= 4 * Pe ? Ne(0, Me - 1, ee) : se(0, Me - 1, ee)
     };
-    var DO = 32;
+    var Pe = 32;
 
-    function MO(OO, DO, MO) {
-      for (var TO = 2 * (OO + 1), SO = OO + 1; SO <= DO; ++SO) {
-        for (var HO = MO[TO++], IO = MO[TO++], uO = SO, kO = TO - 2; uO-- > OO;) {
-          var aO = MO[kO - 2],
-            QO = MO[kO - 1];
-          if (aO < HO) break;
-          if (aO === HO && QO < IO) break;
-          MO[kO] = aO, MO[kO + 1] = QO, kO -= 2
+    function Ne(ee, Pe, Ne) {
+      for (var Me = 2 * (ee + 1), qe = ee + 1; qe <= Pe; ++qe) {
+        for (var ye = Ne[Me++], Ye = Ne[Me++], te = qe, le = Me - 2; te-- > ee;) {
+          var se = Ne[le - 2],
+            Qe = Ne[le - 1];
+          if (se < ye) break;
+          if (se === ye && Qe < Ye) break;
+          Ne[le] = se, Ne[le + 1] = Qe, le -= 2
         }
-        MO[kO] = HO, MO[kO + 1] = IO
+        Ne[le] = ye, Ne[le + 1] = Ye
       }
     }
 
-    function TO(OO, DO, MO) {
-      DO *= 2;
-      var TO = MO[OO *= 2],
-        SO = MO[OO + 1];
-      MO[OO] = MO[DO], MO[OO + 1] = MO[DO + 1], MO[DO] = TO, MO[DO + 1] = SO
+    function Me(ee, Pe, Ne) {
+      Pe *= 2;
+      var Me = Ne[ee *= 2],
+        qe = Ne[ee + 1];
+      Ne[ee] = Ne[Pe], Ne[ee + 1] = Ne[Pe + 1], Ne[Pe] = Me, Ne[Pe + 1] = qe
     }
 
-    function SO(OO, DO, MO) {
-      DO *= 2, MO[OO *= 2] = MO[DO], MO[OO + 1] = MO[DO + 1]
+    function qe(ee, Pe, Ne) {
+      Pe *= 2, Ne[ee *= 2] = Ne[Pe], Ne[ee + 1] = Ne[Pe + 1]
     }
 
-    function HO(OO, DO, MO, TO) {
-      DO *= 2, MO *= 2;
-      var SO = TO[OO *= 2],
-        HO = TO[OO + 1];
-      TO[OO] = TO[DO], TO[OO + 1] = TO[DO + 1], TO[DO] = TO[MO], TO[DO + 1] = TO[MO + 1], TO[MO] = SO, TO[MO + 1] = HO
+    function ye(ee, Pe, Ne, Me) {
+      Pe *= 2, Ne *= 2;
+      var qe = Me[ee *= 2],
+        ye = Me[ee + 1];
+      Me[ee] = Me[Pe], Me[ee + 1] = Me[Pe + 1], Me[Pe] = Me[Ne], Me[Pe + 1] = Me[Ne + 1], Me[Ne] = qe, Me[Ne + 1] = ye
     }
 
-    function IO(OO, DO, MO, TO, SO) {
-      DO *= 2, SO[OO *= 2] = SO[DO], SO[DO] = MO, SO[OO + 1] = SO[DO + 1], SO[DO + 1] = TO
+    function Ye(ee, Pe, Ne, Me, qe) {
+      Pe *= 2, qe[ee *= 2] = qe[Pe], qe[Pe] = Ne, qe[ee + 1] = qe[Pe + 1], qe[Pe + 1] = Me
     }
 
-    function uO(OO, DO, MO) {
-      DO *= 2;
-      var TO = MO[OO *= 2],
-        SO = MO[DO];
-      return !(TO < SO) && (TO !== SO || MO[OO + 1] > MO[DO + 1])
+    function te(ee, Pe, Ne) {
+      Pe *= 2;
+      var Me = Ne[ee *= 2],
+        qe = Ne[Pe];
+      return !(Me < qe) && (Me !== qe || Ne[ee + 1] > Ne[Pe + 1])
     }
 
-    function kO(OO, DO, MO, TO) {
-      var SO = TO[OO *= 2];
-      return SO < DO || SO === DO && TO[OO + 1] < MO
+    function le(ee, Pe, Ne, Me) {
+      var qe = Me[ee *= 2];
+      return qe < Pe || qe === Pe && Me[ee + 1] < Ne
     }
 
-    function aO(OO, QO, LO) {
-      var gO = (QO - OO + 1) / 6 | 0,
-        zO = OO + gO,
-        EO = QO - gO,
-        PO = OO + QO >> 1,
-        xO = PO - gO,
-        XO = PO + gO,
-        pO = zO,
-        wO = xO,
-        CO = PO,
-        ZO = XO,
-        KO = EO,
-        UO = OO + 1,
-        sO = QO - 1,
-        AO = 0;
-      uO(pO, wO, LO) && (AO = pO, pO = wO, wO = AO), uO(ZO, KO, LO) && (AO = ZO, ZO = KO, KO = AO), uO(pO, CO, LO) && (AO = pO, pO = CO, CO = AO), uO(wO, CO, LO) && (AO = wO, wO = CO, CO = AO), uO(pO, ZO, LO) && (AO = pO, pO = ZO, ZO = AO), uO(CO, ZO, LO) && (AO = CO, CO = ZO, ZO = AO), uO(wO, KO, LO) && (AO = wO, wO = KO, KO = AO), uO(wO, CO, LO) && (AO = wO, wO = CO, CO = AO), uO(ZO, KO, LO) && (AO = ZO, ZO = KO, KO = AO);
-      for (var RO = LO[2 * wO], jO = LO[2 * wO + 1], eO = LO[2 * ZO], yO = LO[2 * ZO + 1], iO = 2 * pO, YO = 2 * CO, WO = 2 * KO, fO = 2 * zO, NO = 2 * PO, lO = 2 * EO, dO = 0; dO < 2; ++dO) {
-        var qO = LO[iO + dO],
-          hO = LO[YO + dO],
-          rO = LO[WO + dO];
-        LO[fO + dO] = qO, LO[NO + dO] = hO, LO[lO + dO] = rO
+    function se(ee, Qe, xe) {
+      var Re = (Qe - ee + 1) / 6 | 0,
+        Le = ee + Re,
+        me = Qe - Re,
+        he = ee + Qe >> 1,
+        ue = he - Re,
+        He = he + Re,
+        Xe = Le,
+        de = ue,
+        Ve = he,
+        Fe = He,
+        Se = me,
+        Ze = ee + 1,
+        je = Qe - 1,
+        Ke = 0;
+      te(Xe, de, xe) && (Ke = Xe, Xe = de, de = Ke), te(Fe, Se, xe) && (Ke = Fe, Fe = Se, Se = Ke), te(Xe, Ve, xe) && (Ke = Xe, Xe = Ve, Ve = Ke), te(de, Ve, xe) && (Ke = de, de = Ve, Ve = Ke), te(Xe, Fe, xe) && (Ke = Xe, Xe = Fe, Fe = Ke), te(Ve, Fe, xe) && (Ke = Ve, Ve = Fe, Fe = Ke), te(de, Se, xe) && (Ke = de, de = Se, Se = Ke), te(de, Ve, xe) && (Ke = de, de = Ve, Ve = Ke), te(Fe, Se, xe) && (Ke = Fe, Fe = Se, Se = Ke);
+      for (var ze = xe[2 * de], We = xe[2 * de + 1], ke = xe[2 * Fe], De = xe[2 * Fe + 1], Je = 2 * Xe, ve = 2 * Ve, pe = 2 * Se, Ae = 2 * Le, ne = 2 * he, Ue = 2 * me, we = 0; we < 2; ++we) {
+        var Ee = xe[Je + we],
+          Te = xe[ve + we],
+          oe = xe[pe + we];
+        xe[Ae + we] = Ee, xe[ne + we] = Te, xe[Ue + we] = oe
       }
-      SO(xO, OO, LO), SO(XO, QO, LO);
-      for (var cO = UO; cO <= sO; ++cO)
-        if (kO(cO, RO, jO, LO)) cO !== UO && TO(cO, UO, LO), ++UO;
-        else if (!kO(cO, eO, yO, LO))
+      qe(ue, ee, xe), qe(He, Qe, xe);
+      for (var ge = Ze; ge <= je; ++ge)
+        if (le(ge, ze, We, xe)) ge !== Ze && Me(ge, Ze, xe), ++Ze;
+        else if (!le(ge, ke, De, xe))
         for (;;) {
-          if (kO(sO, eO, yO, LO)) {
-            kO(sO, RO, jO, LO) ? (HO(cO, UO, sO, LO), ++UO, --sO) : (TO(cO, sO, LO), --sO);
+          if (le(je, ke, De, xe)) {
+            le(je, ze, We, xe) ? (ye(ge, Ze, je, xe), ++Ze, --je) : (Me(ge, je, xe), --je);
             break
           }
-          if (--sO < cO) break
+          if (--je < ge) break
         }
-      IO(OO, UO - 1, RO, jO, LO), IO(QO, sO + 1, eO, yO, LO), UO - 2 - OO <= DO ? MO(OO, UO - 2, LO) : aO(OO, UO - 2, LO), QO - (sO + 2) <= DO ? MO(sO + 2, QO, LO) : aO(sO + 2, QO, LO), sO - UO <= DO ? MO(UO, sO, LO) : aO(UO, sO, LO)
+      Ye(ee, Ze - 1, ze, We, xe), Ye(Qe, je + 1, ke, De, xe), Ze - 2 - ee <= Pe ? Ne(ee, Ze - 2, xe) : se(ee, Ze - 2, xe), Qe - (je + 2) <= Pe ? Ne(je + 2, Qe, xe) : se(je + 2, Qe, xe), je - Ze <= Pe ? Ne(Ze, je, xe) : se(Ze, je, xe)
     }
   },
-  45505: (OO, DO, MO) => {
-    OO.exports = {
-      init: function(OO) {
-        var DO = SO.nextPow2(OO);
-        kO.length < DO && (TO.free(kO), kO = TO.mallocInt32(DO));
-        aO.length < DO && (TO.free(aO), aO = TO.mallocInt32(DO));
-        QO.length < DO && (TO.free(QO), QO = TO.mallocInt32(DO));
-        LO.length < DO && (TO.free(LO), LO = TO.mallocInt32(DO));
-        gO.length < DO && (TO.free(gO), gO = TO.mallocInt32(DO));
-        zO.length < DO && (TO.free(zO), zO = TO.mallocInt32(DO));
-        var MO = 8 * DO;
-        EO.length < MO && (TO.free(EO), EO = TO.mallocDouble(MO))
+  45310: (ee, Pe, Ne) => {
+    ee.exports = {
+      init: function(ee) {
+        var Pe = qe.nextPow2(ee);
+        le.length < Pe && (Me.free(le), le = Me.mallocInt32(Pe));
+        se.length < Pe && (Me.free(se), se = Me.mallocInt32(Pe));
+        Qe.length < Pe && (Me.free(Qe), Qe = Me.mallocInt32(Pe));
+        xe.length < Pe && (Me.free(xe), xe = Me.mallocInt32(Pe));
+        Re.length < Pe && (Me.free(Re), Re = Me.mallocInt32(Pe));
+        Le.length < Pe && (Me.free(Le), Le = Me.mallocInt32(Pe));
+        var Ne = 8 * Pe;
+        me.length < Ne && (Me.free(me), me = Me.mallocDouble(Ne))
       },
-      sweepBipartite: function(OO, DO, MO, TO, SO, uO, gO, zO, XO, pO) {
-        for (var wO = 0, CO = 2 * OO, ZO = OO - 1, KO = CO - 1, UO = MO; UO < TO; ++UO) {
-          var sO = uO[UO],
-            AO = CO * UO;
-          EO[wO++] = SO[AO + ZO], EO[wO++] = -(sO + 1), EO[wO++] = SO[AO + KO], EO[wO++] = sO
+      sweepBipartite: function(ee, Pe, Ne, Me, qe, te, Re, Le, He, Xe) {
+        for (var de = 0, Ve = 2 * ee, Fe = ee - 1, Se = Ve - 1, Ze = Ne; Ze < Me; ++Ze) {
+          var je = te[Ze],
+            Ke = Ve * Ze;
+          me[de++] = qe[Ke + Fe], me[de++] = -(je + 1), me[de++] = qe[Ke + Se], me[de++] = je
         }
-        for (UO = gO; UO < zO; ++UO) {
-          sO = pO[UO] + IO;
-          var RO = CO * UO;
-          EO[wO++] = XO[RO + ZO], EO[wO++] = -sO, EO[wO++] = XO[RO + KO], EO[wO++] = sO
+        for (Ze = Re; Ze < Le; ++Ze) {
+          je = Xe[Ze] + Ye;
+          var ze = Ve * Ze;
+          me[de++] = He[ze + Fe], me[de++] = -je, me[de++] = He[ze + Se], me[de++] = je
         }
-        var jO = wO >>> 1;
-        HO(EO, jO);
-        var eO = 0,
-          yO = 0;
-        for (UO = 0; UO < jO; ++UO) {
-          var iO = 0 | EO[2 * UO + 1];
-          if (iO >= IO) PO(QO, LO, yO--, iO = iO - IO | 0);
-          else if (iO >= 0) PO(kO, aO, eO--, iO);
-          else if (iO <= -IO) {
-            iO = -iO - IO | 0;
-            for (var YO = 0; YO < eO; ++YO) {
-              if (void 0 !== (WO = DO(kO[YO], iO))) return WO
+        var We = de >>> 1;
+        ye(me, We);
+        var ke = 0,
+          De = 0;
+        for (Ze = 0; Ze < We; ++Ze) {
+          var Je = 0 | me[2 * Ze + 1];
+          if (Je >= Ye) he(Qe, xe, De--, Je = Je - Ye | 0);
+          else if (Je >= 0) he(le, se, ke--, Je);
+          else if (Je <= -Ye) {
+            Je = -Je - Ye | 0;
+            for (var ve = 0; ve < ke; ++ve) {
+              if (void 0 !== (pe = Pe(le[ve], Je))) return pe
             }
-            xO(QO, LO, yO++, iO)
+            ue(Qe, xe, De++, Je)
           } else {
-            iO = -iO - 1 | 0;
-            for (YO = 0; YO < yO; ++YO) {
-              var WO;
-              if (void 0 !== (WO = DO(iO, QO[YO]))) return WO
+            Je = -Je - 1 | 0;
+            for (ve = 0; ve < De; ++ve) {
+              var pe;
+              if (void 0 !== (pe = Pe(Je, Qe[ve]))) return pe
             }
-            xO(kO, aO, eO++, iO)
+            ue(le, se, ke++, Je)
           }
         }
       },
-      sweepComplete: function(OO, DO, MO, TO, SO, IO, uO, XO, pO, wO) {
-        for (var CO = 0, ZO = 2 * OO, KO = OO - 1, UO = ZO - 1, sO = MO; sO < TO; ++sO) {
-          var AO = IO[sO] + 1 << 1,
-            RO = ZO * sO;
-          EO[CO++] = SO[RO + KO], EO[CO++] = -AO, EO[CO++] = SO[RO + UO], EO[CO++] = AO
+      sweepComplete: function(ee, Pe, Ne, Me, qe, Ye, te, He, Xe, de) {
+        for (var Ve = 0, Fe = 2 * ee, Se = ee - 1, Ze = Fe - 1, je = Ne; je < Me; ++je) {
+          var Ke = Ye[je] + 1 << 1,
+            ze = Fe * je;
+          me[Ve++] = qe[ze + Se], me[Ve++] = -Ke, me[Ve++] = qe[ze + Ze], me[Ve++] = Ke
         }
-        for (sO = uO; sO < XO; ++sO) {
-          AO = wO[sO] + 1 << 1;
-          var jO = ZO * sO;
-          EO[CO++] = pO[jO + KO], EO[CO++] = 1 | -AO, EO[CO++] = pO[jO + UO], EO[CO++] = 1 | AO
+        for (je = te; je < He; ++je) {
+          Ke = de[je] + 1 << 1;
+          var We = Fe * je;
+          me[Ve++] = Xe[We + Se], me[Ve++] = 1 | -Ke, me[Ve++] = Xe[We + Ze], me[Ve++] = 1 | Ke
         }
-        var eO = CO >>> 1;
-        HO(EO, eO);
-        var yO = 0,
-          iO = 0,
-          YO = 0;
-        for (sO = 0; sO < eO; ++sO) {
-          var WO = 0 | EO[2 * sO + 1],
-            fO = 1 & WO;
-          if (sO < eO - 1 && WO >> 1 === EO[2 * sO + 3] >> 1 && (fO = 2, sO += 1), WO < 0) {
-            for (var NO = -(WO >> 1) - 1, lO = 0; lO < YO; ++lO) {
-              if (void 0 !== (dO = DO(gO[lO], NO))) return dO
+        var ke = Ve >>> 1;
+        ye(me, ke);
+        var De = 0,
+          Je = 0,
+          ve = 0;
+        for (je = 0; je < ke; ++je) {
+          var pe = 0 | me[2 * je + 1],
+            Ae = 1 & pe;
+          if (je < ke - 1 && pe >> 1 === me[2 * je + 3] >> 1 && (Ae = 2, je += 1), pe < 0) {
+            for (var ne = -(pe >> 1) - 1, Ue = 0; Ue < ve; ++Ue) {
+              if (void 0 !== (we = Pe(Re[Ue], ne))) return we
             }
-            if (0 !== fO)
-              for (lO = 0; lO < yO; ++lO) {
-                if (void 0 !== (dO = DO(kO[lO], NO))) return dO
+            if (0 !== Ae)
+              for (Ue = 0; Ue < De; ++Ue) {
+                if (void 0 !== (we = Pe(le[Ue], ne))) return we
               }
-            if (1 !== fO)
-              for (lO = 0; lO < iO; ++lO) {
-                var dO;
-                if (void 0 !== (dO = DO(QO[lO], NO))) return dO
+            if (1 !== Ae)
+              for (Ue = 0; Ue < Je; ++Ue) {
+                var we;
+                if (void 0 !== (we = Pe(Qe[Ue], ne))) return we
               }
-            0 === fO ? xO(kO, aO, yO++, NO) : 1 === fO ? xO(QO, LO, iO++, NO) : 2 === fO && xO(gO, zO, YO++, NO)
+            0 === Ae ? ue(le, se, De++, ne) : 1 === Ae ? ue(Qe, xe, Je++, ne) : 2 === Ae && ue(Re, Le, ve++, ne)
           } else {
-            NO = (WO >> 1) - 1;
-            0 === fO ? PO(kO, aO, yO--, NO) : 1 === fO ? PO(QO, LO, iO--, NO) : 2 === fO && PO(gO, zO, YO--, NO)
+            ne = (pe >> 1) - 1;
+            0 === Ae ? he(le, se, De--, ne) : 1 === Ae ? he(Qe, xe, Je--, ne) : 2 === Ae && he(Re, Le, ve--, ne)
           }
         }
       },
-      scanBipartite: function(OO, DO, MO, TO, SO, uO, QO, LO, gO, zO, XO, pO) {
-        var wO = 0,
-          CO = 2 * OO,
-          ZO = DO,
-          KO = DO + OO,
-          UO = 1,
-          sO = 1;
-        TO ? sO = IO : UO = IO;
-        for (var AO = SO; AO < uO; ++AO) {
-          var RO = AO + UO,
-            jO = CO * AO;
-          EO[wO++] = QO[jO + ZO], EO[wO++] = -RO, EO[wO++] = QO[jO + KO], EO[wO++] = RO
+      scanBipartite: function(ee, Pe, Ne, Me, qe, te, Qe, xe, Re, Le, He, Xe) {
+        var de = 0,
+          Ve = 2 * ee,
+          Fe = Pe,
+          Se = Pe + ee,
+          Ze = 1,
+          je = 1;
+        Me ? je = Ye : Ze = Ye;
+        for (var Ke = qe; Ke < te; ++Ke) {
+          var ze = Ke + Ze,
+            We = Ve * Ke;
+          me[de++] = Qe[We + Fe], me[de++] = -ze, me[de++] = Qe[We + Se], me[de++] = ze
         }
-        for (AO = gO; AO < zO; ++AO) {
-          RO = AO + sO;
-          var eO = CO * AO;
-          EO[wO++] = XO[eO + ZO], EO[wO++] = -RO
+        for (Ke = Re; Ke < Le; ++Ke) {
+          ze = Ke + je;
+          var ke = Ve * Ke;
+          me[de++] = He[ke + Fe], me[de++] = -ze
         }
-        var yO = wO >>> 1;
-        HO(EO, yO);
-        var iO = 0;
-        for (AO = 0; AO < yO; ++AO) {
-          var YO = 0 | EO[2 * AO + 1];
-          if (YO < 0) {
-            var WO = !1;
-            if ((RO = -YO) >= IO ? (WO = !TO, RO -= IO) : (WO = !!TO, RO -= 1), WO) xO(kO, aO, iO++, RO);
+        var De = de >>> 1;
+        ye(me, De);
+        var Je = 0;
+        for (Ke = 0; Ke < De; ++Ke) {
+          var ve = 0 | me[2 * Ke + 1];
+          if (ve < 0) {
+            var pe = !1;
+            if ((ze = -ve) >= Ye ? (pe = !Me, ze -= Ye) : (pe = !!Me, ze -= 1), pe) ue(le, se, Je++, ze);
             else {
-              var fO = pO[RO],
-                NO = CO * RO,
-                lO = XO[NO + DO + 1],
-                dO = XO[NO + DO + 1 + OO];
-              OO: for (var qO = 0; qO < iO; ++qO) {
-                var hO = kO[qO],
-                  rO = CO * hO;
-                if (!(dO < QO[rO + DO + 1] || QO[rO + DO + 1 + OO] < lO)) {
-                  for (var cO = DO + 2; cO < OO; ++cO)
-                    if (XO[NO + cO + OO] < QO[rO + cO] || QO[rO + cO + OO] < XO[NO + cO]) continue OO;
-                  var JO, BO = LO[hO];
-                  if (void 0 !== (JO = TO ? MO(fO, BO) : MO(BO, fO))) return JO
+              var Ae = Xe[ze],
+                ne = Ve * ze,
+                Ue = He[ne + Pe + 1],
+                we = He[ne + Pe + 1 + ee];
+              ee: for (var Ee = 0; Ee < Je; ++Ee) {
+                var Te = le[Ee],
+                  oe = Ve * Te;
+                if (!(we < Qe[oe + Pe + 1] || Qe[oe + Pe + 1 + ee] < Ue)) {
+                  for (var ge = Pe + 2; ge < ee; ++ge)
+                    if (He[ne + ge + ee] < Qe[oe + ge] || Qe[oe + ge + ee] < He[ne + ge]) continue ee;
+                  var Ge, re = xe[Te];
+                  if (void 0 !== (Ge = Me ? Ne(Ae, re) : Ne(re, Ae))) return Ge
                 }
               }
             }
-          } else PO(kO, aO, iO--, YO - UO)
+          } else he(le, se, Je--, ve - Ze)
         }
       },
-      scanComplete: function(OO, DO, MO, TO, SO, uO, aO, QO, LO, gO, zO) {
-        for (var PO = 0, xO = 2 * OO, XO = DO, pO = DO + OO, wO = TO; wO < SO; ++wO) {
-          var CO = wO + IO,
-            ZO = xO * wO;
-          EO[PO++] = uO[ZO + XO], EO[PO++] = -CO, EO[PO++] = uO[ZO + pO], EO[PO++] = CO
+      scanComplete: function(ee, Pe, Ne, Me, qe, te, se, Qe, xe, Re, Le) {
+        for (var he = 0, ue = 2 * ee, He = Pe, Xe = Pe + ee, de = Me; de < qe; ++de) {
+          var Ve = de + Ye,
+            Fe = ue * de;
+          me[he++] = te[Fe + He], me[he++] = -Ve, me[he++] = te[Fe + Xe], me[he++] = Ve
         }
-        for (wO = QO; wO < LO; ++wO) {
-          CO = wO + 1;
-          var KO = xO * wO;
-          EO[PO++] = gO[KO + XO], EO[PO++] = -CO
+        for (de = Qe; de < xe; ++de) {
+          Ve = de + 1;
+          var Se = ue * de;
+          me[he++] = Re[Se + He], me[he++] = -Ve
         }
-        var UO = PO >>> 1;
-        HO(EO, UO);
-        var sO = 0;
-        for (wO = 0; wO < UO; ++wO) {
-          var AO = 0 | EO[2 * wO + 1];
-          if (AO < 0) {
-            if ((CO = -AO) >= IO) kO[sO++] = CO - IO;
+        var Ze = he >>> 1;
+        ye(me, Ze);
+        var je = 0;
+        for (de = 0; de < Ze; ++de) {
+          var Ke = 0 | me[2 * de + 1];
+          if (Ke < 0) {
+            if ((Ve = -Ke) >= Ye) le[je++] = Ve - Ye;
             else {
-              var RO = zO[CO -= 1],
-                jO = xO * CO,
-                eO = gO[jO + DO + 1],
-                yO = gO[jO + DO + 1 + OO];
-              OO: for (var iO = 0; iO < sO; ++iO) {
-                var YO = kO[iO],
-                  WO = aO[YO];
-                if (WO === RO) break;
-                var fO = xO * YO;
-                if (!(yO < uO[fO + DO + 1] || uO[fO + DO + 1 + OO] < eO)) {
-                  for (var NO = DO + 2; NO < OO; ++NO)
-                    if (gO[jO + NO + OO] < uO[fO + NO] || uO[fO + NO + OO] < gO[jO + NO]) continue OO;
-                  var lO = MO(WO, RO);
-                  if (void 0 !== lO) return lO
+              var ze = Le[Ve -= 1],
+                We = ue * Ve,
+                ke = Re[We + Pe + 1],
+                De = Re[We + Pe + 1 + ee];
+              ee: for (var Je = 0; Je < je; ++Je) {
+                var ve = le[Je],
+                  pe = se[ve];
+                if (pe === ze) break;
+                var Ae = ue * ve;
+                if (!(De < te[Ae + Pe + 1] || te[Ae + Pe + 1 + ee] < ke)) {
+                  for (var ne = Pe + 2; ne < ee; ++ne)
+                    if (Re[We + ne + ee] < te[Ae + ne] || te[Ae + ne + ee] < Re[We + ne]) continue ee;
+                  var Ue = Ne(pe, ze);
+                  if (void 0 !== Ue) return Ue
                 }
               }
             }
           } else {
-            for (CO = AO - IO, iO = sO - 1; iO >= 0; --iO)
-              if (kO[iO] === CO) {
-                for (NO = iO + 1; NO < sO; ++NO) kO[NO - 1] = kO[NO];
+            for (Ve = Ke - Ye, Je = je - 1; Je >= 0; --Je)
+              if (le[Je] === Ve) {
+                for (ne = Je + 1; ne < je; ++ne) le[ne - 1] = le[ne];
                 break
-              }-- sO
+              }-- je
           }
         }
       }
     };
-    var TO = MO(45479),
-      SO = MO(45481),
-      HO = MO(45511),
-      IO = 1 << 28,
-      uO = 1024,
-      kO = TO.mallocInt32(uO),
-      aO = TO.mallocInt32(uO),
-      QO = TO.mallocInt32(uO),
-      LO = TO.mallocInt32(uO),
-      gO = TO.mallocInt32(uO),
-      zO = TO.mallocInt32(uO),
-      EO = TO.mallocDouble(8192);
+    var Me = Ne(45291),
+      qe = Ne(45295),
+      ye = Ne(45317),
+      Ye = 1 << 28,
+      te = 1024,
+      le = Me.mallocInt32(te),
+      se = Me.mallocInt32(te),
+      Qe = Me.mallocInt32(te),
+      xe = Me.mallocInt32(te),
+      Re = Me.mallocInt32(te),
+      Le = Me.mallocInt32(te),
+      me = Me.mallocDouble(8192);
 
-    function PO(OO, DO, MO, TO) {
-      var SO = DO[TO],
-        HO = OO[MO - 1];
-      OO[SO] = HO, DO[HO] = SO
+    function he(ee, Pe, Ne, Me) {
+      var qe = Pe[Me],
+        ye = ee[Ne - 1];
+      ee[qe] = ye, Pe[ye] = qe
     }
 
-    function xO(OO, DO, MO, TO) {
-      OO[MO] = TO, DO[TO] = MO
+    function ue(ee, Pe, Ne, Me) {
+      ee[Ne] = Me, Pe[Me] = Ne
     }
   },
-  45490: OO => {
-    function DO(OO, MO, TO) {
-      var SO = 0 | OO[TO];
-      if (SO <= 0) return [];
-      var HO, IO = new Array(SO);
-      if (TO === OO.length - 1)
-        for (HO = 0; HO < SO; ++HO) IO[HO] = MO;
+  45301: ee => {
+    function Pe(ee, Ne, Me) {
+      var qe = 0 | ee[Me];
+      if (qe <= 0) return [];
+      var ye, Ye = new Array(qe);
+      if (Me === ee.length - 1)
+        for (ye = 0; ye < qe; ++ye) Ye[ye] = Ne;
       else
-        for (HO = 0; HO < SO; ++HO) IO[HO] = DO(OO, MO, TO + 1);
-      return IO
+        for (ye = 0; ye < qe; ++ye) Ye[ye] = Pe(ee, Ne, Me + 1);
+      return Ye
     }
-    OO.exports = function(OO, MO) {
-      switch ("undefined" === typeof MO && (MO = 0), typeof OO) {
+    ee.exports = function(ee, Ne) {
+      switch ("undefined" === typeof Ne && (Ne = 0), typeof ee) {
         case "number":
-          if (OO > 0) return function(OO, DO) {
-            var MO, TO;
-            for (MO = new Array(OO), TO = 0; TO < OO; ++TO) MO[TO] = DO;
-            return MO
-          }(0 | OO, MO);
+          if (ee > 0) return function(ee, Pe) {
+            var Ne, Me;
+            for (Ne = new Array(ee), Me = 0; Me < ee; ++Me) Ne[Me] = Pe;
+            return Ne
+          }(0 | ee, Ne);
           break;
         case "object":
-          if ("number" === typeof OO.length) return DO(OO, MO, 0)
+          if ("number" === typeof ee.length) return Pe(ee, Ne, 0)
       }
       return []
     }
   },
-  45443: (OO, DO, MO) => {
-    OO.exports = function() {
-      var OO = this;
+  45254: (ee, Pe, Ne) => {
+    ee.exports = function() {
+      var ee = this;
       this.components = {}, this.comps = this.components;
-      var DO = this.components,
-        MO = 1,
-        SO = {},
-        HO = [],
-        IO = [],
-        uO = {
+      var Pe = this.components,
+        Ne = 1,
+        qe = {},
+        ye = [],
+        Ye = [],
+        te = {
           timeout: !1,
           removals: [],
           multiComps: []
         };
 
-      function kO(OO, MO) {
-        var TO = DO[MO],
-          HO = SO[MO],
-          IO = HO.hash[OO];
-        IO && (HO.remove(OO), TO.pY && (TO.multi ? (IO.forEach((DO => {
-          DO && TO.pY(OO, DO)
-        })), IO.length = 0) : TO.pY(OO, IO)), uO.removals.push(HO), aO())
+      function le(ee, Ne) {
+        var Me = Pe[Ne],
+          ye = qe[Ne],
+          Ye = ye.hash[ee];
+        Ye && (ye.remove(ee), Me.RJ && (Me.multi ? (Ye.forEach((Pe => {
+          Pe && Me.RJ(ee, Pe)
+        })), Ye.length = 0) : Me.RJ(ee, Ye)), te.removals.push(ye), se())
       }
 
-      function aO() {
-        uO.timeout || (uO.timeout = !0, setTimeout(QO, 1))
+      function se() {
+        te.timeout || (te.timeout = !0, setTimeout(Qe, 1))
       }
 
-      function QO() {
-        uO.timeout = !1, LO()
+      function Qe() {
+        te.timeout = !1, xe()
       }
 
-      function LO() {
-        uO.multiComps.length && function(OO) {
-          for (var DO = 0; DO < OO.length; DO++) {
+      function xe() {
+        te.multiComps.length && function(ee) {
+          for (var Pe = 0; Pe < ee.length; Pe++) {
             var {
-              entID: MO,
-              data: TO
-            } = OO[DO], SO = TO.hash[MO];
-            if (SO) {
-              for (var HO = 0; HO < SO.length; HO++) SO[HO] || (SO.splice(HO, 1), HO--);
-              0 === SO.length && (TO.remove(MO), uO.removals.push(TO))
+              entID: Ne,
+              data: Me
+            } = ee[Pe], qe = Me.hash[Ne];
+            if (qe) {
+              for (var ye = 0; ye < qe.length; ye++) qe[ye] || (qe.splice(ye, 1), ye--);
+              0 === qe.length && (Me.remove(Ne), te.removals.push(Me))
             }
           }
-          OO.length = 0
-        }(uO.multiComps), uO.removals.length && function(OO) {
-          for (var DO = 0; DO < OO.length; DO++) {
-            OO[DO].flush()
+          ee.length = 0
+        }(te.multiComps), te.removals.length && function(ee) {
+          for (var Pe = 0; Pe < ee.length; Pe++) {
+            ee[Pe].flush()
           }
-          OO.length = 0
-        }(uO.removals)
+          ee.length = 0
+        }(te.removals)
       }
-      this.HSO = SO, this._systems = HO, this._renderSystems = IO, this.kSO = function(DO) {
-        var TO = MO++;
-        return Array.isArray(DO) && DO.forEach((DO => OO.rG(TO, DO))), TO
-      }, this.deleteEntity = function(DO) {
-        return Object.keys(SO).forEach((OO => {
-          SO[OO].hash[DO] && kO(DO, OO)
-        })), OO
-      }, this.uSO = function(OO) {
-        if (!OO) throw new Error("Missing component definition");
-        var MO = OO.name;
-        if (!MO) throw new Error("Component definition must have a name property.");
-        if ("string" !== typeof MO) throw new Error("Component name must be a string.");
-        if ("" === MO) throw new Error("Component name must be a non-empty string.");
-        if (SO[MO]) throw new Error(`Component ${MO} already exists.`);
-        var uO = {};
-        return uO.name = MO, uO.multi = !!OO.multi, uO.order = isNaN(OO.order) ? 99 : OO.order, uO.stateConstructor = OO.stateConstructor || null, uO.state = OO.state || {}, uO.GK = OO.GK || null, uO.pY = OO.pY || null, uO.system = OO.system || null, uO.KU = OO.KU || null, DO[MO] = uO, SO[MO] = new TO, SO[MO]._pendingMultiCleanup = !1, SO[MO]._multiCleanupIDs = uO.multi ? [] : null, uO.system && (HO.push(MO), HO.sort(((OO, MO) => DO[OO].order - DO[MO].order))), uO.KU && (IO.push(MO), IO.sort(((OO, MO) => DO[OO].order - DO[MO].order))), MO
-      }, this.overwriteComponent = function(OO, MO) {
-        var TO = DO[OO];
-        if (!TO) throw new Error(`Unknown component: ${OO}`);
-        if (!MO) throw new Error("Missing component definition");
-        if (TO.name !== MO.name) throw new Error("Overwriting component must use the same name property.");
-        var uO = {};
-        uO.name = OO, uO.multi = !!MO.multi, uO.order = isNaN(MO.order) ? 99 : MO.order, uO.state = MO.state || {}, uO.GK = MO.GK || null, uO.pY = MO.pY || null, uO.system = MO.system || null, uO.KU = MO.KU || null, DO[OO] = uO, SO[OO]._pendingMultiCleanup = !1, SO[OO]._multiCleanupIDs = uO.multi ? [] : null;
-        var kO = HO.indexOf(OO);
-        uO.system && kO < 0 && HO.push(OO), !uO.system && kO >= 0 && HO.splice(kO, 1), HO.sort(((OO, MO) => DO[OO].order - DO[MO].order));
-        var aO = IO.indexOf(OO);
-        uO.KU && aO < 0 && IO.push(OO), !uO.KU && aO >= 0 && IO.splice(aO, 1), IO.sort(((OO, MO) => DO[OO].order - DO[MO].order));
-        var QO = uO.state;
-        return this.QSO(OO).forEach((OO => {
-          for (var DO in QO) DO in OO || (OO[DO] = QO[DO]);
-          uO.GK && uO.GK(OO.gSO, OO)
-        })), OO
-      }, this.deleteComponent = function(MO) {
-        var TO = SO[MO];
-        if (!TO) throw new Error(`Unknown component: ${MO}`);
-        TO.flush(), TO.list.forEach((OO => {
-          OO && kO(OO.gSO || OO[0].gSO, MO)
+      this.Kqe = qe, this._systems = ye, this._renderSystems = Ye, this.Wqe = function(Pe) {
+        var Me = Ne++;
+        return Array.isArray(Pe) && Pe.forEach((Pe => ee.J3(Me, Pe))), Me
+      }, this.deleteEntity = function(Pe) {
+        return Object.keys(qe).forEach((ee => {
+          qe[ee].hash[Pe] && le(Pe, ee)
+        })), ee
+      }, this.zqe = function(ee) {
+        if (!ee) throw new Error("Missing component definition");
+        var Ne = ee.name;
+        if (!Ne) throw new Error("Component definition must have a name property.");
+        if ("string" !== typeof Ne) throw new Error("Component name must be a string.");
+        if ("" === Ne) throw new Error("Component name must be a non-empty string.");
+        if (qe[Ne]) throw new Error(`Component ${Ne} already exists.`);
+        var te = {};
+        return te.name = Ne, te.multi = !!ee.multi, te.order = isNaN(ee.order) ? 99 : ee.order, te.stateConstructor = ee.stateConstructor || null, te.state = ee.state || {}, te.dW = ee.dW || null, te.RJ = ee.RJ || null, te.system = ee.system || null, te.UW = ee.UW || null, Pe[Ne] = te, qe[Ne] = new Me, qe[Ne]._pendingMultiCleanup = !1, qe[Ne]._multiCleanupIDs = te.multi ? [] : null, te.system && (ye.push(Ne), ye.sort(((ee, Ne) => Pe[ee].order - Pe[Ne].order))), te.UW && (Ye.push(Ne), Ye.sort(((ee, Ne) => Pe[ee].order - Pe[Ne].order))), Ne
+      }, this.overwriteComponent = function(ee, Ne) {
+        var Me = Pe[ee];
+        if (!Me) throw new Error(`Unknown component: ${ee}`);
+        if (!Ne) throw new Error("Missing component definition");
+        if (Me.name !== Ne.name) throw new Error("Overwriting component must use the same name property.");
+        var te = {};
+        te.name = ee, te.multi = !!Ne.multi, te.order = isNaN(Ne.order) ? 99 : Ne.order, te.state = Ne.state || {}, te.dW = Ne.dW || null, te.RJ = Ne.RJ || null, te.system = Ne.system || null, te.UW = Ne.UW || null, Pe[ee] = te, qe[ee]._pendingMultiCleanup = !1, qe[ee]._multiCleanupIDs = te.multi ? [] : null;
+        var le = ye.indexOf(ee);
+        te.system && le < 0 && ye.push(ee), !te.system && le >= 0 && ye.splice(le, 1), ye.sort(((ee, Ne) => Pe[ee].order - Pe[Ne].order));
+        var se = Ye.indexOf(ee);
+        te.UW && se < 0 && Ye.push(ee), !te.UW && se >= 0 && Ye.splice(se, 1), Ye.sort(((ee, Ne) => Pe[ee].order - Pe[Ne].order));
+        var Qe = te.state;
+        return this.Jqe(ee).forEach((ee => {
+          for (var Pe in Qe) Pe in ee || (ee[Pe] = Qe[Pe]);
+          te.dW && te.dW(ee.vqe, ee)
+        })), ee
+      }, this.deleteComponent = function(Ne) {
+        var Me = qe[Ne];
+        if (!Me) throw new Error(`Unknown component: ${Ne}`);
+        Me.flush(), Me.list.forEach((ee => {
+          ee && le(ee.vqe || ee[0].vqe, Ne)
         }));
-        var uO = HO.indexOf(MO),
-          aO = IO.indexOf(MO);
-        return uO > -1 && HO.splice(uO, 1), aO > -1 && IO.splice(aO, 1), SO[MO].dispose(), delete SO[MO], delete DO[MO], OO
-      }, this.rG = function(OO, MO, TO) {
-        var HO, IO = DO[MO],
-          uO = SO[MO];
-        if (!uO) throw new Error(`Unknown component: ${MO}.`);
-        if (uO.hash[OO] && !IO.multi) throw new Error(`Entity ${OO} already has component: ${MO}.`);
-        if (IO.stateConstructor) {
-          if (!(HO = new IO.stateConstructor).hasOwnProperty("gSO")) throw new Error(`Component ${IO.name} stateConstructor type does not have property __id`);
-          Object.assign(HO, IO.state, TO)
-        } else HO = {
-          gSO: OO,
-          ...IO.state,
-          ...TO
+        var te = ye.indexOf(Ne),
+          se = Ye.indexOf(Ne);
+        return te > -1 && ye.splice(te, 1), se > -1 && Ye.splice(se, 1), qe[Ne].dispose(), delete qe[Ne], delete Pe[Ne], ee
+      }, this.J3 = function(ee, Ne, Me) {
+        var ye, Ye = Pe[Ne],
+          te = qe[Ne];
+        if (!te) throw new Error(`Unknown component: ${Ne}.`);
+        if (te.hash[ee] && !Ye.multi) throw new Error(`Entity ${ee} already has component: ${Ne}.`);
+        if (Ye.stateConstructor) {
+          if (!(ye = new Ye.stateConstructor).hasOwnProperty("vqe")) throw new Error(`Component ${Ye.name} stateConstructor type does not have property __id`);
+          Object.assign(ye, Ye.state, Me)
+        } else ye = {
+          vqe: ee,
+          ...Ye.state,
+          ...Me
         };
-        if (HO.gSO = OO, IO.multi) {
-          var kO = uO.hash[OO];
-          kO || (kO = [], uO.add(OO, kO)), kO.push(HO)
-        } else uO.add(OO, HO);
-        return IO.GK && IO.GK(OO, HO), this
-      }, this.zSO = function(OO, DO) {
-        var MO = SO[DO];
-        if (!MO) throw new Error(`Unknown component: ${DO}.`);
-        return !!MO.hash[OO]
-      }, this.aSO = function(DO, MO) {
-        if (!SO[MO]) throw new Error(`Unknown component: ${MO}.`);
-        return kO(DO, MO), OO
-      }, this.getState = function(OO, DO) {
-        var MO = SO[DO];
-        if (!MO) throw new Error(`Unknown component: ${DO}.`);
-        return MO.hash[OO]
-      }, this.QSO = function(OO) {
-        var DO = SO[OO];
-        if (!DO) throw new Error(`Unknown component: ${OO}.`);
-        return LO(), DO.list
-      }, this.PSO = function(OO) {
-        if (!SO[OO]) throw new Error(`Unknown component: ${OO}.`);
-        var DO = SO[OO].hash;
-        return OO => DO[OO]
-      }, this.xSO = function(OO) {
-        if (!SO[OO]) throw new Error(`Unknown component: ${OO}.`);
-        var DO = SO[OO].hash;
-        return OO => !!DO[OO]
-      }, this.fL = function(MO) {
-        LO();
-        for (var TO = 0; TO < HO.length; TO++) {
-          var IO = HO[TO],
-            uO = DO[IO],
-            kO = SO[IO];
-          uO.system(MO, kO.list), LO()
+        if (ye.vqe = ee, Ye.multi) {
+          var le = te.hash[ee];
+          le || (le = [], te.add(ee, le)), le.push(ye)
+        } else te.add(ee, ye);
+        return Ye.dW && Ye.dW(ee, ye), this
+      }, this.pqe = function(ee, Pe) {
+        var Ne = qe[Pe];
+        if (!Ne) throw new Error(`Unknown component: ${Pe}.`);
+        return !!Ne.hash[ee]
+      }, this.kqe = function(Pe, Ne) {
+        if (!qe[Ne]) throw new Error(`Unknown component: ${Ne}.`);
+        return le(Pe, Ne), ee
+      }, this.getState = function(ee, Pe) {
+        var Ne = qe[Pe];
+        if (!Ne) throw new Error(`Unknown component: ${Pe}.`);
+        return Ne.hash[ee]
+      }, this.Jqe = function(ee) {
+        var Pe = qe[ee];
+        if (!Pe) throw new Error(`Unknown component: ${ee}.`);
+        return xe(), Pe.list
+      }, this.Aqe = function(ee) {
+        if (!qe[ee]) throw new Error(`Unknown component: ${ee}.`);
+        var Pe = qe[ee].hash;
+        return ee => Pe[ee]
+      }, this.nqe = function(ee) {
+        if (!qe[ee]) throw new Error(`Unknown component: ${ee}.`);
+        var Pe = qe[ee].hash;
+        return ee => !!Pe[ee]
+      }, this.tR = function(Ne) {
+        xe();
+        for (var Me = 0; Me < ye.length; Me++) {
+          var Ye = ye[Me],
+            te = Pe[Ye],
+            le = qe[Ye];
+          te.system(Ne, le.list), xe()
         }
-        return OO
-      }, this.render = function(MO) {
-        LO();
-        for (var TO = 0; TO < IO.length; TO++) {
-          var HO = IO[TO],
-            uO = DO[HO],
-            kO = SO[HO];
-          uO.KU(MO, kO.list), LO()
+        return ee
+      }, this.render = function(Ne) {
+        xe();
+        for (var Me = 0; Me < Ye.length; Me++) {
+          var ye = Ye[Me],
+            te = Pe[ye],
+            le = qe[ye];
+          te.UW(Ne, le.list), xe()
         }
-        return OO
-      }, this.removeMultiComponent = function(MO, TO, HO) {
-        var IO = DO[TO],
-          kO = SO[TO];
-        if (!kO) throw new Error(`Unknown component: ${TO}.`);
-        if (!IO.multi) throw new Error("removeMultiComponent called on non-multi component");
-        return function(OO, DO, MO, TO) {
-          var SO = MO.hash[OO];
-          if (SO) {
-            var HO = SO[TO];
-            HO && (SO[TO] = null, DO.pY && DO.pY(OO, HO), uO.multiComps.push({
-              entID: OO,
-              data: MO
-            }), aO())
+        return ee
+      }, this.removeMultiComponent = function(Ne, Me, ye) {
+        var Ye = Pe[Me],
+          le = qe[Me];
+        if (!le) throw new Error(`Unknown component: ${Me}.`);
+        if (!Ye.multi) throw new Error("removeMultiComponent called on non-multi component");
+        return function(ee, Pe, Ne, Me) {
+          var qe = Ne.hash[ee];
+          if (qe) {
+            var ye = qe[Me];
+            ye && (qe[Me] = null, Pe.RJ && Pe.RJ(ee, ye), te.multiComps.push({
+              entID: ee,
+              data: Ne
+            }), se())
           }
-        }(MO, IO, kO, HO), OO
+        }(Ne, Ye, le, ye), ee
       }
     };
-    var TO = MO(45447)
+    var Me = Ne(45258)
   },
-  45447: OO => {
-    function DO(OO, DO) {
-      var MO = OO._map[DO];
-      if (delete OO.hash[DO], delete OO._map[DO], MO === OO.list.length - 1) OO.list.pop(), OO._idList.pop();
+  45258: ee => {
+    function Pe(ee, Pe) {
+      var Ne = ee._map[Pe];
+      if (delete ee.hash[Pe], delete ee._map[Pe], Ne === ee.list.length - 1) ee.list.pop(), ee._idList.pop();
       else {
-        var TO = OO.list.pop();
-        OO.list[MO] = TO;
-        var SO = OO._idList.pop();
-        OO._idList[MO] = SO, OO._map[SO] = MO
+        var Me = ee.list.pop();
+        ee.list[Ne] = Me;
+        var qe = ee._idList.pop();
+        ee._idList[Ne] = qe, ee._map[qe] = Ne
       }
     }
-    OO.exports = class {
+    ee.exports = class {
       constructor() {
         this.list = [], this.hash = {}, this._map = {}, this._idList = [], this._pendingRemovals = []
       }
-      add(OO, DO) {
-        if ("number" === typeof this._map[OO]) {
-          var MO = this._map[OO];
-          this.hash[OO] = DO, this.list[MO] = DO, this._idList[MO] = OO
-        } else this._map[OO] = this.list.length, this.hash[OO] = DO, this.list.push(DO), this._idList.push(OO)
+      add(ee, Pe) {
+        if ("number" === typeof this._map[ee]) {
+          var Ne = this._map[ee];
+          this.hash[ee] = Pe, this.list[Ne] = Pe, this._idList[Ne] = ee
+        } else this._map[ee] = this.list.length, this.hash[ee] = Pe, this.list.push(Pe), this._idList.push(ee)
       }
-      remove(OO) {
-        var DO = this._map[OO];
-        this.hash[OO] = null, this.list[DO] = null, this._pendingRemovals.push(OO)
+      remove(ee) {
+        var Pe = this._map[ee];
+        this.hash[ee] = null, this.list[Pe] = null, this._pendingRemovals.push(ee)
       }
       dispose() {
         this.list = null, this.hash = null, this._map = null, this._idList = null, this._pendingRemovals.length = 0
       }
       flush() {
-        for (var OO = 0; OO < this._pendingRemovals.length; OO++) {
-          var MO = this._pendingRemovals[OO];
-          null === this.hash[MO] && DO(this, MO)
+        for (var ee = 0; ee < this._pendingRemovals.length; ee++) {
+          var Ne = this._pendingRemovals[ee];
+          null === this.hash[Ne] && Pe(this, Ne)
         }
         this._pendingRemovals.length = 0
       }
     }
   },
-  45389: OO => {
-    OO.exports = function(OO) {
-      for (var DO = new Array(OO), MO = 0; MO < OO; ++MO) DO[MO] = MO;
-      return DO
+  45201: ee => {
+    ee.exports = function(ee) {
+      for (var Pe = new Array(ee), Ne = 0; Ne < ee; ++Ne) Pe[Ne] = Ne;
+      return Pe
     }
   },
-  45397: OO => {
-    function DO(OO) {
-      return !!OO.constructor && "function" === typeof OO.constructor.isBuffer && OO.constructor.isBuffer(OO)
+  45205: ee => {
+    function Pe(ee) {
+      return !!ee.constructor && "function" === typeof ee.constructor.isBuffer && ee.constructor.isBuffer(ee)
     }
-    OO.exports = function(OO) {
-      return null != OO && (DO(OO) || function(OO) {
-        return "function" === typeof OO.readFloatLE && "function" === typeof OO.slice && DO(OO.slice(0, 0))
-      }(OO) || !!OO._isBuffer)
+    ee.exports = function(ee) {
+      return null != ee && (Pe(ee) || function(ee) {
+        return "function" === typeof ee.readFloatLE && "function" === typeof ee.slice && Pe(ee.slice(0, 0))
+      }(ee) || !!ee._isBuffer)
     }
   },
-  45581: (OO, DO, MO) => {
-    OO = MO.nmd(OO);
-    var TO = "__lodash_hash_undefined__",
-      SO = 9007199254740991,
-      HO = "[object Arguments]",
-      IO = "[object Boolean]",
-      uO = "[object Date]",
-      kO = "[object Function]",
-      aO = "[object GeneratorFunction]",
-      QO = "[object Map]",
-      LO = "[object Number]",
-      gO = "[object Object]",
-      zO = "[object Promise]",
-      EO = "[object RegExp]",
-      PO = "[object Set]",
-      xO = "[object String]",
-      XO = "[object Symbol]",
-      pO = "[object WeakMap]",
-      wO = "[object ArrayBuffer]",
-      CO = "[object DataView]",
-      ZO = "[object Float32Array]",
-      KO = "[object Float64Array]",
-      UO = "[object Int8Array]",
-      sO = "[object Int16Array]",
-      AO = "[object Int32Array]",
-      RO = "[object Uint8Array]",
-      jO = "[object Uint8ClampedArray]",
-      eO = "[object Uint16Array]",
-      yO = "[object Uint32Array]",
-      iO = /\w*$/,
-      YO = /^\[object .+?Constructor\]$/,
-      WO = /^(?:0|[1-9]\d*)$/,
-      fO = {};
-    fO[HO] = fO["[object Array]"] = fO[wO] = fO[CO] = fO[IO] = fO[uO] = fO[ZO] = fO[KO] = fO[UO] = fO[sO] = fO[AO] = fO[QO] = fO[LO] = fO[gO] = fO[EO] = fO[PO] = fO[xO] = fO[XO] = fO[RO] = fO[jO] = fO[eO] = fO[yO] = !0, fO["[object Error]"] = fO[kO] = fO[pO] = !1;
-    var NO = "object" == typeof MO.g && MO.g && MO.g.Object === Object && MO.g,
-      lO = "object" == typeof self && self && self.Object === Object && self,
-      dO = NO || lO || Function("return this")(),
-      qO = DO && !DO.nodeType && DO,
-      hO = qO && OO && !OO.nodeType && OO,
-      rO = hO && hO.exports === qO;
+  45366: (ee, Pe, Ne) => {
+    ee = Ne.nmd(ee);
+    var Me = "__lodash_hash_undefined__",
+      qe = 9007199254740991,
+      ye = "[object Arguments]",
+      Ye = "[object Boolean]",
+      te = "[object Date]",
+      le = "[object Function]",
+      se = "[object GeneratorFunction]",
+      Qe = "[object Map]",
+      xe = "[object Number]",
+      Re = "[object Object]",
+      Le = "[object Promise]",
+      me = "[object RegExp]",
+      he = "[object Set]",
+      ue = "[object String]",
+      He = "[object Symbol]",
+      Xe = "[object WeakMap]",
+      de = "[object ArrayBuffer]",
+      Ve = "[object DataView]",
+      Fe = "[object Float32Array]",
+      Se = "[object Float64Array]",
+      Ze = "[object Int8Array]",
+      je = "[object Int16Array]",
+      Ke = "[object Int32Array]",
+      ze = "[object Uint8Array]",
+      We = "[object Uint8ClampedArray]",
+      ke = "[object Uint16Array]",
+      De = "[object Uint32Array]",
+      Je = /\w*$/,
+      ve = /^\[object .+?Constructor\]$/,
+      pe = /^(?:0|[1-9]\d*)$/,
+      Ae = {};
+    Ae[ye] = Ae["[object Array]"] = Ae[de] = Ae[Ve] = Ae[Ye] = Ae[te] = Ae[Fe] = Ae[Se] = Ae[Ze] = Ae[je] = Ae[Ke] = Ae[Qe] = Ae[xe] = Ae[Re] = Ae[me] = Ae[he] = Ae[ue] = Ae[He] = Ae[ze] = Ae[We] = Ae[ke] = Ae[De] = !0, Ae["[object Error]"] = Ae[le] = Ae[Xe] = !1;
+    var ne = "object" == typeof Ne.g && Ne.g && Ne.g.Object === Object && Ne.g,
+      Ue = "object" == typeof self && self && self.Object === Object && self,
+      we = ne || Ue || Function("return this")(),
+      Ee = Pe && !Pe.nodeType && Pe,
+      Te = Ee && ee && !ee.nodeType && ee,
+      oe = Te && Te.exports === Ee;
 
-    function cO(OO, DO) {
-      return OO.set(DO[0], DO[1]), OO
+    function ge(ee, Pe) {
+      return ee.set(Pe[0], Pe[1]), ee
     }
 
-    function JO(OO, DO) {
-      return OO.add(DO), OO
+    function Ge(ee, Pe) {
+      return ee.add(Pe), ee
     }
 
-    function BO(OO, DO, MO, TO) {
-      var SO = -1,
-        HO = OO ? OO.length : 0;
-      for (TO && HO && (MO = OO[++SO]); ++SO < HO;) MO = DO(MO, OO[SO], SO, OO);
-      return MO
+    function re(ee, Pe, Ne, Me) {
+      var qe = -1,
+        ye = ee ? ee.length : 0;
+      for (Me && ye && (Ne = ee[++qe]); ++qe < ye;) Ne = Pe(Ne, ee[qe], qe, ee);
+      return Ne
     }
 
-    function mO(OO) {
-      var DO = !1;
-      if (null != OO && "function" != typeof OO.toString) try {
-        DO = !!(OO + "")
-      } catch (MO) {}
-      return DO
+    function Be(ee) {
+      var Pe = !1;
+      if (null != ee && "function" != typeof ee.toString) try {
+        Pe = !!(ee + "")
+      } catch (Ne) {}
+      return Pe
     }
 
-    function FO(OO) {
-      var DO = -1,
-        MO = Array(OO.size);
-      return OO.forEach((function(OO, TO) {
-        MO[++DO] = [TO, OO]
-      })), MO
+    function Ce(ee) {
+      var Pe = -1,
+        Ne = Array(ee.size);
+      return ee.forEach((function(ee, Me) {
+        Ne[++Pe] = [Me, ee]
+      })), Ne
     }
 
-    function tO(OO, DO) {
-      return function(MO) {
-        return OO(DO(MO))
+    function fe(ee, Pe) {
+      return function(Ne) {
+        return ee(Pe(Ne))
       }
     }
 
-    function oO(OO) {
-      var DO = -1,
-        MO = Array(OO.size);
-      return OO.forEach((function(OO) {
-        MO[++DO] = OO
-      })), MO
+    function Ie(ee) {
+      var Pe = -1,
+        Ne = Array(ee.size);
+      return ee.forEach((function(ee) {
+        Ne[++Pe] = ee
+      })), Ne
     }
-    var vO = Array.prototype,
-      VO = Function.prototype,
-      bO = Object.prototype,
-      GO = dO["__core-js_shared__"],
-      nO = function() {
-        var OO = /[^.]+$/.exec(GO && GO.keys && GO.keys.IE_PROTO || "");
-        return OO ? "Symbol(src)_1." + OO : ""
+    var ie = Array.prototype,
+      Oe = Function.prototype,
+      ce = Object.prototype,
+      ae = we["__core-js_shared__"],
+      be = function() {
+        var ee = /[^.]+$/.exec(ae && ae.keys && ae.keys.IE_PROTO || "");
+        return ee ? "Symbol(src)_1." + ee : ""
       }(),
-      OD = VO.toString,
-      DD = bO.hasOwnProperty,
-      MD = bO.toString,
-      TD = RegExp("^" + OD.call(DD).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
-      SD = rO ? dO.aL : void 0,
-      HD = dO.Symbol,
-      ID = dO.Uint8Array,
-      uD = tO(Object.getPrototypeOf, Object),
-      kD = Object.create,
-      aD = bO.propertyIsEnumerable,
-      QD = vO.splice,
-      LD = Object.getOwnPropertySymbols,
-      gD = SD ? SD.isBuffer : void 0,
-      zD = tO(Object.keys, Object),
-      ED = rD(dO, "DataView"),
-      PD = rD(dO, "Map"),
-      xD = rD(dO, "Promise"),
-      XD = rD(dO, "Set"),
-      pD = rD(dO, "WeakMap"),
-      wD = rD(Object, "create"),
-      CD = FD(ED),
-      ZD = FD(PD),
-      KD = FD(xD),
-      UD = FD(XD),
-      sD = FD(pD),
-      AD = HD ? HD.prototype : void 0,
-      RD = AD ? AD.valueOf : void 0;
+      eP = Oe.toString,
+      PP = ce.hasOwnProperty,
+      NP = ce.toString,
+      MP = RegExp("^" + eP.call(PP).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
+      qP = oe ? we.Jx : void 0,
+      yP = we.Symbol,
+      YP = we.Uint8Array,
+      tP = fe(Object.getPrototypeOf, Object),
+      lP = Object.create,
+      sP = ce.propertyIsEnumerable,
+      QP = ie.splice,
+      xP = Object.getOwnPropertySymbols,
+      RP = qP ? qP.isBuffer : void 0,
+      LP = fe(Object.keys, Object),
+      mP = oP(we, "DataView"),
+      hP = oP(we, "Map"),
+      uP = oP(we, "Promise"),
+      HP = oP(we, "Set"),
+      XP = oP(we, "WeakMap"),
+      dP = oP(Object, "create"),
+      VP = CP(mP),
+      FP = CP(hP),
+      SP = CP(uP),
+      ZP = CP(HP),
+      jP = CP(XP),
+      KP = yP ? yP.prototype : void 0,
+      zP = KP ? KP.valueOf : void 0;
 
-    function jD(OO) {
-      var DO = -1,
-        MO = OO ? OO.length : 0;
-      for (this.clear(); ++DO < MO;) {
-        var TO = OO[DO];
-        this.set(TO[0], TO[1])
+    function WP(ee) {
+      var Pe = -1,
+        Ne = ee ? ee.length : 0;
+      for (this.clear(); ++Pe < Ne;) {
+        var Me = ee[Pe];
+        this.set(Me[0], Me[1])
       }
     }
 
-    function eD(OO) {
-      var DO = -1,
-        MO = OO ? OO.length : 0;
-      for (this.clear(); ++DO < MO;) {
-        var TO = OO[DO];
-        this.set(TO[0], TO[1])
+    function kP(ee) {
+      var Pe = -1,
+        Ne = ee ? ee.length : 0;
+      for (this.clear(); ++Pe < Ne;) {
+        var Me = ee[Pe];
+        this.set(Me[0], Me[1])
       }
     }
 
-    function yD(OO) {
-      var DO = -1,
-        MO = OO ? OO.length : 0;
-      for (this.clear(); ++DO < MO;) {
-        var TO = OO[DO];
-        this.set(TO[0], TO[1])
+    function DP(ee) {
+      var Pe = -1,
+        Ne = ee ? ee.length : 0;
+      for (this.clear(); ++Pe < Ne;) {
+        var Me = ee[Pe];
+        this.set(Me[0], Me[1])
       }
     }
 
-    function iD(OO) {
-      this.__data__ = new eD(OO)
+    function JP(ee) {
+      this.__data__ = new kP(ee)
     }
 
-    function YD(OO, DO) {
-      var MO = oD(OO) || function(OO) {
-          return function(OO) {
-            return function(OO) {
-              return !!OO && "object" == typeof OO
-            }(OO) && vD(OO)
-          }(OO) && DD.call(OO, "callee") && (!aD.call(OO, "callee") || MD.call(OO) == HO)
-        }(OO) ? function(OO, DO) {
-          for (var MO = -1, TO = Array(OO); ++MO < OO;) TO[MO] = DO(MO);
-          return TO
-        }(OO.length, String) : [],
-        TO = MO.length,
-        SO = !!TO;
-      for (var IO in OO) !DO && !DD.call(OO, IO) || SO && ("length" == IO || BD(IO, TO)) || MO.push(IO);
-      return MO
+    function vP(ee, Pe) {
+      var Ne = IP(ee) || function(ee) {
+          return function(ee) {
+            return function(ee) {
+              return !!ee && "object" == typeof ee
+            }(ee) && iP(ee)
+          }(ee) && PP.call(ee, "callee") && (!sP.call(ee, "callee") || NP.call(ee) == ye)
+        }(ee) ? function(ee, Pe) {
+          for (var Ne = -1, Me = Array(ee); ++Ne < ee;) Me[Ne] = Pe(Ne);
+          return Me
+        }(ee.length, String) : [],
+        Me = Ne.length,
+        qe = !!Me;
+      for (var Ye in ee) !Pe && !PP.call(ee, Ye) || qe && ("length" == Ye || rP(Ye, Me)) || Ne.push(Ye);
+      return Ne
     }
 
-    function WD(OO, DO, MO) {
-      var TO = OO[DO];
-      DD.call(OO, DO) && tD(TO, MO) && (void 0 !== MO || DO in OO) || (OO[DO] = MO)
+    function pP(ee, Pe, Ne) {
+      var Me = ee[Pe];
+      PP.call(ee, Pe) && fP(Me, Ne) && (void 0 !== Ne || Pe in ee) || (ee[Pe] = Ne)
     }
 
-    function fD(OO, DO) {
-      for (var MO = OO.length; MO--;)
-        if (tD(OO[MO][0], DO)) return MO;
+    function AP(ee, Pe) {
+      for (var Ne = ee.length; Ne--;)
+        if (fP(ee[Ne][0], Pe)) return Ne;
       return -1
     }
 
-    function ND(OO, DO, MO, TO, SO, zO, pO) {
-      var YO;
-      if (TO && (YO = zO ? TO(OO, SO, zO, pO) : TO(OO)), void 0 !== YO) return YO;
-      if (!GD(OO)) return OO;
-      var WO = oD(OO);
-      if (WO) {
-        if (YO = function(OO) {
-            var DO = OO.length,
-              MO = OO.constructor(DO);
-            DO && "string" == typeof OO[0] && DD.call(OO, "index") && (MO.index = OO.index, MO.input = OO.input);
-            return MO
-          }(OO), !DO) return function(OO, DO) {
-          var MO = -1,
-            TO = OO.length;
-          DO || (DO = Array(TO));
-          for (; ++MO < TO;) DO[MO] = OO[MO];
-          return DO
-        }(OO, YO)
+    function nP(ee, Pe, Ne, Me, qe, Le, Xe) {
+      var ve;
+      if (Me && (ve = Le ? Me(ee, qe, Le, Xe) : Me(ee)), void 0 !== ve) return ve;
+      if (!aP(ee)) return ee;
+      var pe = IP(ee);
+      if (pe) {
+        if (ve = function(ee) {
+            var Pe = ee.length,
+              Ne = ee.constructor(Pe);
+            Pe && "string" == typeof ee[0] && PP.call(ee, "index") && (Ne.index = ee.index, Ne.input = ee.input);
+            return Ne
+          }(ee), !Pe) return function(ee, Pe) {
+          var Ne = -1,
+            Me = ee.length;
+          Pe || (Pe = Array(Me));
+          for (; ++Ne < Me;) Pe[Ne] = ee[Ne];
+          return Pe
+        }(ee, ve)
       } else {
-        var NO = JD(OO),
-          lO = NO == kO || NO == aO;
-        if (VD(OO)) return function(OO, DO) {
-          if (DO) return OO.slice();
-          var MO = new OO.constructor(OO.length);
-          return OO.copy(MO), MO
-        }(OO, DO);
-        if (NO == gO || NO == HO || lO && !zO) {
-          if (mO(OO)) return zO ? OO : {};
-          if (YO = function(OO) {
-              return "function" != typeof OO.constructor || mD(OO) ? {} : (DO = uD(OO), GD(DO) ? kD(DO) : {});
-              var DO
-            }(lO ? {} : OO), !DO) return function(OO, DO) {
-            return qD(OO, cD(OO), DO)
-          }(OO, function(OO, DO) {
-            return OO && qD(DO, nD(DO), OO)
-          }(YO, OO))
+        var ne = GP(ee),
+          Ue = ne == le || ne == se;
+        if (OP(ee)) return function(ee, Pe) {
+          if (Pe) return ee.slice();
+          var Ne = new ee.constructor(ee.length);
+          return ee.copy(Ne), Ne
+        }(ee, Pe);
+        if (ne == Re || ne == ye || Ue && !Le) {
+          if (Be(ee)) return Le ? ee : {};
+          if (ve = function(ee) {
+              return "function" != typeof ee.constructor || BP(ee) ? {} : (Pe = tP(ee), aP(Pe) ? lP(Pe) : {});
+              var Pe
+            }(Ue ? {} : ee), !Pe) return function(ee, Pe) {
+            return EP(ee, gP(ee), Pe)
+          }(ee, function(ee, Pe) {
+            return ee && EP(Pe, bP(Pe), ee)
+          }(ve, ee))
         } else {
-          if (!fO[NO]) return zO ? OO : {};
-          YO = function(OO, DO, MO, TO) {
-            var SO = OO.constructor;
-            switch (DO) {
-              case wO:
-                return dD(OO);
-              case IO:
-              case uO:
-                return new SO(+OO);
-              case CO:
-                return function(OO, DO) {
-                  var MO = DO ? dD(OO.buffer) : OO.buffer;
-                  return new OO.constructor(MO, OO.byteOffset, OO.byteLength)
-                }(OO, TO);
-              case ZO:
-              case KO:
-              case UO:
-              case sO:
-              case AO:
-              case RO:
-              case jO:
-              case eO:
-              case yO:
-                return function(OO, DO) {
-                  var MO = DO ? dD(OO.buffer) : OO.buffer;
-                  return new OO.constructor(MO, OO.byteOffset, OO.length)
-                }(OO, TO);
-              case QO:
-                return function(OO, DO, MO) {
-                  var TO = DO ? MO(FO(OO), !0) : FO(OO);
-                  return BO(TO, cO, new OO.constructor)
-                }(OO, TO, MO);
-              case LO:
-              case xO:
-                return new SO(OO);
-              case EO:
-                return function(OO) {
-                  var DO = new OO.constructor(OO.source, iO.exec(OO));
-                  return DO.lastIndex = OO.lastIndex, DO
-                }(OO);
-              case PO:
-                return function(OO, DO, MO) {
-                  var TO = DO ? MO(oO(OO), !0) : oO(OO);
-                  return BO(TO, JO, new OO.constructor)
-                }(OO, TO, MO);
-              case XO:
-                return HO = OO, RD ? Object(RD.call(HO)) : {}
+          if (!Ae[ne]) return Le ? ee : {};
+          ve = function(ee, Pe, Ne, Me) {
+            var qe = ee.constructor;
+            switch (Pe) {
+              case de:
+                return wP(ee);
+              case Ye:
+              case te:
+                return new qe(+ee);
+              case Ve:
+                return function(ee, Pe) {
+                  var Ne = Pe ? wP(ee.buffer) : ee.buffer;
+                  return new ee.constructor(Ne, ee.byteOffset, ee.byteLength)
+                }(ee, Me);
+              case Fe:
+              case Se:
+              case Ze:
+              case je:
+              case Ke:
+              case ze:
+              case We:
+              case ke:
+              case De:
+                return function(ee, Pe) {
+                  var Ne = Pe ? wP(ee.buffer) : ee.buffer;
+                  return new ee.constructor(Ne, ee.byteOffset, ee.length)
+                }(ee, Me);
+              case Qe:
+                return function(ee, Pe, Ne) {
+                  var Me = Pe ? Ne(Ce(ee), !0) : Ce(ee);
+                  return re(Me, ge, new ee.constructor)
+                }(ee, Me, Ne);
+              case xe:
+              case ue:
+                return new qe(ee);
+              case me:
+                return function(ee) {
+                  var Pe = new ee.constructor(ee.source, Je.exec(ee));
+                  return Pe.lastIndex = ee.lastIndex, Pe
+                }(ee);
+              case he:
+                return function(ee, Pe, Ne) {
+                  var Me = Pe ? Ne(Ie(ee), !0) : Ie(ee);
+                  return re(Me, Ge, new ee.constructor)
+                }(ee, Me, Ne);
+              case He:
+                return ye = ee, zP ? Object(zP.call(ye)) : {}
             }
-            var HO
-          }(OO, NO, ND, DO)
+            var ye
+          }(ee, ne, nP, Pe)
         }
       }
-      pO || (pO = new iD);
-      var dO = pO.get(OO);
-      if (dO) return dO;
-      if (pO.set(OO, YO), !WO) var qO = MO ? function(OO) {
-        return function(OO, DO, MO) {
-          var TO = DO(OO);
-          return oD(OO) ? TO : function(OO, DO) {
-            for (var MO = -1, TO = DO.length, SO = OO.length; ++MO < TO;) OO[SO + MO] = DO[MO];
-            return OO
-          }(TO, MO(OO))
-        }(OO, nD, cD)
-      }(OO) : nD(OO);
-      return function(OO, DO) {
-        for (var MO = -1, TO = OO ? OO.length : 0; ++MO < TO && !1 !== DO(OO[MO], MO, OO););
-      }(qO || OO, (function(SO, HO) {
-        qO && (SO = OO[HO = SO]), WD(YO, HO, ND(SO, DO, MO, TO, HO, OO, pO))
-      })), YO
+      Xe || (Xe = new JP);
+      var we = Xe.get(ee);
+      if (we) return we;
+      if (Xe.set(ee, ve), !pe) var Ee = Ne ? function(ee) {
+        return function(ee, Pe, Ne) {
+          var Me = Pe(ee);
+          return IP(ee) ? Me : function(ee, Pe) {
+            for (var Ne = -1, Me = Pe.length, qe = ee.length; ++Ne < Me;) ee[qe + Ne] = Pe[Ne];
+            return ee
+          }(Me, Ne(ee))
+        }(ee, bP, gP)
+      }(ee) : bP(ee);
+      return function(ee, Pe) {
+        for (var Ne = -1, Me = ee ? ee.length : 0; ++Ne < Me && !1 !== Pe(ee[Ne], Ne, ee););
+      }(Ee || ee, (function(qe, ye) {
+        Ee && (qe = ee[ye = qe]), pP(ve, ye, nP(qe, Pe, Ne, Me, ye, ee, Xe))
+      })), ve
     }
 
-    function lD(OO) {
-      return !(!GD(OO) || (DO = OO, nO && nO in DO)) && (bD(OO) || mO(OO) ? TD : YO).test(FD(OO));
-      var DO
+    function UP(ee) {
+      return !(!aP(ee) || (Pe = ee, be && be in Pe)) && (cP(ee) || Be(ee) ? MP : ve).test(CP(ee));
+      var Pe
     }
 
-    function dD(OO) {
-      var DO = new OO.constructor(OO.byteLength);
-      return new ID(DO).set(new ID(OO)), DO
+    function wP(ee) {
+      var Pe = new ee.constructor(ee.byteLength);
+      return new YP(Pe).set(new YP(ee)), Pe
     }
 
-    function qD(OO, DO, MO, TO) {
-      MO || (MO = {});
-      for (var SO = -1, HO = DO.length; ++SO < HO;) {
-        var IO = DO[SO],
-          uO = TO ? TO(MO[IO], OO[IO], IO, MO, OO) : void 0;
-        WD(MO, IO, void 0 === uO ? OO[IO] : uO)
+    function EP(ee, Pe, Ne, Me) {
+      Ne || (Ne = {});
+      for (var qe = -1, ye = Pe.length; ++qe < ye;) {
+        var Ye = Pe[qe],
+          te = Me ? Me(Ne[Ye], ee[Ye], Ye, Ne, ee) : void 0;
+        pP(Ne, Ye, void 0 === te ? ee[Ye] : te)
       }
-      return MO
+      return Ne
     }
 
-    function hD(OO, DO) {
-      var MO = OO.__data__;
-      return function(OO) {
-        var DO = typeof OO;
-        return "string" == DO || "number" == DO || "symbol" == DO || "boolean" == DO ? "__proto__" !== OO : null === OO
-      }(DO) ? MO["string" == typeof DO ? "string" : "hash"] : MO.map
+    function TP(ee, Pe) {
+      var Ne = ee.__data__;
+      return function(ee) {
+        var Pe = typeof ee;
+        return "string" == Pe || "number" == Pe || "symbol" == Pe || "boolean" == Pe ? "__proto__" !== ee : null === ee
+      }(Pe) ? Ne["string" == typeof Pe ? "string" : "hash"] : Ne.map
     }
 
-    function rD(OO, DO) {
-      var MO = function(OO, DO) {
-        return null == OO ? void 0 : OO[DO]
-      }(OO, DO);
-      return lD(MO) ? MO : void 0
+    function oP(ee, Pe) {
+      var Ne = function(ee, Pe) {
+        return null == ee ? void 0 : ee[Pe]
+      }(ee, Pe);
+      return UP(Ne) ? Ne : void 0
     }
-    jD.prototype.clear = function() {
-      this.__data__ = wD ? wD(null) : {}
-    }, jD.prototype.delete = function(OO) {
-      return this.has(OO) && delete this.__data__[OO]
-    }, jD.prototype.get = function(OO) {
-      var DO = this.__data__;
-      if (wD) {
-        var MO = DO[OO];
-        return MO === TO ? void 0 : MO
+    WP.prototype.clear = function() {
+      this.__data__ = dP ? dP(null) : {}
+    }, WP.prototype.delete = function(ee) {
+      return this.has(ee) && delete this.__data__[ee]
+    }, WP.prototype.get = function(ee) {
+      var Pe = this.__data__;
+      if (dP) {
+        var Ne = Pe[ee];
+        return Ne === Me ? void 0 : Ne
       }
-      return DD.call(DO, OO) ? DO[OO] : void 0
-    }, jD.prototype.has = function(OO) {
-      var DO = this.__data__;
-      return wD ? void 0 !== DO[OO] : DD.call(DO, OO)
-    }, jD.prototype.set = function(OO, DO) {
-      return this.__data__[OO] = wD && void 0 === DO ? TO : DO, this
-    }, eD.prototype.clear = function() {
+      return PP.call(Pe, ee) ? Pe[ee] : void 0
+    }, WP.prototype.has = function(ee) {
+      var Pe = this.__data__;
+      return dP ? void 0 !== Pe[ee] : PP.call(Pe, ee)
+    }, WP.prototype.set = function(ee, Pe) {
+      return this.__data__[ee] = dP && void 0 === Pe ? Me : Pe, this
+    }, kP.prototype.clear = function() {
       this.__data__ = []
-    }, eD.prototype.delete = function(OO) {
-      var DO = this.__data__,
-        MO = fD(DO, OO);
-      return !(MO < 0) && (MO == DO.length - 1 ? DO.pop() : QD.call(DO, MO, 1), !0)
-    }, eD.prototype.get = function(OO) {
-      var DO = this.__data__,
-        MO = fD(DO, OO);
-      return MO < 0 ? void 0 : DO[MO][1]
-    }, eD.prototype.has = function(OO) {
-      return fD(this.__data__, OO) > -1
-    }, eD.prototype.set = function(OO, DO) {
-      var MO = this.__data__,
-        TO = fD(MO, OO);
-      return TO < 0 ? MO.push([OO, DO]) : MO[TO][1] = DO, this
-    }, yD.prototype.clear = function() {
+    }, kP.prototype.delete = function(ee) {
+      var Pe = this.__data__,
+        Ne = AP(Pe, ee);
+      return !(Ne < 0) && (Ne == Pe.length - 1 ? Pe.pop() : QP.call(Pe, Ne, 1), !0)
+    }, kP.prototype.get = function(ee) {
+      var Pe = this.__data__,
+        Ne = AP(Pe, ee);
+      return Ne < 0 ? void 0 : Pe[Ne][1]
+    }, kP.prototype.has = function(ee) {
+      return AP(this.__data__, ee) > -1
+    }, kP.prototype.set = function(ee, Pe) {
+      var Ne = this.__data__,
+        Me = AP(Ne, ee);
+      return Me < 0 ? Ne.push([ee, Pe]) : Ne[Me][1] = Pe, this
+    }, DP.prototype.clear = function() {
       this.__data__ = {
-        hash: new jD,
-        map: new(PD || eD),
-        string: new jD
+        hash: new WP,
+        map: new(hP || kP),
+        string: new WP
       }
-    }, yD.prototype.delete = function(OO) {
-      return hD(this, OO).delete(OO)
-    }, yD.prototype.get = function(OO) {
-      return hD(this, OO).get(OO)
-    }, yD.prototype.has = function(OO) {
-      return hD(this, OO).has(OO)
-    }, yD.prototype.set = function(OO, DO) {
-      return hD(this, OO).set(OO, DO), this
-    }, iD.prototype.clear = function() {
-      this.__data__ = new eD
-    }, iD.prototype.delete = function(OO) {
-      return this.__data__.delete(OO)
-    }, iD.prototype.get = function(OO) {
-      return this.__data__.get(OO)
-    }, iD.prototype.has = function(OO) {
-      return this.__data__.has(OO)
-    }, iD.prototype.set = function(OO, DO) {
-      var MO = this.__data__;
-      if (MO instanceof eD) {
-        var TO = MO.__data__;
-        if (!PD || TO.length < 199) return TO.push([OO, DO]), this;
-        MO = this.__data__ = new yD(TO)
+    }, DP.prototype.delete = function(ee) {
+      return TP(this, ee).delete(ee)
+    }, DP.prototype.get = function(ee) {
+      return TP(this, ee).get(ee)
+    }, DP.prototype.has = function(ee) {
+      return TP(this, ee).has(ee)
+    }, DP.prototype.set = function(ee, Pe) {
+      return TP(this, ee).set(ee, Pe), this
+    }, JP.prototype.clear = function() {
+      this.__data__ = new kP
+    }, JP.prototype.delete = function(ee) {
+      return this.__data__.delete(ee)
+    }, JP.prototype.get = function(ee) {
+      return this.__data__.get(ee)
+    }, JP.prototype.has = function(ee) {
+      return this.__data__.has(ee)
+    }, JP.prototype.set = function(ee, Pe) {
+      var Ne = this.__data__;
+      if (Ne instanceof kP) {
+        var Me = Ne.__data__;
+        if (!hP || Me.length < 199) return Me.push([ee, Pe]), this;
+        Ne = this.__data__ = new DP(Me)
       }
-      return MO.set(OO, DO), this
+      return Ne.set(ee, Pe), this
     };
-    var cD = LD ? tO(LD, Object) : function() {
+    var gP = xP ? fe(xP, Object) : function() {
         return []
       },
-      JD = function(OO) {
-        return MD.call(OO)
+      GP = function(ee) {
+        return NP.call(ee)
       };
 
-    function BD(OO, DO) {
-      return !!(DO = null == DO ? SO : DO) && ("number" == typeof OO || WO.test(OO)) && OO > -1 && OO % 1 == 0 && OO < DO
+    function rP(ee, Pe) {
+      return !!(Pe = null == Pe ? qe : Pe) && ("number" == typeof ee || pe.test(ee)) && ee > -1 && ee % 1 == 0 && ee < Pe
     }
 
-    function mD(OO) {
-      var DO = OO && OO.constructor;
-      return OO === ("function" == typeof DO && DO.prototype || bO)
+    function BP(ee) {
+      var Pe = ee && ee.constructor;
+      return ee === ("function" == typeof Pe && Pe.prototype || ce)
     }
 
-    function FD(OO) {
-      if (null != OO) {
+    function CP(ee) {
+      if (null != ee) {
         try {
-          return OD.call(OO)
-        } catch (DO) {}
+          return eP.call(ee)
+        } catch (Pe) {}
         try {
-          return OO + ""
-        } catch (DO) {}
+          return ee + ""
+        } catch (Pe) {}
       }
       return ""
     }
 
-    function tD(OO, DO) {
-      return OO === DO || OO !== OO && DO !== DO
-    }(ED && JD(new ED(new ArrayBuffer(1))) != CO || PD && JD(new PD) != QO || xD && JD(xD.resolve()) != zO || XD && JD(new XD) != PO || pD && JD(new pD) != pO) && (JD = function(OO) {
-      var DO = MD.call(OO),
-        MO = DO == gO ? OO.constructor : void 0,
-        TO = MO ? FD(MO) : void 0;
-      if (TO) switch (TO) {
-        case CD:
-          return CO;
-        case ZD:
-          return QO;
-        case KD:
-          return zO;
-        case UD:
-          return PO;
-        case sD:
-          return pO
+    function fP(ee, Pe) {
+      return ee === Pe || ee !== ee && Pe !== Pe
+    }(mP && GP(new mP(new ArrayBuffer(1))) != Ve || hP && GP(new hP) != Qe || uP && GP(uP.resolve()) != Le || HP && GP(new HP) != he || XP && GP(new XP) != Xe) && (GP = function(ee) {
+      var Pe = NP.call(ee),
+        Ne = Pe == Re ? ee.constructor : void 0,
+        Me = Ne ? CP(Ne) : void 0;
+      if (Me) switch (Me) {
+        case VP:
+          return Ve;
+        case FP:
+          return Qe;
+        case SP:
+          return Le;
+        case ZP:
+          return he;
+        case jP:
+          return Xe
       }
-      return DO
+      return Pe
     });
-    var oD = Array.isArray;
+    var IP = Array.isArray;
 
-    function vD(OO) {
-      return null != OO && function(OO) {
-        return "number" == typeof OO && OO > -1 && OO % 1 == 0 && OO <= SO
-      }(OO.length) && !bD(OO)
+    function iP(ee) {
+      return null != ee && function(ee) {
+        return "number" == typeof ee && ee > -1 && ee % 1 == 0 && ee <= qe
+      }(ee.length) && !cP(ee)
     }
-    var VD = gD || function() {
+    var OP = RP || function() {
       return !1
     };
 
-    function bD(OO) {
-      var DO = GD(OO) ? MD.call(OO) : "";
-      return DO == kO || DO == aO
+    function cP(ee) {
+      var Pe = aP(ee) ? NP.call(ee) : "";
+      return Pe == le || Pe == se
     }
 
-    function GD(OO) {
-      var DO = typeof OO;
-      return !!OO && ("object" == DO || "function" == DO)
+    function aP(ee) {
+      var Pe = typeof ee;
+      return !!ee && ("object" == Pe || "function" == Pe)
     }
 
-    function nD(OO) {
-      return vD(OO) ? YD(OO) : function(OO) {
-        if (!mD(OO)) return zD(OO);
-        var DO = [];
-        for (var MO in Object(OO)) DD.call(OO, MO) && "constructor" != MO && DO.push(MO);
-        return DO
-      }(OO)
+    function bP(ee) {
+      return iP(ee) ? vP(ee) : function(ee) {
+        if (!BP(ee)) return LP(ee);
+        var Pe = [];
+        for (var Ne in Object(ee)) PP.call(ee, Ne) && "constructor" != Ne && Pe.push(Ne);
+        return Pe
+      }(ee)
     }
-    OO.exports = function(OO) {
-      return ND(OO, !0, !0)
+    ee.exports = function(ee) {
+      return nP(ee, !0, !0)
     }
   },
-  45382: (OO, DO, MO) => {
-    var TO = MO(45389),
-      SO = MO(45397),
-      HO = "undefined" !== typeof Float64Array;
+  45193: (ee, Pe, Ne) => {
+    var Me = Ne(45201),
+      qe = Ne(45205),
+      ye = "undefined" !== typeof Float64Array;
 
-    function IO(OO, DO) {
-      return OO[0] - DO[0]
+    function Ye(ee, Pe) {
+      return ee[0] - Pe[0]
     }
 
-    function uO() {
-      var OO, DO = this.stride,
-        MO = new Array(DO.length);
-      for (OO = 0; OO < MO.length; ++OO) MO[OO] = [Math.abs(DO[OO]), OO];
-      MO.sort(IO);
-      var TO = new Array(MO.length);
-      for (OO = 0; OO < TO.length; ++OO) TO[OO] = MO[OO][1];
-      return TO
+    function te() {
+      var ee, Pe = this.stride,
+        Ne = new Array(Pe.length);
+      for (ee = 0; ee < Ne.length; ++ee) Ne[ee] = [Math.abs(Pe[ee]), ee];
+      Ne.sort(Ye);
+      var Me = new Array(Ne.length);
+      for (ee = 0; ee < Me.length; ++ee) Me[ee] = Ne[ee][1];
+      return Me
     }
 
-    function kO(OO, DO) {
-      var MO = ["View", DO, "d", OO].join("");
-      DO < 0 && (MO = "View_Nil" + OO);
-      var SO = "generic" === OO;
-      if (-1 === DO) {
-        var HO = "function " + MO + "(a){this.data=a;};var proto=" + MO + ".prototype;proto.dtype='" + OO + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + MO + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + MO + "(a){return new " + MO + "(a);}";
-        return new Function(HO)()
+    function le(ee, Pe) {
+      var Ne = ["View", Pe, "d", ee].join("");
+      Pe < 0 && (Ne = "View_Nil" + ee);
+      var qe = "generic" === ee;
+      if (-1 === Pe) {
+        var ye = "function " + Ne + "(a){this.data=a;};var proto=" + Ne + ".prototype;proto.dtype='" + ee + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + Ne + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + Ne + "(a){return new " + Ne + "(a);}";
+        return new Function(ye)()
       }
-      if (0 === DO) {
-        HO = "function " + MO + "(a,d) {this.data = a;this.offset = d};var proto=" + MO + ".prototype;proto.dtype='" + OO + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + MO + "_copy() {return new " + MO + "(this.data,this.offset)};proto.pick=function " + MO + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + MO + "_get(){return " + (SO ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + MO + "_set(v){return " + (SO ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + MO + "(a,b,c,d){return new " + MO + "(a,d)}";
-        return new Function("TrivialArray", HO)(aO[OO][0])
+      if (0 === Pe) {
+        ye = "function " + Ne + "(a,d) {this.data = a;this.offset = d};var proto=" + Ne + ".prototype;proto.dtype='" + ee + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + Ne + "_copy() {return new " + Ne + "(this.data,this.offset)};proto.pick=function " + Ne + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + Ne + "_get(){return " + (qe ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + Ne + "_set(v){return " + (qe ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + Ne + "(a,b,c,d){return new " + Ne + "(a,d)}";
+        return new Function("TrivialArray", ye)(se[ee][0])
       }
-      HO = ["'use strict'"];
-      var IO = TO(DO),
-        kO = IO.map((function(OO) {
-          return "i" + OO
+      ye = ["'use strict'"];
+      var Ye = Me(Pe),
+        le = Ye.map((function(ee) {
+          return "i" + ee
         })),
-        QO = "this.offset+" + IO.map((function(OO) {
-          return "this.stride[" + OO + "]*i" + OO
+        Qe = "this.offset+" + Ye.map((function(ee) {
+          return "this.stride[" + ee + "]*i" + ee
         })).join("+"),
-        LO = IO.map((function(OO) {
-          return "b" + OO
+        xe = Ye.map((function(ee) {
+          return "b" + ee
         })).join(","),
-        gO = IO.map((function(OO) {
-          return "c" + OO
+        Re = Ye.map((function(ee) {
+          return "c" + ee
         })).join(",");
-      HO.push("function " + MO + "(a," + LO + "," + gO + ",d){this.data=a", "this.shape=[" + LO + "]", "this.stride=[" + gO + "]", "this.offset=d|0}", "var proto=" + MO + ".prototype", "proto.dtype='" + OO + "'", "proto.dimension=" + DO), HO.push("Object.defineProperty(proto,'size',{get:function " + MO + "_size(){return " + IO.map((function(OO) {
-        return "this.shape[" + OO + "]"
-      })).join("*"), "}})"), 1 === DO ? HO.push("proto.order=[0]") : (HO.push("Object.defineProperty(proto,'order',{get:"), DO < 4 ? (HO.push("function " + MO + "_order(){"), 2 === DO ? HO.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === DO && HO.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : HO.push("ORDER})")), HO.push("proto.set=function " + MO + "_set(" + kO.join(",") + ",v){"), SO ? HO.push("return this.data.set(" + QO + ",v)}") : HO.push("return this.data[" + QO + "]=v}"), HO.push("proto.get=function " + MO + "_get(" + kO.join(",") + "){"), SO ? HO.push("return this.data.get(" + QO + ")}") : HO.push("return this.data[" + QO + "]}"), HO.push("proto.index=function " + MO + "_index(", kO.join(), "){return " + QO + "}"), HO.push("proto.hi=function " + MO + "_hi(" + kO.join(",") + "){return new " + MO + "(this.data," + IO.map((function(OO) {
-        return ["(typeof i", OO, "!=='number'||i", OO, "<0)?this.shape[", OO, "]:i", OO, "|0"].join("")
-      })).join(",") + "," + IO.map((function(OO) {
-        return "this.stride[" + OO + "]"
+      ye.push("function " + Ne + "(a," + xe + "," + Re + ",d){this.data=a", "this.shape=[" + xe + "]", "this.stride=[" + Re + "]", "this.offset=d|0}", "var proto=" + Ne + ".prototype", "proto.dtype='" + ee + "'", "proto.dimension=" + Pe), ye.push("Object.defineProperty(proto,'size',{get:function " + Ne + "_size(){return " + Ye.map((function(ee) {
+        return "this.shape[" + ee + "]"
+      })).join("*"), "}})"), 1 === Pe ? ye.push("proto.order=[0]") : (ye.push("Object.defineProperty(proto,'order',{get:"), Pe < 4 ? (ye.push("function " + Ne + "_order(){"), 2 === Pe ? ye.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === Pe && ye.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : ye.push("ORDER})")), ye.push("proto.set=function " + Ne + "_set(" + le.join(",") + ",v){"), qe ? ye.push("return this.data.set(" + Qe + ",v)}") : ye.push("return this.data[" + Qe + "]=v}"), ye.push("proto.get=function " + Ne + "_get(" + le.join(",") + "){"), qe ? ye.push("return this.data.get(" + Qe + ")}") : ye.push("return this.data[" + Qe + "]}"), ye.push("proto.index=function " + Ne + "_index(", le.join(), "){return " + Qe + "}"), ye.push("proto.hi=function " + Ne + "_hi(" + le.join(",") + "){return new " + Ne + "(this.data," + Ye.map((function(ee) {
+        return ["(typeof i", ee, "!=='number'||i", ee, "<0)?this.shape[", ee, "]:i", ee, "|0"].join("")
+      })).join(",") + "," + Ye.map((function(ee) {
+        return "this.stride[" + ee + "]"
       })).join(",") + ",this.offset)}");
-      var zO = IO.map((function(OO) {
-          return "a" + OO + "=this.shape[" + OO + "]"
+      var Le = Ye.map((function(ee) {
+          return "a" + ee + "=this.shape[" + ee + "]"
         })),
-        EO = IO.map((function(OO) {
-          return "c" + OO + "=this.stride[" + OO + "]"
+        me = Ye.map((function(ee) {
+          return "c" + ee + "=this.stride[" + ee + "]"
         }));
-      HO.push("proto.lo=function " + MO + "_lo(" + kO.join(",") + "){var b=this.offset,d=0," + zO.join(",") + "," + EO.join(","));
-      for (var PO = 0; PO < DO; ++PO) HO.push("if(typeof i" + PO + "==='number'&&i" + PO + ">=0){d=i" + PO + "|0;b+=c" + PO + "*d;a" + PO + "-=d}");
-      HO.push("return new " + MO + "(this.data," + IO.map((function(OO) {
-        return "a" + OO
-      })).join(",") + "," + IO.map((function(OO) {
-        return "c" + OO
-      })).join(",") + ",b)}"), HO.push("proto.step=function " + MO + "_step(" + kO.join(",") + "){var " + IO.map((function(OO) {
-        return "a" + OO + "=this.shape[" + OO + "]"
-      })).join(",") + "," + IO.map((function(OO) {
-        return "b" + OO + "=this.stride[" + OO + "]"
+      ye.push("proto.lo=function " + Ne + "_lo(" + le.join(",") + "){var b=this.offset,d=0," + Le.join(",") + "," + me.join(","));
+      for (var he = 0; he < Pe; ++he) ye.push("if(typeof i" + he + "==='number'&&i" + he + ">=0){d=i" + he + "|0;b+=c" + he + "*d;a" + he + "-=d}");
+      ye.push("return new " + Ne + "(this.data," + Ye.map((function(ee) {
+        return "a" + ee
+      })).join(",") + "," + Ye.map((function(ee) {
+        return "c" + ee
+      })).join(",") + ",b)}"), ye.push("proto.step=function " + Ne + "_step(" + le.join(",") + "){var " + Ye.map((function(ee) {
+        return "a" + ee + "=this.shape[" + ee + "]"
+      })).join(",") + "," + Ye.map((function(ee) {
+        return "b" + ee + "=this.stride[" + ee + "]"
       })).join(",") + ",c=this.offset,d=0,ceil=Math.ceil");
-      for (PO = 0; PO < DO; ++PO) HO.push("if(typeof i" + PO + "==='number'){d=i" + PO + "|0;if(d<0){c+=b" + PO + "*(a" + PO + "-1);a" + PO + "=ceil(-a" + PO + "/d)}else{a" + PO + "=ceil(a" + PO + "/d)}b" + PO + "*=d}");
-      HO.push("return new " + MO + "(this.data," + IO.map((function(OO) {
-        return "a" + OO
-      })).join(",") + "," + IO.map((function(OO) {
-        return "b" + OO
+      for (he = 0; he < Pe; ++he) ye.push("if(typeof i" + he + "==='number'){d=i" + he + "|0;if(d<0){c+=b" + he + "*(a" + he + "-1);a" + he + "=ceil(-a" + he + "/d)}else{a" + he + "=ceil(a" + he + "/d)}b" + he + "*=d}");
+      ye.push("return new " + Ne + "(this.data," + Ye.map((function(ee) {
+        return "a" + ee
+      })).join(",") + "," + Ye.map((function(ee) {
+        return "b" + ee
       })).join(",") + ",c)}");
-      var xO = new Array(DO),
-        XO = new Array(DO);
-      for (PO = 0; PO < DO; ++PO) xO[PO] = "a[i" + PO + "]", XO[PO] = "b[i" + PO + "]";
-      HO.push("proto.transpose=function " + MO + "_transpose(" + kO + "){" + kO.map((function(OO, DO) {
-        return OO + "=(" + OO + "===undefined?" + DO + ":" + OO + "|0)"
-      })).join(";"), "var a=this.shape,b=this.stride;return new " + MO + "(this.data," + xO.join(",") + "," + XO.join(",") + ",this.offset)}"), HO.push("proto.pick=function " + MO + "_pick(" + kO + "){var a=[],b=[],c=this.offset");
-      for (PO = 0; PO < DO; ++PO) HO.push("if(typeof i" + PO + "==='number'&&i" + PO + ">=0){c=(c+this.stride[" + PO + "]*i" + PO + ")|0}else{a.push(this.shape[" + PO + "]);b.push(this.stride[" + PO + "])}");
-      return HO.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), HO.push("return function construct_" + MO + "(data,shape,stride,offset){return new " + MO + "(data," + IO.map((function(OO) {
-        return "shape[" + OO + "]"
-      })).join(",") + "," + IO.map((function(OO) {
-        return "stride[" + OO + "]"
-      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", HO.join("\n"))(aO[OO], uO)
+      var ue = new Array(Pe),
+        He = new Array(Pe);
+      for (he = 0; he < Pe; ++he) ue[he] = "a[i" + he + "]", He[he] = "b[i" + he + "]";
+      ye.push("proto.transpose=function " + Ne + "_transpose(" + le + "){" + le.map((function(ee, Pe) {
+        return ee + "=(" + ee + "===undefined?" + Pe + ":" + ee + "|0)"
+      })).join(";"), "var a=this.shape,b=this.stride;return new " + Ne + "(this.data," + ue.join(",") + "," + He.join(",") + ",this.offset)}"), ye.push("proto.pick=function " + Ne + "_pick(" + le + "){var a=[],b=[],c=this.offset");
+      for (he = 0; he < Pe; ++he) ye.push("if(typeof i" + he + "==='number'&&i" + he + ">=0){c=(c+this.stride[" + he + "]*i" + he + ")|0}else{a.push(this.shape[" + he + "]);b.push(this.stride[" + he + "])}");
+      return ye.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), ye.push("return function construct_" + Ne + "(data,shape,stride,offset){return new " + Ne + "(data," + Ye.map((function(ee) {
+        return "shape[" + ee + "]"
+      })).join(",") + "," + Ye.map((function(ee) {
+        return "stride[" + ee + "]"
+      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", ye.join("\n"))(se[ee], te)
     }
-    var aO = {
+    var se = {
       float32: [],
       float64: [],
       int8: [],
@@ -1613,21 +1613,21 @@ export const modules = {
       buffer: [],
       generic: []
     };
-    OO.exports = function(OO, DO, MO, TO) {
-      if (void 0 === OO) return (0, aO.array[0])([]);
-      "number" === typeof OO && (OO = [OO]), void 0 === DO && (DO = [OO.length]);
-      var IO = DO.length;
-      if (void 0 === MO) {
-        MO = new Array(IO);
-        for (var uO = IO - 1, QO = 1; uO >= 0; --uO) MO[uO] = QO, QO *= DO[uO]
+    ee.exports = function(ee, Pe, Ne, Me) {
+      if (void 0 === ee) return (0, se.array[0])([]);
+      "number" === typeof ee && (ee = [ee]), void 0 === Pe && (Pe = [ee.length]);
+      var Ye = Pe.length;
+      if (void 0 === Ne) {
+        Ne = new Array(Ye);
+        for (var te = Ye - 1, Qe = 1; te >= 0; --te) Ne[te] = Qe, Qe *= Pe[te]
       }
-      if (void 0 === TO) {
-        TO = 0;
-        for (uO = 0; uO < IO; ++uO) MO[uO] < 0 && (TO -= (DO[uO] - 1) * MO[uO])
+      if (void 0 === Me) {
+        Me = 0;
+        for (te = 0; te < Ye; ++te) Ne[te] < 0 && (Me -= (Pe[te] - 1) * Ne[te])
       }
-      for (var LO = function(OO) {
-          if (SO(OO)) return "buffer";
-          if (HO) switch (Object.prototype.toString.call(OO)) {
+      for (var xe = function(ee) {
+          if (qe(ee)) return "buffer";
+          if (ye) switch (Object.prototype.toString.call(ee)) {
             case "[object Float64Array]":
               return "float64";
             case "[object Float32Array]":
@@ -1651,532 +1651,532 @@ export const modules = {
             case "[object BigUint64Array]":
               return "biguint64"
           }
-          return Array.isArray(OO) ? "array" : "generic"
-        }(OO), gO = aO[LO]; gO.length <= IO + 1;) gO.push(kO(LO, gO.length - 1));
-      return (0, gO[IO + 1])(OO, DO, MO, TO)
+          return Array.isArray(ee) ? "array" : "generic"
+        }(ee), Re = se[xe]; Re.length <= Ye + 1;) Re.push(le(xe, Re.length - 1));
+      return (0, Re[Ye + 1])(ee, Pe, Ne, Me)
     }
   },
-  45619: OO => {
-    function DO(OO, DO, MO) {
-      for (var TO = OO.length, SO = -1 / 0, HO = 1 / 0, IO = 0; IO < TO; IO++) {
-        var uO = (MO[0][IO] - OO[IO]) / DO[IO],
-          kO = (MO[1][IO] - OO[IO]) / DO[IO];
-        if (uO > kO) {
-          var aO = uO;
-          uO = kO, kO = aO
+  45407: ee => {
+    function Pe(ee, Pe, Ne) {
+      for (var Me = ee.length, qe = -1 / 0, ye = 1 / 0, Ye = 0; Ye < Me; Ye++) {
+        var te = (Ne[0][Ye] - ee[Ye]) / Pe[Ye],
+          le = (Ne[1][Ye] - ee[Ye]) / Pe[Ye];
+        if (te > le) {
+          var se = te;
+          te = le, le = se
         }
-        if (kO < SO || uO > HO) return 1 / 0;
-        uO > SO && (SO = uO), kO < HO && (HO = kO)
+        if (le < qe || te > ye) return 1 / 0;
+        te > qe && (qe = te), le < ye && (ye = le)
       }
-      return SO > HO ? 1 / 0 : SO
+      return qe > ye ? 1 / 0 : qe
     }
-    OO.exports = function(OO, MO, TO, SO) {
-      var HO = DO(MO, TO, SO);
-      if (HO === 1 / 0) OO = null;
+    ee.exports = function(ee, Ne, Me, qe) {
+      var ye = Pe(Ne, Me, qe);
+      if (ye === 1 / 0) ee = null;
       else {
-        OO = OO || [];
-        for (var IO = 0; IO < MO.length; IO++) OO[IO] = MO[IO] + TO[IO] * HO
+        ee = ee || [];
+        for (var Ye = 0; Ye < Ne.length; Ye++) ee[Ye] = Ne[Ye] + Me[Ye] * ye
       }
-      return OO
-    }, OO.exports.distance = DO
+      return ee
+    }, ee.exports.distance = Pe
   },
-  42989: (OO, DO, MO) => {
-    var TO = MO(42991);
+  42898: (ee, Pe, Ne) => {
+    var Me = Ne(42906);
 
-    function SO(OO) {
-      for (var DO, MO, SO = 0, HO = OO.length, IO = 0; IO < OO.length;) {
-        for (DO = OO[IO], MO = 0; IO < HO && OO[IO] === DO;) ++IO, ++MO;
-        SO += TO.log2(MO) / 7 | 0, SO += TO.log2(DO >>> 0) / 7 | 0, SO += 2
+    function qe(ee) {
+      for (var Pe, Ne, qe = 0, ye = ee.length, Ye = 0; Ye < ee.length;) {
+        for (Pe = ee[Ye], Ne = 0; Ye < ye && ee[Ye] === Pe;) ++Ye, ++Ne;
+        qe += Me.log2(Ne) / 7 | 0, qe += Me.log2(Pe >>> 0) / 7 | 0, qe += 2
       }
-      return SO
+      return qe
     }
-    DO.size = SO, DO.encode = function(OO, DO) {
-      DO || (DO = new Uint8Array(SO(OO)));
-      for (var MO, TO, HO = 0, IO = DO.length, uO = 0; uO < OO.length;) {
-        for (MO = OO[uO], TO = 0; uO < OO.length && OO[uO] === MO;) ++uO, ++TO;
-        for (; HO < IO && TO >= 128;) DO[HO++] = 128 + (127 & TO), TO >>>= 7;
-        if (HO >= IO) throw new Error("RLE buffer overflow");
-        for (DO[HO++] = TO, MO >>>= 0; HO < IO && MO >= 128;) DO[HO++] = 128 + (127 & MO), MO >>>= 7;
-        if (HO >= IO) throw new Error("RLE buffer overflow");
-        DO[HO++] = MO
+    Pe.size = qe, Pe.encode = function(ee, Pe) {
+      Pe || (Pe = new Uint8Array(qe(ee)));
+      for (var Ne, Me, ye = 0, Ye = Pe.length, te = 0; te < ee.length;) {
+        for (Ne = ee[te], Me = 0; te < ee.length && ee[te] === Ne;) ++te, ++Me;
+        for (; ye < Ye && Me >= 128;) Pe[ye++] = 128 + (127 & Me), Me >>>= 7;
+        if (ye >= Ye) throw new Error("RLE buffer overflow");
+        for (Pe[ye++] = Me, Ne >>>= 0; ye < Ye && Ne >= 128;) Pe[ye++] = 128 + (127 & Ne), Ne >>>= 7;
+        if (ye >= Ye) throw new Error("RLE buffer overflow");
+        Pe[ye++] = Ne
       }
-      return DO
-    }, DO.decode = function(OO, DO) {
-      for (var MO, TO, SO, HO, IO = DO.length, uO = OO.length, kO = 0, aO = 0; aO < uO;) {
-        for (MO = 0, TO = 0; aO < uO && OO[aO] >= 128;) MO += (127 & OO[aO++]) << TO, TO += 7;
-        if (MO += OO[aO++] << TO, aO >= uO) throw new Error("RLE buffer underrun");
-        if (kO + MO > IO) throw new Error("Chunk buffer overflow");
-        for (SO = 0, TO = 0; aO < uO && OO[aO] >= 128;) SO += (127 & OO[aO++]) << TO, TO += 7;
-        if (aO >= uO) throw new Error("RLE buffer underrun");
-        for (SO += OO[aO++] << TO, HO = 0; HO < MO; ++HO) DO[kO++] = SO
+      return Pe
+    }, Pe.decode = function(ee, Pe) {
+      for (var Ne, Me, qe, ye, Ye = Pe.length, te = ee.length, le = 0, se = 0; se < te;) {
+        for (Ne = 0, Me = 0; se < te && ee[se] >= 128;) Ne += (127 & ee[se++]) << Me, Me += 7;
+        if (Ne += ee[se++] << Me, se >= te) throw new Error("RLE buffer underrun");
+        if (le + Ne > Ye) throw new Error("Chunk buffer overflow");
+        for (qe = 0, Me = 0; se < te && ee[se] >= 128;) qe += (127 & ee[se++]) << Me, Me += 7;
+        if (se >= te) throw new Error("RLE buffer underrun");
+        for (qe += ee[se++] << Me, ye = 0; ye < Ne; ++ye) Pe[le++] = qe
       }
-      return DO
+      return Pe
     }
   },
-  42991: (OO, DO) => {
-    function MO(OO) {
-      var DO = 32;
-      return (OO &= -OO) && DO--, 65535 & OO && (DO -= 16), 16711935 & OO && (DO -= 8), 252645135 & OO && (DO -= 4), 858993459 & OO && (DO -= 2), 1431655765 & OO && (DO -= 1), DO
+  42906: (ee, Pe) => {
+    function Ne(ee) {
+      var Pe = 32;
+      return (ee &= -ee) && Pe--, 65535 & ee && (Pe -= 16), 16711935 & ee && (Pe -= 8), 252645135 & ee && (Pe -= 4), 858993459 & ee && (Pe -= 2), 1431655765 & ee && (Pe -= 1), Pe
     }
-    DO.INT_BITS = 32, DO.INT_MAX = 2147483647, DO.INT_MIN = -1 << 31, DO.sign = function(OO) {
-      return (OO > 0) - (OO < 0)
-    }, DO.abs = function(OO) {
-      var DO = OO >> 31;
-      return (OO ^ DO) - DO
-    }, DO.min = function(OO, DO) {
-      return DO ^ (OO ^ DO) & -(OO < DO)
-    }, DO.max = function(OO, DO) {
-      return OO ^ (OO ^ DO) & -(OO < DO)
-    }, DO.isPow2 = function(OO) {
-      return !(OO & OO - 1) && !!OO
-    }, DO.log2 = function(OO) {
-      var DO, MO;
-      return DO = (OO > 65535) << 4, DO |= MO = ((OO >>>= DO) > 255) << 3, DO |= MO = ((OO >>>= MO) > 15) << 2, (DO |= MO = ((OO >>>= MO) > 3) << 1) | (OO >>>= MO) >> 1
-    }, DO.log10 = function(OO) {
-      return OO >= 1e9 ? 9 : OO >= 1e8 ? 8 : OO >= 1e7 ? 7 : OO >= 1e6 ? 6 : OO >= 1e5 ? 5 : OO >= 1e4 ? 4 : OO >= 1e3 ? 3 : OO >= 100 ? 2 : OO >= 10 ? 1 : 0
-    }, DO.popCount = function(OO) {
-      return 16843009 * ((OO = (858993459 & (OO -= OO >>> 1 & 1431655765)) + (OO >>> 2 & 858993459)) + (OO >>> 4) & 252645135) >>> 24
-    }, DO.countTrailingZeros = MO, DO.nextPow2 = function(OO) {
-      return OO += 0 === OO, --OO, OO |= OO >>> 1, OO |= OO >>> 2, OO |= OO >>> 4, OO |= OO >>> 8, (OO |= OO >>> 16) + 1
-    }, DO.prevPow2 = function(OO) {
-      return OO |= OO >>> 1, OO |= OO >>> 2, OO |= OO >>> 4, OO |= OO >>> 8, (OO |= OO >>> 16) - (OO >>> 1)
-    }, DO.parity = function(OO) {
-      return OO ^= OO >>> 16, OO ^= OO >>> 8, OO ^= OO >>> 4, 27030 >>> (OO &= 15) & 1
+    Pe.INT_BITS = 32, Pe.INT_MAX = 2147483647, Pe.INT_MIN = -1 << 31, Pe.sign = function(ee) {
+      return (ee > 0) - (ee < 0)
+    }, Pe.abs = function(ee) {
+      var Pe = ee >> 31;
+      return (ee ^ Pe) - Pe
+    }, Pe.min = function(ee, Pe) {
+      return Pe ^ (ee ^ Pe) & -(ee < Pe)
+    }, Pe.max = function(ee, Pe) {
+      return ee ^ (ee ^ Pe) & -(ee < Pe)
+    }, Pe.isPow2 = function(ee) {
+      return !(ee & ee - 1) && !!ee
+    }, Pe.log2 = function(ee) {
+      var Pe, Ne;
+      return Pe = (ee > 65535) << 4, Pe |= Ne = ((ee >>>= Pe) > 255) << 3, Pe |= Ne = ((ee >>>= Ne) > 15) << 2, (Pe |= Ne = ((ee >>>= Ne) > 3) << 1) | (ee >>>= Ne) >> 1
+    }, Pe.log10 = function(ee) {
+      return ee >= 1e9 ? 9 : ee >= 1e8 ? 8 : ee >= 1e7 ? 7 : ee >= 1e6 ? 6 : ee >= 1e5 ? 5 : ee >= 1e4 ? 4 : ee >= 1e3 ? 3 : ee >= 100 ? 2 : ee >= 10 ? 1 : 0
+    }, Pe.popCount = function(ee) {
+      return 16843009 * ((ee = (858993459 & (ee -= ee >>> 1 & 1431655765)) + (ee >>> 2 & 858993459)) + (ee >>> 4) & 252645135) >>> 24
+    }, Pe.countTrailingZeros = Ne, Pe.nextPow2 = function(ee) {
+      return ee += 0 === ee, --ee, ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) + 1
+    }, Pe.prevPow2 = function(ee) {
+      return ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) - (ee >>> 1)
+    }, Pe.parity = function(ee) {
+      return ee ^= ee >>> 16, ee ^= ee >>> 8, ee ^= ee >>> 4, 27030 >>> (ee &= 15) & 1
     };
-    var TO = new Array(256);
-    ! function(OO) {
-      for (var DO = 0; DO < 256; ++DO) {
-        var MO = DO,
-          TO = DO,
-          SO = 7;
-        for (MO >>>= 1; MO; MO >>>= 1) TO <<= 1, TO |= 1 & MO, --SO;
-        OO[DO] = TO << SO & 255
+    var Me = new Array(256);
+    ! function(ee) {
+      for (var Pe = 0; Pe < 256; ++Pe) {
+        var Ne = Pe,
+          Me = Pe,
+          qe = 7;
+        for (Ne >>>= 1; Ne; Ne >>>= 1) Me <<= 1, Me |= 1 & Ne, --qe;
+        ee[Pe] = Me << qe & 255
       }
-    }(TO), DO.reverse = function(OO) {
-      return TO[255 & OO] << 24 | TO[OO >>> 8 & 255] << 16 | TO[OO >>> 16 & 255] << 8 | TO[OO >>> 24 & 255]
-    }, DO.interleave2 = function(OO, DO) {
-      return (OO = 1431655765 & ((OO = 858993459 & ((OO = 252645135 & ((OO = 16711935 & ((OO &= 65535) | OO << 8)) | OO << 4)) | OO << 2)) | OO << 1)) | (DO = 1431655765 & ((DO = 858993459 & ((DO = 252645135 & ((DO = 16711935 & ((DO &= 65535) | DO << 8)) | DO << 4)) | DO << 2)) | DO << 1)) << 1
-    }, DO.deinterleave2 = function(OO, DO) {
-      return (OO = 65535 & ((OO = 16711935 & ((OO = 252645135 & ((OO = 858993459 & ((OO = OO >>> DO & 1431655765) | OO >>> 1)) | OO >>> 2)) | OO >>> 4)) | OO >>> 16)) << 16 >> 16
-    }, DO.interleave3 = function(OO, DO, MO) {
-      return OO = 1227133513 & ((OO = 3272356035 & ((OO = 251719695 & ((OO = 4278190335 & ((OO &= 1023) | OO << 16)) | OO << 8)) | OO << 4)) | OO << 2), (OO |= (DO = 1227133513 & ((DO = 3272356035 & ((DO = 251719695 & ((DO = 4278190335 & ((DO &= 1023) | DO << 16)) | DO << 8)) | DO << 4)) | DO << 2)) << 1) | (MO = 1227133513 & ((MO = 3272356035 & ((MO = 251719695 & ((MO = 4278190335 & ((MO &= 1023) | MO << 16)) | MO << 8)) | MO << 4)) | MO << 2)) << 2
-    }, DO.deinterleave3 = function(OO, DO) {
-      return (OO = 1023 & ((OO = 4278190335 & ((OO = 251719695 & ((OO = 3272356035 & ((OO = OO >>> DO & 1227133513) | OO >>> 2)) | OO >>> 4)) | OO >>> 8)) | OO >>> 16)) << 22 >> 22
-    }, DO.nextCombination = function(OO) {
-      var DO = OO | OO - 1;
-      return DO + 1 | (~DO & -~DO) - 1 >>> MO(OO) + 1
+    }(Me), Pe.reverse = function(ee) {
+      return Me[255 & ee] << 24 | Me[ee >>> 8 & 255] << 16 | Me[ee >>> 16 & 255] << 8 | Me[ee >>> 24 & 255]
+    }, Pe.interleave2 = function(ee, Pe) {
+      return (ee = 1431655765 & ((ee = 858993459 & ((ee = 252645135 & ((ee = 16711935 & ((ee &= 65535) | ee << 8)) | ee << 4)) | ee << 2)) | ee << 1)) | (Pe = 1431655765 & ((Pe = 858993459 & ((Pe = 252645135 & ((Pe = 16711935 & ((Pe &= 65535) | Pe << 8)) | Pe << 4)) | Pe << 2)) | Pe << 1)) << 1
+    }, Pe.deinterleave2 = function(ee, Pe) {
+      return (ee = 65535 & ((ee = 16711935 & ((ee = 252645135 & ((ee = 858993459 & ((ee = ee >>> Pe & 1431655765) | ee >>> 1)) | ee >>> 2)) | ee >>> 4)) | ee >>> 16)) << 16 >> 16
+    }, Pe.interleave3 = function(ee, Pe, Ne) {
+      return ee = 1227133513 & ((ee = 3272356035 & ((ee = 251719695 & ((ee = 4278190335 & ((ee &= 1023) | ee << 16)) | ee << 8)) | ee << 4)) | ee << 2), (ee |= (Pe = 1227133513 & ((Pe = 3272356035 & ((Pe = 251719695 & ((Pe = 4278190335 & ((Pe &= 1023) | Pe << 16)) | Pe << 8)) | Pe << 4)) | Pe << 2)) << 1) | (Ne = 1227133513 & ((Ne = 3272356035 & ((Ne = 251719695 & ((Ne = 4278190335 & ((Ne &= 1023) | Ne << 16)) | Ne << 8)) | Ne << 4)) | Ne << 2)) << 2
+    }, Pe.deinterleave3 = function(ee, Pe) {
+      return (ee = 1023 & ((ee = 4278190335 & ((ee = 251719695 & ((ee = 3272356035 & ((ee = ee >>> Pe & 1227133513) | ee >>> 2)) | ee >>> 4)) | ee >>> 8)) | ee >>> 16)) << 22 >> 22
+    }, Pe.nextCombination = function(ee) {
+      var Pe = ee | ee - 1;
+      return Pe + 1 | (~Pe & -~Pe) - 1 >>> Ne(ee) + 1
     }
   },
-  44731: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => PO,
-      f: () => gO,
-      h: () => zO,
-      j: () => kO,
-      n: () => LO,
-      o: () => QO,
-      s: () => aO
+  44612: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => he,
+      d: () => Re,
+      e: () => Le,
+      g: () => le,
+      h: () => xe,
+      j: () => Qe,
+      l: () => se
     });
-    var TO = MO(43183),
-      SO = MO(43256),
-      HO = MO(43201);
-    class IO {
-      constructor(OO, DO, MO) {
-        this.name = OO, this.from = DO, this.to = MO
+    var Me = Ne(43110),
+      qe = Ne(43184),
+      ye = Ne(43127);
+    class Ye {
+      constructor(ee, Pe, Ne) {
+        this.name = ee, this.from = Pe, this.to = Ne
       }
       clone() {
-        return new IO(this.name, this.from, this.to)
+        return new Ye(this.name, this.from, this.to)
       }
     }
-    var uO = MO(43240);
-    const kO = Object.freeze(new TO.g(0, 0, 0, 0)),
-      aO = Object.freeze(TO.p.Zero()),
-      QO = Object.freeze(TO.m.Zero()),
-      LO = Object.freeze(uO.b.Zero()),
-      gO = Object.freeze(SO.c.Black()),
-      zO = Object.freeze(new SO.e(0, 0, 0, 0)),
-      EO = {
+    var te = Ne(43170);
+    const le = Object.freeze(new Me.g(0, 0, 0, 0)),
+      se = Object.freeze(Me.q.Zero()),
+      Qe = Object.freeze(Me.o.Zero()),
+      xe = Object.freeze(te.c.Zero()),
+      Re = Object.freeze(qe.d.Black()),
+      Le = Object.freeze(new qe.f(0, 0, 0, 0)),
+      me = {
         key: 0,
         repeatCount: 0,
-        kT: 2
+        Gy: 2
       };
-    class PO {
-      static _PrepareAnimation(OO, DO, MO, HO, IO, kO, aO, QO) {
-        let LO;
-        if (!isNaN(parseFloat(IO)) && isFinite(IO) ? LO = PO.ANIMATIONTYPE_FLOAT : IO instanceof TO.g ? LO = PO.ANIMATIONTYPE_QUATERNION : IO instanceof TO.p ? LO = PO.ANIMATIONTYPE_VECTOR3 : IO instanceof TO.m ? LO = PO.ANIMATIONTYPE_VECTOR2 : IO instanceof SO.c ? LO = PO.ANIMATIONTYPE_COLOR3 : IO instanceof SO.e ? LO = PO.ANIMATIONTYPE_COLOR4 : IO instanceof uO.b && (LO = PO.ANIMATIONTYPE_SIZE), void 0 == LO) return null;
-        const gO = new PO(OO, DO, MO, LO, aO),
-          zO = [{
+    class he {
+      static _PrepareAnimation(ee, Pe, Ne, ye, Ye, le, se, Qe) {
+        let xe;
+        if (!isNaN(parseFloat(Ye)) && isFinite(Ye) ? xe = he.ANIMATIONTYPE_FLOAT : Ye instanceof Me.g ? xe = he.ANIMATIONTYPE_QUATERNION : Ye instanceof Me.q ? xe = he.ANIMATIONTYPE_VECTOR3 : Ye instanceof Me.o ? xe = he.ANIMATIONTYPE_VECTOR2 : Ye instanceof qe.d ? xe = he.ANIMATIONTYPE_COLOR3 : Ye instanceof qe.f ? xe = he.ANIMATIONTYPE_COLOR4 : Ye instanceof te.c && (xe = he.ANIMATIONTYPE_SIZE), void 0 == xe) return null;
+        const Re = new he(ee, Pe, Ne, xe, se),
+          Le = [{
             frame: 0,
-            value: IO
+            value: Ye
           }, {
-            frame: HO,
-            value: kO
+            frame: ye,
+            value: le
           }];
-        return gO.setKeys(zO), void 0 !== QO && gO.setEasingFunction(QO), gO
+        return Re.setKeys(Le), void 0 !== Qe && Re.setEasingFunction(Qe), Re
       }
       get runtimeAnimations() {
         return this._runtimeAnimations
       }
       get hasRunningRuntimeAnimations() {
-        for (const OO of this._runtimeAnimations)
-          if (!OO.isStopped()) return !0;
+        for (const ee of this._runtimeAnimations)
+          if (!ee.isStopped()) return !0;
         return !1
       }
-      constructor(OO, DO, MO, TO, SO, HO) {
-        this.name = OO, this.targetProperty = DO, this.framePerSecond = MO, this.dataType = TO, this.kT = SO, this.enableBlending = HO, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = DO.split("."), this.dataType = TO, this.kT = void 0 === SO ? PO.ANIMATIONLOOPMODE_CYCLE : SO, this.uniqueId = PO._UniqueIdGenerator++
+      constructor(ee, Pe, Ne, Me, qe, ye) {
+        this.name = ee, this.targetProperty = Pe, this.framePerSecond = Ne, this.dataType = Me, this.Gy = qe, this.enableBlending = ye, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = Pe.split("."), this.dataType = Me, this.Gy = void 0 === qe ? he.ANIMATIONLOOPMODE_CYCLE : qe, this.uniqueId = he._UniqueIdGenerator++
       }
-      toString(OO) {
-        let DO = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (DO += ", datatype: " + ["Float", "rK", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], DO += ", nKeys: " + (this._keys ? this._keys.length : "none"), DO += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), OO) {
-          DO += ", Ranges: {";
-          let OO = !0;
-          for (const MO in this._ranges) OO || (DO += ", "), OO = !1, DO += MO;
-          DO += "}"
+      toString(ee) {
+        let Pe = "Name: " + this.name + ", property: " + this.targetProperty;
+        if (Pe += ", datatype: " + ["Float", "Cz", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], Pe += ", nKeys: " + (this._keys ? this._keys.length : "none"), Pe += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), ee) {
+          Pe += ", Ranges: {";
+          let ee = !0;
+          for (const Ne in this._ranges) ee || (Pe += ", "), ee = !1, Pe += Ne;
+          Pe += "}"
         }
-        return DO
+        return Pe
       }
-      addEvent(OO) {
-        this._events.push(OO), this._events.sort(((OO, DO) => OO.frame - DO.frame))
+      addEvent(ee) {
+        this._events.push(ee), this._events.sort(((ee, Pe) => ee.frame - Pe.frame))
       }
-      removeEvents(OO) {
-        for (let DO = 0; DO < this._events.length; DO++) this._events[DO].frame === OO && (this._events.splice(DO, 1), DO--)
+      removeEvents(ee) {
+        for (let Pe = 0; Pe < this._events.length; Pe++) this._events[Pe].frame === ee && (this._events.splice(Pe, 1), Pe--)
       }
       getEvents() {
         return this._events
       }
-      createRange(OO, DO, MO) {
-        this._ranges[OO] || (this._ranges[OO] = new IO(OO, DO, MO))
+      createRange(ee, Pe, Ne) {
+        this._ranges[ee] || (this._ranges[ee] = new Ye(ee, Pe, Ne))
       }
-      deleteRange(OO) {
-        let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const MO = this._ranges[OO];
-        if (MO) {
-          if (DO) {
-            const OO = MO.from,
-              DO = MO.to;
-            for (let MO = this._keys.length - 1; MO >= 0; MO--) this._keys[MO].frame >= OO && this._keys[MO].frame <= DO && this._keys.splice(MO, 1)
+      deleteRange(ee) {
+        let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const Ne = this._ranges[ee];
+        if (Ne) {
+          if (Pe) {
+            const ee = Ne.from,
+              Pe = Ne.to;
+            for (let Ne = this._keys.length - 1; Ne >= 0; Ne--) this._keys[Ne].frame >= ee && this._keys[Ne].frame <= Pe && this._keys.splice(Ne, 1)
           }
-          this._ranges[OO] = null
+          this._ranges[ee] = null
         }
       }
-      getRange(OO) {
-        return this._ranges[OO]
+      getRange(ee) {
+        return this._ranges[ee]
       }
       getKeys() {
         return this._keys
       }
       getHighestFrame() {
-        let OO = 0;
-        for (let DO = 0, MO = this._keys.length; DO < MO; DO++) OO < this._keys[DO].frame && (OO = this._keys[DO].frame);
-        return OO
+        let ee = 0;
+        for (let Pe = 0, Ne = this._keys.length; Pe < Ne; Pe++) ee < this._keys[Pe].frame && (ee = this._keys[Pe].frame);
+        return ee
       }
       getEasingFunction() {
         return this._easingFunction
       }
-      setEasingFunction(OO) {
-        this._easingFunction = OO
+      setEasingFunction(ee) {
+        this._easingFunction = ee
       }
-      floatInterpolateFunction(OO, DO, MO) {
-        return (0, HO.l)(OO, DO, MO)
+      floatInterpolateFunction(ee, Pe, Ne) {
+        return (0, ye.i)(ee, Pe, Ne)
       }
-      floatInterpolateFunctionWithTangents(OO, DO, MO, TO, SO) {
-        return (0, HO.f)(OO, DO, MO, TO, SO)
+      floatInterpolateFunctionWithTangents(ee, Pe, Ne, Me, qe) {
+        return (0, ye.f)(ee, Pe, Ne, Me, qe)
       }
-      quaternionInterpolateFunction(OO, DO, MO) {
-        return TO.g.Slerp(OO, DO, MO)
+      quaternionInterpolateFunction(ee, Pe, Ne) {
+        return Me.g.Slerp(ee, Pe, Ne)
       }
-      quaternionInterpolateFunctionWithTangents(OO, DO, MO, SO, HO) {
-        return TO.g.Hermite(OO, DO, MO, SO, HO).normalize()
+      quaternionInterpolateFunctionWithTangents(ee, Pe, Ne, qe, ye) {
+        return Me.g.Hermite(ee, Pe, Ne, qe, ye).normalize()
       }
-      vector3InterpolateFunction(OO, DO, MO) {
-        return TO.p.Lerp(OO, DO, MO)
+      vector3InterpolateFunction(ee, Pe, Ne) {
+        return Me.q.Lerp(ee, Pe, Ne)
       }
-      vector3InterpolateFunctionWithTangents(OO, DO, MO, SO, HO) {
-        return TO.p.Hermite(OO, DO, MO, SO, HO)
+      vector3InterpolateFunctionWithTangents(ee, Pe, Ne, qe, ye) {
+        return Me.q.Hermite(ee, Pe, Ne, qe, ye)
       }
-      vector2InterpolateFunction(OO, DO, MO) {
-        return TO.m.Lerp(OO, DO, MO)
+      vector2InterpolateFunction(ee, Pe, Ne) {
+        return Me.o.Lerp(ee, Pe, Ne)
       }
-      vector2InterpolateFunctionWithTangents(OO, DO, MO, SO, HO) {
-        return TO.m.Hermite(OO, DO, MO, SO, HO)
+      vector2InterpolateFunctionWithTangents(ee, Pe, Ne, qe, ye) {
+        return Me.o.Hermite(ee, Pe, Ne, qe, ye)
       }
-      sizeInterpolateFunction(OO, DO, MO) {
-        return uO.b.Lerp(OO, DO, MO)
+      sizeInterpolateFunction(ee, Pe, Ne) {
+        return te.c.Lerp(ee, Pe, Ne)
       }
-      color3InterpolateFunction(OO, DO, MO) {
-        return SO.c.Lerp(OO, DO, MO)
+      color3InterpolateFunction(ee, Pe, Ne) {
+        return qe.d.Lerp(ee, Pe, Ne)
       }
-      color3InterpolateFunctionWithTangents(OO, DO, MO, TO, HO) {
-        return SO.c.Hermite(OO, DO, MO, TO, HO)
+      color3InterpolateFunctionWithTangents(ee, Pe, Ne, Me, ye) {
+        return qe.d.Hermite(ee, Pe, Ne, Me, ye)
       }
-      color4InterpolateFunction(OO, DO, MO) {
-        return SO.e.Lerp(OO, DO, MO)
+      color4InterpolateFunction(ee, Pe, Ne) {
+        return qe.f.Lerp(ee, Pe, Ne)
       }
-      color4InterpolateFunctionWithTangents(OO, DO, MO, TO, HO) {
-        return SO.e.Hermite(OO, DO, MO, TO, HO)
+      color4InterpolateFunctionWithTangents(ee, Pe, Ne, Me, ye) {
+        return qe.f.Hermite(ee, Pe, Ne, Me, ye)
       }
-      _getKeyValue(OO) {
-        return "function" === typeof OO ? OO() : OO
+      _getKeyValue(ee) {
+        return "function" === typeof ee ? ee() : ee
       }
-      evaluate(OO) {
-        return EO.key = 0, this._interpolate(OO, EO)
+      evaluate(ee) {
+        return me.key = 0, this._interpolate(ee, me)
       }
-      _interpolate(OO, DO) {
-        let MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (DO.kT === PO.ANIMATIONLOOPMODE_CONSTANT && DO.repeatCount > 0) return DO.highLimitValue.clone ? DO.highLimitValue.clone() : DO.highLimitValue;
-        const TO = this._keys;
-        let SO;
-        if (this._coreAnimation) SO = this._coreAnimation._key;
+      _interpolate(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (Pe.Gy === he.ANIMATIONLOOPMODE_CONSTANT && Pe.repeatCount > 0) return Pe.highLimitValue.clone ? Pe.highLimitValue.clone() : Pe.highLimitValue;
+        const Me = this._keys;
+        let qe;
+        if (this._coreAnimation) qe = this._coreAnimation._key;
         else {
-          const HO = TO.length;
-          for (SO = DO.key; SO >= 0 && OO < TO[SO].frame;) --SO;
-          for (; SO + 1 <= HO - 1 && OO >= TO[SO + 1].frame;) ++SO;
-          if (DO.key = SO, SO < 0) return MO ? void 0 : this._getKeyValue(TO[0].value);
-          if (SO + 1 > HO - 1) return MO ? void 0 : this._getKeyValue(TO[HO - 1].value);
-          this._key = SO
+          const ye = Me.length;
+          for (qe = Pe.key; qe >= 0 && ee < Me[qe].frame;) --qe;
+          for (; qe + 1 <= ye - 1 && ee >= Me[qe + 1].frame;) ++qe;
+          if (Pe.key = qe, qe < 0) return Ne ? void 0 : this._getKeyValue(Me[0].value);
+          if (qe + 1 > ye - 1) return Ne ? void 0 : this._getKeyValue(Me[ye - 1].value);
+          this._key = qe
         }
-        const HO = TO[SO],
-          IO = TO[SO + 1];
-        if (MO && (OO === HO.frame || OO === IO.frame)) return;
-        const uO = this._getKeyValue(HO.value),
-          EO = this._getKeyValue(IO.value);
-        if (1 === HO.interpolation) return IO.frame > OO ? uO : EO;
-        const xO = void 0 !== HO.outTangent && void 0 !== IO.inTangent,
-          XO = IO.frame - HO.frame;
-        let pO = (OO - HO.frame) / XO;
-        const wO = HO.easingFunction || this.getEasingFunction();
-        switch (wO && (pO = wO.ease(pO)), this.dataType) {
-          case PO.ANIMATIONTYPE_FLOAT: {
-            const OO = xO ? this.floatInterpolateFunctionWithTangents(uO, HO.outTangent * XO, EO, IO.inTangent * XO, pO) : this.floatInterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (DO.offsetValue ?? 0) * DO.repeatCount + OO
+        const ye = Me[qe],
+          Ye = Me[qe + 1];
+        if (Ne && (ee === ye.frame || ee === Ye.frame)) return;
+        const te = this._getKeyValue(ye.value),
+          me = this._getKeyValue(Ye.value);
+        if (1 === ye.interpolation) return Ye.frame > ee ? te : me;
+        const ue = void 0 !== ye.outTangent && void 0 !== Ye.inTangent,
+          He = Ye.frame - ye.frame;
+        let Xe = (ee - ye.frame) / He;
+        const de = ye.easingFunction || this.getEasingFunction();
+        switch (de && (Xe = de.ease(Xe)), this.dataType) {
+          case he.ANIMATIONTYPE_FLOAT: {
+            const ee = ue ? this.floatInterpolateFunctionWithTangents(te, ye.outTangent * He, me, Ye.inTangent * He, Xe) : this.floatInterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return (Pe.offsetValue ?? 0) * Pe.repeatCount + ee
             }
             break
           }
-          case PO.ANIMATIONTYPE_QUATERNION: {
-            const OO = xO ? this.quaternionInterpolateFunctionWithTangents(uO, HO.outTangent.scale(XO), EO, IO.inTangent.scale(XO), pO) : this.quaternionInterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return OO.addInPlace((DO.offsetValue || kO).scale(DO.repeatCount))
+          case he.ANIMATIONTYPE_QUATERNION: {
+            const ee = ue ? this.quaternionInterpolateFunctionWithTangents(te, ye.outTangent.scale(He), me, Ye.inTangent.scale(He), Xe) : this.quaternionInterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ee.addInPlace((Pe.offsetValue || le).scale(Pe.repeatCount))
             }
-            return OO
+            return ee
           }
-          case PO.ANIMATIONTYPE_VECTOR3: {
-            const OO = xO ? this.vector3InterpolateFunctionWithTangents(uO, HO.outTangent.scale(XO), EO, IO.inTangent.scale(XO), pO) : this.vector3InterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return OO.add((DO.offsetValue || aO).scale(DO.repeatCount))
-            }
-            break
-          }
-          case PO.ANIMATIONTYPE_VECTOR2: {
-            const OO = xO ? this.vector2InterpolateFunctionWithTangents(uO, HO.outTangent.scale(XO), EO, IO.inTangent.scale(XO), pO) : this.vector2InterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return OO.add((DO.offsetValue || QO).scale(DO.repeatCount))
+          case he.ANIMATIONTYPE_VECTOR3: {
+            const ee = ue ? this.vector3InterpolateFunctionWithTangents(te, ye.outTangent.scale(He), me, Ye.inTangent.scale(He), Xe) : this.vector3InterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ee.add((Pe.offsetValue || se).scale(Pe.repeatCount))
             }
             break
           }
-          case PO.ANIMATIONTYPE_SIZE:
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(uO, EO, pO);
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(uO, EO, pO).add((DO.offsetValue || LO).scale(DO.repeatCount))
+          case he.ANIMATIONTYPE_VECTOR2: {
+            const ee = ue ? this.vector2InterpolateFunctionWithTangents(te, ye.outTangent.scale(He), me, Ye.inTangent.scale(He), Xe) : this.vector2InterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ee.add((Pe.offsetValue || Qe).scale(Pe.repeatCount))
+            }
+            break
+          }
+          case he.ANIMATIONTYPE_SIZE:
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return this.sizeInterpolateFunction(te, me, Xe);
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return this.sizeInterpolateFunction(te, me, Xe).add((Pe.offsetValue || xe).scale(Pe.repeatCount))
             }
             break;
-          case PO.ANIMATIONTYPE_COLOR3: {
-            const OO = xO ? this.color3InterpolateFunctionWithTangents(uO, HO.outTangent.scale(XO), EO, IO.inTangent.scale(XO), pO) : this.color3InterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return OO.add((DO.offsetValue || gO).scale(DO.repeatCount))
+          case he.ANIMATIONTYPE_COLOR3: {
+            const ee = ue ? this.color3InterpolateFunctionWithTangents(te, ye.outTangent.scale(He), me, Ye.inTangent.scale(He), Xe) : this.color3InterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ee.add((Pe.offsetValue || Re).scale(Pe.repeatCount))
             }
             break
           }
-          case PO.ANIMATIONTYPE_COLOR4: {
-            const OO = xO ? this.color4InterpolateFunctionWithTangents(uO, HO.outTangent.scale(XO), EO, IO.inTangent.scale(XO), pO) : this.color4InterpolateFunction(uO, EO, pO);
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return OO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return OO.add((DO.offsetValue || zO).scale(DO.repeatCount))
+          case he.ANIMATIONTYPE_COLOR4: {
+            const ee = ue ? this.color4InterpolateFunctionWithTangents(te, ye.outTangent.scale(He), me, Ye.inTangent.scale(He), Xe) : this.color4InterpolateFunction(te, me, Xe);
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return ee;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ee.add((Pe.offsetValue || Le).scale(Pe.repeatCount))
             }
             break
           }
-          case PO.ANIMATIONTYPE_MATRIX:
-            switch (DO.kT) {
-              case PO.ANIMATIONLOOPMODE_CYCLE:
-              case PO.ANIMATIONLOOPMODE_CONSTANT:
-              case PO.ANIMATIONLOOPMODE_YOYO:
-                return PO.AllowMatricesInterpolation ? this.matrixInterpolateFunction(uO, EO, pO, DO.workValue) : uO;
-              case PO.ANIMATIONLOOPMODE_RELATIVE:
-              case PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return uO
+          case he.ANIMATIONTYPE_MATRIX:
+            switch (Pe.Gy) {
+              case he.ANIMATIONLOOPMODE_CYCLE:
+              case he.ANIMATIONLOOPMODE_CONSTANT:
+              case he.ANIMATIONLOOPMODE_YOYO:
+                return he.AllowMatricesInterpolation ? this.matrixInterpolateFunction(te, me, Xe, Pe.workValue) : te;
+              case he.ANIMATIONLOOPMODE_RELATIVE:
+              case he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return te
             }
         }
         return 0
       }
-      matrixInterpolateFunction(OO, DO, MO, SO) {
-        return PO.AllowMatrixDecomposeForInterpolation ? SO ? (TO.d.DecomposeLerpToRef(OO, DO, MO, SO), SO) : TO.d.DecomposeLerp(OO, DO, MO) : SO ? (TO.d.LerpToRef(OO, DO, MO, SO), SO) : TO.d.Lerp(OO, DO, MO)
+      matrixInterpolateFunction(ee, Pe, Ne, qe) {
+        return he.AllowMatrixDecomposeForInterpolation ? qe ? (Me.c.DecomposeLerpToRef(ee, Pe, Ne, qe), qe) : Me.c.DecomposeLerp(ee, Pe, Ne) : qe ? (Me.c.LerpToRef(ee, Pe, Ne, qe), qe) : Me.c.Lerp(ee, Pe, Ne)
       }
       clone() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DO = new PO(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.kT);
-        if (DO.enableBlending = this.enableBlending, DO.blendingSpeed = this.blendingSpeed, this._keys && DO.setKeys(this._keys, !1, OO), this._ranges) {
-          DO._ranges = {};
-          for (const OO in this._ranges) {
-            const MO = this._ranges[OO];
-            MO && (DO._ranges[OO] = MO.clone())
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = new he(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.Gy);
+        if (Pe.enableBlending = this.enableBlending, Pe.blendingSpeed = this.blendingSpeed, this._keys && Pe.setKeys(this._keys, !1, ee), this._ranges) {
+          Pe._ranges = {};
+          for (const ee in this._ranges) {
+            const Ne = this._ranges[ee];
+            Ne && (Pe._ranges[ee] = Ne.clone())
           }
         }
-        return DO
+        return Pe
       }
-      setKeys(OO) {
-        let DO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = OO;
-        else if (this._keys = OO.slice(0), DO)
-          for (let MO = 0; MO < this._keys.length; MO++) {
-            const OO = this._keys[MO];
-            this._keys[MO] = {
-              frame: OO.frame,
-              value: OO.value.clone ? OO.value.clone() : OO.value,
-              inTangent: OO.inTangent && OO.inTangent.clone ? OO.inTangent.clone() : OO.inTangent,
-              outTangent: OO.outTangent && OO.outTangent.clone ? OO.outTangent.clone() : OO.outTangent,
-              interpolation: OO.interpolation,
-              lockedTangent: OO.lockedTangent,
-              easingFunction: OO.easingFunction
+      setKeys(ee) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = ee;
+        else if (this._keys = ee.slice(0), Pe)
+          for (let Ne = 0; Ne < this._keys.length; Ne++) {
+            const ee = this._keys[Ne];
+            this._keys[Ne] = {
+              frame: ee.frame,
+              value: ee.value.clone ? ee.value.clone() : ee.value,
+              inTangent: ee.inTangent && ee.inTangent.clone ? ee.inTangent.clone() : ee.inTangent,
+              outTangent: ee.outTangent && ee.outTangent.clone ? ee.outTangent.clone() : ee.outTangent,
+              interpolation: ee.interpolation,
+              lockedTangent: ee.lockedTangent,
+              easingFunction: ee.easingFunction
             }
           }
       }
-      createKeyForFrame(OO) {
-        EO.key = 0;
-        const DO = this._interpolate(OO, EO, !0);
-        if (!DO) return this._keys[EO.key].frame === OO ? EO.key : EO.key + 1;
-        const MO = {
-          frame: OO,
-          value: DO.clone ? DO.clone() : DO
+      createKeyForFrame(ee) {
+        me.key = 0;
+        const Pe = this._interpolate(ee, me, !0);
+        if (!Pe) return this._keys[me.key].frame === ee ? me.key : me.key + 1;
+        const Ne = {
+          frame: ee,
+          value: Pe.clone ? Pe.clone() : Pe
         };
-        return this._keys.splice(EO.key + 1, 0, MO), EO.key + 1
+        return this._keys.splice(me.key + 1, 0, Ne), me.key + 1
       }
       serialize() {
-        const OO = {};
-        OO.name = this.name, OO.property = this.targetProperty, OO.framePerSecond = this.framePerSecond, OO.dataType = this.dataType, OO.loopBehavior = this.kT, OO.enableBlending = this.enableBlending, OO.blendingSpeed = this.blendingSpeed;
-        const DO = this.dataType;
-        OO.keys = [];
-        const MO = this.getKeys();
-        for (let TO = 0; TO < MO.length; TO++) {
-          const SO = MO[TO],
-            HO = {};
-          switch (HO.frame = SO.frame, DO) {
-            case PO.ANIMATIONTYPE_FLOAT:
-              HO.values = [SO.value], void 0 !== SO.inTangent && HO.values.push(SO.inTangent), void 0 !== SO.outTangent && (void 0 === SO.inTangent && HO.values.push(void 0), HO.values.push(SO.outTangent)), void 0 !== SO.interpolation && (void 0 === SO.inTangent && HO.values.push(void 0), void 0 === SO.outTangent && HO.values.push(void 0), HO.values.push(SO.interpolation));
+        const ee = {};
+        ee.name = this.name, ee.property = this.targetProperty, ee.framePerSecond = this.framePerSecond, ee.dataType = this.dataType, ee.loopBehavior = this.Gy, ee.enableBlending = this.enableBlending, ee.blendingSpeed = this.blendingSpeed;
+        const Pe = this.dataType;
+        ee.keys = [];
+        const Ne = this.getKeys();
+        for (let Me = 0; Me < Ne.length; Me++) {
+          const qe = Ne[Me],
+            ye = {};
+          switch (ye.frame = qe.frame, Pe) {
+            case he.ANIMATIONTYPE_FLOAT:
+              ye.values = [qe.value], void 0 !== qe.inTangent && ye.values.push(qe.inTangent), void 0 !== qe.outTangent && (void 0 === qe.inTangent && ye.values.push(void 0), ye.values.push(qe.outTangent)), void 0 !== qe.interpolation && (void 0 === qe.inTangent && ye.values.push(void 0), void 0 === qe.outTangent && ye.values.push(void 0), ye.values.push(qe.interpolation));
               break;
-            case PO.ANIMATIONTYPE_QUATERNION:
-            case PO.ANIMATIONTYPE_MATRIX:
-            case PO.ANIMATIONTYPE_VECTOR3:
-            case PO.ANIMATIONTYPE_COLOR3:
-            case PO.ANIMATIONTYPE_COLOR4:
-              HO.values = SO.value.QMO(), void 0 != SO.inTangent && HO.values.push(SO.inTangent.QMO()), void 0 != SO.outTangent && (void 0 === SO.inTangent && HO.values.push(void 0), HO.values.push(SO.outTangent.QMO())), void 0 !== SO.interpolation && (void 0 === SO.inTangent && HO.values.push(void 0), void 0 === SO.outTangent && HO.values.push(void 0), HO.values.push(SO.interpolation))
+            case he.ANIMATIONTYPE_QUATERNION:
+            case he.ANIMATIONTYPE_MATRIX:
+            case he.ANIMATIONTYPE_VECTOR3:
+            case he.ANIMATIONTYPE_COLOR3:
+            case he.ANIMATIONTYPE_COLOR4:
+              ye.values = qe.value.wNe(), void 0 != qe.inTangent && ye.values.push(qe.inTangent.wNe()), void 0 != qe.outTangent && (void 0 === qe.inTangent && ye.values.push(void 0), ye.values.push(qe.outTangent.wNe())), void 0 !== qe.interpolation && (void 0 === qe.inTangent && ye.values.push(void 0), void 0 === qe.outTangent && ye.values.push(void 0), ye.values.push(qe.interpolation))
           }
-          OO.keys.push(HO)
+          ee.keys.push(ye)
         }
-        OO.nL = [];
-        for (const TO in this._ranges) {
-          const DO = this._ranges[TO];
-          if (!DO) continue;
-          const MO = {};
-          MO.name = TO, MO.from = DO.from, MO.to = DO.to, OO.nL.push(MO)
+        ee.FR = [];
+        for (const Me in this._ranges) {
+          const Pe = this._ranges[Me];
+          if (!Pe) continue;
+          const Ne = {};
+          Ne.name = Me, Ne.from = Pe.from, Ne.to = Pe.to, ee.FR.push(Ne)
         }
-        return OO
+        return ee
       }
-      static _UniversalLerp(OO, DO, MO) {
-        const TO = OO.constructor;
-        return TO.Lerp ? TO.Lerp(OO, DO, MO) : TO.Slerp ? TO.Slerp(OO, DO, MO) : OO.toFixed ? OO * (1 - MO) + MO * DO : DO
+      static _UniversalLerp(ee, Pe, Ne) {
+        const Me = ee.constructor;
+        return Me.Lerp ? Me.Lerp(ee, Pe, Ne) : Me.Slerp ? Me.Slerp(ee, Pe, Ne) : ee.toFixed ? ee * (1 - Ne) + Ne * Pe : Pe
       }
     }
-    PO._UniqueIdGenerator = 0, PO.AllowMatricesInterpolation = !1, PO.AllowMatrixDecomposeForInterpolation = !0, PO.InheritOriginalValueFromActiveAnimations = !1, PO.SnippetUrl = "https://snippet.babylonjs.com", PO.ANIMATIONTYPE_FLOAT = 0, PO.ANIMATIONTYPE_VECTOR3 = 1, PO.ANIMATIONTYPE_QUATERNION = 2, PO.ANIMATIONTYPE_MATRIX = 3, PO.ANIMATIONTYPE_COLOR3 = 4, PO.ANIMATIONTYPE_COLOR4 = 7, PO.ANIMATIONTYPE_VECTOR2 = 5, PO.ANIMATIONTYPE_SIZE = 6, PO.ANIMATIONLOOPMODE_RELATIVE = 0, PO.ANIMATIONLOOPMODE_CYCLE = 1, PO.ANIMATIONLOOPMODE_CONSTANT = 2, PO.ANIMATIONLOOPMODE_YOYO = 4, PO.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
+    he._UniqueIdGenerator = 0, he.AllowMatricesInterpolation = !1, he.AllowMatrixDecomposeForInterpolation = !0, he.InheritOriginalValueFromActiveAnimations = !1, he.SnippetUrl = "https://snippet.babylonjs.com", he.ANIMATIONTYPE_FLOAT = 0, he.ANIMATIONTYPE_VECTOR3 = 1, he.ANIMATIONTYPE_QUATERNION = 2, he.ANIMATIONTYPE_MATRIX = 3, he.ANIMATIONTYPE_COLOR3 = 4, he.ANIMATIONTYPE_COLOR4 = 7, he.ANIMATIONTYPE_VECTOR2 = 5, he.ANIMATIONTYPE_SIZE = 6, he.ANIMATIONLOOPMODE_RELATIVE = 0, he.ANIMATIONLOOPMODE_CYCLE = 1, he.ANIMATIONLOOPMODE_CONSTANT = 2, he.ANIMATIONLOOPMODE_YOYO = 4, he.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
   },
-  45701: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO.e,
-      f: () => TO.l
+  45482: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me.d,
+      f: () => Me.o
     });
-    var TO = MO(43360);
-    (0, TO.g)()
+    var Me = Ne(43286);
+    (0, Me.h)()
   },
-  44728: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => cO
+  44610: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ge
     });
-    var TO, SO = MO(43223),
-      HO = MO(43227),
-      IO = MO(43027),
-      uO = MO(43183),
-      kO = MO(43201),
-      aO = MO(43467),
-      QO = MO(43635),
-      LO = MO(43405),
-      gO = MO(43093),
-      zO = MO(43192);
-    class EO {
+    var Me, qe = Ne(43148),
+      ye = Ne(43155),
+      Ye = Ne(42938),
+      te = Ne(43110),
+      le = Ne(43127),
+      se = Ne(43372),
+      Qe = Ne(43531),
+      xe = Ne(43318),
+      Re = Ne(43031),
+      Le = Ne(43117);
+    class me {
       constructor() {
         this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
       }
       get name() {
         return "AutoRotation"
       }
-      set zoomStopsAnimation(OO) {
-        this._zoomStopsAnimation = OO
+      set zoomStopsAnimation(ee) {
+        this._zoomStopsAnimation = ee
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set idleRotationSpeed(OO) {
-        this._idleRotationSpeed = OO
+      set idleRotationSpeed(ee) {
+        this._idleRotationSpeed = ee
       }
       get idleRotationSpeed() {
         return this._idleRotationSpeed
       }
-      set idleRotationWaitTime(OO) {
-        this._idleRotationWaitTime = OO
+      set idleRotationWaitTime(ee) {
+        this._idleRotationWaitTime = ee
       }
       get idleRotationWaitTime() {
         return this._idleRotationWaitTime
       }
-      set idleRotationSpinupTime(OO) {
-        this._idleRotationSpinupTime = OO
+      set idleRotationSpinupTime(ee) {
+        this._idleRotationSpinupTime = ee
       }
       get idleRotationSpinupTime() {
         return this._idleRotationSpinupTime
@@ -2188,76 +2188,76 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(OO) {
-        this._attachedCamera = OO;
-        const DO = this._attachedCamera.iG();
-        this._onPrePointerObservableObserver = DO.onPrePointerObservable.add((OO => {
-          OO.type !== LO.e.POINTERDOWN ? OO.type === LO.e.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = OO.onAfterCheckInputsObservable.add((() => {
+      attach(ee) {
+        this._attachedCamera = ee;
+        const Pe = this._attachedCamera.W4();
+        this._onPrePointerObservableObserver = Pe.onPrePointerObservable.add((ee => {
+          ee.type !== xe.c.POINTERDOWN ? ee.type === xe.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onAfterCheckInputsObserver = ee.onAfterCheckInputsObservable.add((() => {
           if (this._reachTargetAlpha()) return;
-          const OO = gO.d.Now;
-          let DO = 0;
-          null != this._lastFrameTime && (DO = OO - this._lastFrameTime), this._lastFrameTime = OO, this._applyUserInteraction();
-          const MO = OO - this._lastInteractionTime - this._idleRotationWaitTime,
-            TO = Math.max(Math.min(MO / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * TO, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (DO / 1e3))
+          const ee = Re.e.Now;
+          let Pe = 0;
+          null != this._lastFrameTime && (Pe = ee - this._lastFrameTime), this._lastFrameTime = ee, this._applyUserInteraction();
+          const Ne = ee - this._lastInteractionTime - this._idleRotationWaitTime,
+            Me = Math.max(Math.min(Ne / this._idleRotationSpinupTime, 1), 0);
+          this._cameraRotationSpeed = this._idleRotationSpeed * Me, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (Pe / 1e3))
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const OO = this._attachedCamera.iG();
-        this._onPrePointerObservableObserver && OO.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
+        const ee = this._attachedCamera.W4();
+        this._onPrePointerObservableObserver && ee.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
       }
-      resetLastInteractionTime(OO) {
-        this._lastInteractionTime = OO ?? gO.d.Now
+      resetLastInteractionTime(ee) {
+        this._lastInteractionTime = ee ?? Re.e.Now
       }
       _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < zO.b
+        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < Le.d
       }
       _userIsZooming() {
         return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
       }
       _shouldAnimationStopForInteraction() {
         if (!this._attachedCamera) return !1;
-        let OO = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (OO = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? OO : this._userIsZooming()
+        let ee = !1;
+        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (ee = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? ee : this._userIsZooming()
       }
       _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = gO.d.Now)
+        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = Re.e.Now)
       }
       _userIsMoving() {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
-    }! function(OO) {
-      OO[OO.CW = 0] = "CW", OO[OO.CCW = 1] = "CCW"
-    }(TO || (TO = {}));
-    class PO {
+    }! function(ee) {
+      ee[ee.CW = 0] = "CW", ee[ee.CCW = 1] = "CCW"
+    }(Me || (Me = {}));
+    class he {
       constructor() {
-        this._easingMode = PO.EASINGMODE_EASEIN
+        this._easingMode = he.EASINGMODE_EASEIN
       }
-      setEasingMode(OO) {
-        const DO = Math.min(Math.max(OO, 0), 2);
-        this._easingMode = DO
+      setEasingMode(ee) {
+        const Pe = Math.min(Math.max(ee, 0), 2);
+        this._easingMode = Pe
       }
       getEasingMode() {
         return this._easingMode
       }
-      easeInCore(OO) {
+      easeInCore(ee) {
         throw new Error("You must implement this method")
       }
-      ease(OO) {
+      ease(ee) {
         switch (this._easingMode) {
-          case PO.EASINGMODE_EASEIN:
-            return this.easeInCore(OO);
-          case PO.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - OO)
+          case he.EASINGMODE_EASEIN:
+            return this.easeInCore(ee);
+          case he.EASINGMODE_EASEOUT:
+            return 1 - this.easeInCore(1 - ee)
         }
-        return OO >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - OO))) + .5 : .5 * this.easeInCore(2 * OO)
+        return ee >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - ee))) + .5 : .5 * this.easeInCore(2 * ee)
       }
     }
-    PO.EASINGMODE_EASEIN = 0, PO.EASINGMODE_EASEOUT = 1, PO.EASINGMODE_EASEINOUT = 2;
-    var xO = MO(44731);
-    class XO {
+    he.EASINGMODE_EASEIN = 0, he.EASINGMODE_EASEOUT = 1, he.EASINGMODE_EASEINOUT = 2;
+    var ue = Ne(44612);
+    class He {
       constructor() {
         this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
       }
@@ -2267,37 +2267,37 @@ export const modules = {
       get autoTransitionRange() {
         return this._autoTransitionRange
       }
-      set autoTransitionRange(OO) {
-        if (this._autoTransitionRange === OO) return;
-        this._autoTransitionRange = OO;
-        const DO = this._attachedCamera;
-        DO && (OO ? this._onMeshTargetChangedObserver = DO.onMeshTargetChangedObservable.add((OO => {
-          if (OO && (OO.computeWorldMatrix(!0), OO.YG)) {
-            const DO = OO.YG().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * DO, this.upperRadiusTransitionRange = .05 * DO
+      set autoTransitionRange(ee) {
+        if (this._autoTransitionRange === ee) return;
+        this._autoTransitionRange = ee;
+        const Pe = this._attachedCamera;
+        Pe && (ee ? this._onMeshTargetChangedObserver = Pe.onMeshTargetChangedObservable.add((ee => {
+          if (ee && (ee.computeWorldMatrix(!0), ee.o4)) {
+            const Pe = ee.o4().diagonalLength;
+            this.lowerRadiusTransitionRange = .05 * Pe, this.upperRadiusTransitionRange = .05 * Pe
           }
-        })) : this._onMeshTargetChangedObserver && DO.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
+        })) : this._onMeshTargetChangedObserver && Pe.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
       }
       get attachedNode() {
         return this._attachedCamera
       }
       init() {}
-      attach(OO) {
-        this._attachedCamera = OO, this._onAfterCheckInputsObserver = OO.onAfterCheckInputsObservable.add((() => {
+      attach(ee) {
+        this._attachedCamera = ee, this._onAfterCheckInputsObserver = ee.onAfterCheckInputsObservable.add((() => {
           this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
         }))
       }
       detach() {
         this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
       }
-      _isRadiusAtLimit(OO) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === OO && !this._radiusIsAnimating)
+      _isRadiusAtLimit(ee) {
+        return !!this._attachedCamera && (this._attachedCamera.radius === ee && !this._radiusIsAnimating)
       }
-      _applyBoundRadiusAnimation(OO) {
+      _applyBoundRadiusAnimation(ee) {
         if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (XO.EasingFunction.setEasingMode(XO.EasingMode), this._radiusBounceTransition = xO.b.CreateAnimation("radius", xO.b.ANIMATIONTYPE_FLOAT, 60, XO.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const DO = xO.b.TransitionTo("radius", this._attachedCamera.radius + OO, this._attachedCamera, this._attachedCamera.iG(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        DO && this._animatables.push(DO)
+        this._radiusBounceTransition || (He.EasingFunction.setEasingMode(He.EasingMode), this._radiusBounceTransition = ue.c.CreateAnimation("radius", ue.c.ANIMATIONTYPE_FLOAT, 60, He.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
+        const Pe = ue.c.TransitionTo("radius", this._attachedCamera.radius + ee, this._attachedCamera, this._attachedCamera.W4(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
+        Pe && this._animatables.push(Pe)
       }
       _clearAnimationLocks() {
         this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
@@ -2306,67 +2306,67 @@ export const modules = {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
       }
     }
-    XO.EasingFunction = new class extends PO {
+    He.EasingFunction = new class extends he {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = OO
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        super(), this.amplitude = ee
       }
-      easeInCore(OO) {
-        const DO = Math.max(0, this.amplitude);
-        return Math.pow(OO, 3) - OO * DO * Math.sin(3.141592653589793 * OO)
+      easeInCore(ee) {
+        const Pe = Math.max(0, this.amplitude);
+        return Math.pow(ee, 3) - ee * Pe * Math.sin(3.141592653589793 * ee)
       }
-    }(.3), XO.EasingMode = PO.EASINGMODE_EASEOUT;
-    class pO {
+    }(.3), He.EasingMode = he.EASINGMODE_EASEOUT;
+    class Xe {
       constructor() {
-        this.onTargetFramingAnimationEndObservable = new IO.b, this._mode = pO.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
+        this.onTargetFramingAnimationEndObservable = new Ye.b, this._mode = Xe.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
       }
       get name() {
         return "Framing"
       }
-      set mode(OO) {
-        this._mode = OO
+      set mode(ee) {
+        this._mode = ee
       }
       get mode() {
         return this._mode
       }
-      set radiusScale(OO) {
-        this._radiusScale = OO
+      set radiusScale(ee) {
+        this._radiusScale = ee
       }
       get radiusScale() {
         return this._radiusScale
       }
-      set positionScale(OO) {
-        this._positionScale = OO
+      set positionScale(ee) {
+        this._positionScale = ee
       }
       get positionScale() {
         return this._positionScale
       }
-      set defaultElevation(OO) {
-        this._defaultElevation = OO
+      set defaultElevation(ee) {
+        this._defaultElevation = ee
       }
       get defaultElevation() {
         return this._defaultElevation
       }
-      set elevationReturnTime(OO) {
-        this._elevationReturnTime = OO
+      set elevationReturnTime(ee) {
+        this._elevationReturnTime = ee
       }
       get elevationReturnTime() {
         return this._elevationReturnTime
       }
-      set elevationReturnWaitTime(OO) {
-        this._elevationReturnWaitTime = OO
+      set elevationReturnWaitTime(ee) {
+        this._elevationReturnWaitTime = ee
       }
       get elevationReturnWaitTime() {
         return this._elevationReturnWaitTime
       }
-      set zoomStopsAnimation(OO) {
-        this._zoomStopsAnimation = OO
+      set zoomStopsAnimation(ee) {
+        this._zoomStopsAnimation = ee
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set framingTime(OO) {
-        this._framingTime = OO
+      set framingTime(ee) {
+        this._framingTime = ee
       }
       get framingTime() {
         return this._framingTime
@@ -2375,102 +2375,102 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(OO) {
-        this._attachedCamera = OO;
-        const DO = this._attachedCamera.iG();
-        pO.EasingFunction.setEasingMode(pO.EasingMode), this._onPrePointerObservableObserver = DO.onPrePointerObservable.add((OO => {
-          OO.type !== LO.e.POINTERDOWN ? OO.type === LO.e.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = OO.onMeshTargetChangedObservable.add((OO => {
-          OO && OO.YG && this.zoomOnMesh(OO, void 0, (() => {
+      attach(ee) {
+        this._attachedCamera = ee;
+        const Pe = this._attachedCamera.W4();
+        Xe.EasingFunction.setEasingMode(Xe.EasingMode), this._onPrePointerObservableObserver = Pe.onPrePointerObservable.add((ee => {
+          ee.type !== xe.c.POINTERDOWN ? ee.type === xe.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onMeshTargetChangedObserver = ee.onMeshTargetChangedObservable.add((ee => {
+          ee && ee.o4 && this.zoomOnMesh(ee, void 0, (() => {
             this.onTargetFramingAnimationEndObservable.notifyObservers()
           }))
-        })), this._onAfterCheckInputsObserver = OO.onAfterCheckInputsObservable.add((() => {
+        })), this._onAfterCheckInputsObserver = ee.onAfterCheckInputsObservable.add((() => {
           this._applyUserInteraction(), this._maintainCameraAboveGround()
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const OO = this._attachedCamera.iG();
-        this._onPrePointerObservableObserver && OO.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
+        const ee = this._attachedCamera.W4();
+        this._onPrePointerObservableObserver && ee.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
       }
-      zoomOnMesh(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        OO.computeWorldMatrix(!0);
-        const TO = OO.YG().boundingBox;
-        this.zoomOnBoundingInfo(TO.minimumWorld, TO.maximumWorld, DO, MO)
+      zoomOnMesh(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        ee.computeWorldMatrix(!0);
+        const Me = ee.o4().boundingBox;
+        this.zoomOnBoundingInfo(Me.minimumWorld, Me.maximumWorld, Pe, Ne)
       }
-      zoomOnMeshHierarchy(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        OO.computeWorldMatrix(!0);
-        const TO = OO.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(TO.min, TO.max, DO, MO)
+      zoomOnMeshHierarchy(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        ee.computeWorldMatrix(!0);
+        const Me = ee.getHierarchyBoundingVectors(!0);
+        this.zoomOnBoundingInfo(Me.min, Me.max, Pe, Ne)
       }
-      zoomOnMeshesHierarchy(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const TO = new uO.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          SO = new uO.p(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let HO = 0; HO < OO.length; HO++) {
-          const DO = OO[HO].getHierarchyBoundingVectors(!0);
-          uO.p.CheckExtends(DO.min, TO, SO), uO.p.CheckExtends(DO.max, TO, SO)
+      zoomOnMeshesHierarchy(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const Me = new te.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+          qe = new te.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+        for (let ye = 0; ye < ee.length; ye++) {
+          const Pe = ee[ye].getHierarchyBoundingVectors(!0);
+          te.q.CheckExtends(Pe.min, Me, qe), te.q.CheckExtends(Pe.max, Me, qe)
         }
-        this.zoomOnBoundingInfo(TO, SO, DO, MO)
+        this.zoomOnBoundingInfo(Me, qe, Pe, Ne)
       }
-      zoomOnBoundingInfo(OO, DO) {
-        let MO, TO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      zoomOnBoundingInfo(ee, Pe) {
+        let Ne, Me = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
         if (!this._attachedCamera) return !1;
-        const HO = OO.y,
-          IO = HO + (DO.y - HO) * this._positionScale,
-          kO = DO.subtract(OO).scale(.5);
-        if (!isFinite(IO)) return !1;
-        if (TO) MO = new uO.p(0, IO, 0);
+        const ye = ee.y,
+          Ye = ye + (Pe.y - ye) * this._positionScale,
+          le = Pe.subtract(ee).scale(.5);
+        if (!isFinite(Ye)) return !1;
+        if (Me) Ne = new te.q(0, Ye, 0);
         else {
-          const DO = OO.add(kO);
-          MO = new uO.p(DO.x, IO, DO.z)
+          const Pe = ee.add(le);
+          Ne = new te.q(Pe.x, Ye, Pe.z)
         }
-        this._vectorTransition || (this._vectorTransition = xO.b.CreateAnimation("target", xO.b.ANIMATIONTYPE_VECTOR3, 60, pO.EasingFunction)), this._betaIsAnimating = !0;
-        let aO = xO.b.TransitionTo("target", MO, this._attachedCamera, this._attachedCamera.iG(), 60, this._vectorTransition, this._framingTime);
-        aO && this._animatables.push(aO);
-        let QO = 0;
-        if (this._mode === pO.FitFrustumSidesMode) {
-          const MO = this._calculateLowerRadiusFromModelBoundingSphere(OO, DO);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = kO.length() + this._attachedCamera.minZ), QO = MO
-        } else this._mode === pO.IgnoreBoundsSizeMode && (QO = this._calculateLowerRadiusFromModelBoundingSphere(OO, DO), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
+        this._vectorTransition || (this._vectorTransition = ue.c.CreateAnimation("target", ue.c.ANIMATIONTYPE_VECTOR3, 60, Xe.EasingFunction)), this._betaIsAnimating = !0;
+        let se = ue.c.TransitionTo("target", Ne, this._attachedCamera, this._attachedCamera.W4(), 60, this._vectorTransition, this._framingTime);
+        se && this._animatables.push(se);
+        let Qe = 0;
+        if (this._mode === Xe.FitFrustumSidesMode) {
+          const Ne = this._calculateLowerRadiusFromModelBoundingSphere(ee, Pe);
+          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = le.length() + this._attachedCamera.minZ), Qe = Ne
+        } else this._mode === Xe.IgnoreBoundsSizeMode && (Qe = this._calculateLowerRadiusFromModelBoundingSphere(ee, Pe), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
         if (this.autoCorrectCameraLimitsAndSensibility) {
-          const MO = DO.subtract(OO).length();
-          this._attachedCamera.panningSensibility = 5e3 / MO, this._attachedCamera.wheelPrecision = 100 / QO
+          const Ne = Pe.subtract(ee).length();
+          this._attachedCamera.panningSensibility = 5e3 / Ne, this._attachedCamera.wheelPrecision = 100 / Qe
         }
-        return this._radiusTransition || (this._radiusTransition = xO.b.CreateAnimation("radius", xO.b.ANIMATIONTYPE_FLOAT, 60, pO.EasingFunction)), aO = xO.b.TransitionTo("radius", QO, this._attachedCamera, this._attachedCamera.iG(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), SO && SO(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), aO && this._animatables.push(aO), !0
+        return this._radiusTransition || (this._radiusTransition = ue.c.CreateAnimation("radius", ue.c.ANIMATIONTYPE_FLOAT, 60, Xe.EasingFunction)), se = ue.c.TransitionTo("radius", Qe, this._attachedCamera, this._attachedCamera.W4(), 60, this._radiusTransition, this._framingTime, (() => {
+          this.stopAllAnimations(), qe && qe(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
+        })), se && this._animatables.push(se), !0
       }
-      _calculateLowerRadiusFromModelBoundingSphere(OO, DO) {
-        const MO = this._attachedCamera;
-        if (!MO) return 0;
-        let TO = MO._calculateLowerRadiusFromModelBoundingSphere(OO, DO, this._radiusScale);
-        return MO.lowerRadiusLimit && this._mode === pO.IgnoreBoundsSizeMode && (TO = TO < MO.lowerRadiusLimit ? MO.lowerRadiusLimit : TO), MO.upperRadiusLimit && (TO = TO > MO.upperRadiusLimit ? MO.upperRadiusLimit : TO), TO
+      _calculateLowerRadiusFromModelBoundingSphere(ee, Pe) {
+        const Ne = this._attachedCamera;
+        if (!Ne) return 0;
+        let Me = Ne._calculateLowerRadiusFromModelBoundingSphere(ee, Pe, this._radiusScale);
+        return Ne.lowerRadiusLimit && this._mode === Xe.IgnoreBoundsSizeMode && (Me = Me < Ne.lowerRadiusLimit ? Ne.lowerRadiusLimit : Me), Ne.upperRadiusLimit && (Me = Me > Ne.upperRadiusLimit ? Ne.upperRadiusLimit : Me), Me
       }
       _maintainCameraAboveGround() {
         if (this._elevationReturnTime < 0) return;
-        const OO = gO.d.Now - this._lastInteractionTime,
-          DO = .5 * Math.PI - this._defaultElevation,
-          MO = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > MO && OO >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = xO.b.CreateAnimation("beta", xO.b.ANIMATIONTYPE_FLOAT, 60, pO.EasingFunction));
-          const OO = xO.b.TransitionTo("beta", DO, this._attachedCamera, this._attachedCamera.iG(), 60, this._betaTransition, this._elevationReturnTime, (() => {
+        const ee = Re.e.Now - this._lastInteractionTime,
+          Pe = .5 * Math.PI - this._defaultElevation,
+          Ne = .5 * Math.PI;
+        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > Ne && ee >= this._elevationReturnWaitTime) {
+          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = ue.c.CreateAnimation("beta", ue.c.ANIMATIONTYPE_FLOAT, 60, Xe.EasingFunction));
+          const ee = ue.c.TransitionTo("beta", Pe, this._attachedCamera, this._attachedCamera.W4(), 60, this._betaTransition, this._elevationReturnTime, (() => {
             this._clearAnimationLocks(), this.stopAllAnimations()
           }));
-          OO && this._animatables.push(OO)
+          ee && this._animatables.push(ee)
         }
       }
       _clearAnimationLocks() {
         this._betaIsAnimating = !1
       }
       _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = gO.d.Now, this.stopAllAnimations(), this._clearAnimationLocks())
+        this.isUserIsMoving && (this._lastInteractionTime = Re.e.Now, this.stopAllAnimations(), this._clearAnimationLocks())
       }
       stopAllAnimations() {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
@@ -2479,115 +2479,115 @@ export const modules = {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
     }
-    pO.EasingFunction = new class extends PO {
+    Xe.EasingFunction = new class extends he {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = OO
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
+        super(), this.exponent = ee
       }
-      easeInCore(OO) {
-        return this.exponent <= 0 ? OO : (Math.exp(this.exponent * OO) - 1) / (Math.exp(this.exponent) - 1)
+      easeInCore(ee) {
+        return this.exponent <= 0 ? ee : (Math.exp(this.exponent * ee) - 1) / (Math.exp(this.exponent) - 1)
       }
-    }, pO.EasingMode = PO.EASINGMODE_EASEINOUT, pO.IgnoreBoundsSizeMode = 0, pO.FitFrustumSidesMode = 1;
-    var wO = MO(43461),
-      CO = MO(43452),
-      ZO = MO(43493),
-      KO = MO(43320);
-    let UO = (() => {
-        var OO;
-        let DO, MO = [],
-          TO = [];
-        return OO = class {
+    }, Xe.EasingMode = he.EASINGMODE_EASEINOUT, Xe.IgnoreBoundsSizeMode = 0, Xe.FitFrustumSidesMode = 1;
+    var de = Ne(43366),
+      Ve = Ne(43362),
+      Fe = Ne(43404),
+      Se = Ne(43243);
+    let Ze = (() => {
+        var ee;
+        let Pe, Ne = [],
+          Me = [];
+        return ee = class {
           constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, SO.m)(this, MO, [0, 1, 2]), this._pointerInput = (0, SO.m)(this, TO)
+            this._currentMousePointerIdDown = -1, this.buttons = (0, qe.l)(this, Ne, [0, 1, 2]), this._pointerInput = (0, qe.l)(this, Me)
           }
-          attachControl(OO) {
-            OO = KO.f.BackCompatCameraNoPreventDefault(arguments);
-            const DO = this.camera.Dp(),
-              MO = DO.getInputElement();
-            let TO = 0,
-              SO = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = HO => {
-              const IO = HO.event,
-                uO = "touch" === IO.pointerType;
-              if (HO.type !== LO.e.POINTERMOVE && -1 === this.buttons.indexOf(IO.button)) return;
-              const kO = IO.target;
-              if (this._altKey = IO.altKey, this._ctrlKey = IO.ctrlKey, this._metaKey = IO.metaKey, this._shiftKey = IO.shiftKey, this._buttonsPressed = IO.buttons, DO.isPointerLock) {
-                const OO = IO.movementX,
-                  DO = IO.movementY;
-                this.onTouch(null, OO, DO), this._pointA = null, this._pointB = null
+          attachControl(ee) {
+            ee = Se.f.BackCompatCameraNoPreventDefault(arguments);
+            const Pe = this.camera.IH(),
+              Ne = Pe.getInputElement();
+            let Me = 0,
+              qe = null;
+            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = ye => {
+              const Ye = ye.event,
+                te = "touch" === Ye.pointerType;
+              if (ye.type !== xe.c.POINTERMOVE && -1 === this.buttons.indexOf(Ye.button)) return;
+              const le = Ye.target;
+              if (this._altKey = Ye.altKey, this._ctrlKey = Ye.ctrlKey, this._metaKey = Ye.metaKey, this._shiftKey = Ye.shiftKey, this._buttonsPressed = Ye.buttons, Pe.isPointerLock) {
+                const ee = Ye.movementX,
+                  Pe = Ye.movementY;
+                this.onTouch(null, ee, Pe), this._pointA = null, this._pointB = null
               } else {
-                if (HO.type !== LO.e.POINTERDOWN && HO.type !== LO.e.POINTERDOUBLETAP && uO && this._pointA?.pointerId !== IO.pointerId && this._pointB?.pointerId !== IO.pointerId) return;
-                if (HO.type !== LO.e.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !uO)
-                  if (HO.type === LO.e.POINTERDOUBLETAP) this.onDoubleTap(IO.pointerType, IO);
-                  else if (HO.type !== LO.e.POINTERUP || this._currentMousePointerIdDown !== IO.pointerId && !uO) {
-                  if (HO.type === LO.e.POINTERMOVE)
-                    if (OO || IO.preventDefault(), this._pointA && null === this._pointB) {
-                      const OO = IO.clientX - this._pointA.x,
-                        DO = IO.clientY - this._pointA.y;
-                      this._pointA.x = IO.clientX, this._pointA.y = IO.clientY, this.onTouch(this._pointA, OO, DO)
+                if (ye.type !== xe.c.POINTERDOWN && ye.type !== xe.c.POINTERDOUBLETAP && te && this._pointA?.pointerId !== Ye.pointerId && this._pointB?.pointerId !== Ye.pointerId) return;
+                if (ye.type !== xe.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !te)
+                  if (ye.type === xe.c.POINTERDOUBLETAP) this.onDoubleTap(Ye.pointerType, Ye);
+                  else if (ye.type !== xe.c.POINTERUP || this._currentMousePointerIdDown !== Ye.pointerId && !te) {
+                  if (ye.type === xe.c.POINTERMOVE)
+                    if (ee || Ye.preventDefault(), this._pointA && null === this._pointB) {
+                      const ee = Ye.clientX - this._pointA.x,
+                        Pe = Ye.clientY - this._pointA.y;
+                      this._pointA.x = Ye.clientX, this._pointA.y = Ye.clientY, this.onTouch(this._pointA, ee, Pe)
                     } else if (this._pointA && this._pointB) {
-                    const OO = this._pointA.pointerId === IO.pointerId ? this._pointA : this._pointB;
-                    OO.x = IO.clientX, OO.y = IO.clientY;
-                    const DO = this._pointA.x - this._pointB.x,
-                      MO = this._pointA.y - this._pointB.y,
-                      uO = DO * DO + MO * MO,
-                      kO = {
+                    const ee = this._pointA.pointerId === Ye.pointerId ? this._pointA : this._pointB;
+                    ee.x = Ye.clientX, ee.y = Ye.clientY;
+                    const Pe = this._pointA.x - this._pointB.x,
+                      Ne = this._pointA.y - this._pointB.y,
+                      te = Pe * Pe + Ne * Ne,
+                      le = {
                         x: (this._pointA.x + this._pointB.x) / 2,
                         y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: IO.pointerId,
-                        type: HO.type
+                        pointerId: Ye.pointerId,
+                        type: ye.type
                       };
-                    this.onMultiTouch(this._pointA, this._pointB, TO, uO, SO, kO), SO = kO, TO = uO
+                    this.onMultiTouch(this._pointA, this._pointB, Me, te, qe, le), qe = le, Me = te
                   }
                 } else {
                   try {
-                    kO?.releasePointerCapture(IO.pointerId)
-                  } catch (aO) {}
-                  uO || (this._pointB = null), DO._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == IO.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == IO.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== TO || SO) && (this.onMultiTouch(this._pointA, this._pointB, TO, 0, SO, null), TO = 0, SO = null), this._currentMousePointerIdDown = -1, this.onButtonUp(IO), OO || IO.preventDefault()
+                    le?.releasePointerCapture(Ye.pointerId)
+                  } catch (se) {}
+                  te || (this._pointB = null), Pe._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == Ye.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == Ye.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== Me || qe) && (this.onMultiTouch(this._pointA, this._pointB, Me, 0, qe, null), Me = 0, qe = null), this._currentMousePointerIdDown = -1, this.onButtonUp(Ye), ee || Ye.preventDefault()
                 } else {
                   try {
-                    kO?.setPointerCapture(IO.pointerId)
-                  } catch (aO) {}
+                    le?.setPointerCapture(Ye.pointerId)
+                  } catch (se) {}
                   if (null === this._pointA) this._pointA = {
-                    x: IO.clientX,
-                    y: IO.clientY,
-                    pointerId: IO.pointerId,
-                    type: IO.pointerType,
-                    button: IO.button
+                    x: Ye.clientX,
+                    y: Ye.clientY,
+                    pointerId: Ye.pointerId,
+                    type: Ye.pointerType,
+                    button: Ye.button
                   };
                   else {
                     if (null !== this._pointB) return;
                     this._pointB = {
-                      x: IO.clientX,
-                      y: IO.clientY,
-                      pointerId: IO.pointerId,
-                      type: IO.pointerType,
-                      button: IO.button
+                      x: Ye.clientX,
+                      y: Ye.clientY,
+                      pointerId: Ye.pointerId,
+                      type: Ye.pointerType,
+                      button: Ye.button
                     }
-                  } - 1 !== this._currentMousePointerIdDown || uO || (this._currentMousePointerIdDown = IO.pointerId), this.onButtonDown(IO), OO || (IO.preventDefault(), MO && MO.focus())
+                  } - 1 !== this._currentMousePointerIdDown || te || (this._currentMousePointerIdDown = Ye.pointerId), this.onButtonDown(Ye), ee || (Ye.preventDefault(), Ne && Ne.focus())
                 }
               }
-            }, this._observer = this.camera.iG()._inputManager._addCameraPointerObserver(this._pointerInput, LO.e.POINTERDOWN | LO.e.POINTERUP | LO.e.POINTERMOVE | LO.e.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, TO = 0, SO = null, this.onLostFocus()
-            }, this._contextMenuBind = OO => this.onContextMenu(OO), MO && MO.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const HO = this.camera.iG().Dp().getHostWindow();
-            HO && KO.f.RegisterTopRootEvents(HO, [{
+            }, this._observer = this.camera.W4()._inputManager._addCameraPointerObserver(this._pointerInput, xe.c.POINTERDOWN | xe.c.POINTERUP | xe.c.POINTERMOVE | xe.c.POINTERDOUBLETAP), this._onLostFocus = () => {
+              this._pointA = this._pointB = null, Me = 0, qe = null, this.onLostFocus()
+            }, this._contextMenuBind = ee => this.onContextMenu(ee), Ne && Ne.addEventListener("contextmenu", this._contextMenuBind, !1);
+            const ye = this.camera.W4().IH().getHostWindow();
+            ye && Se.f.RegisterTopRootEvents(ye, [{
               name: "blur",
               handler: this._onLostFocus
             }])
           }
           detachControl() {
             if (this._onLostFocus) {
-              const OO = this.camera.iG().Dp().getHostWindow();
-              OO && KO.f.UnregisterTopRootEvents(OO, [{
+              const ee = this.camera.W4().IH().getHostWindow();
+              ee && Se.f.UnregisterTopRootEvents(ee, [{
                 name: "blur",
                 handler: this._onLostFocus
               }])
             }
             if (this._observer) {
-              if (this.camera.iG()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const OO = this.camera.iG().Dp().getInputElement();
-                OO && OO.removeEventListener("contextmenu", this._contextMenuBind)
+              if (this.camera.W4()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
+                const ee = this.camera.W4().IH().getInputElement();
+                ee && ee.removeEventListener("contextmenu", this._contextMenuBind)
               }
               this._onLostFocus = null
             }
@@ -2599,131 +2599,131 @@ export const modules = {
           getSimpleName() {
             return "pointers"
           }
-          onDoubleTap(OO, DO) {}
-          onTouch(OO, DO, MO) {}
-          onMultiTouch(OO, DO, MO, TO, SO, HO) {}
-          onContextMenu(OO) {
-            OO.preventDefault()
+          onDoubleTap(ee, Pe) {}
+          onTouch(ee, Pe, Ne) {}
+          onMultiTouch(ee, Pe, Ne, Me, qe, ye) {}
+          onContextMenu(ee) {
+            ee.preventDefault()
           }
-          onButtonDown(OO) {}
-          onButtonUp(OO) {}
+          onButtonDown(ee) {}
+          onButtonUp(ee) {}
           onLostFocus() {}
         }, (() => {
-          const IO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          DO = [(0, HO.J)()], (0, SO.j)(null, null, DO, {
+          const Ye = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          Pe = [(0, ye.K)()], (0, qe.j)(null, null, Pe, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: OO => "buttons" in OO,
-              get: OO => OO.buttons,
-              set: (OO, DO) => {
-                OO.buttons = DO
+              has: ee => "buttons" in ee,
+              get: ee => ee.buttons,
+              set: (ee, Pe) => {
+                ee.buttons = Pe
               }
             },
-            metadata: IO
-          }, MO, TO), IO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: Ye
+          }, Ne, Me), Ye && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: IO
+            value: Ye
           })
-        })(), OO
+        })(), ee
       })(),
-      sO = (() => {
-        var OO;
-        let DO, MO, TO, IO = UO,
-          uO = [],
-          kO = [],
-          aO = [],
-          QO = [],
-          LO = [],
-          gO = [];
-        return OO = class extends IO {
+      je = (() => {
+        var ee;
+        let Pe, Ne, Me, Ye = Ze,
+          te = [],
+          le = [],
+          se = [],
+          Qe = [],
+          xe = [],
+          Re = [];
+        return ee = class extends Ye {
           constructor() {
-            super(...arguments), this.pinchZoom = (0, SO.m)(this, uO, !0), this.multiTouchPanning = ((0, SO.m)(this, kO), (0, SO.m)(this, aO, !0)), this.multiTouchPanAndZoom = ((0, SO.m)(this, QO), (0, SO.m)(this, LO, !0)), this._isPinching = ((0, SO.m)(this, gO), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
+            super(...arguments), this.pinchZoom = (0, qe.l)(this, te, !0), this.multiTouchPanning = ((0, qe.l)(this, le), (0, qe.l)(this, se, !0)), this.multiTouchPanAndZoom = ((0, qe.l)(this, Qe), (0, qe.l)(this, xe, !0)), this._isPinching = ((0, qe.l)(this, Re), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
           }
-          _computePinchZoom(OO, DO) {}
-          _computeMultiTouchPanning(OO, DO) {}
-          onMultiTouch(OO, DO, MO, TO, SO, HO) {
-            0 === MO && null === SO || 0 === TO && null === HO || (this.multiTouchPanAndZoom ? (this._computePinchZoom(MO, TO), this._computeMultiTouchPanning(SO, HO)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(MO, TO), this._isPinching = !0) : this._computeMultiTouchPanning(SO, HO)) : this.multiTouchPanning ? this._computeMultiTouchPanning(SO, HO) : this.pinchZoom && this._computePinchZoom(MO, TO))
+          _computePinchZoom(ee, Pe) {}
+          _computeMultiTouchPanning(ee, Pe) {}
+          onMultiTouch(ee, Pe, Ne, Me, qe, ye) {
+            0 === Ne && null === qe || 0 === Me && null === ye || (this.multiTouchPanAndZoom ? (this._computePinchZoom(Ne, Me), this._computeMultiTouchPanning(qe, ye)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(Ne, Me), this._isPinching = !0) : this._computeMultiTouchPanning(qe, ye)) : this.multiTouchPanning ? this._computeMultiTouchPanning(qe, ye) : this.pinchZoom && this._computePinchZoom(Ne, Me))
           }
-          onButtonUp(OO) {
+          onButtonUp(ee) {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
           onLostFocus() {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
         }, (() => {
-          const zO = "function" === typeof Symbol && Symbol.metadata ? Object.create(IO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, HO.J)()], MO = [(0, HO.J)()], TO = [(0, HO.J)()], (0, SO.j)(null, null, DO, {
+          const Le = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ye[Symbol.metadata] ?? null) : void 0;
+          Pe = [(0, ye.K)()], Ne = [(0, ye.K)()], Me = [(0, ye.K)()], (0, qe.j)(null, null, Pe, {
             kind: "field",
             name: "pinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: OO => "pinchZoom" in OO,
-              get: OO => OO.pinchZoom,
-              set: (OO, DO) => {
-                OO.pinchZoom = DO
+              has: ee => "pinchZoom" in ee,
+              get: ee => ee.pinchZoom,
+              set: (ee, Pe) => {
+                ee.pinchZoom = Pe
               }
             },
-            metadata: zO
-          }, uO, kO), (0, SO.j)(null, null, MO, {
+            metadata: Le
+          }, te, le), (0, qe.j)(null, null, Ne, {
             kind: "field",
             name: "multiTouchPanning",
             static: !1,
             private: !1,
             access: {
-              has: OO => "multiTouchPanning" in OO,
-              get: OO => OO.multiTouchPanning,
-              set: (OO, DO) => {
-                OO.multiTouchPanning = DO
+              has: ee => "multiTouchPanning" in ee,
+              get: ee => ee.multiTouchPanning,
+              set: (ee, Pe) => {
+                ee.multiTouchPanning = Pe
               }
             },
-            metadata: zO
-          }, aO, QO), (0, SO.j)(null, null, TO, {
+            metadata: Le
+          }, se, Qe), (0, qe.j)(null, null, Me, {
             kind: "field",
             name: "multiTouchPanAndZoom",
             static: !1,
             private: !1,
             access: {
-              has: OO => "multiTouchPanAndZoom" in OO,
-              get: OO => OO.multiTouchPanAndZoom,
-              set: (OO, DO) => {
-                OO.multiTouchPanAndZoom = DO
+              has: ee => "multiTouchPanAndZoom" in ee,
+              get: ee => ee.multiTouchPanAndZoom,
+              set: (ee, Pe) => {
+                ee.multiTouchPanAndZoom = Pe
               }
             },
-            metadata: zO
-          }, LO, gO), zO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: Le
+          }, xe, Re), Le && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: zO
+            value: Le
           })
-        })(), OO
+        })(), ee
       })(),
-      AO = (() => {
-        var OO;
-        let DO, MO, TO, IO, uO, kO, aO, QO = sO,
-          LO = [],
-          gO = [],
-          zO = [],
-          EO = [],
-          PO = [],
-          xO = [],
-          XO = [],
-          pO = [],
-          wO = [],
-          CO = [],
-          ZO = [],
-          KO = [],
-          UO = [],
-          AO = [];
-        return OO = class extends QO {
+      Ke = (() => {
+        var ee;
+        let Pe, Ne, Me, Ye, te, le, se, Qe = je,
+          xe = [],
+          Re = [],
+          Le = [],
+          me = [],
+          he = [],
+          ue = [],
+          He = [],
+          Xe = [],
+          de = [],
+          Ve = [],
+          Fe = [],
+          Se = [],
+          Ze = [],
+          Ke = [];
+        return ee = class extends Qe {
           constructor() {
-            super(...arguments), this.buttons = (0, SO.m)(this, LO, [0, 1, 2]), this.angularSensibilityX = ((0, SO.m)(this, gO), (0, SO.m)(this, zO, 1e3)), this.angularSensibilityY = ((0, SO.m)(this, EO), (0, SO.m)(this, PO, 1e3)), this.pinchPrecision = ((0, SO.m)(this, xO), (0, SO.m)(this, XO, 12)), this.pinchDeltaPercentage = ((0, SO.m)(this, pO), (0, SO.m)(this, wO, 0)), this.useNaturalPinchZoom = ((0, SO.m)(this, CO), (0, SO.m)(this, ZO, !1)), this.panningSensibility = ((0, SO.m)(this, KO), (0, SO.m)(this, UO, 1e3)), this.pinchInwards = ((0, SO.m)(this, AO), !0), this._activeEntry = null, this._pointerLockConditions = {
+            super(...arguments), this.buttons = (0, qe.l)(this, xe, [0, 1, 2]), this.angularSensibilityX = ((0, qe.l)(this, Re), (0, qe.l)(this, Le, 1e3)), this.angularSensibilityY = ((0, qe.l)(this, me), (0, qe.l)(this, he, 1e3)), this.pinchPrecision = ((0, qe.l)(this, ue), (0, qe.l)(this, He, 12)), this.pinchDeltaPercentage = ((0, qe.l)(this, Xe), (0, qe.l)(this, de, 0)), this.useNaturalPinchZoom = ((0, qe.l)(this, Ve), (0, qe.l)(this, Fe, !1)), this.panningSensibility = ((0, qe.l)(this, Se), (0, qe.l)(this, Ze, 1e3)), this.pinchInwards = ((0, qe.l)(this, Ke), !0), this._activeEntry = null, this._pointerLockConditions = {
               button: 0,
               modifiers: {}
             }, this._pointerModifiers = {
@@ -2737,203 +2737,203 @@ export const modules = {
           getClassName() {
             return "ArcRotateCameraPointersInput"
           }
-          _computeMultiTouchPanning(OO, DO) {
-            if (OO && DO) {
-              const MO = DO.x - OO.x,
-                TO = DO.y - OO.y,
-                SO = this.camera.movement.input.getEntry("pointer", "pan"),
-                HO = SO?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== HO && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -MO * HO, this.camera.movement.panAccumulatedPixels.y += TO * HO)
+          _computeMultiTouchPanning(ee, Pe) {
+            if (ee && Pe) {
+              const Ne = Pe.x - ee.x,
+                Me = Pe.y - ee.y,
+                qe = this.camera.movement.input.getEntry("pointer", "pan"),
+                ye = qe?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+              0 !== ye && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -Ne * ye, this.camera.movement.panAccumulatedPixels.y += Me * ye)
             }
           }
-          _computePinchZoom(DO, MO) {
-            const TO = this.camera.radius || OO.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = TO * Math.sqrt(DO) / Math.sqrt(MO);
+          _computePinchZoom(Pe, Ne) {
+            const Me = this.camera.radius || ee.MinimumRadiusForPinch;
+            if (this.useNaturalPinchZoom) this.camera.radius = Me * Math.sqrt(Pe) / Math.sqrt(Ne);
             else if (this.pinchDeltaPercentage) {
-              const OO = .001 * (MO - DO) * TO * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += OO
+              const ee = .001 * (Ne - Pe) * Me * this.pinchDeltaPercentage;
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += ee
             } else {
-              const OO = (MO - DO) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += OO
+              const ee = (Ne - Pe) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += ee
             }
           }
-          onTouch(OO, DO, MO) {
-            const TO = this._activeEntry ?? (this.camera.Dp().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (TO)
-              if ("pan" === TO.interaction) {
-                const OO = TO.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== OO && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -DO * OO, this.camera.movement.panAccumulatedPixels.y += MO * OO)
-              } else if ("rotate" === TO.interaction) {
-              const OO = TO.mq ?? TO.sensitivity ?? 1 / this.angularSensibilityX,
-                SO = TO.Fq ?? TO.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -DO * OO, this.camera.movement.rotationAccumulatedPixels.y += -MO * SO
+          onTouch(ee, Pe, Ne) {
+            const Me = this._activeEntry ?? (this.camera.IH().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
+            if (Me)
+              if ("pan" === Me.interaction) {
+                const ee = Me.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+                0 !== ee && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -Pe * ee, this.camera.movement.panAccumulatedPixels.y += Ne * ee)
+              } else if ("rotate" === Me.interaction) {
+              const ee = Me.lT ?? Me.sensitivity ?? 1 / this.angularSensibilityX,
+                qe = Me.jT ?? Me.sensitivity ?? 1 / this.angularSensibilityY;
+              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -Pe * ee, this.camera.movement.rotationAccumulatedPixels.y += -Ne * qe
             }
           }
           onDoubleTap() {
             this.camera.useInputToRestoreState && this.camera.restoreState()
           }
-          onMultiTouch(OO, DO, MO, TO, SO, HO) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(TO) - Math.sqrt(MO)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(OO, DO, MO, TO, SO, HO)
+          onMultiTouch(ee, Pe, Ne, Me, qe, ye) {
+            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(Me) - Math.sqrt(Ne)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(ee, Pe, Ne, Me, qe, ye)
           }
-          onButtonDown(OO) {
-            this._pointerConditions.button = OO.button, this._pointerModifiers.ctrl = OO.ctrlKey, this._pointerModifiers.alt = OO.altKey, this._pointerModifiers.shift = OO.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(OO)
+          onButtonDown(ee) {
+            this._pointerConditions.button = ee.button, this._pointerModifiers.ctrl = ee.ctrlKey, this._pointerModifiers.alt = ee.altKey, this._pointerModifiers.shift = ee.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(ee)
           }
-          onButtonUp(OO) {
-            this._activeEntry = null, super.onButtonUp(OO)
+          onButtonUp(ee) {
+            this._activeEntry = null, super.onButtonUp(ee)
           }
           onLostFocus() {
             this._activeEntry = null, super.onLostFocus()
           }
         }, (() => {
-          const sO = "function" === typeof Symbol && Symbol.metadata ? Object.create(QO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, HO.J)()], MO = [(0, HO.J)()], TO = [(0, HO.J)()], IO = [(0, HO.J)()], uO = [(0, HO.J)()], kO = [(0, HO.J)()], aO = [(0, HO.J)()], (0, SO.j)(null, null, DO, {
+          const je = "function" === typeof Symbol && Symbol.metadata ? Object.create(Qe[Symbol.metadata] ?? null) : void 0;
+          Pe = [(0, ye.K)()], Ne = [(0, ye.K)()], Me = [(0, ye.K)()], Ye = [(0, ye.K)()], te = [(0, ye.K)()], le = [(0, ye.K)()], se = [(0, ye.K)()], (0, qe.j)(null, null, Pe, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: OO => "buttons" in OO,
-              get: OO => OO.buttons,
-              set: (OO, DO) => {
-                OO.buttons = DO
+              has: ee => "buttons" in ee,
+              get: ee => ee.buttons,
+              set: (ee, Pe) => {
+                ee.buttons = Pe
               }
             },
-            metadata: sO
-          }, LO, gO), (0, SO.j)(null, null, MO, {
+            metadata: je
+          }, xe, Re), (0, qe.j)(null, null, Ne, {
             kind: "field",
             name: "angularSensibilityX",
             static: !1,
             private: !1,
             access: {
-              has: OO => "angularSensibilityX" in OO,
-              get: OO => OO.angularSensibilityX,
-              set: (OO, DO) => {
-                OO.angularSensibilityX = DO
+              has: ee => "angularSensibilityX" in ee,
+              get: ee => ee.angularSensibilityX,
+              set: (ee, Pe) => {
+                ee.angularSensibilityX = Pe
               }
             },
-            metadata: sO
-          }, zO, EO), (0, SO.j)(null, null, TO, {
+            metadata: je
+          }, Le, me), (0, qe.j)(null, null, Me, {
             kind: "field",
             name: "angularSensibilityY",
             static: !1,
             private: !1,
             access: {
-              has: OO => "angularSensibilityY" in OO,
-              get: OO => OO.angularSensibilityY,
-              set: (OO, DO) => {
-                OO.angularSensibilityY = DO
+              has: ee => "angularSensibilityY" in ee,
+              get: ee => ee.angularSensibilityY,
+              set: (ee, Pe) => {
+                ee.angularSensibilityY = Pe
               }
             },
-            metadata: sO
-          }, PO, xO), (0, SO.j)(null, null, IO, {
+            metadata: je
+          }, he, ue), (0, qe.j)(null, null, Ye, {
             kind: "field",
             name: "pinchPrecision",
             static: !1,
             private: !1,
             access: {
-              has: OO => "pinchPrecision" in OO,
-              get: OO => OO.pinchPrecision,
-              set: (OO, DO) => {
-                OO.pinchPrecision = DO
+              has: ee => "pinchPrecision" in ee,
+              get: ee => ee.pinchPrecision,
+              set: (ee, Pe) => {
+                ee.pinchPrecision = Pe
               }
             },
-            metadata: sO
-          }, XO, pO), (0, SO.j)(null, null, uO, {
+            metadata: je
+          }, He, Xe), (0, qe.j)(null, null, te, {
             kind: "field",
             name: "pinchDeltaPercentage",
             static: !1,
             private: !1,
             access: {
-              has: OO => "pinchDeltaPercentage" in OO,
-              get: OO => OO.pinchDeltaPercentage,
-              set: (OO, DO) => {
-                OO.pinchDeltaPercentage = DO
+              has: ee => "pinchDeltaPercentage" in ee,
+              get: ee => ee.pinchDeltaPercentage,
+              set: (ee, Pe) => {
+                ee.pinchDeltaPercentage = Pe
               }
             },
-            metadata: sO
-          }, wO, CO), (0, SO.j)(null, null, kO, {
+            metadata: je
+          }, de, Ve), (0, qe.j)(null, null, le, {
             kind: "field",
             name: "useNaturalPinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: OO => "useNaturalPinchZoom" in OO,
-              get: OO => OO.useNaturalPinchZoom,
-              set: (OO, DO) => {
-                OO.useNaturalPinchZoom = DO
+              has: ee => "useNaturalPinchZoom" in ee,
+              get: ee => ee.useNaturalPinchZoom,
+              set: (ee, Pe) => {
+                ee.useNaturalPinchZoom = Pe
               }
             },
-            metadata: sO
-          }, ZO, KO), (0, SO.j)(null, null, aO, {
+            metadata: je
+          }, Fe, Se), (0, qe.j)(null, null, se, {
             kind: "field",
             name: "panningSensibility",
             static: !1,
             private: !1,
             access: {
-              has: OO => "panningSensibility" in OO,
-              get: OO => OO.panningSensibility,
-              set: (OO, DO) => {
-                OO.panningSensibility = DO
+              has: ee => "panningSensibility" in ee,
+              get: ee => ee.panningSensibility,
+              set: (ee, Pe) => {
+                ee.panningSensibility = Pe
               }
             },
-            metadata: sO
-          }, UO, AO), sO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: je
+          }, Ze, Ke), je && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: sO
+            value: je
           })
-        })(), OO.MinimumRadiusForPinch = .001, OO
+        })(), ee.MinimumRadiusForPinch = .001, ee
       })();
-    ZO.b.ArcRotateCameraPointersInput = AO;
-    var RO = MO(43409);
-    let jO = (() => {
-      var OO;
-      let DO, MO, TO, IO, kO, aO, QO, LO, gO, zO, EO, PO = [],
-        xO = [],
-        XO = [],
-        pO = [],
-        wO = [],
-        CO = [],
-        ZO = [],
-        UO = [],
-        sO = [],
-        AO = [],
-        jO = [],
-        eO = [],
-        yO = [],
-        iO = [],
-        YO = [],
-        WO = [],
-        fO = [],
-        NO = [],
-        lO = [],
-        dO = [],
-        qO = [];
-      return OO = class {
+    Fe.e.ArcRotateCameraPointersInput = Ke;
+    var ze = Ne(43327);
+    let We = (() => {
+      var ee;
+      let Pe, Ne, Me, Ye, le, se, Qe, xe, Re, Le, me, he = [],
+        ue = [],
+        He = [],
+        Xe = [],
+        de = [],
+        Ve = [],
+        Fe = [],
+        Ze = [],
+        je = [],
+        Ke = [],
+        We = [],
+        ke = [],
+        De = [],
+        Je = [],
+        ve = [],
+        pe = [],
+        Ae = [],
+        ne = [],
+        Ue = [],
+        we = [],
+        Ee = [];
+      return ee = class {
         constructor() {
-          this.camera = (0, SO.m)(this, PO), this.keysUp = (0, SO.m)(this, xO, [38]), this.keysDown = ((0, SO.m)(this, XO), (0, SO.m)(this, pO, [40])), this.keysLeft = ((0, SO.m)(this, wO), (0, SO.m)(this, CO, [37])), this.keysRight = ((0, SO.m)(this, ZO), (0, SO.m)(this, UO, [39])), this.keysReset = ((0, SO.m)(this, sO), (0, SO.m)(this, AO, [220])), this.keysZoomIn = ((0, SO.m)(this, jO), (0, SO.m)(this, eO, [187, 107])), this.keysZoomOut = ((0, SO.m)(this, yO), (0, SO.m)(this, iO, [189, 109])), this.panningSensibility = ((0, SO.m)(this, YO), (0, SO.m)(this, WO, 50)), this.zoomingSensibility = ((0, SO.m)(this, fO), (0, SO.m)(this, NO, 25)), this.angularSpeed = ((0, SO.m)(this, lO), (0, SO.m)(this, dO, .01)), this._useAltToZoom = ((0, SO.m)(this, qO), !0), this._keys = new Array, this._keyboardModifiers = {
+          this.camera = (0, qe.l)(this, he), this.keysUp = (0, qe.l)(this, ue, [38]), this.keysDown = ((0, qe.l)(this, He), (0, qe.l)(this, Xe, [40])), this.keysLeft = ((0, qe.l)(this, de), (0, qe.l)(this, Ve, [37])), this.keysRight = ((0, qe.l)(this, Fe), (0, qe.l)(this, Ze, [39])), this.keysReset = ((0, qe.l)(this, je), (0, qe.l)(this, Ke, [220])), this.keysZoomIn = ((0, qe.l)(this, We), (0, qe.l)(this, ke, [187, 107])), this.keysZoomOut = ((0, qe.l)(this, De), (0, qe.l)(this, Je, [189, 109])), this.panningSensibility = ((0, qe.l)(this, ve), (0, qe.l)(this, pe, 50)), this.zoomingSensibility = ((0, qe.l)(this, Ae), (0, qe.l)(this, ne, 25)), this.angularSpeed = ((0, qe.l)(this, Ue), (0, qe.l)(this, we, .01)), this._useAltToZoom = ((0, qe.l)(this, Ee), !0), this._keys = new Array, this._keyboardModifiers = {
             ctrl: !1,
             alt: !1
           }, this._keyboardConditions = {
             modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new uO.m, this._panDirection = new uO.m
+          }, this._rotateDirection = new te.o, this._panDirection = new te.o
         }
         get useAltToZoom() {
           return this._useAltToZoom
         }
-        set useAltToZoom(OO) {
-          this._useAltToZoom = OO, this._applyUseAltToZoomToInputMap()
+        set useAltToZoom(ee) {
+          this._useAltToZoom = ee, this._applyUseAltToZoomToInputMap()
         }
         _applyUseAltToZoomToInputMap() {
           if (!this.camera?.movement) return;
-          const OO = this.camera.movement.input,
-            DO = OO.getEntry("keyboard", "zoom", {
+          const ee = this.camera.movement.input,
+            Pe = ee.getEntry("keyboard", "zoom", {
               modifiers: {
                 alt: !0
               }
             });
-          !this._useAltToZoom && DO ? OO.inputMap.splice(OO.inputMap.indexOf(DO), 1) : this._useAltToZoom && !DO && OO.addEntry({
+          !this._useAltToZoom && Pe ? ee.inputMap.splice(ee.inputMap.indexOf(Pe), 1) : this._useAltToZoom && !Pe && ee.addEntry({
             source: "keyboard",
             modifiers: {
               alt: !0
@@ -2941,19 +2941,19 @@ export const modules = {
             interaction: "zoom"
           })
         }
-        attachControl(OO) {
-          OO = KO.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.iG(), this._engine = this._scene.Dp(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(ee) {
+          ee = Se.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.W4(), this._engine = this._scene.IH(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((DO => {
-            const MO = DO.event;
-            if (!MO.metaKey)
-              if (DO.type === RO.d.KEYDOWN) {
-                if (this._ctrlPressed = MO.ctrlKey, this._altPressed = MO.altKey, -1 !== this.keysUp.indexOf(MO.keyCode) || -1 !== this.keysDown.indexOf(MO.keyCode) || -1 !== this.keysLeft.indexOf(MO.keyCode) || -1 !== this.keysRight.indexOf(MO.keyCode) || -1 !== this.keysReset.indexOf(MO.keyCode) || -1 !== this.keysZoomIn.indexOf(MO.keyCode) || -1 !== this.keysZoomOut.indexOf(MO.keyCode)) {
-                  -1 === this._keys.indexOf(MO.keyCode) && this._keys.push(MO.keyCode), MO.preventDefault && (OO || MO.preventDefault())
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((Pe => {
+            const Ne = Pe.event;
+            if (!Ne.metaKey)
+              if (Pe.type === ze.b.KEYDOWN) {
+                if (this._ctrlPressed = Ne.ctrlKey, this._altPressed = Ne.altKey, -1 !== this.keysUp.indexOf(Ne.keyCode) || -1 !== this.keysDown.indexOf(Ne.keyCode) || -1 !== this.keysLeft.indexOf(Ne.keyCode) || -1 !== this.keysRight.indexOf(Ne.keyCode) || -1 !== this.keysReset.indexOf(Ne.keyCode) || -1 !== this.keysZoomIn.indexOf(Ne.keyCode) || -1 !== this.keysZoomOut.indexOf(Ne.keyCode)) {
+                  -1 === this._keys.indexOf(Ne.keyCode) && this._keys.push(Ne.keyCode), Ne.preventDefault && (ee || Ne.preventDefault())
                 }
-              } else if (-1 !== this.keysUp.indexOf(MO.keyCode) || -1 !== this.keysDown.indexOf(MO.keyCode) || -1 !== this.keysLeft.indexOf(MO.keyCode) || -1 !== this.keysRight.indexOf(MO.keyCode) || -1 !== this.keysReset.indexOf(MO.keyCode) || -1 !== this.keysZoomIn.indexOf(MO.keyCode) || -1 !== this.keysZoomOut.indexOf(MO.keyCode)) {
-              const DO = this._keys.indexOf(MO.keyCode);
-              DO >= 0 && this._keys.splice(DO, 1), MO.preventDefault && (OO || MO.preventDefault())
+              } else if (-1 !== this.keysUp.indexOf(Ne.keyCode) || -1 !== this.keysDown.indexOf(Ne.keyCode) || -1 !== this.keysLeft.indexOf(Ne.keyCode) || -1 !== this.keysRight.indexOf(Ne.keyCode) || -1 !== this.keysReset.indexOf(Ne.keyCode) || -1 !== this.keysZoomIn.indexOf(Ne.keyCode) || -1 !== this.keysZoomOut.indexOf(Ne.keyCode)) {
+              const Pe = this._keys.indexOf(Ne.keyCode);
+              Pe >= 0 && this._keys.splice(Pe, 1), Ne.preventDefault && (ee || Ne.preventDefault())
             }
           })))
         }
@@ -2962,25 +2962,25 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const OO = this.camera,
-              DO = OO.movement.input;
+            const ee = this.camera,
+              Pe = ee.movement.input;
             this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const MO = this._rotateDirection.set(0, 0),
-              TO = this._panDirection.set(0, 0);
-            let SO = 0,
-              HO = 0;
-            for (let IO = 0; IO < this._keys.length; IO++) {
-              const uO = this._keys[IO];
-              if (this._keyboardConditions.key = uO, -1 === this.keysReset.indexOf(uO)) {
-                const OO = DO.resolveInteraction("keyboard", this._keyboardConditions);
-                if (OO)
-                  if ("pan" === OO.interaction) HO = Math.max(HO, OO.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(uO) ? TO.x -= 1 : -1 !== this.keysRight.indexOf(uO) ? TO.x += 1 : -1 !== this.keysUp.indexOf(uO) ? TO.y += 1 : -1 !== this.keysDown.indexOf(uO) && (TO.y -= 1);
-                  else if ("zoom" === OO.interaction) {
-                  const MO = OO.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(uO) || -1 !== this.keysZoomIn.indexOf(uO) ? DO.handlers.zoom(MO) : -1 === this.keysDown.indexOf(uO) && -1 === this.keysZoomOut.indexOf(uO) || DO.handlers.zoom(-MO)
-                } else "rotate" === OO.interaction && (SO = Math.max(SO, OO.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(uO) ? MO.x -= 1 : -1 !== this.keysRight.indexOf(uO) ? MO.x += 1 : -1 !== this.keysUp.indexOf(uO) ? MO.y -= 1 : -1 !== this.keysDown.indexOf(uO) && (MO.y += 1))
-              } - 1 !== this.keysReset.indexOf(uO) && OO.useInputToRestoreState && OO.restoreState()
+            const Ne = this._rotateDirection.set(0, 0),
+              Me = this._panDirection.set(0, 0);
+            let qe = 0,
+              ye = 0;
+            for (let Ye = 0; Ye < this._keys.length; Ye++) {
+              const te = this._keys[Ye];
+              if (this._keyboardConditions.key = te, -1 === this.keysReset.indexOf(te)) {
+                const ee = Pe.resolveInteraction("keyboard", this._keyboardConditions);
+                if (ee)
+                  if ("pan" === ee.interaction) ye = Math.max(ye, ee.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(te) ? Me.x -= 1 : -1 !== this.keysRight.indexOf(te) ? Me.x += 1 : -1 !== this.keysUp.indexOf(te) ? Me.y += 1 : -1 !== this.keysDown.indexOf(te) && (Me.y -= 1);
+                  else if ("zoom" === ee.interaction) {
+                  const Ne = ee.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(te) || -1 !== this.keysZoomIn.indexOf(te) ? Pe.handlers.zoom(Ne) : -1 === this.keysDown.indexOf(te) && -1 === this.keysZoomOut.indexOf(te) || Pe.handlers.zoom(-Ne)
+                } else "rotate" === ee.interaction && (qe = Math.max(qe, ee.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(te) ? Ne.x -= 1 : -1 !== this.keysRight.indexOf(te) ? Ne.x += 1 : -1 !== this.keysUp.indexOf(te) ? Ne.y -= 1 : -1 !== this.keysDown.indexOf(te) && (Ne.y += 1))
+              } - 1 !== this.keysReset.indexOf(te) && ee.useInputToRestoreState && ee.restoreState()
             }
-            0 === MO.x && 0 === MO.y || (MO.normalize().scaleInPlace(SO), DO.handlers.rotate(MO.x, MO.y)), 0 === TO.x && 0 === TO.y || (TO.normalize().scaleInPlace(HO), DO.handlers.pan(TO.x, TO.y))
+            0 === Ne.x && 0 === Ne.y || (Ne.normalize().scaleInPlace(qe), Pe.handlers.rotate(Ne.x, Ne.y)), 0 === Me.x && 0 === Me.y || (Me.normalize().scaleInPlace(ye), Pe.handlers.pan(Me.x, Me.y))
           }
         }
         getClassName() {
@@ -2990,208 +2990,208 @@ export const modules = {
           return "keyboard"
         }
       }, (() => {
-        const uO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, HO.J)()], MO = [(0, HO.J)()], TO = [(0, HO.J)()], IO = [(0, HO.J)()], kO = [(0, HO.J)()], aO = [(0, HO.J)()], QO = [(0, HO.J)()], LO = [(0, HO.J)()], gO = [(0, HO.J)()], zO = [(0, HO.J)()], EO = [(0, HO.J)()], (0, SO.j)(OO, null, EO, {
+        const te = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Pe = [(0, ye.K)()], Ne = [(0, ye.K)()], Me = [(0, ye.K)()], Ye = [(0, ye.K)()], le = [(0, ye.K)()], se = [(0, ye.K)()], Qe = [(0, ye.K)()], xe = [(0, ye.K)()], Re = [(0, ye.K)()], Le = [(0, ye.K)()], me = [(0, ye.K)()], (0, qe.j)(ee, null, me, {
           kind: "getter",
           name: "useAltToZoom",
           static: !1,
           private: !1,
           access: {
-            has: OO => "useAltToZoom" in OO,
-            get: OO => OO.useAltToZoom
+            has: ee => "useAltToZoom" in ee,
+            get: ee => ee.useAltToZoom
           },
-          metadata: uO
-        }, null, PO), (0, SO.j)(null, null, DO, {
+          metadata: te
+        }, null, he), (0, qe.j)(null, null, Pe, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysUp" in OO,
-            get: OO => OO.keysUp,
-            set: (OO, DO) => {
-              OO.keysUp = DO
+            has: ee => "keysUp" in ee,
+            get: ee => ee.keysUp,
+            set: (ee, Pe) => {
+              ee.keysUp = Pe
             }
           },
-          metadata: uO
-        }, xO, XO), (0, SO.j)(null, null, MO, {
+          metadata: te
+        }, ue, He), (0, qe.j)(null, null, Ne, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysDown" in OO,
-            get: OO => OO.keysDown,
-            set: (OO, DO) => {
-              OO.keysDown = DO
+            has: ee => "keysDown" in ee,
+            get: ee => ee.keysDown,
+            set: (ee, Pe) => {
+              ee.keysDown = Pe
             }
           },
-          metadata: uO
-        }, pO, wO), (0, SO.j)(null, null, TO, {
+          metadata: te
+        }, Xe, de), (0, qe.j)(null, null, Me, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysLeft" in OO,
-            get: OO => OO.keysLeft,
-            set: (OO, DO) => {
-              OO.keysLeft = DO
+            has: ee => "keysLeft" in ee,
+            get: ee => ee.keysLeft,
+            set: (ee, Pe) => {
+              ee.keysLeft = Pe
             }
           },
-          metadata: uO
-        }, CO, ZO), (0, SO.j)(null, null, IO, {
+          metadata: te
+        }, Ve, Fe), (0, qe.j)(null, null, Ye, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysRight" in OO,
-            get: OO => OO.keysRight,
-            set: (OO, DO) => {
-              OO.keysRight = DO
+            has: ee => "keysRight" in ee,
+            get: ee => ee.keysRight,
+            set: (ee, Pe) => {
+              ee.keysRight = Pe
             }
           },
-          metadata: uO
-        }, UO, sO), (0, SO.j)(null, null, kO, {
+          metadata: te
+        }, Ze, je), (0, qe.j)(null, null, le, {
           kind: "field",
           name: "keysReset",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysReset" in OO,
-            get: OO => OO.keysReset,
-            set: (OO, DO) => {
-              OO.keysReset = DO
+            has: ee => "keysReset" in ee,
+            get: ee => ee.keysReset,
+            set: (ee, Pe) => {
+              ee.keysReset = Pe
             }
           },
-          metadata: uO
-        }, AO, jO), (0, SO.j)(null, null, aO, {
+          metadata: te
+        }, Ke, We), (0, qe.j)(null, null, se, {
           kind: "field",
           name: "keysZoomIn",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysZoomIn" in OO,
-            get: OO => OO.keysZoomIn,
-            set: (OO, DO) => {
-              OO.keysZoomIn = DO
+            has: ee => "keysZoomIn" in ee,
+            get: ee => ee.keysZoomIn,
+            set: (ee, Pe) => {
+              ee.keysZoomIn = Pe
             }
           },
-          metadata: uO
-        }, eO, yO), (0, SO.j)(null, null, QO, {
+          metadata: te
+        }, ke, De), (0, qe.j)(null, null, Qe, {
           kind: "field",
           name: "keysZoomOut",
           static: !1,
           private: !1,
           access: {
-            has: OO => "keysZoomOut" in OO,
-            get: OO => OO.keysZoomOut,
-            set: (OO, DO) => {
-              OO.keysZoomOut = DO
+            has: ee => "keysZoomOut" in ee,
+            get: ee => ee.keysZoomOut,
+            set: (ee, Pe) => {
+              ee.keysZoomOut = Pe
             }
           },
-          metadata: uO
-        }, iO, YO), (0, SO.j)(null, null, LO, {
+          metadata: te
+        }, Je, ve), (0, qe.j)(null, null, xe, {
           kind: "field",
           name: "panningSensibility",
           static: !1,
           private: !1,
           access: {
-            has: OO => "panningSensibility" in OO,
-            get: OO => OO.panningSensibility,
-            set: (OO, DO) => {
-              OO.panningSensibility = DO
+            has: ee => "panningSensibility" in ee,
+            get: ee => ee.panningSensibility,
+            set: (ee, Pe) => {
+              ee.panningSensibility = Pe
             }
           },
-          metadata: uO
-        }, WO, fO), (0, SO.j)(null, null, gO, {
+          metadata: te
+        }, pe, Ae), (0, qe.j)(null, null, Re, {
           kind: "field",
           name: "zoomingSensibility",
           static: !1,
           private: !1,
           access: {
-            has: OO => "zoomingSensibility" in OO,
-            get: OO => OO.zoomingSensibility,
-            set: (OO, DO) => {
-              OO.zoomingSensibility = DO
+            has: ee => "zoomingSensibility" in ee,
+            get: ee => ee.zoomingSensibility,
+            set: (ee, Pe) => {
+              ee.zoomingSensibility = Pe
             }
           },
-          metadata: uO
-        }, NO, lO), (0, SO.j)(null, null, zO, {
+          metadata: te
+        }, ne, Ue), (0, qe.j)(null, null, Le, {
           kind: "field",
           name: "angularSpeed",
           static: !1,
           private: !1,
           access: {
-            has: OO => "angularSpeed" in OO,
-            get: OO => OO.angularSpeed,
-            set: (OO, DO) => {
-              OO.angularSpeed = DO
+            has: ee => "angularSpeed" in ee,
+            get: ee => ee.angularSpeed,
+            set: (ee, Pe) => {
+              ee.angularSpeed = Pe
             }
           },
-          metadata: uO
-        }, dO, qO), uO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: te
+        }, we, Ee), te && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: uO
+          value: te
         })
-      })(), OO
+      })(), ee
     })();
-    ZO.b.ArcRotateCameraKeyboardMoveInput = jO;
-    var eO = MO(43434),
-      yO = MO(43414);
-    let iO = (() => {
-      var OO;
-      let DO, MO, TO, IO = [],
-        aO = [],
-        QO = [],
-        gO = [],
-        EO = [],
-        PO = [];
-      return OO = class {
+    Fe.e.ArcRotateCameraKeyboardMoveInput = We;
+    var ke = Ne(43347),
+      De = Ne(43332);
+    let Je = (() => {
+      var ee;
+      let Pe, Ne, Me, Ye = [],
+        se = [],
+        Qe = [],
+        Re = [],
+        me = [],
+        he = [];
+      return ee = class {
         constructor() {
-          this.wheelPrecision = (0, SO.m)(this, IO, 3), this.zoomToMouseLocation = ((0, SO.m)(this, aO), (0, SO.m)(this, QO, !1)), this.wheelDeltaPercentage = ((0, SO.m)(this, gO), (0, SO.m)(this, EO, 0)), this.customComputeDeltaFromMouseWheel = ((0, SO.m)(this, PO), null), this._viewOffset = new uO.p(0, 0, 0), this._globalOffset = new uO.p(0, 0, 0), this._inertialPanning = uO.p.Zero(), this._zoomToMouseRadiusOffset = 0
+          this.wheelPrecision = (0, qe.l)(this, Ye, 3), this.zoomToMouseLocation = ((0, qe.l)(this, se), (0, qe.l)(this, Qe, !1)), this.wheelDeltaPercentage = ((0, qe.l)(this, Re), (0, qe.l)(this, me, 0)), this.customComputeDeltaFromMouseWheel = ((0, qe.l)(this, he), null), this._viewOffset = new te.q(0, 0, 0), this._globalOffset = new te.q(0, 0, 0), this._inertialPanning = te.q.Zero(), this._zoomToMouseRadiusOffset = 0
         }
-        _computeDeltaFromMouseWheelLegacyEvent(OO, DO) {
-          let MO;
-          const TO = .01 * OO * this.wheelDeltaPercentage * DO;
-          return MO = OO > 0 ? TO / (1 + this.wheelDeltaPercentage) : TO * (1 + this.wheelDeltaPercentage), MO
+        _computeDeltaFromMouseWheelLegacyEvent(ee, Pe) {
+          let Ne;
+          const Me = .01 * ee * this.wheelDeltaPercentage * Pe;
+          return Ne = ee > 0 ? Me / (1 + this.wheelDeltaPercentage) : Me * (1 + this.wheelDeltaPercentage), Ne
         }
-        attachControl(OO) {
-          OO = KO.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = DO => {
-            if (DO.type !== LO.e.POINTERWHEEL) return;
-            const MO = DO.event;
-            let TO;
-            const SO = MO.deltaMode === yO.b.DOM_DELTA_LINE ? 40 : 1,
-              HO = -MO.deltaY * SO;
-            if (this.customComputeDeltaFromMouseWheel) TO = this.customComputeDeltaFromMouseWheel(HO, this, MO);
+        attachControl(ee) {
+          ee = Se.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = Pe => {
+            if (Pe.type !== xe.c.POINTERWHEEL) return;
+            const Ne = Pe.event;
+            let Me;
+            const qe = Ne.deltaMode === De.b.DOM_DELTA_LINE ? 40 : 1,
+              ye = -Ne.deltaY * qe;
+            if (this.customComputeDeltaFromMouseWheel) Me = this.customComputeDeltaFromMouseWheel(ye, this, Ne);
             else if (this.wheelDeltaPercentage) {
-              if (TO = this._computeDeltaFromMouseWheelLegacyEvent(HO, this.camera.radius), TO > 0) {
-                const OO = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let DO = this.camera.radius,
-                  MO = OO + TO;
-                for (let TO = 0; TO < 20 && !(DO <= MO) && !(Math.abs(MO * this.camera.inertia) < .001); TO++) DO -= MO, MO *= this.camera.inertia;
-                DO = (0, kO.e)(DO, 0, Number.MAX_VALUE), TO = this._computeDeltaFromMouseWheelLegacyEvent(HO, DO)
+              if (Me = this._computeDeltaFromMouseWheelLegacyEvent(ye, this.camera.radius), Me > 0) {
+                const ee = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
+                let Pe = this.camera.radius,
+                  Ne = ee + Me;
+                for (let Me = 0; Me < 20 && !(Pe <= Ne) && !(Math.abs(Ne * this.camera.inertia) < .001); Me++) Pe -= Ne, Ne *= this.camera.inertia;
+                Pe = (0, le.d)(Pe, 0, Number.MAX_VALUE), Me = this._computeDeltaFromMouseWheelLegacyEvent(ye, Pe)
               }
             } else {
-              const OO = this.camera.movement.input.getEntry("wheel", "zoom");
-              TO = HO * (OO?.sensitivity ?? 1 / (40 * this.wheelPrecision))
+              const ee = this.camera.movement.input.getEntry("wheel", "zoom");
+              Me = ye * (ee?.sensitivity ?? 1 / (40 * this.wheelPrecision))
             }
-            TO && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(TO)) : this.camera.movement.zoomAccumulatedPixels += TO), MO.preventDefault && (OO || MO.preventDefault())
-          }, this._observer = this.camera.iG()._inputManager._addCameraPointerObserver(this._wheel, LO.e.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.Qv(0)
+            Me && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(Me)) : this.camera.movement.zoomAccumulatedPixels += Me), Ne.preventDefault && (ee || Ne.preventDefault())
+          }, this._observer = this.camera.W4()._inputManager._addCameraPointerObserver(this._wheel, xe.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.pC(0)
         }
         detachControl() {
-          this._observer && (this.camera.iG()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
+          this._observer && (this.camera.W4()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
         }
         checkInputs() {
           if (!this.zoomToMouseLocation) return;
-          const OO = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(OO.inertialAlphaOffset) + Math.abs(OO.inertialBetaOffset) + Math.abs(OO.inertialRadiusOffset)) {
-            this._updateHitPlane(), OO.target.addInPlace(this._inertialPanning), OO.radius -= this._zoomToMouseRadiusOffset;
-            const DO = OO.movement.getFrameIndependentDecay(OO.inertia);
-            this._inertialPanning.scaleInPlace(DO), this._zoomToMouseRadiusOffset *= DO, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < zO.b && (this._zoomToMouseRadiusOffset = 0)
+          const ee = this.camera;
+          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(ee.inertialAlphaOffset) + Math.abs(ee.inertialBetaOffset) + Math.abs(ee.inertialRadiusOffset)) {
+            this._updateHitPlane(), ee.target.addInPlace(this._inertialPanning), ee.radius -= this._zoomToMouseRadiusOffset;
+            const Pe = ee.movement.getFrameIndependentDecay(ee.inertia);
+            this._inertialPanning.scaleInPlace(Pe), this._zoomToMouseRadiusOffset *= Pe, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < Le.d && (this._zoomToMouseRadiusOffset = 0)
           }
         }
         getClassName() {
@@ -3201,117 +3201,117 @@ export const modules = {
           return "mousewheel"
         }
         _updateHitPlane() {
-          const OO = this.camera,
-            DO = OO.target.subtract(OO.position);
-          this._hitPlane = eO.b.FromPositionAndNormal(OO.target, DO)
+          const ee = this.camera,
+            Pe = ee.target.subtract(ee.position);
+          this._hitPlane = ke.c.FromPositionAndNormal(ee.target, Pe)
         }
         _getPosition() {
-          const OO = this.camera,
-            DO = OO.iG(),
-            MO = DO.createPickingRay(DO.pointerX, DO.pointerY, uO.d.Identity(), OO, !1);
-          0 === OO.targetScreenOffset.x && 0 === OO.targetScreenOffset.y || (this._viewOffset.set(OO.targetScreenOffset.x, OO.targetScreenOffset.y, 0), OO.getViewMatrix().invertToRef(OO._cameraTransformMatrix), this._globalOffset = uO.p.TransformNormal(this._viewOffset, OO._cameraTransformMatrix), MO.origin.addInPlace(this._globalOffset));
-          let TO = 0;
-          return this._hitPlane && (TO = MO.intersectsPlane(this._hitPlane) ?? 0), MO.origin.addInPlace(MO.direction.scaleInPlace(TO))
+          const ee = this.camera,
+            Pe = ee.W4(),
+            Ne = Pe.createPickingRay(Pe.pointerX, Pe.pointerY, te.c.Identity(), ee, !1);
+          0 === ee.targetScreenOffset.x && 0 === ee.targetScreenOffset.y || (this._viewOffset.set(ee.targetScreenOffset.x, ee.targetScreenOffset.y, 0), ee.getViewMatrix().invertToRef(ee._cameraTransformMatrix), this._globalOffset = te.q.TransformNormal(this._viewOffset, ee._cameraTransformMatrix), Ne.origin.addInPlace(this._globalOffset));
+          let Me = 0;
+          return this._hitPlane && (Me = Ne.intersectsPlane(this._hitPlane) ?? 0), Ne.origin.addInPlace(Ne.direction.scaleInPlace(Me))
         }
-        _zoomToMouse(OO) {
-          const DO = this.camera,
-            MO = 1 - DO.inertia,
-            TO = DO.movement.getFrameIndependentInputScale(DO.inertia);
-          if (DO.lowerRadiusLimit) {
-            const SO = DO.lowerRadiusLimit ?? 0;
-            DO.radius - (this._zoomToMouseRadiusOffset + OO * TO) / MO < SO && (OO = ((DO.radius - SO) * MO - this._zoomToMouseRadiusOffset) / TO)
+        _zoomToMouse(ee) {
+          const Pe = this.camera,
+            Ne = 1 - Pe.inertia,
+            Me = Pe.movement.getFrameIndependentInputScale(Pe.inertia);
+          if (Pe.lowerRadiusLimit) {
+            const qe = Pe.lowerRadiusLimit ?? 0;
+            Pe.radius - (this._zoomToMouseRadiusOffset + ee * Me) / Ne < qe && (ee = ((Pe.radius - qe) * Ne - this._zoomToMouseRadiusOffset) / Me)
           }
-          if (DO.upperRadiusLimit) {
-            const SO = DO.upperRadiusLimit ?? 0;
-            DO.radius - (this._zoomToMouseRadiusOffset + OO * TO) / MO > SO && (OO = ((DO.radius - SO) * MO - this._zoomToMouseRadiusOffset) / TO)
+          if (Pe.upperRadiusLimit) {
+            const qe = Pe.upperRadiusLimit ?? 0;
+            Pe.radius - (this._zoomToMouseRadiusOffset + ee * Me) / Ne > qe && (ee = ((Pe.radius - qe) * Ne - this._zoomToMouseRadiusOffset) / Me)
           }
-          const SO = OO / MO / DO.radius,
-            HO = this._getPosition(),
-            IO = uO.i.rK[6];
-          HO.subtractToRef(DO.target, IO), IO.scaleInPlace(SO), IO.scaleInPlace(MO), IO.scaleInPlace(TO), this._inertialPanning.addInPlace(IO), this._zoomToMouseRadiusOffset += OO * TO
+          const qe = ee / Ne / Pe.radius,
+            ye = this._getPosition(),
+            Ye = te.k.Cz[6];
+          ye.subtractToRef(Pe.target, Ye), Ye.scaleInPlace(qe), Ye.scaleInPlace(Ne), Ye.scaleInPlace(Me), this._inertialPanning.addInPlace(Ye), this._zoomToMouseRadiusOffset += ee * Me
         }
-        _zeroIfClose(OO) {
-          Math.abs(OO.x) < zO.b && (OO.x = 0), Math.abs(OO.y) < zO.b && (OO.y = 0), Math.abs(OO.z) < zO.b && (OO.z = 0)
+        _zeroIfClose(ee) {
+          Math.abs(ee.x) < Le.d && (ee.x = 0), Math.abs(ee.y) < Le.d && (ee.y = 0), Math.abs(ee.z) < Le.d && (ee.z = 0)
         }
       }, (() => {
-        const uO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DO = [(0, HO.J)()], MO = [(0, HO.J)()], TO = [(0, HO.J)()], (0, SO.j)(null, null, DO, {
+        const te = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Pe = [(0, ye.K)()], Ne = [(0, ye.K)()], Me = [(0, ye.K)()], (0, qe.j)(null, null, Pe, {
           kind: "field",
           name: "wheelPrecision",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelPrecision" in OO,
-            get: OO => OO.wheelPrecision,
-            set: (OO, DO) => {
-              OO.wheelPrecision = DO
+            has: ee => "wheelPrecision" in ee,
+            get: ee => ee.wheelPrecision,
+            set: (ee, Pe) => {
+              ee.wheelPrecision = Pe
             }
           },
-          metadata: uO
-        }, IO, aO), (0, SO.j)(null, null, MO, {
+          metadata: te
+        }, Ye, se), (0, qe.j)(null, null, Ne, {
           kind: "field",
           name: "zoomToMouseLocation",
           static: !1,
           private: !1,
           access: {
-            has: OO => "zoomToMouseLocation" in OO,
-            get: OO => OO.zoomToMouseLocation,
-            set: (OO, DO) => {
-              OO.zoomToMouseLocation = DO
+            has: ee => "zoomToMouseLocation" in ee,
+            get: ee => ee.zoomToMouseLocation,
+            set: (ee, Pe) => {
+              ee.zoomToMouseLocation = Pe
             }
           },
-          metadata: uO
-        }, QO, gO), (0, SO.j)(null, null, TO, {
+          metadata: te
+        }, Qe, Re), (0, qe.j)(null, null, Me, {
           kind: "field",
           name: "wheelDeltaPercentage",
           static: !1,
           private: !1,
           access: {
-            has: OO => "wheelDeltaPercentage" in OO,
-            get: OO => OO.wheelDeltaPercentage,
-            set: (OO, DO) => {
-              OO.wheelDeltaPercentage = DO
+            has: ee => "wheelDeltaPercentage" in ee,
+            get: ee => ee.wheelDeltaPercentage,
+            set: (ee, Pe) => {
+              ee.wheelDeltaPercentage = Pe
             }
           },
-          metadata: uO
-        }, EO, PO), uO && Object.defineProperty(OO, Symbol.metadata, {
+          metadata: te
+        }, me, he), te && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: uO
+          value: te
         })
-      })(), OO
+      })(), ee
     })();
-    ZO.b.ArcRotateCameraMouseWheelInput = iO;
-    var YO, WO, fO = MO(43074);
-    class NO extends ZO.e {
-      constructor(OO) {
-        super(OO)
+    Fe.e.ArcRotateCameraMouseWheelInput = Je;
+    var ve, pe, Ae = Ne(43e3);
+    class ne extends Fe.h {
+      constructor(ee) {
+        super(ee)
       }
       addMouseWheel() {
-        return this.add(new iO), this
+        return this.add(new Je), this
       }
       addPointers() {
-        return this.add(new AO), this
+        return this.add(new Ke), this
       }
       addKeyboard() {
-        return this.add(new jO), this
+        return this.add(new We), this
       }
-    }(YO = NO.prototype).addVRDeviceOrientation ?? (YO.addVRDeviceOrientation = (0, fO.h)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (WO = NO.prototype).addGamepad ?? (WO.addGamepad = (0, fO.h)("ArcRotateCameraInputsManager", "addGamepad"));
-    var lO = MO(43214),
-      dO = MO(43486),
-      qO = MO(43491);
-    class hO extends dO.c {
-      constructor(OO, DO, MO) {
-        super(OO, DO, MO), this.input = new qO.b({
-          pan: (OO, DO) => {
-            this.panAccumulatedPixels.x += OO, this.panAccumulatedPixels.y += DO
+    }(ve = ne.prototype).addVRDeviceOrientation ?? (ve.addVRDeviceOrientation = (0, Ae.k)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (pe = ne.prototype).addGamepad ?? (pe.addGamepad = (0, Ae.k)("ArcRotateCameraInputsManager", "addGamepad"));
+    var Ue = Ne(43137),
+      we = Ne(43391),
+      Ee = Ne(43395);
+    class Te extends we.c {
+      constructor(ee, Pe, Ne) {
+        super(ee, Pe, Ne), this.input = new Ee.e({
+          pan: (ee, Pe) => {
+            this.panAccumulatedPixels.x += ee, this.panAccumulatedPixels.y += Pe
           },
-          rotate: (OO, DO) => {
-            this.rotationAccumulatedPixels.x += OO, this.rotationAccumulatedPixels.y += DO
+          rotate: (ee, Pe) => {
+            this.rotationAccumulatedPixels.x += ee, this.rotationAccumulatedPixels.y += Pe
           },
-          zoom: OO => {
-            this.zoomAccumulatedPixels += OO
+          zoom: ee => {
+            this.zoomAccumulatedPixels += ee
           }
         }, (() => this._createDefaultInputMap()))
       }
@@ -3357,71 +3357,71 @@ export const modules = {
       }
     }
 
-    function rO(OO, DO) {
-      return isNaN(OO) ? DO : OO
+    function oe(ee, Pe) {
+      return isNaN(ee) ? Pe : ee
     }
-    let cO = (() => {
-        var OO;
-        let DO, MO, TO, aO, LO, gO, PO, xO, ZO, UO, sO, AO, RO, jO, eO, yO, iO, YO, WO, fO, lO, dO, qO, cO, JO, BO, mO, FO, tO = CO.d,
-          oO = [],
-          vO = [],
-          VO = [],
-          bO = [],
-          GO = [],
-          nO = [],
-          OD = [],
-          DD = [],
-          MD = [],
-          TD = [],
-          SD = [],
-          HD = [],
-          ID = [],
-          uD = [],
-          kD = [],
-          aD = [],
-          QD = [],
-          LD = [],
-          gD = [],
-          zD = [],
-          ED = [],
-          PD = [],
-          xD = [],
-          XD = [],
-          pD = [],
-          wD = [],
-          CD = [],
-          ZD = [],
-          KD = [],
-          UD = [],
-          sD = [],
-          AD = [],
-          RD = [],
-          jD = [],
-          eD = [],
-          yD = [],
-          iD = [],
-          YD = [],
-          WD = [],
-          fD = [],
-          ND = [],
-          lD = [],
-          dD = [],
-          qD = [],
-          hD = [],
-          rD = [],
-          cD = [];
-        return OO = class extends tO {
+    let ge = (() => {
+        var ee;
+        let Pe, Ne, Me, se, xe, Re, he, ue, Fe, Ze, je, Ke, ze, We, ke, De, Je, ve, pe, Ae, Ue, we, Ee, ge, Ge, re, Be, Ce, fe = Ve.e,
+          Ie = [],
+          ie = [],
+          Oe = [],
+          ce = [],
+          ae = [],
+          be = [],
+          eP = [],
+          PP = [],
+          NP = [],
+          MP = [],
+          qP = [],
+          yP = [],
+          YP = [],
+          tP = [],
+          lP = [],
+          sP = [],
+          QP = [],
+          xP = [],
+          RP = [],
+          LP = [],
+          mP = [],
+          hP = [],
+          uP = [],
+          HP = [],
+          XP = [],
+          dP = [],
+          VP = [],
+          FP = [],
+          SP = [],
+          ZP = [],
+          jP = [],
+          KP = [],
+          zP = [],
+          WP = [],
+          kP = [],
+          DP = [],
+          JP = [],
+          vP = [],
+          pP = [],
+          AP = [],
+          nP = [],
+          UP = [],
+          wP = [],
+          EP = [],
+          TP = [],
+          oP = [],
+          gP = [];
+        return ee = class extends fe {
           get target() {
-            return this.NL
+            return this.lR
           }
-          set target(OO) {
-            this.setTarget(OO)
+          set target(ee) {
+            this.setTarget(ee)
           }
           get targetHost() {
             return this._targetHost
           }
-          set targetHost(OO) {
-            OO && this.setTarget(OO)
+          set targetHost(ee) {
+            ee && this.setTarget(ee)
           }
           getTarget() {
             return this.target
@@ -3429,185 +3429,185 @@ export const modules = {
           get position() {
             return this._position
           }
-          set position(OO) {
-            this.setPosition(OO)
+          set position(ee) {
+            this.setPosition(ee)
           }
-          set upVector(OO) {
-            this._upToYMatrix || (this._yToUpMatrix = new uO.d, this._upToYMatrix = new uO.d, this._upVector = uO.p.Zero()), OO.normalize(), this._upVector.lF(OO), this.setMatUp()
+          set upVector(ee) {
+            this._upToYMatrix || (this._yToUpMatrix = new te.c, this._upToYMatrix = new te.c, this._upVector = te.q.Zero()), ee.normalize(), this._upVector.hC(ee), this.setMatUp()
           }
           get upVector() {
             return this._upVector
           }
           setMatUp() {
-            uO.d.RotationAlignToRef(uO.p.UpReadOnly, this._upVector, this._yToUpMatrix), uO.d.RotationAlignToRef(this._upVector, uO.p.UpReadOnly, this._upToYMatrix)
+            te.c.RotationAlignToRef(te.q.UpReadOnly, this._upVector, this._yToUpMatrix), te.c.RotationAlignToRef(this._upVector, te.q.UpReadOnly, this._upToYMatrix)
           }
           get inertialAlphaOffset() {
             if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const OO = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(OO) < this._rotationEpsilon ? 0 : OO
+            const ee = this.movement.rotationDeltaCurrentFrame.x;
+            return Math.abs(ee) < this._rotationEpsilon ? 0 : ee
           }
-          set inertialAlphaOffset(OO) {
-            this._inertialAlphaOffset = OO, 0 === OO && this.movement.resetRotationVelocity()
+          set inertialAlphaOffset(ee) {
+            this._inertialAlphaOffset = ee, 0 === ee && this.movement.resetRotationVelocity()
           }
           get inertialBetaOffset() {
             if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const OO = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(OO) < this._rotationEpsilon ? 0 : OO
+            const ee = this.movement.rotationDeltaCurrentFrame.y;
+            return Math.abs(ee) < this._rotationEpsilon ? 0 : ee
           }
-          set inertialBetaOffset(OO) {
-            this._inertialBetaOffset = OO, 0 === OO && this.movement.resetRotationVelocity()
+          set inertialBetaOffset(ee) {
+            this._inertialBetaOffset = ee, 0 === ee && this.movement.resetRotationVelocity()
           }
           get inertialRadiusOffset() {
             if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
             if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const OO = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(OO) < this._rotationEpsilon ? 0 : OO
+            const ee = this.movement.zoomDeltaCurrentFrame;
+            return Math.abs(ee) < this._rotationEpsilon ? 0 : ee
           }
-          set inertialRadiusOffset(OO) {
-            this._inertialRadiusOffset = OO, 0 === OO && this.movement.resetZoomVelocity()
+          set inertialRadiusOffset(ee) {
+            this._inertialRadiusOffset = ee, 0 === ee && this.movement.resetZoomVelocity()
           }
           get panningInertia() {
             return this._panningInertia
           }
-          set panningInertia(OO) {
-            this._panningInertia = OO, this.movement && (this.movement.panInertia = OO)
+          set panningInertia(ee) {
+            this._panningInertia = ee, this.movement && (this.movement.panInertia = ee)
           }
           get inertia() {
             return this._inertia
           }
-          set inertia(OO) {
-            this._inertia = OO, this.movement && (this.movement.rotationInertia = OO, this.movement.zoomInertia = OO)
+          set inertia(ee) {
+            this._inertia = ee, this.movement && (this.movement.rotationInertia = ee, this.movement.zoomInertia = ee)
           }
           get angularSensibilityX() {
-            const OO = this.inputs.attached.pointers;
-            return OO ? OO.angularSensibilityX : 0
+            const ee = this.inputs.attached.pointers;
+            return ee ? ee.angularSensibilityX : 0
           }
-          set angularSensibilityX(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.angularSensibilityX = OO)
+          set angularSensibilityX(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.angularSensibilityX = ee)
           }
           get angularSensibilityY() {
-            const OO = this.inputs.attached.pointers;
-            return OO ? OO.angularSensibilityY : 0
+            const ee = this.inputs.attached.pointers;
+            return ee ? ee.angularSensibilityY : 0
           }
-          set angularSensibilityY(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.angularSensibilityY = OO)
+          set angularSensibilityY(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.angularSensibilityY = ee)
           }
           get pinchPrecision() {
-            const OO = this.inputs.attached.pointers;
-            return OO ? OO.pinchPrecision : 0
+            const ee = this.inputs.attached.pointers;
+            return ee ? ee.pinchPrecision : 0
           }
-          set pinchPrecision(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.pinchPrecision = OO)
+          set pinchPrecision(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.pinchPrecision = ee)
           }
           get pinchDeltaPercentage() {
-            const OO = this.inputs.attached.pointers;
-            return OO ? OO.pinchDeltaPercentage : 0
+            const ee = this.inputs.attached.pointers;
+            return ee ? ee.pinchDeltaPercentage : 0
           }
-          set pinchDeltaPercentage(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.pinchDeltaPercentage = OO)
+          set pinchDeltaPercentage(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.pinchDeltaPercentage = ee)
           }
           get useNaturalPinchZoom() {
-            const OO = this.inputs.attached.pointers;
-            return !!OO && OO.useNaturalPinchZoom
+            const ee = this.inputs.attached.pointers;
+            return !!ee && ee.useNaturalPinchZoom
           }
-          set useNaturalPinchZoom(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.useNaturalPinchZoom = OO)
+          set useNaturalPinchZoom(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.useNaturalPinchZoom = ee)
           }
           get panningSensibility() {
-            const OO = this.inputs.attached.pointers;
-            return OO ? OO.panningSensibility : 0
+            const ee = this.inputs.attached.pointers;
+            return ee ? ee.panningSensibility : 0
           }
-          set panningSensibility(OO) {
-            const DO = this.inputs.attached.pointers;
-            DO && (DO.panningSensibility = OO)
+          set panningSensibility(ee) {
+            const Pe = this.inputs.attached.pointers;
+            Pe && (Pe.panningSensibility = ee)
           }
           get keysUp() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysUp : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysUp : []
           }
-          set keysUp(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysUp = OO)
+          set keysUp(ee) {
+            const Pe = this.inputs.attached.keyboard;
+            Pe && (Pe.keysUp = ee)
           }
           get keysDown() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysDown : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysDown : []
           }
-          set keysDown(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysDown = OO)
+          set keysDown(ee) {
+            const Pe = this.inputs.attached.keyboard;
+            Pe && (Pe.keysDown = ee)
           }
           get keysLeft() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysLeft : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysLeft : []
           }
-          set keysLeft(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysLeft = OO)
+          set keysLeft(ee) {
+            const Pe = this.inputs.attached.keyboard;
+            Pe && (Pe.keysLeft = ee)
           }
           get keysRight() {
-            const OO = this.inputs.attached.keyboard;
-            return OO ? OO.keysRight : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRight : []
           }
-          set keysRight(OO) {
-            const DO = this.inputs.attached.keyboard;
-            DO && (DO.keysRight = OO)
+          set keysRight(ee) {
+            const Pe = this.inputs.attached.keyboard;
+            Pe && (Pe.keysRight = ee)
           }
           get wheelPrecision() {
-            const OO = this.inputs.attached.mousewheel;
-            return OO ? OO.wheelPrecision : 0
+            const ee = this.inputs.attached.mousewheel;
+            return ee ? ee.wheelPrecision : 0
           }
-          set wheelPrecision(OO) {
-            const DO = this.inputs.attached.mousewheel;
-            DO && (DO.wheelPrecision = OO)
+          set wheelPrecision(ee) {
+            const Pe = this.inputs.attached.mousewheel;
+            Pe && (Pe.wheelPrecision = ee)
           }
           get zoomToMouseLocation() {
-            const OO = this.inputs.attached.mousewheel;
-            return !!OO && OO.zoomToMouseLocation
+            const ee = this.inputs.attached.mousewheel;
+            return !!ee && ee.zoomToMouseLocation
           }
-          set zoomToMouseLocation(OO) {
-            const DO = this.inputs.attached.mousewheel;
-            DO && (DO.zoomToMouseLocation = OO)
+          set zoomToMouseLocation(ee) {
+            const Pe = this.inputs.attached.mousewheel;
+            Pe && (Pe.zoomToMouseLocation = ee)
           }
           get wheelDeltaPercentage() {
-            const OO = this.inputs.attached.mousewheel;
-            return OO ? OO.wheelDeltaPercentage : 0
+            const ee = this.inputs.attached.mousewheel;
+            return ee ? ee.wheelDeltaPercentage : 0
           }
-          set wheelDeltaPercentage(OO) {
-            const DO = this.inputs.attached.mousewheel;
-            DO && (DO.wheelDeltaPercentage = OO)
+          set wheelDeltaPercentage(ee) {
+            const Pe = this.inputs.attached.mousewheel;
+            Pe && (Pe.wheelDeltaPercentage = ee)
           }
           get _useCtrlForPanning() {
             return this._useCtrlForPanningInternal
           }
-          set _useCtrlForPanning(OO) {
-            this._useCtrlForPanningInternal = OO;
-            const DO = this.movement.input,
-              MO = DO.getEntry("keyboard", "pan", {
+          set _useCtrlForPanning(ee) {
+            this._useCtrlForPanningInternal = ee;
+            const Pe = this.movement.input,
+              Ne = Pe.getEntry("keyboard", "pan", {
                 modifiers: {
                   ctrl: !0
                 }
               });
-            !OO && MO ? DO.inputMap.splice(DO.inputMap.indexOf(MO), 1) : OO && !MO && DO.addEntry({
+            !ee && Ne ? Pe.inputMap.splice(Pe.inputMap.indexOf(Ne), 1) : ee && !Ne && Pe.addEntry({
               source: "keyboard",
               modifiers: {
                 ctrl: !0
               },
               interaction: "pan"
             });
-            const TO = DO.getEntry("pointer", "pan", {
+            const Me = Pe.getEntry("pointer", "pan", {
               modifiers: {
                 ctrl: !0
               }
             });
-            !OO && TO ? DO.inputMap.splice(DO.inputMap.indexOf(TO), 1) : OO && !TO && DO.addEntry({
+            !ee && Me ? Pe.inputMap.splice(Pe.inputMap.indexOf(Me), 1) : ee && !Me && Pe.addEntry({
               source: "pointer",
               button: 0,
               modifiers: {
@@ -3619,12 +3619,12 @@ export const modules = {
           get _panningMouseButton() {
             return this._panningMouseButtonInternal
           }
-          set _panningMouseButton(OO) {
-            this._panningMouseButtonInternal = OO;
-            const DO = this.movement.input.getEntry("pointer", "pan", {
+          set _panningMouseButton(ee) {
+            this._panningMouseButtonInternal = ee;
+            const Pe = this.movement.input.getEntry("pointer", "pan", {
               modifiers: {}
             });
-            DO && (DO.button = OO)
+            Pe && (Pe.button = ee)
           }
           get isInterpolating() {
             return this._isInterpolating
@@ -3635,8 +3635,8 @@ export const modules = {
           get useBouncingBehavior() {
             return null != this._bouncingBehavior
           }
-          set useBouncingBehavior(OO) {
-            OO !== this.useBouncingBehavior && (OO ? (this._bouncingBehavior = new XO, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
+          set useBouncingBehavior(ee) {
+            ee !== this.useBouncingBehavior && (ee ? (this._bouncingBehavior = new He, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
           }
           get framingBehavior() {
             return this._framingBehavior
@@ -3644,8 +3644,8 @@ export const modules = {
           get useFramingBehavior() {
             return null != this._framingBehavior
           }
-          set useFramingBehavior(OO) {
-            OO !== this.useFramingBehavior && (OO ? (this._framingBehavior = new pO, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
+          set useFramingBehavior(ee) {
+            ee !== this.useFramingBehavior && (ee ? (this._framingBehavior = new Xe, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
           }
           get autoRotationBehavior() {
             return this._autoRotationBehavior
@@ -3653,136 +3653,136 @@ export const modules = {
           get useAutoRotationBehavior() {
             return null != this._autoRotationBehavior
           }
-          set useAutoRotationBehavior(OO) {
-            OO !== this.useAutoRotationBehavior && (OO ? (this._autoRotationBehavior = new EO, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
+          set useAutoRotationBehavior(ee) {
+            ee !== this.useAutoRotationBehavior && (ee ? (this._autoRotationBehavior = new me, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
           }
-          constructor(OO, DO, MO, TO, HO, kO) {
-            var aO;
-            let QO = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(OO, uO.p.Zero(), kO, QO), aO = this, this.alpha = ((0, SO.m)(this, oO), (0, SO.m)(this, vO, void 0)), this.beta = ((0, SO.m)(this, VO), (0, SO.m)(this, bO, void 0)), this.radius = ((0, SO.m)(this, GO), (0, SO.m)(this, nO, void 0)), this.overrideCloneAlphaBetaRadius = ((0, SO.m)(this, OD), (0, SO.m)(this, DD, void 0)), this.NL = ((0, SO.m)(this, MD), (0, SO.m)(this, TD, void 0)), this._targetHost = ((0, SO.m)(this, SD), (0, SO.m)(this, HD, void 0)), this._upToYMatrix = (0, SO.m)(this, ID), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, SO.m)(this, uD, null), this.upperAlphaLimit = ((0, SO.m)(this, kD), (0, SO.m)(this, aD, null)), this.lowerBetaLimit = ((0, SO.m)(this, QD), (0, SO.m)(this, LD, .01)), this.upperBetaLimit = ((0, SO.m)(this, gD), (0, SO.m)(this, zD, Math.PI - .01)), this.lowerRadiusLimit = ((0, SO.m)(this, ED), (0, SO.m)(this, PD, null)), this.upperRadiusLimit = ((0, SO.m)(this, xD), (0, SO.m)(this, XD, null)), this.lowerTargetYLimit = ((0, SO.m)(this, pD), (0, SO.m)(this, wD, -1 / 0)), this.inertialPanningX = ((0, SO.m)(this, CD), (0, SO.m)(this, ZD, 0)), this.inertialPanningY = ((0, SO.m)(this, KD), (0, SO.m)(this, UD, 0)), this.pinchToPanMaxDistance = ((0, SO.m)(this, sD), (0, SO.m)(this, AD, 20)), this.panningDistanceLimit = ((0, SO.m)(this, RD), (0, SO.m)(this, jD, null)), this.panningOriginTarget = ((0, SO.m)(this, eD), (0, SO.m)(this, yD, uO.p.Zero())), this._panningInertia = ((0, SO.m)(this, iD), .9), this._inertia = .9, this.zoomOnFactor = (0, SO.m)(this, YD, 1), this.targetScreenOffset = ((0, SO.m)(this, WD), (0, SO.m)(this, fD, uO.m.Zero())), this.allowUpsideDown = ((0, SO.m)(this, ND), (0, SO.m)(this, lD, !0)), this.useInputToRestoreState = ((0, SO.m)(this, dD), (0, SO.m)(this, qD, !0)), this.restoreStateInterpolationFactor = ((0, SO.m)(this, hD), (0, SO.m)(this, rD, 0)), this._currentInterpolationFactor = ((0, SO.m)(this, cD), 0), this._viewMatrix = new uO.d, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new uO.p(1, 1, 0), this._transformedDirection = new uO.p, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new IO.b, this.checkCollisions = !1, this.collisionRadius = new uO.p(.5, .5, .5), this._previousPosition = uO.p.Zero(), this._collisionVelocity = uO.p.Zero(), this._newPosition = uO.p.Zero(), this._computationVector = uO.p.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new uO.p(NaN, NaN, NaN), this._goalTargetScreenOffset = new uO.m(NaN, NaN), this._onCollisionPositionChange = function(OO, DO) {
-              let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              MO ? (aO.setPosition(DO), aO.ZE && aO.ZE(MO)) : aO._previousPosition.lF(aO._position);
-              const TO = Math.cos(aO.alpha),
-                SO = Math.sin(aO.alpha),
-                HO = Math.cos(aO.beta);
-              let IO = Math.sin(aO.beta);
-              0 === IO && (IO = 1e-4);
-              const uO = aO._getTargetPosition();
-              aO._computationVector.EMO(aO.radius * TO * IO, aO.radius * HO, aO.radius * SO * IO), uO.addToRef(aO._computationVector, aO._newPosition), aO._position.lF(aO._newPosition);
-              let kO = aO.upVector;
-              aO.allowUpsideDown && aO.beta < 0 && (kO = kO.clone(), kO = kO.Tz()), aO._computeViewMatrix(aO._position, uO, kO), aO._viewMatrix.addAtIndex(12, aO.targetScreenOffset.x), aO._viewMatrix.addAtIndex(13, aO.targetScreenOffset.y), aO._collisionTriggered = !1
-            }, this.NL = uO.p.Zero(), HO && this.setTarget(HO), this.alpha = DO, this.beta = MO, this.radius = TO, this.getViewMatrix(), this.inputs = new NO(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new hO(this.iG(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
+          constructor(ee, Pe, Ne, Me, ye, le) {
+            var se;
+            let Qe = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+            super(ee, te.q.Zero(), le, Qe), se = this, this.alpha = ((0, qe.l)(this, Ie), (0, qe.l)(this, ie, void 0)), this.beta = ((0, qe.l)(this, Oe), (0, qe.l)(this, ce, void 0)), this.radius = ((0, qe.l)(this, ae), (0, qe.l)(this, be, void 0)), this.overrideCloneAlphaBetaRadius = ((0, qe.l)(this, eP), (0, qe.l)(this, PP, void 0)), this.lR = ((0, qe.l)(this, NP), (0, qe.l)(this, MP, void 0)), this._targetHost = ((0, qe.l)(this, qP), (0, qe.l)(this, yP, void 0)), this._upToYMatrix = (0, qe.l)(this, YP), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, qe.l)(this, tP, null), this.upperAlphaLimit = ((0, qe.l)(this, lP), (0, qe.l)(this, sP, null)), this.lowerBetaLimit = ((0, qe.l)(this, QP), (0, qe.l)(this, xP, .01)), this.upperBetaLimit = ((0, qe.l)(this, RP), (0, qe.l)(this, LP, Math.PI - .01)), this.lowerRadiusLimit = ((0, qe.l)(this, mP), (0, qe.l)(this, hP, null)), this.upperRadiusLimit = ((0, qe.l)(this, uP), (0, qe.l)(this, HP, null)), this.lowerTargetYLimit = ((0, qe.l)(this, XP), (0, qe.l)(this, dP, -1 / 0)), this.inertialPanningX = ((0, qe.l)(this, VP), (0, qe.l)(this, FP, 0)), this.inertialPanningY = ((0, qe.l)(this, SP), (0, qe.l)(this, ZP, 0)), this.pinchToPanMaxDistance = ((0, qe.l)(this, jP), (0, qe.l)(this, KP, 20)), this.panningDistanceLimit = ((0, qe.l)(this, zP), (0, qe.l)(this, WP, null)), this.panningOriginTarget = ((0, qe.l)(this, kP), (0, qe.l)(this, DP, te.q.Zero())), this._panningInertia = ((0, qe.l)(this, JP), .9), this._inertia = .9, this.zoomOnFactor = (0, qe.l)(this, vP, 1), this.targetScreenOffset = ((0, qe.l)(this, pP), (0, qe.l)(this, AP, te.o.Zero())), this.allowUpsideDown = ((0, qe.l)(this, nP), (0, qe.l)(this, UP, !0)), this.useInputToRestoreState = ((0, qe.l)(this, wP), (0, qe.l)(this, EP, !0)), this.restoreStateInterpolationFactor = ((0, qe.l)(this, TP), (0, qe.l)(this, oP, 0)), this._currentInterpolationFactor = ((0, qe.l)(this, gP), 0), this._viewMatrix = new te.c, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new te.q(1, 1, 0), this._transformedDirection = new te.q, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new Ye.b, this.checkCollisions = !1, this.collisionRadius = new te.q(.5, .5, .5), this._previousPosition = te.q.Zero(), this._collisionVelocity = te.q.Zero(), this._newPosition = te.q.Zero(), this._computationVector = te.q.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new te.q(NaN, NaN, NaN), this._goalTargetScreenOffset = new te.o(NaN, NaN), this._onCollisionPositionChange = function(ee, Pe) {
+              let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              Ne ? (se.setPosition(Pe), se.Dm && se.Dm(Ne)) : se._previousPosition.hC(se._position);
+              const Me = Math.cos(se.alpha),
+                qe = Math.sin(se.alpha),
+                ye = Math.cos(se.beta);
+              let Ye = Math.sin(se.beta);
+              0 === Ye && (Ye = 1e-4);
+              const te = se._getTargetPosition();
+              se._computationVector.gNe(se.radius * Me * Ye, se.radius * ye, se.radius * qe * Ye), te.addToRef(se._computationVector, se._newPosition), se._position.hC(se._newPosition);
+              let le = se.upVector;
+              se.allowUpsideDown && se.beta < 0 && (le = le.clone(), le = le.GR()), se._computeViewMatrix(se._position, te, le), se._viewMatrix.addAtIndex(12, se.targetScreenOffset.x), se._viewMatrix.addAtIndex(13, se.targetScreenOffset.y), se._collisionTriggered = !1
+            }, this.lR = te.q.Zero(), ye && this.setTarget(ye), this.alpha = Pe, this.beta = Ne, this.radius = Me, this.getViewMatrix(), this.inputs = new ne(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new Te(this.W4(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
           }
           _initCache() {
-            super._initCache(), this._cache.NL = new uO.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = uO.m.Zero()
+            super._initCache(), this._cache.lR = new te.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = te.o.Zero()
           }
-          _updateCache(OO) {
-            OO || super._updateCache(), this._cache.NL.lF(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.lF(this.targetScreenOffset)
+          _updateCache(ee) {
+            ee || super._updateCache(), this._cache.lR.hC(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.hC(this.targetScreenOffset)
           }
           _getTargetPosition() {
             if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const OO = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? OO.addToRef(this._targetBoundingCenter, this.NL) : this.NL.lF(OO)
+              const ee = this._targetHost.getAbsolutePosition();
+              this._targetBoundingCenter ? ee.addToRef(this._targetBoundingCenter, this.lR) : this.lR.hC(ee)
             }
-            const OO = this._getLockedTargetPosition();
-            return OO || this.NL
+            const ee = this._getLockedTargetPosition();
+            return ee || this.lR
           }
           storeState() {
             return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
           }
           _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > zO.b && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
+            return this.hasStateStored() && this.restoreStateInterpolationFactor > Le.d && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
           }
           stopInterpolation() {
             this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
           }
           interpolateTo() {
-            let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              HO = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != HO ? this._currentInterpolationFactor = HO : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = rO(OO, this._goalAlpha), this._goalBeta = rO(DO, this._goalBeta), this._goalRadius = rO(MO, this._goalRadius), this._goalTarget.set(rO(TO.x, this._goalTarget.x), rO(TO.y, this._goalTarget.y), rO(TO.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(rO(SO.x, this._goalTargetScreenOffset.x), rO(SO.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, kO.e)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, kO.e)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, kO.e)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, kO.e)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
+            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
+              Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
+              Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
+              Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
+              qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
+              ye = arguments.length > 5 ? arguments[5] : void 0;
+            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != ye ? this._currentInterpolationFactor = ye : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = oe(ee, this._goalAlpha), this._goalBeta = oe(Pe, this._goalBeta), this._goalRadius = oe(Ne, this._goalRadius), this._goalTarget.set(oe(Me.x, this._goalTarget.x), oe(Me.y, this._goalTarget.y), oe(Me.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(oe(qe.x, this._goalTargetScreenOffset.x), oe(qe.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, le.d)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, le.d)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, le.d)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, le.d)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
           }
           _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.NL.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
+            return !!super._isSynchronizedViewMatrix() && (this._cache.lR.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
           }
-          attachControl(OO, DO) {
-            let MO = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const SO = arguments;
-            DO = KO.f.BackCompatCameraNoPreventDefault(SO), this._useCtrlForPanning = MO, this._panningMouseButton = TO, "boolean" === typeof SO[0] && (SO.length > 1 && (this._useCtrlForPanning = SO[1]), SO.length > 2 && (this._panningMouseButton = SO[2])), this.inputs.attachElement(DO), this._reset = () => {
+          attachControl(ee, Pe) {
+            let Ne = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+              Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
+            const qe = arguments;
+            Pe = Se.f.BackCompatCameraNoPreventDefault(qe), this._useCtrlForPanning = Ne, this._panningMouseButton = Me, "boolean" === typeof qe[0] && (qe.length > 1 && (this._useCtrlForPanning = qe[1]), qe.length > 2 && (this._panningMouseButton = qe[2])), this.inputs.attachElement(Pe), this._reset = () => {
               this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
             }
           }
           detachControl() {
             this.inputs.detachElement(), this._reset && this._reset()
           }
-          _applyRotationAndZoomDelta(OO, DO, MO) {
-            const TO = this.invertRotation ? -1 : 1;
-            let SO = OO * this._calculateHandednessMultiplier();
-            this.beta < 0 && (SO *= -1), this.alpha += SO * TO, this.beta += DO * TO, this.radius -= MO
+          _applyRotationAndZoomDelta(ee, Pe, Ne) {
+            const Me = this.invertRotation ? -1 : 1;
+            let qe = ee * this._calculateHandednessMultiplier();
+            this.beta < 0 && (qe *= -1), this.alpha += qe * Me, this.beta += Pe * Me, this.radius -= Ne
           }
-          _applyPanDelta(OO, DO) {
-            const MO = uO.i.rK[0].EMO(OO, DO, DO);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), MO.multiplyInPlace(this.panningAxis), uO.p.TransformNormalToRef(MO, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const OO = this.upVector,
-                DO = uO.p.CrossToRef(this._transformedDirection, OO, this._transformedDirection);
-              uO.p.CrossToRef(OO, DO, this._transformedDirection)
+          _applyPanDelta(ee, Pe) {
+            const Ne = te.k.Cz[0].gNe(ee, Pe, Pe);
+            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), Ne.multiplyInPlace(this.panningAxis), te.q.TransformNormalToRef(Ne, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
+              const ee = this.upVector,
+                Pe = te.q.CrossToRef(this._transformedDirection, ee, this._transformedDirection);
+              te.q.CrossToRef(ee, Pe, this._transformedDirection)
             } else this.panningAxis.y || (this._transformedDirection.y = 0);
             if (!this._targetHost)
               if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.NL);
-                uO.p.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.NL.lF(this._transformedDirection)
+                this._transformedDirection.addInPlace(this.lR);
+                te.q.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.lR.hC(this._transformedDirection)
               } else {
                 if (this.parent) {
-                  const OO = uO.i.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(OO), OO.transposeToRef(OO), uO.p.TransformCoordinatesToRef(this._transformedDirection, OO, this._transformedDirection)
+                  const ee = te.k.Matrix[0];
+                  this.parent.getWorldMatrix().getRotationMatrixToRef(ee), ee.transposeToRef(ee), te.q.TransformCoordinatesToRef(this._transformedDirection, ee, this._transformedDirection)
                 }
-                this.NL.addInPlace(this._transformedDirection)
+                this.lR.addInPlace(this._transformedDirection)
               }
           }
           _checkInputs() {
             if (this._collisionTriggered) return;
             this.inputs.checkInputs();
-            let OO = !1;
+            let ee = !1;
             this.movement.computeCurrentFrameDeltas();
-            const DO = this.movement.rotationDeltaCurrentFrame,
-              MO = this.movement.zoomDeltaCurrentFrame,
-              TO = this.movement.panDeltaCurrentFrame;
-            if (0 === DO.x && 0 === DO.y && 0 === MO && 0 === TO.x && 0 === TO.y || (OO = !0, 0 === DO.x && 0 === DO.y && 0 === MO || this._applyRotationAndZoomDelta(DO.x, DO.y, MO), 0 === TO.x && 0 === TO.y || this._applyPanDelta(TO.x, TO.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), OO = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
+            const Pe = this.movement.rotationDeltaCurrentFrame,
+              Ne = this.movement.zoomDeltaCurrentFrame,
+              Me = this.movement.panDeltaCurrentFrame;
+            if (0 === Pe.x && 0 === Pe.y && 0 === Ne && 0 === Me.x && 0 === Me.y || (ee = !0, 0 === Pe.x && 0 === Pe.y && 0 === Ne || this._applyRotationAndZoomDelta(Pe.x, Pe.y, Ne), 0 === Me.x && 0 === Me.y || this._applyPanDelta(Me.x, Me.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), ee = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
               this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const DO = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < DO && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < DO && (this.inertialPanningY = 0), OO = !0
+              const Pe = this._panningEpsilon;
+              Math.abs(this.inertialPanningX) < Pe && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < Pe && (this.inertialPanningY = 0), ee = !0
             }
-            if (OO) this.stopInterpolation();
+            if (ee) this.stopInterpolation();
             else if (this._isInterpolating) {
-              let OO = !1;
-              const DO = this._scene.Dp().getDeltaTime() / 1e3,
-                MO = 1 - Math.pow(2, -DO / this._currentInterpolationFactor),
-                TO = rO(this._goalRadius, this.radius);
+              let ee = !1;
+              const Pe = this._scene.IH().getDeltaTime() / 1e3,
+                Ne = 1 - Math.pow(2, -Pe / this._currentInterpolationFactor),
+                Me = oe(this._goalRadius, this.radius);
               if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const DO = uO.i.rK[0].set(rO(this._goalTarget.x, this.NL.x), rO(this._goalTarget.y, this.NL.y), rO(this._goalTarget.z, this.NL.z));
-                uO.p.LerpToRef(this.target, DO, MO, this.NL), 10 * uO.p.Distance(this.target, DO) / TO < zO.b ? (this._goalTarget.set(NaN, NaN, NaN), this.target.lF(DO), this.setTarget(this.target, !1, !0, !0)) : OO = !0
+                const Pe = te.k.Cz[0].set(oe(this._goalTarget.x, this.lR.x), oe(this._goalTarget.y, this.lR.y), oe(this._goalTarget.z, this.lR.z));
+                te.q.LerpToRef(this.target, Pe, Ne, this.lR), 10 * te.q.Distance(this.target, Pe) / Me < Le.d ? (this._goalTarget.set(NaN, NaN, NaN), this.target.hC(Pe), this.setTarget(this.target, !1, !0, !0)) : ee = !0
               }
               if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const DO = uO.g.RotationAlphaBetaGammaToRef(rO(this._goalAlpha, this.alpha), rO(this._goalBeta, this.beta), 0, uO.i.Quaternion[0]),
-                  TO = uO.g.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, uO.i.Quaternion[1]),
-                  SO = uO.g.SlerpToRef(TO, DO, MO, uO.i.Quaternion[2]);
-                SO.normalize();
-                const HO = SO.toAlphaBetaGammaToRef(uO.i.rK[0]);
-                if (this.alpha = HO.x, this.beta = HO.y, SO.isApprox(DO, zO.b / 5)) {
+                const Pe = te.g.RotationAlphaBetaGammaToRef(oe(this._goalAlpha, this.alpha), oe(this._goalBeta, this.beta), 0, te.k.Quaternion[0]),
+                  Me = te.g.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, te.k.Quaternion[1]),
+                  qe = te.g.SlerpToRef(Me, Pe, Ne, te.k.Quaternion[2]);
+                qe.normalize();
+                const ye = qe.toAlphaBetaGammaToRef(te.k.Cz[0]);
+                if (this.alpha = ye.x, this.beta = ye.y, qe.isApprox(Pe, Le.d / 5)) {
                   this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const OO = DO.toAlphaBetaGammaToRef(uO.i.rK[0]);
-                  this.alpha = OO.x, this.beta = OO.y
-                } else OO = !0
+                  const ee = Pe.toAlphaBetaGammaToRef(te.k.Cz[0]);
+                  this.alpha = ee.x, this.beta = ee.y
+                } else ee = !0
               }
-              if (isNaN(this._goalRadius) || (this.radius += (TO - this.radius) * MO, Math.abs(TO / this.radius - 1) < zO.b ? (this._goalRadius = NaN, this.radius = TO) : OO = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const DO = uO.i.Vector2[0].set(rO(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), rO(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                uO.m.LerpToRef(this.targetScreenOffset, DO, MO, this.targetScreenOffset), uO.m.Distance(this.targetScreenOffset, DO) < zO.b ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.lF(DO)) : OO = !0
+              if (isNaN(this._goalRadius) || (this.radius += (Me - this.radius) * Ne, Math.abs(Me / this.radius - 1) < Le.d ? (this._goalRadius = NaN, this.radius = Me) : ee = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
+                const Pe = te.k.Vector2[0].set(oe(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), oe(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
+                te.o.LerpToRef(this.targetScreenOffset, Pe, Ne, this.targetScreenOffset), te.o.Distance(this.targetScreenOffset, Pe) < Le.d ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.hC(Pe)) : ee = !0
               }
-              this._isInterpolating = OO
+              this._isInterpolating = ee
             }
             this._checkLimits(), super._checkInputs()
           }
@@ -3790,117 +3790,117 @@ export const modules = {
             null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
           }
           rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || uO.p.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const OO = this.alpha;
-            var DO, MO;
-            this.alpha = function(OO) {
-              let DO = Math.PI / 2;
-              return 0 === OO.x && 0 === OO.z || (DO = Math.acos(OO.x / Math.sqrt(Math.pow(OO.x, 2) + Math.pow(OO.z, 2)))), OO.z < 0 && (DO = 2 * Math.PI - DO), DO
-            }(this._computationVector), this.beta = (DO = this._computationVector.y, MO = this.radius, Math.acos(DO / MO));
-            const TO = Math.round((OO - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * TO * Math.PI, this._checkLimits()
+            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || te.q.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
+            const ee = this.alpha;
+            var Pe, Ne;
+            this.alpha = function(ee) {
+              let Pe = Math.PI / 2;
+              return 0 === ee.x && 0 === ee.z || (Pe = Math.acos(ee.x / Math.sqrt(Math.pow(ee.x, 2) + Math.pow(ee.z, 2)))), ee.z < 0 && (Pe = 2 * Math.PI - Pe), Pe
+            }(this._computationVector), this.beta = (Pe = this._computationVector.y, Ne = this.radius, Math.acos(Pe / Ne));
+            const Me = Math.round((ee - this.alpha) / (2 * Math.PI));
+            this.alpha += 2 * Me * Math.PI, this._checkLimits()
           }
-          setPosition(OO) {
-            this._position.equals(OO) || (this._position.lF(OO), this.rebuildAnglesAndRadius())
+          setPosition(ee) {
+            this._position.equals(ee) || (this._position.hC(ee), this.rebuildAnglesAndRadius())
           }
-          setTarget(OO) {
-            let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (TO = this.overrideCloneAlphaBetaRadius ?? TO, OO.computeWorldMatrix) DO && OO.YG ? this._targetBoundingCenter = OO.YG().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, OO.computeWorldMatrix(), this._targetHost = OO, this.NL = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
+          setTarget(ee) {
+            let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+              Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (Me = this.overrideCloneAlphaBetaRadius ?? Me, ee.computeWorldMatrix) Pe && ee.o4 ? this._targetBoundingCenter = ee.o4().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, ee.computeWorldMatrix(), this._targetHost = ee, this.lR = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
             else {
-              const DO = OO,
-                TO = this._getTargetPosition();
-              if (TO && !MO && TO.equals(DO)) return;
-              this._targetHost = null, this.NL = DO, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
+              const Pe = ee,
+                Me = this._getTargetPosition();
+              if (Me && !Ne && Me.equals(Pe)) return;
+              this._targetHost = null, this.lR = Pe, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
             }
-            TO || this.rebuildAnglesAndRadius()
+            Me || this.rebuildAnglesAndRadius()
           }
           _getViewMatrix() {
-            const OO = Math.cos(this.alpha),
-              DO = Math.sin(this.alpha),
-              MO = Math.cos(this.beta);
-            let TO = Math.sin(this.beta);
-            0 === TO && (TO = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const SO = this._getTargetPosition();
-            if (this._computationVector.EMO(this.radius * OO * TO, this.radius * MO, this.radius * DO * TO), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || uO.p.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), SO.addToRef(this._computationVector, this._newPosition), this.iG().collisionsEnabled && this.checkCollisions) {
-              const OO = this.iG().collisionCoordinator;
-              this._collider || (this._collider = OO.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, OO.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+            const ee = Math.cos(this.alpha),
+              Pe = Math.sin(this.alpha),
+              Ne = Math.cos(this.beta);
+            let Me = Math.sin(this.beta);
+            0 === Me && (Me = 1e-4), 0 === this.radius && (this.radius = 1e-4);
+            const qe = this._getTargetPosition();
+            if (this._computationVector.gNe(this.radius * ee * Me, this.radius * Ne, this.radius * Pe * Me), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || te.q.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), qe.addToRef(this._computationVector, this._newPosition), this.W4().collisionsEnabled && this.checkCollisions) {
+              const ee = this.W4().collisionCoordinator;
+              this._collider || (this._collider = ee.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, ee.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
             } else {
-              this._position.lF(this._newPosition);
-              let OO = this.upVector;
-              this.allowUpsideDown && TO < 0 && (OO = OO.Tz()), this._computeViewMatrix(this._position, SO, OO), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
+              this._position.hC(this._newPosition);
+              let ee = this.upVector;
+              this.allowUpsideDown && Me < 0 && (ee = ee.GR()), this._computeViewMatrix(this._position, qe, ee), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
             }
-            return this._currentTarget.lF(SO), this._viewMatrix
+            return this._currentTarget.hC(qe), this._viewMatrix
           }
-          zoomOn(OO) {
-            let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            OO = OO || this.iG().meshes;
-            const MO = QO.d.MinMax(OO);
-            let TO = this._calculateLowerRadiusFromModelBoundingSphere(MO.min, MO.max);
-            if (TO = Math.max(Math.min(TO, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = TO * this.zoomOnFactor, this.mode === wO.b.ORTHOGRAPHIC_CAMERA) {
-              const OO = this.iG().Dp().getAspectRatio(this),
-                DO = TO * this.zoomOnFactor / 2;
-              this.orthoLeft = -DO * OO, this.orthoRight = DO * OO, this.orthoBottom = -DO, this.orthoTop = DO
+          zoomOn(ee) {
+            let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            ee = ee || this.W4().meshes;
+            const Ne = Qe.d.MinMax(ee);
+            let Me = this._calculateLowerRadiusFromModelBoundingSphere(Ne.min, Ne.max);
+            if (Me = Math.max(Math.min(Me, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = Me * this.zoomOnFactor, this.mode === de.d.ORTHOGRAPHIC_CAMERA) {
+              const ee = this.W4().IH().getAspectRatio(this),
+                Pe = Me * this.zoomOnFactor / 2;
+              this.orthoLeft = -Pe * ee, this.orthoRight = Pe * ee, this.orthoBottom = -Pe, this.orthoTop = Pe
             }
             this.focusOn({
-              min: MO.min,
-              max: MO.max,
-              distance: TO
-            }, DO)
+              min: Ne.min,
+              max: Ne.max,
+              distance: Me
+            }, Pe)
           }
-          focusOn(OO) {
-            let DO, MO, TO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === OO.min) {
-              const TO = OO || this.iG().meshes;
-              DO = QO.d.MinMax(TO), MO = uO.p.Distance(DO.min, DO.max)
+          focusOn(ee) {
+            let Pe, Ne, Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (void 0 === ee.min) {
+              const Me = ee || this.W4().meshes;
+              Pe = Qe.d.MinMax(Me), Ne = te.q.Distance(Pe.min, Pe.max)
             } else {
-              DO = OO, MO = OO.distance
+              Pe = ee, Ne = ee.distance
             }
-            this.NL = QO.d.Center(DO), TO || (this.maxZ = 2 * MO)
+            this.lR = Qe.d.Center(Pe), Me || (this.maxZ = 2 * Ne)
           }
-          createRigCamera(DO, MO) {
-            let TO = 0;
+          createRigCamera(Pe, Ne) {
+            let Me = 0;
             switch (this.cameraRigMode) {
-              case wO.b.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case wO.b.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case wO.b.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case wO.b.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case wO.b.RIG_MODE_VR:
-                TO = this._cameraRigParams.stereoHalfAngle * (0 === MO ? 1 : -1);
+              case de.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case de.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case de.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case de.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case de.d.RIG_MODE_VR:
+                Me = this._cameraRigParams.stereoHalfAngle * (0 === Ne ? 1 : -1);
                 break;
-              case wO.b.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                TO = this._cameraRigParams.stereoHalfAngle * (0 === MO ? -1 : 1)
+              case de.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                Me = this._cameraRigParams.stereoHalfAngle * (0 === Ne ? -1 : 1)
             }
-            const SO = new OO(DO, this.alpha + TO, this.beta, this.radius, this.NL, this.iG());
-            return SO._cameraRigParams = {}, SO.isRigCamera = !0, SO.rigParent = this, SO.upVector = this.upVector, SO.mode = this.mode, SO.orthoLeft = this.orthoLeft, SO.orthoRight = this.orthoRight, SO.orthoBottom = this.orthoBottom, SO.orthoTop = this.orthoTop, SO
+            const qe = new ee(Pe, this.alpha + Me, this.beta, this.radius, this.lR, this.W4());
+            return qe._cameraRigParams = {}, qe.isRigCamera = !0, qe.rigParent = this, qe.upVector = this.upVector, qe.mode = this.mode, qe.orthoLeft = this.orthoLeft, qe.orthoRight = this.orthoRight, qe.orthoBottom = this.orthoBottom, qe.orthoTop = this.orthoTop, qe
           }
           _updateRigCameras() {
-            const OO = this._rigCameras[0],
-              DO = this._rigCameras[1];
-            switch (OO.beta = DO.beta = this.beta, this.cameraRigMode) {
-              case wO.b.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case wO.b.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case wO.b.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case wO.b.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case wO.b.RIG_MODE_VR:
-                OO.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, DO.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
+            const ee = this._rigCameras[0],
+              Pe = this._rigCameras[1];
+            switch (ee.beta = Pe.beta = this.beta, this.cameraRigMode) {
+              case de.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case de.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case de.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case de.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case de.d.RIG_MODE_VR:
+                ee.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, Pe.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
                 break;
-              case wO.b.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                OO.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, DO.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
+              case de.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                ee.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, Pe.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
             }
             super._updateRigCameras()
           }
-          _calculateLowerRadiusFromModelBoundingSphere(OO, DO) {
-            let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const TO = uO.p.Distance(OO, DO),
-              SO = this.iG().Dp().getAspectRatio(this),
-              HO = Math.tan(this.fov / 2),
-              IO = HO * SO,
-              kO = .5 * TO * MO,
-              aO = kO * Math.sqrt(1 + 1 / (IO * IO)),
-              QO = kO * Math.sqrt(1 + 1 / (HO * HO));
-            return Math.max(aO, QO)
+          _calculateLowerRadiusFromModelBoundingSphere(ee, Pe) {
+            let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            const Me = te.q.Distance(ee, Pe),
+              qe = this.W4().IH().getAspectRatio(this),
+              ye = Math.tan(this.fov / 2),
+              Ye = ye * qe,
+              le = .5 * Me * Ne,
+              se = le * Math.sqrt(1 + 1 / (Ye * Ye)),
+              Qe = le * Math.sqrt(1 + 1 / (ye * ye));
+            return Math.max(se, Qe)
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -3909,417 +3909,417 @@ export const modules = {
             return "ArcRotateCamera"
           }
         }, (() => {
-          const IO = "function" === typeof Symbol && Symbol.metadata ? Object.create(tO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, HO.J)()], MO = [(0, HO.J)()], TO = [(0, HO.J)()], aO = [(0, HO.J)()], LO = [(0, HO.I)("target")], gO = [(0, HO.v)("targetHost")], PO = [(0, HO.J)()], xO = [(0, HO.J)()], ZO = [(0, HO.J)()], UO = [(0, HO.J)()], sO = [(0, HO.J)()], AO = [(0, HO.J)()], RO = [(0, HO.J)()], jO = [(0, HO.J)()], eO = [(0, HO.J)()], yO = [(0, HO.J)()], iO = [(0, HO.J)()], YO = [(0, HO.J)()], WO = [(0, HO.J)()], fO = [(0, HO.J)()], lO = [(0, HO.I)()], dO = [(0, HO.J)()], qO = [(0, HO.J)()], cO = [(0, HO.J)()], JO = [(0, HO.E)()], BO = [(0, HO.J)()], mO = [(0, HO.J)()], FO = [(0, HO.J)()], (0, SO.j)(OO, null, PO, {
+          const Ye = "function" === typeof Symbol && Symbol.metadata ? Object.create(fe[Symbol.metadata] ?? null) : void 0;
+          Pe = [(0, ye.K)()], Ne = [(0, ye.K)()], Me = [(0, ye.K)()], se = [(0, ye.K)()], xe = [(0, ye.G)("target")], Re = [(0, ye.y)("targetHost")], he = [(0, ye.K)()], ue = [(0, ye.K)()], Fe = [(0, ye.K)()], Ze = [(0, ye.K)()], je = [(0, ye.K)()], Ke = [(0, ye.K)()], ze = [(0, ye.K)()], We = [(0, ye.K)()], ke = [(0, ye.K)()], De = [(0, ye.K)()], Je = [(0, ye.K)()], ve = [(0, ye.K)()], pe = [(0, ye.K)()], Ae = [(0, ye.K)()], Ue = [(0, ye.G)()], we = [(0, ye.K)()], Ee = [(0, ye.K)()], ge = [(0, ye.K)()], Ge = [(0, ye.F)()], re = [(0, ye.K)()], Be = [(0, ye.K)()], Ce = [(0, ye.K)()], (0, qe.j)(ee, null, he, {
             kind: "getter",
             name: "inertialAlphaOffset",
             static: !1,
             private: !1,
             access: {
-              has: OO => "inertialAlphaOffset" in OO,
-              get: OO => OO.inertialAlphaOffset
+              has: ee => "inertialAlphaOffset" in ee,
+              get: ee => ee.inertialAlphaOffset
             },
-            metadata: IO
-          }, null, oO), (0, SO.j)(OO, null, xO, {
+            metadata: Ye
+          }, null, Ie), (0, qe.j)(ee, null, ue, {
             kind: "getter",
             name: "inertialBetaOffset",
             static: !1,
             private: !1,
             access: {
-              has: OO => "inertialBetaOffset" in OO,
-              get: OO => OO.inertialBetaOffset
+              has: ee => "inertialBetaOffset" in ee,
+              get: ee => ee.inertialBetaOffset
             },
-            metadata: IO
-          }, null, oO), (0, SO.j)(OO, null, ZO, {
+            metadata: Ye
+          }, null, Ie), (0, qe.j)(ee, null, Fe, {
             kind: "getter",
             name: "inertialRadiusOffset",
             static: !1,
             private: !1,
             access: {
-              has: OO => "inertialRadiusOffset" in OO,
-              get: OO => OO.inertialRadiusOffset
+              has: ee => "inertialRadiusOffset" in ee,
+              get: ee => ee.inertialRadiusOffset
             },
-            metadata: IO
-          }, null, oO), (0, SO.j)(OO, null, dO, {
+            metadata: Ye
+          }, null, Ie), (0, qe.j)(ee, null, we, {
             kind: "getter",
             name: "panningInertia",
             static: !1,
             private: !1,
             access: {
-              has: OO => "panningInertia" in OO,
-              get: OO => OO.panningInertia
+              has: ee => "panningInertia" in ee,
+              get: ee => ee.panningInertia
             },
-            metadata: IO
-          }, null, oO), (0, SO.j)(OO, null, qO, {
+            metadata: Ye
+          }, null, Ie), (0, qe.j)(ee, null, Ee, {
             kind: "getter",
             name: "zoomToMouseLocation",
             static: !1,
             private: !1,
             access: {
-              has: OO => "zoomToMouseLocation" in OO,
-              get: OO => OO.zoomToMouseLocation
+              has: ee => "zoomToMouseLocation" in ee,
+              get: ee => ee.zoomToMouseLocation
             },
-            metadata: IO
-          }, null, oO), (0, SO.j)(null, null, DO, {
+            metadata: Ye
+          }, null, Ie), (0, qe.j)(null, null, Pe, {
             kind: "field",
             name: "alpha",
             static: !1,
             private: !1,
             access: {
-              has: OO => "alpha" in OO,
-              get: OO => OO.alpha,
-              set: (OO, DO) => {
-                OO.alpha = DO
+              has: ee => "alpha" in ee,
+              get: ee => ee.alpha,
+              set: (ee, Pe) => {
+                ee.alpha = Pe
               }
             },
-            metadata: IO
-          }, vO, VO), (0, SO.j)(null, null, MO, {
+            metadata: Ye
+          }, ie, Oe), (0, qe.j)(null, null, Ne, {
             kind: "field",
             name: "beta",
             static: !1,
             private: !1,
             access: {
-              has: OO => "beta" in OO,
-              get: OO => OO.beta,
-              set: (OO, DO) => {
-                OO.beta = DO
+              has: ee => "beta" in ee,
+              get: ee => ee.beta,
+              set: (ee, Pe) => {
+                ee.beta = Pe
               }
             },
-            metadata: IO
-          }, bO, GO), (0, SO.j)(null, null, TO, {
+            metadata: Ye
+          }, ce, ae), (0, qe.j)(null, null, Me, {
             kind: "field",
             name: "radius",
             static: !1,
             private: !1,
             access: {
-              has: OO => "radius" in OO,
-              get: OO => OO.radius,
-              set: (OO, DO) => {
-                OO.radius = DO
+              has: ee => "radius" in ee,
+              get: ee => ee.radius,
+              set: (ee, Pe) => {
+                ee.radius = Pe
               }
             },
-            metadata: IO
-          }, nO, OD), (0, SO.j)(null, null, aO, {
+            metadata: Ye
+          }, be, eP), (0, qe.j)(null, null, se, {
             kind: "field",
             name: "overrideCloneAlphaBetaRadius",
             static: !1,
             private: !1,
             access: {
-              has: OO => "overrideCloneAlphaBetaRadius" in OO,
-              get: OO => OO.overrideCloneAlphaBetaRadius,
-              set: (OO, DO) => {
-                OO.overrideCloneAlphaBetaRadius = DO
+              has: ee => "overrideCloneAlphaBetaRadius" in ee,
+              get: ee => ee.overrideCloneAlphaBetaRadius,
+              set: (ee, Pe) => {
+                ee.overrideCloneAlphaBetaRadius = Pe
               }
             },
-            metadata: IO
-          }, DD, MD), (0, SO.j)(null, null, LO, {
+            metadata: Ye
+          }, PP, NP), (0, qe.j)(null, null, xe, {
             kind: "field",
-            name: "NL",
+            name: "lR",
             static: !1,
             private: !1,
             access: {
-              has: OO => "NL" in OO,
-              get: OO => OO.NL,
-              set: (OO, DO) => {
-                OO.NL = DO
+              has: ee => "lR" in ee,
+              get: ee => ee.lR,
+              set: (ee, Pe) => {
+                ee.lR = Pe
               }
             },
-            metadata: IO
-          }, TD, SD), (0, SO.j)(null, null, gO, {
+            metadata: Ye
+          }, MP, qP), (0, qe.j)(null, null, Re, {
             kind: "field",
             name: "_targetHost",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_targetHost" in OO,
-              get: OO => OO._targetHost,
-              set: (OO, DO) => {
-                OO._targetHost = DO
+              has: ee => "_targetHost" in ee,
+              get: ee => ee._targetHost,
+              set: (ee, Pe) => {
+                ee._targetHost = Pe
               }
             },
-            metadata: IO
-          }, HD, ID), (0, SO.j)(null, null, UO, {
+            metadata: Ye
+          }, yP, YP), (0, qe.j)(null, null, Ze, {
             kind: "field",
             name: "lowerAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "lowerAlphaLimit" in OO,
-              get: OO => OO.lowerAlphaLimit,
-              set: (OO, DO) => {
-                OO.lowerAlphaLimit = DO
+              has: ee => "lowerAlphaLimit" in ee,
+              get: ee => ee.lowerAlphaLimit,
+              set: (ee, Pe) => {
+                ee.lowerAlphaLimit = Pe
               }
             },
-            metadata: IO
-          }, uD, kD), (0, SO.j)(null, null, sO, {
+            metadata: Ye
+          }, tP, lP), (0, qe.j)(null, null, je, {
             kind: "field",
             name: "upperAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "upperAlphaLimit" in OO,
-              get: OO => OO.upperAlphaLimit,
-              set: (OO, DO) => {
-                OO.upperAlphaLimit = DO
+              has: ee => "upperAlphaLimit" in ee,
+              get: ee => ee.upperAlphaLimit,
+              set: (ee, Pe) => {
+                ee.upperAlphaLimit = Pe
               }
             },
-            metadata: IO
-          }, aD, QD), (0, SO.j)(null, null, AO, {
+            metadata: Ye
+          }, sP, QP), (0, qe.j)(null, null, Ke, {
             kind: "field",
             name: "lowerBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "lowerBetaLimit" in OO,
-              get: OO => OO.lowerBetaLimit,
-              set: (OO, DO) => {
-                OO.lowerBetaLimit = DO
+              has: ee => "lowerBetaLimit" in ee,
+              get: ee => ee.lowerBetaLimit,
+              set: (ee, Pe) => {
+                ee.lowerBetaLimit = Pe
               }
             },
-            metadata: IO
-          }, LD, gD), (0, SO.j)(null, null, RO, {
+            metadata: Ye
+          }, xP, RP), (0, qe.j)(null, null, ze, {
             kind: "field",
             name: "upperBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "upperBetaLimit" in OO,
-              get: OO => OO.upperBetaLimit,
-              set: (OO, DO) => {
-                OO.upperBetaLimit = DO
+              has: ee => "upperBetaLimit" in ee,
+              get: ee => ee.upperBetaLimit,
+              set: (ee, Pe) => {
+                ee.upperBetaLimit = Pe
               }
             },
-            metadata: IO
-          }, zD, ED), (0, SO.j)(null, null, jO, {
+            metadata: Ye
+          }, LP, mP), (0, qe.j)(null, null, We, {
             kind: "field",
             name: "lowerRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "lowerRadiusLimit" in OO,
-              get: OO => OO.lowerRadiusLimit,
-              set: (OO, DO) => {
-                OO.lowerRadiusLimit = DO
+              has: ee => "lowerRadiusLimit" in ee,
+              get: ee => ee.lowerRadiusLimit,
+              set: (ee, Pe) => {
+                ee.lowerRadiusLimit = Pe
               }
             },
-            metadata: IO
-          }, PD, xD), (0, SO.j)(null, null, eO, {
+            metadata: Ye
+          }, hP, uP), (0, qe.j)(null, null, ke, {
             kind: "field",
             name: "upperRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "upperRadiusLimit" in OO,
-              get: OO => OO.upperRadiusLimit,
-              set: (OO, DO) => {
-                OO.upperRadiusLimit = DO
+              has: ee => "upperRadiusLimit" in ee,
+              get: ee => ee.upperRadiusLimit,
+              set: (ee, Pe) => {
+                ee.upperRadiusLimit = Pe
               }
             },
-            metadata: IO
-          }, XD, pD), (0, SO.j)(null, null, yO, {
+            metadata: Ye
+          }, HP, XP), (0, qe.j)(null, null, De, {
             kind: "field",
             name: "lowerTargetYLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "lowerTargetYLimit" in OO,
-              get: OO => OO.lowerTargetYLimit,
-              set: (OO, DO) => {
-                OO.lowerTargetYLimit = DO
+              has: ee => "lowerTargetYLimit" in ee,
+              get: ee => ee.lowerTargetYLimit,
+              set: (ee, Pe) => {
+                ee.lowerTargetYLimit = Pe
               }
             },
-            metadata: IO
-          }, wD, CD), (0, SO.j)(null, null, iO, {
+            metadata: Ye
+          }, dP, VP), (0, qe.j)(null, null, Je, {
             kind: "field",
             name: "inertialPanningX",
             static: !1,
             private: !1,
             access: {
-              has: OO => "inertialPanningX" in OO,
-              get: OO => OO.inertialPanningX,
-              set: (OO, DO) => {
-                OO.inertialPanningX = DO
+              has: ee => "inertialPanningX" in ee,
+              get: ee => ee.inertialPanningX,
+              set: (ee, Pe) => {
+                ee.inertialPanningX = Pe
               }
             },
-            metadata: IO
-          }, ZD, KD), (0, SO.j)(null, null, YO, {
+            metadata: Ye
+          }, FP, SP), (0, qe.j)(null, null, ve, {
             kind: "field",
             name: "inertialPanningY",
             static: !1,
             private: !1,
             access: {
-              has: OO => "inertialPanningY" in OO,
-              get: OO => OO.inertialPanningY,
-              set: (OO, DO) => {
-                OO.inertialPanningY = DO
+              has: ee => "inertialPanningY" in ee,
+              get: ee => ee.inertialPanningY,
+              set: (ee, Pe) => {
+                ee.inertialPanningY = Pe
               }
             },
-            metadata: IO
-          }, UD, sD), (0, SO.j)(null, null, WO, {
+            metadata: Ye
+          }, ZP, jP), (0, qe.j)(null, null, pe, {
             kind: "field",
             name: "pinchToPanMaxDistance",
             static: !1,
             private: !1,
             access: {
-              has: OO => "pinchToPanMaxDistance" in OO,
-              get: OO => OO.pinchToPanMaxDistance,
-              set: (OO, DO) => {
-                OO.pinchToPanMaxDistance = DO
+              has: ee => "pinchToPanMaxDistance" in ee,
+              get: ee => ee.pinchToPanMaxDistance,
+              set: (ee, Pe) => {
+                ee.pinchToPanMaxDistance = Pe
               }
             },
-            metadata: IO
-          }, AD, RD), (0, SO.j)(null, null, fO, {
+            metadata: Ye
+          }, KP, zP), (0, qe.j)(null, null, Ae, {
             kind: "field",
             name: "panningDistanceLimit",
             static: !1,
             private: !1,
             access: {
-              has: OO => "panningDistanceLimit" in OO,
-              get: OO => OO.panningDistanceLimit,
-              set: (OO, DO) => {
-                OO.panningDistanceLimit = DO
+              has: ee => "panningDistanceLimit" in ee,
+              get: ee => ee.panningDistanceLimit,
+              set: (ee, Pe) => {
+                ee.panningDistanceLimit = Pe
               }
             },
-            metadata: IO
-          }, jD, eD), (0, SO.j)(null, null, lO, {
+            metadata: Ye
+          }, WP, kP), (0, qe.j)(null, null, Ue, {
             kind: "field",
             name: "panningOriginTarget",
             static: !1,
             private: !1,
             access: {
-              has: OO => "panningOriginTarget" in OO,
-              get: OO => OO.panningOriginTarget,
-              set: (OO, DO) => {
-                OO.panningOriginTarget = DO
+              has: ee => "panningOriginTarget" in ee,
+              get: ee => ee.panningOriginTarget,
+              set: (ee, Pe) => {
+                ee.panningOriginTarget = Pe
               }
             },
-            metadata: IO
-          }, yD, iD), (0, SO.j)(null, null, cO, {
+            metadata: Ye
+          }, DP, JP), (0, qe.j)(null, null, ge, {
             kind: "field",
             name: "zoomOnFactor",
             static: !1,
             private: !1,
             access: {
-              has: OO => "zoomOnFactor" in OO,
-              get: OO => OO.zoomOnFactor,
-              set: (OO, DO) => {
-                OO.zoomOnFactor = DO
+              has: ee => "zoomOnFactor" in ee,
+              get: ee => ee.zoomOnFactor,
+              set: (ee, Pe) => {
+                ee.zoomOnFactor = Pe
               }
             },
-            metadata: IO
-          }, YD, WD), (0, SO.j)(null, null, JO, {
+            metadata: Ye
+          }, vP, pP), (0, qe.j)(null, null, Ge, {
             kind: "field",
             name: "targetScreenOffset",
             static: !1,
             private: !1,
             access: {
-              has: OO => "targetScreenOffset" in OO,
-              get: OO => OO.targetScreenOffset,
-              set: (OO, DO) => {
-                OO.targetScreenOffset = DO
+              has: ee => "targetScreenOffset" in ee,
+              get: ee => ee.targetScreenOffset,
+              set: (ee, Pe) => {
+                ee.targetScreenOffset = Pe
               }
             },
-            metadata: IO
-          }, fD, ND), (0, SO.j)(null, null, BO, {
+            metadata: Ye
+          }, AP, nP), (0, qe.j)(null, null, re, {
             kind: "field",
             name: "allowUpsideDown",
             static: !1,
             private: !1,
             access: {
-              has: OO => "allowUpsideDown" in OO,
-              get: OO => OO.allowUpsideDown,
-              set: (OO, DO) => {
-                OO.allowUpsideDown = DO
+              has: ee => "allowUpsideDown" in ee,
+              get: ee => ee.allowUpsideDown,
+              set: (ee, Pe) => {
+                ee.allowUpsideDown = Pe
               }
             },
-            metadata: IO
-          }, lD, dD), (0, SO.j)(null, null, mO, {
+            metadata: Ye
+          }, UP, wP), (0, qe.j)(null, null, Be, {
             kind: "field",
             name: "useInputToRestoreState",
             static: !1,
             private: !1,
             access: {
-              has: OO => "useInputToRestoreState" in OO,
-              get: OO => OO.useInputToRestoreState,
-              set: (OO, DO) => {
-                OO.useInputToRestoreState = DO
+              has: ee => "useInputToRestoreState" in ee,
+              get: ee => ee.useInputToRestoreState,
+              set: (ee, Pe) => {
+                ee.useInputToRestoreState = Pe
               }
             },
-            metadata: IO
-          }, qD, hD), (0, SO.j)(null, null, FO, {
+            metadata: Ye
+          }, EP, TP), (0, qe.j)(null, null, Ce, {
             kind: "field",
             name: "restoreStateInterpolationFactor",
             static: !1,
             private: !1,
             access: {
-              has: OO => "restoreStateInterpolationFactor" in OO,
-              get: OO => OO.restoreStateInterpolationFactor,
-              set: (OO, DO) => {
-                OO.restoreStateInterpolationFactor = DO
+              has: ee => "restoreStateInterpolationFactor" in ee,
+              get: ee => ee.restoreStateInterpolationFactor,
+              set: (ee, Pe) => {
+                ee.restoreStateInterpolationFactor = Pe
               }
             },
-            metadata: IO
-          }, rD, cD), IO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: Ye
+          }, oP, gP), Ye && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: IO
+            value: Ye
           })
-        })(), OO
+        })(), ee
       })(),
-      JO = !1;
-    JO || (JO = !0, aO.d.AddNodeConstructor("ArcRotateCamera", ((OO, DO) => () => new cO(OO, 0, 0, 1, uO.p.Zero(), DO))), (0, lO.d)("BABYLON.ArcRotateCamera", cO))
+      Ge = !1;
+    Ge || (Ge = !0, se.b.AddNodeConstructor("ArcRotateCamera", ((ee, Pe) => () => new ge(ee, 0, 0, 1, te.q.Zero(), Pe))), (0, Ue.g)("BABYLON.ArcRotateCamera", ge))
   },
-  45670: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => wO
+  45450: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => de
     });
-    var TO = MO(43223),
-      SO = MO(43227),
-      HO = MO(43085),
-      IO = MO(43183),
-      uO = MO(43220),
-      kO = MO(45678),
-      aO = MO(43214),
-      QO = MO(43027),
-      LO = MO(43247),
-      gO = MO(43022),
-      zO = MO(43048),
-      EO = MO(43263),
-      PO = MO(43232),
-      xO = MO(43302);
-    var XO = MO(43088);
-    let pO = !1;
-    let wO = (() => {
-        var OO;
-        let DO, MO, aO, wO, CO, ZO, KO, UO, sO, AO = uO.e,
-          RO = [],
-          jO = [],
-          eO = [],
-          yO = [],
-          iO = [],
-          YO = [],
-          WO = [],
-          fO = [],
-          NO = [],
-          lO = [],
-          dO = [],
-          qO = [],
-          hO = [],
-          rO = [],
-          cO = [];
-        return OO = class extends AO {
-          set boundingBoxSize(OO) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(OO)) return;
-            this._boundingBoxSize = OO;
-            const DO = this.iG();
-            DO && DO.markAllMaterialsAsDirty(1)
+    var Me = Ne(43148),
+      qe = Ne(43155),
+      ye = Ne(43007),
+      Ye = Ne(43110),
+      te = Ne(43141),
+      le = Ne(45456),
+      se = Ne(43137),
+      Qe = Ne(42938),
+      xe = Ne(43177),
+      Re = Ne(42931),
+      Le = Ne(42956),
+      me = Ne(43191),
+      he = Ne(43163),
+      ue = Ne(43224);
+    var He = Ne(43016);
+    let Xe = !1;
+    let de = (() => {
+        var ee;
+        let Pe, Ne, se, de, Ve, Fe, Se, Ze, je, Ke = te.d,
+          ze = [],
+          We = [],
+          ke = [],
+          De = [],
+          Je = [],
+          ve = [],
+          pe = [],
+          Ae = [],
+          ne = [],
+          Ue = [],
+          we = [],
+          Ee = [],
+          Te = [],
+          oe = [],
+          ge = [];
+        return ee = class extends Ke {
+          set boundingBoxSize(ee) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(ee)) return;
+            this._boundingBoxSize = ee;
+            const Pe = this.W4();
+            Pe && Pe.markAllMaterialsAsDirty(1)
           }
           get boundingBoxSize() {
             return this._boundingBoxSize
           }
-          set rotationY(OO) {
-            this._rotationY = OO, this.setReflectionTextureMatrix(IO.d.RotationY(this._rotationY))
+          set rotationY(ee) {
+            this._rotationY = ee, this.setReflectionTextureMatrix(Ye.c.RotationY(this._rotationY))
           }
           get rotationY() {
             return this._rotationY
@@ -4330,362 +4330,362 @@ export const modules = {
           get forcedExtension() {
             return this._forcedExtension
           }
-          constructor(OO, DO) {
-            let MO, SO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              HO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              uO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              aO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              LO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              wO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              CO = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              ZO = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              KO = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              UO = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              sO = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              AO = arguments.length > 13 ? arguments[13] : void 0,
-              JO = arguments.length > 14 ? arguments[14] : void 0;
-            super(DO), this._delayedOnLoad = (0, TO.m)(this, RO), this.onLoadObservable = new QO.b, this.url = (0, TO.m)(this, jO, void 0), this.boundingBoxPosition = ((0, TO.m)(this, eO), (0, TO.m)(this, yO, IO.p.Zero())), this._boundingBoxSize = (0, TO.m)(this, iO), this._rotationY = 0, this._files = (0, TO.m)(this, YO, null), this._forcedExtension = ((0, TO.m)(this, WO), (0, TO.m)(this, fO, null)), this._extensions = ((0, TO.m)(this, NO), (0, TO.m)(this, lO, null)), this._textureMatrix = ((0, TO.m)(this, dO), (0, TO.m)(this, qO, void 0)), this._textureMatrixRefraction = ((0, TO.m)(this, hO), (0, TO.m)(this, rO, new IO.d)), this._format = (0, TO.m)(this, cO), this._buffer = null, pO || (pO = !0, XO.d.prototype._partialLoadFile = function(OO, DO, MO, TO) {
-              let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(OO, (OO => {
-                MO[DO] = OO, MO._internalCount++, 6 === MO._internalCount && TO(MO)
-              }), void 0, void 0, !0, ((OO, DO) => {
-                SO && OO && SO(OO.status + " " + OO.statusText, DO)
+          constructor(ee, Pe) {
+            let Ne, qe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              ye = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              te = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              se = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              xe = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              de = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              Ve = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              Fe = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              Se = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              Ze = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              je = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              Ke = arguments.length > 13 ? arguments[13] : void 0,
+              Ge = arguments.length > 14 ? arguments[14] : void 0;
+            super(Pe), this._delayedOnLoad = (0, Me.l)(this, ze), this.onLoadObservable = new Qe.b, this.url = (0, Me.l)(this, We, void 0), this.boundingBoxPosition = ((0, Me.l)(this, ke), (0, Me.l)(this, De, Ye.q.Zero())), this._boundingBoxSize = (0, Me.l)(this, Je), this._rotationY = 0, this._files = (0, Me.l)(this, ve, null), this._forcedExtension = ((0, Me.l)(this, pe), (0, Me.l)(this, Ae, null)), this._extensions = ((0, Me.l)(this, ne), (0, Me.l)(this, Ue, null)), this._textureMatrix = ((0, Me.l)(this, we), (0, Me.l)(this, Ee, void 0)), this._textureMatrixRefraction = ((0, Me.l)(this, Te), (0, Me.l)(this, oe, new Ye.c)), this._format = (0, Me.l)(this, ge), this._buffer = null, Xe || (Xe = !0, He.d.prototype._partialLoadFile = function(ee, Pe, Ne, Me) {
+              let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(ee, (ee => {
+                Ne[Pe] = ee, Ne._internalCount++, 6 === Ne._internalCount && Me(Ne)
+              }), void 0, void 0, !0, ((ee, Pe) => {
+                qe && ee && qe(ee.status + " " + ee.statusText, Pe)
               }))
-            }, XO.d.prototype._cascadeLoadFiles = function(OO, DO, MO) {
-              let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const SO = [];
-              SO._internalCount = 0;
-              for (let HO = 0; HO < 6; HO++) this._partialLoadFile(MO[HO], HO, SO, DO, TO)
-            }, XO.d.prototype._cascadeLoadImgs = function(OO, DO, MO, TO) {
-              let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                HO = arguments.length > 5 ? arguments[5] : void 0;
-              const IO = [];
-              IO._internalCount = 0;
-              for (let uO = 0; uO < 6; uO++) this._partialLoadImg(TO[uO], uO, IO, OO, DO, MO, SO, HO)
-            }, XO.d.prototype._partialLoadImg = function(OO, DO, MO, TO, SO, HO) {
-              let IO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                uO = arguments.length > 7 ? arguments[7] : void 0;
-              const kO = (0, PO.d)();
-              (0, EO.p)(OO, (OO => {
-                MO[DO] = OO, MO._internalCount++, TO && TO.removePendingData(kO), 6 === MO._internalCount && HO && HO(SO, MO)
-              }), ((OO, DO) => {
-                TO && TO.removePendingData(kO), IO && IO(OO, DO)
-              }), TO ? TO.offlineProvider : null, uO), TO && TO.addPendingData(kO)
-            }, XO.d.prototype.createCubeTextureBase = function(OO, DO, MO, TO) {
-              let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                IO = arguments.length > 6 ? arguments[6] : void 0,
-                uO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                kO = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                aO = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                QO = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                LO = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                EO = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                PO = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                XO = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                pO = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const wO = LO || new gO.e(this, 7);
-              wO.isCube = !0, wO.url = OO, wO.generateMipMaps = !TO, wO._lodGenerationScale = aO, wO._lodGenerationOffset = QO, wO._useSRGBBuffer = !!XO && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!TO), wO !== LO && (wO.label = OO.substring(0, 60)), this._doNotHandleContextLost || (wO._extension = uO, wO._files = MO, wO._buffer = pO);
-              const CO = OO;
-              this._transformTextureUrl && !LO && (OO = this._transformTextureUrl(OO));
-              const ZO = uO ?? function(OO) {
-                  const DO = OO.split("?")[0],
-                    MO = DO.lastIndexOf(".");
-                  return MO > -1 ? DO.substring(MO).toLowerCase() : ""
-                }(OO),
-                KO = (0, xO.d)(ZO),
-                UO = (OO, DO) => {
-                  wO.dispose(), HO ? HO(OO, DO) : OO && zO.e.Warn(OO)
+            }, He.d.prototype._cascadeLoadFiles = function(ee, Pe, Ne) {
+              let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const qe = [];
+              qe._internalCount = 0;
+              for (let ye = 0; ye < 6; ye++) this._partialLoadFile(Ne[ye], ye, qe, Pe, Me)
+            }, He.d.prototype._cascadeLoadImgs = function(ee, Pe, Ne, Me) {
+              let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                ye = arguments.length > 5 ? arguments[5] : void 0;
+              const Ye = [];
+              Ye._internalCount = 0;
+              for (let te = 0; te < 6; te++) this._partialLoadImg(Me[te], te, Ye, ee, Pe, Ne, qe, ye)
+            }, He.d.prototype._partialLoadImg = function(ee, Pe, Ne, Me, qe, ye) {
+              let Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                te = arguments.length > 7 ? arguments[7] : void 0;
+              const le = (0, he.b)();
+              (0, me.r)(ee, (ee => {
+                Ne[Pe] = ee, Ne._internalCount++, Me && Me.removePendingData(le), 6 === Ne._internalCount && ye && ye(qe, Ne)
+              }), ((ee, Pe) => {
+                Me && Me.removePendingData(le), Ye && Ye(ee, Pe)
+              }), Me ? Me.offlineProvider : null, te), Me && Me.addPendingData(le)
+            }, He.d.prototype.createCubeTextureBase = function(ee, Pe, Ne, Me) {
+              let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                Ye = arguments.length > 6 ? arguments[6] : void 0,
+                te = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                le = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                se = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                Qe = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                xe = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                me = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                he = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                He = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                Xe = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const de = xe || new Re.e(this, 7);
+              de.isCube = !0, de.url = ee, de.generateMipMaps = !Me, de._lodGenerationScale = se, de._lodGenerationOffset = Qe, de._useSRGBBuffer = !!He && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!Me), de !== xe && (de.label = ee.substring(0, 60)), this._doNotHandleContextLost || (de._extension = te, de._files = Ne, de._buffer = Xe);
+              const Ve = ee;
+              this._transformTextureUrl && !xe && (ee = this._transformTextureUrl(ee));
+              const Fe = te ?? function(ee) {
+                  const Pe = ee.split("?")[0],
+                    Ne = Pe.lastIndexOf(".");
+                  return Ne > -1 ? Pe.substring(Ne).toLowerCase() : ""
+                }(ee),
+                Se = (0, ue.b)(Fe),
+                Ze = (ee, Pe) => {
+                  de.dispose(), ye ? ye(ee, Pe) : ee && Le.c.Warn(ee)
                 },
-                sO = (HO, LO) => {
-                  OO === CO ? HO && UO(HO.status + " " + HO.statusText, LO) : (zO.e.Warn(`Failed to load ${OO}, falling back to the ${CO}`), this.createCubeTextureBase(CO, DO, MO, !!TO, SO, UO, IO, uO, kO, aO, QO, wO, EO, PO, XO, pO))
+                je = (ye, xe) => {
+                  ee === Ve ? ye && Ze(ye.status + " " + ye.statusText, xe) : (Le.c.Warn(`Failed to load ${ee}, falling back to the ${Ve}`), this.createCubeTextureBase(Ve, Pe, Ne, !!Me, qe, Ze, Ye, te, le, se, Qe, de, me, he, He, Xe))
                 };
-              if (KO) KO.then((TO => {
-                const HO = OO => {
-                  EO && EO(wO, OO), TO.loadCubeData(OO, wO, kO, SO, ((OO, DO) => {
-                    UO(OO, DO)
+              if (Se) Se.then((Me => {
+                const ye = ee => {
+                  me && me(de, ee), Me.loadCubeData(ee, de, le, qe, ((ee, Pe) => {
+                    Ze(ee, Pe)
                   }))
                 };
-                pO ? HO(pO) : MO && 6 === MO.length ? TO.supportCascades ? this._cascadeLoadFiles(DO, (OO => HO(OO.map((OO => new Uint8Array(OO))))), MO, UO) : UO("Textures type does not support cascades.") : this._loadFile(OO, (OO => HO(new Uint8Array(OO))), void 0, DO ? DO.offlineProvider || null : void 0, !0, sO)
+                Xe ? ye(Xe) : Ne && 6 === Ne.length ? Me.supportCascades ? this._cascadeLoadFiles(Pe, (ee => ye(ee.map((ee => new Uint8Array(ee))))), Ne, Ze) : Ze("Textures type does not support cascades.") : this._loadFile(ee, (ee => ye(new Uint8Array(ee))), void 0, Pe ? Pe.offlineProvider || null : void 0, !0, je)
               }));
               else {
-                if (!MO || 0 === MO.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(DO, wO, ((OO, DO) => {
-                  PO && PO(OO, DO)
-                }), MO, UO)
+                if (!Ne || 0 === Ne.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(Pe, de, ((ee, Pe) => {
+                  he && he(ee, Pe)
+                }), Ne, Ze)
               }
-              return this._internalTexturesCache.push(wO), wO
-            }), this.name = OO, this.url = OO, this._noMipmap = HO, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = IO.d.Identity(), this.coordinatesMode = kO.g.CUBIC_MODE;
-            let BO = null;
-            null === SO || Array.isArray(SO) ? (this._noMipmap = HO, this._format = wO, this._createPolynomials = KO, MO = SO, this._loaderOptions = AO, this._useSRGBBuffer = JO, this._lodScale = UO, this._lodOffset = sO) : (MO = SO.extensions ?? null, this._noMipmap = SO.noMipmap ?? !1, uO = SO.files ?? null, BO = SO.buffer ?? null, this._format = SO.format ?? 5, CO = SO.prefiltered ?? !1, ZO = SO.forcedExtension ?? null, this._createPolynomials = SO.createPolynomials ?? !1, this._lodScale = SO.lodScale ?? .8, this._lodOffset = SO.lodOffset ?? 0, this._loaderOptions = SO.loaderOptions, this._useSRGBBuffer = SO.useSRGBBuffer, this._sphericalPolynomialTargetSize = SO.sphericalPolynomialTargetSize ?? 0, aO = SO.onLoad ?? null, LO = SO.onError ?? null), (OO || uO) && this.updateURL(OO, ZO, aO, CO, LO, MO, this.iG()?.useDelayedTextureLoading, uO, BO)
+              return this._internalTexturesCache.push(de), de
+            }), this.name = ee, this.url = ee, this._noMipmap = ye, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = Ye.c.Identity(), this.coordinatesMode = le.g.CUBIC_MODE;
+            let re = null;
+            null === qe || Array.isArray(qe) ? (this._noMipmap = ye, this._format = de, this._createPolynomials = Se, Ne = qe, this._loaderOptions = Ke, this._useSRGBBuffer = Ge, this._lodScale = Ze, this._lodOffset = je) : (Ne = qe.extensions ?? null, this._noMipmap = qe.noMipmap ?? !1, te = qe.files ?? null, re = qe.buffer ?? null, this._format = qe.format ?? 5, Ve = qe.prefiltered ?? !1, Fe = qe.forcedExtension ?? null, this._createPolynomials = qe.createPolynomials ?? !1, this._lodScale = qe.lodScale ?? .8, this._lodOffset = qe.lodOffset ?? 0, this._loaderOptions = qe.loaderOptions, this._useSRGBBuffer = qe.useSRGBBuffer, this._sphericalPolynomialTargetSize = qe.sphericalPolynomialTargetSize ?? 0, se = qe.onLoad ?? null, xe = qe.onError ?? null), (ee || te) && this.updateURL(ee, Fe, se, Ve, xe, Ne, this.W4()?.useDelayedTextureLoading, te, re)
           }
           getClassName() {
             return "CubeTexture"
           }
-          updateURL(OO) {
-            let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              IO = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              uO = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              kO = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = OO), this.url = OO, DO && (this._forcedExtension = DO);
-            const aO = OO.lastIndexOf("."),
-              QO = DO || (aO > -1 ? OO.substring(aO).toLowerCase() : ""),
-              LO = 0 === QO.indexOf(".dds"),
-              gO = 0 === QO.indexOf(".env"),
-              zO = 0 === QO.indexOf(".basis");
-            if (gO ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = TO, TO && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), uO) this._files = uO;
-            else if (zO || gO || LO || HO || (HO = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, HO) {
-              for (let DO = 0; DO < HO.length; DO++) this._files.push(OO + HO[DO]);
-              this._extensions = HO
+          updateURL(ee) {
+            let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              Ye = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              te = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              le = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = ee), this.url = ee, Pe && (this._forcedExtension = Pe);
+            const se = ee.lastIndexOf("."),
+              Qe = Pe || (se > -1 ? ee.substring(se).toLowerCase() : ""),
+              xe = 0 === Qe.indexOf(".dds"),
+              Re = 0 === Qe.indexOf(".env"),
+              Le = 0 === Qe.indexOf(".basis");
+            if (Re ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = Me, Me && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), te) this._files = te;
+            else if (Le || Re || xe || ye || (ye = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, ye) {
+              for (let Pe = 0; Pe < ye.length; Pe++) this._files.push(ee + ye[Pe]);
+              this._extensions = ye
             }
-            this._buffer = kO, IO ? (this.delayLoadState = 4, this._delayedOnLoad = MO, this._delayedOnError = SO) : this._loadTexture(MO, SO)
+            this._buffer = le, Ye ? (this.delayLoadState = 4, this._delayedOnLoad = Ne, this._delayedOnError = qe) : this._loadTexture(Ne, qe)
           }
-          delayLoad(OO) {
-            4 === this.delayLoadState && (OO && (this._forcedExtension = OO), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          delayLoad(ee) {
+            4 === this.delayLoadState && (ee && (this._forcedExtension = ee), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
           }
           getReflectionTextureMatrix() {
             return this._textureMatrix
           }
-          setReflectionTextureMatrix(OO) {
-            if (OO.updateFlag === this._textureMatrix.updateFlag) return;
-            if (OO.isIdentity() !== this._textureMatrix.isIdentity() && this.iG()?.markAllMaterialsAsDirty(1, (OO => -1 !== OO.getActiveTextures().indexOf(this))), this._textureMatrix = OO, !this.iG()?.useRightHandedSystem) return;
-            const DO = IO.i.rK[0],
-              MO = IO.i.Quaternion[0],
-              TO = IO.i.rK[1];
-            this._textureMatrix.decompose(DO, MO, TO), MO.z *= -1, MO.w *= -1, IO.d.ComposeToRef(DO, MO, TO, this._textureMatrixRefraction)
+          setReflectionTextureMatrix(ee) {
+            if (ee.updateFlag === this._textureMatrix.updateFlag) return;
+            if (ee.isIdentity() !== this._textureMatrix.isIdentity() && this.W4()?.markAllMaterialsAsDirty(1, (ee => -1 !== ee.getActiveTextures().indexOf(this))), this._textureMatrix = ee, !this.W4()?.useRightHandedSystem) return;
+            const Pe = Ye.k.Cz[0],
+              Ne = Ye.k.Quaternion[0],
+              Me = Ye.k.Cz[1];
+            this._textureMatrix.decompose(Pe, Ne, Me), Ne.z *= -1, Ne.w *= -1, Ye.c.ComposeToRef(Pe, Ne, Me, this._textureMatrixRefraction)
           }
           getRefractionTextureMatrix() {
-            return this.iG()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+            return this.W4()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
           }
           _loadTexture() {
-            let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const MO = this.iG(),
-              TO = this._texture;
+            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const Ne = this.W4(),
+              Me = this._texture;
             this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const SO = () => {
-                this.onLoadObservable.notifyObservers(this), TO && (TO.dispose(), this.iG()?.markAllMaterialsAsDirty(1)), OO && OO()
+            const qe = () => {
+                this.onLoadObservable.notifyObservers(this), Me && (Me.dispose(), this.W4()?.markAllMaterialsAsDirty(1)), ee && ee()
               },
-              IO = (OO, MO) => {
+              Ye = (ee, Ne) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: OO,
-                  exception: MO
-                }, DO && DO(OO, MO), kO.g.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: ee,
+                  exception: Ne
+                }, Pe && Pe(ee, Ne), le.g.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            this._texture ? this._texture.isReady ? HO.e.SetImmediate((() => SO())) : this._texture.onLoadedObservable.add((() => SO())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, MO, this._lodScale, this._lodOffset, OO, IO, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, MO, this._files, this._noMipmap, OO, IO, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+            this._texture ? this._texture.isReady ? ye.d.SetImmediate((() => qe())) : this._texture.onLoadedObservable.add((() => qe())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, Ne, this._lodScale, this._lodOffset, ee, Ye, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, Ne, this._files, this._noMipmap, ee, Ye, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
           }
           clone() {
-            let DO = 0;
-            const MO = this.irradianceTexture,
-              TO = LO.d.Clone((() => {
-                const MO = new OO(this.url, this.iG() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return DO = MO.uniqueId, MO
+            let Pe = 0;
+            const Ne = this.irradianceTexture,
+              Me = xe.e.Clone((() => {
+                const Ne = new ee(this.url, this.W4() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return Pe = Ne.uniqueId, Ne
               }), this);
-            return TO.uniqueId = DO, MO && !this.irradianceTexture && (this.irradianceTexture = MO), TO
+            return Me.uniqueId = Pe, Ne && !this.irradianceTexture && (this.irradianceTexture = Ne), Me
           }
         }, (() => {
-          const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(AO[Symbol.metadata] ?? null) : void 0;
-          DO = [(0, SO.J)()], MO = [(0, SO.I)()], aO = [(0, SO.I)()], wO = [(0, SO.J)("rotationY")], CO = [(0, SO.J)("files")], ZO = [(0, SO.J)("forcedExtension")], KO = [(0, SO.J)("extensions")], UO = [(0, SO.t)("textureMatrix")], sO = [(0, SO.t)("textureMatrixRefraction")], (0, TO.j)(OO, null, aO, {
+          const ye = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ke[Symbol.metadata] ?? null) : void 0;
+          Pe = [(0, qe.K)()], Ne = [(0, qe.G)()], se = [(0, qe.G)()], de = [(0, qe.K)("rotationY")], Ve = [(0, qe.K)("files")], Fe = [(0, qe.K)("forcedExtension")], Se = [(0, qe.K)("extensions")], Ze = [(0, qe.u)("textureMatrix")], je = [(0, qe.u)("textureMatrixRefraction")], (0, Me.j)(ee, null, se, {
             kind: "getter",
             name: "boundingBoxSize",
             static: !1,
             private: !1,
             access: {
-              has: OO => "boundingBoxSize" in OO,
-              get: OO => OO.boundingBoxSize
+              has: ee => "boundingBoxSize" in ee,
+              get: ee => ee.boundingBoxSize
             },
-            metadata: HO
-          }, null, RO), (0, TO.j)(OO, null, wO, {
+            metadata: ye
+          }, null, ze), (0, Me.j)(ee, null, de, {
             kind: "setter",
             name: "rotationY",
             static: !1,
             private: !1,
             access: {
-              has: OO => "rotationY" in OO,
-              set: (OO, DO) => {
-                OO.rotationY = DO
+              has: ee => "rotationY" in ee,
+              set: (ee, Pe) => {
+                ee.rotationY = Pe
               }
             },
-            metadata: HO
-          }, null, RO), (0, TO.j)(null, null, DO, {
+            metadata: ye
+          }, null, ze), (0, Me.j)(null, null, Pe, {
             kind: "field",
             name: "url",
             static: !1,
             private: !1,
             access: {
-              has: OO => "url" in OO,
-              get: OO => OO.url,
-              set: (OO, DO) => {
-                OO.url = DO
+              has: ee => "url" in ee,
+              get: ee => ee.url,
+              set: (ee, Pe) => {
+                ee.url = Pe
               }
             },
-            metadata: HO
-          }, jO, eO), (0, TO.j)(null, null, MO, {
+            metadata: ye
+          }, We, ke), (0, Me.j)(null, null, Ne, {
             kind: "field",
             name: "boundingBoxPosition",
             static: !1,
             private: !1,
             access: {
-              has: OO => "boundingBoxPosition" in OO,
-              get: OO => OO.boundingBoxPosition,
-              set: (OO, DO) => {
-                OO.boundingBoxPosition = DO
+              has: ee => "boundingBoxPosition" in ee,
+              get: ee => ee.boundingBoxPosition,
+              set: (ee, Pe) => {
+                ee.boundingBoxPosition = Pe
               }
             },
-            metadata: HO
-          }, yO, iO), (0, TO.j)(null, null, CO, {
+            metadata: ye
+          }, De, Je), (0, Me.j)(null, null, Ve, {
             kind: "field",
             name: "_files",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_files" in OO,
-              get: OO => OO._files,
-              set: (OO, DO) => {
-                OO._files = DO
+              has: ee => "_files" in ee,
+              get: ee => ee._files,
+              set: (ee, Pe) => {
+                ee._files = Pe
               }
             },
-            metadata: HO
-          }, YO, WO), (0, TO.j)(null, null, ZO, {
+            metadata: ye
+          }, ve, pe), (0, Me.j)(null, null, Fe, {
             kind: "field",
             name: "_forcedExtension",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_forcedExtension" in OO,
-              get: OO => OO._forcedExtension,
-              set: (OO, DO) => {
-                OO._forcedExtension = DO
+              has: ee => "_forcedExtension" in ee,
+              get: ee => ee._forcedExtension,
+              set: (ee, Pe) => {
+                ee._forcedExtension = Pe
               }
             },
-            metadata: HO
-          }, fO, NO), (0, TO.j)(null, null, KO, {
+            metadata: ye
+          }, Ae, ne), (0, Me.j)(null, null, Se, {
             kind: "field",
             name: "_extensions",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_extensions" in OO,
-              get: OO => OO._extensions,
-              set: (OO, DO) => {
-                OO._extensions = DO
+              has: ee => "_extensions" in ee,
+              get: ee => ee._extensions,
+              set: (ee, Pe) => {
+                ee._extensions = Pe
               }
             },
-            metadata: HO
-          }, lO, dO), (0, TO.j)(null, null, UO, {
+            metadata: ye
+          }, Ue, we), (0, Me.j)(null, null, Ze, {
             kind: "field",
             name: "_textureMatrix",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_textureMatrix" in OO,
-              get: OO => OO._textureMatrix,
-              set: (OO, DO) => {
-                OO._textureMatrix = DO
+              has: ee => "_textureMatrix" in ee,
+              get: ee => ee._textureMatrix,
+              set: (ee, Pe) => {
+                ee._textureMatrix = Pe
               }
             },
-            metadata: HO
-          }, qO, hO), (0, TO.j)(null, null, sO, {
+            metadata: ye
+          }, Ee, Te), (0, Me.j)(null, null, je, {
             kind: "field",
             name: "_textureMatrixRefraction",
             static: !1,
             private: !1,
             access: {
-              has: OO => "_textureMatrixRefraction" in OO,
-              get: OO => OO._textureMatrixRefraction,
-              set: (OO, DO) => {
-                OO._textureMatrixRefraction = DO
+              has: ee => "_textureMatrixRefraction" in ee,
+              get: ee => ee._textureMatrixRefraction,
+              set: (ee, Pe) => {
+                ee._textureMatrixRefraction = Pe
               }
             },
-            metadata: HO
-          }, rO, cO), HO && Object.defineProperty(OO, Symbol.metadata, {
+            metadata: ye
+          }, oe, ge), ye && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: HO
+            value: ye
           })
-        })(), OO
+        })(), ee
       })(),
-      CO = !1;
+      Ve = !1;
 
-    function ZO(OO, DO, MO) {
-      let TO = "";
-      for (const SO of OO) TO += SO;
-      return new wO(TO, DO, null, MO, OO)
+    function Fe(ee, Pe, Ne) {
+      let Me = "";
+      for (const qe of ee) Me += qe;
+      return new de(Me, Pe, null, Ne, ee)
     }
 
-    function KO(OO, DO) {
-      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        TO = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const SO = DO.useDelayedTextureLoading;
-      DO.useDelayedTextureLoading = !1;
-      const HO = new wO(OO, DO, null, !1, null, null, null, void 0, !0, MO, TO);
-      return DO.useDelayedTextureLoading = SO, HO
+    function Se(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        Me = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const qe = Pe.useDelayedTextureLoading;
+      Pe.useDelayedTextureLoading = !1;
+      const ye = new de(ee, Pe, null, !1, null, null, null, void 0, !0, Ne, Me);
+      return Pe.useDelayedTextureLoading = qe, ye
     }
 
-    function UO(OO, DO, MO) {
-      const TO = LO.d.Parse((() => {
-        let TO = !1;
-        return OO.prefiltered && (TO = OO.prefiltered), new wO(MO + (OO.url ?? OO.name), DO, OO.extensions, !1, OO.files || null, null, null, void 0, TO, OO.forcedExtension)
-      }), OO, DO);
-      if (OO.boundingBoxPosition && (TO.boundingBoxPosition = IO.p.FromArray(OO.boundingBoxPosition)), OO.boundingBoxSize && (TO.boundingBoxSize = IO.p.FromArray(OO.boundingBoxSize)), OO.animations)
-        for (let SO = 0; SO < OO.animations.length; SO++) {
-          const DO = OO.animations[SO],
-            MO = (0, aO.b)("BABYLON.Animation");
-          MO && TO.animations.push(MO.Parse(DO))
+    function Ze(ee, Pe, Ne) {
+      const Me = xe.e.Parse((() => {
+        let Me = !1;
+        return ee.prefiltered && (Me = ee.prefiltered), new de(Ne + (ee.url ?? ee.name), Pe, ee.extensions, !1, ee.files || null, null, null, void 0, Me, ee.forcedExtension)
+      }), ee, Pe);
+      if (ee.boundingBoxPosition && (Me.boundingBoxPosition = Ye.q.FromArray(ee.boundingBoxPosition)), ee.boundingBoxSize && (Me.boundingBoxSize = Ye.q.FromArray(ee.boundingBoxSize)), ee.animations)
+        for (let qe = 0; qe < ee.animations.length; qe++) {
+          const Pe = ee.animations[qe],
+            Ne = (0, se.d)("BABYLON.Animation");
+          Ne && Me.animations.push(Ne.Parse(Pe))
         }
-      return TO
+      return Me
     }
-    CO || (CO = !0, wO.CreateFromImages = ZO, wO.CreateFromPrefilteredData = KO, wO.Parse = UO, kO.g._CubeTextureParser = UO, (0, aO.d)("BABYLON.CubeTexture", wO))
+    Ve || (Ve = !0, de.CreateFromImages = Fe, de.CreateFromPrefilteredData = Se, de.Parse = Ze, le.g._CubeTextureParser = Ze, (0, se.g)("BABYLON.CubeTexture", de))
   },
-  45717: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => aO
+  45500: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se
     });
-    var TO = MO(43048),
-      SO = MO(45678),
-      HO = MO(43122),
-      IO = MO(43037),
-      uO = MO(43022);
-    let kO = !1;
-    class aO extends SO.g {
-      constructor(OO, DO, MO) {
-        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          aO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          QO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          LO = arguments.length > 6 ? arguments[6] : void 0;
-        const gO = !MO || MO._isScene;
-        super(null, gO ? MO : MO?.TO, gO ? !TO : MO, LO, aO, void 0, void 0, void 0, void 0, QO), kO || (kO = !0, IO.ThinEngine.prototype.createDynamicTexture = function(OO, DO, MO, TO) {
-          const SO = new uO.e(this, 4);
-          return SO.baseWidth = OO, SO.baseHeight = DO, MO && (OO = this.needPOTTextures ? (0, HO.g)(OO, this._caps.maxTextureSize) : OO, DO = this.needPOTTextures ? (0, HO.g)(DO, this._caps.maxTextureSize) : DO), SO.width = OO, SO.height = DO, SO.isReady = !1, SO.generateMipMaps = MO, SO.samplingMode = TO, this.updateTextureSamplingMode(TO, SO), this._internalTexturesCache.push(SO), SO
-        }, IO.ThinEngine.prototype.updateDynamicTexture = function(OO, DO, MO) {
-          let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            SO = arguments.length > 4 ? arguments[4] : void 0,
-            HO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!OO) return;
-          const IO = this._gl,
-            uO = IO.TEXTURE_2D,
-            kO = this._bindTextureDirectly(uO, OO, !0, HO);
-          this._unpackFlipY(void 0 === MO ? OO.invertY : MO), TO && IO.pixelStorei(IO.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const aO = this._getWebGLTextureType(OO.type),
-            QO = this._getInternalFormat(SO || OO.format),
-            LO = this._getRGBABufferInternalSizedFormat(OO.type, QO);
-          IO.texImage2D(uO, 0, LO, QO, aO, DO), OO.generateMipMaps && IO.generateMipmap(uO), kO || this._bindTextureDirectly(uO, null), TO && IO.pixelStorei(IO.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), SO && (OO.format = SO), OO._dynamicTextureSource = DO, OO._premulAlpha = TO, OO.invertY = MO || !1, OO.isReady = !0
-        }), this.name = OO, this.wrapU = SO.g.CLAMP_ADDRESSMODE, this.wrapV = SO.g.CLAMP_ADDRESSMODE, this._generateMipMaps = TO;
-        const zO = this._getEngine();
-        if (!zO) return;
-        if (DO.getContext) this._canvas = DO, this._ownCanvas = !1, this._texture = zO.createDynamicTexture(this._canvas.width, this._canvas.height, TO, aO);
+    var Me = Ne(42956),
+      qe = Ne(45456),
+      ye = Ne(43062),
+      Ye = Ne(42946),
+      te = Ne(42931);
+    let le = !1;
+    class se extends qe.g {
+      constructor(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          se = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          xe = arguments.length > 6 ? arguments[6] : void 0;
+        const Re = !Ne || Ne._isScene;
+        super(null, Re ? Ne : Ne?.AN, Re ? !Me : Ne, xe, se, void 0, void 0, void 0, void 0, Qe), le || (le = !0, Ye.ThinEngine.prototype.createDynamicTexture = function(ee, Pe, Ne, Me) {
+          const qe = new te.e(this, 4);
+          return qe.baseWidth = ee, qe.baseHeight = Pe, Ne && (ee = this.needPOTTextures ? (0, ye.g)(ee, this._caps.maxTextureSize) : ee, Pe = this.needPOTTextures ? (0, ye.g)(Pe, this._caps.maxTextureSize) : Pe), qe.width = ee, qe.height = Pe, qe.isReady = !1, qe.generateMipMaps = Ne, qe.samplingMode = Me, this.updateTextureSamplingMode(Me, qe), this._internalTexturesCache.push(qe), qe
+        }, Ye.ThinEngine.prototype.updateDynamicTexture = function(ee, Pe, Ne) {
+          let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            qe = arguments.length > 4 ? arguments[4] : void 0,
+            ye = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!ee) return;
+          const Ye = this._gl,
+            te = Ye.TEXTURE_2D,
+            le = this._bindTextureDirectly(te, ee, !0, ye);
+          this._unpackFlipY(void 0 === Ne ? ee.invertY : Ne), Me && Ye.pixelStorei(Ye.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const se = this._getWebGLTextureType(ee.type),
+            Qe = this._getInternalFormat(qe || ee.format),
+            xe = this._getRGBABufferInternalSizedFormat(ee.type, Qe);
+          Ye.texImage2D(te, 0, xe, Qe, se, Pe), ee.generateMipMaps && Ye.generateMipmap(te), le || this._bindTextureDirectly(te, null), Me && Ye.pixelStorei(Ye.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), qe && (ee.format = qe), ee._dynamicTextureSource = Pe, ee._premulAlpha = Me, ee.invertY = Ne || !1, ee.isReady = !0
+        }), this.name = ee, this.wrapU = qe.g.CLAMP_ADDRESSMODE, this.wrapV = qe.g.CLAMP_ADDRESSMODE, this._generateMipMaps = Me;
+        const Le = this._getEngine();
+        if (!Le) return;
+        if (Pe.getContext) this._canvas = Pe, this._ownCanvas = !1, this._texture = Le.createDynamicTexture(this._canvas.width, this._canvas.height, Me, se);
         else {
-          this._canvas = zO.createCanvas(1, 1), this._ownCanvas = !0;
-          const OO = DO;
-          OO.width || 0 === OO.width ? this._texture = zO.createDynamicTexture(OO.width, OO.height, TO, aO) : this._texture = zO.createDynamicTexture(DO, DO, TO, aO)
+          this._canvas = Le.createCanvas(1, 1), this._ownCanvas = !0;
+          const ee = Pe;
+          ee.width || 0 === ee.width ? this._texture = Le.createDynamicTexture(ee.width, ee.height, Me, se) : this._texture = Le.createDynamicTexture(Pe, Pe, Me, se)
         }
-        const EO = this.getSize();
-        this._canvas.width !== EO.width && (this._canvas.width = EO.width), this._canvas.height !== EO.height && (this._canvas.height = EO.height), this._context = this._canvas.getContext("2d")
+        const me = this.getSize();
+        this._canvas.width !== me.width && (this._canvas.width = me.width), this._canvas.height !== me.height && (this._canvas.height = me.height), this._context = this._canvas.getContext("2d")
       }
       getClassName() {
         return "DynamicTexture"
@@ -4693,126 +4693,126 @@ export const modules = {
       get canRescale() {
         return !0
       }
-      _recreate(OO) {
-        this._canvas.width = OO.width, this._canvas.height = OO.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(OO.width, OO.height, this._generateMipMaps, this.samplingMode)
+      _recreate(ee) {
+        this._canvas.width = ee.width, this._canvas.height = ee.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(ee.width, ee.height, this._generateMipMaps, this.samplingMode)
       }
-      scale(OO) {
-        const DO = this.getSize();
-        DO.width *= OO, DO.height *= OO, this._recreate(DO)
+      scale(ee) {
+        const Pe = this.getSize();
+        Pe.width *= ee, Pe.height *= ee, this._recreate(Pe)
       }
-      scaleTo(OO, DO) {
-        const MO = this.getSize();
-        MO.width = OO, MO.height = DO, this._recreate(MO)
+      scaleTo(ee, Pe) {
+        const Ne = this.getSize();
+        Ne.width = ee, Ne.height = Pe, this._recreate(Ne)
       }
       getContext() {
         return this._context
       }
-      clear(OO) {
-        const DO = this.getSize();
-        OO && (this._context.fillStyle = OO), this._context.clearRect(0, 0, DO.width, DO.height)
+      clear(ee) {
+        const Pe = this.getSize();
+        ee && (this._context.fillStyle = ee), this._context.clearRect(0, 0, Pe.width, Pe.height)
       }
-      update(OO) {
-        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === OO || OO, DO, this._format || void 0, void 0, MO)
+      update(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === ee || ee, Pe, this._format || void 0, void 0, Ne)
       }
-      drawText(OO, DO, MO, TO, SO, HO, IO) {
-        let uO = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const kO = this.getSize();
-        if (HO && (this._context.fillStyle = HO, this._context.fillRect(0, 0, kO.width, kO.height)), this._context.font = TO, null === DO || void 0 === DO) {
-          const MO = this._context.measureText(OO);
-          DO = (kO.width - MO.width) / 2
+      drawText(ee, Pe, Ne, Me, qe, ye, Ye) {
+        let te = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const le = this.getSize();
+        if (ye && (this._context.fillStyle = ye, this._context.fillRect(0, 0, le.width, le.height)), this._context.font = Me, null === Pe || void 0 === Pe) {
+          const Ne = this._context.measureText(ee);
+          Pe = (le.width - Ne.width) / 2
         }
-        if (null === MO || void 0 === MO) {
-          const OO = parseInt(TO.replace(/\D/g, ""));
-          MO = kO.height / 2 + OO / 3.65
+        if (null === Ne || void 0 === Ne) {
+          const ee = parseInt(Me.replace(/\D/g, ""));
+          Ne = le.height / 2 + ee / 3.65
         }
-        this._context.fillStyle = SO || "", this._context.fillText(OO, DO, MO), uO && this.update(IO)
+        this._context.fillStyle = qe || "", this._context.fillText(ee, Pe, Ne), te && this.update(Ye)
       }
       dispose() {
         super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
       }
       clone() {
-        const OO = this.iG();
-        if (!OO) return this;
-        const DO = this.getSize(),
-          MO = new aO(this.name, DO, OO, this._generateMipMaps);
-        return MO.hasAlpha = this.hasAlpha, MO.level = this.level, MO.wrapU = this.wrapU, MO.wrapV = this.wrapV, MO
+        const ee = this.W4();
+        if (!ee) return this;
+        const Pe = this.getSize(),
+          Ne = new se(this.name, Pe, ee, this._generateMipMaps);
+        return Ne.hasAlpha = this.hasAlpha, Ne.level = this.level, Ne.wrapU = this.wrapU, Ne.wrapV = this.wrapV, Ne
       }
       serialize() {
-        const OO = this.iG();
-        OO && !OO.isReady() && TO.e.Warn("The scene must be ready before serializing the dynamic texture");
-        const DO = super.serialize();
-        return aO._IsCanvasElement(this._canvas) && (DO.base64String = this._canvas.toDataURL()), DO.invertY = this._invertY, DO.samplingMode = this.samplingMode, DO
+        const ee = this.W4();
+        ee && !ee.isReady() && Me.c.Warn("The scene must be ready before serializing the dynamic texture");
+        const Pe = super.serialize();
+        return se._IsCanvasElement(this._canvas) && (Pe.base64String = this._canvas.toDataURL()), Pe.invertY = this._invertY, Pe.samplingMode = this.samplingMode, Pe
       }
-      static _IsCanvasElement(OO) {
-        return void 0 !== OO.toDataURL
+      static _IsCanvasElement(ee) {
+        return void 0 !== ee.toDataURL
       }
       _rebuild() {
         this.update()
       }
     }
   },
-  45694: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => SO
+  45473: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
     });
-    var TO = MO(45678);
-    class SO extends TO.g {
+    var Me = Ne(45456);
+    class qe extends Me.g {
       get depth() {
         return this._depth
       }
-      constructor(OO, DO, MO, SO, HO, IO) {
-        let uO = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          kO = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          aO = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : TO.g.TRILINEAR_SAMPLINGMODE,
-          QO = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          LO = arguments.length > 10 ? arguments[10] : void 0,
-          gO = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, IO, !uO, kO), this.format = HO, this._texture = IO.Dp().createRawTexture2DArray(OO, DO, MO, SO, HO, uO, kO, aO, null, QO, LO ?? 0, gO), this._depth = SO, this.is2DArray = !0
+      constructor(ee, Pe, Ne, qe, ye, Ye) {
+        let te = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          le = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          se = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Me.g.TRILINEAR_SAMPLINGMODE,
+          Qe = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          xe = arguments.length > 10 ? arguments[10] : void 0,
+          Re = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, Ye, !te, le), this.format = ye, this._texture = Ye.IH().createRawTexture2DArray(ee, Pe, Ne, qe, ye, te, le, se, null, Qe, xe ?? 0, Re), this._depth = qe, this.is2DArray = !0
       }
-      update(OO) {
-        this.updateMipLevel(OO, 0)
+      update(ee) {
+        this.updateMipLevel(ee, 0)
       }
-      updateMipLevel(OO, DO) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, OO, this._texture.format, this._texture.invertY, null, this._texture.type, DO)
+      updateMipLevel(ee, Pe) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, ee, this._texture.format, this._texture.invertY, null, this._texture.type, Pe)
       }
-      static CreateRGBATexture(OO, DO, MO, TO, HO) {
-        return new SO(OO, DO, MO, TO, 5, HO, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      static CreateRGBATexture(ee, Pe, Ne, Me, ye) {
+        return new qe(ee, Pe, Ne, Me, 5, ye, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
     }
   },
-  45680: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => TO.g
+  45463: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me.g
     });
-    var TO = MO(45678);
-    (0, TO.c)()
+    var Me = Ne(45456);
+    (0, Me.d)()
   },
-  45689: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => TO.c
+  45467: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me.e
     });
-    var TO = MO(43605);
-    (0, TO.g)()
+    var Me = Ne(43498);
+    (0, Me.h)()
   },
-  45655: (OO, DO, MO) => {
-    (0, MO(43688).e)()
+  45435: (ee, Pe, Ne) => {
+    (0, Ne(43574).h)()
   },
-  45706: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO.d
+  45485: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me.d
     });
-    var TO = MO(43635);
-    (0, TO.g)()
+    var Me = Ne(43531);
+    (0, Me.e)()
   },
-  44733: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => TO.g
+  44614: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me.f
     });
-    var TO = MO(43675);
-    (0, TO.e)()
+    var Me = Ne(43567);
+    (0, Me.b)()
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,195 +1,195 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  7863: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => gO,
-      g: () => LO,
-      i: () => zO
+  8013: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Re,
+      e: () => xe,
+      g: () => Le
     });
-    var TO = MO(1564),
-      SO = (MO(7866), MO(1489)),
-      HO = MO(1348),
-      IO = MO.n(HO),
-      uO = MO(1812),
-      kO = (MO(63), MO(6797)),
-      aO = MO(1844),
-      QO = MO(1386);
+    var Me = Ne(1623),
+      qe = (Ne(8019), Ne(1535)),
+      ye = Ne(1373),
+      Ye = Ne.n(ye),
+      te = Ne(1847),
+      le = (Ne(64), Ne(6840)),
+      se = Ne(1874),
+      Qe = Ne(1411);
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        children: DO,
-        label: MO,
-        className: HO,
-        circleInfoText: kO,
-        disabled: LO,
-        onLabelClick: gO
-      } = OO;
+        children: Pe,
+        label: Ne,
+        className: ye,
+        circleInfoText: le,
+        disabled: xe,
+        onLabelClick: Re
+      } = ee;
       const {
-        t: zO
-      } = (0, SO.E)(), EO = (0, QO.jsxs)(TO.b, {
+        t: Le
+      } = (0, qe.D)(), me = (0, Qe.jsxs)(Me.e, {
         level: 2,
         surface: "panel",
-        className: IO()("Label", {
-          ClickableLabel: void 0 !== gO
+        className: Ye()("Label", {
+          ClickableLabel: void 0 !== Re
         }),
-        onClick: gO,
-        children: [zO(MO), kO && (0, QO.jsx)(aO.b, {
+        onClick: Re,
+        children: [Le(Ne), le && (0, Qe.jsx)(se.b, {
           name: "circle-info"
         })]
       });
-      return (0, QO.jsxs)("div", {
-        className: IO()("LabeledInput", {
-          [HO]: HO,
-          DisabledLabelInput: LO
+      return (0, Qe.jsxs)("div", {
+        className: Ye()("LabeledInput", {
+          [ye]: ye,
+          DisabledLabelInput: xe
         }),
-        children: [kO && (0, QO.jsx)(uO.d, {
-          tooltipInner: (0, QO.jsx)("div", {
+        children: [le && (0, Qe.jsx)(te.i, {
+          tooltipInner: (0, Qe.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: zO(kO)
+            children: Le(le)
           }),
-          children: EO
-        }), !kO && EO, DO]
+          children: me
+        }), !le && me, Pe]
       })
     }
 
-    function gO(OO) {
+    function Re(ee) {
       let {
-        checked: DO,
-        setChecked: MO,
-        disabled: SO = !1,
-        ariaLabel: HO
-      } = OO;
-      return (0, QO.jsx)(TO.b, {
+        checked: Pe,
+        setChecked: Ne,
+        disabled: qe = !1,
+        ariaLabel: ye
+      } = ee;
+      return (0, Qe.jsx)(Me.e, {
         level: 2,
         surface: "panel",
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": SO || void 0,
-        onClick: OO => {
-          SO || MO(!DO)
+        "aria-disabled": qe || void 0,
+        onClick: ee => {
+          qe || Ne(!Pe)
         },
-        children: (0, QO.jsx)(kO.c, {
-          checked: DO,
-          onChange: OO => {
-            MO(OO.target.checked)
+        children: (0, Qe.jsx)(le.e, {
+          checked: Pe,
+          onChange: ee => {
+            Ne(ee.target.checked)
           },
-          disabled: SO,
-          ariaLabel: HO
+          disabled: qe,
+          ariaLabel: ye
         })
       })
     }
 
-    function zO(OO) {
+    function Le(ee) {
       let {
-        checked: DO,
-        setChecked: MO,
-        disabled: TO
-      } = OO;
-      return (0, QO.jsx)("div", {
-        className: IO()("SwitchContainer", {
-          SwitchContainerDisabled: TO
+        checked: Pe,
+        setChecked: Ne,
+        disabled: Me
+      } = ee;
+      return (0, Qe.jsx)("div", {
+        className: Ye()("SwitchContainer", {
+          SwitchContainerDisabled: Me
         }),
         onClick: () => {
-          TO || MO(!DO)
+          Me || Ne(!Pe)
         },
-        children: (0, QO.jsx)(kO.c, {
-          checked: DO,
-          onChange: OO => {
-            MO(OO.target.checked)
+        children: (0, Qe.jsx)(le.e, {
+          checked: Pe,
+          onChange: ee => {
+            Ne(ee.target.checked)
           },
-          disabled: !!TO
+          disabled: !!Me
         })
       })
     }
   },
-  7870: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => QO
+  8028: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(7078),
-      IO = MO(1489),
-      uO = MO(1564),
-      kO = MO(1386);
-    const aO = [...HO.p, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(7145),
+      Ye = Ne(1535),
+      te = Ne(1623),
+      le = Ne(1411);
+    const se = [...ye.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function QO(OO) {
+    function Qe(ee) {
       const {
-        disabled: DO,
-        hideWrapper: MO
-      } = OO, {
-        t: TO
-      } = (0, IO.E)(), SO = (OO.advancedMode ? aO.map((DO => [DO, OO.callbacks[DO]])) : HO.p.map((DO => [DO, OO.callbacks[DO]]))).map((OO => {
-        let [MO, TO] = OO;
-        return (0, kO.jsx)(LO, {
-          plugin: MO,
-          callbacks: TO,
-          disabled: DO
-        }, MO)
+        disabled: Pe,
+        hideWrapper: Ne
+      } = ee, {
+        t: Me
+      } = (0, Ye.D)(), qe = (ee.advancedMode ? se.map((Pe => [Pe, ee.callbacks[Pe]])) : ye.j.map((Pe => [Pe, ee.callbacks[Pe]]))).map((ee => {
+        let [Ne, Me] = ee;
+        return (0, le.jsx)(xe, {
+          plugin: Ne,
+          callbacks: Me,
+          disabled: Pe
+        }, Ne)
       }));
-      return MO ? (0, kO.jsx)("div", {
+      return Ne ? (0, le.jsx)("div", {
         className: "PluginsGrid",
-        children: SO
-      }) : (0, kO.jsxs)("div", {
+        children: qe
+      }) : (0, le.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, kO.jsx)("div", {
+        children: [(0, le.jsx)("div", {
           className: "SectionTitle",
-          children: TO("worldBuilder:pluginsSection")
-        }), (0, kO.jsx)(uO.b, {
+          children: Me("worldBuilder:pluginsSection")
+        }), (0, le.jsx)(te.e, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: SO
+          children: qe
         })]
       })
     }
 
-    function LO(OO) {
+    function xe(ee) {
       let {
-        plugin: DO,
+        plugin: Pe,
         callbacks: {
-          isEnabled: MO,
-          eZ: TO
+          isEnabled: Ne,
+          bZ: Me
         },
-        disabled: HO
-      } = OO;
+        disabled: ye
+      } = ee;
       const {
-        t: aO
-      } = (0, IO.E)(), QO = MO();
-      return (0, kO.jsxs)(uO.b, {
+        t: se
+      } = (0, Ye.D)(), Qe = Ne();
+      return (0, le.jsxs)(te.e, {
         level: 2,
-        className: SO()("PluginCard", {
-          PluginCardEnabled: QO,
-          PluginCardDisabledForm: HO
+        className: qe()("PluginCard", {
+          PluginCardEnabled: Qe,
+          PluginCardDisabledForm: ye
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": HO || void 0,
+        "aria-disabled": ye || void 0,
         onClick: () => {
-          HO || TO(!QO)
+          ye || Me(!Qe)
         },
-        children: [(0, kO.jsx)("div", {
+        children: [(0, le.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, kO.jsx)("img", {
-            src: `/textures/games/classic/customGames/${DO}.png`,
-            alt: DO
+          children: (0, le.jsx)("img", {
+            src: `/textures/games/classic/customGames/${Pe}.png`,
+            alt: Pe
           })
-        }), (0, kO.jsxs)("div", {
+        }), (0, le.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, kO.jsx)("div", {
+          children: [(0, le.jsx)("div", {
             className: "PluginCardTitle",
-            children: aO(gO[DO])
-          }), (0, kO.jsx)("div", {
+            children: se(Re[Pe])
+          }), (0, le.jsx)("div", {
             className: "PluginCardDescription",
-            children: aO(zO[DO])
+            children: se(Le[Pe])
           })]
-        }), (0, kO.jsx)("span", {
+        }), (0, le.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: aO(QO ? "general:on" : "general:off")
+          children: se(Qe ? "general:on" : "general:off")
         })]
       })
     }
-    const gO = {
+    const Re = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -198,7 +198,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      zO = {
+      Le = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -208,432 +208,432 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  7888: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => aO
+  8052: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se
     });
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(1489),
-      IO = MO(1844),
-      uO = MO(1386);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1535),
+      Ye = Ne(1874),
+      te = Ne(1411);
 
-    function kO(OO) {
+    function le(ee) {
       let {
-        textKey: DO,
-        allowed: MO
-      } = OO;
+        textKey: Pe,
+        allowed: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, HO.E)();
-      return (0, uO.jsxs)("li", {
-        className: SO()("PolicyListItem", MO ? "Allowed" : "NotAllowed"),
-        children: [(0, uO.jsx)(IO.b, {
-          name: MO ? "check" : "x"
-        }), (0, uO.jsx)("span", {
-          children: TO(DO)
+        t: Me
+      } = (0, ye.D)();
+      return (0, te.jsxs)("li", {
+        className: qe()("PolicyListItem", Ne ? "Allowed" : "NotAllowed"),
+        children: [(0, te.jsx)(Ye.b, {
+          name: Ne ? "check" : "x"
+        }), (0, te.jsx)("span", {
+          children: Me(Pe)
         })]
       })
     }
 
-    function aO(OO) {
+    function se(ee) {
       let {
-        allowed: DO,
-        notAllowed: MO
-      } = OO;
-      return (0, uO.jsxs)("ul", {
+        allowed: Pe,
+        notAllowed: Ne
+      } = ee;
+      return (0, te.jsxs)("ul", {
         className: "PolicyList",
-        children: [DO.map((OO => (0, uO.jsx)(kO, {
-          textKey: OO,
+        children: [Pe.map((ee => (0, te.jsx)(le, {
+          textKey: ee,
           allowed: !0
-        }, OO))), MO.map((OO => (0, uO.jsx)(kO, {
-          textKey: OO,
+        }, ee))), Ne.map((ee => (0, te.jsx)(le, {
+          textKey: ee,
           allowed: !1
-        }, OO)))]
+        }, ee)))]
       })
     }
   },
-  7881: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => xO,
-      g: () => XO
+  8041: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ue,
+      g: () => He
     });
-    var TO = MO(63),
-      SO = MO(3919),
-      HO = MO(1489),
-      IO = MO(7863),
-      uO = MO(1844),
-      kO = MO(1809),
-      aO = MO(1940),
-      QO = MO(7884),
-      LO = MO(7888),
-      gO = MO(1386);
-    const zO = SO.H.map((OO => `worldBuilder:publishingPolicy_${OO}`)),
-      EO = Object.keys(SO.I).map((OO => `worldBuilder:publishingPolicy_${OO}`));
+    var Me = Ne(64),
+      qe = Ne(3971),
+      ye = Ne(1535),
+      Ye = Ne(8013),
+      te = Ne(1874),
+      le = Ne(1838),
+      se = Ne(1974),
+      Qe = Ne(8050),
+      xe = Ne(8052),
+      Re = Ne(1411);
+    const Le = qe.N.map((ee => `worldBuilder:publishingPolicy_${ee}`)),
+      me = Object.keys(qe.O).map((ee => `worldBuilder:publishingPolicy_${ee}`));
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        onScrolledToEnd: DO
-      } = OO;
-      return (0, gO.jsx)(QO.d, {
+        onScrolledToEnd: Pe
+      } = ee;
+      return (0, Re.jsx)(Qe.d, {
         className: "PublishingPolicyRows",
-        onScrolledToEnd: DO,
-        children: (0, gO.jsx)(LO.e, {
-          allowed: zO,
-          notAllowed: EO
+        onScrolledToEnd: Pe,
+        children: (0, Re.jsx)(xe.b, {
+          allowed: Le,
+          notAllowed: me
         })
       })
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        onAnswer: DO
-      } = OO;
-      const [MO, SO] = (0, TO.useState)(!1), [HO, uO] = (0, TO.useState)(!1), aO = (0, TO.useCallback)((() => {
-        uO(!0)
+        onAnswer: Pe
+      } = ee;
+      const [Ne, qe] = (0, Me.useState)(!1), [ye, te] = (0, Me.useState)(!1), se = (0, Me.useCallback)((() => {
+        te(!0)
       }), []);
-      return (0, gO.jsxs)(kO.g, {
+      return (0, Re.jsxs)(le.j, {
         close: () => {
-          DO(!1)
+          Pe(!1)
         },
         className: "PublishingPolicyPopup",
         title: "worldBuilder:publishingPolicy",
         padStartsOn: "content",
         confirm: {
           text: "worldBuilder:publishAsGame",
-          disabled: !MO,
+          disabled: !Ne,
           onClick: () => {
-            DO(!0)
+            Pe(!0)
           }
         },
         cancel: {
           text: "general:cancel",
           onClick: () => {
-            DO(!1)
+            Pe(!1)
           }
         },
-        children: [(0, gO.jsx)(PO, {
-          onScrolledToEnd: aO
-        }), (0, gO.jsx)(IO.g, {
+        children: [(0, Re.jsx)(he, {
+          onScrolledToEnd: se
+        }), (0, Re.jsx)(Ye.e, {
           className: "PublishingPolicyAgree",
-          label: HO ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-          disabled: !HO,
+          label: ye ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+          disabled: !ye,
           onLabelClick: () => {
-            SO(!MO)
+            qe(!Ne)
           },
-          children: (0, gO.jsx)(IO.e, {
-            checked: MO,
-            setChecked: SO,
-            disabled: !HO
+          children: (0, Re.jsx)(Ye.c, {
+            checked: Ne,
+            setChecked: qe,
+            disabled: !ye
           })
         })]
       })
     }
 
-    function XO() {
+    function He() {
       const {
-        t: OO
-      } = (0, HO.E)(), [DO, MO] = (0, TO.useState)(!1);
-      return (0, gO.jsxs)(gO.Fragment, {
-        children: [(0, gO.jsxs)(aO.X, {
+        t: ee
+      } = (0, ye.D)(), [Pe, Ne] = (0, Me.useState)(!1);
+      return (0, Re.jsxs)(Re.Fragment, {
+        children: [(0, Re.jsxs)(se.Z, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            MO(!0)
+            Ne(!0)
           },
-          children: [(0, gO.jsx)(uO.b, {
+          children: [(0, Re.jsx)(te.b, {
             name: "shield-halved"
-          }), " ", OO("worldBuilder:publishingPolicy")]
-        }), DO && (0, gO.jsx)(kO.g, {
+          }), " ", ee("worldBuilder:publishingPolicy")]
+        }), Pe && (0, Re.jsx)(le.j, {
           close: () => {
-            MO(!1)
+            Ne(!1)
           },
           exitButton: !0,
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
-          children: (0, gO.jsx)(PO, {})
+          children: (0, Re.jsx)(he, {})
         })]
       })
     }
   },
-  7861: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => PO,
-      f: () => xO,
-      g: () => pO
+  8004: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => he,
+      f: () => ue,
+      j: () => Xe
     });
-    MO(63);
-    var TO = MO(1348),
-      SO = MO.n(TO),
-      HO = MO(383),
-      IO = MO(7078),
-      uO = MO(706),
-      kO = MO(7863),
-      aO = MO(5173),
-      QO = MO(1844),
-      LO = MO(1489),
-      gO = MO(7870),
-      zO = MO(1564),
-      EO = MO(1386);
+    Ne(64);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(449),
+      Ye = Ne(7145),
+      te = Ne(792),
+      le = Ne(8013),
+      se = Ne(5255),
+      Qe = Ne(1874),
+      xe = Ne(1535),
+      Re = Ne(8028),
+      Le = Ne(1623),
+      me = Ne(1411);
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        icon: DO,
-        title: MO,
-        disabled: TO,
-        children: HO
-      } = OO;
-      return (0, EO.jsxs)(zO.b, {
+        icon: Pe,
+        title: Ne,
+        disabled: Me,
+        children: ye
+      } = ee;
+      return (0, me.jsxs)(Le.e, {
         level: 3,
         surface: "control",
-        className: SO()("ManageCard", {
-          ManageCardDisabled: TO
+        className: qe()("ManageCard", {
+          ManageCardDisabled: Me
         }),
-        children: [(0, EO.jsxs)("div", {
+        children: [(0, me.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, EO.jsx)("div", {
+          children: [(0, me.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, EO.jsx)(QO.b, {
-              name: DO
+            children: (0, me.jsx)(Qe.b, {
+              name: Pe
             })
-          }), (0, EO.jsx)("div", {
-            children: (0, EO.jsx)("h2", {
+          }), (0, me.jsx)("div", {
+            children: (0, me.jsx)("h2", {
               className: "ManageCardTitle",
-              children: MO
+              children: Ne
             })
           })]
-        }), (0, EO.jsxs)("div", {
+        }), (0, me.jsxs)("div", {
           className: "ManageCardBody",
-          children: [HO, TO && (0, EO.jsx)("div", {
+          children: [ye, Me && (0, me.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function xO(OO) {
+    function ue(ee) {
       let {
-        label: DO,
-        caption: MO,
-        problem: TO,
-        children: SO
-      } = OO;
-      return (0, EO.jsxs)("div", {
+        label: Pe,
+        caption: Ne,
+        problem: Me,
+        children: qe
+      } = ee;
+      return (0, me.jsxs)("div", {
         className: "ManageStackedField",
-        children: [void 0 !== DO && (0, EO.jsx)("div", {
+        children: [void 0 !== Pe && (0, me.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: DO
-        }), SO, TO && (0, EO.jsx)("div", {
+          children: Pe
+        }), qe, Me && (0, me.jsx)("div", {
           className: "ManageStackedFieldProblem",
-          children: TO
-        }), !TO && MO && (0, EO.jsx)("div", {
+          children: Me
+        }), !Me && Ne && (0, me.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: MO
+          children: Ne
         })]
       })
     }
 
-    function XO(OO) {
+    function He(ee) {
       let {
-        label: DO,
-        caption: MO,
-        disabled: TO,
-        children: HO
-      } = OO;
-      return (0, EO.jsxs)("div", {
-        className: SO()("ManageField", {
-          ManageFieldDisabled: TO
+        label: Pe,
+        caption: Ne,
+        disabled: Me,
+        children: ye
+      } = ee;
+      return (0, me.jsxs)("div", {
+        className: qe()("ManageField", {
+          ManageFieldDisabled: Me
         }),
-        children: [(0, EO.jsxs)("div", {
+        children: [(0, me.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, EO.jsx)("div", {
+          children: [(0, me.jsx)("div", {
             className: "ManageFieldLabel",
-            children: DO
-          }), (0, EO.jsx)("div", {
+            children: Pe
+          }), (0, me.jsx)("div", {
             className: "ManageFieldCaption",
-            children: MO
+            children: Ne
           })]
-        }), (0, EO.jsx)("div", {
+        }), (0, me.jsx)("div", {
           className: "ManageFieldControl",
-          children: HO
+          children: ye
         })]
       })
     }
 
-    function pO(OO) {
-      var DO, MO;
+    function Xe(ee) {
+      var Pe, Ne;
       let {
-        schematicData: TO,
-        updateSchematicData: SO,
-        publishFormEnabled: QO,
-        formEnabled: zO
-      } = OO;
+        schematicData: Me,
+        updateSchematicData: qe,
+        publishFormEnabled: Qe,
+        formEnabled: Le
+      } = ee;
       const {
-        t: xO
-      } = (0, LO.E)(), pO = !QO, wO = {
+        t: ue
+      } = (0, xe.D)(), Xe = !Qe, de = {
         tpRequests: {
-          isEnabled: () => !TO.disableTpRequests,
-          eZ: OO => SO("disableTpRequests", !OO)
+          isEnabled: () => !Me.disableTpRequests,
+          bZ: ee => qe("disableTpRequests", !ee)
         },
         spawnProtection: {
-          isEnabled: () => !TO.disableSpawnProtection,
-          eZ: OO => SO("disableSpawnProtection", !OO)
+          isEnabled: () => !Me.disableSpawnProtection,
+          bZ: ee => qe("disableSpawnProtection", !ee)
         },
         spawnReset: {
-          isEnabled: () => !!TO.enableSpawnReset,
-          eZ: OO => SO("enableSpawnReset", OO)
+          isEnabled: () => !!Me.enableSpawnReset,
+          bZ: ee => qe("enableSpawnReset", ee)
         },
         smpMarketplace: {
-          isEnabled: () => !!TO.enableSmpMarketplace,
-          eZ: OO => SO("enableSmpMarketplace", OO)
+          isEnabled: () => !!Me.enableSmpMarketplace,
+          bZ: ee => qe("enableSmpMarketplace", ee)
         },
         survivalGuns: {
-          isEnabled: () => !!TO.enableSurvivalGuns,
-          eZ: OO => SO("enableSurvivalGuns", OO)
+          isEnabled: () => !!Me.enableSurvivalGuns,
+          bZ: ee => qe("enableSurvivalGuns", ee)
         },
         fallDamage: {
-          isEnabled: () => !TO.disableFallDamage,
-          eZ: OO => SO("disableFallDamage", !OO)
+          isEnabled: () => !Me.disableFallDamage,
+          bZ: ee => qe("disableFallDamage", !ee)
         },
         dayNight: {
-          isEnabled: () => !!TO.enableDayNight,
-          eZ: OO => SO("enableDayNight", OO)
+          isEnabled: () => !!Me.enableDayNight,
+          bZ: ee => qe("enableDayNight", ee)
         }
       };
-      return (0, EO.jsxs)(EO.Fragment, {
-        children: [!1 === TO.schematicContainsSpawnBlock && (0, EO.jsx)("div", {
+      return (0, me.jsxs)(me.Fragment, {
+        children: [!1 === Me.schematicContainsSpawnBlock && (0, me.jsx)("div", {
           className: "ManageWarningBanner",
-          children: xO("worldBuilder:mustContainSpawnBlock")
-        }), (0, EO.jsxs)("div", {
+          children: ue("worldBuilder:mustContainSpawnBlock")
+        }), (0, me.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, EO.jsxs)(PO, {
+          children: [(0, me.jsxs)(he, {
             icon: "globe",
-            title: xO("worldBuilder:worldRulesSection"),
-            disabled: !zO,
-            children: [(0, EO.jsx)(XO, {
-              label: xO("classic:defaultGamemode"),
-              caption: xO("classic:defaultGamemodeDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(aO.d, {
+            title: ue("worldBuilder:worldRulesSection"),
+            disabled: !Le,
+            children: [(0, me.jsx)(He, {
+              label: ue("classic:defaultGamemode"),
+              caption: ue("classic:defaultGamemodeDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(se.d, {
                 controlClassName: "ManageDropdown",
-                options: IO.M.map((OO => ({
-                  value: OO,
-                  label: HO.A[OO]
+                options: Ye.z.map((ee => ({
+                  value: ee,
+                  label: ye.s[ee]
                 }))),
-                value: TO.defaultGamemode,
-                onChange: OO => SO("defaultGamemode", OO.value)
+                value: Me.defaultGamemode,
+                onChange: ee => qe("defaultGamemode", ee.value)
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:voidDeathHeight"),
-              caption: xO("classic:voidDeathHeightDescription"),
-              disabled: pO,
-              children: (0, EO.jsxs)("div", {
+            }), (0, me.jsx)(He, {
+              label: ue("classic:voidDeathHeight"),
+              caption: ue("classic:voidDeathHeightDescription"),
+              disabled: Xe,
+              children: (0, me.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, EO.jsx)("input", {
+                children: [(0, me.jsx)("input", {
                   type: "number",
-                  max: uO.G,
-                  value: null !== (DO = TO.voidDeathHeight) && void 0 !== DO ? DO : "",
-                  onChange: OO => {
-                    const DO = parseInt(OO.target.value);
-                    SO("voidDeathHeight", DO)
+                  max: te.A,
+                  value: null !== (Pe = Me.voidDeathHeight) && void 0 !== Pe ? Pe : "",
+                  onChange: ee => {
+                    const Pe = parseInt(ee.target.value);
+                    qe("voidDeathHeight", Pe)
                   }
-                }), (0, EO.jsx)("span", {
+                }), (0, me.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: xO("worldBuilder:blocksUnit")
+                  children: ue("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:worldBorder"),
-              caption: xO("classic:worldBorderDescription"),
-              disabled: pO,
-              children: (0, EO.jsxs)("div", {
+            }), (0, me.jsx)(He, {
+              label: ue("classic:worldBorder"),
+              caption: ue("classic:worldBorderDescription"),
+              disabled: Xe,
+              children: (0, me.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, EO.jsx)("input", {
+                children: [(0, me.jsx)("input", {
                   type: "number",
-                  min: uO.P,
-                  max: uO.J,
-                  placeholder: xO("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (MO = TO.worldBorder) && void 0 !== MO ? MO : "",
-                  onChange: OO => {
-                    const DO = parseInt(OO.target.value);
-                    SO("worldBorder", isNaN(DO) ? null : DO)
+                  min: te.H,
+                  max: te.D,
+                  placeholder: ue("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (Ne = Me.worldBorder) && void 0 !== Ne ? Ne : "",
+                  onChange: ee => {
+                    const Pe = parseInt(ee.target.value);
+                    qe("worldBorder", isNaN(Pe) ? null : Pe)
                   }
-                }), (0, EO.jsx)("span", {
+                }), (0, me.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: xO("worldBuilder:blocksUnit")
+                  children: ue("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:disableMobs"),
-              caption: xO("classic:disableMobsDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(kO.i, {
-                checked: TO.disableMobs,
-                setChecked: OO => SO("disableMobs", OO),
-                disabled: pO
+            }), (0, me.jsx)(He, {
+              label: ue("classic:disableMobs"),
+              caption: ue("classic:disableMobsDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(le.g, {
+                checked: Me.disableMobs,
+                setChecked: ee => qe("disableMobs", ee),
+                disabled: Xe
               })
             })]
-          }), (0, EO.jsxs)(PO, {
+          }), (0, me.jsxs)(he, {
             icon: "user-group",
-            title: xO("worldBuilder:playerAndLobbySection"),
-            disabled: !zO,
-            children: [(0, EO.jsx)(XO, {
-              label: xO("classic:disableKeepInventory"),
-              caption: xO("classic:disableKeepInventoryDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(kO.i, {
-                checked: TO.disableKeepInventory,
-                setChecked: OO => SO("disableKeepInventory", OO),
-                disabled: pO
+            title: ue("worldBuilder:playerAndLobbySection"),
+            disabled: !Le,
+            children: [(0, me.jsx)(He, {
+              label: ue("classic:disableKeepInventory"),
+              caption: ue("classic:disableKeepInventoryDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(le.g, {
+                checked: Me.disableKeepInventory,
+                setChecked: ee => qe("disableKeepInventory", ee),
+                disabled: Xe
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:persistInventory"),
-              caption: xO("classic:persistInventoryDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(aO.d, {
+            }), (0, me.jsx)(He, {
+              label: ue("classic:persistInventory"),
+              caption: ue("classic:persistInventoryDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(se.d, {
                 controlClassName: "ManageDropdown",
-                options: IO.r.map((OO => ({
-                  value: OO,
-                  label: HO.l[OO]
+                options: Ye.l.map((ee => ({
+                  value: ee,
+                  label: ye.g[ee]
                 }))),
-                value: TO.persistInventory,
-                onChange: OO => SO("persistInventory", OO.value)
+                value: Me.persistInventory,
+                onChange: ee => qe("persistInventory", ee.value)
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:persistWorld"),
-              caption: xO("classic:persistWorldDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(kO.i, {
-                checked: TO.persistWorld,
-                setChecked: OO => SO("persistWorld", OO),
-                disabled: pO
+            }), (0, me.jsx)(He, {
+              label: ue("classic:persistWorld"),
+              caption: ue("classic:persistWorldDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(le.g, {
+                checked: Me.persistWorld,
+                setChecked: ee => qe("persistWorld", ee),
+                disabled: Xe
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:disableLobbySpawn"),
-              caption: xO("classic:disableLobbySpawnDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(kO.i, {
-                checked: TO.disableLobbySpawn,
-                setChecked: OO => SO("disableLobbySpawn", OO),
-                disabled: pO
+            }), (0, me.jsx)(He, {
+              label: ue("classic:disableLobbySpawn"),
+              caption: ue("classic:disableLobbySpawnDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(le.g, {
+                checked: Me.disableLobbySpawn,
+                setChecked: ee => qe("disableLobbySpawn", ee),
+                disabled: Xe
               })
-            }), (0, EO.jsx)(XO, {
-              label: xO("classic:hideLobbyCode"),
-              caption: xO("classic:hideLobbyCodeDescription"),
-              disabled: pO,
-              children: (0, EO.jsx)(kO.i, {
-                checked: TO.hideLobbyCode,
-                setChecked: OO => SO("hideLobbyCode", OO),
-                disabled: pO
+            }), (0, me.jsx)(He, {
+              label: ue("classic:hideLobbyCode"),
+              caption: ue("classic:hideLobbyCodeDescription"),
+              disabled: Xe,
+              children: (0, me.jsx)(le.g, {
+                checked: Me.hideLobbyCode,
+                setChecked: ee => qe("hideLobbyCode", ee),
+                disabled: Xe
               })
             })]
           })]
-        }), (0, EO.jsx)(PO, {
+        }), (0, me.jsx)(he, {
           icon: "layer-group",
-          title: xO("worldBuilder:pluginsSection"),
-          disabled: !zO,
-          children: (0, EO.jsx)(gO.d, {
-            callbacks: wO,
-            disabled: pO,
+          title: ue("worldBuilder:pluginsSection"),
+          disabled: !Le,
+          children: (0, me.jsx)(Re.c, {
+            callbacks: de,
+            disabled: Xe,
             advancedMode: !0,
             hideWrapper: !0
           })
@@ -641,150 +641,150 @@ export const modules = {
       })
     }
   },
-  7858: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => xD,
-      b: () => PD,
-      c: () => ED,
-      f: () => XD
+  8002: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      j: () => uP,
+      e: () => hP,
+      f: () => mP,
+      m: () => HP
     });
-    var TO = MO(63),
-      SO = MO(1804),
-      HO = MO(1940),
-      IO = MO(2236),
-      uO = MO(1489),
-      kO = MO(1951),
-      aO = MO(1812),
-      QO = MO(1844),
-      LO = MO(372),
-      gO = MO(7861),
-      zO = MO(7873),
-      EO = MO(1348),
-      PO = MO.n(EO),
-      xO = MO(2071),
-      XO = MO(1989),
-      pO = MO(2951),
-      wO = MO(1410),
-      CO = MO(7848),
-      ZO = MO(7900),
-      KO = MO(6797),
-      UO = MO(1943),
-      sO = MO(7891),
-      AO = MO(7888),
-      RO = MO(1602),
-      jO = MO(2386),
-      eO = MO(662),
-      yO = MO(2186);
-    const iO = 2048,
-      YO = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
-      WO = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
-    class fO extends Error {}
-    class NO extends Error {}
-    class lO extends Error {}
-    var dO = MO(1386);
-    const qO = 50,
-      hO = .3;
+    var Me = Ne(64),
+      qe = Ne(1834),
+      ye = Ne(1974),
+      Ye = Ne(2327),
+      te = Ne(1535),
+      le = Ne(1982),
+      se = Ne(1847),
+      Qe = Ne(1874),
+      xe = Ne(437),
+      Re = Ne(8004),
+      Le = Ne(8033),
+      me = Ne(1373),
+      he = Ne.n(me),
+      ue = Ne(2107),
+      He = Ne(2006),
+      Xe = Ne(3036),
+      de = Ne(1458),
+      Ve = Ne(7976),
+      Fe = Ne(8062),
+      Se = Ne(6840),
+      Ze = Ne(1979),
+      je = Ne(8057),
+      Ke = Ne(8052),
+      ze = Ne(1658),
+      We = Ne(2429),
+      ke = Ne(742),
+      De = Ne(2275);
+    const Je = 2048,
+      ve = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
+      pe = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
+    class Ae extends Error {}
+    class ne extends Error {}
+    class Ue extends Error {}
+    var we = Ne(1411);
+    const Ee = 50,
+      Te = .3;
 
-    function rO(OO, DO) {
-      const MO = document.createElement("canvas"),
+    function oe(ee, Pe) {
+      const Ne = document.createElement("canvas"),
         {
-          width: TO,
-          height: SO
-        } = function(OO, DO) {
-          const MO = Math.min(1, iO / Math.max(OO, DO));
+          width: Me,
+          height: qe
+        } = function(ee, Pe) {
+          const Ne = Math.min(1, Je / Math.max(ee, Pe));
           return {
-            width: Math.max(1, Math.round(OO * MO)),
-            height: Math.max(1, Math.round(DO * MO))
+            width: Math.max(1, Math.round(ee * Ne)),
+            height: Math.max(1, Math.round(Pe * Ne))
           }
-        }(OO.naturalWidth, OO.naturalHeight);
-      MO.width = TO, MO.height = SO;
-      const HO = MO.getContext("2d");
-      if (!HO) throw new Error(`No 2d context for a ${TO}x${SO} canvas`);
-      HO.imageSmoothingQuality = "high", HO.drawImage(OO, 0, 0, TO, SO);
-      let IO = .92,
-        uO = MO.toDataURL("image/jpeg", IO);
-      for (; .75 * uO.length > DO && IO > .05;) IO -= .05, uO = MO.toDataURL("image/jpeg", IO);
-      if (!uO.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${TO}x${SO} canvas`);
+        }(ee.naturalWidth, ee.naturalHeight);
+      Ne.width = Me, Ne.height = qe;
+      const ye = Ne.getContext("2d");
+      if (!ye) throw new Error(`No 2d context for a ${Me}x${qe} canvas`);
+      ye.imageSmoothingQuality = "high", ye.drawImage(ee, 0, 0, Me, qe);
+      let Ye = .92,
+        te = Ne.toDataURL("image/jpeg", Ye);
+      for (; .75 * te.length > Pe && Ye > .05;) Ye -= .05, te = Ne.toDataURL("image/jpeg", Ye);
+      if (!te.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${Me}x${qe} canvas`);
       return {
-        dataUrl: uO,
-        finalQuality: IO
+        dataUrl: te,
+        finalQuality: Ye
       }
     }
-    async function cO(OO) {
-      const DO = await
-      function(OO) {
-        return new Promise(((DO, MO) => {
-          const TO = new FileReader;
-          TO.onload = () => DO(TO.result), TO.onerror = () => {
-            var OO;
-            return MO(null !== (OO = TO.error) && void 0 !== OO ? OO : new Error("Couldn't read the file"))
-          }, TO.readAsDataURL(OO)
+    async function ge(ee) {
+      const Pe = await
+      function(ee) {
+        return new Promise(((Pe, Ne) => {
+          const Me = new FileReader;
+          Me.onload = () => Pe(Me.result), Me.onerror = () => {
+            var ee;
+            return Ne(null !== (ee = Me.error) && void 0 !== ee ? ee : new Error("Couldn't read the file"))
+          }, Me.readAsDataURL(ee)
         }))
-      }(OO), MO = await
-      function(OO) {
-        return new Promise(((DO, MO) => {
-          const TO = new Image;
-          TO.onload = () => DO(TO), TO.onerror = () => MO(new lO("Failed to load image")), TO.src = OO
+      }(ee), Ne = await
+      function(ee) {
+        return new Promise(((Pe, Ne) => {
+          const Me = new Image;
+          Me.onload = () => Pe(Me), Me.onerror = () => Ne(new Ue("Failed to load image")), Me.src = ee
         }))
-      }(DO);
-      if (0 === MO.naturalWidth || 0 === MO.naturalHeight) throw new lO(`Image has no size (${MO.naturalWidth}x${MO.naturalHeight})`);
-      if (MO.naturalHeight > MO.naturalWidth) throw new fO;
-      const TO = 1024 * qO,
+      }(Pe);
+      if (0 === Ne.naturalWidth || 0 === Ne.naturalHeight) throw new Ue(`Image has no size (${Ne.naturalWidth}x${Ne.naturalHeight})`);
+      if (Ne.naturalHeight > Ne.naturalWidth) throw new Ae;
+      const Me = 1024 * Ee,
         {
-          dataUrl: SO,
-          finalQuality: HO
-        } = rO(MO, TO);
-      if (Math.ceil(.75 * SO.length) > TO) throw new NO;
+          dataUrl: qe,
+          finalQuality: ye
+        } = oe(Ne, Me);
+      if (Math.ceil(.75 * qe.length) > Me) throw new ne;
       return {
-        base64Jpg: SO,
-        heavilyCompressed: HO < hO
+        base64Jpg: qe,
+        heavilyCompressed: ye < Te
       }
     }
 
-    function JO(OO) {
-      var DO;
+    function Ge(ee) {
+      var Pe;
       let {
-        schematicId: MO,
-        hasReadUploadPolicy: SO,
-        onPolicyValidationError: kO,
-        onThumbnailReady: aO
-      } = OO;
+        schematicId: Ne,
+        hasReadUploadPolicy: qe,
+        onPolicyValidationError: le,
+        onThumbnailReady: se
+      } = ee;
       const {
-        t: gO
-      } = (0, uO.E)(), [zO, EO] = (0, TO.useState)(null), [xO, XO] = (0, TO.useState)(""), [pO, wO] = (0, TO.useState)(""), [CO, UO] = (0, TO.useState)(!0), [sO, AO] = (0, TO.useState)(!1), RO = (0, TO.useRef)(!1), [iO, qO] = (0, TO.useState)(null), [hO, rO] = (0, TO.useState)(!1), [JO, BO] = (0, TO.useState)(!1), mO = (0, TO.useRef)(0), FO = OO => (qO(null), rO(!1), EO(null), XO(OO), ++mO.current), {
-        getRootProps: tO,
-        getInputProps: oO,
-        isDragActive: vO
-      } = (0, ZO.c)({
+        t: Re
+      } = (0, te.D)(), [Le, me] = (0, Me.useState)(null), [ue, He] = (0, Me.useState)(""), [Xe, de] = (0, Me.useState)(""), [Ve, Ze] = (0, Me.useState)(!0), [je, Ke] = (0, Me.useState)(!1), ze = (0, Me.useRef)(!1), [Je, Ee] = (0, Me.useState)(null), [Te, oe] = (0, Me.useState)(!1), [Ge, re] = (0, Me.useState)(!1), Be = (0, Me.useRef)(0), Ce = ee => (Ee(null), oe(!1), me(null), He(ee), ++Be.current), {
+        getRootProps: fe,
+        getInputProps: Ie,
+        isDragActive: ie
+      } = (0, Fe.e)({
         accept: {
-          "image/*": YO
+          "image/*": ve
         },
         multiple: !1,
-        onDropRejected: OO => {
-          OO.some((OO => OO.errors.some((OO => "file-invalid-type" === OO.code)))) && (FO(""), qO(gO("feedback:fileTypeImages")))
+        onDropRejected: ee => {
+          ee.some((ee => ee.errors.some((ee => "file-invalid-type" === ee.code)))) && (Ce(""), Ee(Re("feedback:fileTypeImages")))
         },
-        onDrop: async OO => {
-          if (0 === OO.length) return;
-          const DO = OO[0],
-            MO = FO(DO.name);
+        onDrop: async ee => {
+          if (0 === ee.length) return;
+          const Pe = ee[0],
+            Ne = Ce(Pe.name);
           try {
-            const OO = await cO(DO);
-            if (MO !== mO.current) return;
-            EO(OO), rO(OO.heavilyCompressed)
-          } catch (TO) {
-            if (MO !== mO.current) return;
-            const OO = function(OO, DO) {
-              if (OO instanceof fO) return {
+            const ee = await ge(Pe);
+            if (Ne !== Be.current) return;
+            me(ee), oe(ee.heavilyCompressed)
+          } catch (Me) {
+            if (Ne !== Be.current) return;
+            const ee = function(ee, Pe) {
+              if (ee instanceof Ae) return {
                 key: "thumbnail:portraitImagesNotAllowed",
                 reportCode: null
               };
-              if (OO instanceof NO) return {
+              if (ee instanceof ne) return {
                 key: "thumbnail:couldNotCompressImage",
                 reportCode: null
               };
-              if (OO instanceof lO) {
-                const OO = DO.name.toLowerCase();
-                return WO.has(DO.type) || YO.some((DO => OO.endsWith(DO))) ? {
+              if (ee instanceof Ue) {
+                const ee = Pe.name.toLowerCase();
+                return pe.has(Pe.type) || ve.some((Pe => ee.endsWith(Pe))) ? {
                   key: "thumbnail:failedToUploadImage",
                   reportCode: "thumbnail_decode"
                 } : {
@@ -796,308 +796,308 @@ export const modules = {
                 key: "thumbnail:failedToUploadImage",
                 reportCode: "thumbnail_process"
               }
-            }(TO, DO);
-            null !== OO.reportCode && (0, jO.reportClientError)("uncaught", TO, OO.reportCode), qO(gO(OO.key, OO.params))
+            }(Me, Pe);
+            null !== ee.reportCode && (0, We.reportClientError)("uncaught", Me, ee.reportCode), Ee(Re(ee.key, ee.params))
           }
         },
         useFsAccessApi: !1
-      }), VO = xO.length <= 30 ? xO : `${xO.slice(0,27)}...`, bO = null !== (DO = null === zO || void 0 === zO ? void 0 : zO.base64Jpg) && void 0 !== DO ? DO : null, GO = pO.trim(), nO = GO.length >= LO.k && GO.length <= LO.g, OD = JO && !zO && !iO, DD = JO && !nO;
-      return (0, dO.jsxs)("div", {
+      }), Oe = ue.length <= 30 ? ue : `${ue.slice(0,27)}...`, ce = null !== (Pe = null === Le || void 0 === Le ? void 0 : Le.base64Jpg) && void 0 !== Pe ? Pe : null, ae = Xe.trim(), be = ae.length >= xe.g && ae.length <= xe.e, eP = Ge && !Le && !Je, PP = Ge && !be;
+      return (0, we.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, dO.jsxs)("div", {
-          ...tO({
-            className: PO()("ThumbnailUploadDropzone", {
-              ActiveDrag: vO,
-              ValidationError: OD
+        children: [(0, we.jsxs)("div", {
+          ...fe({
+            className: he()("ThumbnailUploadDropzone", {
+              ActiveDrag: ie,
+              ValidationError: eP
             })
           }),
-          children: [(0, dO.jsx)("input", {
-            ...oO()
-          }), !vO && bO ? (0, dO.jsxs)(dO.Fragment, {
-            children: [(0, dO.jsxs)("div", {
+          children: [(0, we.jsx)("input", {
+            ...Ie()
+          }), !ie && ce ? (0, we.jsxs)(we.Fragment, {
+            children: [(0, we.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, dO.jsxs)("div", {
+              children: [(0, we.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, dO.jsx)("div", {
+                children: [(0, we.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, dO.jsx)("div", {
+                }), (0, we.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, dO.jsx)("img", {
-                    src: bO,
+                  children: (0, we.jsx)("img", {
+                    src: ce,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, dO.jsxs)("div", {
+              }), (0, we.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, dO.jsx)("div", {
+                children: [(0, we.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, dO.jsx)("div", {
+                }), (0, we.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, dO.jsx)("img", {
-                    src: bO,
+                  children: (0, we.jsx)("img", {
+                    src: ce,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, dO.jsxs)("div", {
-              children: [(0, dO.jsx)("div", {
+            }), (0, we.jsxs)("div", {
+              children: [(0, we.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: VO
-              }), (0, dO.jsx)("div", {
+                children: Oe
+              }), (0, we.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: gO("thumbnail:preview")
+                children: Re("thumbnail:preview")
               })]
             })]
-          }) : (0, dO.jsxs)(dO.Fragment, {
-            children: [(0, dO.jsx)("div", {
+          }) : (0, we.jsxs)(we.Fragment, {
+            children: [(0, we.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, dO.jsx)(QO.b, {
+              children: (0, we.jsx)(Qe.b, {
                 name: "image"
               })
-            }), (0, dO.jsx)("div", {
+            }), (0, we.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: gO("thumbnail:dragImageHere")
+              children: Re("thumbnail:dragImageHere")
             })]
           })]
-        }), OD && (0, dO.jsx)("div", {
+        }), eP && (0, we.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: gO("thumbnail:imageRequired")
-        }), (0, dO.jsx)(IO.b, {
-          className: PO()("ThumbnailUploadNameInput", {
-            ValidationError: DD
+          children: Re("thumbnail:imageRequired")
+        }), (0, we.jsx)(Ye.b, {
+          className: he()("ThumbnailUploadNameInput", {
+            ValidationError: PP
           }),
-          placeholderText: gO("thumbnail:thumbnailName"),
-          defaultValue: pO,
-          onValueChange: OO => {
-            wO(OO)
+          placeholderText: Re("thumbnail:thumbnailName"),
+          defaultValue: Xe,
+          onValueChange: ee => {
+            de(ee)
           },
-          maxLength: LO.g
-        }), DD && (0, dO.jsx)("div", {
+          maxLength: xe.e
+        }), PP && (0, we.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: gO("thumbnail:nameRequired", {
-            min: LO.k,
-            max: LO.g
+          children: Re("thumbnail:nameRequired", {
+            min: xe.g,
+            max: xe.e
           })
-        }), (0, dO.jsxs)("label", {
+        }), (0, we.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, dO.jsx)(KO.c, {
-            checked: CO,
-            onChange: OO => {
-              UO(OO.target.checked)
+          children: [(0, we.jsx)(Se.e, {
+            checked: Ve,
+            onChange: ee => {
+              Ze(ee.target.checked)
             }
-          }), gO("thumbnail:setAsThumbnailOnceApproved")]
-        }), hO && (0, dO.jsx)("div", {
+          }), Re("thumbnail:setAsThumbnailOnceApproved")]
+        }), Te && (0, we.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: gO("thumbnail:heavyCompressionWarning")
-        }), iO && (0, dO.jsx)("div", {
+          children: Re("thumbnail:heavyCompressionWarning")
+        }), Je && (0, we.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: iO
-        }), (0, dO.jsx)(HO.m, {
-          disabled: sO,
+          children: Je
+        }), (0, we.jsx)(ye.m, {
+          disabled: je,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (BO(!0), !RO.current && zO && nO && SO) {
-              RO.current = !0, AO(!0), qO(null);
+            if (re(!0), !ze.current && Le && be && qe) {
+              ze.current = !0, Ke(!0), Ee(null);
               try {
-                await aO(zO.base64Jpg, GO, CO ? MO : null)
-              } catch (OO) {
-                const DO = function(OO) {
-                  var DO;
-                  if (OO instanceof eO.b && OO.errorMessageForUser) return {
-                    key: OO.errorMessageForUser,
-                    params: null !== (DO = OO.errorMessageTranslationParams) && void 0 !== DO ? DO : void 0,
+                await se(Le.base64Jpg, ae, Ve ? Ne : null)
+              } catch (ee) {
+                const Pe = function(ee) {
+                  var Pe;
+                  if (ee instanceof ke.b && ee.errorMessageForUser) return {
+                    key: ee.errorMessageForUser,
+                    params: null !== (Pe = ee.errorMessageTranslationParams) && void 0 !== Pe ? Pe : void 0,
                     reportCode: null
                   };
-                  const MO = `thumbnail_upload_${(0,yO.g)(OO)}`;
-                  return OO instanceof eO.b && 429 === OO.httpCode ? {
+                  const Ne = `thumbnail_upload_${(0,De.h)(ee)}`;
+                  return ee instanceof ke.b && 429 === ee.httpCode ? {
                     key: "homePage:changeNameTooFast",
-                    reportCode: MO
-                  } : (0, yO.b)(OO) ? {
+                    reportCode: Ne
+                  } : (0, De.c)(ee) ? {
                     key: "homePage:onboardingNameNoAccount",
-                    reportCode: MO
+                    reportCode: Ne
                   } : {
                     key: "thumbnail:failedToUploadImage",
-                    reportCode: MO
+                    reportCode: Ne
                   }
-                }(OO);
-                null !== DO.reportCode && (0, jO.reportClientError)("uncaught", OO, DO.reportCode), qO(gO(DO.key, DO.params))
+                }(ee);
+                null !== Pe.reportCode && (0, We.reportClientError)("uncaught", ee, Pe.reportCode), Ee(Re(Pe.key, Pe.params))
               } finally {
-                RO.current = !1, AO(!1)
+                ze.current = !1, Ke(!1)
               }
-            } else SO || kO()
+            } else qe || le()
           },
-          children: gO(sO ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: Re(je ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const BO = 2e3;
+    const re = 2e3;
 
-    function mO(OO) {
+    function Be(ee) {
       let {
-        schematicId: DO,
-        ownedThumbnailCount: MO,
-        onClose: SO,
-        onThumbnailReady: HO
-      } = OO;
+        schematicId: Pe,
+        ownedThumbnailCount: Ne,
+        onClose: qe,
+        onThumbnailReady: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, uO.E)(), {
-        userContext: aO
-      } = (0, wO.d)(), [gO, zO] = (0, TO.useState)(!1), [EO, xO] = (0, TO.useState)(!1), [XO, pO] = (0, TO.useState)(!1), CO = (0, TO.useRef)(), {
-        loading: ZO,
-        eligibility: jO
-      } = (0, sO.c)(), eO = (0, sO.f)();
-      (0, TO.useEffect)((() => () => {
-        clearTimeout(CO.current)
+        t: Ye
+      } = (0, te.D)(), {
+        userContext: se
+      } = (0, de.d)(), [Re, Le] = (0, Me.useState)(!1), [me, ue] = (0, Me.useState)(!1), [He, Xe] = (0, Me.useState)(!1), Ve = (0, Me.useRef)(), {
+        loading: Fe,
+        eligibility: We
+      } = (0, je.b)(), ke = (0, je.e)();
+      (0, Me.useEffect)((() => () => {
+        clearTimeout(Ve.current)
       }), []);
-      const yO = [];
-      aO.isLoggedIn() || yO.push(IO("thumbnail:mustBeLoggedInToUpload")), MO >= LO.X && yO.push(IO("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: LO.X
+      const De = [];
+      se.isLoggedIn() || De.push(Ye("thumbnail:mustBeLoggedInToUpload")), Ne >= xe.R && De.push(Ye("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: xe.R
       }));
-      const iO = null === jO || void 0 === jO ? void 0 : jO.thumbnailUploadWait;
-      if (iO && yO.push(eO("accountAge" === iO.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", iO.until)), !gO && yO.length > 0) return (0, dO.jsxs)(dO.Fragment, {
-        children: [(0, dO.jsx)(RO.b, {
+      const Je = null === We || void 0 === We ? void 0 : We.thumbnailUploadWait;
+      if (Je && De.push(ke("accountAge" === Je.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", Je.until)), !Re && De.length > 0) return (0, we.jsxs)(we.Fragment, {
+        children: [(0, we.jsx)(ze.b, {
           role: "heading",
           "aria-level": 1,
-          children: IO("thumbnail:cannotUploadThumbnail")
-        }), (0, dO.jsx)("div", {
+          children: Ye("thumbnail:cannotUploadThumbnail")
+        }), (0, we.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: yO.map((OO => (0, dO.jsxs)("div", {
+          children: De.map((ee => (0, we.jsxs)("div", {
             className: "CannotUploadThumbnailItem",
-            children: [(0, dO.jsx)(QO.b, {
+            children: [(0, we.jsx)(Qe.b, {
               name: "triangle-exclamation"
-            }), (0, dO.jsx)("span", {
-              children: OO
+            }), (0, we.jsx)("span", {
+              children: ee
             })]
-          }, OO)))
+          }, ee)))
         })]
       });
-      if (ZO) return (0, dO.jsxs)(dO.Fragment, {
-        children: [(0, dO.jsx)(RO.b, {
+      if (Fe) return (0, we.jsxs)(we.Fragment, {
+        children: [(0, we.jsx)(ze.b, {
           role: "heading",
           "aria-level": 1,
-          children: IO("thumbnail:uploadThumbnail")
-        }), (0, dO.jsx)("div", {
+          children: Ye("thumbnail:uploadThumbnail")
+        }), (0, we.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: (0, dO.jsx)(kO.c, {})
+          children: (0, we.jsx)(le.b, {})
         })]
       });
-      return (0, dO.jsxs)(dO.Fragment, {
-        children: [(0, dO.jsx)(RO.b, {
+      return (0, we.jsxs)(we.Fragment, {
+        children: [(0, we.jsx)(ze.b, {
           role: "heading",
           "aria-level": 1,
-          children: IO("thumbnail:uploadThumbnail")
-        }), (0, dO.jsxs)("div", {
-          className: PO()("ThumbnailUploaderInner", {
-            ThumbnailUploaderSuccess: gO
+          children: Ye("thumbnail:uploadThumbnail")
+        }), (0, we.jsxs)("div", {
+          className: he()("ThumbnailUploaderInner", {
+            ThumbnailUploaderSuccess: Re
           }),
-          children: [gO && (0, dO.jsxs)("div", {
+          children: [Re && (0, we.jsxs)("div", {
             className: "ThumbnailUploadSuccessOverlay",
-            children: [(0, dO.jsxs)("div", {
+            children: [(0, we.jsxs)("div", {
               className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-              children: [(0, dO.jsx)(QO.b, {
+              children: [(0, we.jsx)(Qe.b, {
                 name: "check"
-              }), (0, dO.jsx)(UO.b, {})]
-            }), (0, dO.jsx)("div", {
+              }), (0, we.jsx)(Ze.c, {})]
+            }), (0, we.jsx)("div", {
               className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-              children: IO("thumbnail:thumbnailUploaded")
+              children: Ye("thumbnail:thumbnailUploaded")
             })]
-          }), (0, dO.jsxs)("div", {
+          }), (0, we.jsxs)("div", {
             className: "ThumbnailUploaderBody",
-            children: [(0, dO.jsxs)("div", {
+            children: [(0, we.jsxs)("div", {
               className: "ThumbnailUploaderLeft",
-              children: [(0, dO.jsx)("h3", {
+              children: [(0, we.jsx)("h3", {
                 className: "SchematicPopupSubtitle",
-                children: IO("thumbnail:chooseImage", {
-                  maxSizeKb: qO
+                children: Ye("thumbnail:chooseImage", {
+                  maxSizeKb: Ee
                 })
-              }), (0, dO.jsx)(JO, {
-                schematicId: DO,
-                hasReadUploadPolicy: EO,
+              }), (0, we.jsx)(Ge, {
+                schematicId: Pe,
+                hasReadUploadPolicy: me,
                 onPolicyValidationError: () => {
-                  pO(!0)
+                  Xe(!0)
                 },
-                onThumbnailReady: async (OO, DO, MO) => {
-                  await HO(OO, DO, MO), zO(!0), CO.current = setTimeout(SO, BO)
+                onThumbnailReady: async (ee, Pe, Ne) => {
+                  await ye(ee, Pe, Ne), Le(!0), Ve.current = setTimeout(qe, re)
                 }
               })]
-            }), (0, dO.jsxs)("div", {
+            }), (0, we.jsxs)("div", {
               className: "ThumbnailUploadPolicy",
-              children: [(0, dO.jsx)("h3", {
+              children: [(0, we.jsx)("h3", {
                 className: "ThumbnailUploadPolicyTitle",
-                children: IO("thumbnail:uploadPolicy")
-              }), (0, dO.jsx)(AO.e, {
+                children: Ye("thumbnail:uploadPolicy")
+              }), (0, we.jsx)(Ke.b, {
                 allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
                 notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-              }), (0, dO.jsxs)("label", {
-                className: PO()("ThumbnailUploadCheckbox Policy", {
-                  ValidationError: XO && !EO
+              }), (0, we.jsxs)("label", {
+                className: he()("ThumbnailUploadCheckbox Policy", {
+                  ValidationError: He && !me
                 }),
-                children: [(0, dO.jsx)(KO.c, {
-                  checked: EO,
-                  onChange: OO => {
-                    xO(OO.target.checked)
+                children: [(0, we.jsx)(Se.e, {
+                  checked: me,
+                  onChange: ee => {
+                    ue(ee.target.checked)
                   }
-                }), IO("thumbnail:agreeToUploadPolicy")]
-              }), XO && !EO && (0, dO.jsx)("div", {
+                }), Ye("thumbnail:agreeToUploadPolicy")]
+              }), He && !me && (0, we.jsx)("div", {
                 className: "ThumbnailPolicyError",
-                children: IO("thumbnail:policyRequired")
+                children: Ye("thumbnail:policyRequired")
               })]
             })]
           })]
         })]
       })
     }
-    var FO = MO(1564);
+    var Ce = Ne(1623);
 
-    function tO(OO) {
+    function fe(ee) {
       let {
-        imageUrl: DO,
-        thumbnailName: MO,
-        onClose: TO
-      } = OO;
+        imageUrl: Pe,
+        thumbnailName: Ne,
+        onClose: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, uO.E)();
-      return (0, dO.jsxs)("div", {
+        t: qe
+      } = (0, te.D)();
+      return (0, we.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, dO.jsx)(RO.b, {
-          children: SO("thumbnail:deleteThumbnail")
-        }), (0, dO.jsxs)(FO.b, {
+        children: [(0, we.jsx)(ze.b, {
+          children: qe("thumbnail:deleteThumbnail")
+        }), (0, we.jsxs)(Ce.e, {
           level: 3,
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== DO && (0, dO.jsx)("img", {
+          children: [null !== Pe && (0, we.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: DO,
-            alt: MO
-          }), (0, dO.jsx)("div", {
+            src: Pe,
+            alt: Ne
+          }), (0, we.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: MO
+            children: Ne
           })]
-        }), (0, dO.jsx)("div", {
+        }), (0, we.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: SO("thumbnail:deleteThumbnailConfirmation")
-        }), (0, dO.jsxs)("div", {
+          children: qe("thumbnail:deleteThumbnailConfirmation")
+        }), (0, we.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, dO.jsxs)(HO.R, {
+          children: [(0, we.jsxs)(ye.R, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => TO(!0),
-            children: [(0, dO.jsx)(QO.b, {
+            onClick: () => Me(!0),
+            children: [(0, we.jsx)(Qe.b, {
               name: "trash-can"
-            }), " ", SO("general:delete")]
-          }), (0, dO.jsx)(HO.i, {
+            }), " ", qe("general:delete")]
+          }), (0, we.jsx)(ye.i, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => TO(!1),
-            children: SO("general:cancel")
+            onClick: () => Me(!1),
+            children: qe("general:cancel")
           })]
         })]
       })
     }
-    var oO = MO(115);
-    const vO = ["thumbnail:policyFollowGuidelines"],
-      VO = {
+    var Ie = Ne(141);
+    const ie = ["thumbnail:policyFollowGuidelines"],
+      Oe = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1119,836 +1119,836 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: vO,
+          policyRows: ie,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: vO,
+          policyRows: ie,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: vO,
+          policyRows: ie,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function bO(OO) {
+    function ce(ee) {
       let {
-        rejectedThumbnails: DO,
-        isAcknowledging: MO,
-        onAcknowledge: TO
-      } = OO;
+        rejectedThumbnails: Pe,
+        isAcknowledging: Ne,
+        onAcknowledge: Me
+      } = ee;
       const {
-        t: SO
-      } = (0, uO.E)();
-      return (0, dO.jsxs)("div", {
+        t: qe
+      } = (0, te.D)();
+      return (0, we.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, dO.jsx)("div", {
+        children: [(0, we.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: SO("thumbnail:rejectedByModerators")
-        }), DO.map((OO => (0, dO.jsx)(GO, {
-          rejected: OO
-        }, OO.thumbnail.id))), (0, dO.jsx)(HO.m, {
+          children: qe("thumbnail:rejectedByModerators")
+        }), Pe.map((ee => (0, we.jsx)(ae, {
+          rejected: ee
+        }, ee.thumbnail.id))), (0, we.jsx)(ye.m, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: TO,
-          disabled: MO,
-          children: MO ? (0, dO.jsx)(kO.c, {}) : SO("thumbnail:gotIt")
+          onClick: Me,
+          disabled: Ne,
+          children: Ne ? (0, we.jsx)(le.b, {}) : qe("thumbnail:gotIt")
         })]
       })
     }
 
-    function GO(OO) {
-      var DO;
+    function ae(ee) {
+      var Pe;
       let {
         rejected: {
-          thumbnail: MO,
-          rejection: TO
+          thumbnail: Ne,
+          rejection: Me
         }
-      } = OO;
+      } = ee;
       const {
-        t: SO
-      } = (0, uO.E)(), HO = null !== (DO = (0, oO.e)(VO, TO.policyId)) && void 0 !== DO ? DO : VO["custom-game-bad-thumbnail"], IO = new Date(TO.at).toLocaleDateString();
-      return (0, dO.jsxs)("div", {
+        t: qe
+      } = (0, te.D)(), ye = null !== (Pe = (0, Ie.e)(Oe, Me.policyId)) && void 0 !== Pe ? Pe : Oe["custom-game-bad-thumbnail"], Ye = new Date(Me.at).toLocaleDateString();
+      return (0, we.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, dO.jsxs)("div", {
+        children: [(0, we.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== MO.preview && (0, dO.jsx)("img", {
-            src: MO.preview,
-            alt: MO.name
-          }), null === MO.preview && (0, dO.jsx)(QO.b, {
+          children: [null !== Ne.preview && (0, we.jsx)("img", {
+            src: Ne.preview,
+            alt: Ne.name
+          }), null === Ne.preview && (0, we.jsx)(Qe.b, {
             name: "image-slash"
           })]
-        }), (0, dO.jsxs)("div", {
+        }), (0, we.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, dO.jsx)("div", {
+          children: [(0, we.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: MO.name
-          }), (0, dO.jsx)("div", {
-            children: null !== TO.gameName ? SO("thumbnail:rejectedGameAndDate", {
-              game: TO.gameName,
-              date: IO
-            }) : IO
-          }), null !== TO.reason && (0, dO.jsx)("div", {
-            children: SO("creatorModeration:moderatorNote", {
-              reason: TO.reason
+            children: Ne.name
+          }), (0, we.jsx)("div", {
+            children: null !== Me.gameName ? qe("thumbnail:rejectedGameAndDate", {
+              game: Me.gameName,
+              date: Ye
+            }) : Ye
+          }), null !== Me.reason && (0, we.jsx)("div", {
+            children: qe("creatorModeration:moderatorNote", {
+              reason: Me.reason
             })
-          }), HO.policyRows.length > 0 && (0, dO.jsx)("ul", {
+          }), ye.policyRows.length > 0 && (0, we.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: HO.policyRows.map((OO => (0, dO.jsxs)("li", {
-              children: [(0, dO.jsx)(QO.b, {
+            children: ye.policyRows.map((ee => (0, we.jsxs)("li", {
+              children: [(0, we.jsx)(Qe.b, {
                 name: "x"
-              }), (0, dO.jsx)("span", {
-                children: SO(OO)
+              }), (0, we.jsx)("span", {
+                children: qe(ee)
               })]
-            }, OO)))
-          }), (0, dO.jsxs)("div", {
-            children: [null !== HO.example && null === TO.reason && `${SO(HO.example)} `, SO(HO.fix)]
+            }, ee)))
+          }), (0, we.jsxs)("div", {
+            children: [null !== ye.example && null === Me.reason && `${qe(ye.example)} `, qe(ye.fix)]
           })]
         })]
       })
     }
-    var nO = MO(1501);
+    var be = Ne(1541);
 
-    function OD(OO) {
-      return null !== OO.preview ? OO.preview : OO.approved ? `${nO.clientSideServerUrls.s3Url}/${(0,xO.g)(OO.id)}` : null
+    function eP(ee) {
+      return null !== ee.preview ? ee.preview : ee.approved ? `${be.clientSideServerUrls.s3Url}/${(0,ue.d)(ee.id)}` : null
     }
 
-    function DD(OO) {
-      return null !== OO.pendingKey ? {
-        pendingKey: OO.pendingKey
+    function PP(ee) {
+      return null !== ee.pendingKey ? {
+        pendingKey: ee.pendingKey
       } : {
-        thumbnailId: OO.id
+        thumbnailId: ee.id
       }
     }
 
-    function MD(OO) {
-      var DO, MO;
+    function NP(ee) {
+      var Pe, Ne;
       let {
-        schematicData: IO,
-        updateSchematicData: aO,
-        publishFormEnabled: LO,
-        onClose: gO
-      } = OO;
+        schematicData: Ye,
+        updateSchematicData: se,
+        publishFormEnabled: xe,
+        onClose: Re
+      } = ee;
       const {
-        t: zO
-      } = (0, uO.E)(), {
-        userContext: EO,
-        isUserContextUpdating: xO
-      } = (0, wO.d)(), ZO = (0, pO.b)(), [KO, UO] = (0, TO.useState)([]), [sO, AO] = (0, TO.useState)([]), [RO, jO] = (0, TO.useState)(!0), [eO, yO] = (0, TO.useState)(!1), [iO, YO] = (0, TO.useState)(null !== (DO = IO.customThumbnailId) && void 0 !== DO ? DO : null), [WO, fO] = (0, TO.useState)(null), NO = (0, TO.useRef)(null !== (MO = IO.customThumbnailId) && void 0 !== MO ? MO : null), lO = (0, TO.useRef)(0), qO = (0, TO.useRef)(null), hO = (0, TO.useRef)(null), rO = (0, TO.useRef)(null), cO = (0, TO.useRef)(!1);
+        t: Le
+      } = (0, te.D)(), {
+        userContext: me,
+        isUserContextUpdating: ue
+      } = (0, de.d)(), Fe = (0, Xe.d)(), [Se, Ze] = (0, Me.useState)([]), [je, Ke] = (0, Me.useState)([]), [ze, We] = (0, Me.useState)(!0), [ke, De] = (0, Me.useState)(!1), [Je, ve] = (0, Me.useState)(null !== (Pe = Ye.customThumbnailId) && void 0 !== Pe ? Pe : null), [pe, Ae] = (0, Me.useState)(null), ne = (0, Me.useRef)(null !== (Ne = Ye.customThumbnailId) && void 0 !== Ne ? Ne : null), Ue = (0, Me.useRef)(0), Ee = (0, Me.useRef)(null), Te = (0, Me.useRef)(null), oe = (0, Me.useRef)(null), ge = (0, Me.useRef)(!1);
 
-      function JO(OO, DO) {
-        rO.current && (clearTimeout(rO.current), rO.current = null), fO(OO), null !== OO && DO && (rO.current = setTimeout((() => {
-          fO(null), rO.current = null
+      function Ge(ee, Pe) {
+        oe.current && (clearTimeout(oe.current), oe.current = null), Ae(ee), null !== ee && Pe && (oe.current = setTimeout((() => {
+          Ae(null), oe.current = null
         }), 5e3))
-      }(0, TO.useEffect)((() => () => {
-        clearTimeout(hO.current), clearTimeout(rO.current)
+      }(0, Me.useEffect)((() => () => {
+        clearTimeout(Te.current), clearTimeout(oe.current)
       }), []);
-      const BO = (0, TO.useCallback)((() => {
-        jO(!0), XO.d.getOwnedThumbnails(EO).then((OO => {
-          const DO = [],
-            MO = [];
-          for (const TO of OO.thumbnails) TO.rejection ? DO.push({
-            thumbnail: TO,
-            rejection: TO.rejection
-          }) : MO.push(TO);
-          DO.sort(((OO, DO) => DO.rejection.at - OO.rejection.at)), MO.sort(((OO, DO) => {
-            const MO = OO.approved ? 1 : 0,
-              TO = (DO.approved ? 1 : 0) - MO;
-            return 0 !== TO ? TO : DO.lastUpdatedAt - OO.lastUpdatedAt
-          })), AO(DO), UO(MO)
-        })).catch((OO => {
-          console.error("Failed to fetch thumbnails:", OO)
+      const re = (0, Me.useCallback)((() => {
+        We(!0), He.c.getOwnedThumbnails(me).then((ee => {
+          const Pe = [],
+            Ne = [];
+          for (const Me of ee.thumbnails) Me.rejection ? Pe.push({
+            thumbnail: Me,
+            rejection: Me.rejection
+          }) : Ne.push(Me);
+          Pe.sort(((ee, Pe) => Pe.rejection.at - ee.rejection.at)), Ne.sort(((ee, Pe) => {
+            const Ne = ee.approved ? 1 : 0,
+              Me = (Pe.approved ? 1 : 0) - Ne;
+            return 0 !== Me ? Me : Pe.lastUpdatedAt - ee.lastUpdatedAt
+          })), Ke(Pe), Ze(Ne)
+        })).catch((ee => {
+          console.error("Failed to fetch thumbnails:", ee)
         })).finally((() => {
-          jO(!1)
+          We(!1)
         }))
-      }), [EO]);
-      async function oO(OO, DO, MO) {
-        return XO.d.uploadSchematicThumbnail(EO, OO, DO, MO).then((() => {
-          JO({
-            text: zO("thumbnail:uploadedAwaitingModeration"),
+      }), [me]);
+      async function Ie(ee, Pe, Ne) {
+        return He.c.uploadSchematicThumbnail(me, ee, Pe, Ne).then((() => {
+          Ge({
+            text: Le("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), BO()
+          }, !0), re()
         }))
       }
 
-      function vO() {
-        lO.current = Date.now(), hO.current = null;
-        const OO = qO.current;
-        qO.current = null, JO({
-          text: zO("thumbnail:settingThumbnail"),
+      function ie() {
+        Ue.current = Date.now(), Te.current = null;
+        const ee = Ee.current;
+        Ee.current = null, Ge({
+          text: Le("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), XO.d.setSchematicThumbnail(EO, IO.schematicId, OO).then((() => {
-          ZO.current && (JO({
-            text: zO("thumbnail:thumbnailUpdated"),
+        }, !1), He.c.setSchematicThumbnail(me, Ye.schematicId, ee).then((() => {
+          Fe.current && (Ge({
+            text: Le("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), NO.current = OO, aO("customThumbnailId", OO), aO("customThumbnailBlurhash", void 0), aO("customThumbnailVariants", void 0))
-        })).catch((OO => {
-          ZO.current && (JO({
-            text: OO.errorMessageForUser ? zO(OO.errorMessageForUser, OO.errorMessageTranslationParams) : zO("thumbnail:failedToSetThumbnail"),
+          }, !0), ne.current = ee, se("customThumbnailId", ee), se("customThumbnailBlurhash", void 0), se("customThumbnailVariants", void 0))
+        })).catch((ee => {
+          Fe.current && (Ge({
+            text: ee.errorMessageForUser ? Le(ee.errorMessageForUser, ee.errorMessageTranslationParams) : Le("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), YO(NO.current))
+          }, !0), ve(ne.current))
         }))
       }
 
-      function VO(OO) {
-        YO(OO), qO.current = OO;
-        const DO = Date.now() - lO.current;
-        DO >= 1e3 ? vO() : (JO({
-          text: zO("thumbnail:settingThumbnail"),
+      function Oe(ee) {
+        ve(ee), Ee.current = ee;
+        const Pe = Date.now() - Ue.current;
+        Pe >= 1e3 ? ie() : (Ge({
+          text: Le("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), hO.current || (hO.current = setTimeout((() => {
-          vO()
-        }), 1e3 - DO)))
+        }, !1), Te.current || (Te.current = setTimeout((() => {
+          ie()
+        }), 1e3 - Pe)))
       }
-      return (0, TO.useEffect)((() => {
-        !1 === xO && BO()
-      }), [xO, BO]), (0, dO.jsxs)("div", {
+      return (0, Me.useEffect)((() => {
+        !1 === ue && re()
+      }), [ue, re]), (0, we.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, dO.jsxs)("div", {
+        children: [(0, we.jsxs)("div", {
           className: "SectionTitle",
-          children: [zO("thumbnail:gameThumbnail"), WO && (0, dO.jsx)("span", {
-            className: PO()("ThumbnailActionMsg", `ThumbnailActionMsg--${WO.type}`),
-            children: WO.text
+          children: [Le("thumbnail:gameThumbnail"), pe && (0, we.jsx)("span", {
+            className: he()("ThumbnailActionMsg", `ThumbnailActionMsg--${pe.type}`),
+            children: pe.text
           })]
-        }), (0, dO.jsxs)(FO.b, {
+        }), (0, we.jsxs)(Ce.e, {
           level: 2,
           className: "SectionBody",
-          children: [sO.length > 0 && (0, dO.jsx)(bO, {
-            rejectedThumbnails: sO,
-            isAcknowledging: eO,
+          children: [je.length > 0 && (0, we.jsx)(ce, {
+            rejectedThumbnails: je,
+            isAcknowledging: ke,
             onAcknowledge: async function() {
-              yO(!0);
-              const OO = await Promise.allSettled(sO.map((OO => {
+              De(!0);
+              const ee = await Promise.allSettled(je.map((ee => {
                 let {
-                  thumbnail: DO
-                } = OO;
-                return XO.d.deleteSchematicThumbnail(EO, DD(DO))
+                  thumbnail: Pe
+                } = ee;
+                return He.c.deleteSchematicThumbnail(me, PP(Pe))
               })));
-              if (!ZO.current) return;
-              yO(!1);
-              const DO = OO.filter((OO => "rejected" === OO.status));
-              DO.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", DO), JO({
-                text: zO("thumbnail:failedToHideRejections"),
+              if (!Fe.current) return;
+              De(!1);
+              const Pe = ee.filter((ee => "rejected" === ee.status));
+              Pe.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", Pe), Ge({
+                text: Le("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), BO()
+              }, !0)), re()
             }
-          }), (0, dO.jsxs)("div", {
+          }), (0, we.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, dO.jsxs)(FO.b, {
+            children: [(0, we.jsxs)(Ce.e, {
               level: 3,
               surface: "raised",
-              className: PO()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === iO
+              className: he()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === Je
               }),
-              onClick: () => VO(null),
-              children: [(0, dO.jsx)(CO.e, {
+              onClick: () => Oe(null),
+              children: [(0, we.jsx)(Ve.d, {
                 game: {
-                  schematicId: IO.schematicId,
-                  imageBlurhash: IO.imageBlurhash
+                  schematicId: Ye.schematicId,
+                  imageBlurhash: Ye.imageBlurhash
                 }
-              }), (0, dO.jsx)("div", {
+              }), (0, we.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: zO("general:default")
+                children: Le("general:default")
               })]
-            }), RO && (0, dO.jsx)(kO.c, {}), KO.map((OO => {
-              var DO;
-              const MO = OD(OO);
-              return (0, dO.jsxs)(FO.b, {
+            }), ze && (0, we.jsx)(le.b, {}), Se.map((ee => {
+              var Pe;
+              const Ne = eP(ee);
+              return (0, we.jsxs)(Ce.e, {
                 level: 3,
                 surface: "raised",
-                className: PO()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: OO.approved && iO === OO.id,
-                  ThumbnailGridItemPending: !OO.approved
+                className: he()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: ee.approved && Je === ee.id,
+                  ThumbnailGridItemPending: !ee.approved
                 }),
                 onClick: () => {
-                  OO.approved && VO(OO.id)
+                  ee.approved && Oe(ee.id)
                 },
-                children: [null !== MO && (0, dO.jsx)("img", {
-                  src: MO,
-                  alt: OO.name
-                }), (0, dO.jsx)(HO.R, {
+                children: [null !== Ne && (0, we.jsx)("img", {
+                  src: Ne,
+                  alt: ee.name
+                }), (0, we.jsx)(ye.R, {
                   className: "ThumbnailDeleteButton",
-                  onClick: DO => async function(OO, DO) {
-                    OO.stopPropagation();
-                    const MO = await SO.NotificationProvider.showCustomPopup({
-                        body: OO => (0, dO.jsx)(tO, {
-                          imageUrl: OD(DO),
-                          thumbnailName: DO.name,
-                          onClose: DO => {
-                            DO && (cO.current = !0), OO()
+                  onClick: Pe => async function(ee, Pe) {
+                    ee.stopPropagation();
+                    const Ne = await qe.NotificationProvider.showCustomPopup({
+                        body: ee => (0, we.jsx)(fe, {
+                          imageUrl: eP(Pe),
+                          thumbnailName: Pe.name,
+                          onClose: Pe => {
+                            Pe && (ge.current = !0), ee()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: gO
+                        onClose: Re
                       }).getResult(),
-                      TO = cO.current;
-                    cO.current = !1, TO && !0 === MO && (ZO.current && JO({
-                      text: zO("thumbnail:deletingThumbnail"),
+                      Me = ge.current;
+                    ge.current = !1, Me && !0 === Ne && (Fe.current && Ge({
+                      text: Le("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), XO.d.deleteSchematicThumbnail(EO, DD(DO)).then((() => {
-                      ZO.current && (JO({
-                        text: zO("thumbnail:thumbnailDeleted"),
+                    }, !1), He.c.deleteSchematicThumbnail(me, PP(Pe)).then((() => {
+                      Fe.current && (Ge({
+                        text: Le("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== DO.id && NO.current === DO.id && VO(null), BO())
-                    })).catch((OO => {
-                      ZO.current && JO({
-                        text: OO.errorMessageForUser ? zO(OO.errorMessageForUser, OO.errorMessageTranslationParams) : zO("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== Pe.id && ne.current === Pe.id && Oe(null), re())
+                    })).catch((ee => {
+                      Fe.current && Ge({
+                        text: ee.errorMessageForUser ? Le(ee.errorMessageForUser, ee.errorMessageTranslationParams) : Le("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(DO, OO),
-                  children: (0, dO.jsx)(QO.b, {
+                  }(Pe, ee),
+                  children: (0, we.jsx)(Qe.b, {
                     name: "trash-can"
                   })
-                }), OO.approved && (0, dO.jsx)("div", {
+                }), ee.approved && (0, we.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: OO.name
-                }), !OO.approved && (0, dO.jsx)("div", {
+                  children: ee.name
+                }), !ee.approved && (0, we.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, dO.jsx)(QO.b, {
+                  children: (0, we.jsx)(Qe.b, {
                     name: "hourglass-clock"
                   })
-                }), !OO.approved && (0, dO.jsxs)("div", {
+                }), !ee.approved && (0, we.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [OO.name, (0, dO.jsx)("br", {}), zO("thumbnail:pendingApproval")]
+                  children: [ee.name, (0, we.jsx)("br", {}), Le("thumbnail:pendingApproval")]
                 })]
-              }, null !== (DO = OO.id) && void 0 !== DO ? DO : OO.pendingKey)
-            })), (0, dO.jsxs)("div", {
-              className: PO()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !LO
+              }, null !== (Pe = ee.id) && void 0 !== Pe ? Pe : ee.pendingKey)
+            })), (0, we.jsxs)("div", {
+              className: he()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !xe
               }),
               onClick: () => {
-                LO && function(OO) {
+                xe && function(ee) {
                   let {
-                    schematicId: DO,
-                    ownedThumbnailCount: MO,
-                    onThumbnailReady: TO,
-                    onClose: HO
-                  } = OO;
-                  SO.NotificationProvider.showCustomPopup({
-                    body: OO => (0, dO.jsx)(mO, {
-                      schematicId: DO,
-                      ownedThumbnailCount: MO,
-                      onClose: OO,
-                      onThumbnailReady: TO
+                    schematicId: Pe,
+                    ownedThumbnailCount: Ne,
+                    onThumbnailReady: Me,
+                    onClose: ye
+                  } = ee;
+                  qe.NotificationProvider.showCustomPopup({
+                    body: ee => (0, we.jsx)(Be, {
+                      schematicId: Pe,
+                      ownedThumbnailCount: Ne,
+                      onClose: ee,
+                      onThumbnailReady: Me
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: HO,
+                    onClose: ye,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: IO.schematicId,
-                  ownedThumbnailCount: KO.length,
-                  onThumbnailReady: oO,
-                  onClose: gO
+                  schematicId: Ye.schematicId,
+                  ownedThumbnailCount: Se.length,
+                  onThumbnailReady: Ie,
+                  onClose: Re
                 })
               },
-              children: [(0, dO.jsx)(QO.b, {
+              children: [(0, we.jsx)(Qe.b, {
                 name: "plus"
-              }), (0, dO.jsx)("div", {
+              }), (0, we.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: zO("thumbnail:uploadThumbnail")
+                children: Le("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var TD = MO(2988),
-      SD = MO(7928),
-      HD = MO(7931),
-      ID = MO(7933);
+    var MP = Ne(3070),
+      qP = Ne(8096),
+      yP = Ne(8105),
+      YP = Ne(8110);
 
-    function uD(OO) {
+    function tP(ee) {
       let {
-        schematicData: DO,
-        setTexturePack: MO,
-        initializeTexturePack: SO,
-        publishFormEnabled: HO
-      } = OO;
+        schematicData: Pe,
+        setTexturePack: Ne,
+        initializeTexturePack: qe,
+        publishFormEnabled: ye
+      } = ee;
       const {
-        t: IO
-      } = (0, uO.E)(), [kO, aO] = (0, TO.useState)(null), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(!1), EO = (0, pO.b)(), xO = HO && !gO, XO = DO.customTexturePackKey;
+        t: Ye
+      } = (0, te.D)(), [le, se] = (0, Me.useState)(null), [Qe, xe] = (0, Me.useState)(null), [Re, Le] = (0, Me.useState)(!1), me = (0, Xe.d)(), ue = ye && !Re, He = Pe.customTexturePackKey;
 
-      function wO(OO) {
-        var DO;
-        aO(OO.metaData.id), LO(null !== (DO = OO.metaData.fromFolderName) && void 0 !== DO ? DO : null), (OO.metaData.id !== TD.n.CUSTOM || OO.metaData.fromFolderName) && MO(OO)
+      function de(ee) {
+        var Pe;
+        se(ee.metaData.id), xe(null !== (Pe = ee.metaData.fromFolderName) && void 0 !== Pe ? Pe : null), (ee.metaData.id !== MP.p.CUSTOM || ee.metaData.fromFolderName) && Ne(ee)
       }
-      return (0, TO.useEffect)((() => {
-        XO && (zO(!0), (0, SD.e)(XO).then((OO => {
-          var DO;
-          EO.current && (OO ? (aO(OO.metaData.id), LO(null !== (DO = OO.metaData.fromFolderName) && void 0 !== DO ? DO : null), SO(OO)) : console.error(`No texture pack at ${XO}`))
-        })).catch((OO => {
-          console.error("Error fetching texture pack: ", OO)
+      return (0, Me.useEffect)((() => {
+        He && (Le(!0), (0, qP.c)(He).then((ee => {
+          var Pe;
+          me.current && (ee ? (se(ee.metaData.id), xe(null !== (Pe = ee.metaData.fromFolderName) && void 0 !== Pe ? Pe : null), qe(ee)) : console.error(`No texture pack at ${He}`))
+        })).catch((ee => {
+          console.error("Error fetching texture pack: ", ee)
         })).finally((() => {
-          zO(!1)
+          Le(!1)
         })))
-      }), [XO, SO, EO]), (0, dO.jsxs)("div", {
+      }), [He, qe, me]), (0, we.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, dO.jsx)("div", {
+        children: [(0, we.jsx)("div", {
           className: "SectionTitle",
-          children: IO("customTexturePack:customTexturePack")
-        }), (0, dO.jsxs)("div", {
+          children: Ye("customTexturePack:customTexturePack")
+        }), (0, we.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, dO.jsx)(FO.b, {
+          children: [(0, we.jsx)(Ce.e, {
             level: 3,
-            className: PO()("TexturePack", {
-              Selected: null === kO && !gO,
-              Disabled: !xO
+            className: he()("TexturePack", {
+              Selected: null === le && !Re,
+              Disabled: !ue
             }),
             onClick: () => {
-              xO && (aO(null), MO(null), LO(null))
+              ue && (se(null), Ne(null), xe(null))
             },
-            children: (0, dO.jsx)("div", {
+            children: (0, we.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(TD.n).map((OO => (0, dO.jsx)(HD.h, {
-            id: OO,
-            isSelected: OO === kO,
-            setSelected: wO,
-            disabled: !xO
-          }, OO)))]
-        }), kO === TD.n.CUSTOM && (0, dO.jsx)(ID.c, {
-          folderName: QO,
-          onTexturePackUpdated: wO,
-          disabled: !xO,
+          }), Object.values(MP.p).map((ee => (0, we.jsx)(yP.f, {
+            id: ee,
+            isSelected: ee === le,
+            setSelected: de,
+            disabled: !ue
+          }, ee)))]
+        }), le === MP.p.CUSTOM && (0, we.jsx)(YP.d, {
+          folderName: Qe,
+          onTexturePackUpdated: de,
+          disabled: !ue,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var kD = MO(7959),
-      aD = MO(383),
-      QD = MO(7863),
-      LD = MO(5173);
+    var lP = Ne(8130),
+      sP = Ne(449),
+      QP = Ne(8013),
+      xP = Ne(5255);
 
-    function gD(OO) {
-      var DO;
+    function RP(ee) {
+      var Pe;
       let {
-        gameCategory: MO,
-        setGameCategory: TO,
-        disabled: SO
-      } = OO;
-      const IO = null !== (DO = (0, aD.Cb)(MO)) && void 0 !== DO ? DO : "other";
-      return (0, dO.jsxs)("div", {
+        gameCategory: Ne,
+        setGameCategory: Me,
+        disabled: qe
+      } = ee;
+      const Ye = null !== (Pe = (0, sP.kb)(Ne)) && void 0 !== Pe ? Pe : "other";
+      return (0, we.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, dO.jsx)(QD.g, {
+        children: [(0, we.jsx)(QP.e, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: SO,
-          children: (0, dO.jsx)(LD.d, {
-            options: aD.rb.map((OO => ({
-              value: OO,
-              label: aD.nb[OO]
+          disabled: qe,
+          children: (0, we.jsx)(xP.d, {
+            options: sP.V.map((ee => ({
+              value: ee,
+              label: sP.U[ee]
             }))),
-            value: IO,
-            onChange: OO => {
-              OO.value !== IO && TO(aD.gb[OO.value][0])
+            value: Ye,
+            onChange: ee => {
+              ee.value !== Ye && Me(sP.Q[ee.value][0])
             }
           })
-        }), (0, dO.jsx)(QD.g, {
+        }), (0, we.jsx)(QP.e, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: SO,
-          children: (0, dO.jsx)(FO.b, {
+          disabled: qe,
+          children: (0, we.jsx)(Ce.e, {
             level: 2,
             surface: "panel",
             className: "GameCategoryOptions",
-            children: aD.gb[IO].map((OO => (0, dO.jsx)(HO.X, {
-              active: OO === MO,
+            children: sP.Q[Ye].map((ee => (0, we.jsx)(ye.Z, {
+              active: ee === Ne,
               onClick: () => {
-                TO(OO)
+                Me(ee)
               },
-              children: (0, aD.zb)(OO)
-            }, OO)))
+              children: (0, sP.gb)(ee)
+            }, ee)))
           })
         })]
       })
     }
-    var zD = MO(7881);
+    var LP = Ne(8041);
 
-    function ED(OO) {
+    function mP(ee) {
       let {
-        editor: DO,
-        onClose: MO
-      } = OO;
+        editor: Pe,
+        onClose: Ne
+      } = ee;
       const {
-        t: TO
-      } = (0, uO.E)(), {
-        schematicData: SO,
-        updateSchematicData: HO,
-        publishFormEnabled: kO,
-        formEnabled: aO
-      } = DO;
-      return (0, dO.jsxs)(dO.Fragment, {
-        children: [(0, dO.jsxs)(gO.b, {
+        t: Me
+      } = (0, te.D)(), {
+        schematicData: qe,
+        updateSchematicData: ye,
+        publishFormEnabled: le,
+        formEnabled: se
+      } = Pe;
+      return (0, we.jsxs)(we.Fragment, {
+        children: [(0, we.jsxs)(Re.d, {
           icon: "pen-to-square",
-          title: TO("worldBuilder:basicsSection"),
-          disabled: !aO,
-          children: [(0, dO.jsx)(gO.f, {
-            label: TO("general:name"),
-            caption: TO("worldBuilder:schematicNameTagsHint"),
-            children: (0, dO.jsx)(IO.b, {
+          title: Me("worldBuilder:basicsSection"),
+          disabled: !se,
+          children: [(0, we.jsx)(Re.f, {
+            label: Me("general:name"),
+            caption: Me("worldBuilder:schematicNameTagsHint"),
+            children: (0, we.jsx)(Ye.b, {
               className: "SchematicPageName",
-              defaultValue: SO.name,
-              onValueChange: OO => HO("name", OO),
-              placeholderText: TO("worldBuilder:schematicNamePlaceholder"),
-              maxLength: LO.mb
+              defaultValue: qe.name,
+              onValueChange: ee => ye("name", ee),
+              placeholderText: Me("worldBuilder:schematicNamePlaceholder"),
+              maxLength: xe.db
             })
-          }), (0, dO.jsx)(gO.f, {
-            label: TO("general:description"),
-            children: (0, dO.jsx)(IO.b, {
+          }), (0, we.jsx)(Re.f, {
+            label: Me("general:description"),
+            children: (0, we.jsx)(Ye.b, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: SO.description,
-              onValueChange: OO => HO("description", OO),
-              placeholderText: TO("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: LO.lb
+              defaultValue: qe.description,
+              onValueChange: ee => ye("description", ee),
+              placeholderText: Me("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: xe.cb
             })
-          }), (0, dO.jsx)(gD, {
-            gameCategory: SO.gameCategory,
-            setGameCategory: OO => HO("gameCategory", OO),
-            disabled: !kO
-          }), !0 === SO.gamePublished && (0, dO.jsx)(MD, {
-            schematicData: SO,
-            updateSchematicData: HO,
-            publishFormEnabled: kO,
+          }), (0, we.jsx)(RP, {
+            gameCategory: qe.gameCategory,
+            setGameCategory: ee => ye("gameCategory", ee),
+            disabled: !le
+          }), !0 === qe.gamePublished && (0, we.jsx)(NP, {
+            schematicData: qe,
+            updateSchematicData: ye,
+            publishFormEnabled: le,
             onClose: function() {
-              null === MO || void 0 === MO || MO()
+              null === Ne || void 0 === Ne || Ne()
             }
-          }), (0, dO.jsx)(zD.g, {})]
-        }), (0, dO.jsx)(gO.g, {
-          schematicData: SO,
-          updateSchematicData: HO,
-          publishFormEnabled: kO,
-          formEnabled: aO
-        }), !0 === SO.gamePublished && (0, dO.jsx)(gO.b, {
+          }), (0, we.jsx)(LP.g, {})]
+        }), (0, we.jsx)(Re.j, {
+          schematicData: qe,
+          updateSchematicData: ye,
+          publishFormEnabled: le,
+          formEnabled: se
+        }), !0 === qe.gamePublished && (0, we.jsx)(Re.d, {
           icon: "palette",
-          title: TO("worldBuilder:texturePackSection"),
-          disabled: !aO,
-          children: (0, dO.jsx)(uD, {
-            schematicData: SO,
-            setTexturePack: DO.setTexturePack,
-            initializeTexturePack: DO.initializeTexturePack,
-            publishFormEnabled: kO
+          title: Me("worldBuilder:texturePackSection"),
+          disabled: !se,
+          children: (0, we.jsx)(tP, {
+            schematicData: qe,
+            setTexturePack: Pe.setTexturePack,
+            initializeTexturePack: Pe.initializeTexturePack,
+            publishFormEnabled: le
           })
         })]
       })
     }
 
-    function PD(OO) {
+    function hP(ee) {
       let {
-        editor: DO
-      } = OO;
+        editor: Pe
+      } = ee;
       const {
-        t: MO
-      } = (0, uO.E)(), {
-        schematicData: TO,
-        formEnabled: SO,
-        hasUnsavedChanges: IO,
-        publishSuspendedUntil: LO
-      } = DO, gO = (0, sO.i)(), zO = !0 === TO.gamePublished ? LO : null, EO = SO && IO && null === zO;
-      return (0, dO.jsxs)("footer", {
+        t: Ne
+      } = (0, te.D)(), {
+        schematicData: Me,
+        formEnabled: qe,
+        hasUnsavedChanges: Ye,
+        publishSuspendedUntil: xe
+      } = Pe, Re = (0, je.g)(), Le = !0 === Me.gamePublished ? xe : null, me = qe && Ye && null === Le;
+      return (0, we.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== zO && (0, dO.jsx)("div", {
+        children: [null !== Le && (0, we.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: gO(zO)
-        }), SO && IO && null === zO && (0, dO.jsxs)("div", {
+          children: Re(Le)
+        }), qe && Ye && null === Le && (0, we.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, dO.jsx)("span", {
+          children: [(0, we.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), MO("worldBuilder:unsavedChanges")]
-        }), (0, dO.jsx)(aO.d, {
-          tooltipInner: (0, dO.jsx)("div", {
+          }), Ne("worldBuilder:unsavedChanges")]
+        }), (0, we.jsx)(se.i, {
+          tooltipInner: (0, we.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: MO(SO && !IO ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: Ne(qe && !Ye ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, dO.jsxs)(HO.f, {
+          children: (0, we.jsxs)(ye.e, {
             className: "SaveChangesButton",
-            onClick: () => DO.saveSchematic(TO.gamePublished),
-            disabled: !EO,
-            children: [(0, dO.jsxs)("span", {
-              className: SO ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, dO.jsx)(QO.b, {
+            onClick: () => Pe.saveSchematic(Me.gamePublished),
+            disabled: !me,
+            children: [(0, we.jsxs)("span", {
+              className: qe ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, we.jsx)(Qe.b, {
                 name: "wrench"
-              }), " ", MO("worldBuilder:saveChanges")]
-            }), !SO && (0, dO.jsx)(kO.c, {})]
+              }), " ", Ne("worldBuilder:saveChanges")]
+            }), !qe && (0, we.jsx)(le.b, {})]
           })
         })]
       })
     }
 
-    function xD(OO) {
+    function uP(ee) {
       let {
-        schematic: DO,
-        onSchematicUpdate: MO,
-        onClose: SO,
-        inSourceWorld: IO,
-        presetGameCategory: kO
-      } = OO;
+        schematic: Pe,
+        onSchematicUpdate: Ne,
+        onClose: qe,
+        inSourceWorld: Ye,
+        presetGameCategory: le
+      } = ee;
       const {
-        t: aO
-      } = (0, uO.E)();
+        t: se
+      } = (0, te.D)();
 
-      function QO() {
-        null === SO || void 0 === SO || SO()
+      function Qe() {
+        null === qe || void 0 === qe || qe()
       }
-      const LO = (0, kD.b)(DO, {
-        onNavigateAway: QO,
-        inSourceWorld: IO,
-        presetGameCategory: kO
+      const xe = (0, lP.b)(Pe, {
+        onNavigateAway: Qe,
+        inSourceWorld: Ye,
+        presetGameCategory: le
       });
-      return (0, TO.useEffect)((() => {
-        null === MO || void 0 === MO || MO(LO.schematicData)
-      }), [LO.schematicData, MO]), (0, dO.jsxs)("div", {
+      return (0, Me.useEffect)((() => {
+        null === Ne || void 0 === Ne || Ne(xe.schematicData)
+      }), [xe.schematicData, Ne]), (0, we.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, dO.jsxs)("div", {
+        children: [(0, we.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, dO.jsx)(HO.b, {
-            onClick: QO,
-            children: aO("worldBuilder:back")
-          }), (0, dO.jsx)(gO.b, {
+          children: [(0, we.jsx)(ye.d, {
+            onClick: Qe,
+            children: se("worldBuilder:back")
+          }), (0, we.jsx)(Re.d, {
             icon: "rocket-launch",
-            title: aO("worldBuilder:actionsSection"),
-            disabled: !LO.formEnabled,
-            children: (0, dO.jsx)(zO.d, {
-              editor: LO
+            title: se("worldBuilder:actionsSection"),
+            disabled: !xe.formEnabled,
+            children: (0, we.jsx)(Le.b, {
+              editor: xe
             })
-          }), (0, dO.jsx)(ED, {
-            editor: LO,
-            onClose: QO
+          }), (0, we.jsx)(mP, {
+            editor: xe,
+            onClose: Qe
           })]
-        }), (0, dO.jsx)(PD, {
-          editor: LO
+        }), (0, we.jsx)(hP, {
+          editor: xe
         })]
       })
     }
 
-    function XD(OO) {
+    function HP(ee) {
       let {
-        schematic: DO,
-        onSchematicUpdate: MO,
-        onClose: TO,
-        inSourceWorld: HO,
-        presetGameCategory: IO
-      } = OO;
-      SO.NotificationProvider.showCustomPopup({
-        body: OO => (0, dO.jsx)(xD, {
-          schematic: DO,
-          onSchematicUpdate: MO,
-          onClose: OO,
-          inSourceWorld: HO,
-          presetGameCategory: IO
+        schematic: Pe,
+        onSchematicUpdate: Ne,
+        onClose: Me,
+        inSourceWorld: ye,
+        presetGameCategory: Ye
+      } = ee;
+      qe.NotificationProvider.showCustomPopup({
+        body: ee => (0, we.jsx)(uP, {
+          schematic: Pe,
+          onSchematicUpdate: Ne,
+          onClose: ee,
+          inSourceWorld: ye,
+          presetGameCategory: Ye
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: TO,
+        onClose: Me,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  7873: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => PO
+  8033: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => he
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(1489),
-      uO = MO(1844),
-      kO = MO(1940),
-      aO = MO(1812),
-      QO = MO(1951),
-      LO = MO(7881),
-      gO = MO(1809),
-      zO = MO(7891),
-      EO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(1535),
+      te = Ne(1874),
+      le = Ne(1974),
+      se = Ne(1847),
+      Qe = Ne(1982),
+      xe = Ne(8041),
+      Re = Ne(1838),
+      Le = Ne(8057),
+      me = Ne(1411);
 
-    function PO(OO) {
+    function he(ee) {
       let {
-        editor: DO,
-        className: MO,
-        publishRefusal: SO = null
-      } = OO;
+        editor: Pe,
+        className: Ne,
+        publishRefusal: qe = null
+      } = ee;
       const {
-        t: PO
-      } = (0, IO.E)(), {
-        schematicData: xO,
-        formEnabled: XO,
-        publishFormEnabled: pO,
-        publishSuspendedUntil: wO
-      } = DO, CO = !XO || !pO, ZO = (0, zO.i)(), [KO, UO] = (0, TO.useState)(!1), sO = () => {
-        UO(!1)
+        t: he
+      } = (0, Ye.D)(), {
+        schematicData: ue,
+        formEnabled: He,
+        publishFormEnabled: Xe,
+        publishSuspendedUntil: de
+      } = Pe, Ve = !He || !Xe, Fe = (0, Le.g)(), [Se, Ze] = (0, Me.useState)(!1), je = () => {
+        Ze(!1)
       };
-      return (0, EO.jsxs)("div", {
-        className: HO()("PublishButtonContainer", MO),
-        children: [DO.canEditSourceWorld && (0, EO.jsxs)(kO.f, {
-          onClick: DO.editSourceWorld,
-          disabled: !XO,
-          children: [(0, EO.jsx)(uO.b, {
+      return (0, me.jsxs)("div", {
+        className: ye()("PublishButtonContainer", Ne),
+        children: [Pe.canEditSourceWorld && (0, me.jsxs)(le.e, {
+          onClick: Pe.editSourceWorld,
+          disabled: !He,
+          children: [(0, me.jsx)(te.b, {
             name: "edit"
-          }), " ", PO("worldBuilder:editSourceWorld")]
-        }), !xO.gamePublished && (0, EO.jsx)(aO.d, {
-          tooltipInner: (0, EO.jsx)("div", {
+          }), " ", he("worldBuilder:editSourceWorld")]
+        }), !ue.gamePublished && (0, me.jsx)(se.i, {
+          tooltipInner: (0, me.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== SO && void 0 !== SO ? SO : PO("worldBuilder:publishAsGameDescription")
+            children: null !== qe && void 0 !== qe ? qe : he("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, EO.jsxs)(kO.m, {
+          children: (0, me.jsxs)(le.m, {
             onClick: () => {
-              if (!0 !== xO.isStarterAutoExport) return DO.saveSchematic(!0);
-              UO(!0)
+              if (!0 !== ue.isStarterAutoExport) return Pe.saveSchematic(!0);
+              Ze(!0)
             },
-            disabled: CO || null !== SO || null !== wO,
-            children: [(0, EO.jsx)(uO.b, {
+            disabled: Ve || null !== qe || null !== de,
+            children: [(0, me.jsx)(te.b, {
               name: "rocket-launch"
-            }), " ", PO("worldBuilder:publishAsGame"), " ", (0, EO.jsx)(uO.b, {
+            }), " ", he("worldBuilder:publishAsGame"), " ", (0, me.jsx)(te.b, {
               name: "info-circle"
             })]
           })
-        }), !0 === xO.gamePublished && (0, EO.jsxs)(EO.Fragment, {
-          children: [(0, EO.jsx)(aO.d, {
-            tooltipInner: (0, EO.jsx)("div", {
+        }), !0 === ue.gamePublished && (0, me.jsxs)(me.Fragment, {
+          children: [(0, me.jsx)(se.i, {
+            tooltipInner: (0, me.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: PO("worldBuilder:unpublishAsGameDescription")
+              children: he("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, EO.jsxs)(kO.R, {
-              onClick: DO.unpublishSchematic,
-              disabled: CO,
-              children: [(0, EO.jsx)(uO.b, {
+            children: (0, me.jsxs)(le.R, {
+              onClick: Pe.unpublishSchematic,
+              disabled: Ve,
+              children: [(0, me.jsx)(te.b, {
                 name: "rocket-launch"
-              }), " ", PO("worldBuilder:unpublishAsGame"), " ", (0, EO.jsx)(uO.b, {
+              }), " ", he("worldBuilder:unpublishAsGame"), " ", (0, me.jsx)(te.b, {
                 name: "info-circle"
               })]
             })
-          }), (0, EO.jsxs)(kO.f, {
-            onClick: DO.playGame,
-            disabled: CO,
-            children: [(0, EO.jsx)(uO.b, {
+          }), (0, me.jsxs)(le.e, {
+            onClick: Pe.playGame,
+            disabled: Ve,
+            children: [(0, me.jsx)(te.b, {
               name: "joystick"
-            }), " ", PO("general:playGame")]
+            }), " ", he("general:playGame")]
           })]
-        }), !XO && (0, EO.jsx)(QO.c, {
+        }), !He && (0, me.jsx)(Qe.b, {
           loaderType: "Secondary"
-        }), !xO.gamePublished && null !== wO && (0, EO.jsx)("div", {
+        }), !ue.gamePublished && null !== de && (0, me.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: ZO(wO)
-        }), DO.askingPublishingPolicy && (0, EO.jsx)(LO.c, {
-          onAnswer: DO.answerPublishingPolicy
-        }), KO && (0, EO.jsx)(gO.g, {
-          close: sO,
+          children: Fe(de)
+        }), Pe.askingPublishingPolicy && (0, me.jsx)(xe.e, {
+          onAnswer: Pe.answerPublishingPolicy
+        }), Se && (0, me.jsx)(Re.j, {
+          close: je,
           title: "worldBuilder:exportBeforePublish",
           confirm: {
             text: "general:ok",
-            onClick: sO
+            onClick: je
           }
         })]
       })
     }
   },
-  7928: (OO, DO, MO) => {
-    MO.d(DO, {
-      e: () => IO,
-      i: () => HO
+  8096: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      g: () => ye
     });
-    var TO = MO(1501),
-      SO = MO(1989);
-    async function HO(OO, DO) {
+    var Me = Ne(1541),
+      qe = Ne(2006);
+    async function ye(ee, Pe) {
       try {
-        return await SO.d.getGame(OO, DO, !0)
-      } catch (MO) {
-        if ((0, SO.f)(MO)) throw MO;
-        return console.error("Failed to get game, asking again", MO), await SO.d.getGame(OO, DO, !0)
+        return await qe.c.getGame(ee, Pe, !0)
+      } catch (Ne) {
+        if ((0, qe.e)(Ne)) throw Ne;
+        return console.error("Failed to get game, asking again", Ne), await qe.c.getGame(ee, Pe, !0)
       }
     }
-    async function IO(OO) {
-      const DO = await fetch(`${TO.clientSideServerUrls.s3Url}/${OO}`, {
+    async function Ye(ee) {
+      const Pe = await fetch(`${Me.clientSideServerUrls.s3Url}/${ee}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === DO.status || 403 === DO.status) return null;
-      if (!DO.ok) throw new Error(`Failed to download the texture pack (${DO.status})`);
-      return await DO.json()
+      if (404 === Pe.status || 403 === Pe.status) return null;
+      if (!Pe.ok) throw new Error(`Failed to download the texture pack (${Pe.status})`);
+      return await Pe.json()
     }
   },
-  7891: (OO, DO, MO) => {
-    MO.d(DO, {
-      c: () => uO,
-      f: () => kO,
-      i: () => aO
+  8057: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      e: () => le,
+      g: () => se
     });
-    var TO = MO(63),
-      SO = MO(1989),
-      HO = MO(1489),
-      IO = MO(1410);
+    var Me = Ne(64),
+      qe = Ne(2006),
+      ye = Ne(1535),
+      Ye = Ne(1458);
 
-    function uO() {
-      let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function te() {
+      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: DO
-      } = (0, IO.d)(), [MO, HO] = (0, TO.useState)((() => ({
-        loading: OO && DO.isLoggedIn(),
+        userContext: Pe
+      } = (0, Ye.d)(), [Ne, ye] = (0, Me.useState)((() => ({
+        loading: ee && Pe.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, TO.useEffect)((() => {
-          if (!OO || !DO.isLoggedIn()) return void HO({
+      if ((0, Me.useEffect)((() => {
+          if (!ee || !Pe.isLoggedIn()) return void ye({
             loading: !1,
             eligibility: null
           });
-          let MO = !1;
-          return SO.d.getCreatorEligibility(DO).then((OO => {
-            MO || HO({
+          let Ne = !1;
+          return qe.c.getCreatorEligibility(Pe).then((ee => {
+            Ne || ye({
               loading: !1,
-              eligibility: OO
+              eligibility: ee
             })
-          })).catch((OO => {
-            console.warn("Failed to load creator eligibility", OO), MO || HO({
+          })).catch((ee => {
+            console.warn("Failed to load creator eligibility", ee), Ne || ye({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            MO = !0
+            Ne = !0
           }
-        }), [DO, OO]), null === MO.eligibility) return MO;
-      const uO = Date.now(),
+        }), [Pe, ee]), null === Ne.eligibility) return Ne;
+      const te = Date.now(),
         {
-          thumbnailUploadWait: kO,
-          publishSuspendedUntil: aO
-        } = MO.eligibility;
+          thumbnailUploadWait: le,
+          publishSuspendedUntil: se
+        } = Ne.eligibility;
       return {
-        loading: MO.loading,
+        loading: Ne.loading,
         eligibility: {
-          thumbnailUploadWait: null !== kO && kO.until > uO ? kO : null,
-          publishSuspendedUntil: null !== aO && aO > uO ? aO : null
+          thumbnailUploadWait: null !== le && le.until > te ? le : null,
+          publishSuspendedUntil: null !== se && se > te ? se : null
         }
       }
     }
 
-    function kO() {
+    function le() {
       const {
-        t: OO,
-        selectedLanguage: DO
-      } = (0, HO.E)();
-      return (MO, TO) => OO(MO, {
-        date: (0, HO.g)(DO.code, MO, TO, {
+        t: ee,
+        selectedLanguage: Pe
+      } = (0, ye.D)();
+      return (Ne, Me) => ee(Ne, {
+        date: (0, ye.g)(Pe.code, Ne, Me, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function aO() {
+    function se() {
       const {
-        t: OO,
-        selectedLanguage: DO
-      } = (0, HO.E)();
-      return MO => {
-        const TO = "worldBuilder:publishSuspended";
-        return OO(TO, {
-          date: (0, HO.g)(DO.code, TO, MO, {
+        t: ee,
+        selectedLanguage: Pe
+      } = (0, ye.D)();
+      return Ne => {
+        const Me = "worldBuilder:publishSuspended";
+        return ee(Me, {
+          date: (0, ye.g)(Pe.code, Me, Ne, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1957,122 +1957,122 @@ export const modules = {
       }
     }
   },
-  7959: (OO, DO, MO) => {
-    MO.d(DO, {
-      b: () => wO
+  8130: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => de
     });
-    var TO = MO(63),
-      SO = MO(107),
-      HO = MO(685),
-      IO = MO(662),
-      uO = MO(3919),
-      kO = MO(2034),
-      aO = MO(13),
-      QO = MO(2601),
-      LO = MO(1989),
-      gO = MO(3053),
-      zO = MO(1804),
-      EO = MO(2160),
-      PO = MO(1410),
-      xO = MO(2005),
-      XO = MO(7891);
+    var Me = Ne(64),
+      qe = Ne(120),
+      ye = Ne(767),
+      Ye = Ne(742),
+      te = Ne(3971),
+      le = Ne(2066),
+      se = Ne(23),
+      Qe = Ne(2640),
+      xe = Ne(2006),
+      Re = Ne(3112),
+      Le = Ne(1834),
+      me = Ne(2225),
+      he = Ne(1458),
+      ue = Ne(2028),
+      He = Ne(8057);
 
-    function pO(OO, DO) {
+    function Xe(ee, Pe) {
       return {
-        schematicId: OO.schematicId,
-        name: OO.name,
-        description: OO.description,
-        gamePublished: DO,
-        gameCategory: OO.gameCategory,
-        defaultGamemode: OO.defaultGamemode,
-        voidDeathHeight: OO.voidDeathHeight,
-        disableKeepInventory: OO.disableKeepInventory,
-        disableTpRequests: OO.disableTpRequests,
-        disableLobbySpawn: OO.disableLobbySpawn,
-        disableMobs: OO.disableMobs,
-        disableSpawnProtection: OO.disableSpawnProtection,
-        disableFallDamage: OO.disableFallDamage,
-        worldBorder: OO.worldBorder,
-        hideLobbyCode: OO.hideLobbyCode,
-        enableSmpMarketplace: OO.enableSmpMarketplace,
-        enableSurvivalGuns: OO.enableSurvivalGuns,
-        enableSpawnReset: OO.enableSpawnReset,
-        enableDayNight: OO.enableDayNight,
-        persistWorld: OO.persistWorld,
-        persistInventory: OO.persistInventory
+        schematicId: ee.schematicId,
+        name: ee.name,
+        description: ee.description,
+        gamePublished: Pe,
+        gameCategory: ee.gameCategory,
+        defaultGamemode: ee.defaultGamemode,
+        voidDeathHeight: ee.voidDeathHeight,
+        disableKeepInventory: ee.disableKeepInventory,
+        disableTpRequests: ee.disableTpRequests,
+        disableLobbySpawn: ee.disableLobbySpawn,
+        disableMobs: ee.disableMobs,
+        disableSpawnProtection: ee.disableSpawnProtection,
+        disableFallDamage: ee.disableFallDamage,
+        worldBorder: ee.worldBorder,
+        hideLobbyCode: ee.hideLobbyCode,
+        enableSmpMarketplace: ee.enableSmpMarketplace,
+        enableSurvivalGuns: ee.enableSurvivalGuns,
+        enableSpawnReset: ee.enableSpawnReset,
+        enableDayNight: ee.enableDayNight,
+        persistWorld: ee.persistWorld,
+        persistInventory: ee.persistInventory
       }
     }
 
-    function wO(OO) {
-      var DO, MO;
+    function de(ee) {
+      var Pe, Ne;
       let {
-        onNavigateAway: wO,
-        inSourceWorld: CO = !1,
-        canManage: ZO = !0,
-        presetGameCategory: KO = null
+        onNavigateAway: de,
+        inSourceWorld: Ve = !1,
+        canManage: Fe = !0,
+        presetGameCategory: Se = null
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: UO
-      } = (0, PO.d)(), sO = (0, xO.useNavigatePreserveSearch)(), [AO, RO] = (0, TO.useState)({
-        ...OO,
-        gameCategory: null !== KO && void 0 !== KO ? KO : OO.gameCategory
-      }), [jO, eO] = (0, TO.useState)("Enter"), [yO, iO] = (0, TO.useState)(void 0), [YO, WO] = (0, TO.useState)(!1), fO = (0, TO.useRef)(pO(OO, OO.gamePublished)), NO = (0, TO.useRef)(void 0), lO = "Enter" === jO, dO = null !== (DO = null === (MO = (0, XO.c)(ZO).eligibility) || void 0 === MO ? void 0 : MO.publishSuspendedUntil) && void 0 !== DO ? DO : null, qO = UO.playerHasRank("developer") || UO.playerHasRank("admin") || "Enter" === jO && !1 !== AO.schematicContainsSpawnBlock, hO = void 0 !== yO && yO !== NO.current || JSON.stringify(pO(AO, AO.gamePublished)) !== JSON.stringify(fO.current);
+        userContext: Ze
+      } = (0, he.d)(), je = (0, ue.useNavigatePreserveSearch)(), [Ke, ze] = (0, Me.useState)({
+        ...ee,
+        gameCategory: null !== Se && void 0 !== Se ? Se : ee.gameCategory
+      }), [We, ke] = (0, Me.useState)("Enter"), [De, Je] = (0, Me.useState)(void 0), [ve, pe] = (0, Me.useState)(!1), Ae = (0, Me.useRef)(Xe(ee, ee.gamePublished)), ne = (0, Me.useRef)(void 0), Ue = "Enter" === We, we = null !== (Pe = null === (Ne = (0, He.b)(Fe).eligibility) || void 0 === Ne ? void 0 : Ne.publishSuspendedUntil) && void 0 !== Pe ? Pe : null, Ee = Ze.playerHasRank("developer") || Ze.playerHasRank("admin") || "Enter" === We && !1 !== Ke.schematicContainsSpawnBlock, Te = void 0 !== De && De !== ne.current || JSON.stringify(Xe(Ke, Ke.gamePublished)) !== JSON.stringify(Ae.current);
 
-      function rO(OO, DO) {
-        RO((MO => ({
-          ...MO,
-          [OO]: DO
+      function oe(ee, Pe) {
+        ze((Ne => ({
+          ...Ne,
+          [ee]: Pe
         })))
       }
-      const cO = (0, TO.useCallback)((OO => {
-        NO.current = OO, iO(OO)
+      const ge = (0, Me.useCallback)((ee => {
+        ne.current = ee, Je(ee)
       }), []);
 
-      function JO() {
-        return (0, kO.A)((0, HO.A)(AO.schematicId), AO)
+      function Ge() {
+        return (0, le.y)((0, ye.y)(Ke.schematicId), Ke)
       }
 
-      function BO(OO, DO) {
-        eO("Loading");
-        const MO = pO(AO, OO),
-          TO = yO !== NO.current ? yO : void 0;
-        LO.d.updateSchematic(UO, MO, TO, DO).then((DO => {
+      function re(ee, Pe) {
+        ke("Loading");
+        const Ne = Xe(Ke, ee),
+          Me = De !== ne.current ? De : void 0;
+        xe.c.updateSchematic(Ze, Ne, Me, Pe).then((Pe => {
           let {
-            customTexturePackKey: TO
-          } = DO;
-          eO("Success"), rO("customTexturePackKey", TO), fO.current = MO, NO.current = void 0, iO(void 0), !OO || AO.gamePublished || wO || EO.g.showGamePublished(AO.name, JO()), setTimeout((() => {
-            rO("gamePublished", OO), eO("Enter")
+            customTexturePackKey: Me
+          } = Pe;
+          ke("Success"), oe("customTexturePackKey", Me), Ae.current = Ne, ne.current = void 0, Je(void 0), !ee || Ke.gamePublished || de || me.g.showGamePublished(Ke.name, Ge()), setTimeout((() => {
+            oe("gamePublished", ee), ke("Enter")
           }), 1e3)
-        })).catch((OO => {
-          if (OO instanceof IO.b && OO.errorMessageForUser === uO.K && void 0 === DO) return eO("Enter"), void WO(!0);
-          var MO;
-          (console.error("Failed to save schematic:", OO), eO("Error"), OO instanceof IO.b && OO.errorMessageForUser) && zO.NotificationProvider.showAlertPopup({
+        })).catch((ee => {
+          if (ee instanceof Ye.b && ee.errorMessageForUser === te.S && void 0 === Pe) return ke("Enter"), void pe(!0);
+          var Ne;
+          (console.error("Failed to save schematic:", ee), ke("Error"), ee instanceof Ye.b && ee.errorMessageForUser) && Le.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: OO.errorMessageForUser,
+            subtitle: ee.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (MO = OO.errorMessageTranslationParams) && void 0 !== MO ? MO : void 0
+              subtitle: null !== (Ne = ee.errorMessageTranslationParams) && void 0 !== Ne ? Ne : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            eO("Enter")
+            ke("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: AO,
-        updateSchematicData: rO,
-        setTexturePack: iO,
-        initializeTexturePack: cO,
-        updateState: jO,
-        formEnabled: lO,
-        publishFormEnabled: qO,
-        hasUnsavedChanges: hO,
-        publishSuspendedUntil: dO,
-        canEditSourceWorld: !CO,
-        saveSchematic: BO,
+        schematicData: Ke,
+        updateSchematicData: oe,
+        setTexturePack: Je,
+        initializeTexturePack: ge,
+        updateState: We,
+        formEnabled: Ue,
+        publishFormEnabled: Ee,
+        hasUnsavedChanges: Te,
+        publishSuspendedUntil: we,
+        canEditSourceWorld: !Ve,
+        saveSchematic: re,
         unpublishSchematic: function() {
-          zO.NotificationProvider.showPromptPopup({
+          Le.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -2080,69 +2080,69 @@ export const modules = {
             cancelText: "general:cancel",
             tone: "destructive",
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((OO => {
-            !0 === OO && BO(!1)
+          }).getResult().then((ee => {
+            !0 === ee && re(!1)
           }))
         },
-        askingPublishingPolicy: YO,
-        answerPublishingPolicy: function(OO) {
-          WO(!1), OO && BO(!0, uO.N)
+        askingPublishingPolicy: ve,
+        answerPublishingPolicy: function(ee) {
+          pe(!1), ee && re(!0, te.U)
         },
         editSourceWorld: function() {
-          eO("Loading"), gO.e.getSourceWorld(AO.schematicId).then((OO => {
-            QO.gameBridge.send("leaveGame", {
+          ke("Loading"), Re.c.getSourceWorld(Ke.schematicId).then((ee => {
+            Qe.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, aO.l)("other"), sO((0, SO.b)("classic", OO)), null === wO || void 0 === wO || wO()
-          })).catch((OO => {
-            console.error("Failed to get source world:", OO), eO("Error"), setTimeout((() => {
-              eO("Enter")
+            }), (0, se.l)("other"), je((0, qe.c)("classic", ee)), null === de || void 0 === de || de()
+          })).catch((ee => {
+            console.error("Failed to get source world:", ee), ke("Error"), setTimeout((() => {
+              ke("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          QO.gameBridge.send("leaveGame", {
+          Qe.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), sO(JO()), null === wO || void 0 === wO || wO()
+          }), je(Ge()), null === de || void 0 === de || de()
         }
       }
     }
   },
-  7884: (OO, DO, MO) => {
-    MO.d(DO, {
-      d: () => kO
+  8050: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le
     });
-    var TO = MO(63),
-      SO = MO(1348),
-      HO = MO.n(SO),
-      IO = MO(7035),
-      uO = MO(1386);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(7086),
+      te = Ne(1411);
 
-    function kO(OO) {
+    function le(ee) {
       let {
-        children: DO,
-        className: MO,
-        padDefaultFocus: SO = !1,
-        onScrolledToEnd: kO
-      } = OO;
-      const aO = (0, TO.useRef)(null),
+        children: Pe,
+        className: Ne,
+        padDefaultFocus: qe = !1,
+        onScrolledToEnd: le
+      } = ee;
+      const se = (0, Me.useRef)(null),
         {
-          after: QO
-        } = (0, IO.e)(aO, "y");
-      return (0, TO.useEffect)((() => {
-        QO || null === kO || void 0 === kO || kO()
-      }), [QO, kO]), (0, uO.jsx)("div", {
-        ref: aO,
-        className: HO()("ScrollToEndText", MO, {
-          ScrollToEndTextMoreBelow: QO
+          after: Qe
+        } = (0, Ye.e)(se, "y");
+      return (0, Me.useEffect)((() => {
+        Qe || null === le || void 0 === le || le()
+      }), [Qe, le]), (0, te.jsx)("div", {
+        ref: se,
+        className: ye()("ScrollToEndText", Ne, {
+          ScrollToEndTextMoreBelow: Qe
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        "data-pad-default-focus": SO || void 0,
-        children: DO
+        "data-pad-default-focus": qe || void 0,
+        children: Pe
       })
     }
   },
-  7866: () => {}
+  8019: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const ee in modules) Object.freeze(modules[ee]);
